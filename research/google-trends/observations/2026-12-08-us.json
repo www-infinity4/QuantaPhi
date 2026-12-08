@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-08T00:01:30.991835Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "hornets vs raptors",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T23:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/preview/_/gameId/401937104",
+        "https://sports.yahoo.com/nba/articles/hornets-vs-raptors-charlotte-keys-171004540.html",
+        "https://www.actionnetwork.com/nba/nba-prop-bet-for-raptors-vs-hornets-on-monday-december-7"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHbjHYDXFk1HOlLIGGnMYNIbE9X1I26XWOs3mvdqzBgrQ8qb_PjuuHPOrHp2o",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937104",
+          "title": "Hornets vs. Raptors (Dec 7, 2026) Pregame",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHbjHYDXFk1HOlLIGGnMYNIbE9X1I26XWOs3mvdqzBgrQ8qb_PjuuHPOrHp2o"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/hornets-vs-raptors-charlotte-keys-171004540.html",
+          "title": "Hornets vs. Raptors: Charlotte Keys To Victory",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEyy1vWrHA2IjUGm08MkRKQKpWUNDM1f-d0VVpa1OYGtQZyCqQvhnV--fWXHc"
+        },
+        {
+          "url": "https://www.actionnetwork.com/nba/nba-prop-bet-for-raptors-vs-hornets-on-monday-december-7",
+          "title": "NBA Prop Bet for Raptors vs Hornets on Monday, December 7",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-b62kytcLYDNyBAaFuiZAOf5YJmp_gZmVSiSivonugLlSrx8i8vtKQRFEucw"
+        }
+      ]
+    },
+    {
+      "query": "g20 summit 2026",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T23:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcmiami.com/g20-miami/these-are-the-disruptions-to-expect-across-miami-dade-county-during-g20-summit-2/3896773/",
+        "https://www.cbsnews.com/miami/video/how-will-g20-impact-the-city-of-doral-from-traffic-to-businesses-and-schools/",
+        "https://wsvn.com/news/local/miami-dade/g20-summit-south-florida-traffic/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyddJO1SNbIfvjMvJf9OowIWl7GV0oAuiYTW7YALPyHGHkPuVuAXXXMMKTR3g",
+      "image_credit": "NBC 6 South Florida",
+      "news": [
+        {
+          "url": "https://www.nbcmiami.com/g20-miami/these-are-the-disruptions-to-expect-across-miami-dade-county-during-g20-summit-2/3896773/",
+          "title": "Drivers to see temporary road closures in Doral on Monday and Tuesday for G20 construction prep",
+          "publisher": "NBC 6 South Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyddJO1SNbIfvjMvJf9OowIWl7GV0oAuiYTW7YALPyHGHkPuVuAXXXMMKTR3g"
+        },
+        {
+          "url": "https://www.cbsnews.com/miami/video/how-will-g20-impact-the-city-of-doral-from-traffic-to-businesses-and-schools/",
+          "title": "How will G20 impact the city of Doral, from traffic to businesses and schools?",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp9QzdzhRRhPYRCfVVAoBzk3gxRLUvP0nDk5ZnAuKJO2AT-ovlFWe1i0Nui8A"
+        },
+        {
+          "url": "https://wsvn.com/news/local/miami-dade/g20-summit-south-florida-traffic/",
+          "title": "Traffic in Doral already impacted by closures a week before G20 summit begins",
+          "publisher": "WSVN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsx0lC6Ei-dN5-rgMHAXoGvdPnG5L1UapCw598vX30NEbOGdWDlCOfAaOHF9U"
+        }
+      ]
+    },
+    {
+      "query": "kalen deboer news",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T23:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50678419/kalen-deboer-alabama-crimson-tide-michigan-wolverines",
+        "https://sports.yahoo.com/college-football/breaking-news/article/kalen-deboer-to-stay-at-alabama-again-despite-interest-from-michigan-233425953.html",
+        "https://www.nytimes.com/athletic/7841171/2026/12/06/michigan-coach-kalen-deboer-alabama/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3ZdyKaCSRmKCdq1i9E0iqALAxqmCEvI083cCM_kepE0dw9IC1Dz1QMNWFRI8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50678419/kalen-deboer-alabama-crimson-tide-michigan-wolverines",
+          "title": "Would Kalen DeBoer take the Michigan job? Alabama has seen this before",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3ZdyKaCSRmKCdq1i9E0iqALAxqmCEvI083cCM_kepE0dw9IC1Dz1QMNWFRI8"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/kalen-deboer-to-stay-at-alabama-again-despite-interest-from-michigan-233425953.html",
+          "title": "Kalen DeBoer to stay at Alabama again despite interest from Michigan",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgJfvz33iCjB2yNt5J0iQzqZHLLYjYp9-pcsG_7wY41MENMdPSKsVn678cFjk"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7841171/2026/12/06/michigan-coach-kalen-deboer-alabama/",
+          "title": "Kalen DeBoer is a top candidate for Michigan coaching job. What other names are in the mix?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_hV6_hzju-tpFl_opcxKqPZ-jBgHM5eEtN9OoxqYobBfe-VrgZ-f27ejiODM"
+        }
+      ]
+    },
+    {
+      "query": "terri runnels",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T23:30:00Z",
+      "related_news_urls": [
+        "https://www.tmz.com/2026/12/07/terri-runnels-dustin-rhodes-grandson-shot/",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/dustin-rhodes-grandsons-death-under-153511300.html",
+        "https://www.wcjb.com/2026/12/03/fdle-investigate-death-3-year-old-grandson-two-professional-wrestlers/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv6zcLWJNVLUlx5MMgtPVJHAVM_iG4oPDzwH3U3iHAaxmRf0u2YhTZEVTeFCk",
+      "image_credit": "TMZ",
+      "news": [
+        {
+          "url": "https://www.tmz.com/2026/12/07/terri-runnels-dustin-rhodes-grandson-shot/",
+          "title": "Terri Runnels and Dustin Rhodes: 3-Year-Old Grandson Died From Gunshot",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv6zcLWJNVLUlx5MMgtPVJHAVM_iG4oPDzwH3U3iHAaxmRf0u2YhTZEVTeFCk"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/dustin-rhodes-grandsons-death-under-153511300.html",
+          "title": "Dustin Rhodes' Grandson's Death Under Criminal Investigation",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRBbl_kaPJVMfjYyIa72pQcpgfae92uoJesLjdIlF_rqNodHsCehFEpZ-d5fs"
+        },
+        {
+          "url": "https://www.wcjb.com/2026/12/03/fdle-investigate-death-3-year-old-grandson-two-professional-wrestlers/",
+          "title": "FDLE investigates death of 3-year-old grandson of two professional wrestlers",
+          "publisher": "WCJB",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTW13WnleXdmFV1nmjWZGA42zqo1eCF_08FLBLB_6pGZWtGSbf-tQfodcd_jbo"
+        }
+      ]
+    },
+    {
+      "query": "was there an earthquake just now",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T23:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html",
+        "https://www.vvng.com/preliminary-magnitude-3-1-earthquake-recorded-near-lucerne-valley-did-you-feel-it/",
+        "https://www.nbclosangeles.com/news/local/preliminary-magnitude-3-7-earthquake-rattles-the-manhattan-beach-area/3979860/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYkkphDenE34jjdz_foixT2vkdZNvwQJVh8VztCfrhDKfQ0CoK0KHURkcuSEA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html",
+          "title": "Map: 3.1-Magnitude Earthquake Shakes Southern California",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYkkphDenE34jjdz_foixT2vkdZNvwQJVh8VztCfrhDKfQ0CoK0KHURkcuSEA"
+        },
+        {
+          "url": "https://www.vvng.com/preliminary-magnitude-3-1-earthquake-recorded-near-lucerne-valley-did-you-feel-it/",
+          "title": "Preliminary Magnitude 3.1 Earthquake Recorded Near Lucerne Valley; Did You Feel It? - Victor Valley News",
+          "publisher": "VVNG",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeSaWTyy5EK7Jjt0EIBKWlXWGJUBJ3lRJtZRn6KOgBJc3d9w3Qi_2ZfWV3Nkk"
+        },
+        {
+          "url": "https://www.nbclosangeles.com/news/local/preliminary-magnitude-3-7-earthquake-rattles-the-manhattan-beach-area/3979860/",
+          "title": "Preliminary Magnitude 3.7 earthquake rattles the Manhattan Beach area",
+          "publisher": "NBC Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4LVAuWpT3B1Qz8AWvcP8aUDkI06ufFPQ3QQ05-f7yvfNwAqK5d7vfz_IEZp0"
+        }
+      ]
+    },
+    {
+      "query": "jensen huang estate tax strategy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T23:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+        "https://finance.yahoo.com/economy/policy/articles/democrats-vow-shut-trust-loophole-113000079.html",
+        "https://www.barrons.com/articles/estate-planning-taxes-grat-abb1e395"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5Zne90TNMaTHDaa0sUnSwzpDY-PI7P5rSv5uVefaJ3tJTYSdMvtEcSY7rNVU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5Zne90TNMaTHDaa0sUnSwzpDY-PI7P5rSv5uVefaJ3tJTYSdMvtEcSY7rNVU"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/democrats-vow-shut-trust-loophole-113000079.html",
+          "title": "Democrats vow to shut the trust loophole Musk, Huang, Nadella and Lisa Su use to park $20B in stock. How the trick works",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4u_AGOkzlt8j4Juk57_BDvkFIdO4AYLOnExTDouS-HYY7WSxLudpZptme6tE"
+        },
+        {
+          "url": "https://www.barrons.com/articles/estate-planning-taxes-grat-abb1e395",
+          "title": "How Market Volatility Makes GRATs Ideal for Estate Planning",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMaCPg1pPJXpYMHe7gdDwxCfoAc1ybt4XznyEU0ptZ6CtaHrldMrEPpFbnqks"
+        }
+      ]
+    },
+    {
+      "query": "tommy devito new england patriots media",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T23:20:00Z",
+      "related_news_urls": [
+        "https://www.patriots.com/video/tommy-devito-on-the-short-turnaround-to-the-vikings-12-7-it-s-our-job-to-be-ready",
+        "https://sports.yahoo.com/nfl/articles/patriots-qb-sends-message-one-220428428.html",
+        "https://www.nfl.com/videos/tommy-devito-shares-his-feelings-about-underdog-status"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYq-W1I70tRkPRJ3nkjvPAtZDfRNffyZ8EqW6APWGljenROPt7YiDCaHOz9Ns",
+      "image_credit": "New England Patriots",
+      "news": [
+        {
+          "url": "https://www.patriots.com/video/tommy-devito-on-the-short-turnaround-to-the-vikings-12-7-it-s-our-job-to-be-ready",
+          "title": "Tommy DeVito on Short Turnaround to the Vikings 12/7: \"It's our job to be ready\"",
+          "publisher": "New England Patriots",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYq-W1I70tRkPRJ3nkjvPAtZDfRNffyZ8EqW6APWGljenROPt7YiDCaHOz9Ns"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-qb-sends-message-one-220428428.html",
+          "title": "Patriots QB Sends Message With One Perfect Rocky Reference",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9cSoIkzejxbyiOuRdqj-2y976c01uz1YkB3VVBR1sEEIGB7M8dOZxBgQog4"
+        },
+        {
+          "url": "https://www.nfl.com/videos/tommy-devito-shares-his-feelings-about-underdog-status",
+          "title": "New England Patriots quarterback Tommy DeVito shares his feelings about underdog status",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8HZJX7hPyC1Yv9F0D_-iJgiaICSIGhxNvb_fIkPAi_OMq2B5wGhNTDw7tkAc"
+        }
+      ]
+    },
+    {
+      "query": "heat vs pacers",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-07T23:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness",
+        "https://sports.yahoo.com/nba/articles/heat-reveal-game-status-giannis-230306494.html",
+        "https://www.cbssports.com/betting/news/heat-pacers-prediction-odds-time-2026-nba-picks-best-bets-monday-december-7/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnu_sjxH7V2PyDrMeudYzIAr2W9f2SP1FdlH5nx6jkT89ONAbuBX7GewssZ8Q",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness",
+          "title": "Heat rule Antetokounmpo out vs. Pacers with toe soreness",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnu_sjxH7V2PyDrMeudYzIAr2W9f2SP1FdlH5nx6jkT89ONAbuBX7GewssZ8Q"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/heat-reveal-game-status-giannis-230306494.html",
+          "title": "Heat Reveal Game Status For Giannis Antetokounmpo vs Pacers",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH4R81J4poQrvo98a4hvK6eY9sgm2gG0wUquzQmcYdR3zu3vFGJKO_-oIXFHY"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/heat-pacers-prediction-odds-time-2026-nba-picks-best-bets-monday-december-7/",
+          "title": "Heat vs. Pacers prediction, odds, time: 2026 NBA picks for Monday, Dec. 7 from advanced model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3UMizMrzFdco1I9alHGTHM_3LaYMWF7tJrqXZ0O5M0DUxBm8d4txjJeYmcfs"
+        }
+      ]
+    },
+    {
+      "query": "devils vs rangers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/video/lead-with-our-best-devils-face-the-rangers-6409400725112",
+        "https://sports.yahoo.com/general/videos/rangers-keep-pace-devils-express-232715042.html",
+        "https://www.allaboutthejersey.com/devils-games/76121/2026-27-gamethread-31-new-jersey-devils-at-new-york-rangers"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtrdgDXZQcS_DmQRi9dHUs-Zlehet9e4YO17_TFPpMtS8pXhVhryc0Xd9uZ5o",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/video/lead-with-our-best-devils-face-the-rangers-6409400725112",
+          "title": "Lead with our Best: Devils face the Rangers",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtrdgDXZQcS_DmQRi9dHUs-Zlehet9e4YO17_TFPpMtS8pXhVhryc0Xd9uZ5o"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/rangers-keep-pace-devils-express-232715042.html",
+          "title": "Can The Rangers Keep Pace With The Devils Express?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXq5xVUl8JG3G3H6mm-ym4SeG7XqSjSg2JwisxrIXu8E41LyT3ZkQmuZvUEsw"
+        },
+        {
+          "url": "https://www.allaboutthejersey.com/devils-games/76121/2026-27-gamethread-31-new-jersey-devils-at-new-york-rangers",
+          "title": "2026-27 Gamethread #31: New Jersey Devils at New York Rangers",
+          "publisher": "All About The Jersey",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpT3TBzxPyIWV_S9Pp9rP7oqyevWOZYWkfbky4UgDCSsSd4xMiiiyWhxT8uO4"
+        }
+      ]
+    },
+    {
+      "query": "blue jackets vs lightning",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/columbus-blue-jackets-tampa-bay-lightning-game-preview-december-7-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/columbus-blue-jackets-vs-tampa-bay-lightning-prediction-odds-2026-12-07/",
+        "https://sports.yahoo.com/general/videos/columbus-blue-jackets-lines-defensive-173036236.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/columbus-blue-jackets-tampa-bay-lightning-game-preview-december-7-2026",
+          "title": "Blue Jackets at Lightning projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/columbus-blue-jackets-vs-tampa-bay-lightning-prediction-odds-2026-12-07/",
+          "title": "Columbus Blue Jackets vs Tampa Bay Lightning Prediction, Picks & Odds | 07 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiM1MecEy6HnV3eyPkba-klQt4k2qGV10ESJGbdktrfT5uyrpVLc9b9ofsQU"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/columbus-blue-jackets-lines-defensive-173036236.html",
+          "title": "Columbus Blue Jackets Lines, Defensive Pairings, & Scratches For Today's Game vs. Tampa Bay Lightning",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-i-320HIJY6VTrttyiK9zLMInqPJydUO_ZfiuTPbmheaGiwitwxFcIniDv68"
+        }
+      ]
+    }
+  ]
+}
