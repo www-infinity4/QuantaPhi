@@ -3,34 +3,244 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T11:01:06.890207Z",
+  "checked_at": "2026-12-08T11:31:04.621436Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "gta 6 update",
+      "query": "troy aikman cowboys dak prescott comments",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-08T11:10:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25542881-troy-aikman-says-itd-be-fail-if-cowboys-miss-nfl-playoffs-despite-dak-prescotts-performance",
+        "https://www.dallascowboys.com/news/dak-prescott-very-frustrated-with-how-the-2026-season-has-unfolded",
+        "https://www.dallasnews.com/sports/cowboys/article/dallas-cowboys-troy-aikman-dak-prescott-seahawks-22570084.php"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoz59mrk6law5KBhfRo1z0MRDexmcDnv66ruDwxLsMJsOGWjz38odLx4as2l0",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25542881-troy-aikman-says-itd-be-fail-if-cowboys-miss-nfl-playoffs-despite-dak-prescotts-performance",
+          "title": "Troy Aikman Says It'd Be a 'Fail' If Cowboys Miss NFL Playoffs Despite Dak Prescott's Performance",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoz59mrk6law5KBhfRo1z0MRDexmcDnv66ruDwxLsMJsOGWjz38odLx4as2l0"
+        },
+        {
+          "url": "https://www.dallascowboys.com/news/dak-prescott-very-frustrated-with-how-the-2026-season-has-unfolded",
+          "title": "Dak Prescott 'very frustrated' with how the 2026 season has unfolded",
+          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7iM66QF27jBHfqGH6D2XDmXaiv-UhE0ibQJIBn6V_b1hN-jspRuVJtY1t_1w"
+        },
+        {
+          "url": "https://www.dallasnews.com/sports/cowboys/article/dallas-cowboys-troy-aikman-dak-prescott-seahawks-22570084.php",
+          "title": "What Troy Aikman said about Cowboys, Dak Prescott after 'Monday Night Football' blowout",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4NmBP8unFVmJAyiJ3Mu42kxM0Q6Udpu8FfvEDYLmgJAGNiV7KLZ5ftqrEq1w"
+        }
+      ]
+    },
+    {
+      "query": "perijove covid variant",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T11:00:00Z",
+      "related_news_urls": [
+        "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
+        "https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick",
+        "https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms",
+      "image_credit": "TODAY.com",
+      "news": [
+        {
+          "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
+          "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Is Spreading in 30 States. What Are the Symptoms?",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick",
+          "title": "New COVID variant? Mystery cold? Here's why you're sick right now",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAsxKDuCbeQD1AlnuMVW8x75J1bIxKtzKua9E8zpRsDgCrpJLN8lVF-JnCr1k"
+        },
+        {
+          "url": "https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant",
+          "title": "Global health officials eye spread of new COVID variant",
+          "publisher": "CIDRAP",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfbyrkx_Y0-Bio9bHnOkx2po54CBYEPJQympSDXxXwFBTyV6CDbjSI0Z_O0CU"
+        }
+      ]
+    },
+    {
+      "query": "las vegas raiders",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T11:00:00Z",
+      "related_news_urls": [
+        "https://www.thesportingtribune.com/2026/12/07/nfl-tight-end-brock-bowers-and-wnba-star-sophie-cunningham-spotted-dining-in-las-vegas",
+        "https://nypost.com/2026/12/07/sports/brock-bowers-las-vegas-restaurant-outing-sophie-cunningham/",
+        "https://www.si.com/onsi/athlete-lifestyle/sophie-cunningham-spotted-with-nfl-star-during-night-out-in-las-vegas"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXXq9qxcUoVO_8xYTe5ynw7slROUSo3eWHjxUTHKRuM7n8d4WeRUhTt6ekgpo",
+      "image_credit": "The Sporting Tribune",
+      "news": [
+        {
+          "url": "https://www.thesportingtribune.com/2026/12/07/nfl-tight-end-brock-bowers-and-wnba-star-sophie-cunningham-spotted-dining-in-las-vegas",
+          "title": "NFL tight end Brock Bowers and WNBA star Sophie Cunningham spotted dining in Las Vegas",
+          "publisher": "The Sporting Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXXq9qxcUoVO_8xYTe5ynw7slROUSo3eWHjxUTHKRuM7n8d4WeRUhTt6ekgpo"
+        },
+        {
+          "url": "https://nypost.com/2026/12/07/sports/brock-bowers-las-vegas-restaurant-outing-sophie-cunningham/",
+          "title": "Brock Bowers’ Las Vegas restaurant outing with Sophie Cunningham turns heads",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzBn03UBBtfMDPlpNE19CVBLnBafWrEMVyD7VDsAGg0_TbKkF-YEqGU-ChItg"
+        },
+        {
+          "url": "https://www.si.com/onsi/athlete-lifestyle/sophie-cunningham-spotted-with-nfl-star-during-night-out-in-las-vegas",
+          "title": "Sophie Cunningham Spotted With NFL Star During Night Out in Las Vegas",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG96ZY_QdMhYqBMex7ENquFdiKW1qUpnvCu4jDMVbUwdwBpz1BqKainXco-Xk"
+        }
+      ]
+    },
+    {
+      "query": "tracker - season 4",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T10:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html",
+        "https://www.imdb.com/news/ni66143094/",
+        "https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html",
+          "title": "’Tracker’ Fans, You Need to Sit Down for This News About Future Episodes",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66143094/",
+          "title": "Tracker Season 4 Episode 9 Photos: “The Retreat” A Retreat Turns Dangerous as Colter Reunites With Roger",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWMx0U_ZgCDFrpgmp3ijz_Sc4kY6ylNKAXNkJjxIrbBJ057L1fpwe7BNcGbs"
+        },
+        {
+          "url": "https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/",
+          "title": "‘Tracker’ Boss Reveals How Midseason Finale Sets Up ‘Very Dark’ 2-Parter in 2027",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjgSfUHNF3_THtvxNhDSl3nL4PrCkVnRZ0vzObnHZsCZi5DTSnO0iYb4QZqos"
+        }
+      ]
+    },
+    {
+      "query": "aircraft carrier",
       "approx_searches": "200+",
+      "published_at": "2026-12-08T10:50:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+        "https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html",
+        "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_tkJB7Bzor9E3xMFdbB7v5B2W19jMjQTBd41tXfY8YGiMFWTaNpF_PQ8Qb4",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+          "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_tkJB7Bzor9E3xMFdbB7v5B2W19jMjQTBd41tXfY8YGiMFWTaNpF_PQ8Qb4"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html",
+          "title": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf9J_r-XJ05B3tJ2Ki9RFnMOyL_UvlprUyzszQyaClEeDKq0BbNJKEyK_sd_k"
+        },
+        {
+          "url": "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/",
+          "title": "Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl-N1jq46u5zXrI3I7iRGtKOQanaJYpML3hMZ-uwhwUy8avW2z3eYFDGwq6n8"
+        }
+      ]
+    },
+    {
+      "query": "precio del dolar en mexico",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T10:50:00Z",
+      "related_news_urls": [
+        "https://www.dallasnews.com/espanol/al-dia/mexico/article/dolar-mexico-hoy-lunes-7-diciembre-2026-22568285.php",
+        "https://www.eleconomista.com.mx/mercados/precio-dolar-hoy-7-diciembre-2026-cuanto-cotiza-20261207-847659.html",
+        "https://www.fxstreet.es/news/usd-mxn-el-peso-mexicano-firma-su-tercera-jornada-consecutiva-con-perdidas-202612071737"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjIDb5qDq-NTo7uiXZ0XGRvK0KXesgz_Ib_NzlrGPKjqhLy8NCZkp8mtqgbOY",
+      "image_credit": "Dallas News",
+      "news": [
+        {
+          "url": "https://www.dallasnews.com/espanol/al-dia/mexico/article/dolar-mexico-hoy-lunes-7-diciembre-2026-22568285.php",
+          "title": "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjIDb5qDq-NTo7uiXZ0XGRvK0KXesgz_Ib_NzlrGPKjqhLy8NCZkp8mtqgbOY"
+        },
+        {
+          "url": "https://www.eleconomista.com.mx/mercados/precio-dolar-hoy-7-diciembre-2026-cuanto-cotiza-20261207-847659.html",
+          "title": "Peso mexicano toca peor nivel frente al dólar en 19 meses a la espera del anuncio de la Fed",
+          "publisher": "El Economista",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKU9w9PCCwodf0yRaPEDJtV66SlYbcA0xYpI3MntV35ywsHA_LcW71yBSEI_E"
+        },
+        {
+          "url": "https://www.fxstreet.es/news/usd-mxn-el-peso-mexicano-firma-su-tercera-jornada-consecutiva-con-perdidas-202612071737",
+          "title": "USD/MXN: El Peso mexicano firma su tercera jornada consecutiva con pérdidas",
+          "publisher": "FXStreet",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtSPik3PeLdHe6VoswIpO6Cuu1QbjaHBTdbqxTupCsfWQH1GHoVv52UUmHAO0"
+        }
+      ]
+    },
+    {
+      "query": "gta 6 update",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T10:40:00Z",
       "related_news_urls": [
+        "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
         "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test",
-        "https://stupiddope.com/2026/12/gta-vi-next-patch-december-7-why-the-monday-date-is-unconfirmed/",
         "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa9zRVBK7ScPnXF2vISJlz-TSsi-1-YRcQv1V_cRNHwx9UTL4H2fOROIesbTg",
-      "image_credit": "Digital Foundry",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZFStu3fYUJUdeIDH324szPROQpUUHMzJmN5OXmmimIhuPzsqjYhJZW9xAfi0",
+      "image_credit": "Pure Xbox",
       "news": [
+        {
+          "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
+          "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
+          "publisher": "Pure Xbox",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZFStu3fYUJUdeIDH324szPROQpUUHMzJmN5OXmmimIhuPzsqjYhJZW9xAfi0"
+        },
         {
           "url": "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test",
           "title": "Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test",
           "publisher": "Digital Foundry",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa9zRVBK7ScPnXF2vISJlz-TSsi-1-YRcQv1V_cRNHwx9UTL4H2fOROIesbTg"
-        },
-        {
-          "url": "https://stupiddope.com/2026/12/gta-vi-next-patch-december-7-why-the-monday-date-is-unconfirmed/",
-          "title": "GTA VI Next Patch December 7: Why the Monday Date Is Unconfirmed",
-          "publisher": "stupidDOPE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6GNLAmKBa9m8ZmapdM6ERUDAJmGF7WkucG1o5nlUbNQ08ZLmo5E5X5dJR_7A"
         },
         {
           "url": "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy",
@@ -77,30 +287,58 @@
       ]
     },
     {
-      "query": "mass lottery",
+      "query": "dan quinn",
       "approx_searches": "100+",
       "published_at": "2026-12-08T10:40:00Z",
       "related_news_urls": [
-        "https://www.newsleader.com/story/news/local/2026/12/04/virginia-lottery-results-friday-december-4-2026/93098637007/",
-        "https://demokratis.co.id/en/massachusetts-lottery-december-four-results",
-        "https://www.patriotledger.com/story/news/lottery/2026/12/06/massachusetts-lottery-results-sunday-december-6-2026/93124401007/"
+        "https://wtop.com/washington-commanders/2026/12/column-the-commanders-have-shown-their-ceiling-dan-quinn-has-to-answer-for-their-floor/",
+        "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/07/commanders-dan-quinn-explains-latest-timeout-debacle/93124563007/",
+        "https://fansided.com/nfl/dan-quinn-replacements-the-washington-commanders-need-to-line-up-immediately"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmrYd8lW-maitZuA2svJNcOHdbQWzYVkzivK0MFtxKyT3LFb9weoBBT6qpBaw",
-      "image_credit": "The News Leader | Staunton, VA",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaaWfRlNFSHbpV7sDmAdGt0Bc3QHfuyEljzUicGL41iwBp25Kc-v6BglXJvAs",
+      "image_credit": "WTOP News",
       "news": [
         {
-          "url": "https://www.newsleader.com/story/news/local/2026/12/04/virginia-lottery-results-friday-december-4-2026/93098637007/",
-          "title": "Virginia Lottery Mega Millions, Pick 3 Night results for Dec. 4, 2026",
-          "publisher": "The News Leader | Staunton, VA",
+          "url": "https://wtop.com/washington-commanders/2026/12/column-the-commanders-have-shown-their-ceiling-dan-quinn-has-to-answer-for-their-floor/",
+          "title": "Column: The Commanders have shown their ceiling. Dan Quinn has to answer for their floor",
+          "publisher": "WTOP News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmrYd8lW-maitZuA2svJNcOHdbQWzYVkzivK0MFtxKyT3LFb9weoBBT6qpBaw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaaWfRlNFSHbpV7sDmAdGt0Bc3QHfuyEljzUicGL41iwBp25Kc-v6BglXJvAs"
         },
         {
-          "url": "https://demokratis.co.id/en/massachusetts-lottery-december-four-results",
-          "title": "Massachusetts Lottery Releases December 4 Winning Numbers",
-          "publisher": "Demokratis.co.id",
+          "url": "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/07/commanders-dan-quinn-explains-latest-timeout-debacle/93124563007/",
+          "title": "Commanders coach Dan Quinn explains latest timeout debacle",
+          "publisher": "Commanders Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNikwmoLJQtsQ1WZAHcCIpbViAQQVJVKToR0AnsxB3DXo8IcpucsK8_Dzxtkc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCnHKUiAVhaeJ46lOyIA0FYxp0AWeY-dsW9ulBPde7mF8gewAIAMN2nCy_XoI"
+        },
+        {
+          "url": "https://fansided.com/nfl/dan-quinn-replacements-the-washington-commanders-need-to-line-up-immediately",
+          "title": "Dan Quinn replacements the Washington Commanders need to line up immediately",
+          "publisher": "FanSided",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGpBNeWlXAK1AuxvIdrJdLUwP13H0WicwcfMfKqCMxfS6Xl7Grp_OgZAo_GfY"
+        }
+      ]
+    },
+    {
+      "query": "mass lottery",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T10:40:00Z",
+      "related_news_urls": [
+        "https://peradaban.id/en/massachusetts-mega-millions-results-december-4",
+        "https://www.patriotledger.com/story/news/lottery/2026/12/06/massachusetts-lottery-results-sunday-december-6-2026/93124401007/",
+        "https://www.masslive.com/lottery/2026/12/mass-lottery-player-wins-100k-playing-mass-cash-online.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu6V_eRuloxUdU9YrMIrgMxjP6OQARJNDyu6EcnXfiOeSmTjexAqV94cxT2Os",
+      "image_credit": "Peradaban.id",
+      "news": [
+        {
+          "url": "https://peradaban.id/en/massachusetts-mega-millions-results-december-4",
+          "title": "Massachusetts Lottery Reports Mega Millions Results for December 4",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu6V_eRuloxUdU9YrMIrgMxjP6OQARJNDyu6EcnXfiOeSmTjexAqV94cxT2Os"
         },
         {
           "url": "https://www.patriotledger.com/story/news/lottery/2026/12/06/massachusetts-lottery-results-sunday-december-6-2026/93124401007/",
@@ -108,251 +346,13 @@
           "publisher": "The Patriot Ledger",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeehNfporT8jnYJZwn4_GMbOuN5KpVnHm2gfK6lSBue2qKkTPQKIPz7qRmYXY"
-        }
-      ]
-    },
-    {
-      "query": "nvidia stock 2030 price prediction",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T10:30:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-5-trillion-company-233502365.html",
-        "https://www.aol.com/articles/nvidias-stock-price-2030-according-103201000.html",
-        "https://pluang.com/en/news-feed/prediksi-harga-saham-nvidia-akhir-2027"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCQPhaLmklXbDEkv0mTPbumReB_Q5Q4gzsizblpV6x20AzQVqGTiBS8aMkcKM",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-5-trillion-company-233502365.html",
-          "title": "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCQPhaLmklXbDEkv0mTPbumReB_Q5Q4gzsizblpV6x20AzQVqGTiBS8aMkcKM"
         },
         {
-          "url": "https://www.aol.com/articles/nvidias-stock-price-2030-according-103201000.html",
-          "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
-          "publisher": "AOL.com",
+          "url": "https://www.masslive.com/lottery/2026/12/mass-lottery-player-wins-100k-playing-mass-cash-online.html",
+          "title": "Mass. lottery player wins $100K playing this game online",
+          "publisher": "MassLive",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhqcwa8J29R56DZPkDoeXjR6lGCpo4Dd-CUGS6I6npbrRh5pr3RY8p-zI0_kc"
-        },
-        {
-          "url": "https://pluang.com/en/news-feed/prediksi-harga-saham-nvidia-akhir-2027",
-          "title": "An article argues Nvidia could reach $252 per s...",
-          "publisher": "Pluang",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyoAh18iVoPHOh_FZ_vG4wVfwdDw7EYEENe9IutHf1oN92pdHP4aBi-ONTcA4"
-        }
-      ]
-    },
-    {
-      "query": "tuten",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T10:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
-        "https://www.usatoday.com/story/sports/nfl/jaguars/2026/12/07/jk-dobbins-jacksonville-jaguars-broncos-contract/93129120007/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-agrees-to-sign-with-jaguars"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUO4i0xQkJ36SOAKjLC1yYxA9AT_pwy3vHaKtH-qg-GXE_qklGqfFBruikjKw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
-          "title": "RB J.K. Dobbins signing one-year deal with Jaguars",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUO4i0xQkJ36SOAKjLC1yYxA9AT_pwy3vHaKtH-qg-GXE_qklGqfFBruikjKw"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/jaguars/2026/12/07/jk-dobbins-jacksonville-jaguars-broncos-contract/93129120007/",
-          "title": "Jaguars signing J.K. Dobbins after Broncos departure, report says",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMofsV5LiBja0zhvVWhlCTBxAkYkxgtQ3l5g3bDjdMsWY6m6o4hH_-E-GsgUY"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-agrees-to-sign-with-jaguars",
-          "title": "J.K. Dobbins agrees to sign with Jaguars",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSx1OL2rHPaoAm1PeF2fNEkQwq5N9GdLoOEN6-ta299Ptw_XiIoUHzNUucNiU"
-        }
-      ]
-    },
-    {
-      "query": "cohr stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T10:30:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/reddit-contributors-looking-qxo-inc-005949653.html",
-        "https://investorplace.com/2026/12/stocks-to-buy-before-2027-top-sector-pick/",
-        "https://www.nasdaq.com/articles/2027s-top-3-stock-bets-strong-buys-health-infrastructure-banks"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9djRWG6oiK9eAll48t30xFS-VrA3H0cHo4JQqU4wz6qO3FC-02uifmQRYFcQ",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-contributors-looking-qxo-inc-005949653.html",
-          "title": "Reddit Contributors Are Looking at QXO Inc. (QXO) For The Coming Year",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9djRWG6oiK9eAll48t30xFS-VrA3H0cHo4JQqU4wz6qO3FC-02uifmQRYFcQ"
-        },
-        {
-          "url": "https://investorplace.com/2026/12/stocks-to-buy-before-2027-top-sector-pick/",
-          "title": "Stocks to Buy Before 2027: 3 Experts Agree on the Sector Investors Are Ignoring",
-          "publisher": "InvestorPlace",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR5uTsxR6NGbCCSKhyS27r4GL4hUpKKBujI3J7kuHUYKqxovkypuhf5AopqKA"
-        },
-        {
-          "url": "https://www.nasdaq.com/articles/2027s-top-3-stock-bets-strong-buys-health-infrastructure-banks",
-          "title": "2027's Top 3 Stock Bets: Strong Buys in Health, Infrastructure & Banks",
-          "publisher": "Nasdaq",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1qpcw_gUpN357upVb9NV1IXzMqkiIVjYk5Q0LHzxLRKWFDGGzh5e3g3xbSQ"
-        }
-      ]
-    },
-    {
-      "query": "illinois lottery",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T10:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/articles/two-illinois-lottery-players-split-203825359.html",
-        "https://www.dailyherald.com/2026/12/07/elgin-lotto-thorntons-dundee-ecc-time/",
-        "https://www.shawlocal.com/news/2026/12/07/winning-375k-lottery-ticket-sold-at-west-dundee-gas-station/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjqUAlda1neBW2jW5j_CZFXes5PspyQeiTKVgPou4w3Zs3GkyvMLDeNoFHZCU",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/articles/two-illinois-lottery-players-split-203825359.html",
-          "title": "Two Illinois Lottery players split Lucky Day Lotto jackpot for $375K each",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjqUAlda1neBW2jW5j_CZFXes5PspyQeiTKVgPou4w3Zs3GkyvMLDeNoFHZCU"
-        },
-        {
-          "url": "https://www.dailyherald.com/2026/12/07/elgin-lotto-thorntons-dundee-ecc-time/",
-          "title": "Elgin News Digest: Winning Lotto ticket sold at West Dundee gas station; Time names ECC one of nation’s best community colleges",
-          "publisher": "Daily Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRLU6seWY9JQpHcw4uZhddA9CGC_5S-GaouU-5rAajORZ03AHcQDCEeoynhVo"
-        },
-        {
-          "url": "https://www.shawlocal.com/news/2026/12/07/winning-375k-lottery-ticket-sold-at-west-dundee-gas-station/",
-          "title": "Winning $375K lottery ticket sold at West Dundee gas station",
-          "publisher": "Shaw Local",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxYU_ea8UNsB0HsLQ8qZM6Svbo0RG7FjEUGTIX0i0JbhjvOzoYsGUkkywAdd8"
-        }
-      ]
-    },
-    {
-      "query": "government shutdown 2026",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T10:20:00Z",
-      "related_news_urls": [
-        "https://travel.yahoo.com/advice/article/how-a-government-shutdown-could-affect-holiday-travel-033310915.html",
-        "https://www.politico.com/live-updates/2026/12/08/congress/thune-seeks-time-house-eyes-stopgap-01197757",
-        "https://www.reuters.com/legal/government/shutdown-approaches-us-house-senate-split-over-how-keep-federal-agencies-afloat-2026-12-07/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJSee8flS143GkTFtRus6bHwrGQNSPBE63F2MBQIsS_e_IUBJLajALb0m5uyI",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://travel.yahoo.com/advice/article/how-a-government-shutdown-could-affect-holiday-travel-033310915.html",
-          "title": "How a government shutdown could affect holiday travel",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJSee8flS143GkTFtRus6bHwrGQNSPBE63F2MBQIsS_e_IUBJLajALb0m5uyI"
-        },
-        {
-          "url": "https://www.politico.com/live-updates/2026/12/08/congress/thune-seeks-time-house-eyes-stopgap-01197757",
-          "title": "Capitol agenda: Thune seeks time as House eyes skinny stopgap",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvPCrP_MtB9xmYxuw88dCD-iVAb97PlcPAWgUqjHT8sCKlnQRnp78-s-DgNuY"
-        },
-        {
-          "url": "https://www.reuters.com/legal/government/shutdown-approaches-us-house-senate-split-over-how-keep-federal-agencies-afloat-2026-12-07/",
-          "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzWDcFJq7P3d7VwG61Togj4uuvg-k9V1vIBo1pGiq7gQIfwDPnu80QAb9RNDY"
-        }
-      ]
-    },
-    {
-      "query": "terremoto",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T10:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/interactive/2026/12/07/espanol/terremoto-los-angeles.html",
-        "https://www.latimes.com/espanol/california/story/2026-12-07/magnitude-3-7-jars-south-bay-as-aftershocks-continue-to-pile-up",
-        "https://www.telemundo52.com/noticias/local/temblor-de-magnitud-preliminar-de-3-7-sacude-nuevamente-a-manhattan-beach/2924634/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ4rD-4F6emX_7xnJUrN6oxGjLucArYjzs8h2g21nRiyTo-FPHhcH-lVJ94BE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/interactive/2026/12/07/espanol/terremoto-los-angeles.html",
-          "title": "Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ4rD-4F6emX_7xnJUrN6oxGjLucArYjzs8h2g21nRiyTo-FPHhcH-lVJ94BE"
-        },
-        {
-          "url": "https://www.latimes.com/espanol/california/story/2026-12-07/magnitude-3-7-jars-south-bay-as-aftershocks-continue-to-pile-up",
-          "title": "Temblores de magnitud 3.7 y 3.1 sacuden South Bay mientras siguen acumulándose las réplicas",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctdorOoc5BGiGjk52roPJY2VDu1Sc8EXSLYmiDt50Jw7J-AL_K4d61XXl-SM"
-        },
-        {
-          "url": "https://www.telemundo52.com/noticias/local/temblor-de-magnitud-preliminar-de-3-7-sacude-nuevamente-a-manhattan-beach/2924634/",
-          "title": "Temblor de magnitud preliminar de 3.7 sacude nuevamente a Manhattan Beach",
-          "publisher": "Telemundo 52",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROvO8FEn2ShGVmqqjf9oSRKSdCqXsyxed2UTsUy6sQ-c-WkJoZ4nyVZrZOzIs"
-        }
-      ]
-    },
-    {
-      "query": "angel beats",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T10:00:00Z",
-      "related_news_urls": [
-        "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586",
-        "https://digg.com/entertainment/7nc13zrp",
-        "https://us.oricon-group.com/news/9604/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3JW_QKR2Xs3d-8ANYqjm3Graxt43eHyZEomcgGO20Fnsa2SHblu4vEgiwqU",
-      "image_credit": "Anime News Network",
-      "news": [
-        {
-          "url": "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586",
-          "title": "Kanon, Air, Clannad, Heaven Burns Red's Jun Maeda Dies at 51",
-          "publisher": "Anime News Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3JW_QKR2Xs3d-8ANYqjm3Graxt43eHyZEomcgGO20Fnsa2SHblu4vEgiwqU"
-        },
-        {
-          "url": "https://digg.com/entertainment/7nc13zrp",
-          "title": "Clannad and Angel Beats! writer Jun Maeda dies at 51, Visual Arts announces",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThjrkmDjbRP-c8R57xTX2wW0BCWpxIO0KIvOHQuOVqnO0Bw0iM07hwIHWN5io"
-        },
-        {
-          "url": "https://us.oricon-group.com/news/9604/",
-          "title": "Jun Maeda, Writer Behind Kanon and CLANNAD, Dies at 51",
-          "publisher": "Japan Anime News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuLHHePLX1aJMSTgwlCz5TKIyMPbbODm1P1vy5hAsc50eS0k6nmsyTw2LtJ0k"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRDVLSySyWiM_S7vEL9mHW9JSYctZs01gVxSOHUnhe0-POmL8XGM7_nDE8-Ag"
         }
       ]
     }
