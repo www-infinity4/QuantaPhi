@@ -3,41 +3,251 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T07:01:08.172076Z",
+  "checked_at": "2026-12-08T07:31:07.747046Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "daycare center",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T07:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+        "https://www.bloomberg.com/news/articles/2026-12-07/new-york-s-blindsided-ceos-fume-over-hochul-s-tax-hike-plan",
+        "https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+          "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/new-york-s-blindsided-ceos-fume-over-hochul-s-tax-hike-plan",
+          "title": "New York’s ‘Blindsided’ CEOs Fume Over Hochul’s Tax-Hike Plan",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw-nBGxu8Tk-_cp_GWky48wRIW7JOvoJPSYWU8UjUIV4hquPDYxPFGbeZ6uSI"
+        },
+        {
+          "url": "https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801",
+          "title": "New York governor wants to raise taxes on big businesses and the wealthy to pay for free childcare",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRolvKVys-Z-5ZrldPBQeRzKHuP1_8ibpCFp4o_1paq6FyUhjWXohtFazZw14"
+        }
+      ]
+    },
+    {
+      "query": "north west",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T07:10:00Z",
+      "related_news_urls": [
+        "https://people.com/north-west-says-she-went-fashion-school-12337240",
+        "https://bckonline.com/2026/12/07/north-west-talks-growing-up-around-music-her-famous-parents-and-attending-fashion-school-at-5/",
+        "https://www.yahoo.com/entertainment/music/articles/north-west-says-seeing-dad-194137428.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUjs07n80jd-gKsuy0SLt7EoDQkmVaq4U3legwZ0FNgrkuMT6Yt0zuwqCx3gY",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/north-west-says-she-went-fashion-school-12337240",
+          "title": "North West Says She Went to Fashion School When She Was Just 5 Years Old",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUjs07n80jd-gKsuy0SLt7EoDQkmVaq4U3legwZ0FNgrkuMT6Yt0zuwqCx3gY"
+        },
+        {
+          "url": "https://bckonline.com/2026/12/07/north-west-talks-growing-up-around-music-her-famous-parents-and-attending-fashion-school-at-5/",
+          "title": "NORTH WEST TALKS GROWING UP AROUND MUSIC, HER FAMOUS PARENTS AND ATTENDING FASHION SCHOOL AT 5",
+          "publisher": "BCK Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ_55L_vzDAimG2uJ4gIQDAfpTMaOqyN7lyWop0gR9qsg1-qqYEZlladxYsAg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/north-west-says-seeing-dad-194137428.html",
+          "title": "North West Says Seeing Dad Kanye West Perform ‘Taught Me So Much,’ Admits She Was ‘Scared’ to Pursue Music",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQZToNzMWUfLcQQ73mfOv16KwzBL4AcLjln48VWfAr1l4aPE2jfFooC9GtBaA"
+        }
+      ]
+    },
+    {
+      "query": "shane winnings promise keepers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T07:00:00Z",
+      "related_news_urls": [
+        "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
+        "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
+        "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8",
+      "image_credit": "Religion News Service",
+      "news": [
+        {
+          "url": "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
+          "title": "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use",
+          "publisher": "Religion News Service",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8"
+        },
+        {
+          "url": "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
+          "title": "Promise Keepers CEO steps down, confesses marriage failings",
+          "publisher": "WORLD News Group",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSn-P2eRW3-8qiU8uBwQAkIFSJWItJGbHnPawCYFlSqHMqtfA-sWhEqQiGAXQ"
+        },
+        {
+          "url": "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2",
+          "title": "Significantly More Serious’—Promise Keepers Breaks Silence Revealing Additional Misconduct by Former CEO Shane Winnings; Announces New Interim CEO",
+          "publisher": "ChurchLeaders",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBlA53W9hIpx_IYZwPmQf_iFR2Lx0moMeLgRRY9lLcWq4VWb5qsThtAGXihhw"
+        }
+      ]
+    },
+    {
+      "query": "misty aalto",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T07:00:00Z",
+      "related_news_urls": [
+        "https://www.kgw.com/article/news/local/central-coast/body-found-gods-thumb-oregon-coast/283-00f5bab3-85ee-4579-8892-e04bb99db4a2",
+        "https://www.kptv.com/2026/12/08/body-missing-tillamook-county-woman-found-sandlake-beach/",
+        "https://www.oregonlive.com/crime/2026/12/body-recovered-as-police-search-for-missing-people-near-lincoln-city.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-7kj536rClLatds8ssX3AdBqCoZOo7TJ6e6tl_02k487mr9ErzBkbyuzSkvY",
+      "image_credit": "KGW",
+      "news": [
+        {
+          "url": "https://www.kgw.com/article/news/local/central-coast/body-found-gods-thumb-oregon-coast/283-00f5bab3-85ee-4579-8892-e04bb99db4a2",
+          "title": "Body found on Oregon Coast belongs to missing woman Misty Aalto",
+          "publisher": "KGW",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-7kj536rClLatds8ssX3AdBqCoZOo7TJ6e6tl_02k487mr9ErzBkbyuzSkvY"
+        },
+        {
+          "url": "https://www.kptv.com/2026/12/08/body-missing-tillamook-county-woman-found-sandlake-beach/",
+          "title": "Body of missing Tillamook County woman found on Sandlake Beach",
+          "publisher": "KPTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvbrbvTL-LJZOPozAWIGWzezrDnr-E4lrSYtZds9CkZiwYyliPhl4BY3g0xvE"
+        },
+        {
+          "url": "https://www.oregonlive.com/crime/2026/12/body-recovered-as-police-search-for-missing-people-near-lincoln-city.html",
+          "title": "Body recovered as police search for missing people near Lincoln City",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQXgKrYS0BGZZ0rQo6QaIgBSt7a1_UWlRllaJzD0jgmxBGb1FL2wtlxFOE3jU"
+        }
+      ]
+    },
+    {
+      "query": "michelle yeoh",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T07:00:00Z",
+      "related_news_urls": [
+        "https://www.ign.com/videos/where-winds-meet-michelle-yeoh-official-the-way-of-xia-teaser",
+        "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
+        "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBuRLlUxngL5y_9aL6xId7kaecU2Ac6l2FW2m7kVafN8d-kz_tIsppWXWIhY",
+      "image_credit": "IGN",
+      "news": [
+        {
+          "url": "https://www.ign.com/videos/where-winds-meet-michelle-yeoh-official-the-way-of-xia-teaser",
+          "title": "Where Winds Meet × Michelle Yeoh - Official The Way of \"Xia\" Teaser",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBuRLlUxngL5y_9aL6xId7kaecU2Ac6l2FW2m7kVafN8d-kz_tIsppWXWIhY"
+        },
+        {
+          "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
+          "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
+          "publisher": "XBOX Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1hlhUY6yr81KKECC5wlH6HJ0pk0J-1lQYOfXZjPpwX2HCWXkmZtoQSu8TI8o"
+        },
+        {
+          "url": "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human",
+          "title": "'What Year Is It?': Colossal PS5 RPG Where Winds Meet Reveals Collaboration with 2018's Detroit: Become Human",
+          "publisher": "Push Square",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQshejD8x5xp_0giFqR51KrM5WVH6Dr87jGELg8hPEvi3Xo5Zm0QDaOCvmBp2U"
+        }
+      ]
+    },
+    {
+      "query": "back 4 blood 2",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T06:50:00Z",
+      "related_news_urls": [
+        "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+        "https://cwibc.co.id/en/back-4-blood-2-steamdb-listing",
+        "https://gamingbolt.com/back-4-blood-2-closed-beta-test-reportedly-discovered-on-steamdb"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6R-A1LFkL0lNzT7JEqBXvYAlPedROja8R4UmZoIhkeQPYmUg3ME3WVccvDzA",
+      "image_credit": "Gematsu",
+      "news": [
+        {
+          "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+          "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
+          "publisher": "Gematsu",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6R-A1LFkL0lNzT7JEqBXvYAlPedROja8R4UmZoIhkeQPYmUg3ME3WVccvDzA"
+        },
+        {
+          "url": "https://cwibc.co.id/en/back-4-blood-2-steamdb-listing",
+          "title": "Back 4 Blood 2 Listing Emerges on SteamDB",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJQ1iBttbrX0eZVdRtaJ5VtxeSZm4_eXLeVY1ajbZ4w9ceWEZ5JF-BFI7Vrjc"
+        },
+        {
+          "url": "https://gamingbolt.com/back-4-blood-2-closed-beta-test-reportedly-discovered-on-steamdb",
+          "title": "Back 4 Blood 2 Closed Beta Test Reportedly Discovered on SteamDB",
+          "publisher": "GamingBolt",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNaVc6C_Xr8YUBZ2hAUB1SWUYJy6dOMgqfc0ouVrRvs1_oxp2ZOkFsgkSaP8"
+        }
+      ]
+    },
     {
       "query": "gta 6 playstation 5 neural rendering",
       "approx_searches": "100+",
       "published_at": "2026-12-08T06:40:00Z",
       "related_news_urls": [
-        "https://en.gamegpu.com/news/zhelezo/playstation-6-poluchit-analog-nvidia-dlss-5-na-baze-arkhitektury-neural-arrays",
-        "https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works",
-        "https://mixed-news.com/en/amd-jack-huynh-fsr-backport-existing-radeon-neural-rendering/"
+        "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-zapustili-s-nejrorenderingom-dlss-5-na-svyazke-playstation-5-i-geforce-rtx-5090",
+        "https://videocardz.com/newz/first-gta-vi-dlss-5-showcase-on-pc-emerges-and-of-course-its-at-the-beach",
+        "https://suaragarut.id/en/gta-6-dlss-5-neural-rendering"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkRvce79Xg3t2ql21pvPd54IiOswJl6SrbocXO7dEIr8NN5BqXOgmI2sGEeU8",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDjmtoFl62nPbjuKYYKDPPxOci2Vp7B_9xVHACAwGNXA8Hq3p6OAfiEtxiTP0",
       "image_credit": "GameGPU",
       "news": [
         {
-          "url": "https://en.gamegpu.com/news/zhelezo/playstation-6-poluchit-analog-nvidia-dlss-5-na-baze-arkhitektury-neural-arrays",
-          "title": "PlayStation 6 will receive an analogue of NVIDIA DLSS 5 based on the Neural Arrays architecture.",
+          "url": "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-zapustili-s-nejrorenderingom-dlss-5-na-svyazke-playstation-5-i-geforce-rtx-5090",
+          "title": "Grand Theft Auto VI launches with DLSS 5 neural rendering on PlayStation 5 and GeForce RTX 5090",
           "publisher": "GameGPU",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkRvce79Xg3t2ql21pvPd54IiOswJl6SrbocXO7dEIr8NN5BqXOgmI2sGEeU8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDjmtoFl62nPbjuKYYKDPPxOci2Vp7B_9xVHACAwGNXA8Hq3p6OAfiEtxiTP0"
         },
         {
-          "url": "https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works",
-          "title": "AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works",
-          "publisher": "TechPowerUp",
+          "url": "https://videocardz.com/newz/first-gta-vi-dlss-5-showcase-on-pc-emerges-and-of-course-its-at-the-beach",
+          "title": "First GTA VI DLSS 5 showcase on PC emerges, and of course it’s at the beach",
+          "publisher": "VideoCardz.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHO90HXrhhg-TZFqWKfRa2pSYq8IqfRENIiS6ptqNQPxUUJxXtbyiKd-Em2A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9I3UU48AnNYqUcVs5JNXj3HpOF3KLzNYSsMduzA40wVHWnmDlVSR_CEjsra8"
         },
         {
-          "url": "https://mixed-news.com/en/amd-jack-huynh-fsr-backport-existing-radeon-neural-rendering/",
-          "title": "“And we did it for love,” says AMD’s graphics chief on bringing FSR back to Radeon cards people already owned",
-          "publisher": "MIXED News",
+          "url": "https://suaragarut.id/en/gta-6-dlss-5-neural-rendering",
+          "title": "GTA 6 Experiments Showcase DLSS 5 Photorealistic Graphics",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8nzl2qOzcK2YY3DaF-bggiB4ubCIHQ9Mgd2C0_9T0eVzfsJOVnDpk53H2J6s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXfIBHjpWWfuBrW2fahV_GbUzLLdz0mUUSbywpekmpwxoYa6JXSQCvpxVvNR8"
         }
       ]
     },
@@ -118,7 +328,7 @@
       "related_news_urls": [
         "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
         "https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick",
-        "https://www.cbc.ca/news/health/pj-2-1-canadian-covid-new-variant-9.7447238"
+        "https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms",
       "image_credit": "TODAY.com",
@@ -138,205 +348,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAsxKDuCbeQD1AlnuMVW8x75J1bIxKtzKua9E8zpRsDgCrpJLN8lVF-JnCr1k"
         },
         {
-          "url": "https://www.cbc.ca/news/health/pj-2-1-canadian-covid-new-variant-9.7447238",
-          "title": "What to know about PJ.2.1, the variant some media outlets call 'Canadian COVID'",
-          "publisher": "CBC",
+          "url": "https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant",
+          "title": "Global health officials eye spread of new COVID variant",
+          "publisher": "CIDRAP",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe6lnl54gZ5liotN2-FI9U7qeT4vFl0HjVLjMA6Xa3TO1fuBn1tMdKZCLRU1c"
-        }
-      ]
-    },
-    {
-      "query": "bekir bozdağ",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T05:50:00Z",
-      "related_news_urls": [
-        "https://www.cumhuriyet.com.tr/turkiye/son-dakika-eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-2562938",
-        "https://www.dw.com/tr/eski-adalet-bakan%C4%B1-bekir-bozda%C4%9F-hayat%C4%B1n%C4%B1-kaybetti/a-80163917",
-        "https://www.canligaste.com/kultur-ve-turizm-bakani-ersoy-dan-eski-bakan-bozdag-icin-bassagligi-mesaji/966628/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_VONcIJGp-A3wzCOu9aH0ywgfW3TU3xJIqeIKO-Z3gTqSMJ1s0tiAyo7Xx0Y",
-      "image_credit": "Cumhuriyet",
-      "news": [
-        {
-          "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-2562938",
-          "title": "Son Dakika... Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
-          "publisher": "Cumhuriyet",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_VONcIJGp-A3wzCOu9aH0ywgfW3TU3xJIqeIKO-Z3gTqSMJ1s0tiAyo7Xx0Y"
-        },
-        {
-          "url": "https://www.dw.com/tr/eski-adalet-bakan%C4%B1-bekir-bozda%C4%9F-hayat%C4%B1n%C4%B1-kaybetti/a-80163917",
-          "title": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
-          "publisher": "DW.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgy9qcyUnTC7baxkyuKHWAljT_ayge78uEuHT1yK1sIGec4EsbFr8QrDXol8"
-        },
-        {
-          "url": "https://www.canligaste.com/kultur-ve-turizm-bakani-ersoy-dan-eski-bakan-bozdag-icin-bassagligi-mesaji/966628/",
-          "title": "Kültür ve Turizm Bakanı Ersoy’dan eski Bakan Bozdağ için başsağlığı mesajı",
-          "publisher": "Canlı Gaste",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIr7qKKX0yFCBkBnSndpMyU-NSvGkrqteQ3KBeC7cQxOt_36HtUEo6ItTelWs"
-        }
-      ]
-    },
-    {
-      "query": "parenting",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T05:50:00Z",
-      "related_news_urls": [
-        "https://www.today.com/parents/teachers/teacher-gentle-parenting-ruining-kids-instagram-video-rcna613268",
-        "https://demokratis.co.id/en/teachers-gentle-parenting-classroom-behavior",
-        "https://www.buzzfeed.com/jennifer_mcphee/teachers-share-honest-thoughts-gentle-parenting"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2rsXI3YEeyOb_s0PmmlDNqyh5Bc1QibGoqwWO9tN5Fw65aDDHtAqeHzlEVwM",
-      "image_credit": "TODAY.com",
-      "news": [
-        {
-          "url": "https://www.today.com/parents/teachers/teacher-gentle-parenting-ruining-kids-instagram-video-rcna613268",
-          "title": "Teacher Blames This Parenting Trend For ‘Ruining’ Educators’ Lives",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2rsXI3YEeyOb_s0PmmlDNqyh5Bc1QibGoqwWO9tN5Fw65aDDHtAqeHzlEVwM"
-        },
-        {
-          "url": "https://demokratis.co.id/en/teachers-gentle-parenting-classroom-behavior",
-          "title": "Teachers Challenge Gentle Parenting Over Classroom Behavior",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_fe12FerMONW9cYhuB6FoymZchd6uSlyiLjbEbvObieYoIvhoulClTmoa-j0"
-        },
-        {
-          "url": "https://www.buzzfeed.com/jennifer_mcphee/teachers-share-honest-thoughts-gentle-parenting",
-          "title": "Teachers Are Sharing Their Brutally Honest Thoughts On \"Gentle Parenting,\" And Yikes!",
-          "publisher": "BuzzFeed",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_nlXPC7lwRDQWDPBz700zKpHBpQMUx2MUnefE3sojH2YgbSNmClha1IEqWGE"
-        }
-      ]
-    },
-    {
-      "query": "rockstar games",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T05:40:00Z",
-      "related_news_urls": [
-        "https://www.limapagi.id/en/rockstar-gta-six-budget-limits",
-        "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
-        "https://demokratis.co.id/en/rockstar-rejects-unlimited-gta6-budget"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJWYVJ9dE0sW_01Cp6ElxeiDrKsUapuQCYQOVV68hG5VFdvJWIF9mVTVMkWQ",
-      "image_credit": "Limapagi",
-      "news": [
-        {
-          "url": "https://www.limapagi.id/en/rockstar-gta-six-budget-limits",
-          "title": "Rockstar Rejects Claims of Unlimited GTA 6 Development Budget",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJWYVJ9dE0sW_01Cp6ElxeiDrKsUapuQCYQOVV68hG5VFdvJWIF9mVTVMkWQ"
-        },
-        {
-          "url": "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
-          "title": "GTA 6 Boss Pushes Back on the Idea That Rockstar Had Unlimited Money",
-          "publisher": "GTA BOOM",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8K5svh0Sb9oOSAh_hqrL8e8X-voGNbTAQ_mLi4LifvWFg5zlRZSzOaPYV-DU"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rockstar-rejects-unlimited-gta6-budget",
-          "title": "Rockstar Rejects Claims of Unlimited GTA 6 Budget",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJWYVJ9dE0sW_01Cp6ElxeiDrKsUapuQCYQOVV68hG5VFdvJWIF9mVTVMkWQ"
-        }
-      ]
-    },
-    {
-      "query": "miami vice",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T05:40:00Z",
-      "related_news_urls": [
-        "https://www.ledger-enquirer.com/sports/article318410288.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xKBmSX3y6Wg9JSiIGN1XszlFxl87pHvqs2-uMzRlzCrRotUBDv_lpVd8Qpk",
-      "image_credit": "Columbus Ledger-Enquirer",
-      "news": [
-        {
-          "url": "https://www.ledger-enquirer.com/sports/article318410288.html",
-          "title": "See cars from Saddam Hussein, last Shah of Iran in this vault",
-          "publisher": "Columbus Ledger-Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xKBmSX3y6Wg9JSiIGN1XszlFxl87pHvqs2-uMzRlzCrRotUBDv_lpVd8Qpk"
-        }
-      ]
-    },
-    {
-      "query": "newjeans",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T05:30:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720/",
-        "https://www.yahoo.com/entertainment/music/new-albums/articles/ador-releases-newjeans-future-plans-062915857.html",
-        "https://www.channelnewsasia.com/lifestyle/entertainment/newjeans-update-new-album-acting-solo-6629521"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRcAcscmYBvnhs-3g_6DerUK6zh-tj5lcTVNCDe8vEf4xYHk_PtdXhsYz5Z3o",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720/",
-          "title": "K-pop Girl Group NewJeans to Return As A Duo, Hybe Shares Updates on Remaining Members",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRcAcscmYBvnhs-3g_6DerUK6zh-tj5lcTVNCDe8vEf4xYHk_PtdXhsYz5Z3o"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/ador-releases-newjeans-future-plans-062915857.html",
-          "title": "ADOR Releases Update On NewJeans’ Future Plans",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR0kzsZWhnxkzsbyceQ0NN2UW6r4kDBc3hJFrsshsE3P_0FOT8ZAGArntMvE"
-        },
-        {
-          "url": "https://www.channelnewsasia.com/lifestyle/entertainment/newjeans-update-new-album-acting-solo-6629521",
-          "title": "NewJeans shakeup: Haerin and Hyein to release new album in 2027, Minji to pursue acting, Hanni to go solo",
-          "publisher": "CNA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWNmEDcYzhshV460RV3__K7f-PPpd4szm7hlaVRdmazCdJoAsxB6VeTBYd8IQ"
-        }
-      ]
-    },
-    {
-      "query": "shameless",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T05:20:00Z",
-      "related_news_urls": [
-        "https://people.com/shameless-and-the-fosters-star-elliot-fletcher-engaged-forever-isn-t-long-enough-12354394",
-        "https://cwibc.co.id/en/elliot-fletcher-engagement-announcement",
-        "https://www.geo.tv/latest/694243-shameless-star-elliot-fletcher-reveals-major-personal-update"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjuz4-fJ3stiTixDwIlfs0IuA0AjIgtM96qCcRlsoLlhUYJ5fUrbxXu_jTAKA",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/shameless-and-the-fosters-star-elliot-fletcher-engaged-forever-isn-t-long-enough-12354394",
-          "title": "Shameless and The Fosters Star Elliot Fletcher Engaged: ‘Forever Isn’t Long Enough’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjuz4-fJ3stiTixDwIlfs0IuA0AjIgtM96qCcRlsoLlhUYJ5fUrbxXu_jTAKA"
-        },
-        {
-          "url": "https://cwibc.co.id/en/elliot-fletcher-engagement-announcement",
-          "title": "Elliot Fletcher Announces Engagement to Danielle Rae Wills",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQt7673iJ-CwUap1L5eNtJ93VSSDFOtx4_7AubdnOsavjf4bg87Qp3hewmnh-c"
-        },
-        {
-          "url": "https://www.geo.tv/latest/694243-shameless-star-elliot-fletcher-reveals-major-personal-update",
-          "title": "‘Shameless' star Elliot Fletcher reveals major personal update",
-          "publisher": "Geo News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvhNiy4NrnIeWLVj83WMCFDdrIT847POpsvDIXXZ_scrPfqXJxZhSqYJPh6Co"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfbyrkx_Y0-Bio9bHnOkx2po54CBYEPJQympSDXxXwFBTyV6CDbjSI0Z_O0CU"
         }
       ]
     }
