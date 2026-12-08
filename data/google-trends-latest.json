@@ -3,17 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T08:01:21.924747Z",
+  "checked_at": "2026-12-08T08:32:04.113498Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "swimming",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:20:00Z",
+      "related_news_urls": [
+        "https://www.lockhaven.com/sports/local-sports/2026/12/central-mountain-looks-to-remain-successful-in-the-pool-this-season/",
+        "https://carrollspaper.com/sports/carroll-swimming-impresses-in-busy-week/article_bbd39ecf-688d-42ae-9da8-8725bfd67962.html",
+        "https://www.messengernews.net/sports/local-sports/2026/12/fort-dodge-swimmers-win-five-events/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4EP2EzMBChiTOl8cAu9_tgJyh-4g5l2ab7ihnrpOaALQBiXPmwMp54m1q0zs",
+      "image_credit": "Lock Haven Express",
+      "news": [
+        {
+          "url": "https://www.lockhaven.com/sports/local-sports/2026/12/central-mountain-looks-to-remain-successful-in-the-pool-this-season/",
+          "title": "Central Mountain looks to remain successful in the pool this season",
+          "publisher": "Lock Haven Express",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4EP2EzMBChiTOl8cAu9_tgJyh-4g5l2ab7ihnrpOaALQBiXPmwMp54m1q0zs"
+        },
+        {
+          "url": "https://carrollspaper.com/sports/carroll-swimming-impresses-in-busy-week/article_bbd39ecf-688d-42ae-9da8-8725bfd67962.html",
+          "title": "Carroll swimming impresses in busy week",
+          "publisher": "carrollspaper.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXdRVyPhnV5yJndOv2_OTNtn_8ASUtzeBW3MYbB3KZ_NRlOcNGEKZf9uc2C84"
+        },
+        {
+          "url": "https://www.messengernews.net/sports/local-sports/2026/12/fort-dodge-swimmers-win-five-events/",
+          "title": "Fort Dodge swimmers win five events",
+          "publisher": "Messenger News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTakxU090DB9FJPkZGecQwZ6UAkwJI3zMxKTLapbHVHVXcwUYagyRh0cuUymXs"
+        }
+      ]
+    },
+    {
+      "query": "fitness",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:10:00Z",
+      "related_news_urls": [
+        "https://www.prnewswire.com/news-releases/inaugural-planet-fitness-check-in-recaps-how-america-moved-in-2026-and-charts-whats-next-for-2027-302958266.html",
+        "https://athletechnews.com/planet-fitness-data-shows-night-owls-treadmill-loyalists/",
+        "https://www.bizjournals.com/phoenix/news/2026/12/07/mountainside-fitness-plans-major-expansion.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjyYPWh4s6edB-zI4vkeIlqAtAuzfOQ0hgyPcN4dpeusIxxaV3v3pKTvf393s",
+      "image_credit": "PR Newswire",
+      "news": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/inaugural-planet-fitness-check-in-recaps-how-america-moved-in-2026-and-charts-whats-next-for-2027-302958266.html",
+          "title": "INAUGURAL PLANET FITNESS CHECK-IN RECAPS HOW AMERICA MOVED IN 2026 AND CHARTS WHAT'S NEXT FOR 2027",
+          "publisher": "PR Newswire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjyYPWh4s6edB-zI4vkeIlqAtAuzfOQ0hgyPcN4dpeusIxxaV3v3pKTvf393s"
+        },
+        {
+          "url": "https://athletechnews.com/planet-fitness-data-shows-night-owls-treadmill-loyalists/",
+          "title": "Planet Fitness Data Shows Night Owls, Treadmill Loyalists Heading Into 2027",
+          "publisher": "Athletech News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn0YOfBLT62pvDmzMZDxi5YpuWp696BLIQtQ-WXlvYUy5K4-mNJJkOLanXhBY"
+        },
+        {
+          "url": "https://www.bizjournals.com/phoenix/news/2026/12/07/mountainside-fitness-plans-major-expansion.html",
+          "title": "Mountainside Fitness to add 6 centers with wellness amenities in 2027",
+          "publisher": "The Business Journals",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQz5PrT-O-zRwhd2rjZ2A-j3kW0R_3jujHWCKBMRVa7TwkxJTQmR3YPctGvoJ4"
+        }
+      ]
+    },
+    {
+      "query": "price of oil",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:10:00Z",
+      "related_news_urls": [
+        "https://fortune.com/article/price-of-oil-12-07-2026/",
+        "https://www.agbull.com/ag-squawk-am-12-7-2026-with-jed-sidwell-the-ice-is-trading-livestock/",
+        "https://www.litefinance.org/blog/analysts-opinions/oil-price-prediction-forecast/brent-stuck-in-tug-of-war-forecast-as-of-02122026/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFYxUZMESMbtQegmHxtAmf_3La3UC0hkC3D8jgEnU36QJzjl15og4V9KCE5YE",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/article/price-of-oil-12-07-2026/",
+          "title": "Current price of oil as of December 7, 2026",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFYxUZMESMbtQegmHxtAmf_3La3UC0hkC3D8jgEnU36QJzjl15og4V9KCE5YE"
+        },
+        {
+          "url": "https://www.agbull.com/ag-squawk-am-12-7-2026-with-jed-sidwell-the-ice-is-trading-livestock/",
+          "title": "AG Squawk AM 12/7/2026 with Jed Sidwell | The ICE is Trading LIVESTOCK",
+          "publisher": "Ag Bull Trading",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5tQr6HbFmzlcLDkhkcDFWqZm7wsGujbokf6Hrqfsj9gvx1FTivjLvgvJf-fI"
+        },
+        {
+          "url": "https://www.litefinance.org/blog/analysts-opinions/oil-price-prediction-forecast/brent-stuck-in-tug-of-war-forecast-as-of-02122026/",
+          "title": "Brent Stuck in Tug of War. Forecast as of 02.12.2026",
+          "publisher": "LiteFinance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjP8ArbXnWtsTFBnkhX-Mk7BoElwA6GAWDVYr-E8fopIODBQEVRT4w5AQRMmg"
+        }
+      ]
+    },
+    {
+      "query": "sndk",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html",
+        "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/",
+        "https://seekingalpha.com/article/4974486-sandisk-a-94-billion-ai-reckoning-is-coming"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnlN-9TcvVTfbnSbQo0Zv7ShFBsocgzd2GTSsF9An1H3H_iF4dwBbaYEoeznk",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html",
+          "title": "SanDisk (SNDK) Lost its Steam. Here’s What to Expect in The Next Few Months",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnlN-9TcvVTfbnSbQo0Zv7ShFBsocgzd2GTSsF9An1H3H_iF4dwBbaYEoeznk"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/",
+          "title": "Is Sandisk Stock a Buy Right Now?",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTrU0dYG7QoNTUpW-AKtLwPY66jYYyk7nvCyx66HUD-YrAHcerSL42b-uPXDw"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4974486-sandisk-a-94-billion-ai-reckoning-is-coming",
+          "title": "Sandisk: A $94 Billion AI Reckoning Is Coming (NASDAQ:SNDK)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkgQmFkj98evmPUYl9V4uttVKWJRJ8rg8U6ewerz1MZ-q7canBEXXkrfHcap4"
+        }
+      ]
+    },
+    {
+      "query": "india",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c54gn3mwgx8no",
+        "https://www.indiatoday.in/education-today/jobs-and-careers/story/indias-semiconductor-boom-what-class-9-12-students-must-study-to-get-chip-engineering-jobs-3056095-2026-12-08",
+        "https://www.businesstoday.in/bt-tv/whats-hot/video/i-told-45-global-ceos-teach-us-ashwini-vaishnaw-reveals-how-india-cracked-semiconductors-571692-2026-12-08"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpSo22zTZyvnHJFa-uDDjF6LXDZ-zmislPp659UOJqJa4f4ULWaFwh-DrdFPM",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c54gn3mwgx8no",
+          "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpSo22zTZyvnHJFa-uDDjF6LXDZ-zmislPp659UOJqJa4f4ULWaFwh-DrdFPM"
+        },
+        {
+          "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/indias-semiconductor-boom-what-class-9-12-students-must-study-to-get-chip-engineering-jobs-3056095-2026-12-08",
+          "title": "JEE aspirants, here's an engineering career option you may not have considered",
+          "publisher": "India Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmn7lP0-ZxIRjTiuaX-O8_cDh15xW-FxE0DKOWCde8ShsGae1doT5SPyzYqXk"
+        },
+        {
+          "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/i-told-45-global-ceos-teach-us-ashwini-vaishnaw-reveals-how-india-cracked-semiconductors-571692-2026-12-08",
+          "title": "‘I Told 45 Global CEOs: Teach Us’ - Ashwini Vaishnaw Reveals How India Cracked Semiconductors",
+          "publisher": "Business Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTUQTF6w_3vYpK4GibhqFJCNnbMUsub1MxS69bXY8YB8lhBNJ5k1geh8OyD-U"
+        }
+      ]
+    },
+    {
+      "query": "price of gold today",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T07:50:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+        "https://www.forex.com/en-us/news-and-analysis/gold-forecast-fed-decision-and-cpi-could-expose-limits-to-dollar-strength/",
+        "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqhu2jFvJuCsCS_B8LBjTZwcIUlzzeTakwulX1_NL53QelGV8_CnMlc_XF6uI",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+          "title": "Gold subdued as markets await Fed decision",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqhu2jFvJuCsCS_B8LBjTZwcIUlzzeTakwulX1_NL53QelGV8_CnMlc_XF6uI"
+        },
+        {
+          "url": "https://www.forex.com/en-us/news-and-analysis/gold-forecast-fed-decision-and-cpi-could-expose-limits-to-dollar-strength/",
+          "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength",
+          "publisher": "FOREX.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2jbp1K6XfIztCv5qejUkhhKgyTcgAbpsK01ThIa39Ia6V3g9Ze6SmW0PihQ"
+        },
+        {
+          "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
+          "title": "Gold retreats below $3,800, silver slides as Wall Street selloff deepens - Kitco PM Report",
+          "publisher": "Kitco",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbVgeVLLjsFGsSUsB--vrCWw5S94wGGcEe6id4oe9XEq7s-GwDKLhl528Lvug"
+        }
+      ]
+    },
+    {
+      "query": "tennis",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T07:50:00Z",
+      "related_news_urls": [
+        "https://www.olympics.com/en/news/alexandra-eala-homecoming-philippines-tennis-with-president-marcos",
+        "https://sports.inquirer.net/710402/eala-tjen-optimistic-their-match-will-open-doors-for-young-talents",
+        "https://www.thedailystar.net/sports/more-sports/tennis/news/south-asian-star-ealas-seasters-clash-poised-break-federer-nadal-attendance-record-51954-4354736"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBaAvyLufPo8onKeaQGKjpVyj2bdbZx_eHsKXqzfKkGSSoHBBUk7IuNJ-LpKk",
+      "image_credit": "Olympics",
+      "news": [
+        {
+          "url": "https://www.olympics.com/en/news/alexandra-eala-homecoming-philippines-tennis-with-president-marcos",
+          "title": "Alexandra Eala's homecoming to the Philippines includes tennis with President Marcos and encouragement from pole vault great EJ Obiena",
+          "publisher": "Olympics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBaAvyLufPo8onKeaQGKjpVyj2bdbZx_eHsKXqzfKkGSSoHBBUk7IuNJ-LpKk"
+        },
+        {
+          "url": "https://sports.inquirer.net/710402/eala-tjen-optimistic-their-match-will-open-doors-for-young-talents",
+          "title": "Alex Eala, Janice Tjen hope match opens doors for young talents",
+          "publisher": "Inquirer.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPhW5cz7WU_nzvpWz9hVLmmCmTzEKy2IypzUlwtJCvddETviMiZLdWiOAxs_g"
+        },
+        {
+          "url": "https://www.thedailystar.net/sports/more-sports/tennis/news/south-asian-star-ealas-seasters-clash-poised-break-federer-nadal-attendance-record-51954-4354736",
+          "title": "‘SEAsters’ duel poised to break Federer-Nadal attendance record of 51,954",
+          "publisher": "The Daily Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxfWlo_BsArOXSVWGgrnL2vYiUqKEI5ieknczDTcPA4Eqiad4DHDyUJHT0UyI"
+        }
+      ]
+    },
+    {
+      "query": "kon knueppel injury",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T07:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/hornets-vs-celtics-injury-report-160136781.html",
+        "https://www.talkbasket.net/232695-hornets-to-provide-injury-update-on-kon-knueppel",
+        "https://swarmandsting.com/kon-knueppel-s-injury-complicating-hornets-season-evaluation"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5GcA8RU9oZrNnKYuz-JSrZXhmA9PsprJzfYh9yNnGS4hTgVtp2z5fXKpztjc",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/hornets-vs-celtics-injury-report-160136781.html",
+          "title": "Hornets vs. Celtics Injury Report: 2 Players Ruled Out",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5GcA8RU9oZrNnKYuz-JSrZXhmA9PsprJzfYh9yNnGS4hTgVtp2z5fXKpztjc"
+        },
+        {
+          "url": "https://www.talkbasket.net/232695-hornets-to-provide-injury-update-on-kon-knueppel",
+          "title": "Hornets to provide injury update on Kon Knueppel",
+          "publisher": "TalkBasket.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTGceTnVgRP7yDwxabDdpoWvtdmKpML2OIDhrpR9yBcXS1fzbJTdQARL3pug8"
+        },
+        {
+          "url": "https://swarmandsting.com/kon-knueppel-s-injury-complicating-hornets-season-evaluation",
+          "title": "Kon Knueppel's injury is complicating the Hornets' season evaluation",
+          "publisher": "Swarm and Sting",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLWnDJqyvUBpPet7M6Rwyw7fxIqvI6mhPW2HBNqGYsqlEfLRGLOnx0_eqEkaw"
+        }
+      ]
+    },
     {
       "query": "steve sarkisian",
       "approx_searches": "200+",
       "published_at": "2026-12-08T07:40:00Z",
       "related_news_urls": [
         "https://www.burntorangenation.com/texas-longhorns-football/108638/mike-mcdaniel-steve-sarkisian-texas-consultant",
-        "https://sports.yahoo.com/college-football/articles/steve-sarkisian-bring-mike-mcdaniel-182937645.html",
-        "https://sports.yahoo.com/college-football/articles/steve-sarkisian-doesn-t-hold-055309802.html"
+        "https://demokratis.co.id/en/texas-offense-playoff-boise-state",
+        "https://www.limapagi.id/en/mcdaniel-texas-playoff-consultant"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRALJe3X4yH9lQRljjAaNHmhoGGLtPIcdh6dSeFiTNMpU5ajQYLPmrA-VfONfM",
       "image_credit": "Burnt Orange Nation",
@@ -26,18 +306,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRALJe3X4yH9lQRljjAaNHmhoGGLtPIcdh6dSeFiTNMpU5ajQYLPmrA-VfONfM"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-bring-mike-mcdaniel-182937645.html",
-          "title": "Steve Sarkisian should bring Mike McDaniel in as a consultant",
-          "publisher": "Yahoo Sports",
+          "url": "https://demokratis.co.id/en/texas-offense-playoff-boise-state",
+          "title": "Texas Weighs Offensive Changes Ahead of Boise State Playoff",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnb5B_SrTL__xrb81bzJcf4KBmos-I2SHoOcSL72w35FQyINYQI2N2XF-sVq8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBFPJKCihT6P6TJJTTkTAX1ZiJ6YDGsiEKrJmF71GJoVDFmX6PX1JuQY9_PDk"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-doesn-t-hold-055309802.html",
-          "title": "Steve Sarkisian Doesn’t Hold Back on Texas Players Hitting the Transfer Portal",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.limapagi.id/en/mcdaniel-texas-playoff-consultant",
+          "title": "McDaniel Emerges as Potential Texas Consultant Before CFP",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJUGN60Pj6NHK7fMEyKnFA-b1U9YZKeXFcyXUqI26pDhHGOikkEmP57UDLXbM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBFPJKCihT6P6TJJTTkTAX1ZiJ6YDGsiEKrJmF71GJoVDFmX6PX1JuQY9_PDk"
         }
       ]
     },
@@ -73,286 +353,6 @@
           "publisher": "TV Insider",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjgSfUHNF3_THtvxNhDSl3nL4PrCkVnRZ0vzObnHZsCZi5DTSnO0iYb4QZqos"
-        }
-      ]
-    },
-    {
-      "query": "game awards",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T07:20:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66143080/?ref_=ttnw_art_perm",
-        "https://www.the-independent.com/extras/indybest/gadgets-tech/video-games-consoles/game-awards-2026-nominees-b3098198.html",
-        "https://www.disneyplus.com/explore/articles/game-awards-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp3CnJ_K24hf43-nLq9mYDYSNHIi5eLuUwA2BhqUwSsuoXnKveMwehw98VG0s",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66143080/?ref_=ttnw_art_perm",
-          "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp3CnJ_K24hf43-nLq9mYDYSNHIi5eLuUwA2BhqUwSsuoXnKveMwehw98VG0s"
-        },
-        {
-          "url": "https://www.the-independent.com/extras/indybest/gadgets-tech/video-games-consoles/game-awards-2026-nominees-b3098198.html",
-          "title": "All six Game of the Year 2026 nominees – and the three you need to play",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkRY_diyNWd44EM1Ktgedrp6G3TjgkIHK8uaXB-HpWlFT9YnWdPoYtvdBCQ3E"
-        },
-        {
-          "url": "https://www.disneyplus.com/explore/articles/game-awards-2026",
-          "title": "Watch The Game Awards 2026 Live On Disney+",
-          "publisher": "Disney Plus",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fw0slifMkSWRA_dKYRXWfQI4QqfrFdmcKkI5bMa-JE3t4zMYf_6RUaF0AXc"
-        }
-      ]
-    },
-    {
-      "query": "dj vlad",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T07:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/comedian-says-dj-vlad-profits-050046127.html",
-        "https://www.complex.com/pop-culture/a/markelibert/kevonstage-dj-vlad-feud-tupac-tapes",
-        "https://emeraldbook.org/news/dec-0726-3/"
-      ],
-      "image_url": null,
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/comedian-says-dj-vlad-profits-050046127.html",
-          "title": "Comedian Says DJ Vlad Profits From Black Entertainers’ Drama and Tells Viewers to Block Him",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.complex.com/pop-culture/a/markelibert/kevonstage-dj-vlad-feud-tupac-tapes",
-          "title": "KevOnStage Vows to Give DJ Vlad 'Zero Attention' as Vlad Promises Video With 'Receipts'",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1IhYnL5HAZKalthxum-zqXPwk85NfcUFmnKEjvOglAimkEudhiiw5CcGITjg"
-        },
-        {
-          "url": "https://emeraldbook.org/news/dec-0726-3/",
-          "title": "Corny with a Capital ‘C’: Why Vlad’s Big “Exposé” Was an Embarrassing L",
-          "publisher": "Emerald Book",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy5XSClNG8C9SDYyCLWfLSYHw-Q6tmMJSKALny-fxYbGfqzD5gZHCO7m6dv7A"
-        }
-      ]
-    },
-    {
-      "query": "daycare center",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-08T07:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
-        "https://www.bloomberg.com/news/articles/2026-12-07/new-york-s-blindsided-ceos-fume-over-hochul-s-tax-hike-plan",
-        "https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
-          "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/new-york-s-blindsided-ceos-fume-over-hochul-s-tax-hike-plan",
-          "title": "New York’s ‘Blindsided’ CEOs Fume Over Hochul’s Tax-Hike Plan",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw-nBGxu8Tk-_cp_GWky48wRIW7JOvoJPSYWU8UjUIV4hquPDYxPFGbeZ6uSI"
-        },
-        {
-          "url": "https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801",
-          "title": "New York governor wants to raise taxes on big businesses and the wealthy to pay for free childcare",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRolvKVys-Z-5ZrldPBQeRzKHuP1_8ibpCFp4o_1paq6FyUhjWXohtFazZw14"
-        }
-      ]
-    },
-    {
-      "query": "north west",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T07:10:00Z",
-      "related_news_urls": [
-        "https://people.com/north-west-says-she-went-fashion-school-12337240",
-        "https://bckonline.com/2026/12/07/north-west-talks-growing-up-around-music-her-famous-parents-and-attending-fashion-school-at-5/",
-        "https://www.complex.com/music/a/jaelaniturnerwilliams/north-west-producer-lyrical-lemonade-interview"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUjs07n80jd-gKsuy0SLt7EoDQkmVaq4U3legwZ0FNgrkuMT6Yt0zuwqCx3gY",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/north-west-says-she-went-fashion-school-12337240",
-          "title": "North West Says She Went to Fashion School When She Was Just 5 Years Old",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUjs07n80jd-gKsuy0SLt7EoDQkmVaq4U3legwZ0FNgrkuMT6Yt0zuwqCx3gY"
-        },
-        {
-          "url": "https://bckonline.com/2026/12/07/north-west-talks-growing-up-around-music-her-famous-parents-and-attending-fashion-school-at-5/",
-          "title": "NORTH WEST TALKS GROWING UP AROUND MUSIC, HER FAMOUS PARENTS AND ATTENDING FASHION SCHOOL AT 5",
-          "publisher": "BCK Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ_55L_vzDAimG2uJ4gIQDAfpTMaOqyN7lyWop0gR9qsg1-qqYEZlladxYsAg"
-        },
-        {
-          "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/north-west-producer-lyrical-lemonade-interview",
-          "title": "North West Calls Bktherula Her GOAT, Recalls Lil Uzi Vert Concert Shoutout",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfPbaCZCrhwzpe4Ap7_RZaB7ouS4wvf0hGtuygqjdoA0SQZx08w7F1c6GXD2M"
-        }
-      ]
-    },
-    {
-      "query": "misty aalto",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T07:00:00Z",
-      "related_news_urls": [
-        "https://www.kgw.com/article/news/local/central-coast/body-found-gods-thumb-oregon-coast/283-00f5bab3-85ee-4579-8892-e04bb99db4a2",
-        "https://www.kptv.com/2026/12/08/body-missing-tillamook-county-woman-found-sandlake-beach/",
-        "https://www.oregonlive.com/crime/2026/12/body-recovered-as-police-search-for-missing-people-near-lincoln-city.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-7kj536rClLatds8ssX3AdBqCoZOo7TJ6e6tl_02k487mr9ErzBkbyuzSkvY",
-      "image_credit": "KGW",
-      "news": [
-        {
-          "url": "https://www.kgw.com/article/news/local/central-coast/body-found-gods-thumb-oregon-coast/283-00f5bab3-85ee-4579-8892-e04bb99db4a2",
-          "title": "Body found on Oregon Coast belongs to missing woman Misty Aalto",
-          "publisher": "KGW",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-7kj536rClLatds8ssX3AdBqCoZOo7TJ6e6tl_02k487mr9ErzBkbyuzSkvY"
-        },
-        {
-          "url": "https://www.kptv.com/2026/12/08/body-missing-tillamook-county-woman-found-sandlake-beach/",
-          "title": "Body of missing Tillamook County woman found on Sandlake Beach",
-          "publisher": "KPTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvbrbvTL-LJZOPozAWIGWzezrDnr-E4lrSYtZds9CkZiwYyliPhl4BY3g0xvE"
-        },
-        {
-          "url": "https://www.oregonlive.com/crime/2026/12/body-recovered-as-police-search-for-missing-people-near-lincoln-city.html",
-          "title": "Body recovered as police search for missing people near Lincoln City",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQXgKrYS0BGZZ0rQo6QaIgBSt7a1_UWlRllaJzD0jgmxBGb1FL2wtlxFOE3jU"
-        }
-      ]
-    },
-    {
-      "query": "shane winnings promise keepers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T07:00:00Z",
-      "related_news_urls": [
-        "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
-        "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
-        "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8",
-      "image_credit": "Religion News Service",
-      "news": [
-        {
-          "url": "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
-          "title": "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use",
-          "publisher": "Religion News Service",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8"
-        },
-        {
-          "url": "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
-          "title": "Promise Keepers CEO steps down, confesses marriage failings",
-          "publisher": "WORLD News Group",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSn-P2eRW3-8qiU8uBwQAkIFSJWItJGbHnPawCYFlSqHMqtfA-sWhEqQiGAXQ"
-        },
-        {
-          "url": "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2",
-          "title": "Significantly More Serious’—Promise Keepers Breaks Silence Revealing Additional Misconduct by Former CEO Shane Winnings; Announces New Interim CEO",
-          "publisher": "ChurchLeaders",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBlA53W9hIpx_IYZwPmQf_iFR2Lx0moMeLgRRY9lLcWq4VWb5qsThtAGXihhw"
-        }
-      ]
-    },
-    {
-      "query": "michelle yeoh",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T07:00:00Z",
-      "related_news_urls": [
-        "https://www.ign.com/videos/where-winds-meet-michelle-yeoh-official-the-way-of-xia-teaser",
-        "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
-        "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBuRLlUxngL5y_9aL6xId7kaecU2Ac6l2FW2m7kVafN8d-kz_tIsppWXWIhY",
-      "image_credit": "IGN",
-      "news": [
-        {
-          "url": "https://www.ign.com/videos/where-winds-meet-michelle-yeoh-official-the-way-of-xia-teaser",
-          "title": "Where Winds Meet × Michelle Yeoh - Official The Way of \"Xia\" Teaser",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBuRLlUxngL5y_9aL6xId7kaecU2Ac6l2FW2m7kVafN8d-kz_tIsppWXWIhY"
-        },
-        {
-          "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
-          "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
-          "publisher": "XBOX Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1hlhUY6yr81KKECC5wlH6HJ0pk0J-1lQYOfXZjPpwX2HCWXkmZtoQSu8TI8o"
-        },
-        {
-          "url": "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human",
-          "title": "'What Year Is It?': Colossal PS5 RPG Where Winds Meet Reveals Collaboration with 2018's Detroit: Become Human",
-          "publisher": "Push Square",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQshejD8x5xp_0giFqR51KrM5WVH6Dr87jGELg8hPEvi3Xo5Zm0QDaOCvmBp2U"
-        }
-      ]
-    },
-    {
-      "query": "back 4 blood 2",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T06:50:00Z",
-      "related_news_urls": [
-        "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
-        "https://cwibc.co.id/en/back-4-blood-2-steamdb-listing",
-        "https://gamingbolt.com/back-4-blood-2-closed-beta-test-reportedly-discovered-on-steamdb"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6R-A1LFkL0lNzT7JEqBXvYAlPedROja8R4UmZoIhkeQPYmUg3ME3WVccvDzA",
-      "image_credit": "Gematsu",
-      "news": [
-        {
-          "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
-          "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
-          "publisher": "Gematsu",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6R-A1LFkL0lNzT7JEqBXvYAlPedROja8R4UmZoIhkeQPYmUg3ME3WVccvDzA"
-        },
-        {
-          "url": "https://cwibc.co.id/en/back-4-blood-2-steamdb-listing",
-          "title": "Back 4 Blood 2 Listing Emerges on SteamDB",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJQ1iBttbrX0eZVdRtaJ5VtxeSZm4_eXLeVY1ajbZ4w9ceWEZ5JF-BFI7Vrjc"
-        },
-        {
-          "url": "https://gamingbolt.com/back-4-blood-2-closed-beta-test-reportedly-discovered-on-steamdb",
-          "title": "Back 4 Blood 2 Closed Beta Test Reportedly Discovered on SteamDB",
-          "publisher": "GamingBolt",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNaVc6C_Xr8YUBZ2hAUB1SWUYJy6dOMgqfc0ouVrRvs1_oxp2ZOkFsgkSaP8"
         }
       ]
     }
