@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-08T17:03:58.966242Z",
+  "checked_at": "2026-12-08T17:32:48.528918Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -73,12 +73,24 @@
       "id": "7-H5jiGZeTM",
       "title": "Godzilla x Kong: Supernova",
       "video_id": "7-H5jiGZeTM",
-      "video_title": "Godzilla x Kong: Supernova | Teaser Trailer Countdown",
+      "video_title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
       "kind": "trailer",
       "publisher": "Warner Bros. Pictures",
       "published_at": "2026-12-08T16:59:10Z",
       "source_url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
       "poster": "https://i.ytimg.com/vi/7-H5jiGZeTM/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "7fYNd6WCp_c",
+      "title": "Lords of War",
+      "video_id": "7fYNd6WCp_c",
+      "video_title": "Lords of War Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-08T16:57:50Z",
+      "source_url": "https://www.youtube.com/watch?v=7fYNd6WCp_c",
+      "poster": "https://i.ytimg.com/vi/7fYNd6WCp_c/hqdefault.jpg",
       "google_trending": false
     },
     {
