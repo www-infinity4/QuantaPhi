@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T09:31:01.553041Z",
+  "checked_at": "2026-12-08T10:01:25.427229Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "crwv",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T09:30:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+        "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41",
+        "https://finance.yahoo.com/markets/stocks/articles/coreweave-cfo-nitin-agrawal-says-155823162.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo",
+      "image_credit": "Bloomberg.com",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+          "title": "Jane Street Invests an Additional $3 Billion in CoreWeave",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo"
+        },
+        {
+          "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41",
+          "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2hZEFXZlTYQeCTrzhDNDzCAW7xg40ilVAnFJETjGs3ULOGMT3ufN7TjbojAQ"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-cfo-nitin-agrawal-says-155823162.html",
+          "title": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeGb7xSi3hABlxI703e7PGJqH1aYkSzyhuG0TI6QCBoalTiGez5-N9Axg88mc"
+        }
+      ]
+    },
+    {
+      "query": "jobs",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T09:20:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+        "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+        "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJZpLIv6j22ksIoF7sSV_avfXTmi1et2r15VqmopfEIGL1fDbe2aJXnNN3jlk",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+          "title": "AI is changing the labor market — even if it’s not killing jobs",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJZpLIv6j22ksIoF7sSV_avfXTmi1et2r15VqmopfEIGL1fDbe2aJXnNN3jlk"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+          "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn5_vpCcdtxb82IgCKBJMJEPPiv8WEZOEZ1MXp18f-dBPYflm_7tK-RFViJqo"
+        },
+        {
+          "url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398",
+          "title": "Experienced Workers Are Winning in America’s AI Economy",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTwNbKNDOi1qMNHwTCydfQF4OoBHPwkLBfuHxUs2-UF9t3KTXzewfU2RT01gI"
+        }
+      ]
+    },
     {
       "query": "iren stock",
       "approx_searches": "100+",
@@ -38,6 +108,41 @@
           "publisher": "Seeking Alpha",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8nSw9PcqK0LXYSuj2R6atTAZlw-sBznO8ozVlDKg6N9UNZrlx1J8p2Nlvs68"
+        }
+      ]
+    },
+    {
+      "query": "sc lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T09:10:00Z",
+      "related_news_urls": [
+        "https://www.wric.com/news/virginia-news/vcpg-warns-of-risks-in-gifting-lottery-tickets-to-children/",
+        "https://www.channel3000.com/video/wisconsin-lottery-lottery-tickets-not-appropriate-gifts-for-kids/video_539f414a-a861-5a31-b8ac-5cd6c9b86799.html",
+        "https://www.njlottery.com/en-us/newsandevents/newsinput/2026/press-releases/NJL_Gift_Responsibly_120126.html.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLLi-n3ZMLZFb3ltFbpqUDwx9soSLkfwXVgS80GmkMuXLCgpUT8ztMjTc8kss",
+      "image_credit": "WRIC ABC 8News",
+      "news": [
+        {
+          "url": "https://www.wric.com/news/virginia-news/vcpg-warns-of-risks-in-gifting-lottery-tickets-to-children/",
+          "title": "VCPG warns of risks in gifting lottery tickets to children",
+          "publisher": "WRIC ABC 8News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLLi-n3ZMLZFb3ltFbpqUDwx9soSLkfwXVgS80GmkMuXLCgpUT8ztMjTc8kss"
+        },
+        {
+          "url": "https://www.channel3000.com/video/wisconsin-lottery-lottery-tickets-not-appropriate-gifts-for-kids/video_539f414a-a861-5a31-b8ac-5cd6c9b86799.html",
+          "title": "Wisconsin Lottery: Lottery tickets not appropriate gifts for kids",
+          "publisher": "Channel 3000",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOHZ8uu9zdYCGwSHWwaXWwoiOO3tAslYtr_OGTS4oO4PMP9pqvVY32NVJJ4D4"
+        },
+        {
+          "url": "https://www.njlottery.com/en-us/newsandevents/newsinput/2026/press-releases/NJL_Gift_Responsibly_120126.html.html",
+          "title": "No, No, No Gifting Lottery Tickets to Minors This Season Children Should Not Play Scratch-Offs",
+          "publisher": "NJ Lottery",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOrf9oie3bIDoUkQez_CqgLh3LKuwTz2IWCdpOW-Z2RbclqZ3w8ZvAKFyZ1uA"
         }
       ]
     },
@@ -112,6 +217,41 @@
       ]
     },
     {
+      "query": "james taylor",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T09:00:00Z",
+      "related_news_urls": [
+        "https://www.berkshireeagle.com/breaking/structure-fire-leaves-home-on-james-taylors-berkshire-property-a-total-loss/5693421",
+        "https://www.westernmassnews.com/page/singer-james-taylors-western-mass-home-engulfed-in-flames",
+        "https://www.dailymail.com/tvshowbiz/article-16352957/james-taylor-fire-massachusetts-estate.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvQagmKqmUcjCfp19hPla2gurNKZtVSaz7AWAPTUWD_PXLYRlyWCIjtb28WDY",
+      "image_credit": "Berkshire Eagle",
+      "news": [
+        {
+          "url": "https://www.berkshireeagle.com/breaking/structure-fire-leaves-home-on-james-taylors-berkshire-property-a-total-loss/5693421",
+          "title": "Structure fire leaves home on James Taylor's property a 'total loss'",
+          "publisher": "Berkshire Eagle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvQagmKqmUcjCfp19hPla2gurNKZtVSaz7AWAPTUWD_PXLYRlyWCIjtb28WDY"
+        },
+        {
+          "url": "https://www.westernmassnews.com/page/singer-james-taylors-western-mass-home-engulfed-in-flames",
+          "title": "Singer James Taylor’s Western Mass. home engulfed in flames",
+          "publisher": "Western Mass News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjkKjex3NECUPlDn7cWzBvUSkaYYndOmGSdYhg-9eXD8Udm9EO_NbjQw8cCcM"
+        },
+        {
+          "url": "https://www.dailymail.com/tvshowbiz/article-16352957/james-taylor-fire-massachusetts-estate.html",
+          "title": "Legendary singer James Taylor's Massachusetts estate ravaged by massive fire",
+          "publisher": "Daily Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfcP2a-6CjdxuNFORwvbvlRdeBnA8AM5gkUJf3P-vgH3zMrn2FrlA-N4CUby0"
+        }
+      ]
+    },
+    {
       "query": "aaron taylor johnson",
       "approx_searches": "100+",
       "published_at": "2026-12-08T09:00:00Z",
@@ -182,177 +322,37 @@
       ]
     },
     {
-      "query": "motorcycle",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:50:00Z",
-      "related_news_urls": [
-        "https://mauinow.com/2026/12/07/traffic-fatality-maui-teen-struck-by-motorcycle-in-kahului-crosswalk/",
-        "https://www.khon2.com/traffic/hawaii-girl-killed-kahului-crosswalk/",
-        "https://www.hawaiinewsnow.com/2026/12/07/teen-girl-dies-after-motorcycle-strikes-her-kahului-crosswalk/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmbFMxX08_SKPZLABenmCt9kyXqBhm4I3iOW_HBvBTgB1KLGflSU94eoYIanI",
-      "image_credit": "Maui Now",
-      "news": [
-        {
-          "url": "https://mauinow.com/2026/12/07/traffic-fatality-maui-teen-struck-by-motorcycle-in-kahului-crosswalk/",
-          "title": "Traffic fatality: Maui teen struck by motorcycle in Kahului crosswalk",
-          "publisher": "Maui Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmbFMxX08_SKPZLABenmCt9kyXqBhm4I3iOW_HBvBTgB1KLGflSU94eoYIanI"
-        },
-        {
-          "url": "https://www.khon2.com/traffic/hawaii-girl-killed-kahului-crosswalk/",
-          "title": "13-year-old girl killed in Kahului crosswalk motorcycle crash",
-          "publisher": "KHON2",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQELYzR0JGJY-lSauBD8o4tiqGg4Jd6Q6noSdIIWuMW6B7vRxrhfc5Gia6oTZA"
-        },
-        {
-          "url": "https://www.hawaiinewsnow.com/2026/12/07/teen-girl-dies-after-motorcycle-strikes-her-kahului-crosswalk/",
-          "title": "Teen girl dies after motorcycle strikes her in Kahului crosswalk",
-          "publisher": "Hawaii News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSELNAlF2ESzS_8FWnCdZ04rIng5ZHD2Fk6EYtV3OI4kHzcRSA8sy2dSLBVHE4"
-        }
-      ]
-    },
-    {
-      "query": "loans",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:50:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
-        "https://www.forbes.com/sites/adamminsky/2026/12/01/major-changes-to-student-loans-will-begin-to-hit-borrowers-in-4-weeks/",
-        "https://pbn.com/graduate-students-turn-to-private-lenders/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqmmjAmTnwhskSC2xGhm7Ts-k8zS-Z2UosJ-Oibc1q1MUQiriHUP2UJ1RtVss",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
-          "title": "How new student loan limits could upend a growing healthcare profession",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqmmjAmTnwhskSC2xGhm7Ts-k8zS-Z2UosJ-Oibc1q1MUQiriHUP2UJ1RtVss"
-        },
-        {
-          "url": "https://www.forbes.com/sites/adamminsky/2026/12/01/major-changes-to-student-loans-will-begin-to-hit-borrowers-in-4-weeks/",
-          "title": "Major Changes To Student Loans Will Begin To Hit Borrowers In 4 Weeks",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaI1_CXA1yW7oduNvr68RU4XHb1UpkoseLYfB4LbDTIYvEgLLfTslAuTci-tM"
-        },
-        {
-          "url": "https://pbn.com/graduate-students-turn-to-private-lenders/",
-          "title": "Graduate students turn to private lenders",
-          "publisher": "Providence Business News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtvCsWdXu50yENuHB5mHNzJigYaL1XTDedj-Yc7sXAz4s8S4XcISCCKuDrs9k"
-        }
-      ]
-    },
-    {
-      "query": "broadcom stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:50:00Z",
-      "related_news_urls": [
-        "https://www.barrons.com/articles/nvidia-without-drama-broadcom-bbf7cca1",
-        "https://www.morningstar.com/stocks/what-watch-broadcom-earnings-ai-jitters-pressure-shares",
-        "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW81ESRoe-hYy-fzkQ7xJy6lvyXswhKIivLpj3YbzrNrn8kVBIr8xypGYb7WY",
-      "image_credit": "Barron's",
-      "news": [
-        {
-          "url": "https://www.barrons.com/articles/nvidia-without-drama-broadcom-bbf7cca1",
-          "title": "Want Nvidia Without the Drama? Consider Broadcom.",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW81ESRoe-hYy-fzkQ7xJy6lvyXswhKIivLpj3YbzrNrn8kVBIr8xypGYb7WY"
-        },
-        {
-          "url": "https://www.morningstar.com/stocks/what-watch-broadcom-earnings-ai-jitters-pressure-shares",
-          "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares",
-          "publisher": "Morningstar",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqF6lDl00DREHr6sdz6kRG8xjQgNse9-U2jMGKtnjhdI_BFGhl5HaPXV2X2Fo"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html",
-          "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "costco stock",
+      "query": "amc stock",
       "approx_searches": "200+",
-      "published_at": "2026-12-08T08:50:00Z",
+      "published_at": "2026-12-08T09:00:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/costco-stock-could-reach-price-210502632.html",
-        "https://www.fool.com/investing/2026/12/08/prediction-costco-will-beat-the-s-and-p-500-again-in-2027/",
-        "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html"
+        "https://en.cryptonomist.ch/2026/12/07/amc-entertainment-stock-analysis-above-3-21-pivot/",
+        "https://kalkine.com/news/consumer/inside-amc-entertainments-nyseamc-friday-climb-while-big-tech-buckled",
+        "https://www.fool.com/investing/2026/12/02/sequels-superheroes-and-sandworms-can-amc-stock-keep-its-winning-streak-going/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Cr2Ei28JRYTeBXGIGYxgxjeEzyP2yd1mt9f2bME2CMWwuZGXOupC6WpXOTY",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDOd-GOERIxj1vFcmjEGWE1VjEMMRtDCU3JcErW8PkIHDehU2t2Z6eWuQYpL4",
+      "image_credit": "The Cryptonomist",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-could-reach-price-210502632.html",
-          "title": "Costco Stock Could Reach This Price by December 2027. But That's Not the Whole Story.",
-          "publisher": "Yahoo Finance",
+          "url": "https://en.cryptonomist.ch/2026/12/07/amc-entertainment-stock-analysis-above-3-21-pivot/",
+          "title": "AMC Entertainment stock Analysis at $3.28, down 0.3%",
+          "publisher": "The Cryptonomist",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Cr2Ei28JRYTeBXGIGYxgxjeEzyP2yd1mt9f2bME2CMWwuZGXOupC6WpXOTY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDOd-GOERIxj1vFcmjEGWE1VjEMMRtDCU3JcErW8PkIHDehU2t2Z6eWuQYpL4"
         },
         {
-          "url": "https://www.fool.com/investing/2026/12/08/prediction-costco-will-beat-the-s-and-p-500-again-in-2027/",
-          "title": "Prediction: Costco Will Beat the S&P 500 Again in 2027",
+          "url": "https://kalkine.com/news/consumer/inside-amc-entertainments-nyseamc-friday-climb-while-big-tech-buckled",
+          "title": "Inside AMC Entertainment’s (NYSE:AMC) Friday Climb While Big Tech Buckled",
+          "publisher": "kalkine.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ3z9bFm6TYHNY8aOkugNjq9l_Y0_5P5Cr6wGGfoz00_upJK4vis_NAT2BBvo"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/02/sequels-superheroes-and-sandworms-can-amc-stock-keep-its-winning-streak-going/",
+          "title": "Sequels, Superheroes, and Sandworms: Can AMC Stock Keep Its Winning Streak Going?",
           "publisher": "The Motley Fool",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8qzyTBkf24G19jurS_pvorz7eHZjmjp9cjiJ8U-_ln_V5MI0eYflLoulfkiw"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-          "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEYYIS2OBjSQOHp0O2FysLe31Pd_66AbnAunTxH1BAegnU2Flc4EsUl3zW18U"
-        }
-      ]
-    },
-    {
-      "query": "baltimore weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:40:00Z",
-      "related_news_urls": [
-        "https://www.wbaltv.com/article/windy-falling-temperatures-monday-baltimore-weather/74628236",
-        "https://www.wgal.com/article/strong-winds-monday-more-seasonable-tuesday-in-south-central-pennsylvania/74630707",
-        "https://www.thebanner.com/community/climate-environment/weather/wind-advisory-maryland-weather-PGIN2BCOSFESDJ2P6RYGUW6KKY/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnmtVylED5VSiAymp3CGuCMuuwaLuc2wQfjvsxDep49G8qYGY_SSHhV5Ii4Xs",
-      "image_credit": "WBAL-TV",
-      "news": [
-        {
-          "url": "https://www.wbaltv.com/article/windy-falling-temperatures-monday-baltimore-weather/74628236",
-          "title": "Windy with falling temperatures Monday in Baltimore",
-          "publisher": "WBAL-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnmtVylED5VSiAymp3CGuCMuuwaLuc2wQfjvsxDep49G8qYGY_SSHhV5Ii4Xs"
-        },
-        {
-          "url": "https://www.wgal.com/article/strong-winds-monday-more-seasonable-tuesday-in-south-central-pennsylvania/74630707",
-          "title": "Strong winds Monday; more seasonable Tuesday in south central Pennsylvania",
-          "publisher": "WGAL",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuFQiASAbWSqHnLNqp2b9e3pvIr3DT8je4aVd9_vA-ARD26yEwr0P26l29de4"
-        },
-        {
-          "url": "https://www.thebanner.com/community/climate-environment/weather/wind-advisory-maryland-weather-PGIN2BCOSFESDJ2P6RYGUW6KKY/",
-          "title": "Blustery Monday ahead as temperatures fall, with wind gusts up to 50 mph",
-          "publisher": "The Baltimore Banner",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbBJn5gMJU8ec2K9yddh08pigcuPsWK42IGztODvCBLPLhasoPtMXVHsNb_jE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqJhMXu7qW-ins0fEw1a01rWb__3VNobHwG1gHANS2OLV_qen3vndrs7xNGZs"
         }
       ]
     }
