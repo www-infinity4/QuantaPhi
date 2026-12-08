@@ -2,9 +2,25 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-08T01:33:31.215654Z",
+  "checked_at": "2026-12-08T02:05:46.231037Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
+    {
+      "id": "EVpDHKCbmlQ",
+      "title": "Avengers: Doomsday",
+      "video_id": "EVpDHKCbmlQ",
+      "video_title": "Avengers: Doomsday Final Trailer (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-11-23T14:17:28Z",
+      "source_url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
+      "poster": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
+      "google_trending": true,
+      "trend_query": "avengers doomsday release date",
+      "trend_checked_at": "2026-12-08T02:01:10.911484Z",
+      "trend_published_at": "2026-12-08T01:40:00Z",
+      "approx_searches": "500+"
+    },
     {
       "id": "WH-fYFfrt7A",
       "title": "Ray Gunn",
@@ -375,18 +391,6 @@
       "published_at": "2026-11-23T18:09:09Z",
       "source_url": "https://www.youtube.com/watch?v=nnliYPIV8PY",
       "poster": "https://i.ytimg.com/vi/nnliYPIV8PY/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "EVpDHKCbmlQ",
-      "title": "Avengers: Doomsday",
-      "video_id": "EVpDHKCbmlQ",
-      "video_title": "Avengers: Doomsday Final Trailer (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-23T14:17:28Z",
-      "source_url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
-      "poster": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
       "google_trending": false
     },
     {
