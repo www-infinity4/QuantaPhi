@@ -3,41 +3,165 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T05:31:08.225000Z",
+  "checked_at": "2026-12-08T06:01:27.322295Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jon stewart",
+      "query": "rockstar games",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T05:40:00Z",
+      "related_news_urls": [
+        "https://beebom.com/rockstar-rob-nelson-shuts-down-gta-6-unlimited-budget-claims/",
+        "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbPWdFiZENfqQzFI8D1J69bQOKUTofW4OTxDtfpURGdPcGFhSHidUij3Qo2LI",
+      "image_credit": "Beebom",
+      "news": [
+        {
+          "url": "https://beebom.com/rockstar-rob-nelson-shuts-down-gta-6-unlimited-budget-claims/",
+          "title": "Rockstar’s Rob Nelson Shuts down GTA 6 Unlimited Budget Claims: “There Is No Such Thing as That”",
+          "publisher": "Beebom",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbPWdFiZENfqQzFI8D1J69bQOKUTofW4OTxDtfpURGdPcGFhSHidUij3Qo2LI"
+        },
+        {
+          "url": "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
+          "title": "GTA 6 Boss Pushes Back on the Idea That Rockstar Had Unlimited Money",
+          "publisher": "GTA BOOM",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8K5svh0Sb9oOSAh_hqrL8e8X-voGNbTAQ_mLi4LifvWFg5zlRZSzOaPYV-DU"
+        },
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
+          "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with The Odyssey director Christopher Nolan on budgets \"very few people\" have access to",
+          "publisher": "GamesRadar+",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmJ6Dy87un4j2t2KVL_8SnW8a_L2Q-cIrnlK2vmj4xu_ZiFJRffr8_lOCel9k"
+        }
+      ]
+    },
+    {
+      "query": "miami vice",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:40:00Z",
+      "related_news_urls": [
+        "https://www.ledger-enquirer.com/sports/article318410288.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xKBmSX3y6Wg9JSiIGN1XszlFxl87pHvqs2-uMzRlzCrRotUBDv_lpVd8Qpk",
+      "image_credit": "Columbus Ledger-Enquirer",
+      "news": [
+        {
+          "url": "https://www.ledger-enquirer.com/sports/article318410288.html",
+          "title": "See cars from Saddam Hussein, last Shah of Iran in this vault",
+          "publisher": "Columbus Ledger-Enquirer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xKBmSX3y6Wg9JSiIGN1XszlFxl87pHvqs2-uMzRlzCrRotUBDv_lpVd8Qpk"
+        }
+      ]
+    },
+    {
+      "query": "jimmy kimmel",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T05:30:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
+        "https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568",
+        "https://www.aol.com/articles/emily-blunt-crowns-christopher-nolan-163219000.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
+          "title": "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk"
+        },
+        {
+          "url": "https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568",
+          "title": "Emily Blunt and Matt Damon break down in laughter after agreeing Jimmy Kimmel has ‘terrible herpes’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl-OPCgTlcES2Wj6QcA9jeBvgd8BdhcT57C8h8cNVdGXbnC57akPemsiNYOmc"
+        },
+        {
+          "url": "https://www.aol.com/articles/emily-blunt-crowns-christopher-nolan-163219000.html",
+          "title": "Emily Blunt Crowns Christopher Nolan as Certified Gossip King",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo7bK3TGUURQClLOifssUKqobbqKRsxIOzve-HR5JRG5t6fHvXsAVOPwdE5qQ"
+        }
+      ]
+    },
+    {
+      "query": "shameless",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:20:00Z",
+      "related_news_urls": [
+        "https://people.com/shameless-and-the-fosters-star-elliot-fletcher-engaged-forever-isn-t-long-enough-12354394",
+        "https://www.yahoo.com/entertainment/tv/articles/druski-answers-church-comedy-critics-221522946.html",
+        "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjuz4-fJ3stiTixDwIlfs0IuA0AjIgtM96qCcRlsoLlhUYJ5fUrbxXu_jTAKA",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/shameless-and-the-fosters-star-elliot-fletcher-engaged-forever-isn-t-long-enough-12354394",
+          "title": "Shameless and The Fosters Star Elliot Fletcher Engaged: ‘Forever Isn’t Long Enough’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjuz4-fJ3stiTixDwIlfs0IuA0AjIgtM96qCcRlsoLlhUYJ5fUrbxXu_jTAKA"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/druski-answers-church-comedy-critics-221522946.html",
+          "title": "Druski Answers Church Comedy Critics by Showing Footage of Real Pastors",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkgdZWgWhM-un9WRWMmR3FeongJfS23Rvj3EiURu0zwDUCXTQbGmhdwAao0uY"
+        },
+        {
+          "url": "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/",
+          "title": "Druski Reveals Real Pastors Who Inspired 'Collect & Praise'",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS61epMlpyCmHrg4-dfPtLVTJWq7tnWOjmftJKgtNKSyQ8nXPLsppvjGNYNl9Y"
+        }
+      ]
+    },
+    {
+      "query": "anime pixel legends codes",
       "approx_searches": "200+",
       "published_at": "2026-12-08T05:10:00Z",
       "related_news_urls": [
-        "https://latenighter.com/news/the-daily-show-reveals-season-31-finale-week-plans/",
-        "https://www.broadwayworld.com/bwwtv/article/Jon-Stewart-to-Host-THE-DAILY-SHOW-With-Ava-DuVernay-as-Guest-20261201",
-        "https://latenighter.com/news/daily-show-four-hosts-season-finale-2026/"
+        "https://www.ign.com/wikis/anime-pixel-legends-roblox/Anime_Pixel_Legends_Codes",
+        "https://beebom.com/anime-pixel-legends-codes/",
+        "https://www.eurogamer.net/anime-pixel-legends-codes"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1oPsLqkOFRpxmZVadi4pBx_jv9WV-lXlUPTEvELfeyUOH3C7Rp7GgiIfs-ys",
-      "image_credit": "LateNighter",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQus_WcjAIDYee-P8phbtCnAYwb0KbPHKsA-PptR8kvzZ5F27_Dw-14AQxHyE4",
+      "image_credit": "IGN",
       "news": [
         {
-          "url": "https://latenighter.com/news/the-daily-show-reveals-season-31-finale-week-plans/",
-          "title": "The Daily Show Reveals Season 31 Finale Week Plans",
-          "publisher": "LateNighter",
+          "url": "https://www.ign.com/wikis/anime-pixel-legends-roblox/Anime_Pixel_Legends_Codes",
+          "title": "Anime Pixel Legends Codes (December 2026)",
+          "publisher": "IGN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1oPsLqkOFRpxmZVadi4pBx_jv9WV-lXlUPTEvELfeyUOH3C7Rp7GgiIfs-ys"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQus_WcjAIDYee-P8phbtCnAYwb0KbPHKsA-PptR8kvzZ5F27_Dw-14AQxHyE4"
         },
         {
-          "url": "https://www.broadwayworld.com/bwwtv/article/Jon-Stewart-to-Host-THE-DAILY-SHOW-With-Ava-DuVernay-as-Guest-20261201",
-          "title": "Jon Stewart to Host THE DAILY SHOW With Ava DuVernay as Guest",
-          "publisher": "BroadwayWorld",
+          "url": "https://beebom.com/anime-pixel-legends-codes/",
+          "title": "Anime Pixel Legends Codes (December 2026)",
+          "publisher": "Beebom",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7ZH4VXUwbmYFlqVL34-1uArOL3OfE81LFGycpNopAnL6FrRAdDDTSsnwvX5I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8HD4ypnroyvjOClJGZZYZqQi5B1jNc2aISu3_zfsuZeGZdnvFjaRf022J6AA"
         },
         {
-          "url": "https://latenighter.com/news/daily-show-four-hosts-season-finale-2026/",
-          "title": "'The Daily Show' Sets Four-Host Lineup as Season Winds Down",
-          "publisher": "LateNighter",
+          "url": "https://www.eurogamer.net/anime-pixel-legends-codes",
+          "title": "Anime Pixel Legends codes for December 2026",
+          "publisher": "Eurogamer.net",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkEKIsXYLbGSmIxsAUv6qeL1Dy0LrT6sP1K0L8WimIfXO0_kXIdI5Liedzxwo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpuS-T2-17DEsATxaY8kTJHoINceNmi3l3RoWlClirmKNF7rkpY5FS1dyhUpU"
         }
       ]
     },
@@ -77,37 +201,37 @@
       ]
     },
     {
-      "query": "dylan sprouse",
+      "query": "jon stewart",
       "approx_searches": "200+",
-      "published_at": "2026-12-08T05:00:00Z",
+      "published_at": "2026-12-08T05:10:00Z",
       "related_news_urls": [
-        "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887",
-        "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138",
-        "https://www.comingsoon.net/movies/news/2237451-dylan-sprouse-incest-revelation-bizarre-messages"
+        "https://www.theguardian.com/culture/2026/dec/01/jon-stewart-ai-arms-race",
+        "https://variety.com/2026/tv/news/jon-stewart-jensen-huangs-nvidia-reinstatement-1236961641/",
+        "https://www.yahoo.com/news/videos/jon-stewart-revels-maga-shark-161403845.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa44txPpSQPqQDYjjx1itHIQ9jHAkoDh4V1-_0u7Nh7c1_AEIwOdvBdr4-nb4",
-      "image_credit": "Entertainment Weekly",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuDjcap1jPpIIQvTVAQmHzw2GeRJUARfV5CfAFkrh6qVar_aIVkh19zarG6lo",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887",
-          "title": "Dylan Sprouse breaks down the ‘weirdest fallout’ from incest headlines: ‘I’m not your guy’",
-          "publisher": "Entertainment Weekly",
+          "url": "https://www.theguardian.com/culture/2026/dec/01/jon-stewart-ai-arms-race",
+          "title": "Jon Stewart on the AI arms race: ‘Political and societal malpractice’",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa44txPpSQPqQDYjjx1itHIQ9jHAkoDh4V1-_0u7Nh7c1_AEIwOdvBdr4-nb4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuDjcap1jPpIIQvTVAQmHzw2GeRJUARfV5CfAFkrh6qVar_aIVkh19zarG6lo"
         },
         {
-          "url": "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138",
-          "title": "Dylan Sprouse Shares ‘Weirdest’ Reply After ‘Children of Incest’ Comments",
-          "publisher": "People.com",
+          "url": "https://variety.com/2026/tv/news/jon-stewart-jensen-huangs-nvidia-reinstatement-1236961641/",
+          "title": "Jon Stewart Slams Jensen Huang’s Return to Nvidia: ‘Has the Fate of So Many Ever Rested on the Dicks of So Few?’",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL8kO0lEbwPYbJi_w-Yvk9UkxKwCAXAZsWMmNZVpOuuLFX77JwzxY_ULlV244"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNfcfAXOsJ99cH-2TplVF1RgibKqY4WmJ9Dje0tnJEqZ3NLA73jrzpkGKBTU"
         },
         {
-          "url": "https://www.comingsoon.net/movies/news/2237451-dylan-sprouse-incest-revelation-bizarre-messages",
-          "title": "‘I’m Not Your Guy’: Dylan Sprouse Slams Bizarre Messages After Incest Revelation",
-          "publisher": "ComingSoon.net",
+          "url": "https://www.yahoo.com/news/videos/jon-stewart-revels-maga-shark-161403845.html",
+          "title": "Jon Stewart Revels in MAGA ‘Shark Tank’ Star’s On-Air Humiliation",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsXpa01R8AnrgaD0-P_ldShruQvhN-SpueSuvyr1X3mHMkSM65WVy0C6a1Qh4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkIKoFOeYIq1NLV7no5JFKhDwGi2HpiTt-1UCF03ntaGq6OnMba0hA39oY7NQ"
         }
       ]
     },
@@ -147,6 +271,41 @@
       ]
     },
     {
+      "query": "dylan sprouse",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:00:00Z",
+      "related_news_urls": [
+        "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887",
+        "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138",
+        "https://www.usmagazine.com/celebrity-news/news/dylan-sprouse-reveals-weirdest-fallout-of-incest-claims/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa44txPpSQPqQDYjjx1itHIQ9jHAkoDh4V1-_0u7Nh7c1_AEIwOdvBdr4-nb4",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887",
+          "title": "Dylan Sprouse breaks down the ‘weirdest fallout’ from incest headlines: ‘I’m not your guy’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa44txPpSQPqQDYjjx1itHIQ9jHAkoDh4V1-_0u7Nh7c1_AEIwOdvBdr4-nb4"
+        },
+        {
+          "url": "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138",
+          "title": "Dylan Sprouse Shares ‘Weirdest’ Reply After ‘Children of Incest’ Comments",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL8kO0lEbwPYbJi_w-Yvk9UkxKwCAXAZsWMmNZVpOuuLFX77JwzxY_ULlV244"
+        },
+        {
+          "url": "https://www.usmagazine.com/celebrity-news/news/dylan-sprouse-reveals-weirdest-fallout-of-incest-claims/",
+          "title": "Dylan Sprouse Reveals the ‘Weirdest Fallout’ After Claiming He and Cole Were ‘Children of Incest’",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJkg59w5fLpS3boLMWqCyIOCztulbFX7l-R4sG2LW6JlPKJpJ795Hd5npE7e0"
+        }
+      ]
+    },
+    {
       "query": "anya taylor-joy",
       "approx_searches": "500+",
       "published_at": "2026-12-08T05:00:00Z",
@@ -178,181 +337,6 @@
           "publisher": "Deadline",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVO6Pj6-9AoxZwcFGWVep-us15DJi2ORYom8Co6ZNQKMwvLJ2xCJcPGyDNHxI"
-        }
-      ]
-    },
-    {
-      "query": "frehiwot gesese",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T04:50:00Z",
-      "related_news_urls": [
-        "https://www.olympics.com/en/news/ethiopian-steeplechase-star-frehiwot-gesese-dies-aged-20",
-        "https://www.nytimes.com/athletic/7844751/2026/12/07/frehiwot-gesese-ethiopia-athletics-death-police-investigation/",
-        "https://people.com/track-star-frehiwot-gesese-found-dead-at-20-police-name-her-husband-as-a-suspect-12354206"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6EDu80fjrC_K5EFQfdzWwRS5BdVx6s542h-zJhzfmJIzQjeJheHarGyh80z8",
-      "image_credit": "Olympics",
-      "news": [
-        {
-          "url": "https://www.olympics.com/en/news/ethiopian-steeplechase-star-frehiwot-gesese-dies-aged-20",
-          "title": "Ethiopian steeplechase star Frehiwot Gesese dies aged 20",
-          "publisher": "Olympics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6EDu80fjrC_K5EFQfdzWwRS5BdVx6s542h-zJhzfmJIzQjeJheHarGyh80z8"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7844751/2026/12/07/frehiwot-gesese-ethiopia-athletics-death-police-investigation/",
-          "title": "Ethiopian Athletics’ ‘great hope’ Frehiwot Gesese found dead at 20, police investigating",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThTxajtLQ-WArcNuMwEK7ZdNK_EEsWwaMX3PS1Gf3UOjYvb_CKfIxCWvS3y-o"
-        },
-        {
-          "url": "https://people.com/track-star-frehiwot-gesese-found-dead-at-20-police-name-her-husband-as-a-suspect-12354206",
-          "title": "Track Star Frehiwot Gesese Found Dead at 20, Police Name Her Husband as a Suspect",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT82Ov9rnWpM3KD4Vj3qL3TnxSHn8XcGFwFZr_CFaLAQMpMj2Wq3AI5HbG1CXA"
-        }
-      ]
-    },
-    {
-      "query": "new moon december 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T04:50:00Z",
-      "related_news_urls": [
-        "https://www.theglobeandmail.com/life/horoscopes/article-your-daily-horoscope-december-8-2026/",
-        "https://www.yahoo.com/lifestyle/horoscope/articles/leo-horoscope-december-8-2026-000000949.html",
-        "https://biz.chosun.com/en/en-culture/2026/12/08/SUY34PBWW5EQLLWNCAGMXQXI74/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrEhpuQ8QA_4HxM-JBRoKIIxdz7T0wh0HJ5GfijSYlVe5C3B25eWx2DF_I3Ic",
-      "image_credit": "The Globe and Mail",
-      "news": [
-        {
-          "url": "https://www.theglobeandmail.com/life/horoscopes/article-your-daily-horoscope-december-8-2026/",
-          "title": "Your daily horoscope: December 8, 2026",
-          "publisher": "The Globe and Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrEhpuQ8QA_4HxM-JBRoKIIxdz7T0wh0HJ5GfijSYlVe5C3B25eWx2DF_I3Ic"
-        },
-        {
-          "url": "https://www.yahoo.com/lifestyle/horoscope/articles/leo-horoscope-december-8-2026-000000949.html",
-          "title": "Leo Horoscope for December 8, 2026",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTVlJeV1gT-MWKq6aUA_spqBTw_B5Disidx0z7ksWV-isGcfnMOMK0WnkdgTg"
-        },
-        {
-          "url": "https://biz.chosun.com/en/en-culture/2026/12/08/SUY34PBWW5EQLLWNCAGMXQXI74/",
-          "title": "Today’s Horoscope — December 8, Tuesday",
-          "publisher": "Chosunbiz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLsCX7s4Tz90gdrx4nnh2cMoUjRjm90yfeY37PU5aIywG9pSCS2DAHJhCjgRA"
-        }
-      ]
-    },
-    {
-      "query": "blake lively",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T04:40:00Z",
-      "related_news_urls": [
-        "https://www.homesandgardens.com/celebrity-homes/blake-lively-ryan-reynolds-anti-minimalist-pendants",
-        "https://shopping.yahoo.com/home-garden/home-decor/articles/blake-lively-ryan-reynolds-anti-210000600.html",
-        "https://www.hollywoodreporter.com/business/business-news/ryan-reynolds-signs-kelly-bush-novak-idpr-blake-lively-1236763140/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRev1cicgIF5IAizIf39PV1ZckgRugCvGQ4RAINzWX7RtfSlz392SJp697xlik",
-      "image_credit": "Homes and Gardens",
-      "news": [
-        {
-          "url": "https://www.homesandgardens.com/celebrity-homes/blake-lively-ryan-reynolds-anti-minimalist-pendants",
-          "title": "Blake Lively and Ryan Reynolds’ Anti-Minimalist Pendants Are a Lesson in Using Sculptural Glass to Warm a Dining Space",
-          "publisher": "Homes and Gardens",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRev1cicgIF5IAizIf39PV1ZckgRugCvGQ4RAINzWX7RtfSlz392SJp697xlik"
-        },
-        {
-          "url": "https://shopping.yahoo.com/home-garden/home-decor/articles/blake-lively-ryan-reynolds-anti-210000600.html",
-          "title": "Blake Lively and Ryan Reynolds’ Anti-Minimalist Pendants Are a Lesson in Warming a Traditional Room",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROqi0kUy6RzYn38vvPMJj6LpwXRYS-H0ct0UaWqvhQIqELIEnTy3k65Y6YVeU"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/business/business-news/ryan-reynolds-signs-kelly-bush-novak-idpr-blake-lively-1236763140/",
-          "title": "Ryan Reynolds Signs With Power Publicist Kelly Bush Novak, Joining Blake Lively",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgTKxdgqKamnt3VNil_sSTiWGVS8kgRDxD8o4qHJKctbbTVUsGZpRr_ar1-YQ"
-        }
-      ]
-    },
-    {
-      "query": "nfl standings cowboys",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-08T04:30:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25542722-nfl-playoff-bracket-scenarios-2026-27-week-14-after-cowboys-loss-vs-seahawks",
-        "https://www.dallasnews.com/sports/cowboys/article/dallas-cowboys-nfl-playoffs-chances-22568766.php",
-        "https://sports.yahoo.com/nfl/articles/nfc-east-playoff-picture-dallas-034821829.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDRpAFGA-5ta0CbSGSN7vItpWHCR9TQMW44JQe6Ofad7lUbDnkAzzbON8zx5o",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25542722-nfl-playoff-bracket-scenarios-2026-27-week-14-after-cowboys-loss-vs-seahawks",
-          "title": "NFL Playoff Bracket Scenarios 2026-27 Week 14 After Cowboys' Loss vs. Seahawks",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDRpAFGA-5ta0CbSGSN7vItpWHCR9TQMW44JQe6Ofad7lUbDnkAzzbON8zx5o"
-        },
-        {
-          "url": "https://www.dallasnews.com/sports/cowboys/article/dallas-cowboys-nfl-playoffs-chances-22568766.php",
-          "title": "Where do Cowboys stand in NFC East race heading into Monday Night Football vs. Seattle?",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0UKiPSX5BLNlJxUjmTF_ZHUyJ2nFm86TUrVRZGyCgYwrDOqrrZtEQtymZFqk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/nfc-east-playoff-picture-dallas-034821829.html",
-          "title": "NFC East Playoff Picture: How Dallas’ Loss in Week 13 Changes the Standings",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDAXeRzgiHnZuBaoZCj0VHCvF3l0tTHkTkbxieKuhsD9Yc5_HrGOOoDWCI2ME"
-        }
-      ]
-    },
-    {
-      "query": "wow forever hotfixes",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T04:30:00Z",
-      "related_news_urls": [
-        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026",
-        "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
-        "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo",
-      "image_credit": "Blizzard News",
-      "news": [
-        {
-          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026",
-          "title": "WoW: Forever Hotfixes - December 7, 2026 — World of Warcraft",
-          "publisher": "Blizzard News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo"
-        },
-        {
-          "url": "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
-          "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1NWbIYvmr0xHJtpa0Kp9WQFBT0NFUnqYx1W4i5sE40riopg4qwm5JNE6GF00"
-        },
-        {
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
         }
       ]
     }
