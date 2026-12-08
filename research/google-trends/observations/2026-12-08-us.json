@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T15:01:17.483726Z",
+  "checked_at": "2026-12-08T15:31:09.307958Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "twitch recap",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T15:10:00Z",
+      "related_news_urls": [
+        "https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/",
+        "https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/",
+        "https://www.tubefilter.com/2026/12/08/twitchs-2026-recap-has-arrived-and-gta-vi-is-front-and-center/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1qSBSl9gUf7sumiolR83ecFyJnKc4B57wGTp0uBmantopHcEafkQWVZ6Xc7A",
+      "image_credit": "Twitch Blog",
+      "news": [
+        {
+          "url": "https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/",
+          "title": "Your 2026 Twitch Recap Is Here",
+          "publisher": "Twitch Blog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1qSBSl9gUf7sumiolR83ecFyJnKc4B57wGTp0uBmantopHcEafkQWVZ6Xc7A"
+        },
+        {
+          "url": "https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/",
+          "title": "Twitch Unveils 2026 Recap, Now Offers Paid Sponsorships for DJs",
+          "publisher": "Digital Music News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPLRnklcb-F2nV5LtY0T-fMweP9v9FrfJhapTarubnmPvFHBl2J_CFyIkeEiw"
+        },
+        {
+          "url": "https://www.tubefilter.com/2026/12/08/twitchs-2026-recap-has-arrived-and-gta-vi-is-front-and-center/",
+          "title": "Twitch’s 2026 Recap has arrived—and GTA VI is front and center",
+          "publisher": "Tubefilter",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe6XJZIwOhHCIKa6EcW10jZDQyVXnlEdegGTqczQSqr5YEpyojRKVPaFsukgM"
+        }
+      ]
+    },
+    {
+      "query": "star wars: knights of the old republic remake",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T15:00:00Z",
+      "related_news_urls": [
+        "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+        "https://fanboydestroy.com/games/game-awards-2026-star-wars-jedi-3-final-fantasy-17-bioshock/",
+        "https://wccftech.com/star-wars-knights-of-the-old-republic-remake-screenshots-leak-hk-47-tatooine/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1pOhZUWL2nnpo7g7_fFSVo4rZgJ7lnFjRwUWeX-mm3TulwEHsQUd97Xz-03I",
+      "image_credit": "PC Gamer",
+      "news": [
+        {
+          "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+          "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
+          "publisher": "PC Gamer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1pOhZUWL2nnpo7g7_fFSVo4rZgJ7lnFjRwUWeX-mm3TulwEHsQUd97Xz-03I"
+        },
+        {
+          "url": "https://fanboydestroy.com/games/game-awards-2026-star-wars-jedi-3-final-fantasy-17-bioshock/",
+          "title": "Game Awards 2026: Star Wars Jedi 3, Final Fantasy 17, BioShock",
+          "publisher": "destroy all fanboys!",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf9rlkMy5u8DKUm-RHGPtSY92eHj8XGmHhLIoYRybX3K5qu_EL6E-vCm1yUtg"
+        },
+        {
+          "url": "https://wccftech.com/star-wars-knights-of-the-old-republic-remake-screenshots-leak-hk-47-tatooine/",
+          "title": "Star Wars: Knights of the Old Republic Remake Screenshots Leak From Aspyr’s Canceled Version, Showing Off Recreated Tatooine and Iconic Droid HK-47",
+          "publisher": "Wccftech",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDpmbyuFjbscys4cuFi84SYTYoMX9fmpfdH6IAFCGpKgrzd0t9r80CGzKWEUo"
+        }
+      ]
+    },
+    {
+      "query": "slide",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T15:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html",
+        "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+        "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72W86xb0mMi3rKtEEzumGPykU4o7o0zzhqOnt8ENDySJcNonhSE1KTXVkbEw",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html",
+          "title": "AI worries pull down stocks again ahead of Fed meeting",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72W86xb0mMi3rKtEEzumGPykU4o7o0zzhqOnt8ENDySJcNonhSE1KTXVkbEw"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+          "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA92wb6KuX-ajDAFc7gFInBKErhkXoRSMJw2p-DxbrpNxrZ1s11dGkBf8YgZQ"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+          "title": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ59bpoW1vJ2X3R0KU-tyYhHFP7GIruEC4XgwSGELzQ53n6OLAFUQE_k3yCTwY"
+        }
+      ]
+    },
+    {
+      "query": "riley green las vegas show",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T14:50:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/entertainment/country-star-riley-green-calls-out-rowdy-fan-after-pausing-las-vegas-concert",
+        "https://parade.com/entertainment/the-voices-riley-green-stops-vegas-show-to-chastise-rowdy-fan",
+        "https://www.yahoo.com/entertainment/music/concerts/articles/country-singer-stops-vegas-show-130752205.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREF1KJzJTrTEDQHNRjRbqrKCqi76C9RX-CtmfWtHZZQzRC5iPe-g3JF-QX8ok",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/entertainment/country-star-riley-green-calls-out-rowdy-fan-after-pausing-las-vegas-concert",
+          "title": "Country star Riley Green calls out rowdy fan after pausing Las Vegas concert",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREF1KJzJTrTEDQHNRjRbqrKCqi76C9RX-CtmfWtHZZQzRC5iPe-g3JF-QX8ok"
+        },
+        {
+          "url": "https://parade.com/entertainment/the-voices-riley-green-stops-vegas-show-to-chastise-rowdy-fan",
+          "title": "The Voice’s Riley Green Stops Vegas Show to Chastise Rowdy Fan",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQve9IA8UlKYZU0HHxgVUV6YigIWAEV_vDio0Kbj3xbVHl3x4Q1JVU4_b1uYqI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/country-singer-stops-vegas-show-130752205.html",
+          "title": "Country singer stops Vegas show, makes fan ‘solemnly swear’ to stop pushing people",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBBRsIvvQ4OqEwHBT4_kI-2gcUavJT65-9DZlLgE2mDqqImEbnJqM9rVJMqhA"
+        }
+      ]
+    },
+    {
+      "query": "ny giants news",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T14:50:00Z",
+      "related_news_urls": [
+        "https://www.bigblueview.com/new-york-giants-analysis/183220/giants-still-searching-for-solutions-to-underwhelming-run-game",
+        "https://sports.yahoo.com/nfl/articles/john-harbaugh-giants-more-run-125518251.html",
+        "https://nypost.com/2026/12/07/sports/giants-offense-is-sliding-into-a-dangerous-place-with-no-easy-fix/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFiyT4kjooy9tUsP4kNfRG_R9echCqmV-14uGtdKsb8NpRGjD0jAMcgqIi2U",
+      "image_credit": "Big Blue View",
+      "news": [
+        {
+          "url": "https://www.bigblueview.com/new-york-giants-analysis/183220/giants-still-searching-for-solutions-to-underwhelming-run-game",
+          "title": "NY Giants still searching for solutions to underwhelming run game",
+          "publisher": "Big Blue View",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFiyT4kjooy9tUsP4kNfRG_R9echCqmV-14uGtdKsb8NpRGjD0jAMcgqIi2U"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-giants-more-run-125518251.html",
+          "title": "John Harbaugh: Giants need more from run game down the stretch",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-evxGHBuXMRwJhvLWAYNgQ6F61sJr-7Rg0kCvFWfrp5b4QiotqQZ0ZSqWj_o"
+        },
+        {
+          "url": "https://nypost.com/2026/12/07/sports/giants-offense-is-sliding-into-a-dangerous-place-with-no-easy-fix/",
+          "title": "Giants offense is sliding into a dangerous place with no easy fix",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpzEcPzofS2ygMxJlD_wz69T_TCJ65UzHB9EYBmk8iaPdFsqUCJ-8jYW2B1ZM"
+        }
+      ]
+    },
     {
       "query": "tom blyth",
       "approx_searches": "500+",
@@ -30,39 +205,39 @@
       "approx_searches": "200+",
       "published_at": "2026-12-08T14:30:00Z",
       "related_news_urls": [
-        "https://people.com/paul-newman-joanne-woodward-kids-family-photos-12352873",
-        "https://twaslnews1.twaslnews.com/9122010/",
-        "https://ca.news.yahoo.com/paul-newman-joanne-woodward-6-103000051.html"
+        "https://www.huffpost.com/entry/paul-newman-and-joanne-woodwards-daughter-admits-such-guilt-over-sidelining-her-mothers-career_n_6b16e73fe4b0e476b233a037",
+        "https://cwibc.co.id/en/clea-newman-woodward-acting-career",
+        "https://www.limapagi.id/en/clea-newman-mother-career-guilt"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA7Nbe_ATJktvMuXkhFGuBMwRWtMkDDYsqFxGFMaG-eZXKB0GWqwzhHKm_PWI",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDsIdkOuiVo7ZWX6NaFVbV6jVZxIJqtHo2-YrcZnrJmOsKb4qIVY9s-OMldlE",
+      "image_credit": "HuffPost",
       "news": [
         {
-          "url": "https://people.com/paul-newman-joanne-woodward-kids-family-photos-12352873",
-          "title": "12 Family Photos of Paul Newman with His Wife, Joanne Woodward, and 6 Kids",
-          "publisher": "People.com",
+          "url": "https://www.huffpost.com/entry/paul-newman-and-joanne-woodwards-daughter-admits-such-guilt-over-sidelining-her-mothers-career_n_6b16e73fe4b0e476b233a037",
+          "title": "Daughter Of Hollywood Icons Reveals Heartbreaking Guilt She Feels For Her Mom’s Career",
+          "publisher": "HuffPost",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA7Nbe_ATJktvMuXkhFGuBMwRWtMkDDYsqFxGFMaG-eZXKB0GWqwzhHKm_PWI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDsIdkOuiVo7ZWX6NaFVbV6jVZxIJqtHo2-YrcZnrJmOsKb4qIVY9s-OMldlE"
         },
         {
-          "url": "https://twaslnews1.twaslnews.com/9122010/",
-          "title": "Paul Newman: six children and family timeline from Scott to Susan",
-          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://cwibc.co.id/en/clea-newman-woodward-acting-career",
+          "title": "Clea Newman Reveals Why Joanne Woodward Stepped Back From Acting",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFqJR-4JRHAdo0R-xh2Qc0JjYNkayu_OEw5Qh84pPB1osgtqa_zDY93lEdDOo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT04BgRmkBk_wuwO_3dMC5nQ-dlpnht9ZJ0k31G6nIsC0KkRPLbl9t_-viUu2o"
         },
         {
-          "url": "https://ca.news.yahoo.com/paul-newman-joanne-woodward-6-103000051.html",
-          "title": "All About Paul Newman and Joanne Woodward’s 6 Children",
-          "publisher": "Yahoo News Canada",
+          "url": "https://www.limapagi.id/en/clea-newman-mother-career-guilt",
+          "title": "Clea Newman Reveals Mother’s Guilt Over Hollywood Career",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuHTUWNSdn0XhfAlebC5beabU-KIDKAjkJ5URKFEN94KYaATrSZg3e00RjfOE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT04BgRmkBk_wuwO_3dMC5nQ-dlpnht9ZJ0k31G6nIsC0KkRPLbl9t_-viUu2o"
         }
       ]
     },
     {
       "query": "catherine, princess of wales",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-08T14:20:00Z",
       "related_news_urls": [
         "https://people.com/kate-middleton-steps-out-for-appearance-at-remembrance-garden-days-after-emotional-revelations-12353863",
@@ -97,7 +272,7 @@
     },
     {
       "query": "jon ossoff",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T14:10:00Z",
       "related_news_urls": [
         "https://www.nbcnews.com/politics/2026-elections/new-york-governor-results",
@@ -132,7 +307,7 @@
     },
     {
       "query": "renaissance",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T14:10:00Z",
       "related_news_urls": [
         "https://www.houstonchronicle.com/news/houston-texas/trending/article/renfest-dead-bats-sold-22566392.php",
@@ -162,181 +337,6 @@
           "publisher": "Audacy",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHQYFHqQeBcPaGwA3x7XchpHs4063rrilBF3hZVpxTxsd95Zm_weEJIuWmSoQ"
-        }
-      ]
-    },
-    {
-      "query": "lake powell reservoir rise storms",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T14:00:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/news/nation/2026/12/08/lake-powell-levels-fall-rain-climate-change/93129194007/",
-        "https://www.newsweek.com/lake-powell-jumps-in-record-surgebut-drought-crisis-isnt-over-12795461",
-        "https://goldrushcam.com/sierrasuntimes/index.php/news/local-news/84046-noaa-a-remarkable-autumn-for-lake-powell-but-recovery-remains-a-long-way-off"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROPkSizrOiXwVznBjvEYY_7wJRnM-dP-haQLulPngVBt11kWVfzoyb5aaFNIM",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/news/nation/2026/12/08/lake-powell-levels-fall-rain-climate-change/93129194007/",
-          "title": "Lake Powell gets much-needed boost from fall rains. But there's a catch",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROPkSizrOiXwVznBjvEYY_7wJRnM-dP-haQLulPngVBt11kWVfzoyb5aaFNIM"
-        },
-        {
-          "url": "https://www.newsweek.com/lake-powell-jumps-in-record-surgebut-drought-crisis-isnt-over-12795461",
-          "title": "Lake Powell Jumps in Record Surge—But Drought Crisis Isn’t Over",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVAzDXEEQSFSHvNtTzEVZHHQrxDs0PuEv8GRvf96O8t67kN-fT5fw9C09hpZc"
-        },
-        {
-          "url": "https://goldrushcam.com/sierrasuntimes/index.php/news/local-news/84046-noaa-a-remarkable-autumn-for-lake-powell-but-recovery-remains-a-long-way-off",
-          "title": "NOAA: A Remarkable Autumn for Lake Powell, But Recovery Remains a Long Way Off",
-          "publisher": "Sierra Sun Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZpa6rnb4W7Idqv3a7INlZtlkFSvtrX8zuY1S1bJS0v1G7V88AOhHtcfV0OSg"
-        }
-      ]
-    },
-    {
-      "query": "musician",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-08T13:50:00Z",
-      "related_news_urls": [
-        "https://www.kcra.com/article/metal-guitarist-record-producer-david-zaffiro-dies/74639237",
-        "https://www.austinandbell.com/m/obituaries/david-zafirro/",
-        "https://m.economictimes.com/entertainment/hollywood/david-zaffiro-left-bloodgood-to-focus-on-one-important-thing-in-his-life-the-lesser-known-story-behind-the-late-guitarists-career-move/articleshow/136537613.cms"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1w787zxoSgsNyCYFizXKAP1ISQkcH5FNlxzWP3YZGBm-8yj1JeFRLjPJsQ8U",
-      "image_credit": "KCRA",
-      "news": [
-        {
-          "url": "https://www.kcra.com/article/metal-guitarist-record-producer-david-zaffiro-dies/74639237",
-          "title": "'He is now at peace': Christian metal guitarist and record producer David Zaffiro dies at 67",
-          "publisher": "KCRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1w787zxoSgsNyCYFizXKAP1ISQkcH5FNlxzWP3YZGBm-8yj1JeFRLjPJsQ8U"
-        },
-        {
-          "url": "https://www.austinandbell.com/m/obituaries/david-zafirro/",
-          "title": "David Vincent Zafirro Obituary - Visitation & Funeral Information",
-          "publisher": "Austin & Bell Funeral Home",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4c3iHGvtJfcdkfLWGh9sxtoZ61Hlat8tgN3F4cBQT9w2ciEaZJhcgIPhPO6o"
-        },
-        {
-          "url": "https://m.economictimes.com/entertainment/hollywood/david-zaffiro-left-bloodgood-to-focus-on-one-important-thing-in-his-life-the-lesser-known-story-behind-the-late-guitarists-career-move/articleshow/136537613.cms",
-          "title": "David Zaffiro left Bloodgood to focus on one important thing in his life; the lesser-known story behind th",
-          "publisher": "The Economic Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvc4SUgGluvRuhuDRXBTe8LFrNcj0ymqDZBLz-EdsaDfFe7dU1kC3q4GL4dq0"
-        }
-      ]
-    },
-    {
-      "query": "nicky hilton",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T13:40:00Z",
-      "related_news_urls": [
-        "https://www.usmagazine.com/celebrity-news/news/nicky-hilton-claps-back-after-calling-out-nannys-manners/",
-        "https://www.buzzfeed.com/ellendurney/nicky-hilton-rothschild-slammed-nanny-lobster-salad-story",
-        "https://www.yahoo.com/entertainment/celebrity/articles/nicky-hilton-rothschild-faces-criticism-023559440.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzAgliDQu1oqTA4gSXh-VavllY201GTYNYHrHSmnjyk6Zfb2yNoTvDHrW9p3I",
-      "image_credit": "Us Weekly",
-      "news": [
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/nicky-hilton-claps-back-after-calling-out-nannys-manners/",
-          "title": "Nicky Hilton Claps Back After Calling Out Former Nanny’s ‘Manners’ for Ordering Lobster Salad",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzAgliDQu1oqTA4gSXh-VavllY201GTYNYHrHSmnjyk6Zfb2yNoTvDHrW9p3I"
-        },
-        {
-          "url": "https://www.buzzfeed.com/ellendurney/nicky-hilton-rothschild-slammed-nanny-lobster-salad-story",
-          "title": "Nicky Hilton Rothschild Is Facing Accusations Of “Obvious Classism” After She Shaded Her Child’s Nanny For Ordering A Lobster Salad At Lunch — And Now She’s Doubled Down",
-          "publisher": "BuzzFeed",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrWHNN7zIJnap6Na0AdbLQXvSY5-QEDn5f4NmioLl1Q-JvOo3QbkwHcQ7UjJY"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/nicky-hilton-rothschild-faces-criticism-023559440.html",
-          "title": "Nicky Hilton Rothschild Faces Criticism for 'Lobster Salad' Comment on Podcast",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaHNQ8Kg6LDIqhqJIpw2xOVTX89cqxpQbSdDxEgoTj1Yyqya5cQyK2SaXJ7JE"
-        }
-      ]
-    },
-    {
-      "query": "broc feeney",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T13:30:00Z",
-      "related_news_urls": [
-        "https://www.nascar.com/news-media/2026/12/08/supercars-champion-broc-feeney-joins-rfk-racing-under-multiyear-agreement/",
-        "https://www.jayski.com/2026/12/08/reigning-supercars-champion-broc-feeney-to-drive-rfk-racings-no-99-car-in-2027/",
-        "https://sports.yahoo.com/nascar/articles/supercars-champion-broc-feeney-race-142712574.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4GZzbQRvnP7tSBEjnDcV7WO-Z9_LZJM0LjS6Z1_ty1G_PUP117RPJu-PzTqw",
-      "image_credit": "NASCAR.com",
-      "news": [
-        {
-          "url": "https://www.nascar.com/news-media/2026/12/08/supercars-champion-broc-feeney-joins-rfk-racing-under-multiyear-agreement/",
-          "title": "Supercars champion Broc Feeney joins RFK Racing under multiyear agreement",
-          "publisher": "NASCAR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4GZzbQRvnP7tSBEjnDcV7WO-Z9_LZJM0LjS6Z1_ty1G_PUP117RPJu-PzTqw"
-        },
-        {
-          "url": "https://www.jayski.com/2026/12/08/reigning-supercars-champion-broc-feeney-to-drive-rfk-racings-no-99-car-in-2027/",
-          "title": "Reigning Supercars Champion Broc Feeney to drive RFK Racing’s No. 99 car in 2027",
-          "publisher": "Jayski",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIM2xpnZ3XH5bw-gK2Y2UXA7dtfFYqq_L6dXDPPB2-y4EYd-XKLuYWxaEu4s"
-        },
-        {
-          "url": "https://sports.yahoo.com/nascar/articles/supercars-champion-broc-feeney-race-142712574.html",
-          "title": "Supercars champion Broc Feeney to race NASCAR Cup in multi-year deal",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPEzdqZPX7ed5gik2FY0PHfa0ApG0yg7HgzyeXGmLFgE8QnWoe9G5u-zY9OyI"
-        }
-      ]
-    },
-    {
-      "query": "alan ritchson new hulu film 2026",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T13:20:00Z",
-      "related_news_urls": [
-        "https://collider.com/alan-ritchson-runner-action-thriller-reacher-hulu-streaming-december-2026/",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-makes-case-hollywood-072734957.html",
-        "https://suaragarut.id/en/runner-hulu-top-five-streaming-films"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4c2PZYWNDT-dTSiXZmLWDOUYTlYGgd4ucw_qx_Q6jlr93jFEtYxSsWY2owJM",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/alan-ritchson-runner-action-thriller-reacher-hulu-streaming-december-2026/",
-          "title": "Alan Ritchson’s ‘Reacher’ Replacement Is Officially Hulu’s Action Masterclass",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4c2PZYWNDT-dTSiXZmLWDOUYTlYGgd4ucw_qx_Q6jlr93jFEtYxSsWY2owJM"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-makes-case-hollywood-072734957.html",
-          "title": "Alan Ritchson makes the case as Hollywood’s next Arnold Schwarzenegger after Reacher and comedy",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qLj_K12_SZ78_YCjO-nYMpebi63ElL_eY-4X2Pli6tfNkqeM_NZAHDOImD4"
-        },
-        {
-          "url": "https://suaragarut.id/en/runner-hulu-top-five-streaming-films",
-          "title": "Runner Joins Hulu Top Five Streaming Films in 2026",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW0uWkx9wG0Ic7-2y45C6UeHw5deZroexE3NlhhgU4ru5VeU6UIQ9BaHnFibI"
         }
       ]
     }
