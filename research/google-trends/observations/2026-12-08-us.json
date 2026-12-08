@@ -3,157 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T22:01:20.810575Z",
+  "checked_at": "2026-12-08T22:31:03.475164Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "joe mixon",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T21:40:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25543157-joe-mixon-reportedly-works-out-seahawks-after-jadarian-prices-season-ending-injury",
-        "https://www.profootballrumors.com/2026/12/rb-joe-mixon-back-on-seahawks-radar",
-        "https://heavy.com/sports/nfl/seattle-seahawks/joe-mixon-second-workout/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiW8Yn2ePIx0hC5K6-5XyEQd5l8ckQ7tb2QESTn6QCXRU6UgV5m7NE6EEdHeQ",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25543157-joe-mixon-reportedly-works-out-seahawks-after-jadarian-prices-season-ending-injury",
-          "title": "Joe Mixon Reportedly Works Out for Seahawks After Jadarian Price's Season-Ending Injury",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiW8Yn2ePIx0hC5K6-5XyEQd5l8ckQ7tb2QESTn6QCXRU6UgV5m7NE6EEdHeQ"
-        },
-        {
-          "url": "https://www.profootballrumors.com/2026/12/rb-joe-mixon-back-on-seahawks-radar",
-          "title": "RB Joe Mixon Back On Seahawks’ Radar",
-          "publisher": "ProFootballRumors.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP76NRG1SKoTY-sYVO5U0wTZFtBGgJFcE4xbqjDb9o4UWcTIXMVzxEpT9_a08"
-        },
-        {
-          "url": "https://heavy.com/sports/nfl/seattle-seahawks/joe-mixon-second-workout/",
-          "title": "Adam Schefter Links Seattle Seahawks Back to 7,000-Yard Running Back",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCMk6MiGJqqpRFlWH-T4S_hI0uym2V81x4r2O2R8XunXM3-8_5ui7DgGLlaHI"
-        }
-      ]
-    },
-    {
-      "query": "tyrique stevenson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T21:30:00Z",
-      "related_news_urls": [
-        "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/08/bears-ben-johnson-reacts-tyrique-stevenson-benched/93139197007/",
-        "https://sports.yahoo.com/nfl/articles/chicago-bears-release-cb-tyrique-214158583.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-08/chi-releases-2023-second-rounder-tyrique-stevenson"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDkknVZpB_ebldWe5egp40eF4_-RYpsWC7ak2CXQtW_v9ngt43uFR-yIiVdr4",
-      "image_credit": "Bears Wire",
-      "news": [
-        {
-          "url": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/08/bears-ben-johnson-reacts-tyrique-stevenson-benched/93139197007/",
-          "title": "Ben Johnson sounds off on Bears CB Tyrique Stevenson's benching",
-          "publisher": "Bears Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDkknVZpB_ebldWe5egp40eF4_-RYpsWC7ak2CXQtW_v9ngt43uFR-yIiVdr4"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-release-cb-tyrique-214158583.html",
-          "title": "Chicago Bears to release CB Tyrique Stevenson",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ895ONBd0uWcyYyL06HDgrVtANPVjouyBINgtUrGySjj1ZewzxGeFZ_g2Ht0Q"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-08/chi-releases-2023-second-rounder-tyrique-stevenson",
-          "title": "CHI releases 2023 second-rounder Tyrique Stevenson",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdkmFcYB-UiX3SECg1dvFRLtxxIKx6WdtZE91AvmwyaLh63ZHIi7mqE-9lQ3I"
-        }
-      ]
-    },
-    {
-      "query": "raphinha",
+      "query": "will stein",
       "approx_searches": "1000+",
-      "published_at": "2026-12-08T21:30:00Z",
+      "published_at": "2026-12-08T22:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7845293/2026/12/08/rodri-barcelona-man-city-analysis/",
-        "https://www.bbc.com/sport/football/articles/cm20vddz7qp8o",
-        "https://www.espn.com/soccer/story/_/id/50713685/raphinha-erling-haaland-hansi-flick-barcelona-manchester-city"
+        "https://www.espn.com/college-football/story/_/id/50717546/kalen-deboer-confirms-staying-alabama",
+        "https://www.seattletimes.com/sports/washington-huskies-football/alabamas-kalen-deboer-rumored-for-michigan-job-in-a-mess-of-his-own-making/",
+        "https://www.foxsports.com/stories/college-football/michigan-coaching-rumors-news-candidates-wolverines-history"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhpFT5k3yuglVHieN1p__63lYlCRjVtVJO_83RomkPE4RsRW9jPfPojK_vfp4",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxoU3AbRNY-u6XyydwlbeJ3Z0JP-ewn8KL1u6IGgghWYm7MnZS07sHD3KqtRM",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7845293/2026/12/08/rodri-barcelona-man-city-analysis/",
-          "title": "Rodri’s Barcelona start and Man City legacy: ‘He could dominate La Liga in his slippers’ - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhpFT5k3yuglVHieN1p__63lYlCRjVtVJO_83RomkPE4RsRW9jPfPojK_vfp4"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/articles/cm20vddz7qp8o",
-          "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeZ5drIPGPJroMNHhK7NjEfooIG_CeH65-buULGcQ9z7p_ajDsr1gCZC2XcIk"
-        },
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50713685/raphinha-erling-haaland-hansi-flick-barcelona-manchester-city",
-          "title": "Erling Haaland 'unbelievable' but Raphinha the world's best No.9 - Barcelona boss",
+          "url": "https://www.espn.com/college-football/story/_/id/50717546/kalen-deboer-confirms-staying-alabama",
+          "title": "Kalen DeBoer says he's staying at Alabama, has not had talks with other schools",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyqku4BN0gaI_z0adrIuOx63qnOPKFL3Z6UE_XjeMq-udkuQc62rp1Wqy5yB4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxoU3AbRNY-u6XyydwlbeJ3Z0JP-ewn8KL1u6IGgghWYm7MnZS07sHD3KqtRM"
+        },
+        {
+          "url": "https://www.seattletimes.com/sports/washington-huskies-football/alabamas-kalen-deboer-rumored-for-michigan-job-in-a-mess-of-his-own-making/",
+          "title": "For ex-UW coach Kalen DeBoer, 'more' hasn't necessarily meant better",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQb6bpBm3PmzQwNZ1ZStHh9ItH2eEg14npNL5G8fOcozpSbSY1H-dbDmI-XhY"
+        },
+        {
+          "url": "https://www.foxsports.com/stories/college-football/michigan-coaching-rumors-news-candidates-wolverines-history",
+          "title": "Michigan Coaching Rumors: Who Will Replace Kyle Whittingham?",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaXTe7ZSoVTON_FsYl12q8-SbiG6i0L-FPphlUUhERHclA4jHW8AYdQYM0HsM"
         }
       ]
     },
     {
-      "query": "roma",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T21:30:00Z",
+      "query": "rodri",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T22:10:00Z",
       "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Roma/08-12-2026/roma-sporting-lisbona-risultato-e-gol-in-diretta-6-giornata-champions-league.shtml",
-        "https://www.corrieredellosport.it/foto/calcio/champions-league/2026/12/08-153135096/probabili_formazioni_roma-sporting_lisbona_le_scelte_di_gasperini_mora_gioca_il_suo_derby_in_avanti_c_malen",
-        "https://sport.sky.it/calcio/champions-league/video/2026/12/08/roma-sporting-formazione-news-1146059"
+        "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17612409/barcelona-flick-rodri-haaland-manchester-city-champions-league",
+        "https://www.si.com/es-us/enzo-maresca-responde-a-los-rumores-sobre-haaland-y-el-fc-barcelona",
+        "https://www.marca.com/futbol/barcelona/2026/12/08/city-persistente-objetivo-barca.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwJ_uUMrwoBR-LA5SWt2fYKCA4ruqa_00ZsZf-wIMjAMdZC77ZJzCCr6_BHX4",
-      "image_credit": "La Gazzetta dello Sport",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVXu_ENgWWjWuoBS0DYpS8TWxYWwbNiIAHOHvaDCVosXtANwSObGQSHIWnCU0",
+      "image_credit": "ESPN Deportes",
       "news": [
         {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Roma/08-12-2026/roma-sporting-lisbona-risultato-e-gol-in-diretta-6-giornata-champions-league.shtml",
-          "title": "LIVE Roma-Sporting 0-0: giallorossi che spingono, entra anche Mancini",
-          "publisher": "La Gazzetta dello Sport",
+          "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17612409/barcelona-flick-rodri-haaland-manchester-city-champions-league",
+          "title": "Flick y Rodri responden al posible encaje de Haaland en Barcelona",
+          "publisher": "ESPN Deportes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwJ_uUMrwoBR-LA5SWt2fYKCA4ruqa_00ZsZf-wIMjAMdZC77ZJzCCr6_BHX4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVXu_ENgWWjWuoBS0DYpS8TWxYWwbNiIAHOHvaDCVosXtANwSObGQSHIWnCU0"
         },
         {
-          "url": "https://www.corrieredellosport.it/foto/calcio/champions-league/2026/12/08-153135096/probabili_formazioni_roma-sporting_lisbona_le_scelte_di_gasperini_mora_gioca_il_suo_derby_in_avanti_c_malen",
-          "title": "Roma-Sporting Lisbona, le formazioni ufficiali: Gasperini sceglie Soulé e Malen",
-          "publisher": "Corriere dello Sport",
+          "url": "https://www.si.com/es-us/enzo-maresca-responde-a-los-rumores-sobre-haaland-y-el-fc-barcelona",
+          "title": "Enzo Maresca no esquiva los rumores que vinculan a Haaland y al FC Barcelona",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLCOF4bIInqf76Z59DrtZZnf7Iw78nXmTL1fVI5GVUDMQUNZTAgtt-Rn36pxA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtZchpbv6c2hbYEHzbY5QJDbVvcuaM3SM1n7Jdcv2_Wgh-EELutt5HZNxTLak"
         },
         {
-          "url": "https://sport.sky.it/calcio/champions-league/video/2026/12/08/roma-sporting-formazione-news-1146059",
-          "title": "Roma, le ultime news dopo la rifinitura a Trigoria",
-          "publisher": "Sky Sport",
+          "url": "https://www.marca.com/futbol/barcelona/2026/12/08/city-persistente-objetivo-barca.html",
+          "title": "El City, persistente objetivo del Barça",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4hUFYkSrXEcE4_2v_B4sUveKBsoLmG8Xbkxg4BjM5f5xt6mnqcHLPRnJ4wlU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNGTYbc1IfkiqnMWtyPEMg2BCq1jJKWZSloldIeBkgfUgNlv9KmYbGuvSMUB4"
         }
       ]
     },
     {
-      "query": "haaland",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T21:30:00Z",
+      "query": "wi-w vs pakw",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T22:00:00Z",
+      "related_news_urls": [
+        "https://www.cricbuzz.com/live-cricket-scores/179424/wiw-vs-pakw-1st-t20i-pakistan-women-tour-of-west-indies-2026",
+        "https://www.icc-cricket.com/news/sana-looks-to-end-wait-for-a-series-win-against-windies",
+        "https://www.windiescricket.com/news/nou-dewo-dominica-wi-lighting-up-the-nature-isle-this-christmas/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTffFfh88mvTo-AEg1hFDaPauRh691sHQVfYev2eg4RI0mc46mnyIgjWWaymBE",
+      "image_credit": "Cricbuzz",
+      "news": [
+        {
+          "url": "https://www.cricbuzz.com/live-cricket-scores/179424/wiw-vs-pakw-1st-t20i-pakistan-women-tour-of-west-indies-2026",
+          "title": "WIW vs PAKW, 1st T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTffFfh88mvTo-AEg1hFDaPauRh691sHQVfYev2eg4RI0mc46mnyIgjWWaymBE"
+        },
+        {
+          "url": "https://www.icc-cricket.com/news/sana-looks-to-end-wait-for-a-series-win-against-windies",
+          "title": "Sana looks to end wait for a series win against Windies",
+          "publisher": "ICC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE2THG8cQ8x4tD0EeR9Q1jz7pwh8WxTJJJi0rKD16uGx8TxtpOawYhcn0G1Pw"
+        },
+        {
+          "url": "https://www.windiescricket.com/news/nou-dewo-dominica-wi-lighting-up-the-nature-isle-this-christmas/",
+          "title": "NOU DEWO! DOMINICA, WI LIGHTING UP THE NATURE ISLE THIS CHRISTMAS!",
+          "publisher": "Windies",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHpOB7KhwnB1dF_atcXCBeuk85Q9AMDIjS6Ii_tJwblKOtQgHhx_tsXJrIgIg"
+        }
+      ]
+    },
+    {
+      "query": "erling haaland",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T21:50:00Z",
       "related_news_urls": [
         "https://www.si.com/soccer/erling-haaland-reason-behind-preseason-haircut",
         "https://www.tntsports.co.uk/football/premier-league/2026-2027/erling-haaland-manchester-city-interview-jack-grealish-phil-foden-martin-odegaard-oasis-noel-gallagher-sidemen-phil-foden-martin-odegaard-jack-grealish-alf-inge-dad_sto23360699/story.shtml",
-        "https://www.bbc.com/sport/football/articles/cm8945q31ed1o"
+        "https://cwibc.co.id/en/haaland-haircut-barcelona-plans"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUpyA6a1Mp859rHETA3BhTKbuQNVmtCKblVm6UJWfONSdXzvzGqa0Qcg6bFIY",
       "image_credit": "Sports Illustrated",
@@ -173,186 +138,221 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqWF1OlJkOgNVD9L0tuQVXbqcoWM8DXj2LGW-gHVq_rdI0tt1bU9ji5YdUndc"
         },
         {
-          "url": "https://www.bbc.com/sport/football/articles/cm8945q31ed1o",
-          "title": "Football gossip: Haaland, Nusa, Cisse, Kroupi, Abraham, Chevalier, Esposito, Vinicius, Hutchinson, Raum, Fernandez",
+          "url": "https://cwibc.co.id/en/haaland-haircut-barcelona-plans",
+          "title": "Haaland Explains Haircut and Barcelona Plans",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwwyu9ux6YgXKUtwOnmfQzj91YIrp-4BYUBFCKlrVkPaUbCNaOhOSnD_jup44"
+        }
+      ]
+    },
+    {
+      "query": "champions league table",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T21:50:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cwlym15k0rd7t",
+        "https://www.uefa.com/uefachampionsleague/matchday-live/36603--md-6/",
+        "https://www.livescore.com/en/news/football/champions-league/feyenoord-also-suffer-champions-league-humiliation-goal/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyid2BrVznv2vKmf2j-W_8S1waJzcZBuCY_uGhUMYPw1ZL2hWIbLRHZYmqLsU",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cwlym15k0rd7t",
+          "title": "Viking 3-2 Feyenoord: VAR rules out late equaliser for Dutch visitors",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1ql-hQzrtbGJ6j2T4ngowlqOXLNLy0IiDRSnyG0NjZEPAa7ZCiVUKKW-aNDU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyid2BrVznv2vKmf2j-W_8S1waJzcZBuCY_uGhUMYPw1ZL2hWIbLRHZYmqLsU"
+        },
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/matchday-live/36603--md-6/",
+          "title": "Matchday 6 | League phase",
+          "publisher": "UEFA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO-FyPhSO8ygYsPT4ImCUu-XP2QAbbUuCAQ2W2MzEOqZ6RT3dt6b8oVustclo"
+        },
+        {
+          "url": "https://www.livescore.com/en/news/football/champions-league/feyenoord-also-suffer-champions-league-humiliation-goal/",
+          "title": "Feyenoord also suffer Champions League humiliation",
+          "publisher": "LiveScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTd-mgf6vIsFDIrQvJNpBquZwgbrFSNk8EMhnzGgutxOmU3zOUxxhkCq6TplUQ"
         }
       ]
     },
     {
-      "query": "championship",
+      "query": "posiciones de champions league",
       "approx_searches": "500+",
-      "published_at": "2026-12-08T21:30:00Z",
+      "published_at": "2026-12-08T21:50:00Z",
       "related_news_urls": [
-        "https://wjla.com/news/local/school-board-member-asks-vhsl-to-move-saturdays-championship-game-to-fairfax-county",
-        "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/",
-        "https://sports.yahoo.com/college-football/articles/on3-experts-predict-college-football-212735336.html"
+        "https://www.tudn.com/futbol/partidos-hoy-martes-8-diciembre-2026-uefa-champions-league",
+        "https://www.si.com/mx/champions-league/real-madrid-a-paso-bayern-manchester-united-contra-reloj-escenarios-champions",
+        "https://www.elcolombiano.com/deportes/futbol/jornada-champions-league-colombianos-martes-8-diciembre-bayern-sporting-galatasaray-DN44582661"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd-9sew87WO4yVdinKavHnJExYeNi0-nEow1ZkP1RW6vRDT-q-PiUL1h4rMLI",
-      "image_credit": "WJLA",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUxPCjgSF8x0acPjaT_M02R3ydPhNJVnuq0tiarS3gXztf3f8hI0uf88QO95M",
+      "image_credit": "TUDN",
       "news": [
         {
-          "url": "https://wjla.com/news/local/school-board-member-asks-vhsl-to-move-saturdays-championship-game-to-fairfax-county",
-          "title": "School board member asks VHSL to move Saturday's championship game to Fairfax County",
-          "publisher": "WJLA",
+          "url": "https://www.tudn.com/futbol/partidos-hoy-martes-8-diciembre-2026-uefa-champions-league",
+          "title": "Partidos de hoy martes 8 de diciembre: UEFA Champions League",
+          "publisher": "TUDN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd-9sew87WO4yVdinKavHnJExYeNi0-nEow1ZkP1RW6vRDT-q-PiUL1h4rMLI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUxPCjgSF8x0acPjaT_M02R3ydPhNJVnuq0tiarS3gXztf3f8hI0uf88QO95M"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/",
-          "title": "Ranking the College Football Playoff’s 25 most likely national championship games",
-          "publisher": "The New York Times",
+          "url": "https://www.si.com/mx/champions-league/real-madrid-a-paso-bayern-manchester-united-contra-reloj-escenarios-champions",
+          "title": "Real Madrid, a un paso; Bayern y Manchester United, contra el reloj: los escenarios de la Champions",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg6QATCRqxTSJyJlZSGKwcN6BGp4O0TP7xjo90KgFye3o5SBuoXkA_B2szTag"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNIXZslWVEvUCxpZMsVYKAXno3m0eVDBo3CzogSwo-Sh73J842TEWLixCrHDM"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/on3-experts-predict-college-football-212735336.html",
-          "title": "On3 experts predict College Football Playoff National Championship matchup, winner",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.elcolombiano.com/deportes/futbol/jornada-champions-league-colombianos-martes-8-diciembre-bayern-sporting-galatasaray-DN44582661",
+          "title": "Con Luis Suárez como goleador del torneo: así jugarán los colombianos la sexta fecha de la Champions este martes | El Colombiano",
+          "publisher": "El Colombiano",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx8EQDmVhfYqQJsWDc1rlx66PdJZ1mzKT9bAIrkGPxmkohEQkVIxfx5xUJb9M"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGst4dwJnpq9zdOLiBOtBip_KKwo9hCh2t21r9vf_zkn_MbdSE_lDTHtDXJ2Y"
         }
       ]
     },
     {
-      "query": "slavia praha",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T21:30:00Z",
+      "query": "meghan markle rome italy trip",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T21:50:00Z",
       "related_news_urls": [
-        "https://www.sport.cz/clanek/fotbal-liga-mistru-2026-2027-slavia-praha-bayern-mnichov-online-5593462",
-        "https://www.idnes.cz/fotbal/pohary/bayern-mnichov-slavia-liga-mistru-alianz-arena.A261208_124510_fot_pohary_min",
-        "https://www.irozhlas.cz/sport/fotbal/sk-slavia-praha-fotbal-liga-mistru-liga-mistru-uefa-fc-bayern-mnichov-pavel_2612081520_ssi"
+        "https://people.com/meghan-markle-shops-gets-private-museum-viewing-during-girls-day-out-in-rome-12346829",
+        "https://www.instyle.com/meghan-markle-baggy-barrel-jeans-rome-shopping-friend-tracy-robbins-12351527",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/meghan-markle-steps-california-rich-154714700.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhSkgNKdlm0J3pGCkvrei2Bh7JQhhedhc4pu9_HikHcoaEL0g3GODTCJYts2o",
-      "image_credit": "Sport.cz",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYrZiO-ZC_eStJiFVkjDm1R4NzTO_fMhaB6CKqk0V7wWYpd8iyCHHGJMhJQ9Y",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.sport.cz/clanek/fotbal-liga-mistru-2026-2027-slavia-praha-bayern-mnichov-online-5593462",
-          "title": "Bayern - Slavia | FOTBAL ONLINE: Český mistr v LM proti gigantovi",
-          "publisher": "Sport.cz",
+          "url": "https://people.com/meghan-markle-shops-gets-private-museum-viewing-during-girls-day-out-in-rome-12346829",
+          "title": "Meghan Markle Shops, Gets Private Museum Viewing During Girls’ Day Out in Rome",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhSkgNKdlm0J3pGCkvrei2Bh7JQhhedhc4pu9_HikHcoaEL0g3GODTCJYts2o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYrZiO-ZC_eStJiFVkjDm1R4NzTO_fMhaB6CKqk0V7wWYpd8iyCHHGJMhJQ9Y"
         },
         {
-          "url": "https://www.idnes.cz/fotbal/pohary/bayern-mnichov-slavia-liga-mistru-alianz-arena.A261208_124510_fot_pohary_min",
-          "title": "Fotbal ONLINE: Bayern - Slavia, Liga mistrů",
-          "publisher": "iDNES.cz",
+          "url": "https://www.instyle.com/meghan-markle-baggy-barrel-jeans-rome-shopping-friend-tracy-robbins-12351527",
+          "title": "Meghan Markle Shops in a Polarizing Gen Z Denim Style and Surprisingly Affordable Jacket in Rome",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTFDYeA7xkmV5QS0BFC1xqrbjNz1Utj-NpGlfjzalahFlNZIqZoq6ndyyJI94"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKQqMHrC9KFTlQV_Jr7Ex_8tjws9waKolsCGhLzO_nwdmA8OO8f2bAeh6oZzI"
         },
         {
-          "url": "https://www.irozhlas.cz/sport/fotbal/sk-slavia-praha-fotbal-liga-mistru-liga-mistru-uefa-fc-bayern-mnichov-pavel_2612081520_ssi",
-          "title": "Záložník Kačor nastoupí znovu v Lize mistrů za Slavii. ‚Ten skok u něj je neuvěřitelný,‘ řekl Trpišovský",
-          "publisher": "iROZHLAS",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/meghan-markle-steps-california-rich-154714700.html",
+          "title": "Meghan Markle Steps Out in California Rich-Mom Look While Showing Off Larger-Than-Life Purchase",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvuVSOy_hkqYlO-nhEAJEo57npTqnwZWI8v6nnhIlxcH4VqXUjkPAcGlWaWQw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU_arLnHM891hzcxjc_2QKOgzSFXZZC12CZRudISbtfsS8w54N9rFyrMuXOw8"
         }
       ]
     },
     {
-      "query": "championship standings",
+      "query": "efl championship",
       "approx_searches": "200+",
-      "published_at": "2026-12-08T21:30:00Z",
+      "published_at": "2026-12-08T21:50:00Z",
       "related_news_urls": [
-        "https://lehighsports.com/news/2026/12/8/athletics-lehigh-tops-patriot-league-presidents-cup-standings-after-fall-season",
-        "https://patriotleague.org/news/2026/12/8/general-lehigh-leads-patriot-league-presidents-cup-standings-through-fall-championship-season-12-8-26.aspx",
-        "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1"
+        "https://talksport.com/football/4756000/will-lankshear-injury-middlesbrough-west-ham/",
+        "https://www.bbc.com/sport/football/live/cv1j6e9gk3y5t",
+        "https://www.skysports.com/football/live-blog/13621602/west-ham-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAQcN7mTo1YUaZE_lULsvB89FHzxpoQCf0FNzw3wHNVBkTOG4Cb_jGKN6JY3E",
-      "image_credit": "Lehigh University Athletics",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh0BYuRb9-AD3v6FZ9kIRcpJB20jOEnVnKi9jusWm_CRy9GYmSFSjERtuYleY",
+      "image_credit": "talkSPORT",
       "news": [
         {
-          "url": "https://lehighsports.com/news/2026/12/8/athletics-lehigh-tops-patriot-league-presidents-cup-standings-after-fall-season",
-          "title": "Lehigh Tops Patriot League Presidents' Cup Standings After Fall Season",
-          "publisher": "Lehigh University Athletics",
+          "url": "https://talksport.com/football/4756000/will-lankshear-injury-middlesbrough-west-ham/",
+          "title": "Will Lankshear gives injury update as fans fear worst after goal",
+          "publisher": "talkSPORT",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAQcN7mTo1YUaZE_lULsvB89FHzxpoQCf0FNzw3wHNVBkTOG4Cb_jGKN6JY3E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh0BYuRb9-AD3v6FZ9kIRcpJB20jOEnVnKi9jusWm_CRy9GYmSFSjERtuYleY"
         },
         {
-          "url": "https://patriotleague.org/news/2026/12/8/general-lehigh-leads-patriot-league-presidents-cup-standings-through-fall-championship-season-12-8-26.aspx",
-          "title": "Lehigh Leads Patriot League Presidents’ Cup Standings Through Fall Championship Season (12.8.26)",
-          "publisher": "Patriot League",
+          "url": "https://www.bbc.com/sport/football/live/cv1j6e9gk3y5t",
+          "title": "West Ham United v Middlesbrough: Championship stats & head-to-head",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1DMEUXgbU7Lu90PXkei1CEdzK-C3mSvXQaW1s5alrP2PyRPExKriQtxfeNRU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ"
         },
         {
-          "url": "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1",
-          "title": "McLaren suffer $9m blow after Lando Norris' time penalty drops team to P4",
-          "publisher": "ESPN",
+          "url": "https://www.skysports.com/football/live-blog/13621602/west-ham-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
+          "title": "West Ham vs Middlesbrough LIVE! Championship match updates, score, stream and free highlights",
+          "publisher": "Sky Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQi21szLg7iADsTMG7U6LQ40itU5NiYkCUw8GEQbCd5fvt2a7Fxdx3Mq0BUHPw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfh_fukjGBUosvMVWc29B69oZRPGDnTOYag1fcRGdnCgW9Pjl-IHeuuTeNENA"
         }
       ]
     },
     {
-      "query": "snps stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T21:30:00Z",
+      "query": "joe mixon",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T21:40:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/synopsys-posts-financial-results-fourth-210500430.html",
-        "https://seekingalpha.com/news/4680373-synopsys-pops-as-q4-results-guidance-top-estimates",
-        "https://www.investors.com/news/technology/synopsys-stock-fiscal-q4-2026-earnings-snps/"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-worked-out-joe-mixon-again",
+        "https://sports.yahoo.com/nfl/articles/seahawks-host-former-pro-bowl-214422930.html",
+        "https://www.thefantasyfootballers.com/news/652148/joe-mixon-works-out-for-seattle-again/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6wZkLXAsTvTo7_ijROQ7gQoMkHyL62roKKfguEVSj20yqX9QmPmrtHrQOU-E",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-posts-financial-results-fourth-210500430.html",
-          "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6wZkLXAsTvTo7_ijROQ7gQoMkHyL62roKKfguEVSj20yqX9QmPmrtHrQOU-E"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4680373-synopsys-pops-as-q4-results-guidance-top-estimates",
-          "title": "Synopsys pops as Q4 results, guidance top estimates (SNPS:NASDAQ)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTW2P3kPsTwlPxAStGEq65ytkropOL4Cn_N1JghPWaUT26exd8nxZ2aegN_K4A"
-        },
-        {
-          "url": "https://www.investors.com/news/technology/synopsys-stock-fiscal-q4-2026-earnings-snps/",
-          "title": "Synopsys Stock Jumps As Electronic Design Firm Trounces Estimates",
-          "publisher": "Investor's Business Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiOxjGOgyjiOn58bnJkruwtEKCAzpM9xvctPT-VcgZ1h4MACZO7CqcNs_fQxM"
-        }
-      ]
-    },
-    {
-      "query": "mekhi becton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T21:20:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-release-ol-mekhi-becton",
-        "https://www.profootballrumors.com/2026/12/packers-waive-g-mekhi-becton",
-        "https://sports.yahoo.com/nfl/articles/packers-release-former-1st-round-212406411.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaE8RNCQ8O4frH18kxwmr5yqIHsSrMniTK1fcL3WjNPPEN6ppKg9o1ElY5JU0",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfSAdx-gmsPS3R7MRJw6boC5ehbSfKNa1TcZKyRa_wnX9qvTH3BB_bc7A7KXE",
       "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-release-ol-mekhi-becton",
-          "title": "Packers release OL Mekhi Becton",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-worked-out-joe-mixon-again",
+          "title": "Seahawks worked out Joe Mixon, again",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaE8RNCQ8O4frH18kxwmr5yqIHsSrMniTK1fcL3WjNPPEN6ppKg9o1ElY5JU0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfSAdx-gmsPS3R7MRJw6boC5ehbSfKNa1TcZKyRa_wnX9qvTH3BB_bc7A7KXE"
         },
         {
-          "url": "https://www.profootballrumors.com/2026/12/packers-waive-g-mekhi-becton",
-          "title": "Packers Waive G Mekhi Becton",
-          "publisher": "ProFootballRumors.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXDUY68e2R-e4Ss4cojz5IV1t6i21NP2xpQyy268pGjq0B2kudTRKS-T8-FGQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/packers-release-former-1st-round-212406411.html",
-          "title": "Packers release former 1st-round pick suddenly before Bills matchup in Week 14",
+          "url": "https://sports.yahoo.com/nfl/articles/seahawks-host-former-pro-bowl-214422930.html",
+          "title": "Seahawks host former Pro Bowl Texans, Bengals RB on free agent visit",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMcLSDtkvlsSibHASCILmbKDOtjYlTzY09IK4TBfSdiZDw6x1XysBhvZ3U01w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdBkR5-Kkp13uG1nrCb8hW9NKKPFmpLN9D3VgWt09IeSR9dcW2uH_sL7yIg-c"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/652148/joe-mixon-works-out-for-seattle-again/",
+          "title": "Joe Mixon Works out for Seattle again",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8x6bjdEp71BHNUQdi78Grdcaq9CzUdmTApqA557mKi5584XPlWEYHs6jI8dI"
+        }
+      ]
+    },
+    {
+      "query": "real madrid vs arsenal",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T21:40:00Z",
+      "related_news_urls": [
+        "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT",
+        "https://www.cbssports.com/soccer/news/jose-mourinho-addresses-vinicius-junior-status-real-madrid-not-everything-is-under-my-control/",
+        "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rV_8ZLdQRhjxoxEMaIkYMxKa9abx1k8gYh_M92Sg4Q7uh15zVR1GOgADKOQ",
+      "image_credit": "Arsenal.com",
+      "news": [
+        {
+          "url": "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT",
+          "title": "Every word from Arteta's pre-Real Madrid presser",
+          "publisher": "Arsenal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rV_8ZLdQRhjxoxEMaIkYMxKa9abx1k8gYh_M92Sg4Q7uh15zVR1GOgADKOQ"
+        },
+        {
+          "url": "https://www.cbssports.com/soccer/news/jose-mourinho-addresses-vinicius-junior-status-real-madrid-not-everything-is-under-my-control/",
+          "title": "Jose Mourinho addresses Vinicius Junior status with Real Madrid: \"Not everything is under my control\"",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeQPjI_kcJphU7TcaY2l0lsplJZ8itRw3DuL0ZpRfIcjdscxAnpyexlBWFbFE"
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv",
+          "title": "Real sweat on Mbappe for Arsenal trip in Champions League – all to know",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp0O_4PpnyVn0gmVzPmi5YMdYchmqOj6pwkhOoEMM72-MHE155PpH8RT-hYjE"
         }
       ]
     }
