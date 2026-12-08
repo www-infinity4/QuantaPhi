@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T07:31:07.747046Z",
+  "checked_at": "2026-12-08T08:01:21.924747Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "steve sarkisian",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T07:40:00Z",
+      "related_news_urls": [
+        "https://www.burntorangenation.com/texas-longhorns-football/108638/mike-mcdaniel-steve-sarkisian-texas-consultant",
+        "https://sports.yahoo.com/college-football/articles/steve-sarkisian-bring-mike-mcdaniel-182937645.html",
+        "https://sports.yahoo.com/college-football/articles/steve-sarkisian-doesn-t-hold-055309802.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRALJe3X4yH9lQRljjAaNHmhoGGLtPIcdh6dSeFiTNMpU5ajQYLPmrA-VfONfM",
+      "image_credit": "Burnt Orange Nation",
+      "news": [
+        {
+          "url": "https://www.burntorangenation.com/texas-longhorns-football/108638/mike-mcdaniel-steve-sarkisian-texas-consultant",
+          "title": "Steve Sarkisian should bring in Mike McDaniel as a consultant",
+          "publisher": "Burnt Orange Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRALJe3X4yH9lQRljjAaNHmhoGGLtPIcdh6dSeFiTNMpU5ajQYLPmrA-VfONfM"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-bring-mike-mcdaniel-182937645.html",
+          "title": "Steve Sarkisian should bring Mike McDaniel in as a consultant",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnb5B_SrTL__xrb81bzJcf4KBmos-I2SHoOcSL72w35FQyINYQI2N2XF-sVq8"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-doesn-t-hold-055309802.html",
+          "title": "Steve Sarkisian Doesn’t Hold Back on Texas Players Hitting the Transfer Portal",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJUGN60Pj6NHK7fMEyKnFA-b1U9YZKeXFcyXUqI26pDhHGOikkEmP57UDLXbM"
+        }
+      ]
+    },
+    {
+      "query": "tracker season 4",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T07:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html",
+        "https://www.imdb.com/news/ni66143094/",
+        "https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html",
+          "title": "’Tracker’ Fans, You Need to Sit Down for This News About Future Episodes",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66143094/",
+          "title": "Tracker Season 4 Episode 9 Photos: “The Retreat” A Retreat Turns Dangerous as Colter Reunites With Roger",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWMx0U_ZgCDFrpgmp3ijz_Sc4kY6ylNKAXNkJjxIrbBJ057L1fpwe7BNcGbs"
+        },
+        {
+          "url": "https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/",
+          "title": "‘Tracker’ Boss Reveals How Midseason Finale Sets Up ‘Very Dark’ 2-Parter in 2027",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjgSfUHNF3_THtvxNhDSl3nL4PrCkVnRZ0vzObnHZsCZi5DTSnO0iYb4QZqos"
+        }
+      ]
+    },
+    {
+      "query": "game awards",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T07:20:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66143080/?ref_=ttnw_art_perm",
+        "https://www.the-independent.com/extras/indybest/gadgets-tech/video-games-consoles/game-awards-2026-nominees-b3098198.html",
+        "https://www.disneyplus.com/explore/articles/game-awards-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp3CnJ_K24hf43-nLq9mYDYSNHIi5eLuUwA2BhqUwSsuoXnKveMwehw98VG0s",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66143080/?ref_=ttnw_art_perm",
+          "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp3CnJ_K24hf43-nLq9mYDYSNHIi5eLuUwA2BhqUwSsuoXnKveMwehw98VG0s"
+        },
+        {
+          "url": "https://www.the-independent.com/extras/indybest/gadgets-tech/video-games-consoles/game-awards-2026-nominees-b3098198.html",
+          "title": "All six Game of the Year 2026 nominees – and the three you need to play",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkRY_diyNWd44EM1Ktgedrp6G3TjgkIHK8uaXB-HpWlFT9YnWdPoYtvdBCQ3E"
+        },
+        {
+          "url": "https://www.disneyplus.com/explore/articles/game-awards-2026",
+          "title": "Watch The Game Awards 2026 Live On Disney+",
+          "publisher": "Disney Plus",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fw0slifMkSWRA_dKYRXWfQI4QqfrFdmcKkI5bMa-JE3t4zMYf_6RUaF0AXc"
+        }
+      ]
+    },
+    {
+      "query": "dj vlad",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T07:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/comedian-says-dj-vlad-profits-050046127.html",
+        "https://www.complex.com/pop-culture/a/markelibert/kevonstage-dj-vlad-feud-tupac-tapes",
+        "https://emeraldbook.org/news/dec-0726-3/"
+      ],
+      "image_url": null,
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/comedian-says-dj-vlad-profits-050046127.html",
+          "title": "Comedian Says DJ Vlad Profits From Black Entertainers’ Drama and Tells Viewers to Block Him",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.complex.com/pop-culture/a/markelibert/kevonstage-dj-vlad-feud-tupac-tapes",
+          "title": "KevOnStage Vows to Give DJ Vlad 'Zero Attention' as Vlad Promises Video With 'Receipts'",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1IhYnL5HAZKalthxum-zqXPwk85NfcUFmnKEjvOglAimkEudhiiw5CcGITjg"
+        },
+        {
+          "url": "https://emeraldbook.org/news/dec-0726-3/",
+          "title": "Corny with a Capital ‘C’: Why Vlad’s Big “Exposé” Was an Embarrassing L",
+          "publisher": "Emerald Book",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy5XSClNG8C9SDYyCLWfLSYHw-Q6tmMJSKALny-fxYbGfqzD5gZHCO7m6dv7A"
+        }
+      ]
+    },
     {
       "query": "daycare center",
       "approx_searches": "5000+",
@@ -48,7 +188,7 @@
       "related_news_urls": [
         "https://people.com/north-west-says-she-went-fashion-school-12337240",
         "https://bckonline.com/2026/12/07/north-west-talks-growing-up-around-music-her-famous-parents-and-attending-fashion-school-at-5/",
-        "https://www.yahoo.com/entertainment/music/articles/north-west-says-seeing-dad-194137428.html"
+        "https://www.complex.com/music/a/jaelaniturnerwilliams/north-west-producer-lyrical-lemonade-interview"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUjs07n80jd-gKsuy0SLt7EoDQkmVaq4U3legwZ0FNgrkuMT6Yt0zuwqCx3gY",
       "image_credit": "People.com",
@@ -68,46 +208,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ_55L_vzDAimG2uJ4gIQDAfpTMaOqyN7lyWop0gR9qsg1-qqYEZlladxYsAg"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/music/articles/north-west-says-seeing-dad-194137428.html",
-          "title": "North West Says Seeing Dad Kanye West Perform ‘Taught Me So Much,’ Admits She Was ‘Scared’ to Pursue Music",
-          "publisher": "Yahoo",
+          "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/north-west-producer-lyrical-lemonade-interview",
+          "title": "North West Calls Bktherula Her GOAT, Recalls Lil Uzi Vert Concert Shoutout",
+          "publisher": "Complex",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQZToNzMWUfLcQQ73mfOv16KwzBL4AcLjln48VWfAr1l4aPE2jfFooC9GtBaA"
-        }
-      ]
-    },
-    {
-      "query": "shane winnings promise keepers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T07:00:00Z",
-      "related_news_urls": [
-        "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
-        "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
-        "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8",
-      "image_credit": "Religion News Service",
-      "news": [
-        {
-          "url": "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
-          "title": "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use",
-          "publisher": "Religion News Service",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8"
-        },
-        {
-          "url": "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
-          "title": "Promise Keepers CEO steps down, confesses marriage failings",
-          "publisher": "WORLD News Group",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSn-P2eRW3-8qiU8uBwQAkIFSJWItJGbHnPawCYFlSqHMqtfA-sWhEqQiGAXQ"
-        },
-        {
-          "url": "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2",
-          "title": "Significantly More Serious’—Promise Keepers Breaks Silence Revealing Additional Misconduct by Former CEO Shane Winnings; Announces New Interim CEO",
-          "publisher": "ChurchLeaders",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBlA53W9hIpx_IYZwPmQf_iFR2Lx0moMeLgRRY9lLcWq4VWb5qsThtAGXihhw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfPbaCZCrhwzpe4Ap7_RZaB7ouS4wvf0hGtuygqjdoA0SQZx08w7F1c6GXD2M"
         }
       ]
     },
@@ -143,6 +248,41 @@
           "publisher": "OregonLive.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQXgKrYS0BGZZ0rQo6QaIgBSt7a1_UWlRllaJzD0jgmxBGb1FL2wtlxFOE3jU"
+        }
+      ]
+    },
+    {
+      "query": "shane winnings promise keepers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T07:00:00Z",
+      "related_news_urls": [
+        "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
+        "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
+        "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8",
+      "image_credit": "Religion News Service",
+      "news": [
+        {
+          "url": "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
+          "title": "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use",
+          "publisher": "Religion News Service",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8"
+        },
+        {
+          "url": "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
+          "title": "Promise Keepers CEO steps down, confesses marriage failings",
+          "publisher": "WORLD News Group",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSn-P2eRW3-8qiU8uBwQAkIFSJWItJGbHnPawCYFlSqHMqtfA-sWhEqQiGAXQ"
+        },
+        {
+          "url": "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2",
+          "title": "Significantly More Serious’—Promise Keepers Breaks Silence Revealing Additional Misconduct by Former CEO Shane Winnings; Announces New Interim CEO",
+          "publisher": "ChurchLeaders",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBlA53W9hIpx_IYZwPmQf_iFR2Lx0moMeLgRRY9lLcWq4VWb5qsThtAGXihhw"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "GamingBolt",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNaVc6C_Xr8YUBZ2hAUB1SWUYJy6dOMgqfc0ouVrRvs1_oxp2ZOkFsgkSaP8"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 playstation 5 neural rendering",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T06:40:00Z",
-      "related_news_urls": [
-        "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-zapustili-s-nejrorenderingom-dlss-5-na-svyazke-playstation-5-i-geforce-rtx-5090",
-        "https://videocardz.com/newz/first-gta-vi-dlss-5-showcase-on-pc-emerges-and-of-course-its-at-the-beach",
-        "https://suaragarut.id/en/gta-6-dlss-5-neural-rendering"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDjmtoFl62nPbjuKYYKDPPxOci2Vp7B_9xVHACAwGNXA8Hq3p6OAfiEtxiTP0",
-      "image_credit": "GameGPU",
-      "news": [
-        {
-          "url": "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-zapustili-s-nejrorenderingom-dlss-5-na-svyazke-playstation-5-i-geforce-rtx-5090",
-          "title": "Grand Theft Auto VI launches with DLSS 5 neural rendering on PlayStation 5 and GeForce RTX 5090",
-          "publisher": "GameGPU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDjmtoFl62nPbjuKYYKDPPxOci2Vp7B_9xVHACAwGNXA8Hq3p6OAfiEtxiTP0"
-        },
-        {
-          "url": "https://videocardz.com/newz/first-gta-vi-dlss-5-showcase-on-pc-emerges-and-of-course-its-at-the-beach",
-          "title": "First GTA VI DLSS 5 showcase on PC emerges, and of course it’s at the beach",
-          "publisher": "VideoCardz.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9I3UU48AnNYqUcVs5JNXj3HpOF3KLzNYSsMduzA40wVHWnmDlVSR_CEjsra8"
-        },
-        {
-          "url": "https://suaragarut.id/en/gta-6-dlss-5-neural-rendering",
-          "title": "GTA 6 Experiments Showcase DLSS 5 Photorealistic Graphics",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXfIBHjpWWfuBrW2fahV_GbUzLLdz0mUUSbywpekmpwxoYa6JXSQCvpxVvNR8"
-        }
-      ]
-    },
-    {
-      "query": "lily collins",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T06:30:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
-        "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
-        "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRloAe11LlO99QJGHx9ZjJy7AMgTA-TLF_SJPJ7vYRho-sf10wGFEpjmKOOtvA",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
-          "title": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRloAe11LlO99QJGHx9ZjJy7AMgTA-TLF_SJPJ7vYRho-sf10wGFEpjmKOOtvA"
-        },
-        {
-          "url": "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
-          "title": "Gia Coppola To Direct Lily Collins In ‘Golightly’ Film About Making Of ‘Breakfast At Tiffany’s’",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI-73ZyL0699TjvvfXgo5mU2bM97lW-voanrr3pGu26_-K6eq7X3RXUmDwdLc"
-        },
-        {
-          "url": "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/",
-          "title": "Gia Coppola to Direct Lily Collins Film About 'Breakfast at Tiffany's'",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwvsg-MDuMgADFJj-PXrbEpp0FH_EHMhUC7qb1ccuu4MZQt0nCrHxgee9ChHI"
-        }
-      ]
-    },
-    {
-      "query": "ron perlman",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T06:30:00Z",
-      "related_news_urls": [
-        "https://consequence.net/2026/12/ron-perlman-male-lead-actors-timothee-chalamet/",
-        "https://www.barstoolsports.com/blog/3582297/ron-perlman-says-hes-losing-parts-to-timothee-chalamet-is-sick-and-tired-of",
-        "https://www.fashiontimes.co.uk/ron-perlman-losing-roles-timothee-chalamet-hollywood-1769236"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Q3gA_G2Zl6ke1IMqYU8iTMXi4eNXRGbwGTfLxgojlnwdleKkkjZRXkSL1wc",
-      "image_credit": "Consequence of Sound",
-      "news": [
-        {
-          "url": "https://consequence.net/2026/12/ron-perlman-male-lead-actors-timothee-chalamet/",
-          "title": "Ron Perlman Thinks Modern Male Lead Actors Are Too \"Ephemeral\": \"Now I'm Losing Parts to Timothée Chalamet\"",
-          "publisher": "Consequence of Sound",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Q3gA_G2Zl6ke1IMqYU8iTMXi4eNXRGbwGTfLxgojlnwdleKkkjZRXkSL1wc"
-        },
-        {
-          "url": "https://www.barstoolsports.com/blog/3582297/ron-perlman-says-hes-losing-parts-to-timothee-chalamet-is-sick-and-tired-of",
-          "title": "Ron Perlman Says He's Losing Parts to Timothée Chalamet, Is Sick and Tired of Hollywood's Obsession with \"Ephemeral\" Men",
-          "publisher": "Barstool Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4ABNOCpNOPgi9Olf23IWl0JBJVlCAw6No6vttesUsPYNQfOytcHZfUBJ87ZI"
-        },
-        {
-          "url": "https://www.fashiontimes.co.uk/ron-perlman-losing-roles-timothee-chalamet-hollywood-1769236",
-          "title": "'He Must Mean Effem': Ron Perlman's 'Ephemeral' Comment Divides Fans Behind Meaning As Hellboy Actor Said He Is Losing Roles To Timothée Chalamet",
-          "publisher": "Fashion Times UK",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq4B4HHLB5KN4gUpSlHHCF_llhwPWiRf8e_jYxaokmnS2-j7Tq2YUtNnWgJ4o"
-        }
-      ]
-    },
-    {
-      "query": "perijove",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T06:20:00Z",
-      "related_news_urls": [
-        "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
-        "https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick",
-        "https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms",
-      "image_credit": "TODAY.com",
-      "news": [
-        {
-          "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
-          "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Is Spreading in 30 States. What Are the Symptoms?",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick",
-          "title": "New COVID variant? Mystery cold? Here's why you're sick right now",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAsxKDuCbeQD1AlnuMVW8x75J1bIxKtzKua9E8zpRsDgCrpJLN8lVF-JnCr1k"
-        },
-        {
-          "url": "https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant",
-          "title": "Global health officials eye spread of new COVID variant",
-          "publisher": "CIDRAP",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfbyrkx_Y0-Bio9bHnOkx2po54CBYEPJQympSDXxXwFBTyV6CDbjSI0Z_O0CU"
         }
       ]
     }
