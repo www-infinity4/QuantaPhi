@@ -3,67 +3,48 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T06:01:27.322295Z",
+  "checked_at": "2026-12-08T06:38:24.723496Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "rockstar games",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T05:40:00Z",
+      "query": "sam altman",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T06:10:00Z",
       "related_news_urls": [
-        "https://beebom.com/rockstar-rob-nelson-shuts-down-gta-6-unlimited-budget-claims/",
-        "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
-        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/"
+        "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+        "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
+        "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbPWdFiZENfqQzFI8D1J69bQOKUTofW4OTxDtfpURGdPcGFhSHidUij3Qo2LI",
-      "image_credit": "Beebom",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYNtKjG9gjJXvqne0wq0KzPIDTF8kdLQQuyKib49pgA85Z8gYARt-8c4tmlo0",
+      "image_credit": "MIT Technology Review",
       "news": [
         {
-          "url": "https://beebom.com/rockstar-rob-nelson-shuts-down-gta-6-unlimited-budget-claims/",
-          "title": "Rockstar’s Rob Nelson Shuts down GTA 6 Unlimited Budget Claims: “There Is No Such Thing as That”",
-          "publisher": "Beebom",
+          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+          "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "publisher": "MIT Technology Review",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbPWdFiZENfqQzFI8D1J69bQOKUTofW4OTxDtfpURGdPcGFhSHidUij3Qo2LI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYNtKjG9gjJXvqne0wq0KzPIDTF8kdLQQuyKib49pgA85Z8gYARt-8c4tmlo0"
         },
         {
-          "url": "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
-          "title": "GTA 6 Boss Pushes Back on the Idea That Rockstar Had Unlimited Money",
-          "publisher": "GTA BOOM",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
+          "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+          "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8K5svh0Sb9oOSAh_hqrL8e8X-voGNbTAQ_mLi4LifvWFg5zlRZSzOaPYV-DU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmzxu8E6Zb_S6v0TSX9BnFI4ZPrDESCVJURgdtHXULGVzDYtrLJvSIoRzxa9w"
         },
         {
-          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
-          "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with The Odyssey director Christopher Nolan on budgets \"very few people\" have access to",
-          "publisher": "GamesRadar+",
+          "url": "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
+          "title": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy",
+          "publisher": "Business Insider",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmJ6Dy87un4j2t2KVL_8SnW8a_L2Q-cIrnlK2vmj4xu_ZiFJRffr8_lOCel9k"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFVdQoPgHOIbFlnRjgOJyuntW74uQOqPHUQTsMZJLWwJZJVFZqmX0S7Gr-lao"
         }
       ]
     },
     {
-      "query": "miami vice",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T05:40:00Z",
-      "related_news_urls": [
-        "https://www.ledger-enquirer.com/sports/article318410288.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xKBmSX3y6Wg9JSiIGN1XszlFxl87pHvqs2-uMzRlzCrRotUBDv_lpVd8Qpk",
-      "image_credit": "Columbus Ledger-Enquirer",
-      "news": [
-        {
-          "url": "https://www.ledger-enquirer.com/sports/article318410288.html",
-          "title": "See cars from Saddam Hussein, last Shah of Iran in this vault",
-          "publisher": "Columbus Ledger-Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xKBmSX3y6Wg9JSiIGN1XszlFxl87pHvqs2-uMzRlzCrRotUBDv_lpVd8Qpk"
-        }
-      ]
-    },
-    {
-      "query": "jimmy kimmel",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T05:30:00Z",
+      "query": "matt damon",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T06:00:00Z",
       "related_news_urls": [
         "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
         "https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568",
@@ -96,13 +77,172 @@
       ]
     },
     {
+      "query": "bekir bozdağ",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:50:00Z",
+      "related_news_urls": [
+        "https://www.cumhuriyet.com.tr/turkiye/son-dakika-eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-2562938",
+        "https://www.dw.com/tr/eski-adalet-bakan%C4%B1-bekir-bozda%C4%9F-hayat%C4%B1n%C4%B1-kaybetti/a-80163917",
+        "https://www.canligaste.com/kultur-ve-turizm-bakani-ersoy-dan-eski-bakan-bozdag-icin-bassagligi-mesaji/966628/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_VONcIJGp-A3wzCOu9aH0ywgfW3TU3xJIqeIKO-Z3gTqSMJ1s0tiAyo7Xx0Y",
+      "image_credit": "Cumhuriyet",
+      "news": [
+        {
+          "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-2562938",
+          "title": "Son Dakika... Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
+          "publisher": "Cumhuriyet",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_VONcIJGp-A3wzCOu9aH0ywgfW3TU3xJIqeIKO-Z3gTqSMJ1s0tiAyo7Xx0Y"
+        },
+        {
+          "url": "https://www.dw.com/tr/eski-adalet-bakan%C4%B1-bekir-bozda%C4%9F-hayat%C4%B1n%C4%B1-kaybetti/a-80163917",
+          "title": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
+          "publisher": "DW.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgy9qcyUnTC7baxkyuKHWAljT_ayge78uEuHT1yK1sIGec4EsbFr8QrDXol8"
+        },
+        {
+          "url": "https://www.canligaste.com/kultur-ve-turizm-bakani-ersoy-dan-eski-bakan-bozdag-icin-bassagligi-mesaji/966628/",
+          "title": "Kültür ve Turizm Bakanı Ersoy’dan eski Bakan Bozdağ için başsağlığı mesajı",
+          "publisher": "Canlı Gaste",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIr7qKKX0yFCBkBnSndpMyU-NSvGkrqteQ3KBeC7cQxOt_36HtUEo6ItTelWs"
+        }
+      ]
+    },
+    {
+      "query": "parenting",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:50:00Z",
+      "related_news_urls": [
+        "https://www.today.com/parents/teachers/teacher-gentle-parenting-ruining-kids-instagram-video-rcna613268",
+        "https://www.limapagi.id/en/teacher-permissive-parenting-classroom-behavior",
+        "https://www.buzzfeed.com/jennifer_mcphee/teachers-share-honest-thoughts-gentle-parenting"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2rsXI3YEeyOb_s0PmmlDNqyh5Bc1QibGoqwWO9tN5Fw65aDDHtAqeHzlEVwM",
+      "image_credit": "TODAY.com",
+      "news": [
+        {
+          "url": "https://www.today.com/parents/teachers/teacher-gentle-parenting-ruining-kids-instagram-video-rcna613268",
+          "title": "Teacher Blames This Parenting Trend For ‘Ruining’ Educators’ Lives",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2rsXI3YEeyOb_s0PmmlDNqyh5Bc1QibGoqwWO9tN5Fw65aDDHtAqeHzlEVwM"
+        },
+        {
+          "url": "https://www.limapagi.id/en/teacher-permissive-parenting-classroom-behavior",
+          "title": "Teacher Criticizes Permissive Parenting Over Classroom Behavior",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_fe12FerMONW9cYhuB6FoymZchd6uSlyiLjbEbvObieYoIvhoulClTmoa-j0"
+        },
+        {
+          "url": "https://www.buzzfeed.com/jennifer_mcphee/teachers-share-honest-thoughts-gentle-parenting",
+          "title": "Teachers Are Sharing Their Brutally Honest Thoughts On \"Gentle Parenting,\" And Yikes!",
+          "publisher": "BuzzFeed",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_nlXPC7lwRDQWDPBz700zKpHBpQMUx2MUnefE3sojH2YgbSNmClha1IEqWGE"
+        }
+      ]
+    },
+    {
+      "query": "rockstar games",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T05:40:00Z",
+      "related_news_urls": [
+        "https://demokratis.co.id/en/rockstar-rejects-unlimited-gta6-budget",
+        "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
+        "https://beebom.com/rockstar-rob-nelson-shuts-down-gta-6-unlimited-budget-claims/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJWYVJ9dE0sW_01Cp6ElxeiDrKsUapuQCYQOVV68hG5VFdvJWIF9mVTVMkWQ",
+      "image_credit": "Demokratis.co.id",
+      "news": [
+        {
+          "url": "https://demokratis.co.id/en/rockstar-rejects-unlimited-gta6-budget",
+          "title": "Rockstar Rejects Claims of Unlimited GTA 6 Budget",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJWYVJ9dE0sW_01Cp6ElxeiDrKsUapuQCYQOVV68hG5VFdvJWIF9mVTVMkWQ"
+        },
+        {
+          "url": "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
+          "title": "GTA 6 Boss Pushes Back on the Idea That Rockstar Had Unlimited Money",
+          "publisher": "GTA BOOM",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8K5svh0Sb9oOSAh_hqrL8e8X-voGNbTAQ_mLi4LifvWFg5zlRZSzOaPYV-DU"
+        },
+        {
+          "url": "https://beebom.com/rockstar-rob-nelson-shuts-down-gta-6-unlimited-budget-claims/",
+          "title": "Rockstar’s Rob Nelson Shuts down GTA 6 Unlimited Budget Claims: “There Is No Such Thing as That”",
+          "publisher": "Beebom",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbPWdFiZENfqQzFI8D1J69bQOKUTofW4OTxDtfpURGdPcGFhSHidUij3Qo2LI"
+        }
+      ]
+    },
+    {
+      "query": "miami vice",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:40:00Z",
+      "related_news_urls": [
+        "https://www.ledger-enquirer.com/sports/article318410288.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xKBmSX3y6Wg9JSiIGN1XszlFxl87pHvqs2-uMzRlzCrRotUBDv_lpVd8Qpk",
+      "image_credit": "Columbus Ledger-Enquirer",
+      "news": [
+        {
+          "url": "https://www.ledger-enquirer.com/sports/article318410288.html",
+          "title": "See cars from Saddam Hussein, last Shah of Iran in this vault",
+          "publisher": "Columbus Ledger-Enquirer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xKBmSX3y6Wg9JSiIGN1XszlFxl87pHvqs2-uMzRlzCrRotUBDv_lpVd8Qpk"
+        }
+      ]
+    },
+    {
+      "query": "newjeans",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T05:30:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720/",
+        "https://www.koreajoongangdaily.com/entertainment/from-newjeans-to-twojeans-only-two-members-will-be-on-new-album/13011997",
+        "https://biz.chosun.com/en/en-entertainment/2026/12/08/GW3ON3LF2RGOJI254OIM3RIGB4/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRcAcscmYBvnhs-3g_6DerUK6zh-tj5lcTVNCDe8vEf4xYHk_PtdXhsYz5Z3o",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720/",
+          "title": "K-pop Girl Group NewJeans to Return As A Duo, Hybe Shares Updates on Remaining Members",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRcAcscmYBvnhs-3g_6DerUK6zh-tj5lcTVNCDe8vEf4xYHk_PtdXhsYz5Z3o"
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/entertainment/from-newjeans-to-twojeans-only-two-members-will-be-on-new-album/13011997",
+          "title": "From NewJeans to TwoJeans: Only two members will be on new album",
+          "publisher": "Korea JoongAng Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRT3GJCzddPCuHx0LDDrINbzxujeRkO8arcvuNmFET3FGf5cFxI-_4-yW5tDk"
+        },
+        {
+          "url": "https://biz.chosun.com/en/en-entertainment/2026/12/08/GW3ON3LF2RGOJI254OIM3RIGB4/",
+          "title": "NewJeans members plan separate careers as duo prepares album",
+          "publisher": "Chosunbiz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0-xFzyg9vrNiMVomYGZbFYA5gOxNQXbQvgrqbibeZ-4PpxZaI0X3P4ZdxlAo"
+        }
+      ]
+    },
+    {
       "query": "shameless",
       "approx_searches": "200+",
       "published_at": "2026-12-08T05:20:00Z",
       "related_news_urls": [
         "https://people.com/shameless-and-the-fosters-star-elliot-fletcher-engaged-forever-isn-t-long-enough-12354394",
-        "https://www.yahoo.com/entertainment/tv/articles/druski-answers-church-comedy-critics-221522946.html",
-        "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/"
+        "https://cwibc.co.id/en/elliot-fletcher-engagement-announcement",
+        "https://www.geo.tv/latest/694243-shameless-star-elliot-fletcher-reveals-major-personal-update"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjuz4-fJ3stiTixDwIlfs0IuA0AjIgtM96qCcRlsoLlhUYJ5fUrbxXu_jTAKA",
       "image_credit": "People.com",
@@ -115,59 +255,24 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjuz4-fJ3stiTixDwIlfs0IuA0AjIgtM96qCcRlsoLlhUYJ5fUrbxXu_jTAKA"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/druski-answers-church-comedy-critics-221522946.html",
-          "title": "Druski Answers Church Comedy Critics by Showing Footage of Real Pastors",
-          "publisher": "Yahoo",
+          "url": "https://cwibc.co.id/en/elliot-fletcher-engagement-announcement",
+          "title": "Elliot Fletcher Announces Engagement to Danielle Rae Wills",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkgdZWgWhM-un9WRWMmR3FeongJfS23Rvj3EiURu0zwDUCXTQbGmhdwAao0uY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQt7673iJ-CwUap1L5eNtJ93VSSDFOtx4_7AubdnOsavjf4bg87Qp3hewmnh-c"
         },
         {
-          "url": "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/",
-          "title": "Druski Reveals Real Pastors Who Inspired 'Collect & Praise'",
-          "publisher": "Deadline",
+          "url": "https://www.geo.tv/latest/694243-shameless-star-elliot-fletcher-reveals-major-personal-update",
+          "title": "‘Shameless' star Elliot Fletcher reveals major personal update",
+          "publisher": "Geo News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS61epMlpyCmHrg4-dfPtLVTJWq7tnWOjmftJKgtNKSyQ8nXPLsppvjGNYNl9Y"
-        }
-      ]
-    },
-    {
-      "query": "anime pixel legends codes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T05:10:00Z",
-      "related_news_urls": [
-        "https://www.ign.com/wikis/anime-pixel-legends-roblox/Anime_Pixel_Legends_Codes",
-        "https://beebom.com/anime-pixel-legends-codes/",
-        "https://www.eurogamer.net/anime-pixel-legends-codes"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQus_WcjAIDYee-P8phbtCnAYwb0KbPHKsA-PptR8kvzZ5F27_Dw-14AQxHyE4",
-      "image_credit": "IGN",
-      "news": [
-        {
-          "url": "https://www.ign.com/wikis/anime-pixel-legends-roblox/Anime_Pixel_Legends_Codes",
-          "title": "Anime Pixel Legends Codes (December 2026)",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQus_WcjAIDYee-P8phbtCnAYwb0KbPHKsA-PptR8kvzZ5F27_Dw-14AQxHyE4"
-        },
-        {
-          "url": "https://beebom.com/anime-pixel-legends-codes/",
-          "title": "Anime Pixel Legends Codes (December 2026)",
-          "publisher": "Beebom",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8HD4ypnroyvjOClJGZZYZqQi5B1jNc2aISu3_zfsuZeGZdnvFjaRf022J6AA"
-        },
-        {
-          "url": "https://www.eurogamer.net/anime-pixel-legends-codes",
-          "title": "Anime Pixel Legends codes for December 2026",
-          "publisher": "Eurogamer.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpuS-T2-17DEsATxaY8kTJHoINceNmi3l3RoWlClirmKNF7rkpY5FS1dyhUpU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvhNiy4NrnIeWLVj83WMCFDdrIT847POpsvDIXXZ_scrPfqXJxZhSqYJPh6Co"
         }
       ]
     },
     {
       "query": "turkish airlines",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T05:10:00Z",
       "related_news_urls": [
         "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
@@ -232,111 +337,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkIKoFOeYIq1NLV7no5JFKhDwGi2HpiTt-1UCF03ntaGq6OnMba0hA39oY7NQ"
-        }
-      ]
-    },
-    {
-      "query": "wordle hint dec 7",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-08T05:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html",
-        "https://mashable.com/entertainment/wordle-today-answer-december-7-2026",
-        "https://parade.com/living/wordle-today-hint-answer-1997-monday-december-7-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html",
-          "title": "Today’s Wordle Hints for December 7, 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs"
-        },
-        {
-          "url": "https://mashable.com/entertainment/wordle-today-answer-december-7-2026",
-          "title": "Wordle today: The answer and hints for December 7, 2026",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
-        },
-        {
-          "url": "https://parade.com/living/wordle-today-hint-answer-1997-monday-december-7-2026",
-          "title": "NYT Wordle Today #1997: Hint and Answer for Monday, December 7",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0HaggOfhPX6NKCfEpbwX51jdC4-vcqNuVc49Vh6Ob4leQaj09LfS-opKW_BE"
-        }
-      ]
-    },
-    {
-      "query": "dylan sprouse",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T05:00:00Z",
-      "related_news_urls": [
-        "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887",
-        "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138",
-        "https://www.usmagazine.com/celebrity-news/news/dylan-sprouse-reveals-weirdest-fallout-of-incest-claims/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa44txPpSQPqQDYjjx1itHIQ9jHAkoDh4V1-_0u7Nh7c1_AEIwOdvBdr4-nb4",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887",
-          "title": "Dylan Sprouse breaks down the ‘weirdest fallout’ from incest headlines: ‘I’m not your guy’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa44txPpSQPqQDYjjx1itHIQ9jHAkoDh4V1-_0u7Nh7c1_AEIwOdvBdr4-nb4"
-        },
-        {
-          "url": "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138",
-          "title": "Dylan Sprouse Shares ‘Weirdest’ Reply After ‘Children of Incest’ Comments",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL8kO0lEbwPYbJi_w-Yvk9UkxKwCAXAZsWMmNZVpOuuLFX77JwzxY_ULlV244"
-        },
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/dylan-sprouse-reveals-weirdest-fallout-of-incest-claims/",
-          "title": "Dylan Sprouse Reveals the ‘Weirdest Fallout’ After Claiming He and Cole Were ‘Children of Incest’",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJkg59w5fLpS3boLMWqCyIOCztulbFX7l-R4sG2LW6JlPKJpJ795Hd5npE7e0"
-        }
-      ]
-    },
-    {
-      "query": "anya taylor-joy",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T05:00:00Z",
-      "related_news_urls": [
-        "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
-        "https://www.elle.com/culture/celebrities/a74631996/zendaya-photos-dune-part-three-paris-premiere/",
-        "https://deadline.com/gallery/dune-part-three-paris-premiere-photos-zendaya-timothee-chalamet/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRD_dzD-0OEG8v2nvclJOH3ywXqpPiAf6xNtkQBxNen3PlHTxibF5kGx3iTZc",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
-          "title": "Best Celebrity Red Carpet Photos of December 2026",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRD_dzD-0OEG8v2nvclJOH3ywXqpPiAf6xNtkQBxNen3PlHTxibF5kGx3iTZc"
-        },
-        {
-          "url": "https://www.elle.com/culture/celebrities/a74631996/zendaya-photos-dune-part-three-paris-premiere/",
-          "title": "Zendaya Wore 3 Dune Looks in 1 Day, Ending With a Dramatic Schiaparelli Gown at the Paris Premiere",
-          "publisher": "ELLE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgenZ2tYAXIUqnUFwHu5EivPf6OvSv7ea8Y7ZQTQCteDiZK9dEhCrj1pKG_5c"
-        },
-        {
-          "url": "https://deadline.com/gallery/dune-part-three-paris-premiere-photos-zendaya-timothee-chalamet/",
-          "title": "‘Dune: Part Three’ Paris Premiere Photos: Zendaya, Timothée Chalamet & Anya Taylor-Joy",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVO6Pj6-9AoxZwcFGWVep-us15DJi2ORYom8Co6ZNQKMwvLJ2xCJcPGyDNHxI"
         }
       ]
     }
