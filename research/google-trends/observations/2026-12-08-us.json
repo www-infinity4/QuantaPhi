@@ -3,12 +3,82 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T15:31:09.307958Z",
+  "checked_at": "2026-12-08T16:01:32.916189Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "twitch recap",
+      "query": "arkheron xbox game pass closure",
       "approx_searches": "200+",
+      "published_at": "2026-12-08T15:40:00Z",
+      "related_news_urls": [
+        "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+        "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
+        "https://massivelyop.com/2026/12/08/battle-royale-tower-crawler-arkheron-and-developer-bonfire-studios-will-both-shutter-at-the-end-of-december/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzOa3V5Dua6eA8aDMnPZ2Z6l7fYVk7-3L-d78AljoPCQBv4BELB4GrN-C57ac",
+      "image_credit": "GamesIndustry.biz",
+      "news": [
+        {
+          "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+          "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+          "publisher": "GamesIndustry.biz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzOa3V5Dua6eA8aDMnPZ2Z6l7fYVk7-3L-d78AljoPCQBv4BELB4GrN-C57ac"
+        },
+        {
+          "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
+          "title": "Ex-Blizzard Veteran's Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
+          "publisher": "Kotaku",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNm01vsJWi4m2DsFze_q4W1jMk2s-Z9qHKHk9O0GBSEbnFaE7LxeuSayca77U"
+        },
+        {
+          "url": "https://massivelyop.com/2026/12/08/battle-royale-tower-crawler-arkheron-and-developer-bonfire-studios-will-both-shutter-at-the-end-of-december/",
+          "title": "Battle royale tower crawler Arkheron and developer Bonfire Studios will both shutter at the end of December",
+          "publisher": "Massively Overpowered",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn63YEt3Fj4dfv12IEzHY-REuaeju8QSHeCVtQxObPDKR-ke-lknHrrg24cX8"
+        }
+      ]
+    },
+    {
+      "query": "al-gharafa vs al-nassr",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T15:20:00Z",
+      "related_news_urls": [
+        "https://athlonsports.com/soccer/how-to-watch-al-gharafa-vs-al-nassr-online-for-free-start-time-live-streaming-tv-channels-in-usa-and-other-countries",
+        "https://www.yardbarker.com/soccer/articles/is_cristiano_ronaldo_playing_today/s1_17615_44682248",
+        "https://www.thechronicle.com.au/sport/al-nassr-boss-postecoglou-on-facing-al-gharafa-in-afc-champions-league/video/cc069408714c56a6bc647a921fde9a99"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvJNLv1oMFmNZG0gG-iIam3-QebaUnGGdnt11yvkyZtOSp_XOUqifWQaZGxSg",
+      "image_credit": "Athlon Sports",
+      "news": [
+        {
+          "url": "https://athlonsports.com/soccer/how-to-watch-al-gharafa-vs-al-nassr-online-for-free-start-time-live-streaming-tv-channels-in-usa-and-other-countries",
+          "title": "How to Watch Al Gharafa vs. Al Nassr Online for Free? Start Time, Live Streaming & TV Channels in USA and Other Countries",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvJNLv1oMFmNZG0gG-iIam3-QebaUnGGdnt11yvkyZtOSp_XOUqifWQaZGxSg"
+        },
+        {
+          "url": "https://www.yardbarker.com/soccer/articles/is_cristiano_ronaldo_playing_today/s1_17615_44682248",
+          "title": "Is Cristiano Ronaldo Playing Today?",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkyhsHa8vig-1JnINsdkEHqHbhL1pmU4YZ_fTXkiTFdY8zb7poSsT-qb5JWa0"
+        },
+        {
+          "url": "https://www.thechronicle.com.au/sport/al-nassr-boss-postecoglou-on-facing-al-gharafa-in-afc-champions-league/video/cc069408714c56a6bc647a921fde9a99",
+          "title": "Al Nassr boss Postecoglou on facing Al Gharafa in AFC Champions League",
+          "publisher": "Toowoomba Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCHdJZUqEcuz_vssUKbpz-V_pgylkrpWh6VZuJxdcbGgtw22d07HP6oCYv4cI"
+        }
+      ]
+    },
+    {
+      "query": "twitch recap",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T15:10:00Z",
       "related_news_urls": [
         "https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/",
@@ -42,15 +112,50 @@
       ]
     },
     {
-      "query": "star wars: knights of the old republic remake",
+      "query": "nvidia gtx 970 resistor mod",
       "approx_searches": "200+",
+      "published_at": "2026-12-08T15:10:00Z",
+      "related_news_urls": [
+        "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
+        "https://www.tweaktown.com/news/115155/enthusiast-mods-gtx-970-from-4gb-to-8gb-using-a-clothing-iron-for-the-preheating-process/index.html",
+        "https://www.notebookcheck.net/Nvidia-left-an-8-GB-memory-profile-in-the-GTX-970-s-VBIOS-and-a-modder-just-used-it.1470772.0.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2Ob3SbequSxlqODL6usNgS8tpk6EnOwmKA4LifCVLwxh_1Ycq_KIEbaV1ntg",
+      "image_credit": "Tom's Hardware",
+      "news": [
+        {
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
+          "title": "Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron — soldering a single resistor unlocks Nvidia's built-in VBIOS profile",
+          "publisher": "Tom's Hardware",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2Ob3SbequSxlqODL6usNgS8tpk6EnOwmKA4LifCVLwxh_1Ycq_KIEbaV1ntg"
+        },
+        {
+          "url": "https://www.tweaktown.com/news/115155/enthusiast-mods-gtx-970-from-4gb-to-8gb-using-a-clothing-iron-for-the-preheating-process/index.html",
+          "title": "Enthusiast mods GTX 970 from 4GB to 8GB using a clothing iron for the preheating process",
+          "publisher": "TweakTown",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUE44yRUD5KG28NMImpTsFHb9btN5nOOsNunMxIDWmQ_8SK2CF5GJMgHT2oMA"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Nvidia-left-an-8-GB-memory-profile-in-the-GTX-970-s-VBIOS-and-a-modder-just-used-it.1470772.0.html",
+          "title": "Nvidia left an 8 GB memory profile in the GTX 970's VBIOS, and a modder just used it",
+          "publisher": "Notebookcheck",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHmUzOcIwZvCr5SeoWpC9Jm5xNmsoI1LjJ6eZPRw2OcZ3oAQbp8RN1BSCaQuE"
+        }
+      ]
+    },
+    {
+      "query": "star wars: knights of the old republic remake",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T15:00:00Z",
       "related_news_urls": [
         "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
         "https://fanboydestroy.com/games/game-awards-2026-star-wars-jedi-3-final-fantasy-17-bioshock/",
         "https://wccftech.com/star-wars-knights-of-the-old-republic-remake-screenshots-leak-hk-47-tatooine/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1pOhZUWL2nnpo7g7_fFSVo4rZgJ7lnFjRwUWeX-mm3TulwEHsQUd97Xz-03I",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3hVeDc3suNp5hXqTnxKv6Ss3R5pMvaF6iUk-AnG5M0qG7yhJjuGc9arsvNtM",
       "image_credit": "PC Gamer",
       "news": [
         {
@@ -58,7 +163,7 @@
           "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
           "publisher": "PC Gamer",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1pOhZUWL2nnpo7g7_fFSVo4rZgJ7lnFjRwUWeX-mm3TulwEHsQUd97Xz-03I"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3hVeDc3suNp5hXqTnxKv6Ss3R5pMvaF6iUk-AnG5M0qG7yhJjuGc9arsvNtM"
         },
         {
           "url": "https://fanboydestroy.com/games/game-awards-2026-star-wars-jedi-3-final-fantasy-17-bioshock/",
@@ -73,6 +178,41 @@
           "publisher": "Wccftech",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDpmbyuFjbscys4cuFi84SYTYoMX9fmpfdH6IAFCGpKgrzd0t9r80CGzKWEUo"
+        }
+      ]
+    },
+    {
+      "query": "micah parsons packers snf plea",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T15:00:00Z",
+      "related_news_urls": [
+        "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/07/buffalo-bills-green-bay-packers-preview-nfl-week-14/93128555007/",
+        "https://sports.yahoo.com/nfl/articles/packers-bills-fatal-flaw-verdict-150148685.html",
+        "https://www.jsonline.com/story/sports/nfl/packers/2026/12/08/micah-parsons-request-packers-fans-game-vs-bills-lambeau-field/93140150007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLvWWafkJgODYZiUu-awIaMn556k8itlsDOYLuAS6tu3xiJlSiQy33syoMPG0",
+      "image_credit": "Democrat and Chronicle",
+      "news": [
+        {
+          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/07/buffalo-bills-green-bay-packers-preview-nfl-week-14/93128555007/",
+          "title": "Bills face Packers with AFC's top seed suddenly less secure",
+          "publisher": "Democrat and Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLvWWafkJgODYZiUu-awIaMn556k8itlsDOYLuAS6tu3xiJlSiQy33syoMPG0"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/packers-bills-fatal-flaw-verdict-150148685.html",
+          "title": "Packers Get Bills ‘Fatal Flaw’ Verdict From Parsons’ Brother",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR0cFRbS5NwnCZmrInE8ZIExlJpo-fPJEjbZ8VW5YOjaZswui-YlpBeDR6Uj0"
+        },
+        {
+          "url": "https://www.jsonline.com/story/sports/nfl/packers/2026/12/08/micah-parsons-request-packers-fans-game-vs-bills-lambeau-field/93140150007/",
+          "title": "Micah Parsons has urgent message for Packers fans coming to Sunday night game",
+          "publisher": "Milwaukee Journal Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBX5o40pZ3bWZswGd2Bkuj_8ARQXYGoVU48SD-ExfFSQ--VxQmX0MEhT7ERg0"
         }
       ]
     },
@@ -113,12 +253,12 @@
     },
     {
       "query": "riley green las vegas show",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-08T14:50:00Z",
       "related_news_urls": [
         "https://www.foxnews.com/entertainment/country-star-riley-green-calls-out-rowdy-fan-after-pausing-las-vegas-concert",
-        "https://parade.com/entertainment/the-voices-riley-green-stops-vegas-show-to-chastise-rowdy-fan",
-        "https://www.yahoo.com/entertainment/music/concerts/articles/country-singer-stops-vegas-show-130752205.html"
+        "https://www.yahoo.com/entertainment/music/concerts/articles/country-singer-stops-vegas-show-130752205.html",
+        "https://www.the-sun.com/tv/17411034/riley-green-kicks-out-fan-vegas-concert-voice/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREF1KJzJTrTEDQHNRjRbqrKCqi76C9RX-CtmfWtHZZQzRC5iPe-g3JF-QX8ok",
       "image_credit": "Fox News",
@@ -131,18 +271,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREF1KJzJTrTEDQHNRjRbqrKCqi76C9RX-CtmfWtHZZQzRC5iPe-g3JF-QX8ok"
         },
         {
-          "url": "https://parade.com/entertainment/the-voices-riley-green-stops-vegas-show-to-chastise-rowdy-fan",
-          "title": "The Voice’s Riley Green Stops Vegas Show to Chastise Rowdy Fan",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQve9IA8UlKYZU0HHxgVUV6YigIWAEV_vDio0Kbj3xbVHl3x4Q1JVU4_b1uYqI"
-        },
-        {
           "url": "https://www.yahoo.com/entertainment/music/concerts/articles/country-singer-stops-vegas-show-130752205.html",
           "title": "Country singer stops Vegas show, makes fan ‘solemnly swear’ to stop pushing people",
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBBRsIvvQ4OqEwHBT4_kI-2gcUavJT65-9DZlLgE2mDqqImEbnJqM9rVJMqhA"
+        },
+        {
+          "url": "https://www.the-sun.com/tv/17411034/riley-green-kicks-out-fan-vegas-concert-voice/",
+          "title": "The Voice coach Riley Green abruptly halts Vegas concert to kick out ‘distracting’ fan and demands ‘stop pushing!’",
+          "publisher": "The Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlhzqX8hccMwaIfT8OabPiJtxtHEzbmH11fhC1nWJXSk8lz8gYugFtbQ3MEa0"
+        }
+      ]
+    },
+    {
+      "query": "france",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T14:50:00Z",
+      "related_news_urls": [
+        "https://www.bebasket.fr/ncaa-la-france-est-le-troisieme-pays-etranger-le-plus-represente-en-temps-de-jeu",
+        "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-04/le-froid-s-installe-en-france-lundi-et-mardi-seront-les-journees-les-plus-froides-94901",
+        "https://meteofrance.com/actualites/meteo-une-fin-de-semaine-calme-mais-plus-fraiche-et-souvent-grise"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfOvBi5B1UsM0CmhQm6JYFDosuEo3T4PL_tnjuHRJF9N2Bui3AUYLkvg8RGFo",
+      "image_credit": "BeBasket",
+      "news": [
+        {
+          "url": "https://www.bebasket.fr/ncaa-la-france-est-le-troisieme-pays-etranger-le-plus-represente-en-temps-de-jeu",
+          "title": "France : 3e nation étrangère en temps de jeu en NCAA",
+          "publisher": "BeBasket",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfOvBi5B1UsM0CmhQm6JYFDosuEo3T4PL_tnjuHRJF9N2Bui3AUYLkvg8RGFo"
+        },
+        {
+          "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-04/le-froid-s-installe-en-france-lundi-et-mardi-seront-les-journees-les-plus-froides-94901",
+          "title": "Le froid s'est installé en France : lundi et mardi, journées les plus hivernales de la semaine",
+          "publisher": "La Chaîne Météo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNXAlGRdErgWPjvkLS780dTtTpI7cKiI-mIW3bmQvvms52zhX90O8vFD6ghnk"
+        },
+        {
+          "url": "https://meteofrance.com/actualites/meteo-une-fin-de-semaine-calme-mais-plus-fraiche-et-souvent-grise",
+          "title": "Météo : une fin de semaine calme, mais plus fraîche et souvent grise",
+          "publisher": "METEO France",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAaWQ4GhlwqCehCfLImpFMNSiv5VL64jAZew6EahJGc2JBrhxBMR3Q0sqCV-c"
         }
       ]
     },
@@ -151,20 +326,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-08T14:50:00Z",
       "related_news_urls": [
-        "https://www.bigblueview.com/new-york-giants-analysis/183220/giants-still-searching-for-solutions-to-underwhelming-run-game",
         "https://sports.yahoo.com/nfl/articles/john-harbaugh-giants-more-run-125518251.html",
+        "https://www.bigblueview.com/new-york-giants-analysis/183220/giants-still-searching-for-solutions-to-underwhelming-run-game",
         "https://nypost.com/2026/12/07/sports/giants-offense-is-sliding-into-a-dangerous-place-with-no-easy-fix/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFiyT4kjooy9tUsP4kNfRG_R9echCqmV-14uGtdKsb8NpRGjD0jAMcgqIi2U",
-      "image_credit": "Big Blue View",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-evxGHBuXMRwJhvLWAYNgQ6F61sJr-7Rg0kCvFWfrp5b4QiotqQZ0ZSqWj_o",
+      "image_credit": "Yahoo Sports",
       "news": [
-        {
-          "url": "https://www.bigblueview.com/new-york-giants-analysis/183220/giants-still-searching-for-solutions-to-underwhelming-run-game",
-          "title": "NY Giants still searching for solutions to underwhelming run game",
-          "publisher": "Big Blue View",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFiyT4kjooy9tUsP4kNfRG_R9echCqmV-14uGtdKsb8NpRGjD0jAMcgqIi2U"
-        },
         {
           "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-giants-more-run-125518251.html",
           "title": "John Harbaugh: Giants need more from run game down the stretch",
@@ -173,170 +341,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-evxGHBuXMRwJhvLWAYNgQ6F61sJr-7Rg0kCvFWfrp5b4QiotqQZ0ZSqWj_o"
         },
         {
+          "url": "https://www.bigblueview.com/new-york-giants-analysis/183220/giants-still-searching-for-solutions-to-underwhelming-run-game",
+          "title": "NY Giants still searching for solutions to underwhelming run game",
+          "publisher": "Big Blue View",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFiyT4kjooy9tUsP4kNfRG_R9echCqmV-14uGtdKsb8NpRGjD0jAMcgqIi2U"
+        },
+        {
           "url": "https://nypost.com/2026/12/07/sports/giants-offense-is-sliding-into-a-dangerous-place-with-no-easy-fix/",
           "title": "Giants offense is sliding into a dangerous place with no easy fix",
           "publisher": "New York Post",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpzEcPzofS2ygMxJlD_wz69T_TCJ65UzHB9EYBmk8iaPdFsqUCJ-8jYW2B1ZM"
-        }
-      ]
-    },
-    {
-      "query": "tom blyth",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T14:30:00Z",
-      "related_news_urls": [
-        "https://www.theaustralian.com.au/culture/david-jonsson-and-tom-blyth-shine-in-cal-mcmaus-violent-prison-drama-wasteman/news-story/aa77e880a4776c52de85cde2014c38f7"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZmuftxS3O5RAurli1Jz5d166VkQH8Cb9C76KMML-hUhRBJIvHgfV2xtgMNjY",
-      "image_credit": "The Australian",
-      "news": [
-        {
-          "url": "https://www.theaustralian.com.au/culture/david-jonsson-and-tom-blyth-shine-in-cal-mcmaus-violent-prison-drama-wasteman/news-story/aa77e880a4776c52de85cde2014c38f7",
-          "title": "Wasteman review: Tom Blyth is ‘frighteningly good’ in brutal British prison thriller",
-          "publisher": "The Australian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZmuftxS3O5RAurli1Jz5d166VkQH8Cb9C76KMML-hUhRBJIvHgfV2xtgMNjY"
-        }
-      ]
-    },
-    {
-      "query": "paul newman",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T14:30:00Z",
-      "related_news_urls": [
-        "https://www.huffpost.com/entry/paul-newman-and-joanne-woodwards-daughter-admits-such-guilt-over-sidelining-her-mothers-career_n_6b16e73fe4b0e476b233a037",
-        "https://cwibc.co.id/en/clea-newman-woodward-acting-career",
-        "https://www.limapagi.id/en/clea-newman-mother-career-guilt"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDsIdkOuiVo7ZWX6NaFVbV6jVZxIJqtHo2-YrcZnrJmOsKb4qIVY9s-OMldlE",
-      "image_credit": "HuffPost",
-      "news": [
-        {
-          "url": "https://www.huffpost.com/entry/paul-newman-and-joanne-woodwards-daughter-admits-such-guilt-over-sidelining-her-mothers-career_n_6b16e73fe4b0e476b233a037",
-          "title": "Daughter Of Hollywood Icons Reveals Heartbreaking Guilt She Feels For Her Mom’s Career",
-          "publisher": "HuffPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDsIdkOuiVo7ZWX6NaFVbV6jVZxIJqtHo2-YrcZnrJmOsKb4qIVY9s-OMldlE"
-        },
-        {
-          "url": "https://cwibc.co.id/en/clea-newman-woodward-acting-career",
-          "title": "Clea Newman Reveals Why Joanne Woodward Stepped Back From Acting",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT04BgRmkBk_wuwO_3dMC5nQ-dlpnht9ZJ0k31G6nIsC0KkRPLbl9t_-viUu2o"
-        },
-        {
-          "url": "https://www.limapagi.id/en/clea-newman-mother-career-guilt",
-          "title": "Clea Newman Reveals Mother’s Guilt Over Hollywood Career",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT04BgRmkBk_wuwO_3dMC5nQ-dlpnht9ZJ0k31G6nIsC0KkRPLbl9t_-viUu2o"
-        }
-      ]
-    },
-    {
-      "query": "catherine, princess of wales",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T14:20:00Z",
-      "related_news_urls": [
-        "https://people.com/kate-middleton-steps-out-for-appearance-at-remembrance-garden-days-after-emotional-revelations-12353863",
-        "https://www.goodhousekeeping.com/uk/lifestyle/a74638035/kate-princess-wales-cream-knit/",
-        "https://www.instyle.com/kate-middleton-rewears-custom-coat-meaningful-occasion-related-cancer-treatment-12354435"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfQsAvI130OwTweWSe93_LB7ykf11MIiMlGRjVp-LA3Zvc_cU3Wli_fCjEMJ8",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/kate-middleton-steps-out-for-appearance-at-remembrance-garden-days-after-emotional-revelations-12353863",
-          "title": "Kate Middleton Steps Out for Rare Late Night Appearance at Remembrance Garden Days After Emotional Revelations",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfQsAvI130OwTweWSe93_LB7ykf11MIiMlGRjVp-LA3Zvc_cU3Wli_fCjEMJ8"
-        },
-        {
-          "url": "https://www.goodhousekeeping.com/uk/lifestyle/a74638035/kate-princess-wales-cream-knit/",
-          "title": "Princess of Wales ‘warm vanilla’ knit is a cosy staple – & Primark’s £20 cream jumper is a double",
-          "publisher": "Good Housekeeping",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb-rdVR8mrP8NwHxSA-EDC9OMNnIO5ehKO3jZMjgvK0vdwHeB-PSJk0qFqQXQ"
-        },
-        {
-          "url": "https://www.instyle.com/kate-middleton-rewears-custom-coat-meaningful-occasion-related-cancer-treatment-12354435",
-          "title": "Kate Middleton Rewears Custom Coat for a Meaningful Occasion Related to Her Cancer Treatment",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRILN-er7r7--yEA7tcrIQeVgYH-4O7m89Aab0te0OwxSlu6_U4-dZD5YYVysw"
-        }
-      ]
-    },
-    {
-      "query": "jon ossoff",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T14:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/politics/2026-elections/new-york-governor-results",
-        "https://www.nbcnews.com/politics/2026-elections/los-angeles-mayor-results",
-        "https://www.nbcnews.com/politics/2026-elections/illinois-senate-results"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWb8H6X0FhNk8uJkEx7OxW47bgT7_Gplmw6_1vPaKK5zq8VE_6m3dT6qS6cDM",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/new-york-governor-results",
-          "title": "New York Governor Midterm Election 2026: Live Results",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWb8H6X0FhNk8uJkEx7OxW47bgT7_Gplmw6_1vPaKK5zq8VE_6m3dT6qS6cDM"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/los-angeles-mayor-results",
-          "title": "Los Angeles Mayor Election 2026 Live Results: Nithya Raman Wins",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpACeNlIDZqn8FjNEOqFc4lODNkXX-l4d4sluefv1HQUujuvBYchVkvWEGlJA"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/illinois-senate-results",
-          "title": "Illinois U.S. Senate Midterm Election 2026: Live Results",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk8d5dFxNuYzeU94IwS1tN2ChqR1FIFC7rQkGPPICuTRriaIU3a6mz_Ptjkzo"
-        }
-      ]
-    },
-    {
-      "query": "renaissance",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T14:10:00Z",
-      "related_news_urls": [
-        "https://www.houstonchronicle.com/news/houston-texas/trending/article/renfest-dead-bats-sold-22566392.php",
-        "https://www.kcentv.com/article/news/local/texas/dead-bats-sale-texas-renaissance-festival-vendor/500-f5ab78da-dd08-4e5c-be43-6f6cd7d4c445",
-        "https://www.audacy.com/jackontheweb/latest/texas-game-warden-seize-dead-bats-being-sold-at-the-texas-renaissance-festival"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSplj1mhWndZNns7aKsgd07CLwN007WZWZXJSZqzhZWqymy3HnaUlGhqW_qnPM",
-      "image_credit": "Houston Chronicle",
-      "news": [
-        {
-          "url": "https://www.houstonchronicle.com/news/houston-texas/trending/article/renfest-dead-bats-sold-22566392.php",
-          "title": "Game wardens seized dead bats being sold at Texas Renaissance Festival",
-          "publisher": "Houston Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSplj1mhWndZNns7aKsgd07CLwN007WZWZXJSZqzhZWqymy3HnaUlGhqW_qnPM"
-        },
-        {
-          "url": "https://www.kcentv.com/article/news/local/texas/dead-bats-sale-texas-renaissance-festival-vendor/500-f5ab78da-dd08-4e5c-be43-6f6cd7d4c445",
-          "title": "Dead bats? That's what game wardens said was being sold by a vendor at the Texas Renaissance Festival",
-          "publisher": "kcentv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ_DyJgMOovr3RLfw1KnMiWDgQy6W-ssIo4ZNYJM2TU3nbjIZkCpnrJyHHdtg"
-        },
-        {
-          "url": "https://www.audacy.com/jackontheweb/latest/texas-game-warden-seize-dead-bats-being-sold-at-the-texas-renaissance-festival",
-          "title": "Texas Game Warden seize dead bats being sold at the Texas Renaissance Festival",
-          "publisher": "Audacy",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHQYFHqQeBcPaGwA3x7XchpHs4063rrilBF3hZVpxTxsd95Zm_weEJIuWmSoQ"
         }
       ]
     }
