@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-08T14:33:02.372677Z",
+  "checked_at": "2026-12-08T15:04:06.975255Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -68,6 +68,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "ssuGUEmiCB8",
+      "title": "Sonic the Hedgehog 4",
+      "video_id": "ssuGUEmiCB8",
+      "video_title": "Sonic the Hedgehog 4 - Trailer Tomorrow (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-08T14:33:13Z",
+      "source_url": "https://www.youtube.com/watch?v=ssuGUEmiCB8",
+      "poster": "https://i.ytimg.com/vi/ssuGUEmiCB8/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "HerfG_h0FzE",
