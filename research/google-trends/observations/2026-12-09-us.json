@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T10:33:44.099461Z",
+  "checked_at": "2026-12-09T11:01:31.030775Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "jalen brunson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T10:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7847508/2026/12/09/knicks-jalen-brunson-floater-flops/",
+        "https://sports.yahoo.com/nba/articles/jalen-brunson-drops-bombshell-admission-165837387.html",
+        "https://www.newsday.com/sports/columnists/steve-popper/knicks-w5wzy56a"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMIUdQizXNUPe9NKKPAn1IqYYe5IwnhmFK__xLirqE5r0XcYjvIYXGWeLV5Pk",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7847508/2026/12/09/knicks-jalen-brunson-floater-flops/",
+          "title": "How Jalen Brunson’s once-reliable floater has flopped for the Knicks",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMIUdQizXNUPe9NKKPAn1IqYYe5IwnhmFK__xLirqE5r0XcYjvIYXGWeLV5Pk"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-drops-bombshell-admission-165837387.html",
+          "title": "Jalen Brunson Drops Bombshell Admission After Knicks’ Latest Struggles",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPgwzFVVI5mZtOKuxz2imJTXrP0iUy8DB1JCo0erOu2iMBpARkhk7BlTX-uG8"
+        },
+        {
+          "url": "https://www.newsday.com/sports/columnists/steve-popper/knicks-w5wzy56a",
+          "title": "Steve Popper: Jalen Brunson not getting foul calls is least of reeling Knicks' worries",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuTqVcV78elBlGil0N_HUYcDfUhQcWTZPZsye26wACsu-9PCUyzQcNI4hIil4"
+        }
+      ]
+    },
+    {
+      "query": "tiempo de hoy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T10:40:00Z",
+      "related_news_urls": [
+        "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-rockford-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-9-de-diciembre-nid09122026/",
+        "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-naperville-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-9-de-diciembre-nid09122026/",
+        "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-joliet-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-7-de-diciembre-nid07122026/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz2ZngnaZvfxCB4GWM90WGbSd6euxktWkfzRhpbnXiO9AeOdtIwCRMMSB8Vic",
+      "image_credit": "La Nación",
+      "news": [
+        {
+          "url": "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-rockford-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-9-de-diciembre-nid09122026/",
+          "title": "Clima en Rockford, Illinois hoy: cuál es el pronóstico del tiempo para hoy 9 de diciembre",
+          "publisher": "La Nación",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz2ZngnaZvfxCB4GWM90WGbSd6euxktWkfzRhpbnXiO9AeOdtIwCRMMSB8Vic"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-naperville-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-9-de-diciembre-nid09122026/",
+          "title": "Clima en Naperville, Illinois hoy: cuál es el pronóstico del tiempo para hoy 9 de diciembre",
+          "publisher": "La Nación",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz2ZngnaZvfxCB4GWM90WGbSd6euxktWkfzRhpbnXiO9AeOdtIwCRMMSB8Vic"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-joliet-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-7-de-diciembre-nid07122026/",
+          "title": "Clima en Joliet, Illinois hoy: cuál es el pronóstico del tiempo para hoy 7 de diciembre",
+          "publisher": "La Nación",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz2ZngnaZvfxCB4GWM90WGbSd6euxktWkfzRhpbnXiO9AeOdtIwCRMMSB8Vic"
+        }
+      ]
+    },
+    {
+      "query": "trump-xi summit",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T10:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/world/asia/china-secretly-tries-us-seismologist-youlin-chen-trump-xi-meeting-rcna613642",
+        "https://timesofindia.indiatimes.com/world/us/china-puts-us-seismologist-on-trial-despite-trumps-repeated-pleas-to-xi-for-release/articleshow/136580659.cms",
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008884836"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZjrRhhI7aFrMVXjCE4SQpcFLWJDr40QYhcUPSyOCAK__QQKxauL99Xg8Gdhw",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/world/asia/china-secretly-tries-us-seismologist-youlin-chen-trump-xi-meeting-rcna613642",
+          "title": "China secretly tries U.S. seismologist ahead of Trump-Xi meeting, U.S. officials and wife say",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZjrRhhI7aFrMVXjCE4SQpcFLWJDr40QYhcUPSyOCAK__QQKxauL99Xg8Gdhw"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/world/us/china-puts-us-seismologist-on-trial-despite-trumps-repeated-pleas-to-xi-for-release/articleshow/136580659.cms",
+          "title": "China puts US seismologist on trial despite Trump's repeated pleas to Xi for release",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfGnouuoGth0p-Rh77gG1ZuRVFKMhZX8WFrDBWNl_RMzn4uosxiMNPIxJ0cH0"
+        },
+        {
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008884836",
+          "title": "China Secretly Indicts US Seismologist and North Korea Nuclear Expert on Espionage Charges, Ignoring Trump's Release Demands",
+          "publisher": "news.sbs.co.kr",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuFZsCGwuOsz4avz16uGOMau1E6BU1ok4NTGJuz1VRSemZ_ECedUHhl5OzbvY"
+        }
+      ]
+    },
+    {
+      "query": "louisiana lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T10:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/articles/oklahoma-lottery-mega-millions-pick-041503405.html",
+        "https://suaragarut.id/en/dec-7-2026-powerball-results-louisiana",
+        "https://www.limapagi.id/en/louisiana-prize-claim-rules-december-seven"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQim6W7DLIvH0F4q7RIUhxIz90Kr4yDc2wI5ELNkp4wpBsVGvG6RaZKl0BI_Gg",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/articles/oklahoma-lottery-mega-millions-pick-041503405.html",
+          "title": "Oklahoma Lottery Mega Millions, Pick 3 results for Dec. 8, 2026",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQim6W7DLIvH0F4q7RIUhxIz90Kr4yDc2wI5ELNkp4wpBsVGvG6RaZKl0BI_Gg"
+        },
+        {
+          "url": "https://suaragarut.id/en/dec-7-2026-powerball-results-louisiana",
+          "title": "Powerball Posts Dec 7 2026 Results in Louisiana",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6H150XGZvgLgZhzqSBOqcNtvhadpWIpbHryJZpEDTbaxJLHY01-RsHALlKng"
+        },
+        {
+          "url": "https://www.limapagi.id/en/louisiana-prize-claim-rules-december-seven",
+          "title": "Louisiana Sets Prize Claim Rules for December 7 Results",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6H150XGZvgLgZhzqSBOqcNtvhadpWIpbHryJZpEDTbaxJLHY01-RsHALlKng"
+        }
+      ]
+    },
+    {
+      "query": "jimmy kimmel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T10:30:00Z",
+      "related_news_urls": [
+        "https://www.thedailybeast.com/obsessed/ravenous-kimmel-reveals-what-keeps-him-going-after-trump",
+        "https://www.independent.co.uk/bulletin/culture/jimmy-kimmel-donald-trump-good-hang-b3099359.html",
+        "https://www.tvinsider.com/1307740/jimmy-kimmel-calls-out-trump-over-bizarre-speech-his-brains-turning-to-mush/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3rCMEQOlAkYv6BYj43LNvz8hAL76mrOOaC-FUmfwzLa2ixeO1Y2Gpr4Yfm3c",
+      "image_credit": "The Daily Beast",
+      "news": [
+        {
+          "url": "https://www.thedailybeast.com/obsessed/ravenous-kimmel-reveals-what-keeps-him-going-after-trump",
+          "title": "Jimmy Kimmel Reveals ‘Dark’ Truth Behind His War With Trump",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3rCMEQOlAkYv6BYj43LNvz8hAL76mrOOaC-FUmfwzLa2ixeO1Y2Gpr4Yfm3c"
+        },
+        {
+          "url": "https://www.independent.co.uk/bulletin/culture/jimmy-kimmel-donald-trump-good-hang-b3099359.html",
+          "title": "Jimmy Kimmel says Donald Trump clips make him ‘ravenous to respond’",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEO2NH3AjrPslhNRWs1pMoMtnwAKDupyfNVIET9dHAU7E07LFOz7BX0a1rFW0"
+        },
+        {
+          "url": "https://www.tvinsider.com/1307740/jimmy-kimmel-calls-out-trump-over-bizarre-speech-his-brains-turning-to-mush/",
+          "title": "Jimmy Kimmel Calls Out Trump Over Bizarre Speech: ‘His Brain’s Turning to Mush’",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4PIVb_3z58P5ymKUJLUMZUVB_-P3CyA-a4HqTgZdMYlQpW4-eL-vQKo0CiRc"
+        }
+      ]
+    },
+    {
+      "query": "the diplomat",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T10:20:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/the-diplomat-golden-globe-noms-season-5-debora-cahn-1237242816/",
+        "https://www.goldderby.com/tv/2026/the-diplomat-golden-globes-nominations-snubs-season-4/",
+        "https://variety.com/2026/tv/news/the-diplomat-leads-golden-globes-drama-noms-frontrunner-1236967916/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyZbp5kVBc4XzxUJWNT0hPcMQplNXnagsmj8PvL-59sccW26mxiOTNt9mgzek",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/the-diplomat-golden-globe-noms-season-5-debora-cahn-1237242816/",
+          "title": "‘The Diplomat’ Lands 4 Golden Globe Noms: Debora Cahn Interview",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyZbp5kVBc4XzxUJWNT0hPcMQplNXnagsmj8PvL-59sccW26mxiOTNt9mgzek"
+        },
+        {
+          "url": "https://www.goldderby.com/tv/2026/the-diplomat-golden-globes-nominations-snubs-season-4/",
+          "title": "‘The Diplomat’ dominates Golden Globes with 4 nominations — but has 1 key miss",
+          "publisher": "Gold Derby",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6vFYKem0dqEy4lj_Ae1B0UDXNJLwSeOg2fpDMZxLmsG2gBisoDpm4gIHAcG8"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/the-diplomat-leads-golden-globes-drama-noms-frontrunner-1236967916/",
+          "title": "As ‘The Diplomat’ Leads ‘The Pitt’ and ‘Slow Horses’ in Golden Globes Nominations, Is It the Drama to Beat?",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7NfJg4J85CK1iVLwaj39ejdGOJcLTq0qrgSXrDwWPQU_HoQ8NpN99D9MusJ4"
+        }
+      ]
+    },
     {
       "query": "georgia lottery",
       "approx_searches": "100+",
@@ -112,231 +322,37 @@
       ]
     },
     {
-      "query": "杨有林",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T10:10:00Z",
-      "related_news_urls": [
-        "https://feng.ifeng.com/c/8yic3MMOG9M"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx8GKmrnbz4eJR8bub5T_T5xUpj2a1yrqzl0_tOab3UitlQ6lNvD_WMbxXCgE",
-      "image_credit": "凤凰网",
-      "news": [
-        {
-          "url": "https://feng.ifeng.com/c/8yic3MMOG9M",
-          "title": "涉案金额超22亿，杨有林被执行死刑",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx8GKmrnbz4eJR8bub5T_T5xUpj2a1yrqzl0_tOab3UitlQ6lNvD_WMbxXCgE"
-        }
-      ]
-    },
-    {
       "query": "brooks nader",
       "approx_searches": "100+",
       "published_at": "2026-12-09T10:10:00Z",
       "related_news_urls": [
-        "https://pagesix.com/2026/12/07/celebrity-news/baywatch-star-brooks-nader-turns-heads-with-incredibly-sheer-dress-as-she-steps-out-in-miami/",
-        "https://www.miamiherald.com/miami-com/miami-com-news/article318396611.html",
-        "https://www.tmz.com/2026/12/06/brooks-nader-looks-sexy-in-sheer-dress/"
+        "https://www.foxnews.com/outkick-sports/si-swimsuit-model-ignores-question-carlos-alcaraz-dating-rumors-chose-let-outfit-talking",
+        "https://www.yahoo.com/entertainment/celebrity/articles/carlos-alcaraz-spotted-cozying-brooks-173138266.html",
+        "https://www.hola.com/us/celebrities/20261207939465/carlos-alcaraz-brooks-nader-art-basel-miami-romance-rumors/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1R2y0lOAzYfDxbbtcm2pz3wPVMHLEC1k_v2ZAZIEblSBvfZsPqJ-zoHLqZws",
-      "image_credit": "Page Six",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPYM5Caaz2mnaLiS90sx6LKimdBXSjfuCtGlftSOpAwafJdHUqXQKRoS5vy4s",
+      "image_credit": "Fox News",
       "news": [
         {
-          "url": "https://pagesix.com/2026/12/07/celebrity-news/baywatch-star-brooks-nader-turns-heads-with-incredibly-sheer-dress-as-she-steps-out-in-miami/",
-          "title": "‘Baywatch’ star Brooks Nader flashes side boob in very risque see-through dress during Miami trip",
-          "publisher": "Page Six",
+          "url": "https://www.foxnews.com/outkick-sports/si-swimsuit-model-ignores-question-carlos-alcaraz-dating-rumors-chose-let-outfit-talking",
+          "title": "SI Swimsuit model ignores question about Carlos Alcaraz dating rumors, chose to let her outfit do the talking | OutKick",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1R2y0lOAzYfDxbbtcm2pz3wPVMHLEC1k_v2ZAZIEblSBvfZsPqJ-zoHLqZws"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPYM5Caaz2mnaLiS90sx6LKimdBXSjfuCtGlftSOpAwafJdHUqXQKRoS5vy4s"
         },
         {
-          "url": "https://www.miamiherald.com/miami-com/miami-com-news/article318396611.html",
-          "title": "Brooks Nader steps out at Playboy party in Miami Beach. (There was art, too)",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTydd1RXfdWX9EjJ3f37zRmJUsGVkfRnOSfqaVZUkSOd3xZ-XDLI-_-7jNwH24"
-        },
-        {
-          "url": "https://www.tmz.com/2026/12/06/brooks-nader-looks-sexy-in-sheer-dress/",
-          "title": "Brooks Nader Goes Braless in Sheer Dress at Art Basel",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1NTBKzVPAQCGm9qwtbD8wQhkkTihP1WgM65G6VxwQve-PZ5qQ8y758fu-Ut0"
-        }
-      ]
-    },
-    {
-      "query": "costco stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T10:10:00Z",
-      "related_news_urls": [
-        "https://www.trefis.com/stock/cost/articles/632079/if-costco-stock-looks-expensive-you-need-to-read-this/2026-12-08",
-        "https://www.trefis.com/stock/cost/articles/631718/costco-at-52x-earnings-last-time-it-fell-21/2026-12-09",
-        "https://www.trefis.com/stock/cost/articles/630863/own-costco-its-pricey-reports-have-mostly-ended-lower/2026-12-03"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxne5Q_Rm4ZfPdrqj8mcVizRcLLy4Q6yKZswnVzQMvwmJyEuuo-Gx3sTV2VtE",
-      "image_credit": "Trefis",
-      "news": [
-        {
-          "url": "https://www.trefis.com/stock/cost/articles/632079/if-costco-stock-looks-expensive-you-need-to-read-this/2026-12-08",
-          "title": "If Costco Stock Looks Expensive, You Need To Read This",
-          "publisher": "Trefis",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxne5Q_Rm4ZfPdrqj8mcVizRcLLy4Q6yKZswnVzQMvwmJyEuuo-Gx3sTV2VtE"
-        },
-        {
-          "url": "https://www.trefis.com/stock/cost/articles/631718/costco-at-52x-earnings-last-time-it-fell-21/2026-12-09",
-          "title": "Costco At 52x Earnings. Last Time It Fell 21%",
-          "publisher": "Trefis",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLM2KG1ibb1U4hWHBiw06s9wWSa32o6qekDDpZi0pej23_VBHrYXbQmk-CfJE"
-        },
-        {
-          "url": "https://www.trefis.com/stock/cost/articles/630863/own-costco-its-pricey-reports-have-mostly-ended-lower/2026-12-03",
-          "title": "Own Costco? Its Pricey Reports Have Mostly Ended Lower",
-          "publisher": "Trefis",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdXlNMvCEqBEemBvh04PvjeUc9sVNOLNopPRCrYfi7LkTvmVOVfR9MBwWyHto"
-        }
-      ]
-    },
-    {
-      "query": "texas lottery",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T10:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/articles/texas-lottery-results-mega-millions-041503410.html",
-        "https://theopenpress.in/article/texas-lottery-results-today-powerball-lotto-texas",
-        "https://www.theunionstar.com/texas-pick-3-winning-numbers-for-december-8-2026-5-2-1-evening-draw/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZRUPqgQVuIrbDMLtnvuBvYifxt-erulpzYxSXYjfFiNwpChh_4IxI_tkF7_4",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/articles/texas-lottery-results-mega-millions-041503410.html",
-          "title": "Texas Lottery results: Mega Millions, Pick 3 winning numbers for Dec. 8, 2026",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/carlos-alcaraz-spotted-cozying-brooks-173138266.html",
+          "title": "Carlos Alcaraz Spotted Cozying Up to Brooks Nader at Art Basel as Romance Rumors Kick Up Again",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZRUPqgQVuIrbDMLtnvuBvYifxt-erulpzYxSXYjfFiNwpChh_4IxI_tkF7_4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8WCEjjMx0TviXH9NDK_tYYTHqF7PjLXdnxvzRzQg-s-zCsKhE75nscMUyf8E"
         },
         {
-          "url": "https://theopenpress.in/article/texas-lottery-results-today-powerball-lotto-texas",
-          "title": "Texas Lottery Results Today: Powerball, Lotto Texas Winning Numbers Released, Check Full Results",
-          "publisher": "theopenpress.in",
+          "url": "https://www.hola.com/us/celebrities/20261207939465/carlos-alcaraz-brooks-nader-art-basel-miami-romance-rumors/",
+          "title": "Carlos Alcaraz and Brooks Nader reignite romance rumors in Miami",
+          "publisher": "HOLA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRomcvdEQ2KxTHyYSORUguP4hVnaJF6zz4--dOWvmhAyl52wvoid_D5E2iVzx8"
-        },
-        {
-          "url": "https://www.theunionstar.com/texas-pick-3-winning-numbers-for-december-8-2026-5-2-1-evening-draw/",
-          "title": "Texas Pick 3 Winning Numbers for December 8, 2026: 5-2-1 (Evening Draw)",
-          "publisher": "The Union Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIhnjJ_Yot7AF05h32xQ_vFL3X78IngJm6WFmi2i5MQDV6uCBh_8MyhYbcfuQ"
-        }
-      ]
-    },
-    {
-      "query": "dj vlad",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T09:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/comedian-says-dj-vlad-profits-050046127.html",
-        "https://www.complex.com/pop-culture/a/markelibert/kevonstage-dj-vlad-feud-tupac-tapes",
-        "https://emeraldbook.org/news/dec-0726-3/"
-      ],
-      "image_url": null,
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/comedian-says-dj-vlad-profits-050046127.html",
-          "title": "Comedian Says DJ Vlad Profits From Black Entertainers’ Drama and Tells Viewers to Block Him",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.complex.com/pop-culture/a/markelibert/kevonstage-dj-vlad-feud-tupac-tapes",
-          "title": "KevOnStage Vows to Give DJ Vlad 'Zero Attention' as Vlad Promises Video With 'Receipts'",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1IhYnL5HAZKalthxum-zqXPwk85NfcUFmnKEjvOglAimkEudhiiw5CcGITjg"
-        },
-        {
-          "url": "https://emeraldbook.org/news/dec-0726-3/",
-          "title": "Corny with a Capital ‘C’: Why Vlad’s Big “Exposé” Was an Embarrassing L",
-          "publisher": "Emerald Book",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy5XSClNG8C9SDYyCLWfLSYHw-Q6tmMJSKALny-fxYbGfqzD5gZHCO7m6dv7A"
-        }
-      ]
-    },
-    {
-      "query": "porto fc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T09:50:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/articles/crq5vpg7w05wo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-        "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
-        "https://www.si.com/soccer/liverpool-vs-porto-predicted-lineups-champions-league-12-9-26"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmDRYHa71nQD_wifUe9S9e-_Go1oBh4lHmnBuLtXLh3a0oQmOIj3IG4WFT9SU",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/articles/crq5vpg7w05wo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-          "title": "Liverpool vs Porto preview: Key stats and player info",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmDRYHa71nQD_wifUe9S9e-_Go1oBh4lHmnBuLtXLh3a0oQmOIj3IG4WFT9SU"
-        },
-        {
-          "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
-          "title": "Champions League: Liverpool v FC Porto team news",
-          "publisher": "Liverpool FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUiRqUrhrctFv2PpxpUYQk3v_WuLOAkeaxWelLLK77ximW0D2hKbDl4SRF6vQ"
-        },
-        {
-          "url": "https://www.si.com/soccer/liverpool-vs-porto-predicted-lineups-champions-league-12-9-26",
-          "title": "Liverpool vs. Porto Predicted Lineups: Iraola Turns to Youth in Midfield",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7Rr8lAdlDDxoMpitrsHQobAnu-RS1FHgi0SpzNnHVfohwoZDN2vC5IpgvRdQ"
-        }
-      ]
-    },
-    {
-      "query": "micron stock price",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T09:40:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/prediction-artificial-intelligence-ai-memory-225001292.html",
-        "https://www.fool.com/investing/2026/12/08/prediction-this-is-how-micron-technology-stock-will-do-in-2027/",
-        "https://seekingalpha.com/news/4680153-investors-are-concerned-demand-is-going-to-get-pushed-out-bernsteins-mark-newman"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8nQa5WJRijSldxR_ps5X-qSR-aHDzthlQpuCnRYpr74AWOdqrSfgWgywUdUw",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-artificial-intelligence-ai-memory-225001292.html",
-          "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8nQa5WJRijSldxR_ps5X-qSR-aHDzthlQpuCnRYpr74AWOdqrSfgWgywUdUw"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/08/prediction-this-is-how-micron-technology-stock-will-do-in-2027/",
-          "title": "Prediction: This Is How Micron Technology Stock Will Do in 2027",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsSLbK-wT8V1x0pQapI4uw0w3LKODgyROJS57C6JL7nt_pdj_pvgdmf-vJ9S8"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4680153-investors-are-concerned-demand-is-going-to-get-pushed-out-bernsteins-mark-newman",
-          "title": "‘Investors are concerned demand is going to get pushed out’ – Bernstein’s Mark Newman (DELL:NYSE)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhI7R0VuyzIoOJarVIHIw-t09gn6iVE3FoFeKXKQTmZbz_HsUqtbNl296J740"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHaQpAeL3QGrZdnuu4tshnAO-TF1D9OkqYL2f-dBkNBv7pp0Oyegp3MrvGJF8"
         }
       ]
     }
