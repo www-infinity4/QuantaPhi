@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-09T16:05:45.809462Z",
+  "checked_at": "2026-12-09T16:36:58.084423Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -116,6 +116,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "I7flJcbhhh4",
+      "title": "The Apothecary Diaries: The Late Lady's Treasure",
+      "video_id": "I7flJcbhhh4",
+      "video_title": "The Apothecary Diaries: The Late Lady's Treasure Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-09T16:10:43Z",
+      "source_url": "https://www.youtube.com/watch?v=I7flJcbhhh4",
+      "poster": "https://i.ytimg.com/vi/I7flJcbhhh4/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "7kyKxP1G46I",
