@@ -3,76 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T07:35:02.591444Z",
+  "checked_at": "2026-12-09T08:01:22.891539Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "liang jie cai subway attack",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-09T07:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/ck1l02m5m7gyo",
+        "https://www.clickondetroit.com/news/2026/12/09/why-only-1-youth-charged-in-the-nyc-beating-death-of-a-chinese-chef-is-being-prosecuted-as-an-adult/",
+        "https://abc7ny.com/story/jacky-liang-killing-nypd-deploying-100-more-officers-subway-beating-death/20131960/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUKDU7ceyCaR1kZImQyIjzyXmsoh6ZeOzuOXl3TfWyN5uTqSWlIXACACwXnaY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/ck1l02m5m7gyo",
+          "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUKDU7ceyCaR1kZImQyIjzyXmsoh6ZeOzuOXl3TfWyN5uTqSWlIXACACwXnaY"
+        },
+        {
+          "url": "https://www.clickondetroit.com/news/2026/12/09/why-only-1-youth-charged-in-the-nyc-beating-death-of-a-chinese-chef-is-being-prosecuted-as-an-adult/",
+          "title": "Why only 1 youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult",
+          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6WMQqF79F7Sd3Syr8IR6adugxjDRMntjAKzT5raaOhUKsw_V9CSmSk2hquDk"
+        },
+        {
+          "url": "https://abc7ny.com/story/jacky-liang-killing-nypd-deploying-100-more-officers-subway-beating-death/20131960/",
+          "title": "NYPD deploying 100 more officers into subway after beating death of Jacky Liang",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5jLBYed77H4QxmjiSMHayxFMUlv70cEbdX3EQAJkhqy5Vf0x0hhtF9irU1Ds"
+        }
+      ]
+    },
+    {
+      "query": "11",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:40:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/game/sas-vs-bos-0062600001",
+        "https://www.nba.com/game/0022601230",
+        "https://www.nba.com/game/gsw-vs-nop-0022601215"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqAvYGV5PgX1GlkMr1wsukQx8W-EQzh_TrJQJXs4q_243wC6w2IRHK459mYiw",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/game/sas-vs-bos-0062600001",
+          "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqAvYGV5PgX1GlkMr1wsukQx8W-EQzh_TrJQJXs4q_243wC6w2IRHK459mYiw"
+        },
+        {
+          "url": "https://www.nba.com/game/0022601230",
+          "title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjTH-XrbhJbE8x3xwQfpQGgHfmtSmeKs1XOJ6g6Q1mq75YFFB21XhDqWV6OoU"
+        },
+        {
+          "url": "https://www.nba.com/game/gsw-vs-nop-0022601215",
+          "title": "Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 Game Summary",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbXVKSOOJ3m22izorQriArs8lOgWjxRhpceszkOHhagvS4nhDBmuGTselwlps"
+        }
+      ]
+    },
+    {
+      "query": "injustice 3",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T07:30:00Z",
+      "related_news_urls": [
+        "https://twistedvoxel.com/netherrealm-studios-steamdb-injustice-mortal-kombat/",
+        "https://www.thegamer.com/injustice-3-may-have-just-surfaced-ahead-of-the-game-awards/",
+        "https://twistedvoxel.com/injustice-3-leak-key-art-screenshots-game-awards/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvH5Ex6gQJuXafLkCbEF-ibhFa3XWmpEIN4gPTtU4vXmomhgl2NYccPcMEzmg",
+      "image_credit": "TwistedVoxel",
+      "news": [
+        {
+          "url": "https://twistedvoxel.com/netherrealm-studios-steamdb-injustice-mortal-kombat/",
+          "title": "NetherRealm Studios Adds Mysterious Steam Entries Linked to Injustice and Mortal Kombat",
+          "publisher": "TwistedVoxel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvH5Ex6gQJuXafLkCbEF-ibhFa3XWmpEIN4gPTtU4vXmomhgl2NYccPcMEzmg"
+        },
+        {
+          "url": "https://www.thegamer.com/injustice-3-may-have-just-surfaced-ahead-of-the-game-awards/",
+          "title": "It Looks Like The Injustice 3 Rumors Were True As New Screenshots Appear",
+          "publisher": "TheGamer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0kBHyP-2d3LLQn32s1D-x8tUkR1Hl6OEZW9AF66Y-Q4qAf6TM6HVbt_UA5QQ"
+        },
+        {
+          "url": "https://twistedvoxel.com/injustice-3-leak-key-art-screenshots-game-awards/",
+          "title": "Injustice 3 Key Art and Screenshots Reportedly Leak Ahead of The Game Awards 2026",
+          "publisher": "TwistedVoxel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSURJrocg3gRP7Dn6qZJ8Po5GDeX0gRfQWe8iL9jnaifLdvNksr_AVLkFwMfkA"
+        }
+      ]
+    },
     {
       "query": "duck",
       "approx_searches": "100+",
       "published_at": "2026-12-09T07:20:00Z",
       "related_news_urls": [
-        "https://www.wsj.com/politics/policy/trump-to-spend-23-days-in-florida-longest-stretch-of-his-presidency-daa2220d",
-        "https://www.palmbeachdailynews.com/story/news/trump/2026/12/07/notice-indicates-holiday-visit-by-president-donaldtrump-to-mar-a-lago-palm-beach-dec-12-jan-3/93132672007/",
-        "https://www.washingtonpost.com/politics/2026/12/08/trump-headed-florida-longest-stretch-his-tenure/"
+        "https://www.yahoo.com/news/politics/articles/lame-duck-trump-hit-ominous-145526862.html",
+        "https://www.politico.com/live-updates/2026/12/08/congress/incoming-house-dems-urge-against-section-702-renewal-during-lame-duck-session-01198240",
+        "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTSeTMYT17N43UbUTblq8y0WMOPSbXAkNnUQFCNa4GIFooIoHTqFAIAaX1fdA",
-      "image_credit": "WSJ",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuMjdSdVSidC97120knzvxV10ZYVm1uk80Cao5lkwsqZo6ZZy7jXT7jG1tsSY",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.wsj.com/politics/policy/trump-to-spend-23-days-in-florida-longest-stretch-of-his-presidency-daa2220d",
-          "title": "Exclusive | Trump to Spend 23 Days in Florida, Longest Stretch of His Presidency",
-          "publisher": "WSJ",
+          "url": "https://www.yahoo.com/news/politics/articles/lame-duck-trump-hit-ominous-145526862.html",
+          "title": "Lame Duck Trump Hit With Ominous Warning Over ‘Stench’",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTSeTMYT17N43UbUTblq8y0WMOPSbXAkNnUQFCNa4GIFooIoHTqFAIAaX1fdA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuMjdSdVSidC97120knzvxV10ZYVm1uk80Cao5lkwsqZo6ZZy7jXT7jG1tsSY"
         },
         {
-          "url": "https://www.palmbeachdailynews.com/story/news/trump/2026/12/07/notice-indicates-holiday-visit-by-president-donaldtrump-to-mar-a-lago-palm-beach-dec-12-jan-3/93132672007/",
-          "title": "White House: Trump to spend Christmas, New Year's at Mar-a-Lago",
-          "publisher": "Palm Beach Daily News",
+          "url": "https://www.politico.com/live-updates/2026/12/08/congress/incoming-house-dems-urge-against-section-702-renewal-during-lame-duck-session-01198240",
+          "title": "Incoming House Dems urge against Section 702 renewal during lame-duck session",
+          "publisher": "Politico",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN6LlWLAP4pqHH_PgiLNX6bI0CbS0BLNGRzYlj3HiwW15Y22bLxTSSoRBjWMM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYj6RPxV-73YB-zGz1_z9x1q9Z5QmGLRK4Z-5kPXirRBgqozFUjALhNUVVEOg"
         },
         {
-          "url": "https://www.washingtonpost.com/politics/2026/12/08/trump-headed-florida-longest-stretch-his-tenure/",
-          "title": "Trump headed to Florida for longest stretch of his tenure",
-          "publisher": "The Washington Post",
+          "url": "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/",
+          "title": "FISA 702 looms large over shutdown talks, as bipartisan worries rise",
+          "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAC_RD29ueuGQlEuCU-Av8AvsZ-5bezJ3AH_ARmiARD4pAtb6eLh8KwARWuX8"
-        }
-      ]
-    },
-    {
-      "query": "radio",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:10:00Z",
-      "related_news_urls": [
-        "https://www.blazersedge.com/news/119481/portland-sports-radio-station-cancels-local-shows-1051-the-fan-marang-harris",
-        "https://sports.yahoo.com/sports-business/articles/105-1-fan-hosts-andy-224730937.html",
-        "https://radioinsight.com/headlines/378698/multiple-on-air-cuts-at-105-1-the-fan-portland/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQglqq86_kwh1y4WGEpdajDUv7IHO3n4b9V3lGH0oO-06JGl0VBr4zOqZlO5Rg",
-      "image_credit": "Blazer's Edge",
-      "news": [
-        {
-          "url": "https://www.blazersedge.com/news/119481/portland-sports-radio-station-cancels-local-shows-1051-the-fan-marang-harris",
-          "title": "Portland Sports Radio Station Cancels Local Shows",
-          "publisher": "Blazer's Edge",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQglqq86_kwh1y4WGEpdajDUv7IHO3n4b9V3lGH0oO-06JGl0VBr4zOqZlO5Rg"
-        },
-        {
-          "url": "https://sports.yahoo.com/sports-business/articles/105-1-fan-hosts-andy-224730937.html",
-          "title": "105.1 The Fan Hosts Andy ‘Dirt’ Johnson, Danny Marang Exit",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPwJb81gvK0Ai5fD3pGyIA3I2WOf9ta_vrz4JuZyArHgGT0NEFtmUkqkWeJWk"
-        },
-        {
-          "url": "https://radioinsight.com/headlines/378698/multiple-on-air-cuts-at-105-1-the-fan-portland/",
-          "title": "Multiple On-Air Cuts At 105.1 The Fan Portland",
-          "publisher": "RadioInsight",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlI2-lLJ5wKpDzj-HtVeBixB1WK20XjBuY-6GvXbHQLlhxi2nRqKc7X91PNaU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV6Jx5oUjeiKFsoTN-SVjz8nqf0UdPcMFGMMt6YyBoJqHxZWeIy87fp9CmpLk"
         }
       ]
     },
@@ -112,13 +182,48 @@
       ]
     },
     {
+      "query": "radio",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:10:00Z",
+      "related_news_urls": [
+        "https://www.blazersedge.com/news/119481/portland-sports-radio-station-cancels-local-shows-1051-the-fan-marang-harris",
+        "https://sports.yahoo.com/sports-business/articles/105-1-fan-hosts-andy-224730937.html",
+        "https://radioinsight.com/headlines/378698/multiple-on-air-cuts-at-105-1-the-fan-portland/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQglqq86_kwh1y4WGEpdajDUv7IHO3n4b9V3lGH0oO-06JGl0VBr4zOqZlO5Rg",
+      "image_credit": "Blazer's Edge",
+      "news": [
+        {
+          "url": "https://www.blazersedge.com/news/119481/portland-sports-radio-station-cancels-local-shows-1051-the-fan-marang-harris",
+          "title": "Portland Sports Radio Station Cancels Local Shows",
+          "publisher": "Blazer's Edge",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQglqq86_kwh1y4WGEpdajDUv7IHO3n4b9V3lGH0oO-06JGl0VBr4zOqZlO5Rg"
+        },
+        {
+          "url": "https://sports.yahoo.com/sports-business/articles/105-1-fan-hosts-andy-224730937.html",
+          "title": "105.1 The Fan Hosts Andy ‘Dirt’ Johnson, Danny Marang Exit",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPwJb81gvK0Ai5fD3pGyIA3I2WOf9ta_vrz4JuZyArHgGT0NEFtmUkqkWeJWk"
+        },
+        {
+          "url": "https://radioinsight.com/headlines/378698/multiple-on-air-cuts-at-105-1-the-fan-portland/",
+          "title": "Multiple On-Air Cuts At 105.1 The Fan Portland",
+          "publisher": "RadioInsight",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlI2-lLJ5wKpDzj-HtVeBixB1WK20XjBuY-6GvXbHQLlhxi2nRqKc7X91PNaU"
+        }
+      ]
+    },
+    {
       "query": "black panther",
       "approx_searches": "100+",
       "published_at": "2026-12-09T07:00:00Z",
       "related_news_urls": [
         "https://www.cbr.com/spider-man-incursions-1-coal-tiger-black-panther-replacement/",
-        "https://screenrant.com/black-panther-replacement-first-look/",
-        "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/"
+        "https://www.limapagi.id/en/marvel-coal-tiger-black-panther-successor",
+        "https://screenrant.com/black-panther-replacement-first-look/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR1o0qKvNtgkmne8xTWQ0-aSmqXJkAB6M91E2rmaQNdEKIdapDgtMIGKx5MZI",
       "image_credit": "Comic Book Resources",
@@ -131,18 +236,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR1o0qKvNtgkmne8xTWQ0-aSmqXJkAB6M91E2rmaQNdEKIdapDgtMIGKx5MZI"
         },
         {
+          "url": "https://www.limapagi.id/en/marvel-coal-tiger-black-panther-successor",
+          "title": "Marvel Introduces Coal Tiger as Black Panther Successor",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnTa6gwydm5FJvgYJ6Ikc_Mz6mrgIxQnvuZVbthFkZUB6fz6zvCmaS5zVmCRU"
+        },
+        {
           "url": "https://screenrant.com/black-panther-replacement-first-look/",
           "title": "Marvel Unveils First Official Look At New Black Panther Replacement, And He’s Amazing",
           "publisher": "ScreenRant",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT16lT3Fo48c2I9GMkClALkSM5aHnhcAtaqBFKC1keu1rRDtrxSRXK0SlZBhh4"
+        }
+      ]
+    },
+    {
+      "query": "jensen ackles",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:00:00Z",
+      "related_news_urls": [
+        "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/",
+        "https://demokratis.co.id/en/tracker-season-four-ackles-return",
+        "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEKGLK2KDf5xBSdIiDaw-AhVnvEpdg_fCkQ9TJHl57PKjJEHCdmbqG5AA2jU",
+      "image_credit": "TV Insider",
+      "news": [
+        {
+          "url": "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/",
+          "title": "'Tracker' Boss Reveals What to Expect When Jensen Ackles Returns Next in Season 4 (Exclusive)",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEKGLK2KDf5xBSdIiDaw-AhVnvEpdg_fCkQ9TJHl57PKjJEHCdmbqG5AA2jU"
         },
         {
-          "url": "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/",
-          "title": "'Avengers: Doomsday' To Pay Tribute To Chadwick Boseman, 'Black Panther's Letitia Wright Says",
-          "publisher": "Deadline",
+          "url": "https://demokratis.co.id/en/tracker-season-four-ackles-return",
+          "title": "Tracker Season 4 Sets Jensen Ackles Return in Episode 16",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrSCkE8aHCFKamfYi-YLQBhS98w5wzRMOK8WY2xbCEkgZKYQyMFLTZZ5FrgJg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUVljZww28dbbBJ3IhSF-vlL0_4Hd_kJI_fBuPRNyAJpqlzn1yJOvZZM5taQg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html",
+          "title": "I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaNy_43aJbvDmI2XZOEhLHpEC4hheBHvoTUOPnbSHqc1P6hdj5VhOPqTQoJ4s"
         }
       ]
     },
@@ -151,68 +291,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-09T06:50:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/50-cent-reacts-lawsuit-accusing-195554839.html",
-        "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
-        "https://www.badlefthook.com/boxing-news/120649/floyd-mayweather-responds-to-rico-lawsuit-boxing-news-2026"
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/50-cent-says-paid-around-214535337.html",
+        "https://cwibc.co.id/en/50-cent-mayweather-watch-dispute",
+        "https://beritajejaring.co.id/en/50-cent-mayweather-watch-feud"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2QPBVNZNkbJuHduBjnKRZE_ZBidChGqDV-7Et8vF1n69igJdON3j2J3cBw1g",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmfKs8fiJgCBNv4tISUGnolX29qx0Ond4VETwB0d5ReEyteTwd8vAYUEfB-4U",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/50-cent-reacts-lawsuit-accusing-195554839.html",
-          "title": "50 Cent Reacts to Lawsuit Accusing Floyd Mayweather of Ordering Beating",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/50-cent-says-paid-around-214535337.html",
+          "title": "50 Cent Says He Paid Around $200K for Floyd Mayweather’s $1.1 Million Watch",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2QPBVNZNkbJuHduBjnKRZE_ZBidChGqDV-7Et8vF1n69igJdON3j2J3cBw1g"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmfKs8fiJgCBNv4tISUGnolX29qx0Ond4VETwB0d5ReEyteTwd8vAYUEfB-4U"
         },
         {
-          "url": "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
-          "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
-          "publisher": "ESPN",
+          "url": "https://cwibc.co.id/en/50-cent-mayweather-watch-dispute",
+          "title": "50 Cent Claims He Bought Mayweather Watch for $200K",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs4C4ERJvyDdT3oRDvCoUXDCEXnhPm7ABbvECJNxeE5gQya7h0AGqpIALXF04"
         },
         {
-          "url": "https://www.badlefthook.com/boxing-news/120649/floyd-mayweather-responds-to-rico-lawsuit-boxing-news-2026",
-          "title": "‘I trust the courts will ultimately deliver justice’: Floyd Mayweather responds to RICO lawsuit",
-          "publisher": "Bad Left Hook",
+          "url": "https://beritajejaring.co.id/en/50-cent-mayweather-watch-feud",
+          "title": "50 Cent Buys Mayweather Watch Amid Feud and Lawsuit",
+          "publisher": "BeritaJejaring.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfj7hyLvM4we-uQJqg-aC6lLwefQrBi_wAFnkg-J_r-vv31OPScPmP6j8ICc4"
-        }
-      ]
-    },
-    {
-      "query": "car accident lawyer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T06:50:00Z",
-      "related_news_urls": [
-        "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
-        "https://peradaban.id/en/fort-myers-car-accident-law-firms",
-        "https://www.streetinsider.com/GetNews/Queens+Car+Accident+Attorney+Keetick+L.+Sanchez+Explains+Head-On+Collision+Claims+in+New+York/27452787.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz3RRjC5FEZwABiHy9rFv7LQhs80wJzui_j71rl8YL2Ad3fH3Rbax3eUwZ0u8",
-      "image_credit": "River Journal Online",
-      "news": [
-        {
-          "url": "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
-          "title": "Fort Myers Car Accident Attorneys: A 2027 Directory of Local Injury Firms",
-          "publisher": "River Journal Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz3RRjC5FEZwABiHy9rFv7LQhs80wJzui_j71rl8YL2Ad3fH3Rbax3eUwZ0u8"
-        },
-        {
-          "url": "https://peradaban.id/en/fort-myers-car-accident-law-firms",
-          "title": "Fort Myers Directory Profiles Six Car Accident Law Firms",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7eVvl5LeOtWn4xaeu-D3BjIvUojhrR57wnTCZxD4fyB05yk5HySBUF6BiR00"
-        },
-        {
-          "url": "https://www.streetinsider.com/GetNews/Queens+Car+Accident+Attorney+Keetick+L.+Sanchez+Explains+Head-On+Collision+Claims+in+New+York/27452787.html",
-          "title": "Queens Car Accident Attorney Keetick L. Sanchez Explains Head-On Collision Claims in New York",
-          "publisher": "StreetInsider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkcAgLFvtiXJ3bzUk84wG8n0myMHBH2ighBtdSM0MQPltmXxXKHjoHQSBTo1M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdkumTsIedFSrNSkKZaUrR_yNqUb0SXEFTFADTprcrGtRUIH1IYC2mtJA3VaI"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV5Wgwe0qLjRWL9FERw5z4ROknH2tsHWtfqbuTq4r-sIVe9ElNL0Hbe6ieXXA"
-        }
-      ]
-    },
-    {
-      "query": "weather today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T06:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/article/chicago-weather-has-already-resulted-in-flooded-sidelines-before-bears-jaguars-game-161040120.html",
-        "https://www.jaguars.com/news/o-zone-big-and-windy",
-        "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTbybniqPi-pqR2k6fB0FqXywlM3yn7yS0SF0Vpk70G6rENp3v3VDm5tscCac",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/article/chicago-weather-has-already-resulted-in-flooded-sidelines-before-bears-jaguars-game-161040120.html",
-          "title": "Chicago weather has already resulted in flooded sidelines before Bears-Jaguars game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTbybniqPi-pqR2k6fB0FqXywlM3yn7yS0SF0Vpk70G6rENp3v3VDm5tscCac"
-        },
-        {
-          "url": "https://www.jaguars.com/news/o-zone-big-and-windy",
-          "title": "O-Zone: Big and Windy",
-          "publisher": "Jacksonville Jaguars",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHCuBCGgyKuFGIq0J-GezoBg3sHpK3VqjxLD7S5-ezZc3_s443BEmKYJAwelg"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/",
-          "title": "NFL Week 13 games that could be impacted by weather: Snow, rain, flooding expected",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOlRkckik6MD12W5cJSH0iWba_qDww8QxIhl1Vxai0rvxu-Iiiri-HXsKKEj0"
-        }
-      ]
-    },
-    {
-      "query": "car accident attorney",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T06:40:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/press-release/story/62000/waterbury-car-accident-attorney-dan-petroskey-explains-how-to-prepare-for-an-independent-medical-examination-in-connecticut/",
-        "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
-        "https://peradaban.id/en/fort-myers-car-accident-law-firms"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN-fRCtc9MQkc2lAEWhcTCgAHzA1aSAg3jktEtPtcup7AZ3STALokiktvYvmU",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/press-release/story/62000/waterbury-car-accident-attorney-dan-petroskey-explains-how-to-prepare-for-an-independent-medical-examination-in-connecticut/",
-          "title": "Waterbury Car Accident Attorney Dan Petroskey Explains How to Prepare for an Independent Medical Examination in Connecticut",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN-fRCtc9MQkc2lAEWhcTCgAHzA1aSAg3jktEtPtcup7AZ3STALokiktvYvmU"
-        },
-        {
-          "url": "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
-          "title": "Fort Myers Car Accident Attorneys: A 2027 Directory of Local Injury Firms",
-          "publisher": "River Journal Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz3RRjC5FEZwABiHy9rFv7LQhs80wJzui_j71rl8YL2Ad3fH3Rbax3eUwZ0u8"
-        },
-        {
-          "url": "https://peradaban.id/en/fort-myers-car-accident-law-firms",
-          "title": "Fort Myers Directory Profiles Six Car Accident Law Firms",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7eVvl5LeOtWn4xaeu-D3BjIvUojhrR57wnTCZxD4fyB05yk5HySBUF6BiR00"
-        }
-      ]
-    },
-    {
-      "query": "sergei pavlovich",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T06:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/alex-pereira-makes-three-division-061141554.html",
-        "https://www.sherdog.com/news/news/Exclusive-Charles-Oliveira-spots-an-opening-for-Alex-Pereira-at-UFC-335-203911",
-        "https://www.si.com/fannation/mma/news/ex-ufc-champ-alex-pereira-harsh-warning-michael-bisping-before-ufc-335"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyYXrNP85ZTD6bY1me3-5iZC6XiksRodrQTpXwYQZkBwdAvy7Eo0B2-41XWTQ",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/alex-pereira-makes-three-division-061141554.html",
-          "title": "Alex Pereira Makes His Three-Division Championship Ambitions Clear Ahead of Sergei Pavlovich Fight",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyYXrNP85ZTD6bY1me3-5iZC6XiksRodrQTpXwYQZkBwdAvy7Eo0B2-41XWTQ"
-        },
-        {
-          "url": "https://www.sherdog.com/news/news/Exclusive-Charles-Oliveira-spots-an-opening-for-Alex-Pereira-at-UFC-335-203911",
-          "title": "Exclusive: Charles Oliveira spots an opening for Alex Pereira at UFC 335",
-          "publisher": "Sherdog",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBMCuf6i9_OoF66BCl0_VEeqO_WsGV9Ed0GrODTBluND2Nn8DRrfXC3OBGeKY"
-        },
-        {
-          "url": "https://www.si.com/fannation/mma/news/ex-ufc-champ-alex-pereira-harsh-warning-michael-bisping-before-ufc-335",
-          "title": "Ex-UFC Champ Alex Pereira Gets Harsh Warning From Michael Bisping Before UFC 335",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEeELd94VfdDPgqs0HFDSIEDmQBUq_vw1vkN0ju4emugT7nTBoY7T2RoYlqSU"
         }
       ]
     }
