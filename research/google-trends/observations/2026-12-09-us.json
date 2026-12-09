@@ -3,12 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T15:33:30.098484Z",
+  "checked_at": "2026-12-09T16:01:41.836341Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "andrew tate",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T15:30:00Z",
+      "related_news_urls": [
+        "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
+        "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo",
+        "https://www.usnews.com/news/world/articles/2026-12-09/andrew-tate-faces-further-sex-offence-charges-in-uk-prosecutors-say"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJejJfaC2z3MZjiMfJwVAF7_2rjoCQMsWku6Ba8J4AdMMzmI19tn8QrOjYsGQ",
+      "image_credit": "Sky News",
+      "news": [
+        {
+          "url": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
+          "title": "Andrew Tate charged with four counts of sexual activity with a child",
+          "publisher": "Sky News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJejJfaC2z3MZjiMfJwVAF7_2rjoCQMsWku6Ba8J4AdMMzmI19tn8QrOjYsGQ"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo",
+          "title": "Andrew Tate charged with sexual offences against girl of 15",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEZa_H-OIO8G-OpLuZRLA3jSdwEhjF5yyYK4_XQDEFE77FR56CmxlNC8ZEVSY"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-09/andrew-tate-faces-further-sex-offence-charges-in-uk-prosecutors-say",
+          "title": "Andrew Tate Faces Further Sex Offence Charges in UK, Prosecutors Say",
+          "publisher": "U.S. News & World Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_H-BpG1mj_RSTlEPgHapHykDLX5o39X8OKko9d27HaW_DDPjLOCkD4Y3dtrA"
+        }
+      ]
+    },
+    {
+      "query": "chris weinke",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T15:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/florida-state/article/florida-state-hire-chris-weinke-quarterbacks-coach-294151134/",
+        "https://sports.yahoo.com/college-football/articles/florida-state-set-hire-heisman-151729947.html",
+        "https://roundtable.io/sports/ncaa/fsu/community/football/rumor-former-fsu-qb-weinke-could-be-hired-by-schumann"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD_GETsJQOGUGOzAuaDXNzYjGDq0BbOzf6r97q0K0ETrfRZP-bxAszD3HzNfs",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/florida-state/article/florida-state-hire-chris-weinke-quarterbacks-coach-294151134/",
+          "title": "Florida State expected to hire Heisman winner Chris Weinke as quarterbacks coach",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD_GETsJQOGUGOzAuaDXNzYjGDq0BbOzf6r97q0K0ETrfRZP-bxAszD3HzNfs"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/florida-state-set-hire-heisman-151729947.html",
+          "title": "Florida State set to hire Heisman Trophy winner Chris Weinke as QBs coach",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS53g3FgGmpzwJG9XpA_tuIB4CyJCiRxsGPKyEvGRlwoPlV6tpgNVAdILkCpZA"
+        },
+        {
+          "url": "https://roundtable.io/sports/ncaa/fsu/community/football/rumor-former-fsu-qb-weinke-could-be-hired-by-schumann",
+          "title": "Rumor: Former FSU QB Weinke Could be Hired by Schumann",
+          "publisher": "roundtable.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63KgG6xlQiBE2eU_9dZ_H3yjhkW6Adlpk5P20ZLgiZn4LAE95rfOB7aRZtAA"
+        }
+      ]
+    },
+    {
+      "query": "spaceballs 2 official trailer",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T15:20:00Z",
+      "related_news_urls": [
+        "https://www.firstshowing.net/2026/hilarious-first-trailer-for-spaceballs-2-the-new-one-legacy-sequel/",
+        "https://www.slashfilm.com/2340606/spaceballs-the-new-one-trailer/",
+        "https://www.vitalthrills.com/spaceballs-the-new-one-trailer-brings-back-dark-helmet/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KY3nUHVpwjbjuyvroeC97UAbT_6GZ8J9tDJkJRKORX7Qvj-B2ZDzS2kREMA",
+      "image_credit": "FirstShowing.net",
+      "news": [
+        {
+          "url": "https://www.firstshowing.net/2026/hilarious-first-trailer-for-spaceballs-2-the-new-one-legacy-sequel/",
+          "title": "Hilarious First Trailer for 'Spaceballs 2: The New One' Legacy Sequel",
+          "publisher": "FirstShowing.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KY3nUHVpwjbjuyvroeC97UAbT_6GZ8J9tDJkJRKORX7Qvj-B2ZDzS2kREMA"
+        },
+        {
+          "url": "https://www.slashfilm.com/2340606/spaceballs-the-new-one-trailer/",
+          "title": "Spaceballs: The New One Trailer: The Long-Awaited Mel Brooks Sequel Awakens",
+          "publisher": "SlashFilm",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7966ExjzEjecyMsr-EmLq7l8i5PZuOMUgQxogeDoX1o3-XIMpyb8yUhbb_GU"
+        },
+        {
+          "url": "https://www.vitalthrills.com/spaceballs-the-new-one-trailer-brings-back-dark-helmet/",
+          "title": "Spaceballs: The New One Trailer Brings Back Dark Helmet!",
+          "publisher": "Vital Thrills",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiggN2lnMp2X6niFrD0_KPVuRDiRDMmD-B710DG_X8bo4xBP9iQ7yS5nhKfw"
+        }
+      ]
+    },
+    {
       "query": "epstein files",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T15:20:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
@@ -46,74 +151,74 @@
       "approx_searches": "200+",
       "published_at": "2026-12-09T15:20:00Z",
       "related_news_urls": [
-        "https://www.20minutes.fr/vie-pro/4268809-20261209-creation-entreprise-combien-france-travail-peut-verser-2027-aides-vont-surprendre",
-        "https://actu.fr/espace-debat/commentaires/65147251/",
-        "https://www.lagazettefrance.fr/article/lancement-de-la-9e-semaine-restart-dediee-a-la-creation-et-reprise-d-entreprise"
+        "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html",
+        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+        "https://www.sudradio.fr/politique/le-pen-melenchon-lisnard-quelle-est-la-position-des-candidats-sur-lukraine"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzsHkXWZKa-pGiJK0_UwTmwPppoWKti4oHD8qdh_CTkpLUBpQo373ssFHbBTg",
-      "image_credit": "20 Minutes",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjy0ksCDkkKHZoXN92vZ1omSdpxphb3rAfr63g-FyXpd2TFlOREfeySfBYb4",
+      "image_credit": "Le Monde.fr",
       "news": [
         {
-          "url": "https://www.20minutes.fr/vie-pro/4268809-20261209-creation-entreprise-combien-france-travail-peut-verser-2027-aides-vont-surprendre",
-          "title": "Création d’entreprise : Combien France Travail peut-il vous verser en 2027 ? Ces aides vont vous surprendre",
-          "publisher": "20 Minutes",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html",
+          "title": "Quand l’ambassadeur d’Ukraine en France tente de convaincre Marine Le Pen de revoir sa position sur l’aide à son pays",
+          "publisher": "Le Monde.fr",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzsHkXWZKa-pGiJK0_UwTmwPppoWKti4oHD8qdh_CTkpLUBpQo373ssFHbBTg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjy0ksCDkkKHZoXN92vZ1omSdpxphb3rAfr63g-FyXpd2TFlOREfeySfBYb4"
         },
         {
-          "url": "https://actu.fr/espace-debat/commentaires/65147251/",
-          "title": "Commentez sur l'article \"Voix du Midi Lauragais - « Il est important de tout border avant de s'installer » : un forum dédié à la création d'entreprise au sud de Toulouse\"",
-          "publisher": "Actu.fr",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+          "title": "Le RN \"a toujours condamné la violation de la souveraineté territoriale de l'Ukraine par la Russie\", répond Jordan Bardella à Volodymyr Zelensky",
+          "publisher": "franceinfo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf4CoVMtn0m4vEvMEGlwgbnRnAF7xlmMZSkP9Nxyf0R1PjLmEz1PV5U_Q060c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN6nhOS_TK-py2b-EpZQV5kE5bf-3ji4dRpt2GcFj6nsCMCVvKKAkquSgqj_Q"
         },
         {
-          "url": "https://www.lagazettefrance.fr/article/lancement-de-la-9e-semaine-restart-dediee-a-la-creation-et-reprise-d-entreprise",
-          "title": "Lancement de la 9ème Semaine «ReStart» dédiée à la création et reprise d’entreprise",
-          "publisher": "La Gazette France",
+          "url": "https://www.sudradio.fr/politique/le-pen-melenchon-lisnard-quelle-est-la-position-des-candidats-sur-lukraine",
+          "title": "Le Pen, Mélenchon, Lisnard… Quelle est la position des candidats sur l'Ukraine ?",
+          "publisher": "Sud Radio",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiPwrilnly1kSV1WDAfNDLNqWNAIs23hMbRHXJIolXSfQTrNGnu5PHaTCGiZ8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXY-E5ZD_1oWlfRqeh1AJYEr2tScdxEtTCRUg-srB-pfZoVYcd8Irb6wntbN4"
         }
       ]
     },
     {
-      "query": "matt brock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T14:50:00Z",
+      "query": "van rootselaar",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T15:00:00Z",
       "related_news_urls": [
-        "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
-        "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
-        "https://247sports.com/college/west-virginia/article/rodriguez-will-evaluate-portal-process-lets-try-to-be-more-accurate-293878328/"
+        "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+        "https://apnews.com/article/jesse-van-rootselaar-chatgpt-school-shooting-canada-b53134f0fbe813d54530cbadb1141495",
+        "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6vjSvCwsHzIoSWaQNOO9Q6RvJlZuTIEy1pThB90CfmBgthSJaFylmD81Rurk",
+      "image_credit": "NPR",
       "news": [
         {
-          "url": "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
-          "title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "publisher": "NPR",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6vjSvCwsHzIoSWaQNOO9Q6RvJlZuTIEy1pThB90CfmBgthSJaFylmD81Rurk"
         },
         {
-          "url": "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
-          "title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
-          "publisher": "Hail WV",
+          "url": "https://apnews.com/article/jesse-van-rootselaar-chatgpt-school-shooting-canada-b53134f0fbe813d54530cbadb1141495",
+          "title": "Canadian school shooter explored violent fantasies with ChatGPT and got little pushback",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsQsZYd5PBBLC3A7IYMPjRczIa44lH5QsxioGsB46WSqNKoNqeGLJ-snmmZwI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh88-rVI38nVw8lE-baKEAvm2rw9KJ4xGUMv776u71xFuP6gJFBFehG3-Z4K0"
         },
         {
-          "url": "https://247sports.com/college/west-virginia/article/rodriguez-will-evaluate-portal-process-lets-try-to-be-more-accurate-293878328/",
-          "title": "Rodriguez will evaluate portal process: 'Let's try to be more accurate'",
-          "publisher": "247Sports",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped",
+          "title": "ChatGPT Told Alleged BC Mass Shooter She’d Be ‘Worshipped’",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSK0esDsf_J2il1tASRItkOzRz4QktMRy5Knv5xR0YQJsz9yX1RFzvONjfqOI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_oRw2mP8JJBybu-uW7g7m0CMeyPUd9sxYGhn3_xJKHqmQkpsghTne_Y5ahbE"
         }
       ]
     },
     {
       "query": "musk confirms gates shorting tesla",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-09T14:50:00Z",
       "related_news_urls": [
         "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html",
@@ -147,43 +252,43 @@
       ]
     },
     {
-      "query": "bitcoin near me",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T14:40:00Z",
+      "query": "matt brock",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T14:50:00Z",
       "related_news_urls": [
-        "https://abcnews.com/Business/bitcoin-plunging-experts-explain/story?id=138719836",
-        "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html",
-        "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+        "https://247sports.com/college/west-virginia/article/breaking-wvu-has-their-new-defensive-coordinator-294151595/",
+        "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
+        "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScsm8JAxex9Rbg-ngkJVxWHtQy66r-Fclk7cpzNKiFv8yxudenCsJdbkfwBK4",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZQ2e7ne17lLWM-K89S0DYHTzWjXcdu4Jxg3TfRIr2mbxfwmfMW-UyaS52YN4",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://abcnews.com/Business/bitcoin-plunging-experts-explain/story?id=138719836",
-          "title": "Why is bitcoin plunging? Experts explain",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://247sports.com/college/west-virginia/article/breaking-wvu-has-their-new-defensive-coordinator-294151595/",
+          "title": "BREAKING: WVU has their new defensive coordinator",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScsm8JAxex9Rbg-ngkJVxWHtQy66r-Fclk7cpzNKiFv8yxudenCsJdbkfwBK4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZQ2e7ne17lLWM-K89S0DYHTzWjXcdu4Jxg3TfRIr2mbxfwmfMW-UyaS52YN4"
         },
         {
-          "url": "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html",
-          "title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
-          "publisher": "Yahoo Finance",
+          "url": "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
+          "title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
+          "publisher": "Hail WV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuYQcHrRVoPJcpl4nvcLAH-4Mcv48DfVnH7m5BOlz4duMOBa9tijxWmLAwY-A"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsQsZYd5PBBLC3A7IYMPjRczIa44lH5QsxioGsB46WSqNKoNqeGLJ-snmmZwI"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-          "title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-          "publisher": "CNBC",
+          "url": "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
+          "title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRszVKjR2ov3hRsb4VWgWjZAZ--j32c5s2wIshKyrL_1at1uQe6CBvbApIKCt4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8"
         }
       ]
     },
     {
       "query": "ua875",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-09T14:40:00Z",
       "related_news_urls": [
         "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/",
@@ -248,111 +353,6 @@
           "publisher": "CoinDesk",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1XGhVMXp3rBkrtFVjUqURf693hfNUoatCqrCLVInLWPlUDARdT0-iwmBRqW4"
-        }
-      ]
-    },
-    {
-      "query": "omaha weather",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T14:30:00Z",
-      "related_news_urls": [
-        "https://www.1011now.com/2026/12/08/passing-rain-snow-showers-possible-across-nebraska-wednesday/",
-        "https://www.ketv.com/article/omaha-weather-forecast-wednesday-december-9-rain-chances-increase-late-wednesday-in-omaha-area/74649692",
-        "https://www.klkntv.com/beautiful-tuesday-before-winds-return/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NBlbFHoWxMFiMv414o-oN6RUHcCovRsi-AFeQYCas3qsV7TQJ0ehhke4icw",
-      "image_credit": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "news": [
-        {
-          "url": "https://www.1011now.com/2026/12/08/passing-rain-snow-showers-possible-across-nebraska-wednesday/",
-          "title": "Passing rain and snow showers possible across Nebraska on Wednesday",
-          "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NBlbFHoWxMFiMv414o-oN6RUHcCovRsi-AFeQYCas3qsV7TQJ0ehhke4icw"
-        },
-        {
-          "url": "https://www.ketv.com/article/omaha-weather-forecast-wednesday-december-9-rain-chances-increase-late-wednesday-in-omaha-area/74649692",
-          "title": "Rain chances increase late Wednesday in Omaha area",
-          "publisher": "KETV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtgGPrGJQeBAICKyLUpDXHRgouXga4PzwgpARQRUCXPQ6wN38TgZWfgsvEfnA"
-        },
-        {
-          "url": "https://www.klkntv.com/beautiful-tuesday-before-winds-return/",
-          "title": "BEAUTIFUL Tuesday Before Winds Return",
-          "publisher": "KLKN-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS84kDfxY7lKhWuTwbrKInfcjsz_yUSibAlnUtyQ0HgmfzlcbmoBpZhZfm13u8"
-        }
-      ]
-    },
-    {
-      "query": "new covid variant pj 2.1",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T14:30:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/",
-        "https://www.seattletimes.com/nation-world/covid-surging-across-u-s-what-to-know-about-new-perijove-variant/",
-        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wd_egMKLw_yWjSQaZHPm4q0xEVPoh88st9hDlTfmPteAWNqANu5WE4pX12Y",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/",
-          "title": "The New Covid Variant PJ.2.1 Appeared In A Single Evolutionary Leap",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wd_egMKLw_yWjSQaZHPm4q0xEVPoh88st9hDlTfmPteAWNqANu5WE4pX12Y"
-        },
-        {
-          "url": "https://www.seattletimes.com/nation-world/covid-surging-across-u-s-what-to-know-about-new-perijove-variant/",
-          "title": "COVID surging across U.S.: What to know about new ‘perijove’ variant",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB4P9FGD54YYGtLrYktLk3etd_cnzRQE4eKJZ1qSpY9JI3oDxLMhcL9a0VYEc"
-        },
-        {
-          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
-          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
-          "publisher": "Your Local Epidemiologist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc"
-        }
-      ]
-    },
-    {
-      "query": "des bishop",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T14:20:00Z",
-      "related_news_urls": [
-        "https://pix11.com/news/local-news/long-island/beloved-ny-teacher-struck-and-killed-by-lirr-train/",
-        "https://www.irishtimes.com/ireland/2026/12/09/brother-of-irish-comedian-des-bishop-killed-by-train-in-new-york/",
-        "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThuWCvWXkEdz_xucIGcSQttDiqkrCIZ6dtb9hzKcBSCd6Qhzb8lgscpG7B92E",
-      "image_credit": "PIX11",
-      "news": [
-        {
-          "url": "https://pix11.com/news/local-news/long-island/beloved-ny-teacher-struck-and-killed-by-lirr-train/",
-          "title": "Beloved NY teacher struck and killed by LIRR train",
-          "publisher": "PIX11",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThuWCvWXkEdz_xucIGcSQttDiqkrCIZ6dtb9hzKcBSCd6Qhzb8lgscpG7B92E"
-        },
-        {
-          "url": "https://www.irishtimes.com/ireland/2026/12/09/brother-of-irish-comedian-des-bishop-killed-by-train-in-new-york/",
-          "title": "Michael Bishop, brother of comedian Des Bishop, killed by train in New York",
-          "publisher": "The Irish Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhLfUrHpbe2WGcFLPHltwqgkoZcI7-g6NgCq2gIfLkVKIbYCbKRz_UxUrScio"
-        },
-        {
-          "url": "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g",
-          "title": "North Shore High School teacher, coach Mike Bishop killed on LIRR tracks",
-          "publisher": "Newsday",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaoosjBDevbzHm5IIbf3OBQ9UnxtBCFfad7-3d6wxhsY4P7yGGcw7ocZmVK2g"
         }
       ]
     }
