@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-09T18:05:57.142843Z",
+  "checked_at": "2026-12-09T18:34:41.628874Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -116,6 +116,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "YRLnfCSjPt0",
+      "title": "Spaceballs: The New One",
+      "video_id": "YRLnfCSjPt0",
+      "video_title": "Spaceballs: The New One Teaser Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-09T17:57:21Z",
+      "source_url": "https://www.youtube.com/watch?v=YRLnfCSjPt0",
+      "poster": "https://i.ytimg.com/vi/YRLnfCSjPt0/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "5K6zkLxt5eU",
