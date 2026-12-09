@@ -18,13 +18,15 @@ function validClaimLease(lease){
 export async function readBrainRunnerResponse(response,operation){
  const op=typeof operation==='string'&&/^[a-z][a-z0-9_-]{0,39}$/.test(operation)?operation:'unknown';
  const status=response.status;
- const fail=kind=>Error('runner_'+op+'_'+kind+'http_'+status);
+ const runnerFailure=Object.freeze({operation:op,httpStatus:status});
+ const makeError=message=>Object.assign(Error(message),{runnerFailure});
+ const fail=kind=>makeError('runner_'+op+'_'+kind+'http_'+status);
  if(response.redirected||status>=300&&status<400)throw fail('redirect_');
  if(!/^application\/(?:json|[a-z0-9.+-]+\+json)(?:\s*;|$)/i.test(response.headers.get('content-type')||''))throw fail('non_json_');
  let data;
  try{data=await response.json();}catch{throw fail('invalid_json_');}
  if(!response.ok||data?.ok===false){
-  if(typeof data?.error==='string'&&safeErrors.has(data.error))throw Error(data.error);
+  if(typeof data?.error==='string'&&safeErrors.has(data.error))throw makeError(data.error);
   throw fail('');
  }
  if(!data||typeof data!=='object'||Array.isArray(data)||data.ok!==true||
