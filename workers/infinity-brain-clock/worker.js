@@ -1475,7 +1475,14 @@ export class BrainClock extends DurableObject{
     const quota=workersAiQuotaFailure(error);if(quota)return providerQuotaResponse(quota);
     const dbQuota=runnerDatabaseQuotaFailure(error);
     if(dbQuota){await this.ctx.storage.put(RUNNER_DB_READ_QUOTA,dbQuota);return runnerDatabaseQuotaResponse(dbQuota);}
-    console.warn('brain_claim_operation_unavailable');
+    const diagnostic=[
+     'runner_queue_scope_invalid',
+     'runner_queue_page_invalid',
+     'runner_queue_cursor_invalid'
+    ].includes(error?.message)
+     ? error.message
+     : 'runner_operation_unavailable';
+    console.warn('brain_claim_operation_unavailable',diagnostic);
     return Response.json({ok:false,error:'runner_operation_unavailable'},{status:503,headers:{'Cache-Control':'no-store'}});
    }
   });
