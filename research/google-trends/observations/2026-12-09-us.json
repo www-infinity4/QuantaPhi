@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T03:37:29.735033Z",
+  "checked_at": "2026-12-09T04:01:24.838009Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "cam spencer",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-09T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/news/grizzlies-cam-spencer-earns-larger-role",
+        "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+        "https://sports.yahoo.com/nba/breaking-news/article/grizzlies-handle-blazers-will-face-spurs-in-first-nba-cup-semifinal-game-052249472.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRCKgTtG9dmqwjaVcJkbv5HCL0OEpjM5_yFpMeoCQgCt1keM5ooz_QGxm1hc",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/news/grizzlies-cam-spencer-earns-larger-role",
+          "title": "Grizzlies' Cam Spencer seizes the spotlight",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRCKgTtG9dmqwjaVcJkbv5HCL0OEpjM5_yFpMeoCQgCt1keM5ooz_QGxm1hc"
+        },
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+          "title": "Grizzlies move past Trail Blazers, to face Spurs in NBA Cup semifinals",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReeN5l9g48TG49GyKqxyO9EO4qvM6GjCAqvyjC7Wb9Elw8Dy1h3UmzDhlVNas"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/grizzlies-handle-blazers-will-face-spurs-in-first-nba-cup-semifinal-game-052249472.html",
+          "title": "Grizzlies handle Blazers, will face Spurs in first NBA Cup semifinal game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKDscmzH3RNmLQXiRYfKQUCRCG6Ci4dDrGHn5C6m8aCCjZoG0HbSlh4gihUd4"
+        }
+      ]
+    },
+    {
+      "query": "keldon johnson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T03:40:00Z",
+      "related_news_urls": [
+        "https://airalamo.com/keldon-johnsons-shooting-concerns-resurface-during-brutal-shooting-slump",
+        "https://uk.sports.yahoo.com/news/dylan-harper-spurs-strange-pre-114000726.html",
+        "https://demokratis.co.id/en/spurs-johnson-pregame-ritual"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTYMfTVa9Ds-8IvTz2_gpP3CHqu-S0N7MOliKHe28Utb3XFd1_ErDfeI64EhQ",
+      "image_credit": "Air Alamo",
+      "news": [
+        {
+          "url": "https://airalamo.com/keldon-johnsons-shooting-concerns-resurface-during-brutal-shooting-slump",
+          "title": "Keldon Johnson's shooting concerns resurface during brutal shooting slump",
+          "publisher": "Air Alamo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTYMfTVa9Ds-8IvTz2_gpP3CHqu-S0N7MOliKHe28Utb3XFd1_ErDfeI64EhQ"
+        },
+        {
+          "url": "https://uk.sports.yahoo.com/news/dylan-harper-spurs-strange-pre-114000726.html",
+          "title": "Dylan Harper and Spurs’ strange new pre-game ritual involves hitting Keldon Johnson in the head",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0T-WF1cFcgUGy268iBe3KouEYHIhE_Pe0fmMSWzZqL--I__nw_jH17k-l67Q"
+        },
+        {
+          "url": "https://demokratis.co.id/en/spurs-johnson-pregame-ritual",
+          "title": "Spurs Adopt New Pre-Game Ritual as Johnson Loses Offensive Role",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2UP3epOnfj2_3DY0G5dWbV3A2vsWDKIOuJi5r7sKXHH5UC49RAZMFs0tWX5I"
+        }
+      ]
+    },
+    {
+      "query": "seattle kraken",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T03:30:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/red-wings-simon-edvinsson-could-make-season-debut-wednesday",
+        "https://www.espn.com/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal",
+        "https://www.nytimes.com/athletic/7845587/2026/12/08/simon-edvinsson-detroit-red-wings-horcoff/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR53xcP51GpTGyyM5S6LZglAXuhtHz8ZMZ7oeoy_UmDT97LX-kH1zrtoYbndUo",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/red-wings-simon-edvinsson-could-make-season-debut-wednesday",
+          "title": "Edvinsson could make season debut for Red Wings on Wednesday",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR53xcP51GpTGyyM5S6LZglAXuhtHz8ZMZ7oeoy_UmDT97LX-kH1zrtoYbndUo"
+        },
+        {
+          "url": "https://www.espn.com/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal",
+          "title": "Simon Edvinsson says dispute with Red Wings was personal",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqX_vwPnnhKE6g2fRTgvf3KxaqDUq5WwHCSNGkQVO6ya_MF95kyB4sn-uPjZk"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7845587/2026/12/08/simon-edvinsson-detroit-red-wings-horcoff/",
+          "title": "As Simon Edvinsson rejoins Red Wings, what questions remain for Detroit?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPTUSRHlhMeW-RSLdyGlOmM1Hxfmcwns5P-dG_PMvp4E96wrfH3Q-Nz5kzHuI"
+        }
+      ]
+    },
+    {
+      "query": "utsa vs smu",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T03:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401918974",
+        "https://www.espn.com/video/clip/_/id/50728047/game-highlights",
+        "https://www.sportsgambler.com/betting-tips/basketball/utsa-roadrunners-vs-southern-methodist-mustangs-prediction-odds-2026-12-08/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIOp6LxO-EeClkaE-u-WWfy7Vj_E7SjAAIYQGW0a1exqC2ecUm6D2yPYjCMxQ",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401918974",
+          "title": "SMU 103-46 UTSA (Dec 8, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIOp6LxO-EeClkaE-u-WWfy7Vj_E7SjAAIYQGW0a1exqC2ecUm6D2yPYjCMxQ"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50728047/game-highlights",
+          "title": "UTSA Roadrunners vs. SMU Mustangs: Game Highlights",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQls-nkLlKG5N9vPaqNAM7VINtciAdSYTPjQmf8l2rcEErGZJyoF_zU8ohQU30"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/utsa-roadrunners-vs-southern-methodist-mustangs-prediction-odds-2026-12-08/",
+          "title": "UTSA vs SMU Prediction, Picks & Odds | 08 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
+        }
+      ]
+    },
     {
       "query": "woody harrelson",
       "approx_searches": "1000+",
@@ -42,13 +182,48 @@
       ]
     },
     {
+      "query": "ovechkin",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T03:20:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/video/canucks-pay-tribute-to-ovechkin-in-vancouver-farewell-6409411081112",
+        "https://russianmachineneverbreaks.com/2026/12/08/vancouver-canucks-alex-ovechkin-farewell-tour-wine-tribute-video-handshake-line/",
+        "https://www.sportsnet.ca/nhl/article/canucks-cootes-clicks-with-linemates-in-return-to-nhl/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdKfW7_di7Juihoq0jlx4q2kjPIZVgBB5ItVpu58niYCjYSrDCnV3gRs0Mk-4",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/video/canucks-pay-tribute-to-ovechkin-in-vancouver-farewell-6409411081112",
+          "title": "Canucks pay tribute to Ovechkin in Vancouver farewell",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdKfW7_di7Juihoq0jlx4q2kjPIZVgBB5ItVpu58niYCjYSrDCnV3gRs0Mk-4"
+        },
+        {
+          "url": "https://russianmachineneverbreaks.com/2026/12/08/vancouver-canucks-alex-ovechkin-farewell-tour-wine-tribute-video-handshake-line/",
+          "title": "Vancouver Canucks honor Alex Ovechkin with vintage wine from draft year, tribute video, and first handshake line of his farewell tour",
+          "publisher": "RMNB",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1vNpjC7H1orcH2HxzdcAZx5QXt4LZHQWt9t5nKs5vBnpVH33wWCb3wAwTE0I"
+        },
+        {
+          "url": "https://www.sportsnet.ca/nhl/article/canucks-cootes-clicks-with-linemates-in-return-to-nhl/",
+          "title": "Canucks’ Cootes clicks with linemates in return to NHL",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTur5RGN0S-NK26w-w22dqkn4PMYkAy6ihiGaASYHyiXfXRmIdXQGLqNaNB99g"
+        }
+      ]
+    },
+    {
       "query": "hotfix",
       "approx_searches": "5000+",
       "published_at": "2026-12-09T03:20:00Z",
       "related_news_urls": [
         "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
-        "https://mp1st.com/title-updates-and-patches/aliens-fireteam-elite-2-hotfix-4-5-released-as-version-1-007",
-        "https://massivelyop.com/2026/12/08/wow-forever-flings-out-a-round-of-class-tuning-while-retail-wow-rolls-back-keybinds/"
+        "https://suaragarut.id/en/wow-forever-pet-profession-adjustments",
+        "https://demokratis.co.id/en/three-games-december-hotfixes"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo",
       "image_credit": "Blizzard News",
@@ -61,24 +236,24 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo"
         },
         {
-          "url": "https://mp1st.com/title-updates-and-patches/aliens-fireteam-elite-2-hotfix-4-5-released-as-version-1-007",
-          "title": "Aliens: Fireteam Elite 2 Hotfix 4.5 Released as Version 1.007",
-          "publisher": "MP1st",
+          "url": "https://suaragarut.id/en/wow-forever-pet-profession-adjustments",
+          "title": "WoW Forever Adjusts Pet Stats and Profession Rewards",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP1gfWnnR9snXcBS-fMMBXdH3GKEUouQcIttt08xRBdd6NEKOc6Q1hYTWU6YI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt6GFaOzMOn2sz9eu35MezcO3P90thGpNxQVX62AuSxhuO2_pCF39jUA1yHFk"
         },
         {
-          "url": "https://massivelyop.com/2026/12/08/wow-forever-flings-out-a-round-of-class-tuning-while-retail-wow-rolls-back-keybinds/",
-          "title": "WoW Forever flings out a round of class tuning while retail WoW rolls back keybinds",
-          "publisher": "Massively Overpowered",
+          "url": "https://demokratis.co.id/en/three-games-december-hotfixes",
+          "title": "Three Games Release Hotfixes for December Updates",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpWJK5VP4YtfPr0D8k46NeUAc62u5VEDMISogV-v_TmD2omYIm8GpY_WT2TzM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOmZ7zHD3Cj-YV1SEE02z-ppQs8bmzRrG7YGp3e82bBOc6LckuoiFA_jSM4jg"
         }
       ]
     },
     {
       "query": "tobias harris",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T03:20:00Z",
       "related_news_urls": [
         "https://lindyssports.com/nba/san-antonio-spurs/spurs-drop-major-tobias-harris-news-before-nba-cup-clash",
@@ -113,22 +288,29 @@
     },
     {
       "query": "dylan harper",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-09T03:10:00Z",
       "related_news_urls": [
-        "https://basketnews.com/news-260938-dylan-harper-injury-latest-updates-as-spurs-star-exits-nba-cup-vs-grizzlies.html",
-        "https://www.rotowire.com/basketball/headlines/dylan-harper-injury-leaves-for-locker-room-tuesday-542821",
-        "https://heavy.com/sports/nba/san-antonio-spurs/spurs-dylan-harper-injury-update-wemby-concern/"
+        "https://sports.yahoo.com/nba/article/nba-cup-spurs-g-dylan-harper-ruled-out-for-rest-of-semifinal-game-with-ankle-injury-034015566.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-08/dylan-harper-ankle-will-not-return-vs-memphis",
+        "https://www.rotowire.com/basketball/headlines/dylan-harper-injury-leaves-for-locker-room-tuesday-542821"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIbX7zIa0bsmrYUttCpeURsLSKplbQWXrq4aXV4pvimj0Pg-vZHbS43Qtjws8",
-      "image_credit": "BasketNews.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8H_HI_Qzt1nStNB66jWfddXmNB3rK-_jE1dq9NGk9HK5_VtWU6m6abgMGzHQ",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://basketnews.com/news-260938-dylan-harper-injury-latest-updates-as-spurs-star-exits-nba-cup-vs-grizzlies.html",
-          "title": "Dylan Harper Injury: Latest updates as Spurs star exits NBA Cup vs Grizzlies",
-          "publisher": "BasketNews.com",
+          "url": "https://sports.yahoo.com/nba/article/nba-cup-spurs-g-dylan-harper-ruled-out-for-rest-of-semifinal-game-with-ankle-injury-034015566.html",
+          "title": "NBA Cup: Spurs G Dylan Harper ruled out for rest of semifinal game with ankle injury",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIbX7zIa0bsmrYUttCpeURsLSKplbQWXrq4aXV4pvimj0Pg-vZHbS43Qtjws8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8H_HI_Qzt1nStNB66jWfddXmNB3rK-_jE1dq9NGk9HK5_VtWU6m6abgMGzHQ"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-08/dylan-harper-ankle-will-not-return-vs-memphis",
+          "title": "Dylan Harper (ankle) will not return vs. Memphis",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw4TIJ6RWkCKlAUuP-SAhe91SgX1BQPMchnRWT1h8zLBbUI8-KH_qQD5bv2Oo"
         },
         {
           "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-injury-leaves-for-locker-room-tuesday-542821",
@@ -136,13 +318,6 @@
           "publisher": "RotoWire",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJg2HeycnMdG7UeEtzLXABbZ-JYDYoi9Es2HZiRJBMjjTyud7x94IjhJT3aA0"
-        },
-        {
-          "url": "https://heavy.com/sports/nba/san-antonio-spurs/spurs-dylan-harper-injury-update-wemby-concern/",
-          "title": "Spurs’ Dylan Harper Injury Update Follows Wemby Concern",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNLqiKJC7d6-5q1-v9BWQArvuUk6rZ-pYTC96foIw-aL1_n0fsJfavo4kklM"
         }
       ]
     },
@@ -178,181 +353,6 @@
           "publisher": "Sportsgambler",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo"
-        }
-      ]
-    },
-    {
-      "query": "sonni pacheco",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T03:10:00Z",
-      "related_news_urls": [
-        "https://www.usmagazine.com/celebrity-news/news/where-selling-sunsets-sonni-stands-with-ex-husband-jeremy-renner/",
-        "https://ew.com/sonni-pacheco-update-relationship-ex-husband-jeremy-renner-selling-sunset-12352155",
-        "https://www.yahoo.com/entertainment/celebrity/articles/jeremy-renner-ex-wife-once-180200686.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRXs8rREkn_yaAiF0qtDk2_nc82x0BfoN_R97_tMjFYbuLOc5sFF9CtYaeMEA",
-      "image_credit": "Us Weekly",
-      "news": [
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/where-selling-sunsets-sonni-stands-with-ex-husband-jeremy-renner/",
-          "title": "Selling Sunset’s Sonni Pacheco Reveals Where She Stands With Ex-Husband Jeremy Renner (Exclusive)",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRXs8rREkn_yaAiF0qtDk2_nc82x0BfoN_R97_tMjFYbuLOc5sFF9CtYaeMEA"
-        },
-        {
-          "url": "https://ew.com/sonni-pacheco-update-relationship-ex-husband-jeremy-renner-selling-sunset-12352155",
-          "title": "Selling Sunset star Sonni Pacheco shares rare update on relationship with ex-husband Jeremy Renner",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI7-CanlX3cu-FDhX8K_guZM5QM16NJ9mB5DQDaQd7cxLSCtGhdjYFR5y7suY"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jeremy-renner-ex-wife-once-180200686.html",
-          "title": "Jeremy Renner’s Ex-Wife Once Accused Him of Being an ‘Unfit Parent.’ She Now Reveals Where They Stand as Parents",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSimvYGwL0pcPC9KkWpsuX0Y0LSie5wJtR6v4oSP3QZZuOYU9s8xpAukcTFA_Q"
-        }
-      ]
-    },
-    {
-      "query": "christina ricci",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T03:10:00Z",
-      "related_news_urls": [
-        "https://pagesix.com/2026/11/30/parents/christina-ricci-files-for-temporary-restraining-order-against-ex-husband-james-heerdegen/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/christina-ricci-makes-rare-extremely-164548019.html",
-        "https://ew.com/christina-ricci-rare-comment-extremely-abusive-marriage-james-heerdegen-12357182"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReja_LooztmbzMklouxF_UYFyqDRNERRfZdw7f6w7J0Ac6tbQMCAULfNqjEQc",
-      "image_credit": "Page Six",
-      "news": [
-        {
-          "url": "https://pagesix.com/2026/11/30/parents/christina-ricci-files-for-temporary-restraining-order-against-ex-husband-james-heerdegen/",
-          "title": "Christina Ricci files for restraining order against ex-husband, claims their son is ‘scared’ of his father",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReja_LooztmbzMklouxF_UYFyqDRNERRfZdw7f6w7J0Ac6tbQMCAULfNqjEQc"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/christina-ricci-makes-rare-extremely-164548019.html",
-          "title": "Christina Ricci makes rare comment on ‘extremely abusive marriage’ to James Heerdegen amid custody drama",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVnidBsdoiKFJvzWLEUdrGZCYjegg3MIgfwvwaXhAvsxxqTs7XSjkZgngZ29s"
-        },
-        {
-          "url": "https://ew.com/christina-ricci-rare-comment-extremely-abusive-marriage-james-heerdegen-12357182",
-          "title": "Christina Ricci makes rare comment on ‘extremely abusive’ marriage to James Heerdegen",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxoxprJgxhHAADAyMWT1vy_imz2EGqseMUhwiDnaffe067GYXYvxcwUdckTp8"
-        }
-      ]
-    },
-    {
-      "query": "scotty pippen jr.",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T03:10:00Z",
-      "related_news_urls": [
-        "https://uk.sports.yahoo.com/news/jerami-grant-scotty-pippen-jr-202159795.html",
-        "https://sports.yahoo.com/nba/articles/cedric-coward-calf-soreness-scotty-030254490.html",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-08/scotty-pippen-jr-back-available-vs-spurs"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYimAii6OU7-DFKKj3nu88onVpBg49lUuL1WtIxPJejmZ7R4OCk-wVoL3GnGA",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://uk.sports.yahoo.com/news/jerami-grant-scotty-pippen-jr-202159795.html",
-          "title": "Jerami Grant, Scotty Pippen Jr nearing return",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYimAii6OU7-DFKKj3nu88onVpBg49lUuL1WtIxPJejmZ7R4OCk-wVoL3GnGA"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/cedric-coward-calf-soreness-scotty-030254490.html",
-          "title": "Cedric Coward (right calf soreness) and Scotty Pippen …",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLsMhMEVWSVe_P5NSowJnfgIUXpUVBNHWmebN1RhiWcqHWHbBFCz4NT4v-Dq8"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-08/scotty-pippen-jr-back-available-vs-spurs",
-          "title": "Scotty Pippen Jr. (back) available vs. Spurs",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMpr0mdUtUte6MTl3v8Wkte9Of549V3_odSJl9jE56ftiANX3H01XQrO_O8UQ"
-        }
-      ]
-    },
-    {
-      "query": "paris hilton",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T03:10:00Z",
-      "related_news_urls": [
-        "https://www.interviewmagazine.com/music/paris-hilton-britney-spears-zine-friendship-cabo-night-out",
-        "https://people.com/paris-hilton-says-britney-spears-bonding-with-her-kids-has-been-beautiful-12295589",
-        "https://www.usmagazine.com/celebrity-moms/news/paris-hiltons-2-kids-share-birthday-message-to-britney-spears/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_QMtPjtWdMGWmZiCTmVAXokBxTbqcAePV5CDP_lM9GjGThcf2M4QXM3lMYw",
-      "image_credit": "Interview Magazine",
-      "news": [
-        {
-          "url": "https://www.interviewmagazine.com/music/paris-hilton-britney-spears-zine-friendship-cabo-night-out",
-          "title": "Paris Hilton on Growing Up with Britney Spears",
-          "publisher": "Interview Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_QMtPjtWdMGWmZiCTmVAXokBxTbqcAePV5CDP_lM9GjGThcf2M4QXM3lMYw"
-        },
-        {
-          "url": "https://people.com/paris-hilton-says-britney-spears-bonding-with-her-kids-has-been-beautiful-12295589",
-          "title": "Paris Hilton Says Britney Spears Bonding with Her Kids Has Been ‘Beautiful’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCc6vMokPf9cWHm0Xy4kS7-IBdGZwtOs4-FjxRkjvh6axNA7zye5_1oxuUAdQ"
-        },
-        {
-          "url": "https://www.usmagazine.com/celebrity-moms/news/paris-hiltons-2-kids-share-birthday-message-to-britney-spears/",
-          "title": "Paris Hilton’s 2 Kids Share Adorable Birthday Message to ‘Auntie’ Britney Spears: ‘Love You So Much’",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROA-RgR3Nf_y_6DtXr6kqNgIQk1-e1U95OY5g0NAlQi9vB1BFRU9doFplanCI"
-        }
-      ]
-    },
-    {
-      "query": "mariska hargitay",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T03:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
-        "https://www.newyorktheatreguide.com/reviews/galileo-broadway-review-raul-esparza-joy-woods",
-        "https://playbill.com/article/photos-mariska-hargitay-bill-nye-adam-lambert-celebrate-galileo-opening-night"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_Mi9wfO1h6YMxmAk8Fmy4BziVbO9Vq1SbBhF78t8CLSYXYvab9bgdsiVWP-4",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
-          "title": "‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_Mi9wfO1h6YMxmAk8Fmy4BziVbO9Vq1SbBhF78t8CLSYXYvab9bgdsiVWP-4"
-        },
-        {
-          "url": "https://www.newyorktheatreguide.com/reviews/galileo-broadway-review-raul-esparza-joy-woods",
-          "title": "'Galileo' Broadway review — Raúl Esparza and Joy Woods shoot for the stars",
-          "publisher": "New York Theatre Guide",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjN7CvV2EXlw02Em8j1gqUJzOcKYt0aqHm-E7gs3orP7SRGNzwJE5NRKube7U"
-        },
-        {
-          "url": "https://playbill.com/article/photos-mariska-hargitay-bill-nye-adam-lambert-celebrate-galileo-opening-night",
-          "title": "Photos: Mariska Hargitay, Bill Nye, Adam Lambert Celebrate Galileo Opening Night",
-          "publisher": "Playbill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkiDvPyuU9_972QS1ggCi3pb6JzHo5n4EO6K8_K2PpmYgsMI-21DDBHfnBIwE"
         }
       ]
     }
