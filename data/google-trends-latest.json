@@ -3,9 +3,254 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T07:02:11.719844Z",
+  "checked_at": "2026-12-09T07:35:02.591444Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "duck",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:20:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/politics/policy/trump-to-spend-23-days-in-florida-longest-stretch-of-his-presidency-daa2220d",
+        "https://www.palmbeachdailynews.com/story/news/trump/2026/12/07/notice-indicates-holiday-visit-by-president-donaldtrump-to-mar-a-lago-palm-beach-dec-12-jan-3/93132672007/",
+        "https://www.washingtonpost.com/politics/2026/12/08/trump-headed-florida-longest-stretch-his-tenure/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTSeTMYT17N43UbUTblq8y0WMOPSbXAkNnUQFCNa4GIFooIoHTqFAIAaX1fdA",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/politics/policy/trump-to-spend-23-days-in-florida-longest-stretch-of-his-presidency-daa2220d",
+          "title": "Exclusive | Trump to Spend 23 Days in Florida, Longest Stretch of His Presidency",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTSeTMYT17N43UbUTblq8y0WMOPSbXAkNnUQFCNa4GIFooIoHTqFAIAaX1fdA"
+        },
+        {
+          "url": "https://www.palmbeachdailynews.com/story/news/trump/2026/12/07/notice-indicates-holiday-visit-by-president-donaldtrump-to-mar-a-lago-palm-beach-dec-12-jan-3/93132672007/",
+          "title": "White House: Trump to spend Christmas, New Year's at Mar-a-Lago",
+          "publisher": "Palm Beach Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN6LlWLAP4pqHH_PgiLNX6bI0CbS0BLNGRzYlj3HiwW15Y22bLxTSSoRBjWMM"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/08/trump-headed-florida-longest-stretch-his-tenure/",
+          "title": "Trump headed to Florida for longest stretch of his tenure",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAC_RD29ueuGQlEuCU-Av8AvsZ-5bezJ3AH_ARmiARD4pAtb6eLh8KwARWuX8"
+        }
+      ]
+    },
+    {
+      "query": "radio",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:10:00Z",
+      "related_news_urls": [
+        "https://www.blazersedge.com/news/119481/portland-sports-radio-station-cancels-local-shows-1051-the-fan-marang-harris",
+        "https://sports.yahoo.com/sports-business/articles/105-1-fan-hosts-andy-224730937.html",
+        "https://radioinsight.com/headlines/378698/multiple-on-air-cuts-at-105-1-the-fan-portland/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQglqq86_kwh1y4WGEpdajDUv7IHO3n4b9V3lGH0oO-06JGl0VBr4zOqZlO5Rg",
+      "image_credit": "Blazer's Edge",
+      "news": [
+        {
+          "url": "https://www.blazersedge.com/news/119481/portland-sports-radio-station-cancels-local-shows-1051-the-fan-marang-harris",
+          "title": "Portland Sports Radio Station Cancels Local Shows",
+          "publisher": "Blazer's Edge",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQglqq86_kwh1y4WGEpdajDUv7IHO3n4b9V3lGH0oO-06JGl0VBr4zOqZlO5Rg"
+        },
+        {
+          "url": "https://sports.yahoo.com/sports-business/articles/105-1-fan-hosts-andy-224730937.html",
+          "title": "105.1 The Fan Hosts Andy ‘Dirt’ Johnson, Danny Marang Exit",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPwJb81gvK0Ai5fD3pGyIA3I2WOf9ta_vrz4JuZyArHgGT0NEFtmUkqkWeJWk"
+        },
+        {
+          "url": "https://radioinsight.com/headlines/378698/multiple-on-air-cuts-at-105-1-the-fan-portland/",
+          "title": "Multiple On-Air Cuts At 105.1 The Fan Portland",
+          "publisher": "RadioInsight",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlI2-lLJ5wKpDzj-HtVeBixB1WK20XjBuY-6GvXbHQLlhxi2nRqKc7X91PNaU"
+        }
+      ]
+    },
+    {
+      "query": "fallout shelter the experiment",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:10:00Z",
+      "related_news_urls": [
+        "https://fallout.bethesda.net/en-US/news/fallout-shelter-the-experiment-amazon-prime-debut-trailer",
+        "https://www.hollywoodreporter.com/tv/tv-news/fallout-shelter-reality-show-experiment-1236771841/",
+        "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ16s107umikIvIjqKRnUlkGiYHgxKnLdHUIfGaoCWfzD2u4mHlWjW5uB9gF64",
+      "image_credit": "Bethesda.net",
+      "news": [
+        {
+          "url": "https://fallout.bethesda.net/en-US/news/fallout-shelter-the-experiment-amazon-prime-debut-trailer",
+          "title": "Fallout Shelter: The Experiment Debut Trailer",
+          "publisher": "Bethesda.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ16s107umikIvIjqKRnUlkGiYHgxKnLdHUIfGaoCWfzD2u4mHlWjW5uB9gF64"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/fallout-shelter-reality-show-experiment-1236771841/",
+          "title": "‘Fallout Shelter’ Reality Show Has Contestants Trying to Survive the Apocalypse",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ZWqXmZFsdJp91uDmhA_o5mvg2a4YHFYwuY9o4aK2HJ1Iic3chvOubE1uz54"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/",
+          "title": "‘Fallout Shelter: The Experiment’ Trailer: 30 Contestants Test Their Post-Apocalyptic Skills in Prime Video Reality Series",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3NCLsspqx_DhXSqsao4G0zVL2SNoIVEnDw7YJ3lFXCFISN54bYNcmNgtZ8Ig"
+        }
+      ]
+    },
+    {
+      "query": "black panther",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:00:00Z",
+      "related_news_urls": [
+        "https://www.cbr.com/spider-man-incursions-1-coal-tiger-black-panther-replacement/",
+        "https://screenrant.com/black-panther-replacement-first-look/",
+        "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR1o0qKvNtgkmne8xTWQ0-aSmqXJkAB6M91E2rmaQNdEKIdapDgtMIGKx5MZI",
+      "image_credit": "Comic Book Resources",
+      "news": [
+        {
+          "url": "https://www.cbr.com/spider-man-incursions-1-coal-tiger-black-panther-replacement/",
+          "title": "Black Panther’s Shocking Replacement Officially Gets Marvel Comics First Look",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR1o0qKvNtgkmne8xTWQ0-aSmqXJkAB6M91E2rmaQNdEKIdapDgtMIGKx5MZI"
+        },
+        {
+          "url": "https://screenrant.com/black-panther-replacement-first-look/",
+          "title": "Marvel Unveils First Official Look At New Black Panther Replacement, And He’s Amazing",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT16lT3Fo48c2I9GMkClALkSM5aHnhcAtaqBFKC1keu1rRDtrxSRXK0SlZBhh4"
+        },
+        {
+          "url": "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/",
+          "title": "'Avengers: Doomsday' To Pay Tribute To Chadwick Boseman, 'Black Panther's Letitia Wright Says",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrSCkE8aHCFKamfYi-YLQBhS98w5wzRMOK8WY2xbCEkgZKYQyMFLTZZ5FrgJg"
+        }
+      ]
+    },
+    {
+      "query": "floyd mayweather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T06:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/50-cent-reacts-lawsuit-accusing-195554839.html",
+        "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
+        "https://www.badlefthook.com/boxing-news/120649/floyd-mayweather-responds-to-rico-lawsuit-boxing-news-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2QPBVNZNkbJuHduBjnKRZE_ZBidChGqDV-7Et8vF1n69igJdON3j2J3cBw1g",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/50-cent-reacts-lawsuit-accusing-195554839.html",
+          "title": "50 Cent Reacts to Lawsuit Accusing Floyd Mayweather of Ordering Beating",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2QPBVNZNkbJuHduBjnKRZE_ZBidChGqDV-7Et8vF1n69igJdON3j2J3cBw1g"
+        },
+        {
+          "url": "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
+          "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI"
+        },
+        {
+          "url": "https://www.badlefthook.com/boxing-news/120649/floyd-mayweather-responds-to-rico-lawsuit-boxing-news-2026",
+          "title": "‘I trust the courts will ultimately deliver justice’: Floyd Mayweather responds to RICO lawsuit",
+          "publisher": "Bad Left Hook",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfj7hyLvM4we-uQJqg-aC6lLwefQrBi_wAFnkg-J_r-vv31OPScPmP6j8ICc4"
+        }
+      ]
+    },
+    {
+      "query": "car accident lawyer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T06:50:00Z",
+      "related_news_urls": [
+        "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
+        "https://peradaban.id/en/fort-myers-car-accident-law-firms",
+        "https://www.streetinsider.com/GetNews/Queens+Car+Accident+Attorney+Keetick+L.+Sanchez+Explains+Head-On+Collision+Claims+in+New+York/27452787.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz3RRjC5FEZwABiHy9rFv7LQhs80wJzui_j71rl8YL2Ad3fH3Rbax3eUwZ0u8",
+      "image_credit": "River Journal Online",
+      "news": [
+        {
+          "url": "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
+          "title": "Fort Myers Car Accident Attorneys: A 2027 Directory of Local Injury Firms",
+          "publisher": "River Journal Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz3RRjC5FEZwABiHy9rFv7LQhs80wJzui_j71rl8YL2Ad3fH3Rbax3eUwZ0u8"
+        },
+        {
+          "url": "https://peradaban.id/en/fort-myers-car-accident-law-firms",
+          "title": "Fort Myers Directory Profiles Six Car Accident Law Firms",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7eVvl5LeOtWn4xaeu-D3BjIvUojhrR57wnTCZxD4fyB05yk5HySBUF6BiR00"
+        },
+        {
+          "url": "https://www.streetinsider.com/GetNews/Queens+Car+Accident+Attorney+Keetick+L.+Sanchez+Explains+Head-On+Collision+Claims+in+New+York/27452787.html",
+          "title": "Queens Car Accident Attorney Keetick L. Sanchez Explains Head-On Collision Claims in New York",
+          "publisher": "StreetInsider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkcAgLFvtiXJ3bzUk84wG8n0myMHBH2ighBtdSM0MQPltmXxXKHjoHQSBTo1M"
+        }
+      ]
+    },
+    {
+      "query": "ca lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T06:50:00Z",
+      "related_news_urls": [
+        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a",
+        "https://www.yahoo.com/news/articles/1-million-powerball-prize-won-225932467.html",
+        "https://www.usatoday.com/story/money/lottery/2026/12/07/powerball-winning-numbers-december-7/93086278007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4",
+      "image_credit": "WKYC",
+      "news": [
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a",
+          "title": "Winning Powerball numbers for the $110 million jackpot on Dec. 7, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/1-million-powerball-prize-won-225932467.html",
+          "title": "$1 million Powerball prize won in northeast Kansas",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsew6_v5nVfp3x6ni4DJMTBAzcq0wDU_N3hADzMS8Zgg-CG3muSSC22qrZxjc"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/lottery/2026/12/07/powerball-winning-numbers-december-7/93086278007/",
+          "title": "Powerball numbers are in: Did anyone win $110 million?",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV5Wgwe0qLjRWL9FERw5z4ROknH2tsHWtfqbuTq4r-sIVe9ElNL0Hbe6ieXXA"
+        }
+      ]
+    },
     {
       "query": "weather today",
       "approx_searches": "500+",
@@ -48,7 +293,7 @@
       "related_news_urls": [
         "https://www.usatoday.com/press-release/story/62000/waterbury-car-accident-attorney-dan-petroskey-explains-how-to-prepare-for-an-independent-medical-examination-in-connecticut/",
         "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
-        "https://www.morningstar.com/news/pr-newswire/20261208da15384/fort-worth-attorney-wade-a-barrow-selected-to-doyles-guide-2026-list-of-preeminent-dallas-fort-worth-motor-vehicle-accident-compensation-lawyers"
+        "https://peradaban.id/en/fort-myers-car-accident-law-firms"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN-fRCtc9MQkc2lAEWhcTCgAHzA1aSAg3jktEtPtcup7AZ3STALokiktvYvmU",
       "image_credit": "USA Today",
@@ -68,11 +313,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz3RRjC5FEZwABiHy9rFv7LQhs80wJzui_j71rl8YL2Ad3fH3Rbax3eUwZ0u8"
         },
         {
-          "url": "https://www.morningstar.com/news/pr-newswire/20261208da15384/fort-worth-attorney-wade-a-barrow-selected-to-doyles-guide-2026-list-of-preeminent-dallas-fort-worth-motor-vehicle-accident-compensation-lawyers",
-          "title": "Fort Worth Attorney Wade A. Barrow Selected to Doyle's Guide 2026 List of Preeminent Dallas-Fort Worth Motor Vehicle Accident Compensation Lawyers",
-          "publisher": "Morningstar",
+          "url": "https://peradaban.id/en/fort-myers-car-accident-law-firms",
+          "title": "Fort Myers Directory Profiles Six Car Accident Law Firms",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgqKwRzzCJUp4zNaFrkWlHHXnmtBudVHpYltMrqSyvHWf4lf-BmTnbdPJeLI4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7eVvl5LeOtWn4xaeu-D3BjIvUojhrR57wnTCZxD4fyB05yk5HySBUF6BiR00"
         }
       ]
     },
@@ -108,251 +353,6 @@
           "publisher": "Sports Illustrated",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEeELd94VfdDPgqs0HFDSIEDmQBUq_vw1vkN0ju4emugT7nTBoY7T2RoYlqSU"
-        }
-      ]
-    },
-    {
-      "query": "the last of us",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T06:20:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66144528/",
-        "https://horrorfuel.com/2026/12/08/days-gone-and-the-last-of-us-stars-voice-the-audio-zombie-anthology-the-survivor-tapes-out-now/",
-        "https://www.limapagi.id/en/survivor-tapes-zombie-audio-anthology"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTscs7WPUpvDffRlGQYOkq_Q7UmlaTkMqHGodnuN9iNG6ZRsK51H9WsxpV9v8U",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66144528/",
-          "title": "Horror Highlights: The Survivor Tapes, The Host 4K Uhd/Blu-ray, Obsession Golden Globe Nomination Reactions",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTscs7WPUpvDffRlGQYOkq_Q7UmlaTkMqHGodnuN9iNG6ZRsK51H9WsxpV9v8U"
-        },
-        {
-          "url": "https://horrorfuel.com/2026/12/08/days-gone-and-the-last-of-us-stars-voice-the-audio-zombie-anthology-the-survivor-tapes-out-now/",
-          "title": "Days Gone and The Last of Us Stars Voice the Audio Zombie Anthology 'The Survivor Tapes': Out Now",
-          "publisher": "Horror Fuel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa9vTG3-k0jb0dSEspZzpJ_zCNk3NLfsfbfmRj15w-TJfM1ghwQ4mJj0AnZGw"
-        },
-        {
-          "url": "https://www.limapagi.id/en/survivor-tapes-zombie-audio-anthology",
-          "title": "The Survivor Tapes Releases 16 Zombie Horror Audio Stories",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJs5_YaGb7w4P7ITxs49CMDPhFtx0GLl2lJ5omQrAoVAGLiUzcFtdwqDgZ_qw"
-        }
-      ]
-    },
-    {
-      "query": "dafne keen",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T06:00:00Z",
-      "related_news_urls": [
-        "https://demokratis.co.id/en/dafne-keen-bifa-awards-2026",
-        "https://www.the-sun.com/entertainment/17416214/dafne-keen-braless-silk-gown/",
-        "https://www.limapagi.id/en/dafne-keen-bifa-awards"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA",
-      "image_credit": "Demokratis.co.id",
-      "news": [
-        {
-          "url": "https://demokratis.co.id/en/dafne-keen-bifa-awards-2026",
-          "title": "Dafne Keen Presents Award at 2026 British Independent Film Awards",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA"
-        },
-        {
-          "url": "https://www.the-sun.com/entertainment/17416214/dafne-keen-braless-silk-gown/",
-          "title": "Deadpool stunner Dafne Keen goes braless in a plunging silk gown as fans brand her ‘the lady in red’",
-          "publisher": "The Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHXLZLzUaLF0MUEHLm629n5FG3Wp8kvLZoeqKGoHNluW2bY0Iljbvtwc-MTa0"
-        },
-        {
-          "url": "https://www.limapagi.id/en/dafne-keen-bifa-awards",
-          "title": "Dafne Keen Presents Award at 2026 BIFA Ceremony",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA"
-        }
-      ]
-    },
-    {
-      "query": "sports scores today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T05:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
-        "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
-        "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
-          "title": "College Football Playoff 2026 - First round first look",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U"
-        },
-        {
-          "url": "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
-          "title": "CFP highlights: Georgia, Utah, Notre Dame and Wake Forest top the playoff bracket",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztB0vidQV0dCQhfhZ2lGWidj1EmMcXO_vEFarey6vyn0w2x1gDUrlPl8zT2s"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/",
-          "title": "Ranking the College Football Playoff’s 25 most likely national championship games",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg6QATCRqxTSJyJlZSGKwcN6BGp4O0TP7xjo90KgFye3o5SBuoXkA_B2szTag"
-        }
-      ]
-    },
-    {
-      "query": "lexie hull",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/wnba/articles/lexie-hull-shares-future-off-223608479.html",
-        "https://www.aol.com/articles/former-indiana-fever-veteran-aerial-170600000.html",
-        "https://www.newbeauty.com/view/forta-all-day-lash-mascara"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOC7Puvu-PbbAUp8vsc1lfoN7Ot1AYEeRmtwQ6r9n4aNrLq80OF7vJUsp0uHI",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/wnba/articles/lexie-hull-shares-future-off-223608479.html",
-          "title": "Lexie Hull Shares Future Off-Court Plans Amid WNBA Offseason",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOC7Puvu-PbbAUp8vsc1lfoN7Ot1AYEeRmtwQ6r9n4aNrLq80OF7vJUsp0uHI"
-        },
-        {
-          "url": "https://www.aol.com/articles/former-indiana-fever-veteran-aerial-170600000.html",
-          "title": "Former Indiana Fever Veteran Aerial Powers Sends Message to Lexie Hull After Forbes News",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRySfnoQW_9Wbpr6MPZLDvJNQXFJu-J3eHIJaUyp3l3nbNrfWZWLAqOJgaiPQk"
-        },
-        {
-          "url": "https://www.newbeauty.com/view/forta-all-day-lash-mascara",
-          "title": "FORTA All Day Lash Mascara: Behind the Scenes of the Launch",
-          "publisher": "NewBeauty",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwPGVMW2_asadq1nWt_Mq4Ni1GwvoP00VVicGoNoMaFHjoTUkSE4SY3KAGfVk"
-        }
-      ]
-    },
-    {
-      "query": "emma stone",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html",
-        "https://deadline.com/gallery/the-debut-premiere-red-carpet-photos-a24/",
-        "https://www.cbsnews.com/news/the-debut-a-love-letter-to-acting-mentors-and-musical-theater/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqvKC_SszLsUhBbz8SZMwqELXTa6EYPPnOlOKFWyl3aUjV5fmEBkPdc0_NjX0",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html",
-          "title": "Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqvKC_SszLsUhBbz8SZMwqELXTa6EYPPnOlOKFWyl3aUjV5fmEBkPdc0_NjX0"
-        },
-        {
-          "url": "https://deadline.com/gallery/the-debut-premiere-red-carpet-photos-a24/",
-          "title": "'The Debut' Premiere Red Carpet Photos: Julianne Moore, Emma Stone, Jesse Eisenberg, Halle Bailey & More",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgfIe2f_Se_e1BYLmtIQkzDF5w62vmzniTGm5JAQs5KbT_Ep-XGhLMg0X512Q"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/the-debut-a-love-letter-to-acting-mentors-and-musical-theater/",
-          "title": "\"The Debut\": A love letter to acting mentors and musical theater",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtcziWJsH0_kDNcQ9q_Vbv2M3ithq7bVW7yRmyTvFmpuqPzEMIWvW5yEpbz3Q"
-        }
-      ]
-    },
-    {
-      "query": "macklin celebrini",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
-        "https://www.cbssports.com/fantasy/hockey/news/sharks-macklin-celebrini-plucks-two-apples-in-close-loss/",
-        "https://heavy.com/sports/nhl/san-jose-sharks/macklin-celebrini-climbs-franchise-history/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmiITZ0P5ZpUI3nJhRT9_9RP6ARUrWfAZfSvhQqb8lQFJaVeCt9v6ExyYr7s",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
-          "title": "Celebrini extends goal streak to five as Sharks author 'big bounce-back game'",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmiITZ0P5ZpUI3nJhRT9_9RP6ARUrWfAZfSvhQqb8lQFJaVeCt9v6ExyYr7s"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/hockey/news/sharks-macklin-celebrini-plucks-two-apples-in-close-loss/",
-          "title": "Sharks' Macklin Celebrini: Plucks two apples in close loss",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZDlFKM0CmBqAFXQ5JDuOSm4gLrKwLJjGrqkP0kPtsqAodbZW8zyrzZ1ndTrw"
-        },
-        {
-          "url": "https://heavy.com/sports/nhl/san-jose-sharks/macklin-celebrini-climbs-franchise-history/",
-          "title": "San Jose Sharks’ $94 Million Superstar Climbs Franchise History vs. Islanders",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnPp_MArCva2mSOv7tFnIISmDKVy3uXrZXDHAKLnZPJIN65Fmyd7LG2vkNh4Q"
-        }
-      ]
-    },
-    {
-      "query": "anthony joshua",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T05:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money",
-        "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
-        "https://www.theguardian.com/sport/2026/dec/08/tyson-fury-anthony-joshua-heavyweight-boxing"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvQllUGu-GoAv4m0tNNwN7lLbzxCofxL8eM5eA-fd4iP80qxHULeiipDjk4R4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money",
-          "title": "Tyson Fury vs. Anthony Joshua: Start time, ring-walks, prize money, more",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvQllUGu-GoAv4m0tNNwN7lLbzxCofxL8eM5eA-fd4iP80qxHULeiipDjk4R4"
-        },
-        {
-          "url": "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
-          "title": "Fury vs Joshua Official Fight Card",
-          "publisher": "UFC.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9BOkHi8qo5y-YIfcJygfcBWADrwBMvFYGzuWkvZb-tRXuVS1jCR3x55fyj5I"
-        },
-        {
-          "url": "https://www.theguardian.com/sport/2026/dec/08/tyson-fury-anthony-joshua-heavyweight-boxing",
-          "title": "Tyson Fury dismisses Anthony Joshua threat with crushing knockout prediction",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5fERuTcXDcVUHHLW-N-q9EsO61kMZfYG3TCERMyB1Nr-AW3TSLw7IE1cHA6w"
         }
       ]
     }
