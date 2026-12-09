@@ -1,6 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
 import { apkVerificationMode, parseApk, verifyBuild, verifyUpdate } from '../.github/scripts/verify-bubbles-apk-update.mjs';
 
 const cert = 'ab'.repeat(32);
@@ -59,4 +62,52 @@ test('APK publishing requires both release mode and a strict receipt bound to th
   assert.match(publish, /receipt.checkedOutCommit !== process.env.GITHUB_SHA/);
   assert.match(publish, /receipt.apk\?\.sha256 !== digest/);
   assert.ok(publish.indexOf('Missing strict release receipt') < publish.indexOf('gh release upload'));
+});
+
+test('APK scope uses the actual merge parent when the event records an older base', () => {
+  const workflow = readFileSync(new URL('../.github/workflows/bubbles-android.yml', import.meta.url), 'utf8');
+  const scope = workflow.split('      - name: Classify APK release scope from the event diff')[1]
+    .split('      - name: Verify signer')[0].split('        run: |\n')[1]
+    .split('\n').map(line => line.slice(10)).join('\n');
+  const dir = mkdtempSync(join(tmpdir(), 'bubbles-apk-scope-'));
+  try {
+    const git = (...args) => execFileSync('git', args, { cwd: dir, encoding: 'utf8' }).trim();
+    git('init', '-q', '-b', 'main');
+    git('config', 'user.name', 'Fixture');
+    git('config', 'user.email', 'fixture@example.invalid');
+    const write = (name, contents) => {
+      const path = join(dir, name);
+      mkdirSync(dirname(path), { recursive: true });
+      writeFileSync(path, contents);
+    };
+    const commit = label => { git('add', '.'); git('commit', '-qm', label); return git('rev-parse', 'HEAD'); };
+    write('.github/scripts/verify-bubbles-apk-update.mjs',
+      readFileSync(new URL('../.github/scripts/verify-bubbles-apk-update.mjs', import.meta.url)));
+    write('android/bubbles-overlay/app/build.gradle', 'version 63');
+    const staleBase = commit('old base shared with pull request');
+    git('switch', '-qc', 'topic');
+    write('workers/bubbles-tools/wrangler.toml', 'flag');
+    const head = commit('worker-only branch');
+    git('switch', '-q', 'main');
+    write('android/bubbles-overlay/app/build.gradle', 'version 64');
+    const liveBase = commit('main moved after original event');
+    git('merge', '-q', '--no-ff', '--no-edit', 'topic');
+    const merge = git('rev-parse', 'HEAD');
+    const scopeMode = (base, headValue, event = 'pull_request') => {
+      const output = join(dir, 'scope-output');
+      writeFileSync(output, '');
+      execFileSync('bash', ['-c', scope], {
+        cwd: dir, env: { ...process.env, EVENT_NAME: event, BASE_SHA: base, HEAD_SHA: headValue, GITHUB_OUTPUT: output },
+      });
+      return readFileSync(output, 'utf8').trim();
+    };
+    assert.equal(scopeMode(staleBase, head), 'mode=build-only');
+    assert.equal(scopeMode(staleBase, liveBase), 'mode=release', 'incorrect second parent must fail closed');
+    assert.equal(scopeMode(liveBase, merge, 'push'), 'mode=build-only');
+    assert.equal(scopeMode(staleBase, merge, 'push'), 'mode=release', 'Android changes in a push stay strict');
+    git('switch', '-q', 'topic');
+    assert.equal(scopeMode(staleBase, head), 'mode=release', 'direct PR checkout is not a verified merge tree');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

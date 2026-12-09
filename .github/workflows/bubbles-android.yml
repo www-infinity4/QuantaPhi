@@ -279,24 +279,31 @@ jobs:
         run: |
           set -euo pipefail
           mode=release
-          if [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]] &&
-             git fetch --no-tags --depth=1 origin "$BASE_SHA" "$HEAD_SHA"; then
-            base="$BASE_SHA"
-            if [[ "$EVENT_NAME" == pull_request ]]; then
-              # The checked-out synthetic merge commit's first parent is the
-              # base against which the resulting Android artifact is built.
-              base="$(git rev-parse HEAD^1 2>/dev/null || true)"
-              if [[ "$base" != "$BASE_SHA" ]]; then base=""; fi
-              HEAD_SHA="$(git rev-parse HEAD)"
+          checkout=$(git rev-parse --verify HEAD)
+          base=""
+          if [[ "$EVENT_NAME" == pull_request && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            # GitHub can advance the merge ref's base after the webhook was
+            # recorded. Match the second parent to the event's PR head, then
+            # compare the built merge tree against its actual first parent.
+            first=$(git rev-parse --verify HEAD^1 2>/dev/null || true)
+            second=$(git rev-parse --verify HEAD^2 2>/dev/null || true)
+            if [[ "$second" == "$HEAD_SHA" && "$first" =~ ^[0-9a-f]{40}$ ]]; then
+              base="$first"
             fi
-            if [[ -n "$base" ]]; then
-              mode=$(git diff --no-renames --name-only -z "$base" "$HEAD_SHA" | node --input-type=module -e '
-                import { readFileSync } from "node:fs";
-                import { apkVerificationMode } from "./.github/scripts/verify-bubbles-apk-update.mjs";
-                const paths = readFileSync(0, "utf8").split("\0"); paths.pop();
-                console.log(apkVerificationMode(paths));
-              ')
+          elif [[ "$EVENT_NAME" == push && "$checkout" == "$HEAD_SHA" &&
+                    "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$BASE_SHA" != 0000000000000000000000000000000000000000 ]]; then
+            if git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null ||
+               git fetch --no-tags --depth=1 origin "$BASE_SHA"; then
+              base="$BASE_SHA"
             fi
+          fi
+          if [[ -n "$base" ]] && git cat-file -e "$base^{commit}" 2>/dev/null; then
+            mode=$(git diff --no-renames --name-only -z "$base" "$checkout" | node --input-type=module -e '
+              import { readFileSync } from "node:fs";
+              import { apkVerificationMode } from "./.github/scripts/verify-bubbles-apk-update.mjs";
+              const paths = readFileSync(0, "utf8").split("\0"); paths.pop();
+              console.log(apkVerificationMode(paths));
+            ')
           fi
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
       - name: Verify signer and version against the published Bubbles APK
