@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T06:01:38.180615Z",
+  "checked_at": "2026-12-09T06:44:47.965988Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "the last of us",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T06:20:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66144528/",
+        "https://horrorfuel.com/2026/12/08/days-gone-and-the-last-of-us-stars-voice-the-audio-zombie-anthology-the-survivor-tapes-out-now/",
+        "https://dailydead.com/horror-highlights-the-survivor-tapes-the-host-4k-uhd-blu-ray-obsession-golden-globe-nomination-reactions/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTscs7WPUpvDffRlGQYOkq_Q7UmlaTkMqHGodnuN9iNG6ZRsK51H9WsxpV9v8U",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66144528/",
+          "title": "Horror Highlights: The Survivor Tapes, The Host 4K Uhd/Blu-ray, Obsession Golden Globe Nomination Reactions",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTscs7WPUpvDffRlGQYOkq_Q7UmlaTkMqHGodnuN9iNG6ZRsK51H9WsxpV9v8U"
+        },
+        {
+          "url": "https://horrorfuel.com/2026/12/08/days-gone-and-the-last-of-us-stars-voice-the-audio-zombie-anthology-the-survivor-tapes-out-now/",
+          "title": "Days Gone and The Last of Us Stars Voice the Audio Zombie Anthology 'The Survivor Tapes': Out Now",
+          "publisher": "Horror Fuel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa9vTG3-k0jb0dSEspZzpJ_zCNk3NLfsfbfmRj15w-TJfM1ghwQ4mJj0AnZGw"
+        },
+        {
+          "url": "https://dailydead.com/horror-highlights-the-survivor-tapes-the-host-4k-uhd-blu-ray-obsession-golden-globe-nomination-reactions/",
+          "title": "Horror Highlights: THE SURVIVOR TAPES, THE HOST 4K UHD/Blu-ray, OBSESSION Golden Globe Nomination Reactions",
+          "publisher": "Daily Dead",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3IZSKLF4V-4u_k-EZj0phSXbDvS80QlFY53BllthAZ2Ux9cnqeIrnYmeSkYQ"
+        }
+      ]
+    },
+    {
+      "query": "dafne keen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T06:00:00Z",
+      "related_news_urls": [
+        "https://demokratis.co.id/en/dafne-keen-bifa-awards-2026",
+        "https://www.the-sun.com/entertainment/17416214/dafne-keen-braless-silk-gown/",
+        "https://www.limapagi.id/en/dafne-keen-bifa-awards"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA",
+      "image_credit": "Demokratis.co.id",
+      "news": [
+        {
+          "url": "https://demokratis.co.id/en/dafne-keen-bifa-awards-2026",
+          "title": "Dafne Keen Presents Award at 2026 British Independent Film Awards",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA"
+        },
+        {
+          "url": "https://www.the-sun.com/entertainment/17416214/dafne-keen-braless-silk-gown/",
+          "title": "Deadpool stunner Dafne Keen goes braless in a plunging silk gown as fans brand her ‘the lady in red’",
+          "publisher": "The Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHXLZLzUaLF0MUEHLm629n5FG3Wp8kvLZoeqKGoHNluW2bY0Iljbvtwc-MTa0"
+        },
+        {
+          "url": "https://www.limapagi.id/en/dafne-keen-bifa-awards",
+          "title": "Dafne Keen Presents Award at 2026 BIFA Ceremony",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA"
+        }
+      ]
+    },
+    {
+      "query": "sports scores today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T05:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50694144/cfp-how-win-title",
+        "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
+        "https://247sports.com/college/byu/article/byu-college-football-playoff-money-revenue--294121859/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzZYu1wvN7RzUxHG74qGlFU6t2HNxj65X4y6De2OVaEDDSXt8mJoK_VLYnEos",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50694144/cfp-how-win-title",
+          "title": "Key for each team to win the CFP title and what could stop them",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzZYu1wvN7RzUxHG74qGlFU6t2HNxj65X4y6De2OVaEDDSXt8mJoK_VLYnEos"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
+          "title": "College Football Playoff bracket, schedule, rankings, seeds",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL7VKO71T2R0yNIq7kx0vraAglhAddrjlF14703gBPOd0SU8xxYymsAhKQFY0"
+        },
+        {
+          "url": "https://247sports.com/college/byu/article/byu-college-football-playoff-money-revenue--294121859/",
+          "title": "What kind of money can BYU earn by playing in the College Football Playoff?",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Z9O1wYQfysVyR5b3gze7VcC8Prl86R0SV4mIr7YqB3R5rS11vUGnF3R81BE"
+        }
+      ]
+    },
+    {
+      "query": "lexie hull",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T05:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/wnba/articles/lexie-hull-shares-future-off-223608479.html",
+        "https://www.aol.com/articles/former-indiana-fever-veteran-aerial-170600000.html",
+        "https://www.newbeauty.com/view/forta-all-day-lash-mascara"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOC7Puvu-PbbAUp8vsc1lfoN7Ot1AYEeRmtwQ6r9n4aNrLq80OF7vJUsp0uHI",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/lexie-hull-shares-future-off-223608479.html",
+          "title": "Lexie Hull Shares Future Off-Court Plans Amid WNBA Offseason",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOC7Puvu-PbbAUp8vsc1lfoN7Ot1AYEeRmtwQ6r9n4aNrLq80OF7vJUsp0uHI"
+        },
+        {
+          "url": "https://www.aol.com/articles/former-indiana-fever-veteran-aerial-170600000.html",
+          "title": "Former Indiana Fever Veteran Aerial Powers Sends Message to Lexie Hull After Forbes News",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRySfnoQW_9Wbpr6MPZLDvJNQXFJu-J3eHIJaUyp3l3nbNrfWZWLAqOJgaiPQk"
+        },
+        {
+          "url": "https://www.newbeauty.com/view/forta-all-day-lash-mascara",
+          "title": "FORTA All Day Lash Mascara: Behind the Scenes of the Launch",
+          "publisher": "NewBeauty",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwPGVMW2_asadq1nWt_Mq4Ni1GwvoP00VVicGoNoMaFHjoTUkSE4SY3KAGfVk"
+        }
+      ]
+    },
+    {
+      "query": "emma stone",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T05:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html",
+        "https://deadline.com/gallery/the-debut-premiere-red-carpet-photos-a24/",
+        "https://www.cbsnews.com/news/the-debut-a-love-letter-to-acting-mentors-and-musical-theater/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqvKC_SszLsUhBbz8SZMwqELXTa6EYPPnOlOKFWyl3aUjV5fmEBkPdc0_NjX0",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html",
+          "title": "Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqvKC_SszLsUhBbz8SZMwqELXTa6EYPPnOlOKFWyl3aUjV5fmEBkPdc0_NjX0"
+        },
+        {
+          "url": "https://deadline.com/gallery/the-debut-premiere-red-carpet-photos-a24/",
+          "title": "'The Debut' Premiere Red Carpet Photos: Julianne Moore, Emma Stone, Jesse Eisenberg, Halle Bailey & More",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgfIe2f_Se_e1BYLmtIQkzDF5w62vmzniTGm5JAQs5KbT_Ep-XGhLMg0X512Q"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/the-debut-a-love-letter-to-acting-mentors-and-musical-theater/",
+          "title": "\"The Debut\": A love letter to acting mentors and musical theater",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtcziWJsH0_kDNcQ9q_Vbv2M3ithq7bVW7yRmyTvFmpuqPzEMIWvW5yEpbz3Q"
+        }
+      ]
+    },
     {
       "query": "macklin celebrini",
       "approx_searches": "200+",
@@ -77,23 +252,50 @@
       ]
     },
     {
-      "query": "mega millions",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-09T05:30:00Z",
+      "query": "kraken game",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T05:40:00Z",
       "related_news_urls": [
-        "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
-        "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
-        "https://www.forbes.com/sites/zacharyfolk/2026/12/06/mega-millions-jackpot-reaches-781-million-but-a-winner-would-take-home-less-after-taxes/"
+        "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-preview-december-8-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-san-jose-sharks-prediction-odds-2026-12-08/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcgfkI0C1Dy-PskSUfXCSyaOaz6bQbQOQFwkX-q-WXXl-MRBcZ5LNV_DA0Egc",
-      "image_credit": "New York Post",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
-          "title": "Mega Millions ticket holder in Illinois wins $781 million jackpot",
-          "publisher": "New York Post",
+          "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-preview-december-8-2026",
+          "title": "Kraken at Sharks projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcgfkI0C1Dy-PskSUfXCSyaOaz6bQbQOQFwkX-q-WXXl-MRBcZ5LNV_DA0Egc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-san-jose-sharks-prediction-odds-2026-12-08/",
+          "title": "Seattle Kraken vs San Jose Sharks Prediction, Picks & Odds | 08 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtMH1BxMYRoXFtf2405fLUZKSNq8_9HaBteLEBHwWqGbniETDbM1ULN7yhxc8"
+        }
+      ]
+    },
+    {
+      "query": "mega millions",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-09T05:30:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/siladityaray/2026/12/09/mega-millions-ticket-sold-in-illinois-wins-781-million-jackpot-heres-what-they-could-take-home/",
+        "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
+        "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ66RlGnRKEPyN-fqFK1_j6hp4lnH-diUH73exkFEAV0GWK1HcIG_8geVfa4A",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/09/mega-millions-ticket-sold-in-illinois-wins-781-million-jackpot-heres-what-they-could-take-home/",
+          "title": "Mega Millions Ticket Sold In Illinois Wins $781 Million Jackpot—Here’s What They Could Take Home",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ66RlGnRKEPyN-fqFK1_j6hp4lnH-diUH73exkFEAV0GWK1HcIG_8geVfa4A"
         },
         {
           "url": "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
@@ -103,256 +305,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXHqMIOjFDaagXhUNbfGpgzWHntDfsk9dH1zQxwV76ivmqrwYHmUERhUglC1I"
         },
         {
-          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/mega-millions-jackpot-reaches-781-million-but-a-winner-would-take-home-less-after-taxes/",
-          "title": "Mega Millions Jackpot Reaches $781 Million—But A Winner Would Take Home Less After Taxes",
-          "publisher": "Forbes",
+          "url": "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
+          "title": "Mega Millions ticket holder in Illinois wins $781 million jackpot",
+          "publisher": "New York Post",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRpO1BPY_TGKEHMqbvGjJkd24iO29p40cfye_QaF8dNYEtCnnUxO2Rupx8WE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcgfkI0C1Dy-PskSUfXCSyaOaz6bQbQOQFwkX-q-WXXl-MRBcZ5LNV_DA0Egc"
         }
       ]
     },
     {
-      "query": "ford fire risk vehicles recalled",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:20:00Z",
-      "related_news_urls": [
-        "https://www.foxbusiness.com/economy/ford-recalls-more-than-56000-vehicles-due-risk-engine-fires",
-        "https://www.wsj.com/logistics-report/fords-quality-problems-spur-high-stakes-overhaul-7d0f8e39",
-        "https://www.caranddriver.com/news/a74634121/ford-explorer-police-interceptor-transit-fractured-connecting-rods-recall/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQb4A2KZBve-uC9mg0ly_CnQz1A6M-Lr6U6-pdm45AO4rQTzb_Zg00T5ZP46TU",
-      "image_credit": "Fox Business",
-      "news": [
-        {
-          "url": "https://www.foxbusiness.com/economy/ford-recalls-more-than-56000-vehicles-due-risk-engine-fires",
-          "title": "Ford recalls more than 56,000 vehicles due to a risk of engine fires",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQb4A2KZBve-uC9mg0ly_CnQz1A6M-Lr6U6-pdm45AO4rQTzb_Zg00T5ZP46TU"
-        },
-        {
-          "url": "https://www.wsj.com/logistics-report/fords-quality-problems-spur-high-stakes-overhaul-7d0f8e39",
-          "title": "Ford’s Quality Problems Spur High Stakes Overhaul",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1PC1FQYAGjwrYgFSbHPWBOAG6osM_xuHy94o8S_-tBVLy9_u3txk-NlifimU"
-        },
-        {
-          "url": "https://www.caranddriver.com/news/a74634121/ford-explorer-police-interceptor-transit-fractured-connecting-rods-recall/",
-          "title": "Ford Recalls 56K Explorer Cop Cars and Transit Vans over Cracked Connecting Rods",
-          "publisher": "Car and Driver",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDRjmvw8EHR-5N8G9-h1XJCSLI1Dn7TL7U3yUjqDgNr92e-7yD8QFs1-6R-dM"
-        }
-      ]
-    },
-    {
-      "query": "avengers endgame",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/box-office-results/articles/spider-man-avengers-doomsday-encore-213114644.html",
-        "https://www.imdb.com/news/ni66141856/?ref_=ttnw_art_perm",
-        "https://www.cbr.com/spider-man-brand-new-day-extended-re-release-new-scenes-ranked-list/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMZEoTjBK88X7RCgLDCOFr354Lppk6LPZ0KMuN-CKF6AqUAMhz73KfuVCBfns",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/spider-man-avengers-doomsday-encore-213114644.html",
-          "title": "Spider-Man’s ‘Avengers: Doomsday’ encore makes $5 million, a fifth of ‘Endgame’s’ rerelease",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMZEoTjBK88X7RCgLDCOFr354Lppk6LPZ0KMuN-CKF6AqUAMhz73KfuVCBfns"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66141856/?ref_=ttnw_art_perm",
-          "title": "Spider-Man: Brand New Day Box Office Surges With Its Biggest Haul In 11 Weeks",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkxUxPW3ZB8kSofLa4iuZviHGFGg0ZLMDurbUbA0Wfjl0KeMFXc9_b-mmMLwU"
-        },
-        {
-          "url": "https://www.cbr.com/spider-man-brand-new-day-extended-re-release-new-scenes-ranked-list/",
-          "title": "All 8 New Spider-Man: Brand New Day Re-Release Scenes, Ranked",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4Safic5s9BgPzA-NQrssMCh-yzP9B_qRnnvRsr6rU1Z5G3aTtsu2w6y5ZHKw"
-        }
-      ]
-    },
-    {
-      "query": "2026 movies",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:10:00Z",
-      "related_news_urls": [
-        "https://digg.com/entertainment/1r0bhriw",
-        "https://www.yahoo.com/entertainment/music/new-albums/articles/obama-lists-beyonc-don-toliver-032204573.html",
-        "https://www.thewrap.com/creative-content/movies/obama-favorite-films-list-social-media-pushback/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQ8y6pJ1MIlqoDC6ypgK0U3lgJaBxFpj3zImR9aYm5-vLM_GGfESDV2aBsJA",
-      "image_credit": "Digg",
-      "news": [
-        {
-          "url": "https://digg.com/entertainment/1r0bhriw",
-          "title": "Obama’s favorite movies of 2026 meet the comment section, TheWrap reports",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQ8y6pJ1MIlqoDC6ypgK0U3lgJaBxFpj3zImR9aYm5-vLM_GGfESDV2aBsJA"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/obama-lists-beyonc-don-toliver-032204573.html",
-          "title": "Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0D3Wd9v2CwE_5oHKLrq420SHeBbLipXNnNCIfDXD-E004DyefdHuNsO2tvVQ"
-        },
-        {
-          "url": "https://www.thewrap.com/creative-content/movies/obama-favorite-films-list-social-media-pushback/",
-          "title": "Social Media Questions Obama’s Film Taste: ‘That Was the Worst Movie I’ve Ever Seen’",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo2chavIGse-hUNP5v1yrFRO6ltg4EcvynlQZwkn__8nqys5DvUhCctG_srVw"
-        }
-      ]
-    },
-    {
-      "query": "tiger",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/videos/cvx2x1pj1p7go",
-        "https://www.cbsnews.com/news/tiger-escapes-zoo-india-linked-human-deaths/",
-        "https://www.thehindu.com/news/national/tamil-nadu/do-not-hunt-down-elusive-tiger-in-vandalur-madras-high-court-directs-tamil-nadu-forest-department/article71790834.ece"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9npJQL8VSNkX0pCd1jUz81F7gmh22jjUl0BSe-6y2KV-PNGpWqr8-OrgcsQA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/videos/cvx2x1pj1p7go",
-          "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9npJQL8VSNkX0pCd1jUz81F7gmh22jjUl0BSe-6y2KV-PNGpWqr8-OrgcsQA"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/tiger-escapes-zoo-india-linked-human-deaths/",
-          "title": "Tiger that previously killed 2 people escapes zoo in India, triggering search with drones and live animals as bait",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsA96nJOKu7NTTZk9tCZ1grgS6TKeGPvRCJZ6o82KJy5JoZnSbPOyJrgVek70"
-        },
-        {
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/do-not-hunt-down-elusive-tiger-in-vandalur-madras-high-court-directs-tamil-nadu-forest-department/article71790834.ece",
-          "title": "No hunting of elusive tiger without tranquilisation efforts: Madras High Court to Tamil Nadu forest department",
-          "publisher": "The Hindu",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt_fWHqVCRRb1q-XbpdNGBqPHKeKaPN6yzN1iQZ14WysIpECnk49GnMsem0fQ"
-        }
-      ]
-    },
-    {
-      "query": "widows bay",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:00:00Z",
-      "related_news_urls": [
-        "https://editorial.rottentomatoes.com/article/2026-afi-winners/",
-        "https://variety.com/2026/film/news/afi-top-10-i-play-rocky-cliff-booth-furious-cupertino-1236964727/",
-        "https://9to5mac.com/2026/12/04/apple-tv-hit-series-named-among-10-best-shows-of-the-year-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD5ItBFMxm5KFnzPgjYtJ-An_ToQrMsg5KBREt3o21F6CKTEv0NlvW1vfLIwk",
-      "image_credit": "Rotten Tomatoes",
-      "news": [
-        {
-          "url": "https://editorial.rottentomatoes.com/article/2026-afi-winners/",
-          "title": "The Odyssey Dune: Part Three , and Obsession Named Top Films of 2026 by AFI",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD5ItBFMxm5KFnzPgjYtJ-An_ToQrMsg5KBREt3o21F6CKTEv0NlvW1vfLIwk"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/afi-top-10-i-play-rocky-cliff-booth-furious-cupertino-1236964727/",
-          "title": "AFI Top 10: ‘Disclosure Day,’ ‘I Play Rocky’ and ‘Cliff Booth’ Among Surprise Film Entries; TV List Honors New Shows ‘Furious’ and ‘Cupertino’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVhj-LNY-v-vlg4BkCuBHtOKvRI8bkdrtDzSkr8KYr2IiG4QdgSlEgLR3m8xk"
-        },
-        {
-          "url": "https://9to5mac.com/2026/12/04/apple-tv-hit-series-named-among-10-best-shows-of-the-year-2026/",
-          "title": "Apple TV hit series named among 10 best shows of the year",
-          "publisher": "9to5Mac",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ_aXRsGI6N6hPnHxbcv4e7SUN_EBpI3hvxzakcoMR3b4MrF-tQU7vn04M5yE"
-        }
-      ]
-    },
-    {
-      "query": "de'aaron fox",
+      "query": "ram",
       "approx_searches": "500+",
-      "published_at": "2026-12-09T04:50:00Z",
+      "published_at": "2026-12-09T05:20:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7838056/2026/12/05/deaaron-fox-victor-wembanyama-spurs-value/",
-        "https://www.si.com/nba/spurs/onsi/de-aaron-fox-knows-what-he-signed-up-for-san-antonio-spurs-that-doesnt-make-it-easy",
-        "https://cwibc.co.id/en/fox-spurs-nba-cup-role"
+        "https://www.rediff.com/news/interview/akhilesh-yadav-should-not-have-gone-to-ram-temple/20261209.htm",
+        "https://www.ndtv.com/india-news/asaduddin-owaisis-real-face-jab-after-akhilesh-yadavs-ram-temple-visit-12436646",
+        "https://indianexpress.com/article/cities/lucknow/akhilesh-dimple-yadav-ram-temple-ayodhya-prayers-convoy-attack-10997123/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkpzwjg-L3Fj8gdrvErdmOlPKyxADz_Bg3WeJerZliDHfCvM9xS2L43Y-HlRY",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH_d7sHZrTqk9TtgioGDnvCfOZHkqYPttlf74fD153vRyBwbTzrn7FP5x6hb4",
+      "image_credit": "Rediff.com",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7838056/2026/12/05/deaaron-fox-victor-wembanyama-spurs-value/",
-          "title": "What does De’Aaron Fox mean to the Spurs? Victor Wembanyama will explain, if you insist - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://www.rediff.com/news/interview/akhilesh-yadav-should-not-have-gone-to-ram-temple/20261209.htm",
+          "title": "'Akhilesh Yadav Should Not Have Gone To Ram Temple'",
+          "publisher": "Rediff.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkpzwjg-L3Fj8gdrvErdmOlPKyxADz_Bg3WeJerZliDHfCvM9xS2L43Y-HlRY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH_d7sHZrTqk9TtgioGDnvCfOZHkqYPttlf74fD153vRyBwbTzrn7FP5x6hb4"
         },
         {
-          "url": "https://www.si.com/nba/spurs/onsi/de-aaron-fox-knows-what-he-signed-up-for-san-antonio-spurs-that-doesnt-make-it-easy",
-          "title": "Spurs’ Fox Leading By Example Through Sacrifice",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.ndtv.com/india-news/asaduddin-owaisis-real-face-jab-after-akhilesh-yadavs-ram-temple-visit-12436646",
+          "title": "Asaduddin Owaisi's \"Real Face\" Jab After Akhilesh Yadav's Ram Temple Visit",
+          "publisher": "NDTV",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl9mTPwLKGBfiD2Bd40Mud9zJj1BipsEesTDgzBEym6lm9T4-VOt6-yIsfuNk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhR_AGMkGB6mo3jnXniaK0LyjacfyK6qAVvwB7jLNACukrHszqZA_T2dOJr4I"
         },
         {
-          "url": "https://cwibc.co.id/en/fox-spurs-nba-cup-role",
-          "title": "Fox Embraces Reduced Scoring Role as Spurs Advance in NBA Cup",
-          "publisher": "cwibc.co.id",
+          "url": "https://indianexpress.com/article/cities/lucknow/akhilesh-dimple-yadav-ram-temple-ayodhya-prayers-convoy-attack-10997123/",
+          "title": "Akhilesh, Dimple Yadav’s convoy attacked during Ayodhya Ram Temple visit",
+          "publisher": "The Indian Express",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw9Prj_KVQo6j0GYWVyLDwGmYLoWM59GO3h5zTMHhfvKdr88iLzrpUeILO-HM"
-        }
-      ]
-    },
-    {
-      "query": "wow forever hotfix",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T04:50:00Z",
-      "related_news_urls": [
-        "https://massivelyop.com/2026/12/08/wow-forever-flings-out-a-round-of-class-tuning-while-retail-wow-rolls-back-keybinds/",
-        "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
-        "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpWJK5VP4YtfPr0D8k46NeUAc62u5VEDMISogV-v_TmD2omYIm8GpY_WT2TzM",
-      "image_credit": "Massively Overpowered",
-      "news": [
-        {
-          "url": "https://massivelyop.com/2026/12/08/wow-forever-flings-out-a-round-of-class-tuning-while-retail-wow-rolls-back-keybinds/",
-          "title": "WoW Forever flings out a round of class tuning while retail WoW rolls back keybinds",
-          "publisher": "Massively Overpowered",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpWJK5VP4YtfPr0D8k46NeUAc62u5VEDMISogV-v_TmD2omYIm8GpY_WT2TzM"
-        },
-        {
-          "url": "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
-          "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1NWbIYvmr0xHJtpa0Kp9WQFBT0NFUnqYx1W4i5sE40riopg4qwm5JNE6GF00"
-        },
-        {
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6gDva6p-B4vfV4aq3X8BIezPuzl9t0meUgFDiKmtlp2EpnD3BXFW0B00SaQ0"
         }
       ]
     }
