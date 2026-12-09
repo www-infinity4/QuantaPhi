@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T16:34:36.568960Z",
+  "checked_at": "2026-12-09T17:01:23.264592Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "princess diana revenge dress",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T16:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/live/c6ewvpqxv21pt",
+        "https://www.cnn.com/2026/12/09/style/princess-diana-revenge-dress-sale",
+        "https://www.goodmorningamerica.com/culture/story/princess-dianas-revenge-dress-auction-138762014"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYbz4eBymVEf03_9x4Jo9Y53oPofpTy5N--2mJTazYQV-ad67X3ZPfK1cOavc",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/live/c6ewvpqxv21pt",
+          "title": "Princess Diana's 'revenge dress' to be auctioned in New York - follow live",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYbz4eBymVEf03_9x4Jo9Y53oPofpTy5N--2mJTazYQV-ad67X3ZPfK1cOavc"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/09/style/princess-diana-revenge-dress-sale",
+          "title": "Princess Diana’s ‘revenge dress’ sold at auction for a staggering $7.19 million",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsX51QKVh03wP6XVUssbZR7VNFoHEnSA3o4bFdAk-uJIP8bP7AEoSnGpKrqGc"
+        },
+        {
+          "url": "https://www.goodmorningamerica.com/culture/story/princess-dianas-revenge-dress-auction-138762014",
+          "title": "Princess Diana's 'revenge dress' going up for auction: What to know",
+          "publisher": "Good Morning America",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDkPxNoM1NQpRwRG295R8ONJ2fQGTvo8Zwi6TCqH4s-lQbwWxEWKiFQybETGw"
+        }
+      ]
+    },
+    {
+      "query": "wage",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T16:30:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/living-wage-study-full-time-workers-basic-expenses/",
+        "https://www.10tv.com/article/news/nation-world/just-over-half-us-full-time-workers-earned-living-wage-2025-study-finds/507-141496da-070a-4fcb-b275-4878b0612027",
+        "https://www.bbc.com/sport/football/articles/cm89432je995o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRf7zzBwahbHXXnYfEMaZC1wSj0NvcjGox0L3T4r5Oyon6FyvM2ssEhGXUCPtg",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/living-wage-study-full-time-workers-basic-expenses/",
+          "title": "Only half of full-time workers can afford to cover basic expenses, study finds",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRf7zzBwahbHXXnYfEMaZC1wSj0NvcjGox0L3T4r5Oyon6FyvM2ssEhGXUCPtg"
+        },
+        {
+          "url": "https://www.10tv.com/article/news/nation-world/just-over-half-us-full-time-workers-earned-living-wage-2025-study-finds/507-141496da-070a-4fcb-b275-4878b0612027",
+          "title": "Just over half of US full-time workers earned a living wage in 2025, study finds",
+          "publisher": "10TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaSigkShNhSGySsld0l4k0AAg7DgbTPUcQEJbjWa3DliCmwiehge3TNYlxkW0"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/articles/cm89432je995o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "title": "Braintree Town: Second director quits after wage complaints",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQTtmXF3I6aEEhS5aQp9R-bAPzo8HmlvkjtAYOzRuHKZydkxY2qfjW5ePcgK4"
+        }
+      ]
+    },
     {
       "query": "d4vd",
       "approx_searches": "1000+",
@@ -13,7 +83,7 @@
       "related_news_urls": [
         "https://abc7.com/post/celeste-rivas-hernandezs-family-files-dismiss-wrongful-death-lawsuit-singer-d4vd/20137342/",
         "https://www.nbclosangeles.com/news/local/family-of-celeste-rivas-dismisses-wrongful-death-lawsuit-against-singer-d4vd/3980408/",
-        "https://www.yahoo.com/news/us/article/d4vd-wrongful-death-lawsuit-celeste-rivas-hernandezs-family-asks-court-to-dismiss-case-160417040.html"
+        "https://www.nydailynews.com/2026/12/09/d4vd-wrongful-death-lawsuit-celeste-rivas/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdPHVZEOyf1D3SZdfjWRkPktaibqdqkMKjOcoo88T4OB3H3KIlrMK1pq2eJkg",
       "image_credit": "ABC7 Los Angeles",
@@ -33,11 +103,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeG8t4E5b2T7RYjfdhtfAW8dYZCSPaEHOcp-6nwtZCWhGHsoz8hGzlppqvjug"
         },
         {
-          "url": "https://www.yahoo.com/news/us/article/d4vd-wrongful-death-lawsuit-celeste-rivas-hernandezs-family-asks-court-to-dismiss-case-160417040.html",
-          "title": "D4vd wrongful death lawsuit: Celeste Rivas Hernandez’s family asks court to dismiss case",
-          "publisher": "Yahoo",
+          "url": "https://www.nydailynews.com/2026/12/09/d4vd-wrongful-death-lawsuit-celeste-rivas/",
+          "title": "Family of Celeste Rivas Hernandez drop wrongful death suit against D4vd",
+          "publisher": "New York Daily News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRImWHKH-lzmNKbM8EA796nWWwQDqaaymrskiIdLk40msoT30gEqcawjW2QI9Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB1tetY1WWs18m3UXrZFtgLt164DMnQwgkKRB65vazLuiRkHsLnhAqUvdkOsc"
         }
       ]
     },
@@ -117,10 +187,10 @@
       "published_at": "2026-12-09T16:00:00Z",
       "related_news_urls": [
         "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/jogo/09-12-2026/palmeiras-toluca.ghtml",
-        "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/09/e-um-jogo-50-50-hoje-por-conta-dessas-dificuldades-diz-danilo-lavieri.ghtm",
-        "https://www.dazn.com/pt-PT/news/futebol/abel-ferreira-e-paulinho-dois-herois-americanos-que-se-defrontam-hoje-na-dazn/1ougg0cuskom21qu8s4p5fagyt"
+        "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/09/palmeiras-x-toluca-escalacoes-copa-intercontinental.ghtm",
+        "https://tce.exchange/content/01a25b71-d8ce-7559-bbca-175d85aace89"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS252YLy0J_4LiQGjxwAksvzUGRZJPI7z8LXdTR79K6_9bunNfNrxjkzKsg_A8",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLcuX0yr1ACd8nz3fSW00NyFX21AcOnj3NCVWY9ikCXbE6rMqFfjzrxpFXZc4",
       "image_credit": "ge",
       "news": [
         {
@@ -128,32 +198,32 @@
           "title": "Ao vivo: Palmeiras x Toluca | Segunda fase | Copa Intercontinental",
           "publisher": "ge",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS252YLy0J_4LiQGjxwAksvzUGRZJPI7z8LXdTR79K6_9bunNfNrxjkzKsg_A8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLcuX0yr1ACd8nz3fSW00NyFX21AcOnj3NCVWY9ikCXbE6rMqFfjzrxpFXZc4"
         },
         {
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/09/e-um-jogo-50-50-hoje-por-conta-dessas-dificuldades-diz-danilo-lavieri.ghtm",
-          "title": "Palmeiras x Toluca: o que esperar do duelo? Lavieri e Casagrande analisam",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/09/palmeiras-x-toluca-escalacoes-copa-intercontinental.ghtm",
+          "title": "Palmeiras encara Toluca sem Piquerez e com Sosa no ataque; veja escalações",
           "publisher": "UOL",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9_gr2aNTzdVI6zXhZL_gNak7HvEmo6uDiilInxutVSScAfCN-6jPZOiea11U"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwqMjuyiI2nANuZLV5x7OuGjyF7k0epZZtV6Js8390tWSFV9N0zN0VgNlja4I"
         },
         {
-          "url": "https://www.dazn.com/pt-PT/news/futebol/abel-ferreira-e-paulinho-dois-herois-americanos-que-se-defrontam-hoje-na-dazn/1ougg0cuskom21qu8s4p5fagyt",
-          "title": "Abel Ferreira e Paulinho, dois heróis \"americanos\" que se defrontam hoje grátis na DAZN! | DAZN News Portugal",
-          "publisher": "DAZN",
+          "url": "https://tce.exchange/content/01a25b71-d8ce-7559-bbca-175d85aace89",
+          "title": "Mexican media see former Palmeiras player as an asset at the World Cup",
+          "publisher": "The Content Exchange",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4aga5M1aYJOX2RSOSKw8hDEi3QPdIEP5dubt9cfteXVPPDAZrO9ouypqdeOY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3NMwzJ-Vmld4_GzaAoFV-AUJ-GtmclGfHyNRxeH4QV5Rd6f1LtA3YOFfzyek"
         }
       ]
     },
     {
       "query": "earthquake sf",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-09T16:00:00Z",
       "related_news_urls": [
         "https://www.sfchronicle.com/earthquakes/article/magnitude-3-6-earthquake-strikes-san-mateo-county-22572497.php",
-        "https://www.cbsnews.com/sanfrancisco/news/colma-earthquake-bay-area-san-francisco/",
-        "https://www.nbcbayarea.com/news/local/3-6-magnitude-earthquake-strikes-pacifica/4188249/"
+        "https://www.kron4.com/weather/earthquakes/earthquake-in-colma-rattles-the-bay-area-wednesday-morning/",
+        "https://www.sfgate.com/bayarea/article/sf-quake-colma-22572511.php"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9YFqhEX6l2uJxT9tKmQLFSgydjH8OjzB8FGnNb7to92zdP0Xtsm7mAAoqB80",
       "image_credit": "San Francisco Chronicle",
@@ -166,27 +236,29 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9YFqhEX6l2uJxT9tKmQLFSgydjH8OjzB8FGnNb7to92zdP0Xtsm7mAAoqB80"
         },
         {
-          "url": "https://www.cbsnews.com/sanfrancisco/news/colma-earthquake-bay-area-san-francisco/",
-          "title": "Bay Area shaken by magnitude 3.6 earthquake centered near Colma",
-          "publisher": "CBS News",
+          "url": "https://www.kron4.com/weather/earthquakes/earthquake-in-colma-rattles-the-bay-area-wednesday-morning/",
+          "title": "Earthquake in Colma rattles the Bay Area Wednesday morning",
+          "publisher": "KRON4",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGeYO-6dFlg9runB0lyJNMCjkQdV4cST1V4DsllUdtQ2MjGygT8NCouQoTj94"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwkuw3DP7JpJadcd81zf9vRgDXRPJ2X8M4npw-su2skq6Dt4tK8YGcLS0GJnw"
         },
         {
-          "url": "https://www.nbcbayarea.com/news/local/3-6-magnitude-earthquake-strikes-pacifica/4188249/",
-          "title": "Preliminary 3.6 magnitude earthquake strikes near Pacifica",
-          "publisher": "NBC Bay Area",
+          "url": "https://www.sfgate.com/bayarea/article/sf-quake-colma-22572511.php",
+          "title": "Magnitude 3.6 quake erupts near San Francisco",
+          "publisher": "SFGATE",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj9CP7S7qnHKqepkiWowM0o1iSmQfV2uVUyrZrHMkiJreFfObC5Oak4kPdIx4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkEFWuLK2N7InfdGOdtJkdHJ5k4frTDeK6JpgyhYpNP7xkP-Uac4goot3EOWY"
         }
       ]
     },
     {
       "query": "michael j. fox tracy pollan",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T16:00:00Z",
       "related_news_urls": [
-        "https://graziamagazine.com/us/articles/michael-j-fox-and-tracy-pollan-met-on-family-ties-in-1985-they-have-now-been-married-for-38-years-25497/"
+        "https://graziamagazine.com/us/articles/michael-j-fox-and-tracy-pollan-met-on-family-ties-in-1985-they-have-now-been-married-for-38-years-25497/",
+        "https://demokratis.co.id/en/michael-fox-tracy-pollan-marriage",
+        "https://www.limapagi.id/en/michael-fox-family-ties-marriage"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBrRmZD6BfuLbQr3dKWYDO2FtruozAeJq-gxOT453mk2lQ6yRCQQGCMWNXIb0",
       "image_credit": "Grazia",
@@ -197,41 +269,55 @@
           "publisher": "Grazia",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBrRmZD6BfuLbQr3dKWYDO2FtruozAeJq-gxOT453mk2lQ6yRCQQGCMWNXIb0"
+        },
+        {
+          "url": "https://demokratis.co.id/en/michael-fox-tracy-pollan-marriage",
+          "title": "Michael J Fox Celebrates 38 Years of Marriage to Tracy Pollan",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxEH7myp60dN-6FR_-rcuFOoUvVyUxEhwU0kX9Xay72ZEABsUcq1GlQtzDFCg"
+        },
+        {
+          "url": "https://www.limapagi.id/en/michael-fox-family-ties-marriage",
+          "title": "Michael J. Fox Credits Family Ties for His Family",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTHphpIEdXzgaPWnhCXUQPCxlo70XX41M4xA7F71Xc-EsCRstznLaUw3NBDQ8"
         }
       ]
     },
     {
-      "query": "rivian stock",
+      "query": "obama presidential library",
       "approx_searches": "200+",
       "published_at": "2026-12-09T15:50:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/rivian-financials-moving-direction-don-183918472.html",
-        "https://www.tikr.com/blog/rivian-is-down-39-in-2026-its-december-9-ai-day-has-to-show-the-autonomy-bet-can-pay?",
-        "https://www.benzinga.com/trading-ideas/movers/26/12/63999699/rivian-stock-slips-whats-going-on"
+        "https://www.cbsnews.com/chicago/news/obama-foundation-and-presidential-center-recognizes-workers-union-afscme/",
+        "https://www.chicagobusiness.com/politics-policy/ccb-obama-center-workers-afscme-20261208/",
+        "https://www.chicagotribune.com/2026/12/07/obama-foundation-union/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1yVCDr_oqxyGgO0f2oj_DknFhzJ42ka0CRqXzmngFTYDVp4LQALYMcBD7oCg",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZvpwf-5R_x-CPW1fvieb3daFhD9oRZ5aws_r8_CqdHOyuBhOaszoZ1PBlqL4",
+      "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-financials-moving-direction-don-183918472.html",
-          "title": "Rivian’s Financials Are Moving in the Right Direction. Don’t Count on RIVN Stock Following Suit.",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.cbsnews.com/chicago/news/obama-foundation-and-presidential-center-recognizes-workers-union-afscme/",
+          "title": "Obama Foundation and Presidential Center agree to recognize workers' labor union",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1yVCDr_oqxyGgO0f2oj_DknFhzJ42ka0CRqXzmngFTYDVp4LQALYMcBD7oCg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZvpwf-5R_x-CPW1fvieb3daFhD9oRZ5aws_r8_CqdHOyuBhOaszoZ1PBlqL4"
         },
         {
-          "url": "https://www.tikr.com/blog/rivian-is-down-39-in-2026-its-december-9-ai-day-has-to-show-the-autonomy-bet-can-pay?",
-          "title": "Rivian Is Down 39% in 2026. Its December 9 AI Day Has to Show the Autonomy Bet Can Pay",
-          "publisher": "TIKR.com",
+          "url": "https://www.chicagobusiness.com/politics-policy/ccb-obama-center-workers-afscme-20261208/",
+          "title": "Workers at Obama Center and Foundation join AFSCME",
+          "publisher": "Crain's Chicago Business",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaRR14NJGHPBlmW8kcugi8BX-rNsKAwzWwW7kfnTHxB2gX7aBeFOu-Ab2hEZI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmNaEfOWaTgjY5Fs6I7gZrvY6CwPh_7mQT5WCjg2dQyWOehEpu1_h6KnIbYB8"
         },
         {
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63999699/rivian-stock-slips-whats-going-on",
-          "title": "Rivian Stock Slips: What's Going On?",
-          "publisher": "Benzinga",
+          "url": "https://www.chicagotribune.com/2026/12/07/obama-foundation-union/",
+          "title": "Obama Foundation voluntarily recognizes workers union",
+          "publisher": "Chicago Tribune",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5KVnnDbBE8ffZdOdHSeTqNEr2ErPKXQ4yW89FOkny1GATq7hh-JxFCuUM6mU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ1-SabG53DXQhQvxGFBKt0-2myX2cPFo3tELV9Vp70-tJekLtLhm4lTyh3Qw"
         }
       ]
     },
@@ -242,7 +328,7 @@
       "related_news_urls": [
         "https://www.atptour.com/en/news/kumstat-sakamoto-feature-next-gen-atp-finals-2026",
         "https://en.tennistemple.com/actu/jan-kumstat-czech-giant-up-498-places-eyes-next/NPu39",
-        "https://www.stevegtennis.com/head-to-head/men/Jan_Kumstat/Rei_Sakamoto/"
+        "https://sportsbook.fanduel.com/tennis/atp-next-gen-finals-2026/rei-sakamoto-v-jan-kumstat-36411892"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCexm-_lQk8UAU7ABPeT9FJiPMdfX8ACCyx6tJMbLHdpnfhUBNkCEJf5nzwVs",
       "image_credit": "ATP Tour",
@@ -262,81 +348,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTYzt3TlOTg52vZOQH2zkW51hJOLefMFirDrLTG8Fo5Z-S_-Ki7QpL1GKjmRk"
         },
         {
-          "url": "https://www.stevegtennis.com/head-to-head/men/Jan_Kumstat/Rei_Sakamoto/",
-          "title": "Jan Kumstat vs Rei Sakamoto – H2H Record & Prediction",
-          "publisher": "SteveGTennis",
+          "url": "https://sportsbook.fanduel.com/tennis/atp-next-gen-finals-2026/rei-sakamoto-v-jan-kumstat-36411892",
+          "title": "Rei Sakamoto v Jan Kumstat Odds",
+          "publisher": "FanDuel Sportsbook",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBW2DWiPV9u7ANSFi5w0Rw_A2aR63XozFQuW5sTG48Mr68fAhmUzge54lq36c"
-        }
-      ]
-    },
-    {
-      "query": "supreme court of the united states",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T15:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country",
-        "https://www.cnn.com/2026/12/09/politics/live-news/supreme-court-trump-deportation-policy",
-        "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmCEsn00T1KK2qYS-774fmlcEkxylXWCsO6LNBor9LF2OR3YrCtWeOYIQ5tBg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country",
-          "title": "Live Updates: Supreme Court Considers Trump’s Rapid Deportations to Third Countries",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmCEsn00T1KK2qYS-774fmlcEkxylXWCsO6LNBor9LF2OR3YrCtWeOYIQ5tBg"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/09/politics/live-news/supreme-court-trump-deportation-policy",
-          "title": "Supreme Court hears arguments on part of Trump’s deportation policy: Live updates",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-wktsmKAvzJ3M5KzgyFDDycc1Ja9RzPHIDGtg5F7Hxq5ucNFHtXduv-h0D4M"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
-          "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrghR9Qi2Iq_gz1PT-PJMOT0Vv6skqt5GJmVwbWK0Io0XCgeuG7hTZnCvA-24"
-        }
-      ]
-    },
-    {
-      "query": "andrew tate",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-09T15:30:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/09/uk/andrew-tate-further-charges-uk-intl",
-        "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
-        "https://www.nbcnews.com/world/united-kingdom/andrew-tate-charged-uk-sex-offences-15-year-old-girl-rcna613690"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/09/uk/andrew-tate-further-charges-uk-intl",
-          "title": "UK prosecutors charge Andrew Tate with sexual activity with a 15-year-old girl",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs"
-        },
-        {
-          "url": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
-          "title": "Andrew Tate charged with four counts of sexual activity with a child",
-          "publisher": "Sky News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJejJfaC2z3MZjiMfJwVAF7_2rjoCQMsWku6Ba8J4AdMMzmI19tn8QrOjYsGQ"
-        },
-        {
-          "url": "https://www.nbcnews.com/world/united-kingdom/andrew-tate-charged-uk-sex-offences-15-year-old-girl-rcna613690",
-          "title": "Andrew Tate charged in U.K. with sex offenses against 15-year-old girl",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREYV2OKDxVNRCyeSZga4RJGRLMK0gxvxDK0vnxCpxtziSw0Oix-en4RLnxdqQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmoNqDF8139oVSYVAtyMWVV-YiKuRo2xWL83avnwkbNOHWPPRT8OoRymoA--M"
         }
       ]
     }
