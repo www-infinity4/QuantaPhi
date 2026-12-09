@@ -3,12 +3,327 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T23:01:46.272172Z",
+  "checked_at": "2026-12-09T23:31:02.809753Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "venezuelan opposition",
+      "query": "red wings vs devils",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/devils/news/topic/game-day/njd-vs-det/12-09-2026/2026020496/preview",
+        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-32-jersey-224500018.html",
+        "https://www.cbssports.com/betting/news/polymarket-promo-code-cbssports-pocket-25-bonus-rutgers-michigan-college-basketball-nhl-predictions/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjKrGzYypM1jLC1OQDpF3VbuK381rBlMnDaOf8P4FFTG7P3VinBGeJo0tcjE",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-det/12-09-2026/2026020496/preview",
+          "title": "Game Preview: Devils vs Red Wings • Dec 9, 2026 | New Jersey Devils",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjKrGzYypM1jLC1OQDpF3VbuK381rBlMnDaOf8P4FFTG7P3VinBGeJo0tcjE"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-32-jersey-224500018.html",
+          "title": "2026-27 Gamethread #32: New Jersey Devils vs. Detroit Red Wings",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQky0L6AOViUSJ79iveevZt6ph-hneHYKyg-idnLN8KmEJVGR6d6b0dSA8NxN8"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/polymarket-promo-code-cbssports-pocket-25-bonus-rutgers-michigan-college-basketball-nhl-predictions/",
+          "title": "Polymarket promo code CBSSPORTS: Pocket $25 bonus for Rutgers-Michigan, college basketball, NHL predictions",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc1N3pgRbYNrAxfLu_5nWNnQ17Nx5Il6KQaAs6Fd1CL3L19uUvkkZZtbUzlpg"
+        }
+      ]
+    },
+    {
+      "query": "dickert",
       "approx_searches": "200+",
+      "published_at": "2026-12-09T23:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
+        "https://sports.yahoo.com/betting/articles/newest-michigan-football-head-coach-170000905.html",
+        "https://bleacherreport.com/articles/25543185-will-stein-fully-commits-kentucky-social-media-photo-amid-michigan-hc-rumors"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
+          "title": "Sources: Michigan has initial conversation with Wake Forest's Jake Dickert",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag"
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/newest-michigan-football-head-coach-170000905.html",
+          "title": "Newest Michigan Football head coach betting odds have 2 at the top",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Xe67n-1OxGqmOip0vNC7ErZKHN28DUl5_RHCXu19a6P9m2-db2opBAPQ-2Q"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25543185-will-stein-fully-commits-kentucky-social-media-photo-amid-michigan-hc-rumors",
+          "title": "Will Stein 'Fully' Commits to Kentucky With Social Media Photo Amid Michigan HC Rumors",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTSxR6AGhfrUtBBS09uZyWKIhOQIOZAeUmMmY1vAEweDr1jJPDhNe0y3DpRLA"
+        }
+      ]
+    },
+    {
+      "query": "servicio de ciudadanía e inmigración de los estados unidos",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-09T23:00:00Z",
+      "related_news_urls": [
+        "https://es-us.noticias.yahoo.com/atenci%C3%B3n-uscis-confirm%C3%B3-rechazar%C3%A1-documento-160132683.html",
+        "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/confirmado-el-uscis-anuncio-que-rechazara-este-formulario-despues-del-20-de-diciembre-de-2026-en-nid08122026/",
+        "https://www.infobae.com/estados-unidos/2026/12/09/uscis-actualiza-sus-reglas-de-cambio-de-domicilio-los-inmigrantes-deberan-notificarlo-en-10-dias/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNzRMfVODktMNaTwifJmxt1BUHbQ0AX5PZmXjcWoWi6C6A8JshlGFMdqslA6A",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://es-us.noticias.yahoo.com/atenci%C3%B3n-uscis-confirm%C3%B3-rechazar%C3%A1-documento-160132683.html",
+          "title": "Atención | USCIS confirmó que rechazará este documento clave en EE.UU. a partir del 20 de diciembre: ¿Cuál es?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNzRMfVODktMNaTwifJmxt1BUHbQ0AX5PZmXjcWoWi6C6A8JshlGFMdqslA6A"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/confirmado-el-uscis-anuncio-que-rechazara-este-formulario-despues-del-20-de-diciembre-de-2026-en-nid08122026/",
+          "title": "Confirmado: el Uscis anunció que rechazará este formulario después del 20 de diciembre de 2026 en Estados Unidos",
+          "publisher": "La Nación",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp7uHZ9MxDxBaULEVXvt4-xCBIs3ee2RAqU7ejeFoIq1Zi0DkU9kJzjyx8BAo"
+        },
+        {
+          "url": "https://www.infobae.com/estados-unidos/2026/12/09/uscis-actualiza-sus-reglas-de-cambio-de-domicilio-los-inmigrantes-deberan-notificarlo-en-10-dias/",
+          "title": "USCIS actualiza sus reglas de cambio de domicilio: los inmigrantes deberán notificarlo en 10 días",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs43SpZ79tq4PcUyDX1XBWXXeELlg3-HqtO47MAWKNHRFjAK-6wwHGUkaTxDA"
+        }
+      ]
+    },
+    {
+      "query": "shannon dawson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T23:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7849970/2026/12/09/shannon-dawson-fau-coaching-search-miami/",
+        "https://sports.yahoo.com/college-football/breaking-news/article/florida-atlantic-set-to-hire-miami-offensive-coordinator-shannon-dawson-as-owls-new-coach-230946035.html",
+        "https://www.gainesville.com/story/sports/college/football/2026/12/07/florida-football-oc-buster-faulkner-linked-to-fau-hc-opening/93085402007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjJnO_dbtXneSpueKPQZGETFzLTM605u6eCF6FFDF_v9vKBQGgOc2pesfJt0c",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7849970/2026/12/09/shannon-dawson-fau-coaching-search-miami/",
+          "title": "FAU targeting Miami offensive coordinator Shannon Dawson as next head coach: Sources",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjJnO_dbtXneSpueKPQZGETFzLTM605u6eCF6FFDF_v9vKBQGgOc2pesfJt0c"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/florida-atlantic-set-to-hire-miami-offensive-coordinator-shannon-dawson-as-owls-new-coach-230946035.html",
+          "title": "Florida Atlantic set to hire Miami offensive coordinator Shannon Dawson as Owls' new coach",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLpsE6fdBH97Wv6LOBiwbVPWqZe_tqdv8AEB2m7WocVZxzhUhqOPHd-bJ11c8"
+        },
+        {
+          "url": "https://www.gainesville.com/story/sports/college/football/2026/12/07/florida-football-oc-buster-faulkner-linked-to-fau-hc-opening/93085402007/",
+          "title": "Florida football's Buster Faulkner a rumored candidate for Group of 6 job",
+          "publisher": "Gainesville Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3PvYOyCtyNkveoDlTzO7s430mIiWFnHhM4Lt0FQswvZOyXejFmejtmATLFo4"
+        }
+      ]
+    },
+    {
+      "query": "noaa super el nino outlook",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T23:00:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/super-el-nino-could-set-record-noaa-update",
+        "https://www.cnn.com/2026/12/08/climate/el-nino-climate-co2-heat-greenhouse",
+        "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJlag9qDP2l2mYmZHNT0V1s8a5HjMKN-86lGIulku7Rbe7KNFs1Rhff3xhomg",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/super-el-nino-could-set-record-noaa-update",
+          "title": "Could this Super El Niño be the strongest on record? NOAA weighs in Thursday",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJlag9qDP2l2mYmZHNT0V1s8a5HjMKN-86lGIulku7Rbe7KNFs1Rhff3xhomg"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/08/climate/el-nino-climate-co2-heat-greenhouse",
+          "title": "Earth protects us from planet-warming pollution. El Niño is getting in the way",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0bzLWGT7vfXjDDq8Wv-CA0ZIItcQXP4p0HmM3SL9fO6WE7P6eLqupC0iNPnc"
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/",
+          "title": "El Niño is causing Earth’s CO2 levels to rise twice as fast",
+          "publisher": "Scientific American",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPXjYtlgkzKRcw9f8akGpt_sCtNWsTrOav9tUzOZc9JzVxeQyRoWri5qlsZIQ"
+        }
+      ]
+    },
+    {
+      "query": "west virginia vs pittsburgh",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-09T22:50:00Z",
+      "related_news_urls": [
+        "https://triblive.com/sports/pitts-jeff-capel-instills-reverence-for-backyard-brawl-ahead-of-matchup-with-west-virginia/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/excitement-builds-ahead-pitt-wvu-225133275.html",
+        "https://wvusports.com/news/2026/12/7/mens-basketball-the-brawl-returns-to-pittsburgh-on-wednesday-night"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTatqDFub3a1VA7IYm4ELtkg16Pu5nZi3-EDTj8jv-mFGefQL3cQ3kNH-X_mFI",
+      "image_credit": "TribLIVE.com",
+      "news": [
+        {
+          "url": "https://triblive.com/sports/pitts-jeff-capel-instills-reverence-for-backyard-brawl-ahead-of-matchup-with-west-virginia/",
+          "title": "Pitt’s Jeff Capel instills reverence for Backyard Brawl ahead of matchup with West Virginia",
+          "publisher": "TribLIVE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTatqDFub3a1VA7IYm4ELtkg16Pu5nZi3-EDTj8jv-mFGefQL3cQ3kNH-X_mFI"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/excitement-builds-ahead-pitt-wvu-225133275.html",
+          "title": "Excitement builds ahead of Pitt, WVU men’s basketball Backyard Brawl",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnUodHLLFxy90otNfRarXvyfNwuYkN2dqgk7IrBmFxBRQ6EN8iayshdeOdd7c"
+        },
+        {
+          "url": "https://wvusports.com/news/2026/12/7/mens-basketball-the-brawl-returns-to-pittsburgh-on-wednesday-night",
+          "title": "The Brawl Returns to Pittsburgh on Wednesday Night",
+          "publisher": "West Virginia University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrjGElUiKC-UlZhuyuOL8PJHDr_vYbYf2ekC0ehtweBEK6GxbbLjt2cQiwH-U"
+        }
+      ]
+    },
+    {
+      "query": "dylan larkin",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T22:50:00Z",
+      "related_news_urls": [
+        "https://octopusthrower.com/multiple-red-wings-players-take-shots-at-dylan-larkin-01m9dtszerzz",
+        "https://www.mlive.com/redwings/2026/12/red-wings-seider-takes-thinly-veiled-shot-as-larkin-struggles.html",
+        "https://detroithockeynow.com/did-red-wings-seider-throw-larkin-under-the-bus/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGjdof3wtXA7Zkyfax7-Ow5TsZ90gBhV_ozOF7FwQzSy7NhJe6jCAhUWGvftw",
+      "image_credit": "Octopus Thrower",
+      "news": [
+        {
+          "url": "https://octopusthrower.com/multiple-red-wings-players-take-shots-at-dylan-larkin-01m9dtszerzz",
+          "title": "Multiple Red Wings players take shots at Dylan Larkin",
+          "publisher": "Octopus Thrower",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGjdof3wtXA7Zkyfax7-Ow5TsZ90gBhV_ozOF7FwQzSy7NhJe6jCAhUWGvftw"
+        },
+        {
+          "url": "https://www.mlive.com/redwings/2026/12/red-wings-seider-takes-thinly-veiled-shot-as-larkin-struggles.html",
+          "title": "Red Wings’ Seider takes thinly veiled shot as Larkin struggles",
+          "publisher": "MLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2H17WtFsy-rL-pDdpx8D6Do3WZvBNRYM2A4whiTvGl1Zke4ZqK6pHkKgtCfk"
+        },
+        {
+          "url": "https://detroithockeynow.com/did-red-wings-seider-throw-larkin-under-the-bus/",
+          "title": "Did Red Wings Seider Throw Larkin Under The Bus?",
+          "publisher": "Detroit Hockey Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyIB3GHUw8GWaiI1DfYZ-NosW8i0VqBzY7IeU1-CdX1x9qGpoBRZB23sAGCM4"
+        }
+      ]
+    },
+    {
+      "query": "house bill ban chinese cars",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T22:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
+        "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+        "https://www.politico.com/live-updates/2026/12/08/congress/bill-banning-chinese-cars-hits-rocks-01199483"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-pT2F81xexFwaK4qfABKE_R3m24ZRRIeGWgjDWpdEqWc7iauYBpX6CSGJteQ",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
+          "title": "Congress is set to move today on banning Chinese cars until at least 2042",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-pT2F81xexFwaK4qfABKE_R3m24ZRRIeGWgjDWpdEqWc7iauYBpX6CSGJteQ"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYbN0w0gr0B49FlEVlcrxiJT-LJEYVACfNItEkItsw5WVJY0VlNHQQ2r5SqZw"
+        },
+        {
+          "url": "https://www.politico.com/live-updates/2026/12/08/congress/bill-banning-chinese-cars-hits-rocks-01199483",
+          "title": "Chinese vehicle ban hits rocks with key Senate holdout",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeo82w2oSc2HwxW805vU9hXfcjVQDhtnKz-6ZG96Xd6Mp5YUfdmURycr7XDXc"
+        }
+      ]
+    },
+    {
+      "query": "college basketball games today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T22:50:00Z",
+      "related_news_urls": [
+        "https://www.fanduel.com/research/college-basketball-picks-predictions-today-tuesday-dec-8",
+        "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9",
+        "https://ftnfantasy.com/cbb/college-basketball-dfs-picks-and-strategy-for-tuesday-12-8"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSddSDc761XIyCfWQf506cprBkSyZPUVhT-deon-dvvHBfwA9oOZ2Ss9XoIIdA",
+      "image_credit": "FanDuel",
+      "news": [
+        {
+          "url": "https://www.fanduel.com/research/college-basketball-picks-predictions-today-tuesday-dec-8",
+          "title": "College Basketball Picks and Predictions Today: 3 Best Bets, Props for Tuesday, Dec. 8",
+          "publisher": "FanDuel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSddSDc761XIyCfWQf506cprBkSyZPUVhT-deon-dvvHBfwA9oOZ2Ss9XoIIdA"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9",
+          "title": "College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiH1bTskSRK3savPV7w2gNe8UpxZro2qAjdO3YbHOcLPy3Z8PS5S7n0KjtGx4"
+        },
+        {
+          "url": "https://ftnfantasy.com/cbb/college-basketball-dfs-picks-and-strategy-for-tuesday-12-8",
+          "title": "College Basketball DFS Picks and Strategy for Tuesday (12/8)",
+          "publisher": "FTN (For the Numbers)",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEefZ4xLnqpBWBRHZbT9n5CvsL8aTcL3WWz0lh1tbiKX0LZmrfx6Joeyr-IeU"
+        }
+      ]
+    },
+    {
+      "query": "venezuelan opposition",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T22:40:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
@@ -38,305 +353,6 @@
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBUhILCSCjFudjObFrp0aiBrrmkt5I2W6jlyTsGgnxNg02vUU_X5hptVmICzE"
-        }
-      ]
-    },
-    {
-      "query": "cboe volatility index",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T22:40:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-        "https://finance.yahoo.com/personal-finance/investing/article/what-is-the-vix-193748465.html",
-        "https://247wallst.com/investing/2026/12/02/fear-is-draining-out-of-the-stock-market-at-a-pace-rarely-seen-in-36-years/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-          "title": "The 'VIX' just did something it hasn't done in 40 years",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo"
-        },
-        {
-          "url": "https://finance.yahoo.com/personal-finance/investing/article/what-is-the-vix-193748465.html",
-          "title": "What is the VIX? The fear index explained.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh-NzEuWF2udIvkDGXGsB5zIWZP885faC1Ddp3jTD4yVL9UY_0uwDLUpKCYhw"
-        },
-        {
-          "url": "https://247wallst.com/investing/2026/12/02/fear-is-draining-out-of-the-stock-market-at-a-pace-rarely-seen-in-36-years/",
-          "title": "Fear Is Draining Out of the Stock Market at a Pace Rarely Seen in 36 Years",
-          "publisher": "24/7 Wall St.",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoTUf-JxXBikqQgrBpAJniaDmoHrryPSsGNz0yi9jsuLTEMQbERTVIp0a-LqM"
-        }
-      ]
-    },
-    {
-      "query": "sheriff country spinoff news",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T22:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/edgewater-medical-noah-reid-strike-force-jesse-lee-soffer-cbs-1237242894/",
-        "https://www.hollywoodreporter.com/tv/tv-news/sheriff-country-spinoff-dea-drama-strike-force-cbs-1236770958/",
-        "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrjCDQ0_7iScTQWn7mCLe2Q8pr574qIPNj8aJbnBwZWx5_SH38zebSBI3u0VM",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/edgewater-medical-noah-reid-strike-force-jesse-lee-soffer-cbs-1237242894/",
-          "title": "CBS Orders 'Edgewater Medical' & 'Strike Force' Series For 2027-28",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrjCDQ0_7iScTQWn7mCLe2Q8pr574qIPNj8aJbnBwZWx5_SH38zebSBI3u0VM"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/sheriff-country-spinoff-dea-drama-strike-force-cbs-1236770958/",
-          "title": "‘Sheriff Country’ Spinoff ‘Edgewater Medical,’ Crime Drama ‘Strike Force’ Grab CBS Series Pickups",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9pf2X8lFkPhUsIdSv5EFzShHzwInHwvjSsoBpYCiX595Wpy9Ws3mnachnBzs"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850/",
-          "title": "‘Sheriff Country’ Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVp-GZqVMRKxNwfEdtqhIR-7Sw2zjQY9s9SDBXSBtbbRQj6ol36o2qGYpkBJE"
-        }
-      ]
-    },
-    {
-      "query": "boomer esiason",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T22:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/breaking-news/article/kayvon-thibodeaux-doesnt-hold-back-in-response-to-boomer-esiasons-criticism-f-you-bro-221251811.html",
-        "https://bleacherreport.com/articles/25543513-kayvon-thibodeaux-says-f-k-boomer-esiason-after-former-nfl-mvp-criticized-giants-star",
-        "https://www.nj.com/giants/2026/12/giants-defender-unloads-on-wfan-host-f-you-bro.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTswQoBfFn1XOyOwtl6Dqzf9tgVJaeA90SXyuGAHEFRjvrWDTPeS5UWz1Dn4V4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/kayvon-thibodeaux-doesnt-hold-back-in-response-to-boomer-esiasons-criticism-f-you-bro-221251811.html",
-          "title": "Kayvon Thibodeaux doesn't hold back in response to Boomer Esiason's criticism: 'F*** you, bro'",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTswQoBfFn1XOyOwtl6Dqzf9tgVJaeA90SXyuGAHEFRjvrWDTPeS5UWz1Dn4V4"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25543513-kayvon-thibodeaux-says-f-k-boomer-esiason-after-former-nfl-mvp-criticized-giants-star",
-          "title": "Kayvon Thibodeaux Says 'F--k Boomer Esiason!' After Former NFL MVP Criticized Giants Star",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSD6Kz4S0LDcEsqO1EiaNX5VcThY88cymwxxopc7vFxAI_dxv4IdTR0zdUopYk"
-        },
-        {
-          "url": "https://www.nj.com/giants/2026/12/giants-defender-unloads-on-wfan-host-f-you-bro.html",
-          "title": "Giants defender unloads on WFAN host: ‘F--- you, bro’",
-          "publisher": "NJ.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHnnR9eWadulNacnDdGaclfPo8HFS5pXI597ZMYJ7QSIlnTGIz1pmyOLV0bhA"
-        }
-      ]
-    },
-    {
-      "query": "nasdaq composite",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-09T22:30:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-        "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-        "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWxXjiqIIqQ-DL6e81Wt7JFE02bdABUl9dE5CmYyFYukPTd5LO3y8NpCfVnss",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-          "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWxXjiqIIqQ-DL6e81Wt7JFE02bdABUl9dE5CmYyFYukPTd5LO3y8NpCfVnss"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqBGvIN1utC2YYpXMU2-OtmNWzZ7Dg9Zcm6ZyLUDHemA2CsixGO8va6jVu33w"
-        },
-        {
-          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
-          "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7Km7vBO_PX6G4dpPcUgRUjP4sjY-5jdaVcFDsiRaHqJKbJaMTkWmstBL_hl0"
-        }
-      ]
-    },
-    {
-      "query": "9th circuit venezuelan tps ruling",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T22:30:00Z",
-      "related_news_urls": [
-        "https://www.courthousenews.com/ninth-circuit-holds-firm-in-ruling-noem-unlawfully-ended-venezuelan-migrant-protections",
-        "https://www.washingtonpost.com/immigration/2026/12/09/600000-venezuelans-unlawfully-stripped-deportation-relief-appeals-court-rules/",
-        "https://www.reuters.com/legal/government/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-2026-12-08/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTRb7FlCTCrJ1RVXDnUlSyv1ihzFh2fR_sYk8IcyVlmoruy2Qjovqimd5teQY",
-      "image_credit": "Courthouse News Service",
-      "news": [
-        {
-          "url": "https://www.courthousenews.com/ninth-circuit-holds-firm-in-ruling-noem-unlawfully-ended-venezuelan-migrant-protections",
-          "title": "Ninth Circuit holds firm in ruling Noem unlawfully ended Venezuelan migrant protections",
-          "publisher": "Courthouse News Service",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTRb7FlCTCrJ1RVXDnUlSyv1ihzFh2fR_sYk8IcyVlmoruy2Qjovqimd5teQY"
-        },
-        {
-          "url": "https://www.washingtonpost.com/immigration/2026/12/09/600000-venezuelans-unlawfully-stripped-deportation-relief-appeals-court-rules/",
-          "title": "600,000 Venezuelans unlawfully stripped of deportation relief, appeals court rules",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsaagL4oBts7ACXeNHwFtWuvEaX5JfTvgCmRNkckR_TF3qTBALI4cG8C9xPU4"
-        },
-        {
-          "url": "https://www.reuters.com/legal/government/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-2026-12-08/",
-          "title": "Trump administration unlawfully ended Venezuelans' deportation protections, US court rules",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFhnSFaaZRKfNJUmLYtHUmTEP3g6M8HN2XBHgiEQamP-UyagSJcFECNUoFdTA"
-        }
-      ]
-    },
-    {
-      "query": "tarjeta de pasaporte de los estados unidos",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T22:30:00Z",
-      "related_news_urls": [
-        "https://noticias.cubitanow.com/aqu-la-fecha-en-tu-pasaporte-de-eeuu-que-te-impedir-renovarlo-en-2027",
-        "https://www.cronista.com/usa/trending/es-oficial-el-departamento-de-estado-rechazara-las-solicitudes-de-renovacion-del-pasaporte-en-linea-a-quienes-inicien-el-tramite-sin-residir-en-estados-unidos/",
-        "https://elcomercio.pe/mag/usa/local-us/pasaporte-estadounidense-el-requisito-de-las-seis-semanas-que-debes-revisar-antes-de-renovarlo-en-linea-nnda-nnlt-noticia/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsJkHXJkVbZ3OcRVi2HimJfYBmz_ohd0b0XjDuy5RRxORnGfVfigFsruOFW2M",
-      "image_credit": "CubitaNOW",
-      "news": [
-        {
-          "url": "https://noticias.cubitanow.com/aqu-la-fecha-en-tu-pasaporte-de-eeuu-que-te-impedir-renovarlo-en-2027",
-          "title": "Aquí la fecha en tu pasaporte de EE.UU. que te impedirá renovarlo en 2027",
-          "publisher": "CubitaNOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsJkHXJkVbZ3OcRVi2HimJfYBmz_ohd0b0XjDuy5RRxORnGfVfigFsruOFW2M"
-        },
-        {
-          "url": "https://www.cronista.com/usa/trending/es-oficial-el-departamento-de-estado-rechazara-las-solicitudes-de-renovacion-del-pasaporte-en-linea-a-quienes-inicien-el-tramite-sin-residir-en-estados-unidos/",
-          "title": "Es oficial | El Departamento de Estado rechazará las solicitudes de renovación del pasaporte en línea a quienes inicien el trámite sin residir en Estados Unidos",
-          "publisher": "El Cronista",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbbIZwn5Jh6yRGf9AhZ9_5z2AbkRClX5JDZfGNbOVXF-PUn9UROPXddHZQIfc"
-        },
-        {
-          "url": "https://elcomercio.pe/mag/usa/local-us/pasaporte-estadounidense-el-requisito-de-las-seis-semanas-que-debes-revisar-antes-de-renovarlo-en-linea-nnda-nnlt-noticia/",
-          "title": "¿Puedes renovar tu pasaporte sin salir de casa? Estos son los requisitos del Departamento de Estado",
-          "publisher": "El Comercio Perú",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmSDc9IT2dAsyFgIwGYIIuVhFM55HUhwQo4p9kZb5xpSGKnZd9iXwCevuNis4"
-        }
-      ]
-    },
-    {
-      "query": "damian hurley",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T22:20:00Z",
-      "related_news_urls": [
-        "https://twaslnews1.twaslnews.com/9227285/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV503aOr9-LCRjG9H5QMy8ZGZvdT3LwcaT6VMFPuFMnFLFsqA8aXqJ_6uaQEQ",
-      "image_credit": "شبكة تواصل الإخبارية",
-      "news": [
-        {
-          "url": "https://twaslnews1.twaslnews.com/9227285/",
-          "title": "Billy Ray Cyrus Praises Girlfriend Elizabeth Hurley’s Son Damian After He Makes Appearance at London Fundraising Event",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV503aOr9-LCRjG9H5QMy8ZGZvdT3LwcaT6VMFPuFMnFLFsqA8aXqJ_6uaQEQ"
-        }
-      ]
-    },
-    {
-      "query": "venezuela",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T22:20:00Z",
-      "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/09/venezuela/rubio-asesor-machado-acuerdos-petroleros-orix",
-        "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html",
-        "https://www.democracynow.org/es/2026/12/8/titulares/axios_trump_admin_warned_venezuelan_opposition_leader_machado_not_to_interfere_with_us_oil_deals"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZbI_J_Ci6jr3JT55lmnT5Jn8D6odMYCHH4larZkXIUC1nGxl_tRN1e3HCcN8",
-      "image_credit": "CNN en Español",
-      "news": [
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/09/venezuela/rubio-asesor-machado-acuerdos-petroleros-orix",
-          "title": "Rubio responde al asesor de Machado que habló de revisar los contratos petroleros: “Si lo hacen, nadie volverá a invertir”",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZbI_J_Ci6jr3JT55lmnT5Jn8D6odMYCHH4larZkXIUC1nGxl_tRN1e3HCcN8"
-        },
-        {
-          "url": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html",
-          "title": "Marco Rubio: “Sería muy destructivo para Venezuela” no respetar los acuerdos petroleros pactados con EE UU",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUPNqXwCW7HC092UImSWbkK_sw6Ar2p7n-SMLaYHZ38yJpf69cm8AQisi8XTo"
-        },
-        {
-          "url": "https://www.democracynow.org/es/2026/12/8/titulares/axios_trump_admin_warned_venezuelan_opposition_leader_machado_not_to_interfere_with_us_oil_deals",
-          "title": "Axios: El Gobierno de Trump advierte a María Corina Machado que no interfiera en los acuerdos petroleros de EE.UU. con Venezuela",
-          "publisher": "Democracy Now!",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy7iV9PAQYplhoiFSGafU3WjUec04Z9RlOL_HxQiyghXs9B38-p3ByVUSiwFs"
-        }
-      ]
-    },
-    {
-      "query": "peru vs panama",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T22:10:00Z",
-      "related_news_urls": [
-        "https://www.futbolperuano.com/seleccion/noticias/seleccion-peruana-el-renovado-once-que-alista-mano-menezes-para-el-amistoso-ante-panama-615968",
-        "https://onefootball.com/es/noticias/panama-vs-peru-un-historial-de-mas-de-70-anos-43929551",
-        "https://www.vietnam.vn/es/nhan-dinh-peru-vs-panama-chuyen-di-nhieu-thu-thach"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcHDn5XbFTAlg_dyJfi_0Q5dEY_TV6c-VmbBm7XKN2zpu6HkmSZcG16r-Szfw",
-      "image_credit": "Futbolperuano.com",
-      "news": [
-        {
-          "url": "https://www.futbolperuano.com/seleccion/noticias/seleccion-peruana-el-renovado-once-que-alista-mano-menezes-para-el-amistoso-ante-panama-615968",
-          "title": "El once que alista Perú para enfrentar a Panamá",
-          "publisher": "Futbolperuano.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcHDn5XbFTAlg_dyJfi_0Q5dEY_TV6c-VmbBm7XKN2zpu6HkmSZcG16r-Szfw"
-        },
-        {
-          "url": "https://onefootball.com/es/noticias/panama-vs-peru-un-historial-de-mas-de-70-anos-43929551",
-          "title": "Panamá vs. Perú: un historial de más de 70 años",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0vlIQgQ__EDjW-28y_1ohvvX8ibB0_FUI3EEliHEYz3hTEGjshVkWrDIvxU8"
-        },
-        {
-          "url": "https://www.vietnam.vn/es/nhan-dinh-peru-vs-panama-chuyen-di-nhieu-thu-thach",
-          "title": "Pronóstico Perú vs Panamá: Un viaje lleno de desafíos",
-          "publisher": "Vietnam.vn",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaYnOoaHZoVnmbcX-9xdqGqPLjUrCisdw4Mtvwj-gO-O6NWxj-grUySjpbtEA"
         }
       ]
     }
