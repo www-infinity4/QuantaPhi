@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T05:34:38.936257Z",
+  "checked_at": "2026-12-09T06:01:38.180615Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "macklin celebrini",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T05:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
+        "https://www.cbssports.com/fantasy/hockey/news/sharks-macklin-celebrini-plucks-two-apples-in-close-loss/",
+        "https://heavy.com/sports/nhl/san-jose-sharks/macklin-celebrini-climbs-franchise-history/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmiITZ0P5ZpUI3nJhRT9_9RP6ARUrWfAZfSvhQqb8lQFJaVeCt9v6ExyYr7s",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
+          "title": "Celebrini extends goal streak to five as Sharks author 'big bounce-back game'",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmiITZ0P5ZpUI3nJhRT9_9RP6ARUrWfAZfSvhQqb8lQFJaVeCt9v6ExyYr7s"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/hockey/news/sharks-macklin-celebrini-plucks-two-apples-in-close-loss/",
+          "title": "Sharks' Macklin Celebrini: Plucks two apples in close loss",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZDlFKM0CmBqAFXQ5JDuOSm4gLrKwLJjGrqkP0kPtsqAodbZW8zyrzZ1ndTrw"
+        },
+        {
+          "url": "https://heavy.com/sports/nhl/san-jose-sharks/macklin-celebrini-climbs-franchise-history/",
+          "title": "San Jose Sharks’ $94 Million Superstar Climbs Franchise History vs. Islanders",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnPp_MArCva2mSOv7tFnIISmDKVy3uXrZXDHAKLnZPJIN65Fmyd7LG2vkNh4Q"
+        }
+      ]
+    },
+    {
+      "query": "anthony joshua",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T05:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money",
+        "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
+        "https://www.theguardian.com/sport/2026/dec/08/tyson-fury-anthony-joshua-heavyweight-boxing"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvQllUGu-GoAv4m0tNNwN7lLbzxCofxL8eM5eA-fd4iP80qxHULeiipDjk4R4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money",
+          "title": "Tyson Fury vs. Anthony Joshua: Start time, ring-walks, prize money, more",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvQllUGu-GoAv4m0tNNwN7lLbzxCofxL8eM5eA-fd4iP80qxHULeiipDjk4R4"
+        },
+        {
+          "url": "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
+          "title": "Fury vs Joshua Official Fight Card",
+          "publisher": "UFC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9BOkHi8qo5y-YIfcJygfcBWADrwBMvFYGzuWkvZb-tRXuVS1jCR3x55fyj5I"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/2026/dec/08/tyson-fury-anthony-joshua-heavyweight-boxing",
+          "title": "Tyson Fury dismisses Anthony Joshua threat with crushing knockout prediction",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5fERuTcXDcVUHHLW-N-q9EsO61kMZfYG3TCERMyB1Nr-AW3TSLw7IE1cHA6w"
+        }
+      ]
+    },
+    {
+      "query": "mega millions",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-09T05:30:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
+        "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
+        "https://www.forbes.com/sites/zacharyfolk/2026/12/06/mega-millions-jackpot-reaches-781-million-but-a-winner-would-take-home-less-after-taxes/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcgfkI0C1Dy-PskSUfXCSyaOaz6bQbQOQFwkX-q-WXXl-MRBcZ5LNV_DA0Egc",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
+          "title": "Mega Millions ticket holder in Illinois wins $781 million jackpot",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcgfkI0C1Dy-PskSUfXCSyaOaz6bQbQOQFwkX-q-WXXl-MRBcZ5LNV_DA0Egc"
+        },
+        {
+          "url": "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
+          "title": "Mega Millions winning numbers for Tuesday, Dec. 8, 2026",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXHqMIOjFDaagXhUNbfGpgzWHntDfsk9dH1zQxwV76ivmqrwYHmUERhUglC1I"
+        },
+        {
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/mega-millions-jackpot-reaches-781-million-but-a-winner-would-take-home-less-after-taxes/",
+          "title": "Mega Millions Jackpot Reaches $781 Million—But A Winner Would Take Home Less After Taxes",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRpO1BPY_TGKEHMqbvGjJkd24iO29p40cfye_QaF8dNYEtCnnUxO2Rupx8WE"
+        }
+      ]
+    },
     {
       "query": "ford fire risk vehicles recalled",
       "approx_searches": "200+",
@@ -42,37 +147,37 @@
       ]
     },
     {
-      "query": "latest news",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-09T05:10:00Z",
+      "query": "avengers endgame",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T05:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
-        "https://www.nytimes.com/athletic/7847911/2026/12/08/michigan-football-jake-dickert-meeting-coach-job/",
-        "https://www.wkyt.com/2026/12/08/kentuckys-will-stein-says-he-is-staying-lexington/"
+        "https://www.yahoo.com/entertainment/movies/box-office-results/articles/spider-man-avengers-doomsday-encore-213114644.html",
+        "https://www.imdb.com/news/ni66141856/?ref_=ttnw_art_perm",
+        "https://www.cbr.com/spider-man-brand-new-day-extended-re-release-new-scenes-ranked-list/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMZEoTjBK88X7RCgLDCOFr354Lppk6LPZ0KMuN-CKF6AqUAMhz73KfuVCBfns",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
-          "title": "Sources -- Michigan has initial conversation with Wake's Dickert",
-          "publisher": "ESPN",
+          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/spider-man-avengers-doomsday-encore-213114644.html",
+          "title": "Spider-Man’s ‘Avengers: Doomsday’ encore makes $5 million, a fifth of ‘Endgame’s’ rerelease",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMZEoTjBK88X7RCgLDCOFr354Lppk6LPZ0KMuN-CKF6AqUAMhz73KfuVCBfns"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7847911/2026/12/08/michigan-football-jake-dickert-meeting-coach-job/",
-          "title": "Michigan, Wake Forest coach Jake Dickert have had initial meeting about job: Source",
-          "publisher": "The New York Times",
+          "url": "https://www.imdb.com/news/ni66141856/?ref_=ttnw_art_perm",
+          "title": "Spider-Man: Brand New Day Box Office Surges With Its Biggest Haul In 11 Weeks",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJq7uZmjhsq0lP-abzVnyKiBi8v05zNBSC_hUDqdn_GC6llPYVEX0iXAup-yw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkxUxPW3ZB8kSofLa4iuZviHGFGg0ZLMDurbUbA0Wfjl0KeMFXc9_b-mmMLwU"
         },
         {
-          "url": "https://www.wkyt.com/2026/12/08/kentuckys-will-stein-says-he-is-staying-lexington/",
-          "title": "Kentucky’s Will Stein says he is staying in Lexington",
-          "publisher": "WKYT",
+          "url": "https://www.cbr.com/spider-man-brand-new-day-extended-re-release-new-scenes-ranked-list/",
+          "title": "All 8 New Spider-Man: Brand New Day Re-Release Scenes, Ranked",
+          "publisher": "Comic Book Resources",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR407z8QVw5QFeteXwQD1Bi7kc1YTiZlcRDWwBQ-qjjaLrR75469ZeDD5PwFqY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4Safic5s9BgPzA-NQrssMCh-yzP9B_qRnnvRsr6rU1Z5G3aTtsu2w6y5ZHKw"
         }
       ]
     },
@@ -81,20 +186,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-09T05:10:00Z",
       "related_news_urls": [
-        "https://www.thewrap.com/creative-content/movies/obama-favorite-films-list-social-media-pushback/",
         "https://digg.com/entertainment/1r0bhriw",
-        "https://www.yahoo.com/entertainment/movies/articles/odyssey-see-everything-barack-obama-004500110.html"
+        "https://www.yahoo.com/entertainment/music/new-albums/articles/obama-lists-beyonc-don-toliver-032204573.html",
+        "https://www.thewrap.com/creative-content/movies/obama-favorite-films-list-social-media-pushback/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo2chavIGse-hUNP5v1yrFRO6ltg4EcvynlQZwkn__8nqys5DvUhCctG_srVw",
-      "image_credit": "TheWrap",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQ8y6pJ1MIlqoDC6ypgK0U3lgJaBxFpj3zImR9aYm5-vLM_GGfESDV2aBsJA",
+      "image_credit": "Digg",
       "news": [
-        {
-          "url": "https://www.thewrap.com/creative-content/movies/obama-favorite-films-list-social-media-pushback/",
-          "title": "Social Media Questions Obama’s Film Taste: ‘That Was the Worst Movie I’ve Ever Seen’",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo2chavIGse-hUNP5v1yrFRO6ltg4EcvynlQZwkn__8nqys5DvUhCctG_srVw"
-        },
         {
           "url": "https://digg.com/entertainment/1r0bhriw",
           "title": "Obama’s favorite movies of 2026 meet the comment section, TheWrap reports",
@@ -103,11 +201,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQ8y6pJ1MIlqoDC6ypgK0U3lgJaBxFpj3zImR9aYm5-vLM_GGfESDV2aBsJA"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/odyssey-see-everything-barack-obama-004500110.html",
-          "title": "From ‘The Odyssey’ to ‘You Can See Everything,’ Barack Obama packs his favorite movies of 2026 with Oscar contenders",
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/obama-lists-beyonc-don-toliver-032204573.html",
+          "title": "Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjLWHy3XkPWlf8AoQhEeaULkE1X3dT2wNNjxSkdgapnYRvzJLEWkwaJvI4aZA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0D3Wd9v2CwE_5oHKLrq420SHeBbLipXNnNCIfDXD-E004DyefdHuNsO2tvVQ"
+        },
+        {
+          "url": "https://www.thewrap.com/creative-content/movies/obama-favorite-films-list-social-media-pushback/",
+          "title": "Social Media Questions Obama’s Film Taste: ‘That Was the Worst Movie I’ve Ever Seen’",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo2chavIGse-hUNP5v1yrFRO6ltg4EcvynlQZwkn__8nqys5DvUhCctG_srVw"
         }
       ]
     },
@@ -188,7 +293,7 @@
       "related_news_urls": [
         "https://www.nytimes.com/athletic/7838056/2026/12/05/deaaron-fox-victor-wembanyama-spurs-value/",
         "https://www.si.com/nba/spurs/onsi/de-aaron-fox-knows-what-he-signed-up-for-san-antonio-spurs-that-doesnt-make-it-easy",
-        "https://bvmsports.com/2026/12/05/second-career-triple-double-for-swipa-%F0%9F%A6%8A-spurs-nba-nbacup-deaaronfox/"
+        "https://cwibc.co.id/en/fox-spurs-nba-cup-role"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkpzwjg-L3Fj8gdrvErdmOlPKyxADz_Bg3WeJerZliDHfCvM9xS2L43Y-HlRY",
       "image_credit": "The New York Times",
@@ -208,11 +313,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl9mTPwLKGBfiD2Bd40Mud9zJj1BipsEesTDgzBEym6lm9T4-VOt6-yIsfuNk"
         },
         {
-          "url": "https://bvmsports.com/2026/12/05/second-career-triple-double-for-swipa-%F0%9F%A6%8A-spurs-nba-nbacup-deaaronfox/",
-          "title": "Second career triple-double for Swipa 🦊 #spurs #nba #nbacup #deaaronfox",
-          "publisher": "BVM Sports",
+          "url": "https://cwibc.co.id/en/fox-spurs-nba-cup-role",
+          "title": "Fox Embraces Reduced Scoring Role as Spurs Advance in NBA Cup",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkN_Hrbg1drzkRHArxYvEx77Wtt8cyXWbAOjCvMaOvOA5wWcz4wy3vuMJJApo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw9Prj_KVQo6j0GYWVyLDwGmYLoWM59GO3h5zTMHhfvKdr88iLzrpUeILO-HM"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "PC Gamer",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
-        }
-      ]
-    },
-    {
-      "query": "turki alalshikh",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T04:50:00Z",
-      "related_news_urls": [
-        "https://www.telegraph.co.uk/football/2026/12/04/derby-back-in-takeover-talks-with-saudi-boxing-power-broker/",
-        "https://www.bbc.com/sport/football/articles/c6kgv15pvlddo",
-        "https://twaslnews1.twaslnews.com/8881092/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAngLEquknulXxoUSczrtq1kAWo_wKof2gdM6L2qtLqSvHAFu--bgVssetOu4",
-      "image_credit": "The Telegraph",
-      "news": [
-        {
-          "url": "https://www.telegraph.co.uk/football/2026/12/04/derby-back-in-takeover-talks-with-saudi-boxing-power-broker/",
-          "title": "Derby back in takeover talks with Saudi boxing power broker Turki Alalshikh",
-          "publisher": "The Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAngLEquknulXxoUSczrtq1kAWo_wKof2gdM6L2qtLqSvHAFu--bgVssetOu4"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/articles/c6kgv15pvlddo",
-          "title": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHeiDPzr869WbYyGf8LqbZgdE8ino2PPUQeX0784L_9NkwnH9fg2VlQ-9foeY"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8881092/",
-          "title": "Cryptic message and a deadline: Al-Sheikh plans to break into English football",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTAU_mmYKrFjVdKc382zBGIt4303SCdHhCFawSD8wyghmrY77NukSbhFXLQ_Y"
-        }
-      ]
-    },
-    {
-      "query": "only murders cast",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-09T04:40:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
-        "https://www.bbc.com/news/articles/cm174v8q74dqo",
-        "https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAxnnw05UwjBMbaQMJ7J4iSFyr5ioEX19waqHbJbEnzun6vbXRTZwlsD04CsE",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
-          "title": "Only Murders in London review – back to its best. What a relief!",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAxnnw05UwjBMbaQMJ7J4iSFyr5ioEX19waqHbJbEnzun6vbXRTZwlsD04CsE"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cm174v8q74dqo",
-          "title": "How Selena Gomez fell in love with London while filming Only Murders",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjlVdz94_UoWMTR9U2Rrg6GjTnu5e1wdCT8xA1_D9f1iZkqQA8uISj4oU-hwI"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html",
-          "title": "‘Only Murders in the Building’ Goes to London",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKFKhFRrHoPH88P3vRfuaCM6C-KsbnT-_Wg1w7t311H4Siqq0GhawxISmu4eU"
-        }
-      ]
-    },
-    {
-      "query": "the game awards",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T04:40:00Z",
-      "related_news_urls": [
-        "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
-        "https://www.forbes.com/sites/brianmazique/2026/12/07/gta-6-is-up-for-game-of-the-year-at-the-game-awards-and-one-of-its-5-rivals-retells-a-story-nintendo-first-told-in-1998/",
-        "https://www.disneyplus.com/explore/articles/game-awards-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6ktD2E5Ebdq4RZ2bh9xK6IryuUouGz_yrFzCwlaEd8G9KA8jTJ16c9GBneLQ",
-      "image_credit": "IGN",
-      "news": [
-        {
-          "url": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
-          "title": "What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6ktD2E5Ebdq4RZ2bh9xK6IryuUouGz_yrFzCwlaEd8G9KA8jTJ16c9GBneLQ"
-        },
-        {
-          "url": "https://www.forbes.com/sites/brianmazique/2026/12/07/gta-6-is-up-for-game-of-the-year-at-the-game-awards-and-one-of-its-5-rivals-retells-a-story-nintendo-first-told-in-1998/",
-          "title": "The Game Awards 2026: Date, Start Time, Nominees and How to Watch",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQURmZMukfj2fvUyZJwkpwyYdtDKGEH-pOw09fjfry2zHOxYFLAfb2fuiUzOhw"
-        },
-        {
-          "url": "https://www.disneyplus.com/explore/articles/game-awards-2026",
-          "title": "Watch The Game Awards 2026 Live On Disney+",
-          "publisher": "Disney Plus",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fw0slifMkSWRA_dKYRXWfQI4QqfrFdmcKkI5bMa-JE3t4zMYf_6RUaF0AXc"
         }
       ]
     }
