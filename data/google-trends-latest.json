@@ -3,12 +3,311 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T22:31:23.228879Z",
+  "checked_at": "2026-12-09T23:01:46.272172Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "peru vs panama",
+      "query": "venezuelan opposition",
       "approx_searches": "200+",
+      "published_at": "2026-12-09T22:40:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+        "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+        "https://www.reuters.com/business/energy/venezuela-oil-contracts-will-be-reviewed-could-be-changed-if-opposition-wins-2026-12-04/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaDjoFx0FmVUQ3F9AabdO1ipCDJ-CouCN5tcoYsvmUumc3wVzSIJK1i5akdCg",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+          "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaDjoFx0FmVUQ3F9AabdO1ipCDJ-CouCN5tcoYsvmUumc3wVzSIJK1i5akdCg"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+          "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZs0TLKtXWVIfQBpzQqQlyJgABrsIW7sUGqLs5tJ2Y0fU-ehkD_8kSpkbVCe4"
+        },
+        {
+          "url": "https://www.reuters.com/business/energy/venezuela-oil-contracts-will-be-reviewed-could-be-changed-if-opposition-wins-2026-12-04/",
+          "title": "Venezuela oil contracts will be reviewed and could be changed if opposition wins election, adviser says",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBUhILCSCjFudjObFrp0aiBrrmkt5I2W6jlyTsGgnxNg02vUU_X5hptVmICzE"
+        }
+      ]
+    },
+    {
+      "query": "cboe volatility index",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T22:40:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+        "https://finance.yahoo.com/personal-finance/investing/article/what-is-the-vix-193748465.html",
+        "https://247wallst.com/investing/2026/12/02/fear-is-draining-out-of-the-stock-market-at-a-pace-rarely-seen-in-36-years/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+          "title": "The 'VIX' just did something it hasn't done in 40 years",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo"
+        },
+        {
+          "url": "https://finance.yahoo.com/personal-finance/investing/article/what-is-the-vix-193748465.html",
+          "title": "What is the VIX? The fear index explained.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh-NzEuWF2udIvkDGXGsB5zIWZP885faC1Ddp3jTD4yVL9UY_0uwDLUpKCYhw"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/02/fear-is-draining-out-of-the-stock-market-at-a-pace-rarely-seen-in-36-years/",
+          "title": "Fear Is Draining Out of the Stock Market at a Pace Rarely Seen in 36 Years",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoTUf-JxXBikqQgrBpAJniaDmoHrryPSsGNz0yi9jsuLTEMQbERTVIp0a-LqM"
+        }
+      ]
+    },
+    {
+      "query": "sheriff country spinoff news",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T22:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/edgewater-medical-noah-reid-strike-force-jesse-lee-soffer-cbs-1237242894/",
+        "https://www.hollywoodreporter.com/tv/tv-news/sheriff-country-spinoff-dea-drama-strike-force-cbs-1236770958/",
+        "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrjCDQ0_7iScTQWn7mCLe2Q8pr574qIPNj8aJbnBwZWx5_SH38zebSBI3u0VM",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/edgewater-medical-noah-reid-strike-force-jesse-lee-soffer-cbs-1237242894/",
+          "title": "CBS Orders 'Edgewater Medical' & 'Strike Force' Series For 2027-28",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrjCDQ0_7iScTQWn7mCLe2Q8pr574qIPNj8aJbnBwZWx5_SH38zebSBI3u0VM"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/sheriff-country-spinoff-dea-drama-strike-force-cbs-1236770958/",
+          "title": "‘Sheriff Country’ Spinoff ‘Edgewater Medical,’ Crime Drama ‘Strike Force’ Grab CBS Series Pickups",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9pf2X8lFkPhUsIdSv5EFzShHzwInHwvjSsoBpYCiX595Wpy9Ws3mnachnBzs"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850/",
+          "title": "‘Sheriff Country’ Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVp-GZqVMRKxNwfEdtqhIR-7Sw2zjQY9s9SDBXSBtbbRQj6ol36o2qGYpkBJE"
+        }
+      ]
+    },
+    {
+      "query": "boomer esiason",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T22:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/breaking-news/article/kayvon-thibodeaux-doesnt-hold-back-in-response-to-boomer-esiasons-criticism-f-you-bro-221251811.html",
+        "https://bleacherreport.com/articles/25543513-kayvon-thibodeaux-says-f-k-boomer-esiason-after-former-nfl-mvp-criticized-giants-star",
+        "https://www.nj.com/giants/2026/12/giants-defender-unloads-on-wfan-host-f-you-bro.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTswQoBfFn1XOyOwtl6Dqzf9tgVJaeA90SXyuGAHEFRjvrWDTPeS5UWz1Dn4V4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/kayvon-thibodeaux-doesnt-hold-back-in-response-to-boomer-esiasons-criticism-f-you-bro-221251811.html",
+          "title": "Kayvon Thibodeaux doesn't hold back in response to Boomer Esiason's criticism: 'F*** you, bro'",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTswQoBfFn1XOyOwtl6Dqzf9tgVJaeA90SXyuGAHEFRjvrWDTPeS5UWz1Dn4V4"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25543513-kayvon-thibodeaux-says-f-k-boomer-esiason-after-former-nfl-mvp-criticized-giants-star",
+          "title": "Kayvon Thibodeaux Says 'F--k Boomer Esiason!' After Former NFL MVP Criticized Giants Star",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSD6Kz4S0LDcEsqO1EiaNX5VcThY88cymwxxopc7vFxAI_dxv4IdTR0zdUopYk"
+        },
+        {
+          "url": "https://www.nj.com/giants/2026/12/giants-defender-unloads-on-wfan-host-f-you-bro.html",
+          "title": "Giants defender unloads on WFAN host: ‘F--- you, bro’",
+          "publisher": "NJ.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHnnR9eWadulNacnDdGaclfPo8HFS5pXI597ZMYJ7QSIlnTGIz1pmyOLV0bhA"
+        }
+      ]
+    },
+    {
+      "query": "nasdaq composite",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-09T22:30:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+        "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+        "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWxXjiqIIqQ-DL6e81Wt7JFE02bdABUl9dE5CmYyFYukPTd5LO3y8NpCfVnss",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+          "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWxXjiqIIqQ-DL6e81Wt7JFE02bdABUl9dE5CmYyFYukPTd5LO3y8NpCfVnss"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqBGvIN1utC2YYpXMU2-OtmNWzZ7Dg9Zcm6ZyLUDHemA2CsixGO8va6jVu33w"
+        },
+        {
+          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
+          "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7Km7vBO_PX6G4dpPcUgRUjP4sjY-5jdaVcFDsiRaHqJKbJaMTkWmstBL_hl0"
+        }
+      ]
+    },
+    {
+      "query": "9th circuit venezuelan tps ruling",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T22:30:00Z",
+      "related_news_urls": [
+        "https://www.courthousenews.com/ninth-circuit-holds-firm-in-ruling-noem-unlawfully-ended-venezuelan-migrant-protections",
+        "https://www.washingtonpost.com/immigration/2026/12/09/600000-venezuelans-unlawfully-stripped-deportation-relief-appeals-court-rules/",
+        "https://www.reuters.com/legal/government/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-2026-12-08/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTRb7FlCTCrJ1RVXDnUlSyv1ihzFh2fR_sYk8IcyVlmoruy2Qjovqimd5teQY",
+      "image_credit": "Courthouse News Service",
+      "news": [
+        {
+          "url": "https://www.courthousenews.com/ninth-circuit-holds-firm-in-ruling-noem-unlawfully-ended-venezuelan-migrant-protections",
+          "title": "Ninth Circuit holds firm in ruling Noem unlawfully ended Venezuelan migrant protections",
+          "publisher": "Courthouse News Service",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTRb7FlCTCrJ1RVXDnUlSyv1ihzFh2fR_sYk8IcyVlmoruy2Qjovqimd5teQY"
+        },
+        {
+          "url": "https://www.washingtonpost.com/immigration/2026/12/09/600000-venezuelans-unlawfully-stripped-deportation-relief-appeals-court-rules/",
+          "title": "600,000 Venezuelans unlawfully stripped of deportation relief, appeals court rules",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsaagL4oBts7ACXeNHwFtWuvEaX5JfTvgCmRNkckR_TF3qTBALI4cG8C9xPU4"
+        },
+        {
+          "url": "https://www.reuters.com/legal/government/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-2026-12-08/",
+          "title": "Trump administration unlawfully ended Venezuelans' deportation protections, US court rules",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFhnSFaaZRKfNJUmLYtHUmTEP3g6M8HN2XBHgiEQamP-UyagSJcFECNUoFdTA"
+        }
+      ]
+    },
+    {
+      "query": "tarjeta de pasaporte de los estados unidos",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T22:30:00Z",
+      "related_news_urls": [
+        "https://noticias.cubitanow.com/aqu-la-fecha-en-tu-pasaporte-de-eeuu-que-te-impedir-renovarlo-en-2027",
+        "https://www.cronista.com/usa/trending/es-oficial-el-departamento-de-estado-rechazara-las-solicitudes-de-renovacion-del-pasaporte-en-linea-a-quienes-inicien-el-tramite-sin-residir-en-estados-unidos/",
+        "https://elcomercio.pe/mag/usa/local-us/pasaporte-estadounidense-el-requisito-de-las-seis-semanas-que-debes-revisar-antes-de-renovarlo-en-linea-nnda-nnlt-noticia/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsJkHXJkVbZ3OcRVi2HimJfYBmz_ohd0b0XjDuy5RRxORnGfVfigFsruOFW2M",
+      "image_credit": "CubitaNOW",
+      "news": [
+        {
+          "url": "https://noticias.cubitanow.com/aqu-la-fecha-en-tu-pasaporte-de-eeuu-que-te-impedir-renovarlo-en-2027",
+          "title": "Aquí la fecha en tu pasaporte de EE.UU. que te impedirá renovarlo en 2027",
+          "publisher": "CubitaNOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsJkHXJkVbZ3OcRVi2HimJfYBmz_ohd0b0XjDuy5RRxORnGfVfigFsruOFW2M"
+        },
+        {
+          "url": "https://www.cronista.com/usa/trending/es-oficial-el-departamento-de-estado-rechazara-las-solicitudes-de-renovacion-del-pasaporte-en-linea-a-quienes-inicien-el-tramite-sin-residir-en-estados-unidos/",
+          "title": "Es oficial | El Departamento de Estado rechazará las solicitudes de renovación del pasaporte en línea a quienes inicien el trámite sin residir en Estados Unidos",
+          "publisher": "El Cronista",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbbIZwn5Jh6yRGf9AhZ9_5z2AbkRClX5JDZfGNbOVXF-PUn9UROPXddHZQIfc"
+        },
+        {
+          "url": "https://elcomercio.pe/mag/usa/local-us/pasaporte-estadounidense-el-requisito-de-las-seis-semanas-que-debes-revisar-antes-de-renovarlo-en-linea-nnda-nnlt-noticia/",
+          "title": "¿Puedes renovar tu pasaporte sin salir de casa? Estos son los requisitos del Departamento de Estado",
+          "publisher": "El Comercio Perú",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmSDc9IT2dAsyFgIwGYIIuVhFM55HUhwQo4p9kZb5xpSGKnZd9iXwCevuNis4"
+        }
+      ]
+    },
+    {
+      "query": "damian hurley",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T22:20:00Z",
+      "related_news_urls": [
+        "https://twaslnews1.twaslnews.com/9227285/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV503aOr9-LCRjG9H5QMy8ZGZvdT3LwcaT6VMFPuFMnFLFsqA8aXqJ_6uaQEQ",
+      "image_credit": "شبكة تواصل الإخبارية",
+      "news": [
+        {
+          "url": "https://twaslnews1.twaslnews.com/9227285/",
+          "title": "Billy Ray Cyrus Praises Girlfriend Elizabeth Hurley’s Son Damian After He Makes Appearance at London Fundraising Event",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV503aOr9-LCRjG9H5QMy8ZGZvdT3LwcaT6VMFPuFMnFLFsqA8aXqJ_6uaQEQ"
+        }
+      ]
+    },
+    {
+      "query": "venezuela",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T22:20:00Z",
+      "related_news_urls": [
+        "https://cnnespanol.cnn.com/2026/12/09/venezuela/rubio-asesor-machado-acuerdos-petroleros-orix",
+        "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html",
+        "https://www.democracynow.org/es/2026/12/8/titulares/axios_trump_admin_warned_venezuelan_opposition_leader_machado_not_to_interfere_with_us_oil_deals"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZbI_J_Ci6jr3JT55lmnT5Jn8D6odMYCHH4larZkXIUC1nGxl_tRN1e3HCcN8",
+      "image_credit": "CNN en Español",
+      "news": [
+        {
+          "url": "https://cnnespanol.cnn.com/2026/12/09/venezuela/rubio-asesor-machado-acuerdos-petroleros-orix",
+          "title": "Rubio responde al asesor de Machado que habló de revisar los contratos petroleros: “Si lo hacen, nadie volverá a invertir”",
+          "publisher": "CNN en Español",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZbI_J_Ci6jr3JT55lmnT5Jn8D6odMYCHH4larZkXIUC1nGxl_tRN1e3HCcN8"
+        },
+        {
+          "url": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html",
+          "title": "Marco Rubio: “Sería muy destructivo para Venezuela” no respetar los acuerdos petroleros pactados con EE UU",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUPNqXwCW7HC092UImSWbkK_sw6Ar2p7n-SMLaYHZ38yJpf69cm8AQisi8XTo"
+        },
+        {
+          "url": "https://www.democracynow.org/es/2026/12/8/titulares/axios_trump_admin_warned_venezuelan_opposition_leader_machado_not_to_interfere_with_us_oil_deals",
+          "title": "Axios: El Gobierno de Trump advierte a María Corina Machado que no interfiera en los acuerdos petroleros de EE.UU. con Venezuela",
+          "publisher": "Democracy Now!",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy7iV9PAQYplhoiFSGafU3WjUec04Z9RlOL_HxQiyghXs9B38-p3ByVUSiwFs"
+        }
+      ]
+    },
+    {
+      "query": "peru vs panama",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T22:10:00Z",
       "related_news_urls": [
         "https://www.futbolperuano.com/seleccion/noticias/seleccion-peruana-el-renovado-once-que-alista-mano-menezes-para-el-amistoso-ante-panama-615968",
@@ -38,321 +337,6 @@
           "publisher": "Vietnam.vn",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaYnOoaHZoVnmbcX-9xdqGqPLjUrCisdw4Mtvwj-gO-O6NWxj-grUySjpbtEA"
-        }
-      ]
-    },
-    {
-      "query": "american bar association",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T22:00:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/",
-        "https://www.insidehighered.com/news/government/2026/12/03/aba-accreditation-decision-could-hurt-student-veterans",
-        "https://www.abajournal.com/web/article/vets-could-lose-gi-bill-tuition-benefits-if-aba-council-loses-accreditation-powers"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGlpskFrCSzFEAcl7RUKqz5zp50iBCZ5ymWdAUb41K-CK5lESv5VDF1uFYUyY",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/",
-          "title": "American Bar Association stripped of ability to accredit law schools",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGlpskFrCSzFEAcl7RUKqz5zp50iBCZ5ymWdAUb41K-CK5lESv5VDF1uFYUyY"
-        },
-        {
-          "url": "https://www.insidehighered.com/news/government/2026/12/03/aba-accreditation-decision-could-hurt-student-veterans",
-          "title": "ABA Accreditation Decision Could Hurt Student Veterans",
-          "publisher": "Inside Higher Ed",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9iksP5_gKLKxtvAeZ2z6O_24WnU8AdoGijTTA-ZHRSnmWL9aGCONGn-NSHK4"
-        },
-        {
-          "url": "https://www.abajournal.com/web/article/vets-could-lose-gi-bill-tuition-benefits-if-aba-council-loses-accreditation-powers",
-          "title": "Vets could lose GI Bill tuition benefits if ABA council loses accreditation powers",
-          "publisher": "ABA Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSdefFtDxASGQUmUatStzp4WiipnqLAW7gF4CK9Mc_QZxjr8W9vYrsBUejGJQ"
-        }
-      ]
-    },
-    {
-      "query": "usf",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T21:50:00Z",
-      "related_news_urls": [
-        "https://www.tampabay.com/news/education/2026/12/09/usf-st-petersburg-chancellor-thomas-smith/",
-        "https://floridapolitics.com/?p=836495",
-        "https://www.stpetersburg.usf.edu/news/2026/thomas-smith-selected-as-regional-chancellor-of-usf-st-petersburg.aspx"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLH-Ws_U5FhclRfg1GuPq10wvAs84LSq3meqb9krBnqzT_SIeS909ARENWyWg",
-      "image_credit": "Tampa Bay Times",
-      "news": [
-        {
-          "url": "https://www.tampabay.com/news/education/2026/12/09/usf-st-petersburg-chancellor-thomas-smith/",
-          "title": "USF St. Petersburg names new regional chancellor",
-          "publisher": "Tampa Bay Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLH-Ws_U5FhclRfg1GuPq10wvAs84LSq3meqb9krBnqzT_SIeS909ARENWyWg"
-        },
-        {
-          "url": "https://floridapolitics.com/?p=836495",
-          "title": "Thomas Smith loses the interim tag at USF St. Petersburg",
-          "publisher": "Florida Politics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrXahw8gK-Gl5bG394x9ows1iuiMgDtxgS9KtxgDaD1BUT6ZHr5rWdy16IGsU"
-        },
-        {
-          "url": "https://www.stpetersburg.usf.edu/news/2026/thomas-smith-selected-as-regional-chancellor-of-usf-st-petersburg.aspx",
-          "title": "Thomas Smith selected as regional chancellor of USF St. Petersburg",
-          "publisher": "University of South Florida",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0ngXsKvSA9w3W6RRNcU7JvNBDanEHVy6KvHdJy9rKv3ZAxIa0y81cl6vNE_E"
-        }
-      ]
-    },
-    {
-      "query": "posiciones de champions league",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T21:50:00Z",
-      "related_news_urls": [
-        "https://www.marca.com/futbol/champions-league/2026/12/09/calculadora-champions-definen-top8-primeros-cruces.html",
-        "https://www.si.com/es-us/que-necesita-el-real-madrid-para-clasificarse-directamente-a-los-octavos-de-final-de-la-champions-league-2026-27",
-        "https://okdiario.com/diariomadridista/real-madrid/real-madrid-cumple-primer-objetivo-clasificado-octavos-21369789"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMpXv32j0tBUIKbR0ZorOe3Rm_vUnaD3g3zeOVvIgs-s1H9xIOC625oNoctPw",
-      "image_credit": "MARCA",
-      "news": [
-        {
-          "url": "https://www.marca.com/futbol/champions-league/2026/12/09/calculadora-champions-definen-top8-primeros-cruces.html",
-          "title": "La calculadora de la Champions: se definen el top8 y los primeros cruces",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMpXv32j0tBUIKbR0ZorOe3Rm_vUnaD3g3zeOVvIgs-s1H9xIOC625oNoctPw"
-        },
-        {
-          "url": "https://www.si.com/es-us/que-necesita-el-real-madrid-para-clasificarse-directamente-a-los-octavos-de-final-de-la-champions-league-2026-27",
-          "title": "Qué necesita el Real Madrid para clasificarse directamente a los octavos de final de la Champions League 2026/27",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Grw6dADufQ1GjGRXKobgGVeJlDTiyIPMJARqu-znKf9xdFORVO73dTb4CYQ"
-        },
-        {
-          "url": "https://okdiario.com/diariomadridista/real-madrid/real-madrid-cumple-primer-objetivo-clasificado-octavos-21369789",
-          "title": "El Real Madrid cumple el primer objetivo: clasificado para octavos",
-          "publisher": "OkDiario",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOeTeb36G3JbBGb4zFyK_ZASSxUGBKiVAvw6K6rNOF1FDQsxPBFFXO6wua6Po"
-        }
-      ]
-    },
-    {
-      "query": "west virginia basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T21:50:00Z",
-      "related_news_urls": [
-        "https://triblive.com/sports/pitts-jeff-capel-instills-reverence-for-backyard-brawl-ahead-of-matchup-with-west-virginia/",
-        "https://www.cbssports.com/betting/news/fanatics-sportsbook-promo-code-cbsfan26-get-up-to-1000-fancash-pitt-west-virginia-college-basketball/",
-        "https://pittsburghpanthers.com/news/2026/12/8/mens-basketball-no-23-pitt-ready-for-hope-gas-backyard-basketball-classic-wednesday"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTatqDFub3a1VA7IYm4ELtkg16Pu5nZi3-EDTj8jv-mFGefQL3cQ3kNH-X_mFI",
-      "image_credit": "TribLIVE.com",
-      "news": [
-        {
-          "url": "https://triblive.com/sports/pitts-jeff-capel-instills-reverence-for-backyard-brawl-ahead-of-matchup-with-west-virginia/",
-          "title": "Pitt’s Jeff Capel instills reverence for Backyard Brawl ahead of matchup with West Virginia",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTatqDFub3a1VA7IYm4ELtkg16Pu5nZi3-EDTj8jv-mFGefQL3cQ3kNH-X_mFI"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/fanatics-sportsbook-promo-code-cbsfan26-get-up-to-1000-fancash-pitt-west-virginia-college-basketball/",
-          "title": "Fanatics Sportsbook promo code CBSFAN26: Get up to $1,000 FanCash for Pitt-West Virginia, college basketball",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYEf4o9DrI6yGvDRGAYffvTybhgMk7M99SL_apQQDxP3vwu5iCxf5AH9FBkEI"
-        },
-        {
-          "url": "https://pittsburghpanthers.com/news/2026/12/8/mens-basketball-no-23-pitt-ready-for-hope-gas-backyard-basketball-classic-wednesday",
-          "title": "No. 23 Pitt Ready For Hope Gas Backyard Basketball Classic Wednesday",
-          "publisher": "PittsburghPanthers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh58H_XxTeXCsTtZC7dNJWk-vvy6d4aDm0BP1dVkndJzhf6OJXr46aaQMfSPA"
-        }
-      ]
-    },
-    {
-      "query": "ucl table",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T21:50:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/articles/c6j9mpvgwd9eo",
-        "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
-        "https://www.fcbarcelona.com/en/news/4620786/hansi-flick-i-am-proud-of-the-team"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQITxNKuJJyZxA3x9eAwasDC8Cq6dlfOiHWfeLMt92RyI2__QYvkf61OaVRJQA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/articles/c6j9mpvgwd9eo",
-          "title": "Barcelona 2-1 Man City: Maresca's side fall behind Europe's elite",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQITxNKuJJyZxA3x9eAwasDC8Cq6dlfOiHWfeLMt92RyI2__QYvkf61OaVRJQA"
-        },
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
-          "title": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2AcqfSMnPF69w-44lDyPPKgFUGuTuqTeRSqgDzW9sCNICX1cGozZs67t8Axw"
-        },
-        {
-          "url": "https://www.fcbarcelona.com/en/news/4620786/hansi-flick-i-am-proud-of-the-team",
-          "title": "Hansi Flick: 'I am proud of the team'",
-          "publisher": "FC Barcelona Website",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnoUhf7wfEWr_YTzk9uvJQHtgNmbHClwubHULbT49zhCOcQwo7ZhwR4ZVLisY"
-        }
-      ]
-    },
-    {
-      "query": "spotify layoffs",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T21:50:00Z",
-      "related_news_urls": [
-        "https://www.fastcompany.com/91655434/spotify-layoffs-today-jobs-slashed-as-bosses-boast-of-user-growth",
-        "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b",
-        "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgLGyFvaW95fMX7Lg_E9cJ7hGDfIRIdBcZbnj7JzcDxtOxapPcjXKFjNdlXIQ",
-      "image_credit": "Fast Company",
-      "news": [
-        {
-          "url": "https://www.fastcompany.com/91655434/spotify-layoffs-today-jobs-slashed-as-bosses-boast-of-user-growth",
-          "title": "Spotify layoffs: Hundreds of jobs slashed before the holidays as bosses boast of 'path to 1 billion users'",
-          "publisher": "Fast Company",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgLGyFvaW95fMX7Lg_E9cJ7hGDfIRIdBcZbnj7JzcDxtOxapPcjXKFjNdlXIQ"
-        },
-        {
-          "url": "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b",
-          "title": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7lDtOfCTO73P4JIwJZf5wEKD4fWCGOk9bQOkS6l9N3QVumcZkUM47dVmh2G8"
-        },
-        {
-          "url": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/",
-          "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaBtWWhIZ4pTQmUpUPGtaCI7fjARW96xOWzNmn2SSvwpRmJFF4AmHkf_H4G0Y"
-        }
-      ]
-    },
-    {
-      "query": "trent alexander-arnold",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T21:50:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en/news/chelsea-storm-their-rivals-den-alonso-targets-madrid-and-barcelona-stars/blt1397fc6b32453b87",
-        "https://www.tribalfootball.com/article/sources-real-madrid-uncertainty-puts-alexander-arnold-s-future-under-scrutiny-61b7d37a-db16-4f4f-a390-16690a5a52e2",
-        "https://www.anfieldwatch.co.uk/liverpool-fc/news/liverpool-need-to-rescue-forgotten-academy-graduate-trent-alexander-arnold/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzwMpTCqQKF_mNwuFyvn-yOJg0G9LVPeLO4aSASxwXxActWY9sY4uWceIhpmQ",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en/news/chelsea-storm-their-rivals-den-alonso-targets-madrid-and-barcelona-stars/blt1397fc6b32453b87",
-          "title": "Chelsea storm their rivals' den: Alonso targets Madrid and Barcelona stars!",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzwMpTCqQKF_mNwuFyvn-yOJg0G9LVPeLO4aSASxwXxActWY9sY4uWceIhpmQ"
-        },
-        {
-          "url": "https://www.tribalfootball.com/article/sources-real-madrid-uncertainty-puts-alexander-arnold-s-future-under-scrutiny-61b7d37a-db16-4f4f-a390-16690a5a52e2",
-          "title": "Sources: Real Madrid uncertainty puts Alexander-Arnold's future in question",
-          "publisher": "TribalFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJYRW49RLlvPHOXNcFF4g0pBtcHudt_z9R_jFYwDVlPYPrYiX0ktuHwnEWR3U"
-        },
-        {
-          "url": "https://www.anfieldwatch.co.uk/liverpool-fc/news/liverpool-need-to-rescue-forgotten-academy-graduate-trent-alexander-arnold/",
-          "title": "Liverpool Transfer News: Reds need to rescue forgotten academy star",
-          "publisher": "Anfield Watch",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGdaCJWOEcJmobjII5TU2KhEBPOgGk-fbbHyvYr5_kGhK0ZhKuVHdRa5Iz86c"
-        }
-      ]
-    },
-    {
-      "query": "florian wirtz",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T21:50:00Z",
-      "related_news_urls": [
-        "https://www.faz.net/aktuell/sport/fussball/champions-league/champions-league-real-madrid-gewinnt-spektakel-bei-arsenal-wirtz-verliert-mit-liverpool-201305630.html",
-        "https://www.welt.de/sport/fussball/article6b197091d74bc3c36a961a55/champions-league-bvb-holt-einen-punkt-stuttgart-in-der-krise-real-siegt-spektakulaer.html",
-        "https://www.skysportaustria.at/mediathek/tor-24-jude-bellingham-45-3-ars-rma/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrapRTITTH5vfEou0BSPyYJc9hEcM1ZXx8EC2D04QvTzYCvn0tbfdVQiI1TNg",
-      "image_credit": "FAZ",
-      "news": [
-        {
-          "url": "https://www.faz.net/aktuell/sport/fussball/champions-league/champions-league-real-madrid-gewinnt-spektakel-bei-arsenal-wirtz-verliert-mit-liverpool-201305630.html",
-          "title": "Champions League: Real Madrid gewinnt Spektakel bei Arsenal – Wirtz verliert mit Liverpool",
-          "publisher": "FAZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrapRTITTH5vfEou0BSPyYJc9hEcM1ZXx8EC2D04QvTzYCvn0tbfdVQiI1TNg"
-        },
-        {
-          "url": "https://www.welt.de/sport/fussball/article6b197091d74bc3c36a961a55/champions-league-bvb-holt-einen-punkt-stuttgart-in-der-krise-real-siegt-spektakulaer.html",
-          "title": "Champions League: BVB holt einen Punkt – Stuttgart in der Krise – Real siegt spektakulär",
-          "publisher": "WELT",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJIIaHmRY8XIr6hsdsGr-uBLLgaCMvdNAiQ_Wn0BCiVlUbScFtJe2Dhz7-6Gs"
-        },
-        {
-          "url": "https://www.skysportaustria.at/mediathek/tor-24-jude-bellingham-45-3-ars-rma/",
-          "title": "Tor – 2:4 Jude Bellingham (45.+ 3) | ARS-RMA",
-          "publisher": "Sky Sport Austria",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQXNgTiC_Gp3SYwh9QQZcTUHZ3LFybJQihNTexKGN_ldVHsiQzYkQxhAfFePo"
-        }
-      ]
-    },
-    {
-      "query": "pepê",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-09T21:40:00Z",
-      "related_news_urls": [
-        "https://www.tufutbolero.com/pt/noticias/liverpool-x-fc-porto-escalacoes-iniciais-ja-sao-conhecidas-9220e6",
-        "https://sapo.pt/artigo/video-bednarek-escorrega-e-wirtz-abre-o-marcador-em-anfield-6b19c7d6fe173f2a742900bf",
-        "https://observador.pt/2026/12/09/borja-o-verdadeiro-gps-de-quem-nao-quer-atalhos-so-ruas-principais-a-cronica-do-liverpool-fc-porto/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDQJIkrc-URtzp0ImvMahvUNbBrbojE-o-GLNO9tDV_bM8Xt9odGx32YbDx7g",
-      "image_credit": "Tu Futbolero",
-      "news": [
-        {
-          "url": "https://www.tufutbolero.com/pt/noticias/liverpool-x-fc-porto-escalacoes-iniciais-ja-sao-conhecidas-9220e6",
-          "title": "Liverpool x FC Porto: escalações iniciais já são conhecidas",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDQJIkrc-URtzp0ImvMahvUNbBrbojE-o-GLNO9tDV_bM8Xt9odGx32YbDx7g"
-        },
-        {
-          "url": "https://sapo.pt/artigo/video-bednarek-escorrega-e-wirtz-abre-o-marcador-em-anfield-6b19c7d6fe173f2a742900bf",
-          "title": "VÍDEO: Bednarek escorrega e Wirtz abre o marcador em Anfield",
-          "publisher": "SAPO",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFYmAD0odrwPFb6Jgq6aGP52jOEH7qY4ih29D8ImjMQDEB6Bvi9G31HzbgV90"
-        },
-        {
-          "url": "https://observador.pt/2026/12/09/borja-o-verdadeiro-gps-de-quem-nao-quer-atalhos-so-ruas-principais-a-cronica-do-liverpool-fc-porto/",
-          "title": "Borja, o verdadeiro GPS de quem não quer atalhos — só ruas principais (a crónica do Liverpool-FC Porto)",
-          "publisher": "Observador",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReUXt-atkT4OQlGMX_zAgdfDdQ97RxPHXW3VYDUpbWjbrjDNH22lFbS9HWSIY"
         }
       ]
     }
