@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T08:35:51.589842Z",
+  "checked_at": "2026-12-09T09:01:32.744934Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "stock market today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T08:40:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom",
+        "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTKtToyO0o-9NvS9nYXs8oYYxY2l5Jz7iKi8N_g3H8nlMLrEioWXLZD88rYnw",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+          "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTKtToyO0o-9NvS9nYXs8oYYxY2l5Jz7iKi8N_g3H8nlMLrEioWXLZD88rYnw"
+        },
+        {
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom",
+          "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to open lower ahead of Fed's interest-rate outlook and Nvidia’s filing deadline; Broadcom results on tap: live updates",
+          "publisher": "MarketWatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh18mes6iBLRnRbz0kjlNiGbGLAP-T1MWQ_mxru14Ey6PTPucrHKyB9jS-LRM"
+        },
+        {
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+          "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqCvJxD_TkDOftXmJg_ozQe0SNTt2MjUCWfWGslKl4yRvu0HKIjvzzWKhGOuY"
+        }
+      ]
+    },
+    {
+      "query": "playstation games",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T08:40:00Z",
+      "related_news_urls": [
+        "https://www.gamefile.news/p/playstation-disc-deadline-2027",
+        "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+        "https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRpkelG1-dB-isFgJ2K1G5ozo0ZrCqh3LcVCcZNyRFXcPj52UmRqPgUt83b6Q",
+      "image_credit": "Game File | Stephen Totilo",
+      "news": [
+        {
+          "url": "https://www.gamefile.news/p/playstation-disc-deadline-2027",
+          "title": "PlayStation gives publishers late 2027 cut-off for ordering discs for new games, but games can release in 2028",
+          "publisher": "Game File | Stephen Totilo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRpkelG1-dB-isFgJ2K1G5ozo0ZrCqh3LcVCcZNyRFXcPj52UmRqPgUt83b6Q"
+        },
+        {
+          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+          "title": "Brand-new PS5 games can ship on disc in 2028",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQyMSfMNwj_eNtmtrlDof4UAQijPruwkD7tjkzJlBgALAyeP4DVGbB_9RqKd8"
+        },
+        {
+          "url": "https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027",
+          "title": "Sony To Close Physical PlayStation Game Submissions in December 2027",
+          "publisher": "TechPowerUp",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4FXKAepN6zWC4GafdpB7YuOuUj2Gv7g4WahjPV99ebs4s078VUc7H-GGCAAc"
+        }
+      ]
+    },
+    {
+      "query": "basket",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T08:40:00Z",
+      "related_news_urls": [
+        "https://www.heraldnet.com/2026/12/09/meadowdale-boys-basketball-steals-win-from-mountlake-terrace/",
+        "https://www.dailylocal.com/2026/12/09/hs-girls-basketball-downingtown-west-pulls-away-in-division-opener/",
+        "https://www.seattletimes.com/sports/uw-husky-basketball/washington-huskies-men-pull-away-in-second-half-to-beat-southern-utah/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMZdp88VPSLZNLYjXlwPYLc3LFVyC3ngrIN1G53XiqAYCp1MipsPZV-lqCS8",
+      "image_credit": "HeraldNet.com",
+      "news": [
+        {
+          "url": "https://www.heraldnet.com/2026/12/09/meadowdale-boys-basketball-steals-win-from-mountlake-terrace/",
+          "title": "Meadowdale boys basketball steals win from Mountlake Terrace",
+          "publisher": "HeraldNet.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMZdp88VPSLZNLYjXlwPYLc3LFVyC3ngrIN1G53XiqAYCp1MipsPZV-lqCS8"
+        },
+        {
+          "url": "https://www.dailylocal.com/2026/12/09/hs-girls-basketball-downingtown-west-pulls-away-in-division-opener/",
+          "title": "HS Girls Basketball: Downingtown West pulls away in division opener",
+          "publisher": "Daily Local",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTZh9cGYTilGi_nPsNbkRIQhPbR3Bi1IPLPC9uCJEEhhxu_xphGFytVVpX7Ds"
+        },
+        {
+          "url": "https://www.seattletimes.com/sports/uw-husky-basketball/washington-huskies-men-pull-away-in-second-half-to-beat-southern-utah/",
+          "title": "UW men pull away in second half to defeat Southern Utah",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ04ehdK9A4PzjBHyqvlvDzhlpF4J01cne7dgIgkyatKfXUGVXKOiOPiVRMRdE"
+        }
+      ]
+    },
+    {
+      "query": "mirror",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T08:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/ck62p6g48ql1o",
+        "https://www.theguardian.com/world/2026/dec/09/wednesday-briefing-why-funding-the-bbc-has-become-more-important-than-its-purpose",
+        "https://www.telegraph.co.uk/politics/2026/12/08/andy-burnham-vote-netflix-poll-tax-bbc-labour/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOgMUSlD0dNx97HkEnzVg90g7Fjj4Qn8CDSl6siE7EdBN_SpY2F8n3GQWf5Mc",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/ck62p6g48ql1o",
+          "title": "'BBC poll tax' and 'Dame Helen's pride'",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOgMUSlD0dNx97HkEnzVg90g7Fjj4Qn8CDSl6siE7EdBN_SpY2F8n3GQWf5Mc"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/09/wednesday-briefing-why-funding-the-bbc-has-become-more-important-than-its-purpose",
+          "title": "Wednesday briefing: Why funding the BBC has become more important than its purpose",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBoD_N2M81xxBylvHxmYVaPYUX6cuePHf1z-YrNAMDIXQziqG2sZj0GB9-5Z8"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/politics/2026/12/08/andy-burnham-vote-netflix-poll-tax-bbc-labour/",
+          "title": "Burnham faces vote on Netflix ‘poll tax’",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxCl_sMhWqMAQtXIhWA73IqnYpjnT2uUDgdW2l7E34JN6g8XN0zuD5vEJgpzo"
+        }
+      ]
+    },
+    {
+      "query": "fitness",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T08:40:00Z",
+      "related_news_urls": [
+        "https://wehotimes.com/rpt-athletic-club-set-to-open-new-luxury-fitness-club-in-west-hollywood/",
+        "https://www.abc15.com/news/business/mountainside-fitness-to-add-6-centers-with-wellness-amenities-in-2027",
+        "https://www.bizjournals.com/phoenix/news/2026/12/07/mountainside-fitness-plans-major-expansion.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSRiKuQRHwQ113xI2u0mGWJm29Ri_MYlNw4Oj0p2YiDLe7znMoXvYZSmz5gao",
+      "image_credit": "wehotimes.com",
+      "news": [
+        {
+          "url": "https://wehotimes.com/rpt-athletic-club-set-to-open-new-luxury-fitness-club-in-west-hollywood/",
+          "title": "RPT Athletic Club Set to Open New Luxury Fitness Club in West Hollywood",
+          "publisher": "wehotimes.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSRiKuQRHwQ113xI2u0mGWJm29Ri_MYlNw4Oj0p2YiDLe7znMoXvYZSmz5gao"
+        },
+        {
+          "url": "https://www.abc15.com/news/business/mountainside-fitness-to-add-6-centers-with-wellness-amenities-in-2027",
+          "title": "Mountainside Fitness to add 6 centers with wellness amenities in 2027",
+          "publisher": "ABC15 Arizona",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlAtKdcXByMnoZRi2Qfty4gaayU04lguXMqaf0Jztb_BNRis-USOm_4vKAuQQ"
+        },
+        {
+          "url": "https://www.bizjournals.com/phoenix/news/2026/12/07/mountainside-fitness-plans-major-expansion.html",
+          "title": "Mountainside Fitness to add 6 centers with wellness amenities in 2027",
+          "publisher": "The Business Journals",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQz5PrT-O-zRwhd2rjZ2A-j3kW0R_3jujHWCKBMRVa7TwkxJTQmR3YPctGvoJ4"
+        }
+      ]
+    },
+    {
+      "query": "office",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T08:40:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-09/british-iranian-national-charged-in-uk-with-spying-for-tehran",
+        "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+        "https://www.timesofisrael.com/liveblog_entry/uk-police-charge-man-with-spying-on-foreign-office-staff-for-iran/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJnGAHBiqVTZK_r8H4atoGlvgS2-JjrGY9XCAddMEa4Gf_EFHQBF7acpjQlmk",
+      "image_credit": "Bloomberg",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/british-iranian-national-charged-in-uk-with-spying-for-tehran",
+          "title": "British-Iranian National Charged in UK With Spying for Tehran",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJnGAHBiqVTZK_r8H4atoGlvgS2-JjrGY9XCAddMEa4Gf_EFHQBF7acpjQlmk"
+        },
+        {
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+          "title": "Man charged with spying on UK Foreign Office staff for Iran",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjRSVmD06zb7GW1bcKqISOiN2CviaQjnakKyAbaErZpvvh3vdQde9vgIzSf2Q"
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/uk-police-charge-man-with-spying-on-foreign-office-staff-for-iran/",
+          "title": "UK police charge man with spying on Foreign Office staff for Iran",
+          "publisher": "The Times of Israel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_EI9XhYIlIlGZxpUOrk1zDbD3qOxiWy-qW0eOR3bfxCvRXeJLoS348ZL3mPY"
+        }
+      ]
+    },
+    {
+      "query": "bill skarsgård",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T08:40:00Z",
+      "related_news_urls": [
+        "https://collider.com/lords-of-war-trailer-nicolas-cage-bill-skarsgard/",
+        "https://www.darkhorizons.com/full-trailer-nic-cage-in-lords-of-war/",
+        "https://www.cbr.com/nicolas-cage-finally-returns-for-sequel-best-thriller-lord-of-war/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2EK1X6cDiatjPb47ihLflICsGdFmhL3PrieMDbHHNTcNKxSHjbAOytVVKoLc",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/lords-of-war-trailer-nicolas-cage-bill-skarsgard/",
+          "title": "Nicolas Cage Officially Returns to His 22-Year-Old Crime Thriller With Bill Skarsgård",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2EK1X6cDiatjPb47ihLflICsGdFmhL3PrieMDbHHNTcNKxSHjbAOytVVKoLc"
+        },
+        {
+          "url": "https://www.darkhorizons.com/full-trailer-nic-cage-in-lords-of-war/",
+          "title": "Full Trailer: Nic Cage In \"Lords of War\"",
+          "publisher": "Dark Horizons",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6QwKRWEylvOcQADE2qDzR4UAiQ3U-iq-8vYot9Zj716n27T6S6pyP_OoPV_4"
+        },
+        {
+          "url": "https://www.cbr.com/nicolas-cage-finally-returns-for-sequel-best-thriller-lord-of-war/",
+          "title": "After 21-Year Wait, Nicolas Cage Finally Returns for Sequel to 1 of His Best Thrillers",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-5Q0JlFzoBL60VLw_TDCvw8VtN_GRZK6ThKMmPJSxQorlwYnONDpik7ebwtI"
+        }
+      ]
+    },
+    {
+      "query": "train",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T08:30:00Z",
+      "related_news_urls": [
+        "https://wcti12.com/news/local/all-aboard-santa-is-making-a-stop-at-this-new-bern-train-show",
+        "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+        "https://www.yahoo.com/news/world/articles/footage-shows-old-demonstration-against-030349890.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6vZT3Q90jcBRs7spyAn28A4Sis87z-nmRvqAXIntlDb-s6SFvsXA-flglmek",
+      "image_credit": "WCTI",
+      "news": [
+        {
+          "url": "https://wcti12.com/news/local/all-aboard-santa-is-making-a-stop-at-this-new-bern-train-show",
+          "title": "All aboard: Santa is making a stop at this New Bern train show",
+          "publisher": "WCTI",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6vZT3Q90jcBRs7spyAn28A4Sis87z-nmRvqAXIntlDb-s6SFvsXA-flglmek"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+          "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrEjYscDpxzOPH5Bnt5jeBYnyKYVF1wqhrcDAtB0rIS1mY1YseeyxSHa3GazQ"
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/footage-shows-old-demonstration-against-030349890.html",
+          "title": "Footage shows old demonstration against Japan PM, not anti-China protest",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI6FMBU3XAux9QsFs8kY7cUAWo8fGvxwommx6OOEbi_F2A4PWaPfcIgAU8m0U"
+        }
+      ]
+    },
+    {
+      "query": "jobs",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T08:30:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/",
+        "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+        "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjT1E4--HNflGkl8MmIH64wFRgnYxd6pILEYL-tV4GjZZ9XPo6c1qr2H-OuLw",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/",
+          "title": "Spotify cuts 5% of its jobs",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjT1E4--HNflGkl8MmIH64wFRgnYxd6pILEYL-tV4GjZZ9XPo6c1qr2H-OuLw"
+        },
+        {
+          "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+          "title": "An Update on December 2026 Organizational Changes",
+          "publisher": "Spotify",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIPY0H0ATS_l9Sx14j8B5HobYejWaARxAQSel4OxddnCh6OrLjAogZr4tk-Fk"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+          "title": "Spotify to Cut at Least 5% of Workforce in Reorganization",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlAKq5DQoD7UKR9x1CvVg5pv7RUysNOy8p4D1012eRZreUJTlvQVouJcgpADc"
+        }
+      ]
+    },
     {
       "query": "hospital near me",
       "approx_searches": "2000+",
@@ -38,321 +353,6 @@
           "publisher": "CBS News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5nyZBQQ9-TQpZEQjuLuo7A38ocz8Ihypyk_gEk3OSmKA0Wo8qKFlTAmPgixc"
-        }
-      ]
-    },
-    {
-      "query": "sa-w vs indw",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T07:50:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/story/sa-vs-ind-test-smriti-mandhana-playing-the-longer-format-helps-getting-a-lot-of-things-right-1566068",
-        "https://sports.yahoo.com/womens-college-basketball/articles/india-benefit-unburdened-harmanpreet-kaur-203400118.html",
-        "https://www.royalchallengers.com/rcb-cricket-news/news/patience-is-the-key-sneh-rana-ahead-of-indias-one-off-test-against-south"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hgQ0JwNwk3g8e-8J1caCcwfEuWSGDbmsrSZzS5eBgITQJusCUGWMo6APoiI",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-test-smriti-mandhana-playing-the-longer-format-helps-getting-a-lot-of-things-right-1566068",
-          "title": "Mandhana: Playing the longer format helps getting a lot of things right",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hgQ0JwNwk3g8e-8J1caCcwfEuWSGDbmsrSZzS5eBgITQJusCUGWMo6APoiI"
-        },
-        {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/india-benefit-unburdened-harmanpreet-kaur-203400118.html",
-          "title": "India will benefit from unburdened Harmanpreet Kaur: Anjum Chopra",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWXlnws-F4GOXjfwRHSXAFtxIlk-01ybVb4BY0JRBoQPHYs-1LOp8xBF9V5xE"
-        },
-        {
-          "url": "https://www.royalchallengers.com/rcb-cricket-news/news/patience-is-the-key-sneh-rana-ahead-of-indias-one-off-test-against-south",
-          "title": "Patience is the key – Sneh Rana ahead of India’s one-off Test against South Africa in Gqeberha",
-          "publisher": "Royal Challengers Bengaluru Official Website",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS56sIWUmMeHKvsjlvkSnDz2FuYkiZTytIvWQkARS5w2Ax38ox1VruJOSLd4Nc"
-        }
-      ]
-    },
-    {
-      "query": "miles teller",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/paper-tiger-scarlett-johansson-miles-teller-adam-driver-1237234540/",
-        "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
-        "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGulxQA9AXPGeqMNkq4H6mLV5C-XflZZXKKo7Ni0DDrdHZTAO_QXG_k2FX4SM",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/paper-tiger-scarlett-johansson-miles-teller-adam-driver-1237234540/",
-          "title": "Miles Teller, Adam Driver & Scarlett Johansson 'Paper Tiger' Interview",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGulxQA9AXPGeqMNkq4H6mLV5C-XflZZXKKo7Ni0DDrdHZTAO_QXG_k2FX4SM"
-        },
-        {
-          "url": "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
-          "title": "James Gray Celebrates the ‘Most Beautiful Art Form the Human Race Has Ever Invented’ at IndieWire Honors",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqMxH9JaoAZsnnR2aG_m8MeASVDuR1FPGP2lhpnfGdTBRQNZBwroo723Opy6k"
-        },
-        {
-          "url": "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
-          "title": "Paper Tiger and the Mystery of James Gray’s Career",
-          "publisher": "Jacobin",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwa2GspZ_1ecAUikiwUBo-syXFUZG1fzRobaDn1EUfXtFAwwTBNuN1g3tMa5k"
-        }
-      ]
-    },
-    {
-      "query": "turkish airlines",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:50:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
-        "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012",
-        "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiXrkvBAZC1C17GNkkI3oaRhFjhdJ21X_GiH_GLA8t5mRExQA40E1W3_0JSRs",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
-          "title": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiXrkvBAZC1C17GNkkI3oaRhFjhdJ21X_GiH_GLA8t5mRExQA40E1W3_0JSRs"
-        },
-        {
-          "url": "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012",
-          "title": "Zagreb airport shuts down after bomb threat on Turkish Airlines flight from Istanbul",
-          "publisher": "Türkiye Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqkbtC3lEXkXA1Z8hE-qqq4ttDNfiXEHkKeJGsvqMJK7mpzY-B5L_zh7XNzgo"
-        },
-        {
-          "url": "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html",
-          "title": "Zagreb Airport reopens after several hours",
-          "publisher": "EX-YU Aviation News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv1YtMsgtkyiIFtzwMlpgqN9ohfkkO1gavBJRZh21ly366ihijT0vy0DABHMc"
-        }
-      ]
-    },
-    {
-      "query": "11",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:40:00Z",
-      "related_news_urls": [
-        "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
-        "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
-        "https://www.columbiaspectator.com/news/2026/12/09/mnookin-faces-questions-about-columbias-sexual-violence-response-at-contentious-city-council-hearing/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrfWcB-SOCY32O6iYE9ALXw9MStXn6Ag8vBp6VrZlleAiyh08CTfUUoFweTcg",
-      "image_credit": "Gothamist",
-      "news": [
-        {
-          "url": "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
-          "title": "NYC Council grills university leaders on campus sexual assault policies",
-          "publisher": "Gothamist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrfWcB-SOCY32O6iYE9ALXw9MStXn6Ag8vBp6VrZlleAiyh08CTfUUoFweTcg"
-        },
-        {
-          "url": "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
-          "title": "Sexual Assaults Plague Our Campuses. New York City Is Holding Colleges to Account",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu67VzCMvBQGNvCmAiqTkivnNPFLxToz7nUWin_tG4d7f80k4WmQPhF9x7j-8"
-        },
-        {
-          "url": "https://www.columbiaspectator.com/news/2026/12/09/mnookin-faces-questions-about-columbias-sexual-violence-response-at-contentious-city-council-hearing/",
-          "title": "Mnookin faces questions about Columbia’s sexual violence response at contentious City Council hearing",
-          "publisher": "Columbia Daily Spectator",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxNQVwdHQWsW7X2HW2kHogVfMVFNdE-Ub4GqJOsgxOxBvX-nT0dJ4mKoNDulw"
-        }
-      ]
-    },
-    {
-      "query": "halle berry",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:40:00Z",
-      "related_news_urls": [
-        "https://pagesix.com/2026/12/07/celebrity-news/olivier-martinez-accuses-halle-berry-of-pitting-kids-against-each-other-demands-court-bar-actress-from-being-with-son-alone/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/halle-berry-wants-her-50-123202151.html",
-        "https://ew.com/halle-berry-ex-claims-she-mocked-son-testimony-during-thanksgiving-12353556"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9U_5lJASu6a_xUCcgsxzshiMCOi7PzRUnesOmIhnzuPLI0N67yfNiHS0EXaM",
-      "image_credit": "Page Six",
-      "news": [
-        {
-          "url": "https://pagesix.com/2026/12/07/celebrity-news/olivier-martinez-accuses-halle-berry-of-pitting-kids-against-each-other-demands-court-bar-actress-from-being-with-son-alone/",
-          "title": "Olivier Martinez accuses Halle Berry of ‘pitting’ kids against each other, demands court bar actress from being with son alone",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9U_5lJASu6a_xUCcgsxzshiMCOi7PzRUnesOmIhnzuPLI0N67yfNiHS0EXaM"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/halle-berry-wants-her-50-123202151.html",
-          "title": "Halle Berry Wants Her 50-50 Custody Arrangement Restored. Her Ex Alleges She Spent Thanksgiving Mocking the Very Testimony Their Son Gave in Court",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6AvAKWrltnKMzRxR6gG4B-aX7JfVePEmr1CS00ocK6XAcppkHkioii5S5_BA"
-        },
-        {
-          "url": "https://ew.com/halle-berry-ex-claims-she-mocked-son-testimony-during-thanksgiving-12353556",
-          "title": "Halle Berry’s ex claims she mocked their son’s testimony during Thanksgiving amid custody battle",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSng8Ci8-Zr2IPr3TLBjhUP9PuCrWkJF7miM1rvQlJUhbEl-lKkTyS26DYTV5k"
-        }
-      ]
-    },
-    {
-      "query": "injustice 3",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T07:30:00Z",
-      "related_news_urls": [
-        "https://wccftech.com/injustice-3-key-art-screenshots-leak-superman-batman-batgirl/",
-        "https://bsinews.id/en/injustice-3-artwork-leaks",
-        "https://twistedvoxel.com/netherrealm-studios-steamdb-injustice-mortal-kombat/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTijzNdow8Zfp2dRlJ6oP8xBt-nFDRKqwWVG-CBISr1mu1Kg2K7ik2OIDxG22o",
-      "image_credit": "Wccftech",
-      "news": [
-        {
-          "url": "https://wccftech.com/injustice-3-key-art-screenshots-leak-superman-batman-batgirl/",
-          "title": "Injustice 3 Key Art and Three Screenshots Leak a Day Before Geoff Keighley’s The Game Awards, Showing off Superman, Batman, and Batgirl",
-          "publisher": "Wccftech",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTijzNdow8Zfp2dRlJ6oP8xBt-nFDRKqwWVG-CBISr1mu1Kg2K7ik2OIDxG22o"
-        },
-        {
-          "url": "https://bsinews.id/en/injustice-3-artwork-leaks",
-          "title": "Injustice 3 Leaks Reveal Artwork Before The Game Awards 2026",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVFQlx89eox6M_8b9OX4MP-BKmzs4PTaw2L7J6LRP402GqeWT9cUYqruHois"
-        },
-        {
-          "url": "https://twistedvoxel.com/netherrealm-studios-steamdb-injustice-mortal-kombat/",
-          "title": "NetherRealm Studios Adds Mysterious Steam Entries Linked to Injustice and Mortal Kombat",
-          "publisher": "TwistedVoxel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvH5Ex6gQJuXafLkCbEF-ibhFa3XWmpEIN4gPTtU4vXmomhgl2NYccPcMEzmg"
-        }
-      ]
-    },
-    {
-      "query": "梁杰财",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T07:20:00Z",
-      "related_news_urls": [
-        "https://cn.nytimes.com/usa/20261209/subway-attack-fear-asian-americans/",
-        "https://news.ifeng.com/c/8yiVUyOhIte",
-        "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/simp"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgPSkRrOd0MmmFb7t19DGL5Z_rrfDA9_fq9r_-BvsXqfcVmyza3yF12yHoxFI",
-      "image_credit": "纽约时报中文网",
-      "news": [
-        {
-          "url": "https://cn.nytimes.com/usa/20261209/subway-attack-fear-asian-americans/",
-          "title": "华裔厨师遇袭身亡，愤怒与不安笼罩纽约亚裔社区",
-          "publisher": "纽约时报中文网",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgPSkRrOd0MmmFb7t19DGL5Z_rrfDA9_fq9r_-BvsXqfcVmyza3yF12yHoxFI"
-        },
-        {
-          "url": "https://news.ifeng.com/c/8yiVUyOhIte",
-          "title": "梁杰财表弟发长文悼念：你知道全世界都在喊着你的名字吗",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMEUNbfOl6znM6znbmK4A7zGMm00nuVlh9DQ9_-j0p8b_7hmg5PxoYBUhFUOE"
-        },
-        {
-          "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/simp",
-          "title": "纽约梁杰财命案：为何两名被控谋杀的美国青少年，可能面临截然不同的命运？",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfCrRymwjQSNb_huI3oqq5qEHRH3MJ6gzfMlb3jAmFk_W3Ea5QnNhwDftMMJ0"
-        }
-      ]
-    },
-    {
-      "query": "duck",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/politics/articles/lame-duck-trump-hit-ominous-145526862.html",
-        "https://www.politico.com/live-updates/2026/12/08/congress/incoming-house-dems-urge-against-section-702-renewal-during-lame-duck-session-01198240",
-        "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuMjdSdVSidC97120knzvxV10ZYVm1uk80Cao5lkwsqZo6ZZy7jXT7jG1tsSY",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/lame-duck-trump-hit-ominous-145526862.html",
-          "title": "Lame Duck Trump Hit With Ominous Warning Over ‘Stench’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuMjdSdVSidC97120knzvxV10ZYVm1uk80Cao5lkwsqZo6ZZy7jXT7jG1tsSY"
-        },
-        {
-          "url": "https://www.politico.com/live-updates/2026/12/08/congress/incoming-house-dems-urge-against-section-702-renewal-during-lame-duck-session-01198240",
-          "title": "Incoming House Dems urge against Section 702 renewal during lame-duck session",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYj6RPxV-73YB-zGz1_z9x1q9Z5QmGLRK4Z-5kPXirRBgqozFUjALhNUVVEOg"
-        },
-        {
-          "url": "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/",
-          "title": "FISA 702 looms large over shutdown talks, as bipartisan worries rise",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV6Jx5oUjeiKFsoTN-SVjz8nqf0UdPcMFGMMt6YyBoJqHxZWeIy87fp9CmpLk"
-        }
-      ]
-    },
-    {
-      "query": "fallout shelter the experiment",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:10:00Z",
-      "related_news_urls": [
-        "https://fallout.bethesda.net/en-US/news/fallout-shelter-the-experiment-amazon-prime-debut-trailer",
-        "https://www.hollywoodreporter.com/tv/tv-news/fallout-shelter-reality-show-experiment-1236771841/",
-        "https://press.amazonmgmstudios.com/us/en/press-release/the-experiment-starts-now-prime-video-releases-off"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ16s107umikIvIjqKRnUlkGiYHgxKnLdHUIfGaoCWfzD2u4mHlWjW5uB9gF64",
-      "image_credit": "Bethesda.net",
-      "news": [
-        {
-          "url": "https://fallout.bethesda.net/en-US/news/fallout-shelter-the-experiment-amazon-prime-debut-trailer",
-          "title": "Fallout Shelter: The Experiment Debut Trailer",
-          "publisher": "Bethesda.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ16s107umikIvIjqKRnUlkGiYHgxKnLdHUIfGaoCWfzD2u4mHlWjW5uB9gF64"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/fallout-shelter-reality-show-experiment-1236771841/",
-          "title": "‘Fallout Shelter’ Reality Show Has Contestants Trying to Survive the Apocalypse",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ZWqXmZFsdJp91uDmhA_o5mvg2a4YHFYwuY9o4aK2HJ1Iic3chvOubE1uz54"
-        },
-        {
-          "url": "https://press.amazonmgmstudios.com/us/en/press-release/the-experiment-starts-now-prime-video-releases-off",
-          "title": "Fallout Shelter: The Experiment | Prime Video",
-          "publisher": "Amazon MGM Studios Press Site",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRN3ILgiZwIuH9B0oIM45mEuMx1aJaJPHb7RiMCwwPVR-lXayMccOGQ8t-fuE"
         }
       ]
     }
