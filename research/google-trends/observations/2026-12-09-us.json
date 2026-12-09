@@ -3,41 +3,76 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T09:35:16.813009Z",
+  "checked_at": "2026-12-09T10:01:41.959988Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "wheel",
+      "query": "micron stock price",
       "approx_searches": "100+",
-      "published_at": "2026-12-09T09:20:00Z",
+      "published_at": "2026-12-09T09:40:00Z",
       "related_news_urls": [
-        "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
-        "https://www.bbc.com/news/articles/c6rmgld3l4p1o",
-        "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
+        "https://finance.yahoo.com/markets/stocks/articles/prediction-artificial-intelligence-ai-memory-225001292.html",
+        "https://www.tikr.com/blog/micron-is-up-138-in-2026-but-46-off-its-june-high-take-profits-or-buy-more",
+        "https://seekingalpha.com/news/4680153-investors-are-concerned-demand-is-going-to-get-pushed-out-bernsteins-mark-newman"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A",
-      "image_credit": "Department of Justice (.gov)",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8nQa5WJRijSldxR_ps5X-qSR-aHDzthlQpuCnRYpr74AWOdqrSfgWgywUdUw",
+      "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
-          "title": "Southern District of Texas | Former NASA contractor admits to stealing lunar rover wheel",
-          "publisher": "Department of Justice (.gov)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-artificial-intelligence-ai-memory-225001292.html",
+          "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8nQa5WJRijSldxR_ps5X-qSR-aHDzthlQpuCnRYpr74AWOdqrSfgWgywUdUw"
         },
         {
-          "url": "https://www.bbc.com/news/articles/c6rmgld3l4p1o",
-          "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
-          "publisher": "BBC",
+          "url": "https://www.tikr.com/blog/micron-is-up-138-in-2026-but-46-off-its-june-high-take-profits-or-buy-more",
+          "title": "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More?",
+          "publisher": "TIKR.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgK7bopVFW-_pyNvwINd-w9vsEjzOtW4VYLoGeoBaqZfTDp5LqfWxICjoZqk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9QO1GSDI6IvhBoGYJ8QQ-QC9-rlh885Y-i48adolX5PsFN03C6_clRCW-p-o"
         },
         {
-          "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
-          "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
-          "publisher": "Space",
+          "url": "https://seekingalpha.com/news/4680153-investors-are-concerned-demand-is-going-to-get-pushed-out-bernsteins-mark-newman",
+          "title": "‘Investors are concerned demand is going to get pushed out’ – Bernstein’s Mark Newman (DELL:NYSE)",
+          "publisher": "Seeking Alpha",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwyBUYaxXhjxmQMjlQJP-ewRMI-qNBcakJkmxgDmJYzRXz4lW3jjmW5Rqw0tw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhI7R0VuyzIoOJarVIHIw-t09gn6iVE3FoFeKXKQTmZbz_HsUqtbNl296J740"
+        }
+      ]
+    },
+    {
+      "query": "swimming",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T09:30:00Z",
+      "related_news_urls": [
+        "https://www.lohud.com/videos/sports/high-school/swimming/2026/12/09/ursuline-sophomore-jane-chevalier-is-lohud-swimmer-of-year-see-video/93080271007/",
+        "https://www.lohud.com/story/sports/high-school/swimming/2026/12/09/section-1-ny-girls-swimming-all-stars-westchester-putnam-jane-chevalier-ursuline-school/93024782007/",
+        "https://swimswam.com/usa-swimming-membership-is-down-12-5-can-club-swimming-reverse-the-decline/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRASGv2N93ffc4TdtVynIBf1mh9FTxBJizArPCq8QepcxoxIlR8Q9Yakdc21pY",
+      "image_credit": "The Journal News | lohud.com",
+      "news": [
+        {
+          "url": "https://www.lohud.com/videos/sports/high-school/swimming/2026/12/09/ursuline-sophomore-jane-chevalier-is-lohud-swimmer-of-year-see-video/93080271007/",
+          "title": "Ursuline sophomore Jane Chevalier is lohud Swimmer of Year. See video",
+          "publisher": "The Journal News | lohud.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRASGv2N93ffc4TdtVynIBf1mh9FTxBJizArPCq8QepcxoxIlR8Q9Yakdc21pY"
+        },
+        {
+          "url": "https://www.lohud.com/story/sports/high-school/swimming/2026/12/09/section-1-ny-girls-swimming-all-stars-westchester-putnam-jane-chevalier-ursuline-school/93024782007/",
+          "title": "Chevalier tops Westchester/Putnam girls swimming all-stars | Exclusive",
+          "publisher": "The Journal News | lohud.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5fgptpOu0ttcWF2lzBLtPthgsRQgqyIJufsmwa7vYePNVz-bBGJxG0JOX6PM"
+        },
+        {
+          "url": "https://swimswam.com/usa-swimming-membership-is-down-12-5-can-club-swimming-reverse-the-decline/",
+          "title": "USA Swimming Membership Is Down 12.5%. Can Club Swimming Reverse the Decline?",
+          "publisher": "SwimSwam",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaNP_bIO00EkCbo7wJvlXPMO6cZ5TUdxiQPxO8iS8S1XEbt_BA0XJSqhnzKVA"
         }
       ]
     },
@@ -77,43 +112,78 @@
       ]
     },
     {
-      "query": "naomi watts",
+      "query": "wheel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T09:20:00Z",
+      "related_news_urls": [
+        "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
+        "https://www.bbc.com/news/articles/c6rmgld3l4p1o",
+        "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A",
+      "image_credit": "Department of Justice (.gov)",
+      "news": [
+        {
+          "url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
+          "title": "Southern District of Texas | Former NASA contractor admits to stealing lunar rover wheel",
+          "publisher": "Department of Justice (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c6rmgld3l4p1o",
+          "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgK7bopVFW-_pyNvwINd-w9vsEjzOtW4VYLoGeoBaqZfTDp5LqfWxICjoZqk"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
+          "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwyBUYaxXhjxmQMjlQJP-ewRMI-qNBcakJkmxgDmJYzRXz4lW3jjmW5Rqw0tw"
+        }
+      ]
+    },
+    {
+      "query": "ben shelton",
       "approx_searches": "100+",
       "published_at": "2026-12-09T09:10:00Z",
       "related_news_urls": [
-        "https://graziamagazine.com/articles/in-2017-naomi-watts-showed-off-her-renovated-new-york-home-her-favourite-feature-was-a-walk-in-pantry/",
-        "https://twaslnews1.twaslnews.com/9003568/",
-        "https://uk.style.yahoo.com/10-things-naomi-watts-loves-141700649.html"
+        "https://sports.yahoo.com/tennis/articles/together-heaven-ben-shelton-shares-095148180.html",
+        "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+        "https://www.yardbarker.com/tennis/articles/ben_shelton_announces_tragic_news_just_days_after_trinity_rodman_split/s1_17615_44685620"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwTt7J97ltGnvyHymWu674ysS0SLE9TNoq41g60zniSHrZaLazlTCceAD27Gg",
-      "image_credit": "Grazia",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCQ8Umq6AQL62Daw-STDItxGezvRUYd_K9FsLGCTqg71fKbZFHqkpa8t_uH8",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://graziamagazine.com/articles/in-2017-naomi-watts-showed-off-her-renovated-new-york-home-her-favourite-feature-was-a-walk-in-pantry/",
-          "title": "In 2017, Naomi Watts Showed Off Her Renovated New York Home. Her Favourite Feature Was a Walk-In Pantry",
-          "publisher": "Grazia",
+          "url": "https://sports.yahoo.com/tennis/articles/together-heaven-ben-shelton-shares-095148180.html",
+          "title": "“Together In Heaven” – Ben Shelton Shares Sad Personal News, Pens Emotional Message For Late Grandfather Months After Grandmother’s Death",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwTt7J97ltGnvyHymWu674ysS0SLE9TNoq41g60zniSHrZaLazlTCceAD27Gg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCQ8Umq6AQL62Daw-STDItxGezvRUYd_K9FsLGCTqg71fKbZFHqkpa8t_uH8"
         },
         {
-          "url": "https://twaslnews1.twaslnews.com/9003568/",
-          "title": "Naomi Watts Carried the Luxe-Looking Bag Style Dakota Johnson Owns, Too — Try the Trend from $20",
-          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "title": "Shelton reveals heartbreaking family tragedy weeks after Rodman split",
+          "publisher": "Daily Mail",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm6SqEbIJDWwwPxGIjTr1X8if2uYDDqzN6s9uuRAbNyut3Xu066vXkaS6D6ws"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4ezfObtdW6CBVjW2t5XK5yfTpODCED9tIYGUNZrUEBPOs3DfMI1Bijx8ViOs"
         },
         {
-          "url": "https://uk.style.yahoo.com/10-things-naomi-watts-loves-141700649.html",
-          "title": "The 10 things Naomi Watts loves most, from elevated hand soaps to Chanel nail polish",
-          "publisher": "Yahoo Life UK",
+          "url": "https://www.yardbarker.com/tennis/articles/ben_shelton_announces_tragic_news_just_days_after_trinity_rodman_split/s1_17615_44685620",
+          "title": "Ben Shelton Announces Tragic News Just Days After Trinity Rodman Split",
+          "publisher": "Yardbarker",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkDNs8Vy2KhfL2M8b5Pz1ZHYBz3rNu5M8jFcWpo2CV_MADNT4tXPvjIBNagt8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs7f0IcP3dzHeS-48iOUD0Pk9P9fG3R-oaeyLC0vwz-iESRDebb9lZ8QWnvck"
         }
       ]
     },
     {
       "query": "nasa nancy grace roman space telescope",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-09T09:00:00Z",
       "related_news_urls": [
         "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
@@ -186,33 +256,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-09T09:00:00Z",
       "related_news_urls": [
-        "https://www.maxpreps.com/tx/football/game/allen-vs-lewisville/12-5-2026/?c=1c029517-cea5-4c89-aded-d38bd65ea271",
-        "https://www.nfhsnetwork.com/events/gonzaga-preparatory-school-spokane-wa/gam8363d81924",
-        "https://www.maxpreps.com/tx/soccer/girls/match/north-shore-houston-vs-sterling-baytown/jv/12-15-2026/?c=84fbe633-a52e-44fe-9c6c-b921827fb3d8"
+        "https://www.nj.com/highschoolsports/2026/12/2026-all-state-girls-soccer-1st-team.html",
+        "https://www.nj.com/highschoolsports/2026/12/2026-all-state-girls-soccer-3rd-team.html",
+        "https://www.nj.com/highschoolsports/2026/12/westfield-is-nj-girls-soccer-team-of-the-year-for-2026.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU_S5zd0Al3qTMQtCnFcqBmr2UHMi3peU0CT8EvUS7nLzObyyg1usMDDvby54",
-      "image_credit": "MaxPreps",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdJmDiI25cskOKc5HvUwsjvZ8YbnVhIMgBtKRJolZfFWuOcakt9I7SICganDs",
+      "image_credit": "NJ.com",
       "news": [
         {
-          "url": "https://www.maxpreps.com/tx/football/game/allen-vs-lewisville/12-5-2026/?c=1c029517-cea5-4c89-aded-d38bd65ea271",
-          "title": "Allen Varsity Football @ Lewisville",
-          "publisher": "MaxPreps",
+          "url": "https://www.nj.com/highschoolsports/2026/12/2026-all-state-girls-soccer-1st-team.html",
+          "title": "2026 All-State Girls Soccer, 1st Team",
+          "publisher": "NJ.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU_S5zd0Al3qTMQtCnFcqBmr2UHMi3peU0CT8EvUS7nLzObyyg1usMDDvby54"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdJmDiI25cskOKc5HvUwsjvZ8YbnVhIMgBtKRJolZfFWuOcakt9I7SICganDs"
         },
         {
-          "url": "https://www.nfhsnetwork.com/events/gonzaga-preparatory-school-spokane-wa/gam8363d81924",
-          "title": "Gonzaga Prep vs Mount Spokane - Boys Junior Varsity Wrestling 12/09/2026 | Live & On Demand",
-          "publisher": "NFHS Network",
+          "url": "https://www.nj.com/highschoolsports/2026/12/2026-all-state-girls-soccer-3rd-team.html",
+          "title": "2026 All-State Girls Soccer, 3rd Team",
+          "publisher": "NJ.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyg5Wd-L9bVC7tEKTXFC9xSRHhb-JYhWMQCmEOjd-miXKt1LnpvDVnMnjYojE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIsvikDm4btbCtjwTdoaJAP_Df_2k9YDgFXXmqMTtUqKPqHSpyPXn8xk9n8k8"
         },
         {
-          "url": "https://www.maxpreps.com/tx/soccer/girls/match/north-shore-houston-vs-sterling-baytown/jv/12-15-2026/?c=84fbe633-a52e-44fe-9c6c-b921827fb3d8",
-          "title": "North Shore Girls JV Soccer @ Sterling",
-          "publisher": "MaxPreps",
+          "url": "https://www.nj.com/highschoolsports/2026/12/westfield-is-nj-girls-soccer-team-of-the-year-for-2026.html",
+          "title": "Westfield is N.J. Girls Soccer Team of the Year for 2026",
+          "publisher": "NJ.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqkROwgE5FqJY_yTr-icR5OWqc5Aiq6zTTx7CjEE0mAAMpHZCT--l4pfa-h88"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLvsiUsoeTdj5WdP6fDAvfhFzeg1EPXZXo7CBra0gjccRb2IXLiQQUBNrARa8"
         }
       ]
     },
@@ -256,103 +326,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-09T08:50:00Z",
       "related_news_urls": [
-        "https://www.wsfa.com/2026/12/07/first-alert-storms-are-gone-is-more-rain-way/",
-        "https://fox59.com/weather/weather-blog/best-of-the-week-timing-next-rain-chances/",
-        "https://www.knoe.com/2026/12/08/knoe-first-alert-tuesday-afternoon-forecast-chilly-mornings-limited-rain-chances-this-week/"
+        "https://www.kshb.com/weather/kshb-41-weather-another-sunny-mild-day-ahead",
+        "https://www.kansascity.com/news/weather-news/article318451386.html",
+        "https://www.kmbc.com/article/colder-december-weather-settles-over-kansas-city-this-week/74628261"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyPbpW60qNYydgTZZBPE676BS9GZG1ZCDX2hlsNyQHKpcgluxudi8OkKMzwpg",
-      "image_credit": "WSFA",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDS0DO_0XdAUls8XaBnl-E90pC0TMiHKjKKvwZAVQXQP4jl3xW-EYEs0KGvOo",
+      "image_credit": "KSHB 41 Kansas City",
       "news": [
         {
-          "url": "https://www.wsfa.com/2026/12/07/first-alert-storms-are-gone-is-more-rain-way/",
-          "title": "First Alert: Storms are gone, but is more rain on the way?",
-          "publisher": "WSFA",
+          "url": "https://www.kshb.com/weather/kshb-41-weather-another-sunny-mild-day-ahead",
+          "title": "Fog possible into Wednesday morning",
+          "publisher": "KSHB 41 Kansas City",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyPbpW60qNYydgTZZBPE676BS9GZG1ZCDX2hlsNyQHKpcgluxudi8OkKMzwpg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDS0DO_0XdAUls8XaBnl-E90pC0TMiHKjKKvwZAVQXQP4jl3xW-EYEs0KGvOo"
         },
         {
-          "url": "https://fox59.com/weather/weather-blog/best-of-the-week-timing-next-rain-chances/",
-          "title": "Best of the week; timing next rain chances",
-          "publisher": "Fox 59",
+          "url": "https://www.kansascity.com/news/weather-news/article318451386.html",
+          "title": "Snowflakes may fall in Kansas City this week. Will any stick?",
+          "publisher": "Kansas City Star",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdtppn1gIfZryMRs0eQgPBMhp3Nddio39SFQprRXrjD0-g2RYI1Y74s24K31U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ31lrSNbNDSGRkJ-2AKiIUfjc_0UwmDkQ_SbBTkYANIc1K9vu9ht5zEMbLkY"
         },
         {
-          "url": "https://www.knoe.com/2026/12/08/knoe-first-alert-tuesday-afternoon-forecast-chilly-mornings-limited-rain-chances-this-week/",
-          "title": "KNOE First Alert Tuesday Evening Forecast: Rain Returns This Week",
-          "publisher": "KNOE",
+          "url": "https://www.kmbc.com/article/colder-december-weather-settles-over-kansas-city-this-week/74628261",
+          "title": "Colder December weather settles over Kansas City this week",
+          "publisher": "KMBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKs-9LhrlEw-DD8FGyL0jFfepDpnoXXmnXK8N0qd86ols--Q1d26hJq4YYBec"
-        }
-      ]
-    },
-    {
-      "query": "broadcom stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T08:50:00Z",
-      "related_news_urls": [
-        "https://www.economist.com/the-world-in-brief/2026/12/09/09425fe6-3570-4e7c-a5bc-d98876865d1e",
-        "https://finance.yahoo.com/technology/ai/articles/broadcom-reports-ai-chip-selloff-134728081.html",
-        "https://seekingalpha.com/article/4975874-broadcom-stock-may-surge-following-quarterly-results-this-week"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_ekF5_4cYMa-ohYb2DJLfU98dRcVgUnyeH2OggquwHdoAJgGG8JXgH1aAh7A",
-      "image_credit": "The Economist",
-      "news": [
-        {
-          "url": "https://www.economist.com/the-world-in-brief/2026/12/09/09425fe6-3570-4e7c-a5bc-d98876865d1e",
-          "title": "Nvidia’s troubles could be Broadcom’s gain",
-          "publisher": "The Economist",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_ekF5_4cYMa-ohYb2DJLfU98dRcVgUnyeH2OggquwHdoAJgGG8JXgH1aAh7A"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-reports-ai-chip-selloff-134728081.html",
-          "title": "Broadcom Reports Into an AI Chip Selloff. What Investors Should Watch",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSapKa5_SJGopKuoCLFgMJzoy2EsbMVtMPRnQHmDjpj9CxRo6e07tRKQo9CZUM"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4975874-broadcom-stock-may-surge-following-quarterly-results-this-week",
-          "title": "Broadcom's Stock May Surge Following Quarterly Results This Week (NASDAQ:AVGO)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgk6fZKGY2lRh1a6HpSMCuOSD9aS1Ogokx5udZSGgsg9OQraoag82DRs16VpQ"
-        }
-      ]
-    },
-    {
-      "query": "playstation games",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T08:40:00Z",
-      "related_news_urls": [
-        "https://www.gamefile.news/p/playstation-disc-deadline-2027",
-        "https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027",
-        "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRpkelG1-dB-isFgJ2K1G5ozo0ZrCqh3LcVCcZNyRFXcPj52UmRqPgUt83b6Q",
-      "image_credit": "Game File | Stephen Totilo",
-      "news": [
-        {
-          "url": "https://www.gamefile.news/p/playstation-disc-deadline-2027",
-          "title": "PlayStation gives publishers late 2027 cut-off for ordering discs for new games, but games can release in 2028",
-          "publisher": "Game File | Stephen Totilo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRpkelG1-dB-isFgJ2K1G5ozo0ZrCqh3LcVCcZNyRFXcPj52UmRqPgUt83b6Q"
-        },
-        {
-          "url": "https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027",
-          "title": "Sony To Close Physical PlayStation Game Submissions in December 2027",
-          "publisher": "TechPowerUp",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4FXKAepN6zWC4GafdpB7YuOuUj2Gv7g4WahjPV99ebs4s078VUc7H-GGCAAc"
-        },
-        {
-          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-          "title": "Brand-new PS5 games can ship on disc in 2028",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQyMSfMNwj_eNtmtrlDof4UAQijPruwkD7tjkzJlBgALAyeP4DVGbB_9RqKd8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvXNRcu_fa607uZ0so8r6B7IxnaObq-8k80jSrvnS9etGj8itk8515U73aHS4"
         }
       ]
     }
