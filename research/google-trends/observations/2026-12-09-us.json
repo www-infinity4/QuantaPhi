@@ -3,41 +3,208 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T14:33:53.192949Z",
+  "checked_at": "2026-12-09T15:01:26.315439Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "bitcoin near me",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T14:40:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/Business/bitcoin-plunging-experts-explain/story?id=138719836",
+        "https://www.thisismoney.co.uk/money/crypto/article-16353667/Truth-Bitcoin-death-spiral-prices-plunge-fears-collapse.html",
+        "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScsm8JAxex9Rbg-ngkJVxWHtQy66r-Fclk7cpzNKiFv8yxudenCsJdbkfwBK4",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/Business/bitcoin-plunging-experts-explain/story?id=138719836",
+          "title": "Why is bitcoin plunging? Experts explain",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScsm8JAxex9Rbg-ngkJVxWHtQy66r-Fclk7cpzNKiFv8yxudenCsJdbkfwBK4"
+        },
+        {
+          "url": "https://www.thisismoney.co.uk/money/crypto/article-16353667/Truth-Bitcoin-death-spiral-prices-plunge-fears-collapse.html",
+          "title": "Leading crypto experts reveal truth about Bitcoin's death spiral",
+          "publisher": "This is Money",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIoUFvyCz3HbgeRwICFJo1mJ1KKdyB8KqbLtc2NMzqtxIArYykLRpKhEjZigw"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html",
+          "title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuYQcHrRVoPJcpl4nvcLAH-4Mcv48DfVnH7m5BOlz4duMOBa9tijxWmLAwY-A"
+        }
+      ]
+    },
+    {
+      "query": "omaha weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T14:30:00Z",
+      "related_news_urls": [
+        "https://www.1011now.com/2026/12/08/passing-rain-snow-showers-possible-across-nebraska-wednesday/",
+        "https://omaha.com/news/local/weather/article_b93fa125-4553-4972-8f05-8fdf3a96a612.html",
+        "https://nsco.unl.edu/news/recent-precipitation-and-mostly-quiet-weather-ahead/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NBlbFHoWxMFiMv414o-oN6RUHcCovRsi-AFeQYCas3qsV7TQJ0ehhke4icw",
+      "image_credit": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "news": [
+        {
+          "url": "https://www.1011now.com/2026/12/08/passing-rain-snow-showers-possible-across-nebraska-wednesday/",
+          "title": "Passing rain and snow showers possible across Nebraska on Wednesday",
+          "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NBlbFHoWxMFiMv414o-oN6RUHcCovRsi-AFeQYCas3qsV7TQJ0ehhke4icw"
+        },
+        {
+          "url": "https://omaha.com/news/local/weather/article_b93fa125-4553-4972-8f05-8fdf3a96a612.html",
+          "title": "Snow lovers must wait as mild conditions are forecast to continue for Omaha",
+          "publisher": "Omaha World-Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQPTbGGALfIomdK4KSHQDtxKt3-6gnVV1NCF4vucUloy7IdkKBPjW1dmR_B44"
+        },
+        {
+          "url": "https://nsco.unl.edu/news/recent-precipitation-and-mostly-quiet-weather-ahead/",
+          "title": "Recent precipitation and mostly quiet weather ahead",
+          "publisher": "Nebraska State Climate Office",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXndpn-zZUk7lG6d5QJMbLdO7lOEDMXB6P0ghDh9JY7KYBbDoDo-5o0TbEW6o"
+        }
+      ]
+    },
+    {
+      "query": "new covid variant pj 2.1",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T14:30:00Z",
+      "related_news_urls": [
+        "https://www.seattletimes.com/nation-world/covid-surging-across-u-s-what-to-know-about-new-perijove-variant/",
+        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+        "https://www.ksnblocal4.com/2026/12/08/new-perijove-covid-19-variant-spreading-just-before-holidays-here-are-symptoms/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB4P9FGD54YYGtLrYktLk3etd_cnzRQE4eKJZ1qSpY9JI3oDxLMhcL9a0VYEc",
+      "image_credit": "The Seattle Times",
+      "news": [
+        {
+          "url": "https://www.seattletimes.com/nation-world/covid-surging-across-u-s-what-to-know-about-new-perijove-variant/",
+          "title": "COVID surging across U.S.: What to know about new ‘perijove’ variant",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB4P9FGD54YYGtLrYktLk3etd_cnzRQE4eKJZ1qSpY9JI3oDxLMhcL9a0VYEc"
+        },
+        {
+          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
+          "publisher": "Your Local Epidemiologist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc"
+        },
+        {
+          "url": "https://www.ksnblocal4.com/2026/12/08/new-perijove-covid-19-variant-spreading-just-before-holidays-here-are-symptoms/",
+          "title": "New Perijove COVID-19 variant spreading just before the holidays. Here are the symptoms",
+          "publisher": "KSNB",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1DDvJ0tmirs1hqJ3mO5cwX2akQ93V5pvjBFMFAzx2qfd-WBaYWOWHZIfgfhk"
+        }
+      ]
+    },
+    {
+      "query": "oobah",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T14:30:00Z",
+      "related_news_urls": [
+        "https://www.theaustralian.com.au/culture/scams-for-a-better-tomorrow-will-make-you-despair-for-humanity/news-story/82a63653f2c5590e2f59ae0b09893f68",
+        "https://www.micropsiacine.com/2026/12/oobah-scams-for-a-better-tomorrow-hbo-max-review-the-fine-line-between-satire-and-cruelty/",
+        "https://www.martincid.com/people/oobah-butler/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNcZCyZEFP_HwEUkzQJ6AMQrAKeelCdwiNpI0pVKdV-kskkdk4AXttXkIxYi4",
+      "image_credit": "The Australian",
+      "news": [
+        {
+          "url": "https://www.theaustralian.com.au/culture/scams-for-a-better-tomorrow-will-make-you-despair-for-humanity/news-story/82a63653f2c5590e2f59ae0b09893f68",
+          "title": "The funniest show of the year will make you despair for humanity",
+          "publisher": "The Australian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNcZCyZEFP_HwEUkzQJ6AMQrAKeelCdwiNpI0pVKdV-kskkdk4AXttXkIxYi4"
+        },
+        {
+          "url": "https://www.micropsiacine.com/2026/12/oobah-scams-for-a-better-tomorrow-hbo-max-review-the-fine-line-between-satire-and-cruelty/",
+          "title": "'Oobah: Scams for a Better Tomorrow' HBO Max Review: The Fine Line Between Satire and Cruelty",
+          "publisher": "Micropsia",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSelJCpTRvwCVTjeqZAk2joDS093KUsDgO1ypCWe68kuEUna4bI2r043OJ0NAo"
+        },
+        {
+          "url": "https://www.martincid.com/people/oobah-butler/",
+          "title": "Oobah Butler, the Filmmaker Who Cons Industries to Prove Nobody Checks",
+          "publisher": "Martin Cid Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxSpu8hIwFvtKgev97i3Wf2a91WVsJqmyDQbDCEZ22QFBE8pHEdC5vy-jkxdE"
+        }
+      ]
+    },
+    {
+      "query": "des bishop",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T14:20:00Z",
+      "related_news_urls": [
+        "https://pix11.com/news/local-news/long-island/beloved-ny-teacher-struck-and-killed-by-lirr-train/",
+        "https://www.irishtimes.com/ireland/2026/12/09/brother-of-irish-comedian-des-bishop-killed-by-train-in-new-york/",
+        "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThuWCvWXkEdz_xucIGcSQttDiqkrCIZ6dtb9hzKcBSCd6Qhzb8lgscpG7B92E",
+      "image_credit": "PIX11",
+      "news": [
+        {
+          "url": "https://pix11.com/news/local-news/long-island/beloved-ny-teacher-struck-and-killed-by-lirr-train/",
+          "title": "Beloved NY teacher struck and killed by LIRR train",
+          "publisher": "PIX11",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThuWCvWXkEdz_xucIGcSQttDiqkrCIZ6dtb9hzKcBSCd6Qhzb8lgscpG7B92E"
+        },
+        {
+          "url": "https://www.irishtimes.com/ireland/2026/12/09/brother-of-irish-comedian-des-bishop-killed-by-train-in-new-york/",
+          "title": "Michael Bishop, brother of comedian Des Bishop, killed by train in New York",
+          "publisher": "The Irish Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhLfUrHpbe2WGcFLPHltwqgkoZcI7-g6NgCq2gIfLkVKIbYCbKRz_UxUrScio"
+        },
+        {
+          "url": "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g",
+          "title": "North Shore High School teacher, coach Mike Bishop killed on LIRR tracks",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaoosjBDevbzHm5IIbf3OBQ9UnxtBCFfad7-3d6wxhsY4P7yGGcw7ocZmVK2g"
+        }
+      ]
+    },
     {
       "query": "renaissance",
       "approx_searches": "200+",
       "published_at": "2026-12-09T14:20:00Z",
       "related_news_urls": [
-        "https://triblive.com/local/valley-news-dispatch/valley-renaissance-project-aims-to-boost-school-community-pride-with-art/",
-        "https://www.newagebd.net/post/music/325958/renaissance-announces-special-concert-to-mark-four-decade-musical-journey",
-        "https://dailynewnation.com/news/876468"
+        "https://www.sansabanews.com/news/renaissance-festival-returns-kerrville-2027",
+        "https://triblive.com/local/valley-news-dispatch/valley-renaissance-project-aims-to-boost-school-community-pride-with-art/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR74bP266NRuXE-YAedDKD4Z90CIWVdAwsjvgu6L74biH6-6bbwKBHNeRRZaGI",
-      "image_credit": "TribLIVE.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE43Or5cGSQYyxg2D2oUAiX-imSMEpLMu0tds15GF3aiOm3sPfWKhb4_pQmTs",
+      "image_credit": "San Saba News & Star",
       "news": [
+        {
+          "url": "https://www.sansabanews.com/news/renaissance-festival-returns-kerrville-2027",
+          "title": "Renaissance Festival returns to Kerrville in 2027",
+          "publisher": "San Saba News & Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE43Or5cGSQYyxg2D2oUAiX-imSMEpLMu0tds15GF3aiOm3sPfWKhb4_pQmTs"
+        },
         {
           "url": "https://triblive.com/local/valley-news-dispatch/valley-renaissance-project-aims-to-boost-school-community-pride-with-art/",
           "title": "Valley Renaissance Project aims to boost school, community pride with art",
           "publisher": "TribLIVE.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR74bP266NRuXE-YAedDKD4Z90CIWVdAwsjvgu6L74biH6-6bbwKBHNeRRZaGI"
-        },
-        {
-          "url": "https://www.newagebd.net/post/music/325958/renaissance-announces-special-concert-to-mark-four-decade-musical-journey",
-          "title": "Renaissance announces special concert to mark four-decade musical journey",
-          "publisher": "New Age BD",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ31mLoukt9QpktSR54YU64fo1DPu-XPqcISOdb3iUFYm2NjmsGloHkWhdT7rg"
-        },
-        {
-          "url": "https://dailynewnation.com/news/876468",
-          "title": "3 events to celebrate 4 decades",
-          "publisher": "The New Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgKPhmcPylQfJqp22SwR6WD07PkLIlT5-8pO-cajf8aWHtbDdoKdJqaqP5qyk"
         }
       ]
     },
@@ -77,48 +244,13 @@
       ]
     },
     {
-      "query": "colin farrell",
+      "query": "halftime show",
       "approx_searches": "1000+",
       "published_at": "2026-12-09T13:50:00Z",
       "related_news_urls": [
-        "https://collider.com/total-recall-colin-farrell-prime-video-streaming-success/",
-        "https://cwibc.co.id/en/colin-farrell-total-recall-streaming",
-        "https://www.laineygossip.com/why-colin-farrell-will-make-you-sad-horny-at-same-time-with-new-film-the-slightest-touch/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmOl0xSabD-Ove0F_JuYo4vnj2yQ8_M-T5_E9t6nT3FRv0mPHbJxlazsm77og",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/total-recall-colin-farrell-prime-video-streaming-success/",
-          "title": "Colin Farrell’s Sci-Fi Remake Is Officially Back From the Dead on Prime Video",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmOl0xSabD-Ove0F_JuYo4vnj2yQ8_M-T5_E9t6nT3FRv0mPHbJxlazsm77og"
-        },
-        {
-          "url": "https://cwibc.co.id/en/colin-farrell-total-recall-streaming",
-          "title": "Colin Farrell's Total Recall Returns to Prime Video Top Five",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE4z17DbFBTn9AfVJjzUItC7J3nBZ9lEOVeodAJHA953UJlXy0RGRX7XwHqrY"
-        },
-        {
-          "url": "https://www.laineygossip.com/why-colin-farrell-will-make-you-sad-horny-at-same-time-with-new-film-the-slightest-touch/",
-          "title": "Why Colin Farrell will make you sad and horny at the same time with his new film, The Slightest Touch",
-          "publisher": "LaineyGossip",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfWykd2fW8l7H_avb_Z_2WbKlKsIDrXEHS8KHe2tCADBz5wwyQzmctBoXlES8"
-        }
-      ]
-    },
-    {
-      "query": "halftime show",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T13:50:00Z",
-      "related_news_urls": [
         "https://www.pennlive.com/entertainment/2026/12/country-music-singer-on-super-bowl-halftime-show-its-time.html",
-        "https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/",
-        "https://people.com/bad-bunny-says-success-brings-strange-awful-feelings-about-puerto-rico-12358609"
+        "https://demokratis.co.id/en/luke-combs-nashville-super-bowl",
+        "https://www.newsbreak.com/mlive-513121/5057788436734-country-music-singer-on-super-bowl-halftime-show-it-s-time"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4owoY4DmYufhAAbRMweuW3S9pGUw7D3d8rqq_buNQdOFHhtHz-Iwc86cPR44",
       "image_credit": "PennLive.com",
@@ -131,18 +263,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4owoY4DmYufhAAbRMweuW3S9pGUw7D3d8rqq_buNQdOFHhtHz-Iwc86cPR44"
         },
         {
-          "url": "https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/",
-          "title": "Bad Bunny: Icon of the Year 2026",
-          "publisher": "Time Magazine",
+          "url": "https://demokratis.co.id/en/luke-combs-nashville-super-bowl",
+          "title": "Luke Combs Backs Country Music for Nashville Super Bowl Halftime Show",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJBgD9jub5WcYEvc8UlXqG61OikcPXg4uBdjZcgPqv_CenxPpHFhrXgNCr-PE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4TkA7U62Ls9UCgKxVNL1AW-JlDk3hG5OqcJImqb2ODH_Iit9n9IGC8rTPKBo"
         },
         {
-          "url": "https://people.com/bad-bunny-says-success-brings-strange-awful-feelings-about-puerto-rico-12358609",
-          "title": "Bad Bunny Says It’s a ‘Strange and Awful Feeling’ to Be ‘So Successful’ with Latest Album amid Puerto Rico’s Struggles",
-          "publisher": "People.com",
+          "url": "https://www.newsbreak.com/mlive-513121/5057788436734-country-music-singer-on-super-bowl-halftime-show-it-s-time",
+          "title": "Country music singer on Super Bowl halftime show: ‘It’s time’",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnw-iauzKmScFS5-GHurXNoLnmdMDuob6mMdLcZm_Q3QUrm5Q7vo-THMIh99w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDLQPVFPHKfhXE-vH_25RS5W19i4epaQ2EvJaBvWPqFBV8lu_uGj1Nz7dZ4G0"
+        }
+      ]
+    },
+    {
+      "query": "colin farrell",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T13:50:00Z",
+      "related_news_urls": [
+        "https://collider.com/total-recall-colin-farrell-prime-video-streaming-success/",
+        "https://demokratis.co.id/en/colin-farrell-total-recall-documentary",
+        "https://www.limapagi.id/en/farrell-total-recall-prime-video"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmOl0xSabD-Ove0F_JuYo4vnj2yQ8_M-T5_E9t6nT3FRv0mPHbJxlazsm77og",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/total-recall-colin-farrell-prime-video-streaming-success/",
+          "title": "Colin Farrell’s Sci-Fi Remake Is Officially Back From the Dead on Prime Video",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmOl0xSabD-Ove0F_JuYo4vnj2yQ8_M-T5_E9t6nT3FRv0mPHbJxlazsm77og"
+        },
+        {
+          "url": "https://demokratis.co.id/en/colin-farrell-total-recall-documentary",
+          "title": "Colin Farrell Draws Attention With Total Recall and HBO Documentary",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZRDqwR_fT6CQleEreQmYYxbEPrUNq8Lyz0GOS2BsmM0WelKj2uN9Am1onzvU"
+        },
+        {
+          "url": "https://www.limapagi.id/en/farrell-total-recall-prime-video",
+          "title": "Colin Farrell Returns to Prime Video Top Five With Total Recall",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZRDqwR_fT6CQleEreQmYYxbEPrUNq8Lyz0GOS2BsmM0WelKj2uN9Am1onzvU"
         }
       ]
     },
@@ -178,165 +345,6 @@
           "publisher": "Akamai",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUV3RxPFnfOBQamOP_660y84RdNEq-QGs7bQsjik1I-t7P21LFia64i4DlUbg"
-        }
-      ]
-    },
-    {
-      "query": "spaceballs 2",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T13:50:00Z",
-      "related_news_urls": [
-        "https://www.slashfilm.com/2340606/spaceballs-the-new-one-trailer/",
-        "https://www.firstshowing.net/2026/hilarious-first-trailer-for-spaceballs-2-the-new-one-legacy-sequel/",
-        "https://collider.com/spaceballs-the-new-one-trailer/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7966ExjzEjecyMsr-EmLq7l8i5PZuOMUgQxogeDoX1o3-XIMpyb8yUhbb_GU",
-      "image_credit": "SlashFilm",
-      "news": [
-        {
-          "url": "https://www.slashfilm.com/2340606/spaceballs-the-new-one-trailer/",
-          "title": "Spaceballs: The New One Trailer: The Long-Awaited Mel Brooks Sequel Awakens",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7966ExjzEjecyMsr-EmLq7l8i5PZuOMUgQxogeDoX1o3-XIMpyb8yUhbb_GU"
-        },
-        {
-          "url": "https://www.firstshowing.net/2026/hilarious-first-trailer-for-spaceballs-2-the-new-one-legacy-sequel/",
-          "title": "Hilarious First Trailer for 'Spaceballs 2: The New One' Legacy Sequel",
-          "publisher": "FirstShowing.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KY3nUHVpwjbjuyvroeC97UAbT_6GZ8J9tDJkJRKORX7Qvj-B2ZDzS2kREMA"
-        },
-        {
-          "url": "https://collider.com/spaceballs-the-new-one-trailer/",
-          "title": "40 Years Later, ‘Spaceballs’ Officially Brings Back Rick Moranis’ Dark Helmet in First Trailer",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWVO3hiUfBROezy9AhifTRwmPYQRYvTWyhnNfoRrnAlGsSAh6EptASeH7ggLk"
-        }
-      ]
-    },
-    {
-      "query": "john cena",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T13:40:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25542527-re-booking-john-cena-classic-matches-wwe-fans-actually-want-watch",
-        "https://sports.ndtv.com/us/wwe/john-cena-s-tokyo-trip-takes-a-mysterious-turn-just-days-before-his-wwe-classic-12438846",
-        "https://www.wrestling-online.com/wwe/john-cena-explains-the-rules-of-the-john-cena-classic/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-cnmlJbjwg7iRn9jlVq3chLDmXeQPD94TOGjInXUnQOD9OKDNoOeuqd76Suw",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25542527-re-booking-john-cena-classic-matches-wwe-fans-actually-want-watch",
-          "title": "Re-Booking John Cena Classic With Matches WWE Fans Actually Want to Watch",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-cnmlJbjwg7iRn9jlVq3chLDmXeQPD94TOGjInXUnQOD9OKDNoOeuqd76Suw"
-        },
-        {
-          "url": "https://sports.ndtv.com/us/wwe/john-cena-s-tokyo-trip-takes-a-mysterious-turn-just-days-before-his-wwe-classic-12438846",
-          "title": "John Cena’s Tokyo Trip Takes A Mysterious Turn Just Days Before His WWE Classic",
-          "publisher": "NDTV Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsUQ-Cb1mkC7Pb19TJr0RCPnAjxPPqGMPK9u_wmkC_YCv5QNKkvL0VefJpwZw"
-        },
-        {
-          "url": "https://www.wrestling-online.com/wwe/john-cena-explains-the-rules-of-the-john-cena-classic/",
-          "title": "John Cena explains the rules of the John Cena Classic",
-          "publisher": "Wrestling-Online.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUJtHSUYfaUkO0tcszNMhC8jSMh7ClyRtKnMswLinFIXYLzxtW41znjI2aomM"
-        }
-      ]
-    },
-    {
-      "query": "christmas music",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T13:40:00Z",
-      "related_news_urls": [
-        "https://americansongwriter.com/3-christmas-songs-from-the-1960s-that-we-hear-all-the-time-in-shopping-malls-and-grocery-stores/",
-        "https://demokratis.co.id/en/classic-holiday-shopping-songs",
-        "https://suaragarut.id/en/classic-songs-holiday-store-playlists"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTk-Ht5qntxnL_G48T-l_hJJkvCXoeE3f5717T8jzX_FtJ-Zej-YnSjIrW7nQ",
-      "image_credit": "American Songwriter",
-      "news": [
-        {
-          "url": "https://americansongwriter.com/3-christmas-songs-from-the-1960s-that-we-hear-all-the-time-in-shopping-malls-and-grocery-stores/",
-          "title": "3 Christmas Songs From the 1960s That We Hear All the Time in Shopping Malls and Grocery Stores",
-          "publisher": "American Songwriter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTk-Ht5qntxnL_G48T-l_hJJkvCXoeE3f5717T8jzX_FtJ-Zej-YnSjIrW7nQ"
-        },
-        {
-          "url": "https://demokratis.co.id/en/classic-holiday-shopping-songs",
-          "title": "Classic Songs Shape Holiday Music in Shopping Malls and Stores",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL8Xo5veJPXKFLxvuxEXmyJdlRUODjpYNvtto3L_CGUKSF3if37D7rDyZK6c4"
-        },
-        {
-          "url": "https://suaragarut.id/en/classic-songs-holiday-store-playlists",
-          "title": "Eight Classic Songs Shape Holiday Music in Stores",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9RmiEOujuqz0umjvCz2h4pPC3ZxJegrS-bxri48re1lkB6qkkFCMLdD5wKY8"
-        }
-      ]
-    },
-    {
-      "query": "police officer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T13:40:00Z",
-      "related_news_urls": [
-        "https://fox8.com/news/akron-officer-choked-out-by-suspect-in-3rd-recent-attack-on-city-police-akron-fop/",
-        "https://www.cleveland19.com/2026/12/08/akron-officer-hospitalized-after-assault-woman-charged/",
-        "https://www.cleveland.com/crime/2026/12/woman-accused-of-attacking-akron-police-officer.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvtf2VXUGmtSvGMr5NfoT1ByP_ZmfTvoKA6BIx3adKbkE2_3dfNhOVRdSiR6U",
-      "image_credit": "FOX 8 News",
-      "news": [
-        {
-          "url": "https://fox8.com/news/akron-officer-choked-out-by-suspect-in-3rd-recent-attack-on-city-police-akron-fop/",
-          "title": "Akron officer choked out by suspect in 3rd recent attack on city police: Akron FOP",
-          "publisher": "FOX 8 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvtf2VXUGmtSvGMr5NfoT1ByP_ZmfTvoKA6BIx3adKbkE2_3dfNhOVRdSiR6U"
-        },
-        {
-          "url": "https://www.cleveland19.com/2026/12/08/akron-officer-hospitalized-after-assault-woman-charged/",
-          "title": "Akron officer hospitalized after assault; woman charged",
-          "publisher": "Cleveland 19 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKcKtBuqZTDX5M04LNmPLIruSSlzCl54KQk6CTtXLVGXlYbHEdt5eqFYA1no8"
-        },
-        {
-          "url": "https://www.cleveland.com/crime/2026/12/woman-accused-of-attacking-akron-police-officer.html",
-          "title": "Woman accused of attempting to strangle Akron police officer",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvx9m0_l790L14D2SPSUgaV8IrX7BlGSN_EumfTnPcI1WcEqhzZjthHzehL2I"
-        }
-      ]
-    },
-    {
-      "query": "taraji p henson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T13:40:00Z",
-      "related_news_urls": [
-        "https://theshaderoom.com/ody-taraji-p-henson-burns-down-the-internet-with-sizzling-glamour-shots-from-art-basel-in-miami-photos/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV2nZ3DXoEJ2PiEIat7iRW6dIfAFa5yP0MyqX_i2irFt4SsseDZAFjsCO5EGo",
-      "image_credit": "The Shade Room",
-      "news": [
-        {
-          "url": "https://theshaderoom.com/ody-taraji-p-henson-burns-down-the-internet-with-sizzling-glamour-shots-from-art-basel-in-miami-photos/",
-          "title": "Body-Ody! Taraji P. Henson Burns Down The Internet With Sizzling Glamour Shots From Art Basel In Miami (PHOTOS)",
-          "publisher": "The Shade Room",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV2nZ3DXoEJ2PiEIat7iRW6dIfAFa5yP0MyqX_i2irFt4SsseDZAFjsCO5EGo"
         }
       ]
     }
