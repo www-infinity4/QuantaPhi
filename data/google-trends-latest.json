@@ -3,356 +3,330 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T20:01:56.851338Z",
+  "checked_at": "2026-12-09T20:32:09.955348Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "prime rate",
+      "query": "diomande",
       "approx_searches": "500+",
-      "published_at": "2026-12-09T19:30:00Z",
+      "published_at": "2026-12-09T20:10:00Z",
       "related_news_urls": [
-        "https://www.businesswire.com/news/home/20261209546965/en/Fifth-Third-Bank-to-Increase-Prime-Lending-Rate-to-7.25",
-        "https://www.streetinsider.com/Corporate+News/Fifth+Third+Bank+raises+prime+lending+rate+to+7.25%25/27456577.html",
-        "https://in.investing.com/news/stock-market-news/fifth-third-bank-raises-prime-lending-rate-to-725-93CH-5749368"
+        "https://beninwebtv.bj/en/pep-guardiola-names-messi-and-ronaldos-two-successors/",
+        "https://sports.yahoo.com/soccer/articles/luis-figo-backs-real-madrid-124500943.html",
+        "https://barcauniversal.com/luis-figo-names-lamine-yamal-and-real-madrid-youngster-as-messi-and-ronaldo-successors-no-longer-just-promising-talents/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSsik2wDZIWObsYCVR7QfEQ4K2nQq-R7FIazmGJsFCDcuVtncE9jU7RE82YNk",
-      "image_credit": "Business Wire",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTKZUmo52DA9BY0tLhAxqgEK7bVf3LrJzkkbKQ5ZXbSlTylQ122PStUrCcir4",
+      "image_credit": "Bénin Web TV",
       "news": [
         {
-          "url": "https://www.businesswire.com/news/home/20261209546965/en/Fifth-Third-Bank-to-Increase-Prime-Lending-Rate-to-7.25",
-          "title": "Fifth Third Bank to Increase Prime Lending Rate to 7.25%",
-          "publisher": "Business Wire",
+          "url": "https://beninwebtv.bj/en/pep-guardiola-names-messi-and-ronaldos-two-successors/",
+          "title": "Pep Guardiola names Messi and Ronaldo’s two successors",
+          "publisher": "Bénin Web TV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSsik2wDZIWObsYCVR7QfEQ4K2nQq-R7FIazmGJsFCDcuVtncE9jU7RE82YNk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTKZUmo52DA9BY0tLhAxqgEK7bVf3LrJzkkbKQ5ZXbSlTylQ122PStUrCcir4"
         },
         {
-          "url": "https://www.streetinsider.com/Corporate+News/Fifth+Third+Bank+raises+prime+lending+rate+to+7.25%25/27456577.html",
-          "title": "Fifth Third Bank raises prime lending rate to 7.25%",
-          "publisher": "StreetInsider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLm6FBBi1rKr5Lvc6FgxEFH08Pi-zUd7xm74EXsQ2rnDAa88PO74eEqGmpMqs"
-        },
-        {
-          "url": "https://in.investing.com/news/stock-market-news/fifth-third-bank-raises-prime-lending-rate-to-725-93CH-5749368",
-          "title": "Fifth Third Bank raises prime lending rate to 7.25% By Investing.com",
-          "publisher": "Investing.com India",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6wKYnZjICryUxS8qHauBjJr0mExlzKvRK7V02XLhVlYiiKpqSfTutWJFqUaI"
-        }
-      ]
-    },
-    {
-      "query": "cnbc",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-09T19:20:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-        "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/what-s-moving-markets-today--PVwixlouIokFgynnL42m",
-        "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScJU0wrtHJ-7l6-rcIwLEkEJncPCJ_bipwUwODFJ7XWD-ECQMCWUjGaKEvMbU",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-          "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScJU0wrtHJ-7l6-rcIwLEkEJncPCJ_bipwUwODFJ7XWD-ECQMCWUjGaKEvMbU"
-        },
-        {
-          "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/what-s-moving-markets-today--PVwixlouIokFgynnL42m",
-          "title": "What’s Moving Markets Today?",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPG1CkblqkbcJE4_TaWrJn1tSfIeVM1-RxImjrj1nfADf48pUVwROkGxERVvY"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-          "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtgootTQyfJdYky1qKEp4Uv2EKo4QuKUX2JO0XiDTCJ16_PuAiAe-FkNAZQhU"
-        }
-      ]
-    },
-    {
-      "query": "march 2027 gta 6 news",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T19:20:00Z",
-      "related_news_urls": [
-        "https://www.pcmag.com/explainers/everything-we-know-about-gta-6-online-launch-date-rumored-cost",
-        "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/",
-        "https://www.soleretriever.com/news/articles/the-grand-theft-auto-6-online-wishlist"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn6o_JumtbV8MQdgwxsD-kFew9Cru4BjXvY9umVhuPjrig5CAWau3DFc-vPPY",
-      "image_credit": "PCMag",
-      "news": [
-        {
-          "url": "https://www.pcmag.com/explainers/everything-we-know-about-gta-6-online-launch-date-rumored-cost",
-          "title": "Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost",
-          "publisher": "PCMag",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn6o_JumtbV8MQdgwxsD-kFew9Cru4BjXvY9umVhuPjrig5CAWau3DFc-vPPY"
-        },
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/",
-          "title": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTf-ncpldXNVvFkJbHoMWDbF-_t77NXl4S907UTbdhpg2dQl8oAjbgxKmFmy7A"
-        },
-        {
-          "url": "https://www.soleretriever.com/news/articles/the-grand-theft-auto-6-online-wishlist",
-          "title": "The Grand Theft Auto 6 Online Wishlist",
-          "publisher": "Sole Retriever",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd7PPXZGROzBCakISnqFlF7fUb5HRL8yD3agbIFpKYeycIcVk_6pZqWPsdXOY"
-        }
-      ]
-    },
-    {
-      "query": "spx",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T19:20:00Z",
-      "related_news_urls": [
-        "https://seekingalpha.com/article/4975478-hedging-demand-picks-ahead-fed-decision",
-        "https://www.stl.news/stock-market-today-update-december-9-2026-930-am-et/",
-        "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-trades-lower-as-investors-await-wednesday-s-fed-decision/70660931"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIdDyxEisVapH2H0m0CU_Y7WXcCRdmAKPKzbWNoZNRT-zkBD0fURSP17RVZ3M",
-      "image_credit": "Seeking Alpha",
-      "news": [
-        {
-          "url": "https://seekingalpha.com/article/4975478-hedging-demand-picks-ahead-fed-decision",
-          "title": "Hedging Demand Picks Up Ahead Of Fed Decision",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIdDyxEisVapH2H0m0CU_Y7WXcCRdmAKPKzbWNoZNRT-zkBD0fURSP17RVZ3M"
-        },
-        {
-          "url": "https://www.stl.news/stock-market-today-update-december-9-2026-930-am-et/",
-          "title": "Stock Market Today Update – December 9, 2026, 9:30 AM ET",
-          "publisher": "STL.News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoQFhHtQUWcGDr8e9YnvFX6awaXH0iGx7TzsROujCVLWFJcP9aXDXrbbKT8PE"
-        },
-        {
-          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-trades-lower-as-investors-await-wednesday-s-fed-decision/70660931",
-          "title": "VIX Trades Lower as Investors Await Wednesday's Fed Decision",
-          "publisher": "ad-hoc-news.de",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPZRBHMcpQWrc2r8NzJfYIkkUnO_0hueNqvpQBB2h7zjn81or3GaViT0t44bE"
-        }
-      ]
-    },
-    {
-      "query": "psv vs atlético",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-09T19:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cxvg2vlv0rpgt",
-        "https://sports.yahoo.com/general/videos/atletico-madrid-ready-face-psv-164900832.html",
-        "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/simeone-urges-atleti-to-keep-moving-forward-at-psv-after-laliga-thriller-2026-12-08"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cxvg2vlv0rpgt",
-          "title": "PSV vs Atlético Madrid: UEFA Champions League stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/atletico-madrid-ready-face-psv-164900832.html",
-          "title": "Atletico Madrid ready to face PSV in Champions League clash",
+          "url": "https://sports.yahoo.com/soccer/articles/luis-figo-backs-real-madrid-124500943.html",
+          "title": "Luis Figo backs Real Madrid and Barcelona wingers to lead football’s next generation: ‘They will take the throne from Ronaldo and Messi’",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmXuKzLZO7vpmA9G_Q5EHM6HqnMn79rvEeTO5pR_ckRl7hSJwBvERAYo47syY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJjoqmIzGF-AQx2mxNTVYve5LCfsQQfOvng_atKBGo_t-8lRYFk7cJInrUl8o"
         },
         {
-          "url": "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/simeone-urges-atleti-to-keep-moving-forward-at-psv-after-laliga-thriller-2026-12-08",
-          "title": "Simeone urges Atleti to 'keep moving forward' at PSV after LaLiga thriller",
-          "publisher": "beIN SPORTS",
+          "url": "https://barcauniversal.com/luis-figo-names-lamine-yamal-and-real-madrid-youngster-as-messi-and-ronaldo-successors-no-longer-just-promising-talents/",
+          "title": "Luis Figo names Lamine Yamal and Real Madrid youngster as Messi and Ronaldo successors: 'No longer just promising talents'",
+          "publisher": "Barca Universal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-27QwA4aXCnG9_hJY5ZN7uWn6i1CNhMLIhZzQkkKhzpAUHGagGRFbuRgZ_do"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBxJQ5I0JTD0beuSqW0_ll-P5jn_MC6oF2UenN2DwSkEJCim_hiG2IpgkihSs"
         }
       ]
     },
     {
-      "query": "liverpool vs porto",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-09T19:10:00Z",
+      "query": "paramount+",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T20:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/crd91gngjeqnt",
-        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-fc-porto",
-        "https://www.skysports.com/football/live-blog/13622015/liverpool-vs-porto-live-champions-league-lineups-match-updates-news-score-and-analysis"
+        "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
+        "https://www.indiewire.com/awards/results/coyote-vs-acme-awards-season-wins-nominations-golden-globes-1235233662/",
+        "https://www.cbr.com/coyote-vs-acme-paramount-plus-streaming-release-date/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrb-ef8Hq44O5scSZIuDoblYFWyp01DQo2Sf16pa7F6uXqT_HPZxzaLdW-h4k",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlVevqxZ1McDP9bAlIJNG1zZP3cmx2Ih3laoN9tYD7NDvb7NHJX666UibbcGU",
+      "image_credit": "Deadline",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt",
-          "title": "Liverpool vs Porto: UEFA Champions League stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
+          "title": "'Coyote vs. Acme' Sets Streaming Date With Paramount+: Here's When",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrb-ef8Hq44O5scSZIuDoblYFWyp01DQo2Sf16pa7F6uXqT_HPZxzaLdW-h4k"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlVevqxZ1McDP9bAlIJNG1zZP3cmx2Ih3laoN9tYD7NDvb7NHJX666UibbcGU"
         },
         {
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-fc-porto",
-          "title": "Team news: Confirmed Liverpool line-up v FC Porto",
-          "publisher": "Liverpool FC",
+          "url": "https://www.indiewire.com/awards/results/coyote-vs-acme-awards-season-wins-nominations-golden-globes-1235233662/",
+          "title": "‘Coyote vs. Acme’ Continues Its Rise Through the Juggernaut of Awards Season",
+          "publisher": "IndieWire",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDdU43aZ8cVGLE_cbojamMFh9LLqvWOHgB_iYDqh6ZC6bNG2EjjzI02JX7h6k"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUof1E3YEGfb0-r3AiWxzmYRaDTHmBX9xQf3fB2UukfLHPzaOUjTgNe7RfO5g"
         },
         {
-          "url": "https://www.skysports.com/football/live-blog/13622015/liverpool-vs-porto-live-champions-league-lineups-match-updates-news-score-and-analysis",
-          "title": "Liverpool vs Porto LIVE! Champions League lineups, match updates, news, score and analysis",
-          "publisher": "Sky Sports",
+          "url": "https://www.cbr.com/coyote-vs-acme-paramount-plus-streaming-release-date/",
+          "title": "Rescued Looney Tunes Movie With 96% RT Score Sets Streaming Release Date",
+          "publisher": "Comic Book Resources",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNBL7eW5hef5MLeTKhQPoa5DjPjYkF406f_FDLq9ceJjca-gqi90iS-1e2KJE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx57fJmEMFzhAmEGVpcIR7MW6x07nQPUCzUklfHBdCL8aPcEZExObwBbexmHo"
         }
       ]
     },
     {
-      "query": "dortmund vs inter",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-09T19:10:00Z",
+      "query": "real madrid",
+      "approx_searches": "50000+",
+      "published_at": "2026-12-09T20:00:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cw5y16m62pmgt",
-        "https://sports.yahoo.com/soccer/articles/thread-dortmund-host-reigning-serie-193056233.html",
-        "https://www.tufutbolero.com/en/news/beier-back-in-dortmund-squad-sabitzer-out-vs-inter-813b58"
+        "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17619406/arsenal-vs-real-madrid-en-vivo-champions",
+        "https://www.si.com/es-us/por-que-vinicius-jr-no-es-titular-en-el-real-madrid-vs-arsenal-por-la-champions-league",
+        "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVPK40kSPJMFUPn7Sc_ATr6HD4xTlQUeR9VzQVrDxE-h4L_A5XVkOyBPMCBhE",
+      "image_credit": "ESPN Deportes",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cw5y16m62pmgt",
-          "title": "Borussia Dortmund vs Inter Milan: UEFA Champions League stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17619406/arsenal-vs-real-madrid-en-vivo-champions",
+          "title": "¡EN VIVO! Arsenal y Real Madrid juegan un partidazo de alto vuelo en la Champions",
+          "publisher": "ESPN Deportes",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVPK40kSPJMFUPn7Sc_ATr6HD4xTlQUeR9VzQVrDxE-h4L_A5XVkOyBPMCBhE"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/thread-dortmund-host-reigning-serie-193056233.html",
-          "title": "Comment Thread: Dortmund Host Reigning Serie A Champions Inter",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.si.com/es-us/por-que-vinicius-jr-no-es-titular-en-el-real-madrid-vs-arsenal-por-la-champions-league",
+          "title": "Por qué Vinícius Jr. no es titular en el Real Madrid vs Arsenal por la Champions League",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5QQZ4JGsFrCw0L3yv-zr8FZkrHizGyiWsmdGdkmdn0ryV292Yqk_qLqtS92g"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL0eCsm9JTuTGEW2BS_F08F_vGdphN8VV-Kuid1W89X0FDyvarkLBsRtk28GM"
         },
         {
-          "url": "https://www.tufutbolero.com/en/news/beier-back-in-dortmund-squad-sabitzer-out-vs-inter-813b58",
-          "title": "Beier back in Dortmund squad, Sabitzer out vs Inter",
-          "publisher": "Tu Futbolero",
+          "url": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
+          "title": "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo",
+          "publisher": "Diario AS",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_L-v_8Q8mHoRB0N1ET5Wc7PWbL4x_TWEz5YmHn6str4letHP0ySBjaNYd0QY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZjP6FBvc0Glfr2uHZ5Z82ugWBofnirdYB54QnakaEHXnan_HL8ZGJ_W3jZsg"
         }
       ]
     },
     {
-      "query": "mortgage rates",
+      "query": "cesar chavez",
       "approx_searches": "1000+",
-      "published_at": "2026-12-09T19:10:00Z",
+      "published_at": "2026-12-09T20:00:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html",
-        "https://www.bostonglobe.com/2026/12/09/business/federal-reserve-interest-rates-trump/",
-        "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+        "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html",
+        "https://www.sbsun.com/2026/12/09/riverside-panel-considers-new-names-for-cesar-chavez-community-center-sends-2-options-to-city-council/",
+        "https://www.nbcdfw.com/news/local/cesar-chavez-renanaming-effort-advances-in-dallas/4113965/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNzsPIJtdcVgMm2Z671Zyq6w8TDQPTqqdVM_wc9NvZcytMM5rMosllGXI0Jdw",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBH-gpR4m7QMhbeUX1prbgq0P1zI958iSN0UFTSvXGYa-QNzD1BL0Y4JUfriQ",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html",
-          "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+          "url": "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html",
+          "title": "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNzsPIJtdcVgMm2Z671Zyq6w8TDQPTqqdVM_wc9NvZcytMM5rMosllGXI0Jdw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBH-gpR4m7QMhbeUX1prbgq0P1zI958iSN0UFTSvXGYa-QNzD1BL0Y4JUfriQ"
         },
         {
-          "url": "https://www.bostonglobe.com/2026/12/09/business/federal-reserve-interest-rates-trump/",
-          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
-          "publisher": "The Boston Globe",
+          "url": "https://www.sbsun.com/2026/12/09/riverside-panel-considers-new-names-for-cesar-chavez-community-center-sends-2-options-to-city-council/",
+          "title": "Riverside panel considers new names for Cesar Chavez Community Center, sends 2 options to City Council",
+          "publisher": "San Bernardino Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6EWfQIr9dNNCFX3iP4eRMXLLyXcOfZw7CnIgusWXNlAk3xmj9ydcrx2ksRL8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM22pKutQgS3ja4VeSLrpJ1KiyTJO5NJ1IQ34PfqaXxQhUS5VSnyAAXL4hcEQ"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-          "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-          "publisher": "CNBC",
+          "url": "https://www.nbcdfw.com/news/local/cesar-chavez-renanaming-effort-advances-in-dallas/4113965/",
+          "title": "Dallas advances effort to rename César Chávez Boulevard",
+          "publisher": "NBC 5 Dallas-Fort Worth",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDNvxqdDtw9wwfA7PdmP93saqag35X3shyH9JfJBQLgefa1fzFtvFEiG5IEU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8wRjd0P2tPXnu3yfyK7KNvrUTN1L9mplXhVckzHH1YaGVqjZ-tHNt_PMiCjI"
         }
       ]
     },
     {
-      "query": "10 year treasury yield",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-09T19:10:00Z",
+      "query": "yan diomandé",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T20:00:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
-        "https://finance.yahoo.com/markets/options/articles/treasuries-gain-across-curve-traders-034318632.html",
-        "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares"
+        "https://www.lequipe.fr/Football/Article/Une-gestion-nouvelle-pour-kylian-mbappe-au-bord-de-la-surutilisation-et-de-la-blessure-nous-avons-force-avec-kylian/1749412",
+        "https://www.eurosport.fr/football/ligue-des-champions/2026-2027/ligue-des-champions-arsenal-real-madrid-2016-puis-2017-kylian-mbappe-et-les-gunners-si-pres-si-loin_sto23362746/story.shtml",
+        "https://fr.news.yahoo.com/sport/sanction-imm%C3%A9diate-apr%C3%A8s-l%C3%A9pisode-san-190707875.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQfMNZMRNmHgG5LPlPDYQAn7XfsJSpMUaaUvdrcvDSxsDjIx6waRKN3Oy_LM",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJghaO355L1zePeWch1GNLonruKq318lzonqll3bguObU5z_VAGGVv-e36OZE",
+      "image_credit": "L'Équipe",
+      "news": [
+        {
+          "url": "https://www.lequipe.fr/Football/Article/Une-gestion-nouvelle-pour-kylian-mbappe-au-bord-de-la-surutilisation-et-de-la-blessure-nous-avons-force-avec-kylian/1749412",
+          "title": "Une gestion nouvelle pour Mbappé, au bord de la surutilisation et de la blessure : «Nous avons forcé avec Kylian»",
+          "publisher": "L'Équipe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJghaO355L1zePeWch1GNLonruKq318lzonqll3bguObU5z_VAGGVv-e36OZE"
+        },
+        {
+          "url": "https://www.eurosport.fr/football/ligue-des-champions/2026-2027/ligue-des-champions-arsenal-real-madrid-2016-puis-2017-kylian-mbappe-et-les-gunners-si-pres-si-loin_sto23362746/story.shtml",
+          "title": "\"Arsène avait vu que c'était un champion\" : Mbappé et Arsenal, si près, si loin...",
+          "publisher": "Eurosport",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJT_MtFt9uMYNR3-X_9DXlovjZFnP3Arge7sUcUGzovYaAfnskY4q0CnCnrpI"
+        },
+        {
+          "url": "https://fr.news.yahoo.com/sport/sanction-imm%C3%A9diate-apr%C3%A8s-l%C3%A9pisode-san-190707875.html",
+          "title": "Sanction immédiate après l'épisode de San Mamés ? Mourinho écarte Vinicius du onze pour le choc face à Arsenal",
+          "publisher": "Yahoo Actualités",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAj1ohVItKQRSqq1lltZGb4vKxr237abm6UaXA5QQhJw7ZJAI6CrEpZEXSzSo"
+        }
+      ]
+    },
+    {
+      "query": "vix",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T20:00:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+        "https://finance.yahoo.com/markets/options/articles/vix-today-wall-street-fear-154407815.html",
+        "https://www.foxbusiness.com/video/6409289629112"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo",
       "image_credit": "CNBC",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
-          "title": "10-year Treasury yield falls as investors bet more hikes from the Fed will knock out inflation",
+          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+          "title": "The 'VIX' just did something it hasn't done in 40 years",
           "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQfMNZMRNmHgG5LPlPDYQAn7XfsJSpMUaaUvdrcvDSxsDjIx6waRKN3Oy_LM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo"
         },
         {
-          "url": "https://finance.yahoo.com/markets/options/articles/treasuries-gain-across-curve-traders-034318632.html",
-          "title": "Treasuries Gain Across the Curve as Traders Eye AI Trade Risks",
+          "url": "https://finance.yahoo.com/markets/options/articles/vix-today-wall-street-fear-154407815.html",
+          "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkDyK2rwPT4zsfF2IlQmWfk_YxZKVHydrK_iQZIne5PWT22ZfYQ3mx7Xd3X0g"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_QwT40AgcbklI2Yh5JqYMSmlLMQILNK-UnNP_hfvPkvFmJJiEjx5RXLsyv1w"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares",
-          "title": "Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares",
-          "publisher": "Bloomberg.com",
+          "url": "https://www.foxbusiness.com/video/6409289629112",
+          "title": "Into the inferno: Can stocks break out of purgatory?",
+          "publisher": "Fox Business",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLo-cuWBHTxRdjocc-33bU3pqc0gAUS8SmzKl4J-dok4T8oNmEtT-j-hTg9Bs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTix6cLvibTdzw46pSdPPeaS32Am6cE04vflc5jnj8Ne7W0W3tBMtJX3eEX_hQ"
         }
       ]
     },
     {
-      "query": "lask vs fenerbahçe",
+      "query": "real",
       "approx_searches": "500+",
-      "published_at": "2026-12-09T19:10:00Z",
+      "published_at": "2026-12-09T20:00:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
+    },
+    {
+      "query": "champions league schedule",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-09T19:50:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cqvg2171nvd4t",
-        "https://www.reutersconnect.com/item/fenerbahce-arrives-in-austria-for-champions-league-match/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIwODQzMzAyMzg2",
-        "https://sportnewsafrica.com/en/alerts/yvan-dibango-and-lask-linz-host-fenerbahce-in-linz-on-wednesday/"
+        "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
+        "https://www.nytimes.com/athletic/7837458/2026/12/08/man-united-champions-league-result-analysis-leipzig-mount/",
+        "https://www.manutd.com/en/news/mauricio-pochettino-coaches-love-this-type-of-player"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQahzyzwqrjqUsIUGdMJA8fMQNhxAEQ4isreCxXzSo1vG4bvPLRAG6a93e9WWo",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cqvg2171nvd4t",
-          "title": "LASK vs Fenerbahçe: UEFA Champions League stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
+          "title": "For Manchester United, Premier League survival trumps European nights",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQahzyzwqrjqUsIUGdMJA8fMQNhxAEQ4isreCxXzSo1vG4bvPLRAG6a93e9WWo"
         },
         {
-          "url": "https://www.reutersconnect.com/item/fenerbahce-arrives-in-austria-for-champions-league-match/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIwODQzMzAyMzg2",
-          "title": "Licensable video: Fenerbahce arrives in Austria for Champions League match",
-          "publisher": "Reuters Connect",
+          "url": "https://www.nytimes.com/athletic/7837458/2026/12/08/man-united-champions-league-result-analysis-leipzig-mount/",
+          "title": "Man United 1 RB Leipzig 1 – Mount and Zirkzee shine, but how did Leipzig only score once? - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDR2fcAlpOh7JLQno1zfeGKEYJ1AkuAjXotnn8slmC-QJutTdAWXw8nwyHuEg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5Q5oDQuE93Iq6KAf-gpmJemGJGXbOvGpXi2Z_2o_D90ZyqQNjnljz5XhrcRQ"
         },
         {
-          "url": "https://sportnewsafrica.com/en/alerts/yvan-dibango-and-lask-linz-host-fenerbahce-in-linz-on-wednesday/",
-          "title": "Dibango, LASK Linz and Fenerbahçe in Linz on Wednesday 9 December",
-          "publisher": "Sport News Africa",
+          "url": "https://www.manutd.com/en/news/mauricio-pochettino-coaches-love-this-type-of-player",
+          "title": "Pochettino: Coaches love this type of player",
+          "publisher": "Manchester United Website",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5yudP63GM8bSsj51dVIgJIWDHH10tB-O__NSt-N-uDw2pfYb_nC8t7r28b-w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJiD1TdNE7rwClPqOUu6F2O298o7jhp6jrK2SWpoMwGT5Y_A1i7f5aRJC0bZg"
+        }
+      ]
+    },
+    {
+      "query": "mbappe",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T19:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
+        "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-arsenal-08-12-2026",
+        "https://www.si.com/soccer/real-madrid-guilty-overworking-kylian-mbappe"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb_0KmZtMmHAksmRCb94d6YA3EdJkCFyxjkRWzoSTJ8zSMkqjT3xuVTv9O1gw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
+          "title": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb_0KmZtMmHAksmRCb94d6YA3EdJkCFyxjkRWzoSTJ8zSMkqjT3xuVTv9O1gw"
+        },
+        {
+          "url": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-arsenal-08-12-2026",
+          "title": "Real Madrid squad list against Arsenal",
+          "publisher": "Real Madrid CF | Web Oficial",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCpiitmKFxQHNhf1dJoK9hOGKCPDe_cfKSWCDUhB6hkvzDPzkRLaIsZEDWJ0c"
+        },
+        {
+          "url": "https://www.si.com/soccer/real-madrid-guilty-overworking-kylian-mbappe",
+          "title": "Are Real Madrid Guilty of Overworking Kylian Mbappe?",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRNcvGOFZCeUl85MkSiltR3BO2BoKHTXoZ_7B9HbpPoZbpiNWqJei0hjaw5Q"
+        }
+      ]
+    },
+    {
+      "query": "video privacy protection act",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T19:50:00Z",
+      "related_news_urls": [
+        "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
+        "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+        "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7adZyccCk4WhWwC0ZMvCxzPQt6d2jtlG9VRw0yErIHun-AjLWNtftt9dccKQ",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
+          "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7adZyccCk4WhWwC0ZMvCxzPQt6d2jtlG9VRw0yErIHun-AjLWNtftt9dccKQ"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+          "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1ieazhfRYo94llFqaNRDS2K9cr7g5BJQh0jStyH48iMErH0Qe-cViMoo__eI"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/",
+          "title": "Supreme Court rules man can sue website for disclosing video-watching history",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcw3tlosm0pDSHHTi0IqMkAY5Mvnt8v_s7R1pZtbm0xz1taHFIuh0Ni3ZDI_I"
         }
       ]
     }
