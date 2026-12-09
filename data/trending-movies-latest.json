@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-09T15:35:07.092854Z",
+  "checked_at": "2026-12-09T16:05:45.809462Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -116,6 +116,30 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "7kyKxP1G46I",
+      "title": "You Deserve Each Other",
+      "video_id": "7kyKxP1G46I",
+      "video_title": "You Deserve Each Other Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-09T15:41:43Z",
+      "source_url": "https://www.youtube.com/watch?v=7kyKxP1G46I",
+      "poster": "https://i.ytimg.com/vi/7kyKxP1G46I/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "DKs7zVVoqec",
+      "title": "Slayground",
+      "video_id": "DKs7zVVoqec",
+      "video_title": "Slayground Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-09T15:32:54Z",
+      "source_url": "https://www.youtube.com/watch?v=DKs7zVVoqec",
+      "poster": "https://i.ytimg.com/vi/DKs7zVVoqec/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "nopp-wfu3hQ",
