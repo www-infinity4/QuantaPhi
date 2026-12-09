@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T19:31:23.906268Z",
+  "checked_at": "2026-12-09T20:01:56.851338Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "prime rate",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T19:30:00Z",
+      "related_news_urls": [
+        "https://www.businesswire.com/news/home/20261209546965/en/Fifth-Third-Bank-to-Increase-Prime-Lending-Rate-to-7.25",
+        "https://www.streetinsider.com/Corporate+News/Fifth+Third+Bank+raises+prime+lending+rate+to+7.25%25/27456577.html",
+        "https://in.investing.com/news/stock-market-news/fifth-third-bank-raises-prime-lending-rate-to-725-93CH-5749368"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSsik2wDZIWObsYCVR7QfEQ4K2nQq-R7FIazmGJsFCDcuVtncE9jU7RE82YNk",
+      "image_credit": "Business Wire",
+      "news": [
+        {
+          "url": "https://www.businesswire.com/news/home/20261209546965/en/Fifth-Third-Bank-to-Increase-Prime-Lending-Rate-to-7.25",
+          "title": "Fifth Third Bank to Increase Prime Lending Rate to 7.25%",
+          "publisher": "Business Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSsik2wDZIWObsYCVR7QfEQ4K2nQq-R7FIazmGJsFCDcuVtncE9jU7RE82YNk"
+        },
+        {
+          "url": "https://www.streetinsider.com/Corporate+News/Fifth+Third+Bank+raises+prime+lending+rate+to+7.25%25/27456577.html",
+          "title": "Fifth Third Bank raises prime lending rate to 7.25%",
+          "publisher": "StreetInsider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLm6FBBi1rKr5Lvc6FgxEFH08Pi-zUd7xm74EXsQ2rnDAa88PO74eEqGmpMqs"
+        },
+        {
+          "url": "https://in.investing.com/news/stock-market-news/fifth-third-bank-raises-prime-lending-rate-to-725-93CH-5749368",
+          "title": "Fifth Third Bank raises prime lending rate to 7.25% By Investing.com",
+          "publisher": "Investing.com India",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6wKYnZjICryUxS8qHauBjJr0mExlzKvRK7V02XLhVlYiiKpqSfTutWJFqUaI"
+        }
+      ]
+    },
+    {
+      "query": "cnbc",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-09T19:20:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+        "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/what-s-moving-markets-today--PVwixlouIokFgynnL42m",
+        "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScJU0wrtHJ-7l6-rcIwLEkEJncPCJ_bipwUwODFJ7XWD-ECQMCWUjGaKEvMbU",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+          "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScJU0wrtHJ-7l6-rcIwLEkEJncPCJ_bipwUwODFJ7XWD-ECQMCWUjGaKEvMbU"
+        },
+        {
+          "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/what-s-moving-markets-today--PVwixlouIokFgynnL42m",
+          "title": "What’s Moving Markets Today?",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPG1CkblqkbcJE4_TaWrJn1tSfIeVM1-RxImjrj1nfADf48pUVwROkGxERVvY"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+          "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtgootTQyfJdYky1qKEp4Uv2EKo4QuKUX2JO0XiDTCJ16_PuAiAe-FkNAZQhU"
+        }
+      ]
+    },
+    {
+      "query": "march 2027 gta 6 news",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T19:20:00Z",
+      "related_news_urls": [
+        "https://www.pcmag.com/explainers/everything-we-know-about-gta-6-online-launch-date-rumored-cost",
+        "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/",
+        "https://www.soleretriever.com/news/articles/the-grand-theft-auto-6-online-wishlist"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn6o_JumtbV8MQdgwxsD-kFew9Cru4BjXvY9umVhuPjrig5CAWau3DFc-vPPY",
+      "image_credit": "PCMag",
+      "news": [
+        {
+          "url": "https://www.pcmag.com/explainers/everything-we-know-about-gta-6-online-launch-date-rumored-cost",
+          "title": "Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost",
+          "publisher": "PCMag",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn6o_JumtbV8MQdgwxsD-kFew9Cru4BjXvY9umVhuPjrig5CAWau3DFc-vPPY"
+        },
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/",
+          "title": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTf-ncpldXNVvFkJbHoMWDbF-_t77NXl4S907UTbdhpg2dQl8oAjbgxKmFmy7A"
+        },
+        {
+          "url": "https://www.soleretriever.com/news/articles/the-grand-theft-auto-6-online-wishlist",
+          "title": "The Grand Theft Auto 6 Online Wishlist",
+          "publisher": "Sole Retriever",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd7PPXZGROzBCakISnqFlF7fUb5HRL8yD3agbIFpKYeycIcVk_6pZqWPsdXOY"
+        }
+      ]
+    },
+    {
+      "query": "spx",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T19:20:00Z",
+      "related_news_urls": [
+        "https://seekingalpha.com/article/4975478-hedging-demand-picks-ahead-fed-decision",
+        "https://www.stl.news/stock-market-today-update-december-9-2026-930-am-et/",
+        "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-trades-lower-as-investors-await-wednesday-s-fed-decision/70660931"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIdDyxEisVapH2H0m0CU_Y7WXcCRdmAKPKzbWNoZNRT-zkBD0fURSP17RVZ3M",
+      "image_credit": "Seeking Alpha",
+      "news": [
+        {
+          "url": "https://seekingalpha.com/article/4975478-hedging-demand-picks-ahead-fed-decision",
+          "title": "Hedging Demand Picks Up Ahead Of Fed Decision",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIdDyxEisVapH2H0m0CU_Y7WXcCRdmAKPKzbWNoZNRT-zkBD0fURSP17RVZ3M"
+        },
+        {
+          "url": "https://www.stl.news/stock-market-today-update-december-9-2026-930-am-et/",
+          "title": "Stock Market Today Update – December 9, 2026, 9:30 AM ET",
+          "publisher": "STL.News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoQFhHtQUWcGDr8e9YnvFX6awaXH0iGx7TzsROujCVLWFJcP9aXDXrbbKT8PE"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-trades-lower-as-investors-await-wednesday-s-fed-decision/70660931",
+          "title": "VIX Trades Lower as Investors Await Wednesday's Fed Decision",
+          "publisher": "ad-hoc-news.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPZRBHMcpQWrc2r8NzJfYIkkUnO_0hueNqvpQBB2h7zjn81or3GaViT0t44bE"
+        }
+      ]
+    },
+    {
       "query": "psv vs atlético",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-09T19:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cxvg2vlv0rpgt",
         "https://sports.yahoo.com/general/videos/atletico-madrid-ready-face-psv-164900832.html",
-        "https://www.sportsgambler.com/betting-tips/football/psv-vs-atletico-madrid-prediction-lineups-odds-2026-12-09/"
+        "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/simeone-urges-atleti-to-keep-moving-forward-at-psv-after-laliga-thriller-2026-12-08"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
       "image_credit": "BBC",
@@ -33,39 +173,39 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmXuKzLZO7vpmA9G_Q5EHM6HqnMn79rvEeTO5pR_ckRl7hSJwBvERAYo47syY"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/football/psv-vs-atletico-madrid-prediction-lineups-odds-2026-12-09/",
-          "title": "PSV vs Atlético Madrid Prediction, Betting Tips, Lineups & Odds | 09 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/simeone-urges-atleti-to-keep-moving-forward-at-psv-after-laliga-thriller-2026-12-08",
+          "title": "Simeone urges Atleti to 'keep moving forward' at PSV after LaLiga thriller",
+          "publisher": "beIN SPORTS",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAX2vXn5Zc12bLs26YnHNQO3QTFTclAZV6T-95XYDRtbQnsBT5dYgzhq3XFVo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-27QwA4aXCnG9_hJY5ZN7uWn6i1CNhMLIhZzQkkKhzpAUHGagGRFbuRgZ_do"
         }
       ]
     },
     {
       "query": "liverpool vs porto",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-09T19:10:00Z",
       "related_news_urls": [
-        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-fc-porto",
         "https://www.bbc.com/sport/football/live/crd91gngjeqnt",
+        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-fc-porto",
         "https://www.skysports.com/football/live-blog/13622015/liverpool-vs-porto-live-champions-league-lineups-match-updates-news-score-and-analysis"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDdU43aZ8cVGLE_cbojamMFh9LLqvWOHgB_iYDqh6ZC6bNG2EjjzI02JX7h6k",
-      "image_credit": "Liverpool FC",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrb-ef8Hq44O5scSZIuDoblYFWyp01DQo2Sf16pa7F6uXqT_HPZxzaLdW-h4k",
+      "image_credit": "BBC",
       "news": [
-        {
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-fc-porto",
-          "title": "Team news: Confirmed Liverpool line-up v FC Porto",
-          "publisher": "Liverpool FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDdU43aZ8cVGLE_cbojamMFh9LLqvWOHgB_iYDqh6ZC6bNG2EjjzI02JX7h6k"
-        },
         {
           "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt",
           "title": "Liverpool vs Porto: UEFA Champions League stats & head-to-head",
           "publisher": "BBC",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrb-ef8Hq44O5scSZIuDoblYFWyp01DQo2Sf16pa7F6uXqT_HPZxzaLdW-h4k"
+        },
+        {
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-fc-porto",
+          "title": "Team news: Confirmed Liverpool line-up v FC Porto",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDdU43aZ8cVGLE_cbojamMFh9LLqvWOHgB_iYDqh6ZC6bNG2EjjzI02JX7h6k"
         },
         {
           "url": "https://www.skysports.com/football/live-blog/13622015/liverpool-vs-porto-live-champions-league-lineups-match-updates-news-score-and-analysis",
@@ -78,14 +218,14 @@
     },
     {
       "query": "dortmund vs inter",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-09T19:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cw5y16m62pmgt",
-        "https://sports.yahoo.com/soccer/articles/confirmed-ucl-lineups-borussia-dortmund-185100139.html",
-        "https://bvbbuzz.com/niko-kovac-sets-the-record-straight-on-borussia-dortmund-s-champions-league-ambitions-01m9cf9shgc6"
+        "https://sports.yahoo.com/soccer/articles/thread-dortmund-host-reigning-serie-193056233.html",
+        "https://www.tufutbolero.com/en/news/beier-back-in-dortmund-squad-sabitzer-out-vs-inter-813b58"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
       "image_credit": "BBC",
       "news": [
         {
@@ -93,46 +233,74 @@
           "title": "Borussia Dortmund vs Inter Milan: UEFA Champions League stats & head-to-head",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/confirmed-ucl-lineups-borussia-dortmund-185100139.html",
-          "title": "Confirmed UCL lineups: Borussia Dortmund vs. Inter",
+          "url": "https://sports.yahoo.com/soccer/articles/thread-dortmund-host-reigning-serie-193056233.html",
+          "title": "Comment Thread: Dortmund Host Reigning Serie A Champions Inter",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxwXSEcAbW1pYfYHk-RgyxYqqOqRsuK8WeFgalq43Ci3ZbmwbWOeX7O_aVFAc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5QQZ4JGsFrCw0L3yv-zr8FZkrHizGyiWsmdGdkmdn0ryV292Yqk_qLqtS92g"
         },
         {
-          "url": "https://bvbbuzz.com/niko-kovac-sets-the-record-straight-on-borussia-dortmund-s-champions-league-ambitions-01m9cf9shgc6",
-          "title": "Niko Kovac sets the record straight on Borussia Dortmund's Champions League ambitions",
-          "publisher": "BVB Buzz",
+          "url": "https://www.tufutbolero.com/en/news/beier-back-in-dortmund-squad-sabitzer-out-vs-inter-813b58",
+          "title": "Beier back in Dortmund squad, Sabitzer out vs Inter",
+          "publisher": "Tu Futbolero",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuKS9g0KTrPNrTEJzxNCo3QHPHaM7wU8bH50YE9p02Uq8XGnsX569cVUelKZA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_L-v_8Q8mHoRB0N1ET5Wc7PWbL4x_TWEz5YmHn6str4letHP0ySBjaNYd0QY"
+        }
+      ]
+    },
+    {
+      "query": "mortgage rates",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T19:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html",
+        "https://www.bostonglobe.com/2026/12/09/business/federal-reserve-interest-rates-trump/",
+        "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNzsPIJtdcVgMm2Z671Zyq6w8TDQPTqqdVM_wc9NvZcytMM5rMosllGXI0Jdw",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html",
+          "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNzsPIJtdcVgMm2Z671Zyq6w8TDQPTqqdVM_wc9NvZcytMM5rMosllGXI0Jdw"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/09/business/federal-reserve-interest-rates-trump/",
+          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6EWfQIr9dNNCFX3iP4eRMXLLyXcOfZw7CnIgusWXNlAk3xmj9ydcrx2ksRL8"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+          "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDNvxqdDtw9wwfA7PdmP93saqag35X3shyH9JfJBQLgefa1fzFtvFEiG5IEU"
         }
       ]
     },
     {
       "query": "10 year treasury yield",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-09T19:10:00Z",
       "related_news_urls": [
-        "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0",
         "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
-        "https://finance.yahoo.com/markets/options/articles/treasuries-gain-across-curve-traders-034318632.html"
+        "https://finance.yahoo.com/markets/options/articles/treasuries-gain-across-curve-traders-034318632.html",
+        "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLcwJnP-INaHuek3ROo9_rDAAYmTzgcqUzeilLjjG2awjSy_0ujbnxRjZiPj8",
-      "image_credit": "WSJ",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQfMNZMRNmHgG5LPlPDYQAn7XfsJSpMUaaUvdrcvDSxsDjIx6waRKN3Oy_LM",
+      "image_credit": "CNBC",
       "news": [
         {
-          "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0",
-          "title": "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLcwJnP-INaHuek3ROo9_rDAAYmTzgcqUzeilLjjG2awjSy_0ujbnxRjZiPj8"
-        },
-        {
           "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
-          "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+          "title": "10-year Treasury yield falls as investors bet more hikes from the Fed will knock out inflation",
           "publisher": "CNBC",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQfMNZMRNmHgG5LPlPDYQAn7XfsJSpMUaaUvdrcvDSxsDjIx6waRKN3Oy_LM"
@@ -143,47 +311,19 @@
           "publisher": "Yahoo Finance",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkDyK2rwPT4zsfF2IlQmWfk_YxZKVHydrK_iQZIne5PWT22ZfYQ3mx7Xd3X0g"
-        }
-      ]
-    },
-    {
-      "query": "mortgage rates",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T19:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-        "https://www.wsj.com/economy/housing/homes-sales-in-november-plunged-to-their-lowest-level-since-2010-0c3844a7",
-        "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYCpeBtIshl9GlADr3xxzx_nY2YmlyQsy7hkSr1LUwDVLjm0uHWAyYKDofqyk",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-          "title": "Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYCpeBtIshl9GlADr3xxzx_nY2YmlyQsy7hkSr1LUwDVLjm0uHWAyYKDofqyk"
         },
         {
-          "url": "https://www.wsj.com/economy/housing/homes-sales-in-november-plunged-to-their-lowest-level-since-2010-0c3844a7",
-          "title": "Homes Sales in November Plunged to Their Lowest Level Since 2010",
-          "publisher": "WSJ",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares",
+          "title": "Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-BPPO9jMTbnQsZTRoTGO3vHeYEc8dL9ZM6Duooo046G02MLdekwGrAPZknlE"
-        },
-        {
-          "url": "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72",
-          "title": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvzYOUSvXpN1iPgXdGpcFrL0C6bLHRI-4M0953IwUjNqFsp-x6iZ9vDymwofc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLo-cuWBHTxRdjocc-33bU3pqc0gAUS8SmzKl4J-dok4T8oNmEtT-j-hTg9Bs"
         }
       ]
     },
     {
       "query": "lask vs fenerbahçe",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T19:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cqvg2171nvd4t",
@@ -213,146 +353,6 @@
           "publisher": "Sport News Africa",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5yudP63GM8bSsj51dVIgJIWDHH10tB-O__NSt-N-uDw2pfYb_nC8t7r28b-w"
-        }
-      ]
-    },
-    {
-      "query": "rolling blackouts st thomas john",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T19:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/world/caribbean/relentless-blackouts-hit-us-virgin-islands-residents-demand-emergency-rcna613719",
-        "https://stthomassource.com/content/2026/12/08/bryan-signs-10-million-power-barge-funding-bill-to-address-wapa-outages/",
-        "https://viconsortium.com/vi-wapa/caribbean-senate-approves--10m-for-power-ship-as-wapa-targets-relief-before-year-s-end"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6zJWYgo_hjdibb37oZEAQMxH76t2UBxrbEGbDvrxJdWOZA4VeEHbWa4uInKY",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/world/caribbean/relentless-blackouts-hit-us-virgin-islands-residents-demand-emergency-rcna613719",
-          "title": "Relentless blackouts hit U.S. Virgin Islands as residents demand emergency declaration",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6zJWYgo_hjdibb37oZEAQMxH76t2UBxrbEGbDvrxJdWOZA4VeEHbWa4uInKY"
-        },
-        {
-          "url": "https://stthomassource.com/content/2026/12/08/bryan-signs-10-million-power-barge-funding-bill-to-address-wapa-outages/",
-          "title": "Bryan Signs $10 Million Power Barge Funding Bill to Address WAPA Outages",
-          "publisher": "St. Thomas Source",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGjA5kYtUgieL99xqZdyqX5Rq1IsqdqW63j_qA2u3ZDYZ_NZb9t9vhcLOA-GY"
-        },
-        {
-          "url": "https://viconsortium.com/vi-wapa/caribbean-senate-approves--10m-for-power-ship-as-wapa-targets-relief-before-year-s-end",
-          "title": "Senate Approves $10M for Power Ship as WAPA Targets Relief Before Year’s End",
-          "publisher": "The Virgin Islands Consortium",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBY0kp72B5wGauGx_uXyn-ThoDyrNEADUsJig-qnG3luP0dzm7BElCEuw5JWM"
-        }
-      ]
-    },
-    {
-      "query": "scott clifton",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T19:00:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/",
-        "https://www.yahoo.com/entertainment/tv/articles/general-hospital-scott-clifton-return-185844539.html",
-        "https://www.tvinsider.com/1308047/scott-clifton-general-hospital-return-dillon-quartermaine/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsGY1mNm8ZY96ADhMDH6o_zVTEMFN1MomKo83657Wwz9iBVW1D-S4XargAgog",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/",
-          "title": "‘General Hospital’ Brings Back Scott Clifton To Reprise Role As Dillon Quartermaine",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsGY1mNm8ZY96ADhMDH6o_zVTEMFN1MomKo83657Wwz9iBVW1D-S4XargAgog"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/general-hospital-scott-clifton-return-185844539.html",
-          "title": "‘General Hospital’: Scott Clifton to Return as Dillon Quartermaine After 17 Years on ‘The Bold and the Beautiful’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvTStuXi7aVrHG9FZYET7q7lIpAKNy4A_OdLrcHHAtyyl-5Sjj-35tQHNc594"
-        },
-        {
-          "url": "https://www.tvinsider.com/1308047/scott-clifton-general-hospital-return-dillon-quartermaine/",
-          "title": "Scott Clifton Leaving ‘B&B’ for ‘General Hospital’: Inside Dillon’s Return After 20 Years",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStwPoQXfisSpdfne-WBC6WJ0irCJsTZwzGlDaMYA9ZFHgrzIhtlRgqy2Izg48"
-        }
-      ]
-    },
-    {
-      "query": "fed rate cut",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T19:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-        "https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html",
-        "https://www.cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDNvxqdDtw9wwfA7PdmP93saqag35X3shyH9JfJBQLgefa1fzFtvFEiG5IEU",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-          "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDNvxqdDtw9wwfA7PdmP93saqag35X3shyH9JfJBQLgefa1fzFtvFEiG5IEU"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html",
-          "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNzsPIJtdcVgMm2Z671Zyq6w8TDQPTqqdVM_wc9NvZcytMM5rMosllGXI0Jdw"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut",
-          "title": "Trump steps up pressure for rate cut in email to Fed officials",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy110CHgeCK-P0rRaPVccNQGlWQkdRfkMrhk18gJ-knE8sWpGdLEI721VEYbo"
-        }
-      ]
-    },
-    {
-      "query": "theft",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T18:50:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/US/police-break-alleged-juvenile-car-theft-ring-new/story?id=138787385",
-        "https://www.krqe.com/news/crime/four-juveniles-accused-of-vehicle-theft-in-santa-fe/",
-        "https://www.kob.com/news/top-news/four-auto-theft-suspects-ages-12-14-arrested-in-santa-fe/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpp61U-LXVTpEnEDVVnKNDKYxNg_u-DmTNG20Pps0dOt8ps_bK5g0LipzMS6Q",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/US/police-break-alleged-juvenile-car-theft-ring-new/story?id=138787385",
-          "title": "Police break up alleged juvenile car theft ring in New Mexico",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpp61U-LXVTpEnEDVVnKNDKYxNg_u-DmTNG20Pps0dOt8ps_bK5g0LipzMS6Q"
-        },
-        {
-          "url": "https://www.krqe.com/news/crime/four-juveniles-accused-of-vehicle-theft-in-santa-fe/",
-          "title": "Four juveniles accused of vehicle theft in Santa Fe",
-          "publisher": "KRQE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkyPNQGsoPkGqwGdumY6MCLss_AgT-S1NfzvZc8OAN08Z0IQGGxrwE2azYs2c"
-        },
-        {
-          "url": "https://www.kob.com/news/top-news/four-auto-theft-suspects-ages-12-14-arrested-in-santa-fe/",
-          "title": "Four auto theft suspects, ages 12-14, arrested in Santa Fe",
-          "publisher": "KOB 4",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ6vaNo92Iojdq_Yb2VC6uYJDH3sFrKmTomcPhABJzyDQoe3JsREEZdcXAw6g"
         }
       ]
     }
