@@ -3,356 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T00:01:32.187399Z",
+  "checked_at": "2026-12-09T00:45:44.201446Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "blackhawks vs penguins",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T23:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/penguins/news/game-preview-12-08-26-vs-chicago-blackhawks",
-        "https://sports.yahoo.com/nhl/articles/preview-penguins-game-31-vs-191224301.html",
-        "https://www.pensburgh.com/news/84169/pens-points-bedard-less-blackhawks-in-town"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTVDow3-cQ1A4yE8FXcodXD1i9UUa8zjLg4wKvuvdDp9p96KK8vUS1-bs5yU",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/penguins/news/game-preview-12-08-26-vs-chicago-blackhawks",
-          "title": "Game Preview: 12.08.26 vs. Chicago Blackhawks",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTVDow3-cQ1A4yE8FXcodXD1i9UUa8zjLg4wKvuvdDp9p96KK8vUS1-bs5yU"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/preview-penguins-game-31-vs-191224301.html",
-          "title": "PREVIEW: Penguins Game 31 Vs. Blackhawks",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9As80Nit-0leJnq05WpwF22d8InBi4NOGnk3yy-8JhF9nMVlEiAFFH0soOTg"
-        },
-        {
-          "url": "https://www.pensburgh.com/news/84169/pens-points-bedard-less-blackhawks-in-town",
-          "title": "Pens Points: Bedard-less Blackhawks in Town",
-          "publisher": "PensBurgh",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf89Pw5blii2oD-9SXNrdclm0A9MBeTR0g-J9EI4oslpcrCVIJqGFdW6or-B4"
-        }
-      ]
-    },
-    {
-      "query": "bernie sanders",
+      "query": "payton pritchard",
       "approx_searches": "500+",
-      "published_at": "2026-12-08T23:40:00Z",
+      "published_at": "2026-12-09T00:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
-        "https://www.nytimes.com/athletic/7835726/2026/12/04/mlbpa-lockout-pay-player-stipend/",
-        "https://www.inquirer.com/phillies/mlb-lockout-david-samson-podcast-salary-cap-interview-20261208.html"
+        "https://www.nytimes.com/athletic/7839647/2026/12/06/celtics-payton-pritchard-nba-cup-pistons-quarterfinal/",
+        "https://sports.yahoo.com/nba/articles/celtics-payton-pritchards-slump-finally-184316941.html",
+        "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlE6vh6y21VovYE40tzr223PI9FjFLhxiULTjv2xcgMmZkXgbA8SC5DjOuSAY",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZchUMF6njjXjBcVO_-196qgZjaIgnvBRFPfYVMQCIBBvtr4xp2ddnXyHFZbs",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
-          "title": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlE6vh6y21VovYE40tzr223PI9FjFLhxiULTjv2xcgMmZkXgbA8SC5DjOuSAY"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7835726/2026/12/04/mlbpa-lockout-pay-player-stipend/",
-          "title": "MLBPA sets lockout pay at up to $225,000 per player, prepares for potential 2-year stoppage - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7839647/2026/12/06/celtics-payton-pritchard-nba-cup-pistons-quarterfinal/",
+          "title": "Payton Pritchard lifts Celtics to another level in NBA Cup by finding his joy",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8mYpnmTNoac0edgC1mIxvQitugM8qLvVyrykCst3gHUq6MUCpxBbL4N0F8ns"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZchUMF6njjXjBcVO_-196qgZjaIgnvBRFPfYVMQCIBBvtr4xp2ddnXyHFZbs"
         },
         {
-          "url": "https://www.inquirer.com/phillies/mlb-lockout-david-samson-podcast-salary-cap-interview-20261208.html",
-          "title": "David Samson on the case for a salary cap, a lockout forecast, and more | ‘Phillies Extra’ Q&A",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYSoZw3pHjM-_t4k8BBmNeIby2HWWO4VixGZHpWIxJ0JbVCL2I1bA62eoQGrY"
-        }
-      ]
-    },
-    {
-      "query": "nicole kidman, hugh grant series",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T23:40:00Z",
-      "related_news_urls": [
-        "https://collider.com/hbo-thriller-miniseries-the-undoing/",
-        "https://screenrant.com/the-undoing-hbo-thriller-cast-perfect-binge/",
-        "https://screenrant.com/hbo-the-undoing-6-part-psychological-thriller-one-night-binge-watch/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSaXZwgzv2m8fw3hDc3fBHfW_2m-rCwW1BBm9L7jjmLU5KGIkN9eX53v96VI",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/hbo-thriller-miniseries-the-undoing/",
-          "title": "HBO’s 6-Part Thriller Miniseries Is a Masterclass in Cliffhangers",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSaXZwgzv2m8fw3hDc3fBHfW_2m-rCwW1BBm9L7jjmLU5KGIkN9eX53v96VI"
-        },
-        {
-          "url": "https://screenrant.com/the-undoing-hbo-thriller-cast-perfect-binge/",
-          "title": "HBO's 6-Part Thriller Has One Of Its Best Casts & It's The Perfect Binge",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0MArp_o6M8NU7SeO9kvJuWHjNtykQy1BI0plp1ZYIU7fQaFt1gqc81IYZqyw"
-        },
-        {
-          "url": "https://screenrant.com/hbo-the-undoing-6-part-psychological-thriller-one-night-binge-watch/",
-          "title": "HBO’s 6-Part Psychological Thriller Masterpiece Is The Perfect One-Night Weekend Binge",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqnS1lSd_cFZmVP1Ch8lvkOFPndkszJjUIwulFvAYezBJlec6nsmVrGE4wtQQ"
-        }
-      ]
-    },
-    {
-      "query": "uk basketball schedule",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T23:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mens-college-basketball/articles/watch-bryant-vs-kentucky-live-233000246.html",
-        "https://ukathletics.com/news/2026/12/07/big-blue-preview-kentucky-vs-bryant/",
-        "https://www.aseaofblue.com/kentucky-wildcats-news/190598/bryant-gameday-uk-basketball"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1ACFvg6npq6uLyBvhE4zCGKE3l9A0-uDSvftAZEFOCcvidspv0_NyxX-L8jQ",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-bryant-vs-kentucky-live-233000246.html",
-          "title": "How to watch Bryant vs. Kentucky: Live stream NCAA Men’s Basketball, TV channel",
+          "url": "https://sports.yahoo.com/nba/articles/celtics-payton-pritchards-slump-finally-184316941.html",
+          "title": "Is Celtics' Payton Pritchard's slump finally over?",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1ACFvg6npq6uLyBvhE4zCGKE3l9A0-uDSvftAZEFOCcvidspv0_NyxX-L8jQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDdwuERKnz6UlGn8378A1r_OjhPAQ2kNZTmXJWXVB7d6ighFgtVQehWHqq484"
         },
         {
-          "url": "https://ukathletics.com/news/2026/12/07/big-blue-preview-kentucky-vs-bryant/",
-          "title": "Big Blue Preview: Kentucky vs. Bryant",
-          "publisher": "UKAthletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiPzjpP0SLyRchEGosQWAsfCT-GsIMhKBBEe01w8L-iUkZ0qsy1JdUcQbH6Cc"
-        },
-        {
-          "url": "https://www.aseaofblue.com/kentucky-wildcats-news/190598/bryant-gameday-uk-basketball",
-          "title": "Kentucky Wildcats News: Bryant Gameday for UK Basketball",
-          "publisher": "A Sea Of Blue",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyZkPo_aMiHxZYTscIfe12nRMJ5XiStZq3Sc3NBAe7TBE5L-mDMIsdthBRYl4"
-        }
-      ]
-    },
-    {
-      "query": "reese witherspoon",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T23:40:00Z",
-      "related_news_urls": [
-        "https://www.instyle.com/reese-witherspoon-rare-comment-jim-toth-12356622",
-        "https://people.com/reese-witherspoon-shares-rare-comment-about-co-parenting-with-jim-toth-12356648",
-        "https://www.eonline.com/news/1438687/reese-witherspoon-says-she-and-ex-jim-toth-are-still-best-frends"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrPpoCNvJ9Qp6CwGDHAkyHK_W7sdyqBgKLZEc3iN0xCwHjblQRQoiBZQatRBg",
-      "image_credit": "InStyle",
-      "news": [
-        {
-          "url": "https://www.instyle.com/reese-witherspoon-rare-comment-jim-toth-12356622",
-          "title": "Reese Witherspoon Makes Rare Comments About Ex-Husband Jim Toth and Where They Stand 3 Years After Split",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrPpoCNvJ9Qp6CwGDHAkyHK_W7sdyqBgKLZEc3iN0xCwHjblQRQoiBZQatRBg"
-        },
-        {
-          "url": "https://people.com/reese-witherspoon-shares-rare-comment-about-co-parenting-with-jim-toth-12356648",
-          "title": "Reese Witherspoon Shares Rare Comment About Co-Parenting with Ex-Husband Jim Toth",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHKsnvNo9zUsYZdw1vERwQr8Dol-xtJc4RrVQV7mvAfFCXqA4QZUmwFPTpFGg"
-        },
-        {
-          "url": "https://www.eonline.com/news/1438687/reese-witherspoon-says-she-and-ex-jim-toth-are-still-best-frends",
-          "title": "Reese Witherspoon Reveals Where She Stands With Ex Jim Toth 3 Years After Divorce",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrnvHsPl2UqE5xMn_Wf9vVkXrUzlLjQiHtA0Qjx8RG0FflDrqeGg9OUhVuQBA"
-        }
-      ]
-    },
-    {
-      "query": "houston vs alabama",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T23:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
-        "https://espnpressroom.com/press-release/jimmy-v-classic-louisville-kentucky-and-marquee-ranked-matchups-headline-espn-mens-college-basketball-programming-dec-8-13/",
-        "https://www.houstonchronicle.com/sports/college/cougars/article/uh-basketball-madison-square-garden-alabama-22568245.php"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ0UTfV8kLqdHIXLidonHmMrBDwt9OSguCuAVaTWWPyzNsGKzkP-GQUCMO8o8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
-          "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ0UTfV8kLqdHIXLidonHmMrBDwt9OSguCuAVaTWWPyzNsGKzkP-GQUCMO8o8"
-        },
-        {
-          "url": "https://espnpressroom.com/press-release/jimmy-v-classic-louisville-kentucky-and-marquee-ranked-matchups-headline-espn-mens-college-basketball-programming-dec-8-13/",
-          "title": "‘Jimmy V Classic,' Louisville-Kentucky and marquee ranked matchups headline ESPN men’s college basketball programming, Dec. 8-13",
-          "publisher": "ESPN Press Room",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeQml0aMZQ6BmswUHeU3JKdC2VCjL2zLBNzGdzXpSfLoliYrZTl7fBzjOS0ok"
-        },
-        {
-          "url": "https://www.houstonchronicle.com/sports/college/cougars/article/uh-basketball-madison-square-garden-alabama-22568245.php",
-          "title": "No. 1 UH returning to basketball's mecca after nearly 50 years. 'Magical place'",
-          "publisher": "Houston Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0bVNmpvDYUHWaPkgQQeOArFBdySyZhxDBP-zVVvWMvDEyoq-VTg6Cybes86s"
-        }
-      ]
-    },
-    {
-      "query": "mercy miller",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T23:30:00Z",
-      "related_news_urls": [
-        "https://www.deseret.com/sports/2026/12/07/byu-cougars-utah-utes-big-12-roundup/",
-        "https://usctrojans.com/game-center/35796",
-        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401925704"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk4aT3SCz8tRQO27e7U7K6FCWZqDolyaPxNcjhGN10cC7sAwtCfRciU3sMuXM",
-      "image_credit": "Deseret News",
-      "news": [
-        {
-          "url": "https://www.deseret.com/sports/2026/12/07/byu-cougars-utah-utes-big-12-roundup/",
-          "title": "Big 12 basketball: Mercy Miller shows none; BYU gets its point guard back",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk4aT3SCz8tRQO27e7U7K6FCWZqDolyaPxNcjhGN10cC7sAwtCfRciU3sMuXM"
-        },
-        {
-          "url": "https://usctrojans.com/game-center/35796",
-          "title": "Football vs Ole Miss on 12/31/2026 - Game Center",
-          "publisher": "USC Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP3aD_PwjKgaDtXa7M4qT43T96MLdYqOWUHKb-Fuh4Kxbkbf6edwMU4alDTwc"
-        },
-        {
-          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401925704",
-          "title": "Houston 73-51 Texas State (Dec 5, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbag8qlJVjwDzJKzUiTlTOvt3KoQCGLfIGdvSnJb4DPLee45d2sBH51ohFrVM"
-        }
-      ]
-    },
-    {
-      "query": "toluca vs palmeiras",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T23:30:00Z",
-      "related_news_urls": [
-        "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/palmeiras-unfinished-business-brazil-s-quest-for-the-intercontinental-cup-2026-12-08",
-        "https://www.besoccer.com/new/what-is-the-derby-of-the-americas-1446248",
-        "https://www.reutersconnect.com/item/palmeiras-travels-to-qatar-to-compete-in-the-intercontinental-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMjExODg3MDAx"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMUoxVHgUHiCoX9joDud6RRKiRvr_YFRUm5hQsIreipkKci4fK1pf027ofcAk",
-      "image_credit": "beIN SPORTS",
-      "news": [
-        {
-          "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/palmeiras-unfinished-business-brazil-s-quest-for-the-intercontinental-cup-2026-12-08",
-          "title": "Palmeiras' Unfinished Business: Brazil's Quest for the Intercontinental Cup",
-          "publisher": "beIN SPORTS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMUoxVHgUHiCoX9joDud6RRKiRvr_YFRUm5hQsIreipkKci4fK1pf027ofcAk"
-        },
-        {
-          "url": "https://www.besoccer.com/new/what-is-the-derby-of-the-americas-1446248",
-          "title": "What is the Derby of the Americas?",
-          "publisher": "BeSoccer Livescore",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEG786r7XI9z7FWgVeLRlCzBpuzAsBw54lzpQUFTFa9b6uRhKH31AjaE7_xxY"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/palmeiras-travels-to-qatar-to-compete-in-the-intercontinental-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMjExODg3MDAx",
-          "title": "Licensable video: Palmeiras travels to Qatar to compete in the Intercontinental Cup",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Rm7CJSCLKu7azcjgKb20lZQ_sVl8M0ecrw-yTE9Ex0k8G60-Yk6DkvBQUko"
-        }
-      ]
-    },
-    {
-      "query": "wemby stats",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T23:30:00Z",
-      "related_news_urls": [
-        "https://www.poundingtherock.com/spurs-analysis/111594/the-spurs-young-core-is-looking-scarier-than-ever",
-        "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html",
-        "https://www.si.com/nba/spurs/onsi/the-san-antonio-spurs-found-their-idealized-state-vs-dallas-mavericks-what-did-that-feel-like"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx4GUSkwaBzlafdnfge_h9iRNVL4GoloCpen5gNOKt32ksUw467pC6Nq0BMMQ",
-      "image_credit": "Pounding The Rock",
-      "news": [
-        {
-          "url": "https://www.poundingtherock.com/spurs-analysis/111594/the-spurs-young-core-is-looking-scarier-than-ever",
-          "title": "The Spurs’ young core is looking scarier than ever",
-          "publisher": "Pounding The Rock",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx4GUSkwaBzlafdnfge_h9iRNVL4GoloCpen5gNOKt32ksUw467pC6Nq0BMMQ"
-        },
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html",
-          "title": "Spurs Notes: Harper, Reed, Vassell, Castle",
+          "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+          "title": "Atlantic Notes: Pritchard, Robinson, Barrett, Anunoby",
           "publisher": "Hoops Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhPd-GgYNl1go5Ql20ymZlJ0uzjkMrIw3DPFURGYfIjO6Tf1NU5nfsatmfoQk"
-        },
-        {
-          "url": "https://www.si.com/nba/spurs/onsi/the-san-antonio-spurs-found-their-idealized-state-vs-dallas-mavericks-what-did-that-feel-like",
-          "title": "The Spurs Found Their Idealized State vs. Mavericks. What Did That Feel Like?",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO5I0zfuaIuVTZrsKtRw9PXoLoDizDcx3NZPnLd50RxKwWgGm3jB_sUrZ5Fqs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdWv5gXp087s7nsjozUoXzTX19mcZ5Wk-HKHvWRcxZvmmgC1NvuU1d7MzVo4c"
         }
       ]
     },
     {
-      "query": "qwen 4",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T23:30:00Z",
+      "query": "stuart scott",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T00:30:00Z",
       "related_news_urls": [
-        "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
-        "https://digg.com/tech/sy88gq10",
-        "https://finance.yahoo.com/technology/ai/articles/alibabas-qwen4-35b-a3b-cheapest-154500076.html"
+        "https://abc7news.com/story/stuart-scott-memorial-fund-backs-cancer-research-ahead-annual-boo-yah-gala/20128382/",
+        "https://hoodline.com/2026/12/boo-yah-gala-honors-alonzo-mourning-as-stuart-scott-fund-tackles-cancer-care-gaps/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbu1A6SzHbdEuI2JnuwUg56qHalqu8T4G5nWpwVgFaNTZWpuwKGmxkBIymkp8",
-      "image_credit": "Tom's Hardware",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7bYnbEOV76xeUJYaLLIk4IKCJClI-UvP1tUZRm7BMFX3SQapOehQTtkREW-I",
+      "image_credit": "ABC7 Bay Area",
       "news": [
         {
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
-          "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table allows 57 billion parameter model to fit on",
-          "publisher": "Tom's Hardware",
+          "url": "https://abc7news.com/story/stuart-scott-memorial-fund-backs-cancer-research-ahead-annual-boo-yah-gala/20128382/",
+          "title": "Stuart Scott’s family honors his legacy as Boo-Yah Gala supports cancer disparity research",
+          "publisher": "ABC7 Bay Area",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbu1A6SzHbdEuI2JnuwUg56qHalqu8T4G5nWpwVgFaNTZWpuwKGmxkBIymkp8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7bYnbEOV76xeUJYaLLIk4IKCJClI-UvP1tUZRm7BMFX3SQapOehQTtkREW-I"
         },
         {
-          "url": "https://digg.com/tech/sy88gq10",
-          "title": "Alibaba releases its first open-weight Qwen4 model, The New Stack reports",
-          "publisher": "Digg",
+          "url": "https://hoodline.com/2026/12/boo-yah-gala-honors-alonzo-mourning-as-stuart-scott-fund-tackles-cancer-care-gaps/",
+          "title": "Boo-Yah Gala Honors Alonzo Mourning as Stuart Scott Fund Tackles Cancer Care Gaps",
+          "publisher": "Hoodline",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRujaTP91Csd66gzs4Vl2mlHUdW9G5kSk7aIyc9PqpRCkTJPhu_U2s7WFRjiI0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM3GTA9N2LrVNDpftAGWSz0KWvs49XXBzQyHtSM2JOhicFZdR0yGcu4s4dGeo"
+        }
+      ]
+    },
+    {
+      "query": "stefan vaaks",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T00:30:00Z",
+      "related_news_urls": [
+        "https://www.yardbarker.com/college_basketball/articles/watch_brad_underwoods_4_word_message_that_defines_illinois_basketball/s1_15638_44668279",
+        "https://www.yardbarker.com/college_basketball/articles/watch_why_brad_underwood_says_this_illinois_team_has_a_higher_ceiling/s1_15638_44668280",
+        "https://bigten.org/news/2026/12/7/mens-basketball-revenge-is-best-served-close-to-home.aspx"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNwnV9gEy-rBeB2dNLgAe5DM-H9JyRBRWQ5GKW5waZTJ3xiqeUEVIF9xZc_w8",
+      "image_credit": "Yardbarker",
+      "news": [
+        {
+          "url": "https://www.yardbarker.com/college_basketball/articles/watch_brad_underwoods_4_word_message_that_defines_illinois_basketball/s1_15638_44668279",
+          "title": "Watch: Brad Underwood’s 4-Word Message That Defines Illinois Basketball",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNwnV9gEy-rBeB2dNLgAe5DM-H9JyRBRWQ5GKW5waZTJ3xiqeUEVIF9xZc_w8"
         },
         {
-          "url": "https://finance.yahoo.com/technology/ai/articles/alibabas-qwen4-35b-a3b-cheapest-154500076.html",
-          "title": "Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost",
+          "url": "https://www.yardbarker.com/college_basketball/articles/watch_why_brad_underwood_says_this_illinois_team_has_a_higher_ceiling/s1_15638_44668280",
+          "title": "Watch: Why Brad Underwood Says This Illinois Team Has a Higher Ceiling",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDfvnoCxefWXtWiy7zleFEiK4C1hlgGfwYcgGxZs87V72BitOFYeb73E4736w"
+        },
+        {
+          "url": "https://bigten.org/news/2026/12/7/mens-basketball-revenge-is-best-served-close-to-home.aspx",
+          "title": "Revenge is Best Served Close to Home",
+          "publisher": "Big Ten Conference",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV8MBv24qQdzw5Z9V2PlL1FkA4VvESAcgE2qaGmXtatcNC2wGshMRx7EPa5M4"
+        }
+      ]
+    },
+    {
+      "query": "richard karn",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T00:30:00Z",
+      "related_news_urls": [
+        "https://people.com/home-improvement-star-richard-karn-opens-up-about-personal-dynamics-among-cast-exclusive-12352737",
+        "https://komonews.com/news/entertainment/home-improvement-star-richard-karn-on-a-possible-reboot-we-would-be-open-to-that"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNwjv3x0W0hT5d4AxMU27Axdg-BbFDqUR6SnS45x838zUbPt1rcCquNGBSQc8",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/home-improvement-star-richard-karn-opens-up-about-personal-dynamics-among-cast-exclusive-12352737",
+          "title": "‘Home Improvement’ Star Richard Karn Opens Up About Personal Dynamics Among the Cast (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNwjv3x0W0hT5d4AxMU27Axdg-BbFDqUR6SnS45x838zUbPt1rcCquNGBSQc8"
+        },
+        {
+          "url": "https://komonews.com/news/entertainment/home-improvement-star-richard-karn-on-a-possible-reboot-we-would-be-open-to-that",
+          "title": "'Home Improvement' star Richard Karn on a possible reboot: 'We would be open to that'",
+          "publisher": "KOMO",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTy_nqBZPexhy-sBw-OTGc0bxrfc1YKS8pRcMqjPHWd_rlcHVQxbZ6khbiajzM"
+        }
+      ]
+    },
+    {
+      "query": "grok xrp price prediction",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T00:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/crypto/articles/ai-xrp-price-prediction-grok-205328991.html",
+        "https://247wallst.com/investing/cryptocurrency/2026/12/08/ai-xrp-price-prediction-grok-predicts-xrps-price-if-bitcoin-reclaims-60000/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXEMKV-ksy7jAFAGMMYaqDgqc0Ee7dhPj4mCbzY0NQ0EsU3AUHj8kAnAAztBE",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/ai-xrp-price-prediction-grok-205328991.html",
+          "title": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIHvfnCffJ265nTnSwAokUZIHY5UojsK0ieolPF6MYFQuUzns3AMkU1UC0Gw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXEMKV-ksy7jAFAGMMYaqDgqc0Ee7dhPj4mCbzY0NQ0EsU3AUHj8kAnAAztBE"
+        },
+        {
+          "url": "https://247wallst.com/investing/cryptocurrency/2026/12/08/ai-xrp-price-prediction-grok-predicts-xrps-price-if-bitcoin-reclaims-60000/",
+          "title": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFtzORFw1AKhF7Kw3yzmXNhN1lHRvVT0UoMn55yaYzm5TpAmVQSdhUwWwMgDk"
+        }
+      ]
+    },
+    {
+      "query": "stargate sg-1",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T00:30:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/stargate-new-show-prime-video-start-era/",
+        "https://cordcuttersnews.com/amazon-just-canceled-its-new-stargate-series-heres-what-happened/",
+        "https://www.yahoo.com/entertainment/tv/articles/stargate-movie-could-solved-biggest-000600549.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTIHyQU8HDJFGdGGEFqqokxAyWbj6X4FQ4qrMPdJBXp0YYvHX64MR-mX0KAwE",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/stargate-new-show-prime-video-start-era/",
+          "title": "It's Officially The Start Of A New Era For Stargate",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTIHyQU8HDJFGdGGEFqqokxAyWbj6X4FQ4qrMPdJBXp0YYvHX64MR-mX0KAwE"
+        },
+        {
+          "url": "https://cordcuttersnews.com/amazon-just-canceled-its-new-stargate-series-heres-what-happened/",
+          "title": "Amazon Just Canceled Its New Stargate Series: Here’s What Happened",
+          "publisher": "| Cord Cutters News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmv6uoB8-1LT712cSeRIL2eBB1AEdGUuxHillsucZ1Pk-wH_I5o_u3Oru8wPo"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/stargate-movie-could-solved-biggest-000600549.html",
+          "title": "The Stargate Movie That Could Have Solved Its Biggest Cliffhanger",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm6Yj67TH_QdXYo_uoN2IYA1WFsz9qJ8bnkfdPzlo-RNoDwfmGI-nGYYhoGH4"
+        }
+      ]
+    },
+    {
+      "query": "américa - bucaramanga",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T00:20:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17613292/america-vs-bucaramanga-fecha-6-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo",
+        "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-se-llena-de-ilusion-america-de-cali-se-aferra-al-punto-invisible-para-luchar-horario-y-canal-de-tv-del-choque-de-la-liga-3607803",
+        "https://leanotas.com/america-busca-el-milagro-en-el-sanfernandino/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZfQ7d6vnudXCfjIg5CGn0teVDy1Ln9Begxl2NisbDHTzzpsTG1RTtpErR6Qo",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17613292/america-vs-bucaramanga-fecha-6-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo",
+          "title": "Cuándo juegan América vs Bucaramanga por fecha 6 de cuadrangulares Liga BetPlay: equipo, fecha, hora y TV en vivo",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZfQ7d6vnudXCfjIg5CGn0teVDy1Ln9Begxl2NisbDHTzzpsTG1RTtpErR6Qo"
+        },
+        {
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-se-llena-de-ilusion-america-de-cali-se-aferra-al-punto-invisible-para-luchar-horario-y-canal-de-tv-del-choque-de-la-liga-3607803",
+          "title": "Atlético Bucaramanga se llena de ilusión; América de Cali se aferra al ‘punto invisible’ para luchar: horario y canal de TV del choque de la Liga",
+          "publisher": "El Tiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhIN3D4P85AtsFEQDtFZbQ_OeEN9U27XrgZv0-wGXsAM3TFd0tRE-eRl2KWzc"
+        },
+        {
+          "url": "https://leanotas.com/america-busca-el-milagro-en-el-sanfernandino/",
+          "title": "América busca el milagro en el sanfernandino",
+          "publisher": "leanotas.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnO8_e3rlXL6nqS4cM5tFqaQV102MV4vFOiNff8D4K9Y8t8Xsm9biiQpPqU94"
+        }
+      ]
+    },
+    {
+      "query": "extra host derek hough departure",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T00:20:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/08/derek-hough-leaving-extra-host/93148646007/",
+        "https://people.com/derek-hough-to-leave-extra-host-show-moves-nyc-source-12356829",
+        "https://www.tvinsider.com/1307857/derek-hough-leaving-extra-career-update-location-change/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyyC6KUEKU4uYN9nBqUIEvinu3b82e4FkRhaBZHwLz_7k7-LRodfu5pjYcko0",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/08/derek-hough-leaving-extra-host/93148646007/",
+          "title": "Derek Hough reveals exit from 'Extra' 1 year into hosting gig",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyyC6KUEKU4uYN9nBqUIEvinu3b82e4FkRhaBZHwLz_7k7-LRodfu5pjYcko0"
+        },
+        {
+          "url": "https://people.com/derek-hough-to-leave-extra-host-show-moves-nyc-source-12356829",
+          "title": "Derek Hough to Leave ‘Extra’ as Host When Show Relocates to N.Y.C.",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjMP8H0X7uBTS5WHYqBlr4AfYYqmqyGCA_aw2a6Y1HRCTlQI73gOEzWNN29T0"
+        },
+        {
+          "url": "https://www.tvinsider.com/1307857/derek-hough-leaving-extra-career-update-location-change/",
+          "title": "Derek Hough Facing Major Career Change in 2027: What Happened?",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYS7qSE-GwgeK9QW2d4L88IvoWTZkvNSZBuzpoBNFN5Bp3seOBVWpK_T5EG8w"
+        }
+      ]
+    },
+    {
+      "query": "chendall weaver",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T00:20:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/sports/ncaab/big12/2026/12/08/braden-east-chendall-weaver-collision-head-injury-update-houston-basketball/93152455007/",
+        "https://www.houstonchronicle.com/sports/college/cougars/article/braden-east-chendall-weaver-collision-22571545.php",
+        "https://sports.yahoo.com/mens-college-basketball/articles/houston-basketball-braden-east-injured-001439840.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBt0y6-8W9DHcaeOnJ5ML9vW1ClPpgEbcn6bBv0WeKEQiEROT4bufdUM6DLY0",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaab/big12/2026/12/08/braden-east-chendall-weaver-collision-head-injury-update-houston-basketball/93152455007/",
+          "title": "Houston's Braden East leaves bloody after scary collision in Jimmy V Classic",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBt0y6-8W9DHcaeOnJ5ML9vW1ClPpgEbcn6bBv0WeKEQiEROT4bufdUM6DLY0"
+        },
+        {
+          "url": "https://www.houstonchronicle.com/sports/college/cougars/article/braden-east-chendall-weaver-collision-22571545.php",
+          "title": "UH forward Braden East leaves game vs. Alabama after collision",
+          "publisher": "Houston Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-kqU5CC6zvHe8jG1pq-tbntxIjNi8aXDi1e9njAe11jR1SwoovDpe2P9icXo"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/houston-basketball-braden-east-injured-001439840.html",
+          "title": "Houston basketball: Braden East injured in bloody collision with Chendall Weaver",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtS3WEky_Tq5IFDZrksfX2TYpjY3UYv8Wo1T_U_5obk6TPwHywSopOhRhUWUU"
+        }
+      ]
+    },
+    {
+      "query": "maxton hall season 3 release date",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T00:20:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/maxton-hall-world-between-season-3-red-carpet-prime-video-1237236747/",
+        "https://www.indianbroadcastingworld.com/disney-co-content-across-platforms/",
+        "https://www.cinemaexpress.com/international/news/2026/Dec/08/maxton-hall-star-damian-hardung-on-final-season-i-really-cherish-our-work"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXqd2yKo0k3R7iwanx2SYSL8TB5DX1m091zgB871sqWTyNFWfsLagJJPCLZh8",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/maxton-hall-world-between-season-3-red-carpet-prime-video-1237236747/",
+          "title": "‘Maxton Hall – The World Between Us’ Stars Gather For Final Season World Premiere",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXqd2yKo0k3R7iwanx2SYSL8TB5DX1m091zgB871sqWTyNFWfsLagJJPCLZh8"
+        },
+        {
+          "url": "https://www.indianbroadcastingworld.com/disney-co-content-across-platforms/",
+          "title": "Disney Co. content across platforms get 24 Golden Globes nominations",
+          "publisher": "Indian Broadcasting World",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWBozcjgmK-NiEjI4GF4Nblrhsp8vCweKnCdWbJNI1MvknBU30W4iXJRYpEIA"
+        },
+        {
+          "url": "https://www.cinemaexpress.com/international/news/2026/Dec/08/maxton-hall-star-damian-hardung-on-final-season-i-really-cherish-our-work",
+          "title": "Maxton Hall star Damian Hardung on final season: 'I really cherish our work'",
+          "publisher": "Cinema Express",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0T-1aYu6Ei-g26BgOYiV58QXRIJiI_BdSXhl0HGyr20w8tHz3cfNKxmAXyns"
         }
       ]
     }
