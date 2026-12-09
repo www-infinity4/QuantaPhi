@@ -3,9 +3,289 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T13:01:39.218199Z",
+  "checked_at": "2026-12-09T13:33:38.885955Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "nvidia 10q",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T13:20:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6",
+        "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
+        "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7WknSxZjOcjrrQtTqmnlp5eW7ervtTFJs2InDwzddm-1cOUH6Bk6Evxagfm0",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6",
+          "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7WknSxZjOcjrrQtTqmnlp5eW7ervtTFJs2InDwzddm-1cOUH6Bk6Evxagfm0"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
+          "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMxp9pxo4vhaylI7FiLV0Vf-5duembcV0FSLpytTE78kDj1qVLWWpdCuCAZnQ"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
+          "title": "Nvidia's legal headache may only be beginning: Expert",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX2K21Fl49KyQmhAdRh1q9v0Sny3PB5J7DhO7U5gMo99enSLHpgZwVx7f3I4g"
+        }
+      ]
+    },
+    {
+      "query": "sanofi",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T13:20:00Z",
+      "related_news_urls": [
+        "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+        "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/",
+        "https://www.marketscreener.com/news/sanofi-weighs-bond-sale-to-refinance-35-billion-bridge-loan-for-insmed-deal-ce7851dfd18af425"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPDWf1iAyuJBIFw7AyPMnGusUP9GlcogBbRy3biL6T0hBdlesn-AtGPfhe0eA",
+      "image_credit": "Endpoints News",
+      "news": [
+        {
+          "url": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+          "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
+          "publisher": "Endpoints News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPDWf1iAyuJBIFw7AyPMnGusUP9GlcogBbRy3biL6T0hBdlesn-AtGPfhe0eA"
+        },
+        {
+          "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/",
+          "title": "Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
+          "publisher": "STAT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs5dqAvMmQB5LdrIj7nkIX7j3fJTGxxIoolh_BAWZP1kRa-_2I3lVPl2nXUGU"
+        },
+        {
+          "url": "https://www.marketscreener.com/news/sanofi-weighs-bond-sale-to-refinance-35-billion-bridge-loan-for-insmed-deal-ce7851dfd18af425",
+          "title": "Sanofi Weighs Bond Sale to Refinance $35 Billion Bridge Loan for Insmed Deal",
+          "publisher": "marketscreener.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8PWSQmg-DyykdhLP6APh0_cUdLLYHqyXjlrBe9pfPn6H1Ti1SDCL9cx6H6eQ"
+        }
+      ]
+    },
+    {
+      "query": "hailey bieber",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T13:10:00Z",
+      "related_news_urls": [
+        "https://www.vogue.com/article/hailey-bieber-gives-her-signature-slickback-a-festive-upgrade-2026-12-06",
+        "https://www.instyle.com/hailey-bieber-hip-high-slit-dress-hitmakers-justin-12346577",
+        "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjUlmg96gjALjvoAkh233GrintQe0-VT-l2sHjyFBMo9AAWWERLPeSN4bTIhA",
+      "image_credit": "Vogue",
+      "news": [
+        {
+          "url": "https://www.vogue.com/article/hailey-bieber-gives-her-signature-slickback-a-festive-upgrade-2026-12-06",
+          "title": "Hailey Bieber Gives Her Signature Slickback a Festive Upgrade",
+          "publisher": "Vogue",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjUlmg96gjALjvoAkh233GrintQe0-VT-l2sHjyFBMo9AAWWERLPeSN4bTIhA"
+        },
+        {
+          "url": "https://www.instyle.com/hailey-bieber-hip-high-slit-dress-hitmakers-justin-12346577",
+          "title": "Hailey Bieber Slips Into Slinky Chartreuse Silk Gown With Hip-Baring Slit as She Supports Justin",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ4vsKxYIAlN8C1G1N-P6iVdj5KDmtEhfqsP-vBBF-lZM0D2ZbNzB_tsKoReI"
+        },
+        {
+          "url": "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06",
+          "title": "Hailey Bieber Gives the Party-Season Thigh Slit a Subversive Spin",
+          "publisher": "Vogue",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4mvRjIywOvsGbU8XlSdaUfOqE6SOvEKJT5cqOA7emYp7ZGP5Y1ANaqSF4FGY"
+        }
+      ]
+    },
+    {
+      "query": "tennis court",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T13:10:00Z",
+      "related_news_urls": [
+        "https://www.crossville-chronicle.com/news/local_news/cchs-tennis-courts-price-tag-700-000--1-5m/article_1d81fd1f-c6ba-46a1-9ca5-1076f712ca12.html",
+        "https://www.bbc.com/news/articles/cjy5x2kzp19ro",
+        "https://www.eadt.co.uk/news/26797165.bury-st-edmunds-tennis-club-saved-padel-court-plans/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqoCyoQebNKgmirTkwNi6w-F2aFl1EyWNvRbHIL32ow-eW8_qsz-Rs5l6aPBA",
+      "image_credit": "crossville-chronicle.com",
+      "news": [
+        {
+          "url": "https://www.crossville-chronicle.com/news/local_news/cchs-tennis-courts-price-tag-700-000--1-5m/article_1d81fd1f-c6ba-46a1-9ca5-1076f712ca12.html",
+          "title": "CCHS tennis courts price tag: $700,000-$1.5M",
+          "publisher": "crossville-chronicle.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqoCyoQebNKgmirTkwNi6w-F2aFl1EyWNvRbHIL32ow-eW8_qsz-Rs5l6aPBA"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cjy5x2kzp19ro",
+          "title": "Future of tennis club secured after padel fears",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYPtkSMwtBpfhVSM2AdYIvkDGDnfcaMHJwaLBGrBrHg8VO6OnGzxnBIhlakyc"
+        },
+        {
+          "url": "https://www.eadt.co.uk/news/26797165.bury-st-edmunds-tennis-club-saved-padel-court-plans/",
+          "title": "Tennis club saved from closure after threat of replacement by padel courts",
+          "publisher": "East Anglian Daily Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLtPLXq7TsZAGeJaETh5HT_TTpeixNaIfN94wbBaRIZL2mxRrnNuL3dw32dKk"
+        }
+      ]
+    },
+    {
+      "query": "killing castro",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T13:10:00Z",
+      "related_news_urls": [
+        "https://www.guardonline.com/news/national/ny-special-screening-of-killing-castro/image_23efba09-8caa-5d43-9232-aef067a1e5f8.html",
+        "https://www.wvnews.com/newsfeed/us/ny-special-screening-of-killing-castro/image_2bfd8e0d-24a4-580c-aeca-bdc09903c0df.html",
+        "https://www.rutlandherald.com/ap/national/ny-special-screening-of-killing-castro/image_7aeff42d-1a7a-50ad-9688-9ed7e78a3560.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-ySgWtzQj1YcZHWfybvgzvbvinXme5luhKqbVdm5evjBDkxI27Zt_98mpUYU",
+      "image_credit": "The Batesville Daily Guard",
+      "news": [
+        {
+          "url": "https://www.guardonline.com/news/national/ny-special-screening-of-killing-castro/image_23efba09-8caa-5d43-9232-aef067a1e5f8.html",
+          "title": "NY Special Screening of \"Killing Castro\"",
+          "publisher": "The Batesville Daily Guard",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-ySgWtzQj1YcZHWfybvgzvbvinXme5luhKqbVdm5evjBDkxI27Zt_98mpUYU"
+        },
+        {
+          "url": "https://www.wvnews.com/newsfeed/us/ny-special-screening-of-killing-castro/image_2bfd8e0d-24a4-580c-aeca-bdc09903c0df.html",
+          "title": "NY Special Screening of \"Killing Castro\"",
+          "publisher": "WV News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd1YLxmPykJEKT1fc4L1a6HdkY0e1zu2U-CbQPgfiHEDuMWrsHQzev1x7oQvw"
+        },
+        {
+          "url": "https://www.rutlandherald.com/ap/national/ny-special-screening-of-killing-castro/image_7aeff42d-1a7a-50ad-9688-9ed7e78a3560.html",
+          "title": "NY Special Screening of \"Killing Castro\"",
+          "publisher": "Rutland Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdCcAbWOYC66u8laC1jT_Z0SF7WXCU2-kHlwpjX31vEHhGi99yUF1teVqCcP0"
+        }
+      ]
+    },
+    {
+      "query": "christian eriksen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T13:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham",
+        "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
+        "https://sports.yahoo.com/articles/tributes-pour-tottenham-great-christian-122338325.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUCgSYcl1IL_kCEKJOywAxAhLt3fmCVgG9eWG_Kwuqnvoq_t6TpNQbd_1McH4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham",
+          "title": "Christian Eriksen retires from football, aged 34",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUCgSYcl1IL_kCEKJOywAxAhLt3fmCVgG9eWG_Kwuqnvoq_t6TpNQbd_1McH4"
+        },
+        {
+          "url": "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
+          "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSapedideOUUnlAH3UPveHhrjyR9AjoRvTMvNxrYK9ETZOi7ucr2V_Kk4iSb80"
+        },
+        {
+          "url": "https://sports.yahoo.com/articles/tributes-pour-tottenham-great-christian-122338325.html",
+          "title": "Tributes pour in as Tottenham great Christian Eriksen retires from football",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjCl6yaWvsIbiKRVYWJEmt-mCbTNu8ME80h2lg8VA6a6i17-JA5sg8ZAcihcQ"
+        }
+      ]
+    },
+    {
+      "query": "forex factory",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T13:00:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
+        "https://www.cnbc.com/2026/12/08/gold-metals-silver-dollar-federal-reserve.html",
+        "https://www.forex.com/en-us/news-and-analysis/us-dollar-bulls-face-a-high-fed-hurdle-gold-rallies-towards-resistance/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfvOuEUhA1IGY-GF5MmTrdp96uVC3oaJfAHKJSQ-goqNacVSg_kYcQrddu_4Q",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
+          "title": "Gold rises as dollar pauses ahead of Fed rate decision",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfvOuEUhA1IGY-GF5MmTrdp96uVC3oaJfAHKJSQ-goqNacVSg_kYcQrddu_4Q"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/08/gold-metals-silver-dollar-federal-reserve.html",
+          "title": "Gold edges down as traders brace for Fed's final rate decision of the year",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCYjxJD7ICRiD1iDQSK6SW2BJW_0kVvnyPn6viJ4PvcgGfgETS-9Ypdwp6lk"
+        },
+        {
+          "url": "https://www.forex.com/en-us/news-and-analysis/us-dollar-bulls-face-a-high-fed-hurdle-gold-rallies-towards-resistance/",
+          "title": "US Dollar Bulls Face a High Fed Hurdle, Gold Rallies Towards Resistance",
+          "publisher": "FOREX.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0tR_dTimwXZgpnK_2dEGoMA5BzVyt802N0ygNdFmXJKHLNOk8w0cGzgAf1A"
+        }
+      ]
+    },
+    {
+      "query": "vince neil",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T12:50:00Z",
+      "related_news_urls": [
+        "https://www.seattletimes.com/nation-world/unsecure-landing-gear-on-motley-crue-singers-jet-went-undetected-before-fatal-crash-report-says/",
+        "https://pagesix.com/2026/12/09/entertainment/motley-crue-singer-vince-neils-jet-had-unsecured-landing-gear-nobody-caught-before-fiery-fatal-crash/",
+        "https://www.fox10phoenix.com/news/ntsb-reveals-what-caused-fatal-crash-motley-crue-singer-vince-neils-jet-scottsdale"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZPdKUC6HIhZDUBMJdCl6e697riVBp3uDMze6bvWSsJ620iR5yPmNsu09-jpA",
+      "image_credit": "The Seattle Times",
+      "news": [
+        {
+          "url": "https://www.seattletimes.com/nation-world/unsecure-landing-gear-on-motley-crue-singers-jet-went-undetected-before-fatal-crash-report-says/",
+          "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZPdKUC6HIhZDUBMJdCl6e697riVBp3uDMze6bvWSsJ620iR5yPmNsu09-jpA"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/09/entertainment/motley-crue-singer-vince-neils-jet-had-unsecured-landing-gear-nobody-caught-before-fiery-fatal-crash/",
+          "title": "Mötley Crüe singer Vince Neil’s jet had unsecured landing gear nobody caught before fiery fatal crash, report",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMB3htGS1M91JOnOqJVv_EBYVQkT11zSaJiWSPCEFCT9xll0hvLxAdNJBXvts"
+        },
+        {
+          "url": "https://www.fox10phoenix.com/news/ntsb-reveals-what-caused-fatal-crash-motley-crue-singer-vince-neils-jet-scottsdale",
+          "title": "NTSB reveals what caused fatal crash of Mötley Crüe singer Vince Neil’s jet in Scottsdale",
+          "publisher": "FOX 10 Phoenix",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9YKWtqJiQ2D5zEVKwjaopRVDEIM0b-wwrnNTMBzaw1FDdmjIDhAohar_ckSg"
+        }
+      ]
+    },
     {
       "query": "boeing 777",
       "approx_searches": "200+",
@@ -13,7 +293,7 @@
       "related_news_urls": [
         "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/",
         "https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/",
-        "https://avi-go.com/news/articles/45897dc75abd2ab4506372db4ae5fbc7"
+        "https://cwibc.co.id/en/boeing-777-global-aviation-developments"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
       "image_credit": "Simple Flying",
@@ -33,11 +313,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ4_Z0q9yOObkc43bBk94RKzL1Lb1jk4MvwS3g6JFIg2wTe8pMq1rYKIXDmjg"
         },
         {
-          "url": "https://avi-go.com/news/articles/45897dc75abd2ab4506372db4ae5fbc7",
-          "title": "United Boeing 777 Bound for Tokyo Diverts to Fairbanks After Engine-Related Mechanical Issue",
-          "publisher": "Avi-Go",
+          "url": "https://cwibc.co.id/en/boeing-777-global-aviation-developments",
+          "title": "Boeing 777 Faces Diversions and Expands Global Cargo Operations",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7GIez3HGAqaN2HOQQGITEY01Pf9iQtNy-cg4rW_z8fjj_uHuuBy1HJAjv3zg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgiRY8373UMLABTSKXXZnP7_cLhZPHVzn1r2_lvexkyh2fH7cc9P0En1j3l7Q"
         }
       ]
     },
@@ -46,297 +326,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-09T12:40:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/rivian-250-million-reasons-impress-000909384.html",
-        "https://www.autoevolution.com/news/rivian-s-autonomy-ai-day-is-an-event-entirely-dedicated-to-tesla-owners-showing-what-s-at-stake-279617.html",
-        "https://kalkine.com/news/technology/can-rivian-nasdaqrivn-turn-a-383-revenue-jump-into-autonomy-proof-at-its-december-9-event"
+        "https://eletric-vehicles.com/rivian/rivian-lucid-hit-with-u-s-trade-probe-naming-five-models-three-patents/",
+        "https://finance.yahoo.com/markets/stocks/articles/rivian-financials-moving-direction-don-183918472.html",
+        "https://www.trefis.com/stock/rivn/articles/632312/how-much-further-could-rivian-stock-fall/2026-12-09"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq_JhIeN6clQV2faCbL89Bldryj_Gx02_iq8pku78mjYJGZ-YYSQau74Q0aBA",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIn7yZEDg0UOQN3N1mwCsALOTxPjIX-QS4RG59qm8tIS4bKdABZXCqJ-mU2QA",
+      "image_credit": "Electric Vehicles",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-250-million-reasons-impress-000909384.html",
-          "title": "Rivian Has 250 Million Reasons to Impress Investors This Week",
+          "url": "https://eletric-vehicles.com/rivian/rivian-lucid-hit-with-u-s-trade-probe-naming-five-models-three-patents/",
+          "title": "Rivian, Lucid Hit With U.S. Trade Probe Naming Five Models, Three Patents",
+          "publisher": "Electric Vehicles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIn7yZEDg0UOQN3N1mwCsALOTxPjIX-QS4RG59qm8tIS4bKdABZXCqJ-mU2QA"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-financials-moving-direction-don-183918472.html",
+          "title": "Rivian’s Financials Are Moving in the Right Direction. Don’t Count on RIVN Stock Following Suit.",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq_JhIeN6clQV2faCbL89Bldryj_Gx02_iq8pku78mjYJGZ-YYSQau74Q0aBA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1yVCDr_oqxyGgO0f2oj_DknFhzJ42ka0CRqXzmngFTYDVp4LQALYMcBD7oCg"
         },
         {
-          "url": "https://www.autoevolution.com/news/rivian-s-autonomy-ai-day-is-an-event-entirely-dedicated-to-tesla-owners-showing-what-s-at-stake-279617.html",
-          "title": "Rivian's Autonomy & AI Day Is an Event Entirely Dedicated to Tesla Owners, Showing What's at Stake",
-          "publisher": "autoevolution",
+          "url": "https://www.trefis.com/stock/rivn/articles/632312/how-much-further-could-rivian-stock-fall/2026-12-09",
+          "title": "How Much Further Could Rivian Stock Fall?",
+          "publisher": "Trefis",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfQyweJpMh9Q8N9TsI86fVA-921yC9mb6e2MNlCo74_tXNyNRSLPjoyqeG0OE"
-        },
-        {
-          "url": "https://kalkine.com/news/technology/can-rivian-nasdaqrivn-turn-a-383-revenue-jump-into-autonomy-proof-at-its-december-9-event",
-          "title": "Can Rivian (NASDAQ:RIVN) Turn a 38.3% Revenue Jump Into Autonomy Proof at Its December 9 Event?",
-          "publisher": "kalkine.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsPRrV_a32DBFqgdX4JVAYHBNfmEgcOL8v0WLmdNUQKSLHHfzOL244JXJPjXo"
-        }
-      ]
-    },
-    {
-      "query": "christmasville rock hill santa dispute",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T12:40:00Z",
-      "related_news_urls": [
-        "https://www.wbtv.com/2026/12/08/angry-more-hurt-black-santa-asked-move-inside-christmasville-santa/",
-        "https://www.wsoctv.com/news/local/business-owner-questions-request-move-black-santa-indoors-christmasville/3CI62ZHMD5GITOXZYK37AFNJ4Q/",
-        "https://www.wistv.com/2026/12/09/exclusive-rock-hills-black-santa-speaks-out-following-christmasville-controversy/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSeNXhTKoZhxwgpFqTw8_aBDfbiJ7o-T71ayP6hLl6U9ZFiVgUHtgZDwARRRw",
-      "image_credit": "WBTV",
-      "news": [
-        {
-          "url": "https://www.wbtv.com/2026/12/08/angry-more-hurt-black-santa-asked-move-inside-christmasville-santa/",
-          "title": "‘Angry, but more hurt’: Black Santa asked to move inside for ChristmasVille Santa",
-          "publisher": "WBTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSeNXhTKoZhxwgpFqTw8_aBDfbiJ7o-T71ayP6hLl6U9ZFiVgUHtgZDwARRRw"
-        },
-        {
-          "url": "https://www.wsoctv.com/news/local/business-owner-questions-request-move-black-santa-indoors-christmasville/3CI62ZHMD5GITOXZYK37AFNJ4Q/",
-          "title": "Business owner questions request to move Black Santa indoors at Christmasville",
-          "publisher": "WSOC TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSiKLt2qtkUBKotykDcuRa5aW_13tv9f_j5visqgXOM3P0g7u_18qdR-EKLPk"
-        },
-        {
-          "url": "https://www.wistv.com/2026/12/09/exclusive-rock-hills-black-santa-speaks-out-following-christmasville-controversy/",
-          "title": "EXCLUSIVE: Rock Hill’s Black Santa speaks out following Christmasville controversy",
-          "publisher": "WIS News 10",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDvBFJQHit9wBIDLyE7_jquTB9z9wMZSBf66_CwYbSOWjjOKyEzunqbrC4xB4"
-        }
-      ]
-    },
-    {
-      "query": "taye diggs",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T12:30:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66105168/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSybpsjFwN6vMUF3XW7tJ-rlK_Ho9aYKBYEM6p2XOsjLkvbH-WlodhgR1kvH2A",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66105168/",
-          "title": "Casting News: The Chosen Crowns Taye Diggs, Clueless Star Returning For Sequel Series, And More",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSybpsjFwN6vMUF3XW7tJ-rlK_Ho9aYKBYEM6p2XOsjLkvbH-WlodhgR1kvH2A"
-        }
-      ]
-    },
-    {
-      "query": "rahm emanuel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T12:30:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
-        "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
-        "https://jewishinsider.com/2026/12/rahm-emanuel-book-bipartisan-presidential-friendships-2028-bid/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlg0ax9JOWWPq7GfSVbtODeM4hssg8q6lkUkT-9xGAJK1n0RQ3P_-XHyJTaHU",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
-          "title": "Rahm Emanuel, exploring 2028 bid, announces book on presidential friendship",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlg0ax9JOWWPq7GfSVbtODeM4hssg8q6lkUkT-9xGAJK1n0RQ3P_-XHyJTaHU"
-        },
-        {
-          "url": "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
-          "title": "Emanuel announces book amid 2028 White House speculation",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrKeku1n01ZODdsSESpKZRdR-No-dKnJje7oQOz5w3-9ryX-EqU3qzSrjF3xo"
-        },
-        {
-          "url": "https://jewishinsider.com/2026/12/rahm-emanuel-book-bipartisan-presidential-friendships-2028-bid/",
-          "title": "Rahm Emanuel announces book on bipartisan presidential friendships ahead of possible 2028 bid",
-          "publisher": "Jewish Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_foDpgyBUcvvY5YvWDRzVOYRqzFhSoVIoR2uoUedDXMO0bOO5IyJ9UXx_e1U"
-        }
-      ]
-    },
-    {
-      "query": "bangladesh",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T12:30:00Z",
-      "related_news_urls": [
-        "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry",
-        "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece",
-        "https://www.reuters.com/world/india/india-bangladesh-face-fresh-diplomatic-challenge-water-treaty-set-expire-2026-12-08/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNKtllifEnz_7KsjYoHOABuwSRNcxX5Fw2yflH8f9wa6xenC9e6Wyy8atGjAY",
-      "image_credit": "Al Jazeera",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry",
-          "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNKtllifEnz_7KsjYoHOABuwSRNcxX5Fw2yflH8f9wa6xenC9e6Wyy8atGjAY"
-        },
-        {
-          "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece",
-          "title": "Bangladesh proposes new Ganges water pact, seeks guarantee clause to prevent 'deprivation'",
-          "publisher": "The Hindu",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGi87AbTJLWMOLpH0bXDNncBBp66X43Lyeapo_E15QpGwovdk5npRpIcuau7E"
-        },
-        {
-          "url": "https://www.reuters.com/world/india/india-bangladesh-face-fresh-diplomatic-challenge-water-treaty-set-expire-2026-12-08/",
-          "title": "India, Bangladesh face fresh diplomatic challenge as water treaty set to expire",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMPobz8nKuHx0rhdixbR65XNpsCSX_57OKSP7frDUVA-AnVwE4YLOk_jVg_JM"
-        }
-      ]
-    },
-    {
-      "query": "mindhunter",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T12:30:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/netflix-thriller-mindhunter-better-than-source-material-book/",
-        "https://collider.com/netflix-mindhunter-spiritual-sequel-series-monster-the-ed-gein-story/",
-        "https://movieweb.com/the-following-leave-stream-netflix-january-2027/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLFQIxxA_QpIHICb9w-1eyoxHvyzNPfAXiVEI1EFz72M6qLHqTFxX7VgDavpI",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/netflix-thriller-mindhunter-better-than-source-material-book/",
-          "title": "Netflix's 2-Part Thriller Masterpiece Is A Rare Example Of A TV Series Beating Its Source Material",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLFQIxxA_QpIHICb9w-1eyoxHvyzNPfAXiVEI1EFz72M6qLHqTFxX7VgDavpI"
-        },
-        {
-          "url": "https://collider.com/netflix-mindhunter-spiritual-sequel-series-monster-the-ed-gein-story/",
-          "title": "Netflix Quietly Released a Spiritual Season 3 to ‘Mindhunter’ With One Big Difference",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIbkuBA4Yxpm4mQRNakYD6UAQstn1yTQsBHfTB3YzgZatRgrIeWoveGVRNztc"
-        },
-        {
-          "url": "https://movieweb.com/the-following-leave-stream-netflix-january-2027/",
-          "title": "'Mindhunter' and 'Hannibal' Are Good, but the Best 3-Part Substitute Thriller Is Leaving Netflix Soon",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZi4pLYj1zuKUEiAT8a0MlU5InErpIUmdLi49N0HdowH3cT0svIu2o49vtRAI"
-        }
-      ]
-    },
-    {
-      "query": "javits frimpong",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T12:30:00Z",
-      "related_news_urls": [
-        "https://www.nbcnewyork.com/bronx/two-teens-arrested-charged-murder-bronx-killing-javits-frimpong/6577909/",
-        "https://ny1.com/nyc/all-boroughs/news/2026/12/02/three-teens-in-custody-in-bronx-teen-javits-frimpongs-killing",
-        "https://www.instagram.com/p/DgardOLmA84/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0QL0ubHJ2ZbdigMFfqxRIIULXRv-fjh2wCZQQ8ODbL7zCwcUlMCzw9EtQY1I",
-      "image_credit": "NBC New York",
-      "news": [
-        {
-          "url": "https://www.nbcnewyork.com/bronx/two-teens-arrested-charged-murder-bronx-killing-javits-frimpong/6577909/",
-          "title": "2 more teens charged with murder in NYC killing of Javits Frimpong before school",
-          "publisher": "NBC New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0QL0ubHJ2ZbdigMFfqxRIIULXRv-fjh2wCZQQ8ODbL7zCwcUlMCzw9EtQY1I"
-        },
-        {
-          "url": "https://ny1.com/nyc/all-boroughs/news/2026/12/02/three-teens-in-custody-in-bronx-teen-javits-frimpongs-killing",
-          "title": "Three teens in custody in Bronx teen Javits Frimpong's killing",
-          "publisher": "Spectrum News NY1",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKgM-TurE6GtASnU-KxB5PUOkD_93G1ddceczsD1tONx_nbu75jTb54g3YzC0"
-        },
-        {
-          "url": "https://www.instagram.com/p/DgardOLmA84/",
-          "title": "#TSRUpdatez: The NYPD announced that in addition to their initial arrest, detectives also arrested another unidentified 17-year-old male and 18-year-old #JordanRyer making 3 teen a",
-          "publisher": "Instagram",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUZMnOg7QUhicKhuydMRRaX71x0kCP5TdWw59wSaz2E8ryW-RtnOTCqKifQ9A"
-        }
-      ]
-    },
-    {
-      "query": "interest rates",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T12:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
-        "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
-        "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCyNsUf6jJfljo5C0zyMH44eLWYjqVATMzMp0h1Y6dhXraP5hkDzQctzrwcFA",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
-          "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCyNsUf6jJfljo5C0zyMH44eLWYjqVATMzMp0h1Y6dhXraP5hkDzQctzrwcFA"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
-          "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRli5jY0PivEYw5TaSWNw60GtCwQgqBNnXTIW3UGZCdQtgBmc0iYBhdNR38udc"
-        },
-        {
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-          "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQOcjbw19R2Wo_ZNuXhOdFXm__r_HIVKrtvUa6iJnAhskt_I374JKzGHCmGjA"
-        }
-      ]
-    },
-    {
-      "query": "jennifer mnookin",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T12:10:00Z",
-      "related_news_urls": [
-        "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
-        "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
-        "https://www.columbiaspectator.com/news/2026/12/09/mnookin-faces-questions-about-columbias-sexual-violence-response-at-contentious-city-council-hearing/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrfWcB-SOCY32O6iYE9ALXw9MStXn6Ag8vBp6VrZlleAiyh08CTfUUoFweTcg",
-      "image_credit": "Gothamist",
-      "news": [
-        {
-          "url": "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
-          "title": "NYC Council grills university leaders on campus sexual assault policies",
-          "publisher": "Gothamist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrfWcB-SOCY32O6iYE9ALXw9MStXn6Ag8vBp6VrZlleAiyh08CTfUUoFweTcg"
-        },
-        {
-          "url": "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
-          "title": "Sexual Assaults Plague Our Campuses. New York City Is Holding Colleges to Account",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu67VzCMvBQGNvCmAiqTkivnNPFLxToz7nUWin_tG4d7f80k4WmQPhF9x7j-8"
-        },
-        {
-          "url": "https://www.columbiaspectator.com/news/2026/12/09/mnookin-faces-questions-about-columbias-sexual-violence-response-at-contentious-city-council-hearing/",
-          "title": "Mnookin faces questions about Columbia’s sexual violence response at contentious City Council hearing",
-          "publisher": "Columbia Daily Spectator",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxNQVwdHQWsW7X2HW2kHogVfMVFNdE-Ub4GqJOsgxOxBvX-nT0dJ4mKoNDulw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBob7IDfoc0u5aNxegieIginov6MBrnpdhK3jAYTJTFSMFolTbOp4X03qtC68"
         }
       ]
     }
