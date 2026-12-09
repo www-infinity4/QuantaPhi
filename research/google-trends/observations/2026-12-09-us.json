@@ -3,330 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T20:32:09.955348Z",
+  "checked_at": "2026-12-09T21:01:26.319273Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "diomande",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T20:10:00Z",
+      "query": "arda güler",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T20:40:00Z",
       "related_news_urls": [
-        "https://beninwebtv.bj/en/pep-guardiola-names-messi-and-ronaldos-two-successors/",
-        "https://sports.yahoo.com/soccer/articles/luis-figo-backs-real-madrid-124500943.html",
-        "https://barcauniversal.com/luis-figo-names-lamine-yamal-and-real-madrid-youngster-as-messi-and-ronaldo-successors-no-longer-just-promising-talents/"
+        "https://www.vietnam.vn/tr/truc-tiep-bong-da-ngay-9-12-ca-tp-ho-chi-minh-tranh-ngoi-dau-arsenal-dai-chien-real-madrid",
+        "https://www.koha.net/tr/futboll/publikohen-formacionet-e-superndeshjes-mbappe-titullar",
+        "https://operativmm.az/tr/post/real-madrid-otobusu-londrada-otel-duvarina-carpti/91324"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTKZUmo52DA9BY0tLhAxqgEK7bVf3LrJzkkbKQ5ZXbSlTylQ122PStUrCcir4",
-      "image_credit": "Bénin Web TV",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHFFQgDvrR3jgH6JPoA08_zERlZGFDFFegJa56hgbW-H-W6tOFZ-cMXs0brXI",
+      "image_credit": "Vietnam.vn",
       "news": [
         {
-          "url": "https://beninwebtv.bj/en/pep-guardiola-names-messi-and-ronaldos-two-successors/",
-          "title": "Pep Guardiola names Messi and Ronaldo’s two successors",
-          "publisher": "Bénin Web TV",
+          "url": "https://www.vietnam.vn/tr/truc-tiep-bong-da-ngay-9-12-ca-tp-ho-chi-minh-tranh-ngoi-dau-arsenal-dai-chien-real-madrid",
+          "title": "9 Aralık'ta canlı futbol maçları: Ho Chi Minh Şehri Polisi zirve için mücadele ediyor, Arsenal ile Real Madrid karşı karşıya geliyor.",
+          "publisher": "Vietnam.vn",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTKZUmo52DA9BY0tLhAxqgEK7bVf3LrJzkkbKQ5ZXbSlTylQ122PStUrCcir4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHFFQgDvrR3jgH6JPoA08_zERlZGFDFFegJa56hgbW-H-W6tOFZ-cMXs0brXI"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/luis-figo-backs-real-madrid-124500943.html",
-          "title": "Luis Figo backs Real Madrid and Barcelona wingers to lead football’s next generation: ‘They will take the throne from Ronaldo and Messi’",
+          "url": "https://www.koha.net/tr/futboll/publikohen-formacionet-e-superndeshjes-mbappe-titullar",
+          "title": "Süper maçın kadroları açıklandı, Mbappe ilk 11'de.",
+          "publisher": "KOHA.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu2yzCloWY0a3v0DOhcAlrR9TjsZHBWPBZ8mDdOEZ_Bwe1g5Ofh-K3JGK29cA"
+        },
+        {
+          "url": "https://operativmm.az/tr/post/real-madrid-otobusu-londrada-otel-duvarina-carpti/91324",
+          "title": "Real Madrid otobüsü Londra’da otel duvarına çarptı",
+          "publisher": "Operativ Məlumat Mərkəzi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgXmqoO7LJIoctTo3NaunIPGA40Mp0TQXDysJbXo627nIhYRLdZbghQlQJRaY"
+        }
+      ]
+    },
+    {
+      "query": "champions league standings",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-09T20:30:00Z",
+      "related_news_urls": [
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223f77b31e69-960815c000c1-1000--champions-league-round-of-16-and-knockout-phase-play-offs-wh/",
+        "https://qz.com/how-the-champions-league-league-phase-works",
+        "https://m.dongqiudi.com/en/news/372527"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSIUIzUYCKL70tyDyjvzIWLPAlH_XNKv9kD89HbOa_mhLfxLVv9jeyha_ZDA",
+      "image_credit": "UEFA.com",
+      "news": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223f77b31e69-960815c000c1-1000--champions-league-round-of-16-and-knockout-phase-play-offs-wh/",
+          "title": "Champions League round of 16 and knockout phase play-offs: Who has qualified?",
+          "publisher": "UEFA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSIUIzUYCKL70tyDyjvzIWLPAlH_XNKv9kD89HbOa_mhLfxLVv9jeyha_ZDA"
+        },
+        {
+          "url": "https://qz.com/how-the-champions-league-league-phase-works",
+          "title": "How the Champions League's 36-team table decides who advances",
+          "publisher": "qz.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB9tNND-xfPZoQqqg56I5pelgQXJPxvLyyNaJYF3Zec6EUT7VTbexydQSm898"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/372527",
+          "title": "UEFA Champions League league phase: how teams level on points are separated",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJKrfE3puxMokMkx9oLaFTMLv8MnYpB7tyctfDjKXpPDmZHzboTAipdWAivlM"
+        }
+      ]
+    },
+    {
+      "query": "fenerbahçe",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T20:30:00Z",
+      "related_news_urls": [
+        "https://www.sozcu.com.tr/emre-belozoglu-tek-basima-kalsam-da-onlara-guvenecegim-p387921",
+        "https://www.cumhuriyet.com.tr/spor/lask-fenerbahce-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2563304",
+        "https://www.haberturk.com/spor/fenerbahce-de-sakatligini-atlatan-nathan-ake-formasina-lask-linz-karsisinda-kavustu-3933735"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8JevVXrTRCqvEG7AtP738yLuvd8er8lxFGE0KGSdQ0ypUP83eLcMQhsS2gTc",
+      "image_credit": "Sözcü Gazetesi",
+      "news": [
+        {
+          "url": "https://www.sozcu.com.tr/emre-belozoglu-tek-basima-kalsam-da-onlara-guvenecegim-p387921",
+          "title": "Emre Belözoğlu: Tek başıma kalsam da onlara güveneceğim",
+          "publisher": "Sözcü Gazetesi",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8JevVXrTRCqvEG7AtP738yLuvd8er8lxFGE0KGSdQ0ypUP83eLcMQhsS2gTc"
+        },
+        {
+          "url": "https://www.cumhuriyet.com.tr/spor/lask-fenerbahce-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2563304",
+          "title": "LASK - Fenerbahçe maçı ne zaman, saat kaçta, hangi kanalda? Şifresiz mi?",
+          "publisher": "Cumhuriyet",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxJMj9z9cZubyqca7MIYKRTaa_cw7vzfamFxanoZgyleF45C4FII-JPNdRGEk"
+        },
+        {
+          "url": "https://www.haberturk.com/spor/fenerbahce-de-sakatligini-atlatan-nathan-ake-formasina-lask-linz-karsisinda-kavustu-3933735",
+          "title": "Fenerbahçe'de sakatlığını atlatan Nathan Ake formasına LASK Linz karşısında kavuştu",
+          "publisher": "Habertürk",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnHgqXQdP0MltpzoCG1-FBbnED9LJ9HPRhxtXnKRSoFWbvSsP90NxPsMGRiSg"
+        }
+      ]
+    },
+    {
+      "query": "dortmund",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T20:30:00Z",
+      "related_news_urls": [
+        "https://www.sportschau.de/regional/wdr/wdr-dortmund-spielt-auf-der-letzten-rille-gegen-inter-100.html",
+        "https://www.kicker.de/neue-personalsorgen-bvb-schickt-beier-nach-hause-1279139/artikel",
+        "https://sportbild.bild.de/fussball/champions-league/champions-league-heute-borussia-dortmund-inter-mailand-hier-im-live-ticker-6b1825128eee3d669bc9621f"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkSIFxXk4Knj9upXhWuxANDTLhE9oIiv9fOBo8lEcwtD-K0pHSKuFVLJ_N7es",
+      "image_credit": "sportschau.de",
+      "news": [
+        {
+          "url": "https://www.sportschau.de/regional/wdr/wdr-dortmund-spielt-auf-der-letzten-rille-gegen-inter-100.html",
+          "title": "Champions League: Dortmund spielt \"auf der letzten Rille\" gegen Inter",
+          "publisher": "sportschau.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkSIFxXk4Knj9upXhWuxANDTLhE9oIiv9fOBo8lEcwtD-K0pHSKuFVLJ_N7es"
+        },
+        {
+          "url": "https://www.kicker.de/neue-personalsorgen-bvb-schickt-beier-nach-hause-1279139/artikel",
+          "title": "Neue Personalsorgen: BVB schickt Beier nach Hause",
+          "publisher": "Kicker",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA4FEK8FGSCmPd_QI3GnTQ8komF8HpTzjYRu5TkZVa02wKh6NbhTwte8o2J8Y"
+        },
+        {
+          "url": "https://sportbild.bild.de/fussball/champions-league/champions-league-heute-borussia-dortmund-inter-mailand-hier-im-live-ticker-6b1825128eee3d669bc9621f",
+          "title": "Borussia Dortmund – Inter Mailand im Live-Ticker: Jetzt mal Inter! Aber Bensebaini rettet",
+          "publisher": "Sport Bild",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFC3Ga7q9WyWvt2mIvUyMGeQGPssDKOLfK-f3oWloKpRw6XsyhiqsEh4oW_Dc"
+        }
+      ]
+    },
+    {
+      "query": "viktor gyökeres",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T20:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50730607/man-city-arsenal-gyokeres-var",
+        "https://www.bbc.com/sport/football/articles/cwx2e13n83z7o",
+        "https://www.nytimes.com/athletic/7849689/2026/12/09/manchester-city-arsenal-penalty-gyokeres-kmi-panel/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3qqjGHpOe8vjYIFMu11ALekDcWcl-2S6INDhi4pw8eOIxqCRKLtzqc2rKnyY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50730607/man-city-arsenal-gyokeres-var",
+          "title": "Man City wronged by Arsenal goal and Viktor Gyökeres handball appeal - KMI panel",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3qqjGHpOe8vjYIFMu11ALekDcWcl-2S6INDhi4pw8eOIxqCRKLtzqc2rKnyY"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/articles/cwx2e13n83z7o",
+          "title": "Arsenal equaliser v Man City among VAR errors - panel",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxwx9-RahPCk7QBLHPALBbP38-DFGX3cHuQUPgifPk7SM7Wxm39_2LEL5MtqI"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7849689/2026/12/09/manchester-city-arsenal-penalty-gyokeres-kmi-panel/",
+          "title": "Officials wrong to allow Arsenal equaliser and deny Manchester City a penalty – KMI Panel - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVAZQbwBEqS-Vdqq0iUk4OMO93F2lT_GWw4IOJfUaejN5k6uFQ0qUJnBtfEE"
+        }
+      ]
+    },
+    {
+      "query": "dean huijsen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T20:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/ten-man-real-madrid-draw-071800181.html",
+        "https://www.si.com/soccer/jose-mourinho-ups-ante-latest-referee-tirade",
+        "https://www.foxsports.com/articles/soccer/real-madrid-drops-more-points-in-spain-mussolini-scores-for-unbeaten-lazio-and-arsenal-scrapes-draw"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRUd_ybUG_CbPPEIO4SWlEuUhgOuJ0rY2XzbM89X4xOQau81fpA_KyjBGapic",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/ten-man-real-madrid-draw-071800181.html",
+          "title": "Ten-man Real Madrid draw 1-1 at Athletic and fall eight points behind Barcelona",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJjoqmIzGF-AQx2mxNTVYve5LCfsQQfOvng_atKBGo_t-8lRYFk7cJInrUl8o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRUd_ybUG_CbPPEIO4SWlEuUhgOuJ0rY2XzbM89X4xOQau81fpA_KyjBGapic"
         },
         {
-          "url": "https://barcauniversal.com/luis-figo-names-lamine-yamal-and-real-madrid-youngster-as-messi-and-ronaldo-successors-no-longer-just-promising-talents/",
-          "title": "Luis Figo names Lamine Yamal and Real Madrid youngster as Messi and Ronaldo successors: 'No longer just promising talents'",
-          "publisher": "Barca Universal",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBxJQ5I0JTD0beuSqW0_ll-P5jn_MC6oF2UenN2DwSkEJCim_hiG2IpgkihSs"
-        }
-      ]
-    },
-    {
-      "query": "paramount+",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T20:10:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
-        "https://www.indiewire.com/awards/results/coyote-vs-acme-awards-season-wins-nominations-golden-globes-1235233662/",
-        "https://www.cbr.com/coyote-vs-acme-paramount-plus-streaming-release-date/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlVevqxZ1McDP9bAlIJNG1zZP3cmx2Ih3laoN9tYD7NDvb7NHJX666UibbcGU",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
-          "title": "'Coyote vs. Acme' Sets Streaming Date With Paramount+: Here's When",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlVevqxZ1McDP9bAlIJNG1zZP3cmx2Ih3laoN9tYD7NDvb7NHJX666UibbcGU"
-        },
-        {
-          "url": "https://www.indiewire.com/awards/results/coyote-vs-acme-awards-season-wins-nominations-golden-globes-1235233662/",
-          "title": "‘Coyote vs. Acme’ Continues Its Rise Through the Juggernaut of Awards Season",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUof1E3YEGfb0-r3AiWxzmYRaDTHmBX9xQf3fB2UukfLHPzaOUjTgNe7RfO5g"
-        },
-        {
-          "url": "https://www.cbr.com/coyote-vs-acme-paramount-plus-streaming-release-date/",
-          "title": "Rescued Looney Tunes Movie With 96% RT Score Sets Streaming Release Date",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx57fJmEMFzhAmEGVpcIR7MW6x07nQPUCzUklfHBdCL8aPcEZExObwBbexmHo"
-        }
-      ]
-    },
-    {
-      "query": "real madrid",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-09T20:00:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17619406/arsenal-vs-real-madrid-en-vivo-champions",
-        "https://www.si.com/es-us/por-que-vinicius-jr-no-es-titular-en-el-real-madrid-vs-arsenal-por-la-champions-league",
-        "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVPK40kSPJMFUPn7Sc_ATr6HD4xTlQUeR9VzQVrDxE-h4L_A5XVkOyBPMCBhE",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17619406/arsenal-vs-real-madrid-en-vivo-champions",
-          "title": "¡EN VIVO! Arsenal y Real Madrid juegan un partidazo de alto vuelo en la Champions",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVPK40kSPJMFUPn7Sc_ATr6HD4xTlQUeR9VzQVrDxE-h4L_A5XVkOyBPMCBhE"
-        },
-        {
-          "url": "https://www.si.com/es-us/por-que-vinicius-jr-no-es-titular-en-el-real-madrid-vs-arsenal-por-la-champions-league",
-          "title": "Por qué Vinícius Jr. no es titular en el Real Madrid vs Arsenal por la Champions League",
+          "url": "https://www.si.com/soccer/jose-mourinho-ups-ante-latest-referee-tirade",
+          "title": "‘Rotten Peace’—Jose Mourinho Ups the Ante With Latest Referee Tirade",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL0eCsm9JTuTGEW2BS_F08F_vGdphN8VV-Kuid1W89X0FDyvarkLBsRtk28GM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbNJLkeDK9hypu9FkeYq5-KZ2n84KU37ohqizXjkS-vvBIH5uDJYjz8ceqVRA"
         },
         {
-          "url": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
-          "title": "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo",
-          "publisher": "Diario AS",
+          "url": "https://www.foxsports.com/articles/soccer/real-madrid-drops-more-points-in-spain-mussolini-scores-for-unbeaten-lazio-and-arsenal-scrapes-draw",
+          "title": "Real Madrid drops more points in Spain. Mussolini scores for unbeaten Lazio and Arsenal scrapes draw",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZjP6FBvc0Glfr2uHZ5Z82ugWBofnirdYB54QnakaEHXnan_HL8ZGJ_W3jZsg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
         }
       ]
     },
     {
-      "query": "cesar chavez",
+      "query": "ezri konsa",
       "approx_searches": "1000+",
-      "published_at": "2026-12-09T20:00:00Z",
+      "published_at": "2026-12-09T20:20:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html",
-        "https://www.sbsun.com/2026/12/09/riverside-panel-considers-new-names-for-cesar-chavez-community-center-sends-2-options-to-city-council/",
-        "https://www.nbcdfw.com/news/local/cesar-chavez-renanaming-effort-advances-in-dallas/4113965/"
+        "https://www.nytimes.com/athletic/7847426/2026/12/08/arsenal-tottenam-referee-decisions-maddison-konsa-newcastle-penalty-burn/",
+        "https://cartilagefreecaptain.sbnation.com/tottenham-hotspur-news/75337/graham-scott-michael-oliver-screwed-up-the-maddison-yellow-card-vs-arsenal-uncalled-konsa-handball",
+        "https://www.thesun.co.uk/sport/41289000/noni-madueke-arsenal-james-maddison-tottenham/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBH-gpR4m7QMhbeUX1prbgq0P1zI958iSN0UFTSvXGYa-QNzD1BL0Y4JUfriQ",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqK8LSBmiMDFpe5qdILUiEbR80XykcF4l4YMA-jZD_iGg2sc6CaQQkP1k-5vk",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html",
-          "title": "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls",
+          "url": "https://www.nytimes.com/athletic/7847426/2026/12/08/arsenal-tottenam-referee-decisions-maddison-konsa-newcastle-penalty-burn/",
+          "title": "Ask the Ref: Did Arsenal get lucky against Spurs? Should Dan Burn have won a penalty for Newcastle? - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBH-gpR4m7QMhbeUX1prbgq0P1zI958iSN0UFTSvXGYa-QNzD1BL0Y4JUfriQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqK8LSBmiMDFpe5qdILUiEbR80XykcF4l4YMA-jZD_iGg2sc6CaQQkP1k-5vk"
         },
         {
-          "url": "https://www.sbsun.com/2026/12/09/riverside-panel-considers-new-names-for-cesar-chavez-community-center-sends-2-options-to-city-council/",
-          "title": "Riverside panel considers new names for Cesar Chavez Community Center, sends 2 options to City Council",
-          "publisher": "San Bernardino Sun",
+          "url": "https://cartilagefreecaptain.sbnation.com/tottenham-hotspur-news/75337/graham-scott-michael-oliver-screwed-up-the-maddison-yellow-card-vs-arsenal-uncalled-konsa-handball",
+          "title": "Graham Scott: Michael Oliver screwed up the Maddison yellow card vs. Arsenal, uncalled Konsa handball",
+          "publisher": "Cartilage Free Captain",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM22pKutQgS3ja4VeSLrpJ1KiyTJO5NJ1IQ34PfqaXxQhUS5VSnyAAXL4hcEQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5Pew1FZSDgwy4anHza3en6uF5OHQzxMaIWU5VLpN-CXIttHhHIzy2hlFkgeI"
         },
         {
-          "url": "https://www.nbcdfw.com/news/local/cesar-chavez-renanaming-effort-advances-in-dallas/4113965/",
-          "title": "Dallas advances effort to rename César Chávez Boulevard",
-          "publisher": "NBC 5 Dallas-Fort Worth",
+          "url": "https://www.thesun.co.uk/sport/41289000/noni-madueke-arsenal-james-maddison-tottenham/",
+          "title": "Fans spot moment Noni Madueke 'stops James Maddison getting a second yellow' in North London derby",
+          "publisher": "The Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8wRjd0P2tPXnu3yfyK7KNvrUTN1L9mplXhVckzHH1YaGVqjZ-tHNt_PMiCjI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIfd2qaEOowjieBJjN0QZSK-PbcDS0YzSjR0he4veYHPMi9_BZafyCpRj4SWs"
         }
       ]
     },
     {
-      "query": "yan diomandé",
+      "query": "playstation plus december lineup",
       "approx_searches": "500+",
-      "published_at": "2026-12-09T20:00:00Z",
+      "published_at": "2026-12-09T20:20:00Z",
       "related_news_urls": [
-        "https://www.lequipe.fr/Football/Article/Une-gestion-nouvelle-pour-kylian-mbappe-au-bord-de-la-surutilisation-et-de-la-blessure-nous-avons-force-avec-kylian/1749412",
-        "https://www.eurosport.fr/football/ligue-des-champions/2026-2027/ligue-des-champions-arsenal-real-madrid-2016-puis-2017-kylian-mbappe-et-les-gunners-si-pres-si-loin_sto23362746/story.shtml",
-        "https://fr.news.yahoo.com/sport/sanction-imm%C3%A9diate-apr%C3%A8s-l%C3%A9pisode-san-190707875.html"
+        "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+        "https://www.notebookcheck.net/Sony-announces-9-new-games-coming-to-PlayStation-Plus.1473099.0.html",
+        "https://kotaku.com/the-december-2026-ps-plus-catalog-update-is-unbelievably-good-2001006735"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJghaO355L1zePeWch1GNLonruKq318lzonqll3bguObU5z_VAGGVv-e36OZE",
-      "image_credit": "L'Équipe",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6GqnrZsqPYwGsDwvx8NohTcyzr8fBjCjJShz8tFYUCkVskPVoKQUUYlFf3GY",
+      "image_credit": "PlayStation.Blog",
       "news": [
         {
-          "url": "https://www.lequipe.fr/Football/Article/Une-gestion-nouvelle-pour-kylian-mbappe-au-bord-de-la-surutilisation-et-de-la-blessure-nous-avons-force-avec-kylian/1749412",
-          "title": "Une gestion nouvelle pour Mbappé, au bord de la surutilisation et de la blessure : «Nous avons forcé avec Kylian»",
-          "publisher": "L'Équipe",
+          "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+          "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
+          "publisher": "PlayStation.Blog",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJghaO355L1zePeWch1GNLonruKq318lzonqll3bguObU5z_VAGGVv-e36OZE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6GqnrZsqPYwGsDwvx8NohTcyzr8fBjCjJShz8tFYUCkVskPVoKQUUYlFf3GY"
         },
         {
-          "url": "https://www.eurosport.fr/football/ligue-des-champions/2026-2027/ligue-des-champions-arsenal-real-madrid-2016-puis-2017-kylian-mbappe-et-les-gunners-si-pres-si-loin_sto23362746/story.shtml",
-          "title": "\"Arsène avait vu que c'était un champion\" : Mbappé et Arsenal, si près, si loin...",
-          "publisher": "Eurosport",
+          "url": "https://www.notebookcheck.net/Sony-announces-9-new-games-coming-to-PlayStation-Plus.1473099.0.html",
+          "title": "Sony announces 9 new games coming to PlayStation Plus",
+          "publisher": "Notebookcheck",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJT_MtFt9uMYNR3-X_9DXlovjZFnP3Arge7sUcUGzovYaAfnskY4q0CnCnrpI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0zwzkJ8FJQ_pmwGdaDP-ipUAAAy-LQTDJ4E99brZLp8eoSQXcTsE1SyrHiFg"
         },
         {
-          "url": "https://fr.news.yahoo.com/sport/sanction-imm%C3%A9diate-apr%C3%A8s-l%C3%A9pisode-san-190707875.html",
-          "title": "Sanction immédiate après l'épisode de San Mamés ? Mourinho écarte Vinicius du onze pour le choc face à Arsenal",
-          "publisher": "Yahoo Actualités",
+          "url": "https://kotaku.com/the-december-2026-ps-plus-catalog-update-is-unbelievably-good-2001006735",
+          "title": "The December 2026 PS Plus Catalog Update Is Unbelievably Good",
+          "publisher": "Kotaku",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAj1ohVItKQRSqq1lltZGb4vKxr237abm6UaXA5QQhJw7ZJAI6CrEpZEXSzSo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw0GOlTQaYvCySsw6AYM6nHIGa6hpXlkLOUIIQHce1gkbsvrPq2PtBfroQmRk"
         }
       ]
     },
     {
-      "query": "vix",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T20:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-        "https://finance.yahoo.com/markets/options/articles/vix-today-wall-street-fear-154407815.html",
-        "https://www.foxbusiness.com/video/6409289629112"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-          "title": "The 'VIX' just did something it hasn't done in 40 years",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/options/articles/vix-today-wall-street-fear-154407815.html",
-          "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_QwT40AgcbklI2Yh5JqYMSmlLMQILNK-UnNP_hfvPkvFmJJiEjx5RXLsyv1w"
-        },
-        {
-          "url": "https://www.foxbusiness.com/video/6409289629112",
-          "title": "Into the inferno: Can stocks break out of purgatory?",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTix6cLvibTdzw46pSdPPeaS32Am6cE04vflc5jnj8Ne7W0W3tBMtJX3eEX_hQ"
-        }
-      ]
-    },
-    {
-      "query": "real",
+      "query": "gta 6 disturbing side quest",
       "approx_searches": "500+",
-      "published_at": "2026-12-09T20:00:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
-    },
-    {
-      "query": "champions league schedule",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-09T19:50:00Z",
+      "published_at": "2026-12-09T20:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-        "https://www.nytimes.com/athletic/7837458/2026/12/08/man-united-champions-league-result-analysis-leipzig-mount/",
-        "https://www.manutd.com/en/news/mauricio-pochettino-coaches-love-this-type-of-player"
+        "https://mashable.com/entertainment/gta-grand-theft-auto-6-missing-tourists-mission-chapter-2",
+        "https://www.vice.com/en/article/gta-6-investigate-the-photos-locations/",
+        "https://gametyrant.com/news/how-to-find-port-gellhorns-serial-killer-in-grand-theft-auto-6"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQahzyzwqrjqUsIUGdMJA8fMQNhxAEQ4isreCxXzSo1vG4bvPLRAG6a93e9WWo",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv9SD9xWXB2gLIXEiBNq7ykpVy4wU5JZAxq1a7TfhpU-pkRXvlZoFKdHOmmAg",
+      "image_credit": "Mashable",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-          "title": "For Manchester United, Premier League survival trumps European nights",
-          "publisher": "ESPN",
+          "url": "https://mashable.com/entertainment/gta-grand-theft-auto-6-missing-tourists-mission-chapter-2",
+          "title": "'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight",
+          "publisher": "Mashable",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQahzyzwqrjqUsIUGdMJA8fMQNhxAEQ4isreCxXzSo1vG4bvPLRAG6a93e9WWo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv9SD9xWXB2gLIXEiBNq7ykpVy4wU5JZAxq1a7TfhpU-pkRXvlZoFKdHOmmAg"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7837458/2026/12/08/man-united-champions-league-result-analysis-leipzig-mount/",
-          "title": "Man United 1 RB Leipzig 1 – Mount and Zirkzee shine, but how did Leipzig only score once? - The Athletic",
+          "url": "https://www.vice.com/en/article/gta-6-investigate-the-photos-locations/",
+          "title": "All Investigate the Photos Locations in GTA 6 – Serial Killer Quest Explained",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5D17mt4n7vW3GDRtwmRkd8Aph6-RdRCYNzIwAsPZeQufNLmIIV-q6m5lqMKw"
+        },
+        {
+          "url": "https://gametyrant.com/news/how-to-find-port-gellhorns-serial-killer-in-grand-theft-auto-6",
+          "title": "How to find Port Gellhorn's Serial Killer in Grand Theft Auto 6",
+          "publisher": "GameTyrant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCG9Gsv4UISvqbh4ACCFqXO-LH1KorGbt3uHDS0YhmjUZf_gvzjm9jCfzpbI"
+        }
+      ]
+    },
+    {
+      "query": "diogo jota",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T20:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cme87pwy2py7o",
+        "https://www.liverpoolfc.com/news/diogo-jota-parents-visit-forever-20-memorial-at-anfield",
+        "https://www.nytimes.com/athletic/7847404/2026/12/08/liverpool-diogo-jota-porto-tribute/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5_lDdnZdnMLFDSauVnEMPk8_q8ZeZR0L5WS7S8MGxW3xnubvPL6fZRKev0uk",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cme87pwy2py7o",
+          "title": "Widow of Liverpool FC's Diogo Jota pays tribute at Anfield ahead of Porto game",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5_lDdnZdnMLFDSauVnEMPk8_q8ZeZR0L5WS7S8MGxW3xnubvPL6fZRKev0uk"
+        },
+        {
+          "url": "https://www.liverpoolfc.com/news/diogo-jota-parents-visit-forever-20-memorial-at-anfield",
+          "title": "Diogo Jota's parents visit 'Forever 20' memorial at Anfield",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpkCWrQm6SGsgNYChfRge9UkRCmExwzRp-xm0d3IkGZe5MixbwLHegJj9k2Bw"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7847404/2026/12/08/liverpool-diogo-jota-porto-tribute/",
+          "title": "Liverpool, Porto to pay tribute to Diogo Jota before Champions League game - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5Q5oDQuE93Iq6KAf-gpmJemGJGXbOvGpXi2Z_2o_D90ZyqQNjnljz5XhrcRQ"
-        },
-        {
-          "url": "https://www.manutd.com/en/news/mauricio-pochettino-coaches-love-this-type-of-player",
-          "title": "Pochettino: Coaches love this type of player",
-          "publisher": "Manchester United Website",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJiD1TdNE7rwClPqOUu6F2O298o7jhp6jrK2SWpoMwGT5Y_A1i7f5aRJC0bZg"
-        }
-      ]
-    },
-    {
-      "query": "mbappe",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T19:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
-        "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-arsenal-08-12-2026",
-        "https://www.si.com/soccer/real-madrid-guilty-overworking-kylian-mbappe"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb_0KmZtMmHAksmRCb94d6YA3EdJkCFyxjkRWzoSTJ8zSMkqjT3xuVTv9O1gw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
-          "title": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb_0KmZtMmHAksmRCb94d6YA3EdJkCFyxjkRWzoSTJ8zSMkqjT3xuVTv9O1gw"
-        },
-        {
-          "url": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-arsenal-08-12-2026",
-          "title": "Real Madrid squad list against Arsenal",
-          "publisher": "Real Madrid CF | Web Oficial",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCpiitmKFxQHNhf1dJoK9hOGKCPDe_cfKSWCDUhB6hkvzDPzkRLaIsZEDWJ0c"
-        },
-        {
-          "url": "https://www.si.com/soccer/real-madrid-guilty-overworking-kylian-mbappe",
-          "title": "Are Real Madrid Guilty of Overworking Kylian Mbappe?",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRNcvGOFZCeUl85MkSiltR3BO2BoKHTXoZ_7B9HbpPoZbpiNWqJei0hjaw5Q"
-        }
-      ]
-    },
-    {
-      "query": "video privacy protection act",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T19:50:00Z",
-      "related_news_urls": [
-        "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
-        "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
-        "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7adZyccCk4WhWwC0ZMvCxzPQt6d2jtlG9VRw0yErIHun-AjLWNtftt9dccKQ",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
-          "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7adZyccCk4WhWwC0ZMvCxzPQt6d2jtlG9VRw0yErIHun-AjLWNtftt9dccKQ"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
-          "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1ieazhfRYo94llFqaNRDS2K9cr7g5BJQh0jStyH48iMErH0Qe-cViMoo__eI"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/",
-          "title": "Supreme Court rules man can sue website for disclosing video-watching history",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcw3tlosm0pDSHHTi0IqMkAY5Mvnt8v_s7R1pZtbm0xz1taHFIuh0Ni3ZDI_I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5b0fSZrNhEgFz82xrlYga1Xzh1Ujlyk6SdiI7gapaorP_v2ia_52aTNDkEwQ"
         }
       ]
     }
