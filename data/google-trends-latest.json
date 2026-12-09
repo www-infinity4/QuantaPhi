@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T06:44:47.965988Z",
+  "checked_at": "2026-12-09T07:02:11.719844Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "weather today",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T06:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/article/chicago-weather-has-already-resulted-in-flooded-sidelines-before-bears-jaguars-game-161040120.html",
+        "https://www.jaguars.com/news/o-zone-big-and-windy",
+        "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTbybniqPi-pqR2k6fB0FqXywlM3yn7yS0SF0Vpk70G6rENp3v3VDm5tscCac",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/article/chicago-weather-has-already-resulted-in-flooded-sidelines-before-bears-jaguars-game-161040120.html",
+          "title": "Chicago weather has already resulted in flooded sidelines before Bears-Jaguars game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTbybniqPi-pqR2k6fB0FqXywlM3yn7yS0SF0Vpk70G6rENp3v3VDm5tscCac"
+        },
+        {
+          "url": "https://www.jaguars.com/news/o-zone-big-and-windy",
+          "title": "O-Zone: Big and Windy",
+          "publisher": "Jacksonville Jaguars",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHCuBCGgyKuFGIq0J-GezoBg3sHpK3VqjxLD7S5-ezZc3_s443BEmKYJAwelg"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/",
+          "title": "NFL Week 13 games that could be impacted by weather: Snow, rain, flooding expected",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOlRkckik6MD12W5cJSH0iWba_qDww8QxIhl1Vxai0rvxu-Iiiri-HXsKKEj0"
+        }
+      ]
+    },
+    {
+      "query": "car accident attorney",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T06:40:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/press-release/story/62000/waterbury-car-accident-attorney-dan-petroskey-explains-how-to-prepare-for-an-independent-medical-examination-in-connecticut/",
+        "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
+        "https://www.morningstar.com/news/pr-newswire/20261208da15384/fort-worth-attorney-wade-a-barrow-selected-to-doyles-guide-2026-list-of-preeminent-dallas-fort-worth-motor-vehicle-accident-compensation-lawyers"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN-fRCtc9MQkc2lAEWhcTCgAHzA1aSAg3jktEtPtcup7AZ3STALokiktvYvmU",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/press-release/story/62000/waterbury-car-accident-attorney-dan-petroskey-explains-how-to-prepare-for-an-independent-medical-examination-in-connecticut/",
+          "title": "Waterbury Car Accident Attorney Dan Petroskey Explains How to Prepare for an Independent Medical Examination in Connecticut",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN-fRCtc9MQkc2lAEWhcTCgAHzA1aSAg3jktEtPtcup7AZ3STALokiktvYvmU"
+        },
+        {
+          "url": "https://riverjournalonline.com/news/fort-myers-car-accident-attorneys-directory/332567/",
+          "title": "Fort Myers Car Accident Attorneys: A 2027 Directory of Local Injury Firms",
+          "publisher": "River Journal Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz3RRjC5FEZwABiHy9rFv7LQhs80wJzui_j71rl8YL2Ad3fH3Rbax3eUwZ0u8"
+        },
+        {
+          "url": "https://www.morningstar.com/news/pr-newswire/20261208da15384/fort-worth-attorney-wade-a-barrow-selected-to-doyles-guide-2026-list-of-preeminent-dallas-fort-worth-motor-vehicle-accident-compensation-lawyers",
+          "title": "Fort Worth Attorney Wade A. Barrow Selected to Doyle's Guide 2026 List of Preeminent Dallas-Fort Worth Motor Vehicle Accident Compensation Lawyers",
+          "publisher": "Morningstar",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgqKwRzzCJUp4zNaFrkWlHHXnmtBudVHpYltMrqSyvHWf4lf-BmTnbdPJeLI4"
+        }
+      ]
+    },
+    {
+      "query": "sergei pavlovich",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T06:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mma/articles/alex-pereira-makes-three-division-061141554.html",
+        "https://www.sherdog.com/news/news/Exclusive-Charles-Oliveira-spots-an-opening-for-Alex-Pereira-at-UFC-335-203911",
+        "https://www.si.com/fannation/mma/news/ex-ufc-champ-alex-pereira-harsh-warning-michael-bisping-before-ufc-335"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyYXrNP85ZTD6bY1me3-5iZC6XiksRodrQTpXwYQZkBwdAvy7Eo0B2-41XWTQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mma/articles/alex-pereira-makes-three-division-061141554.html",
+          "title": "Alex Pereira Makes His Three-Division Championship Ambitions Clear Ahead of Sergei Pavlovich Fight",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyYXrNP85ZTD6bY1me3-5iZC6XiksRodrQTpXwYQZkBwdAvy7Eo0B2-41XWTQ"
+        },
+        {
+          "url": "https://www.sherdog.com/news/news/Exclusive-Charles-Oliveira-spots-an-opening-for-Alex-Pereira-at-UFC-335-203911",
+          "title": "Exclusive: Charles Oliveira spots an opening for Alex Pereira at UFC 335",
+          "publisher": "Sherdog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBMCuf6i9_OoF66BCl0_VEeqO_WsGV9Ed0GrODTBluND2Nn8DRrfXC3OBGeKY"
+        },
+        {
+          "url": "https://www.si.com/fannation/mma/news/ex-ufc-champ-alex-pereira-harsh-warning-michael-bisping-before-ufc-335",
+          "title": "Ex-UFC Champ Alex Pereira Gets Harsh Warning From Michael Bisping Before UFC 335",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEeELd94VfdDPgqs0HFDSIEDmQBUq_vw1vkN0ju4emugT7nTBoY7T2RoYlqSU"
+        }
+      ]
+    },
     {
       "query": "the last of us",
       "approx_searches": "100+",
@@ -13,7 +118,7 @@
       "related_news_urls": [
         "https://www.imdb.com/news/ni66144528/",
         "https://horrorfuel.com/2026/12/08/days-gone-and-the-last-of-us-stars-voice-the-audio-zombie-anthology-the-survivor-tapes-out-now/",
-        "https://dailydead.com/horror-highlights-the-survivor-tapes-the-host-4k-uhd-blu-ray-obsession-golden-globe-nomination-reactions/"
+        "https://www.limapagi.id/en/survivor-tapes-zombie-audio-anthology"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTscs7WPUpvDffRlGQYOkq_Q7UmlaTkMqHGodnuN9iNG6ZRsK51H9WsxpV9v8U",
       "image_credit": "IMDb",
@@ -33,11 +138,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa9vTG3-k0jb0dSEspZzpJ_zCNk3NLfsfbfmRj15w-TJfM1ghwQ4mJj0AnZGw"
         },
         {
-          "url": "https://dailydead.com/horror-highlights-the-survivor-tapes-the-host-4k-uhd-blu-ray-obsession-golden-globe-nomination-reactions/",
-          "title": "Horror Highlights: THE SURVIVOR TAPES, THE HOST 4K UHD/Blu-ray, OBSESSION Golden Globe Nomination Reactions",
-          "publisher": "Daily Dead",
+          "url": "https://www.limapagi.id/en/survivor-tapes-zombie-audio-anthology",
+          "title": "The Survivor Tapes Releases 16 Zombie Horror Audio Stories",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3IZSKLF4V-4u_k-EZj0phSXbDvS80QlFY53BllthAZ2Ux9cnqeIrnYmeSkYQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJs5_YaGb7w4P7ITxs49CMDPhFtx0GLl2lJ5omQrAoVAGLiUzcFtdwqDgZ_qw"
         }
       ]
     },
@@ -81,33 +186,33 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-09T05:50:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50694144/cfp-how-win-title",
-        "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
-        "https://247sports.com/college/byu/article/byu-college-football-playoff-money-revenue--294121859/"
+        "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
+        "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
+        "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzZYu1wvN7RzUxHG74qGlFU6t2HNxj65X4y6De2OVaEDDSXt8mJoK_VLYnEos",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50694144/cfp-how-win-title",
-          "title": "Key for each team to win the CFP title and what could stop them",
+          "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
+          "title": "College Football Playoff 2026 - First round first look",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzZYu1wvN7RzUxHG74qGlFU6t2HNxj65X4y6De2OVaEDDSXt8mJoK_VLYnEos"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U"
         },
         {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
-          "title": "College Football Playoff bracket, schedule, rankings, seeds",
-          "publisher": "NCAA.com",
+          "url": "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
+          "title": "CFP highlights: Georgia, Utah, Notre Dame and Wake Forest top the playoff bracket",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL7VKO71T2R0yNIq7kx0vraAglhAddrjlF14703gBPOd0SU8xxYymsAhKQFY0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztB0vidQV0dCQhfhZ2lGWidj1EmMcXO_vEFarey6vyn0w2x1gDUrlPl8zT2s"
         },
         {
-          "url": "https://247sports.com/college/byu/article/byu-college-football-playoff-money-revenue--294121859/",
-          "title": "What kind of money can BYU earn by playing in the College Football Playoff?",
-          "publisher": "247Sports",
+          "url": "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/",
+          "title": "Ranking the College Football Playoff’s 25 most likely national championship games",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Z9O1wYQfysVyR5b3gze7VcC8Prl86R0SV4mIr7YqB3R5rS11vUGnF3R81BE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg6QATCRqxTSJyJlZSGKwcN6BGp4O0TP7xjo90KgFye3o5SBuoXkA_B2szTag"
         }
       ]
     },
@@ -218,7 +323,7 @@
     },
     {
       "query": "anthony joshua",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T05:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money",
@@ -248,103 +353,6 @@
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5fERuTcXDcVUHHLW-N-q9EsO61kMZfYG3TCERMyB1Nr-AW3TSLw7IE1cHA6w"
-        }
-      ]
-    },
-    {
-      "query": "kraken game",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T05:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-preview-december-8-2026",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-san-jose-sharks-prediction-odds-2026-12-08/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-preview-december-8-2026",
-          "title": "Kraken at Sharks projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-san-jose-sharks-prediction-odds-2026-12-08/",
-          "title": "Seattle Kraken vs San Jose Sharks Prediction, Picks & Odds | 08 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtMH1BxMYRoXFtf2405fLUZKSNq8_9HaBteLEBHwWqGbniETDbM1ULN7yhxc8"
-        }
-      ]
-    },
-    {
-      "query": "mega millions",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-09T05:30:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/siladityaray/2026/12/09/mega-millions-ticket-sold-in-illinois-wins-781-million-jackpot-heres-what-they-could-take-home/",
-        "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
-        "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ66RlGnRKEPyN-fqFK1_j6hp4lnH-diUH73exkFEAV0GWK1HcIG_8geVfa4A",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/siladityaray/2026/12/09/mega-millions-ticket-sold-in-illinois-wins-781-million-jackpot-heres-what-they-could-take-home/",
-          "title": "Mega Millions Ticket Sold In Illinois Wins $781 Million Jackpot—Here’s What They Could Take Home",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ66RlGnRKEPyN-fqFK1_j6hp4lnH-diUH73exkFEAV0GWK1HcIG_8geVfa4A"
-        },
-        {
-          "url": "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
-          "title": "Mega Millions winning numbers for Tuesday, Dec. 8, 2026",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXHqMIOjFDaagXhUNbfGpgzWHntDfsk9dH1zQxwV76ivmqrwYHmUERhUglC1I"
-        },
-        {
-          "url": "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
-          "title": "Mega Millions ticket holder in Illinois wins $781 million jackpot",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcgfkI0C1Dy-PskSUfXCSyaOaz6bQbQOQFwkX-q-WXXl-MRBcZ5LNV_DA0Egc"
-        }
-      ]
-    },
-    {
-      "query": "ram",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T05:20:00Z",
-      "related_news_urls": [
-        "https://www.rediff.com/news/interview/akhilesh-yadav-should-not-have-gone-to-ram-temple/20261209.htm",
-        "https://www.ndtv.com/india-news/asaduddin-owaisis-real-face-jab-after-akhilesh-yadavs-ram-temple-visit-12436646",
-        "https://indianexpress.com/article/cities/lucknow/akhilesh-dimple-yadav-ram-temple-ayodhya-prayers-convoy-attack-10997123/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH_d7sHZrTqk9TtgioGDnvCfOZHkqYPttlf74fD153vRyBwbTzrn7FP5x6hb4",
-      "image_credit": "Rediff.com",
-      "news": [
-        {
-          "url": "https://www.rediff.com/news/interview/akhilesh-yadav-should-not-have-gone-to-ram-temple/20261209.htm",
-          "title": "'Akhilesh Yadav Should Not Have Gone To Ram Temple'",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH_d7sHZrTqk9TtgioGDnvCfOZHkqYPttlf74fD153vRyBwbTzrn7FP5x6hb4"
-        },
-        {
-          "url": "https://www.ndtv.com/india-news/asaduddin-owaisis-real-face-jab-after-akhilesh-yadavs-ram-temple-visit-12436646",
-          "title": "Asaduddin Owaisi's \"Real Face\" Jab After Akhilesh Yadav's Ram Temple Visit",
-          "publisher": "NDTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhR_AGMkGB6mo3jnXniaK0LyjacfyK6qAVvwB7jLNACukrHszqZA_T2dOJr4I"
-        },
-        {
-          "url": "https://indianexpress.com/article/cities/lucknow/akhilesh-dimple-yadav-ram-temple-ayodhya-prayers-convoy-attack-10997123/",
-          "title": "Akhilesh, Dimple Yadav’s convoy attacked during Ayodhya Ram Temple visit",
-          "publisher": "The Indian Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6gDva6p-B4vfV4aq3X8BIezPuzl9t0meUgFDiKmtlp2EpnD3BXFW0B00SaQ0"
         }
       ]
     }
