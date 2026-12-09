@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-09T00:01:32.187399Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "blackhawks vs penguins",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/penguins/news/game-preview-12-08-26-vs-chicago-blackhawks",
+        "https://sports.yahoo.com/nhl/articles/preview-penguins-game-31-vs-191224301.html",
+        "https://www.pensburgh.com/news/84169/pens-points-bedard-less-blackhawks-in-town"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTVDow3-cQ1A4yE8FXcodXD1i9UUa8zjLg4wKvuvdDp9p96KK8vUS1-bs5yU",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/penguins/news/game-preview-12-08-26-vs-chicago-blackhawks",
+          "title": "Game Preview: 12.08.26 vs. Chicago Blackhawks",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTVDow3-cQ1A4yE8FXcodXD1i9UUa8zjLg4wKvuvdDp9p96KK8vUS1-bs5yU"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/preview-penguins-game-31-vs-191224301.html",
+          "title": "PREVIEW: Penguins Game 31 Vs. Blackhawks",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9As80Nit-0leJnq05WpwF22d8InBi4NOGnk3yy-8JhF9nMVlEiAFFH0soOTg"
+        },
+        {
+          "url": "https://www.pensburgh.com/news/84169/pens-points-bedard-less-blackhawks-in-town",
+          "title": "Pens Points: Bedard-less Blackhawks in Town",
+          "publisher": "PensBurgh",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf89Pw5blii2oD-9SXNrdclm0A9MBeTR0g-J9EI4oslpcrCVIJqGFdW6or-B4"
+        }
+      ]
+    },
+    {
+      "query": "bernie sanders",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T23:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
+        "https://www.nytimes.com/athletic/7835726/2026/12/04/mlbpa-lockout-pay-player-stipend/",
+        "https://www.inquirer.com/phillies/mlb-lockout-david-samson-podcast-salary-cap-interview-20261208.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlE6vh6y21VovYE40tzr223PI9FjFLhxiULTjv2xcgMmZkXgbA8SC5DjOuSAY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
+          "title": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlE6vh6y21VovYE40tzr223PI9FjFLhxiULTjv2xcgMmZkXgbA8SC5DjOuSAY"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7835726/2026/12/04/mlbpa-lockout-pay-player-stipend/",
+          "title": "MLBPA sets lockout pay at up to $225,000 per player, prepares for potential 2-year stoppage - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8mYpnmTNoac0edgC1mIxvQitugM8qLvVyrykCst3gHUq6MUCpxBbL4N0F8ns"
+        },
+        {
+          "url": "https://www.inquirer.com/phillies/mlb-lockout-david-samson-podcast-salary-cap-interview-20261208.html",
+          "title": "David Samson on the case for a salary cap, a lockout forecast, and more | ‘Phillies Extra’ Q&A",
+          "publisher": "Inquirer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYSoZw3pHjM-_t4k8BBmNeIby2HWWO4VixGZHpWIxJ0JbVCL2I1bA62eoQGrY"
+        }
+      ]
+    },
+    {
+      "query": "nicole kidman, hugh grant series",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T23:40:00Z",
+      "related_news_urls": [
+        "https://collider.com/hbo-thriller-miniseries-the-undoing/",
+        "https://screenrant.com/the-undoing-hbo-thriller-cast-perfect-binge/",
+        "https://screenrant.com/hbo-the-undoing-6-part-psychological-thriller-one-night-binge-watch/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSaXZwgzv2m8fw3hDc3fBHfW_2m-rCwW1BBm9L7jjmLU5KGIkN9eX53v96VI",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/hbo-thriller-miniseries-the-undoing/",
+          "title": "HBO’s 6-Part Thriller Miniseries Is a Masterclass in Cliffhangers",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSaXZwgzv2m8fw3hDc3fBHfW_2m-rCwW1BBm9L7jjmLU5KGIkN9eX53v96VI"
+        },
+        {
+          "url": "https://screenrant.com/the-undoing-hbo-thriller-cast-perfect-binge/",
+          "title": "HBO's 6-Part Thriller Has One Of Its Best Casts & It's The Perfect Binge",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0MArp_o6M8NU7SeO9kvJuWHjNtykQy1BI0plp1ZYIU7fQaFt1gqc81IYZqyw"
+        },
+        {
+          "url": "https://screenrant.com/hbo-the-undoing-6-part-psychological-thriller-one-night-binge-watch/",
+          "title": "HBO’s 6-Part Psychological Thriller Masterpiece Is The Perfect One-Night Weekend Binge",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqnS1lSd_cFZmVP1Ch8lvkOFPndkszJjUIwulFvAYezBJlec6nsmVrGE4wtQQ"
+        }
+      ]
+    },
+    {
+      "query": "uk basketball schedule",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T23:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mens-college-basketball/articles/watch-bryant-vs-kentucky-live-233000246.html",
+        "https://ukathletics.com/news/2026/12/07/big-blue-preview-kentucky-vs-bryant/",
+        "https://www.aseaofblue.com/kentucky-wildcats-news/190598/bryant-gameday-uk-basketball"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1ACFvg6npq6uLyBvhE4zCGKE3l9A0-uDSvftAZEFOCcvidspv0_NyxX-L8jQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-bryant-vs-kentucky-live-233000246.html",
+          "title": "How to watch Bryant vs. Kentucky: Live stream NCAA Men’s Basketball, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1ACFvg6npq6uLyBvhE4zCGKE3l9A0-uDSvftAZEFOCcvidspv0_NyxX-L8jQ"
+        },
+        {
+          "url": "https://ukathletics.com/news/2026/12/07/big-blue-preview-kentucky-vs-bryant/",
+          "title": "Big Blue Preview: Kentucky vs. Bryant",
+          "publisher": "UKAthletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiPzjpP0SLyRchEGosQWAsfCT-GsIMhKBBEe01w8L-iUkZ0qsy1JdUcQbH6Cc"
+        },
+        {
+          "url": "https://www.aseaofblue.com/kentucky-wildcats-news/190598/bryant-gameday-uk-basketball",
+          "title": "Kentucky Wildcats News: Bryant Gameday for UK Basketball",
+          "publisher": "A Sea Of Blue",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyZkPo_aMiHxZYTscIfe12nRMJ5XiStZq3Sc3NBAe7TBE5L-mDMIsdthBRYl4"
+        }
+      ]
+    },
+    {
+      "query": "reese witherspoon",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T23:40:00Z",
+      "related_news_urls": [
+        "https://www.instyle.com/reese-witherspoon-rare-comment-jim-toth-12356622",
+        "https://people.com/reese-witherspoon-shares-rare-comment-about-co-parenting-with-jim-toth-12356648",
+        "https://www.eonline.com/news/1438687/reese-witherspoon-says-she-and-ex-jim-toth-are-still-best-frends"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrPpoCNvJ9Qp6CwGDHAkyHK_W7sdyqBgKLZEc3iN0xCwHjblQRQoiBZQatRBg",
+      "image_credit": "InStyle",
+      "news": [
+        {
+          "url": "https://www.instyle.com/reese-witherspoon-rare-comment-jim-toth-12356622",
+          "title": "Reese Witherspoon Makes Rare Comments About Ex-Husband Jim Toth and Where They Stand 3 Years After Split",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrPpoCNvJ9Qp6CwGDHAkyHK_W7sdyqBgKLZEc3iN0xCwHjblQRQoiBZQatRBg"
+        },
+        {
+          "url": "https://people.com/reese-witherspoon-shares-rare-comment-about-co-parenting-with-jim-toth-12356648",
+          "title": "Reese Witherspoon Shares Rare Comment About Co-Parenting with Ex-Husband Jim Toth",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHKsnvNo9zUsYZdw1vERwQr8Dol-xtJc4RrVQV7mvAfFCXqA4QZUmwFPTpFGg"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438687/reese-witherspoon-says-she-and-ex-jim-toth-are-still-best-frends",
+          "title": "Reese Witherspoon Reveals Where She Stands With Ex Jim Toth 3 Years After Divorce",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrnvHsPl2UqE5xMn_Wf9vVkXrUzlLjQiHtA0Qjx8RG0FflDrqeGg9OUhVuQBA"
+        }
+      ]
+    },
+    {
+      "query": "houston vs alabama",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T23:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
+        "https://espnpressroom.com/press-release/jimmy-v-classic-louisville-kentucky-and-marquee-ranked-matchups-headline-espn-mens-college-basketball-programming-dec-8-13/",
+        "https://www.houstonchronicle.com/sports/college/cougars/article/uh-basketball-madison-square-garden-alabama-22568245.php"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ0UTfV8kLqdHIXLidonHmMrBDwt9OSguCuAVaTWWPyzNsGKzkP-GQUCMO8o8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
+          "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ0UTfV8kLqdHIXLidonHmMrBDwt9OSguCuAVaTWWPyzNsGKzkP-GQUCMO8o8"
+        },
+        {
+          "url": "https://espnpressroom.com/press-release/jimmy-v-classic-louisville-kentucky-and-marquee-ranked-matchups-headline-espn-mens-college-basketball-programming-dec-8-13/",
+          "title": "‘Jimmy V Classic,' Louisville-Kentucky and marquee ranked matchups headline ESPN men’s college basketball programming, Dec. 8-13",
+          "publisher": "ESPN Press Room",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeQml0aMZQ6BmswUHeU3JKdC2VCjL2zLBNzGdzXpSfLoliYrZTl7fBzjOS0ok"
+        },
+        {
+          "url": "https://www.houstonchronicle.com/sports/college/cougars/article/uh-basketball-madison-square-garden-alabama-22568245.php",
+          "title": "No. 1 UH returning to basketball's mecca after nearly 50 years. 'Magical place'",
+          "publisher": "Houston Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0bVNmpvDYUHWaPkgQQeOArFBdySyZhxDBP-zVVvWMvDEyoq-VTg6Cybes86s"
+        }
+      ]
+    },
+    {
+      "query": "mercy miller",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T23:30:00Z",
+      "related_news_urls": [
+        "https://www.deseret.com/sports/2026/12/07/byu-cougars-utah-utes-big-12-roundup/",
+        "https://usctrojans.com/game-center/35796",
+        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401925704"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk4aT3SCz8tRQO27e7U7K6FCWZqDolyaPxNcjhGN10cC7sAwtCfRciU3sMuXM",
+      "image_credit": "Deseret News",
+      "news": [
+        {
+          "url": "https://www.deseret.com/sports/2026/12/07/byu-cougars-utah-utes-big-12-roundup/",
+          "title": "Big 12 basketball: Mercy Miller shows none; BYU gets its point guard back",
+          "publisher": "Deseret News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk4aT3SCz8tRQO27e7U7K6FCWZqDolyaPxNcjhGN10cC7sAwtCfRciU3sMuXM"
+        },
+        {
+          "url": "https://usctrojans.com/game-center/35796",
+          "title": "Football vs Ole Miss on 12/31/2026 - Game Center",
+          "publisher": "USC Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP3aD_PwjKgaDtXa7M4qT43T96MLdYqOWUHKb-Fuh4Kxbkbf6edwMU4alDTwc"
+        },
+        {
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401925704",
+          "title": "Houston 73-51 Texas State (Dec 5, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbag8qlJVjwDzJKzUiTlTOvt3KoQCGLfIGdvSnJb4DPLee45d2sBH51ohFrVM"
+        }
+      ]
+    },
+    {
+      "query": "toluca vs palmeiras",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T23:30:00Z",
+      "related_news_urls": [
+        "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/palmeiras-unfinished-business-brazil-s-quest-for-the-intercontinental-cup-2026-12-08",
+        "https://www.besoccer.com/new/what-is-the-derby-of-the-americas-1446248",
+        "https://www.reutersconnect.com/item/palmeiras-travels-to-qatar-to-compete-in-the-intercontinental-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMjExODg3MDAx"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMUoxVHgUHiCoX9joDud6RRKiRvr_YFRUm5hQsIreipkKci4fK1pf027ofcAk",
+      "image_credit": "beIN SPORTS",
+      "news": [
+        {
+          "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/palmeiras-unfinished-business-brazil-s-quest-for-the-intercontinental-cup-2026-12-08",
+          "title": "Palmeiras' Unfinished Business: Brazil's Quest for the Intercontinental Cup",
+          "publisher": "beIN SPORTS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMUoxVHgUHiCoX9joDud6RRKiRvr_YFRUm5hQsIreipkKci4fK1pf027ofcAk"
+        },
+        {
+          "url": "https://www.besoccer.com/new/what-is-the-derby-of-the-americas-1446248",
+          "title": "What is the Derby of the Americas?",
+          "publisher": "BeSoccer Livescore",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEG786r7XI9z7FWgVeLRlCzBpuzAsBw54lzpQUFTFa9b6uRhKH31AjaE7_xxY"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/palmeiras-travels-to-qatar-to-compete-in-the-intercontinental-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMjExODg3MDAx",
+          "title": "Licensable video: Palmeiras travels to Qatar to compete in the Intercontinental Cup",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Rm7CJSCLKu7azcjgKb20lZQ_sVl8M0ecrw-yTE9Ex0k8G60-Yk6DkvBQUko"
+        }
+      ]
+    },
+    {
+      "query": "wemby stats",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T23:30:00Z",
+      "related_news_urls": [
+        "https://www.poundingtherock.com/spurs-analysis/111594/the-spurs-young-core-is-looking-scarier-than-ever",
+        "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html",
+        "https://www.si.com/nba/spurs/onsi/the-san-antonio-spurs-found-their-idealized-state-vs-dallas-mavericks-what-did-that-feel-like"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx4GUSkwaBzlafdnfge_h9iRNVL4GoloCpen5gNOKt32ksUw467pC6Nq0BMMQ",
+      "image_credit": "Pounding The Rock",
+      "news": [
+        {
+          "url": "https://www.poundingtherock.com/spurs-analysis/111594/the-spurs-young-core-is-looking-scarier-than-ever",
+          "title": "The Spurs’ young core is looking scarier than ever",
+          "publisher": "Pounding The Rock",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx4GUSkwaBzlafdnfge_h9iRNVL4GoloCpen5gNOKt32ksUw467pC6Nq0BMMQ"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html",
+          "title": "Spurs Notes: Harper, Reed, Vassell, Castle",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhPd-GgYNl1go5Ql20ymZlJ0uzjkMrIw3DPFURGYfIjO6Tf1NU5nfsatmfoQk"
+        },
+        {
+          "url": "https://www.si.com/nba/spurs/onsi/the-san-antonio-spurs-found-their-idealized-state-vs-dallas-mavericks-what-did-that-feel-like",
+          "title": "The Spurs Found Their Idealized State vs. Mavericks. What Did That Feel Like?",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO5I0zfuaIuVTZrsKtRw9PXoLoDizDcx3NZPnLd50RxKwWgGm3jB_sUrZ5Fqs"
+        }
+      ]
+    },
+    {
+      "query": "qwen 4",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T23:30:00Z",
+      "related_news_urls": [
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+        "https://digg.com/tech/sy88gq10",
+        "https://finance.yahoo.com/technology/ai/articles/alibabas-qwen4-35b-a3b-cheapest-154500076.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbu1A6SzHbdEuI2JnuwUg56qHalqu8T4G5nWpwVgFaNTZWpuwKGmxkBIymkp8",
+      "image_credit": "Tom's Hardware",
+      "news": [
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+          "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table allows 57 billion parameter model to fit on",
+          "publisher": "Tom's Hardware",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbu1A6SzHbdEuI2JnuwUg56qHalqu8T4G5nWpwVgFaNTZWpuwKGmxkBIymkp8"
+        },
+        {
+          "url": "https://digg.com/tech/sy88gq10",
+          "title": "Alibaba releases its first open-weight Qwen4 model, The New Stack reports",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRujaTP91Csd66gzs4Vl2mlHUdW9G5kSk7aIyc9PqpRCkTJPhu_U2s7WFRjiI0"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/alibabas-qwen4-35b-a3b-cheapest-154500076.html",
+          "title": "Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIHvfnCffJ265nTnSwAokUZIHY5UojsK0ieolPF6MYFQuUzns3AMkU1UC0Gw"
+        }
+      ]
+    }
+  ]
+}
