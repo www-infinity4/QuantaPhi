@@ -3,17 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T12:01:32.714280Z",
+  "checked_at": "2026-12-09T12:39:43.348735Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "interest rates",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T12:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+        "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
+        "https://www.cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCyNsUf6jJfljo5C0zyMH44eLWYjqVATMzMp0h1Y6dhXraP5hkDzQctzrwcFA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+          "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCyNsUf6jJfljo5C0zyMH44eLWYjqVATMzMp0h1Y6dhXraP5hkDzQctzrwcFA"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
+          "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRli5jY0PivEYw5TaSWNw60GtCwQgqBNnXTIW3UGZCdQtgBmc0iYBhdNR38udc"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut",
+          "title": "Trump aide emailed Fed’s board urging lower rates",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy110CHgeCK-P0rRaPVccNQGlWQkdRfkMrhk18gJ-knE8sWpGdLEI721VEYbo"
+        }
+      ]
+    },
+    {
+      "query": "jennifer mnookin",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T12:10:00Z",
+      "related_news_urls": [
+        "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
+        "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
+        "https://www.columbiaspectator.com/news/2026/12/09/mnookin-faces-questions-about-columbias-sexual-violence-response-at-contentious-city-council-hearing/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrfWcB-SOCY32O6iYE9ALXw9MStXn6Ag8vBp6VrZlleAiyh08CTfUUoFweTcg",
+      "image_credit": "Gothamist",
+      "news": [
+        {
+          "url": "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
+          "title": "NYC Council grills university leaders on campus sexual assault policies",
+          "publisher": "Gothamist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrfWcB-SOCY32O6iYE9ALXw9MStXn6Ag8vBp6VrZlleAiyh08CTfUUoFweTcg"
+        },
+        {
+          "url": "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
+          "title": "Sexual Assaults Plague Our Campuses. New York City Is Holding Colleges to Account",
+          "publisher": "Rolling Stone",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu67VzCMvBQGNvCmAiqTkivnNPFLxToz7nUWin_tG4d7f80k4WmQPhF9x7j-8"
+        },
+        {
+          "url": "https://www.columbiaspectator.com/news/2026/12/09/mnookin-faces-questions-about-columbias-sexual-violence-response-at-contentious-city-council-hearing/",
+          "title": "Mnookin faces questions about Columbia’s sexual violence response at contentious City Council hearing",
+          "publisher": "Columbia Daily Spectator",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxNQVwdHQWsW7X2HW2kHogVfMVFNdE-Ub4GqJOsgxOxBvX-nT0dJ4mKoNDulw"
+        }
+      ]
+    },
+    {
+      "query": "kevin kregel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T12:00:00Z",
+      "related_news_urls": [
+        "https://www.legacy.com/legacy/notable-deaths/kevin-kregel",
+        "https://www.collectspace.com/news/news-120726a-nasa-astronaut-kevin-kregel-obituary.html",
+        "https://www.thatericalper.com/2026/12/08/kevin-kregel-nasa-astronaut-who-commanded-space-shuttles-columbia-and-endeavour-dies-at-70/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv9BHqG5hYfyMohdHQ3pekU8koKACW5BMNTO8ui_YJa_5lFE8uAxlDLZjjmnI",
+      "image_credit": "Legacy | Obituary",
+      "news": [
+        {
+          "url": "https://www.legacy.com/legacy/notable-deaths/kevin-kregel",
+          "title": "Kevin R. Kregel Obituary Dec 6, 2026",
+          "publisher": "Legacy | Obituary",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv9BHqG5hYfyMohdHQ3pekU8koKACW5BMNTO8ui_YJa_5lFE8uAxlDLZjjmnI"
+        },
+        {
+          "url": "https://www.collectspace.com/news/news-120726a-nasa-astronaut-kevin-kregel-obituary.html",
+          "title": "NASA astronaut Kevin Kregel, four-time space shuttle flyer, dies at 70",
+          "publisher": "collectSPACE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3T3ege7LyCS2ogTRLqa8dLfwrn_hWsUnbD_FscmoeUl-PoZJT-xW-HNP6BP0"
+        },
+        {
+          "url": "https://www.thatericalper.com/2026/12/08/kevin-kregel-nasa-astronaut-who-commanded-space-shuttles-columbia-and-endeavour-dies-at-70/",
+          "title": "Kevin Kregel, NASA Astronaut Who Commanded Space Shuttles Columbia and Endeavour, Dies at 70",
+          "publisher": "That Eric Alper",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCzgW5KCZ0-NSfMSOOWr71ptxjYgJVwxiHwahWzE1qhy0c-VuxPNe4lDCl_BY"
+        }
+      ]
+    },
+    {
+      "query": "mortgage rates today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T12:00:00Z",
+      "related_news_urls": [
+        "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12082026",
+        "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-interest-rates-today-tuesday-december-8-2026-purchase-rates-move-lower-compared-to-yesterday-110000079.html",
+        "https://fortune.com/article/current-refi-mortgage-rates-12-07-2026/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmjtScukkrsD0TAovW7Xi6Xqhu7CXs_heEX5h2W-9jH3aM8NivfHkZgMFK2mY",
+      "image_credit": "Mortgage News Daily",
+      "news": [
+        {
+          "url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12082026",
+          "title": "Mortgage Rates Hold Steady Ahead of Fed Day",
+          "publisher": "Mortgage News Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmjtScukkrsD0TAovW7Xi6Xqhu7CXs_heEX5h2W-9jH3aM8NivfHkZgMFK2mY"
+        },
+        {
+          "url": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-interest-rates-today-tuesday-december-8-2026-purchase-rates-move-lower-compared-to-yesterday-110000079.html",
+          "title": "Mortgage and refinance interest rates today, Tuesday, December 8, 2026: Purchase rates move lower compared to yesterday",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREyT8IsjmrfxFmSGFUBdDuhukQNL6824DQXBMTiWHDMzMvPf4dhWhStfRMrXk"
+        },
+        {
+          "url": "https://fortune.com/article/current-refi-mortgage-rates-12-07-2026/",
+          "title": "Current refi mortgage rates report for Dec. 7, 2026",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSgbeHbnJPcZ_Lm8mWXDZOYsVBifQvn89NGtIJuLD94vgm3ugAanLuyPEFN0Y"
+        }
+      ]
+    },
+    {
+      "query": "teacher",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T12:00:00Z",
+      "related_news_urls": [
+        "https://www.channel3000.com/news/brodhead-boys-basketball-coach-arrested-over-alleged-relationship-with-student/article_5ac79fed-f4f7-45d4-9727-996ce85ff758.html",
+        "https://www.wmtv15news.com/2026/12/08/teacher-arrested-after-brodhead-police-investigate-report-student-relationship/",
+        "https://www.wkow.com/news/crime/brodhead-teacher-arrested-for-sexual-assault-of-child/article_14b480df-e162-4deb-bd3b-82809edfaf28.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSbWRijxMLmD3OC5E1jz0leutN4YPPRR65eziBYfDYgeNJTLtQHMr2Ic_7DH4",
+      "image_credit": "Channel 3000",
+      "news": [
+        {
+          "url": "https://www.channel3000.com/news/brodhead-boys-basketball-coach-arrested-over-alleged-relationship-with-student/article_5ac79fed-f4f7-45d4-9727-996ce85ff758.html",
+          "title": "Brodhead boys basketball coach arrested over alleged relationship with student",
+          "publisher": "Channel 3000",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSbWRijxMLmD3OC5E1jz0leutN4YPPRR65eziBYfDYgeNJTLtQHMr2Ic_7DH4"
+        },
+        {
+          "url": "https://www.wmtv15news.com/2026/12/08/teacher-arrested-after-brodhead-police-investigate-report-student-relationship/",
+          "title": "Brodhead teacher arrested in investigation of inappropriate relationship with student",
+          "publisher": "WMTV 15 NEWS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAvtLKxSMDBQ2UK5Sn70BghigOOM1Ohe_7ElzBRrwBQmSMyYOehI3HyZIvRd0"
+        },
+        {
+          "url": "https://www.wkow.com/news/crime/brodhead-teacher-arrested-for-sexual-assault-of-child/article_14b480df-e162-4deb-bd3b-82809edfaf28.html",
+          "title": "Brodhead teacher arrested for sexual assault of child",
+          "publisher": "WKOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHnKwnU0hQIgLe8cq-g8B9zMBMi09iFFE2R5NO2EKGcBf05L16buA1votJTFA"
+        }
+      ]
+    },
+    {
+      "query": "uncle nearest whiskey",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T12:00:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+        "https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html",
+        "https://www.forbes.com/sites/maryroeloffs/2026/12/07/fawn-weavers-fraud-arrest-caps-stunning-downfall-of-uncle-nearest-whiskey-empire/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaAPLN0_c3YfIdVcAk602gQfhwtX-wtBS4CB0_z4rfDOxL2dJaan0TAOkso4I",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+          "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaAPLN0_c3YfIdVcAk602gQfhwtX-wtBS4CB0_z4rfDOxL2dJaan0TAOkso4I"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html",
+          "title": "Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmTBuxqWGEcjkFZaZDPyLWocxzfuM2Tro2dozsNDvPonESu3ENaAod0CvIKnE"
+        },
+        {
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/07/fawn-weavers-fraud-arrest-caps-stunning-downfall-of-uncle-nearest-whiskey-empire/",
+          "title": "Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTizO3IJzy7S_lEJEGZ0NAQyISjDHKVEAdgjpjNbZNZfO-CjP9LjYJgn4C9YFo"
+        }
+      ]
+    },
+    {
+      "query": "nyt crossword",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T12:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/08/crosswords/daily-puzzle-2026-12-09.html",
+        "https://3dvf.com/en/the-grinch-s-song-was-sung-by-tony-the-tiger-and-his-name-never-appeared-on-screen/",
+        "https://graziamagazine.com/us/articles/in-1966-the-voice-singing-youre-a-mean-one-mr-grinch-wasnt-in-the-credits-this-december-the-special-turns-60-25497/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt50iTc5vp0zbWEsm8WpBEjDnX5C0ntUHyEqNJlBEEJ32iJX4bwPSg-jgEy3A",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/08/crosswords/daily-puzzle-2026-12-09.html",
+          "title": "NYT Crossword Answers for Dec. 9, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt50iTc5vp0zbWEsm8WpBEjDnX5C0ntUHyEqNJlBEEJ32iJX4bwPSg-jgEy3A"
+        },
+        {
+          "url": "https://3dvf.com/en/the-grinch-s-song-was-sung-by-tony-the-tiger-and-his-name-never-appeared-on-screen/",
+          "title": "The Grinch’s song was sung by Tony the Tiger, and his name never appeared on screen",
+          "publisher": "3DVF",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtV7iSzp7TTekUYeDedRyCAhP7VrI8A-Vby1A8ExxjkHEz_6qLiiXo9mMgwM8"
+        },
+        {
+          "url": "https://graziamagazine.com/us/articles/in-1966-the-voice-singing-youre-a-mean-one-mr-grinch-wasnt-in-the-credits-this-december-the-special-turns-60-25497/",
+          "title": "In 1966, the Voice Singing 'You're a Mean One, Mr. Grinch' Wasn't in the Credits. This December, the Special Turns 60",
+          "publisher": "Grazia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSas7ZsmKiA1MABsIA39v0yCpH5V5nlUzdnvLar-5eraM1O5wwMDK6iLbBrMuk"
+        }
+      ]
+    },
+    {
+      "query": "jacksonville weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T11:50:00Z",
+      "related_news_urls": [
+        "https://www.news4jax.com/video/weather/2026/12/09/a-foggy-start-followed-by-some-sunshine-and-rain-returning-tonight-into-early-tomorrow-2/",
+        "https://beritajejaring.co.id/en/jacksonville-weather-december-7",
+        "https://www.wokv.com/news/local/first-alert-weather-dry-morning-commute-afternoon-showersstorm-return/ZSTWTCCJOVHNFGCC3U5AO7LEXA/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQamF0nQG56Dt9BJOgZxKI5stdxovuIKY2mv-5fo-9Lc_zlbrA9n9Gf2iB1q9g",
+      "image_credit": "News4JAX",
+      "news": [
+        {
+          "url": "https://www.news4jax.com/video/weather/2026/12/09/a-foggy-start-followed-by-some-sunshine-and-rain-returning-tonight-into-early-tomorrow-2/",
+          "title": "A foggy start, followed by some sunshine and rain returning tonight into early tomorrow.",
+          "publisher": "News4JAX",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQamF0nQG56Dt9BJOgZxKI5stdxovuIKY2mv-5fo-9Lc_zlbrA9n9Gf2iB1q9g"
+        },
+        {
+          "url": "https://beritajejaring.co.id/en/jacksonville-weather-december-7",
+          "title": "Jacksonville Forecast Brings Afternoon Storms on December 7",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9HzpjUeEX5BYFj-ISNZGnuUASjiazZGE_w2H0ZFPiJb1MWTooAgwXPBMGMl8"
+        },
+        {
+          "url": "https://www.wokv.com/news/local/first-alert-weather-dry-morning-commute-afternoon-showersstorm-return/ZSTWTCCJOVHNFGCC3U5AO7LEXA/",
+          "title": "First Alert Weather: Dry morning commute, afternoon showers/storm return",
+          "publisher": "104.5 WOKV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpsNpFtN4fh-qN5pTjwlpDMzV8RTSAsjpc-Byz_o7qIRT0TAIsP1emyk0-Etw"
+        }
+      ]
+    },
     {
       "query": "joy taylor",
       "approx_searches": "100+",
       "published_at": "2026-12-09T11:40:00Z",
       "related_news_urls": [
         "https://www.complex.com/sports/a/jaelaniturnerwilliams/joy-taylor-terrible-baby-mama-two-personal",
-        "https://www.newsbreak.com/complex-312611388/5057009495571-joy-taylor-says-she-d-make-a-terrible-baby-mama-would-show-up-every-three-weeks",
-        "https://www.yahoo.com/entertainment/celebrity/articles/joy-taylor-refuses-man-first-233717034.html"
+        "https://demokratis.co.id/en/joy-taylor-rejects-motherhood-parenting",
+        "https://www.limapagi.id/en/joy-taylor-parenting-views"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0XIJpxewMS4UO2T_nphbJpqLZ2RI6YjSQz0H4AUUuq1O_VIhRnZhdl0LW7OM",
       "image_credit": "Complex",
@@ -26,333 +306,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0XIJpxewMS4UO2T_nphbJpqLZ2RI6YjSQz0H4AUUuq1O_VIhRnZhdl0LW7OM"
         },
         {
-          "url": "https://www.newsbreak.com/complex-312611388/5057009495571-joy-taylor-says-she-d-make-a-terrible-baby-mama-would-show-up-every-three-weeks",
-          "title": "Joy Taylor Says She'd Make a 'Terrible Baby Mama,' Would Show Up 'Every Three Weeks'",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://demokratis.co.id/en/joy-taylor-rejects-motherhood-parenting",
+          "title": "Joy Taylor Rejects Motherhood and Describes Her Parenting Role",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZ4i-xL0bGJIx9jUtwZo_u4ZoTGGcgAucNbluP9cqIw04KRkSxu2hiL9EWNA0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbDgcPE4GVxhEv-CgEBtMx6QojIGXWFv6e_qGURu9wewuq8D9WV3MjpS-LCM"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/joy-taylor-refuses-man-first-233717034.html",
-          "title": "Joy Taylor Refuses To Be Any Man’s “First Baddie”: “I Will Die On This Hill”",
-          "publisher": "Yahoo",
+          "url": "https://www.limapagi.id/en/joy-taylor-parenting-views",
+          "title": "Joy Taylor Rejects Motherhood and Jokes About Parenting Role",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLWfFFe_CM8YBpvL9YXzKJ7FS2wHSZnVE86T0gbMBmfDScuwFjCVuzxj8bTSo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbDgcPE4GVxhEv-CgEBtMx6QojIGXWFv6e_qGURu9wewuq8D9WV3MjpS-LCM"
         }
       ]
     },
     {
-      "query": "bernie moreno",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T11:30:00Z",
-      "related_news_urls": [
-        "https://www.axios.com/2026/12/09/senate-republicans-moreno-nrsc-2028",
-        "https://www.cleveland.com/open/2026/12/moreno-puts-ohio-colleague-sherrod-brown-in-his-sights-as-he-takes-over-senate-gop-campaign-arm.html",
-        "https://woub.org/2026/12/08/ohio-new-delegation-us-senate-hasnt-yet-broken-ice/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ__YEPzjqgLtZPMtHyruXsssN6C2FYm8e9UWPp6M5k325JI4rn3qTTvg3YtWc",
-      "image_credit": "Axios",
-      "news": [
-        {
-          "url": "https://www.axios.com/2026/12/09/senate-republicans-moreno-nrsc-2028",
-          "title": "PIPs for Congress: Senate GOP raises the bar for 2028",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ__YEPzjqgLtZPMtHyruXsssN6C2FYm8e9UWPp6M5k325JI4rn3qTTvg3YtWc"
-        },
-        {
-          "url": "https://www.cleveland.com/open/2026/12/moreno-puts-ohio-colleague-sherrod-brown-in-his-sights-as-he-takes-over-senate-gop-campaign-arm.html",
-          "title": "The senator who beat Sherrod Brown now wants to beat him again — and he's already planning how",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0ojrl_EWuNMaYbNfTIXe8ofs15sCbf0S9Sr2WqBw_DjkOioTb6TLzWwreht8"
-        },
-        {
-          "url": "https://woub.org/2026/12/08/ohio-new-delegation-us-senate-hasnt-yet-broken-ice/",
-          "title": "Ohio’s new delegation in the US Senate hasn’t yet broken any ice",
-          "publisher": "WOUB Public Media -",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSFPchSYPllnGGFJXhMi9Uv98hnHJfAVk3ms9HSyLdjkpbOFlDuuPzI7OELMg"
-        }
-      ]
-    },
-    {
-      "query": "tanzania",
+      "query": "price of oil",
       "approx_searches": "100+",
-      "published_at": "2026-12-09T11:30:00Z",
+      "published_at": "2026-12-09T11:40:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/cme87jz06jyeo",
-        "https://nation.africa/kenya/news/africa/agape-gospel-band-tragedy-victor-kakoma-s-family-vows-to-keep-his-flute-ministry-alive-11243910",
-        "https://www.christiandaily.com/news/nine-members-of-tanzanias-agape-gospel-band-die-in-road-accident"
+        "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/",
+        "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+        "https://www.businessinsider.com/why-oil-prices-have-plunged-strait-of-hormuz-closed-2026-12"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhxtucLUNtu10GOjy2OPE9G4sSMEKcLq83_1WSJkaRPwiiyCAbuzr0OtYeyl0",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyOTVx_d9pF2ukKpNKK6x1oBAVzi1jkjyOC6GqUdNY9l6ImqT2ayWMmCghnhw",
+      "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://www.bbc.com/news/articles/cme87jz06jyeo",
-          "title": "Tanzania road crash: Nine Agape gospel band members die in car accident",
-          "publisher": "BBC",
+          "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/",
+          "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhxtucLUNtu10GOjy2OPE9G4sSMEKcLq83_1WSJkaRPwiiyCAbuzr0OtYeyl0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyOTVx_d9pF2ukKpNKK6x1oBAVzi1jkjyOC6GqUdNY9l6ImqT2ayWMmCghnhw"
         },
         {
-          "url": "https://nation.africa/kenya/news/africa/agape-gospel-band-tragedy-victor-kakoma-s-family-vows-to-keep-his-flute-ministry-alive-11243910",
-          "title": "Agape Gospel Band tragedy: Victor Kakoma's family vows to keep his flute ministry alive",
-          "publisher": "Daily Nation",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+          "title": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ07ZrWs9AlAxLe2FdAXRPLLowxvCABICky3U3bdg4xcX33LYM3dCiT_kucrY8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRh4esWJQ8BEiCY4UotSFqRsY1jk58Cotaw-MEsbT9V5ABL1VecSR7ivd-nU-0"
         },
         {
-          "url": "https://www.christiandaily.com/news/nine-members-of-tanzanias-agape-gospel-band-die-in-road-accident",
-          "title": "Nine members of Tanzania’s Agape Gospel Band killed in road accident",
-          "publisher": "www.christiandaily.com",
+          "url": "https://www.businessinsider.com/why-oil-prices-have-plunged-strait-of-hormuz-closed-2026-12",
+          "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked",
+          "publisher": "Business Insider",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlateDd7OP88r8Tm73Z8AaJzhkv5l--eyfqqc2g1LACpjvUgsugadf8pNPus0"
-        }
-      ]
-    },
-    {
-      "query": "matt damon",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T11:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
-        "https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568",
-        "https://www.mensjournal.com/news/matt-damon-emily-blunt-mention-6-letter-word-that-has-them-laughing-to-tears"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
-          "title": "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk"
-        },
-        {
-          "url": "https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568",
-          "title": "Emily Blunt and Matt Damon break down in laughter after agreeing Jimmy Kimmel has ‘terrible herpes’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl-OPCgTlcES2Wj6QcA9jeBvgd8BdhcT57C8h8cNVdGXbnC57akPemsiNYOmc"
-        },
-        {
-          "url": "https://www.mensjournal.com/news/matt-damon-emily-blunt-mention-6-letter-word-that-has-them-laughing-to-tears",
-          "title": "Matt Damon & Emily Blunt Mention 6-Letter Word That Has Them Laughing to Tears",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_2j8e97CWfT0skh1ueRDXvCzeeGZcU1S85Nq22B7hzZthPPkDNe1Vh-uF_Gg"
-        }
-      ]
-    },
-    {
-      "query": "west ham",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T11:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7848216/2026/12/09/will-lankshear-west-ham-championship-analysis/",
-        "https://sports.yahoo.com/soccer/articles/west-ham-united-decided-against-104300010.html",
-        "https://sports.yahoo.com/articles/ally-mccoist-immediately-contradicted-alan-110000984.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF0il7QD6ykyD5_kb2dqDL5DY6m4rWqQmLaYpN_JyNcRWcVMZ3tn3M88BdFlM",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7848216/2026/12/09/will-lankshear-west-ham-championship-analysis/",
-          "title": "Will Lankshear showed West Ham exactly what they missed. Why didn’t they go for him?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF0il7QD6ykyD5_kb2dqDL5DY6m4rWqQmLaYpN_JyNcRWcVMZ3tn3M88BdFlM"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/west-ham-united-decided-against-104300010.html",
-          "title": "West Ham United decided against signing Middlesbrough striker Will Lankshear despite extensive scouting",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJqyn4gfN0sAJBoGM2h3WrIUB5aKD8AFv8jdWwxNV6U2GCAh50HAqhta_r0Qw"
-        },
-        {
-          "url": "https://sports.yahoo.com/articles/ally-mccoist-immediately-contradicted-alan-110000984.html",
-          "title": "How Ally McCoist immediately contradicted Alan Brazil after 'shocking' West Ham verdict",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7EPj2STVNfFIyqjUbxFLTNcyk0J0bzdUKZf5D0r4JfZcFzQmDnIq0xyqihOQ"
-        }
-      ]
-    },
-    {
-      "query": "nhl schedule",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T11:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50716112/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-        "https://www.covers.com/nhl/moneyline-picks-dec-8-2026",
-        "https://www.fanduel.com/research/nhl-picks-today-5-nhl-predictions-props-and-best-bets-for-tuesday-dec-8"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmpEnQ1b6g3DgwifftsMOThKGUNJzEg1jItn0joDJy7HbkXQYw_MrI0oHNkdU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nhl/story/_/id/50716112/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-          "title": "NHL Tonight: Blues-Avalanche, Wild-Oilers highlight 10-game Tuesday schedule",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmpEnQ1b6g3DgwifftsMOThKGUNJzEg1jItn0joDJy7HbkXQYw_MrI0oHNkdU"
-        },
-        {
-          "url": "https://www.covers.com/nhl/moneyline-picks-dec-8-2026",
-          "title": "NHL Predictions and Moneyline Picks: Tuesday, Dec. 8",
-          "publisher": "Covers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiXWhrdAwjr-dPHzmw3fZg-hBeeyn_Dlc86nQsN66Ih8qidrAUZw0Ug6Qs9WE"
-        },
-        {
-          "url": "https://www.fanduel.com/research/nhl-picks-today-5-nhl-predictions-props-and-best-bets-for-tuesday-dec-8",
-          "title": "NHL Picks Today: 4 NHL Predictions, Props and Best Bets for Tuesday, Dec. 8",
-          "publisher": "FanDuel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLCAiN_OA8R9e-098kYoVv_1hYCKg684dxaYHoDjNGWdHnk94bE-xb8QTqW7k"
-        }
-      ]
-    },
-    {
-      "query": "why did sean murray consider leaving ncis and what did he share about his 500th episode milestone",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-09T11:10:00Z",
-      "related_news_urls": [
-        "https://people.com/ncis-sean-murray-admits-considered-leaving-show-reveals-why-stayed-500-episodes-exclusive-12357148",
-        "https://ew.com/ncis-sean-murray-500-episodes-mcgee-best-moments-12356708",
-        "https://www.yahoo.com/entertainment/tv/articles/sean-murrays-unexpected-role-change-160900783.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPbzVXQe3b2HTG_g1JlT7mj9nNlAeXfQpC51x8u2BIGrB3YLsXGSTv9HBZMU0",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/ncis-sean-murray-admits-considered-leaving-show-reveals-why-stayed-500-episodes-exclusive-12357148",
-          "title": "‘NCIS’ Star Sean Murray Admits He’s Considered Leaving the Show and Reveals Why He’s Stayed for 500 Episodes (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPbzVXQe3b2HTG_g1JlT7mj9nNlAeXfQpC51x8u2BIGrB3YLsXGSTv9HBZMU0"
-        },
-        {
-          "url": "https://ew.com/ncis-sean-murray-500-episodes-mcgee-best-moments-12356708",
-          "title": "‘NCIS’ star Sean Murray looks back on 500 episodes",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRdYq01g88gp2K-cjfu77v_SL3admGZB-1ho8QSlD7hXWugsSLlgaHrn4AyJc"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/sean-murrays-unexpected-role-change-160900783.html",
-          "title": "How Sean Murray's Unexpected Role Change Made Him an NCIS Series Regular",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS239swL3XCGlRUqWGmTn-EoIgBLK3J_9p2A2SO0Ux9nC72MxhNZJCqSnUWs30"
-        }
-      ]
-    },
-    {
-      "query": "shane winnings",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T11:10:00Z",
-      "related_news_urls": [
-        "https://www.sltrib.com/religion/2026/12/08/promise-keepers-ceo-steps-down/",
-        "https://ministrywatch.com/promise-keepers-board-disputes-winnings-account-of-departure/",
-        "https://religionnews.com/2026/12/08/promise-keepers-says-they-fired-ceo-over-repeated-misconduct-with-multiple-people/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGPTHQSfmDJd5GQRBDbCR6Eh0mT1Vd1y3WGBKskPgIyw_i106psIkF-H8d7zM",
-      "image_credit": "The Salt Lake Tribune",
-      "news": [
-        {
-          "url": "https://www.sltrib.com/religion/2026/12/08/promise-keepers-ceo-steps-down/",
-          "title": "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use",
-          "publisher": "The Salt Lake Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGPTHQSfmDJd5GQRBDbCR6Eh0mT1Vd1y3WGBKskPgIyw_i106psIkF-H8d7zM"
-        },
-        {
-          "url": "https://ministrywatch.com/promise-keepers-board-disputes-winnings-account-of-departure/",
-          "title": "Promise Keepers Board Disputes Winnings’ Account of Departure",
-          "publisher": "MinistryWatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRboz-pKceMtZUg_cbCzA1cp2YiONpSkniCeH8bSB6V1zOhKLbc4sZcph54RyY"
-        },
-        {
-          "url": "https://religionnews.com/2026/12/08/promise-keepers-says-they-fired-ceo-over-repeated-misconduct-with-multiple-people/",
-          "title": "Promise Keepers says it fired CEO over ‘repeated misconduct’ with two people",
-          "publisher": "Religion News Service",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2ZRHtB4HMXZy3pL8Q0VAlboyzPc35odN0t-mMRO7UHK_mZAAooCE-cr4sKyQ"
-        }
-      ]
-    },
-    {
-      "query": "david beckham",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T11:00:00Z",
-      "related_news_urls": [
-        "https://www.thesun.co.uk/sport/41311233/prince-william-watches-villa-goal/",
-        "https://www.goal.com/en-us/news/prince-william-aston-villa-pride-shock-lead-champions-league-holders-psg-/blt826f8cc0c6dabe4f",
-        "https://www.darlingtonandstocktontimes.co.uk/news/national/26800868.william-watches-aston-villa-take-psg-champions-league-clash/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH5gwj1X7_UAWkgy7REvVKSPD4Fn3cDhMKegVnYiGsg1Ee5b2E1hUZcAT14ak",
-      "image_credit": "The Sun",
-      "news": [
-        {
-          "url": "https://www.thesun.co.uk/sport/41311233/prince-william-watches-villa-goal/",
-          "title": "Wills roars in celebration and hugs fans as Villa face PSG in nail-biting tie",
-          "publisher": "The Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH5gwj1X7_UAWkgy7REvVKSPD4Fn3cDhMKegVnYiGsg1Ee5b2E1hUZcAT14ak"
-        },
-        {
-          "url": "https://www.goal.com/en-us/news/prince-william-aston-villa-pride-shock-lead-champions-league-holders-psg-/blt826f8cc0c6dabe4f",
-          "title": "Royalty meets football royalty! Prince William and David Beckham watch on as Aston Villa take a shock lead against PSG",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMd_8Y1pzHZmml9R4fvsGmhQhJVLwA5voagA-ieYQgy4pvOMF8tBRG7IUIG8E"
-        },
-        {
-          "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26800868.william-watches-aston-villa-take-psg-champions-league-clash/",
-          "title": "William watches Aston Villa take on PSG in Champions League clash",
-          "publisher": "Darlington & Stockton Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuzg4u7J8pSuWqZUi79jgJj2gBb_AtcwODyLWua5Y-X34GCF9TvYS8YR0y-Og"
-        }
-      ]
-    },
-    {
-      "query": "cleveland guardians",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T11:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
-        "https://sports.yahoo.com/mlb/article/with-clase-ortiz-verdict-decided-the-next-gambling-scandal-in-mlb-could-be-much-much-worse-204614809.html",
-        "https://www.bbc.com/news/articles/cwjd78p4v98zo"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtZSseBSz83u571FmQLT935InxxOEjIpf2lzdkvGYjHu3VH3IjyifezyIWjmU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
-          "title": "Jury finds Guardians closer Clase guilty in 'rigged pitches' case",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtZSseBSz83u571FmQLT935InxxOEjIpf2lzdkvGYjHu3VH3IjyifezyIWjmU"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/article/with-clase-ortiz-verdict-decided-the-next-gambling-scandal-in-mlb-could-be-much-much-worse-204614809.html",
-          "title": "With Clase-Ortiz verdict decided, the next gambling scandal in MLB could be much, much worse",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXNH7C_WrUnjXaiSf_PDwfXHKHD_d8c0LHlTX7HvE7ArR0vWM6vm4gk92fMns"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cwjd78p4v98zo",
-          "title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRTtG_Sv1xxDTL0mSyvhxWV7NXFVn8Y-dwJQ6EBI0fxsk9F3d0AGCpQUb3jnY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6K-SpROpE7zWpqVtBTYTJkJ5nOjIUwlRZDydrfzQIxoatfyKtc_lDVarZzY4"
         }
       ]
     }
