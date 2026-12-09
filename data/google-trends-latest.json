@@ -3,41 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T08:01:22.891539Z",
+  "checked_at": "2026-12-09T08:35:51.589842Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "liang jie cai subway attack",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-09T07:40:00Z",
+      "query": "hospital near me",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-09T08:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/ck1l02m5m7gyo",
-        "https://www.clickondetroit.com/news/2026/12/09/why-only-1-youth-charged-in-the-nyc-beating-death-of-a-chinese-chef-is-being-prosecuted-as-an-adult/",
-        "https://abc7ny.com/story/jacky-liang-killing-nypd-deploying-100-more-officers-subway-beating-death/20131960/"
+        "https://ktla.com/news/inland-empire/fatal-crash-shuts-down-major-roadway-near-hospital-in-upland/",
+        "https://www.foxla.com/news/upland-fatal-two-car-crash-dec-8-2026",
+        "https://www.cbsnews.com/losangeles/news/upland-deadly-two-car-crash-foothill-boulevard/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUKDU7ceyCaR1kZImQyIjzyXmsoh6ZeOzuOXl3TfWyN5uTqSWlIXACACwXnaY",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa-ZKAJqVPbZqaJi8ownBaVUwBZvHktZUZN7nzLgupA5zn8Ufrn0ceALFEwas",
+      "image_credit": "KTLA",
       "news": [
         {
-          "url": "https://www.bbc.com/news/articles/ck1l02m5m7gyo",
-          "title": "Why two teens charged with murder in NY subway beating may face very different fates",
-          "publisher": "BBC",
+          "url": "https://ktla.com/news/inland-empire/fatal-crash-shuts-down-major-roadway-near-hospital-in-upland/",
+          "title": "Fatal crash shuts down major roadway near hospital in Upland",
+          "publisher": "KTLA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUKDU7ceyCaR1kZImQyIjzyXmsoh6ZeOzuOXl3TfWyN5uTqSWlIXACACwXnaY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa-ZKAJqVPbZqaJi8ownBaVUwBZvHktZUZN7nzLgupA5zn8Ufrn0ceALFEwas"
         },
         {
-          "url": "https://www.clickondetroit.com/news/2026/12/09/why-only-1-youth-charged-in-the-nyc-beating-death-of-a-chinese-chef-is-being-prosecuted-as-an-adult/",
-          "title": "Why only 1 youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult",
-          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "url": "https://www.foxla.com/news/upland-fatal-two-car-crash-dec-8-2026",
+          "title": "1 killed in 2-vehicle crash in Upland",
+          "publisher": "FOX 11 Los Angeles",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6WMQqF79F7Sd3Syr8IR6adugxjDRMntjAKzT5raaOhUKsw_V9CSmSk2hquDk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8Bj6SFsNdzBtE8lSpGmEsFgMGE8Q-IGMnw-v3IHsIbeJDrd3g0BcYWxUioew"
         },
         {
-          "url": "https://abc7ny.com/story/jacky-liang-killing-nypd-deploying-100-more-officers-subway-beating-death/20131960/",
-          "title": "NYPD deploying 100 more officers into subway after beating death of Jacky Liang",
-          "publisher": "ABC7 New York",
+          "url": "https://www.cbsnews.com/losangeles/news/upland-deadly-two-car-crash-foothill-boulevard/",
+          "title": "Investigation underway after man killed in Upland two-car crash",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5jLBYed77H4QxmjiSMHayxFMUlv70cEbdX3EQAJkhqy5Vf0x0hhtF9irU1Ds"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5nyZBQQ9-TQpZEQjuLuo7A38ocz8Ihypyk_gEk3OSmKA0Wo8qKFlTAmPgixc"
+        }
+      ]
+    },
+    {
+      "query": "sa-w vs indw",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T07:50:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/story/sa-vs-ind-test-smriti-mandhana-playing-the-longer-format-helps-getting-a-lot-of-things-right-1566068",
+        "https://sports.yahoo.com/womens-college-basketball/articles/india-benefit-unburdened-harmanpreet-kaur-203400118.html",
+        "https://www.royalchallengers.com/rcb-cricket-news/news/patience-is-the-key-sneh-rana-ahead-of-indias-one-off-test-against-south"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hgQ0JwNwk3g8e-8J1caCcwfEuWSGDbmsrSZzS5eBgITQJusCUGWMo6APoiI",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/story/sa-vs-ind-test-smriti-mandhana-playing-the-longer-format-helps-getting-a-lot-of-things-right-1566068",
+          "title": "Mandhana: Playing the longer format helps getting a lot of things right",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hgQ0JwNwk3g8e-8J1caCcwfEuWSGDbmsrSZzS5eBgITQJusCUGWMo6APoiI"
+        },
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/india-benefit-unburdened-harmanpreet-kaur-203400118.html",
+          "title": "India will benefit from unburdened Harmanpreet Kaur: Anjum Chopra",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWXlnws-F4GOXjfwRHSXAFtxIlk-01ybVb4BY0JRBoQPHYs-1LOp8xBF9V5xE"
+        },
+        {
+          "url": "https://www.royalchallengers.com/rcb-cricket-news/news/patience-is-the-key-sneh-rana-ahead-of-indias-one-off-test-against-south",
+          "title": "Patience is the key – Sneh Rana ahead of India’s one-off Test against South Africa in Gqeberha",
+          "publisher": "Royal Challengers Bengaluru Official Website",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS56sIWUmMeHKvsjlvkSnDz2FuYkiZTytIvWQkARS5w2Ax38ox1VruJOSLd4Nc"
+        }
+      ]
+    },
+    {
+      "query": "miles teller",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:50:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/paper-tiger-scarlett-johansson-miles-teller-adam-driver-1237234540/",
+        "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
+        "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGulxQA9AXPGeqMNkq4H6mLV5C-XflZZXKKo7Ni0DDrdHZTAO_QXG_k2FX4SM",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/paper-tiger-scarlett-johansson-miles-teller-adam-driver-1237234540/",
+          "title": "Miles Teller, Adam Driver & Scarlett Johansson 'Paper Tiger' Interview",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGulxQA9AXPGeqMNkq4H6mLV5C-XflZZXKKo7Ni0DDrdHZTAO_QXG_k2FX4SM"
+        },
+        {
+          "url": "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
+          "title": "James Gray Celebrates the ‘Most Beautiful Art Form the Human Race Has Ever Invented’ at IndieWire Honors",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqMxH9JaoAZsnnR2aG_m8MeASVDuR1FPGP2lhpnfGdTBRQNZBwroo723Opy6k"
+        },
+        {
+          "url": "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
+          "title": "Paper Tiger and the Mystery of James Gray’s Career",
+          "publisher": "Jacobin",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwa2GspZ_1ecAUikiwUBo-syXFUZG1fzRobaDn1EUfXtFAwwTBNuN1g3tMa5k"
+        }
+      ]
+    },
+    {
+      "query": "turkish airlines",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:50:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
+        "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012",
+        "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiXrkvBAZC1C17GNkkI3oaRhFjhdJ21X_GiH_GLA8t5mRExQA40E1W3_0JSRs",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
+          "title": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiXrkvBAZC1C17GNkkI3oaRhFjhdJ21X_GiH_GLA8t5mRExQA40E1W3_0JSRs"
+        },
+        {
+          "url": "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012",
+          "title": "Zagreb airport shuts down after bomb threat on Turkish Airlines flight from Istanbul",
+          "publisher": "Türkiye Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqkbtC3lEXkXA1Z8hE-qqq4ttDNfiXEHkKeJGsvqMJK7mpzY-B5L_zh7XNzgo"
+        },
+        {
+          "url": "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html",
+          "title": "Zagreb Airport reopens after several hours",
+          "publisher": "EX-YU Aviation News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv1YtMsgtkyiIFtzwMlpgqN9ohfkkO1gavBJRZh21ly366ihijT0vy0DABHMc"
         }
       ]
     },
@@ -46,68 +151,138 @@
       "approx_searches": "100+",
       "published_at": "2026-12-09T07:40:00Z",
       "related_news_urls": [
-        "https://www.nba.com/game/sas-vs-bos-0062600001",
-        "https://www.nba.com/game/0022601230",
-        "https://www.nba.com/game/gsw-vs-nop-0022601215"
+        "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
+        "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
+        "https://www.columbiaspectator.com/news/2026/12/09/mnookin-faces-questions-about-columbias-sexual-violence-response-at-contentious-city-council-hearing/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqAvYGV5PgX1GlkMr1wsukQx8W-EQzh_TrJQJXs4q_243wC6w2IRHK459mYiw",
-      "image_credit": "NBA.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrfWcB-SOCY32O6iYE9ALXw9MStXn6Ag8vBp6VrZlleAiyh08CTfUUoFweTcg",
+      "image_credit": "Gothamist",
       "news": [
         {
-          "url": "https://www.nba.com/game/sas-vs-bos-0062600001",
-          "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
-          "publisher": "NBA.com",
+          "url": "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
+          "title": "NYC Council grills university leaders on campus sexual assault policies",
+          "publisher": "Gothamist",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqAvYGV5PgX1GlkMr1wsukQx8W-EQzh_TrJQJXs4q_243wC6w2IRHK459mYiw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrfWcB-SOCY32O6iYE9ALXw9MStXn6Ag8vBp6VrZlleAiyh08CTfUUoFweTcg"
         },
         {
-          "url": "https://www.nba.com/game/0022601230",
-          "title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary",
-          "publisher": "NBA.com",
+          "url": "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
+          "title": "Sexual Assaults Plague Our Campuses. New York City Is Holding Colleges to Account",
+          "publisher": "Rolling Stone",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjTH-XrbhJbE8x3xwQfpQGgHfmtSmeKs1XOJ6g6Q1mq75YFFB21XhDqWV6OoU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu67VzCMvBQGNvCmAiqTkivnNPFLxToz7nUWin_tG4d7f80k4WmQPhF9x7j-8"
         },
         {
-          "url": "https://www.nba.com/game/gsw-vs-nop-0022601215",
-          "title": "Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 Game Summary",
-          "publisher": "NBA.com",
+          "url": "https://www.columbiaspectator.com/news/2026/12/09/mnookin-faces-questions-about-columbias-sexual-violence-response-at-contentious-city-council-hearing/",
+          "title": "Mnookin faces questions about Columbia’s sexual violence response at contentious City Council hearing",
+          "publisher": "Columbia Daily Spectator",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbXVKSOOJ3m22izorQriArs8lOgWjxRhpceszkOHhagvS4nhDBmuGTselwlps"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxNQVwdHQWsW7X2HW2kHogVfMVFNdE-Ub4GqJOsgxOxBvX-nT0dJ4mKoNDulw"
+        }
+      ]
+    },
+    {
+      "query": "halle berry",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T07:40:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/07/celebrity-news/olivier-martinez-accuses-halle-berry-of-pitting-kids-against-each-other-demands-court-bar-actress-from-being-with-son-alone/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/halle-berry-wants-her-50-123202151.html",
+        "https://ew.com/halle-berry-ex-claims-she-mocked-son-testimony-during-thanksgiving-12353556"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9U_5lJASu6a_xUCcgsxzshiMCOi7PzRUnesOmIhnzuPLI0N67yfNiHS0EXaM",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/07/celebrity-news/olivier-martinez-accuses-halle-berry-of-pitting-kids-against-each-other-demands-court-bar-actress-from-being-with-son-alone/",
+          "title": "Olivier Martinez accuses Halle Berry of ‘pitting’ kids against each other, demands court bar actress from being with son alone",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9U_5lJASu6a_xUCcgsxzshiMCOi7PzRUnesOmIhnzuPLI0N67yfNiHS0EXaM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/halle-berry-wants-her-50-123202151.html",
+          "title": "Halle Berry Wants Her 50-50 Custody Arrangement Restored. Her Ex Alleges She Spent Thanksgiving Mocking the Very Testimony Their Son Gave in Court",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6AvAKWrltnKMzRxR6gG4B-aX7JfVePEmr1CS00ocK6XAcppkHkioii5S5_BA"
+        },
+        {
+          "url": "https://ew.com/halle-berry-ex-claims-she-mocked-son-testimony-during-thanksgiving-12353556",
+          "title": "Halle Berry’s ex claims she mocked their son’s testimony during Thanksgiving amid custody battle",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSng8Ci8-Zr2IPr3TLBjhUP9PuCrWkJF7miM1rvQlJUhbEl-lKkTyS26DYTV5k"
         }
       ]
     },
     {
       "query": "injustice 3",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T07:30:00Z",
       "related_news_urls": [
-        "https://twistedvoxel.com/netherrealm-studios-steamdb-injustice-mortal-kombat/",
-        "https://www.thegamer.com/injustice-3-may-have-just-surfaced-ahead-of-the-game-awards/",
-        "https://twistedvoxel.com/injustice-3-leak-key-art-screenshots-game-awards/"
+        "https://wccftech.com/injustice-3-key-art-screenshots-leak-superman-batman-batgirl/",
+        "https://bsinews.id/en/injustice-3-artwork-leaks",
+        "https://twistedvoxel.com/netherrealm-studios-steamdb-injustice-mortal-kombat/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvH5Ex6gQJuXafLkCbEF-ibhFa3XWmpEIN4gPTtU4vXmomhgl2NYccPcMEzmg",
-      "image_credit": "TwistedVoxel",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTijzNdow8Zfp2dRlJ6oP8xBt-nFDRKqwWVG-CBISr1mu1Kg2K7ik2OIDxG22o",
+      "image_credit": "Wccftech",
       "news": [
+        {
+          "url": "https://wccftech.com/injustice-3-key-art-screenshots-leak-superman-batman-batgirl/",
+          "title": "Injustice 3 Key Art and Three Screenshots Leak a Day Before Geoff Keighley’s The Game Awards, Showing off Superman, Batman, and Batgirl",
+          "publisher": "Wccftech",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTijzNdow8Zfp2dRlJ6oP8xBt-nFDRKqwWVG-CBISr1mu1Kg2K7ik2OIDxG22o"
+        },
+        {
+          "url": "https://bsinews.id/en/injustice-3-artwork-leaks",
+          "title": "Injustice 3 Leaks Reveal Artwork Before The Game Awards 2026",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVFQlx89eox6M_8b9OX4MP-BKmzs4PTaw2L7J6LRP402GqeWT9cUYqruHois"
+        },
         {
           "url": "https://twistedvoxel.com/netherrealm-studios-steamdb-injustice-mortal-kombat/",
           "title": "NetherRealm Studios Adds Mysterious Steam Entries Linked to Injustice and Mortal Kombat",
           "publisher": "TwistedVoxel",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvH5Ex6gQJuXafLkCbEF-ibhFa3XWmpEIN4gPTtU4vXmomhgl2NYccPcMEzmg"
+        }
+      ]
+    },
+    {
+      "query": "梁杰财",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T07:20:00Z",
+      "related_news_urls": [
+        "https://cn.nytimes.com/usa/20261209/subway-attack-fear-asian-americans/",
+        "https://news.ifeng.com/c/8yiVUyOhIte",
+        "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/simp"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgPSkRrOd0MmmFb7t19DGL5Z_rrfDA9_fq9r_-BvsXqfcVmyza3yF12yHoxFI",
+      "image_credit": "纽约时报中文网",
+      "news": [
+        {
+          "url": "https://cn.nytimes.com/usa/20261209/subway-attack-fear-asian-americans/",
+          "title": "华裔厨师遇袭身亡，愤怒与不安笼罩纽约亚裔社区",
+          "publisher": "纽约时报中文网",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgPSkRrOd0MmmFb7t19DGL5Z_rrfDA9_fq9r_-BvsXqfcVmyza3yF12yHoxFI"
         },
         {
-          "url": "https://www.thegamer.com/injustice-3-may-have-just-surfaced-ahead-of-the-game-awards/",
-          "title": "It Looks Like The Injustice 3 Rumors Were True As New Screenshots Appear",
-          "publisher": "TheGamer",
+          "url": "https://news.ifeng.com/c/8yiVUyOhIte",
+          "title": "梁杰财表弟发长文悼念：你知道全世界都在喊着你的名字吗",
+          "publisher": "凤凰网",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0kBHyP-2d3LLQn32s1D-x8tUkR1Hl6OEZW9AF66Y-Q4qAf6TM6HVbt_UA5QQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMEUNbfOl6znM6znbmK4A7zGMm00nuVlh9DQ9_-j0p8b_7hmg5PxoYBUhFUOE"
         },
         {
-          "url": "https://twistedvoxel.com/injustice-3-leak-key-art-screenshots-game-awards/",
-          "title": "Injustice 3 Key Art and Screenshots Reportedly Leak Ahead of The Game Awards 2026",
-          "publisher": "TwistedVoxel",
+          "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/simp",
+          "title": "纽约梁杰财命案：为何两名被控谋杀的美国青少年，可能面临截然不同的命运？",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSURJrocg3gRP7Dn6qZJ8Po5GDeX0gRfQWe8iL9jnaifLdvNksr_AVLkFwMfkA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfCrRymwjQSNb_huI3oqq5qEHRH3MJ6gzfMlb3jAmFk_W3Ea5QnNhwDftMMJ0"
         }
       ]
     },
@@ -153,7 +328,7 @@
       "related_news_urls": [
         "https://fallout.bethesda.net/en-US/news/fallout-shelter-the-experiment-amazon-prime-debut-trailer",
         "https://www.hollywoodreporter.com/tv/tv-news/fallout-shelter-reality-show-experiment-1236771841/",
-        "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/"
+        "https://press.amazonmgmstudios.com/us/en/press-release/the-experiment-starts-now-prime-video-releases-off"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ16s107umikIvIjqKRnUlkGiYHgxKnLdHUIfGaoCWfzD2u4mHlWjW5uB9gF64",
       "image_credit": "Bethesda.net",
@@ -173,186 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ZWqXmZFsdJp91uDmhA_o5mvg2a4YHFYwuY9o4aK2HJ1Iic3chvOubE1uz54"
         },
         {
-          "url": "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/",
-          "title": "‘Fallout Shelter: The Experiment’ Trailer: 30 Contestants Test Their Post-Apocalyptic Skills in Prime Video Reality Series",
-          "publisher": "Variety",
+          "url": "https://press.amazonmgmstudios.com/us/en/press-release/the-experiment-starts-now-prime-video-releases-off",
+          "title": "Fallout Shelter: The Experiment | Prime Video",
+          "publisher": "Amazon MGM Studios Press Site",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3NCLsspqx_DhXSqsao4G0zVL2SNoIVEnDw7YJ3lFXCFISN54bYNcmNgtZ8Ig"
-        }
-      ]
-    },
-    {
-      "query": "radio",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:10:00Z",
-      "related_news_urls": [
-        "https://www.blazersedge.com/news/119481/portland-sports-radio-station-cancels-local-shows-1051-the-fan-marang-harris",
-        "https://sports.yahoo.com/sports-business/articles/105-1-fan-hosts-andy-224730937.html",
-        "https://radioinsight.com/headlines/378698/multiple-on-air-cuts-at-105-1-the-fan-portland/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQglqq86_kwh1y4WGEpdajDUv7IHO3n4b9V3lGH0oO-06JGl0VBr4zOqZlO5Rg",
-      "image_credit": "Blazer's Edge",
-      "news": [
-        {
-          "url": "https://www.blazersedge.com/news/119481/portland-sports-radio-station-cancels-local-shows-1051-the-fan-marang-harris",
-          "title": "Portland Sports Radio Station Cancels Local Shows",
-          "publisher": "Blazer's Edge",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQglqq86_kwh1y4WGEpdajDUv7IHO3n4b9V3lGH0oO-06JGl0VBr4zOqZlO5Rg"
-        },
-        {
-          "url": "https://sports.yahoo.com/sports-business/articles/105-1-fan-hosts-andy-224730937.html",
-          "title": "105.1 The Fan Hosts Andy ‘Dirt’ Johnson, Danny Marang Exit",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPwJb81gvK0Ai5fD3pGyIA3I2WOf9ta_vrz4JuZyArHgGT0NEFtmUkqkWeJWk"
-        },
-        {
-          "url": "https://radioinsight.com/headlines/378698/multiple-on-air-cuts-at-105-1-the-fan-portland/",
-          "title": "Multiple On-Air Cuts At 105.1 The Fan Portland",
-          "publisher": "RadioInsight",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlI2-lLJ5wKpDzj-HtVeBixB1WK20XjBuY-6GvXbHQLlhxi2nRqKc7X91PNaU"
-        }
-      ]
-    },
-    {
-      "query": "black panther",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:00:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/spider-man-incursions-1-coal-tiger-black-panther-replacement/",
-        "https://www.limapagi.id/en/marvel-coal-tiger-black-panther-successor",
-        "https://screenrant.com/black-panther-replacement-first-look/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR1o0qKvNtgkmne8xTWQ0-aSmqXJkAB6M91E2rmaQNdEKIdapDgtMIGKx5MZI",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/spider-man-incursions-1-coal-tiger-black-panther-replacement/",
-          "title": "Black Panther’s Shocking Replacement Officially Gets Marvel Comics First Look",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR1o0qKvNtgkmne8xTWQ0-aSmqXJkAB6M91E2rmaQNdEKIdapDgtMIGKx5MZI"
-        },
-        {
-          "url": "https://www.limapagi.id/en/marvel-coal-tiger-black-panther-successor",
-          "title": "Marvel Introduces Coal Tiger as Black Panther Successor",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnTa6gwydm5FJvgYJ6Ikc_Mz6mrgIxQnvuZVbthFkZUB6fz6zvCmaS5zVmCRU"
-        },
-        {
-          "url": "https://screenrant.com/black-panther-replacement-first-look/",
-          "title": "Marvel Unveils First Official Look At New Black Panther Replacement, And He’s Amazing",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT16lT3Fo48c2I9GMkClALkSM5aHnhcAtaqBFKC1keu1rRDtrxSRXK0SlZBhh4"
-        }
-      ]
-    },
-    {
-      "query": "jensen ackles",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T07:00:00Z",
-      "related_news_urls": [
-        "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/",
-        "https://demokratis.co.id/en/tracker-season-four-ackles-return",
-        "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEKGLK2KDf5xBSdIiDaw-AhVnvEpdg_fCkQ9TJHl57PKjJEHCdmbqG5AA2jU",
-      "image_credit": "TV Insider",
-      "news": [
-        {
-          "url": "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/",
-          "title": "'Tracker' Boss Reveals What to Expect When Jensen Ackles Returns Next in Season 4 (Exclusive)",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEKGLK2KDf5xBSdIiDaw-AhVnvEpdg_fCkQ9TJHl57PKjJEHCdmbqG5AA2jU"
-        },
-        {
-          "url": "https://demokratis.co.id/en/tracker-season-four-ackles-return",
-          "title": "Tracker Season 4 Sets Jensen Ackles Return in Episode 16",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUVljZww28dbbBJ3IhSF-vlL0_4Hd_kJI_fBuPRNyAJpqlzn1yJOvZZM5taQg"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html",
-          "title": "I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaNy_43aJbvDmI2XZOEhLHpEC4hheBHvoTUOPnbSHqc1P6hdj5VhOPqTQoJ4s"
-        }
-      ]
-    },
-    {
-      "query": "floyd mayweather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T06:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/50-cent-says-paid-around-214535337.html",
-        "https://cwibc.co.id/en/50-cent-mayweather-watch-dispute",
-        "https://beritajejaring.co.id/en/50-cent-mayweather-watch-feud"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmfKs8fiJgCBNv4tISUGnolX29qx0Ond4VETwB0d5ReEyteTwd8vAYUEfB-4U",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/50-cent-says-paid-around-214535337.html",
-          "title": "50 Cent Says He Paid Around $200K for Floyd Mayweather’s $1.1 Million Watch",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmfKs8fiJgCBNv4tISUGnolX29qx0Ond4VETwB0d5ReEyteTwd8vAYUEfB-4U"
-        },
-        {
-          "url": "https://cwibc.co.id/en/50-cent-mayweather-watch-dispute",
-          "title": "50 Cent Claims He Bought Mayweather Watch for $200K",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs4C4ERJvyDdT3oRDvCoUXDCEXnhPm7ABbvECJNxeE5gQya7h0AGqpIALXF04"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/50-cent-mayweather-watch-feud",
-          "title": "50 Cent Buys Mayweather Watch Amid Feud and Lawsuit",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdkumTsIedFSrNSkKZaUrR_yNqUb0SXEFTFADTprcrGtRUIH1IYC2mtJA3VaI"
-        }
-      ]
-    },
-    {
-      "query": "ca lottery",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T06:50:00Z",
-      "related_news_urls": [
-        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a",
-        "https://www.yahoo.com/news/articles/1-million-powerball-prize-won-225932467.html",
-        "https://www.usatoday.com/story/money/lottery/2026/12/07/powerball-winning-numbers-december-7/93086278007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4",
-      "image_credit": "WKYC",
-      "news": [
-        {
-          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a",
-          "title": "Winning Powerball numbers for the $110 million jackpot on Dec. 7, 2026: See all the prizes hit in Ohio",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4"
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/1-million-powerball-prize-won-225932467.html",
-          "title": "$1 million Powerball prize won in northeast Kansas",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsew6_v5nVfp3x6ni4DJMTBAzcq0wDU_N3hADzMS8Zgg-CG3muSSC22qrZxjc"
-        },
-        {
-          "url": "https://www.usatoday.com/story/money/lottery/2026/12/07/powerball-winning-numbers-december-7/93086278007/",
-          "title": "Powerball numbers are in: Did anyone win $110 million?",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV5Wgwe0qLjRWL9FERw5z4ROknH2tsHWtfqbuTq4r-sIVe9ElNL0Hbe6ieXXA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRN3ILgiZwIuH9B0oIM45mEuMx1aJaJPHb7RiMCwwPVR-lXayMccOGQ8t-fuE"
         }
       ]
     }
