@@ -3,16 +3,315 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T10:01:41.959988Z",
+  "checked_at": "2026-12-09T10:33:44.099461Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "georgia lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T10:20:00Z",
+      "related_news_urls": [
+        "https://www.augustachronicle.com/story/news/local/2026/12/09/georgia-lottery-results-tuesday-december-8-2026/93155973007/",
+        "https://www.wsbtv.com/news/local/georgia-lottery-player-wins-1-million-scratch-off-ticket-sold-north-georgia/C5IZTVSKFNHMVDGRJ54VZZQLJU/",
+        "https://coosavalleynews.com/2026/12/cedartown-and-rome-residents-among-big-georgia-lottery-winners/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfNMpe1s9X0_UHpX0KQ7MffpVxWwK8VN67TKMkK5QfPUpwsVV06thCpsLyurk",
+      "image_credit": "The Augusta Chronicle",
+      "news": [
+        {
+          "url": "https://www.augustachronicle.com/story/news/local/2026/12/09/georgia-lottery-results-tuesday-december-8-2026/93155973007/",
+          "title": "Georgia Lottery Mega Millions, Cash 3 results for Dec. 8, 2026",
+          "publisher": "The Augusta Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfNMpe1s9X0_UHpX0KQ7MffpVxWwK8VN67TKMkK5QfPUpwsVV06thCpsLyurk"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/georgia-lottery-player-wins-1-million-scratch-off-ticket-sold-north-georgia/C5IZTVSKFNHMVDGRJ54VZZQLJU/",
+          "title": "Georgia Lottery player wins $1 million from scratch-off ticket sold in North Georgia",
+          "publisher": "WSB-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJRssBS1KGwhe0QHutGlKxFTkQOsfgcx1DSVG1CeYDNALdnB3U4ykip6-_fz8"
+        },
+        {
+          "url": "https://coosavalleynews.com/2026/12/cedartown-and-rome-residents-among-big-georgia-lottery-winners/",
+          "title": "Cedartown and Rome Residents Among Big Georgia Lottery Winners",
+          "publisher": "Coosa Valley News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnaSoFc4Kd5NbVrM9VO9xstG_UnhRoIkqj594jaN9rV7T8IcZiiUo43mseVkg"
+        }
+      ]
+    },
+    {
+      "query": "pape françois",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T10:10:00Z",
+      "related_news_urls": [
+        "https://www.le-pays.fr/villerest-42300/actualites/emmy-villerestoise-de-10-ans-atteinte-du-syndrome-de-rett-nous-a-quittes_15102391/",
+        "https://www.leprogres.fr/videos/atteinte-du-syndrome-de-rett-emmy-s-est-eteinte-a-l-age-de-10-ans-3fqqsuk",
+        "https://www.leprogres.fr/videos/atteinte-du-syndrome-de-rett-emmy-la-fillette-benie-par-le-pape-est-decedee-a-10-ans-3fqqsuk"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9o711AEmZNEYhDzeZIuXu7342QykAhk6ueEAD6Njw19uKu9zYYxXEq-VavX8",
+      "image_credit": "Le Pays Roannais",
+      "news": [
+        {
+          "url": "https://www.le-pays.fr/villerest-42300/actualites/emmy-villerestoise-de-10-ans-atteinte-du-syndrome-de-rett-nous-a-quittes_15102391/",
+          "title": "\"Emmy a fédéré tellement de gens\" : la fillette de 10 ans atteinte du syndrome de Rett qui avait ému le Roannais s'est éteinte",
+          "publisher": "Le Pays Roannais",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9o711AEmZNEYhDzeZIuXu7342QykAhk6ueEAD6Njw19uKu9zYYxXEq-VavX8"
+        },
+        {
+          "url": "https://www.leprogres.fr/videos/atteinte-du-syndrome-de-rett-emmy-s-est-eteinte-a-l-age-de-10-ans-3fqqsuk",
+          "title": "Atteinte du syndrome de Rett : Emmy s’est éteinte à l’âge de 10 ans",
+          "publisher": "Le Progrès",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHvhwQOGV_cmR05SgjwJX3ogFrL48Tj4tOQ621wrGIoBHvIHEkcVmt9PNJ13k"
+        },
+        {
+          "url": "https://www.leprogres.fr/videos/atteinte-du-syndrome-de-rett-emmy-la-fillette-benie-par-le-pape-est-decedee-a-10-ans-3fqqsuk",
+          "title": "Atteinte du syndrome de Rett : Emmy, la fillette bénie par le pape, est décédée à 10 ans",
+          "publisher": "Le Progrès",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIwfGXsP8ahbfKKb5REfw9CyRQprcfUCnyq4k9i9Z3USHK4VX7pWp5dF2Of8"
+        }
+      ]
+    },
+    {
+      "query": "cyril hanouna",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T10:10:00Z",
+      "related_news_urls": [
+        "https://www.leparisien.fr/culture-loisirs/tv/je-nen-veux-plus-de-ces-cameras-cyril-hanouna-agace-par-une-intervention-technique-en-plein-direct-de-tout-beau-tout-n9uf-08-12-2026-V6AS3LJSXREGTJ5M6HE5O4LRD4.php",
+        "https://www.telestar.fr/actu_tv/je-nen-veux-plus-cyril-hanouna-recadre-ses-techniciens-en-pleine-emission-apres-un-incident-technique-sur-le-plateau-de-tbt9-1797755",
+        "https://www.allocine.fr/tvactu/articles/article-1000236169.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6szix-8mD4fewe3i3o4I0LiodNnxs0Ath0BxxftFEiO0lev4t6wmOwyCYUTM",
+      "image_credit": "Le Parisien",
+      "news": [
+        {
+          "url": "https://www.leparisien.fr/culture-loisirs/tv/je-nen-veux-plus-de-ces-cameras-cyril-hanouna-agace-par-une-intervention-technique-en-plein-direct-de-tout-beau-tout-n9uf-08-12-2026-V6AS3LJSXREGTJ5M6HE5O4LRD4.php",
+          "title": "« Je n’en veux plus de ces caméras » : Cyril Hanouna agacé par une intervention technique en plein direct de « Tout beau tout n9uf »",
+          "publisher": "Le Parisien",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6szix-8mD4fewe3i3o4I0LiodNnxs0Ath0BxxftFEiO0lev4t6wmOwyCYUTM"
+        },
+        {
+          "url": "https://www.telestar.fr/actu_tv/je-nen-veux-plus-cyril-hanouna-recadre-ses-techniciens-en-pleine-emission-apres-un-incident-technique-sur-le-plateau-de-tbt9-1797755",
+          "title": "\"Je n’en veux plus !\" : Cyril Hanouna recadre ses techniciens en ...",
+          "publisher": "Télé Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsx_zFM488_4Akze4kTfaC3E2hEmc4bAEhPnX0HLm-xvSl5KGGnCyrwMXGKIU"
+        },
+        {
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000236169.html",
+          "title": "TBT9 déprogrammé sur W9 : \"Ça n'est pas mon choix\", Cyril Hanouna annonce une mauvaise nouvelle aux fans",
+          "publisher": "AlloCiné",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR7PlhzFR_TxrT4jTSpzaEfN8ON90lz1mG-bwI3gWH29gQMtmYEJFxqBMzKGk"
+        }
+      ]
+    },
+    {
+      "query": "杨有林",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T10:10:00Z",
+      "related_news_urls": [
+        "https://feng.ifeng.com/c/8yic3MMOG9M"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx8GKmrnbz4eJR8bub5T_T5xUpj2a1yrqzl0_tOab3UitlQ6lNvD_WMbxXCgE",
+      "image_credit": "凤凰网",
+      "news": [
+        {
+          "url": "https://feng.ifeng.com/c/8yic3MMOG9M",
+          "title": "涉案金额超22亿，杨有林被执行死刑",
+          "publisher": "凤凰网",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx8GKmrnbz4eJR8bub5T_T5xUpj2a1yrqzl0_tOab3UitlQ6lNvD_WMbxXCgE"
+        }
+      ]
+    },
+    {
+      "query": "brooks nader",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T10:10:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/07/celebrity-news/baywatch-star-brooks-nader-turns-heads-with-incredibly-sheer-dress-as-she-steps-out-in-miami/",
+        "https://www.miamiherald.com/miami-com/miami-com-news/article318396611.html",
+        "https://www.tmz.com/2026/12/06/brooks-nader-looks-sexy-in-sheer-dress/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1R2y0lOAzYfDxbbtcm2pz3wPVMHLEC1k_v2ZAZIEblSBvfZsPqJ-zoHLqZws",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/07/celebrity-news/baywatch-star-brooks-nader-turns-heads-with-incredibly-sheer-dress-as-she-steps-out-in-miami/",
+          "title": "‘Baywatch’ star Brooks Nader flashes side boob in very risque see-through dress during Miami trip",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1R2y0lOAzYfDxbbtcm2pz3wPVMHLEC1k_v2ZAZIEblSBvfZsPqJ-zoHLqZws"
+        },
+        {
+          "url": "https://www.miamiherald.com/miami-com/miami-com-news/article318396611.html",
+          "title": "Brooks Nader steps out at Playboy party in Miami Beach. (There was art, too)",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTydd1RXfdWX9EjJ3f37zRmJUsGVkfRnOSfqaVZUkSOd3xZ-XDLI-_-7jNwH24"
+        },
+        {
+          "url": "https://www.tmz.com/2026/12/06/brooks-nader-looks-sexy-in-sheer-dress/",
+          "title": "Brooks Nader Goes Braless in Sheer Dress at Art Basel",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1NTBKzVPAQCGm9qwtbD8wQhkkTihP1WgM65G6VxwQve-PZ5qQ8y758fu-Ut0"
+        }
+      ]
+    },
+    {
+      "query": "costco stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-09T10:10:00Z",
+      "related_news_urls": [
+        "https://www.trefis.com/stock/cost/articles/632079/if-costco-stock-looks-expensive-you-need-to-read-this/2026-12-08",
+        "https://www.trefis.com/stock/cost/articles/631718/costco-at-52x-earnings-last-time-it-fell-21/2026-12-09",
+        "https://www.trefis.com/stock/cost/articles/630863/own-costco-its-pricey-reports-have-mostly-ended-lower/2026-12-03"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxne5Q_Rm4ZfPdrqj8mcVizRcLLy4Q6yKZswnVzQMvwmJyEuuo-Gx3sTV2VtE",
+      "image_credit": "Trefis",
+      "news": [
+        {
+          "url": "https://www.trefis.com/stock/cost/articles/632079/if-costco-stock-looks-expensive-you-need-to-read-this/2026-12-08",
+          "title": "If Costco Stock Looks Expensive, You Need To Read This",
+          "publisher": "Trefis",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxne5Q_Rm4ZfPdrqj8mcVizRcLLy4Q6yKZswnVzQMvwmJyEuuo-Gx3sTV2VtE"
+        },
+        {
+          "url": "https://www.trefis.com/stock/cost/articles/631718/costco-at-52x-earnings-last-time-it-fell-21/2026-12-09",
+          "title": "Costco At 52x Earnings. Last Time It Fell 21%",
+          "publisher": "Trefis",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLM2KG1ibb1U4hWHBiw06s9wWSa32o6qekDDpZi0pej23_VBHrYXbQmk-CfJE"
+        },
+        {
+          "url": "https://www.trefis.com/stock/cost/articles/630863/own-costco-its-pricey-reports-have-mostly-ended-lower/2026-12-03",
+          "title": "Own Costco? Its Pricey Reports Have Mostly Ended Lower",
+          "publisher": "Trefis",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdXlNMvCEqBEemBvh04PvjeUc9sVNOLNopPRCrYfi7LkTvmVOVfR9MBwWyHto"
+        }
+      ]
+    },
+    {
+      "query": "texas lottery",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T10:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/articles/texas-lottery-results-mega-millions-041503410.html",
+        "https://theopenpress.in/article/texas-lottery-results-today-powerball-lotto-texas",
+        "https://www.theunionstar.com/texas-pick-3-winning-numbers-for-december-8-2026-5-2-1-evening-draw/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZRUPqgQVuIrbDMLtnvuBvYifxt-erulpzYxSXYjfFiNwpChh_4IxI_tkF7_4",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/articles/texas-lottery-results-mega-millions-041503410.html",
+          "title": "Texas Lottery results: Mega Millions, Pick 3 winning numbers for Dec. 8, 2026",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZRUPqgQVuIrbDMLtnvuBvYifxt-erulpzYxSXYjfFiNwpChh_4IxI_tkF7_4"
+        },
+        {
+          "url": "https://theopenpress.in/article/texas-lottery-results-today-powerball-lotto-texas",
+          "title": "Texas Lottery Results Today: Powerball, Lotto Texas Winning Numbers Released, Check Full Results",
+          "publisher": "theopenpress.in",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRomcvdEQ2KxTHyYSORUguP4hVnaJF6zz4--dOWvmhAyl52wvoid_D5E2iVzx8"
+        },
+        {
+          "url": "https://www.theunionstar.com/texas-pick-3-winning-numbers-for-december-8-2026-5-2-1-evening-draw/",
+          "title": "Texas Pick 3 Winning Numbers for December 8, 2026: 5-2-1 (Evening Draw)",
+          "publisher": "The Union Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIhnjJ_Yot7AF05h32xQ_vFL3X78IngJm6WFmi2i5MQDV6uCBh_8MyhYbcfuQ"
+        }
+      ]
+    },
+    {
+      "query": "dj vlad",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T09:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/comedian-says-dj-vlad-profits-050046127.html",
+        "https://www.complex.com/pop-culture/a/markelibert/kevonstage-dj-vlad-feud-tupac-tapes",
+        "https://emeraldbook.org/news/dec-0726-3/"
+      ],
+      "image_url": null,
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/comedian-says-dj-vlad-profits-050046127.html",
+          "title": "Comedian Says DJ Vlad Profits From Black Entertainers’ Drama and Tells Viewers to Block Him",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.complex.com/pop-culture/a/markelibert/kevonstage-dj-vlad-feud-tupac-tapes",
+          "title": "KevOnStage Vows to Give DJ Vlad 'Zero Attention' as Vlad Promises Video With 'Receipts'",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1IhYnL5HAZKalthxum-zqXPwk85NfcUFmnKEjvOglAimkEudhiiw5CcGITjg"
+        },
+        {
+          "url": "https://emeraldbook.org/news/dec-0726-3/",
+          "title": "Corny with a Capital ‘C’: Why Vlad’s Big “Exposé” Was an Embarrassing L",
+          "publisher": "Emerald Book",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy5XSClNG8C9SDYyCLWfLSYHw-Q6tmMJSKALny-fxYbGfqzD5gZHCO7m6dv7A"
+        }
+      ]
+    },
+    {
+      "query": "porto fc",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T09:50:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/articles/crq5vpg7w05wo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+        "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+        "https://www.si.com/soccer/liverpool-vs-porto-predicted-lineups-champions-league-12-9-26"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmDRYHa71nQD_wifUe9S9e-_Go1oBh4lHmnBuLtXLh3a0oQmOIj3IG4WFT9SU",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/articles/crq5vpg7w05wo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "title": "Liverpool vs Porto preview: Key stats and player info",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmDRYHa71nQD_wifUe9S9e-_Go1oBh4lHmnBuLtXLh3a0oQmOIj3IG4WFT9SU"
+        },
+        {
+          "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+          "title": "Champions League: Liverpool v FC Porto team news",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUiRqUrhrctFv2PpxpUYQk3v_WuLOAkeaxWelLLK77ximW0D2hKbDl4SRF6vQ"
+        },
+        {
+          "url": "https://www.si.com/soccer/liverpool-vs-porto-predicted-lineups-champions-league-12-9-26",
+          "title": "Liverpool vs. Porto Predicted Lineups: Iraola Turns to Youth in Midfield",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7Rr8lAdlDDxoMpitrsHQobAnu-RS1FHgi0SpzNnHVfohwoZDN2vC5IpgvRdQ"
+        }
+      ]
+    },
     {
       "query": "micron stock price",
       "approx_searches": "100+",
       "published_at": "2026-12-09T09:40:00Z",
       "related_news_urls": [
         "https://finance.yahoo.com/markets/stocks/articles/prediction-artificial-intelligence-ai-memory-225001292.html",
-        "https://www.tikr.com/blog/micron-is-up-138-in-2026-but-46-off-its-june-high-take-profits-or-buy-more",
+        "https://www.fool.com/investing/2026/12/08/prediction-this-is-how-micron-technology-stock-will-do-in-2027/",
         "https://seekingalpha.com/news/4680153-investors-are-concerned-demand-is-going-to-get-pushed-out-bernsteins-mark-newman"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8nQa5WJRijSldxR_ps5X-qSR-aHDzthlQpuCnRYpr74AWOdqrSfgWgywUdUw",
@@ -26,11 +325,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8nQa5WJRijSldxR_ps5X-qSR-aHDzthlQpuCnRYpr74AWOdqrSfgWgywUdUw"
         },
         {
-          "url": "https://www.tikr.com/blog/micron-is-up-138-in-2026-but-46-off-its-june-high-take-profits-or-buy-more",
-          "title": "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More?",
-          "publisher": "TIKR.com",
+          "url": "https://www.fool.com/investing/2026/12/08/prediction-this-is-how-micron-technology-stock-will-do-in-2027/",
+          "title": "Prediction: This Is How Micron Technology Stock Will Do in 2027",
+          "publisher": "The Motley Fool",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9QO1GSDI6IvhBoGYJ8QQ-QC9-rlh885Y-i48adolX5PsFN03C6_clRCW-p-o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsSLbK-wT8V1x0pQapI4uw0w3LKODgyROJS57C6JL7nt_pdj_pvgdmf-vJ9S8"
         },
         {
           "url": "https://seekingalpha.com/news/4680153-investors-are-concerned-demand-is-going-to-get-pushed-out-bernsteins-mark-newman",
@@ -38,321 +337,6 @@
           "publisher": "Seeking Alpha",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhI7R0VuyzIoOJarVIHIw-t09gn6iVE3FoFeKXKQTmZbz_HsUqtbNl296J740"
-        }
-      ]
-    },
-    {
-      "query": "swimming",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T09:30:00Z",
-      "related_news_urls": [
-        "https://www.lohud.com/videos/sports/high-school/swimming/2026/12/09/ursuline-sophomore-jane-chevalier-is-lohud-swimmer-of-year-see-video/93080271007/",
-        "https://www.lohud.com/story/sports/high-school/swimming/2026/12/09/section-1-ny-girls-swimming-all-stars-westchester-putnam-jane-chevalier-ursuline-school/93024782007/",
-        "https://swimswam.com/usa-swimming-membership-is-down-12-5-can-club-swimming-reverse-the-decline/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRASGv2N93ffc4TdtVynIBf1mh9FTxBJizArPCq8QepcxoxIlR8Q9Yakdc21pY",
-      "image_credit": "The Journal News | lohud.com",
-      "news": [
-        {
-          "url": "https://www.lohud.com/videos/sports/high-school/swimming/2026/12/09/ursuline-sophomore-jane-chevalier-is-lohud-swimmer-of-year-see-video/93080271007/",
-          "title": "Ursuline sophomore Jane Chevalier is lohud Swimmer of Year. See video",
-          "publisher": "The Journal News | lohud.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRASGv2N93ffc4TdtVynIBf1mh9FTxBJizArPCq8QepcxoxIlR8Q9Yakdc21pY"
-        },
-        {
-          "url": "https://www.lohud.com/story/sports/high-school/swimming/2026/12/09/section-1-ny-girls-swimming-all-stars-westchester-putnam-jane-chevalier-ursuline-school/93024782007/",
-          "title": "Chevalier tops Westchester/Putnam girls swimming all-stars | Exclusive",
-          "publisher": "The Journal News | lohud.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5fgptpOu0ttcWF2lzBLtPthgsRQgqyIJufsmwa7vYePNVz-bBGJxG0JOX6PM"
-        },
-        {
-          "url": "https://swimswam.com/usa-swimming-membership-is-down-12-5-can-club-swimming-reverse-the-decline/",
-          "title": "USA Swimming Membership Is Down 12.5%. Can Club Swimming Reverse the Decline?",
-          "publisher": "SwimSwam",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaNP_bIO00EkCbo7wJvlXPMO6cZ5TUdxiQPxO8iS8S1XEbt_BA0XJSqhnzKVA"
-        }
-      ]
-    },
-    {
-      "query": "dc weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T09:20:00Z",
-      "related_news_urls": [
-        "https://wjla.com/weather/7weather-blog/washington-dc-weather-sunshine-wednesday-rain-builds-thursday-gusty-winds-friday-washington-dc-weather-dmv-forecast-thursday-rain-forecast-friday-wind-gusts-maryland-weather-virginia-weather-weekend-forecast",
-        "https://www.capitalweather.com/live/?live_target=european-models-winter-outlook-turns-even-snowier-for-dc/",
-        "https://www.yahoo.com/news/weather-news/articles/sunny-chilly-afternoon-162113893.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLtwrL9DeceVstSxGpIO7Fwxqw7WY8UDx7rANckAcZsk2W0f2u2-c3QWbQw8A",
-      "image_credit": "WJLA",
-      "news": [
-        {
-          "url": "https://wjla.com/weather/7weather-blog/washington-dc-weather-sunshine-wednesday-rain-builds-thursday-gusty-winds-friday-washington-dc-weather-dmv-forecast-thursday-rain-forecast-friday-wind-gusts-maryland-weather-virginia-weather-weekend-forecast",
-          "title": "DC Weather: Sunshine Wednesday, rain builds Thursday before gusty winds Friday",
-          "publisher": "WJLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLtwrL9DeceVstSxGpIO7Fwxqw7WY8UDx7rANckAcZsk2W0f2u2-c3QWbQw8A"
-        },
-        {
-          "url": "https://www.capitalweather.com/live/?live_target=european-models-winter-outlook-turns-even-snowier-for-dc/",
-          "title": "Capital Weather Live",
-          "publisher": "Capital Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYOY0pme3wknl_rAe2vY3UQtpSvGMCTq6kbTk2a5rb1BsJSjMoCyngQenbGxY"
-        },
-        {
-          "url": "https://www.yahoo.com/news/weather-news/articles/sunny-chilly-afternoon-162113893.html",
-          "title": "Sunny but chilly afternoon",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9fdmb9U7QEao_UwI3HmJlZformgDimLzVTxx6aL9pHGwCCbtgs9hTsN0usIY"
-        }
-      ]
-    },
-    {
-      "query": "wheel",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T09:20:00Z",
-      "related_news_urls": [
-        "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
-        "https://www.bbc.com/news/articles/c6rmgld3l4p1o",
-        "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A",
-      "image_credit": "Department of Justice (.gov)",
-      "news": [
-        {
-          "url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
-          "title": "Southern District of Texas | Former NASA contractor admits to stealing lunar rover wheel",
-          "publisher": "Department of Justice (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/c6rmgld3l4p1o",
-          "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgK7bopVFW-_pyNvwINd-w9vsEjzOtW4VYLoGeoBaqZfTDp5LqfWxICjoZqk"
-        },
-        {
-          "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
-          "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwyBUYaxXhjxmQMjlQJP-ewRMI-qNBcakJkmxgDmJYzRXz4lW3jjmW5Rqw0tw"
-        }
-      ]
-    },
-    {
-      "query": "ben shelton",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T09:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/tennis/articles/together-heaven-ben-shelton-shares-095148180.html",
-        "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
-        "https://www.yardbarker.com/tennis/articles/ben_shelton_announces_tragic_news_just_days_after_trinity_rodman_split/s1_17615_44685620"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCQ8Umq6AQL62Daw-STDItxGezvRUYd_K9FsLGCTqg71fKbZFHqkpa8t_uH8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/tennis/articles/together-heaven-ben-shelton-shares-095148180.html",
-          "title": "“Together In Heaven” – Ben Shelton Shares Sad Personal News, Pens Emotional Message For Late Grandfather Months After Grandmother’s Death",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCQ8Umq6AQL62Daw-STDItxGezvRUYd_K9FsLGCTqg71fKbZFHqkpa8t_uH8"
-        },
-        {
-          "url": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
-          "title": "Shelton reveals heartbreaking family tragedy weeks after Rodman split",
-          "publisher": "Daily Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4ezfObtdW6CBVjW2t5XK5yfTpODCED9tIYGUNZrUEBPOs3DfMI1Bijx8ViOs"
-        },
-        {
-          "url": "https://www.yardbarker.com/tennis/articles/ben_shelton_announces_tragic_news_just_days_after_trinity_rodman_split/s1_17615_44685620",
-          "title": "Ben Shelton Announces Tragic News Just Days After Trinity Rodman Split",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs7f0IcP3dzHeS-48iOUD0Pk9P9fG3R-oaeyLC0vwz-iESRDebb9lZ8QWnvck"
-        }
-      ]
-    },
-    {
-      "query": "nasa nancy grace roman space telescope",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T09:00:00Z",
-      "related_news_urls": [
-        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-        "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html",
-        "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBBpptVYZkzUX6HE239iLD_i2E-Lxsk1sztxA2yNlD690aqhx4cz83J49UKBg",
-      "image_credit": "NASA Science (.gov)",
-      "news": [
-        {
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-          "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-          "publisher": "NASA Science (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBBpptVYZkzUX6HE239iLD_i2E-Lxsk1sztxA2yNlD690aqhx4cz83J49UKBg"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html",
-          "title": "NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO56qMJ6s_7lGewh1w0qr5vQygKlnMmlYXBPskPZoJRy9x8jMXfM-QX7Hpwjw"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/",
-          "title": "NASA unveils stunning \"first light\" images from the Roman Space Telescope. See the photos.",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx3v-HJ07F73T8y4JE6JWHKXcI-w6bB0JLjUfnOepX5Ku3nX3G1_vTrPgnkp0"
-        }
-      ]
-    },
-    {
-      "query": "ring",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T09:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html",
-        "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
-        "https://www.bbc.com/sport/basketball/articles/cm4gn0qwzj71o"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl9ujHfWL5Q0rdv6EIt_RvcYo6cIJcLXFjTPKyTg8uiwNVOQR9pmbiJhjcHnc",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html",
-          "title": "Knicks Owner Gave Trump an NBA Championship Ring",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl9ujHfWL5Q0rdv6EIt_RvcYo6cIJcLXFjTPKyTg8uiwNVOQR9pmbiJhjcHnc"
-        },
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
-          "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRalAVzKPpS4qhpA3qKlzYLDehcrJ49v2yMpa7WVEhPtwb4gWzsn36gI_RA54g"
-        },
-        {
-          "url": "https://www.bbc.com/sport/basketball/articles/cm4gn0qwzj71o",
-          "title": "Donald Trump: US president given NBA championship ring by New York Knicks owner James Dolan",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqyJqlmm2oP3axehzJMx6p4elQ_eg84IbW7aXyiQF886B38D4eWAB1GH-uCjk"
-        }
-      ]
-    },
-    {
-      "query": "soccer",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T09:00:00Z",
-      "related_news_urls": [
-        "https://www.nj.com/highschoolsports/2026/12/2026-all-state-girls-soccer-1st-team.html",
-        "https://www.nj.com/highschoolsports/2026/12/2026-all-state-girls-soccer-3rd-team.html",
-        "https://www.nj.com/highschoolsports/2026/12/westfield-is-nj-girls-soccer-team-of-the-year-for-2026.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdJmDiI25cskOKc5HvUwsjvZ8YbnVhIMgBtKRJolZfFWuOcakt9I7SICganDs",
-      "image_credit": "NJ.com",
-      "news": [
-        {
-          "url": "https://www.nj.com/highschoolsports/2026/12/2026-all-state-girls-soccer-1st-team.html",
-          "title": "2026 All-State Girls Soccer, 1st Team",
-          "publisher": "NJ.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdJmDiI25cskOKc5HvUwsjvZ8YbnVhIMgBtKRJolZfFWuOcakt9I7SICganDs"
-        },
-        {
-          "url": "https://www.nj.com/highschoolsports/2026/12/2026-all-state-girls-soccer-3rd-team.html",
-          "title": "2026 All-State Girls Soccer, 3rd Team",
-          "publisher": "NJ.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIsvikDm4btbCtjwTdoaJAP_Df_2k9YDgFXXmqMTtUqKPqHSpyPXn8xk9n8k8"
-        },
-        {
-          "url": "https://www.nj.com/highschoolsports/2026/12/westfield-is-nj-girls-soccer-team-of-the-year-for-2026.html",
-          "title": "Westfield is N.J. Girls Soccer Team of the Year for 2026",
-          "publisher": "NJ.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLvsiUsoeTdj5WdP6fDAvfhFzeg1EPXZXo7CBra0gjccRb2IXLiQQUBNrARa8"
-        }
-      ]
-    },
-    {
-      "query": "covid symptoms",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T09:00:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/",
-        "https://www.sfchronicle.com/health/article/new-covid-variant-perijove-22571002.php",
-        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wd_egMKLw_yWjSQaZHPm4q0xEVPoh88st9hDlTfmPteAWNqANu5WE4pX12Y",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/",
-          "title": "The New Covid Variant PJ.2.1 Appeared In A Single Evolutionary Leap",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wd_egMKLw_yWjSQaZHPm4q0xEVPoh88st9hDlTfmPteAWNqANu5WE4pX12Y"
-        },
-        {
-          "url": "https://www.sfchronicle.com/health/article/new-covid-variant-perijove-22571002.php",
-          "title": "A new COVID variant called Perijove is spreading fast. Here’s what to know",
-          "publisher": "San Francisco Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1n9ZZK2CLP5YCESnbpTEkVF-fCj4wLnBqICOjNDVY4ZFrgBiRD_RbESiRmvE"
-        },
-        {
-          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
-          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
-          "publisher": "Your Local Epidemiologist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc"
-        }
-      ]
-    },
-    {
-      "query": "rain",
-      "approx_searches": "100+",
-      "published_at": "2026-12-09T08:50:00Z",
-      "related_news_urls": [
-        "https://www.kshb.com/weather/kshb-41-weather-another-sunny-mild-day-ahead",
-        "https://www.kansascity.com/news/weather-news/article318451386.html",
-        "https://www.kmbc.com/article/colder-december-weather-settles-over-kansas-city-this-week/74628261"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDS0DO_0XdAUls8XaBnl-E90pC0TMiHKjKKvwZAVQXQP4jl3xW-EYEs0KGvOo",
-      "image_credit": "KSHB 41 Kansas City",
-      "news": [
-        {
-          "url": "https://www.kshb.com/weather/kshb-41-weather-another-sunny-mild-day-ahead",
-          "title": "Fog possible into Wednesday morning",
-          "publisher": "KSHB 41 Kansas City",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDS0DO_0XdAUls8XaBnl-E90pC0TMiHKjKKvwZAVQXQP4jl3xW-EYEs0KGvOo"
-        },
-        {
-          "url": "https://www.kansascity.com/news/weather-news/article318451386.html",
-          "title": "Snowflakes may fall in Kansas City this week. Will any stick?",
-          "publisher": "Kansas City Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ31lrSNbNDSGRkJ-2AKiIUfjc_0UwmDkQ_SbBTkYANIc1K9vu9ht5zEMbLkY"
-        },
-        {
-          "url": "https://www.kmbc.com/article/colder-december-weather-settles-over-kansas-city-this-week/74628261",
-          "title": "Colder December weather settles over Kansas City this week",
-          "publisher": "KMBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvXNRcu_fa607uZ0so8r6B7IxnaObq-8k80jSrvnS9etGj8itk8515U73aHS4"
         }
       ]
     }
