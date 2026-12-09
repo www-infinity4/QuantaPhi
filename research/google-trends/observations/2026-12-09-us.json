@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T15:01:26.315439Z",
+  "checked_at": "2026-12-09T15:33:30.098484Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "epstein files",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T15:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+        "https://www.newser.com/story/401348/nyt-heres-whats-missing-from-epstein-files-release.html",
+        "https://skwawkbox.org/2026/12/08/watch-us-ag-blanche-admits-hiding-epstein-files-of-murder-torture/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwnE0XPsXMIbE-0TkzgXXZRoi1GQrG2ECDN3P_J2v-EOwTs5QwHYd8pJc0J0U",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+          "title": "These Documents Are Missing From the Epstein Files",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwnE0XPsXMIbE-0TkzgXXZRoi1GQrG2ECDN3P_J2v-EOwTs5QwHYd8pJc0J0U"
+        },
+        {
+          "url": "https://www.newser.com/story/401348/nyt-heres-whats-missing-from-epstein-files-release.html",
+          "title": "Report: Missing Epstein Files Mention Trump, William Barr",
+          "publisher": "Newser",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyR3JhePeh59XyM1DYDZOp8L3ylOKnAXCyjp5A0L1PcyHxqvKWgvkejOijE5U"
+        },
+        {
+          "url": "https://skwawkbox.org/2026/12/08/watch-us-ag-blanche-admits-hiding-epstein-files-of-murder-torture/",
+          "title": "WATCH: US AG Blanche admits hiding Epstein files of murder, torture",
+          "publisher": "skwawkbox",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqVTJWeOGXaKv6CITYlCYIkv6Uny1Hj6xi4hiTOZ07EcGR6y_ZkCBHAMnu-5A"
+        }
+      ]
+    },
+    {
+      "query": "france",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T15:20:00Z",
+      "related_news_urls": [
+        "https://www.20minutes.fr/vie-pro/4268809-20261209-creation-entreprise-combien-france-travail-peut-verser-2027-aides-vont-surprendre",
+        "https://actu.fr/espace-debat/commentaires/65147251/",
+        "https://www.lagazettefrance.fr/article/lancement-de-la-9e-semaine-restart-dediee-a-la-creation-et-reprise-d-entreprise"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzsHkXWZKa-pGiJK0_UwTmwPppoWKti4oHD8qdh_CTkpLUBpQo373ssFHbBTg",
+      "image_credit": "20 Minutes",
+      "news": [
+        {
+          "url": "https://www.20minutes.fr/vie-pro/4268809-20261209-creation-entreprise-combien-france-travail-peut-verser-2027-aides-vont-surprendre",
+          "title": "Création d’entreprise : Combien France Travail peut-il vous verser en 2027 ? Ces aides vont vous surprendre",
+          "publisher": "20 Minutes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzsHkXWZKa-pGiJK0_UwTmwPppoWKti4oHD8qdh_CTkpLUBpQo373ssFHbBTg"
+        },
+        {
+          "url": "https://actu.fr/espace-debat/commentaires/65147251/",
+          "title": "Commentez sur l'article \"Voix du Midi Lauragais - « Il est important de tout border avant de s'installer » : un forum dédié à la création d'entreprise au sud de Toulouse\"",
+          "publisher": "Actu.fr",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf4CoVMtn0m4vEvMEGlwgbnRnAF7xlmMZSkP9Nxyf0R1PjLmEz1PV5U_Q060c"
+        },
+        {
+          "url": "https://www.lagazettefrance.fr/article/lancement-de-la-9e-semaine-restart-dediee-a-la-creation-et-reprise-d-entreprise",
+          "title": "Lancement de la 9ème Semaine «ReStart» dédiée à la création et reprise d’entreprise",
+          "publisher": "La Gazette France",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiPwrilnly1kSV1WDAfNDLNqWNAIs23hMbRHXJIolXSfQTrNGnu5PHaTCGiZ8"
+        }
+      ]
+    },
+    {
+      "query": "matt brock",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T14:50:00Z",
+      "related_news_urls": [
+        "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
+        "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
+        "https://247sports.com/college/west-virginia/article/rodriguez-will-evaluate-portal-process-lets-try-to-be-more-accurate-293878328/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
+          "title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8"
+        },
+        {
+          "url": "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
+          "title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
+          "publisher": "Hail WV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsQsZYd5PBBLC3A7IYMPjRczIa44lH5QsxioGsB46WSqNKoNqeGLJ-snmmZwI"
+        },
+        {
+          "url": "https://247sports.com/college/west-virginia/article/rodriguez-will-evaluate-portal-process-lets-try-to-be-more-accurate-293878328/",
+          "title": "Rodriguez will evaluate portal process: 'Let's try to be more accurate'",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSK0esDsf_J2il1tASRItkOzRz4QktMRy5Knv5xR0YQJsz9yX1RFzvONjfqOI"
+        }
+      ]
+    },
+    {
+      "query": "musk confirms gates shorting tesla",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T14:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html",
+        "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
+        "https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html",
+          "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms"
+        },
+        {
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
+          "title": "Elon Musk’s Feud With Bill Gates Heats Up Again Over Disputes About USAID",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFQRbiY4yldYGPioZ6FBoXu6OyW7gfDHblWEPdhU0D-5_I3c7euITSxLjVmM0"
+        },
+        {
+          "url": "https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/",
+          "title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie'",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7hnBNiDLZpM3LxTlLbIqMjqCki1S2duB3MARsaSzrmVqyN2Zbr5QL_JiNsgg"
+        }
+      ]
+    },
     {
       "query": "bitcoin near me",
       "approx_searches": "200+",
       "published_at": "2026-12-09T14:40:00Z",
       "related_news_urls": [
         "https://abcnews.com/Business/bitcoin-plunging-experts-explain/story?id=138719836",
-        "https://www.thisismoney.co.uk/money/crypto/article-16353667/Truth-Bitcoin-death-spiral-prices-plunge-fears-collapse.html",
-        "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html"
+        "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html",
+        "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScsm8JAxex9Rbg-ngkJVxWHtQy66r-Fclk7cpzNKiFv8yxudenCsJdbkfwBK4",
       "image_credit": "ABC News - Breaking News, Latest News and Videos",
@@ -26,29 +166,99 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScsm8JAxex9Rbg-ngkJVxWHtQy66r-Fclk7cpzNKiFv8yxudenCsJdbkfwBK4"
         },
         {
-          "url": "https://www.thisismoney.co.uk/money/crypto/article-16353667/Truth-Bitcoin-death-spiral-prices-plunge-fears-collapse.html",
-          "title": "Leading crypto experts reveal truth about Bitcoin's death spiral",
-          "publisher": "This is Money",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIoUFvyCz3HbgeRwICFJo1mJ1KKdyB8KqbLtc2NMzqtxIArYykLRpKhEjZigw"
-        },
-        {
           "url": "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html",
           "title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
           "publisher": "Yahoo Finance",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuYQcHrRVoPJcpl4nvcLAH-4Mcv48DfVnH7m5BOlz4duMOBa9tijxWmLAwY-A"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+          "title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRszVKjR2ov3hRsb4VWgWjZAZ--j32c5s2wIshKyrL_1at1uQe6CBvbApIKCt4"
+        }
+      ]
+    },
+    {
+      "query": "ua875",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T14:40:00Z",
+      "related_news_urls": [
+        "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/",
+        "https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/",
+        "https://avi-go.com/news/articles/45897dc75abd2ab4506372db4ae5fbc7"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
+      "image_credit": "Simple Flying",
+      "news": [
+        {
+          "url": "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/",
+          "title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I"
+        },
+        {
+          "url": "https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/",
+          "title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
+          "publisher": "airlive",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ4_Z0q9yOObkc43bBk94RKzL1Lb1jk4MvwS3g6JFIg2wTe8pMq1rYKIXDmjg"
+        },
+        {
+          "url": "https://avi-go.com/news/articles/45897dc75abd2ab4506372db4ae5fbc7",
+          "title": "United Boeing 777 Bound for Tokyo Diverts to Fairbanks After Engine-Related Mechanical Issue",
+          "publisher": "Avi-Go",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7GIez3HGAqaN2HOQQGITEY01Pf9iQtNy-cg4rW_z8fjj_uHuuBy1HJAjv3zg"
+        }
+      ]
+    },
+    {
+      "query": "gme",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-09T14:40:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/siladityaray/2026/12/09/gamestop-dumps-all-bitcoin-holdings-sells-329-million-worth-at-nearly-20-loss/",
+        "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+        "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6gew2pdgEk5oIgUjQTyTidt7y4fbFX2PkrhOwEjbPMQBNx7DAFiL05GHoN-k",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/09/gamestop-dumps-all-bitcoin-holdings-sells-329-million-worth-at-nearly-20-loss/",
+          "title": "GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6gew2pdgEk5oIgUjQTyTidt7y4fbFX2PkrhOwEjbPMQBNx7DAFiL05GHoN-k"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+          "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+          "publisher": "The Block",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRBwVnomx6D4rkBpVZbdDfvtFyjXI_7fJqv2_DM5z3d-W7NoVuACaFGu4QLns"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+          "title": "GameStop dumps $329 million in bitcoin after buying at much higher prices",
+          "publisher": "CoinDesk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1XGhVMXp3rBkrtFVjUqURf693hfNUoatCqrCLVInLWPlUDARdT0-iwmBRqW4"
         }
       ]
     },
     {
       "query": "omaha weather",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T14:30:00Z",
       "related_news_urls": [
         "https://www.1011now.com/2026/12/08/passing-rain-snow-showers-possible-across-nebraska-wednesday/",
-        "https://omaha.com/news/local/weather/article_b93fa125-4553-4972-8f05-8fdf3a96a612.html",
-        "https://nsco.unl.edu/news/recent-precipitation-and-mostly-quiet-weather-ahead/"
+        "https://www.ketv.com/article/omaha-weather-forecast-wednesday-december-9-rain-chances-increase-late-wednesday-in-omaha-area/74649692",
+        "https://www.klkntv.com/beautiful-tuesday-before-winds-return/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NBlbFHoWxMFiMv414o-oN6RUHcCovRsi-AFeQYCas3qsV7TQJ0ehhke4icw",
       "image_credit": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -61,18 +271,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NBlbFHoWxMFiMv414o-oN6RUHcCovRsi-AFeQYCas3qsV7TQJ0ehhke4icw"
         },
         {
-          "url": "https://omaha.com/news/local/weather/article_b93fa125-4553-4972-8f05-8fdf3a96a612.html",
-          "title": "Snow lovers must wait as mild conditions are forecast to continue for Omaha",
-          "publisher": "Omaha World-Herald",
+          "url": "https://www.ketv.com/article/omaha-weather-forecast-wednesday-december-9-rain-chances-increase-late-wednesday-in-omaha-area/74649692",
+          "title": "Rain chances increase late Wednesday in Omaha area",
+          "publisher": "KETV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQPTbGGALfIomdK4KSHQDtxKt3-6gnVV1NCF4vucUloy7IdkKBPjW1dmR_B44"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtgGPrGJQeBAICKyLUpDXHRgouXga4PzwgpARQRUCXPQ6wN38TgZWfgsvEfnA"
         },
         {
-          "url": "https://nsco.unl.edu/news/recent-precipitation-and-mostly-quiet-weather-ahead/",
-          "title": "Recent precipitation and mostly quiet weather ahead",
-          "publisher": "Nebraska State Climate Office",
+          "url": "https://www.klkntv.com/beautiful-tuesday-before-winds-return/",
+          "title": "BEAUTIFUL Tuesday Before Winds Return",
+          "publisher": "KLKN-TV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXndpn-zZUk7lG6d5QJMbLdO7lOEDMXB6P0ghDh9JY7KYBbDoDo-5o0TbEW6o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS84kDfxY7lKhWuTwbrKInfcjsz_yUSibAlnUtyQ0HgmfzlcbmoBpZhZfm13u8"
         }
       ]
     },
@@ -81,13 +291,20 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-09T14:30:00Z",
       "related_news_urls": [
+        "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/",
         "https://www.seattletimes.com/nation-world/covid-surging-across-u-s-what-to-know-about-new-perijove-variant/",
-        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
-        "https://www.ksnblocal4.com/2026/12/08/new-perijove-covid-19-variant-spreading-just-before-holidays-here-are-symptoms/"
+        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB4P9FGD54YYGtLrYktLk3etd_cnzRQE4eKJZ1qSpY9JI3oDxLMhcL9a0VYEc",
-      "image_credit": "The Seattle Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wd_egMKLw_yWjSQaZHPm4q0xEVPoh88st9hDlTfmPteAWNqANu5WE4pX12Y",
+      "image_credit": "Forbes",
       "news": [
+        {
+          "url": "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/",
+          "title": "The New Covid Variant PJ.2.1 Appeared In A Single Evolutionary Leap",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wd_egMKLw_yWjSQaZHPm4q0xEVPoh88st9hDlTfmPteAWNqANu5WE4pX12Y"
+        },
         {
           "url": "https://www.seattletimes.com/nation-world/covid-surging-across-u-s-what-to-know-about-new-perijove-variant/",
           "title": "COVID surging across U.S.: What to know about new ‘perijove’ variant",
@@ -101,54 +318,12 @@
           "publisher": "Your Local Epidemiologist",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc"
-        },
-        {
-          "url": "https://www.ksnblocal4.com/2026/12/08/new-perijove-covid-19-variant-spreading-just-before-holidays-here-are-symptoms/",
-          "title": "New Perijove COVID-19 variant spreading just before the holidays. Here are the symptoms",
-          "publisher": "KSNB",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1DDvJ0tmirs1hqJ3mO5cwX2akQ93V5pvjBFMFAzx2qfd-WBaYWOWHZIfgfhk"
-        }
-      ]
-    },
-    {
-      "query": "oobah",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T14:30:00Z",
-      "related_news_urls": [
-        "https://www.theaustralian.com.au/culture/scams-for-a-better-tomorrow-will-make-you-despair-for-humanity/news-story/82a63653f2c5590e2f59ae0b09893f68",
-        "https://www.micropsiacine.com/2026/12/oobah-scams-for-a-better-tomorrow-hbo-max-review-the-fine-line-between-satire-and-cruelty/",
-        "https://www.martincid.com/people/oobah-butler/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNcZCyZEFP_HwEUkzQJ6AMQrAKeelCdwiNpI0pVKdV-kskkdk4AXttXkIxYi4",
-      "image_credit": "The Australian",
-      "news": [
-        {
-          "url": "https://www.theaustralian.com.au/culture/scams-for-a-better-tomorrow-will-make-you-despair-for-humanity/news-story/82a63653f2c5590e2f59ae0b09893f68",
-          "title": "The funniest show of the year will make you despair for humanity",
-          "publisher": "The Australian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNcZCyZEFP_HwEUkzQJ6AMQrAKeelCdwiNpI0pVKdV-kskkdk4AXttXkIxYi4"
-        },
-        {
-          "url": "https://www.micropsiacine.com/2026/12/oobah-scams-for-a-better-tomorrow-hbo-max-review-the-fine-line-between-satire-and-cruelty/",
-          "title": "'Oobah: Scams for a Better Tomorrow' HBO Max Review: The Fine Line Between Satire and Cruelty",
-          "publisher": "Micropsia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSelJCpTRvwCVTjeqZAk2joDS093KUsDgO1ypCWe68kuEUna4bI2r043OJ0NAo"
-        },
-        {
-          "url": "https://www.martincid.com/people/oobah-butler/",
-          "title": "Oobah Butler, the Filmmaker Who Cons Industries to Prove Nobody Checks",
-          "publisher": "Martin Cid Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxSpu8hIwFvtKgev97i3Wf2a91WVsJqmyDQbDCEZ22QFBE8pHEdC5vy-jkxdE"
         }
       ]
     },
     {
       "query": "des bishop",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-09T14:20:00Z",
       "related_news_urls": [
         "https://pix11.com/news/local-news/long-island/beloved-ny-teacher-struck-and-killed-by-lirr-train/",
@@ -178,173 +353,6 @@
           "publisher": "Newsday",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaoosjBDevbzHm5IIbf3OBQ9UnxtBCFfad7-3d6wxhsY4P7yGGcw7ocZmVK2g"
-        }
-      ]
-    },
-    {
-      "query": "renaissance",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T14:20:00Z",
-      "related_news_urls": [
-        "https://www.sansabanews.com/news/renaissance-festival-returns-kerrville-2027",
-        "https://triblive.com/local/valley-news-dispatch/valley-renaissance-project-aims-to-boost-school-community-pride-with-art/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE43Or5cGSQYyxg2D2oUAiX-imSMEpLMu0tds15GF3aiOm3sPfWKhb4_pQmTs",
-      "image_credit": "San Saba News & Star",
-      "news": [
-        {
-          "url": "https://www.sansabanews.com/news/renaissance-festival-returns-kerrville-2027",
-          "title": "Renaissance Festival returns to Kerrville in 2027",
-          "publisher": "San Saba News & Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE43Or5cGSQYyxg2D2oUAiX-imSMEpLMu0tds15GF3aiOm3sPfWKhb4_pQmTs"
-        },
-        {
-          "url": "https://triblive.com/local/valley-news-dispatch/valley-renaissance-project-aims-to-boost-school-community-pride-with-art/",
-          "title": "Valley Renaissance Project aims to boost school, community pride with art",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR74bP266NRuXE-YAedDKD4Z90CIWVdAwsjvgu6L74biH6-6bbwKBHNeRRZaGI"
-        }
-      ]
-    },
-    {
-      "query": "obama presidential center",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T14:00:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/chicago/news/obama-foundation-and-presidential-center-recognizes-workers-union-afscme/",
-        "https://www.chicagobusiness.com/politics-policy/ccb-obama-center-workers-afscme-20261208/",
-        "https://www.chicagotribune.com/2026/12/07/obama-foundation-union/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZvpwf-5R_x-CPW1fvieb3daFhD9oRZ5aws_r8_CqdHOyuBhOaszoZ1PBlqL4",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/chicago/news/obama-foundation-and-presidential-center-recognizes-workers-union-afscme/",
-          "title": "Obama Foundation and Presidential Center agree to recognize workers' labor union",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZvpwf-5R_x-CPW1fvieb3daFhD9oRZ5aws_r8_CqdHOyuBhOaszoZ1PBlqL4"
-        },
-        {
-          "url": "https://www.chicagobusiness.com/politics-policy/ccb-obama-center-workers-afscme-20261208/",
-          "title": "Workers at Obama Center and Foundation join AFSCME",
-          "publisher": "Crain's Chicago Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmNaEfOWaTgjY5Fs6I7gZrvY6CwPh_7mQT5WCjg2dQyWOehEpu1_h6KnIbYB8"
-        },
-        {
-          "url": "https://www.chicagotribune.com/2026/12/07/obama-foundation-union/",
-          "title": "Obama Foundation voluntarily recognizes workers union",
-          "publisher": "Chicago Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ1-SabG53DXQhQvxGFBKt0-2myX2cPFo3tELV9Vp70-tJekLtLhm4lTyh3Qw"
-        }
-      ]
-    },
-    {
-      "query": "halftime show",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T13:50:00Z",
-      "related_news_urls": [
-        "https://www.pennlive.com/entertainment/2026/12/country-music-singer-on-super-bowl-halftime-show-its-time.html",
-        "https://demokratis.co.id/en/luke-combs-nashville-super-bowl",
-        "https://www.newsbreak.com/mlive-513121/5057788436734-country-music-singer-on-super-bowl-halftime-show-it-s-time"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4owoY4DmYufhAAbRMweuW3S9pGUw7D3d8rqq_buNQdOFHhtHz-Iwc86cPR44",
-      "image_credit": "PennLive.com",
-      "news": [
-        {
-          "url": "https://www.pennlive.com/entertainment/2026/12/country-music-singer-on-super-bowl-halftime-show-its-time.html",
-          "title": "Country music singer on Super Bowl halftime show: ‘It’s time’",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4owoY4DmYufhAAbRMweuW3S9pGUw7D3d8rqq_buNQdOFHhtHz-Iwc86cPR44"
-        },
-        {
-          "url": "https://demokratis.co.id/en/luke-combs-nashville-super-bowl",
-          "title": "Luke Combs Backs Country Music for Nashville Super Bowl Halftime Show",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4TkA7U62Ls9UCgKxVNL1AW-JlDk3hG5OqcJImqb2ODH_Iit9n9IGC8rTPKBo"
-        },
-        {
-          "url": "https://www.newsbreak.com/mlive-513121/5057788436734-country-music-singer-on-super-bowl-halftime-show-it-s-time",
-          "title": "Country music singer on Super Bowl halftime show: ‘It’s time’",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDLQPVFPHKfhXE-vH_25RS5W19i4epaQ2EvJaBvWPqFBV8lu_uGj1Nz7dZ4G0"
-        }
-      ]
-    },
-    {
-      "query": "colin farrell",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T13:50:00Z",
-      "related_news_urls": [
-        "https://collider.com/total-recall-colin-farrell-prime-video-streaming-success/",
-        "https://demokratis.co.id/en/colin-farrell-total-recall-documentary",
-        "https://www.limapagi.id/en/farrell-total-recall-prime-video"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmOl0xSabD-Ove0F_JuYo4vnj2yQ8_M-T5_E9t6nT3FRv0mPHbJxlazsm77og",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/total-recall-colin-farrell-prime-video-streaming-success/",
-          "title": "Colin Farrell’s Sci-Fi Remake Is Officially Back From the Dead on Prime Video",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmOl0xSabD-Ove0F_JuYo4vnj2yQ8_M-T5_E9t6nT3FRv0mPHbJxlazsm77og"
-        },
-        {
-          "url": "https://demokratis.co.id/en/colin-farrell-total-recall-documentary",
-          "title": "Colin Farrell Draws Attention With Total Recall and HBO Documentary",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZRDqwR_fT6CQleEreQmYYxbEPrUNq8Lyz0GOS2BsmM0WelKj2uN9Am1onzvU"
-        },
-        {
-          "url": "https://www.limapagi.id/en/farrell-total-recall-prime-video",
-          "title": "Colin Farrell Returns to Prime Video Top Five With Total Recall",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZRDqwR_fT6CQleEreQmYYxbEPrUNq8Lyz0GOS2BsmM0WelKj2uN9Am1onzvU"
-        }
-      ]
-    },
-    {
-      "query": "nemesiis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T13:50:00Z",
-      "related_news_urls": [
-        "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-        "https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380",
-        "https://www.akamai.com/blog/security-research/cve-2026-142748-unauthenticated-rce-nemesiis"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMLLaRPO0MMlKDPWAVVOuA7MMthN9KwGN6ZiPj9aapXqqO-JJNdo6CpyRrkGc",
-      "image_credit": "The Hacker News",
-      "news": [
-        {
-          "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-          "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-          "publisher": "The Hacker News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMLLaRPO0MMlKDPWAVVOuA7MMthN9KwGN6ZiPj9aapXqqO-JJNdo6CpyRrkGc"
-        },
-        {
-          "url": "https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380",
-          "title": "NemesIIS — the first real and impactful AI assisted security vulnerability | by Kevin Beaumont | Dec, 2026",
-          "publisher": "DoublePulsar",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjbRlNj61n_LDvdkG-k2TL3sLQF4-kazb3lXg3iS0v4wGLDAPWn2xvFi9Gxdk"
-        },
-        {
-          "url": "https://www.akamai.com/blog/security-research/cve-2026-142748-unauthenticated-rce-nemesiis",
-          "title": "CVE-2026-142748: Defending Against Unauthenticated RCE (NemesIIS) in Microsoft IIS and ASP.NET",
-          "publisher": "Akamai",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUV3RxPFnfOBQamOP_660y84RdNEq-QGs7bQsjik1I-t7P21LFia64i4DlUbg"
         }
       ]
     }
