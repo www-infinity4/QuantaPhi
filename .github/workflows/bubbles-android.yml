@@ -57,8 +57,12 @@ jobs:
     # Playwright 1.51.1 Chromium binaries do not support the ubuntu-26.04-latest image.
     # Pin the supported hosted image for the mobile browser gate.
     runs-on: ubuntu-24.04
+    outputs:
+      apk_mode: ${{ steps.apk-scope.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-java@v6
         with:
           distribution: temurin
@@ -266,8 +270,38 @@ jobs:
           grep -q "name='org.quantaphi.bubbles.preview5'" /tmp/bubbles-apk-badging.txt
           grep -q "sdkVersion:'26'" /tmp/bubbles-apk-badging.txt
           sha256sum "$APK"
-      - name: Verify upgrade signer and version against the published Bubbles APK
+      - name: Classify APK release scope from the event diff
+        id: apk-scope
         env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          mode=release
+          if [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]] &&
+             git fetch --no-tags --depth=1 origin "$BASE_SHA" "$HEAD_SHA"; then
+            base="$BASE_SHA"
+            if [[ "$EVENT_NAME" == pull_request ]]; then
+              # The checked-out synthetic merge commit's first parent is the
+              # base against which the resulting Android artifact is built.
+              base="$(git rev-parse HEAD^1 2>/dev/null || true)"
+              if [[ "$base" != "$BASE_SHA" ]]; then base=""; fi
+              HEAD_SHA="$(git rev-parse HEAD)"
+            fi
+            if [[ -n "$base" ]]; then
+              mode=$(git diff --no-renames --name-only -z "$base" "$HEAD_SHA" | node --input-type=module -e '
+                import { readFileSync } from "node:fs";
+                import { apkVerificationMode } from "./.github/scripts/verify-bubbles-apk-update.mjs";
+                const paths = readFileSync(0, "utf8").split("\0"); paths.pop();
+                console.log(apkVerificationMode(paths));
+              ')
+            fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - name: Verify signer and version against the published Bubbles APK
+        env:
+          APK_MODE: ${{ steps.apk-scope.outputs.mode }}
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
@@ -279,7 +313,12 @@ jobs:
           (cd "$BASELINE" && sha256sum --check Bubbles-Preview5-Android12.apk.sha256)
           SDK="${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}"
           VERSION=$(sed -n "s/.*versionName '\([^']*\)'.*/\1/p" android/bubbles-overlay/app/build.gradle)
-          node .github/scripts/verify-bubbles-apk-update.mjs \
+          case "$APK_MODE" in
+            build-only) gate=(--build-only) ;;
+            release) gate=() ;;
+            *) echo "::error::Missing verified APK scope"; exit 1 ;;
+          esac
+          node .github/scripts/verify-bubbles-apk-update.mjs "${gate[@]}" \
             --apk android/bubbles-overlay/app/build/outputs/apk/debug/app-debug.apk \
             --previous "$BASELINE/Bubbles-Preview5-Android12.apk" \
             --aapt "$SDK/build-tools/35.0.0/aapt" --apksigner "$SDK/build-tools/35.0.0/apksigner" \
@@ -300,7 +339,7 @@ jobs:
   # GitHub workflow artifacts are ZIP files, not directly installable APKs.
   # Publish an actual APK on the main branch so Android users can tap to install.
   publish-preview:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.android.outputs.apk_mode == 'release'
     needs: android
     runs-on: ubuntu-latest
     concurrency:
@@ -326,6 +365,14 @@ jobs:
           set -euo pipefail
           VERSION=$(sed -n "s/.*versionName '\([^']*\)'.*/\1/p" android/bubbles-overlay/app/build.gradle)
           test -n "$VERSION"
+          node --input-type=module -e '
+            import { createHash } from "node:crypto";
+            import { readFileSync } from "node:fs";
+            const receipt = JSON.parse(readFileSync("dist/receipt/bubbles-apk-receipt.json", "utf8"));
+            const digest = createHash("sha256").update(readFileSync("dist/app-debug.apk")).digest("hex");
+            if (receipt.status !== "update_compatible" || receipt.checkedOutCommit !== process.env.GITHUB_SHA ||
+                receipt.apk?.sha256 !== digest) throw Error("Missing strict release receipt for this APK and commit");
+          '
           # Publish an immutable version-named APK in addition to the rolling alias.
           # The unique filename defeats browser/CDN cache confusion between v31-v34.
           VERSIONED="Bubbles-v${VERSION}-Preview5-Android12.apk"
