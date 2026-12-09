@@ -3,19 +3,124 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T04:36:32.959131Z",
+  "checked_at": "2026-12-09T05:01:15.854694Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "stephen root",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T04:30:00Z",
+      "related_news_urls": [
+        "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+        "https://www.today.com/video/stephen-root-talks-it-s-florida-man-and-voicing-brian-in-gta-6-274650693762",
+        "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeaaHAvKYszZ7n1LRlQMG2pCWnPEglJqcpKQh9-mAqgaVMfGcPNcIj8LS3JPk",
+      "image_credit": "IGN",
+      "news": [
+        {
+          "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+          "title": "Brian's GTA 6 Voice Actor, Stephen Root, Says He Recorded 15,000 of Dialogue for the Game",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeaaHAvKYszZ7n1LRlQMG2pCWnPEglJqcpKQh9-mAqgaVMfGcPNcIj8LS3JPk"
+        },
+        {
+          "url": "https://www.today.com/video/stephen-root-talks-it-s-florida-man-and-voicing-brian-in-gta-6-274650693762",
+          "title": "Stephen Root on ‘Widow’s Bay,’ ‘It’s Florida, Man,’ GTA 6",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTmmuBY-auT_3HYTjzt_6RT6X4jha4vL5TpqQzGh1Gb7DNLD5gka27fw2oHkM"
+        },
+        {
+          "url": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/",
+          "title": "GTA 6’s Brian Voice Actor Recorded 15,000 Lines of ADR",
+          "publisher": "Insider Gaming",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfUSX_n5zwgHozpqoHfC6cU0K1Mux26wpuvo18HBDfGJq_E9a1bRvMND6r2A0"
+        }
+      ]
+    },
+    {
+      "query": "jeremy renner ex wife",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-09T04:30:00Z",
+      "related_news_urls": [
+        "https://www.usmagazine.com/celebrity-news/news/where-selling-sunsets-sonni-stands-with-ex-husband-jeremy-renner/",
+        "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
+        "https://ew.com/sonni-pacheco-update-relationship-ex-husband-jeremy-renner-selling-sunset-12352155"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRXs8rREkn_yaAiF0qtDk2_nc82x0BfoN_R97_tMjFYbuLOc5sFF9CtYaeMEA",
+      "image_credit": "Us Weekly",
+      "news": [
+        {
+          "url": "https://www.usmagazine.com/celebrity-news/news/where-selling-sunsets-sonni-stands-with-ex-husband-jeremy-renner/",
+          "title": "Selling Sunset’s Sonni Pacheco Reveals Where She Stands With Ex-Husband Jeremy Renner (Exclusive)",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRXs8rREkn_yaAiF0qtDk2_nc82x0BfoN_R97_tMjFYbuLOc5sFF9CtYaeMEA"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
+          "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98"
+        },
+        {
+          "url": "https://ew.com/sonni-pacheco-update-relationship-ex-husband-jeremy-renner-selling-sunset-12352155",
+          "title": "Selling Sunset star Sonni Pacheco shares rare update on relationship with ex-husband Jeremy Renner",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI7-CanlX3cu-FDhX8K_guZM5QM16NJ9mB5DQDaQd7cxLSCtGhdjYFR5y7suY"
+        }
+      ]
+    },
+    {
+      "query": "alijah arenas",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T04:20:00Z",
+      "related_news_urls": [
+        "https://www.latimes.com/sports/usc/story/2026-12-05/usc-holds-off-late-surge-by-oregon-to-stay-unbeaten-in-big-ten-play",
+        "https://247sports.com/college/oregon/article/oregon-basketball-returns-home-searching-for-answers-ahead-of-no-22-usc-matchup-293883937/",
+        "https://www.foxsports.com/watch/fmc-ji9uhmjpg3aiksoy"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzM5jg60Arf5kLKERI47Hy4N-8ZS3LjHJquTyndYYJp2_DNYUPCD1jvO6dlQ",
+      "image_credit": "Los Angeles Times",
+      "news": [
+        {
+          "url": "https://www.latimes.com/sports/usc/story/2026-12-05/usc-holds-off-late-surge-by-oregon-to-stay-unbeaten-in-big-ten-play",
+          "title": "No. 22 USC men hold off late surge by Oregon to stay unbeaten in Big Ten play",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzM5jg60Arf5kLKERI47Hy4N-8ZS3LjHJquTyndYYJp2_DNYUPCD1jvO6dlQ"
+        },
+        {
+          "url": "https://247sports.com/college/oregon/article/oregon-basketball-returns-home-searching-for-answers-ahead-of-no-22-usc-matchup-293883937/",
+          "title": "Oregon basketball returns home searching for answers ahead of No. 22 USC matchup",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQaQ8xKRjhJWiEsxp7GaHGFRnJVdduyfoScbSkEq1O9XTjnzuKSz9BAivqNAU"
+        },
+        {
+          "url": "https://www.foxsports.com/watch/fmc-ji9uhmjpg3aiksoy",
+          "title": "No. 22 USC Trojans vs Oregon Ducks Highlights | FOX College Hoops",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZAfCoy3LI8oFUqtAO6exO6f7Cc29f-oREo27hZvo6YUpLKemAU9BNu0QeLgU"
+        }
+      ]
+    },
     {
       "query": "anime pixel legends codes",
       "approx_searches": "1000+",
       "published_at": "2026-12-09T04:20:00Z",
       "related_news_urls": [
         "https://www.ign.com/wikis/anime-pixel-legends-roblox/Anime_Pixel_Legends_Codes",
-        "https://demokratis.co.id/en/roblox-anime-game-codes-rewards",
-        "https://beebom.com/anime-nexus-rng-x-codes/"
+        "https://beebom.com/how-to-get-gems-in-anime-pixel-legends/",
+        "https://beebom.com/anime-champions-x-codes/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYU-3HlkV7LeDvtNjz9meszMx0GjUMKgOGGNLuw17UcbcGVsE9YBHNGQI_8B4",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFgFGMsmtHdbafH8V0d6jZdFDQNNK50x45ll36EUj-8gXR0CWi800Akt3v1yk",
       "image_credit": "IGN",
       "news": [
         {
@@ -23,102 +128,32 @@
           "title": "Anime Pixel Legends Codes (December 2026)",
           "publisher": "IGN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYU-3HlkV7LeDvtNjz9meszMx0GjUMKgOGGNLuw17UcbcGVsE9YBHNGQI_8B4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFgFGMsmtHdbafH8V0d6jZdFDQNNK50x45ll36EUj-8gXR0CWi800Akt3v1yk"
         },
         {
-          "url": "https://demokratis.co.id/en/roblox-anime-game-codes-rewards",
-          "title": "Roblox Games Offer December 2026 Codes and Free Rewards",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQevylN_m3QuXzWT4DU2raPh7KB-H_RdRaCPqjWD39g0wW4t3MopZ_Zvfzzb0Q"
-        },
-        {
-          "url": "https://beebom.com/anime-nexus-rng-x-codes/",
-          "title": "Anime Nexus RNG X Codes (December 2026)",
+          "url": "https://beebom.com/how-to-get-gems-in-anime-pixel-legends/",
+          "title": "How to Get Gems in Anime Pixel Legends",
           "publisher": "Beebom",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfyeFl64zkRSor8ghXi8t5ZaaXoDc-ULu4Ht4LyMWCkK0dS6k9uGEF2yQSBco"
-        }
-      ]
-    },
-    {
-      "query": "san diego basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T04:10:00Z",
-      "related_news_urls": [
-        "https://www.sandiegouniontribune.com/2026/12/07/scouting-report-toreros-host-usc-and-its-famous-toreros-alum-on-tuesday/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/usc-mens-basketball-set-face-234213235.html",
-        "https://www.sportsgambler.com/betting-tips/basketball/usc-trojans-vs-san-diego-toreros-prediction-odds-2026-12-08/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbOrHVwv6wcNfFClZ-BL1nNXo-1Wra62N5pqmaSFgyp6RqlGUMaasJKV8rc2Y",
-      "image_credit": "San Diego Union-Tribune",
-      "news": [
-        {
-          "url": "https://www.sandiegouniontribune.com/2026/12/07/scouting-report-toreros-host-usc-and-its-famous-toreros-alum-on-tuesday/",
-          "title": "Scouting report: USD hosts USC (and its famous Toreros alum) on Tuesday",
-          "publisher": "San Diego Union-Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbOrHVwv6wcNfFClZ-BL1nNXo-1Wra62N5pqmaSFgyp6RqlGUMaasJKV8rc2Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHhGWOgDFNZ_Rr7_xdifWQITvHADLTIAB1fP543HgaLwNA3fR2NSUS5WaBNWU"
         },
         {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/usc-mens-basketball-set-face-234213235.html",
-          "title": "USC men's basketball set to face Eric Musselman's alma mater San Diego",
-          "publisher": "Yahoo Sports",
+          "url": "https://beebom.com/anime-champions-x-codes/",
+          "title": "Anime Champions X Codes (December 2026)",
+          "publisher": "Beebom",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtHpy_nROsj24OaKBzvVNQuOcRFsDsF7qSekRqjDoYs_JDZ7Q1nEIDTNg4JEg"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/usc-trojans-vs-san-diego-toreros-prediction-odds-2026-12-08/",
-          "title": "USC vs San Diego Prediction, Picks & Odds | 08 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo"
-        }
-      ]
-    },
-    {
-      "query": "joaquim boumtje boumtje",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T04:00:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/duke/article/dukes-next-rotation-question-boumtje-boumtje-williams-and-wilkins-294085221/",
-        "https://www.idahopress.com/sports/national/stars-kraken-hockey/image_a5359490-7b86-515d-89a1-d50ebf3bdb96.html",
-        "https://www.reutersconnect.com/item/an-overnight-fire-destroyed-the-casa-de-gracia-y-restauracion-the-former-faith-united-parish-church-on-the-upper-common-in/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NDE3MjQ"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0BqFLQ-63kQxteqYvC4ayEAFQ6KZZoHQBgHSm42byakfi_wck51fB-lfq5qA",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/duke/article/dukes-next-rotation-question-boumtje-boumtje-williams-and-wilkins-294085221/",
-          "title": "Duke’s next rotation question: Boumtje Boumtje, Williams and Wilkins",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0BqFLQ-63kQxteqYvC4ayEAFQ6KZZoHQBgHSm42byakfi_wck51fB-lfq5qA"
-        },
-        {
-          "url": "https://www.idahopress.com/sports/national/stars-kraken-hockey/image_a5359490-7b86-515d-89a1-d50ebf3bdb96.html",
-          "title": "Stars Kraken Hockey",
-          "publisher": "Idaho Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7uix1NLP4RJw96lPn_I33btvoT6YYOJilxQasqUSczvVVcgbIbI3IkSg_AS4"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/an-overnight-fire-destroyed-the-casa-de-gracia-y-restauracion-the-former-faith-united-parish-church-on-the-upper-common-in/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NDE3MjQ",
-          "title": "Licensable picture: An overnight fire destroyed the Casa De Gracia y Restauración, the former Faith United Parish church, on the Upper Common in",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyaAz1MOZdbWflJn022XZrOZHdBBz94_xm8bKxv-HArlC6LwlK5bupwnW_UjM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_idleHFKb2XvboZoKVAckfw5SKZEtRbfseVM7i_3ft8GZQYWjNQEb9wPCt5I"
         }
       ]
     },
     {
       "query": "mega millions drawing",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-09T04:00:00Z",
       "related_news_urls": [
         "https://www.forbes.com/sites/zacharyfolk/2026/12/06/mega-millions-jackpot-reaches-781-million-but-a-winner-would-take-home-less-after-taxes/",
-        "https://www.detroitnews.com/story/news/lottery/2026/12/08/mega-millions-numbers-for-tuesday-dec-8/93153056007/",
-        "https://www.yahoo.com/news/us/articles/mega-millions-winning-numbers-tuesday-025033311.html"
+        "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
+        "https://www.yahoo.com/news/articles/ohio-lottery-mega-millions-pick-043009846.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRpO1BPY_TGKEHMqbvGjJkd24iO29p40cfye_QaF8dNYEtCnnUxO2Rupx8WE",
       "image_credit": "Forbes",
@@ -131,18 +166,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRpO1BPY_TGKEHMqbvGjJkd24iO29p40cfye_QaF8dNYEtCnnUxO2Rupx8WE"
         },
         {
-          "url": "https://www.detroitnews.com/story/news/lottery/2026/12/08/mega-millions-numbers-for-tuesday-dec-8/93153056007/",
-          "title": "Mega Millions numbers for Tuesday, Dec. 8",
-          "publisher": "The Detroit News",
+          "url": "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
+          "title": "Mega Millions winning numbers for Tuesday, Dec. 8, 2026",
+          "publisher": "Detroit Free Press",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_LNbGuwqVWmE6mtOtcZwk3lTOfTfQfZPokiVdDCmG80z2DlSHCbRucxRbsvk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXHqMIOjFDaagXhUNbfGpgzWHntDfsk9dH1zQxwV76ivmqrwYHmUERhUglC1I"
         },
         {
-          "url": "https://www.yahoo.com/news/us/articles/mega-millions-winning-numbers-tuesday-025033311.html",
-          "title": "Mega Millions winning numbers for Tuesday, Dec. 8. Check your tickets",
+          "url": "https://www.yahoo.com/news/articles/ohio-lottery-mega-millions-pick-043009846.html",
+          "title": "Ohio Lottery Mega Millions, Pick 3 Midday winning numbers for Dec. 8, 2026",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9kBXr3bfnez90fnw1PqVFk0IQ_yWaL7psTAtjOMdV_UqMIPVRpmZXoHGi89o"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv4g_gjUf3x5tL0QM5jonfpJYzL2mZU4Bn4--V_Uam14WOM_QoFoibCALgr3s"
         }
       ]
     },
@@ -151,13 +186,20 @@
       "approx_searches": "200+",
       "published_at": "2026-12-09T04:00:00Z",
       "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/article/actor-jesse-eisenberg-disgusted-by-former-famous-costar-he-calls-a-complete-blowhard-233401264.html",
         "https://www.nytimes.com/video/podcasts/100000011323792/jesse-eisenberg-i-did-a-movie-with-a-complete-blowhard.html",
-        "https://variety.com/2026/film/news/jesse-eisenberg-utter-blowhard-actor-famous-wrong-reasons-1236966732/",
-        "https://www.hollywoodreporter.com/movies/movie-news/jesse-eisenberg-disgusted-former-co-star-utter-blowhard-1236770344/"
+        "https://www.usatoday.com/story/entertainment/movies/2026/12/08/jesse-eisenberg-bullying-movie-sets-costar/93148030007/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPnYg8CnblgqQ4X5trKSrX7igd8nDLg1cPKfgBaEu_xnuxjSl3kPOxfCgeRGw",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrIdb8iixK8qvM69AKkc6TpqdpaV3j72ksxvbG8uFU8dkXfxOaOF60J5trAtE",
+      "image_credit": "Yahoo",
       "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/article/actor-jesse-eisenberg-disgusted-by-former-famous-costar-he-calls-a-complete-blowhard-233401264.html",
+          "title": "Actor Jesse Eisenberg ‘disgusted’ by former famous costar he calls ‘a complete blowhard’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrIdb8iixK8qvM69AKkc6TpqdpaV3j72ksxvbG8uFU8dkXfxOaOF60J5trAtE"
+        },
         {
           "url": "https://www.nytimes.com/video/podcasts/100000011323792/jesse-eisenberg-i-did-a-movie-with-a-complete-blowhard.html",
           "title": "Video: Jesse Eisenberg: ‘I Did a Movie With a Complete Blowhard’",
@@ -166,18 +208,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPnYg8CnblgqQ4X5trKSrX7igd8nDLg1cPKfgBaEu_xnuxjSl3kPOxfCgeRGw"
         },
         {
-          "url": "https://variety.com/2026/film/news/jesse-eisenberg-utter-blowhard-actor-famous-wrong-reasons-1236966732/",
-          "title": "Jesse Eisenberg Worked With an Actor Who's Famous For the Wrong Reasons",
-          "publisher": "Variety",
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/08/jesse-eisenberg-bullying-movie-sets-costar/93148030007/",
+          "title": "Jesse Eisenberg calls out 'bullying' on movie sets – 'Really strange'",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWdu90BwCf2OiGec0Rml_dA649QDEo6zjx58Y0rCpM_U41K_S-UOafJE1C7Tg"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/jesse-eisenberg-disgusted-former-co-star-utter-blowhard-1236770344/",
-          "title": "Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utter Blowhard”",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0lufdFKqxQXsuBMb1tEsEoBRfr7xVBu0659BnbrWPFkm_PnV37OKwH5DQAcA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4LXixB_bo90rKjFuQ3qr-GL3UwFH35LU7cNBJ17uxP1SFn2TdgvJTDaLvuB4"
         }
       ]
     },
@@ -218,7 +253,7 @@
     },
     {
       "query": "nfr round 6 results",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T03:50:00Z",
       "related_news_urls": [
         "https://calfroping.com/2026-nfr-calf-roping-results/",
@@ -256,20 +291,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-09T03:50:00Z",
       "related_news_urls": [
-        "https://www.basketballnetwork.net/off-the-court/scottie-pippen-felt-kawhi-leonard-already-earned-toronto-jersey-retirement-after-2019-run",
         "https://www.newsbreak.com/dallas-sports-journal-325793972/5054171978194-scottie-pippen-upset-at-michael-jordan-for-not-including-his-trash-talk-to-karl-malone-in-game-1-of-1997-nba-finals-in-the-last-dance-you-can-bet-that-if-mj-had-uttered-those-words-the-moment-would-have-received-the-full-treatment",
-        "https://cwibc.co.id/en/pippen-bulls-jordan-documentary-criticism"
+        "https://cwibc.co.id/en/pippen-bulls-jordan-documentary-criticism",
+        "https://dallassportsjournal.com/scottie-pippen-michael-jordan-flu-game-bulls-jazz-nba/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkfevChG2k0ERhis73fdk9GNhVTv22IcMJAAZHTSXuLhCcnpma2IglbmivLRc",
-      "image_credit": "Basketball Network",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH7v0Q88I4IZ9DHxykdrqMZti61BkbQPd2NRUPMAmPGGZL-ZjWcXTRB8ogVJU",
+      "image_credit": "NewsBreak: Local News & Alerts",
       "news": [
-        {
-          "url": "https://www.basketballnetwork.net/off-the-court/scottie-pippen-felt-kawhi-leonard-already-earned-toronto-jersey-retirement-after-2019-run",
-          "title": "Scottie Pippen felt Kawhi Leonard earned Toronto jersey retirement after 2019 run: “It's not even a debate”",
-          "publisher": "Basketball Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkfevChG2k0ERhis73fdk9GNhVTv22IcMJAAZHTSXuLhCcnpma2IglbmivLRc"
-        },
         {
           "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5054171978194-scottie-pippen-upset-at-michael-jordan-for-not-including-his-trash-talk-to-karl-malone-in-game-1-of-1997-nba-finals-in-the-last-dance-you-can-bet-that-if-mj-had-uttered-those-words-the-moment-would-have-received-the-full-treatment",
           "title": "Scottie Pippen Upset At Michael Jordan For Not Including His Trash Talk To Karl Malone In Game 1 Of 1997 NBA Finals In The Last Dance: 'You Can Bet That If MJ Had Uttered Those Wor",
@@ -283,41 +311,13 @@
           "publisher": "cwibc.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHVhBY8nJQJbMUIfgXuIUvL_onvipEQg8HFSO9iMMJVRp9mKi6lCMjDewd1lk"
-        }
-      ]
-    },
-    {
-      "query": "joel hofer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T03:50:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/fantasy/hockey/news/blues-joel-hofer-set-to-face-avalanche/",
-        "https://demokratis.co.id/en/joel-hofer-blues-avalanche-start",
-        "https://www.rotowire.com/hockey/headlines/joel-hofer-news-set-to-face-avalanche-602765"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjinRbPlT7O5JxkbDnER3YpftYWIP_NO3YgZOgwuqBg4SGojoEiWVfygQyDds",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/fantasy/hockey/news/blues-joel-hofer-set-to-face-avalanche/",
-          "title": "Blues' Joel Hofer: Set to face Avalanche",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjinRbPlT7O5JxkbDnER3YpftYWIP_NO3YgZOgwuqBg4SGojoEiWVfygQyDds"
         },
         {
-          "url": "https://demokratis.co.id/en/joel-hofer-blues-avalanche-start",
-          "title": "Joel Hofer Starts for Blues Against Avalanche on Tuesday",
-          "publisher": "Demokratis.co.id",
+          "url": "https://dallassportsjournal.com/scottie-pippen-michael-jordan-flu-game-bulls-jazz-nba/",
+          "title": "Scottie Pippen Wasn’t That Impressed By Michael Jordan’s Flu Game",
+          "publisher": "Dallas Hoops Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShUz_jWfNRcwCXxB-IS4zJTADe7UdGFWdDZxY9MiWAPBnBg0Lb3HMW-Sspwz8"
-        },
-        {
-          "url": "https://www.rotowire.com/hockey/headlines/joel-hofer-news-set-to-face-avalanche-602765",
-          "title": "Joel Hofer News: Set to face Avalanche",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuhSS_PR9NV_eFvpfQmXCArLGlP_CPTS_O9uB2-JHpELqDrA_oi7BT3TeEttE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuZpfarfm3_oLOi71_RYumeOqCWwqpIRSuxw4zoe65rg5wYFG_WhZrYrubLTM"
         }
       ]
     },
@@ -328,7 +328,7 @@
       "related_news_urls": [
         "https://www.indiewire.com/features/craft/wild-horse-nine-casting-director-craft-roundtables-1235234217/",
         "https://pophorror.com/casting-director-sarah-finn-interview-for-wild-horse-nine-2026/",
-        "https://www.imdb.com/news/ni66146649/?ref_=nm_nwr_1"
+        "https://www.backstage.com/magazine/article/john-malkovich-wild-horse-nine-podcast-interview-80804/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXE-Hxfhd_F8rqq-asoAIRx1gs_BQofCQ192DHvMr9N0tC1u5FCZwKRnlUmbg",
       "image_credit": "IndieWire",
@@ -348,11 +348,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeypPptlmda_7FBliP2dfT4O-tCcWG70EAs6JBSASAkZmTtOoXKh1ea7UcC3w"
         },
         {
-          "url": "https://www.imdb.com/news/ni66146649/?ref_=nm_nwr_1",
-          "title": "Casting John Malkovich in ‘Wild Horse Nine’ Required a Lifetime’s Worth of Research — Watch",
-          "publisher": "IMDb",
+          "url": "https://www.backstage.com/magazine/article/john-malkovich-wild-horse-nine-podcast-interview-80804/",
+          "title": "John Malkovich on ‘Wild Horse Nine’ + Dealing With Nerves as an Actor: ‘Confront Them, Control Them, Kill Them’",
+          "publisher": "Backstage",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfaJKWQqwaNNBO_MG-96sIZROfXqsrgqzt5YtkkK7i0qOjPJdSFN6Ehs7FGjA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl3OXgRAm2kGIEfAJC6lObZpMmuIP547zpr0hQb_sArsYIUeDAwyqMtHcYRk4"
         }
       ]
     }
