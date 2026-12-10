@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T08:38:04.623179Z",
+  "checked_at": "2026-12-10T09:01:45.561160Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "jonbenet ramsey",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T08:40:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/news/state/georgia/atlanta/2026/12/09/when-does-new-jonbent-ramsey-show-come-to-netflix-see-the-new-drama/93158094007/",
+        "https://www.yahoo.com/entertainment/tv/reviews/articles/murder-jonben-t-ramsey-review-080100871.html",
+        "https://people.com/jonbenet-ramsey-murder-editors-live-chat-12352668"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT519_v0xq-UvzRq0k66eHEgZTKjUDj1thIt2Nof3Oqt69HPO6rKWCxdhQvDwQ",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/news/state/georgia/atlanta/2026/12/09/when-does-new-jonbent-ramsey-show-come-to-netflix-see-the-new-drama/93158094007/",
+          "title": "JonBenét Ramsey drama coming to Netflix. Here's why it's different",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT519_v0xq-UvzRq0k66eHEgZTKjUDj1thIt2Nof3Oqt69HPO6rKWCxdhQvDwQ"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/murder-jonben-t-ramsey-review-080100871.html",
+          "title": "‘The Murder of JonBenét Ramsey’ Review: Melissa McCarthy and Clive Owen Are Wasted in Netflix’s Timid and Tedious True Crime Miniseries",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRECM_Cd4p0pmiYv327fHYU8ndaTd0qGMHoGETXNea-I3KPtA6Jg0PlF3WdniY"
+        },
+        {
+          "url": "https://people.com/jonbenet-ramsey-murder-editors-live-chat-12352668",
+          "title": "PEOPLE VIP Live Chat: Crime Experts Answer Questions About JonBenét Ramsey’s Murder, New TV Series",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_4lSIBl7Bw07SVQg9dDuLpNhpn6Ar2U0wkxG4wcqNJ5NO8jQ161I6jwKyoZU"
+        }
+      ]
+    },
+    {
+      "query": "costco stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T08:40:00Z",
+      "related_news_urls": [
+        "https://www.barchart.com/story/news/9204279/dear-costco-stock-fans-mark-your-calendars-for-december-10",
+        "https://finance.yahoo.com/markets/stocks/articles/want-buy-costco-cost-stock-203134652.html",
+        "https://www.benzinga.com/markets/options/26/12/64019394/costco-wholesale-could-swing-14-8-billion-after-earnings"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBymy3BCFzoWsMsQQ9zU2QyjUbCfjnhXmGZmQBTunxqfN1Q7KXLFYecKiqU9k",
+      "image_credit": "Barchart.com",
+      "news": [
+        {
+          "url": "https://www.barchart.com/story/news/9204279/dear-costco-stock-fans-mark-your-calendars-for-december-10",
+          "title": "Dear Costco Stock Fans, Mark Your Calendars for December 10",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBymy3BCFzoWsMsQQ9zU2QyjUbCfjnhXmGZmQBTunxqfN1Q7KXLFYecKiqU9k"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/want-buy-costco-cost-stock-203134652.html",
+          "title": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYi0U8z0V5FqhXaDV5N4YozDSMoNfm3RE1AMgS_7Oowjo_s_xqSCGDCHNYUgQ"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/options/26/12/64019394/costco-wholesale-could-swing-14-8-billion-after-earnings",
+          "title": "Costco Wholesale Could Swing $14.8 Billion After Earnings",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvE1Zo82iFURk9y7U5QgRz2Ms8Wh2uMAnE3lX6kg72ThxlzZW7eOV7dscmfpE"
+        }
+      ]
+    },
+    {
+      "query": "radio",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T08:40:00Z",
+      "related_news_urls": [
+        "https://www.khou.com/article/entertainment/espn-975-houston-sold/285-3d30c5a4-2c57-4d3b-bd21-75ec99fe470a",
+        "https://www.houstonchronicle.com/sports/article/espn-radio-975-houston-sold-shutting-down-22573555.php",
+        "https://radioinsight.com/headlines/378769/espn-97-5-houston-announces-upcoming-sale-flip/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFcFolx_zyYTn-h-nuFDvOtZspG61yefjEVXF_eurFAVdQdrUyCEVefdsfZ20",
+      "image_credit": "KHOU",
+      "news": [
+        {
+          "url": "https://www.khou.com/article/entertainment/espn-975-houston-sold/285-3d30c5a4-2c57-4d3b-bd21-75ec99fe470a",
+          "title": "End of an era: ESPN 97.5 Houston sold after nearly 20 years",
+          "publisher": "KHOU",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFcFolx_zyYTn-h-nuFDvOtZspG61yefjEVXF_eurFAVdQdrUyCEVefdsfZ20"
+        },
+        {
+          "url": "https://www.houstonchronicle.com/sports/article/espn-radio-975-houston-sold-shutting-down-22573555.php",
+          "title": "Houston's ESPN 97.5 sports talk radio station sold and will shut down sports format",
+          "publisher": "Houston Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkPvChsL2LaA7v4zVWN8uHWWFwaKw2snpwEygxPG8DN5_-MFe0ZYJPPMnGwnQ"
+        },
+        {
+          "url": "https://radioinsight.com/headlines/378769/espn-97-5-houston-announces-upcoming-sale-flip/",
+          "title": "ESPN 97.5 Houston Announces Upcoming Sale & Flip",
+          "publisher": "RadioInsight",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfo5zcr41qQUEpAKP7Ky-_D4DBqCAuJ4kmEN24eW2VD8LzQeYzkNrnlte-m90"
+        }
+      ]
+    },
+    {
+      "query": "cricinfo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T08:30:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
+        "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates?page=with:block-6b1a67008f083308010538b3",
+        "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmC-bY5fI41w_LWRL6KPb-YVD2C0dsoXm78VmcYiIbhloiRkZfoZvwFTB98fk",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
+          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmC-bY5fI41w_LWRL6KPb-YVD2C0dsoXm78VmcYiIbhloiRkZfoZvwFTB98fk"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates?page=with:block-6b1a67008f083308010538b3",
+          "title": "Australia v New Zealand: first men’s cricket Test, day two – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl4l3OVUAcquQvBNN6TdKtU1U7iPX33NUFiCDyTHCMn0ERNOU_aSUFaBPRROg"
+        },
+        {
+          "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham",
+          "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
+          "publisher": "cricket.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPypQulIMnZA_zjQCVT12xUNxVLRj51op9E0Fm-E9Vne4NsuhsKlc5g09UEWs"
+        }
+      ]
+    },
+    {
+      "query": "india",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T08:30:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+        "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
+        "https://www.reuters.com/world/india/carney-will-not-attend-toronto-rally-with-modi-senior-official-says-2026-12-09/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTcp77PAF67iQnAZci36Vlx8_oHNppS2pXP0VFen57nET4bubEOCcVYXtEJU",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+          "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTcp77PAF67iQnAZci36Vlx8_oHNppS2pXP0VFen57nET4bubEOCcVYXtEJU"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
+          "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsbwdu8qlo-ydyv1klyII0SUGn9VNGMtCfnChHvyRuaVw3yflReqjEJ753NZM"
+        },
+        {
+          "url": "https://www.reuters.com/world/india/carney-will-not-attend-toronto-rally-with-modi-senior-official-says-2026-12-09/",
+          "title": "Carney says he will not attend Toronto rally with Modi",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyDXjE3yOkAGju7PgKcG3xJ3Mb2l7Z7firxC20jAMIVMQoalV_brF0u2twWCQ"
+        }
+      ]
+    },
     {
       "query": "jimmy kimmel",
       "approx_searches": "200+",
@@ -47,8 +222,8 @@
       "published_at": "2026-12-10T08:10:00Z",
       "related_news_urls": [
         "https://gameinformer.com/day-of-the-devs/2026/12/09/every-indie-shown-at-day-of-the-devs-the-game-awards-edition-2026",
-        "https://digg.com/gaming/tzn0drge",
-        "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026"
+        "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+        "https://digg.com/gaming/tzn0drge"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclr-qFJoyK3ZFtUJNJVonEITabd1YF0ScwTyymD8MMryrDukBf1HSP9Q6jR0",
       "image_credit": "Game Informer",
@@ -61,18 +236,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclr-qFJoyK3ZFtUJNJVonEITabd1YF0ScwTyymD8MMryrDukBf1HSP9Q6jR0"
         },
         {
-          "url": "https://digg.com/gaming/tzn0drge",
-          "title": "Gematsu’s Day of the Devs lineup pairs Machinarium 2 with Pony Island 2’s circus",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHNVmaP7JNEpD5SspJsKAi44DKjcV4D-OE08-iYm8EccqDxKyuSX4gZIb8FMg"
-        },
-        {
           "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
           "title": "Here's everything announced in December's big Day of the Devs showcase",
           "publisher": "Eurogamer.net",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA_gC4fz1Xm2OoeqVEcxGkcMtwNOndTlnbE9fp0sAYmq9U_9eZAQ4h6w5vaXg"
+        },
+        {
+          "url": "https://digg.com/gaming/tzn0drge",
+          "title": "Gematsu’s Day of the Devs lineup pairs Machinarium 2 with Pony Island 2’s circus",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHNVmaP7JNEpD5SspJsKAi44DKjcV4D-OE08-iYm8EccqDxKyuSX4gZIb8FMg"
         }
       ]
     },
@@ -178,181 +353,6 @@
           "publisher": "Odessa American",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE8DWcjUKo3_FsOo6qdzOuILIpX8k2uW2sKjpgGP2CVLttfWL7y3kfiw_V-AU"
-        }
-      ]
-    },
-    {
-      "query": "tuten",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T08:00:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/videos/jaguars-will-miss-key-players-in-week-13-game-vs-bears-the-nfl-report",
-        "https://www.rotoballer.com/is-bhayshul-tuten-out-for-the-season-injury-update-and-fantasy-football-outlook-week-14/2016038",
-        "https://www.espn.com/nfl/story/_/id/50679746/injured-jaguars-enter-big-game-vs-bears-week-13"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbE3znAN7BFLOJbsRNkSBmVKj2b3uJbJgtQUoxySCR9ILWxpg6eIdg9RYIhE4",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/videos/jaguars-will-miss-key-players-in-week-13-game-vs-bears-the-nfl-report",
-          "title": "Jaguars will miss key players in Week 13 game vs. Bears | 'The NFL Report'",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbE3znAN7BFLOJbsRNkSBmVKj2b3uJbJgtQUoxySCR9ILWxpg6eIdg9RYIhE4"
-        },
-        {
-          "url": "https://www.rotoballer.com/is-bhayshul-tuten-out-for-the-season-injury-update-and-fantasy-football-outlook-week-14/2016038",
-          "title": "Is Bhayshul Tuten Out for the Season? Injury Update and Fantasy Football Outlook (Week 14)",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp2pCH6zPGxxplFqgL2uRHJ2ujHiEKwa6YB_NwAoQFheVXevRQUAJdiwq494A"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50679746/injured-jaguars-enter-big-game-vs-bears-week-13",
-          "title": "Injured Jaguars hope to find a way to win in Week 13 vs. the 9-2 Bears",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSumja6ybVWLtX2J6RYVKRZM6rIeS-YLpcYM1VIx3DelGP04-UM7ZO5rSuUOEw"
-        }
-      ]
-    },
-    {
-      "query": "chuck grassley",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T07:50:00Z",
-      "related_news_urls": [
-        "https://www.kcci.com/article/grassley-pays-tribute-to-ernst-on-senate-floor/74658331",
-        "https://www.forth.news/lists/ussen-ernst/ChoBBN3iJtYPmxqrzGXic",
-        "https://www.ernst.senate.gov/news/press-releases/media-advisory_sen-joni-ernst-to-deliver-farewell-address-on-senate-floor"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22eRcLiE85UwDocXIj66nJdnq2cbTmdvmUKlP6en3s3y_cSnquf_OUxGVn2o",
-      "image_credit": "KCCI",
-      "news": [
-        {
-          "url": "https://www.kcci.com/article/grassley-pays-tribute-to-ernst-on-senate-floor/74658331",
-          "title": "Grassley pays tribute to Ernst on Senate floor",
-          "publisher": "KCCI",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22eRcLiE85UwDocXIj66nJdnq2cbTmdvmUKlP6en3s3y_cSnquf_OUxGVn2o"
-        },
-        {
-          "url": "https://www.forth.news/lists/ussen-ernst/ChoBBN3iJtYPmxqrzGXic",
-          "title": "RT @SenJohnBarrasso: For twelve years in the Senate, @SenJoniErnst has made life uncomfortable for heavy-handed bureaucrats. At the same ti…",
-          "publisher": "Forth.News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYdfojvKpFSFI5URoFFpNZGOSiwjQ9Bym3stI5Clt9zQv9aky_KDcadz8FktM"
-        },
-        {
-          "url": "https://www.ernst.senate.gov/news/press-releases/media-advisory_sen-joni-ernst-to-deliver-farewell-address-on-senate-floor",
-          "title": "MEDIA ADVISORY | Sen. Joni Ernst to Deliver Farewell Address on Senate Floor",
-          "publisher": "Senator Joni Ernst (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJd1S6orVjM6b-i8eT71_YnP_5k1FtfkaTQ20xl1ntWuzkkZ6VkZHbrizyFvY"
-        }
-      ]
-    },
-    {
-      "query": "bill skarsgård",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T07:50:00Z",
-      "related_news_urls": [
-        "https://hypebeast.com/2026/12/nicolas-cage-bill-skarsgard-lords-of-war-official-trailer-release-info",
-        "https://collider.com/lords-of-war-trailer-nicolas-cage-bill-skarsgard/",
-        "https://www.cbr.com/nicolas-cage-finally-returns-for-sequel-best-thriller-lord-of-war/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-DVdm6ixah-UtfOEel-HafdTIc8Lcsi_TkzyaoI6NgF82k969FKfPS5pViE",
-      "image_credit": "Hypebeast",
-      "news": [
-        {
-          "url": "https://hypebeast.com/2026/12/nicolas-cage-bill-skarsgard-lords-of-war-official-trailer-release-info",
-          "title": "Nicolas Cage and Bill Skarsgård Face off in Official Trailer for 'Lords of War'",
-          "publisher": "Hypebeast",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-DVdm6ixah-UtfOEel-HafdTIc8Lcsi_TkzyaoI6NgF82k969FKfPS5pViE"
-        },
-        {
-          "url": "https://collider.com/lords-of-war-trailer-nicolas-cage-bill-skarsgard/",
-          "title": "Nicolas Cage Officially Returns to His 21-Year-Old Crime Thriller With Bill Skarsgård",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2EK1X6cDiatjPb47ihLflICsGdFmhL3PrieMDbHHNTcNKxSHjbAOytVVKoLc"
-        },
-        {
-          "url": "https://www.cbr.com/nicolas-cage-finally-returns-for-sequel-best-thriller-lord-of-war/",
-          "title": "After 21-Year Wait, Nicolas Cage Finally Returns for Sequel to 1 of His Best Thrillers",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-5Q0JlFzoBL60VLw_TDCvw8VtN_GRZK6ThKMmPJSxQorlwYnONDpik7ebwtI"
-        }
-      ]
-    },
-    {
-      "query": "tqqq",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T07:50:00Z",
-      "related_news_urls": [
-        "https://seekingalpha.com/article/4976144-tqqq-the-right-tool-at-the-wrong-time",
-        "https://news.stocktradersdaily.com/news_release/149/Understanding_the_Setup:_TQQQ_and_Scalable_Risk_120926074201_1796820121.html",
-        "https://cwibc.co.id/en/tqqq-resistance-market-risks"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSli10e_6VogKgQQ1hemRcafBgZ1Xcl2xlppN74ny1HJWPPCeNug2AzQj7aIqY",
-      "image_credit": "Seeking Alpha",
-      "news": [
-        {
-          "url": "https://seekingalpha.com/article/4976144-tqqq-the-right-tool-at-the-wrong-time",
-          "title": "TQQQ: The Right Tool At The Wrong Time (NASDAQ:TQQQ)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSli10e_6VogKgQQ1hemRcafBgZ1Xcl2xlppN74ny1HJWPPCeNug2AzQj7aIqY"
-        },
-        {
-          "url": "https://news.stocktradersdaily.com/news_release/149/Understanding_the_Setup:_TQQQ_and_Scalable_Risk_120926074201_1796820121.html",
-          "title": "Understanding the Setup: (TQQQ) and Scalable Risk",
-          "publisher": "Stock Traders Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLp3LbTgUld3u3BWOSrfWvonQKJX9clNQ8FuSpc5xLW4Nw_gK6WUx1lbu8D04"
-        },
-        {
-          "url": "https://cwibc.co.id/en/tqqq-resistance-market-risks",
-          "title": "TQQQ Faces Resistance as Analysts Warn of Market Risks",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvEX7yEUPTddb7eVLqmYaLV2sR7FfJptcVAR6MhP4YM9PPdbF7mFhGrBz82dA"
-        }
-      ]
-    },
-    {
-      "query": "ricky martin",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T07:50:00Z",
-      "related_news_urls": [
-        "https://www.telemundo.com/noticias/noticias-telemundo-mediodia/estados-unidos/video/del-mundial-a-los-therians-lo-que-mas-desperto-la-curiosidad-de-los-latinos-en-google-en-2026-tmvo13252871",
-        "https://www.univision.com/shows/la-voz-de-la-manana/busquedas-en-espanol-en-google-en-2026-que-buscaron-mas-los-latinos-en-eeuu-durante-este-ano-video",
-        "https://es.wired.com/articulos/therians-oliver-tree-six-seven-y-el-mundial-las-tendencias-mas-busquedas-en-google-por-los-mexicanos-en-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLf6JjDiKX0LuzhOSVaQGB-N5JnAYHI44j_H-qRA16EhiH3PE4clYVmYW1Fpw",
-      "image_credit": "Telemundo",
-      "news": [
-        {
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo-mediodia/estados-unidos/video/del-mundial-a-los-therians-lo-que-mas-desperto-la-curiosidad-de-los-latinos-en-google-en-2026-tmvo13252871",
-          "title": "Del Mundial a los 'therians': lo que más despertó la curiosidad de los latinos en Google en 2026",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLf6JjDiKX0LuzhOSVaQGB-N5JnAYHI44j_H-qRA16EhiH3PE4clYVmYW1Fpw"
-        },
-        {
-          "url": "https://www.univision.com/shows/la-voz-de-la-manana/busquedas-en-espanol-en-google-en-2026-que-buscaron-mas-los-latinos-en-eeuu-durante-este-ano-video",
-          "title": "Búsquedas en español en Google en 2026, ¿qué buscarón más los latinos en EEUU durante este año?",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmWy7HT-zGDhT31q_Cl-hAAZd8QYAILInezpnr2ayxZtfhStDY2CGm-7UDJ3o"
-        },
-        {
-          "url": "https://es.wired.com/articulos/therians-oliver-tree-six-seven-y-el-mundial-las-tendencias-mas-busquedas-en-google-por-los-mexicanos-en-2026",
-          "title": "Therians, Oliver Tree, “six seven” y el Mundial: las tendencias más búsquedas en Google por los mexicanos en 2026",
-          "publisher": "WIRED",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk035VmykjhduLVTUSdNs85-2XQyeuEQaOT4h-w8lDcZYRjru1aq45mZSLJgw"
         }
       ]
     }
