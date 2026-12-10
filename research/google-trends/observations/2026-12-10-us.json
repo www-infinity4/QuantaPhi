@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T00:53:25.092329Z",
+  "checked_at": "2026-12-10T01:07:09.467418Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "kylie jenner",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T00:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/timoth-e-chalamet-admits-kylie-210254618.html",
+        "https://people.com/timothee-chalamet-reveals-kylie-jenner-prefers-hair-short-long-12356819",
+        "https://pagesix.com/2026/12/09/style/timothee-chalamet-reveals-kylie-jenners-opinion-on-his-dune-part-3-buzz-cut/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7hg9S_0TbD1oXY668kvpHSmFzR58h4LWvU4N0VZscYlLXNGEWeDCtfS_iSNw",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/timoth-e-chalamet-admits-kylie-210254618.html",
+          "title": "Timothée Chalamet Admits Kylie Jenner Isn’t Sold on His Drastic Makeover",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7hg9S_0TbD1oXY668kvpHSmFzR58h4LWvU4N0VZscYlLXNGEWeDCtfS_iSNw"
+        },
+        {
+          "url": "https://people.com/timothee-chalamet-reveals-kylie-jenner-prefers-hair-short-long-12356819",
+          "title": "Timothée Chalamet Reveals If Girlfriend Kylie Jenner Prefers His Hair Short or Long",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe8UaZ7tpThzz7bg7KIh7uDioXYBD80qmpIxi0qjpBI_hjFT68aeXEorM8Mlk"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/09/style/timothee-chalamet-reveals-kylie-jenners-opinion-on-his-dune-part-3-buzz-cut/",
+          "title": "Timothee Chalamet reveals Kylie Jenner’s opinion on his ‘Dune: Part 3’ buzz cut",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCzP1RaUiP7KWxs5wC2VaKtRoYuBHKjEMrpCcF8VFXPjqwHs9sIyhij8Eh7jg"
+        }
+      ]
+    },
+    {
+      "query": "kardashians",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T00:50:00Z",
+      "related_news_urls": [
+        "https://people.com/kourtney-kardashian-shares-festive-photos-from-pre-christmas-getaway-luxury-california-ranch-12356004",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-returns-her-birthday-203053334.html",
+        "https://www.limapagi.id/en/kourtney-christmas-retreat-family-tensions"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9WiGR9x-aew0dm9Ielx0n9JqYsRnewhHQvD_AUNC-C6ggirbJk7jUWT1I7pg",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/kourtney-kardashian-shares-festive-photos-from-pre-christmas-getaway-luxury-california-ranch-12356004",
+          "title": "Kourtney Kardashian Shares Festive Photos from Pre-Christmas Getaway at Luxury Calif. Ranch",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9WiGR9x-aew0dm9Ielx0n9JqYsRnewhHQvD_AUNC-C6ggirbJk7jUWT1I7pg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-returns-her-birthday-203053334.html",
+          "title": "Kourtney Kardashian Returns to Her Birthday Retreat for a Christmas Getaway",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrGUheJLbvs9or3_UE9wTcfn3AV7SgrGl7Y2qhvnAK9p7uJWB8lCCHYhkEZM4"
+        },
+        {
+          "url": "https://www.limapagi.id/en/kourtney-christmas-retreat-family-tensions",
+          "title": "Kourtney Kardashian Shares Christmas Escape Amid Family Tensions",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0TPozbnBeTEKPz6j_xJFIH9kqfjT1GCOj3MejaZTcoXUs15jOET_ktErmfLs"
+        }
+      ]
+    },
+    {
+      "query": "kris jenner",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T00:50:00Z",
+      "related_news_urls": [
+        "https://abc7ny.com/story/kris-jenners-mother-mary-jo-mj-shannon-dies-91/19521382/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_a_control-3493,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_c_share_plus_google_button-3662,otv_web_live-581*variant_b_live_redesign-2511,otv_web_content_rec_v2-703*variant_b_content_recs-3789,abcn_verts_postmvp_ux-672*variant_a_control-3589,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_a_control-3997,abcn_verts_carousel_pos-746*variant_c_highest-4045,abcn_verts_duration_badge-748*variant_b_no_badge-4002",
+        "https://people.com/kim-kardashian-asks-sister-kendall-jenner-previously-dated-lewis-hamilton-north-west-question-12295442",
+        "https://www.eonline.com/news/1438587/kim-kardashians-sister-kendall-jenner-slams-lewis-hamilton-dating-rumors"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQjoQwKh4F9f9xHat6O9pSM7z4KZZSBKEX87_w-R_a__iHwnkbNv4SJJh5ntM",
+      "image_credit": "ABC7 New York",
+      "news": [
+        {
+          "url": "https://abc7ny.com/story/kris-jenners-mother-mary-jo-mj-shannon-dies-91/19521382/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_a_control-3493,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_c_share_plus_google_button-3662,otv_web_live-581*variant_b_live_redesign-2511,otv_web_content_rec_v2-703*variant_b_content_recs-3789,abcn_verts_postmvp_ux-672*variant_a_control-3589,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_a_control-3997,abcn_verts_carousel_pos-746*variant_c_highest-4045,abcn_verts_duration_badge-748*variant_b_no_badge-4002",
+          "title": "Kris Jenner's mother Mary Jo 'MJ' Shannon dies at 91",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQjoQwKh4F9f9xHat6O9pSM7z4KZZSBKEX87_w-R_a__iHwnkbNv4SJJh5ntM"
+        },
+        {
+          "url": "https://people.com/kim-kardashian-asks-sister-kendall-jenner-previously-dated-lewis-hamilton-north-west-question-12295442",
+          "title": "Kim Kardashian Asks Sister Kendall Jenner If She Ever Dated Lewis Hamilton",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN2eOQb790dnddHiFS45bLLavawCKBXI3p7m60G4fzbblOZM2sG-7YysgyL1s"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438587/kim-kardashians-sister-kendall-jenner-slams-lewis-hamilton-dating-rumors",
+          "title": "Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpl0abEu-bx5hbBWHi8wlJTTRlWLT-OYE19-FbEIw_EZYjyUQ6R-Aacy1EEWI"
+        }
+      ]
+    },
+    {
+      "query": "bta",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T00:40:00Z",
+      "related_news_urls": [
+        "https://www.bta.bg/en/news/bulgaria/1264019-bta-journalists-and-trade-unions-urge-parliament-to-choose-director-general-who-",
+        "https://www.bta.bg/en/bta/news/1258754-bta-unions-call-for-restoration-of-eur-1-mln-in-funding-cuts-to-boost-staff-sala",
+        "https://www.bloomberg.com/news/articles/2026-12-09/rubio-says-trade-deals-with-canada-india-likely-need-more-time"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYShIzxsLjlnWrXLg-hzaNUO0f8K7sPGleIGnTk5wwYn3m07zqLpjD9SHbOM0",
+      "image_credit": "БТА",
+      "news": [
+        {
+          "url": "https://www.bta.bg/en/news/bulgaria/1264019-bta-journalists-and-trade-unions-urge-parliament-to-choose-director-general-who-",
+          "title": "BTA Journalists and Trade Unions Urge Parliament to Choose Director General Who Will Prioritise Professional Standards",
+          "publisher": "БТА",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYShIzxsLjlnWrXLg-hzaNUO0f8K7sPGleIGnTk5wwYn3m07zqLpjD9SHbOM0"
+        },
+        {
+          "url": "https://www.bta.bg/en/bta/news/1258754-bta-unions-call-for-restoration-of-eur-1-mln-in-funding-cuts-to-boost-staff-sala",
+          "title": "BTA :: BTA Unions Call for Restoration of EUR 1 Mln in Funding Cuts to Boost Staff Salaries",
+          "publisher": "БТА",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPqmQpyzwRSl9pppTQjTFMXTl_64_X-Barc6Fp1J_LKCXZL2lnoj4d70r20-E"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/rubio-says-trade-deals-with-canada-india-likely-need-more-time",
+          "title": "Rubio Says Trade Deals with Canada, India Likely Need More Time",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyg8LTre_a2CYwPtH7Cm1ETEc1XsHpHIbwc_IgT0OIgcxV4hiSk-9mkZG_wsI"
+        }
+      ]
+    },
     {
       "query": "jessica alba",
       "approx_searches": "10000+",
@@ -13,7 +153,7 @@
       "related_news_urls": [
         "https://people.com/taylor-swift-academy-luncheon-black-dress-photos-12352477",
         "https://www.eonline.com/news/1438708/taylor-swift-wears-braids-chanel-dress-at-academy-luncheon",
-        "https://www.billboard.com/music/music-news/taylor-swift-unexpected-academy-womens-luncheon-photos-1236400075/"
+        "https://www.vogue.com/slideshow/taylor-swift-academy-womens-luncheon-chanel"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyApGWfBX9EiuDwsJI7e4T5Gr6r6dOUmFQRjZmp9ZkObPLqYN3uGENUVKyKPw",
       "image_credit": "People.com",
@@ -33,32 +173,39 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLDge-5YrrxyKAk0pbWtpgdpL2WMPq9ZdMXrBxYooJjVwSuLAVjKh5oECi0zM"
         },
         {
-          "url": "https://www.billboard.com/music/music-news/taylor-swift-unexpected-academy-womens-luncheon-photos-1236400075/",
-          "title": "Taylor Swift Surprises Academy Women’s Luncheon Guests With Unannounced Appearance: Photos",
-          "publisher": "Billboard",
+          "url": "https://www.vogue.com/slideshow/taylor-swift-academy-womens-luncheon-chanel",
+          "title": "Taylor Swift Made Her Hollywood Awards-Season Debut at the Academy Women’s Luncheon With Chanel",
+          "publisher": "Vogue",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2wImcz9LH17BjikKDIGXdhZEI4rS39dCXGg4UGV7GSNwWZf3oExxrFCLI78E"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwIiahIWXmG797M91kzjNhBOeuaYgShLhmOXEiar5ukGK7-h2ngHxg0-smeM8"
         }
       ]
     },
     {
       "query": "nico hischier",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-10T00:30:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/video/njd-nyr-hischier-scores-goal-against-joonas-korpisalo-6409404382112",
-        "https://www.fantasypros.com/nhl/news/625452/nico-hischier-posts-five-points-mondays-win-over-rangers.php",
-        "https://www.cbssports.com/fantasy/hockey/news/devils-nico-hischier-two-helpers-in-win-over-pens/"
+        "https://www.nhl.com/video/topic/highlights/det-njd-hischier-scores-ppg-against-daniil-tarasov-6409490095112",
+        "https://www.nhl.com/devils/video/det-njd-hischier-scores-goal-against-daniil-tarasov-6409490492112",
+        "https://www.fantasypros.com/nhl/news/625452/nico-hischier-posts-five-points-mondays-win-over-rangers.php"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoexl0AQYJdVILRhGUmBmSgOizGUPObBpq-sYu28akXCE4GMwQ9bMJEZUy5-Q",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj0np6zPBLfhq1OgFqnmWXt-6NHi3xUtLUHw9OJqDPCluYGoMH4B6mcafVN8g",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/video/njd-nyr-hischier-scores-goal-against-joonas-korpisalo-6409404382112",
-          "title": "Hischier opens the scoring",
+          "url": "https://www.nhl.com/video/topic/highlights/det-njd-hischier-scores-ppg-against-daniil-tarasov-6409490095112",
+          "title": "DET@NJD: Hischier scores PPG against Daniil Tarasov",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoexl0AQYJdVILRhGUmBmSgOizGUPObBpq-sYu28akXCE4GMwQ9bMJEZUy5-Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj0np6zPBLfhq1OgFqnmWXt-6NHi3xUtLUHw9OJqDPCluYGoMH4B6mcafVN8g"
+        },
+        {
+          "url": "https://www.nhl.com/devils/video/det-njd-hischier-scores-goal-against-daniil-tarasov-6409490492112",
+          "title": "DET@NJD: Hischier scores goal against Daniil Tarasov",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsgoTKRVtL8xrTJjKnPefvS4GpkTqwmzAWaUWYC8xJ7Hp9z0AWfn8mUuMql88"
         },
         {
           "url": "https://www.fantasypros.com/nhl/news/625452/nico-hischier-posts-five-points-mondays-win-over-rangers.php",
@@ -66,48 +213,76 @@
           "publisher": "FantasyPros",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx8WoztIbWtqQ65JVpTTZJ4hmeWpn9P9MC0HDQhWACLTImil2jF1_edjmk5B0"
+        }
+      ]
+    },
+    {
+      "query": "liga mx femenil",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T00:30:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17618835/chivas-vs-rayadas-en-vivo-semifinal-liga-femenil",
+        "https://www.telemundo.com/deportes/liga-mx-femenil/chivas-femenil-vs-rayadas-femenil-como-y-donde-ver-semifinal-de-ida-de-rcna613611",
+        "https://www.si.com/mx/futbol/semifinales-de-la-liga-mx-femenil-pumas-desafia-al-america-y-chivas-abre-la-serie-ante-rayadas"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMPF7hysJiNZJDrBxQ_vHuwB0Vg4VG-esAesUH7t4XUdQICIQZ6guEWrzn2UY",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17618835/chivas-vs-rayadas-en-vivo-semifinal-liga-femenil",
+          "title": "EN VIVO Liga Femenil: Sigue la Semifinal Chivas vs Rayadas",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMPF7hysJiNZJDrBxQ_vHuwB0Vg4VG-esAesUH7t4XUdQICIQZ6guEWrzn2UY"
         },
         {
-          "url": "https://www.cbssports.com/fantasy/hockey/news/devils-nico-hischier-two-helpers-in-win-over-pens/",
-          "title": "Devils' Nico Hischier: Two helpers in win over Pens",
-          "publisher": "CBS Sports",
+          "url": "https://www.telemundo.com/deportes/liga-mx-femenil/chivas-femenil-vs-rayadas-femenil-como-y-donde-ver-semifinal-de-ida-de-rcna613611",
+          "title": "Chivas Femenil vs Rayadas Femenil, ¿Cómo y dónde ver? | semifinal de ida de Liga MX",
+          "publisher": "Telemundo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXmWCJE7HmchYqmuiiEiJlnLkZfQ2zTCBESGGv_mmImykJ7x0D1NkpDkuJI7o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoi-z1g6-1ctTbl3OUDUAG-n8gfR64uomOTVr6n1bGjNmGudRgXW5N0yCjSdM"
+        },
+        {
+          "url": "https://www.si.com/mx/futbol/semifinales-de-la-liga-mx-femenil-pumas-desafia-al-america-y-chivas-abre-la-serie-ante-rayadas",
+          "title": "Semifinales de la Liga MX Femenil: Pumas desafía al América y Chivas abre la serie ante Rayadas",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmWeV9qmkbDlPpVMiMDKma-EaXLaq5wIuY0pLUW8iEwnwS27wpvcekRKENF_g"
         }
       ]
     },
     {
       "query": "wheel of fortune secret santa",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-10T00:20:00Z",
       "related_news_urls": [
-        "https://www.tvinsider.com/1308058/wheel-of-fortune-fans-opinion-returning-champion-twist/",
-        "https://lufkindailynews.com/news_reuters/national/wheel-of-fortune-host-ryan-seacrest-and-contestant-blake-roberson-on-the-dec-4-2026/image_afaee0e0-115b-5e06-9ca9-6cfa01a6300b.html",
-        "https://www.nacionale.com/en/articles/why-wheel-of-fortune-brought-back-returning-champions"
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/08/wheel-of-fortune-winner-record-streak-interview-break-roberson/93152191007/",
+        "https://abcnews.com/GMA/Culture/wheel-fortune-contestant-speaks-after-breaking-record-longest/story?id=138749758",
+        "https://www.yahoo.com/entertainment/tv/articles/north-carolina-teacher-breaks-wheel-193200779.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq1lJOUSC66IaSxo1eP7hH7tbzH_ile9l1OOB77-CbH5m_GOBTAszrDuRBlY",
-      "image_credit": "TV Insider",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMtpWRUTzodAywqgZsCRGmNVm6YlGhRxFMsrZd68njmXenHegOP4JXSpi8jPU",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://www.tvinsider.com/1308058/wheel-of-fortune-fans-opinion-returning-champion-twist/",
-          "title": "‘Wheel of Fortune’ Fans Give Verdict on ‘Returning Champion’ Twist",
-          "publisher": "TV Insider",
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/08/wheel-of-fortune-winner-record-streak-interview-break-roberson/93152191007/",
+          "title": "'Wheel of Fortune' record-breaker reveals what he'll do with winnings",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq1lJOUSC66IaSxo1eP7hH7tbzH_ile9l1OOB77-CbH5m_GOBTAszrDuRBlY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMtpWRUTzodAywqgZsCRGmNVm6YlGhRxFMsrZd68njmXenHegOP4JXSpi8jPU"
         },
         {
-          "url": "https://lufkindailynews.com/news_reuters/national/wheel-of-fortune-host-ryan-seacrest-and-contestant-blake-roberson-on-the-dec-4-2026/image_afaee0e0-115b-5e06-9ca9-6cfa01a6300b.html",
-          "title": "\"Wheel of Fortune\" host Ryan Seacrest and contestant Blake Roberson on the Dec. 4, 2026, episode during Disney's 12-day Secret Santa Holiday Giveaway.",
-          "publisher": "The Lufkin Daily News",
+          "url": "https://abcnews.com/GMA/Culture/wheel-fortune-contestant-speaks-after-breaking-record-longest/story?id=138749758",
+          "title": "'Wheel of Fortune' contestant speaks after breaking record for longest winning streak",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjirWeVeIio-b6D1Q6YBQMbjrOpXJHD564kRPIx5uU-20eNXP3EGCVpOIIYLc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK6imn6uYzPraKYkDO-ET5dVC8Nvi1R-MrklchdP4jKDVKnHephai07bDe82c"
         },
         {
-          "url": "https://www.nacionale.com/en/articles/why-wheel-of-fortune-brought-back-returning-champions",
-          "title": "Why is Wheel of Fortune bringing back returning champions? What the show has said",
-          "publisher": "Nacionale",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/north-carolina-teacher-breaks-wheel-193200779.html",
+          "title": "North Carolina Teacher Breaks Wheel of Fortune Record with $299,620 in Winnings",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThGaocc5uF79dljIXBCDrhy0TRgxasuo8Dj1YFacw2lFRDJ72LF24rCho2qw0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2ih7MwcD8OLtyY6rM09y_oTCQiV7qU4u-qn_BVExEaHj0QPl_NOesMn3XVfc"
         }
       ]
     },
@@ -178,181 +353,6 @@
           "publisher": "TSN",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3tpS7HrO1kyYjxsbrfjey4Yln7ccMGddQer9NZ2yUIX1cae1D9v5rVIRlbGE"
-        }
-      ]
-    },
-    {
-      "query": "impuesto",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T00:20:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/espanol/eeuu/articulo/2026-12-09/alcalde-de-nyc-zohran-mamdani-quiere-gravar-los-ricos-asi-es-como-pretende-hacerlo",
-        "https://www.univision.com/local/nueva-york-wxtv/propuesta-de-impuestos-a-millonarios-en-nueva-york-genera-debate-por-impacto-en-servicios-publicos-video",
-        "https://www.bloomberg.com/news/articles/2026-12-09/nueva-york-mamdani-desafia-a-musk-y-bezos-con-plan-tributario"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzQSQF7-3BfFieqFdHwNS2gtniKnAAMXrEIIYVufGwHtaORZSjerolfUCoRr4",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/espanol/eeuu/articulo/2026-12-09/alcalde-de-nyc-zohran-mamdani-quiere-gravar-los-ricos-asi-es-como-pretende-hacerlo",
-          "title": "Alcalde de NYC, Zohran Mamdani, quiere \"gravar a los ricos\". Así es como pretende hacerlo",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzQSQF7-3BfFieqFdHwNS2gtniKnAAMXrEIIYVufGwHtaORZSjerolfUCoRr4"
-        },
-        {
-          "url": "https://www.univision.com/local/nueva-york-wxtv/propuesta-de-impuestos-a-millonarios-en-nueva-york-genera-debate-por-impacto-en-servicios-publicos-video",
-          "title": "Propuesta de impuestos a millonarios en Nueva York genera debate por impacto en servicios públicos",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVRZVzbngc5EUDI0C0GhUofbiqPbMSF7Enqq_juW_5WaUzNNBE8JOVa0nmSCw"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nueva-york-mamdani-desafia-a-musk-y-bezos-con-plan-tributario",
-          "title": "Mamdani impulsa impuestos a los ricos en Nueva York y anticipa oposición de Musk y Bezos",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT83YSj3EMLGHh-ZCLAs7kzuAXto6r_W-xyetqXnunAdpuKA6IrLiQzp-2OZS0"
-        }
-      ]
-    },
-    {
-      "query": "paloma cuevas",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T00:20:00Z",
-      "related_news_urls": [
-        "https://www.hola.com/actualidad/20261208939657/psicologa-cancion-luis-miguel-dedica-paloma-cuevas/",
-        "https://elpais.com/mexico/gente/2026-12-04/luis-miguel-estrena-mi-gran-amor-su-primer-sencillo-en-casi-10-anos.html",
-        "https://www.p24.com.mx/noticias/2026/12/luis-miguel-suena-a-luis-miguel-el-poder-de-no-perder-tu-esencia-de-2026-12-08/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw5H2UTKzziZXh8w8zFQxT9qH7W63BU2R_rq8xX0az7VkJgkhz_Yw343oex1Q",
-      "image_credit": "HOLA",
-      "news": [
-        {
-          "url": "https://www.hola.com/actualidad/20261208939657/psicologa-cancion-luis-miguel-dedica-paloma-cuevas/",
-          "title": "Ana Galán, psicóloga, sobre la canción que Luis Miguel le dedica a Paloma Cuevas: \"Enamorarse en la madurez tiene algo que no tiene enamorarse a los 20\"",
-          "publisher": "HOLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw5H2UTKzziZXh8w8zFQxT9qH7W63BU2R_rq8xX0az7VkJgkhz_Yw343oex1Q"
-        },
-        {
-          "url": "https://elpais.com/mexico/gente/2026-12-04/luis-miguel-estrena-mi-gran-amor-su-primer-sencillo-en-casi-10-anos.html",
-          "title": "Luis Miguel estrena ‘Mi gran amor’, su primer sencillo en casi 10 años",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc-VBJK_e2rYUdK1lO8jT6nL2XpfDdiYu-NpBMN_ktyMh7uc29pjgOyUKDl7o"
-        },
-        {
-          "url": "https://www.p24.com.mx/noticias/2026/12/luis-miguel-suena-a-luis-miguel-el-poder-de-no-perder-tu-esencia-de-2026-12-08/",
-          "title": "Luis Miguel suena a Luis Miguel: el poder de no perder tu esencia de marca",
-          "publisher": "www.p24.com.mx",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4cZPyaqhf-rISITUA3zLW21d8kwUBOon7H68mb8YoeSAX1f0WQSwSlZXP31I"
-        }
-      ]
-    },
-    {
-      "query": "hillary clinton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T00:20:00Z",
-      "related_news_urls": [
-        "https://thehill.com/policy/technology/6270033-clinton-slams-blanche-nvidia/",
-        "https://www.huffpost.com/entry/hillary-clinton-slams-absolutely-pathetic-todd-blanche-nvidia-scandal_n_6b1983a8e4b0d7b9badf49c3",
-        "https://www.thewrap.com/media-platforms/politics/hillary-clinton-kara-swisher-interview-todd-blanche-jensen-huang-hearing/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGIAftCYMWRByNn9iA4Xf_jCBaHF1YStiO7xljiTGtcYEY9rwHbIgjnW8rK6Y",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/policy/technology/6270033-clinton-slams-blanche-nvidia/",
-          "title": "Hillary Clinton rips Blanche’s leadership, response to Nvidia: ‘Pathetic’",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGIAftCYMWRByNn9iA4Xf_jCBaHF1YStiO7xljiTGtcYEY9rwHbIgjnW8rK6Y"
-        },
-        {
-          "url": "https://www.huffpost.com/entry/hillary-clinton-slams-absolutely-pathetic-todd-blanche-nvidia-scandal_n_6b1983a8e4b0d7b9badf49c3",
-          "title": "‘Absolutely Pathetic’: Hillary Clinton Slams Trump’s AG Over Jensen Huang Debacle",
-          "publisher": "HuffPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxFwV2xxvabqwABNoFIRzovloT5ERbTpnyJWIM_34TfpQBwrK6QkE8SAfSAk8"
-        },
-        {
-          "url": "https://www.thewrap.com/media-platforms/politics/hillary-clinton-kara-swisher-interview-todd-blanche-jensen-huang-hearing/",
-          "title": "Hillary Clinton Slams Trump Attorney General's 'Absolutely Pathetic' Conduct During Jensen Huang Scandal",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT60WHV1iy8sIhwtlLYKMLIVSuWvq7Z7rxzQkLozpzqyg3zRlZw9RScudzHGhg"
-        }
-      ]
-    },
-    {
-      "query": "naz reid",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T00:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/trade-idea-lands-magic-naz-193000166.html",
-        "https://basketnews.com/news-260959-naz-reid-ready-to-move-on-from-charlotte-hornets-per-report.html",
-        "https://pistonpowered.com/naz-reid-looking-more-more-obvious-pistons-trade-target"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHfW8Q3e76S1nr_4AzHccbSdWxLwtUNc3e0ckqvc5uLmjjoJ-qERMkB0PpDOE",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/trade-idea-lands-magic-naz-193000166.html",
-          "title": "Trade Idea Lands Magic Naz Reid to Upgrade Frontcourt, Sends Former Top-5 Pick to Hornets",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHfW8Q3e76S1nr_4AzHccbSdWxLwtUNc3e0ckqvc5uLmjjoJ-qERMkB0PpDOE"
-        },
-        {
-          "url": "https://basketnews.com/news-260959-naz-reid-ready-to-move-on-from-charlotte-hornets-per-report.html",
-          "title": "Naz Reid could be nearing the end of his Hornets chapter",
-          "publisher": "BasketNews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpHfK7QLDxD-u6dKCr4zG0UJzjQWmgQ3-Ab8e-OCPzu8hz_Eov4jG_hDQ4CnU"
-        },
-        {
-          "url": "https://pistonpowered.com/naz-reid-looking-more-more-obvious-pistons-trade-target",
-          "title": "Naz Reid is looking more and more like obvious Pistons trade target",
-          "publisher": "PistonPowered",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-FmljnRzofQ2XCjpyGyY0RbwWDxKcwOVlKKLGLvMFNrkrhw2eNZYDy9zXetw"
-        }
-      ]
-    },
-    {
-      "query": "georgetown basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T00:10:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/rider-broncs-vs-georgetown-hoyas-prediction-odds-2026-12-09/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-vs-rider-194333927.html",
-        "https://guhoyas.com/news/2026/12/8/mens-basketball-georgetown-hosts-rider-for-wednesday-night-matchup.aspx"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/rider-broncs-vs-georgetown-hoyas-prediction-odds-2026-12-09/",
-          "title": "Rider vs Georgetown Prediction, Picks & Odds | 09 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-vs-rider-194333927.html",
-          "title": "GAME THREAD: Georgetown vs Rider",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0tcxt9zbBWKCfdEePE-9b0WL1pjWjOvaiy-29QXJpMU7ICrGAMfxdTXBe7V0"
-        },
-        {
-          "url": "https://guhoyas.com/news/2026/12/8/mens-basketball-georgetown-hosts-rider-for-wednesday-night-matchup.aspx",
-          "title": "Georgetown Hosts Rider for Wednesday Night Matchup",
-          "publisher": "Georgetown University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQThbTO831t7_IfKtk5bcn2QNL91XusbOtrNeya5h8cmfu0mCZGryKfi_VXGo"
         }
       ]
     }
