@@ -82,6 +82,43 @@ test('redirect responses are rejected without parsing or following a different h
  const r=await serverAssist({...f.args,body:{operation:'result'}});
  assert.equal(r.state,'blocked');assert.equal(r.result.error,'gateway_http_302');assert.equal(r.result.gatewayStatus,302);
 });
+test('signed receipts preserve a known inference limit without repeating the provider call',async()=>{
+ for(const [error,reason,retryAfterSeconds] of [
+  ['ai_daily_limit','ai_capacity_unavailable',undefined],
+  ['ai_rate_limited','provider_rate_limited',30],
+  ['ai_rate_limited','provider_rate_limited',604801],
+ ]){
+  const f=setup();let calls=0;
+  f.args.fetcher=async()=>{
+   calls++;
+   return Response.json({ok:false,error,retryAfterSeconds,output:'private fixture',
+    receipt:{status:'failed',reason,provider:'cloudflare-workers-ai'}},{status:429});
+  };
+  const body={operation:'assist',text:'hello'};
+  await serverAssist({...f.args,body});
+  await serverAssist({...f.args,body});
+  const {state,result}=await serverAssist({...f.args,body:{operation:'result'}});
+  assert.equal(calls,1);
+  assert.equal(state,'blocked');
+  assert.deepEqual(result,{
+   ok:false,error:'gateway_http_429',phase:'gateway_fetch',gatewayStatus:429,providerLimit:error,
+   ...(retryAfterSeconds===30?{retryAfterSeconds}:{}),
+  });
+ }
+});
+test('an unclassified gateway 429 stays generic',async()=>{
+ for(const gateway of [
+  new Response('<html>platform limit</html>',{status:429}),
+  Response.json({ok:false,error:'other_limit',retryAfterSeconds:20},{status:429}),
+  Response.json({ok:false,error:'ai_daily_limit',receipt:{status:'complete'}},{status:429}),
+ ]){
+  const f=setup();f.args.fetcher=async()=>gateway;
+  await serverAssist({...f.args,body:{operation:'assist',text:'hello'}});
+  const {state,result}=await serverAssist({...f.args,body:{operation:'result'}});
+  assert.equal(state,'blocked');
+  assert.deepEqual(result,{ok:false,error:'gateway_http_429',phase:'gateway_fetch',gatewayStatus:429});
+ }
+});
 
 test('held signed request waits for a real response and stores it before returning',async()=>{
  const f=setup();let release,finished=false;

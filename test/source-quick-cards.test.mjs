@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {Script} from 'node:vm';
 import {QUICK_CARD_SOURCES,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPublicSourceCard} from '../source-quick-cards.mjs';
+import {AI_VENTURES} from '../infinity-ai-ventures.mjs';
 import {CREATOR_SOURCES} from '../creator-post-catalog.mjs';
 import {YOUTUBE_CREATOR_SOURCES} from '../youtube-creator-catalog.mjs';
 import {JULIE_DERU_SOURCES} from '../julie-deru-catalog.mjs';
@@ -133,9 +134,11 @@ test('functional source cards enter Public while link-only integrations remain s
  AUTISM_OUT_LOUD_SOURCE.id,
   ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
   FAMILY_TV_SOURCE.id,
-  MILK_MAMAS_SOURCE.id
+  MILK_MAMAS_SOURCE.id,
+  ...AI_VENTURES.map(v=>v.id)
  ]);
- assert.equal(PUBLIC_SOURCE_IDS.length,31+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
+ assert.equal(PUBLIC_SOURCE_IDS.length,31+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length+AI_VENTURES.length);
+ assert.equal(new Set(PUBLIC_SOURCE_IDS).size,PUBLIC_SOURCE_IDS.length);
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));
  assert.match(launcher,/ACTIVE_SOURCE_CARDS\.filter\(isPublicSourceCard\)/);
@@ -169,4 +172,21 @@ test('ChatGPT card only requests its actual official website, with no credential
  assert.doesNotMatch(frame,/sessionStorage|localStorage|document\.cookie|postMessage\s*\(|api\.openai\.com/);
  assert.match(launcher,/if\(card\.id==='chatgpt'\)mountOfficialViewer\(item,card\.id\)/);
  assert.match(detail,/quanta-official-viewer\.css/);
+});
+
+
+test('Infinity business cards register in the one Oracle source viewer and reuse Bubbles',()=>{
+ for(const venture of AI_VENTURES){
+  const card=findSourceCard(venture.id);
+  assert.ok(card,'missing '+venture.id);
+  assert.ok(isPublicSourceCard(card),'not visible '+venture.id);
+  assert.equal(card.venture,true);
+  assert.equal(card.featureUrl,venture.featureUrl);
+  assert.ok(validSourceCard(card));
+ }
+ assert.match(launcher,/if\(card\.venture\)item\.append/);
+ assert.match(launcher,/if\(card\.venture\)\{/);
+ assert.match(launcher,/Use the existing Bubbles brain/);
+ assert.match(launcher,/Ask Bubbles about this card/);
+ assert.match(deck,/registerSourceCards/);
 });
