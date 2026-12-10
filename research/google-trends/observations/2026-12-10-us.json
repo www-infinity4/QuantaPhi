@@ -3,41 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T14:33:51.418828Z",
+  "checked_at": "2026-12-10T15:01:39.253882Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "dj lagway",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T14:40:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25543662-dj-lagway-reportedly-transfer-top-landing-spots-baylor-qb-portal",
+        "https://sicem365.com/s/22573/jeff-traylor-shares-his-first-impressions-of-baylor-qb-dj-lagway",
+        "https://wacotrib.com/sports/college/baylor/article_09e3ba36-cd90-4838-a6b4-83b5c0d4379d.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO658Ul6zRC0OQfCHMZVetEBfzHmxMtt5snO_rsAuwkVfGVe_q0LmMx0Pp1tE",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25543662-dj-lagway-reportedly-transfer-top-landing-spots-baylor-qb-portal",
+          "title": "DJ Lagway Reportedly to Transfer, Top Landing Spots for Baylor QB in Portal",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO658Ul6zRC0OQfCHMZVetEBfzHmxMtt5snO_rsAuwkVfGVe_q0LmMx0Pp1tE"
+        },
+        {
+          "url": "https://sicem365.com/s/22573/jeff-traylor-shares-his-first-impressions-of-baylor-qb-dj-lagway",
+          "title": "Jeff Traylor Shares His First Impressions of Baylor QB DJ Lagway",
+          "publisher": "SicEm365",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTECZU4IQ-fzr2kaACUb3sO9FDNuFRobdz4iZcrYH96S__y8kmHhuhX5Sx8XXU"
+        },
+        {
+          "url": "https://wacotrib.com/sports/college/baylor/article_09e3ba36-cd90-4838-a6b4-83b5c0d4379d.html",
+          "title": "Baylor quarterback DJ Lagway opts out of bowl game, plans to enter transfer portal",
+          "publisher": "Waco Tribune-Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxVxZLiHZQWXPYeqtE5NT4cYIJd8-CdDbMGekjVr3wULlg0T1w2j-EN58nZhQ"
+        }
+      ]
+    },
+    {
+      "query": "jake spavital",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T14:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/arkansas/longformarticle/arkansas-offensive-coordinator-hot-board-294068534/",
+        "https://www.wholehogsports.com/news/2026/dec/08/could-arkansas-football-offensive-coordinator-search-feature-local-ties/",
+        "https://sports.yahoo.com/college-football/articles/baylors-jake-spavital-emerges-top-142048513.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbKcrOKtAo4UyHo8C63MWuUox6wwPlo7j6jHQmwvk0yU_3qW7t9Q4gdv7KL6g",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/arkansas/longformarticle/arkansas-offensive-coordinator-hot-board-294068534/",
+          "title": "Arkansas Offensive Coordinator Coaching Search Hot Board 2.0",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbKcrOKtAo4UyHo8C63MWuUox6wwPlo7j6jHQmwvk0yU_3qW7t9Q4gdv7KL6g"
+        },
+        {
+          "url": "https://www.wholehogsports.com/news/2026/dec/08/could-arkansas-football-offensive-coordinator-search-feature-local-ties/",
+          "title": "Could Arkansas football turn to coaches with local ties for offensive coordinator?",
+          "publisher": "Whole Hog Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLVCVDI78EAtsJdC-ZtuTCwkaUUGayVoq_0OKVAXAv1Nw1drvEcmUfYqJH_b4"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/baylors-jake-spavital-emerges-top-142048513.html",
+          "title": "Baylor's Jake Spavital emerges as top target for Arkansas offensive coordinator search",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkJMtZsgUnJ4Vh4PRAD_QcD4RS6FFwSBE6c4g0M0Gy0JXXLwgahIszHeJxHJM"
+        }
+      ]
+    },
+    {
+      "query": "fbi director kash patel",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T14:30:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
+        "https://www.sfgate.com/business/article/hack-of-fbi-jobs-portal-compromised-personal-22574191.php",
+        "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyobt6ScAtllC9YoNYAe8uSRjThSqVsYpwWcFWJa0cVhLpefJqBWo_xAZO6A",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
+          "title": "Rep. Raskin accuses Kash Patel of cover-up after FBI crime database hit by cyberattack",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyobt6ScAtllC9YoNYAe8uSRjThSqVsYpwWcFWJa0cVhLpefJqBWo_xAZO6A"
+        },
+        {
+          "url": "https://www.sfgate.com/business/article/hack-of-fbi-jobs-portal-compromised-personal-22574191.php",
+          "title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says",
+          "publisher": "SFGATE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuW4AQ2y-7whKc72IRT0fK_5Ze1FeyEks7RXTXmlDJvFoPAtHtkKCUoPGqgAA"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+          "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUl1M37FI_cxAQYJfbH8DqB9wSGnREVJXYwaOqbup9OWNAUtrhK3eBuBVqrX4"
+        }
+      ]
+    },
     {
       "query": "prince harry, duke of sussex",
       "approx_searches": "1000+",
       "published_at": "2026-12-10T14:20:00Z",
       "related_news_urls": [
-        "https://people.com/prince-harry-addresses-conspiracy-theory-royal-institution-possible-role-princess-diana-death-12352946",
-        "https://www.yahoo.com/entertainment/celebrity/article/prince-harry-says-he-doesnt-believe-princess-diana-was-offed-but-has-questions-about-her-death-143243906.html",
-        "https://www.the-independent.com/news/uk/home-news/prince-harry-news-princess-diana-death-b3099142.html"
+        "https://people.com/prince-harry-wants-reconciliation-royal-family-hopes-it-wont-take-10-years-georgetown-university-appearance-12337599",
+        "https://www.georgetown.edu/news/prince-harrys-speech-on-service-at-georgetown/",
+        "https://www.thetimes.com/life-style/celebrity/article/this-is-prince-harry-in-2026-angry-entitled-teenager-cb0h2wpbt"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEizSbaUkArtkVqNVHClgL4utQstPox1t3Fq81aInTUkwYRGoVWOBksLldu-Q",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRR7OG7VCaOjfliRbJxcR9O6wLblJTkrqj64EZEk3qURKLu9acHlL-uhjfgamI",
       "image_credit": "People.com",
       "news": [
         {
-          "url": "https://people.com/prince-harry-addresses-conspiracy-theory-royal-institution-possible-role-princess-diana-death-12352946",
-          "title": "Prince Harry Addresses Conspiracy Theory About Royal Institution’s Possible Role in Princess Diana’s Death (Exclusive)",
+          "url": "https://people.com/prince-harry-wants-reconciliation-royal-family-hopes-it-wont-take-10-years-georgetown-university-appearance-12337599",
+          "title": "Prince Harry Reveals His Hope for Royal Family ‘Reconciliation’: ‘Hopefully It’s Not Going to Take 10 Years’ (Exclusive)",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEizSbaUkArtkVqNVHClgL4utQstPox1t3Fq81aInTUkwYRGoVWOBksLldu-Q"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRR7OG7VCaOjfliRbJxcR9O6wLblJTkrqj64EZEk3qURKLu9acHlL-uhjfgamI"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/article/prince-harry-says-he-doesnt-believe-princess-diana-was-offed-but-has-questions-about-her-death-143243906.html",
-          "title": "Prince Harry says he doesn't believe Princess Diana 'was offed' but has questions about her death",
-          "publisher": "Yahoo",
+          "url": "https://www.georgetown.edu/news/prince-harrys-speech-on-service-at-georgetown/",
+          "title": "Prince Harry’s Speech on Service at Georgetown",
+          "publisher": "Georgetown University",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQppG35-henNJh-iaGF_-qqLOqccoI0onEb05Nw3LOyirNQugEgg6zjKmsz9vg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNqaOr7SVyDxAZmkhrrwhg5Jr2rwPgX0ciC0rqZlPWDIUwGd9aZqkj9d83_gw"
         },
         {
-          "url": "https://www.the-independent.com/news/uk/home-news/prince-harry-news-princess-diana-death-b3099142.html",
-          "title": "Prince Harry suggests circumstances around mother Diana’s death ‘were not innocent’",
-          "publisher": "The Independent",
+          "url": "https://www.thetimes.com/life-style/celebrity/article/this-is-prince-harry-in-2026-angry-entitled-teenager-cb0h2wpbt",
+          "title": "This is Prince Harry in 2026… Angry Entitled Teenager",
+          "publisher": "The Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5k1wiTeBFPBq0HkwVULaEFwN1OTVJTNIZLLEoXLKj2dxhtfFqUutk5D4v_M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9kQDGOUaodINAyIm1qZXC9KdZFNj87I_kdnsX78EGLZFCeN3yHpwZuWoaf5U"
         }
       ]
     },
@@ -48,7 +153,7 @@
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
         "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html",
-        "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF9MAPdmibQzHt006sAU394vu6Jjx5jAaOUPg-t1R-fYAO17QnlGW2FqbwGQE",
       "image_credit": "The New York Times",
@@ -68,11 +173,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-czCXg9U6LsID0-Hr8M8XEKVrkh8Oce7Psxb8RBQ9klqHHXO6vuY5R04uqXQ"
         },
         {
-          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-          "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
-          "publisher": "Department of Justice (.gov)",
+          "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
+          "title": "Megaspeed denies working with Chinese national charged with chip smuggling",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhwVUaUJof4tGVvfbl7miPopp9atPIysS_KS1YPwJWHnf4e-g27qAFM2zqAMY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOyVMdlSPf9-PCyFlozNh3Yk0mGfOXiaNnZw_VdJBTws9nGhchCcp8UN0fUoA"
         }
       ]
     },
@@ -113,29 +218,29 @@
     },
     {
       "query": "lily collins",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-10T13:40:00Z",
       "related_news_urls": [
+        "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09",
         "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/09/emily-in-paris-premiere-red-carpet-cast-photos/93160809007/",
-        "https://people.com/lily-collins-emotional-speech-last-day-emily-in-paris-final-season-exclusive-12360961",
         "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRICYknvywXVvveydmMyWcR22b1FMBGJ5RYbnmZkOP0KVADYsv_SO3oDxvpsoE",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1vw_iwqw6mxeL3gLwGB6zj2JKPC8JhbxLVlVYSTR41puQP50zwW7e0rV7J2w",
+      "image_credit": "Vogue",
       "news": [
+        {
+          "url": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09",
+          "title": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
+          "publisher": "Vogue",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1vw_iwqw6mxeL3gLwGB6zj2JKPC8JhbxLVlVYSTR41puQP50zwW7e0rV7J2w"
+        },
         {
           "url": "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/09/emily-in-paris-premiere-red-carpet-cast-photos/93160809007/",
           "title": "'Emily in Paris' cast arrive in style for Season 6 Netflix premiere",
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRICYknvywXVvveydmMyWcR22b1FMBGJ5RYbnmZkOP0KVADYsv_SO3oDxvpsoE"
-        },
-        {
-          "url": "https://people.com/lily-collins-emotional-speech-last-day-emily-in-paris-final-season-exclusive-12360961",
-          "title": "Lily Collins Reveals She Gave an Emotional Goodbye Speech on Her Last Day of Filming Emily in Paris : ‘It Was Overwhelming’ (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8DY888EgKZmF2t1con9GL0Vzvvs8et5M7m4k45VgM-zDvS3NATYlxLpi-jp0"
         },
         {
           "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/",
@@ -248,111 +353,6 @@
           "publisher": "KSNT 27 News",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYN3QqZDCPuwRfh0heZs23sWTgWTWaBlZBpLfnAbWCWNMi3ookTInEHxkcOiQ"
-        }
-      ]
-    },
-    {
-      "query": "jack osbourne",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T13:00:00Z",
-      "related_news_urls": [
-        "https://people.com/jack-osbourne-says-daughter-maple-has-been-crying-at-school-about-late-grandpa-ozzy-osbourne-12363040",
-        "https://www.realtor.com/news/celebrity-real-estate/jack-osbourne-remembers-life-at-home-ozzy-osbourne/",
-        "https://parade.com/celebrities/jack-osbourne-reveals-his-late-dad-ozzy-is-still-the-first-name-on-his-favorite-contacts-list"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxRZFlxCr4JMerOoYXuR3q-iOfXRDtqNLVFjz5-VGludU1mDyGsolLWsRfYis",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/jack-osbourne-says-daughter-maple-has-been-crying-at-school-about-late-grandpa-ozzy-osbourne-12363040",
-          "title": "Jack Osbourne Says His Daughter Maple, 4, Has Been ‘Crying’ at School About Her Late Grandpa Ozzy",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxRZFlxCr4JMerOoYXuR3q-iOfXRDtqNLVFjz5-VGludU1mDyGsolLWsRfYis"
-        },
-        {
-          "url": "https://www.realtor.com/news/celebrity-real-estate/jack-osbourne-remembers-life-at-home-ozzy-osbourne/",
-          "title": "Jack Osbourne Opens Up About the Quiet At-Home Side of Ozzy Osbourne—and How It Shaped His Life With 5 Girls",
-          "publisher": "Realtor.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTjEeJpvB9L-Mk-l1tIONo1F5sAb3oozzXT18c_crvStuxcpTV_gFoevoUX-o"
-        },
-        {
-          "url": "https://parade.com/celebrities/jack-osbourne-reveals-his-late-dad-ozzy-is-still-the-first-name-on-his-favorite-contacts-list",
-          "title": "Jack Osbourne Reveals His Late Dad Ozzy Is Still the First Name on His Favorite Contacts List",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXDNeGhOGnrtjVdUJE3W5toNYzLAQaLMSjzlTU2JdLfhBUyh51UkHoa4m9xfk"
-        }
-      ]
-    },
-    {
-      "query": "essence festival 2027",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T13:00:00Z",
-      "related_news_urls": [
-        "https://www.ajc.com/news/2026/12/essence-festival-is-moving-from-new-orleans-to-atlanta/",
-        "https://www.axios.com/local/atlanta/2026/12/10/essence-fest-2027-atlanta-new-orleans-july-fourth",
-        "https://www.wwltv.com/article/entertainment/events/festivals/this-new-festival-will-replace-essence-fest-in-new-orleans-in-2027/289-8db10233-f2c1-4233-b25b-4ec80b9fac7d"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThr2WCDd2xAnEa3BE295L1xkn6rVxoAMwgwQU2PW4bqKHEvoPqaupJU-UHXXY",
-      "image_credit": "The Atlanta Journal-Constitution",
-      "news": [
-        {
-          "url": "https://www.ajc.com/news/2026/12/essence-festival-is-moving-from-new-orleans-to-atlanta/",
-          "title": "Essence Festival is moving from New Orleans to Atlanta",
-          "publisher": "The Atlanta Journal-Constitution",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThr2WCDd2xAnEa3BE295L1xkn6rVxoAMwgwQU2PW4bqKHEvoPqaupJU-UHXXY"
-        },
-        {
-          "url": "https://www.axios.com/local/atlanta/2026/12/10/essence-fest-2027-atlanta-new-orleans-july-fourth",
-          "title": "Atlanta lands Essence Fest after New Orleans split",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0D9rFjQaH07GHjXhLn3-1CrPamGCip3II2Gg4TAxUqPsU-rmmVyf3o1xO8U0"
-        },
-        {
-          "url": "https://www.wwltv.com/article/entertainment/events/festivals/this-new-festival-will-replace-essence-fest-in-new-orleans-in-2027/289-8db10233-f2c1-4233-b25b-4ec80b9fac7d",
-          "title": "This new festival will replace ESSENCE Fest in New Orleans in 2027",
-          "publisher": "WWLTV.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDOkuDT9fnPcr5FkOdo9eV9-uKP5KAxgYOBaEU9cvIuGwxtJ2fee17liTkWX8"
-        }
-      ]
-    },
-    {
-      "query": "keith hernandez",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T12:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/lies-exaggerations-keith-hernandez-makes-035015136.html",
-        "https://bvmsports.com/2026/12/08/keith-hernandez-talks-mets-tarik-skubal-mlb-lockout-stories-from-1986/",
-        "https://news.jkn.co.kr/editions/english/post/1156953"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWtwpNvWdin8KKVJXHzQ3wSfp50boVanowb4QtA2W5hOOvwU3eWddnh-JEuM",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/lies-exaggerations-keith-hernandez-makes-035015136.html",
-          "title": "“Some Lies, Some Exaggerations”: Keith Hernandez Makes Eye-Opening Remark About SNY’s Mets Coverage",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWtwpNvWdin8KKVJXHzQ3wSfp50boVanowb4QtA2W5hOOvwU3eWddnh-JEuM"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/08/keith-hernandez-talks-mets-tarik-skubal-mlb-lockout-stories-from-1986/",
-          "title": "Keith Hernandez talks Mets, Tarik Skubal, MLB lockout, stories from 1986",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBtcb-LkLKeZgHAS2aABsFDQFgZZ1TsNpYt__6xCv2q8dZWDmZqRu0M-szT6A"
-        },
-        {
-          "url": "https://news.jkn.co.kr/editions/english/post/1156953",
-          "title": "Keith Hernandez Explains SNY's Approach to Retaining Viewers During Mets Blowouts",
-          "publisher": "재경일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCuPMxImh6vcfX0hD2iKTtm1Z2UfnTWKQABzJ4ZONnuwOSWiu_6XeDjRkz0x0"
         }
       ]
     }
