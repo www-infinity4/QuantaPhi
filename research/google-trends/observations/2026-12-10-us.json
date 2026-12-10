@@ -3,16 +3,253 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T21:31:30.273959Z",
+  "checked_at": "2026-12-10T22:01:41.650943Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "brooke williamson tribute bobby flay",
+      "query": "the last of us",
       "approx_searches": "200+",
+      "published_at": "2026-12-10T21:40:00Z",
+      "related_news_urls": [
+        "https://thedirect.com/article/the-last-of-us-season-3-hbo-bella-ramsey-ellie-cast",
+        "https://screenrant.com/the-last-of-us-season-3-abby-replacing-ellie/",
+        "https://suaragarut.id/en/last-of-us-season-three-abby"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPMx2STsrq-yvDzsxTOsrb11arXYWmNCAgllFvlNQhLG2T45Q2Swe0imJ9OWg",
+      "image_credit": "The Direct",
+      "news": [
+        {
+          "url": "https://thedirect.com/article/the-last-of-us-season-3-hbo-bella-ramsey-ellie-cast",
+          "title": "The Last Of Us Season 3's Cast Change Solves HBO's Bella Ramsey Problem",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPMx2STsrq-yvDzsxTOsrb11arXYWmNCAgllFvlNQhLG2T45Q2Swe0imJ9OWg"
+        },
+        {
+          "url": "https://screenrant.com/the-last-of-us-season-3-abby-replacing-ellie/",
+          "title": "The Last Of Us Season 3 Is Replacing Ellie & We Know Who Takes Over",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpnx2b35g48oF0xhOQeRyj_fJc4nktcYCtwk0QPiZ6YHHgukCK625U2HszYq4"
+        },
+        {
+          "url": "https://suaragarut.id/en/last-of-us-season-three-abby",
+          "title": "HBO Shifts The Last of Us Season 3 Focus to Abby",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJJeuNpVvS44FHE4HUJgsoA_rc0ZPUvbVvdIUO1ZwsKOwWgEc0losZLqt7VlU"
+        }
+      ]
+    },
+    {
+      "query": "elissa slotkin",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T21:30:00Z",
+      "related_news_urls": [
+        "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+        "https://finance.yahoo.com/technology/ai/articles/democrats-plan-committee-focus-ai-023633027.html",
+        "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5S06A05x8qnDn5so3MkE-oFqByMsIkjW_FyJlXmsKaMqh7VNUKrjyY9b8GOM",
+      "image_credit": "U.S. Senate (.gov)",
+      "news": [
+        {
+          "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+          "title": "Slotkin Statement on the Advancement of her Joint Select Committee on AI",
+          "publisher": "U.S. Senate (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5S06A05x8qnDn5so3MkE-oFqByMsIkjW_FyJlXmsKaMqh7VNUKrjyY9b8GOM"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/democrats-plan-committee-focus-ai-023633027.html",
+          "title": "Democrats Plan New Committee to Focus on AI Industry Guardrails",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSgWsA4t-OBCUHNNVFi60WbIOfj5L4aV_jeOGvB1dnSiluK6au-M1AgpPL3Xs"
+        },
+        {
+          "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/",
+          "title": "Exclusive: Senator Elissa Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
+          "publisher": "Time Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9-31RqEMcjYgrhIuISHpJADGc2wDt_ZHWapYPH01eqBtPZ59qbpL_1Zh9xos"
+        }
+      ]
+    },
+    {
+      "query": "south central correctional facility",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T21:20:00Z",
+      "related_news_urls": [
+        "https://www.wsmv.com/2026/12/10/live-updates-convicted-murderer-accused-fatally-stabbing-nurse-tn-prison-heres-what-we-know/",
+        "https://abcnews.com/US/nurse-killed-tennessee-correctional-facility/story?id=138823660",
+        "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyV_vrUlgao9J1lmsmfeOaLcyOBTWal7b5o2KZAx548iF7-6HThW0xVtHrPCA",
+      "image_credit": "WSMV",
+      "news": [
+        {
+          "url": "https://www.wsmv.com/2026/12/10/live-updates-convicted-murderer-accused-fatally-stabbing-nurse-tn-prison-heres-what-we-know/",
+          "title": "🔴 Live Updates | Convicted murderer accused of fatally stabbing nurse at TN prison. Here’s what we know",
+          "publisher": "WSMV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyV_vrUlgao9J1lmsmfeOaLcyOBTWal7b5o2KZAx548iF7-6HThW0xVtHrPCA"
+        },
+        {
+          "url": "https://abcnews.com/US/nurse-killed-tennessee-correctional-facility/story?id=138823660",
+          "title": "Nurse killed by inmate at Tennessee correctional facility, officials say",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBat9311gz7FMC24Pa0ou7gJUIbi1HAO6pRioedeq5S1Qyu_WdQPQWXCheOqY"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/",
+          "title": "Nurse killed by inmate at Tennessee prison, authorities say",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTbqtjfm_FeN4arH9YESi5M7lgpRLCcq_GswIs-Ck0L1ov8sQB26rhTTofK8g"
+        }
+      ]
+    },
+    {
+      "query": "cost stock",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T21:20:00Z",
+      "related_news_urls": [
+        "https://www.investors.com/news/costco-earnings-q1-costco-stock-surging-sales-rising-rates/",
+        "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-sees-modest-021016083.html",
+        "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGcs_7FsG3O27zldlhAkqk9aCxZyB_2vSHBjNvdy_i2aQLECke2Q09V9hVW0o",
+      "image_credit": "Investor's Business Daily",
+      "news": [
+        {
+          "url": "https://www.investors.com/news/costco-earnings-q1-costco-stock-surging-sales-rising-rates/",
+          "title": "Costco Earnings Due; Its Surging Sales Face A Rising-Rates Test",
+          "publisher": "Investor's Business Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGcs_7FsG3O27zldlhAkqk9aCxZyB_2vSHBjNvdy_i2aQLECke2Q09V9hVW0o"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-sees-modest-021016083.html",
+          "title": "Costco (COST) Stock Sees Modest Fair Value Lift After Strong Q3 Sales Update",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlfj3BLcFEcZGjftzsCKv8Nef2iSgMa9AnCErlCUNB85ukPL-trGH0ns52d_s"
+        },
+        {
+          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2",
+          "title": "Costco Higher Profit Driven by U.S. Sales Growth",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-8F5KWGsbwYtbhSsjuKhM59p0Rz7PH_2mDIru5xpD9TatewhRD927McCUhKA"
+        }
+      ]
+    },
+    {
+      "query": "xbox series x anniversary edition",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T21:20:00Z",
+      "related_news_urls": [
+        "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+        "https://en.gamegpu.com/news/zhelezo/xbox-series-x25-limited-edition-prinesla-vladeltsu-pribyl-usd170-posle-prodazhi-staroj-konsoli"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4adks6NaQaMcVXvYBV_0pAbmrH2dzb0mOKfjs0-nz-ZRUYSHeAwgVFIpPA3k",
+      "image_credit": "The Verge",
+      "news": [
+        {
+          "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+          "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4adks6NaQaMcVXvYBV_0pAbmrH2dzb0mOKfjs0-nz-ZRUYSHeAwgVFIpPA3k"
+        },
+        {
+          "url": "https://en.gamegpu.com/news/zhelezo/xbox-series-x25-limited-edition-prinesla-vladeltsu-pribyl-usd170-posle-prodazhi-staroj-konsoli",
+          "title": "An Xbox Series X25 Limited Edition made its owner $170 profit after selling an old console.",
+          "publisher": "GameGPU",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt1JwcPtIDckTWK_KHTHFldlKFd74Zx298WvfG1N3EBpLxwSEkF10ELvdt-3U"
+        }
+      ]
+    },
+    {
+      "query": "rh stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T21:20:00Z",
+      "related_news_urls": [
+        "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64025307/top-wall-street-forecasters-revamp-rh-expectations-ahead-of-q3-earnings",
+        "https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-8304-93CH-5080232",
+        "https://www.proactiveinvestors.com/companies/news/1103178/rh-faces-test-of-sales-growth-and-margins-as-ubs-questions-fourth-quarter-outlook-1103178.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZDqw0JCq5iiTOPVGJSUnGd9n6rGEi5wcRIdGmh_g4rIaxBEksCu3pDRSvEY",
+      "image_credit": "Benzinga",
+      "news": [
+        {
+          "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64025307/top-wall-street-forecasters-revamp-rh-expectations-ahead-of-q3-earnings",
+          "title": "Top Wall Street Forecasters Revamp RH Expectations Ahead Of Q3 Earnings",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZDqw0JCq5iiTOPVGJSUnGd9n6rGEi5wcRIdGmh_g4rIaxBEksCu3pDRSvEY"
+        },
+        {
+          "url": "https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-8304-93CH-5080232",
+          "title": "RH stock hits 52-week low at $83.04",
+          "publisher": "Investing.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSgbQgh9ie-94vxTz8jbiANNtpIInpfDkQbsr7qiOJymVGHt1kPV9TKyirFzM"
+        },
+        {
+          "url": "https://www.proactiveinvestors.com/companies/news/1103178/rh-faces-test-of-sales-growth-and-margins-as-ubs-questions-fourth-quarter-outlook-1103178.html",
+          "title": "RH faces test of sales growth and margins as UBS questions fourth-quarter outlook",
+          "publisher": "Proactive financial news",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvss-mV802Mn2ZumM3ztmCjXxuzX7IMidaTCgePLTl0vY5fyTPvDmO_Z-2R-o"
+        }
+      ]
+    },
+    {
+      "query": "don mclean",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-10T21:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+        "https://www.yahoo.com/entertainment/celebrity/article/don-mclean-singer-of-american-pie-and-vincent-dies-at-81-211321636.html",
+        "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKdoit-bz6z_CjON6bXTyB5NCJrJLLMNyueJxSyik3UMeQquCaUCmH2BOl4MI",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+          "title": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKdoit-bz6z_CjON6bXTyB5NCJrJLLMNyueJxSyik3UMeQquCaUCmH2BOl4MI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/article/don-mclean-singer-of-american-pie-and-vincent-dies-at-81-211321636.html",
+          "title": "Don McLean, singer of 'American Pie' and 'Vincent,' dies at 81",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Tm22AP11WNOj9IUvZVx0f5ovXq1TFkPF0n9_tY5pYlu6Vr-2-Wf8m3aXg54"
+        },
+        {
+          "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+          "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOTmigDDBfUeoj1RpmWhDFPGJLlBJnPfHAAFphJ9gzJsoScZAHtHS4L2u1vk"
+        }
+      ]
+    },
+    {
+      "query": "brooke williamson tribute bobby flay",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T21:10:00Z",
       "related_news_urls": [
         "https://people.com/brooke-williamson-shares-birthday-tribute-for-boyfriend-bobby-flay-12364114",
-        "https://www.aol.com/articles/day-history-happy-birthday-bobby-112726000.html",
+        "https://demokratis.co.id/en/bobby-flay-chef-television-career",
         "https://www.imdb.com/fr/news/ni66149091/?ref_=nwc_art_perm"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQZP19Gu0nyIiY6AElT6Ms34sXo6O6CXdjmurj8ov2zQlLj_caRwYDMam-8WQ",
@@ -26,11 +263,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQZP19Gu0nyIiY6AElT6Ms34sXo6O6CXdjmurj8ov2zQlLj_caRwYDMam-8WQ"
         },
         {
-          "url": "https://www.aol.com/articles/day-history-happy-birthday-bobby-112726000.html",
-          "title": "This day in history: Happy birthday, Bobby Flay!",
-          "publisher": "AOL.com",
+          "url": "https://demokratis.co.id/en/bobby-flay-chef-television-career",
+          "title": "Bobby Flay Marks Birthday With a Career Spanning Food and TV",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvwcmhzMbJkAnj4z1I9pXIdDaV7cKy3igBEbnnuJT9Io8Z3BzCPW7NVfWnomg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLax7iyj7hhv44c3rX8iGaDyymk7ykHEveMQkjhMLaE5PptPjfkHT0akuUgEE"
         },
         {
           "url": "https://www.imdb.com/fr/news/ni66149091/?ref_=nwc_art_perm",
@@ -42,48 +279,48 @@
       ]
     },
     {
-      "query": "lamar basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T21:00:00Z",
+      "query": "us cyber command hacked",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T21:10:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/betting/news/lamar-portland-prediction-odds-time-college-basketball-picks-thursday-december-10/",
-        "https://www.actionnetwork.com/ncaab-game/lamar-portland-score-odds-december-10-2026/298197",
-        "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/lamar-cardinals-vs-portland-pilots-prediction-12-10-2026-college-basketball-picks-best-bets-odds.html"
+        "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+        "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/",
+        "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpkal0zdTfk3Dyw2uVVcq5McMO1LeORNegeocN6votvjTLnU471AYyUejl0qI",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHmcwaoBWL3_Q3a6U9hVyJwLum0_DA3QLQjQaK2A32pbuxztxnaYhTiRgaSs",
+      "image_credit": "NBC News",
       "news": [
         {
-          "url": "https://www.cbssports.com/betting/news/lamar-portland-prediction-odds-time-college-basketball-picks-thursday-december-10/",
-          "title": "Lamar vs. Portland prediction, odds, time: College basketball picks for Thursday, Dec. 10 from advanced model",
-          "publisher": "CBS Sports",
+          "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+          "title": "New cyber incidents targeted Defense Department systems, sources say",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpkal0zdTfk3Dyw2uVVcq5McMO1LeORNegeocN6votvjTLnU471AYyUejl0qI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHmcwaoBWL3_Q3a6U9hVyJwLum0_DA3QLQjQaK2A32pbuxztxnaYhTiRgaSs"
         },
         {
-          "url": "https://www.actionnetwork.com/ncaab-game/lamar-portland-score-odds-december-10-2026/298197",
-          "title": "Lamar vs. Portland Odds & Betting Predictions December 10, 2026",
-          "publisher": "Action Network",
+          "url": "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/",
+          "title": "Foreign adversary hacked two US Cyber Command networks, NBC reports",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQ4jaNiz_58QYF0T5L5CXQxtWNLk-E8MJWwNYjuWUgfCFe9oFZSZgkz_yB30s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwWPd2bE0yOcX-OoeA6UU4IMIswLfdUYxgICTCuujYuAGya0oNcaV5RqkIPts"
         },
         {
-          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/lamar-cardinals-vs-portland-pilots-prediction-12-10-2026-college-basketball-picks-best-bets-odds.html",
-          "title": "Lamar Cardinals vs Portland Pilots Prediction, 12/10/2026 College Basketball Picks, Best Bets & Odds",
-          "publisher": "Doc's Sports",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+          "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTu_9EYzFBv69P9tKb_s6PLSqJ52bZ71rgfuPQueCE-UZeYibKwjb5cfOttZkU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_4zXgrZH_uw_NSusMtF2f_1NlKjqMsL0rJYtc1a0POG8B9Ze4XJrsfrf-_3Q"
         }
       ]
     },
     {
       "query": "trader joe's new stores 2027",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-10T21:00:00Z",
       "related_news_urls": [
         "https://www.al.com/life/2026/12/trader-joes-is-finally-coming-to-these-6-cities-and-fans-couldnt-be-more-excited.html",
         "https://www.the-independent.com/news/world/americas/trader-joes-new-locations-where-list-b3100523.html",
-        "https://www.thetakeout.com/2341533/changes-trader-joes-make-2027-love/"
+        "https://bsinews.id/en/trader-joes-2027-product-launches"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7jdq-zrrs9LLdtJmssc5g3fVLfNW78RDNj-biStDEVpy6mCI3JWTtT0J-44",
       "image_credit": "AL.com",
@@ -103,256 +340,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe02iur5Bmq7X4FRzwXGD1TFAfezLy4ue8uIZbqY3vhovzynjXqS6jz2me8T8"
         },
         {
-          "url": "https://www.thetakeout.com/2341533/changes-trader-joes-make-2027-love/",
-          "title": "3 Changes Coming To Trader Joe's In 2027 That You Will Love",
-          "publisher": "The Takeout",
+          "url": "https://bsinews.id/en/trader-joes-2027-product-launches",
+          "title": "Trader Joe's Adds New Cheese Spread and Candle Set for 2027",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO3jHbniJZOmSQaQqRjO9CfffbMkg-qFsNB6hfDnPtZ4uTzd6DWAGks7BUKbM"
-        }
-      ]
-    },
-    {
-      "query": "covid variants",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-10T20:40:00Z",
-      "related_news_urls": [
-        "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
-        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-        "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4",
-      "image_credit": "Time Magazine",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
-          "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4"
-        },
-        {
-          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
-          "publisher": "NewYork-Presbyterian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
-        },
-        {
-          "url": "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america",
-          "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ59QnmKjq4mA6QY5F4kr0IRZfxrjjIyi5ugzOxZzu7xdIzHYl19OrG_g0Jyvg"
-        }
-      ]
-    },
-    {
-      "query": "how long was netanyahu prime minister",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T20:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
-        "https://www.reuters.com/world/israels-netanyahu-loses-power-faces-uncertain-future-2026-12-10/",
-        "https://www.haaretz.com/israel-news/haaretz-today/2026-12-10/ty-article/.highlight/netanyahu-is-out-we-can-breathe/000001a2-6095-d148-a9b7-e29f9ae50000"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpw2lm22E4ZpFp78YTdyhH9onuuF3X2XKB6AqrwN2eVXjr9WVAV6KZ8s2XC4k",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
-          "title": "Opinion | Israel’s ‘Evil Government’ Is Gone",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpw2lm22E4ZpFp78YTdyhH9onuuF3X2XKB6AqrwN2eVXjr9WVAV6KZ8s2XC4k"
-        },
-        {
-          "url": "https://www.reuters.com/world/israels-netanyahu-loses-power-faces-uncertain-future-2026-12-10/",
-          "title": "Israel's Netanyahu loses power, faces uncertain future",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUiITl4N3eqEKEN_esAE9O9oMJV6zX_mW6gbx5gkleNrBfxEkE42OAl4ZNczc"
-        },
-        {
-          "url": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-10/ty-article/.highlight/netanyahu-is-out-we-can-breathe/000001a2-6095-d148-a9b7-e29f9ae50000",
-          "title": "Netanyahu Is Out. Israelis Can Breathe",
-          "publisher": "Haaretz",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUj6G5Q-qq3rBuGoa7TCZKjKB8A01ato0bXkbrWVU_RawjCWmo4yXw4a5Ak3g"
-        }
-      ]
-    },
-    {
-      "query": "bibi",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T20:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-        "https://www.vox.com/podcasts/513613/israel-new-prime-minister-eisenkot-coalition",
-        "https://www.jns.org/opinion/column/ruthie-blum/a-slice-of-israeli-electoral-life"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1SmTV_58Z6x2Mk-dV3ff6Evk_UKi-Y1gixLR_T3B9HMqP38rbARs7Xm1re6Q",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-          "title": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1SmTV_58Z6x2Mk-dV3ff6Evk_UKi-Y1gixLR_T3B9HMqP38rbARs7Xm1re6Q"
-        },
-        {
-          "url": "https://www.vox.com/podcasts/513613/israel-new-prime-minister-eisenkot-coalition",
-          "title": "Gadi Eisenkot wins confidence vote: How Israel finally ousted Bibi Netanyahu",
-          "publisher": "Vox",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-V5EcNjkZWGh1UkvnI_tjiA41CdNNRpo9m1w0ZduHCWv3aoXSFR6DfDDW4eM"
-        },
-        {
-          "url": "https://www.jns.org/opinion/column/ruthie-blum/a-slice-of-israeli-electoral-life",
-          "title": "A slice of Israeli electoral life",
-          "publisher": "JNS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyCL0Ju7uaLGTj4U1ZXgHv-ZLxB1txtfN9hn7xj24vAEfCsBPUJJD5EBQTFDM"
-        }
-      ]
-    },
-    {
-      "query": "rob ezell",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T20:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
-        "https://sports.yahoo.com/college-football/articles/dust-finally-settled-tuscaloosa-taking-170004129.html",
-        "https://247sports.com/college/alabama/article/offensive-coordinator-big-board-names-kalen-deboer-could-consider-to-replace-ryan-grubb-294091385/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkL8-4hZdyWle1ScgEaTlKGaoP8vz8wwP4W96j2eq-wl2HTrEc7VMkhZPHmiE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
-          "title": "Alabama fires offensive coordinator Ryan Grubb",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkL8-4hZdyWle1ScgEaTlKGaoP8vz8wwP4W96j2eq-wl2HTrEc7VMkhZPHmiE"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/dust-finally-settled-tuscaloosa-taking-170004129.html",
-          "title": "Has the Dust Finally Settled in Tuscaloosa? Taking a Step Back on Fernandez & Friends",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH0lctv3py9sqATHPp-pdL774ltBqREfyFLiOQxTdTEBB004FRnQrWcNeV0xE"
-        },
-        {
-          "url": "https://247sports.com/college/alabama/article/offensive-coordinator-big-board-names-kalen-deboer-could-consider-to-replace-ryan-grubb-294091385/",
-          "title": "Offensive Coordinator Hot Board 1.0: Several names Kalen DeBoer could consider to replace Ryan Grubb",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRLhY1IQQ3A5jfJKyksMyC1XDzydbddGN_qAr5xnyvb8Et4ABhoWaQ74GfsY"
-        }
-      ]
-    },
-    {
-      "query": "ajax",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T20:30:00Z",
-      "related_news_urls": [
-        "https://www.telegraaf.nl/sport/voetbal/live-conference-league-ajax-komt-aan-het-begin-van-de-tweede-helft-op-achterstand-bij-stvv/165914327.html",
-        "https://www.ad.nl/voetbal/acht-japanners-kunstgras-en-de-hel-van-stayen-dit-moet-je-weten-over-ajax-tegenstander-sint-truiden~aea523ed/",
-        "https://www.vi.nl/nieuws/ajax-trainer-michel-gooit-opstelling-flink-om-in-europa"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAam1HXoNcNLN2Sc1cw65JEHb8ObEDGlXdt1XBmg8gEMkSp_BCCE4YMHyE0Ec",
-      "image_credit": "De Telegraaf",
-      "news": [
-        {
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-conference-league-ajax-komt-aan-het-begin-van-de-tweede-helft-op-achterstand-bij-stvv/165914327.html",
-          "title": "LIVE Conference League | Ajax komt aan het begin van de tweede helft op achterstand bij STVV",
-          "publisher": "De Telegraaf",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAam1HXoNcNLN2Sc1cw65JEHb8ObEDGlXdt1XBmg8gEMkSp_BCCE4YMHyE0Ec"
-        },
-        {
-          "url": "https://www.ad.nl/voetbal/acht-japanners-kunstgras-en-de-hel-van-stayen-dit-moet-je-weten-over-ajax-tegenstander-sint-truiden~aea523ed/",
-          "title": "Acht Japanners, kunstgras en de hel van Stayen: dit moet je weten over Ajax-tegenstander Sint-Truiden",
-          "publisher": "AD.nl",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvB9M0Vp0FGQalvNHysoA1Fa2KylUWTiiwJpbar7N0w9qxQp2P0p2nr1PC3Sg"
-        },
-        {
-          "url": "https://www.vi.nl/nieuws/ajax-trainer-michel-gooit-opstelling-flink-om-in-europa",
-          "title": "Ajax-trainer Míchel gooit opstelling flink om in Europa",
-          "publisher": "Voetbal International",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQivOuAU13TDBtscNHIEZR7F5mYtuPH4YVhj9MUbYTAAPB0F2FXJaJ0vXkoSl8"
-        }
-      ]
-    },
-    {
-      "query": "james wade",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T20:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
-        "https://www.nytimes.com/athletic/7836731/2026/12/10/new-york-liberty-hire-james-wade-coach-wnba/",
-        "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd1WfI0nv9nbSRVc05915wrzYKMrlckllELCiXgGPs4Y_R97IL1fO11jsK5hE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
-          "title": "Sources: New York Liberty hiring ex-Chicago Sky coach James Wade as head coach",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd1WfI0nv9nbSRVc05915wrzYKMrlckllELCiXgGPs4Y_R97IL1fO11jsK5hE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7836731/2026/12/10/new-york-liberty-hire-james-wade-coach-wnba/",
-          "title": "New York Liberty hire James Wade as head coach: Sources",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbtgNDy4HbJO-26C1s14vwsHCRSGjP8KYTnoLx8_6mp9Rt8fO4rLLDjV8voiw"
-        },
-        {
-          "url": "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/",
-          "title": "Liberty to hire former Chicago Sky coach James Wade as new head coach, per report",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKNJV5bAVcAFjFoQbJuW9KxgOMpwG_Xiox_DeeJtbYlhZPf-fZtvG2gHssWjM"
-        }
-      ]
-    },
-    {
-      "query": "lyon fc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T20:20:00Z",
-      "related_news_urls": [
-        "https://www.lequipe.fr/Football/Actualites/Rennes-confirme-son-redressement-avec-une-victoire-contre-le-dinamo-zagreb-en-ligue-europa/1749957",
-        "https://www.staderennais.com/actualites/uefa-europa-league/sebastien-tambouret-lequipe-a-de-la-qualite-du-caractere-du-courage",
-        "https://www.sport.fr/football/ligue-europa-lyon-union-saint-gilloise-en-direct-1509660.shtm"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyIRknV4RUFq6vKjAK3kDIxdnwOLoqfHvWsUBWS785a8XLvjpgxMYvhxI4blg",
-      "image_credit": "L'Équipe",
-      "news": [
-        {
-          "url": "https://www.lequipe.fr/Football/Actualites/Rennes-confirme-son-redressement-avec-une-victoire-contre-le-dinamo-zagreb-en-ligue-europa/1749957",
-          "title": "Rennes confirme son redressement avec une victoire contre le Dinamo Zagreb en Ligue Europa",
-          "publisher": "L'Équipe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyIRknV4RUFq6vKjAK3kDIxdnwOLoqfHvWsUBWS785a8XLvjpgxMYvhxI4blg"
-        },
-        {
-          "url": "https://www.staderennais.com/actualites/uefa-europa-league/sebastien-tambouret-lequipe-a-de-la-qualite-du-caractere-du-courage",
-          "title": "Sébastien Tambouret : « L’équipe a de la qualité, du caractère, du courage »",
-          "publisher": "Stade Rennais F.C.",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQU7GrU9QpWUgg7CD8FtjjRdhzkjFNqwBcLc1Ok0PVU-xvo4vYcGpoGzk1x3k"
-        },
-        {
-          "url": "https://www.sport.fr/football/ligue-europa-lyon-union-saint-gilloise-en-direct-1509660.shtm",
-          "title": "Ligue Europa : Lyon – Union Saint-Gilloise en direct",
-          "publisher": "Sport.fr",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXNmm1-6gaNiNwhkyz0askHIB3Jhnnnh16r7THrLP8X-V36kVsgTKsmHJ1ijM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSobn8HSyhGyI4dtha5Uc9zHor0jy_l8u6t2DQBpMmFUxU679t-j-dMIaI0Zto"
         }
       ]
     }
