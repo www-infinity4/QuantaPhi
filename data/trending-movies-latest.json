@@ -2,25 +2,9 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-10T18:04:55.506625Z",
+  "checked_at": "2026-12-10T18:39:57.715559Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
-    {
-      "id": "ixs2XYubj1c",
-      "title": "How To Train Your Dragon 2",
-      "video_id": "ixs2XYubj1c",
-      "video_title": "How To Train Your Dragon 2 Trailer #1 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-12-10T16:19:17Z",
-      "source_url": "https://www.youtube.com/watch?v=ixs2XYubj1c",
-      "poster": "https://i.ytimg.com/vi/ixs2XYubj1c/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "how to train your dragon 2 live action",
-      "trend_checked_at": "2026-12-10T18:01:52.267323Z",
-      "trend_published_at": "2026-12-10T16:40:00Z",
-      "approx_searches": "1000+"
-    },
     {
       "id": "7Aqu1IlIf6I",
       "title": "Killing Castro",
@@ -127,6 +111,18 @@
       "published_at": "2026-12-10T16:43:13Z",
       "source_url": "https://www.youtube.com/watch?v=w2650GIGkbQ",
       "poster": "https://i.ytimg.com/vi/w2650GIGkbQ/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "ixs2XYubj1c",
+      "title": "How To Train Your Dragon 2",
+      "video_id": "ixs2XYubj1c",
+      "video_title": "How To Train Your Dragon 2 Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-10T16:19:17Z",
+      "source_url": "https://www.youtube.com/watch?v=ixs2XYubj1c",
+      "poster": "https://i.ytimg.com/vi/ixs2XYubj1c/hqdefault.jpg",
       "google_trending": false
     },
     {
