@@ -3,293 +3,13 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T20:31:36.898989Z",
+  "checked_at": "2026-12-10T21:01:22.827391Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "uefa europa league",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T20:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/confirmed-europa-league-lineups-bayer-185900639.html",
-        "https://www.beinsports.com/en-us/soccer/uefa-europa-league/articles/martinez-besiktas-represent-important-test-of-europa-league-credentials-2026-12-09",
-        "https://www.tufutbolero.com/en/news/schick-leads-leverkusen-against-besiktas-in-europa-league-936289"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCFy056Wks8rzaImWxzyvefONkb3eNrvgM-L5z_2RySBZF_AXR-2setiyHDqs",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/confirmed-europa-league-lineups-bayer-185900639.html",
-          "title": "Confirmed Europa League lineups: Bayer Leverkusen vs. Beşiktaş",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCFy056Wks8rzaImWxzyvefONkb3eNrvgM-L5z_2RySBZF_AXR-2setiyHDqs"
-        },
-        {
-          "url": "https://www.beinsports.com/en-us/soccer/uefa-europa-league/articles/martinez-besiktas-represent-important-test-of-europa-league-credentials-2026-12-09",
-          "title": "Martinez: Besiktas represent important test of Europa League credentials",
-          "publisher": "beIN SPORTS",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzyyRfeNRBOy2XTJd0OpyoBWOJUbd081WAgEhquxUzNeabh5KcVL1MrW9Fc48"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/schick-leads-leverkusen-against-besiktas-in-europa-league-936289",
-          "title": "Schick leads Leverkusen against Beşiktaş in Europa League",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ8GE8gSdjy_lF7DZk7xmo-_VcbY7qkLH5RIw1wnhso46Kynh1Yl33bP6pdPw"
-        }
-      ]
-    },
-    {
-      "query": "cim",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T20:00:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/video/national/two-runners-stop-to-help-marathoner-who-collapsed-near-finish-line/2026/12/07/10013ccf-6bfa-459a-baa9-d87e1e6ccb89_video.html",
-        "https://www.kcra.com/article/sacramento-cim-runners-carry-man-finish-line/74635365",
-        "https://www.capradio.org/articles/2026/12/09/a-moving-moment-from-cim-in-sacramento-garners-attention-of-millions/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9hyORw8Mal-7YtiwEMQJcBZbgHwVLTawrFESKcEN4aW_q529FVlbuehyxkuo",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/video/national/two-runners-stop-to-help-marathoner-who-collapsed-near-finish-line/2026/12/07/10013ccf-6bfa-459a-baa9-d87e1e6ccb89_video.html",
-          "title": "Two runners stop to help marathoner who collapsed near finish line",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9hyORw8Mal-7YtiwEMQJcBZbgHwVLTawrFESKcEN4aW_q529FVlbuehyxkuo"
-        },
-        {
-          "url": "https://www.kcra.com/article/sacramento-cim-runners-carry-man-finish-line/74635365",
-          "title": "‘Powerful moment’: CIM runners carry man to finish line after he collapses 20 meters short",
-          "publisher": "KCRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTFG-RrYs8KIiLEceqyzINbXSWbIRghjzhVK3Bm9GhVwnli-Ff_-fZIBvY51A"
-        },
-        {
-          "url": "https://www.capradio.org/articles/2026/12/09/a-moving-moment-from-cim-in-sacramento-garners-attention-of-millions/",
-          "title": "A moving moment from CIM in Sacramento garners attention of millions",
-          "publisher": "capradio.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjFMLDMX623VcyACoIEPDnsOBLbaL53PgB3GneET1VdL406b-UU4JGmzZf3tI"
-        }
-      ]
-    },
-    {
-      "query": "benfica - ofi",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T20:00:00Z",
-      "related_news_urls": [
-        "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-benfica-ofi-creta-na-cm-radio",
-        "https://sapo.pt/artigo/marco-silva-e-a-titularidade-de-trubin-vimos-de-dois-jogos-sem-sofrer-golos-6b1afb294ded98ad6736883b",
-        "https://www.rtp.pt/noticias/noticiario-desporto/12h30m-porto-brilhou-hoje-dia-de-benfica-torreense-e-braga_a1_1784541"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiqmSngFhpQvXZKr7Y1Qb0fNw2emmqdbubSyEm2naXDAoghYb1nOaovhKWfbo",
-      "image_credit": "Record",
-      "news": [
-        {
-          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-benfica-ofi-creta-na-cm-radio",
-          "title": "Ouça o relato do Benfica-OFI Creta na CM Rádio",
-          "publisher": "Record",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiqmSngFhpQvXZKr7Y1Qb0fNw2emmqdbubSyEm2naXDAoghYb1nOaovhKWfbo"
-        },
-        {
-          "url": "https://sapo.pt/artigo/marco-silva-e-a-titularidade-de-trubin-vimos-de-dois-jogos-sem-sofrer-golos-6b1afb294ded98ad6736883b",
-          "title": "Marco Silva e a titularidade de Trubin: «Vimos de dois jogos sem sofrer golos...»",
-          "publisher": "SAPO",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyT0fwWxLrlCDFUS1YsmRcz_HXiAVPK1G64OemHs3BA4YuxB701yXO0dphFRc"
-        },
-        {
-          "url": "https://www.rtp.pt/noticias/noticiario-desporto/12h30m-porto-brilhou-hoje-dia-de-benfica-torreense-e-braga_a1_1784541",
-          "title": "12h30m Porto brilhou, hoje dia de Benfica, Torreense e Braga",
-          "publisher": "RTP",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUwQvYWKCwVv_gkqAQgYupn0pCIQU1dG4C6nzZrTrmLDkwrnDo-gttOvrHlwc"
-        }
-      ]
-    },
-    {
-      "query": "leicester city vs sheffield wednesday",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T20:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cq4gn20lpl3kt",
-        "https://www.aol.com/articles/understated-bannan-set-500th-sheff-105144000.html",
-        "https://robinhood.com/us/en/prediction-markets/soccer/events/barnsley-vs-milton-keynes-dec-15-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aXbVEl4Yui4SOBruAm3fVSQbV8YoxpikH0bQNupptzQyBM1LW8W497vncos",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cq4gn20lpl3kt",
-          "title": "League One: Leicester host Sheffield Wednesday as Bannan makes 500th Owls appearance",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aXbVEl4Yui4SOBruAm3fVSQbV8YoxpikH0bQNupptzQyBM1LW8W497vncos"
-        },
-        {
-          "url": "https://www.aol.com/articles/understated-bannan-set-500th-sheff-105144000.html",
-          "title": "'Understated' Bannan set for 500th Sheff Wed game",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8HDTQK3l6xy_ywo3SJ8VMVsCKP5S7DJ2bguqksaPfRe1HujPUBUanPxZMSCY"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/barnsley-vs-milton-keynes-dec-15-2026/",
-          "title": "December 15, 2026: Barnsley vs Milton Keynes Soccer Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqinfeg7ckK1kerm9CQJkZy4YTDImbIgtOe0PjKzwNY3m6F2bdlSLmEtK1PFg"
-        }
-      ]
-    },
-    {
-      "query": "kelsey grammer doomsday",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T20:00:00Z",
-      "related_news_urls": [
-        "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299",
-        "https://ew.com/anthony-mackie-simu-liu-hated-avengers-doomsday-actor-12363572",
-        "https://www.yahoo.com/entertainment/movies/articles/whos-avengers-doomsday-actor-cast-174029939.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYqSjpac_vCEy470m3OCiYDEtHGs5XRQDl2wYjlzFXxFCAgHhcmSnutS8SZE4",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299",
-          "title": "Anthony Mackie Jokes He and Simu Liu Bonded Over Hating an Actor on ‘Doomsday’ Set",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYqSjpac_vCEy470m3OCiYDEtHGs5XRQDl2wYjlzFXxFCAgHhcmSnutS8SZE4"
-        },
-        {
-          "url": "https://ew.com/anthony-mackie-simu-liu-hated-avengers-doomsday-actor-12363572",
-          "title": "Anthony Mackie, Simu Liu bonded over how much they ‘hated’ actor on ‘Avengers: Doomsday’ set",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQYzL8YqhZYctkI5mRFfkEDuW0AuZjwFkWJuVxn5FLajtUdWa3vUf7qn38nZs"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/whos-avengers-doomsday-actor-cast-174029939.html",
-          "title": "Who's the 'Avengers: Doomsday' actor cast members are complaining about?",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnZzzKaxvBlCfi1N_PUZyAVhMJOg-gLQQ9v7h7UlldhnrsO1vJ79QbPxUOSfs"
-        }
-      ]
-    },
-    {
-      "query": "leverkusen - beşiktaş",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T19:50:00Z",
-      "related_news_urls": [
-        "https://www.cumhuriyet.com.tr/spor/alexander-nubel-den-besiktas-itirafi-tam-da-bu-yuzden-buraya-geldim-2563798",
-        "https://www.fanatik.com.tr/besiktas/besiktasli-fabio-miretti-gelecegim-hakkinda-cok-konusmuyorum-2647583",
-        "https://www.haberkenti.com/besiktas-leverkuseni-yenerse-tur-atlar-mi-iste-tur-ihtimalleri-ve-puan-hesaplari"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2anFS0JK5hpf2aCGjuIhXrSSxAQ0LhIv9FrRlYuMtGEpipHXT-sRPxv87jp4",
-      "image_credit": "Cumhuriyet",
-      "news": [
-        {
-          "url": "https://www.cumhuriyet.com.tr/spor/alexander-nubel-den-besiktas-itirafi-tam-da-bu-yuzden-buraya-geldim-2563798",
-          "title": "Alexander Nübel'den Beşiktaş itirafı: 'Tam da bu yüzden buraya geldim'",
-          "publisher": "Cumhuriyet",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2anFS0JK5hpf2aCGjuIhXrSSxAQ0LhIv9FrRlYuMtGEpipHXT-sRPxv87jp4"
-        },
-        {
-          "url": "https://www.fanatik.com.tr/besiktas/besiktasli-fabio-miretti-gelecegim-hakkinda-cok-konusmuyorum-2647583",
-          "title": "Beşiktaşlı Fabio Miretti: Geleceğim hakkında çok konuşmuyorum",
-          "publisher": "Fanatik",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkTjpBMFYMiikqdoCmmOFrkn4aYbKvJLjUbM8T1bmF-KkBLTKtJ_RMiTML8zo"
-        },
-        {
-          "url": "https://www.haberkenti.com/besiktas-leverkuseni-yenerse-tur-atlar-mi-iste-tur-ihtimalleri-ve-puan-hesaplari",
-          "title": "Beşiktaş Leverkusen'i yenerse tur atlar mı? İşte tur ihtimalleri ve puan hesapları",
-          "publisher": "Haber Kenti",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFWAd2U6R9BhejTakxXSeGSWabkIvHkB_8OANDo21Cyvr_PCw-NZ80maR6RL0"
-        }
-      ]
-    },
-    {
-      "query": "cve-2026-105519",
+      "query": "covid variants",
       "approx_searches": "5000+",
-      "published_at": "2026-12-10T19:40:00Z",
-      "related_news_urls": [
-        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-        "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
-        "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnX44giVE04qLDDibjnYTN5_Da8opjJZERND1N6vAjIqLeMBK3uUhSTCDW5x8",
-      "image_credit": "Huntress",
-      "news": [
-        {
-          "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-          "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-          "publisher": "Huntress",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnX44giVE04qLDDibjnYTN5_Da8opjJZERND1N6vAjIqLeMBK3uUhSTCDW5x8"
-        },
-        {
-          "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
-          "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
-          "publisher": "Esri",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsDf-A404NudEjmpVUOkfYSQvg09LFqs_ytPi1PHSGNgs7_s_DY1Z0FQj6pGY"
-        },
-        {
-          "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/",
-          "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
-          "publisher": "Rapid7",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnzj9cciXNlMm_63Yrb4ULSQDJwqjkyF1buFcIfIQQTDldq_tO7h-m4mp4zGo"
-        }
-      ]
-    },
-    {
-      "query": "kean university",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T19:40:00Z",
-      "related_news_urls": [
-        "https://www.tapinto.net/towns/union/articles/kean-university-closes-union-campus-following-public-safety-threat",
-        "https://www.nj.com/news/2026/12/kean-university-suddenly-shut-down-its-main-campus-amid-threat-heres-what-we-know.html",
-        "https://newjersey.news12.com/2026/12/10/kean-university-closes-main-campus-after-public-safety-threat/6ySbbIVbnIXWie7qYJGxcH"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTGfmS-bCYBj4A38yY_7SLBLpYPMyWZZkfdfjfBfsJb-FeLzZj0E3-Rfg4wis",
-      "image_credit": "TAPinto",
-      "news": [
-        {
-          "url": "https://www.tapinto.net/towns/union/articles/kean-university-closes-union-campus-following-public-safety-threat",
-          "title": "Kean University Closes Union Campus Following Public Safety Threat",
-          "publisher": "TAPinto",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTGfmS-bCYBj4A38yY_7SLBLpYPMyWZZkfdfjfBfsJb-FeLzZj0E3-Rfg4wis"
-        },
-        {
-          "url": "https://www.nj.com/news/2026/12/kean-university-suddenly-shut-down-its-main-campus-amid-threat-heres-what-we-know.html",
-          "title": "Kean University suddenly shut down its main campus amid threat. Here’s what we know.",
-          "publisher": "NJ.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-jL-EhqEGdqK7FMr1u707wPJhhHBO9CfMoQVBt6oR4w7t7jlxjiz7XdYJFS4"
-        },
-        {
-          "url": "https://newjersey.news12.com/2026/12/10/kean-university-closes-main-campus-after-public-safety-threat/6ySbbIVbnIXWie7qYJGxcH",
-          "title": "Kean University Closes Main Campus After Public Safety Threat",
-          "publisher": "News12 | New Jersey",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjbm1cqZboUiP06whPxMWmj8VH0WjTDc5bZcPU_epY0PF0yh_qP5AoXbPTaRE"
-        }
-      ]
-    },
-    {
-      "query": "new covid variant pj 2.1",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-10T19:40:00Z",
+      "published_at": "2026-12-10T20:40:00Z",
       "related_news_urls": [
         "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
         "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
@@ -322,37 +42,317 @@
       ]
     },
     {
-      "query": "bangladesh vs south africa",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T19:40:00Z",
+      "query": "rob ezell",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T20:30:00Z",
       "related_news_urls": [
-        "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/ball-by-ball-commentary",
-        "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/",
-        "https://robinhood.com/us/en/prediction-markets/cricket/events/indonesia-vs-cambodia-dec-10-2026/"
+        "https://247sports.com/college/georgia/article/georgia-offensive-coordinator-mike-bobo-2026-broyles-award-finalist-294104161/",
+        "https://www.espn.com/college-football/story/_/id/50722712/bobo-dawson-mcgiven-ezell-knowles-broyles-finalists",
+        "https://www.si.com/college/wake-forest/football/the-man-behind-the-machine-rob-ezell-named-broyles-award-finalist-01m9f4rde6ky"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXcM_kJpYK_eSwIqIkS-4-YboOGJ5R5ovuLb0whjm3XiDKSWe9Khsi2OlUmJA",
-      "image_credit": "Cricinfo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2AlDFbxsy6oD7GBl_k_Y79gdLHPFr_DECbb8bRWbfMn4b8IpNFBpQ1LINia0",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/ball-by-ball-commentary",
-          "title": "Ball by Ball Commentary & Live Score - SA vs BAN, 1st T20I",
-          "publisher": "Cricinfo",
+          "url": "https://247sports.com/college/georgia/article/georgia-offensive-coordinator-mike-bobo-2026-broyles-award-finalist-294104161/",
+          "title": "Georgia offensive coordinator Mike Bobo named 2026 Broyles Award finalist",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXcM_kJpYK_eSwIqIkS-4-YboOGJ5R5ovuLb0whjm3XiDKSWe9Khsi2OlUmJA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2AlDFbxsy6oD7GBl_k_Y79gdLHPFr_DECbb8bRWbfMn4b8IpNFBpQ1LINia0"
         },
         {
-          "url": "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/",
-          "title": "Second-string Proteas eager to continue winning run in T20 series against Bangladesh",
-          "publisher": "The Citizen",
+          "url": "https://www.espn.com/college-football/story/_/id/50722712/bobo-dawson-mcgiven-ezell-knowles-broyles-finalists",
+          "title": "Bobo, Dawson, McGiven, Ezell, Knowles all Broyles finalists for top assistant",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLL03pl4Wb2dC37J6t8jEfUTOhR5aSN6vzUuKrXPr6W2YYD6hYXiikpZEiDTM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUg3rnvl9-prUjwXI6pLro4Yx4o-s23DIYuVimIZwNJPhRhzbFnpr-MLPQXv8"
         },
         {
-          "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/indonesia-vs-cambodia-dec-10-2026/",
-          "title": "December 10, 2026: Indonesia vs Cambodia Cricket Prediction Market",
-          "publisher": "Robinhood",
+          "url": "https://www.si.com/college/wake-forest/football/the-man-behind-the-machine-rob-ezell-named-broyles-award-finalist-01m9f4rde6ky",
+          "title": "The Man Behind the Machine: Rob Ezell Named Broyles Award Finalist",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcruc4x63PYTxrp9W5sCqrMoFubemBO05RRZt4jfE4lWOPBPyuI30qvo2EBcA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCQtchCQI2XYupnH_RRNMvr40t1_GsXdUU-qtvHlubJP9fm8wpbJgsOxiTOIw"
+        }
+      ]
+    },
+    {
+      "query": "ajax",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T20:30:00Z",
+      "related_news_urls": [
+        "https://www.telegraaf.nl/sport/voetbal/live-conference-league-ajax-ontsnapt-bij-kolderieke-situatie-aan-achterstand-tegen-stvv/165914327.html",
+        "https://www.ad.nl/voetbal/acht-japanners-kunstgras-en-de-hel-van-stayen-dit-moet-je-weten-over-ajax-tegenstander-sint-truiden~aea523ed/",
+        "https://www.vi.nl/nieuws/ajax-trainer-michel-gooit-opstelling-flink-om-in-europa"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAam1HXoNcNLN2Sc1cw65JEHb8ObEDGlXdt1XBmg8gEMkSp_BCCE4YMHyE0Ec",
+      "image_credit": "De Telegraaf",
+      "news": [
+        {
+          "url": "https://www.telegraaf.nl/sport/voetbal/live-conference-league-ajax-ontsnapt-bij-kolderieke-situatie-aan-achterstand-tegen-stvv/165914327.html",
+          "title": "LIVE Conference League | Ajax ontsnapt bij kolderieke situatie aan achterstand tegen STVV",
+          "publisher": "De Telegraaf",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAam1HXoNcNLN2Sc1cw65JEHb8ObEDGlXdt1XBmg8gEMkSp_BCCE4YMHyE0Ec"
+        },
+        {
+          "url": "https://www.ad.nl/voetbal/acht-japanners-kunstgras-en-de-hel-van-stayen-dit-moet-je-weten-over-ajax-tegenstander-sint-truiden~aea523ed/",
+          "title": "Acht Japanners, kunstgras en de hel van Stayen: dit moet je weten over Ajax-tegenstander Sint-Truiden",
+          "publisher": "AD.nl",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvB9M0Vp0FGQalvNHysoA1Fa2KylUWTiiwJpbar7N0w9qxQp2P0p2nr1PC3Sg"
+        },
+        {
+          "url": "https://www.vi.nl/nieuws/ajax-trainer-michel-gooit-opstelling-flink-om-in-europa",
+          "title": "Ajax-trainer Míchel gooit opstelling flink om in Europa",
+          "publisher": "Voetbal International",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQivOuAU13TDBtscNHIEZR7F5mYtuPH4YVhj9MUbYTAAPB0F2FXJaJ0vXkoSl8"
+        }
+      ]
+    },
+    {
+      "query": "james wade",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T20:20:00Z",
+      "related_news_urls": [
+        "https://www.thetimes.com/sport/sportswomen-of-the-year/article/beau-greaves-fear-women-pdc-darts-world-championships-zlhm8flhx",
+        "https://sportsgazette.co.uk/darts-world-championship-greaves-vs-wade-littler-top-ties/",
+        "https://www.doncasterfreepress.co.uk/sport/other-sport/dennis-priestley-james-wade-will-need-a-game-to-beat-beau-greaves-at-ally-pally-9495495"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxBbsxBZY1Y9_DoCuMpKa-GWGOm3wS_wSn6LiPpkbOr32zQFbI_6dCMyM43gI",
+      "image_credit": "The Times",
+      "news": [
+        {
+          "url": "https://www.thetimes.com/sport/sportswomen-of-the-year/article/beau-greaves-fear-women-pdc-darts-world-championships-zlhm8flhx",
+          "title": "Beau Greaves: There’s always the fear that if I lose I’m shaming women’s darts",
+          "publisher": "The Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxBbsxBZY1Y9_DoCuMpKa-GWGOm3wS_wSn6LiPpkbOr32zQFbI_6dCMyM43gI"
+        },
+        {
+          "url": "https://sportsgazette.co.uk/darts-world-championship-greaves-vs-wade-littler-top-ties/",
+          "title": "Darts World Championship: Greaves vs. Wade, Littler & Top Ties",
+          "publisher": "Sports Gazette",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR03Y0S5Il1hA7-mNJfdNwf9X4aCvbMaATXCk1cCEJQE3ifu2ouGZv24E4i07Y"
+        },
+        {
+          "url": "https://www.doncasterfreepress.co.uk/sport/other-sport/dennis-priestley-james-wade-will-need-a-game-to-beat-beau-greaves-at-ally-pally-9495495",
+          "title": "Dennis Priestley: James Wade will need ‘A’ game to beat Beau Greaves at Ally Pally",
+          "publisher": "Doncaster Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm05UXWCHY3JkcDD_eB2wyffOSU65ogFBEdR8PGTr5QCbt_OfiD_6-ZZ3veuk"
+        }
+      ]
+    },
+    {
+      "query": "james wade wnba",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T20:20:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/",
+        "https://sports.yahoo.com/wnba/articles/liberty-hire-former-wnba-champion-202731553.html",
+        "https://bleacherreport.com/articles/25543794-liberty-reportedly-hire-james-wade-hc-replace-chris-demarco-led-sky-2021-wnba-title"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI_O1Lo-DcPrGMGkrnVyMnS4nK3WmXFRKaFnFva4XAvEfiWPKCTu-PBNaksyM",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/",
+          "title": "Liberty to hire former Chicago Sky coach James Wade as new head coach, per report",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI_O1Lo-DcPrGMGkrnVyMnS4nK3WmXFRKaFnFva4XAvEfiWPKCTu-PBNaksyM"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/liberty-hire-former-wnba-champion-202731553.html",
+          "title": "Liberty hire former WNBA champion James Wade in coaching stunner",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuZ08_je8MV5q8140aOJfJR07GqMST18vjvQukn7JQVrSocvLlR_iE4-euqRY"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25543794-liberty-reportedly-hire-james-wade-hc-replace-chris-demarco-led-sky-2021-wnba-title",
+          "title": "Liberty Reportedly Hire James Wade as HC to Replace Chris DeMarco, Led Sky to 2021 WNBA Title",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwp6oQrqgGB21YYlNWiTmGOADg8XhnonPHFssWsv3WokwUr0GNDwvZwizBO50"
+        }
+      ]
+    },
+    {
+      "query": "getafe cf vs inter club d'escaldes standings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T20:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c68x0ywejqket",
+        "https://www.reutersconnect.com/item/uefa-conference-league-getafe-v-inter-club-descaldes/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExQ09TM1E",
+        "https://www.sofascore.com/news/ramon-terrats-scores-twice-as-getafe-turn-a-1-0-deficit-into-a-4-1-win"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c68x0ywejqket",
+          "title": "Getafe vs Inter Club d'Escaldes: UEFA Conference League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/uefa-conference-league-getafe-v-inter-club-descaldes/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExQ09TM1E",
+          "title": "Licensable picture: UEFA Conference League - Getafe v Inter Club d'Escaldes",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_ltdfw3exRxAM1O40PuLVfg9bW-LImER4uqv54aUUSwIO3vloMRzecAzPe_M"
+        },
+        {
+          "url": "https://www.sofascore.com/news/ramon-terrats-scores-twice-as-getafe-turn-a-1-0-deficit-into-a-4-1-win",
+          "title": "Getafe 4-1 Inter Club d'Escaldes: Terrats scores twice",
+          "publisher": "Sofascore",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2xDy2CtX21lVRtIHqvtYi6X7s4vfd8qrZ6ppiz5DEuzTgqfpqH7uVtfnmvso"
+        }
+      ]
+    },
+    {
+      "query": "winter storm highway travel impact",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T20:10:00Z",
+      "related_news_urls": [
+        "https://www.charlotteobserver.com/news/weather-news/article318491293.html",
+        "https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/",
+        "https://www.wyff4.com/article/snow-forecast-drive-traffic-sc-nc/74656603"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3-H8zS2hYlczvg6uuZjw8Rd9vnWVqfVI009NmYXqBlppsC_eO6x1MHDHHwPU",
+      "image_credit": "Charlotte Observer",
+      "news": [
+        {
+          "url": "https://www.charlotteobserver.com/news/weather-news/article318491293.html",
+          "title": "Snow up to 12” in parts of NC will make travel dangerous into Friday. See latest forecast",
+          "publisher": "Charlotte Observer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3-H8zS2hYlczvg6uuZjw8Rd9vnWVqfVI009NmYXqBlppsC_eO6x1MHDHHwPU"
+        },
+        {
+          "url": "https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/",
+          "title": "Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when",
+          "publisher": "WBTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-8bgiZWZiMTU9wN9nXCK9_pC6xs8ALMknkXQY-mlfGwzAkd-uvJEVUBiMLms"
+        },
+        {
+          "url": "https://www.wyff4.com/article/snow-forecast-drive-traffic-sc-nc/74656603",
+          "title": "﻿Want to see snow this week? Here's how far you have to drive from the Upstate",
+          "publisher": "WYFF",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ65blo2CnsTG_3ZV8KqB7K5ziquB_rIGLMC0UhuRphRxLDbW03bHk0HjV_Vzk"
+        }
+      ]
+    },
+    {
+      "query": "trabzonspor vs fk jablonec standings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T20:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cmjwjzpdl724t",
+        "https://www.goal.com/en/news/salah-leads-trabzonspor-on-decisive-european-night-against-jablonec/blt7a58ded6d4f51a89",
+        "https://en.haberler.com/live-commentary-the-excitement-in-the-match-is-2355236/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cmjwjzpdl724t",
+          "title": "Trabzonspor vs Jablonec: UEFA Conference League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+        },
+        {
+          "url": "https://www.goal.com/en/news/salah-leads-trabzonspor-on-decisive-european-night-against-jablonec/blt7a58ded6d4f51a89",
+          "title": "Salah leads Trabzonspor on decisive European night against Jablonec",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmBQQGIhwkw1Zxcr-Ziv1kUCPU2OgVx0qaQvuoKS_8sR76u4UKG3NoyRgimwE"
+        },
+        {
+          "url": "https://en.haberler.com/live-commentary-the-excitement-in-the-match-is-2355236/",
+          "title": "Live commentary: The excitement in the match is very high.",
+          "publisher": "Haberler.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsfYq27_qhhkkMevB2Nps6_TY8PN7boaBHhUQgcPH8LoQywjQ4BSQg37N63D4"
+        }
+      ]
+    },
+    {
+      "query": "benfica - ofi",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T20:00:00Z",
+      "related_news_urls": [
+        "https://www.ojogo.pt/futebol/artigo/marco-silva-e-importante-encontrar-o-equilibrio-entre-as-caracteristicas-dos-jogadores/18157566",
+        "https://www.sporttv.pt/noticias/906878/ex-jogador-de-marco-silva-e-do-ofi-creta-fala-a-sport-tv",
+        "https://sapo.pt/artigo/caricato-bah-lesiona-se-pede-saida-mas-ainda-marca-para-o-benfica-video-6b1b0ef5cbea75d6ed321895"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYPHc3gEUt7BUz-lGmKdzw7YBeIFW6abbuZgHEkWbPgbvpol8b8REMOUnqzns",
+      "image_credit": "O Jogo",
+      "news": [
+        {
+          "url": "https://www.ojogo.pt/futebol/artigo/marco-silva-e-importante-encontrar-o-equilibrio-entre-as-caracteristicas-dos-jogadores/18157566",
+          "title": "Marco Silva: \"É importante encontrar o equilíbrio entre as características dos jogadores\"",
+          "publisher": "O Jogo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYPHc3gEUt7BUz-lGmKdzw7YBeIFW6abbuZgHEkWbPgbvpol8b8REMOUnqzns"
+        },
+        {
+          "url": "https://www.sporttv.pt/noticias/906878/ex-jogador-de-marco-silva-e-do-ofi-creta-fala-a-sport-tv",
+          "title": "Ex-jogador de Marco Silva e do OFI Creta fala à SPORT TV",
+          "publisher": "Sport TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRab8TQ1ii5IdQXoDROrpAYTwl4YrM6uol6GLhE4nlQeJAj9lxNIGvZm3RoAo8"
+        },
+        {
+          "url": "https://sapo.pt/artigo/caricato-bah-lesiona-se-pede-saida-mas-ainda-marca-para-o-benfica-video-6b1b0ef5cbea75d6ed321895",
+          "title": "Caricato: Bah lesiona-se, pede saída, mas ainda marca para o Benfica (vídeo)",
+          "publisher": "SAPO",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGsmMK01Vt0d4TAXQWS4UnV0KhSUKRJXaXdlDY19K54bFLetlvHo-eDJwG7Ok"
+        }
+      ]
+    },
+    {
+      "query": "cim",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T20:00:00Z",
+      "related_news_urls": [
+        "https://www.kcra.com/article/sacramento-cim-runners-carry-man-finish-line/74635365",
+        "https://www.washingtonpost.com/video/national/two-runners-stop-to-help-marathoner-who-collapsed-near-finish-line/2026/12/07/10013ccf-6bfa-459a-baa9-d87e1e6ccb89_video.html",
+        "https://www.capradio.org/articles/2026/12/09/a-moving-moment-from-cim-in-sacramento-garners-attention-of-millions/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTFG-RrYs8KIiLEceqyzINbXSWbIRghjzhVK3Bm9GhVwnli-Ff_-fZIBvY51A",
+      "image_credit": "KCRA",
+      "news": [
+        {
+          "url": "https://www.kcra.com/article/sacramento-cim-runners-carry-man-finish-line/74635365",
+          "title": "‘Powerful moment’: CIM runners carry man to finish line after he collapses 20 meters short",
+          "publisher": "KCRA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTFG-RrYs8KIiLEceqyzINbXSWbIRghjzhVK3Bm9GhVwnli-Ff_-fZIBvY51A"
+        },
+        {
+          "url": "https://www.washingtonpost.com/video/national/two-runners-stop-to-help-marathoner-who-collapsed-near-finish-line/2026/12/07/10013ccf-6bfa-459a-baa9-d87e1e6ccb89_video.html",
+          "title": "Two runners stop to help marathoner who collapsed near finish line",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9hyORw8Mal-7YtiwEMQJcBZbgHwVLTawrFESKcEN4aW_q529FVlbuehyxkuo"
+        },
+        {
+          "url": "https://www.capradio.org/articles/2026/12/09/a-moving-moment-from-cim-in-sacramento-garners-attention-of-millions/",
+          "title": "A moving moment from CIM in Sacramento garners attention of millions",
+          "publisher": "capradio.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjFMLDMX623VcyACoIEPDnsOBLbaL53PgB3GneET1VdL406b-UU4JGmzZf3tI"
         }
       ]
     }
