@@ -3,34 +3,334 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T09:01:45.561160Z",
+  "checked_at": "2026-12-10T09:35:30.922360Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "tim sweeney",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T09:20:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377",
+        "https://www.forbes.com/sites/paultassi/2026/12/07/fortnites-tim-sweeney-doubles-down-on-ai-amid-player-backlash/",
+        "https://www.windowscentral.com/gaming/fortnite-is-facing-major-backlash-over-suspected-ai-art-and-epic-games-isnt-backing-down-do-you-think-artists-dream-at-night-about-creating-signs-like-these"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhX2Bvb6tIHNK9UISHmJY6_0TQsGB8LAgM2XzsKRbo1dvf5H9FPDc4Ea6bDzM",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377",
+          "title": "Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhX2Bvb6tIHNK9UISHmJY6_0TQsGB8LAgM2XzsKRbo1dvf5H9FPDc4Ea6bDzM"
+        },
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/07/fortnites-tim-sweeney-doubles-down-on-ai-amid-player-backlash/",
+          "title": "Fortnite’s Tim Sweeney Doubles Down On AI Amid Player Backlash",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9RY-wg_MgaCb55VekaWod-6ACdCwfCxGyf_Q1p3Z6fHrLK1H_UY9AjIDR6KM"
+        },
+        {
+          "url": "https://www.windowscentral.com/gaming/fortnite-is-facing-major-backlash-over-suspected-ai-art-and-epic-games-isnt-backing-down-do-you-think-artists-dream-at-night-about-creating-signs-like-these",
+          "title": "Is AI art ruining Fortnite’s \"soul,\" or are players seeing AI everywhere? Epic's top bosses just weighed in",
+          "publisher": "Windows Central",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs74ZVs04bLfBHFrAN6b0eR3JGJtAF9E5OLX9CTqR50Q55IHngELqxGsodRfI"
+        }
+      ]
+    },
+    {
+      "query": "zach lavine",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T09:20:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25542966-new-nba-trade-rumors-lavine-sabonis-brook-lopez-and-more-kings-clippers-stars",
+        "https://airalamo.com/brian-wright-built-a-spurs-roster-with-no-hole-for-zach-lavine-domantas-sabonis-or-malik-monk",
+        "https://sports.yahoo.com/nba/articles/insider-links-domantas-sabonis-trade-025243084.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuIYLmOfosTZmBd0yWzHVMtJzvl5ePjRG6P-4nu_ZmVFAhf2QxLOuK7WhQdhw",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25542966-new-nba-trade-rumors-lavine-sabonis-brook-lopez-and-more-kings-clippers-stars",
+          "title": "New NBA Trade Rumors on LaVine, Sabonis, Brook Lopez and More Kings, Clippers Stars",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuIYLmOfosTZmBd0yWzHVMtJzvl5ePjRG6P-4nu_ZmVFAhf2QxLOuK7WhQdhw"
+        },
+        {
+          "url": "https://airalamo.com/brian-wright-built-a-spurs-roster-with-no-hole-for-zach-lavine-domantas-sabonis-or-malik-monk",
+          "title": "Brian Wright built a Spurs roster with no hole for Zach LaVine, Domantas Sabonis, or Malik Monk",
+          "publisher": "Air Alamo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6IbZ8__BARPUFKTGOXkZPEWF21_iiDLIe2hPu6i_koc3MgHnBP411SYOH-9k"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/insider-links-domantas-sabonis-trade-025243084.html",
+          "title": "Insider Links Domantas Sabonis Trade To Golden State Warriors",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBdQuCoOwGnfzt3SzYJX2ohsqfjyW5R6X3ytI8xsBLBifLYZFwb0Hcaw2pC1Y"
+        }
+      ]
+    },
+    {
+      "query": "stock market today",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T09:10:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco/card/s-p-500-poised-for-losses-as-investors-react-to-signals-of-additional-fed-hikes-in-2027-apONZBCIofzZ0qPKcQBg?mod=mw_FV",
+        "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR73YttwuGJAUnPY-HRebDg1TJTxgRU0TUiLn7iiLk_U58hZLbBY34tycBqiMw",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR73YttwuGJAUnPY-HRebDg1TJTxgRU0TUiLn7iiLk_U58hZLbBY34tycBqiMw"
+        },
+        {
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco/card/s-p-500-poised-for-losses-as-investors-react-to-signals-of-additional-fed-hikes-in-2027-apONZBCIofzZ0qPKcQBg?mod=mw_FV",
+          "title": "S&P 500 poised for losses as investors react to signals of additional Fed hikes in 2027",
+          "publisher": "MarketWatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWpLtxMpAOsv0qLkH0I5gMgfPPTQc-7isCGzxPEfgvB-kDUWjV02wL3LG_-bc"
+        },
+        {
+          "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b",
+          "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDJJX0TxMnJrPnrZ_TkMJ64KzeNvRgx3OTVqHB-oPPbjdubA5p4rXQxtRGL14"
+        }
+      ]
+    },
+    {
+      "query": "taxes",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T09:10:00Z",
+      "related_news_urls": [
+        "https://www.foxbusiness.com/politics/mamdani-warns-billionaires-like-bezos-musk-terrified-he-pushes-8b-tax-rich-hike",
+        "https://thenationaldesk.com/news/americas-news-now/from-major-us-cities-to-congress-socialism-is-on-the-rise-zohran-mamdani",
+        "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzKOSpTUibxAIr4cIQOM_lC38R9VkMGymNfmrPCyM7q_31PY9qd4FycFa1Ens",
+      "image_credit": "Fox Business",
+      "news": [
+        {
+          "url": "https://www.foxbusiness.com/politics/mamdani-warns-billionaires-like-bezos-musk-terrified-he-pushes-8b-tax-rich-hike",
+          "title": "Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzKOSpTUibxAIr4cIQOM_lC38R9VkMGymNfmrPCyM7q_31PY9qd4FycFa1Ens"
+        },
+        {
+          "url": "https://thenationaldesk.com/news/americas-news-now/from-major-us-cities-to-congress-socialism-is-on-the-rise-zohran-mamdani",
+          "title": "From major US cities to Congress, socialism is on the rise",
+          "publisher": "The National News Desk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7Jwikue0ayXwpwBXbpagyVDdHYJAjIiryRmA8kmCM7sJcbhq_FJfNTrPFTps"
+        },
+        {
+          "url": "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/",
+          "title": "Opinion | Hochul’s tax plan is bad. Mamdani’s is worse.",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAK7iQXpdvVYSgD4tSnU-ZuHWomz-4u-V-4h0tKalpN6ODrpMbsyMWz8DsGdE"
+        }
+      ]
+    },
+    {
+      "query": "price of gold today",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T09:10:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
+        "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f",
+        "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX0ojXTsqaPICYxpmurPQFnqtgBuD4ndCAQoG_LxUDofVwyNyMswGEY2YK3AQ",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
+          "title": "Gold hits three-week high as Fed Chairman Warsh's remarks weigh on yields",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX0ojXTsqaPICYxpmurPQFnqtgBuD4ndCAQoG_LxUDofVwyNyMswGEY2YK3AQ"
+        },
+        {
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f",
+          "title": "Gold Prices Fall Amid Inflation Concerns",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROO6_T8rwGzc9DTfFDay9JJB0jruD1u_lO5lEZpf2Ul1_9oSnfaIx4F2mexrk"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+          "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV9Z4l1QXw02JwNEKy1_aRQXgb7iVhKLlsntuKtX1OZoiWi_nm5P2d9tud-9c"
+        }
+      ]
+    },
+    {
+      "query": "loans",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T09:00:00Z",
+      "related_news_urls": [
+        "https://www.hawaiinewsnow.com/2026/12/10/heco-set-receive-3b-federal-loan-upgrade-states-energy-grid/",
+        "https://www.bloomberg.com/news/articles/2026-12-09/us-offers-3-billion-loan-to-hawaiian-electric-for-grid-projects",
+        "https://www.staradvertiser.com/2026/12/09/hawaii-news/feds-pledge-3b-in-loans-to-heco-for-energy-projects/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTyqFgLnyFpoAfzxHI4xsZwpeYmRTJ0S-ggWjpgk-AtvM9OA-oaQsnjxg-TlI",
+      "image_credit": "Hawaii News Now",
+      "news": [
+        {
+          "url": "https://www.hawaiinewsnow.com/2026/12/10/heco-set-receive-3b-federal-loan-upgrade-states-energy-grid/",
+          "title": "HECO set to receive $3B federal loan to upgrade state’s energy grid",
+          "publisher": "Hawaii News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTyqFgLnyFpoAfzxHI4xsZwpeYmRTJ0S-ggWjpgk-AtvM9OA-oaQsnjxg-TlI"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-offers-3-billion-loan-to-hawaiian-electric-for-grid-projects",
+          "title": "US to Loan Hawaiian Electric $3 Billion for Grid Upgrades",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhNXlrFIxzBKSBv9OMRl9bJFmCKghcQzhWnBCDsCNxzJknwXeV3K-vKIRoqkA"
+        },
+        {
+          "url": "https://www.staradvertiser.com/2026/12/09/hawaii-news/feds-pledge-3b-in-loans-to-heco-for-energy-projects/",
+          "title": "Feds pledge $3B in loans to HECO for energy projects",
+          "publisher": "Honolulu Star-Advertiser",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE04-1yqJGF9mZLNasphBPkGEKWYm7l5zGQZILi84VOg76WrKd9R48zj2UDBY"
+        }
+      ]
+    },
+    {
+      "query": "polymarket",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T09:00:00Z",
+      "related_news_urls": [
+        "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+        "https://www.deseret.com/utah/2026/12/09/utah-legalized-sport-betting-gambling-ban-prediction-market-deseret-news-poll/",
+        "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE4z70_H3FZwtyuA8qAfBqFNiUFynnj550zRH80kJoa2_0_RzlN9UEhx_9VJ8",
+      "image_credit": "WIRED",
+      "news": [
+        {
+          "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+          "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+          "publisher": "WIRED",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE4z70_H3FZwtyuA8qAfBqFNiUFynnj550zRH80kJoa2_0_RzlN9UEhx_9VJ8"
+        },
+        {
+          "url": "https://www.deseret.com/utah/2026/12/09/utah-legalized-sport-betting-gambling-ban-prediction-market-deseret-news-poll/",
+          "title": "Utah voters split on legalizing online sports betting",
+          "publisher": "Deseret News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBUik1PTZJutpLB9euPo9YoAr-ucatC7G_5WiwebJKLwWK3zn85XQZ5WkTYxM"
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+          "title": "Trump admin can’t block Utah gambling laws, US judge rules in Kalshi case",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtFnrRTLhl5W_hs56Zc-MZTdD_oPtoarF1HzLF4v_xRNJZglWraRDijJIRD3g"
+        }
+      ]
+    },
+    {
+      "query": "weather today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T08:50:00Z",
+      "related_news_urls": [
+        "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
+        "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
+        "https://timesofindia.indiatimes.com/weather/uk/birmingham-weather-forecast-overcast-chilly-temperatures-of-10c-expected-throughout-the-week/articleshow/136471866.cms"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2u4CbkXDvHdLgXOzBX2F89uj5FwGwukXK0dAcz5cWiTOhq9aFHHfAbxXUps",
+      "image_credit": "www.dukagjini.com",
+      "news": [
+        {
+          "url": "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
+          "title": "Cloudy weather today with a chance of rain",
+          "publisher": "www.dukagjini.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2u4CbkXDvHdLgXOzBX2F89uj5FwGwukXK0dAcz5cWiTOhq9aFHHfAbxXUps"
+        },
+        {
+          "url": "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
+          "title": "Cloudy weather today with a chance of rain",
+          "publisher": "www.dukagjini.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2u4CbkXDvHdLgXOzBX2F89uj5FwGwukXK0dAcz5cWiTOhq9aFHHfAbxXUps"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/weather/uk/birmingham-weather-forecast-overcast-chilly-temperatures-of-10c-expected-throughout-the-week/articleshow/136471866.cms",
+          "title": "Birmingham weather forecast: Overcast, chilly temperatures of 10°C expected throughout the week",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9fIt1X8Ra_Hsvh4ybZhyaJq1T2JjvKd_eOeeeS8hkBgLWgPuxOP-xv8Afk4Y"
+        }
+      ]
+    },
+    {
+      "query": "cricbuzz",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T08:50:00Z",
+      "related_news_urls": [
+        "https://www.cricbuzz.com/live-cricket-scores/178291/kuw-vs-nam-12th-match-icc-cricket-world-cup-qualifier-play-off-2026",
+        "https://www.indiatoday.in/live-score/cricket/kuwait-namibia-live-cricket-scorecard-276098"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu1uJGRvvv9mzesVLOUhMPxU5hoiDbsLSZMwsJxvSNrhW8XxxUpg2C6H7kxgc",
+      "image_credit": "Cricbuzz",
+      "news": [
+        {
+          "url": "https://www.cricbuzz.com/live-cricket-scores/178291/kuw-vs-nam-12th-match-icc-cricket-world-cup-qualifier-play-off-2026",
+          "title": "KUW vs NAM, 12th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu1uJGRvvv9mzesVLOUhMPxU5hoiDbsLSZMwsJxvSNrhW8XxxUpg2C6H7kxgc"
+        },
+        {
+          "url": "https://www.indiatoday.in/live-score/cricket/kuwait-namibia-live-cricket-scorecard-276098",
+          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+          "publisher": "India Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2TVozts-0Ge02psZu9KvOdbuRDoT_S71yLsaCwVyMgieFDWc0C1mYOAcuw4"
+        }
+      ]
+    },
     {
       "query": "jonbenet ramsey",
       "approx_searches": "200+",
       "published_at": "2026-12-10T08:40:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/story/news/state/georgia/atlanta/2026/12/09/when-does-new-jonbent-ramsey-show-come-to-netflix-see-the-new-drama/93158094007/",
-        "https://www.yahoo.com/entertainment/tv/reviews/articles/murder-jonben-t-ramsey-review-080100871.html",
-        "https://people.com/jonbenet-ramsey-murder-editors-live-chat-12352668"
+        "https://www.yahoo.com/news/us/article/all-the-evidence-in-the-jonbenet-ramsey-case--and-what-it-reveals--as-netflix-revisits-her-story-002947787.html",
+        "https://people.com/jonbenet-ramsey-murder-editors-live-chat-12352668",
+        "https://www.biography.com/crime/a74651322/burke-ramsey-jonbenet-brother"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT519_v0xq-UvzRq0k66eHEgZTKjUDj1thIt2Nof3Oqt69HPO6rKWCxdhQvDwQ",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYDysOO-qwbedegMGZ1mTufiK5jCOWW3NuWy2uuijrkPBv979CGwQNgRkcj3c",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.usatoday.com/story/news/state/georgia/atlanta/2026/12/09/when-does-new-jonbent-ramsey-show-come-to-netflix-see-the-new-drama/93158094007/",
-          "title": "JonBenét Ramsey drama coming to Netflix. Here's why it's different",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT519_v0xq-UvzRq0k66eHEgZTKjUDj1thIt2Nof3Oqt69HPO6rKWCxdhQvDwQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/murder-jonben-t-ramsey-review-080100871.html",
-          "title": "‘The Murder of JonBenét Ramsey’ Review: Melissa McCarthy and Clive Owen Are Wasted in Netflix’s Timid and Tedious True Crime Miniseries",
+          "url": "https://www.yahoo.com/news/us/article/all-the-evidence-in-the-jonbenet-ramsey-case--and-what-it-reveals--as-netflix-revisits-her-story-002947787.html",
+          "title": "All the evidence in the JonBenét Ramsey case — and what it reveals — as Netflix revisits her story",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRECM_Cd4p0pmiYv327fHYU8ndaTd0qGMHoGETXNea-I3KPtA6Jg0PlF3WdniY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYDysOO-qwbedegMGZ1mTufiK5jCOWW3NuWy2uuijrkPBv979CGwQNgRkcj3c"
         },
         {
           "url": "https://people.com/jonbenet-ramsey-murder-editors-live-chat-12352668",
@@ -38,321 +338,13 @@
           "publisher": "People.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_4lSIBl7Bw07SVQg9dDuLpNhpn6Ar2U0wkxG4wcqNJ5NO8jQ161I6jwKyoZU"
-        }
-      ]
-    },
-    {
-      "query": "costco stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T08:40:00Z",
-      "related_news_urls": [
-        "https://www.barchart.com/story/news/9204279/dear-costco-stock-fans-mark-your-calendars-for-december-10",
-        "https://finance.yahoo.com/markets/stocks/articles/want-buy-costco-cost-stock-203134652.html",
-        "https://www.benzinga.com/markets/options/26/12/64019394/costco-wholesale-could-swing-14-8-billion-after-earnings"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBymy3BCFzoWsMsQQ9zU2QyjUbCfjnhXmGZmQBTunxqfN1Q7KXLFYecKiqU9k",
-      "image_credit": "Barchart.com",
-      "news": [
-        {
-          "url": "https://www.barchart.com/story/news/9204279/dear-costco-stock-fans-mark-your-calendars-for-december-10",
-          "title": "Dear Costco Stock Fans, Mark Your Calendars for December 10",
-          "publisher": "Barchart.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBymy3BCFzoWsMsQQ9zU2QyjUbCfjnhXmGZmQBTunxqfN1Q7KXLFYecKiqU9k"
         },
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/want-buy-costco-cost-stock-203134652.html",
-          "title": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.biography.com/crime/a74651322/burke-ramsey-jonbenet-brother",
+          "title": "Where Is Burke Ramsey Now? JonBenét Ramsey’s Brother Speaks Out Ahead of a New Netflix Series",
+          "publisher": "Biography: Historical and Celebrity Profiles",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYi0U8z0V5FqhXaDV5N4YozDSMoNfm3RE1AMgS_7Oowjo_s_xqSCGDCHNYUgQ"
-        },
-        {
-          "url": "https://www.benzinga.com/markets/options/26/12/64019394/costco-wholesale-could-swing-14-8-billion-after-earnings",
-          "title": "Costco Wholesale Could Swing $14.8 Billion After Earnings",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvE1Zo82iFURk9y7U5QgRz2Ms8Wh2uMAnE3lX6kg72ThxlzZW7eOV7dscmfpE"
-        }
-      ]
-    },
-    {
-      "query": "radio",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T08:40:00Z",
-      "related_news_urls": [
-        "https://www.khou.com/article/entertainment/espn-975-houston-sold/285-3d30c5a4-2c57-4d3b-bd21-75ec99fe470a",
-        "https://www.houstonchronicle.com/sports/article/espn-radio-975-houston-sold-shutting-down-22573555.php",
-        "https://radioinsight.com/headlines/378769/espn-97-5-houston-announces-upcoming-sale-flip/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFcFolx_zyYTn-h-nuFDvOtZspG61yefjEVXF_eurFAVdQdrUyCEVefdsfZ20",
-      "image_credit": "KHOU",
-      "news": [
-        {
-          "url": "https://www.khou.com/article/entertainment/espn-975-houston-sold/285-3d30c5a4-2c57-4d3b-bd21-75ec99fe470a",
-          "title": "End of an era: ESPN 97.5 Houston sold after nearly 20 years",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFcFolx_zyYTn-h-nuFDvOtZspG61yefjEVXF_eurFAVdQdrUyCEVefdsfZ20"
-        },
-        {
-          "url": "https://www.houstonchronicle.com/sports/article/espn-radio-975-houston-sold-shutting-down-22573555.php",
-          "title": "Houston's ESPN 97.5 sports talk radio station sold and will shut down sports format",
-          "publisher": "Houston Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkPvChsL2LaA7v4zVWN8uHWWFwaKw2snpwEygxPG8DN5_-MFe0ZYJPPMnGwnQ"
-        },
-        {
-          "url": "https://radioinsight.com/headlines/378769/espn-97-5-houston-announces-upcoming-sale-flip/",
-          "title": "ESPN 97.5 Houston Announces Upcoming Sale & Flip",
-          "publisher": "RadioInsight",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfo5zcr41qQUEpAKP7Ky-_D4DBqCAuJ4kmEN24eW2VD8LzQeYzkNrnlte-m90"
-        }
-      ]
-    },
-    {
-      "query": "cricinfo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T08:30:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
-        "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates?page=with:block-6b1a67008f083308010538b3",
-        "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmC-bY5fI41w_LWRL6KPb-YVD2C0dsoXm78VmcYiIbhloiRkZfoZvwFTB98fk",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
-          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmC-bY5fI41w_LWRL6KPb-YVD2C0dsoXm78VmcYiIbhloiRkZfoZvwFTB98fk"
-        },
-        {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates?page=with:block-6b1a67008f083308010538b3",
-          "title": "Australia v New Zealand: first men’s cricket Test, day two – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl4l3OVUAcquQvBNN6TdKtU1U7iPX33NUFiCDyTHCMn0ERNOU_aSUFaBPRROg"
-        },
-        {
-          "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham",
-          "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
-          "publisher": "cricket.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPypQulIMnZA_zjQCVT12xUNxVLRj51op9E0Fm-E9Vne4NsuhsKlc5g09UEWs"
-        }
-      ]
-    },
-    {
-      "query": "india",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T08:30:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-        "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
-        "https://www.reuters.com/world/india/carney-will-not-attend-toronto-rally-with-modi-senior-official-says-2026-12-09/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTcp77PAF67iQnAZci36Vlx8_oHNppS2pXP0VFen57nET4bubEOCcVYXtEJU",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-          "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTcp77PAF67iQnAZci36Vlx8_oHNppS2pXP0VFen57nET4bubEOCcVYXtEJU"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
-          "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsbwdu8qlo-ydyv1klyII0SUGn9VNGMtCfnChHvyRuaVw3yflReqjEJ753NZM"
-        },
-        {
-          "url": "https://www.reuters.com/world/india/carney-will-not-attend-toronto-rally-with-modi-senior-official-says-2026-12-09/",
-          "title": "Carney says he will not attend Toronto rally with Modi",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyDXjE3yOkAGju7PgKcG3xJ3Mb2l7Z7firxC20jAMIVMQoalV_brF0u2twWCQ"
-        }
-      ]
-    },
-    {
-      "query": "jimmy kimmel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T08:20:00Z",
-      "related_news_urls": [
-        "https://thehill.com/homenews/media/6270514-kimmel-trump-late-night-career/",
-        "https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-david-letterman-retirement-donald-trump-1235673329/",
-        "https://latenighter.com/features/jimmy-kimmel-abc-contract-limbo-one-year-later/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW9E12Mx02h73jwwU-Pyk58-TBH9zCd8UxmxRuLgNBYs1ybgdz8dvHyEq4tdc",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/homenews/media/6270514-kimmel-trump-late-night-career/",
-          "title": "Kimmel says he almost retired but stayed because he ‘loves’ poking fun of Trump",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW9E12Mx02h73jwwU-Pyk58-TBH9zCd8UxmxRuLgNBYs1ybgdz8dvHyEq4tdc"
-        },
-        {
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-david-letterman-retirement-donald-trump-1235673329/",
-          "title": "Jimmy Kimmel Says He Wanted to Retire Seven Years Ago, But Trump Spurred Him to Stay",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBGf-W8AApgtWagMpHH3af3COs33nb9AqnY1B4jthNiJ1L05HfdUz2qq8zzuA"
-        },
-        {
-          "url": "https://latenighter.com/features/jimmy-kimmel-abc-contract-limbo-one-year-later/",
-          "title": "Jimmy Kimmel, ABC Still in Contract Limbo a Year After His Last Renewal",
-          "publisher": "LateNighter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSXoa4pLMlv79oj8O21MTFv-ARIgQSkO8s4rL8KorgUChRud_1Pz4Ne0WZ0ZE"
-        }
-      ]
-    },
-    {
-      "query": "tga",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T08:10:00Z",
-      "related_news_urls": [
-        "https://gameinformer.com/day-of-the-devs/2026/12/09/every-indie-shown-at-day-of-the-devs-the-game-awards-edition-2026",
-        "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
-        "https://digg.com/gaming/tzn0drge"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclr-qFJoyK3ZFtUJNJVonEITabd1YF0ScwTyymD8MMryrDukBf1HSP9Q6jR0",
-      "image_credit": "Game Informer",
-      "news": [
-        {
-          "url": "https://gameinformer.com/day-of-the-devs/2026/12/09/every-indie-shown-at-day-of-the-devs-the-game-awards-edition-2026",
-          "title": "Every Indie Shown At Day Of The Devs: The Game Awards Edition 2026",
-          "publisher": "Game Informer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclr-qFJoyK3ZFtUJNJVonEITabd1YF0ScwTyymD8MMryrDukBf1HSP9Q6jR0"
-        },
-        {
-          "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
-          "title": "Here's everything announced in December's big Day of the Devs showcase",
-          "publisher": "Eurogamer.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA_gC4fz1Xm2OoeqVEcxGkcMtwNOndTlnbE9fp0sAYmq9U_9eZAQ4h6w5vaXg"
-        },
-        {
-          "url": "https://digg.com/gaming/tzn0drge",
-          "title": "Gematsu’s Day of the Devs lineup pairs Machinarium 2 with Pony Island 2’s circus",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHNVmaP7JNEpD5SspJsKAi44DKjcV4D-OE08-iYm8EccqDxKyuSX4gZIb8FMg"
-        }
-      ]
-    },
-    {
-      "query": "melania trump",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T08:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html",
-        "https://www.imdb.com/news/ni66145205/?ref_=nmnw_art_perm",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/melania-trump-commands-attention-waist-101859612.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWIoBszVeMMiHwN00zWGKea3o--youf8rRb3xL82mIz3E6DdIs3HO-0TNtJlo",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html",
-          "title": "Melania Trump Goes for Gold at the Kennedy Center Honors",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWIoBszVeMMiHwN00zWGKea3o--youf8rRb3xL82mIz3E6DdIs3HO-0TNtJlo"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66145205/?ref_=nmnw_art_perm",
-          "title": "Kennedy Center Honors Photo Gallery: Billionaires, Country Stars, A Fox News Host & Melania Trump In A Gold Lamé Suit",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDjDjU0zp-os7Y6d4dclHdIDc4evbxhH2ezqxdT0BjQk5LByCg6QrhU-WKSk0"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/melania-trump-commands-attention-waist-101859612.html",
-          "title": "Melania Trump commands attention in waist-cinching gold outfit that needs to be seen to be believed",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoeDnxsZ7CXhKR4GIt29IQYJv8oZeJDV4teiAjosG7BRXye8Ac0zQaD-WW-lQ"
-        }
-      ]
-    },
-    {
-      "query": "kon knueppel injury",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T08:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/hornets-kon-knueppel-injury-game-021226040.html",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/pelle-larsson-ankle-upgraded-to-available-monday",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/kon-knueppel-progresses-to-individual-basketball-activity/93149865007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROD3YMP8MkaHHvwlY45gwbvw-1_WGYNtKxHKpj08RlJTLshcTedHbWrUhMRo4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/hornets-kon-knueppel-injury-game-021226040.html",
-          "title": "Hornets Provide Kon Knueppel Injury Update, Game Status vs. Knicks",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROD3YMP8MkaHHvwlY45gwbvw-1_WGYNtKxHKpj08RlJTLshcTedHbWrUhMRo4"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/pelle-larsson-ankle-upgraded-to-available-monday",
-          "title": "Pelle Larsson (ankle) upgraded to available Monday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhKPQj1OO7tVODD8FHRggbSzmxKJwemZy6e7qKcbmSDJRiGwd5fJeG9nJDL0c"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/kon-knueppel-progresses-to-individual-basketball-activity/93149865007/",
-          "title": "Kon Knueppel progresses to individual basketball activity",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCL7UKbyNNwY9hc9D7GXxbRLHYvh60DeK3sHUMrPiQpfWOkgzjmF6QPryfblI"
-        }
-      ]
-    },
-    {
-      "query": "price of oil",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T08:00:00Z",
-      "related_news_urls": [
-        "https://fortune.com/article/price-of-oil-12-09-2026/",
-        "https://finance.yahoo.com/energy/articles/current-price-oil-december-8-134500925.html",
-        "https://www.oaoa.com/local-news/daily-oil-price-december-9-2026/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv2g6zDPkDY1ERktFQ5MiDY0AJP5LPK9Ck9_T6gFuK7PQwCrsjJykh1VpNx-c",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/article/price-of-oil-12-09-2026/",
-          "title": "Current price of oil as of December 9, 2026",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv2g6zDPkDY1ERktFQ5MiDY0AJP5LPK9Ck9_T6gFuK7PQwCrsjJykh1VpNx-c"
-        },
-        {
-          "url": "https://finance.yahoo.com/energy/articles/current-price-oil-december-8-134500925.html",
-          "title": "Current price of oil as of December 8, 2026",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf3pugwlxFo-Gc5jM_yfa8bG45P0r1K2MSjy09Opp7f2q0inSZmmDqJFrATsY"
-        },
-        {
-          "url": "https://www.oaoa.com/local-news/daily-oil-price-december-9-2026/",
-          "title": "DAILY OIL PRICE: December 9, 2026",
-          "publisher": "Odessa American",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE8DWcjUKo3_FsOo6qdzOuILIpX8k2uW2sKjpgGP2CVLttfWL7y3kfiw_V-AU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhg2Qxh_ooIcdelpAjeH6K5nwgkKEvThx51lDE1Rq5POZO-J-a-QXxf289lcA"
         }
       ]
     }
