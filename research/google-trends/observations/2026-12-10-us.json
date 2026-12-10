@@ -3,332 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T19:01:38.891223Z",
+  "checked_at": "2026-12-10T19:31:30.539571Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "compromised amazon accounts theft ring",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T18:40:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/US/5-arrested-1m-retail-theft-ring-involving-hacked/story?id=138814625",
-        "https://www.fox6now.com/news/fraud-ring-bust-wisconsin-woman",
-        "https://www.cbsnews.com/philadelphia/news/montgomery-county-delaware-retail-theft-ring/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Z4bMklwSYuHqK63IBQbbSvgkQNpeHM5fSmL0fIzmaFGr7RCOxD_9t2DS168",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/US/5-arrested-1m-retail-theft-ring-involving-hacked/story?id=138814625",
-          "title": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Z4bMklwSYuHqK63IBQbbSvgkQNpeHM5fSmL0fIzmaFGr7RCOxD_9t2DS168"
-        },
-        {
-          "url": "https://www.fox6now.com/news/fraud-ring-bust-wisconsin-woman",
-          "title": "Amazon fraud: Wisconsin woman helps bust nearly $1M scheme",
-          "publisher": "FOX6 News Milwaukee",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlYWWNHl8b3ZaTHwEMd8DAmXbEbo5iClTN-Tc5VK6zlzbezoU9enoKFms7SwQ"
-        },
-        {
-          "url": "https://www.cbsnews.com/philadelphia/news/montgomery-county-delaware-retail-theft-ring/",
-          "title": "5 charged in theft ring involving nearly $1 million in goods from hacked Amazon accounts, gift card fraud",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt9SEmNmTqHm15nb3M1P_OA7bKt1m_-_iNzaa4ehPPUV1-bI1ooWHKOhJ6apY"
-        }
-      ]
-    },
-    {
-      "query": "trabzonspor",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T18:30:00Z",
-      "related_news_urls": [
-        "https://www.61saat.com/thomas-reisten-salah-itirafi-daha-fazla-dinlendirmek-isterdim-ama",
-        "https://www.ssportplus.com/trabzonspor-jablonec-maci-trt-1-ile-s-sport-plusta/",
-        "https://mansethaber.com/spor/bordo-mavililer-avrupa-da-162-sinavinda"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5EJ4l12WR2mlCRXzyNDjRk9S5tcWYvd7lomqbWKYFduge6ZViNxMrtDTWcTQ",
-      "image_credit": "61SAAT",
-      "news": [
-        {
-          "url": "https://www.61saat.com/thomas-reisten-salah-itirafi-daha-fazla-dinlendirmek-isterdim-ama",
-          "title": "Thomas Reis’ten Salah itirafı! “Daha fazla dinlendirmek isterdim ama…”",
-          "publisher": "61SAAT",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5EJ4l12WR2mlCRXzyNDjRk9S5tcWYvd7lomqbWKYFduge6ZViNxMrtDTWcTQ"
-        },
-        {
-          "url": "https://www.ssportplus.com/trabzonspor-jablonec-maci-trt-1-ile-s-sport-plusta/",
-          "title": "Trabzonspor - Jablonec Maçı TRT 1 ile S Sport Plus’ta!",
-          "publisher": "S Sport Plus",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHKGqQBwDrjz2VaT_Z280CmZ-DG6l3O6Tf2sRgz2z7Fdy8FZbi-8VDEmEMIP4"
-        },
-        {
-          "url": "https://mansethaber.com/spor/bordo-mavililer-avrupa-da-162-sinavinda",
-          "title": "Bordo-mavililer Avrupa’da 162. sınavında",
-          "publisher": "Manşet Haber",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvsu59sNFb5rr6oKCKE4oOfHoNPvLi1Bz6SPYlEhl7fhGhqTJLTWTx6h-GCco"
-        }
-      ]
-    },
-    {
-      "query": "pse power outage",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T18:30:00Z",
-      "related_news_urls": [
-        "https://www.cascadiadaily.com/2026/dec/09/first-responders-who-rescued-flood-victims-in-2025-reflect-on-the-power-of-water/",
-        "https://www.kiro7.com/news/local/4k-without-power-across-wa-1-year-after-historic-flooding/LVWLJWZTWNA7PP674I77EERHYE/",
-        "https://www.theolympian.com/news/local/article318492787.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1CtAlmPg5CiIA8Yk56UGK2TE8Mo1v2iXIi1fnG-7Ng-_ddakwFs_bek0vHW4",
-      "image_credit": "Cascadia Daily News",
-      "news": [
-        {
-          "url": "https://www.cascadiadaily.com/2026/dec/09/first-responders-who-rescued-flood-victims-in-2025-reflect-on-the-power-of-water/",
-          "title": "First responders who rescued flood victims in 2025 reflect on the ‘power of water’",
-          "publisher": "Cascadia Daily News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1CtAlmPg5CiIA8Yk56UGK2TE8Mo1v2iXIi1fnG-7Ng-_ddakwFs_bek0vHW4"
-        },
-        {
-          "url": "https://www.kiro7.com/news/local/4k-without-power-across-wa-1-year-after-historic-flooding/LVWLJWZTWNA7PP674I77EERHYE/",
-          "title": "Thousands without power across WA, 1 year after historic flooding",
-          "publisher": "KIRO 7 News Seattle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Wpo5uE6Her5fv4t5QEtgyPSK1pbRnfjphgufwHhwE_wrH_k4Fs-qbfk1D7Q"
-        },
-        {
-          "url": "https://www.theolympian.com/news/local/article318492787.html",
-          "title": "More than 8,000 without power in Thurston Co. as storm rolls through area",
-          "publisher": "The Olympian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2im47LayPTLT5fJUM-CpbC3KkXN14dyVsnpoAaYp-iBZe1YkgUn9BAiRGU2E"
-        }
-      ]
-    },
-    {
-      "query": "ghazl el mahalla vs al ahly",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T18:30:00Z",
-      "related_news_urls": [
-        "https://english.ahram.org.eg/NewsContentP/6/585578/Sports/Live-score-Ghazl-ElMahalla-v-Ahly-Egyptian-Premier.aspx",
-        "https://www.vavel.com/en-us/data/ghazl-el-mehalla/",
-        "https://m.dongqiudi.com/en/odds/54557954"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMsmeNV0hduK_pLBFFC4ycp410T0boyfDrVNW_5PwK9H4OWfuc0bfmevmT6Fo",
-      "image_credit": "Ahram Online",
-      "news": [
-        {
-          "url": "https://english.ahram.org.eg/NewsContentP/6/585578/Sports/Live-score-Ghazl-ElMahalla-v-Ahly-Egyptian-Premier.aspx",
-          "title": "Live score: Ghazl El-Mahalla v Ahly (Egyptian Premier League) - Egyptian Football - Sports",
-          "publisher": "Ahram Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMsmeNV0hduK_pLBFFC4ycp410T0boyfDrVNW_5PwK9H4OWfuc0bfmevmT6Fo"
-        },
-        {
-          "url": "https://www.vavel.com/en-us/data/ghazl-el-mehalla/",
-          "title": "Ghazl El-Mehalla",
-          "publisher": "VAVEL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpL7DTrc3qYnJmAnAa3iwk6WJwHKHCxxhS7FjotUsbWYY4zgfLBScLwTZ_upU"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/odds/54557954",
-          "title": "Ghazl El Mahallah vs El Ahly Cairo odds & lines",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
-        }
-      ]
-    },
-    {
-      "query": "europa league",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-10T18:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c9p83rpmn50et",
-        "https://www.skysports.com/football/live-blog/13622436/europa-league-live-bournemouth-brighton-celtic-crystal-palace-sunderland-in-action",
-        "https://www.celticfc.com/news/2026/december/10/celtic-starting-xi-to-face-omonia-nicosia-in-the-uefa-europa-league/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9VwA05Ffu61mum_YcHecfQQD2P-4qkstQ4ZRG9owr3PcPKTCVxLQNlP711Mw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c9p83rpmn50et",
-          "title": "'All or nothing' for Celtic against Omonia, says manager Martin O'Neill",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9VwA05Ffu61mum_YcHecfQQD2P-4qkstQ4ZRG9owr3PcPKTCVxLQNlP711Mw"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13622436/europa-league-live-bournemouth-brighton-celtic-crystal-palace-sunderland-in-action",
-          "title": "Europa League LIVE! Bournemouth, Brighton, Celtic, Crystal Palace, Sunderland in action!",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1mTPuFlPfYBwTyTlTB9DNHTRGRHVib8ozAfmuJrZpiefrf9wL-Rm8IOTjHWQ"
-        },
-        {
-          "url": "https://www.celticfc.com/news/2026/december/10/celtic-starting-xi-to-face-omonia-nicosia-in-the-uefa-europa-league/",
-          "title": "Celtic starting XI to face Omonia Nicosia in the UEFA Europa League",
-          "publisher": "Celtic FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyA6_p59Q0rV0gs8TuO97P_Ku46uvms6J4fgvyaZc4nUjL8J9_gOzlK9x71hE"
-        }
-      ]
-    },
-    {
-      "query": "mark zuckerberg",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T18:20:00Z",
-      "related_news_urls": [
-        "https://people.com/mark-zuckerbergs-wife-priscilla-chan-is-pregnant-expecting-their-4th-baby-12364270",
-        "https://timesofindia.indiatimes.com/world/us/a-california-mother-discovered-both-her-children-had-an-ultra-rare-genetic-disorder-after-years-of-unexplained-seizures-a-priscilla-chan-backed-grant-helped-expand-her-research-foundation-and-a-gene-therapy-has-now-reached-human-trials/articleshow/136523561.cms"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9Y7VScLE7z3J4dngg-0iuEeuC9qoGhvlRNWBjq3yiyG1T0EGXAdZcW-HHIYs",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/mark-zuckerbergs-wife-priscilla-chan-is-pregnant-expecting-their-4th-baby-12364270",
-          "title": "Mark Zuckerberg’s Wife Priscilla Chan Is Pregnant, Expecting Their 4th Baby Together",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9Y7VScLE7z3J4dngg-0iuEeuC9qoGhvlRNWBjq3yiyG1T0EGXAdZcW-HHIYs"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/world/us/a-california-mother-discovered-both-her-children-had-an-ultra-rare-genetic-disorder-after-years-of-unexplained-seizures-a-priscilla-chan-backed-grant-helped-expand-her-research-foundation-and-a-gene-therapy-has-now-reached-human-trials/articleshow/136523561.cms",
-          "title": "A California mother discovered both her children had an ultra-rare genetic disorder after years of unexpl",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3IjEYAivnOry1Ic37ft6tbDuMHXHsTPyCmUo7oipRUwifk-fCrBuFyZ0Txgs"
-        }
-      ]
-    },
-    {
-      "query": "conference league",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T18:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c9zr502m3vlpt",
-        "https://www.reutersconnect.com/item/uefa-conference-league-lincoln-red-imps-v-fc-midtjylland/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExRUFONjI",
-        "https://www.sportsmole.co.uk/football/lincoln-red-imps/preview/lincoln-vs-midtjylland-prediction-team-news-lineups_610800.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwof3-2IE_cscTuJe1kgHCpwoC4kWRcyF8xubfc13xlWTrcuRtPqeasNgkg9M",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c9zr502m3vlpt",
-          "title": "Lincoln Red Imps vs Midtjylland: UEFA Conference League stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwof3-2IE_cscTuJe1kgHCpwoC4kWRcyF8xubfc13xlWTrcuRtPqeasNgkg9M"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/uefa-conference-league-lincoln-red-imps-v-fc-midtjylland/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExRUFONjI",
-          "title": "Licensable picture: UEFA Conference League - Lincoln Red Imps v FC Midtjylland",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRatieYzE25vL_ABEW0zV83qXAukwd1_zUaTBJHHVHDP0Mb7qoUNIRmF5TL43A"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/lincoln-red-imps/preview/lincoln-vs-midtjylland-prediction-team-news-lineups_610800.html",
-          "title": "Preview: Lincoln Red Imps vs FC Midtjylland - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqsvqQjgLkIljYuFbpwOt09tLd9AITiZAIPp5ugA-XHuQQ2sKV3imwxapCEQc"
-        }
-      ]
-    },
-    {
-      "query": "joe mazzulla",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T18:10:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/game/bos-vs-atl-0022601229",
-        "https://sports.yahoo.com/nba/articles/jayson-tatum-scores-33-celtics-180229889.html",
-        "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGh7nV1fQP9gmXhytoggZc14M2UYnNHnFGVERXoP13vP6vV0v4E7MUQbNqT7A",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/game/bos-vs-atl-0022601229",
-          "title": "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGh7nV1fQP9gmXhytoggZc14M2UYnNHnFGVERXoP13vP6vV0v4E7MUQbNqT7A"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-scores-33-celtics-180229889.html",
-          "title": "Jayson Tatum scores 33 as Celtics punch their ticket to NBA Cup Final",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRXnzCDPs91LY7HpelRONylaJqd-FDyBDHcsPTGuTAOp6qZieaT8p0fXyQHaM"
-        },
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights",
-          "title": "Top moments, highlights as Spurs, Celtics advance to NBA Cup final in Indianapolis",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcgCoIjsHorLKJbDMnrvFw0P2-X5ZE5UdsTKnL7gTFa6Wxti2yNEOzFpocAXs"
-        }
-      ]
-    },
-    {
-      "query": "ticket master",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T18:10:00Z",
-      "related_news_urls": [
-        "https://www.nacionale.com/en/articles/ticketmaster-uk-what-tickets-go-on-sale-today-bruno-mars-backstreet-boys-ella-langley",
-        "https://www.billboard.com/lists/biggest-music-law-stories-2026-ai-bad-bunny-live-nation-bts/",
-        "https://lawfold.com/music-lawsuit-live-2026/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXF1CQ0Ikb_qKpdHwtaWbYj6pej0mus2Y4kHadOeX3sTgRSwrGr6qoZbDwfl4",
-      "image_credit": "Nacionale",
-      "news": [
-        {
-          "url": "https://www.nacionale.com/en/articles/ticketmaster-uk-what-tickets-go-on-sale-today-bruno-mars-backstreet-boys-ella-langley",
-          "title": "What's on sale on Ticketmaster today? Bruno Mars, Backstreet Boys and Ella Langley sale times",
-          "publisher": "Nacionale",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXF1CQ0Ikb_qKpdHwtaWbYj6pej0mus2Y4kHadOeX3sTgRSwrGr6qoZbDwfl4"
-        },
-        {
-          "url": "https://www.billboard.com/lists/biggest-music-law-stories-2026-ai-bad-bunny-live-nation-bts/",
-          "title": "The 10 Biggest Music Law Stories of 2026",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVoVaXRfp15kFilliJGTr69iuxCI0Ehd6Me3LNPqs_IHEsRYD-6dO0M_uH8Y0"
-        },
-        {
-          "url": "https://lawfold.com/music-lawsuit-live-2026/",
-          "title": "Music Lawsuit Live 2026: What Every Fan Needs to Know Now",
-          "publisher": "LawFold.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR_sQMbBCBhXsPxOLvwuhI16HWBWy4W0cXq6_GWgnFrV19st3JasgtC0WulQg"
-        }
-      ]
-    },
-    {
-      "query": "sarah chihaya",
+      "query": "milan vs sunderland",
       "approx_searches": "2000+",
-      "published_at": "2026-12-10T18:00:00Z",
+      "published_at": "2026-12-10T19:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html"
+        "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
+        "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
+        "https://rokerreport.sbnation.com/haway-the-podcast/161908/match-preview-ac-milan-v-sunderland-the-mackems-have-arrived-in-milan"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTY031yp8ANThpsi_xXL2lYs2Zq_7sKQLUqEleRp7DErp8VZ3yoCXWWRBRe3A",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaFQHlPxRMumeS_aXeA1p2jAsa8gEDXNntOXjtdt01e1td1-ANTEh90C1a7Nk",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html",
-          "title": "Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.",
+          "url": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
+          "title": "Milan v Sunderland, Bournemouth v Viktoria Plzen, and more: Europa League – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaFQHlPxRMumeS_aXeA1p2jAsa8gEDXNntOXjtdt01e1td1-ANTEh90C1a7Nk"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
+          "title": "AC Milan vs Sunderland: UEFA Europa League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxKxlIwx9YQZhyOAT3e7Al2i6C_R2Zz3PazCwcHrDsuwfal34fqrhaLDpxAr4"
+        },
+        {
+          "url": "https://rokerreport.sbnation.com/haway-the-podcast/161908/match-preview-ac-milan-v-sunderland-the-mackems-have-arrived-in-milan",
+          "title": "Match Preview: AC Milan v Sunderland - The Mackems Have Arrived In Milan!",
+          "publisher": "Roker Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVB-7W8O80JSlEtHsF3N6p2hysRQQirEb42g_D26KpxicJVryasO9A1rdnMjY"
+        }
+      ]
+    },
+    {
+      "query": "brighton vs monaco",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T19:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cqrkg8pd0zkrt",
+        "https://www.nytimes.com/athletic/7850124/2026/12/09/pascal-gross-lewis-dunk-brighton-hurzeler/",
+        "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRws_R-EFu6ATaSHyyJ5-r28sd4bMy0gv7oyuigsKxI2StTzIT1jsMbhMJf2tY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cqrkg8pd0zkrt",
+          "title": "Brighton & Hove Albion vs Monaco: UEFA Conference League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRws_R-EFu6ATaSHyyJ5-r28sd4bMy0gv7oyuigsKxI2StTzIT1jsMbhMJf2tY"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7850124/2026/12/09/pascal-gross-lewis-dunk-brighton-hurzeler/",
+          "title": "Fabian Hurzeler reluctant to rest Pascal Gross with Lewis Dunk out: ‘We don’t have much experience’",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTY031yp8ANThpsi_xXL2lYs2Zq_7sKQLUqEleRp7DErp8VZ3yoCXWWRBRe3A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEAonuIm4BIaMa2Qtgbs_sNjVDDxqavh34BakuH6Hq6YuRGQvsuc86v7nUHEg"
+        },
+        {
+          "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/",
+          "title": "Conference League Matchday 5 briefing: Brighton welcome Monaco, test for Ajax",
+          "publisher": "UEFA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBroNyD7SjiYmr-uJO5Vbc1LlO0WXQKKzEGzWb9hFnpWt_QUSlO2vzNTpZBg"
+        }
+      ]
+    },
+    {
+      "query": "kroger walmart aldi cereal recall",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T19:10:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/08/cereal-recall-december-2026/93141646007/",
+        "https://www.cleveland.com/news/2026/12/cereal-sold-nationwide-at-kroger-walmart-aldi-recalled-return-asap.html",
+        "https://abcnews.com/GMA/Food/post-voluntarily-recalls-22-cereal-products-due-potential/story?id=138749592"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyUbGKZwdXP1ai3BDN_RXAzGMjgraj1RD6-bnfJH5KOchyymDxulrj1cs1zmY",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/08/cereal-recall-december-2026/93141646007/",
+          "title": "Over a dozen cereals recalled nationwide. See affected products",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyUbGKZwdXP1ai3BDN_RXAzGMjgraj1RD6-bnfJH5KOchyymDxulrj1cs1zmY"
+        },
+        {
+          "url": "https://www.cleveland.com/news/2026/12/cereal-sold-nationwide-at-kroger-walmart-aldi-recalled-return-asap.html",
+          "title": "Cereal sold nationwide at Kroger, Walmart, Aldi recalled: Return ASAP",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno_oEWVGlpwiTgZWz-7Z5LMO_5LAwNXzp50vMgJ_zbh_ZHJKeCGoo59U8nX0"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Food/post-voluntarily-recalls-22-cereal-products-due-potential/story?id=138749592",
+          "title": "Post voluntarily recalls 22 cereal products due to potential choking hazard",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKnwbZqQxPhzlQedDpPm7D4jaVH9T6nOmudFQ9UVKa57CYYRvHAfWlskXQ-dI"
+        }
+      ]
+    },
+    {
+      "query": "real sociedad vs torreense",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T19:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c69vw03pk08dt",
+        "https://portugoal.net/club-news/6362-portugals-cup-winners-take-on-spains-cup-winners-in-unlikely-european-showdown",
+        "https://www.tufutbolero.com/en/news/javi-vazquez-warns-real-sociedad-torreense-visit-anoeta-0f7e22"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGOZskz6tqDXpi8tPJulpTONWIUff0sdF2zk8n-E3gb5Q4PY5KWAypG-57TPs",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c69vw03pk08dt",
+          "title": "Real Sociedad vs Torreense: UEFA Europa League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGOZskz6tqDXpi8tPJulpTONWIUff0sdF2zk8n-E3gb5Q4PY5KWAypG-57TPs"
+        },
+        {
+          "url": "https://portugoal.net/club-news/6362-portugals-cup-winners-take-on-spains-cup-winners-in-unlikely-european-showdown",
+          "title": "Portugal’s cup winners take on Spain’s cup winners in unlikely European showdown",
+          "publisher": "portugoal.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf6LlJWhniut_KT8o17qa00v7BYCST9iZ9q_4ezgqgyY-WCGjjGmG9N-SzrMU"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/javi-vazquez-warns-real-sociedad-torreense-visit-anoeta-0f7e22",
+          "title": "Javi Vázquez warns Real Sociedad: Torreense visit Anoeta",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXZ9PwsuwjmYVoJEBgKnwHy6AycSej3ae7DeNPJYjP1L09Z3pcoVHUL07-r6g"
+        }
+      ]
+    },
+    {
+      "query": "multa",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T19:10:00Z",
+      "related_news_urls": [
+        "https://economia.uol.com.br/noticias/reuters/2026/12/10/relatorio-da-nvidia-acalma-temores-de-investidores-sobre-reapresentacao-de-balancos-mas-preocupacoes-persistem.htm",
+        "https://www.binance.com/pt/square/post/396716571332127",
+        "https://www.tikr.com/pt/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnlJlfDJ-xKwxBJglyOGar07zCOj8z8SqkzrMgsRpv1z4dDQZK1NdWEBAp4E",
+      "image_credit": "UOL Economia",
+      "news": [
+        {
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/10/relatorio-da-nvidia-acalma-temores-de-investidores-sobre-reapresentacao-de-balancos-mas-preocupacoes-persistem.htm",
+          "title": "Relatório da Nvidia acalma temores de investidores sobre reapresentação de balanços, mas preocupações persistem",
+          "publisher": "UOL Economia",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnlJlfDJ-xKwxBJglyOGar07zCOj8z8SqkzrMgsRpv1z4dDQZK1NdWEBAp4E"
+        },
+        {
+          "url": "https://www.binance.com/pt/square/post/396716571332127",
+          "title": "🔴【Baixa】🌎 Grande divergência entre gigantes de IA das bolsas dos EUA! NVDA perde 130, ANT passa por uma liquidação massiva — só a Apple sobe na contramão?",
+          "publisher": "Binance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqL3cJObcuKm16vmmgQoBAsK9LEue8aoAlSvoWgGbUPaDz0n0iRGeOGrNc7-A"
+        },
+        {
+          "url": "https://www.tikr.com/pt/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027",
+          "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
+          "publisher": "TIKR.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9QO1GSDI6IvhBoGYJ8QQ-QC9-rlh885Y-i48adolX5PsFN03C6_clRCW-p-o"
+        }
+      ]
+    },
+    {
+      "query": "protect college sports act",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T19:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
+        "https://www.washingtonpost.com/opinions/2026/12/09/sen-cory-booker-protect-college-sports-act-will-hurt-college-athletes/",
+        "https://247sports.com/college/arkansas/article/john-calipari-arkansas-basketball-protect-college-sports-act-pcsa-fails-super-team-recruiting-294180886/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
+          "title": "Protect College Sports Act moves to House floor for key votes",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU"
+        },
+        {
+          "url": "https://www.washingtonpost.com/opinions/2026/12/09/sen-cory-booker-protect-college-sports-act-will-hurt-college-athletes/",
+          "title": "Opinion | How Trump and the NCAA plan to sell out college athletes",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYDT4zjhg_4v9XGaL0khuriSnW478wyd14Xtb8Zeb_am9B-2SBM1EPtITAI_4"
+        },
+        {
+          "url": "https://247sports.com/college/arkansas/article/john-calipari-arkansas-basketball-protect-college-sports-act-pcsa-fails-super-team-recruiting-294180886/",
+          "title": "John Calipari says he'll build a super team at Arkansas if Protect College Sports Act isn't passed",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnhbnnPeNwagWNuBvmUlH_pfBvDAmLV6DeiCDZDvPX2-yGY0VBwEJBXxXrkyw"
+        }
+      ]
+    },
+    {
+      "query": "ufc fight rigging indictment",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T19:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
+        "https://www.nbcnews.com/sports/mixed-martial-arts/former-ufc-fighters-coach-charged-fight-fixing-case-rcna613925",
+        "https://sports.yahoo.com/mma/articles/report-james-krause-3-former-182924797.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcmHO-WMPE9oLE3s-KMoeS8AyHrBuD7wkgzjSoO7UIf8_W9U-5TgaM6slK4mk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
+          "title": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcmHO-WMPE9oLE3s-KMoeS8AyHrBuD7wkgzjSoO7UIf8_W9U-5TgaM6slK4mk"
+        },
+        {
+          "url": "https://www.nbcnews.com/sports/mixed-martial-arts/former-ufc-fighters-coach-charged-fight-fixing-case-rcna613925",
+          "title": "Former UFC fighters and coach charged in fight fixing case",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB6xwglvnZKsKk9f_yd4WyfpKBliMXtReX5QkpA1UtoDExUFH5ZJv0J2m_6fY"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/articles/report-james-krause-3-former-182924797.html",
+          "title": "Report: James Krause, 3 former UFC fighters federally charged with conspiracy tied to allegedly fixed fights",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkS9DCaH5EfyzjaXJal_matD77fcLHI9VBkOjK9MnQnW633EoThfUe2C8GPKU"
+        }
+      ]
+    },
+    {
+      "query": "chris henry jr ohio state",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T18:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
+        "https://www.al.com/sports/2026/12/former-5-star-quarterback-plans-to-enter-transfer-portal.html",
+        "https://www.dispatch.com/story/sports/college/football/2026/12/09/ohi-state-football-qb-tavien-st-clair-to-enter-transfer-portal/93165805007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9kFA1nGav5_0XcDGEpKRgSjkGnWd-8i1iNrRohp6Qrp9mzIVIYT1mydvbvO8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
+          "title": "Ohio State QB Tavien St. Clair plans to enter transfer portal",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9kFA1nGav5_0XcDGEpKRgSjkGnWd-8i1iNrRohp6Qrp9mzIVIYT1mydvbvO8"
+        },
+        {
+          "url": "https://www.al.com/sports/2026/12/former-5-star-quarterback-plans-to-enter-transfer-portal.html",
+          "title": "Former 5-star quarterback plans to enter transfer portal",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKRe8-lVhqiDfW2VLG3qXLBvIJ2IoqsvBSdLsw0fSI6AlT6nPJqNCCUKFzzZs"
+        },
+        {
+          "url": "https://www.dispatch.com/story/sports/college/football/2026/12/09/ohi-state-football-qb-tavien-st-clair-to-enter-transfer-portal/93165805007/",
+          "title": "Ohio State football quarterback Tavien St. Clair to enter transfer portal",
+          "publisher": "The Columbus Dispatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuR3g_2wze7D6Wf-GBUSJPpm6N0JheOiNQp34inCPGVP4EAkKRuPQtaJ7EOoI"
+        }
+      ]
+    },
+    {
+      "query": "3x3",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T18:50:00Z",
+      "related_news_urls": [
+        "https://www.usab.com/news/2026/12/team-miami-set-to-close-out-season-at-rio-3x3-world-tour-final",
+        "https://www.fiba.basketball/en/news/more-than-a-trophy-whats-at-stake-for-10-stars-at-the-fiba-3x3-world-tour-final",
+        "https://www.fiba.basketball/en/news/all-you-need-to-know-before-fiba-3x3-world-tour-niteroi-rio-de-janeiro-final-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnpDWPDBPl1AqFFHNHphQNKvZz5E_uByfTNScW5BiZegJofpfrqlmymWK1ZPA",
+      "image_credit": "USA Basketball",
+      "news": [
+        {
+          "url": "https://www.usab.com/news/2026/12/team-miami-set-to-close-out-season-at-rio-3x3-world-tour-final",
+          "title": "Team Miami Set to Close Out Season at Rio 3x3 World Tour Final",
+          "publisher": "USA Basketball",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnpDWPDBPl1AqFFHNHphQNKvZz5E_uByfTNScW5BiZegJofpfrqlmymWK1ZPA"
+        },
+        {
+          "url": "https://www.fiba.basketball/en/news/more-than-a-trophy-whats-at-stake-for-10-stars-at-the-fiba-3x3-world-tour-final",
+          "title": "More than a trophy: What's at stake for 10 stars at the FIBA 3x3 World Tour Final",
+          "publisher": "FIBA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe5gYtc7otF5EdedBVicNOCqbdQHwwNrVUtPk28vVebbqfnRhlipKLJL_KXBM"
+        },
+        {
+          "url": "https://www.fiba.basketball/en/news/all-you-need-to-know-before-fiba-3x3-world-tour-niteroi-rio-de-janeiro-final-2026",
+          "title": "All you need to know before FIBA 3x3 World Tour Niteroi - Rio de Janeiro Final 2026",
+          "publisher": "FIBA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXqkVrJCbFmJGwMqeTgJiGs_Y-hjDJsFXJZwhyin5Bm7jTxbdrch9rHGlcDkY"
+        }
+      ]
+    },
+    {
+      "query": "smu volleyball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T18:50:00Z",
+      "related_news_urls": [
+        "https://www.ncaa.com/news/volleyball-women/article/2026-12-10/2026-di-womens-volleyball-championship-bracket-schedule-scores",
+        "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores-regionals",
+        "https://sports.yahoo.com/womens-college-basketball/articles/ncaa-volleyball-tournament-reranking-best-180218515.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgKy2Scmc2T1U92r7Twk-dEb2UIVVdVUUmxPpe1lIwWgyfPkDFkvcGihqR2CE",
+      "image_credit": "NCAA.com",
+      "news": [
+        {
+          "url": "https://www.ncaa.com/news/volleyball-women/article/2026-12-10/2026-di-womens-volleyball-championship-bracket-schedule-scores",
+          "title": "2026 DI women’s volleyball championship: Bracket, schedule, scores",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgKy2Scmc2T1U92r7Twk-dEb2UIVVdVUUmxPpe1lIwWgyfPkDFkvcGihqR2CE"
+        },
+        {
+          "url": "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores-regionals",
+          "title": "NCAA women’s volleyball tournament: Live updates, bracket, scores for regionals",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxRSpbMGT-mwT6AAI5JZ3hrZWGTd3IVLy_icGOHULgDmODRq6jfh5LHlWGXc4"
+        },
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/ncaa-volleyball-tournament-reranking-best-180218515.html",
+          "title": "NCAA volleyball tournament: Reranking the best teams before Sweet 16",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbHHD2njuK0a1ztTkZ392_tcuURUpjvmsGRGaNr8s4bU9Mx5ypXPWSwXMAfUk"
         }
       ]
     }
