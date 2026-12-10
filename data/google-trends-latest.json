@@ -3,54 +3,334 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T19:31:30.539571Z",
+  "checked_at": "2026-12-10T20:01:36.514115Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "milan vs sunderland",
+      "query": "bangladesh vs south africa",
       "approx_searches": "2000+",
-      "published_at": "2026-12-10T19:10:00Z",
+      "published_at": "2026-12-10T19:40:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
-        "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
-        "https://rokerreport.sbnation.com/haway-the-podcast/161908/match-preview-ac-milan-v-sunderland-the-mackems-have-arrived-in-milan"
+        "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/ball-by-ball-commentary",
+        "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/",
+        "https://www.newagebd.net/post/cricket/326402/tanzid-ton-in-vain-as-tigers-lose-by-seven-wickets"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaFQHlPxRMumeS_aXeA1p2jAsa8gEDXNntOXjtdt01e1td1-ANTEh90C1a7Nk",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXcM_kJpYK_eSwIqIkS-4-YboOGJ5R5ovuLb0whjm3XiDKSWe9Khsi2OlUmJA",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/ball-by-ball-commentary",
+          "title": "Ball by Ball Commentary & Live Score - SA vs BAN, 1st T20I",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXcM_kJpYK_eSwIqIkS-4-YboOGJ5R5ovuLb0whjm3XiDKSWe9Khsi2OlUmJA"
+        },
+        {
+          "url": "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/",
+          "title": "Second-string Proteas eager to continue winning run in T20 series against Bangladesh",
+          "publisher": "The Citizen",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLL03pl4Wb2dC37J6t8jEfUTOhR5aSN6vzUuKrXPr6W2YYD6hYXiikpZEiDTM"
+        },
+        {
+          "url": "https://www.newagebd.net/post/cricket/326402/tanzid-ton-in-vain-as-tigers-lose-by-seven-wickets",
+          "title": "Tanzid ton in vain as Tigers lose by seven wickets",
+          "publisher": "New Age BD",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNA5vgvXQReX3CDnF-fWzd36pnqESs4rnmi40PXhQuQimr6AZxnKUeXUUVqNM"
+        }
+      ]
+    },
+    {
+      "query": "benfica vs ofi",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T19:30:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/football/benfica-vs-ofi-prediction-lineups-odds-2026-12-10/",
+        "https://m.dongqiudi.com/en/article/100083011",
+        "https://www.tufutbolero.com/en/news/lenglet-misses-benfica-training-ahead-of-ofi-crete-clash-c15a81"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYK2d_5NYZt13LTmZ7TJwe8XAqAlzrFtFqOS2JuKL6LVHcxwUkssEYJ1m7NwE",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/football/benfica-vs-ofi-prediction-lineups-odds-2026-12-10/",
+          "title": "Benfica vs OFI Prediction, Betting Tips, Lineups & Odds | 10 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYK2d_5NYZt13LTmZ7TJwe8XAqAlzrFtFqOS2JuKL6LVHcxwUkssEYJ1m7NwE"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/article/100083011",
+          "title": "Schjelderup: My best position is left wing, but playing on the right is no problem",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/lenglet-misses-benfica-training-ahead-of-ofi-crete-clash-c15a81",
+          "title": "Lenglet misses Benfica training ahead of OFI Crete clash",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUsNHDWHESCdHYPqrHKcDTMYciiXrfRs06JP9d-qs_rKslzgomCmKbF3x13cM"
+        }
+      ]
+    },
+    {
+      "query": "florida tornado warnings",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-10T19:30:00Z",
+      "related_news_urls": [
+        "https://www.heraldtribune.com/story/weather/2026/12/10/torando-warning-sarasota-florida-weather-alert/93171652007/",
+        "https://www.mysuncoast.com/2026/12/10/tornado-moved-onshore-near-siesta-key-rain-falls-across-suncoast/",
+        "https://www.rustourismnews.com/2026/12/10/florida-faces-severe-weather-and-dangerous-beach-conditions-after-tornado-warning/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7gr8HXwkST9yZ0YHelBh18t-QXhplDZJ_Yf7C3LrovWyq9H3DBFR8kBXonLM",
+      "image_credit": "Sarasota Herald-Tribune",
+      "news": [
+        {
+          "url": "https://www.heraldtribune.com/story/weather/2026/12/10/torando-warning-sarasota-florida-weather-alert/93171652007/",
+          "title": "Tornado warning for Sarasota area expires after storm weakens",
+          "publisher": "Sarasota Herald-Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7gr8HXwkST9yZ0YHelBh18t-QXhplDZJ_Yf7C3LrovWyq9H3DBFR8kBXonLM"
+        },
+        {
+          "url": "https://www.mysuncoast.com/2026/12/10/tornado-moved-onshore-near-siesta-key-rain-falls-across-suncoast/",
+          "title": "Waterspout activity as rain fell across the Suncoast Thursday morning",
+          "publisher": "ABC7 WWSB",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSigCdrgP6-9GGcy-ZSgXT-uA4gY4KXgAzKEPP5JFu9QXCYNda1OX4o5B4hn-Y"
+        },
+        {
+          "url": "https://www.rustourismnews.com/2026/12/10/florida-faces-severe-weather-and-dangerous-beach-conditions-after-tornado-warning/",
+          "title": "Florida Faces Severe Weather and Dangerous Beach Conditions After Tornado Warning",
+          "publisher": "Rus Tourism News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVDXf2EoDnKSbcy66nA7N01cDzRtNrjyR--KtM5MM5UwnUhyLy-CFdMEJn4S4"
+        }
+      ]
+    },
+    {
+      "query": "sergio perez retiring after cadillac",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T19:30:00Z",
+      "related_news_urls": [
+        "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/",
+        "https://www.planetf1.com/news/sergio-perez-f1-retirement-2029-cadillac-contract",
+        "https://www.crash.net/f1/news/1112318/1/f1-veteran-reveals-when-he-will-retire-my-last-contract"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhfN0NVhpAEo25QsmIF4fGa7E7Nh8kMdfFVSWEqHQBXu4pa2L1S6eKWg0hmyo",
+      "image_credit": "Motorsport.com",
+      "news": [
+        {
+          "url": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/",
+          "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
+          "publisher": "Motorsport.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhfN0NVhpAEo25QsmIF4fGa7E7Nh8kMdfFVSWEqHQBXu4pa2L1S6eKWg0hmyo"
+        },
+        {
+          "url": "https://www.planetf1.com/news/sergio-perez-f1-retirement-2029-cadillac-contract",
+          "title": "Sergio Perez makes F1 retirement announcement in Cadillac contract claim",
+          "publisher": "PlanetF1",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA-cViD5OaPpLsqC32GrjCSoJJw_jIBzbCKNXBerNJErJ9J9nXcj73UjCEJr4"
+        },
+        {
+          "url": "https://www.crash.net/f1/news/1112318/1/f1-veteran-reveals-when-he-will-retire-my-last-contract",
+          "title": "F1 veteran reveals when he will retire: “This is my last contract”",
+          "publisher": "Crash.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_BM1cWCoJiK0oBOojtBrFj9d4iJ6nMxqw9JlyuKo-XkqRn5x9AtdhyNGd_oQ"
+        }
+      ]
+    },
+    {
+      "query": "sindarov",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-10T19:20:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+        "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+        "https://www.espn.in/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZZMChpjPUFJeyS2OAhQ2hKwYOSKeGKIM9YZ7iqr6ogAki7m_CjaMloqNfWjw",
       "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
-          "title": "Milan v Sunderland, Bournemouth v Viktoria Plzen, and more: Europa League – live",
+          "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+          "title": "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship",
           "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaFQHlPxRMumeS_aXeA1p2jAsa8gEDXNntOXjtdt01e1td1-ANTEh90C1a7Nk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZZMChpjPUFJeyS2OAhQ2hKwYOSKeGKIM9YZ7iqr6ogAki7m_CjaMloqNfWjw"
         },
         {
-          "url": "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
-          "title": "AC Milan vs Sunderland: UEFA Europa League stats & head-to-head",
+          "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+          "title": "How To Watch FIDE World Championship 2026 Game 13",
+          "publisher": "Chess.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTom5wffUvskMI3_tyaPtgecjuVhovIzN9Twa9pOz38laa94jVUZHaDnoYaQk"
+        },
+        {
+          "url": "https://www.espn.in/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates",
+          "title": "Sindarov beats Gukesh to become world chess champion",
+          "publisher": "ESPN India",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj9ZzrV4b3H3zgj10UWwe-W6Stn3nalqA4KEDg6cKPrRJwdjwZxhFC30Jfeg8"
+        }
+      ]
+    },
+    {
+      "query": "bournemouth vs viktoria plzeň",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T19:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c6pqrwpz9yvyt",
+        "https://www.bbc.com/news/articles/cmqx510zd8v9o",
+        "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261210-bournemouth-vs-plzen-lineups-prediction-betting-picks-odds"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTvfeCuaCGWPGn2CoJ73Rv6DILXulQcKEjkZ63mdr_py77JTDBbg-BmhS_ZQI",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c6pqrwpz9yvyt",
+          "title": "Bournemouth vs Viktoria Plzen: UEFA Europa League stats & head-to-head",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxKxlIwx9YQZhyOAT3e7Al2i6C_R2Zz3PazCwcHrDsuwfal34fqrhaLDpxAr4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTvfeCuaCGWPGn2CoJ73Rv6DILXulQcKEjkZ63mdr_py77JTDBbg-BmhS_ZQI"
         },
         {
-          "url": "https://rokerreport.sbnation.com/haway-the-podcast/161908/match-preview-ac-milan-v-sunderland-the-mackems-have-arrived-in-milan",
-          "title": "Match Preview: AC Milan v Sunderland - The Mackems Have Arrived In Milan!",
-          "publisher": "Roker Report",
+          "url": "https://www.bbc.com/news/articles/cmqx510zd8v9o",
+          "title": "Czechia fans set for march to stadium before game",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVB-7W8O80JSlEtHsF3N6p2hysRQQirEb42g_D26KpxicJVryasO9A1rdnMjY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShS4uQiKOvGA8Mo5xP9pQkRbYMLM4Vj0Dj4x0W0_OLzi1vYVqGTW8TQ-AsnII"
+        },
+        {
+          "url": "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261210-bournemouth-vs-plzen-lineups-prediction-betting-picks-odds",
+          "title": "Bournemouth vs Plzen Lineups, Prediction, Betting Picks & Odds",
+          "publisher": "Oddschecker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5odW9k_bcGOsbW_PPMQ8x0x1iD4fpEAQyVxw5oQwiPP6aYj2HyzdbenRLcr0"
+        }
+      ]
+    },
+    {
+      "query": "leverkusen vs beşiktaş",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T19:20:00Z",
+      "related_news_urls": [
+        "https://ran.joyn.de/sports/fussball/europa-league/europa-league-mit-bayer-leverkusen-und-der-tsg-hoffenheim-heute-live-wer-zeigt-die-spiele-infos-zur-ligaphase-tv-livestream-ticker-174379",
+        "https://mail.freenet.de/sport/mehrsport/die-sport-hoehepunkte-am-donnerstag-10.-dezember-40522420.html",
+        "https://www.tvspielfilm.de/tv-programm/sendung/fussball-europa-league,6afb0924328b063a1f569602.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSumuP2fAx21_emoTMoN0tZ9pkGaMVYfVz-IEWetEXoovDu0K2FklP2b2je_90",
+      "image_credit": "Joyn",
+      "news": [
+        {
+          "url": "https://ran.joyn.de/sports/fussball/europa-league/europa-league-mit-bayer-leverkusen-und-der-tsg-hoffenheim-heute-live-wer-zeigt-die-spiele-infos-zur-ligaphase-tv-livestream-ticker-174379",
+          "title": "Europa League heute live: Wer zeigt Leverkusen und Hoffenheim im TV & Stream?",
+          "publisher": "Joyn",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSumuP2fAx21_emoTMoN0tZ9pkGaMVYfVz-IEWetEXoovDu0K2FklP2b2je_90"
+        },
+        {
+          "url": "https://mail.freenet.de/sport/mehrsport/die-sport-hoehepunkte-am-donnerstag-10.-dezember-40522420.html",
+          "title": "Die Sport-Höhepunkte am Donnerstag, 10. Dezember",
+          "publisher": "freenet Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3o17p7g0yrNjudwEVH6JpkijrRRXzJ4hY6WXsmfXcHMWt3bhUUW-70kpbsMw"
+        },
+        {
+          "url": "https://www.tvspielfilm.de/tv-programm/sendung/fussball-europa-league,6afb0924328b063a1f569602.html",
+          "title": "Fußball: Europa League im TV - Sendung",
+          "publisher": "TV Spielfilm",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8fRQa1WxGq60ChilC-eKIuTWir_wD3LFQDOKfWqYEJD2uwzrgkyuhDQaWCDo"
+        }
+      ]
+    },
+    {
+      "query": "american airlines passengers deplane dallas",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T19:20:00Z",
+      "related_news_urls": [
+        "https://www.wfaa.com/article/news/community/transportation/american-airlines-flight-4279-dfw-airport-midland-grass/287-36a7a2e6-b85f-40a6-9dc6-62d5f7357962",
+        "https://simpleflying.com/american-airlines-embraer-e170-stuck-in-the-mud-at-dfw/",
+        "https://viewfromthewing.com/american-jet-gets-stuck-in-dfw-airport-grass-the-stairs-wouldnt-fit-to-get-passengers-off/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTadMU-teOGikNhf9QD2akNfMlb4eugVSlEzNM9h_AbMc2-LGFOXLS0YZhtpyI",
+      "image_credit": "WFAA",
+      "news": [
+        {
+          "url": "https://www.wfaa.com/article/news/community/transportation/american-airlines-flight-4279-dfw-airport-midland-grass/287-36a7a2e6-b85f-40a6-9dc6-62d5f7357962",
+          "title": "Passengers deplaned after American Airlines flight gets stuck in grass off the runway in Dallas",
+          "publisher": "WFAA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTadMU-teOGikNhf9QD2akNfMlb4eugVSlEzNM9h_AbMc2-LGFOXLS0YZhtpyI"
+        },
+        {
+          "url": "https://simpleflying.com/american-airlines-embraer-e170-stuck-in-the-mud-at-dfw/",
+          "title": "3 Hours Late: American Eagle Jet Gets Stuck In The Mud Before DFW Takeoff",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBaunM8eRHqBSh1oTjP7IiKpoffydqdxgY52qNvNN8ua5uyYksHJ_JMvmj6-s"
+        },
+        {
+          "url": "https://viewfromthewing.com/american-jet-gets-stuck-in-dfw-airport-grass-the-stairs-wouldnt-fit-to-get-passengers-off/",
+          "title": "American Jet Gets Stuck In DFW Airport Grass—The Stairs Wouldn’t Fit To Get Passengers Off",
+          "publisher": "View from the Wing",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcS-K4EVLg4vWrYpw6wqft0nD0mPwfrhdJ0IHbPtjEbv4Ph_uL3MgkF1NUz2Q"
+        }
+      ]
+    },
+    {
+      "query": "kroger walmart aldi cereal recall",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T19:10:00Z",
+      "related_news_urls": [
+        "https://www.cleveland.com/news/2026/12/cereal-sold-nationwide-at-kroger-walmart-aldi-recalled-return-asap.html",
+        "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/08/cereal-recall-december-2026/93141646007/",
+        "https://abcnews.com/GMA/Food/post-voluntarily-recalls-22-cereal-products-due-potential/story?id=138749592"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno_oEWVGlpwiTgZWz-7Z5LMO_5LAwNXzp50vMgJ_zbh_ZHJKeCGoo59U8nX0",
+      "image_credit": "Cleveland.com",
+      "news": [
+        {
+          "url": "https://www.cleveland.com/news/2026/12/cereal-sold-nationwide-at-kroger-walmart-aldi-recalled-return-asap.html",
+          "title": "Cereal sold nationwide at Kroger, Walmart, Aldi recalled: Return ASAP",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno_oEWVGlpwiTgZWz-7Z5LMO_5LAwNXzp50vMgJ_zbh_ZHJKeCGoo59U8nX0"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/08/cereal-recall-december-2026/93141646007/",
+          "title": "Over a dozen cereals recalled nationwide. See affected products",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyUbGKZwdXP1ai3BDN_RXAzGMjgraj1RD6-bnfJH5KOchyymDxulrj1cs1zmY"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Food/post-voluntarily-recalls-22-cereal-products-due-potential/story?id=138749592",
+          "title": "Post voluntarily recalls 22 cereal products due to potential choking hazard",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKnwbZqQxPhzlQedDpPm7D4jaVH9T6nOmudFQ9UVKa57CYYRvHAfWlskXQ-dI"
         }
       ]
     },
     {
       "query": "brighton vs monaco",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-10T19:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cqrkg8pd0zkrt",
         "https://www.nytimes.com/athletic/7850124/2026/12/09/pascal-gross-lewis-dunk-brighton-hurzeler/",
         "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRws_R-EFu6ATaSHyyJ5-r28sd4bMy0gv7oyuigsKxI2StTzIT1jsMbhMJf2tY",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEqY24scIFNuvUZKPu-t4a93lTipT2LJRZNoIxPaww4IYEEi6nq6Z_EgmF1Y",
       "image_credit": "BBC",
       "news": [
         {
@@ -58,7 +338,7 @@
           "title": "Brighton & Hove Albion vs Monaco: UEFA Conference League stats & head-to-head",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRws_R-EFu6ATaSHyyJ5-r28sd4bMy0gv7oyuigsKxI2StTzIT1jsMbhMJf2tY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEqY24scIFNuvUZKPu-t4a93lTipT2LJRZNoIxPaww4IYEEi6nq6Z_EgmF1Y"
         },
         {
           "url": "https://www.nytimes.com/athletic/7850124/2026/12/09/pascal-gross-lewis-dunk-brighton-hurzeler/",
@@ -73,286 +353,6 @@
           "publisher": "UEFA.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBroNyD7SjiYmr-uJO5Vbc1LlO0WXQKKzEGzWb9hFnpWt_QUSlO2vzNTpZBg"
-        }
-      ]
-    },
-    {
-      "query": "kroger walmart aldi cereal recall",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T19:10:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/08/cereal-recall-december-2026/93141646007/",
-        "https://www.cleveland.com/news/2026/12/cereal-sold-nationwide-at-kroger-walmart-aldi-recalled-return-asap.html",
-        "https://abcnews.com/GMA/Food/post-voluntarily-recalls-22-cereal-products-due-potential/story?id=138749592"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyUbGKZwdXP1ai3BDN_RXAzGMjgraj1RD6-bnfJH5KOchyymDxulrj1cs1zmY",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/08/cereal-recall-december-2026/93141646007/",
-          "title": "Over a dozen cereals recalled nationwide. See affected products",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyUbGKZwdXP1ai3BDN_RXAzGMjgraj1RD6-bnfJH5KOchyymDxulrj1cs1zmY"
-        },
-        {
-          "url": "https://www.cleveland.com/news/2026/12/cereal-sold-nationwide-at-kroger-walmart-aldi-recalled-return-asap.html",
-          "title": "Cereal sold nationwide at Kroger, Walmart, Aldi recalled: Return ASAP",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTno_oEWVGlpwiTgZWz-7Z5LMO_5LAwNXzp50vMgJ_zbh_ZHJKeCGoo59U8nX0"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Food/post-voluntarily-recalls-22-cereal-products-due-potential/story?id=138749592",
-          "title": "Post voluntarily recalls 22 cereal products due to potential choking hazard",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKnwbZqQxPhzlQedDpPm7D4jaVH9T6nOmudFQ9UVKa57CYYRvHAfWlskXQ-dI"
-        }
-      ]
-    },
-    {
-      "query": "real sociedad vs torreense",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T19:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c69vw03pk08dt",
-        "https://portugoal.net/club-news/6362-portugals-cup-winners-take-on-spains-cup-winners-in-unlikely-european-showdown",
-        "https://www.tufutbolero.com/en/news/javi-vazquez-warns-real-sociedad-torreense-visit-anoeta-0f7e22"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGOZskz6tqDXpi8tPJulpTONWIUff0sdF2zk8n-E3gb5Q4PY5KWAypG-57TPs",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c69vw03pk08dt",
-          "title": "Real Sociedad vs Torreense: UEFA Europa League stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGOZskz6tqDXpi8tPJulpTONWIUff0sdF2zk8n-E3gb5Q4PY5KWAypG-57TPs"
-        },
-        {
-          "url": "https://portugoal.net/club-news/6362-portugals-cup-winners-take-on-spains-cup-winners-in-unlikely-european-showdown",
-          "title": "Portugal’s cup winners take on Spain’s cup winners in unlikely European showdown",
-          "publisher": "portugoal.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf6LlJWhniut_KT8o17qa00v7BYCST9iZ9q_4ezgqgyY-WCGjjGmG9N-SzrMU"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/javi-vazquez-warns-real-sociedad-torreense-visit-anoeta-0f7e22",
-          "title": "Javi Vázquez warns Real Sociedad: Torreense visit Anoeta",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXZ9PwsuwjmYVoJEBgKnwHy6AycSej3ae7DeNPJYjP1L09Z3pcoVHUL07-r6g"
-        }
-      ]
-    },
-    {
-      "query": "multa",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T19:10:00Z",
-      "related_news_urls": [
-        "https://economia.uol.com.br/noticias/reuters/2026/12/10/relatorio-da-nvidia-acalma-temores-de-investidores-sobre-reapresentacao-de-balancos-mas-preocupacoes-persistem.htm",
-        "https://www.binance.com/pt/square/post/396716571332127",
-        "https://www.tikr.com/pt/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnlJlfDJ-xKwxBJglyOGar07zCOj8z8SqkzrMgsRpv1z4dDQZK1NdWEBAp4E",
-      "image_credit": "UOL Economia",
-      "news": [
-        {
-          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/10/relatorio-da-nvidia-acalma-temores-de-investidores-sobre-reapresentacao-de-balancos-mas-preocupacoes-persistem.htm",
-          "title": "Relatório da Nvidia acalma temores de investidores sobre reapresentação de balanços, mas preocupações persistem",
-          "publisher": "UOL Economia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnlJlfDJ-xKwxBJglyOGar07zCOj8z8SqkzrMgsRpv1z4dDQZK1NdWEBAp4E"
-        },
-        {
-          "url": "https://www.binance.com/pt/square/post/396716571332127",
-          "title": "🔴【Baixa】🌎 Grande divergência entre gigantes de IA das bolsas dos EUA! NVDA perde 130, ANT passa por uma liquidação massiva — só a Apple sobe na contramão?",
-          "publisher": "Binance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqL3cJObcuKm16vmmgQoBAsK9LEue8aoAlSvoWgGbUPaDz0n0iRGeOGrNc7-A"
-        },
-        {
-          "url": "https://www.tikr.com/pt/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027",
-          "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
-          "publisher": "TIKR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9QO1GSDI6IvhBoGYJ8QQ-QC9-rlh885Y-i48adolX5PsFN03C6_clRCW-p-o"
-        }
-      ]
-    },
-    {
-      "query": "protect college sports act",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T19:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
-        "https://www.washingtonpost.com/opinions/2026/12/09/sen-cory-booker-protect-college-sports-act-will-hurt-college-athletes/",
-        "https://247sports.com/college/arkansas/article/john-calipari-arkansas-basketball-protect-college-sports-act-pcsa-fails-super-team-recruiting-294180886/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
-          "title": "Protect College Sports Act moves to House floor for key votes",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU"
-        },
-        {
-          "url": "https://www.washingtonpost.com/opinions/2026/12/09/sen-cory-booker-protect-college-sports-act-will-hurt-college-athletes/",
-          "title": "Opinion | How Trump and the NCAA plan to sell out college athletes",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYDT4zjhg_4v9XGaL0khuriSnW478wyd14Xtb8Zeb_am9B-2SBM1EPtITAI_4"
-        },
-        {
-          "url": "https://247sports.com/college/arkansas/article/john-calipari-arkansas-basketball-protect-college-sports-act-pcsa-fails-super-team-recruiting-294180886/",
-          "title": "John Calipari says he'll build a super team at Arkansas if Protect College Sports Act isn't passed",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnhbnnPeNwagWNuBvmUlH_pfBvDAmLV6DeiCDZDvPX2-yGY0VBwEJBXxXrkyw"
-        }
-      ]
-    },
-    {
-      "query": "ufc fight rigging indictment",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T19:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
-        "https://www.nbcnews.com/sports/mixed-martial-arts/former-ufc-fighters-coach-charged-fight-fixing-case-rcna613925",
-        "https://sports.yahoo.com/mma/articles/report-james-krause-3-former-182924797.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcmHO-WMPE9oLE3s-KMoeS8AyHrBuD7wkgzjSoO7UIf8_W9U-5TgaM6slK4mk",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
-          "title": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcmHO-WMPE9oLE3s-KMoeS8AyHrBuD7wkgzjSoO7UIf8_W9U-5TgaM6slK4mk"
-        },
-        {
-          "url": "https://www.nbcnews.com/sports/mixed-martial-arts/former-ufc-fighters-coach-charged-fight-fixing-case-rcna613925",
-          "title": "Former UFC fighters and coach charged in fight fixing case",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB6xwglvnZKsKk9f_yd4WyfpKBliMXtReX5QkpA1UtoDExUFH5ZJv0J2m_6fY"
-        },
-        {
-          "url": "https://sports.yahoo.com/mma/articles/report-james-krause-3-former-182924797.html",
-          "title": "Report: James Krause, 3 former UFC fighters federally charged with conspiracy tied to allegedly fixed fights",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkS9DCaH5EfyzjaXJal_matD77fcLHI9VBkOjK9MnQnW633EoThfUe2C8GPKU"
-        }
-      ]
-    },
-    {
-      "query": "chris henry jr ohio state",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T18:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
-        "https://www.al.com/sports/2026/12/former-5-star-quarterback-plans-to-enter-transfer-portal.html",
-        "https://www.dispatch.com/story/sports/college/football/2026/12/09/ohi-state-football-qb-tavien-st-clair-to-enter-transfer-portal/93165805007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9kFA1nGav5_0XcDGEpKRgSjkGnWd-8i1iNrRohp6Qrp9mzIVIYT1mydvbvO8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
-          "title": "Ohio State QB Tavien St. Clair plans to enter transfer portal",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9kFA1nGav5_0XcDGEpKRgSjkGnWd-8i1iNrRohp6Qrp9mzIVIYT1mydvbvO8"
-        },
-        {
-          "url": "https://www.al.com/sports/2026/12/former-5-star-quarterback-plans-to-enter-transfer-portal.html",
-          "title": "Former 5-star quarterback plans to enter transfer portal",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKRe8-lVhqiDfW2VLG3qXLBvIJ2IoqsvBSdLsw0fSI6AlT6nPJqNCCUKFzzZs"
-        },
-        {
-          "url": "https://www.dispatch.com/story/sports/college/football/2026/12/09/ohi-state-football-qb-tavien-st-clair-to-enter-transfer-portal/93165805007/",
-          "title": "Ohio State football quarterback Tavien St. Clair to enter transfer portal",
-          "publisher": "The Columbus Dispatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuR3g_2wze7D6Wf-GBUSJPpm6N0JheOiNQp34inCPGVP4EAkKRuPQtaJ7EOoI"
-        }
-      ]
-    },
-    {
-      "query": "3x3",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T18:50:00Z",
-      "related_news_urls": [
-        "https://www.usab.com/news/2026/12/team-miami-set-to-close-out-season-at-rio-3x3-world-tour-final",
-        "https://www.fiba.basketball/en/news/more-than-a-trophy-whats-at-stake-for-10-stars-at-the-fiba-3x3-world-tour-final",
-        "https://www.fiba.basketball/en/news/all-you-need-to-know-before-fiba-3x3-world-tour-niteroi-rio-de-janeiro-final-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnpDWPDBPl1AqFFHNHphQNKvZz5E_uByfTNScW5BiZegJofpfrqlmymWK1ZPA",
-      "image_credit": "USA Basketball",
-      "news": [
-        {
-          "url": "https://www.usab.com/news/2026/12/team-miami-set-to-close-out-season-at-rio-3x3-world-tour-final",
-          "title": "Team Miami Set to Close Out Season at Rio 3x3 World Tour Final",
-          "publisher": "USA Basketball",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnpDWPDBPl1AqFFHNHphQNKvZz5E_uByfTNScW5BiZegJofpfrqlmymWK1ZPA"
-        },
-        {
-          "url": "https://www.fiba.basketball/en/news/more-than-a-trophy-whats-at-stake-for-10-stars-at-the-fiba-3x3-world-tour-final",
-          "title": "More than a trophy: What's at stake for 10 stars at the FIBA 3x3 World Tour Final",
-          "publisher": "FIBA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe5gYtc7otF5EdedBVicNOCqbdQHwwNrVUtPk28vVebbqfnRhlipKLJL_KXBM"
-        },
-        {
-          "url": "https://www.fiba.basketball/en/news/all-you-need-to-know-before-fiba-3x3-world-tour-niteroi-rio-de-janeiro-final-2026",
-          "title": "All you need to know before FIBA 3x3 World Tour Niteroi - Rio de Janeiro Final 2026",
-          "publisher": "FIBA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXqkVrJCbFmJGwMqeTgJiGs_Y-hjDJsFXJZwhyin5Bm7jTxbdrch9rHGlcDkY"
-        }
-      ]
-    },
-    {
-      "query": "smu volleyball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T18:50:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/news/volleyball-women/article/2026-12-10/2026-di-womens-volleyball-championship-bracket-schedule-scores",
-        "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores-regionals",
-        "https://sports.yahoo.com/womens-college-basketball/articles/ncaa-volleyball-tournament-reranking-best-180218515.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgKy2Scmc2T1U92r7Twk-dEb2UIVVdVUUmxPpe1lIwWgyfPkDFkvcGihqR2CE",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/news/volleyball-women/article/2026-12-10/2026-di-womens-volleyball-championship-bracket-schedule-scores",
-          "title": "2026 DI women’s volleyball championship: Bracket, schedule, scores",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgKy2Scmc2T1U92r7Twk-dEb2UIVVdVUUmxPpe1lIwWgyfPkDFkvcGihqR2CE"
-        },
-        {
-          "url": "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores-regionals",
-          "title": "NCAA women’s volleyball tournament: Live updates, bracket, scores for regionals",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxRSpbMGT-mwT6AAI5JZ3hrZWGTd3IVLy_icGOHULgDmODRq6jfh5LHlWGXc4"
-        },
-        {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/ncaa-volleyball-tournament-reranking-best-180218515.html",
-          "title": "NCAA volleyball tournament: Reranking the best teams before Sweet 16",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbHHD2njuK0a1ztTkZ392_tcuURUpjvmsGRGaNr8s4bU9Mx5ypXPWSwXMAfUk"
         }
       ]
     }
