@@ -3,27 +3,272 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T01:35:48.530355Z",
+  "checked_at": "2026-12-10T02:02:10.348610Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "luke hughes",
+      "query": "sharks vs kings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T01:40:00Z",
+      "related_news_urls": [
+        "https://lakingsinsider.com/2026/12/09/12-9-preview-no-lineup-changes-expected-500-on-the-line-dumoulins-play-pk-improvements-toffoli-1k/",
+        "https://www.nhl.com/news/san-jose-sharks-los-angeles-kings-game-preview-december-9-2026",
+        "https://sports.yahoo.com/nhl/articles/sharks-vs-kings-game-preview-223119105.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgD2To4EU7KWXwAfKbM6NJ4v2n0DGtZuLGY4IYUrs5NFIRuFQnQTS7xVDnPgg",
+      "image_credit": "LA Kings Insider",
+      "news": [
+        {
+          "url": "https://lakingsinsider.com/2026/12/09/12-9-preview-no-lineup-changes-expected-500-on-the-line-dumoulins-play-pk-improvements-toffoli-1k/",
+          "title": "12/9 Preview - No Lineup Changes Expected + .500 On The Line, Dumoulin's Play, PK Improvements, Toffoli 1K",
+          "publisher": "LA Kings Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgD2To4EU7KWXwAfKbM6NJ4v2n0DGtZuLGY4IYUrs5NFIRuFQnQTS7xVDnPgg"
+        },
+        {
+          "url": "https://www.nhl.com/news/san-jose-sharks-los-angeles-kings-game-preview-december-9-2026",
+          "title": "Sharks at Kings projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/sharks-vs-kings-game-preview-223119105.html",
+          "title": "Sharks vs Kings Game Preview: Kings Looking to get Back to .500",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeBMG71rjnsiEcIkasFweZ8x5cAzRd2nDhdWuuMB39-Mpj3EUg3aOj03TJcSk"
+        }
+      ]
+    },
+    {
+      "query": "dylan mcdermott",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T01:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/abbott-elementary-season-6-fall-231924240.html",
+        "https://www.tvinsider.com/1307909/abbott-elementary-jacob-parents-chicago-med-colin-donnell-stick-the-amazing-race-finale/",
+        "https://variety.com/2026/tv/news/abbott-elementary-kristin-davis-dylan-mcdermott-jacobs-parents-1236964700/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHYLYh64RA3kJk6xRBbzoZ_7i-wZFGpqYIObSQaVC5pKWKiqN2PSKCxiOf9HI",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/abbott-elementary-season-6-fall-231924240.html",
+          "title": "‘Abbott Elementary’ Season 6 Fall Finale Airs Tonight: When Do New Episodes Return in 2027?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHYLYh64RA3kJk6xRBbzoZ_7i-wZFGpqYIObSQaVC5pKWKiqN2PSKCxiOf9HI"
+        },
+        {
+          "url": "https://www.tvinsider.com/1307909/abbott-elementary-jacob-parents-chicago-med-colin-donnell-stick-the-amazing-race-finale/",
+          "title": "Meet the Parents on 'Abbott,' a Chicago Homecoming, Sticking the Wedding, Finishing the Race",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVnMm61MfObt-fwFzIyQg6KFvhU1_okuKL1D5LicSdAyflGwkVGFzn1zhUTJs"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/abbott-elementary-kristin-davis-dylan-mcdermott-jacobs-parents-1236964700/",
+          "title": "‘Abbott Elementary’ Casts Kristin Davis and Dylan McDermott as Jacob’s Parents",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgs4RG6GFalONnac7wjKJ_x3AQ6DR4yrrX_NU0P4nRJ958zopnKS-9jNREenY"
+        }
+      ]
+    },
+    {
+      "query": "six-part espionage series netflix",
       "approx_searches": "200+",
+      "published_at": "2026-12-10T01:40:00Z",
+      "related_news_urls": [
+        "https://collider.com/the-diplomat-replacement-series-the-asset/",
+        "https://www.yahoo.com/entertainment/tv/articles/netflixs-creepy-thriller-proves-one-180000366.html",
+        "https://collider.com/harlan-coben-replacement-the-twin-netflix-series/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXq4QJlKN3YSkqt5RrEJabzkLF9OLSIYr3btU5tTcjcYuviSiItwXgvrGSaKM",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/the-diplomat-replacement-series-the-asset/",
+          "title": "Forget ‘The Diplomat,’ Netflix’s 6-Part Spy Thriller Is a Perfect One-Night Binge",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXq4QJlKN3YSkqt5RrEJabzkLF9OLSIYr3btU5tTcjcYuviSiItwXgvrGSaKM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/netflixs-creepy-thriller-proves-one-180000366.html",
+          "title": "Netflix's creepy new thriller proves that one streaming rule still applies",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVOprlARjCn0BT6sMFee_JxS_6Oepa8x33ArQseRm5TjN1aFJst0UkAfC2vzc"
+        },
+        {
+          "url": "https://collider.com/harlan-coben-replacement-the-twin-netflix-series/",
+          "title": "Forget Harlan Coben, Netflix’s Newest 6-Part Miniseries Is the Perfect New Year’s Binge",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGHHCrXTbYPnDIbhPsQ5rlyhzokQQUixg5nJ7d28C0Pg8pxcxD5MVcLxCGIfY"
+        }
+      ]
+    },
+    {
+      "query": "promise keepers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T01:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html",
+        "https://www.sltrib.com/religion/2026/12/09/promise-keepers-says-it-fired-ceo/",
+        "https://baptistnews.com/article/promise-keepers-ceo-removed-for-sexual-misconduct/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclPtdEC-1DTWp5Q7YUpCcwJOtm1Yam3bTgcIvbqVobb2BlsvjMZgKgfPrHp0",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html",
+          "title": "Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclPtdEC-1DTWp5Q7YUpCcwJOtm1Yam3bTgcIvbqVobb2BlsvjMZgKgfPrHp0"
+        },
+        {
+          "url": "https://www.sltrib.com/religion/2026/12/09/promise-keepers-says-it-fired-ceo/",
+          "title": "Promise Keepers says it fired CEO over ‘repeated misconduct’ with two people",
+          "publisher": "The Salt Lake Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp6fhnB3cOgTW_EjZ4PuW8GFvjHbHJpebG5nLj6SV__SSGbn8rI2LHyJA697w"
+        },
+        {
+          "url": "https://baptistnews.com/article/promise-keepers-ceo-removed-for-sexual-misconduct/",
+          "title": "Promise Keepers CEO removed for sexual misconduct",
+          "publisher": "Baptist News Global",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa9cBMBsmCcgUb4rXB4dGsbnpKQk2pJpKGQ3sbp_w8MavP2miuuWPTw81LRtE"
+        }
+      ]
+    },
+    {
+      "query": "chicago med cast",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T01:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
+        "https://andscape.com/features/marlyne-barrett-dies-at-48-chicago-med-stars-pay-tribute/",
+        "https://www.legacy.com/legacy/notable-deaths/marlyne-barrett"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrb9hOFbYUQGvr0C2qOPYmUOjeRXyMmmVh9SxcQ6EXH9PSTmZVkG4fNHKHQGc",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
+          "title": "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrb9hOFbYUQGvr0C2qOPYmUOjeRXyMmmVh9SxcQ6EXH9PSTmZVkG4fNHKHQGc"
+        },
+        {
+          "url": "https://andscape.com/features/marlyne-barrett-dies-at-48-chicago-med-stars-pay-tribute/",
+          "title": "Marlyne Barrett dies at 48: ‘Chicago Med’ stars pay tribute",
+          "publisher": "Andscape",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXPxQHcquh12BtxnYic-XbrAWm_HU7_YtcveGCpl0MKnuqqiKvkzDD6Kmg5Zg"
+        },
+        {
+          "url": "https://www.legacy.com/legacy/notable-deaths/marlyne-barrett",
+          "title": "Marlyne Barrett Obituary Dec 5, 2026",
+          "publisher": "Legacy | Obituary",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT58BbI2bJe774-XXSJkzKIl4_ktKagQ6zV_VOLXNY7trU0hcWUb_MvPIpjKD8"
+        }
+      ]
+    },
+    {
+      "query": "notre dame women's basketball coach",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T01:30:00Z",
+      "related_news_urls": [
+        "https://fightingirish.com/news/2026/12/09/george-keogan-and-moose-krause-to-enter-purcell-pavilion-ring-of-honor",
+        "https://www.wndu.com/2026/12/09/george-keogan-moose-krause-join-purcell-pavilion-ring-honor/",
+        "https://www.cbssports.com/womens-college-basketball/news/leah-macy-notre-dames-breakout-star-sweet-16-rematch-vanderbilt/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdKQWujjptiFlfyuytJUUD3t9J0oCsF4sEm0xvk8gA_-bUQ_g6hiGhRW8_FHU",
+      "image_credit": "Notre Dame Fighting Irish",
+      "news": [
+        {
+          "url": "https://fightingirish.com/news/2026/12/09/george-keogan-and-moose-krause-to-enter-purcell-pavilion-ring-of-honor",
+          "title": "George Keogan & Moose Krause To Enter Purcell Pavilion Ring Of Honor",
+          "publisher": "Notre Dame Fighting Irish",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdKQWujjptiFlfyuytJUUD3t9J0oCsF4sEm0xvk8gA_-bUQ_g6hiGhRW8_FHU"
+        },
+        {
+          "url": "https://www.wndu.com/2026/12/09/george-keogan-moose-krause-join-purcell-pavilion-ring-honor/",
+          "title": "George Keogan, Moose Krause to join Purcell Pavilion Ring of Honor",
+          "publisher": "WNDU",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDNgdiTuXsYzVmsNVT8OSOpBISu1mHWtuGTzHbS0jEhtcxtZ3Zm0Y6JuLD0rU"
+        },
+        {
+          "url": "https://www.cbssports.com/womens-college-basketball/news/leah-macy-notre-dames-breakout-star-sweet-16-rematch-vanderbilt/",
+          "title": "Notre Dame's Leah Macy emerging as ideal co-star for Hannah Hidalgo ahead of Sweet 16 rematch with Vanderbilt",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyT1NAWuTcCvLap2TpR1pA_nI9j74hza6rrX36PVPk_y1PV3qMuMp2HnGD_Ro"
+        }
+      ]
+    },
+    {
+      "query": "duquesne basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T01:30:00Z",
+      "related_news_urls": [
+        "https://triblive.com/sports/robert-morris-duquesne-mens-basketball-rivalry-might-mean-more-to-the-dukes-dimichele-than-anyone/",
+        "https://www.rmusentrymedia.com/sports/preview-rmu-looks-to-get-back-on-track-at-ppg-paints-arena-against-duquesne/",
+        "https://goduquesne.com/news/2026/12/8/mens-basketball-preview-robert-morris-vs-duquesne"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Em3jPtoX0Jxel6uzireZxSFuDMZR9iZphOjjHDQEUJTX02cIxwTtXGHUqlI",
+      "image_credit": "TribLIVE.com",
+      "news": [
+        {
+          "url": "https://triblive.com/sports/robert-morris-duquesne-mens-basketball-rivalry-might-mean-more-to-the-dukes-dimichele-than-anyone/",
+          "title": "Robert Morris-Duquesne men’s basketball rivalry might mean more to the Dukes’ DiMichele than anyone",
+          "publisher": "TribLIVE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Em3jPtoX0Jxel6uzireZxSFuDMZR9iZphOjjHDQEUJTX02cIxwTtXGHUqlI"
+        },
+        {
+          "url": "https://www.rmusentrymedia.com/sports/preview-rmu-looks-to-get-back-on-track-at-ppg-paints-arena-against-duquesne/",
+          "title": "Preview: RMU Looks To Get Back On Track At PPG Paints Arena Against Duquesne",
+          "publisher": "RMU Sentry Media",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXzv5iL_dAeXgMTTVA0mibkfrKZoEqcGq1xY1LcxwJEHChw6yRf0IitX9HU7E"
+        },
+        {
+          "url": "https://goduquesne.com/news/2026/12/8/mens-basketball-preview-robert-morris-vs-duquesne",
+          "title": "Preview: Robert Morris vs. Duquesne",
+          "publisher": "Duquesne University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJHwKFsHQhOY0sYzGN1ddqJ1_9IkAEwxY2rXVcwe-EIp5sgZMWr_cFT0MV8Gw"
+        }
+      ]
+    },
+    {
+      "query": "luke hughes",
+      "approx_searches": "500+",
       "published_at": "2026-12-10T01:20:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/devils/video/luke-hughes-post-raw-12-7-26-6409408354112",
+        "https://www.nhl.com/devils/video/det-njd-hughes-scores-goal-against-john-gibson-6409494256112",
         "https://www.fantasypros.com/nhl/news/625459/luke-hughes-picks-up-three-points-mondays-win-over-rangers.php",
         "https://sports.yahoo.com/nhl/articles/devils-strong-message-luke-hughes-044014510.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6_WXus22EH7csLXhBXy1KTO1bu3HdcogAGEvvGnNaLH6IXRdWjn-YMw6Zes8",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMmNJxZNqpou0KoC1Ms--vcoeX-pkAEAf6Pgtqh8kp_Hgp-tmVLA7WJbLCx4k",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/devils/video/luke-hughes-post-raw-12-7-26-6409408354112",
-          "title": "Luke Hughes | POST-RAW 12.7.26",
+          "url": "https://www.nhl.com/devils/video/det-njd-hughes-scores-goal-against-john-gibson-6409494256112",
+          "title": "DET@NJD: Hughes scores goal against John Gibson",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6_WXus22EH7csLXhBXy1KTO1bu3HdcogAGEvvGnNaLH6IXRdWjn-YMw6Zes8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMmNJxZNqpou0KoC1Ms--vcoeX-pkAEAf6Pgtqh8kp_Hgp-tmVLA7WJbLCx4k"
         },
         {
           "url": "https://www.fantasypros.com/nhl/news/625459/luke-hughes-picks-up-three-points-mondays-win-over-rangers.php",
@@ -42,317 +287,72 @@
       ]
     },
     {
+      "query": "bad monkey cast",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T01:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/reviews/articles/bad-monkey-zavior-phillips-next-140000320.html",
+        "https://macdailynews.com/2026/12/09/apple-tvs-bad-monkey-season-2-and-nocturne-headline-december-streaming-slate/",
+        "https://www.tvinsider.com/1307920/bad-monkey-episode-2-season-2-andrew-yancy-animal-vigilante-bill-lawrence/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLrz5XYw_m_lKH3eZBZauAhTM54TdKfRCpG_gt2L3q2yZ6JAyE_HEKjNYaizw",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/bad-monkey-zavior-phillips-next-140000320.html",
+          "title": "‘Bad Monkey’s Zavior Phillips is the next great star of the Bill Lawrence-verse",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLrz5XYw_m_lKH3eZBZauAhTM54TdKfRCpG_gt2L3q2yZ6JAyE_HEKjNYaizw"
+        },
+        {
+          "url": "https://macdailynews.com/2026/12/09/apple-tvs-bad-monkey-season-2-and-nocturne-headline-december-streaming-slate/",
+          "title": "Apple TV’s ‘Bad Monkey’ season 2 and ‘Nocturne’ headline December streaming slate",
+          "publisher": "MacDailyNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwk8U3Wn5iVDmMYc3PzXyRi4EnS3KOOkBEXM7vNvrU0bnWtFv637bX4BpJ8nQ"
+        },
+        {
+          "url": "https://www.tvinsider.com/1307920/bad-monkey-episode-2-season-2-andrew-yancy-animal-vigilante-bill-lawrence/",
+          "title": "'Bad Monkey' Episode 2 Recap: Yancy Lands in John Malkovich's Crosshairs as Caitlin Courts Chaos",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfaUKMk1doTHAWFSbnhwGt7_y9Ks9hJamrsjO_UKMz5oHhYHcRsOdiTYEOEL4"
+        }
+      ]
+    },
+    {
       "query": "bryson dechambeau",
       "approx_searches": "200+",
       "published_at": "2026-12-10T01:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/general/videos/bryson-dechambeaus-career-liv-golf-170000026.html",
-        "https://nwitimes.com/image_f2e757e3-b074-55d1-8ac7-090df9fc7612.html",
-        "https://sports.yahoo.com/golf/articles/bryson-dechambeau-handed-positive-pga-171041737.html"
+        "https://sports.yahoo.com/golf/articles/bryson-dechambeau-handed-positive-pga-171041737.html",
+        "https://www.limapagi.id/en/rahm-dechambeau-pga-tour-return",
+        "https://suaragarut.id/en/rahm-dechambeau-pga-tour-return"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7dmi2sqy-J1deQXWJjwwf4ZnBYyeGkQfovw5lTMfZUadqJV1vLNBlrNW9wnk",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxNm50X4YACVGwWpJDh30YMsPFzaUApWOZUKsYsupE2e3QslIAtcL7T9ISa5w",
       "image_credit": "Yahoo Sports",
       "news": [
-        {
-          "url": "https://sports.yahoo.com/general/videos/bryson-dechambeaus-career-liv-golf-170000026.html",
-          "title": "Bryson DeChambeau's Career: A LIV Golf Tragedy?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7dmi2sqy-J1deQXWJjwwf4ZnBYyeGkQfovw5lTMfZUadqJV1vLNBlrNW9wnk"
-        },
-        {
-          "url": "https://nwitimes.com/image_f2e757e3-b074-55d1-8ac7-090df9fc7612.html",
-          "title": "GOLF-LIV/",
-          "publisher": "nwitimes.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqqZ2tmy7liUvWZ1W5Uh6Xrtri3iR_LaLfKxE_QF7RY2kYRevapiC53buufmQ"
-        },
         {
           "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-handed-positive-pga-171041737.html",
           "title": "Bryson DeChambeau Handed Positive PGA Tour Update",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxNm50X4YACVGwWpJDh30YMsPFzaUApWOZUKsYsupE2e3QslIAtcL7T9ISa5w"
-        }
-      ]
-    },
-    {
-      "query": "byu basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T01:10:00Z",
-      "related_news_urls": [
-        "https://www.vanquishthefoe.com/byu-basketball/28326/byu-basketball-vs-utah-state-preview-collin-chandler-wrist-injury-status-game-prediction",
-        "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-utah-state-vs-byu-sharks-vs-kings-and-more/",
-        "https://byucougars.com/news/2026/12/08/cougars-host-aggies-in-top-25-showdown"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8PHKZIJRylCrLjgcTfQw9pL8KbUCI2Fiv0uaXgWtSgRbUGr7_1n-tCGHfrtE",
-      "image_credit": "Vanquish The Foe",
-      "news": [
-        {
-          "url": "https://www.vanquishthefoe.com/byu-basketball/28326/byu-basketball-vs-utah-state-preview-collin-chandler-wrist-injury-status-game-prediction",
-          "title": "BYU vs Utah State Preview: Collin Chandler Status, Game Prediction",
-          "publisher": "Vanquish The Foe",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8PHKZIJRylCrLjgcTfQw9pL8KbUCI2Fiv0uaXgWtSgRbUGr7_1n-tCGHfrtE"
         },
         {
-          "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-utah-state-vs-byu-sharks-vs-kings-and-more/",
-          "title": "Today's top games to watch, best bets, odds: Utah State vs. BYU, Sharks vs. Kings and more",
-          "publisher": "CBS Sports",
+          "url": "https://www.limapagi.id/en/rahm-dechambeau-pga-tour-return",
+          "title": "Harig Sees Rahm and DeChambeau Returning to PGA Tour in 2027",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm7mtQ_C9xCCqaGWYyMadfuCXw6Iaf2Mne_4w60cGc8h1sCg-Ulb6wZ5ZPEVU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8Mao75iU_Yoi5q-olBfxDkMh4jTbGzCmgwAbtZYULVI_4YlyFAA-Dwxn60Tc"
         },
         {
-          "url": "https://byucougars.com/news/2026/12/08/cougars-host-aggies-in-top-25-showdown",
-          "title": "Cougars host Aggies in Top 25 showdown",
-          "publisher": "BYU Athletics",
+          "url": "https://suaragarut.id/en/rahm-dechambeau-pga-tour-return",
+          "title": "Rahm and DeChambeau Could Return to PGA Tour in 2027",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtDylf875epKb46vDB6dAzr5fk_S3FkirvoDRh1ejdaAOP0_KXmpgsySfzhLQ"
-        }
-      ]
-    },
-    {
-      "query": "only murders in the building season 6",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T01:10:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
-        "https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html",
-        "https://www.bbc.com/news/articles/cm174v8q74dqo"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAxnnw05UwjBMbaQMJ7J4iSFyr5ioEX19waqHbJbEnzun6vbXRTZwlsD04CsE",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
-          "title": "Only Murders in London review – back to its best. What a relief!",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAxnnw05UwjBMbaQMJ7J4iSFyr5ioEX19waqHbJbEnzun6vbXRTZwlsD04CsE"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html",
-          "title": "‘Only Murders in the Building’ Goes to London",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKFKhFRrHoPH88P3vRfuaCM6C-KsbnT-_Wg1w7t311H4Siqq0GhawxISmu4eU"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cm174v8q74dqo",
-          "title": "How Selena Gomez fell in love with London while filming Only Murders",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjlVdz94_UoWMTR9U2Rrg6GjTnu5e1wdCT8xA1_D9f1iZkqQA8uISj4oU-hwI"
-        }
-      ]
-    },
-    {
-      "query": "dusty may",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T01:10:00Z",
-      "related_news_urls": [
-        "https://dallassportsjournal.com/dusty-may-mavericks-42-home-games-nba-cup/",
-        "https://www.newsbreak.com/dallas-sports-journal-325793972/5056326953968-dallas-mavericks-dusty-may-reveals-how-team-landed-42-home-games",
-        "https://sports.yahoo.com/nba/articles/mavericks-college-week-layover-key-180005932.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKNz_B79AO6K-iJLBGrlt1AmSEg2MnLILko-NM_RDnf0mi1gPGi1L3IG60-BY",
-      "image_credit": "Dallas Hoops Journal",
-      "news": [
-        {
-          "url": "https://dallassportsjournal.com/dusty-may-mavericks-42-home-games-nba-cup/",
-          "title": "‘We’ve Got To Take Advantage Of It’: Dusty May On Dallas Mavericks’ 42 Home Dates",
-          "publisher": "Dallas Hoops Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKNz_B79AO6K-iJLBGrlt1AmSEg2MnLILko-NM_RDnf0mi1gPGi1L3IG60-BY"
-        },
-        {
-          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5056326953968-dallas-mavericks-dusty-may-reveals-how-team-landed-42-home-games",
-          "title": "Dallas Mavericks' Dusty May Reveals How Team Landed 42 Home Games",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM19O4LcP57f87WZ1rE8EiMFgQWTFFK4uyBB1lbP9wHkhb4trtIf4-OdWymGk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/mavericks-college-week-layover-key-180005932.html",
-          "title": "Mavericks Use 'College Week' Layover to Work On Key Margins",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKmOGEKwhcqe25biMsjVtYqRb-vZX4ug2FJDTj31cGHxlnV6ugf-9tuEhbVuk"
-        }
-      ]
-    },
-    {
-      "query": "audi crooks",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T01:10:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-transfer-grades-audi-crooks-kate-koval-kaylene-smikle/",
-        "https://www.on3.com/news/college-basketball-transfer-power-rankings-top-10-impact-transfers-entering-week-6/",
-        "https://www.nytimes.com/athletic/7846427/2026/12/08/womens-basketball-transfer-fits-audi-crooks/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFogSt6njaVOLAJevDqccK-bUquTR8NtzcqYCCbISKkqJ_3DpPXjedwrej4aA",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-transfer-grades-audi-crooks-kate-koval-kaylene-smikle/",
-          "title": "Women's college basketball transfer grades: Audi Crooks underwhelms early, Kate Koval shines",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFogSt6njaVOLAJevDqccK-bUquTR8NtzcqYCCbISKkqJ_3DpPXjedwrej4aA"
-        },
-        {
-          "url": "https://www.on3.com/news/college-basketball-transfer-power-rankings-top-10-impact-transfers-entering-week-6/",
-          "title": "College Basketball Transfer Power Rankings: Top 10 impact transfers entering Week 6",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf71g4cZ923aqF_NplapFA7n41nFLyzw8zt1AoEYdrcGKfZgVr56oGJOmwa-s"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7846427/2026/12/08/womens-basketball-transfer-fits-audi-crooks/",
-          "title": "Transfer fit tiers: Did Audi Crooks, Aaliyah Crump and others find the right spot? - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDI_GEugO9Q0WUEtb0SV9w7KWcH2iDHUzgC2WANBXMOj9f2lwgXVgEi7y7Oj8"
-        }
-      ]
-    },
-    {
-      "query": "iowa state vs iowa",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T01:00:00Z",
-      "related_news_urls": [
-        "https://www.foxsports.com/stories/womens-college-basketball/how-watch-iowa-state-vs-iowa-womens-basketball-tv-channel-live-stream-time-dec-9-2026",
-        "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/09/iowa-state-basketball-cyhawk-hawkeyes-otzelberger-streak/93142571007/",
-        "https://247sports.com/college/iowa/longformarticle/iowa-basketball-notebook-trevin-jirak-ankle-injury-cy-hawk-ben-mccollum-294157643/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTldXxTcxERWb57YzLQXPqULC0Qkrk0LBEw8x7i67DBKT4vdNDXwqWNTW91M_o",
-      "image_credit": "FOX Sports",
-      "news": [
-        {
-          "url": "https://www.foxsports.com/stories/womens-college-basketball/how-watch-iowa-state-vs-iowa-womens-basketball-tv-channel-live-stream-time-dec-9-2026",
-          "title": "How to Watch Iowa State vs. Iowa Women's Basketball: TV Channel, Live Stream, Time",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTldXxTcxERWb57YzLQXPqULC0Qkrk0LBEw8x7i67DBKT4vdNDXwqWNTW91M_o"
-        },
-        {
-          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/09/iowa-state-basketball-cyhawk-hawkeyes-otzelberger-streak/93142571007/",
-          "title": "Iowa State basketball has chance at program firsts in Cy-Hawk game",
-          "publisher": "The Des Moines Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEU7uFR1z3h3UhTk5UdLc1t1YWr0vOLkVCpbuutoyKuR7sgJLDQIZoKqJdpKE"
-        },
-        {
-          "url": "https://247sports.com/college/iowa/longformarticle/iowa-basketball-notebook-trevin-jirak-ankle-injury-cy-hawk-ben-mccollum-294157643/",
-          "title": "Iowa Basketball Notebook: Trevin Jirak Fighting Through Ankle Injury, Playing With More Force, Cy-Hawk Preview",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa4wY2O4tcIqGl9yAmAUv467IC8N_7YUNrpYMz3zIxvED2IF6Af-Xt1TrTNNY"
-        }
-      ]
-    },
-    {
-      "query": "bishop gorman football",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T01:00:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/sports/high-school/football/2026/12/09/bishop-gorman-st-james-academy-football-live-score-updates--live/93161821007/",
-        "https://fredericksburg.com/sports/high-school/football/article_624d3b62-6727-450f-98cd-b5191bb6d175.html",
-        "https://www.reviewjournal.com/nevada-preps/how-bishop-gorman-got-picked-for-overtime-nationals-who-is-st-james-3924281/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQal2HwWFjqcpdS0CT_ATrDFuOToRdPwgVMNcMhUi6Kg1sL6XjVTWNZ_HRuYo4",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/09/bishop-gorman-st-james-academy-football-live-score-updates--live/93161821007/",
-          "title": "The St. James Academy (VA) vs Bishop Gorman (NV) football: Live updates from Super 25 clash",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQal2HwWFjqcpdS0CT_ATrDFuOToRdPwgVMNcMhUi6Kg1sL6XjVTWNZ_HRuYo4"
-        },
-        {
-          "url": "https://fredericksburg.com/sports/high-school/football/article_624d3b62-6727-450f-98cd-b5191bb6d175.html",
-          "title": "Simmons, Sullivan to play in Overtime Nationals in Vegas",
-          "publisher": "Fredericksburg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTkCHWPGIHatGyW6gcqQTRS_fTqMeqJvD9g8ICqv3nkPfS-0RneCPFdijoM08"
-        },
-        {
-          "url": "https://www.reviewjournal.com/nevada-preps/how-bishop-gorman-got-picked-for-overtime-nationals-who-is-st-james-3924281/",
-          "title": "How Bishop Gorman got picked for Overtime Nationals; Who is St. James?",
-          "publisher": "Las Vegas Review-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIb4kAbg45fUFQnp8XHNVq191NbeY9GfJyUbdMFtrTNESICYuq09CdAybypkc"
-        }
-      ]
-    },
-    {
-      "query": "lawmaker stock purchase ban bill",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T01:00:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/",
-        "https://www.reuters.com/legal/government/us-house-passes-ban-government-officials-buying-stocks-2026-12-10/",
-        "https://www.cnn.com/2026/12/09/politics/house-passes-stock-trading-bill"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO73Q74gX_X3kT6prWJWcpoaiSxexCY4PfVdaYM5typDZtbBFkKvVSx8mZe7A",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/",
-          "title": "House bans lawmakers and top federal officials from buying stocks while in office",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO73Q74gX_X3kT6prWJWcpoaiSxexCY4PfVdaYM5typDZtbBFkKvVSx8mZe7A"
-        },
-        {
-          "url": "https://www.reuters.com/legal/government/us-house-passes-ban-government-officials-buying-stocks-2026-12-10/",
-          "title": "US House passes ban on government officials buying stocks",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM3yzbVzIW6PeIKucV1M2L9YzxzMwd-fKUAC1YItDI16gHFh6WNlT4QupzTCk"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/09/politics/house-passes-stock-trading-bill",
-          "title": "House lawmakers pass bill to restrict Trump, themselves from stock trading",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgsZfa-oYVDPKu2hacVYtKvfLlXd7ci_b5KE6oBCM_xWzG5nLWNu5i_x1i_zc"
-        }
-      ]
-    },
-    {
-      "query": "state unemployment cyberattacks",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T01:00:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
-        "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-        "https://www.scworld.com/brief/texas-workforce-commission-systems-remain-offline-following-account-takeover-reports"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9p03qPL2ZP_OXNmCad-Xr05Pu-ypo4a_fjH4XpomoSsiCySQsgCHaoN2G8gw",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
-          "title": "Unemployment sites in multiple states hit by major cyberattacks",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9p03qPL2ZP_OXNmCad-Xr05Pu-ypo4a_fjH4XpomoSsiCySQsgCHaoN2G8gw"
-        },
-        {
-          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyxytuQ4aGf2BOxfux9vnLUnsxmXV6_4vU1gfZLf7dr_vdaPit7PYKHCUsALk"
-        },
-        {
-          "url": "https://www.scworld.com/brief/texas-workforce-commission-systems-remain-offline-following-account-takeover-reports",
-          "title": "Texas Workforce Commission systems remain offline following account takeover reports",
-          "publisher": "SC Media",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvTISP5ywodDKUuAJZnFsdBkdHpFJYRLN21WdtBI4Q1jSj4c2pulvG9G15U1g"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8Mao75iU_Yoi5q-olBfxDkMh4jTbGzCmgwAbtZYULVI_4YlyFAA-Dwxn60Tc"
         }
       ]
     }
