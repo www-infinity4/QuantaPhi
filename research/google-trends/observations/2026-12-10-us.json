@@ -3,34 +3,139 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T14:02:03.188340Z",
+  "checked_at": "2026-12-10T14:33:51.418828Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "prince harry, duke of sussex",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T14:20:00Z",
+      "related_news_urls": [
+        "https://people.com/prince-harry-addresses-conspiracy-theory-royal-institution-possible-role-princess-diana-death-12352946",
+        "https://www.yahoo.com/entertainment/celebrity/article/prince-harry-says-he-doesnt-believe-princess-diana-was-offed-but-has-questions-about-her-death-143243906.html",
+        "https://www.the-independent.com/news/uk/home-news/prince-harry-news-princess-diana-death-b3099142.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEizSbaUkArtkVqNVHClgL4utQstPox1t3Fq81aInTUkwYRGoVWOBksLldu-Q",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/prince-harry-addresses-conspiracy-theory-royal-institution-possible-role-princess-diana-death-12352946",
+          "title": "Prince Harry Addresses Conspiracy Theory About Royal Institution’s Possible Role in Princess Diana’s Death (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEizSbaUkArtkVqNVHClgL4utQstPox1t3Fq81aInTUkwYRGoVWOBksLldu-Q"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/article/prince-harry-says-he-doesnt-believe-princess-diana-was-offed-but-has-questions-about-her-death-143243906.html",
+          "title": "Prince Harry says he doesn't believe Princess Diana 'was offed' but has questions about her death",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQppG35-henNJh-iaGF_-qqLOqccoI0onEb05Nw3LOyirNQugEgg6zjKmsz9vg"
+        },
+        {
+          "url": "https://www.the-independent.com/news/uk/home-news/prince-harry-news-princess-diana-death-b3099142.html",
+          "title": "Prince Harry suggests circumstances around mother Diana’s death ‘were not innocent’",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5k1wiTeBFPBq0HkwVULaEFwN1OTVJTNIZLLEoXLKj2dxhtfFqUutk5D4v_M"
+        }
+      ]
+    },
+    {
+      "query": "china",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T13:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+        "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html",
+        "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF9MAPdmibQzHt006sAU394vu6Jjx5jAaOUPg-t1R-fYAO17QnlGW2FqbwGQE",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+          "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF9MAPdmibQzHt006sAU394vu6Jjx5jAaOUPg-t1R-fYAO17QnlGW2FqbwGQE"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html",
+          "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-czCXg9U6LsID0-Hr8M8XEKVrkh8Oce7Psxb8RBQ9klqHHXO6vuY5R04uqXQ"
+        },
+        {
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+          "publisher": "Department of Justice (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhwVUaUJof4tGVvfbl7miPopp9atPIysS_KS1YPwJWHnf4e-g27qAFM2zqAMY"
+        }
+      ]
+    },
+    {
+      "query": "julianne moore",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T13:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html",
+        "https://apnews.com/article/debut-julianne-moore-jesse-eisenberg-b8120cd687130e2b6d52cfe14321991d",
+        "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ43PskvpTR8W-E0fREB0r9WQdmUHuglaWG0UayPhofOyPZqOGqKwQ42ZlJ-DU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html",
+          "title": "‘The Debut’ Review: A Show Can Save a Life",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ43PskvpTR8W-E0fREB0r9WQdmUHuglaWG0UayPhofOyPZqOGqKwQ42ZlJ-DU"
+        },
+        {
+          "url": "https://apnews.com/article/debut-julianne-moore-jesse-eisenberg-b8120cd687130e2b6d52cfe14321991d",
+          "title": "Julianne Moore and Jesse Eisenberg on the joys, anxieties and mysterious compulsions of acting",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcJRXQVXwVM7yRxigkPS2hJZD2laoltLIy7HCeXxGSxOMSVp5jd4zzMkYZfLE"
+        },
+        {
+          "url": "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12",
+          "title": "Jesse Eisenberg Made His New Musical Comedy Out of Fear",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSyKgy-zeGXTtFodv3E5qQqzXCveD-IwIZhSnPDbAuMBoRYy82qRWY7Z2jgFY"
+        }
+      ]
+    },
     {
       "query": "lily collins",
       "approx_searches": "1000+",
       "published_at": "2026-12-10T13:40:00Z",
       "related_news_urls": [
-        "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09",
         "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/09/emily-in-paris-premiere-red-carpet-cast-photos/93160809007/",
+        "https://people.com/lily-collins-emotional-speech-last-day-emily-in-paris-final-season-exclusive-12360961",
         "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1vw_iwqw6mxeL3gLwGB6zj2JKPC8JhbxLVlVYSTR41puQP50zwW7e0rV7J2w",
-      "image_credit": "Vogue",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRICYknvywXVvveydmMyWcR22b1FMBGJ5RYbnmZkOP0KVADYsv_SO3oDxvpsoE",
+      "image_credit": "USA Today",
       "news": [
-        {
-          "url": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09",
-          "title": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
-          "publisher": "Vogue",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1vw_iwqw6mxeL3gLwGB6zj2JKPC8JhbxLVlVYSTR41puQP50zwW7e0rV7J2w"
-        },
         {
           "url": "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/09/emily-in-paris-premiere-red-carpet-cast-photos/93160809007/",
           "title": "'Emily in Paris' cast arrive in style for Season 6 Netflix premiere",
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRICYknvywXVvveydmMyWcR22b1FMBGJ5RYbnmZkOP0KVADYsv_SO3oDxvpsoE"
+        },
+        {
+          "url": "https://people.com/lily-collins-emotional-speech-last-day-emily-in-paris-final-season-exclusive-12360961",
+          "title": "Lily Collins Reveals She Gave an Emotional Goodbye Speech on Her Last Day of Filming Emily in Paris : ‘It Was Overwhelming’ (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8DY888EgKZmF2t1con9GL0Vzvvs8et5M7m4k45VgM-zDvS3NATYlxLpi-jp0"
         },
         {
           "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/",
@@ -78,7 +183,7 @@
     },
     {
       "query": "economic calendar",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-10T13:20:00Z",
       "related_news_urls": [
         "https://www.moomoo.com/news/post/1006562931/us-dollar-rises-early-thursday-before-jobless-claims-s-p",
@@ -112,13 +217,48 @@
       ]
     },
     {
+      "query": "128 million powerball prize",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-10T13:00:00Z",
+      "related_news_urls": [
+        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-128-million-jackpot-wednesday-december-9-2026-ohio-lottery-winners-oregon/95-141cec3d-0612-4e5c-a4f3-9a936cd007dd",
+        "https://www.northjersey.com/story/news/nation/2026/12/10/oregon-lottery-player-wins-128-million-powerball-jackpot-on-dec-9/93170978007/",
+        "https://www.ksnt.com/kansas-lottery/1-million-powerball-prize-won-in-northeast-kansas/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwz_Xouo5N-RjpdlCPz4j78KKTwsy2ce2lp4T41gqxDD7-BgvlkeM6CkxXhp4",
+      "image_credit": "WKYC",
+      "news": [
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-128-million-jackpot-wednesday-december-9-2026-ohio-lottery-winners-oregon/95-141cec3d-0612-4e5c-a4f3-9a936cd007dd",
+          "title": "Winning Powerball ticket hits jackpot worth $128 million: See where the lucky ticket was sold and check all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwz_Xouo5N-RjpdlCPz4j78KKTwsy2ce2lp4T41gqxDD7-BgvlkeM6CkxXhp4"
+        },
+        {
+          "url": "https://www.northjersey.com/story/news/nation/2026/12/10/oregon-lottery-player-wins-128-million-powerball-jackpot-on-dec-9/93170978007/",
+          "title": "Another jackpot hit as Oregon lottery player wins $128M Powerball",
+          "publisher": "Bergen Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW9YrZIW-S-AFRk1kyDkeE3Cb0Jb8eGCJqWtmq7MO6iuzgA0RWINvTm-CPDJE"
+        },
+        {
+          "url": "https://www.ksnt.com/kansas-lottery/1-million-powerball-prize-won-in-northeast-kansas/",
+          "title": "$1 million Powerball prize won in northeast Kansas",
+          "publisher": "KSNT 27 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYN3QqZDCPuwRfh0heZs23sWTgWTWaBlZBpLfnAbWCWNMi3ookTInEHxkcOiQ"
+        }
+      ]
+    },
+    {
       "query": "jack osbourne",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T13:00:00Z",
       "related_news_urls": [
         "https://people.com/jack-osbourne-says-daughter-maple-has-been-crying-at-school-about-late-grandpa-ozzy-osbourne-12363040",
         "https://www.realtor.com/news/celebrity-real-estate/jack-osbourne-remembers-life-at-home-ozzy-osbourne/",
-        "https://www.thenews.com.pk/latest/1427084-jack-osbourne-opens-up-about-inheriting-dad-ozzys-bad-behaviour"
+        "https://parade.com/celebrities/jack-osbourne-reveals-his-late-dad-ozzy-is-still-the-first-name-on-his-favorite-contacts-list"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxRZFlxCr4JMerOoYXuR3q-iOfXRDtqNLVFjz5-VGludU1mDyGsolLWsRfYis",
       "image_credit": "People.com",
@@ -138,22 +278,22 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTjEeJpvB9L-Mk-l1tIONo1F5sAb3oozzXT18c_crvStuxcpTV_gFoevoUX-o"
         },
         {
-          "url": "https://www.thenews.com.pk/latest/1427084-jack-osbourne-opens-up-about-inheriting-dad-ozzys-bad-behaviour",
-          "title": "Jack Osbourne opens up about inheriting dad Ozzy's 'bad behaviour'",
-          "publisher": "The News International",
+          "url": "https://parade.com/celebrities/jack-osbourne-reveals-his-late-dad-ozzy-is-still-the-first-name-on-his-favorite-contacts-list",
+          "title": "Jack Osbourne Reveals His Late Dad Ozzy Is Still the First Name on His Favorite Contacts List",
+          "publisher": "Parade Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtus0kmUJHX4EuwtPxEl5aosx675TaeqdpXTeY-ggbSQ7GqjqjiHGVVG4mzYk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXDNeGhOGnrtjVdUJE3W5toNYzLAQaLMSjzlTU2JdLfhBUyh51UkHoa4m9xfk"
         }
       ]
     },
     {
       "query": "essence festival 2027",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T13:00:00Z",
       "related_news_urls": [
         "https://www.ajc.com/news/2026/12/essence-festival-is-moving-from-new-orleans-to-atlanta/",
-        "https://www.usatoday.com/story/entertainment/music/2026/12/10/essence-fest-2027-atlanta/93172008007/",
-        "https://www.fox8live.com/2026/12/02/onyxfest-replaces-new-orleans-essence-fest/"
+        "https://www.axios.com/local/atlanta/2026/12/10/essence-fest-2027-atlanta-new-orleans-july-fourth",
+        "https://www.wwltv.com/article/entertainment/events/festivals/this-new-festival-will-replace-essence-fest-in-new-orleans-in-2027/289-8db10233-f2c1-4233-b25b-4ec80b9fac7d"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThr2WCDd2xAnEa3BE295L1xkn6rVxoAMwgwQU2PW4bqKHEvoPqaupJU-UHXXY",
       "image_credit": "The Atlanta Journal-Constitution",
@@ -166,18 +306,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThr2WCDd2xAnEa3BE295L1xkn6rVxoAMwgwQU2PW4bqKHEvoPqaupJU-UHXXY"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/10/essence-fest-2027-atlanta/93172008007/",
-          "title": "It's a new era for Essence Fest. Organizers reveal new destination",
-          "publisher": "USA Today",
+          "url": "https://www.axios.com/local/atlanta/2026/12/10/essence-fest-2027-atlanta-new-orleans-july-fourth",
+          "title": "Atlanta lands Essence Fest after New Orleans split",
+          "publisher": "Axios",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJo91dV0relUk5kuUDKyzgvnW4L3rNx1o-n7fVFFMxRTZkUlsrvsPYAj8HXAY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0D9rFjQaH07GHjXhLn3-1CrPamGCip3II2Gg4TAxUqPsU-rmmVyf3o1xO8U0"
         },
         {
-          "url": "https://www.fox8live.com/2026/12/02/onyxfest-replaces-new-orleans-essence-fest/",
-          "title": "New Orleans says Onyx Fest will replace the Essence Festival",
-          "publisher": "FOX 8 Local First",
+          "url": "https://www.wwltv.com/article/entertainment/events/festivals/this-new-festival-will-replace-essence-fest-in-new-orleans-in-2027/289-8db10233-f2c1-4233-b25b-4ec80b9fac7d",
+          "title": "This new festival will replace ESSENCE Fest in New Orleans in 2027",
+          "publisher": "WWLTV.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5SYFgbPGD3BPnHmPVfJYlZzX7x1zwDKOuoFSZ7NG8RCZl3P_RLMW-iyExZLk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDOkuDT9fnPcr5FkOdo9eV9-uKP5KAxgYOBaEU9cvIuGwxtJ2fee17liTkWX8"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "재경일보",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCuPMxImh6vcfX0hD2iKTtm1Z2UfnTWKQABzJ4ZONnuwOSWiu_6XeDjRkz0x0"
-        }
-      ]
-    },
-    {
-      "query": "portal",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T12:50:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/lsu/article/lsu-tigers-football-wide-receiver-jayce-brown-enters-transfer-portal-lane-kiffin-dominoes-294157159/",
-        "https://www.on3.com/teams/lsu-tigers/news/lsu-transfer-portal-tracker-which-tigers-are-leaving-kiffins-roster/",
-        "https://atozsports.com/college-football/ohio-state-buckeyes-news/intriguing-potential-ohio-state-football-transfer-portal-target-just-came-about-from-the-sec/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3tzGPC8aDOW6bBJyGYW8HQCs1EEkvYKpPjB2x0uKSMhZOB391Y2jvbP6_5U4",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/lsu/article/lsu-tigers-football-wide-receiver-jayce-brown-enters-transfer-portal-lane-kiffin-dominoes-294157159/",
-          "title": "LSU WR Jayce Brown plans to enter NCAA Transfer Portal — and the dominoes are set to fall",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3tzGPC8aDOW6bBJyGYW8HQCs1EEkvYKpPjB2x0uKSMhZOB391Y2jvbP6_5U4"
-        },
-        {
-          "url": "https://www.on3.com/teams/lsu-tigers/news/lsu-transfer-portal-tracker-which-tigers-are-leaving-kiffins-roster/",
-          "title": "Which LSU players are leaving Lane Kiffin's roster for the portal?",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKtv5q5M_U76KGh0QeAinj3sxZam3mY7QIXKgnuN1EGZcKc69OlOJLLWp_6RU"
-        },
-        {
-          "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/intriguing-potential-ohio-state-football-transfer-portal-target-just-came-about-from-the-sec/",
-          "title": "Intriguing potential Ohio State football transfer portal target just came about from the SEC",
-          "publisher": "A to Z Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQahtUElqVXmd8Lv9jmthAQfNK6tkW73H9GG7OzDPdqtWlXXNzI7Uyd-8dsFpQ"
-        }
-      ]
-    },
-    {
-      "query": "dadeschools",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T12:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcmiami.com/news/local/miami-dade-schools-lost-88000-students-now-theyre-considering-employee-buyouts/3897803/",
-        "https://www.miamiherald.com/news/local/education/article318472157.html",
-        "https://www.facebook.com/NBC6SouthFlorida/videos/from-teacher-shortages-to-buyouts-miami-dade-schools-face-a-major-shift/1151865500758083/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRJvLsaqZnnKXtGDqYw2_sOMhwq5f8dqKIhjDQbcWH839_TbKNF-_iu12o108",
-      "image_credit": "NBC 6 South Florida",
-      "news": [
-        {
-          "url": "https://www.nbcmiami.com/news/local/miami-dade-schools-lost-88000-students-now-theyre-considering-employee-buyouts/3897803/",
-          "title": "Miami-Dade schools lost 88,000 students. Now they're considering employee buyouts",
-          "publisher": "NBC 6 South Florida",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRJvLsaqZnnKXtGDqYw2_sOMhwq5f8dqKIhjDQbcWH839_TbKNF-_iu12o108"
-        },
-        {
-          "url": "https://www.miamiherald.com/news/local/education/article318472157.html",
-          "title": "Miami-Dade schools consider ‘early retirement’ buyouts to save millions",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqs0VqvXW0Jr4t9fuIkdFy3ccmK15-wJm2Jeubv2QTPVV8_U5b43ihiW9g8sA"
-        },
-        {
-          "url": "https://www.facebook.com/NBC6SouthFlorida/videos/from-teacher-shortages-to-buyouts-miami-dade-schools-face-a-major-shift/1151865500758083/",
-          "title": "NBC 6. . Just years after facing a teacher shortage, Miami-Dade County Public Schools is now considering early retirement buyouts to reduce costs. With enrollment declining and pot",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "putin",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T12:40:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl",
-        "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-        "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDEJ6BgTaOznrGokeiaoMFB74N57uDcVY0V16T36YUmeiL1y6KRckC9BwJko8",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl",
-          "title": "Takeaways from Putin’s epic end-of-year press conference",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDEJ6BgTaOznrGokeiaoMFB74N57uDcVY0V16T36YUmeiL1y6KRckC9BwJko8"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSny3-geSjJo9vjG5hiD49WVNCJq_NeJpUHiMKv8xBmRJI6PzkUedO5yXt87_Q"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-          "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYLEY7bnIpi_nOc2w7QKT_3j3C_i1OXYdYD0PuUZyX34_b7UgbCNI-JegcaTY"
-        }
-      ]
-    },
-    {
-      "query": "philadelphia phillies",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T12:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/phillies-news-cole-hamels-aaron-120000072.html",
-        "https://www.thegoodphight.com/philadelphia-phillies-news/89953/phillies-news-offense-best-numbers-front-offices",
-        "https://www.thegoodphight.com/philadelphia-phillies-news/89926/phillies-news-clearwater-roster-emmanuel-clase"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBb8vF-rdtddXkQakpuY5GMjk4p2KV9uR1MoYR56HbPul8w50VENdkTyjpvf0",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/phillies-news-cole-hamels-aaron-120000072.html",
-          "title": "Phillies News: Cole Hamels, Aaron Rowand, Emmanuel Clase",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBb8vF-rdtddXkQakpuY5GMjk4p2KV9uR1MoYR56HbPul8w50VENdkTyjpvf0"
-        },
-        {
-          "url": "https://www.thegoodphight.com/philadelphia-phillies-news/89953/phillies-news-offense-best-numbers-front-offices",
-          "title": "Phillies news: offense, best numbers, front offices",
-          "publisher": "The Good Phight",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo_PXF6m36_oqZ__kSMOi89iY75wNWakS2cYhjcuduWeqQMWdrxJaR5nWKslc"
-        },
-        {
-          "url": "https://www.thegoodphight.com/philadelphia-phillies-news/89926/phillies-news-clearwater-roster-emmanuel-clase",
-          "title": "Phillies news: Clearwater, roster, Emmanuel Clase",
-          "publisher": "The Good Phight",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo3BtkWrhwqw6s39CeGcFADhMT2uX7LNt906z4bOlKdhIUsROHA1GEmaQT-_U"
         }
       ]
     }
