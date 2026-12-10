@@ -3,47 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T16:33:20.105425Z",
+  "checked_at": "2026-12-10T17:02:03.755390Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "umass",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T16:40:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/western-michigan-broncos-vs-umass-minutemen-prediction-odds-2026-12-09/",
+        "https://dailycollegian.com/2026/12/dwayne-wimbley-jr-drives-minutemen-to-victory-in-career-night/",
+        "https://wmubroncos.com/news/2026/12/9/mens-basketball-broncos-clipped-late-by-minutemen-77-74.aspx"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/western-michigan-broncos-vs-umass-minutemen-prediction-odds-2026-12-09/",
+          "title": "Western Michigan vs UMass Prediction, Picks & Odds | 09 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo"
+        },
+        {
+          "url": "https://dailycollegian.com/2026/12/dwayne-wimbley-jr-drives-minutemen-to-victory-in-career-night/",
+          "title": "Dwayne Wimbley Jr. drives Minutemen to victory in career night",
+          "publisher": "Massachusetts Daily Collegian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROrTwJn_nuoev06mpvLmzmkHtVIjXiUz1Oqx8_9DaD9_s0Tk3JygQtjltDLMI"
+        },
+        {
+          "url": "https://wmubroncos.com/news/2026/12/9/mens-basketball-broncos-clipped-late-by-minutemen-77-74.aspx",
+          "title": "Broncos Clipped Late by Minutemen, 77-74",
+          "publisher": "Western Michigan University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSun5zoEd82Zk_x-_Bqfymns_eluye6lHqnPj5p40Yk_woAftmbwMqmnagxLMg"
+        }
+      ]
+    },
+    {
+      "query": "umass amherst",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T16:30:00Z",
+      "related_news_urls": [
+        "https://www.westernmassnews.com/2026/12/10/umass-amherst-officials-investigate-report-person-with-rifle-on-campus/",
+        "https://dailycollegian.com/2026/12/hfa-receives-1-5-million-donation-to-endow-western-culture-history-professor/",
+        "https://www.yahoo.com/news/videos/philanthropist-donates-1-5m-umass-003931758.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU0py1RMv6J8jh4d3c7NHWRODA-HIwUhpIUiwVpyLGYYyvRcx7hp_cm3xE2yg",
+      "image_credit": "Western Mass News",
+      "news": [
+        {
+          "url": "https://www.westernmassnews.com/2026/12/10/umass-amherst-officials-investigate-report-person-with-rifle-on-campus/",
+          "title": "UMass Amherst officials investigate report of person with rifle on-campus",
+          "publisher": "Western Mass News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU0py1RMv6J8jh4d3c7NHWRODA-HIwUhpIUiwVpyLGYYyvRcx7hp_cm3xE2yg"
+        },
+        {
+          "url": "https://dailycollegian.com/2026/12/hfa-receives-1-5-million-donation-to-endow-western-culture-history-professor/",
+          "title": "HFA receives $1.5 million donation to endow Western culture history professor",
+          "publisher": "Massachusetts Daily Collegian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrhsu7WeyKYJEjiDU4ZeJEoEjP96A-6tH05gTCgTZfBzKB6oyZBExoPOMGt94"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/philanthropist-donates-1-5m-umass-003931758.html",
+          "title": "Philanthropist donates $1.5M to UMass Amherst professorship",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJm-lzgPiPpcjsHWGCfWxq7jn0t6SG9ybGpfKIwgSV98MesTUOdeTQJeV2vXQ"
+        }
+      ]
+    },
     {
       "query": "cybersecurity tips against ai threats",
       "approx_searches": "500+",
       "published_at": "2026-12-10T15:50:00Z",
       "related_news_urls": [
-        "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
-        "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-        "https://www.huntress.com/blog/detecting-artex-intrusions"
+        "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
+        "https://www.cbc.ca/news/canada/cyberattacks-data-breaches-what-can-you-do-9.7453527",
+        "https://www.washingtonpost.com/nation/2026/12/03/what-cybersecurity-expert-is-doing-prepare-digital-doomsday/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT23nkxTmNSfmohWYN8c3OyqcuUomYcfS8guNMLT9nizv-LudNNeqviX7JaiFo",
-      "image_credit": "Forbes",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp4HmMzhkE492htzZfS4080u6et0274cC4KMgXkfm04ycoeMNDpf8FWglQreM",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
-          "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
-          "publisher": "Forbes",
+          "url": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
+          "title": "The AI 'hackpocalypse' is coming for you - here's how to get ready",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT23nkxTmNSfmohWYN8c3OyqcuUomYcfS8guNMLT9nizv-LudNNeqviX7JaiFo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp4HmMzhkE492htzZfS4080u6et0274cC4KMgXkfm04ycoeMNDpf8FWglQreM"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-          "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-          "publisher": "CNBC",
+          "url": "https://www.cbc.ca/news/canada/cyberattacks-data-breaches-what-can-you-do-9.7453527",
+          "title": "Worried about your data? Here are some things you can do",
+          "publisher": "CBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGnpg0B67EuP6cql7wqptbr7PUKMi3CTiKlQp1BT5OaxiiXAcDF6EsFtVsgtA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyNTSIt91E3TxSUpCbKIRXk5a3_m997zBbsCv22Rtzuw742PwlPFo4XHrR6b8"
         },
         {
-          "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
-          "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot",
-          "publisher": "Huntress",
+          "url": "https://www.washingtonpost.com/nation/2026/12/03/what-cybersecurity-expert-is-doing-prepare-digital-doomsday/",
+          "title": "What a cybersecurity expert is doing to prepare for a digital doomsday",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK0QKlqRO_Jn4h787rdDvp409dvkACGXKV2Icu-sUiVA6oQGEjEP0SNDDve0s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVANGaRqcIPdfsLGcTeEwrwVdMW_12SdPGnqpQcWgXv-QXDA4EqHUHUZRAlvE"
         }
       ]
     },
     {
-      "query": "why is the stock market down today",
-      "approx_searches": "5000+",
+      "query": "why is the market down today",
+      "approx_searches": "10000+",
       "published_at": "2026-12-10T15:40:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
@@ -82,8 +152,8 @@
       "published_at": "2026-12-10T15:30:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies",
-        "https://news.sky.com/story/eamonn-holmes-broadcaster-has-died-aged-67-13619004",
-        "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o"
+        "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
+        "https://news.sky.com/story/eamonn-holmes-broadcaster-has-died-aged-67-13619004"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHnu9WsMNwZxlAC5oFf7icqE9QZjSKiK9NOC6vxo_k3EZiUGABINWY-Kk9sLU",
       "image_credit": "The Guardian",
@@ -96,24 +166,24 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHnu9WsMNwZxlAC5oFf7icqE9QZjSKiK9NOC6vxo_k3EZiUGABINWY-Kk9sLU"
         },
         {
-          "url": "https://news.sky.com/story/eamonn-holmes-broadcaster-has-died-aged-67-13619004",
-          "title": "Eamonn Holmes: Broadcaster has died aged 67",
-          "publisher": "Sky News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Hpeyw3yS6k1PIiGPR4IPsB4iAey1LA9u7BrzmDaNjmOkV1FBGHx3AO9uer0"
-        },
-        {
           "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
           "title": "Eamonn Holmes: Former This Morning and GMTV presenter dies aged 67",
           "publisher": "BBC",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPpDGr7sYextoFEN8CWd9ZKw7bbZgpsbH4CiHIWCJPHHFWufglh9yda9VaFsM"
+        },
+        {
+          "url": "https://news.sky.com/story/eamonn-holmes-broadcaster-has-died-aged-67-13619004",
+          "title": "Eamonn Holmes: Broadcaster has died aged 67",
+          "publisher": "Sky News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG_gv-epz6KjdF5iJFjoUabt0mQTBeAm_2fVECLShuI__29imVQTrqmOWcvvM"
         }
       ]
     },
     {
       "query": "walter payton man of the year 2026",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T15:30:00Z",
       "related_news_urls": [
         "https://www.nfl.com/news/nfl-unveils-2026-club-winners-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
@@ -152,8 +222,8 @@
       "published_at": "2026-12-10T14:50:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
-        "https://apnews.com/article/mangione-double-jeopardy-unitedhealthcare-killing-d2bc68d9316c8b10a0ed28481a66628f",
-        "https://www.cbsnews.com/video/luigi-mangione-due-back-in-court-over-state-murder-charges/"
+        "https://www.cnn.com/2026/12/10/us/live-news/luigi-mangione-state-trial-hearing",
+        "https://www.newsnationnow.com/crime/luigi-mangione-state-murder-case/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60",
       "image_credit": "The New York Times",
@@ -166,18 +236,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60"
         },
         {
-          "url": "https://apnews.com/article/mangione-double-jeopardy-unitedhealthcare-killing-d2bc68d9316c8b10a0ed28481a66628f",
-          "title": "Judge rejects Luigi Mangione’s double jeopardy claims, allowing state murder case to proceed",
-          "publisher": "AP News",
+          "url": "https://www.cnn.com/2026/12/10/us/live-news/luigi-mangione-state-trial-hearing",
+          "title": "Live updates: Luigi Mangione state murder trial hearing",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuXEkPXSdwYWo_D8G_vhHIZpe1tv9OzXSO4WZJlz9CGMZ2bAGd3iMcINA6BPA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzsshC61IYZs4DUDbp3AopQdP1csHFI6da5nWJb1C5Uv0VhpXVDQRDtz7eHfs"
         },
         {
-          "url": "https://www.cbsnews.com/video/luigi-mangione-due-back-in-court-over-state-murder-charges/",
-          "title": "Luigi Mangione due back in court over state murder charges",
-          "publisher": "CBS News",
+          "url": "https://www.newsnationnow.com/crime/luigi-mangione-state-murder-case/",
+          "title": "Luigi Mangione will face state charges in UnitedHealthcare shooting",
+          "publisher": "NewsNation",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBkC586lznUIP7okLqGeWsf9XTocxpVB6WSjVVB_Qvttwp3jI-swPDLLFCyOQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvExO-yHDw1FcICM9wffyiP9c3Q1w1RqXeNG4XNJU-pRJQXRXtESdpA5XwXpk"
         }
       ]
     },
@@ -188,7 +258,7 @@
       "related_news_urls": [
         "https://app.dealroom.co/news/note/ticketmaster-closes-26-4m-buy-of-brazil-s-bilheteria-digital",
         "https://brooklyn.news12.com/2026/12/10/brooklyn-nets-ticketmaster-team-up-to-give-10-children-holiday-shopping-spree/6N6jtpGdPDA3yWoq6H1Grv",
-        "https://www.the-independent.com/bulletin/culture/bruno-mars-presale-ticketmaster-tour-uk-2027-b3100303.html"
+        "https://holler.country/news/breaking/heres-all-the-presale-info-you-need-for-ella-langleys-2027-dandelion-world-tour/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu15XHI6dsZvbzmbwZPYaN7hJxr73UaxLn34Sw04zFUKXbl-hw7RyoTcizbj4",
       "image_credit": "Dealroom",
@@ -208,11 +278,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREsiIfGr_CqZltJArNvWvwVM0A7vs3vrTP-iELCWEmyJIOeqoS9liRCphUXw8"
         },
         {
-          "url": "https://www.the-independent.com/bulletin/culture/bruno-mars-presale-ticketmaster-tour-uk-2027-b3100303.html",
-          "title": "How to get tickets for Bruno Mars’ UK tour as presale goes live",
-          "publisher": "The Independent",
+          "url": "https://holler.country/news/breaking/heres-all-the-presale-info-you-need-for-ella-langleys-2027-dandelion-world-tour/",
+          "title": "Here’s All The Pre-Sale Info You Need for Ella Langley’s 2027 ‘Dandelion’ World Tour",
+          "publisher": "Holler Country",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8T7mgnkhWU98QqH2Uct-7MCgUDeHSubgv4zI2AEh-kSDJfu2ftp49CHpTOs8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc4t2Vg75CYlb-okwdYw0ODIUptK0mvTKgR6yWkCAH6k8BIp_JBas-9hUGVyo"
         }
       ]
     },
@@ -221,13 +291,20 @@
       "approx_searches": "5000+",
       "published_at": "2026-12-10T14:40:00Z",
       "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
         "https://247sports.com/article/baylor-qb-dj-lagway-transfer-portal-294200444/",
-        "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-qb-dj-lagway-enters-transfer-portal-after-stints-at-florida-baylor-143756978.html",
-        "https://www.dallasnews.com/sports/baylor-bears/article/baylor-dj-lagway-jake-spavital-22574530.php"
+        "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-qb-dj-lagway-enters-transfer-portal-after-stints-at-florida-baylor-143756978.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBn9XujpmTX5j4-mFk0mOIaxRP2jO5yUbMCGqaZcXPdTQMZCb35Zj3yvRGWyM",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSADtoYEvoEy6Tms0oQhcHSKMYZ7XogihD0uwLRTOIITSFXxd1N2ZIF-lK7Fag",
+      "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
+          "title": "Baylor's DJ Lagway to enter transfer portal after coaching change",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSADtoYEvoEy6Tms0oQhcHSKMYZ7XogihD0uwLRTOIITSFXxd1N2ZIF-lK7Fag"
+        },
         {
           "url": "https://247sports.com/article/baylor-qb-dj-lagway-transfer-portal-294200444/",
           "title": "Baylor QB DJ Lagway to enter transfer portal",
@@ -241,19 +318,12 @@
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRTYlUt69UCzbItBuyUeyxJTEd5dmW8jl6Jd2OFGS5JIz9gsedj_xP86TdJJE"
-        },
-        {
-          "url": "https://www.dallasnews.com/sports/baylor-bears/article/baylor-dj-lagway-jake-spavital-22574530.php",
-          "title": "Baylor's QB DJ Lagway, OC Jake Spavital are apparently moving on amid coaching change",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM_BbimOY7o8_cs3Oof5nkQXEXDwA2MIIVAP9USJplKjFItX6bD2GzUZauNW4"
         }
       ]
     },
     {
       "query": "jamey johnson cancels shows emergency",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T14:40:00Z",
       "related_news_urls": [
         "https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-shows-due-to-emergency-fans-praying-god-is-in-control.html",
@@ -283,76 +353,6 @@
           "publisher": "Nacionale",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ5xSM6ub2n02buqoEjunh1LtXYV6lWPfaP3aW67yH8Hp-2rfwOW7XK-sL7NA"
-        }
-      ]
-    },
-    {
-      "query": "fbi director kash patel",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T14:30:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
-        "https://www.bloomberg.com/news/articles/2026-12-10/fbi-hack-exposed-data-on-agents-judges-and-white-house-staff",
-        "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyobt6ScAtllC9YoNYAe8uSRjThSqVsYpwWcFWJa0cVhLpefJqBWo_xAZO6A",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
-          "title": "Rep. Raskin accuses Kash Patel of cover-up after FBI crime database hit by cyberattack",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyobt6ScAtllC9YoNYAe8uSRjThSqVsYpwWcFWJa0cVhLpefJqBWo_xAZO6A"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/fbi-hack-exposed-data-on-agents-judges-and-white-house-staff",
-          "title": "FBI Hack Exposed Data on Agents, Judges and White House Staff",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRlAfvxh9VMhj1jJXbIx7Zmb_G1FKsBMdjcv3ghD4yFXpmvigO2uwFZovD-tA"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
-          "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUl1M37FI_cxAQYJfbH8DqB9wSGnREVJXYwaOqbup9OWNAUtrhK3eBuBVqrX4"
-        }
-      ]
-    },
-    {
-      "query": "jake spavital",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T14:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/arkansas/article/jake-spavital-new-arkansas-offensive-coordinator-294199954/",
-        "https://www.wholehogsports.com/news/2026/dec/10/report-jake-spavital-to-be-named-arkansas-football-offensive-coordinator/",
-        "https://www.footballscoop.com/2026/12/10/arkansas-expected-to-hire-baylor-oc-jake-spavital-as-offensive-coordinator"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPn_G8RFqkoxGxP8Sq12BzBa1ZWT3nncRDWFRFFWoyCeWLG4SMUs4Zzt2NFT4",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/arkansas/article/jake-spavital-new-arkansas-offensive-coordinator-294199954/",
-          "title": "Jake Spavital expected to be hired as offensive coordinator at Arkansas, per report",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPn_G8RFqkoxGxP8Sq12BzBa1ZWT3nncRDWFRFFWoyCeWLG4SMUs4Zzt2NFT4"
-        },
-        {
-          "url": "https://www.wholehogsports.com/news/2026/dec/10/report-jake-spavital-to-be-named-arkansas-football-offensive-coordinator/",
-          "title": "Reports: Jake Spavital to be named Arkansas football offensive coordinator",
-          "publisher": "Whole Hog Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRedz8yj6s7CYqIDoHN4g9kWyTF-_DVCUTKmCghbFJmqBfwEpQzU5pk6l6EoP8"
-        },
-        {
-          "url": "https://www.footballscoop.com/2026/12/10/arkansas-expected-to-hire-baylor-oc-jake-spavital-as-offensive-coordinator",
-          "title": "Arkansas expected to hire Baylor OC Jake Spavital as offensive coordinator",
-          "publisher": "FootballScoop.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR28XmvfKAJ6azXkDQRb17f5t7wVnBsw1_Mbubroyh9r2w7iKtbFZDsF4MiCck"
         }
       ]
     }
