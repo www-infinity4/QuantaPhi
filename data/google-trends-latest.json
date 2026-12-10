@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T11:01:36.203645Z",
+  "checked_at": "2026-12-10T11:32:47.481001Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "bay news 9",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T11:10:00Z",
+      "related_news_urls": [
+        "https://www.fox13news.com/news/cambridge-christian-community-mourns-teen-quarterback-after-cancer-battle",
+        "https://baynews9.com/fl/tampa/news/2026/12/09/16-year-old-quarterback-tyler-harrison-dies-after-battle-with-bone-cancer",
+        "https://www.foxnews.com/outkick-sports/bucs-qb-baker-mayfield-shares-emotional-tribute-15-year-old-quarterback-tyler-harrison-dies-cancer"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRco3290MTkI5Wx6HOaFc89t1uIkSu01iwVFTRFRicUJEIYGQyTzAhxQP9SkMg",
+      "image_credit": "FOX 13 Tampa Bay",
+      "news": [
+        {
+          "url": "https://www.fox13news.com/news/cambridge-christian-community-mourns-teen-quarterback-after-cancer-battle",
+          "title": "Cambridge Christian community mourns teen quarterback after cancer battle",
+          "publisher": "FOX 13 Tampa Bay",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRco3290MTkI5Wx6HOaFc89t1uIkSu01iwVFTRFRicUJEIYGQyTzAhxQP9SkMg"
+        },
+        {
+          "url": "https://baynews9.com/fl/tampa/news/2026/12/09/16-year-old-quarterback-tyler-harrison-dies-after-battle-with-bone-cancer",
+          "title": "16-year-old quarterback Tyler Harrison dies after battle with bone cancer",
+          "publisher": "Bay News 9",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsaqMpcszgmJOAJFgAScq7qv5reT0FMpHdDDdQ6ldCbWKZYFpnxCaUcf4n74s"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/bucs-qb-baker-mayfield-shares-emotional-tribute-15-year-old-quarterback-tyler-harrison-dies-cancer",
+          "title": "Bucs QB Baker Mayfield shares emotional tribute after 15-year-old quarterback Tyler Harrison dies of cancer",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3nCXr8oX_R1M6IOVf0DFwDTeo8Jere96OhA1YL2VLYZaCwi-fwhTA6-3cOxQ"
+        }
+      ]
+    },
+    {
+      "query": "florida",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T11:10:00Z",
+      "related_news_urls": [
+        "https://www.wtsp.com/article/news/local/hillsboroughcounty/amanda-brown-willie-crain-jr-execution-tampa-florida/67-cc1dc8c7-cddb-417c-94de-aef7e82390f0",
+        "https://www.nbcnews.com/news/us-news/floridas-last-scheduled-execution-record-year-man-convicted-rcna613861",
+        "https://www.usatoday.com/story/news/nation/2026/12/08/willie-seth-crain-florida-execution-amanda-brown/93151858007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9w3Fj1qeSWeEt0-WRc9W-0bNRXr2ZKeSEu-FEdimGVr5Demo3IfyYDxvGzBI",
+      "image_credit": "wtsp.com",
+      "news": [
+        {
+          "url": "https://www.wtsp.com/article/news/local/hillsboroughcounty/amanda-brown-willie-crain-jr-execution-tampa-florida/67-cc1dc8c7-cddb-417c-94de-aef7e82390f0",
+          "title": "‘I never forgot her’: Amanda Brown’s brother hopes for answers ahead of killer’s execution",
+          "publisher": "wtsp.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9w3Fj1qeSWeEt0-WRc9W-0bNRXr2ZKeSEu-FEdimGVr5Demo3IfyYDxvGzBI"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/floridas-last-scheduled-execution-record-year-man-convicted-rcna613861",
+          "title": "Florida’s last scheduled execution in a record year is a man convicted of killing a 7-year-old girl",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdYDlOcMg8wW3piIL1aM7BnYvrd8k1qKogwyJTyw66Hm-uZW4DeLcIQXYwZy4"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/nation/2026/12/08/willie-seth-crain-florida-execution-amanda-brown/93151858007/",
+          "title": "Girl's mom brought home a new man. She was never seen alive again",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbqtf3R8xUxlZhcc1-yxvSXNX6wNd9nWDfm1sMfC-qBRQw_9YuzxYQP2WFTZE"
+        }
+      ]
+    },
+    {
+      "query": "brick",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T11:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cw24e2gelnpqo",
+        "https://www.theguardian.com/uk-news/2026/dec/09/teenagers-charged-murder-sheila-pickering-brick-thrown-bus",
+        "https://people.com/much-loved-mom-69-dies-after-brick-thrown-bus-3-teenage-boys-charged-with-murder-12359664"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRd94RS-NRJyrPijayL8kyZVgWhtvSv8uMoOlWA0bAQohhAkPcIYbImXUtnLyw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cw24e2gelnpqo",
+          "title": "Thornaby teens accused of murdering woman hit by 'concrete' on bus",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRd94RS-NRJyrPijayL8kyZVgWhtvSv8uMoOlWA0bAQohhAkPcIYbImXUtnLyw"
+        },
+        {
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/teenagers-charged-murder-sheila-pickering-brick-thrown-bus",
+          "title": "Three boys charged with murder of woman who was hit by brick thrown at bus",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDQ2vVkkDF-eZq1Zml4nFvg9Yx4EZJ8RRhpzuUwxcmvucRRyyEkROHUR3AbqQ"
+        },
+        {
+          "url": "https://people.com/much-loved-mom-69-dies-after-brick-thrown-bus-3-teenage-boys-charged-with-murder-12359664",
+          "title": "‘Much-Loved’ Mom, 69, Dies After Being Struck in the Head by Brick Thrown at Bus as 3 Teens Charged with Murder",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlkmZiYRxdxXGPdKEg3zTUXfJXrIwrsEFSZwYUH0NxD0Yn_es29XFoNJ0fsmY"
+        }
+      ]
+    },
+    {
+      "query": "marlyne barrett chicago med tribute",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T10:50:00Z",
+      "related_news_urls": [
+        "https://people.com/chicago-med-remembers-barrett-with-moving-tribute-after-actress-death-at-48-12362553",
+        "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
+        "https://deadline.com/2026/12/chicago-med-tribute-marlyne-barrett-fall-finale-1237246333/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNlaYbxBJ7Ns6-UwZ-LWp0LxilaeCE045BJ_UyGcMl6qA2sNFdergm7SzTnBI",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/chicago-med-remembers-barrett-with-moving-tribute-after-actress-death-at-48-12362553",
+          "title": "‘Chicago Med’ Remembers Marlyne Barrett with Special Tribute After Actress’ Death at 48",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNlaYbxBJ7Ns6-UwZ-LWp0LxilaeCE045BJ_UyGcMl6qA2sNFdergm7SzTnBI"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
+          "title": "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrb9hOFbYUQGvr0C2qOPYmUOjeRXyMmmVh9SxcQ6EXH9PSTmZVkG4fNHKHQGc"
+        },
+        {
+          "url": "https://deadline.com/2026/12/chicago-med-tribute-marlyne-barrett-fall-finale-1237246333/",
+          "title": "‘Chicago Med’ Pays Tribute To Marlyne Barrett Following Death At 48",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKmidvRK60-OMKPESVTseqA1bLb9-b2oZJN4qt4ZN5Z6JrLeCIE-N5tqBrKR4"
+        }
+      ]
+    },
+    {
+      "query": "kathleen turner",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T10:50:00Z",
+      "related_news_urls": [
+        "https://people.com/michael-douglas-reveals-kathleen-turner-sent-him-a-note-after-he-shared-their-romance-12360375",
+        "https://ew.com/kathleen-turner-note-to-michael-douglas-after-he-wrote-about-affair-12361099",
+        "https://pagesix.com/2026/12/09/celebrity-news/michael-douglas-reveals-how-kathleen-turner-felt-about-him-exposing-their-affair/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOAeW7kwWdxyjhjhFtk2gmlVQ-QaxcoIl_2hrPS2A3IoikFhEUwBBZ5Ie328Y",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/michael-douglas-reveals-kathleen-turner-sent-him-a-note-after-he-shared-their-romance-12360375",
+          "title": "Michael Douglas Says Kathleen Turner Sent Him a Note After the Release of His Memoir Revealed Their Secret Affair (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOAeW7kwWdxyjhjhFtk2gmlVQ-QaxcoIl_2hrPS2A3IoikFhEUwBBZ5Ie328Y"
+        },
+        {
+          "url": "https://ew.com/kathleen-turner-note-to-michael-douglas-after-he-wrote-about-affair-12361099",
+          "title": "Michael Douglas says Kathleen Turner sent him a note after his memoir discussed their affair — here’s what it said",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNm6zo10oNJXJysztofyY98wvwpYzACknSlBc2TZyqLbSdg7gI0GkK_DfnT3o"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/09/celebrity-news/michael-douglas-reveals-how-kathleen-turner-felt-about-him-exposing-their-affair/",
+          "title": "Michael Douglas reveals how Kathleen Turner felt about him exposing their affair",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKFDhs4B2HN3JZAoqrzfzafVWKbNF6H4g_LD_sUlPpl-gQ-4kuBijejtSVwWM"
+        }
+      ]
+    },
     {
       "query": "australia national cricket team vs new zealand national cricket team",
       "approx_searches": "1000+",
       "published_at": "2026-12-10T10:40:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
-        "https://www.theguardian.com/sport/2026/dec/10/australia-new-zealand-first-test-day-two-cricket-match-report",
-        "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham"
+        "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham",
+        "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-devon-conway-henry-nicholls-partnership-leads-new-zealands-fightback-on-day-two/TNKUAPDUT5G7RKQ24UWDYNZCZM/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShzHcu9RRkdPRaOJlHML1O8erSioIZcdJRIyrKDR2Tmi3KVKUv0aWkJYTGpPM",
       "image_credit": "Cricinfo",
@@ -26,18 +201,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShzHcu9RRkdPRaOJlHML1O8erSioIZcdJRIyrKDR2Tmi3KVKUv0aWkJYTGpPM"
         },
         {
-          "url": "https://www.theguardian.com/sport/2026/dec/10/australia-new-zealand-first-test-day-two-cricket-match-report",
-          "title": "New Zealand dig in to frustrate Australia on day two of first Test",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpiPvkV4NUi3OdF1HBxBYUpDbGs4KlinowwxmKf1pb6ZHF5x3uXvoPiE-ERX0"
-        },
-        {
           "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham",
           "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
           "publisher": "cricket.com.au",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPypQulIMnZA_zjQCVT12xUNxVLRj51op9E0Fm-E9Vne4NsuhsKlc5g09UEWs"
+        },
+        {
+          "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-devon-conway-henry-nicholls-partnership-leads-new-zealands-fightback-on-day-two/TNKUAPDUT5G7RKQ24UWDYNZCZM/",
+          "title": "Conway-Nicholls partnership leads Black Caps’ fightback against Australia",
+          "publisher": "NZ Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8lBsw3giWA0hfDTUEIiJhVDhoKc1rr_sLCXARqYFRnouQULBtdUBi6pnikiw"
         }
       ]
     },
@@ -112,78 +287,43 @@
       ]
     },
     {
-      "query": "sarasota weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T10:30:00Z",
-      "related_news_urls": [
-        "https://www.heraldtribune.com/story/weather/2026/12/10/torando-warning-sarasota-florida-weather-alert/93171652007/",
-        "https://www.pnj.com/story/weather/2026/12/06/florida-weather-storms-tornado-cooler-temperatures/93113852007/",
-        "https://www.yahoo.com/news/videos/tornadoes-possible-parts-florida-143457930.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7gr8HXwkST9yZ0YHelBh18t-QXhplDZJ_Yf7C3LrovWyq9H3DBFR8kBXonLM",
-      "image_credit": "Sarasota Herald-Tribune",
-      "news": [
-        {
-          "url": "https://www.heraldtribune.com/story/weather/2026/12/10/torando-warning-sarasota-florida-weather-alert/93171652007/",
-          "title": "Tornado warning issued for Sarasota area",
-          "publisher": "Sarasota Herald-Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7gr8HXwkST9yZ0YHelBh18t-QXhplDZJ_Yf7C3LrovWyq9H3DBFR8kBXonLM"
-        },
-        {
-          "url": "https://www.pnj.com/story/weather/2026/12/06/florida-weather-storms-tornado-cooler-temperatures/93113852007/",
-          "title": "Parts of Florida face tornado threat before temperatures get cooler",
-          "publisher": "Pensacola News Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl8BX8hKoenBkhM8Z-7zUZaUNnO1HBqoLbW7AqfQ1IXx0V5tmG3--sjYNcvqo"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/tornadoes-possible-parts-florida-143457930.html",
-          "title": "Tornadoes possible in parts of Florida",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3z-IZ5Up4gPibtBmSfnAqRUYAeKOvQ8xsjbvvukXYVaT7qhH618BBlTPT-lM"
-        }
-      ]
-    },
-    {
-      "query": "iman vellani",
+      "query": "ciara",
       "approx_searches": "100+",
-      "published_at": "2026-12-10T10:30:00Z",
+      "published_at": "2026-12-10T10:40:00Z",
       "related_news_urls": [
-        "https://digg.com/entertainment/7ia08bph",
-        "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/",
-        "https://www.aol.com/articles/doomsday-official-podcast-confirms-popular-090430000.html"
+        "https://www.architecturaldigest.com/story/ciara-and-russell-wilson-estate-design-by-ryan-saghian",
+        "https://www.revolt.tv/article/ciara-russell-wilson-architectural-digest-home-tour",
+        "https://people.com/ciara-and-russell-wilson-19-acre-family-home-with-bowling-alley-nfl-gym-see-inside-12361231"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRROQDLz08rxtma_ta8_kK3p0wKdN1M5-4XNK9iLBqH7vN9hFnHWDjru6zHVWw",
-      "image_credit": "Digg",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8NCgHzw15x8aLWumK7Sdr5r8oxEwk4QO5k7U7ecFsj1wK3wNgSl5UX_p4CKY",
+      "image_credit": "Architectural Digest",
       "news": [
         {
-          "url": "https://digg.com/entertainment/7ia08bph",
-          "title": "Iman Vellani’s Ms. Marvel reportedly has Avengers: Doomsday plans",
-          "publisher": "Digg",
+          "url": "https://www.architecturaldigest.com/story/ciara-and-russell-wilson-estate-design-by-ryan-saghian",
+          "title": "At Ciara and Russell Wilson’s Over-the-Top Family Home, Every Night Is Game Night",
+          "publisher": "Architectural Digest",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRROQDLz08rxtma_ta8_kK3p0wKdN1M5-4XNK9iLBqH7vN9hFnHWDjru6zHVWw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8NCgHzw15x8aLWumK7Sdr5r8oxEwk4QO5k7U7ecFsj1wK3wNgSl5UX_p4CKY"
         },
         {
-          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/",
-          "title": "Major MCU Disney+ Hero Seemingly Confirmed For Avengers: Doomsday Return After 3 Years Absence",
-          "publisher": "ScreenRant",
+          "url": "https://www.revolt.tv/article/ciara-russell-wilson-architectural-digest-home-tour",
+          "title": "Inside Ciara and Russell Wilson’s Connecticut home tour",
+          "publisher": "Revolt TV",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ-9PfZCHrhxvJR_0EWByd13buPhslqa3C_yXrCAjrKHehtrgX-2ieXwnAmpY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxkpm7iRDW04h6FV_reLbSvgtCzy-4DklDuEA8JPltxKjvO4IwIKC2zuvctcU"
         },
         {
-          "url": "https://www.aol.com/articles/doomsday-official-podcast-confirms-popular-090430000.html",
-          "title": "Doomsday Official Podcast confirms popular fan theory regarding Iman Vellani's Kamala Khan",
-          "publisher": "AOL.com",
+          "url": "https://people.com/ciara-and-russell-wilson-19-acre-family-home-with-bowling-alley-nfl-gym-see-inside-12361231",
+          "title": "Ciara and Russell Wilson Open the Doors to Their 19-Acre Family Home with a Bowling Alley and Sprawling ‘NFL Gym’",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1hzrNCIky2X2YGEAA2MSFgA8wuZML0jvh4kzqzgP-S6Iv5Uak0v_9yFfObf4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR21ad4udFUK4GOjQaFzsLqehJ-R8BalF228VUtXFsC3Chlj3jkVbIbhFyf6Is"
         }
       ]
     },
     {
       "query": "jessica biel",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-10T10:30:00Z",
       "related_news_urls": [
         "https://www.foxnews.com/entertainment/jessica-biel-makes-blunt-confession-early-sex-life-justin-timberlake-not-kidding",
@@ -213,146 +353,6 @@
           "publisher": "Extra",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTafjti6wJJQgYqtqA8sl_agv0iOe86av0YYfhqRCwiws2If-ppCjzoq8RTFWM"
-        }
-      ]
-    },
-    {
-      "query": "ga lottery",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T10:30:00Z",
-      "related_news_urls": [
-        "https://www.gainesvilletimes.com/life/get-out/3-million-lottery-ticket-sold-at-flowery-branch-convenience-store/",
-        "https://www.wsbtv.com/news/local/georgia-lottery-player-flowery-branch-wins-3-million-scratcher/KORAFACZYBEGHLH2G4XWKC33KM/",
-        "https://www.11alive.com/article/news/lottery/georgia-lottery-winnings-3-million-scratch-ticket-flowery-branch/85-ec294758-c121-4dec-82a4-7a4d4887dff7"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBZrlDL6x_6KjzyTlRVTgDAnGJ436c30ciwFV6uL1z_xjE1B5bA9e03ledx_s",
-      "image_credit": "Gainesville Times",
-      "news": [
-        {
-          "url": "https://www.gainesvilletimes.com/life/get-out/3-million-lottery-ticket-sold-at-flowery-branch-convenience-store/",
-          "title": "$3 million lottery ticket sold at Flowery Branch convenience store",
-          "publisher": "Gainesville Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBZrlDL6x_6KjzyTlRVTgDAnGJ436c30ciwFV6uL1z_xjE1B5bA9e03ledx_s"
-        },
-        {
-          "url": "https://www.wsbtv.com/news/local/georgia-lottery-player-flowery-branch-wins-3-million-scratcher/KORAFACZYBEGHLH2G4XWKC33KM/",
-          "title": "Georgia Lottery player in Flowery Branch wins $3 million from scratcher",
-          "publisher": "WSB-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBdeQoiyyCJsHRbI-XV2tKH-SImAos7SimvtuuMkpc3igUp-jCtmCNOPVyc54"
-        },
-        {
-          "url": "https://www.11alive.com/article/news/lottery/georgia-lottery-winnings-3-million-scratch-ticket-flowery-branch/85-ec294758-c121-4dec-82a4-7a4d4887dff7",
-          "title": "$3 million lottery scratch ticket win in Flowery Branch",
-          "publisher": "11Alive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGslBijj5Pp-mZGwUgDS8GyEI8z26No9EjZRHm9JHi7sTNO7ThRqBxOtNbdAQ"
-        }
-      ]
-    },
-    {
-      "query": "horoscope today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T10:30:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/life/horoscopes/2026/12/10/horoscopes-today/93171528007/",
-        "https://www.thecut.com/article/daily-horoscopes-by-madame-clairevoyant-december-10-2026.html",
-        "https://www.dallasnews.com/arts-entertainment/horoscopes/article/royal-stars-horoscope-thurs-dec-10-2026-22569418.php"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOydvico0icwKf-5VG0S7vrsT8i_AvQKkdvavh0FKeQeoh71_3_oft_lXd1e4",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/life/horoscopes/2026/12/10/horoscopes-today/93171528007/",
-          "title": "Horoscopes Today, December 10, 2026",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOydvico0icwKf-5VG0S7vrsT8i_AvQKkdvavh0FKeQeoh71_3_oft_lXd1e4"
-        },
-        {
-          "url": "https://www.thecut.com/article/daily-horoscopes-by-madame-clairevoyant-december-10-2026.html",
-          "title": "Your Daily Horoscope by Madame Clairevoyant: December 10, 2026",
-          "publisher": "The Cut",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScAvjwkcaQstDuYqPO9Zoxb3W5P4Z660U5uVtqku9vEM0_jW1yI3HqCLzgG1U"
-        },
-        {
-          "url": "https://www.dallasnews.com/arts-entertainment/horoscopes/article/royal-stars-horoscope-thurs-dec-10-2026-22569418.php",
-          "title": "Royal Stars Horoscope for Thurs., Dec. 10, 2026",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTql22qw7zpxRCruNDG2eZFxdReTVpXUWlk65bjhCuz68wY5Xgc8Ff8PUIqUfM"
-        }
-      ]
-    },
-    {
-      "query": "klystron 9",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T10:20:00Z",
-      "related_news_urls": [
-        "https://www.tampabay.com/news/2026/12/08/chick-fil-a-st-petersburg-fourth-street-north-expansion-drive-through-apartment-businesses/",
-        "https://baynews9.com/fl/tampa/news/2026/12/09/fourth-street-north-tenants-protest-chick-fil-a-expansion-plan",
-        "https://www.wmnf.org/st-petersburg-tenants-to-be-displaced-by-chick-fil-a-blame-city-council-landlord-and-chamber-of-commerce-2/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkCvNc1ifftd8Ex3zJWKsu-WQPlGHSrF-puMdLW7dtfkZG1ef_adw5XTKrHWo",
-      "image_credit": "Tampa Bay Times",
-      "news": [
-        {
-          "url": "https://www.tampabay.com/news/2026/12/08/chick-fil-a-st-petersburg-fourth-street-north-expansion-drive-through-apartment-businesses/",
-          "title": "‘A hell of a time’: Neighbors who may be displaced by St. Pete Chick-fil-A ponder lease offer",
-          "publisher": "Tampa Bay Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkCvNc1ifftd8Ex3zJWKsu-WQPlGHSrF-puMdLW7dtfkZG1ef_adw5XTKrHWo"
-        },
-        {
-          "url": "https://baynews9.com/fl/tampa/news/2026/12/09/fourth-street-north-tenants-protest-chick-fil-a-expansion-plan",
-          "title": "Fourth Street North tenants protest Chick-fil-A expansion plan",
-          "publisher": "Bay News 9",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk0UfFlnuuAM1dTCmCju_sFvEGY1ijigKPSd5zmDu5VbAw5rb_x0HFaJ4oRcE"
-        },
-        {
-          "url": "https://www.wmnf.org/st-petersburg-tenants-to-be-displaced-by-chick-fil-a-blame-city-council-landlord-and-chamber-of-commerce-2/",
-          "title": "St. Petersburg tenants to be displaced by Chick-Fil-A blame city council, landlord and Chamber of Commerce",
-          "publisher": "WMNF 88.5 FM Tampa",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvmG0zEwPRY1Ib_iDoGXIxVOLeNBfa_f-36r1LFH46FgaB_1D-ojPTr1pgp1I"
-        }
-      ]
-    },
-    {
-      "query": "vti stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T10:10:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/stock-market-crashes-2027-vanguard-181302624.html",
-        "https://www.fool.com/investing/2026/12/07/vti-barely-beat-the-s-and-p-500-for-the-past-25-years-i-m-buying-more/",
-        "https://www.theglobeandmail.com/investing/markets/stocks/SCHW/pressreleases/9140974/here-are-the-4-etfs-im-holding-for-decades-even-if-a-recession-is-coming/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdPJ02rKdYN-rbDK37hDY1RvqGDInWpNH2noNmyLmqqQOqMrc-HxI32z9Jg2w",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-crashes-2027-vanguard-181302624.html",
-          "title": "If the Stock Market Crashes in 2027, This Vanguard ETF Could Be Among the Worst to Own",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdPJ02rKdYN-rbDK37hDY1RvqGDInWpNH2noNmyLmqqQOqMrc-HxI32z9Jg2w"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/07/vti-barely-beat-the-s-and-p-500-for-the-past-25-years-i-m-buying-more/",
-          "title": "VTI Barely Beat the S&P 500 for the Past 25 Years. I'm Buying More.",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRML8HEJsW0gFY4Zws6mx8zL8WDOAxWXEsTJf1KVbVhSRpdjAwyr3mvFAHwL3I"
-        },
-        {
-          "url": "https://www.theglobeandmail.com/investing/markets/stocks/SCHW/pressreleases/9140974/here-are-the-4-etfs-im-holding-for-decades-even-if-a-recession-is-coming/",
-          "title": "Here Are the 4 ETFs I'm Holding for Decades, Even if a Recession Is Coming",
-          "publisher": "The Globe and Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGGN6B4pzV3-CzBYol2qewa9GVfTs8LR1uVlvztiOIHMMAPDFqV7hxBv46wyI"
         }
       ]
     }
