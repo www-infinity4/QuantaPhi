@@ -3,12 +3,222 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T12:41:02.307012Z",
+  "checked_at": "2026-12-10T13:01:48.298267Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "navi pillay",
+      "query": "dadeschools",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T12:40:00Z",
+      "related_news_urls": [
+        "https://www.miamiherald.com/news/local/education/article318472157.html",
+        "https://www.nbcmiami.com/news/local/miami-dade-schools-lost-88000-students-now-theyre-considering-employee-buyouts/3897803/",
+        "https://www.cbsnews.com/miami/video/miami-dade-county-public-schools-proposes-early-retirement-buyouts-for-teachers/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqs0VqvXW0Jr4t9fuIkdFy3ccmK15-wJm2Jeubv2QTPVV8_U5b43ihiW9g8sA",
+      "image_credit": "Miami Herald",
+      "news": [
+        {
+          "url": "https://www.miamiherald.com/news/local/education/article318472157.html",
+          "title": "Miami-Dade schools consider ‘early retirement’ buyouts to save millions",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqs0VqvXW0Jr4t9fuIkdFy3ccmK15-wJm2Jeubv2QTPVV8_U5b43ihiW9g8sA"
+        },
+        {
+          "url": "https://www.nbcmiami.com/news/local/miami-dade-schools-lost-88000-students-now-theyre-considering-employee-buyouts/3897803/",
+          "title": "Miami-Dade schools lost 88,000 students. Now they're considering employee buyouts",
+          "publisher": "NBC 6 South Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRJvLsaqZnnKXtGDqYw2_sOMhwq5f8dqKIhjDQbcWH839_TbKNF-_iu12o108"
+        },
+        {
+          "url": "https://www.cbsnews.com/miami/video/miami-dade-county-public-schools-proposes-early-retirement-buyouts-for-teachers/",
+          "title": "Miami-Dade County Public Schools proposes early retirement buyouts for teachers",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKwEAklTbKhuEX1oBtEDFs-9EPJHdgmPusvy3QYwGMKY1cKViKelPMFhmtsgA"
+        }
+      ]
+    },
+    {
+      "query": "dario amodei",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T12:40:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropics-stock-price-end-205001568.html",
+        "https://www.investors.com/news/technology/anthropic-stock-ipo-ant-evercore-initiation-outperform/",
+        "https://seekingalpha.com/article/4976441-anthropic-tokenmaxing-is-the-past-datacenter-slowdown-and-volatility-the-present"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQie5g-ILUzde8lcuRHNSc63T0P1n8-hd44m80qT_HTZVuqmUy7DNpGllpjDZM",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropics-stock-price-end-205001568.html",
+          "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQie5g-ILUzde8lcuRHNSc63T0P1n8-hd44m80qT_HTZVuqmUy7DNpGllpjDZM"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/anthropic-stock-ipo-ant-evercore-initiation-outperform/",
+          "title": "Anthropic Gets Bullish Rating On This Long-Term Opportunity",
+          "publisher": "Investor's Business Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGcb86LnVHAy6UhZQphQmPb9d86DKneXFfv6VepfxbQMpggCQNeAcqSlXtXZc"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4976441-anthropic-tokenmaxing-is-the-past-datacenter-slowdown-and-volatility-the-present",
+          "title": "Anthropic: Tokenmaxing Is The Past, Datacenter Slowdown And Volatility The Present (ANT)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7pr7cVLDvVqntJrGkDg1dgK8gChv7j0Kk350No2_s2uQvSx4J2Ov6Q9aRnk"
+        }
+      ]
+    },
+    {
+      "query": "g20 summit 2026",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T12:40:00Z",
+      "related_news_urls": [
+        "https://www.sun-sentinel.com/2026/12/04/70-miles-of-major-south-florida-highway-to-close-for-g20-summit/",
+        "https://www.axios.com/local/miami/2026/12/10/doral-g20-traffic-schools-transit-security",
+        "https://www.nbcmiami.com/g20-miami/all-g20-summit-traffic-impacts-see-the-road-closures-detours-in-south-florida/3898002/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa3W_c5UpA5166e7qfsX4aVsa8VXu3JnDZID2hCjP-c48dqWHTtW4kO3wQ-RM",
+      "image_credit": "Sun Sentinel",
+      "news": [
+        {
+          "url": "https://www.sun-sentinel.com/2026/12/04/70-miles-of-major-south-florida-highway-to-close-for-g20-summit/",
+          "title": "70 miles of major South Florida highway to close for G20 summit",
+          "publisher": "Sun Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa3W_c5UpA5166e7qfsX4aVsa8VXu3JnDZID2hCjP-c48dqWHTtW4kO3wQ-RM"
+        },
+        {
+          "url": "https://www.axios.com/local/miami/2026/12/10/doral-g20-traffic-schools-transit-security",
+          "title": "Doral is hosting the G20 next week. Expect impacts to traffic, transit and schools",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh_ZXSuzWpUvt1LPCtcKrdjcQpmtYCpFycXtl9tRS69bHZmfZzzyLbOv77veY"
+        },
+        {
+          "url": "https://www.nbcmiami.com/g20-miami/all-g20-summit-traffic-impacts-see-the-road-closures-detours-in-south-florida/3898002/",
+          "title": "All G20 Summit traffic impacts: See the road closures, detours in South Florida",
+          "publisher": "NBC 6 South Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC419cI3oP521C1xQDXNOAPEh9a6E2qx48CcKppGOoYo6r7nR5Hidjra_8LSQ"
+        }
+      ]
+    },
+    {
+      "query": "philadelphia phillies",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T12:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mlb/articles/where-philadelphia-phillies-rank-nl-134549190.html",
+        "https://www.bravestoday.com/p/state-of-the-nl-east-philadelphia-phillies-offseason",
+        "https://sports.yahoo.com/mlb/articles/phillies-news-cole-hamels-aaron-120000072.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShmMdrvySti_9IpThgSZwA0DimagyctU9oUrZgNY0Tv61IpUDPAO0XVoaKslU",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/where-philadelphia-phillies-rank-nl-134549190.html",
+          "title": "Where Do the Philadelphia Phillies Rank in the NL East Right Now?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShmMdrvySti_9IpThgSZwA0DimagyctU9oUrZgNY0Tv61IpUDPAO0XVoaKslU"
+        },
+        {
+          "url": "https://www.bravestoday.com/p/state-of-the-nl-east-philadelphia-phillies-offseason",
+          "title": "State of the NL East: Can the Phillies Take Three More From Atlanta?",
+          "publisher": "Braves Today | Lindsay Crosby",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtMk2waJeeO3HD_krccWWn4JmrAJQQJXnv3art09H2TMYGuT12EABtje_xk7E"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/phillies-news-cole-hamels-aaron-120000072.html",
+          "title": "Phillies News: Cole Hamels, Aaron Rowand, Emmanuel Clase",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBb8vF-rdtddXkQakpuY5GMjk4p2KV9uR1MoYR56HbPul8w50VENdkTyjpvf0"
+        }
+      ]
+    },
+    {
+      "query": "putin",
       "approx_searches": "100+",
+      "published_at": "2026-12-10T12:40:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl",
+        "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+        "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDEJ6BgTaOznrGokeiaoMFB74N57uDcVY0V16T36YUmeiL1y6KRckC9BwJko8",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl",
+          "title": "Takeaways from Putin’s epic end-of-year press conference",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDEJ6BgTaOznrGokeiaoMFB74N57uDcVY0V16T36YUmeiL1y6KRckC9BwJko8"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+          "title": "As War Weighs on Russians, Putin Holds Marathon Question Session",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYLEY7bnIpi_nOc2w7QKT_3j3C_i1OXYdYD0PuUZyX34_b7UgbCNI-JegcaTY"
+        },
+        {
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhpU18Oe63t2KsqM8LcD5CpU_YxJWq8ppm5-5ckHGAKHG9hNZNB43p_iOw5V0"
+        }
+      ]
+    },
+    {
+      "query": "eritrea",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T12:30:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+        "https://www.bbc.com/news/articles/cw772ynrdl03o",
+        "https://www.telegraph.co.uk/news/2026/12/10/mahmood-bans-eritreans-from-britain-after-migrant-row/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyhY3BMeHqu4HMGtqavHOSwhES05a_JDkmmwf5IKXeKTe1izus9pX_Cz-a2yA",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyhY3BMeHqu4HMGtqavHOSwhES05a_JDkmmwf5IKXeKTe1izus9pX_Cz-a2yA"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cw772ynrdl03o",
+          "title": "Eritrean nationals blocked from visiting UK",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTzh6g4_va4EmevSRWc3GDHAl9VkuoPDX0nc5bl9S4pgkg4Hwh2KStt3ATx0U"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/news/2026/12/10/mahmood-bans-eritreans-from-britain-after-migrant-row/",
+          "title": "Mahmood bans Eritreans from entering Britain over migrant row",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGfXYri06mKYIKkJqAxnGmGKg19S2Cx9ft27sX3O1ma5UwKnVbUYo89ae8F5o"
+        }
+      ]
+    },
+    {
+      "query": "navi pillay",
+      "approx_searches": "200+",
       "published_at": "2026-12-10T12:20:00Z",
       "related_news_urls": [
         "https://www.washingtonpost.com/opinions/2026/12/09/adl-ceo-navi-pillays-nobel-peace-prize-isnt-deserved/",
@@ -43,22 +253,22 @@
     },
     {
       "query": "kash patel",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T12:10:00Z",
       "related_news_urls": [
-        "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+        "https://www.bbc.com/news/articles/c9m2jrd2re1lo",
         "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
-        "https://www.reuters.com/world/us-fbi-director-patel-traveled-moscow-met-russian-officials-axios-reports-2026-12-09/"
+        "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnrrkOjbdWpvLAI1oRfgTn5xLcT0rPrHUPgNt5Z6AVfsfoZoG-52F5yGUQlE4",
-      "image_credit": "Axios",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSydQtPRBDY9gixP5zfBiqtj_ktW9IelXGMUArh1qZCBMDKfMuzIhHXBg9AY_g",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
-          "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
-          "publisher": "Axios",
+          "url": "https://www.bbc.com/news/articles/c9m2jrd2re1lo",
+          "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnrrkOjbdWpvLAI1oRfgTn5xLcT0rPrHUPgNt5Z6AVfsfoZoG-52F5yGUQlE4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSydQtPRBDY9gixP5zfBiqtj_ktW9IelXGMUArh1qZCBMDKfMuzIhHXBg9AY_g"
         },
         {
           "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
@@ -68,291 +278,81 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV64JDnX6O5sEC94XEdQyvaUSruS3iyEN-9DfCV6KQxN1Ril44fdI22OZXmQk"
         },
         {
-          "url": "https://www.reuters.com/world/us-fbi-director-patel-traveled-moscow-met-russian-officials-axios-reports-2026-12-09/",
-          "title": "US FBI Director Patel traveled to Russia and met Russian officials, Blanche confirms",
-          "publisher": "Reuters",
+          "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+          "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
+          "publisher": "Axios",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRde63_a8g3BIGDy6iKdAJEf0mGzn2pMDVqKoyQX8pBRO3-BWkbvS_7cZLpFog"
-        }
-      ]
-    },
-    {
-      "query": "연금",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T12:10:00Z",
-      "related_news_urls": [
-        "https://www.koreadaily.com/article/20261209214458210",
-        "https://www.epeopletoday.com/news/articleView.html?idxno=22713",
-        "https://v.daum.net/v/UxZNHKV7PR"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpF5HXN5tQ_i3vgaMz0u54cZ9o7Fm26RH-OzkYREBcM2Dln1bI7UERxOowJpw",
-      "image_credit": "미주중앙일보",
-      "news": [
-        {
-          "url": "https://www.koreadaily.com/article/20261209214458210",
-          "title": "월 60만원 버는 알바생에 국민연금 9만원 고지서? 복지부 “명백한 허위 정보”",
-          "publisher": "미주중앙일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpF5HXN5tQ_i3vgaMz0u54cZ9o7Fm26RH-OzkYREBcM2Dln1bI7UERxOowJpw"
-        },
-        {
-          "url": "https://www.epeopletoday.com/news/articleView.html?idxno=22713",
-          "title": "1월 월급명세서부터 바뀐다…2027년 지갑 바꿀 제도 6가지",
-          "publisher": "피플투데이",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSNneVTI_efhP_vRP38HrbkzbbdToUXCBUwMwJayZhLrH3xXZvAv5sJubvriA"
-        },
-        {
-          "url": "https://v.daum.net/v/UxZNHKV7PR",
-          "title": "\"10년 미만이면 한 푼도 못 받습니다..\" 60대 국민연금 추납, 조건",
-          "publisher": "Daum",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUfBkPZU8gy0rBpDXoNqnd6rULQd4bHDS0D7L6iwMdj2FsSrOaSbH7W2Y_rWg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnrrkOjbdWpvLAI1oRfgTn5xLcT0rPrHUPgNt5Z6AVfsfoZoG-52F5yGUQlE4"
         }
       ]
     },
     {
       "query": "time person of the year 2026",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T12:00:00Z",
       "related_news_urls": [
-        "https://time.com/article/2026/12/10/nathan-fielder-a-year-in-time/",
-        "https://variety.com/2026/film/news/nathan-fielder-jennifer-lawrence-wild-conversation-elizabeth-holmes-jesus-christ-1236970988/",
-        "https://www.hollywoodreporter.com/news/general-news/nathan-fielder-named-time-entertainer-of-the-year-1236771557/"
+        "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+        "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+        "https://www.southshorepress.com/national/and-the-person-of-the-year-is-9614e2fd"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ1ezZwCqWeWYjqOl-2PikRboQTw8_PYUlPDSKGeVusLBTaqd3cV8AHZEuIzI",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU61jry_ONEOjqqWwVK10R8lBcPF2FrCfrtWf2PBbW4k4EvAH1tOuOaRoSUNY",
       "image_credit": "Time Magazine",
       "news": [
         {
-          "url": "https://time.com/article/2026/12/10/nathan-fielder-a-year-in-time/",
-          "title": "Nathan Fielder Questions if There Is an Authentic Self",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+          "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
           "publisher": "Time Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ1ezZwCqWeWYjqOl-2PikRboQTw8_PYUlPDSKGeVusLBTaqd3cV8AHZEuIzI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU61jry_ONEOjqqWwVK10R8lBcPF2FrCfrtWf2PBbW4k4EvAH1tOuOaRoSUNY"
         },
         {
-          "url": "https://variety.com/2026/film/news/nathan-fielder-jennifer-lawrence-wild-conversation-elizabeth-holmes-jesus-christ-1236970988/",
-          "title": "Nathan Fielder and Jennifer Lawrence Had the Wildest Conversation About Jesus and Elizabeth Holmes",
-          "publisher": "Variety",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+          "title": "Dario Amodei: Person of the Year 2026",
+          "publisher": "Time Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ74l0cXRDnC4sXVSl1-cILJAYlX1FA3WiT_aKgLc27Ce8_yGiM5O24Ild0xfA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO8P4aSSL52d7j-qz61ej_v8-B9ABp7TWiYmrK0HJhlxfs5HSDPEq2hD2xPIQ"
         },
         {
-          "url": "https://www.hollywoodreporter.com/news/general-news/nathan-fielder-named-time-entertainer-of-the-year-1236771557/",
-          "title": "Nathan Fielder Named Time’s Entertainer of the Year Following Success of ‘You Can See Everything’",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.southshorepress.com/national/and-the-person-of-the-year-is-9614e2fd",
+          "title": "And the Person of the Year is….",
+          "publisher": "The South Shore Press",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0YDPHwyG7vQ9s593WphK1TkvRekg23fL-rkg53nhZji_hKgsqDXY2JwOJwYo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSIAU3yMEm76MBJTExrw9qvmKKYV67xuvmUpmk7sreWuFKS-xoz71ySxCqlpc"
         }
       ]
     },
     {
-      "query": "tiempo de hoy",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T12:00:00Z",
-      "related_news_urls": [
-        "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-10-de-diciembre-nid10122026/",
-        "https://laopinion.com/2026/12/10/el-tiempo-de-hoy-en-dallas-texas-para-este-jueves-10-de-diciembre/",
-        "https://laopinion.com/2026/12/09/el-tiempo-de-hoy-en-dallas-para-este-miercoles-9-de-diciembre/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA",
-      "image_credit": "La Nación",
-      "news": [
-        {
-          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-10-de-diciembre-nid10122026/",
-          "title": "Clima en Syracuse, New York hoy: cuál es el pronóstico del tiempo para hoy 10 de diciembre",
-          "publisher": "La Nación",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
-        },
-        {
-          "url": "https://laopinion.com/2026/12/10/el-tiempo-de-hoy-en-dallas-texas-para-este-jueves-10-de-diciembre/",
-          "title": "El tiempo de hoy en Dallas, Texas para este jueves 10 de diciembre",
-          "publisher": "La Opinión",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZG4V7BVVFf17uva0STvshnFVcvL4loK2WeMLNsJ_vrFmsCpazsinVzYcVH8k"
-        },
-        {
-          "url": "https://laopinion.com/2026/12/09/el-tiempo-de-hoy-en-dallas-para-este-miercoles-9-de-diciembre/",
-          "title": "El tiempo de hoy en Dallas para este miércoles 9 de diciembre",
-          "publisher": "La Opinión",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjZWl-JTOb7bCkgCVhDzYcWCbMvsPqV9WaZUvGlX4gU0MPxZ36BAm-7dFfRYQ"
-        }
-      ]
-    },
-    {
-      "query": "google weather",
+      "query": "bryan kohberger",
       "approx_searches": "100+",
       "published_at": "2026-12-10T12:00:00Z",
       "related_news_urls": [
-        "https://ppc.land/weather-presenter-marcus-wadsak-tops-austrias-2026-google-people-list/",
-        "https://indiantelevision.com/regulators/google-search-logs-fastest-query-growth-in-five-years-in-q3-2026/",
-        "https://ppc.land/ai-gets-three-lists-of-its-own-in-frances-2026-google-searches/"
+        "https://www.idahostatesman.com/news/local/crime/article318473795.html",
+        "https://www.yahoo.com/news/us/articles/closer-kohberger-motive-fbi-expert-003111081.html",
+        "https://www.foxnews.com/us/michael-ruiz-bryan-kohberger-seeks-judges-removal-court-releases-photos-pennsylvania-arrest"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdAcFB6hIye-IjLB8K2epDA1jvm2SgTkZ_CNc5AhWjXw2CEoW-F_SdwMcMRNU",
-      "image_credit": "PPC Land",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf8Mg3SJk7MhbzJSCO47mma4lwHYiWHcNjTl8tY_AnG8v2V7ViCSzKlv2i44c",
+      "image_credit": "Idaho Statesman",
       "news": [
         {
-          "url": "https://ppc.land/weather-presenter-marcus-wadsak-tops-austrias-2026-google-people-list/",
-          "title": "Weather presenter Marcus Wadsak tops Austria's 2026 Google people list",
-          "publisher": "PPC Land",
+          "url": "https://www.idahostatesman.com/news/local/crime/article318473795.html",
+          "title": "Kohberger’s former co-worker reveals he obsessed over murder, serial killers",
+          "publisher": "Idaho Statesman",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdAcFB6hIye-IjLB8K2epDA1jvm2SgTkZ_CNc5AhWjXw2CEoW-F_SdwMcMRNU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf8Mg3SJk7MhbzJSCO47mma4lwHYiWHcNjTl8tY_AnG8v2V7ViCSzKlv2i44c"
         },
         {
-          "url": "https://indiantelevision.com/regulators/google-search-logs-fastest-query-growth-in-five-years-in-q3-2026/",
-          "title": "Google Search logs fastest query growth in five years in Q3 2026",
-          "publisher": "Indian Television Dot Com",
+          "url": "https://www.yahoo.com/news/us/articles/closer-kohberger-motive-fbi-expert-003111081.html",
+          "title": "Are we closer to Bryan Kohberger’s motive? FBI expert sees clues",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-00Ij1WSPBxTd9-BWNQWSyRGisyaR1IA3P9noQYL9BkB1Q1b4Bl5FJvexafU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUA4dw25yIRQ4w8bvGTBMpgHUDHxvfj4l_qibmADuxZqLZmw5-ppx973XmYyA"
         },
         {
-          "url": "https://ppc.land/ai-gets-three-lists-of-its-own-in-frances-2026-google-searches/",
-          "title": "AI gets three lists of its own in France's 2026 Google searches",
-          "publisher": "PPC Land",
+          "url": "https://www.foxnews.com/us/michael-ruiz-bryan-kohberger-seeks-judges-removal-court-releases-photos-pennsylvania-arrest",
+          "title": "MICHAEL RUIZ: As Bryan Kohberger seeks judge's removal, another court releases photos from Pennsylvania arrest",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-nKX6FRv-vOIh6Ks4mCaXXelw91qTumxM4jdw6WDbms7VnsP7eSQlSeHQ0io"
-        }
-      ]
-    },
-    {
-      "query": "cpi",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T11:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november",
-        "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
-        "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJjAIvTdUw0NhSICDpUJG-UVzsi-T8_J1jQFR0JOkSmACAjHzSbUUiCpu-614",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november",
-          "title": "CPI Report: Live Updates on Inflation's Path",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJjAIvTdUw0NhSICDpUJG-UVzsi-T8_J1jQFR0JOkSmACAjHzSbUUiCpu-614"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
-          "title": "The Fed hiked — now all eyes are on CPI",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_0EqpaEEFioCw1vZBDQGTicmFMkzc_W3tpnGB4i7fNuA1sWON9jcH4go7bvA"
-        },
-        {
-          "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443",
-          "title": "Inflation report will land a day after Fed hikes rates",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkvozJjO5CTUDqIs6p10MtPs0ke32mUCsd9ZZED9uXEbyyckTuOVHhGb0EHt8"
-        }
-      ]
-    },
-    {
-      "query": "apple iphone settlement",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T11:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/personal-finance/banking/article/apple-could-owe-iphone-owners-up-to-95-heres-how-to-claim-it-by-dec-21-181903229.html",
-        "https://www.cleveland.com/news/2026/12/attention-iphone-users-deadline-to-get-95-refund-nears.html",
-        "https://fortune.com/2026/12/07/what-is-the-apple-siri-settlement-who-qualifies-how-to-get-paid/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_gKaRuy7royDn7fgVBtreXj5zDvEd0wGUjaO4wHRXkeImkmFSaH1mLWUioQ",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/personal-finance/banking/article/apple-could-owe-iphone-owners-up-to-95-heres-how-to-claim-it-by-dec-21-181903229.html",
-          "title": "Apple could owe iPhone owners up to $95. Here's how to claim it by Dec. 21.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_gKaRuy7royDn7fgVBtreXj5zDvEd0wGUjaO4wHRXkeImkmFSaH1mLWUioQ"
-        },
-        {
-          "url": "https://www.cleveland.com/news/2026/12/attention-iphone-users-deadline-to-get-95-refund-nears.html",
-          "title": "Attention, iPhone users: Deadline to get $95 refund nears",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQAoq3xa27DHeILaZ9sVr8GFJo6CZXRB4RsoJuosP8SZitFMS-rcxzUyLkI74"
-        },
-        {
-          "url": "https://fortune.com/2026/12/07/what-is-the-apple-siri-settlement-who-qualifies-how-to-get-paid/",
-          "title": "What is the Apple Siri settlement? Here's who qualifies for a payout and how to claim it before Dec. 21",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb6TKHUCEkAZ84Sluz_Fx25AHmSG88sFDCY3qLNSXeiK01KswZSkLNAIwIiBE"
-        }
-      ]
-    },
-    {
-      "query": "fortune feimster",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T11:50:00Z",
-      "related_news_urls": [
-        "https://www.complex.com/life/a/helen-storms/fortune-feimster-ex-wife-divorce-settlement",
-        "https://demokratis.co.id/en/fortune-feimster-divorce-settlement",
-        "https://www.aol.com/articles/fortune-feimster-fork-over-1-201913000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-yK-ezJgvPrsDt8KFovgDygQ0HloPuyeUzk-nrhARsjj3ML9RW1wiRWCesi0",
-      "image_credit": "Complex",
-      "news": [
-        {
-          "url": "https://www.complex.com/life/a/helen-storms/fortune-feimster-ex-wife-divorce-settlement",
-          "title": "Fortune Feimster’s Ex-Wife Gets $1.2M and Their Dog in Divorce Settlement",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-yK-ezJgvPrsDt8KFovgDygQ0HloPuyeUzk-nrhARsjj3ML9RW1wiRWCesi0"
-        },
-        {
-          "url": "https://demokratis.co.id/en/fortune-feimster-divorce-settlement",
-          "title": "Fortune Feimster Pays Ex Wife 1.2 Million in Divorce Settlement",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3LDNratxdzSLro412ilymMX87V112-tQdVkZ2c6NbLjpd4Jt7wJEhxHwm_cU"
-        },
-        {
-          "url": "https://www.aol.com/articles/fortune-feimster-fork-over-1-201913000.html",
-          "title": "Fortune Feimster To Fork Over $1.2 Million to Ex-Wife",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzMer7eSL-rDELIOgysQKWbV6o6vRCIAXcFtDqBD-K45ef_iSlTVkN6PvFHQ4"
-        }
-      ]
-    },
-    {
-      "query": "john calipari",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T11:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
-        "https://www.washingtonpost.com/opinions/2026/12/09/sen-cory-booker-protect-college-sports-act-will-hurt-college-athletes/",
-        "https://sports.yahoo.com/college-football/article/will-protect-college-sports-act-bill-pass-house-on-thursday-odds-remain-dicey-despite-clearing-first-hurdle-225247989.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
-          "title": "Protect College Sports Act moves to House floor for key votes",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU"
-        },
-        {
-          "url": "https://www.washingtonpost.com/opinions/2026/12/09/sen-cory-booker-protect-college-sports-act-will-hurt-college-athletes/",
-          "title": "Opinion | How Trump and the NCAA plan to sell out college athletes",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWcmLKwJUGTlg-w7CGSQZq1qU3RMTLIldE7ItiQD1bMAZWTAOzRrhWH6L-Oro"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/article/will-protect-college-sports-act-bill-pass-house-on-thursday-odds-remain-dicey-despite-clearing-first-hurdle-225247989.html",
-          "title": "Will 'Protect College Sports Act' bill pass House on Thursday? Odds remain dicey despite clearing first hurdle",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOJz7UuxwxVHhcLc1zW6QRzXeieUD_LXRcTnjTKT1UWr6uK4NAFQBbeBAUuQ4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJot0n9S5CkWg75ufSyaVYWbvSu3M2qQ19aTo8rRKYhI6JxfihM7NvVa4m7c4"
         }
       ]
     }
