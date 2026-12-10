@@ -3,27 +3,229 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T22:01:41.650943Z",
+  "checked_at": "2026-12-10T22:31:40.360318Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "the last of us",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T21:40:00Z",
+      "query": "dolar a peso",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T22:10:00Z",
       "related_news_urls": [
-        "https://thedirect.com/article/the-last-of-us-season-3-hbo-bella-ramsey-ellie-cast",
-        "https://screenrant.com/the-last-of-us-season-3-abby-replacing-ellie/",
-        "https://suaragarut.id/en/last-of-us-season-three-abby"
+        "https://www.dallasnews.com/espanol/al-dia/mexico/article/dolar-mexico-hoy-jueves-10-diciembre-22574090.php",
+        "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/10/lo-que-el-peso-ya-pago-y-lo-que-falta/",
+        "https://elpais.com/mexico/2026-12-10/el-tipo-de-cambio-rompe-la-barrera-de-los-20-pesos-mexicanos-por-dolar-por-primera-vez-en-19-meses.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPMx2STsrq-yvDzsxTOsrb11arXYWmNCAgllFvlNQhLG2T45Q2Swe0imJ9OWg",
-      "image_credit": "The Direct",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJdvm6wFMGuZcNQXtiLg8mU6MCUF6NfiHR-WUFZ-6V-Mett4I6RXeO6l316p4",
+      "image_credit": "Dallas News",
       "news": [
         {
-          "url": "https://thedirect.com/article/the-last-of-us-season-3-hbo-bella-ramsey-ellie-cast",
-          "title": "The Last Of Us Season 3's Cast Change Solves HBO's Bella Ramsey Problem",
-          "publisher": "The Direct",
+          "url": "https://www.dallasnews.com/espanol/al-dia/mexico/article/dolar-mexico-hoy-jueves-10-diciembre-22574090.php",
+          "title": "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos",
+          "publisher": "Dallas News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPMx2STsrq-yvDzsxTOsrb11arXYWmNCAgllFvlNQhLG2T45Q2Swe0imJ9OWg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJdvm6wFMGuZcNQXtiLg8mU6MCUF6NfiHR-WUFZ-6V-Mett4I6RXeO6l316p4"
+        },
+        {
+          "url": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/10/lo-que-el-peso-ya-pago-y-lo-que-falta/",
+          "title": "Lo que el peso ya pagó… y lo que falta",
+          "publisher": "El Financiero",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5_Dpe2LVFGF6fuURND3WLAfKHTVrB7MOQY1V20jM85BWRoaeifq3yTh9HZIQ"
+        },
+        {
+          "url": "https://elpais.com/mexico/2026-12-10/el-tipo-de-cambio-rompe-la-barrera-de-los-20-pesos-mexicanos-por-dolar-por-primera-vez-en-19-meses.html",
+          "title": "El tipo de cambio rompe la barrera de los 20 pesos mexicanos por dólar por primera vez en 19 meses",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS938alRmnFFFJlfo2ZcL0lWtRbHH2O4Hxr_lqQcgIazJuRQ8WExIjTe-dk2co"
+        }
+      ]
+    },
+    {
+      "query": "severance",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T22:10:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/fifth-season-see-saw-films-tv-slate-deal-dangerous-liaisons-1236773803/",
+        "https://deadline.com/2026/12/fifth-season-see-saw-uk-tv-deal-angus-thongs-liaisons-1237246512/",
+        "https://variety.com/2026/tv/global/see-saw-films-and-fifth-season-partnering-on-tv-slate-1236971091/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzh1TlJRf0tDRWDvbcMIcXE-YGAb_cU6l9vtpzpkFQ7ix7qEmimtQHRALdju4",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/fifth-season-see-saw-films-tv-slate-deal-dangerous-liaisons-1236773803/",
+          "title": "‘Severance’ Producer Fifth Season, ‘Slow Horses’ Maker See-Saw Partner on TV Slate, Including ‘Dangerous Liaisons’ Series From ‘Sweetpea’ Star",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzh1TlJRf0tDRWDvbcMIcXE-YGAb_cU6l9vtpzpkFQ7ix7qEmimtQHRALdju4"
+        },
+        {
+          "url": "https://deadline.com/2026/12/fifth-season-see-saw-uk-tv-deal-angus-thongs-liaisons-1237246512/",
+          "title": "Fifth Season & See-Saw Strike UK TV Slate Deal Including ‘Dangerous Liaisons’ & ‘Angus Thongs’ Remakes",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuMuUEIlRbFn4E6nw7D-QE8pudwa9dJfCXCiFW7fD5n1K29SDer05i4HtkwHw"
+        },
+        {
+          "url": "https://variety.com/2026/tv/global/see-saw-films-and-fifth-season-partnering-on-tv-slate-1236971091/",
+          "title": "‘Slow Horses’ Producer See-Saw Films and Fifth Season to Partner on TV Slate Including ‘Dangerous Liaisons’ and ‘Angus, Thongs and Full-Frontal Snogging’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ_8pBqjQcw04yZk0EsTUXgTiWLKoJyFodHnFe_cEL9E_2SPsF8JZqYjtrmXA"
+        }
+      ]
+    },
+    {
+      "query": "forgotten 80s tv comedies",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T22:00:00Z",
+      "related_news_urls": [
+        "https://collider.com/forgotten-80s-sitcoms-aged-like-milk-unwatchable/",
+        "https://comicbook.com/tv-shows/list/3-forgotten-80s-tv-shows-that-sound-like-theyre-totally-made-up/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXjaiCyOpDo2V0MavfWXn4_QmyZDMnGPQlYLTxFBpi_CW_bSV8YpBcDsEcaws",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/forgotten-80s-sitcoms-aged-like-milk-unwatchable/",
+          "title": "7 Forgotten '80s Sitcoms That Have Aged Like Milk (#1 Is Unwatchable Today)",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXjaiCyOpDo2V0MavfWXn4_QmyZDMnGPQlYLTxFBpi_CW_bSV8YpBcDsEcaws"
+        },
+        {
+          "url": "https://comicbook.com/tv-shows/list/3-forgotten-80s-tv-shows-that-sound-like-theyre-totally-made-up/",
+          "title": "3 Forgotten ‘80s TV Shows That Sound Like They’re Totally Made Up",
+          "publisher": "ComicBook.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSUj_BuVZQJG8U6TczfMvta_tjBsVZslobhVNSY3nxOp660AZl2snDEGHe8N8"
+        }
+      ]
+    },
+    {
+      "query": "louisville volleyball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T22:00:00Z",
+      "related_news_urls": [
+        "https://utsports.com/news/2026/12/9/volleyball-vb-preview-4-seed-lady-vols-set-for-regional-semifinal-matchup-against-1-seed-louisville",
+        "https://247sports.com/college/louisville/article/no-1-seed-louisville-previews-sweet-16-matchup-against-no-4-seed-tennessee-294181036/",
+        "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/10/louisville-tennessee-volleyball-ncaa-tournament-photos/93167434007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnB841xR7Li-vmm0PX8ng4j-lm1TNTrROilGjzXSJE0uBxssrHgP0bHfVw8Ds",
+      "image_credit": "University of Tennessee Athletics",
+      "news": [
+        {
+          "url": "https://utsports.com/news/2026/12/9/volleyball-vb-preview-4-seed-lady-vols-set-for-regional-semifinal-matchup-against-1-seed-louisville",
+          "title": "VB Preview: #4 Seed Lady Vols Set for Regional Semifinal Matchup Against #1 Seed Louisville",
+          "publisher": "University of Tennessee Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnB841xR7Li-vmm0PX8ng4j-lm1TNTrROilGjzXSJE0uBxssrHgP0bHfVw8Ds"
+        },
+        {
+          "url": "https://247sports.com/college/louisville/article/no-1-seed-louisville-previews-sweet-16-matchup-against-no-4-seed-tennessee-294181036/",
+          "title": "No. 1 seed Louisville previews Sweet 16 matchup against No. 4 seed Tennessee",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmAP-jo3O8678ErIzuqT3mvxZG9G0UZj4z0L7hJLOGJ6ptZsR_FTUWVLFe2UU"
+        },
+        {
+          "url": "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/10/louisville-tennessee-volleyball-ncaa-tournament-photos/93167434007/",
+          "title": "Louisville volleyball hosts Tennessee in regional semifinal at Freedom Hall",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRImeG9xQfInaVZFSxvF_uJbM22iC7EEIXo7IN5FF6btQMuZ9lJu7TBZeuIlQ"
+        }
+      ]
+    },
+    {
+      "query": "gme stock",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T21:50:00Z",
+      "related_news_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64062511/gamestop-stock-tumbles-after-the-close-heres-why",
+        "https://www.quantisnow.com/insight/gamestop-corporation-filed-sec-form-8-k-other-events-financial-statements-6824449"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO_iHJi9yx5zIkMTg8aYfolTN20yc2_lDabQHjdXiKlU3BOzBIzSeTdw5c54o",
+      "image_credit": "SEC.gov",
+      "news": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm",
+          "title": "gme-20261031",
+          "publisher": "SEC.gov",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO_iHJi9yx5zIkMTg8aYfolTN20yc2_lDabQHjdXiKlU3BOzBIzSeTdw5c54o"
+        },
+        {
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64062511/gamestop-stock-tumbles-after-the-close-heres-why",
+          "title": "GameStop Stock Tumbles After the Close: Here's Why",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNt4LEMgHNUdxnMLIfu1tfIw76pzexVw9X5EqP0V8b3pF3diBHUi2bpMQoIDo"
+        },
+        {
+          "url": "https://www.quantisnow.com/insight/gamestop-corporation-filed-sec-form-8-k-other-events-financial-statements-6824449",
+          "title": "GME: GameStop Corporation filed SEC Form 8-K: Other Events, Financial Statements and Exhibits",
+          "publisher": "Quantisnow",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRd24iWJFpCCuvIIZNzBV3Xz8NpvFsGT_KZ-W_9l-Ew0VGPOSwMswcA_Blq1hg"
+        }
+      ]
+    },
+    {
+      "query": "venezuela earthquake",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T21:50:00Z",
+      "related_news_urls": [
+        "https://www.kvue.com/article/syndication/associatedpress/magnitude-43-earthquake-in-venezuela-sends-residents-reeling-from-june-quakes-into-the-streets/616-bea2b383-49c8-43ee-911f-c725a32d108a",
+        "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L138:0-quake-felt-in-venezuela-s-capital-caracas-reuters-witnesses/",
+        "https://www.investing.com/news/world-news/quake-felt-in-venezuelas-capital-caracas--reuters-witnesses-5080507"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTitSAuOA5LaWItcsQHBWj1iyd8TZEuGvp9hfjIq-olDmp96co4ErJWIkYPr_E",
+      "image_credit": "KVUE",
+      "news": [
+        {
+          "url": "https://www.kvue.com/article/syndication/associatedpress/magnitude-43-earthquake-in-venezuela-sends-residents-reeling-from-june-quakes-into-the-streets/616-bea2b383-49c8-43ee-911f-c725a32d108a",
+          "title": "Magnitude-4.3 earthquake in Venezuela sends residents reeling from June quakes into the streets",
+          "publisher": "KVUE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTitSAuOA5LaWItcsQHBWj1iyd8TZEuGvp9hfjIq-olDmp96co4ErJWIkYPr_E"
+        },
+        {
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L138:0-quake-felt-in-venezuela-s-capital-caracas-reuters-witnesses/",
+          "title": "Quake felt in Venezuela's capital Caracas - Reuters witnesses",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://www.investing.com/news/world-news/quake-felt-in-venezuelas-capital-caracas--reuters-witnesses-5080507",
+          "title": "Quake felt in Venezuela’s capital Caracas - Reuters witnesses By Reuters",
+          "publisher": "Investing.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVHexZxJiavE9gPSNNVscIV-Z5tkqmKSq3nrDMUfjME4KrUgu8CC5YtFP6_gE"
+        }
+      ]
+    },
+    {
+      "query": "the last of us",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T21:40:00Z",
+      "related_news_urls": [
+        "https://demokratis.co.id/en/the-last-of-us-season-3-shifts-focus-to-abby",
+        "https://screenrant.com/the-last-of-us-season-3-abby-replacing-ellie/",
+        "https://cwibc.co.id/en/hbo-plans-the-last-of-us-season-3-as-2027-finale"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjcEvrBFB007pCtay6ww2OPWJdPxV3hyCQU1NIYcdA-T9Nxg2HSflBI0G0d0g",
+      "image_credit": "Demokratis.co.id",
+      "news": [
+        {
+          "url": "https://demokratis.co.id/en/the-last-of-us-season-3-shifts-focus-to-abby",
+          "title": "The Last of Us Season 3 Shifts Focus to Abby",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjcEvrBFB007pCtay6ww2OPWJdPxV3hyCQU1NIYcdA-T9Nxg2HSflBI0G0d0g"
         },
         {
           "url": "https://screenrant.com/the-last-of-us-season-3-abby-replacing-ellie/",
@@ -33,11 +235,81 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpnx2b35g48oF0xhOQeRyj_fJc4nktcYCtwk0QPiZ6YHHgukCK625U2HszYq4"
         },
         {
-          "url": "https://suaragarut.id/en/last-of-us-season-three-abby",
-          "title": "HBO Shifts The Last of Us Season 3 Focus to Abby",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://cwibc.co.id/en/hbo-plans-the-last-of-us-season-3-as-2027-finale",
+          "title": "HBO Plans The Last of Us Season 3 as 2027 Finale",
+          "publisher": "cwibc.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJJeuNpVvS44FHE4HUJgsoA_rc0ZPUvbVvdIUO1ZwsKOwWgEc0losZLqt7VlU"
+        }
+      ]
+    },
+    {
+      "query": "nutribullet recall",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T21:40:00Z",
+      "related_news_urls": [
+        "https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards",
+        "https://www.cbsnews.com/news/nutribullet-blender-recall-amazon-walmart/",
+        "https://www.today.com/health/recall/nutribullet-blender-recall-2026-rcna613942"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC0ewYYJ-bmIHJfJFc-SIXN5K2xSp1I-dbWHdm6Mpv9Ee8RuXKUdB9kI4BuKU",
+      "image_credit": "CPSC.gov",
+      "news": [
+        {
+          "url": "https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards",
+          "title": "Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards",
+          "publisher": "CPSC.gov",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC0ewYYJ-bmIHJfJFc-SIXN5K2xSp1I-dbWHdm6Mpv9Ee8RuXKUdB9kI4BuKU"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/nutribullet-blender-recall-amazon-walmart/",
+          "title": "31.5 million Nutribullet blenders recalled after hundreds of cut and burn injuries",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-LQgldq9DcPu349mg234if2KNybD1AmTljVF-2JVzs-t0rwkZmEzY_S0V6FY"
+        },
+        {
+          "url": "https://www.today.com/health/recall/nutribullet-blender-recall-2026-rcna613942",
+          "title": "More Than 31 Million Nutribullet Blenders Recalled After Reports of Lacerations, Burns",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOTna8ZuKkAGZD9y5jy_k3v2_DynJBtM0EOmL9m9LLXigE9B8aiIvHKj-yD3g"
+        }
+      ]
+    },
+    {
+      "query": "covid variant pj 2.1",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-10T21:40:00Z",
+      "related_news_urls": [
+        "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
+        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+        "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4",
+      "image_credit": "Time Magazine",
+      "news": [
+        {
+          "url": "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
+          "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
+          "publisher": "Time Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4"
+        },
+        {
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "publisher": "NewYork-Presbyterian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
+        },
+        {
+          "url": "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america",
+          "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ59QnmKjq4mA6QY5F4kr0IRZfxrjjIyi5ugzOxZzu7xdIzHYl19OrG_g0Jyvg"
         }
       ]
     },
@@ -73,278 +345,6 @@
           "publisher": "Time Magazine",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9-31RqEMcjYgrhIuISHpJADGc2wDt_ZHWapYPH01eqBtPZ59qbpL_1Zh9xos"
-        }
-      ]
-    },
-    {
-      "query": "south central correctional facility",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T21:20:00Z",
-      "related_news_urls": [
-        "https://www.wsmv.com/2026/12/10/live-updates-convicted-murderer-accused-fatally-stabbing-nurse-tn-prison-heres-what-we-know/",
-        "https://abcnews.com/US/nurse-killed-tennessee-correctional-facility/story?id=138823660",
-        "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyV_vrUlgao9J1lmsmfeOaLcyOBTWal7b5o2KZAx548iF7-6HThW0xVtHrPCA",
-      "image_credit": "WSMV",
-      "news": [
-        {
-          "url": "https://www.wsmv.com/2026/12/10/live-updates-convicted-murderer-accused-fatally-stabbing-nurse-tn-prison-heres-what-we-know/",
-          "title": "🔴 Live Updates | Convicted murderer accused of fatally stabbing nurse at TN prison. Here’s what we know",
-          "publisher": "WSMV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyV_vrUlgao9J1lmsmfeOaLcyOBTWal7b5o2KZAx548iF7-6HThW0xVtHrPCA"
-        },
-        {
-          "url": "https://abcnews.com/US/nurse-killed-tennessee-correctional-facility/story?id=138823660",
-          "title": "Nurse killed by inmate at Tennessee correctional facility, officials say",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBat9311gz7FMC24Pa0ou7gJUIbi1HAO6pRioedeq5S1Qyu_WdQPQWXCheOqY"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/",
-          "title": "Nurse killed by inmate at Tennessee prison, authorities say",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTbqtjfm_FeN4arH9YESi5M7lgpRLCcq_GswIs-Ck0L1ov8sQB26rhTTofK8g"
-        }
-      ]
-    },
-    {
-      "query": "cost stock",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T21:20:00Z",
-      "related_news_urls": [
-        "https://www.investors.com/news/costco-earnings-q1-costco-stock-surging-sales-rising-rates/",
-        "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-sees-modest-021016083.html",
-        "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGcs_7FsG3O27zldlhAkqk9aCxZyB_2vSHBjNvdy_i2aQLECke2Q09V9hVW0o",
-      "image_credit": "Investor's Business Daily",
-      "news": [
-        {
-          "url": "https://www.investors.com/news/costco-earnings-q1-costco-stock-surging-sales-rising-rates/",
-          "title": "Costco Earnings Due; Its Surging Sales Face A Rising-Rates Test",
-          "publisher": "Investor's Business Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGcs_7FsG3O27zldlhAkqk9aCxZyB_2vSHBjNvdy_i2aQLECke2Q09V9hVW0o"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-sees-modest-021016083.html",
-          "title": "Costco (COST) Stock Sees Modest Fair Value Lift After Strong Q3 Sales Update",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlfj3BLcFEcZGjftzsCKv8Nef2iSgMa9AnCErlCUNB85ukPL-trGH0ns52d_s"
-        },
-        {
-          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2",
-          "title": "Costco Higher Profit Driven by U.S. Sales Growth",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-8F5KWGsbwYtbhSsjuKhM59p0Rz7PH_2mDIru5xpD9TatewhRD927McCUhKA"
-        }
-      ]
-    },
-    {
-      "query": "xbox series x anniversary edition",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T21:20:00Z",
-      "related_news_urls": [
-        "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-        "https://en.gamegpu.com/news/zhelezo/xbox-series-x25-limited-edition-prinesla-vladeltsu-pribyl-usd170-posle-prodazhi-staroj-konsoli"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4adks6NaQaMcVXvYBV_0pAbmrH2dzb0mOKfjs0-nz-ZRUYSHeAwgVFIpPA3k",
-      "image_credit": "The Verge",
-      "news": [
-        {
-          "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-          "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4adks6NaQaMcVXvYBV_0pAbmrH2dzb0mOKfjs0-nz-ZRUYSHeAwgVFIpPA3k"
-        },
-        {
-          "url": "https://en.gamegpu.com/news/zhelezo/xbox-series-x25-limited-edition-prinesla-vladeltsu-pribyl-usd170-posle-prodazhi-staroj-konsoli",
-          "title": "An Xbox Series X25 Limited Edition made its owner $170 profit after selling an old console.",
-          "publisher": "GameGPU",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt1JwcPtIDckTWK_KHTHFldlKFd74Zx298WvfG1N3EBpLxwSEkF10ELvdt-3U"
-        }
-      ]
-    },
-    {
-      "query": "rh stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T21:20:00Z",
-      "related_news_urls": [
-        "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64025307/top-wall-street-forecasters-revamp-rh-expectations-ahead-of-q3-earnings",
-        "https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-8304-93CH-5080232",
-        "https://www.proactiveinvestors.com/companies/news/1103178/rh-faces-test-of-sales-growth-and-margins-as-ubs-questions-fourth-quarter-outlook-1103178.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZDqw0JCq5iiTOPVGJSUnGd9n6rGEi5wcRIdGmh_g4rIaxBEksCu3pDRSvEY",
-      "image_credit": "Benzinga",
-      "news": [
-        {
-          "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64025307/top-wall-street-forecasters-revamp-rh-expectations-ahead-of-q3-earnings",
-          "title": "Top Wall Street Forecasters Revamp RH Expectations Ahead Of Q3 Earnings",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZDqw0JCq5iiTOPVGJSUnGd9n6rGEi5wcRIdGmh_g4rIaxBEksCu3pDRSvEY"
-        },
-        {
-          "url": "https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-8304-93CH-5080232",
-          "title": "RH stock hits 52-week low at $83.04",
-          "publisher": "Investing.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSgbQgh9ie-94vxTz8jbiANNtpIInpfDkQbsr7qiOJymVGHt1kPV9TKyirFzM"
-        },
-        {
-          "url": "https://www.proactiveinvestors.com/companies/news/1103178/rh-faces-test-of-sales-growth-and-margins-as-ubs-questions-fourth-quarter-outlook-1103178.html",
-          "title": "RH faces test of sales growth and margins as UBS questions fourth-quarter outlook",
-          "publisher": "Proactive financial news",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvss-mV802Mn2ZumM3ztmCjXxuzX7IMidaTCgePLTl0vY5fyTPvDmO_Z-2R-o"
-        }
-      ]
-    },
-    {
-      "query": "don mclean",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-10T21:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
-        "https://www.yahoo.com/entertainment/celebrity/article/don-mclean-singer-of-american-pie-and-vincent-dies-at-81-211321636.html",
-        "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKdoit-bz6z_CjON6bXTyB5NCJrJLLMNyueJxSyik3UMeQquCaUCmH2BOl4MI",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
-          "title": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKdoit-bz6z_CjON6bXTyB5NCJrJLLMNyueJxSyik3UMeQquCaUCmH2BOl4MI"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/article/don-mclean-singer-of-american-pie-and-vincent-dies-at-81-211321636.html",
-          "title": "Don McLean, singer of 'American Pie' and 'Vincent,' dies at 81",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Tm22AP11WNOj9IUvZVx0f5ovXq1TFkPF0n9_tY5pYlu6Vr-2-Wf8m3aXg54"
-        },
-        {
-          "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
-          "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOTmigDDBfUeoj1RpmWhDFPGJLlBJnPfHAAFphJ9gzJsoScZAHtHS4L2u1vk"
-        }
-      ]
-    },
-    {
-      "query": "brooke williamson tribute bobby flay",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T21:10:00Z",
-      "related_news_urls": [
-        "https://people.com/brooke-williamson-shares-birthday-tribute-for-boyfriend-bobby-flay-12364114",
-        "https://demokratis.co.id/en/bobby-flay-chef-television-career",
-        "https://www.imdb.com/fr/news/ni66149091/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQZP19Gu0nyIiY6AElT6Ms34sXo6O6CXdjmurj8ov2zQlLj_caRwYDMam-8WQ",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/brooke-williamson-shares-birthday-tribute-for-boyfriend-bobby-flay-12364114",
-          "title": "Brooke Williamson Shares Birthday Tribute for Boyfriend Bobby Flay: ‘What a Privilege It Is to Get to Share This Life with You’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQZP19Gu0nyIiY6AElT6Ms34sXo6O6CXdjmurj8ov2zQlLj_caRwYDMam-8WQ"
-        },
-        {
-          "url": "https://demokratis.co.id/en/bobby-flay-chef-television-career",
-          "title": "Bobby Flay Marks Birthday With a Career Spanning Food and TV",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLax7iyj7hhv44c3rX8iGaDyymk7ykHEveMQkjhMLaE5PptPjfkHT0akuUgEE"
-        },
-        {
-          "url": "https://www.imdb.com/fr/news/ni66149091/?ref_=nwc_art_perm",
-          "title": "Brooke Williamson Sends Sweet Message to Boyfriend Bobby Flay",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPGID7OyXx2IDtvWzOivV71_kdItAJh5tDRbwg_TDHuVawcSbCIjhsEeC9dqw"
-        }
-      ]
-    },
-    {
-      "query": "us cyber command hacked",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T21:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
-        "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/",
-        "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHmcwaoBWL3_Q3a6U9hVyJwLum0_DA3QLQjQaK2A32pbuxztxnaYhTiRgaSs",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
-          "title": "New cyber incidents targeted Defense Department systems, sources say",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHmcwaoBWL3_Q3a6U9hVyJwLum0_DA3QLQjQaK2A32pbuxztxnaYhTiRgaSs"
-        },
-        {
-          "url": "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/",
-          "title": "Foreign adversary hacked two US Cyber Command networks, NBC reports",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwWPd2bE0yOcX-OoeA6UU4IMIswLfdUYxgICTCuujYuAGya0oNcaV5RqkIPts"
-        },
-        {
-          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
-          "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_4zXgrZH_uw_NSusMtF2f_1NlKjqMsL0rJYtc1a0POG8B9Ze4XJrsfrf-_3Q"
-        }
-      ]
-    },
-    {
-      "query": "trader joe's new stores 2027",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T21:00:00Z",
-      "related_news_urls": [
-        "https://www.al.com/life/2026/12/trader-joes-is-finally-coming-to-these-6-cities-and-fans-couldnt-be-more-excited.html",
-        "https://www.the-independent.com/news/world/americas/trader-joes-new-locations-where-list-b3100523.html",
-        "https://bsinews.id/en/trader-joes-2027-product-launches"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7jdq-zrrs9LLdtJmssc5g3fVLfNW78RDNj-biStDEVpy6mCI3JWTtT0J-44",
-      "image_credit": "AL.com",
-      "news": [
-        {
-          "url": "https://www.al.com/life/2026/12/trader-joes-is-finally-coming-to-these-6-cities-and-fans-couldnt-be-more-excited.html",
-          "title": "Trader Joe’s is finally coming to these 6 cities and fans couldn’t be more excited",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7jdq-zrrs9LLdtJmssc5g3fVLfNW78RDNj-biStDEVpy6mCI3JWTtT0J-44"
-        },
-        {
-          "url": "https://www.the-independent.com/news/world/americas/trader-joes-new-locations-where-list-b3100523.html",
-          "title": "Trader Joe’s is opening new locations in 2027 — here’s where",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe02iur5Bmq7X4FRzwXGD1TFAfezLy4ue8uIZbqY3vhovzynjXqS6jz2me8T8"
-        },
-        {
-          "url": "https://bsinews.id/en/trader-joes-2027-product-launches",
-          "title": "Trader Joe's Adds New Cheese Spread and Candle Set for 2027",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSobn8HSyhGyI4dtha5Uc9zHor0jy_l8u6t2DQBpMmFUxU679t-j-dMIaI0Zto"
         }
       ]
     }
