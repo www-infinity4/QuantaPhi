@@ -3,41 +3,321 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T07:35:23.191834Z",
+  "checked_at": "2026-12-10T08:02:01.714094Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "mortgage",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T07:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+        "https://www.nbcnews.com/meet-the-press/video/housing-market-hits-worst-month-since-2010-as-fed-votes-unanimously-to-raise-interest-rates-274979909951",
+        "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYCpeBtIshl9GlADr3xxzx_nY2YmlyQsy7hkSr1LUwDVLjm0uHWAyYKDofqyk",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+          "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYCpeBtIshl9GlADr3xxzx_nY2YmlyQsy7hkSr1LUwDVLjm0uHWAyYKDofqyk"
+        },
+        {
+          "url": "https://www.nbcnews.com/meet-the-press/video/housing-market-hits-worst-month-since-2010-as-fed-votes-unanimously-to-raise-interest-rates-274979909951",
+          "title": "Housing market hits worst month since 2010 as Fed votes unanimously to raise interest rates",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7O50cNw55lSOYHBEzjHCqc66Wpri0jWEiSyBPpNaJOqknPfgoMY_P1QsPoko"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+          "title": "November home sales plunge nearly 15%, even as prices finally fall",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrYFkdB1gf75zPTf2shG3rr9ZgysRzGncz06Nrw8cdV6ZEPL5VIr4CnKMuS44"
+        }
+      ]
+    },
+    {
+      "query": "asts stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T07:40:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/technology/articles/ast-spacemobile-13-bluebirds-orbit-134514784.html",
+        "https://seekingalpha.com/news/4680186-ast-spacemobile-reaffirms-1b-revenue-target-sees-in-house-rockets-halving-satellite-costs",
+        "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-ast-spacemobile-shares-at-9-just-watched-it-fall-4-as-berenberg-flags-its-launch-risk-heres-whats-left-of-his-18000-gain/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS33Rk8PsQPmSQr2ocCxgO7dxutNxtPUKxevu_76z_zqL82bdsP6YooxiFVX30",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/ast-spacemobile-13-bluebirds-orbit-134514784.html",
+          "title": "AST SpaceMobile Has 13 BlueBirds in Orbit, While SpaceX’s Orbital Scale Rewrites the Math",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS33Rk8PsQPmSQr2ocCxgO7dxutNxtPUKxevu_76z_zqL82bdsP6YooxiFVX30"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4680186-ast-spacemobile-reaffirms-1b-revenue-target-sees-in-house-rockets-halving-satellite-costs",
+          "title": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJlGoXPZGKjXWQXu3-JiqPupeBt5CVF8UB_7WPXFEITL3uusis5k8VvEZRYl8"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-ast-spacemobile-shares-at-9-just-watched-it-fall-4-as-berenberg-flags-its-launch-risk-heres-whats-left-of-his-18000-gain/",
+          "title": "A 60-Year-Old Who Bought 1,000 AST SpaceMobile Shares at $9 Just Watched It Fall 4% as Berenberg Flags Its Launch Risk. Here's What's Left of His $18,000 Gain",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuHdeTmaWQyYWCPkLTV3YbJnQ_SQhzCH4scpFq_HQ-cM-pPY18nOgZJJGdrjI"
+        }
+      ]
+    },
+    {
+      "query": "menu",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T07:40:00Z",
+      "related_news_urls": [
+        "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/",
+        "https://www.foodnetwork.com/fn-dish/news/taco-bell-makes-nacho-fries-permanent",
+        "https://abcnews.com/GMA/Food/taco-bell-adds-nacho-fries-permanent-menu-launches/story?id=138725313"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm8OkDXl7uDOZ6_m60vlrUg6QrRsewXcoknKmbxrOcMH6b--8RXqHulqPM0_M",
+      "image_credit": "Marketing Dive",
+      "news": [
+        {
+          "url": "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/",
+          "title": "Taco Bell’s CMO on turning customer obsessions into marketing gold",
+          "publisher": "Marketing Dive",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm8OkDXl7uDOZ6_m60vlrUg6QrRsewXcoknKmbxrOcMH6b--8RXqHulqPM0_M"
+        },
+        {
+          "url": "https://www.foodnetwork.com/fn-dish/news/taco-bell-makes-nacho-fries-permanent",
+          "title": "At Long Last, Taco Bell Made This Item Permanent",
+          "publisher": "Food Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTi-hSElRBO6P_DpQoCSerUHmwEyTP4iAKK7wQJ8vm3pTVMNlugDqFxfJ_qJkc"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Food/taco-bell-adds-nacho-fries-permanent-menu-launches/story?id=138725313",
+          "title": "Taco Bell adds Nacho Fries to permanent menu, launches new Supreme Nacho Fries",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAD8R4YkQpYTrZwKz9pvLk3xSgrE5SfioatmUVMIQ0NnG8aZCXc7Cf4uyCUHo"
+        }
+      ]
+    },
+    {
+      "query": "al pacino",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T07:30:00Z",
+      "related_news_urls": [
+        "https://www.local10.com/entertainment/2026/12/08/florida-vintage-scarface-sparks-backlash-in-1983-miami/",
+        "https://parade.com/news/scarface-al-pacino-anniversary-greatest-crime-films",
+        "https://www.yahoo.com/entertainment/movies/articles/1983-thriller-almost-starred-john-134823730.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfTHixKO8oin1xo6iBEJUPM2tGxksqZ5z3FakCzDzofL7XNlSfCmwZqVtivZc",
+      "image_credit": "WPLG Local 10",
+      "news": [
+        {
+          "url": "https://www.local10.com/entertainment/2026/12/08/florida-vintage-scarface-sparks-backlash-in-1983-miami/",
+          "title": "Florida Vintage: Scarface sparks backlash in 1983 Miami",
+          "publisher": "WPLG Local 10",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfTHixKO8oin1xo6iBEJUPM2tGxksqZ5z3FakCzDzofL7XNlSfCmwZqVtivZc"
+        },
+        {
+          "url": "https://parade.com/news/scarface-al-pacino-anniversary-greatest-crime-films",
+          "title": "43 Years Ago Today, Al Pacino Starred in ‘One of the ‘Greatest Crime Movies of All Time’",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5Po6LwY2IrXvsa5AKWBmf_dv7NHkfSnIWO_WkDdXYw7Wmm-Cr_W58n5Z_hx4"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/1983-thriller-almost-starred-john-134823730.html",
+          "title": "1983 Thriller, Which Almost Starred John Travolta, Ranked Among Al Pacino’s Best Films",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCBgKR5BA19Ls-K2DexkdkVRXScGBZC7CAOOvb57qPfS61pCpenFvGfx7_00I"
+        }
+      ]
+    },
+    {
+      "query": "golf",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T07:30:00Z",
+      "related_news_urls": [
+        "https://golf.com/news/12-lessons-visit-bob-rotella/",
+        "https://www.telegraph.co.uk/golf/2026/12/03/guy-kinnings-interview-mcilroy-recognises-bryson-dechambeau/",
+        "https://sports.yahoo.com/golf/articles/bubba-watson-claims-dp-world-060959951.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1_95uLGiKFmxaSqUWCHRx5yTPWjry7MojK0FbxLt5phzQNwnS-oVsvbmWwvY",
+      "image_credit": "GOLF.com",
+      "news": [
+        {
+          "url": "https://golf.com/news/12-lessons-visit-bob-rotella/",
+          "title": "12 golf (and life) lessons, after a daylong visit with Dr. Bob Rotella",
+          "publisher": "GOLF.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1_95uLGiKFmxaSqUWCHRx5yTPWjry7MojK0FbxLt5phzQNwnS-oVsvbmWwvY"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/golf/2026/12/03/guy-kinnings-interview-mcilroy-recognises-bryson-dechambeau/",
+          "title": "‘We must protect the Ryder Cup’s European-ness’",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM3cZBkX1qRRq4fmbDPPfy4D2gCb8PBt02kmJMFa34LHLV1ChtAkcgXnXOcvc"
+        },
+        {
+          "url": "https://sports.yahoo.com/golf/articles/bubba-watson-claims-dp-world-060959951.html",
+          "title": "Bubba Watson Claims DP World Tour Rises To Power Following LIV Golf Collapse",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlN6XaBWOGdZV3QT1TUgWMQnfs0el5iRoGHjo8kN-S0tVBps17UBMjTy2HqsE"
+        }
+      ]
+    },
+    {
+      "query": "rklb stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T07:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/company-backlog-could-biggest-clue-121741398.html",
+        "https://www.fool.com/investing/2026/12/09/rocket-lab-is-down-more-than-60-and-still-isnt-cheap-heres-the-price-where-the-math-starts-to-work/",
+        "https://seekingalpha.com/article/4976222-rocket-lab-my-top-2027-idea-is-a-strong-buy-beyond-neutron"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCPzvpDVQMrpnlm_Qm03mQCVRLZ_ED7cBrmYfhYToHnT9et0vCygbsQhtdh2Y",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/company-backlog-could-biggest-clue-121741398.html",
+          "title": "This Company’s Backlog Could Be the Biggest Clue About Its Future",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCPzvpDVQMrpnlm_Qm03mQCVRLZ_ED7cBrmYfhYToHnT9et0vCygbsQhtdh2Y"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/09/rocket-lab-is-down-more-than-60-and-still-isnt-cheap-heres-the-price-where-the-math-starts-to-work/",
+          "title": "Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Work.",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8YcNwSIL_ijXnsjR9q6nGXx6-9CpTacbSI7lWAEzK6PhWtXiWgExsKpzTB1w"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4976222-rocket-lab-my-top-2027-idea-is-a-strong-buy-beyond-neutron",
+          "title": "Rocket Lab: My Top 2027 Idea Is A Strong Buy Beyond Neutron (NASDAQ:RKLB)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaBS4zZiarv08Yy0QFCsfp_WiMdhsJ7ZMxxMrerg9vNM4mVBauC5g9Vcuziak"
+        }
+      ]
+    },
+    {
+      "query": "amc stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T07:30:00Z",
+      "related_news_urls": [
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64006538/amc-stock-is-moving-higher-whats-happening",
+        "https://finance.yahoo.com/markets/stocks/articles/sequels-superheroes-sandworms-amc-stock-132702798.html",
+        "https://www.marketwatch.com/data-news/amc-entertainment-holdings-inc-cl-a-stock-outperforms-competitors-on-strong-trading-day-72c8a60e-09cf4dd1c759?mod=goog_fin_scmw"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTztPaqhC_T5rywnRIbxabLl-C8cqLX18Ql2jU2p2iER2orFBbFzQC_oMLRKO0",
+      "image_credit": "Benzinga",
+      "news": [
+        {
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64006538/amc-stock-is-moving-higher-whats-happening",
+          "title": "AMC Stock Is Moving Higher: What's Happening?",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTztPaqhC_T5rywnRIbxabLl-C8cqLX18Ql2jU2p2iER2orFBbFzQC_oMLRKO0"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sequels-superheroes-sandworms-amc-stock-132702798.html",
+          "title": "Sequels, Superheroes, and Sandworms: Can AMC Stock Keep Its Winning Streak Going?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSatB-89K-R-YebSHWNKvRTdVnAZOSf1SGomFRzZfeK34FN4Q9RU2mciW4V5FA"
+        },
+        {
+          "url": "https://www.marketwatch.com/data-news/amc-entertainment-holdings-inc-cl-a-stock-outperforms-competitors-on-strong-trading-day-72c8a60e-09cf4dd1c759?mod=goog_fin_scmw",
+          "title": "AMC Entertainment Holdings Inc. Cl A stock outperforms competitors on strong trading day",
+          "publisher": "MarketWatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTELrZBk2oHD-lb3LayGayxt_pw8CWnBT0_GDiNlf45HykrttzSBTNjguhmF9w"
+        }
+      ]
+    },
+    {
+      "query": "dean norris",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T07:30:00Z",
+      "related_news_urls": [
+        "https://wgntv.com/morning-news/morning-news-guests/dean-norris-from-breaking-bad-talks-about-new-memoir/",
+        "https://lamag.com/books/dean-norris-takes-fans-inside-the-breaking-bad-phenomenon/",
+        "https://www.imdb.com/news/ni66097873/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR05i5WBWpylqDnxSsngKTPbLmyInmJOgyqIVjCsHUMLLWb5WJ7kXnsXd2hRFg",
+      "image_credit": "WGN-TV",
+      "news": [
+        {
+          "url": "https://wgntv.com/morning-news/morning-news-guests/dean-norris-from-breaking-bad-talks-about-new-memoir/",
+          "title": "Dean Norris from “Breaking Bad” Talks about new Memoir",
+          "publisher": "WGN-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR05i5WBWpylqDnxSsngKTPbLmyInmJOgyqIVjCsHUMLLWb5WJ7kXnsXd2hRFg"
+        },
+        {
+          "url": "https://lamag.com/books/dean-norris-takes-fans-inside-the-breaking-bad-phenomenon/",
+          "title": "Dean Norris Reveals Behind-the-Scenes ‘Breaking Bad’ Secrets",
+          "publisher": "LAmag",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUdY5tZy6eazngL81IXzXJTZtG4sQOJnXN3OI3Q5w96Z3MEis8CIdElRiReNg"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66097873/",
+          "title": "Breaking Bad’s Dean Norris & Wife Bridget Divorce After 23 Years of Marriage, Secret Split Revealed Amid Restaurant’s Bankruptcy Filing",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWlWv1irQN5Rch3xuNjciXagYvufvNJIozytDwaxTzf5-vioXnWaLjQCXkJzw"
+        }
+      ]
+    },
     {
       "query": "latest news",
       "approx_searches": "500+",
       "published_at": "2026-12-10T07:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026",
-        "https://www.si.com/nfl/video/albert-breer-on-patriots-upset-win-over-bills-browns-pummel-bengals-and-cam-ward-s-big-game-01m98sqbqkhrqjs1t4m0",
-        "https://bvmsports.com/2026/12/07/patriots-beat-bills-bears-beat-jaguars-browns-beat-bengals-is-brock-purdy-the-mvp-favorite/"
+        "https://www.foxnews.com/politics/rand-paul-releases-1000-pages-fauci-texts-feet-pic-after-aide-takes-fifth-deleted-emails",
+        "https://www.news24.com.au/world/united-states/anthony-fauci-gushed-over-aides-nice-feet-after-she-sent-naked-bath-pic-read-the-full-messages/news-story/b61421c6822a4bea0d87688cbaabff7e",
+        "https://www.tmz.com/2026/12/09/dr-fauci-spicy-texts-with-aide/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQ2G4Q--h3U1dYgu2cCdyFuhyTbEx7HHYbRMxUeBKpimWh6H96c_u8CRqD6KM",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd_TrsoGxxmrD3RXsI0mIWPO6QAol3EOhL_PC4TbXnfQldaXwBQ1WvdnKq_r4",
+      "image_credit": "Fox News",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026",
-          "title": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-          "publisher": "ESPN",
+          "url": "https://www.foxnews.com/politics/rand-paul-releases-1000-pages-fauci-texts-feet-pic-after-aide-takes-fifth-deleted-emails",
+          "title": "Rand Paul releases 1,000 pages of Fauci texts and feet picture after aide takes the Fifth on deleted emails",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQ2G4Q--h3U1dYgu2cCdyFuhyTbEx7HHYbRMxUeBKpimWh6H96c_u8CRqD6KM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd_TrsoGxxmrD3RXsI0mIWPO6QAol3EOhL_PC4TbXnfQldaXwBQ1WvdnKq_r4"
         },
         {
-          "url": "https://www.si.com/nfl/video/albert-breer-on-patriots-upset-win-over-bills-browns-pummel-bengals-and-cam-ward-s-big-game-01m98sqbqkhrqjs1t4m0",
-          "title": "Albert Breer on Patriots’ Upset Win Over Bills, Browns Pummel Bengals and Cam Ward’s Big Game",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.news24.com.au/world/united-states/anthony-fauci-gushed-over-aides-nice-feet-after-she-sent-naked-bath-pic-read-the-full-messages/news-story/b61421c6822a4bea0d87688cbaabff7e",
+          "title": "Anthony Fauci gushed over aide’s ‘nice feet’ after she sent naked bath pic – read the full messages",
+          "publisher": "News24",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmN24ngEUj5qFX0WE99CLTJsMlLeSDqjgo2WUum2xvQ2NKfLxq2RJYqkzXaEw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjZTolMnkTeMNBOvA5bE2j4b0vEullunxYTjF0dqQzUOXUru-gONbHi3VImwM"
         },
         {
-          "url": "https://bvmsports.com/2026/12/07/patriots-beat-bills-bears-beat-jaguars-browns-beat-bengals-is-brock-purdy-the-mvp-favorite/",
-          "title": "Patriots beat Bills, Bears beat Jaguars, Browns beat Bengals, Is Brock Purdy the MVP favorite?",
-          "publisher": "BVM Sports",
+          "url": "https://www.tmz.com/2026/12/09/dr-fauci-spicy-texts-with-aide/",
+          "title": "Dr. Fauci Shared Spicy Texts with His Aide: 'Nice Feet'",
+          "publisher": "TMZ",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLHpGWmPnDb2Dj1ncVkNYky2KTlsDK642dm2GCuc81qILn2tLkaFiG7e-OP-M"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVRrRVr8aULInnZ9CjeBF8sXHMveMBho4lY-scC0G4TuBUO8oMhXzD5VwFhR4"
         }
       ]
     },
@@ -73,286 +353,6 @@
           "publisher": "Gizmodo",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq9HDGTb_A-ZqSiGmA4oi5sKhzaBxyt79S2yVQ_HCIBlruaMwEgqaFeADeJo4"
-        }
-      ]
-    },
-    {
-      "query": "michael douglas",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T07:20:00Z",
-      "related_news_urls": [
-        "https://people.com/michael-douglas-reveals-kathleen-turner-sent-him-a-note-after-he-shared-their-romance-12360375",
-        "https://www.the-independent.com/life-style/michael-douglas-kathleen-turner-affair-memoir-b3100057.html",
-        "https://pagesix.com/2026/12/09/celebrity-news/michael-douglas-reveals-how-kathleen-turner-felt-about-him-exposing-their-affair/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOAeW7kwWdxyjhjhFtk2gmlVQ-QaxcoIl_2hrPS2A3IoikFhEUwBBZ5Ie328Y",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/michael-douglas-reveals-kathleen-turner-sent-him-a-note-after-he-shared-their-romance-12360375",
-          "title": "Michael Douglas Says Kathleen Turner Sent Him a Note After the Release of His Memoir Revealed Their Secret Affair (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOAeW7kwWdxyjhjhFtk2gmlVQ-QaxcoIl_2hrPS2A3IoikFhEUwBBZ5Ie328Y"
-        },
-        {
-          "url": "https://www.the-independent.com/life-style/michael-douglas-kathleen-turner-affair-memoir-b3100057.html",
-          "title": "Michael Douglas says Kathleen Turner contacted him after he revealed their affair in his memoir",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFBKTcQBWhPT8MKKO6GbGlkVgerOM9X_RKW-wwiiGt-dzRi9ZecuK9_qxQrmI"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/09/celebrity-news/michael-douglas-reveals-how-kathleen-turner-felt-about-him-exposing-their-affair/",
-          "title": "Michael Douglas reveals how Kathleen Turner felt about him exposing their affair",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKFDhs4B2HN3JZAoqrzfzafVWKbNF6H4g_LD_sUlPpl-gQ-4kuBijejtSVwWM"
-        }
-      ]
-    },
-    {
-      "query": "wow forever",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T07:10:00Z",
-      "related_news_urls": [
-        "https://massivelyop.com/2026/12/09/world-of-warcraft-forever-buffs-hunter-and-warlock-pets-while-also-refining-its-crafting-system/",
-        "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-        "https://maxroll.gg/wow-forever/news/december-8-hotfix-adjusts-hunter-pets-more"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOcKj4fr25l4lzyusyiCy7hvri9guwzdDeQH9HB5Mik42BdJuDdxrA-i18i_g",
-      "image_credit": "Massively Overpowered",
-      "news": [
-        {
-          "url": "https://massivelyop.com/2026/12/09/world-of-warcraft-forever-buffs-hunter-and-warlock-pets-while-also-refining-its-crafting-system/",
-          "title": "World of Warcraft Forever buffs Hunter and Warlock pets while also refining its crafting system",
-          "publisher": "Massively Overpowered",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOcKj4fr25l4lzyusyiCy7hvri9guwzdDeQH9HB5Mik42BdJuDdxrA-i18i_g"
-        },
-        {
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
-        },
-        {
-          "url": "https://maxroll.gg/wow-forever/news/december-8-hotfix-adjusts-hunter-pets-more",
-          "title": "December 8 Hotfix Adjusts Hunter Pets & More for World of Warcraft: Forever",
-          "publisher": "Maxroll",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0goj4u1BQdryNy6L8-UEhc3IE3U5LO30UwJ6P3cjZa7cjN360xXIIppsjPJ4"
-        }
-      ]
-    },
-    {
-      "query": "miles teller",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T07:10:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/paper-tiger-scarlett-johansson-miles-teller-adam-driver-1237234540/",
-        "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
-        "https://www.slugmag.com/arts/film/film-reviews/film-review-paper-tiger/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGulxQA9AXPGeqMNkq4H6mLV5C-XflZZXKKo7Ni0DDrdHZTAO_QXG_k2FX4SM",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/paper-tiger-scarlett-johansson-miles-teller-adam-driver-1237234540/",
-          "title": "Miles Teller, Adam Driver & Scarlett Johansson 'Paper Tiger' Interview",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGulxQA9AXPGeqMNkq4H6mLV5C-XflZZXKKo7Ni0DDrdHZTAO_QXG_k2FX4SM"
-        },
-        {
-          "url": "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
-          "title": "James Gray Celebrates the ‘Most Beautiful Art Form the Human Race Has Ever Invented’ at IndieWire Honors",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbW7kSDMwY9US8mIbKfj8ukstmk227ktEqQY0wxNRyImwO3pcSKPkJj1auCWo"
-        },
-        {
-          "url": "https://www.slugmag.com/arts/film/film-reviews/film-review-paper-tiger/",
-          "title": "Film Review: Paper Tiger",
-          "publisher": "SLUG Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdrnXzV7ESkAS2fOHCHZTEs5PMaH1OvmvLCElSW4Tf9xk218UC7iKjlQu2K4M"
-        }
-      ]
-    },
-    {
-      "query": "kotor remake",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T07:00:00Z",
-      "related_news_urls": [
-        "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-        "https://fanboydestroy.com/games/game-awards-2026-star-wars-jedi-3-final-fantasy-17-bioshock/",
-        "https://press-start.com.au/news/playstation/2026/12/10/the-rebooted-star-wars-knights-of-the-old-republic-remake-trailer-just-leaked-and-it-looks-fantastic/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3hVeDc3suNp5hXqTnxKv6Ss3R5pMvaF6iUk-AnG5M0qG7yhJjuGc9arsvNtM",
-      "image_credit": "PC Gamer",
-      "news": [
-        {
-          "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-          "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3hVeDc3suNp5hXqTnxKv6Ss3R5pMvaF6iUk-AnG5M0qG7yhJjuGc9arsvNtM"
-        },
-        {
-          "url": "https://fanboydestroy.com/games/game-awards-2026-star-wars-jedi-3-final-fantasy-17-bioshock/",
-          "title": "Game Awards 2026: Star Wars Jedi 3, Final Fantasy 17, BioShock",
-          "publisher": "destroy all fanboys!",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf9rlkMy5u8DKUm-RHGPtSY92eHj8XGmHhLIoYRybX3K5qu_EL6E-vCm1yUtg"
-        },
-        {
-          "url": "https://press-start.com.au/news/playstation/2026/12/10/the-rebooted-star-wars-knights-of-the-old-republic-remake-trailer-just-leaked-and-it-looks-fantastic/",
-          "title": "The Rebooted Star Wars: Knights Of The Old Republic Remake Trailer Just Leaked And It Looks Fantastic",
-          "publisher": "Press Start Australia",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMYSbGEsocOHW-DwtGPCER24V2OMdojkgZWhaPR7FeWwXC1VbKvwSWnBDXb4Q"
-        }
-      ]
-    },
-    {
-      "query": "remodeling",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T07:00:00Z",
-      "related_news_urls": [
-        "https://prunderground.com/the-home-firm-remodeling-kitchen-and-bath-in-virginia-beach-holds-class-a-contra/cmxfdy8s8000308l30py2x9un",
-        "https://www.yahoo.com/news/articles/target-sets-plans-another-4-133600275.html",
-        "https://www.mysanantonio.com/business/article/target-north-austin-remodel-22570345.php"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7qNL11lLJ0WQAyt1rw2hY_dh2auTME1WtZiwcH2SHtAPGs_Sbwt628OsFHiE",
-      "image_credit": "PR Underground",
-      "news": [
-        {
-          "url": "https://prunderground.com/the-home-firm-remodeling-kitchen-and-bath-in-virginia-beach-holds-class-a-contra/cmxfdy8s8000308l30py2x9un",
-          "title": "The Home Firm Remodeling - Kitchen and Bath in Virginia Beach Holds Class A Contractor License",
-          "publisher": "PR Underground",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7qNL11lLJ0WQAyt1rw2hY_dh2auTME1WtZiwcH2SHtAPGs_Sbwt628OsFHiE"
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/target-sets-plans-another-4-133600275.html",
-          "title": "Target sets plans for another $4.5M remodel to a Texas store. Here's where",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwUAPs_wBpBmtGTS0yquAquB-Ns5XZ6kBVDURXPlaWx5ojXtHRe1-e2uuwEYw"
-        },
-        {
-          "url": "https://www.mysanantonio.com/business/article/target-north-austin-remodel-22570345.php",
-          "title": "Target plans $4.5M remodel to this Central Texas store. Here's where",
-          "publisher": "MySA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrqF7WKAYzUorkvJHVad7Sam9qjxSGqfS02bgeqlH-InQGPLRsOduivgaQ4hk"
-        }
-      ]
-    },
-    {
-      "query": "cruise",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T07:00:00Z",
-      "related_news_urls": [
-        "https://www.wdsu.com/article/new-orleans-mississippi-river-ntsb-cruise-ship-report/74654265",
-        "https://www.wwltv.com/article/news/local/river-boat-collision/atlantic-asphalt-had-no-apparent-issues-before-crash-into-docked-cruise-ship/289-fe9d28ac-7f14-4f6a-b91b-3ba34e3f60cf",
-        "https://maritime-executive.com/article/ntsb-details-frantic-efforts-to-stop-tanker-allison-with-river-cruise-ship"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIDL4ZwR_Ju7-btQLfC6HNjGOxnIs8aQJaGCtXuzvwJUU4RlinYvZJxcm-O2g",
-      "image_credit": "WDSU",
-      "news": [
-        {
-          "url": "https://www.wdsu.com/article/new-orleans-mississippi-river-ntsb-cruise-ship-report/74654265",
-          "title": "NTSB report: Faulty electrical equipment cause behind tanker, cruise ship collision",
-          "publisher": "WDSU",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIDL4ZwR_Ju7-btQLfC6HNjGOxnIs8aQJaGCtXuzvwJUU4RlinYvZJxcm-O2g"
-        },
-        {
-          "url": "https://www.wwltv.com/article/news/local/river-boat-collision/atlantic-asphalt-had-no-apparent-issues-before-crash-into-docked-cruise-ship/289-fe9d28ac-7f14-4f6a-b91b-3ba34e3f60cf",
-          "title": "Atlantic Asphalt had no apparent issues before crash into docked cruise ship",
-          "publisher": "wwltv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvPzEu2S2qhn1PyNiKUfKGZlLu0Xjnp1rWwxNvHaWm6dmSreW0pZuYdhXpXnc"
-        },
-        {
-          "url": "https://maritime-executive.com/article/ntsb-details-frantic-efforts-to-stop-tanker-allison-with-river-cruise-ship",
-          "title": "NTSB Details Frantic Efforts to Stop Tanker Allison with River Cruise Ship",
-          "publisher": "The Maritime Executive",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTG1D8CNfHRU0XCbaX-LceyltcmelU89Ll_lZdvwop886RtsdPqy4SSSv-nJkM"
-        }
-      ]
-    },
-    {
-      "query": "tennis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T07:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/tennis/story/_/id/50736050/madison-keys-confirms-play-australian-open",
-        "https://www.reuters.com/sports/tennis/former-champion-keys-miss-australian-open-2026-12-09/",
-        "https://people.com/madison-keys-shoots-down-pregnancy-questions-after-announcing-australian-open-withdrawal-12361161"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUV68HchDk2kD2ic-8sNt9s-xXCeR62ymM_-lh0ZR8kjhBGnZW7JrW8meBMYw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/tennis/story/_/id/50736050/madison-keys-confirms-play-australian-open",
-          "title": "Madison Keys confirms she won't play Australian Open",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUV68HchDk2kD2ic-8sNt9s-xXCeR62ymM_-lh0ZR8kjhBGnZW7JrW8meBMYw"
-        },
-        {
-          "url": "https://www.reuters.com/sports/tennis/former-champion-keys-miss-australian-open-2026-12-09/",
-          "title": "Former champion Keys to miss Australian Open",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg_5GG8g8ILz3bgiDSsimuRl6GHdpg08bvGBGQ6JE5VW0LMH-a5fzACZFmal4"
-        },
-        {
-          "url": "https://people.com/madison-keys-shoots-down-pregnancy-questions-after-announcing-australian-open-withdrawal-12361161",
-          "title": "Madison Keys Shoots Down Pregnancy Questions After Announcing Australian Open Withdrawal",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfwVFPrPNWohMi_Cs6DrrxZ5YMZ0Jr-As4pF-BMksgwCo73G1pzZI0fNj7ODU"
-        }
-      ]
-    },
-    {
-      "query": "north west",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T07:00:00Z",
-      "related_news_urls": [
-        "https://people.com/north-west-bleached-brows-ombre-blue-hairstyle-12357684",
-        "https://www.instyle.com/north-west-updates-blue-hair-freshly-dyed-roots-bold-new-look-12358634",
-        "https://www.hola.com/us/beauty/20261209939876/north-west-winter-beauty-icy-ombre-hair/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRHDBSHhBXBwuIBtX1oFmQzVM7UKOJNywn9fcNGsnNDQadq0mamcOe-EomC1I",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/north-west-bleached-brows-ombre-blue-hairstyle-12357684",
-          "title": "North West, 13, Makes a Daring Beauty Statement with Frosty Bleached Brows and Blue Ombré Hair",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRHDBSHhBXBwuIBtX1oFmQzVM7UKOJNywn9fcNGsnNDQadq0mamcOe-EomC1I"
-        },
-        {
-          "url": "https://www.instyle.com/north-west-updates-blue-hair-freshly-dyed-roots-bold-new-look-12358634",
-          "title": "North West Updates Her Signature Blue Hair With Freshly Dyed Roots for a Bold New Look",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYJj4BL2wdY_IC-rrlvmubYShhosMwuQqxZhtfhzRJ1QXuwjPz-a78RVi1FcQ"
-        },
-        {
-          "url": "https://www.hola.com/us/beauty/20261209939876/north-west-winter-beauty-icy-ombre-hair/",
-          "title": "North West, 13, embraces winter beauty with icy ombré hair",
-          "publisher": "HOLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNR35hlDNftodL_3z1BYfRYbz1veXaHtQFdZ5N7koLmSvOuqujqlmsR1I3x7k"
         }
       ]
     }
