@@ -3,41 +3,321 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T05:01:47.618420Z",
+  "checked_at": "2026-12-10T05:35:03.315346Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "concerts",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T04:40:00Z",
+      "query": "east asian",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T05:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/lifestyle/article/what-is-charcot-marie-tooth-inside-the-nerve-disorder-that-has-sidelined-alan-jacksons-touring-194316802.html",
-        "https://www.cleveland.com/tv/2026/12/alan-jacksons-final-concert-hits-nbc-tonight-how-to-watch-for-free.html",
-        "https://www.kgw.com/article/news/nation-world/alan-jacksons-final-concert-airs-tonight-nbc-how-to-watch/507-fa4cbfac-b523-44df-a2e7-e95db0e36a24"
+        "https://www.reuters.com/business/energy/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium-2026-12-09/",
+        "https://voi.id/en/economy/605567",
+        "https://aktualita.co/en/national/prabowo-inaugurates-karawang-battery-factory"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc1KTJs_4hfE4H1Nq24X6xMbRXjJ6VwIvf0VoqruC_zYOw781GM90_wLHkRi4",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M",
+      "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://www.yahoo.com/lifestyle/article/what-is-charcot-marie-tooth-inside-the-nerve-disorder-that-has-sidelined-alan-jacksons-touring-194316802.html",
-          "title": "What is Charcot-Marie-Tooth? Inside the nerve disorder that has sidelined Alan Jackson's touring.",
-          "publisher": "Yahoo",
+          "url": "https://www.reuters.com/business/energy/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium-2026-12-09/",
+          "title": "Indonesia's Prabowo launches battery cell plant backed by CATL consortium",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc1KTJs_4hfE4H1Nq24X6xMbRXjJ6VwIvf0VoqruC_zYOw781GM90_wLHkRi4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M"
         },
         {
-          "url": "https://www.cleveland.com/tv/2026/12/alan-jacksons-final-concert-hits-nbc-tonight-how-to-watch-for-free.html",
-          "title": "'Alan Jackson: The Last Show' airs tonight on NBC: How to watch his final concert for free",
-          "publisher": "Cleveland.com",
+          "url": "https://voi.id/en/economy/605567",
+          "title": "US$5.7 Billion Investment, Indonesia Aims to Become the Second Largest Battery Giant in Asia",
+          "publisher": "VOI.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdLqlGmUyLTguANdG9VQa6DG2fjND1YYVISOflT9PoZ6GC5VcyHezdSGdHQmQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc-p63zAJHVvd60Xo-UlMVugWSOBLS2vEwDaXaKKhrPi9pEn3eJpXsUHrCDss"
         },
         {
-          "url": "https://www.kgw.com/article/news/nation-world/alan-jacksons-final-concert-airs-tonight-nbc-how-to-watch/507-fa4cbfac-b523-44df-a2e7-e95db0e36a24",
-          "title": "Alan Jackson's final concert airs tonight. Here's how to watch.",
-          "publisher": "KGW",
+          "url": "https://aktualita.co/en/national/prabowo-inaugurates-karawang-battery-factory",
+          "title": "Prabowo Scheduled to Inaugurate Battery Factory in Karawang, Ecosystem Investment Reaches IDR 96 Trillion",
+          "publisher": "Aktualita.co",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8ZuLdrpeuV5v7TlCZ0M-ZcnkDOr2bM1bnvjZDTAY13-5abJKNjEI_ePEL3eQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX3nujB5TeF880GyOjxNDe0-5yx2FneZSYDez-ci9rI8Ft8FLyNzdLV9AOttY"
+        }
+      ]
+    },
+    {
+      "query": "sharks",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T05:10:00Z",
+      "related_news_urls": [
+        "https://www.nbcsportsbayarea.com/nhl/san-jose-sharks/will-smith-confidence-overtime-win-kraken/1986935/",
+        "https://www.nhl.com/kraken/news/final-buzzer-seattle-kraken-san-jose-sharks-game-recap-120826",
+        "https://www.mercurynews.com/2026/12/09/what-the-sharks-are-saying-about-will-smith-you-can-see-hes-feeling-it/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIM0ZtboHJqNE7rIxHcG1DGszS126js9SAVSmAysPEItADn_UMz5qR77XUxkE",
+      "image_credit": "NBC Sports Bay Area & California",
+      "news": [
+        {
+          "url": "https://www.nbcsportsbayarea.com/nhl/san-jose-sharks/will-smith-confidence-overtime-win-kraken/1986935/",
+          "title": "Will Smith's unwavering confidence, skill on display in, after Sharks' OT win",
+          "publisher": "NBC Sports Bay Area & California",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIM0ZtboHJqNE7rIxHcG1DGszS126js9SAVSmAysPEItADn_UMz5qR77XUxkE"
+        },
+        {
+          "url": "https://www.nhl.com/kraken/news/final-buzzer-seattle-kraken-san-jose-sharks-game-recap-120826",
+          "title": "Kraken Can’t Hold Lead In OT Loss To Sharks | Seattle Kraken",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHLeHL99_0OqTy74bmR-161W4lPUGhWBCCGUj3_FBO5W6O3qlc16ajWYnRfow"
+        },
+        {
+          "url": "https://www.mercurynews.com/2026/12/09/what-the-sharks-are-saying-about-will-smith-you-can-see-hes-feeling-it/",
+          "title": "What the Sharks are saying about Will Smith: ‘You can see he’s feeling it’",
+          "publisher": "The Mercury News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVxyxn1FztFdN_jdMp-N9WgOLf9cX8IK1WJBaNzT4oPmq_xyj37kerHrrX19Y"
+        }
+      ]
+    },
+    {
+      "query": "nvidia ceo jensen huang",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T05:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cw62pd2vdv0go",
+        "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+        "https://www.reuters.com/legal/litigation/takeaways-nvidias-delayed-quarterly-filing-ceo-pay-cut-2026-12-10/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6foG8RHnve_Ak6eCqu9s95Vu2TRlMIKcKYJkJivf3NcxXvVzOEgV2tMAn3Qo",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6foG8RHnve_Ak6eCqu9s95Vu2TRlMIKcKYJkJivf3NcxXvVzOEgV2tMAn3Qo"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7iebMB_hTBbd3idJijdFgVtYhEnMRb4ymTdwilWAkkIZNa78Ok3W3c6fN154"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/takeaways-nvidias-delayed-quarterly-filing-ceo-pay-cut-2026-12-10/",
+          "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV5k7S2zX6uMetrMbrhnMSyGrF3Jd2IpLJqbKvxCUvQems1OP46RDgZrjiLxI"
+        }
+      ]
+    },
+    {
+      "query": "karely ruiz",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T05:00:00Z",
+      "related_news_urls": [
+        "https://www.aztecapuebla.com/noticias/karely-ruiz-se-vuelve-tendencia-tras-revelar-amorio-con-santa-fe-klan-mientras-estaba-con-su-actual-esposo/",
+        "https://www.record.com.mx/historia/karely-ruiz-engano-a-su-esposo-con-santa-fe-klan-el-rapero-rompe-el-silencio-2026120904403864103",
+        "https://www.excelsior.com.mx/espectaculos/santa-fe-klan-niega-romance-con-karely-ruiz-nunca-fuimos-novios-ni-nada"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBzDuISuk_m6C93LZyr7mBwA-GfOTQA85EdO6dMKTekkJu_81UK8m881WyTxc",
+      "image_credit": "Azteca Puebla",
+      "news": [
+        {
+          "url": "https://www.aztecapuebla.com/noticias/karely-ruiz-se-vuelve-tendencia-tras-revelar-amorio-con-santa-fe-klan-mientras-estaba-con-su-actual-esposo/",
+          "title": "Karely Ruiz se vuelve tendencia tras revelar amorío con Santa Fe Klan mientras estaba con su actual esposo",
+          "publisher": "Azteca Puebla",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBzDuISuk_m6C93LZyr7mBwA-GfOTQA85EdO6dMKTekkJu_81UK8m881WyTxc"
+        },
+        {
+          "url": "https://www.record.com.mx/historia/karely-ruiz-engano-a-su-esposo-con-santa-fe-klan-el-rapero-rompe-el-silencio-2026120904403864103",
+          "title": "¿Karely Ruiz engañó a su esposo con Santa Fe Klan? El rapero rompe el silencio",
+          "publisher": "Récord",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6bGeUoeyQtoxuim5YmdxYlqUBhxtYXCYvDCUCnCQoM83TDPpaDUi3lmt8ZtI"
+        },
+        {
+          "url": "https://www.excelsior.com.mx/espectaculos/santa-fe-klan-niega-romance-con-karely-ruiz-nunca-fuimos-novios-ni-nada",
+          "title": "Santa Fe Klan niega romance con Karely Ruiz: “Nunca fuimos novios ni nada”",
+          "publisher": "Excélsior",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyF9y-wHZltak5F4sfT4CpzcpRhfFvV7ZCwEFqa0DCenJKbp_deCJeiM-VWL4"
+        }
+      ]
+    },
+    {
+      "query": "david letterman",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T04:50:00Z",
+      "related_news_urls": [
+        "https://news.artnet.com/art-world/david-letterman-julia-roberts-art-auction-2846924",
+        "https://www.artsy.net/artwork/david-letterman-and-julia-roberts-splat-a-study-of-angst-torment-love-life-and-bad-aim-1",
+        "https://latenighter.com/news/david-letterman-julia-roberts-art-auction/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8xqsbJeookhsT-Mk97GofcGn7Zlv5HSLyXQ7yuIaNR8dF0bHK9NgJu0uWuTU",
+      "image_credit": "Artnet News",
+      "news": [
+        {
+          "url": "https://news.artnet.com/art-world/david-letterman-julia-roberts-art-auction-2846924",
+          "title": "Painting by David Letterman, Julia Roberts Goes to Auction for Charity",
+          "publisher": "Artnet News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8xqsbJeookhsT-Mk97GofcGn7Zlv5HSLyXQ7yuIaNR8dF0bHK9NgJu0uWuTU"
+        },
+        {
+          "url": "https://www.artsy.net/artwork/david-letterman-and-julia-roberts-splat-a-study-of-angst-torment-love-life-and-bad-aim-1",
+          "title": "Splat: A study of angst, torment, love, life and bad… (2026) by David Letterman and Julia Roberts - For Sale",
+          "publisher": "Artsy",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2KWm8PugQPi3yKw3DlcIVz_I7SiZqKdbO9mb_BvOT6HV09viPfVnGdFluitQ"
+        },
+        {
+          "url": "https://latenighter.com/news/david-letterman-julia-roberts-art-auction/",
+          "title": "David Letterman and Julia Roberts Turn Classic Late-Night Bit Into Art for Charity",
+          "publisher": "LateNighter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTheYE3Wqb0fr-K5WIHaw7NGPUfkbAI84tboPJWz3TmvNtKJvCuYP43eBFM_8I"
+        }
+      ]
+    },
+    {
+      "query": "sergei pavlovich",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T04:50:00Z",
+      "related_news_urls": [
+        "https://www.sherdog.com/news/news/Former-UFC-champ-questions-whether-Alex-Pereira-belongs-at-heavyweight-203923",
+        "https://sports.yahoo.com/mma/articles/brazilian-mma-insiders-warn-alex-001208583.html",
+        "https://www.bjpenn.com/mma-news/michael-bisping/michael-bisping-questions-alex-pereiras-reaction-to-ufc-freedom-250-defeat/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDwrF4h_crv1OKP6dxPBp9WJyAjIkK2OBME6_jJsHgVRX0s7RGg7fTOAox7g",
+      "image_credit": "Sherdog",
+      "news": [
+        {
+          "url": "https://www.sherdog.com/news/news/Former-UFC-champ-questions-whether-Alex-Pereira-belongs-at-heavyweight-203923",
+          "title": "Former UFC champ questions whether Alex Pereira belongs at heavyweight",
+          "publisher": "Sherdog",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDwrF4h_crv1OKP6dxPBp9WJyAjIkK2OBME6_jJsHgVRX0s7RGg7fTOAox7g"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/articles/brazilian-mma-insiders-warn-alex-001208583.html",
+          "title": "Brazilian MMA insiders warn Alex Pereira of dangers against Sergei Pavlovich at UFC 335",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBMCuf6i9_OoF66BCl0_VEeqO_WsGV9Ed0GrODTBluND2Nn8DRrfXC3OBGeKY"
+        },
+        {
+          "url": "https://www.bjpenn.com/mma-news/michael-bisping/michael-bisping-questions-alex-pereiras-reaction-to-ufc-freedom-250-defeat/",
+          "title": "Michael Bisping questions Alex Pereira’s reaction to UFC Freedom 250 defeat",
+          "publisher": "BJPenn.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTG0xsgBaUt0NyWwlY1iOxx5TuwVQZLdaWablaxWmY8GlX3JCFn-cwYKhOC0kk"
+        }
+      ]
+    },
+    {
+      "query": "state unemployment systems ai attacks",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T04:40:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+        "https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/",
+        "https://www.khou.com/article/news/local/texas-unemployment-benefits-website-down-artifical-intelligence-attacks/285-2feb8a38-75ce-4cdd-bac9-b08654ac88df"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9p03qPL2ZP_OXNmCad-Xr05Pu-ypo4a_fjH4XpomoSsiCySQsgCHaoN2G8gw",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+          "title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9p03qPL2ZP_OXNmCad-Xr05Pu-ypo4a_fjH4XpomoSsiCySQsgCHaoN2G8gw"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/",
+          "title": "Unemployment portals offline in at least 8 states; feds launch criminal probe",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0mdaH-5LViPIHwWX5qmYiBoq2FAAsvUrj3JCS6DphHnOxk_89Qo0s87BYG9o"
+        },
+        {
+          "url": "https://www.khou.com/article/news/local/texas-unemployment-benefits-website-down-artifical-intelligence-attacks/285-2feb8a38-75ce-4cdd-bac9-b08654ac88df",
+          "title": "Texas among states experiencing unemployment website outages amid reported AI attacks",
+          "publisher": "KHOU",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqY-AkXW6vpRQy9sciO11E4Odx6l5kwxAhgkyEzv5zQsBmGrdJAHssqfGn-IM"
+        }
+      ]
+    },
+    {
+      "query": "western oregon wolves men's basketball vs oregon ducks men's basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T04:40:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-basketball/news/oregon-snaps-two-game-skid-with-92-59-rout-of-western-oregon/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/ducks-fly-wolves-big-win-043206911.html",
+        "https://kbnd.com/kbndsports/970287"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9_l0vQb0DMwMEuUL0DfNSFhMjAvXMJs29598mMNUdfryYByKmxNPmBkjvwhw",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-basketball/news/oregon-snaps-two-game-skid-with-92-59-rout-of-western-oregon/",
+          "title": "Oregon snaps two-game skid with 92-59 rout of Western Oregon",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9_l0vQb0DMwMEuUL0DfNSFhMjAvXMJs29598mMNUdfryYByKmxNPmBkjvwhw"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ducks-fly-wolves-big-win-043206911.html",
+          "title": "Ducks fly by Wolves in big win over Western Oregon",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVBQYS_UsgYUl7TI7evHUZEHj1G7DffNYNdEhpC6q7sC-jGJ3A7FKmnr5X_Ts"
+        },
+        {
+          "url": "https://kbnd.com/kbndsports/970287",
+          "title": "Duck MBB tonight on KBND!",
+          "publisher": "KBND",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzAYJP-kfYIQ-31NxOEVYSULnDMfTYqVAF39nZBXEwpD_tGgx-jbfsks8EBw"
+        }
+      ]
+    },
+    {
+      "query": "nfr round 7 results",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T04:40:00Z",
+      "related_news_urls": [
+        "https://www.si.com/fannation/rodeo/news/joel-harris-takes-bold-gamble-nfr-average-leader-wins-round-7",
+        "https://www.myfoxzone.com/article/sports/local-sports/san-angelos-harris-brothers-are-making-noise-at-the-national-finals-rodeo/504-521f0c8e-b653-4cf1-87e4-61b1a8929367",
+        "https://calgaryherald.com/sports/nantons-peso-carries-ty-harris-to-round-4-tie-down-roping-win-at-national-finals-rodeo/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfm7fqbjTbWJ5CfUD9xBYOJybIyHo4UEMpaEQAjexT43E5ZYRgdJQqLU5XOrE",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/fannation/rodeo/news/joel-harris-takes-bold-gamble-nfr-average-leader-wins-round-7",
+          "title": "Joel Harris Takes Bold Gamble as NFR Average Leader and Wins Round 7",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfm7fqbjTbWJ5CfUD9xBYOJybIyHo4UEMpaEQAjexT43E5ZYRgdJQqLU5XOrE"
+        },
+        {
+          "url": "https://www.myfoxzone.com/article/sports/local-sports/san-angelos-harris-brothers-are-making-noise-at-the-national-finals-rodeo/504-521f0c8e-b653-4cf1-87e4-61b1a8929367",
+          "title": "San Angelo's Harris brothers are making noise at the National Finals Rodeo",
+          "publisher": "myfoxzone.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_ZSzAynqly5F7b1bRdVuvQfBeKvI8Hb454OaJ56EjeCO8pSLwgJJPkbyrtM"
+        },
+        {
+          "url": "https://calgaryherald.com/sports/nantons-peso-carries-ty-harris-to-round-4-tie-down-roping-win-at-national-finals-rodeo/",
+          "title": "Nanton’s Peso carries Ty Harris to Round 4 tie-down roping win at National Finals Rodeo",
+          "publisher": "Calgary Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzhJdt0k4274GTGCSQtVge6H3WGi7XUHJBoso_pxJhYLX9ciw6v3RpTtsB3yM"
         }
       ]
     },
@@ -73,286 +353,6 @@
           "publisher": "Dodgers Nation",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjtl7oAHPYlFzbU2Jk3zrY8OLOy_-PrNkYilbMnCRnkQUmG1Qp67FstFBOhaI"
-        }
-      ]
-    },
-    {
-      "query": "western oregon wolves men's basketball vs oregon ducks men's basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T04:40:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/college-basketball/news/oregon-snaps-two-game-skid-with-92-59-rout-of-western-oregon/",
-        "https://www.foxsports.com/articles/cbk/oregon-wins-9259-over-western-oregon",
-        "https://duckswire.usatoday.com/story/sports/college/ducks/mens-basketball/2026/12/09/ducks-receive-much-needed-wind-over-western-oregon/93170264007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9_l0vQb0DMwMEuUL0DfNSFhMjAvXMJs29598mMNUdfryYByKmxNPmBkjvwhw",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/college-basketball/news/oregon-snaps-two-game-skid-with-92-59-rout-of-western-oregon/",
-          "title": "Oregon snaps two-game skid with 92-59 rout of Western Oregon",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9_l0vQb0DMwMEuUL0DfNSFhMjAvXMJs29598mMNUdfryYByKmxNPmBkjvwhw"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/cbk/oregon-wins-9259-over-western-oregon",
-          "title": "Oregon wins 92-59 over Western Oregon",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
-        },
-        {
-          "url": "https://duckswire.usatoday.com/story/sports/college/ducks/mens-basketball/2026/12/09/ducks-receive-much-needed-wind-over-western-oregon/93170264007/",
-          "title": "Ducks fly by Wolves in big win over Western Oregon",
-          "publisher": "Ducks Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ7rPYaXGzy_zE2JrK9422I8kOzhixDXetaN8KGKd3gOv-e9bAXdyWCodbkIc"
-        }
-      ]
-    },
-    {
-      "query": "nfr round 7 results",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T04:40:00Z",
-      "related_news_urls": [
-        "https://calfroping.com/2026-nfr-calf-roping-results/",
-        "https://roundtable.io/sports/rodeo/rough-stock/big-matchups-and-bigger-expectations-heading-into-round-5-of-the-2026-nfr",
-        "https://cwibc.co.id/en/nfr-2026-round-one-calf-draw"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZaQT0nHpdhUxydrTGw5OL7winvYCyils9ZHjVc0ftGOcsiPynqSQ8aIZHc9I",
-      "image_credit": "CalfRoping.com",
-      "news": [
-        {
-          "url": "https://calfroping.com/2026-nfr-calf-roping-results/",
-          "title": "Ty Harris Takes Round 6: 2026 NFR Calf Roping Results, Updated World Standings",
-          "publisher": "CalfRoping.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZaQT0nHpdhUxydrTGw5OL7winvYCyils9ZHjVc0ftGOcsiPynqSQ8aIZHc9I"
-        },
-        {
-          "url": "https://roundtable.io/sports/rodeo/rough-stock/big-matchups-and-bigger-expectations-heading-into-round-5-of-the-2026-nfr",
-          "title": "Big Matchups and Bigger Expectations Heading Into Round 5 of the 2026 NFR",
-          "publisher": "roundtable.io",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTCtmebJP7Iz_WACdJHzSe49tEnvM5eBLr89QCFxHftBKaLUZyt8L3dv8GI8I"
-        },
-        {
-          "url": "https://cwibc.co.id/en/nfr-2026-round-one-calf-draw",
-          "title": "NFR 2026 Releases Round 1 Calf Draw and Run Notes",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZM8L8M-6RwEmTk7FirP79Zbzz1zyqdWF5j59uOaRmtAhJ5jmT0DujbH2-n0M"
-        }
-      ]
-    },
-    {
-      "query": "aaron taylor johnson",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T04:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/gallery/werwulf-red-carpet-gallery-lily-rose-depp-aaron-taylor-johnson-willem-dafoe-more/",
-        "https://www.reutersconnect.com/item/premiere-for-the-film-werwulf-in-los-angeles/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE0UEFMSTE0Rw",
-        "https://www.imdb.com/news/ni66145008/?ref_=int_nwr_2"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHivS_6ebuAQWExs6IWgh9Thkg2TFJF0jbmQ5egoY5e_ZUHHFc1NjlOYsA39Y",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/gallery/werwulf-red-carpet-gallery-lily-rose-depp-aaron-taylor-johnson-willem-dafoe-more/",
-          "title": "‘Werwulf’ Red Carpet Gallery: Lily-Rose Depp, Aaron Taylor-Johnson, Willem Dafoe & More",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHivS_6ebuAQWExs6IWgh9Thkg2TFJF0jbmQ5egoY5e_ZUHHFc1NjlOYsA39Y"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/premiere-for-the-film-werwulf-in-los-angeles/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE0UEFMSTE0Rw",
-          "title": "Licensable picture: Premiere for the film 'Werwulf' in Los Angeles",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREKStz94fMe_3ZLtb54C58Sgm0f5NKRpEIKDKA3iAxc8sEX3Hck1yRQEEaQXM"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66145008/?ref_=int_nwr_2",
-          "title": "Win Tickets to Our Early Screening of Robert Eggers' 'Werwulf' in NYC",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7w2Xr4yeSHN2qVgxokVwcGOWn3YO5gN8BDp33qh1cBw1pBWk72ph3QxkPT0c"
-        }
-      ]
-    },
-    {
-      "query": "loyola marymount basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T04:30:00Z",
-      "related_news_urls": [
-        "https://nevadasportsnet.com/news/reporters/nevada-basketball-versus-loyola-marymount-three-keys-to-victory-and-a-prediction",
-        "https://www.rgj.com/picture-gallery/sports/college/2026/12/09/nevada-wolf-pack-mens-basketball-hosts-loyola-marymount-lions/93169645007/",
-        "https://www.sportsgambler.com/betting-tips/basketball/loyola-marymount-lions-vs-nevada-wolf-pack-prediction-odds-2026-12-09/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0aTPLJ8maJusGNk6zxbbnxTvaHKw1uo9Khp5pIXMs0iCeg62FOCc3nPMsFBk",
-      "image_credit": "Nevada Sports Net",
-      "news": [
-        {
-          "url": "https://nevadasportsnet.com/news/reporters/nevada-basketball-versus-loyola-marymount-three-keys-to-victory-and-a-prediction",
-          "title": "Nevada basketball versus Loyola Marymount: Three keys to victory and a prediction",
-          "publisher": "Nevada Sports Net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0aTPLJ8maJusGNk6zxbbnxTvaHKw1uo9Khp5pIXMs0iCeg62FOCc3nPMsFBk"
-        },
-        {
-          "url": "https://www.rgj.com/picture-gallery/sports/college/2026/12/09/nevada-wolf-pack-mens-basketball-hosts-loyola-marymount-lions/93169645007/",
-          "title": "Nevada Wolf Pack men's basketball hosts Loyola Marymount Lions",
-          "publisher": "Reno Gazette Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaltyKQHOmuNiZ-kCTGfUvIJB96KZaltkr8vySTL_eAevP3DPD0harOO1W69w"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/loyola-marymount-lions-vs-nevada-wolf-pack-prediction-odds-2026-12-09/",
-          "title": "Loyola Marymount vs Nevada Prediction, Picks & Odds | 09 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk"
-        }
-      ]
-    },
-    {
-      "query": "jeff probst",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T04:20:00Z",
-      "related_news_urls": [
-        "https://ew.com/jeff-probst-on-survivor-51-loved-one-who-did-not-get-to-see-player-12361401",
-        "https://ew.com/survivor-51-recap-episode-12-devin-gets-destroyed-tribal-council-12358223",
-        "https://www.northjersey.com/story/news/2026/12/09/who-got-voted-off-survivor-tonight-season-51-episode-12-results/93163166007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQxPjIS-rgy6axNsOsHEziMxAI2ihblus1GvCtT8tQsID8RBi7MBsQ4Nd2Yc8",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/jeff-probst-on-survivor-51-loved-one-who-did-not-get-to-see-player-12361401",
-          "title": "Jeff Probst on the ‘Survivor 51’ loved one who flew to Fiji and didn’t get to see a player",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQxPjIS-rgy6axNsOsHEziMxAI2ihblus1GvCtT8tQsID8RBi7MBsQ4Nd2Yc8"
-        },
-        {
-          "url": "https://ew.com/survivor-51-recap-episode-12-devin-gets-destroyed-tribal-council-12358223",
-          "title": "‘Survivor 51’ recap: Devin gets destroyed at Tribal Council",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1WHORMT2SSlhsbIjPHk4c7eTd_X2LtbGgQodLxmxU8cgjwY9mqAIbvVlyHHg"
-        },
-        {
-          "url": "https://www.northjersey.com/story/news/2026/12/09/who-got-voted-off-survivor-tonight-season-51-episode-12-results/93163166007/",
-          "title": "LIVE: Who got voted off 'Survivor' tonight? Who went home?",
-          "publisher": "Bergen Record",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9odmBh6vF96sI8EtrsPdhY7jkf44aB-8Ya00JhS8NPlPbgvxfw5bgtqd6G9E"
-        }
-      ]
-    },
-    {
-      "query": "new mexico state basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T04:20:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/new-mexico-state-vs-saint-mary-s-gaels-prediction-odds-2026-12-09/",
-        "https://www.foxsports.com/articles/cbk/new-mexico-state-visits-saint-marys-ca-on-6game-road-slide",
-        "https://iheartsportsbayarea.iheart.com/content/2026-12-09-new-mexico-state-vs-saint-marys-ca-time-tv-stream-dec-9/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-mexico-state-vs-saint-mary-s-gaels-prediction-odds-2026-12-09/",
-          "title": "New Mexico State vs Saint Mary's Prediction, Picks & Odds | 09 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/cbk/new-mexico-state-visits-saint-marys-ca-on-6game-road-slide",
-          "title": "New Mexico State visits Saint Mary's (CA) on 6-game road slide",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
-        },
-        {
-          "url": "https://iheartsportsbayarea.iheart.com/content/2026-12-09-new-mexico-state-vs-saint-marys-ca-time-tv-stream-dec-9/",
-          "title": "New Mexico State vs. Saint Mary's (CA) Time, TV & Stream – Dec. 9",
-          "publisher": "iHeart",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpTrtxTp0n8T4dEj4bO81xSf_9sPXpGzAJxQ3e1KYAtEwtPpSMkvVNxL2oLjU"
-        }
-      ]
-    },
-    {
-      "query": "robert downey jr",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T04:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977/",
-        "https://people.com/robert-downey-jr-gwyneth-paltrow-reveal-they-once-made-out-in-1990s-12360436",
-        "https://www.eonline.com/news/1438685/gwyneth-paltrow-addresses-avengers-doomsday-return-rumors"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNfzLvvAVZwG01zm43j7GfCxx0u9nXwjwNr3xrAOTXH_DKhuvb11q8UUF-UUs",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977/",
-          "title": "Robert Downey Jr. Would Rip Up Iron Man Script Says Gwyneth Paltrow",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNfzLvvAVZwG01zm43j7GfCxx0u9nXwjwNr3xrAOTXH_DKhuvb11q8UUF-UUs"
-        },
-        {
-          "url": "https://people.com/robert-downey-jr-gwyneth-paltrow-reveal-they-once-made-out-in-1990s-12360436",
-          "title": "Robert Downey Jr. and Gwyneth Paltrow Reveal They Made Out the Night They First Met, Years Before Starring in Iron Man Together",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5BxAJ9dLRWREhZ9D5AKN6XPPIMIjMMxxgwdiBXkn9ATVKNO9wE2Y9d6SHDH0"
-        },
-        {
-          "url": "https://www.eonline.com/news/1438685/gwyneth-paltrow-addresses-avengers-doomsday-return-rumors",
-          "title": "Is Gwyneth Paltrow Returning to Marvel for Avengers: Doomsday ? She Says…",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrOfkbxPRrN07ehSV87RcKn-8q1J32GRJwD3mdz91GbY47gOFkXtE7yjZ8Drw"
-        }
-      ]
-    },
-    {
-      "query": "trezher jennings",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T04:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/09/us/new-york-salon-attack-hate-crime",
-        "https://abc7ny.com/post/lower-east-side-nail-salon-owner-says-attack-followed-anti-chinese-slurs/20128737/",
-        "https://www.nydailynews.com/2026/12/08/nyc-salon-owner-attacked-by-customer-feared-shed-be-killed-like-jacky-liang/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSg09PtWJ3AfC_FSm0hxPTHQVgGbyzL_pcBIjLh356fv9D9-Nv_pCP166pR-yw",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/09/us/new-york-salon-attack-hate-crime",
-          "title": "Violent attack on a nail salon owner the same day New Yorkers marched for Jacky Liang is a hate crime, mayor says",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSg09PtWJ3AfC_FSm0hxPTHQVgGbyzL_pcBIjLh356fv9D9-Nv_pCP166pR-yw"
-        },
-        {
-          "url": "https://abc7ny.com/post/lower-east-side-nail-salon-owner-says-attack-followed-anti-chinese-slurs/20128737/",
-          "title": "Lower East Side salon owner: Attack followed anti-Asian rant",
-          "publisher": "ABC7 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThs6RhlCWWArD3hdthOwORj2-yM47ZyAaMg3Ozy27jXFfY_y-ZtdITiA57fQU"
-        },
-        {
-          "url": "https://www.nydailynews.com/2026/12/08/nyc-salon-owner-attacked-by-customer-feared-shed-be-killed-like-jacky-liang/",
-          "title": "NYC salon owner attacked by customer feared she’d be killed like Jacky Liang",
-          "publisher": "New York Daily News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuHWn6cUUv60DtBupjj7DH_5UOjSaO1cn6PEN2x0Mz3kBD9U82t9xpKz0jwbU"
         }
       ]
     }
