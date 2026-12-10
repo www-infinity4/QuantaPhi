@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T15:01:39.253882Z",
+  "checked_at": "2026-12-10T15:31:35.857406Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "dj lagway",
+      "query": "act",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T15:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
+        "https://247sports.com/college/arkansas/article/john-calipari-arkansas-basketball-protect-college-sports-act-pcsa-fails-super-team-recruiting-294180886/",
+        "https://www.washingtonpost.com/opinions/2026/12/09/sen-cory-booker-protect-college-sports-act-will-hurt-college-athletes/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-sports/story/_/id/50735636/protect-college-sports-act-moves-house-floor-key-votes",
+          "title": "Protect College Sports Act moves to House floor for key votes",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU"
+        },
+        {
+          "url": "https://247sports.com/college/arkansas/article/john-calipari-arkansas-basketball-protect-college-sports-act-pcsa-fails-super-team-recruiting-294180886/",
+          "title": "John Calipari says he'll build a super team at Arkansas if Protect College Sports Act isn't passed",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnhbnnPeNwagWNuBvmUlH_pfBvDAmLV6DeiCDZDvPX2-yGY0VBwEJBXxXrkyw"
+        },
+        {
+          "url": "https://www.washingtonpost.com/opinions/2026/12/09/sen-cory-booker-protect-college-sports-act-will-hurt-college-athletes/",
+          "title": "Opinion | How Trump and the NCAA plan to sell out college athletes",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWcmLKwJUGTlg-w7CGSQZq1qU3RMTLIldE7ItiQD1bMAZWTAOzRrhWH6L-Oro"
+        }
+      ]
+    },
+    {
+      "query": "nike hypervenom",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T15:00:00Z",
+      "related_news_urls": [
+        "https://www.soccerbible.com/performance/football-boots/2026/12/nike-s-latest-hypervenom-rgn-release-is-whetting-the-appetite-for-more/",
+        "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
+        "https://www.goal.com/en/originals/neymar-wayne-rooney-erling-haaland-nike-cult-classic-hypervenom-reboot/bltb55a355167cc6f77"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3Qp45ZT58ErvxUjVprFKgfcOnaZfGdwrktQ42IjINEO0GD0YRJwDETjta8uI",
+      "image_credit": "SoccerBible",
+      "news": [
+        {
+          "url": "https://www.soccerbible.com/performance/football-boots/2026/12/nike-s-latest-hypervenom-rgn-release-is-whetting-the-appetite-for-more/",
+          "title": "Nike’s Latest Hypervenom RGN Release Is Whetting the Appetite for More",
+          "publisher": "SoccerBible",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3Qp45ZT58ErvxUjVprFKgfcOnaZfGdwrktQ42IjINEO0GD0YRJwDETjta8uI"
+        },
+        {
+          "url": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
+          "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKt44bzVe4OlamPp56ajRtalAsfev8MJwjlfpV8HTueNJOYNflRLxguG1moMc"
+        },
+        {
+          "url": "https://www.goal.com/en/originals/neymar-wayne-rooney-erling-haaland-nike-cult-classic-hypervenom-reboot/bltb55a355167cc6f77",
+          "title": "From Neymar to Wayne Rooney and now Erling Haaland: Nike brings back a cult classic with Hypervenom reboot",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6o5fBsBukGcRl9Losno5Zb1v1RsxhA_9-jr8EsEmc_z0ALXdsvAYe9YUA4ZU"
+        }
+      ]
+    },
+    {
+      "query": "luigi mangione",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-10T14:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
+        "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
+        "https://www.cnn.com/2026/12/10/us/live-news/luigi-mangione-state-trial-hearing"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
+          "title": "Luigi Mangione to Face State Murder Trial for Healthcare Executive’s Death",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
+          "title": "Luigi Mangione to face state murder trial after New York judge rejects double jeopardy argument",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVDxC9UylTc2C1ujdmFPFsU92NaU-a74a8MmYme5ULgFqXHEIefN-he4XIvZ8"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/10/us/live-news/luigi-mangione-state-trial-hearing",
+          "title": "Live updates: Luigi Mangione state murder trial hearing",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcBqAdf6rQxW_uGmdGiPuNpHdL55p6VmAUet8_YyrQyoE8brQwszxpeLx7hCc"
+        }
+      ]
+    },
+    {
+      "query": "taylor swift sparks widespread pregnancy speculation following recent los angeles appearances in loose and structured outfits.",
       "approx_searches": "1000+",
+      "published_at": "2026-12-10T14:50:00Z",
+      "related_news_urls": [
+        "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399",
+        "https://www.yahoo.com/entertainment/videos/taylor-swifts-latest-appearance-pregnancy-133235884.html",
+        "https://www.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5NcBIkIp7aWxvKKg3tZ56MNcBOLPKYgm5R7uOj-sh5lyqry3eM8rvV9-eYXI",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399",
+          "title": "Taylor Swift Steps Out in $5,000 Prada Bib Dress at 2026 Society of Composers and Lyricists Holiday Dinner",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5NcBIkIp7aWxvKKg3tZ56MNcBOLPKYgm5R7uOj-sh5lyqry3eM8rvV9-eYXI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/videos/taylor-swifts-latest-appearance-pregnancy-133235884.html",
+          "title": "Taylor Swift's Latest Appearance Has Pregnancy Buzz Building",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBRGw0vA5uEE3b2RLMMQUL-s5hfuHdAP9qRcYvvpYCE-F9bhF8djZsf43ewc8"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant",
+          "title": "Is Taylor Swift pregnant? Mind your own business",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMYgEC6ahrCr1dnOcHYgwbuEv_x-1EtGX-8h1UI_VVvATecUwC1qLxidxCrAw"
+        }
+      ]
+    },
+    {
+      "query": "ches",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T14:50:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/10/chess-world-championship-gukesh-sindarov-game-13-updates",
+        "https://www.thehindu.com/sport/gukesh-vs-sinarov-world-chess-championship-game-13-live-updates/article71799994.ece",
+        "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOtqnltOJX40wLgzV-3jINkMMJBdVUJpy4BPBZ8KgtgLPhhuUVho7QUpO8I0Q",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/10/chess-world-championship-gukesh-sindarov-game-13-updates",
+          "title": "World Chess Championship 2026 Game 13: Gukesh Dommaraju v Javokhir Sindarov – live updates",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOtqnltOJX40wLgzV-3jINkMMJBdVUJpy4BPBZ8KgtgLPhhuUVho7QUpO8I0Q"
+        },
+        {
+          "url": "https://www.thehindu.com/sport/gukesh-vs-sinarov-world-chess-championship-game-13-live-updates/article71799994.ece",
+          "title": "World Chess Championship game 13 LIVE: Sindarov only a draw away from dethroning Gukesh",
+          "publisher": "The Hindu",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQILJyaIFAHGZ2E_JVuxwOiESKSeDAS4SKuVj4davVyMyj5ViCGDqCjFHwwsPc"
+        },
+        {
+          "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+          "title": "How To Watch FIDE World Championship 2026 Game 13",
+          "publisher": "Chess.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTom5wffUvskMI3_tyaPtgecjuVhovIzN9Twa9pOz38laa94jVUZHaDnoYaQk"
+        }
+      ]
+    },
+    {
+      "query": "dj lagway",
+      "approx_searches": "2000+",
       "published_at": "2026-12-10T14:40:00Z",
       "related_news_urls": [
-        "https://bleacherreport.com/articles/25543662-dj-lagway-reportedly-transfer-top-landing-spots-baylor-qb-portal",
-        "https://sicem365.com/s/22573/jeff-traylor-shares-his-first-impressions-of-baylor-qb-dj-lagway",
-        "https://wacotrib.com/sports/college/baylor/article_09e3ba36-cd90-4838-a6b4-83b5c0d4379d.html"
+        "https://bleacherreport.com/articles/25543662-dj-lagway-transfer-baylor-top-landing-spots-qb-portal",
+        "https://www.on3.com/news/baylor-qb-dj-lagway-plans-to-enter-ncaa-transfer-portal/",
+        "https://www.si.com/college/florida/football/former-florida-gators-qb-heading-back-to-transfer-portal"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO658Ul6zRC0OQfCHMZVetEBfzHmxMtt5snO_rsAuwkVfGVe_q0LmMx0Pp1tE",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvksEAttCrvv4QR6Mq87qi_SP_I-ZK7RQFNW8EzOASYWRcAVW_gcP1FHOm2h0",
       "image_credit": "Bleacher Report",
       "news": [
         {
-          "url": "https://bleacherreport.com/articles/25543662-dj-lagway-reportedly-transfer-top-landing-spots-baylor-qb-portal",
-          "title": "DJ Lagway Reportedly to Transfer, Top Landing Spots for Baylor QB in Portal",
+          "url": "https://bleacherreport.com/articles/25543662-dj-lagway-transfer-baylor-top-landing-spots-qb-portal",
+          "title": "DJ Lagway to Transfer from Baylor, Top Landing Spots for QB in Portal",
           "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO658Ul6zRC0OQfCHMZVetEBfzHmxMtt5snO_rsAuwkVfGVe_q0LmMx0Pp1tE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvksEAttCrvv4QR6Mq87qi_SP_I-ZK7RQFNW8EzOASYWRcAVW_gcP1FHOm2h0"
         },
         {
-          "url": "https://sicem365.com/s/22573/jeff-traylor-shares-his-first-impressions-of-baylor-qb-dj-lagway",
-          "title": "Jeff Traylor Shares His First Impressions of Baylor QB DJ Lagway",
-          "publisher": "SicEm365",
+          "url": "https://www.on3.com/news/baylor-qb-dj-lagway-plans-to-enter-ncaa-transfer-portal/",
+          "title": "Baylor QB DJ Lagway plans to enter NCAA Transfer Portal",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTECZU4IQ-fzr2kaACUb3sO9FDNuFRobdz4iZcrYH96S__y8kmHhuhX5Sx8XXU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGNJG9-VH0B3Ji6ipEHxG0GVwbQtmuD8A5dRMAOKM39YmNsqxjHFqRPmlmjJg"
         },
         {
-          "url": "https://wacotrib.com/sports/college/baylor/article_09e3ba36-cd90-4838-a6b4-83b5c0d4379d.html",
-          "title": "Baylor quarterback DJ Lagway opts out of bowl game, plans to enter transfer portal",
-          "publisher": "Waco Tribune-Herald",
+          "url": "https://www.si.com/college/florida/football/former-florida-gators-qb-heading-back-to-transfer-portal",
+          "title": "Former Florida Gators QB Heading Back to Transfer Portal",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxVxZLiHZQWXPYeqtE5NT4cYIJd8-CdDbMGekjVr3wULlg0T1w2j-EN58nZhQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnuH-f2xDYSg805RrL2Qbob94ybbdo38rD896qoljxbZVSQhUDJbrWKgaddPY"
+        }
+      ]
+    },
+    {
+      "query": "ticketmaster",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-10T14:40:00Z",
+      "related_news_urls": [
+        "https://brooklyn.news12.com/2026/12/10/brooklyn-nets-ticketmaster-team-up-to-give-10-children-holiday-shopping-spree/6N6jtpGdPDA3yWoq6H1Grv",
+        "https://www.nacionale.com/en/articles/ticketmaster-uk-what-tickets-go-on-sale-today-bruno-mars-backstreet-boys-ella-langley",
+        "https://www.the-independent.com/bulletin/culture/bruno-mars-presale-ticketmaster-tour-uk-2027-b3100303.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREsiIfGr_CqZltJArNvWvwVM0A7vs3vrTP-iELCWEmyJIOeqoS9liRCphUXw8",
+      "image_credit": "News12 | Brooklyn",
+      "news": [
+        {
+          "url": "https://brooklyn.news12.com/2026/12/10/brooklyn-nets-ticketmaster-team-up-to-give-10-children-holiday-shopping-spree/6N6jtpGdPDA3yWoq6H1Grv",
+          "title": "Brooklyn Nets Ticketmaster Team Up To Give 10 Children Holiday Shopping Spree",
+          "publisher": "News12 | Brooklyn",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREsiIfGr_CqZltJArNvWvwVM0A7vs3vrTP-iELCWEmyJIOeqoS9liRCphUXw8"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/ticketmaster-uk-what-tickets-go-on-sale-today-bruno-mars-backstreet-boys-ella-langley",
+          "title": "What's on sale on Ticketmaster today? Bruno Mars, Backstreet Boys and Ella Langley sale times",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXF1CQ0Ikb_qKpdHwtaWbYj6pej0mus2Y4kHadOeX3sTgRSwrGr6qoZbDwfl4"
+        },
+        {
+          "url": "https://www.the-independent.com/bulletin/culture/bruno-mars-presale-ticketmaster-tour-uk-2027-b3100303.html",
+          "title": "How to get tickets for Bruno Mars’ UK tour as presale goes live",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8T7mgnkhWU98QqH2Uct-7MCgUDeHSubgv4zI2AEh-kSDJfu2ftp49CHpTOs8"
+        }
+      ]
+    },
+    {
+      "query": "jamey johnson cancels shows emergency",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T14:40:00Z",
+      "related_news_urls": [
+        "https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-shows-due-to-emergency-fans-praying-god-is-in-control.html",
+        "https://www.countryinsider.com/news/family-emergency-prompts-jamey-johnson-to-cancel-shows/article_ba98cb38-d574-4a86-9903-b9b0dae4d9d8.html",
+        "https://countryrebel.com/jamey-johnson-cancels-tour-dates-family-emergency/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjP3uY150X2_B8JhrMqEUdDguXpxxHeoSbf9po2_Y8Vx4bX_2GZICz2maETas",
+      "image_credit": "PennLive.com",
+      "news": [
+        {
+          "url": "https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-shows-due-to-emergency-fans-praying-god-is-in-control.html",
+          "title": "Country music star cancels shows due to emergency; fans praying: ‘God is in control’",
+          "publisher": "PennLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjP3uY150X2_B8JhrMqEUdDguXpxxHeoSbf9po2_Y8Vx4bX_2GZICz2maETas"
+        },
+        {
+          "url": "https://www.countryinsider.com/news/family-emergency-prompts-jamey-johnson-to-cancel-shows/article_ba98cb38-d574-4a86-9903-b9b0dae4d9d8.html",
+          "title": "Family Emergency Prompts Jamey Johnson To Cancel Shows.",
+          "publisher": "Country Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSY1bm6D9ZYCCQnFyNErcyM_vGZrdO850QJev0I9WQOO_WFPLMPxAr7o90gsqc"
+        },
+        {
+          "url": "https://countryrebel.com/jamey-johnson-cancels-tour-dates-family-emergency/",
+          "title": "Jamey Johnson Suddenly Cancels 5 Tour Dates “Due To A Family Emergency”",
+          "publisher": "Country Rebel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3M4EdzSLkvOKOsw3v1h0lhhHwdjAkgucD-bw1MbMYOHdJC_MrKn5yCSrItmk"
+        }
+      ]
+    },
+    {
+      "query": "australia",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T14:40:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/asia-pacific/australia-hits-tiktok-with-first-fine-over-social-media-ban-2026-12-09/",
+        "https://www.telegraph.co.uk/business/2026/12/10/more-children-using-tiktok-before-australia-social-ban/",
+        "https://phys.org/news/2026-12-parents-teens-social-media.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuTLLBGhSf_ypboB-DSiJdcs-c1dF7MgqFQVwnT30tXt752vrEUnExtcjhfgg",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/australia-hits-tiktok-with-first-fine-over-social-media-ban-2026-12-09/",
+          "title": "Australia hits TikTok with first fine over social media ban",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuTLLBGhSf_ypboB-DSiJdcs-c1dF7MgqFQVwnT30tXt752vrEUnExtcjhfgg"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/business/2026/12/10/more-children-using-tiktok-before-australia-social-ban/",
+          "title": "More Australian children using TikTok than before social media ban",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPG8MS7y-MgZ29uyi-dSZ_-jyDynjNQBCpYK5egg4YUGBuX-_ZN3Nejjqy0X8"
+        },
+        {
+          "url": "https://phys.org/news/2026-12-parents-teens-social-media.html",
+          "title": "Parents and teens disagree on social media regulation",
+          "publisher": "Phys.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSeo_Q0oih9Poxqr5tOGg4JnF9fGnUXTwRnDETZdso8TqWSmFslLOcvSAPbww"
         }
       ]
     },
     {
       "query": "jake spavital",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T14:30:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/arkansas/longformarticle/arkansas-offensive-coordinator-hot-board-294068534/",
-        "https://www.wholehogsports.com/news/2026/dec/08/could-arkansas-football-offensive-coordinator-search-feature-local-ties/",
-        "https://sports.yahoo.com/college-football/articles/baylors-jake-spavital-emerges-top-142048513.html"
+        "https://247sports.com/college/arkansas/article/jake-spavital-new-arkansas-offensive-coordinator-294199954/",
+        "https://www.footballscoop.com/2026/12/10/arkansas-expected-to-hire-baylor-oc-jake-spavital-as-offensive-coordinator",
+        "https://www.wholehogsports.com/news/2026/dec/07/arkansas-football-coach-ryan-silverfield-fires-coordinators-in-staff-shakeup/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbKcrOKtAo4UyHo8C63MWuUox6wwPlo7j6jHQmwvk0yU_3qW7t9Q4gdv7KL6g",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPn_G8RFqkoxGxP8Sq12BzBa1ZWT3nncRDWFRFFWoyCeWLG4SMUs4Zzt2NFT4",
       "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://247sports.com/college/arkansas/longformarticle/arkansas-offensive-coordinator-hot-board-294068534/",
-          "title": "Arkansas Offensive Coordinator Coaching Search Hot Board 2.0",
+          "url": "https://247sports.com/college/arkansas/article/jake-spavital-new-arkansas-offensive-coordinator-294199954/",
+          "title": "Jake Spavital expected to be hired as offensive coordinator at Arkansas, per report",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbKcrOKtAo4UyHo8C63MWuUox6wwPlo7j6jHQmwvk0yU_3qW7t9Q4gdv7KL6g"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPn_G8RFqkoxGxP8Sq12BzBa1ZWT3nncRDWFRFFWoyCeWLG4SMUs4Zzt2NFT4"
         },
         {
-          "url": "https://www.wholehogsports.com/news/2026/dec/08/could-arkansas-football-offensive-coordinator-search-feature-local-ties/",
-          "title": "Could Arkansas football turn to coaches with local ties for offensive coordinator?",
+          "url": "https://www.footballscoop.com/2026/12/10/arkansas-expected-to-hire-baylor-oc-jake-spavital-as-offensive-coordinator",
+          "title": "Arkansas expected to hire Baylor OC Jake Spavital as offensive coordinator",
+          "publisher": "FootballScoop.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR28XmvfKAJ6azXkDQRb17f5t7wVnBsw1_Mbubroyh9r2w7iKtbFZDsF4MiCck"
+        },
+        {
+          "url": "https://www.wholehogsports.com/news/2026/dec/07/arkansas-football-coach-ryan-silverfield-fires-coordinators-in-staff-shakeup/",
+          "title": "Arkansas football coach Ryan Silverfield fires coordinators on Monday full of shakeups",
           "publisher": "Whole Hog Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLVCVDI78EAtsJdC-ZtuTCwkaUUGayVoq_0OKVAXAv1Nw1drvEcmUfYqJH_b4"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/baylors-jake-spavital-emerges-top-142048513.html",
-          "title": "Baylor's Jake Spavital emerges as top target for Arkansas offensive coordinator search",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkJMtZsgUnJ4Vh4PRAD_QcD4RS6FFwSBE6c4g0M0Gy0JXXLwgahIszHeJxHJM"
-        }
-      ]
-    },
-    {
-      "query": "fbi director kash patel",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T14:30:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
-        "https://www.sfgate.com/business/article/hack-of-fbi-jobs-portal-compromised-personal-22574191.php",
-        "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyobt6ScAtllC9YoNYAe8uSRjThSqVsYpwWcFWJa0cVhLpefJqBWo_xAZO6A",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
-          "title": "Rep. Raskin accuses Kash Patel of cover-up after FBI crime database hit by cyberattack",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyobt6ScAtllC9YoNYAe8uSRjThSqVsYpwWcFWJa0cVhLpefJqBWo_xAZO6A"
-        },
-        {
-          "url": "https://www.sfgate.com/business/article/hack-of-fbi-jobs-portal-compromised-personal-22574191.php",
-          "title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says",
-          "publisher": "SFGATE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuW4AQ2y-7whKc72IRT0fK_5Ze1FeyEks7RXTXmlDJvFoPAtHtkKCUoPGqgAA"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
-          "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUl1M37FI_cxAQYJfbH8DqB9wSGnREVJXYwaOqbup9OWNAUtrhK3eBuBVqrX4"
-        }
-      ]
-    },
-    {
-      "query": "prince harry, duke of sussex",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T14:20:00Z",
-      "related_news_urls": [
-        "https://people.com/prince-harry-wants-reconciliation-royal-family-hopes-it-wont-take-10-years-georgetown-university-appearance-12337599",
-        "https://www.georgetown.edu/news/prince-harrys-speech-on-service-at-georgetown/",
-        "https://www.thetimes.com/life-style/celebrity/article/this-is-prince-harry-in-2026-angry-entitled-teenager-cb0h2wpbt"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRR7OG7VCaOjfliRbJxcR9O6wLblJTkrqj64EZEk3qURKLu9acHlL-uhjfgamI",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/prince-harry-wants-reconciliation-royal-family-hopes-it-wont-take-10-years-georgetown-university-appearance-12337599",
-          "title": "Prince Harry Reveals His Hope for Royal Family ‘Reconciliation’: ‘Hopefully It’s Not Going to Take 10 Years’ (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRR7OG7VCaOjfliRbJxcR9O6wLblJTkrqj64EZEk3qURKLu9acHlL-uhjfgamI"
-        },
-        {
-          "url": "https://www.georgetown.edu/news/prince-harrys-speech-on-service-at-georgetown/",
-          "title": "Prince Harry’s Speech on Service at Georgetown",
-          "publisher": "Georgetown University",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNqaOr7SVyDxAZmkhrrwhg5Jr2rwPgX0ciC0rqZlPWDIUwGd9aZqkj9d83_gw"
-        },
-        {
-          "url": "https://www.thetimes.com/life-style/celebrity/article/this-is-prince-harry-in-2026-angry-entitled-teenager-cb0h2wpbt",
-          "title": "This is Prince Harry in 2026… Angry Entitled Teenager",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9kQDGOUaodINAyIm1qZXC9KdZFNj87I_kdnsX78EGLZFCeN3yHpwZuWoaf5U"
-        }
-      ]
-    },
-    {
-      "query": "china",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T13:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-        "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html",
-        "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF9MAPdmibQzHt006sAU394vu6Jjx5jAaOUPg-t1R-fYAO17QnlGW2FqbwGQE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-          "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF9MAPdmibQzHt006sAU394vu6Jjx5jAaOUPg-t1R-fYAO17QnlGW2FqbwGQE"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html",
-          "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-czCXg9U6LsID0-Hr8M8XEKVrkh8Oce7Psxb8RBQ9klqHHXO6vuY5R04uqXQ"
-        },
-        {
-          "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
-          "title": "Megaspeed denies working with Chinese national charged with chip smuggling",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOyVMdlSPf9-PCyFlozNh3Yk0mGfOXiaNnZw_VdJBTws9nGhchCcp8UN0fUoA"
-        }
-      ]
-    },
-    {
-      "query": "julianne moore",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T13:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html",
-        "https://apnews.com/article/debut-julianne-moore-jesse-eisenberg-b8120cd687130e2b6d52cfe14321991d",
-        "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ43PskvpTR8W-E0fREB0r9WQdmUHuglaWG0UayPhofOyPZqOGqKwQ42ZlJ-DU",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html",
-          "title": "‘The Debut’ Review: A Show Can Save a Life",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ43PskvpTR8W-E0fREB0r9WQdmUHuglaWG0UayPhofOyPZqOGqKwQ42ZlJ-DU"
-        },
-        {
-          "url": "https://apnews.com/article/debut-julianne-moore-jesse-eisenberg-b8120cd687130e2b6d52cfe14321991d",
-          "title": "Julianne Moore and Jesse Eisenberg on the joys, anxieties and mysterious compulsions of acting",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcJRXQVXwVM7yRxigkPS2hJZD2laoltLIy7HCeXxGSxOMSVp5jd4zzMkYZfLE"
-        },
-        {
-          "url": "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12",
-          "title": "Jesse Eisenberg Made His New Musical Comedy Out of Fear",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSyKgy-zeGXTtFodv3E5qQqzXCveD-IwIZhSnPDbAuMBoRYy82qRWY7Z2jgFY"
-        }
-      ]
-    },
-    {
-      "query": "lily collins",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T13:40:00Z",
-      "related_news_urls": [
-        "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09",
-        "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/09/emily-in-paris-premiere-red-carpet-cast-photos/93160809007/",
-        "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1vw_iwqw6mxeL3gLwGB6zj2JKPC8JhbxLVlVYSTR41puQP50zwW7e0rV7J2w",
-      "image_credit": "Vogue",
-      "news": [
-        {
-          "url": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09",
-          "title": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
-          "publisher": "Vogue",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1vw_iwqw6mxeL3gLwGB6zj2JKPC8JhbxLVlVYSTR41puQP50zwW7e0rV7J2w"
-        },
-        {
-          "url": "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/09/emily-in-paris-premiere-red-carpet-cast-photos/93160809007/",
-          "title": "'Emily in Paris' cast arrive in style for Season 6 Netflix premiere",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRICYknvywXVvveydmMyWcR22b1FMBGJ5RYbnmZkOP0KVADYsv_SO3oDxvpsoE"
-        },
-        {
-          "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/",
-          "title": "‘Emily In Paris’ Season 6 NYC Premiere Red Carpet Photos",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYygkcWhnH3LlydmN80jNyJlrb0DYF2Uy7qp8VF0OwKG8cccVcnnmffVmD1JE"
-        }
-      ]
-    },
-    {
-      "query": "hayley atwell",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T13:30:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/legend-of-the-tomb-raider-hayley-atwell-short-watch-netflix/",
-        "https://screenrant.com/tomb-raider-legend-lara-croft-hayley-atwell-netflix-masterclass-adventure/",
-        "https://www.nytimes.com/2026/11/19/theater/much-ado-about-nothing-review-hiddleston-atwell-broadway.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6JR1bXqTGc6xRMe1wHSEvWKDdKS1U2IVAqbsLyS5PJy_W-ZCySKSkoVaEcMQ",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/legend-of-the-tomb-raider-hayley-atwell-short-watch-netflix/",
-          "title": "Hayley Atwell's 10/10 Tomb Raider Series On Netflix Can Be Binged In A Single Weekend",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6JR1bXqTGc6xRMe1wHSEvWKDdKS1U2IVAqbsLyS5PJy_W-ZCySKSkoVaEcMQ"
-        },
-        {
-          "url": "https://screenrant.com/tomb-raider-legend-lara-croft-hayley-atwell-netflix-masterclass-adventure/",
-          "title": "Hayley Atwell's Netflix Tomb Raider Series Delivers A Masterclass In Adventure",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXG928vFuqCUFM0HRRdxppyt8B_JAzq8MPpv9JVjXFDJGMqSYEWoWKyUZ_BEQ"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/11/19/theater/much-ado-about-nothing-review-hiddleston-atwell-broadway.html",
-          "title": "In ‘Much Ado,’ Tom Hiddleston and Hayley Atwell Will Make You Swoon",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlH8YxEkDlzL_M0MvIzEvZ_Ouu-N9GNYfFWk06TaqcoUQYzZjOaMvB6b5r_-Y"
-        }
-      ]
-    },
-    {
-      "query": "economic calendar",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T13:20:00Z",
-      "related_news_urls": [
-        "https://www.moomoo.com/news/post/1006562931/us-dollar-rises-early-thursday-before-jobless-claims-s-p",
-        "https://seekingalpha.com/news/4680738-thursdays-economic-calendar",
-        "https://www.marketscreener.com/news/us-dollar-rises-early-thursday-ahead-of-jobless-claims-cpi-ce7850dbd081f720"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU8PkyHJ2h7RBUH4gu8k5r49mDKS62sk1umh_tsel9p7umzS5wTkZHMYdPI4s",
-      "image_credit": "Moomoo",
-      "news": [
-        {
-          "url": "https://www.moomoo.com/news/post/1006562931/us-dollar-rises-early-thursday-before-jobless-claims-s-p",
-          "title": "US Dollar Rises Early Thursday Before Jobless Claims, S&P Global Services Data",
-          "publisher": "Moomoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU8PkyHJ2h7RBUH4gu8k5r49mDKS62sk1umh_tsel9p7umzS5wTkZHMYdPI4s"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4680738-thursdays-economic-calendar",
-          "title": "Thursday’s Economic Calendar",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStejFtWbvbew8i1bFGDq_ih0-gnitD3esnprLu6g66GnLDWL3eNXEd5EAivHM"
-        },
-        {
-          "url": "https://www.marketscreener.com/news/us-dollar-rises-early-thursday-ahead-of-jobless-claims-cpi-ce7850dbd081f720",
-          "title": "US Dollar Rises Early Thursday Ahead of Jobless Claims, CPI",
-          "publisher": "www.marketscreener.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS4opelM5L9vpjn3IBKQopLCbfBragmfEm0_KsuIk3gFbViQoeofdu2wGixU8"
-        }
-      ]
-    },
-    {
-      "query": "128 million powerball prize",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-10T13:00:00Z",
-      "related_news_urls": [
-        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-128-million-jackpot-wednesday-december-9-2026-ohio-lottery-winners-oregon/95-141cec3d-0612-4e5c-a4f3-9a936cd007dd",
-        "https://www.northjersey.com/story/news/nation/2026/12/10/oregon-lottery-player-wins-128-million-powerball-jackpot-on-dec-9/93170978007/",
-        "https://www.ksnt.com/kansas-lottery/1-million-powerball-prize-won-in-northeast-kansas/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwz_Xouo5N-RjpdlCPz4j78KKTwsy2ce2lp4T41gqxDD7-BgvlkeM6CkxXhp4",
-      "image_credit": "WKYC",
-      "news": [
-        {
-          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-128-million-jackpot-wednesday-december-9-2026-ohio-lottery-winners-oregon/95-141cec3d-0612-4e5c-a4f3-9a936cd007dd",
-          "title": "Winning Powerball ticket hits jackpot worth $128 million: See where the lucky ticket was sold and check all the prizes hit in Ohio",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwz_Xouo5N-RjpdlCPz4j78KKTwsy2ce2lp4T41gqxDD7-BgvlkeM6CkxXhp4"
-        },
-        {
-          "url": "https://www.northjersey.com/story/news/nation/2026/12/10/oregon-lottery-player-wins-128-million-powerball-jackpot-on-dec-9/93170978007/",
-          "title": "Another jackpot hit as Oregon lottery player wins $128M Powerball",
-          "publisher": "Bergen Record",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW9YrZIW-S-AFRk1kyDkeE3Cb0Jb8eGCJqWtmq7MO6iuzgA0RWINvTm-CPDJE"
-        },
-        {
-          "url": "https://www.ksnt.com/kansas-lottery/1-million-powerball-prize-won-in-northeast-kansas/",
-          "title": "$1 million Powerball prize won in northeast Kansas",
-          "publisher": "KSNT 27 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYN3QqZDCPuwRfh0heZs23sWTgWTWaBlZBpLfnAbWCWNMi3ookTInEHxkcOiQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYAh7vIkKbE13nE-OFV0y7b4dvxFZ9Wa5Q_TINv0HtZkAZY8Nb_jq0ZGjwzo"
         }
       ]
     }
