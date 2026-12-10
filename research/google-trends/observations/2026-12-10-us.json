@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T21:01:22.827391Z",
+  "checked_at": "2026-12-10T21:31:30.273959Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "brooke williamson tribute bobby flay",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T21:10:00Z",
+      "related_news_urls": [
+        "https://people.com/brooke-williamson-shares-birthday-tribute-for-boyfriend-bobby-flay-12364114",
+        "https://www.aol.com/articles/day-history-happy-birthday-bobby-112726000.html",
+        "https://www.imdb.com/fr/news/ni66149091/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQZP19Gu0nyIiY6AElT6Ms34sXo6O6CXdjmurj8ov2zQlLj_caRwYDMam-8WQ",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/brooke-williamson-shares-birthday-tribute-for-boyfriend-bobby-flay-12364114",
+          "title": "Brooke Williamson Shares Birthday Tribute for Boyfriend Bobby Flay: ‘What a Privilege It Is to Get to Share This Life with You’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQZP19Gu0nyIiY6AElT6Ms34sXo6O6CXdjmurj8ov2zQlLj_caRwYDMam-8WQ"
+        },
+        {
+          "url": "https://www.aol.com/articles/day-history-happy-birthday-bobby-112726000.html",
+          "title": "This day in history: Happy birthday, Bobby Flay!",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvwcmhzMbJkAnj4z1I9pXIdDaV7cKy3igBEbnnuJT9Io8Z3BzCPW7NVfWnomg"
+        },
+        {
+          "url": "https://www.imdb.com/fr/news/ni66149091/?ref_=nwc_art_perm",
+          "title": "Brooke Williamson Sends Sweet Message to Boyfriend Bobby Flay",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPGID7OyXx2IDtvWzOivV71_kdItAJh5tDRbwg_TDHuVawcSbCIjhsEeC9dqw"
+        }
+      ]
+    },
+    {
+      "query": "lamar basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T21:00:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/betting/news/lamar-portland-prediction-odds-time-college-basketball-picks-thursday-december-10/",
+        "https://www.actionnetwork.com/ncaab-game/lamar-portland-score-odds-december-10-2026/298197",
+        "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/lamar-cardinals-vs-portland-pilots-prediction-12-10-2026-college-basketball-picks-best-bets-odds.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpkal0zdTfk3Dyw2uVVcq5McMO1LeORNegeocN6votvjTLnU471AYyUejl0qI",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/betting/news/lamar-portland-prediction-odds-time-college-basketball-picks-thursday-december-10/",
+          "title": "Lamar vs. Portland prediction, odds, time: College basketball picks for Thursday, Dec. 10 from advanced model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpkal0zdTfk3Dyw2uVVcq5McMO1LeORNegeocN6votvjTLnU471AYyUejl0qI"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab-game/lamar-portland-score-odds-december-10-2026/298197",
+          "title": "Lamar vs. Portland Odds & Betting Predictions December 10, 2026",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQ4jaNiz_58QYF0T5L5CXQxtWNLk-E8MJWwNYjuWUgfCFe9oFZSZgkz_yB30s"
+        },
+        {
+          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/lamar-cardinals-vs-portland-pilots-prediction-12-10-2026-college-basketball-picks-best-bets-odds.html",
+          "title": "Lamar Cardinals vs Portland Pilots Prediction, 12/10/2026 College Basketball Picks, Best Bets & Odds",
+          "publisher": "Doc's Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTu_9EYzFBv69P9tKb_s6PLSqJ52bZ71rgfuPQueCE-UZeYibKwjb5cfOttZkU"
+        }
+      ]
+    },
+    {
+      "query": "trader joe's new stores 2027",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T21:00:00Z",
+      "related_news_urls": [
+        "https://www.al.com/life/2026/12/trader-joes-is-finally-coming-to-these-6-cities-and-fans-couldnt-be-more-excited.html",
+        "https://www.the-independent.com/news/world/americas/trader-joes-new-locations-where-list-b3100523.html",
+        "https://www.thetakeout.com/2341533/changes-trader-joes-make-2027-love/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7jdq-zrrs9LLdtJmssc5g3fVLfNW78RDNj-biStDEVpy6mCI3JWTtT0J-44",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/life/2026/12/trader-joes-is-finally-coming-to-these-6-cities-and-fans-couldnt-be-more-excited.html",
+          "title": "Trader Joe’s is finally coming to these 6 cities and fans couldn’t be more excited",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7jdq-zrrs9LLdtJmssc5g3fVLfNW78RDNj-biStDEVpy6mCI3JWTtT0J-44"
+        },
+        {
+          "url": "https://www.the-independent.com/news/world/americas/trader-joes-new-locations-where-list-b3100523.html",
+          "title": "Trader Joe’s is opening new locations in 2027 — here’s where",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe02iur5Bmq7X4FRzwXGD1TFAfezLy4ue8uIZbqY3vhovzynjXqS6jz2me8T8"
+        },
+        {
+          "url": "https://www.thetakeout.com/2341533/changes-trader-joes-make-2027-love/",
+          "title": "3 Changes Coming To Trader Joe's In 2027 That You Will Love",
+          "publisher": "The Takeout",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO3jHbniJZOmSQaQqRjO9CfffbMkg-qFsNB6hfDnPtZ4uTzd6DWAGks7BUKbM"
+        }
+      ]
+    },
     {
       "query": "covid variants",
       "approx_searches": "5000+",
@@ -42,37 +147,107 @@
       ]
     },
     {
+      "query": "how long was netanyahu prime minister",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T20:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
+        "https://www.reuters.com/world/israels-netanyahu-loses-power-faces-uncertain-future-2026-12-10/",
+        "https://www.haaretz.com/israel-news/haaretz-today/2026-12-10/ty-article/.highlight/netanyahu-is-out-we-can-breathe/000001a2-6095-d148-a9b7-e29f9ae50000"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpw2lm22E4ZpFp78YTdyhH9onuuF3X2XKB6AqrwN2eVXjr9WVAV6KZ8s2XC4k",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
+          "title": "Opinion | Israel’s ‘Evil Government’ Is Gone",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpw2lm22E4ZpFp78YTdyhH9onuuF3X2XKB6AqrwN2eVXjr9WVAV6KZ8s2XC4k"
+        },
+        {
+          "url": "https://www.reuters.com/world/israels-netanyahu-loses-power-faces-uncertain-future-2026-12-10/",
+          "title": "Israel's Netanyahu loses power, faces uncertain future",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUiITl4N3eqEKEN_esAE9O9oMJV6zX_mW6gbx5gkleNrBfxEkE42OAl4ZNczc"
+        },
+        {
+          "url": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-10/ty-article/.highlight/netanyahu-is-out-we-can-breathe/000001a2-6095-d148-a9b7-e29f9ae50000",
+          "title": "Netanyahu Is Out. Israelis Can Breathe",
+          "publisher": "Haaretz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUj6G5Q-qq3rBuGoa7TCZKjKB8A01ato0bXkbrWVU_RawjCWmo4yXw4a5Ak3g"
+        }
+      ]
+    },
+    {
+      "query": "bibi",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+        "https://www.vox.com/podcasts/513613/israel-new-prime-minister-eisenkot-coalition",
+        "https://www.jns.org/opinion/column/ruthie-blum/a-slice-of-israeli-electoral-life"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1SmTV_58Z6x2Mk-dV3ff6Evk_UKi-Y1gixLR_T3B9HMqP38rbARs7Xm1re6Q",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+          "title": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1SmTV_58Z6x2Mk-dV3ff6Evk_UKi-Y1gixLR_T3B9HMqP38rbARs7Xm1re6Q"
+        },
+        {
+          "url": "https://www.vox.com/podcasts/513613/israel-new-prime-minister-eisenkot-coalition",
+          "title": "Gadi Eisenkot wins confidence vote: How Israel finally ousted Bibi Netanyahu",
+          "publisher": "Vox",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-V5EcNjkZWGh1UkvnI_tjiA41CdNNRpo9m1w0ZduHCWv3aoXSFR6DfDDW4eM"
+        },
+        {
+          "url": "https://www.jns.org/opinion/column/ruthie-blum/a-slice-of-israeli-electoral-life",
+          "title": "A slice of Israeli electoral life",
+          "publisher": "JNS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyCL0Ju7uaLGTj4U1ZXgHv-ZLxB1txtfN9hn7xj24vAEfCsBPUJJD5EBQTFDM"
+        }
+      ]
+    },
+    {
       "query": "rob ezell",
       "approx_searches": "1000+",
       "published_at": "2026-12-10T20:30:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/georgia/article/georgia-offensive-coordinator-mike-bobo-2026-broyles-award-finalist-294104161/",
-        "https://www.espn.com/college-football/story/_/id/50722712/bobo-dawson-mcgiven-ezell-knowles-broyles-finalists",
-        "https://www.si.com/college/wake-forest/football/the-man-behind-the-machine-rob-ezell-named-broyles-award-finalist-01m9f4rde6ky"
+        "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
+        "https://sports.yahoo.com/college-football/articles/dust-finally-settled-tuscaloosa-taking-170004129.html",
+        "https://247sports.com/college/alabama/article/offensive-coordinator-big-board-names-kalen-deboer-could-consider-to-replace-ryan-grubb-294091385/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2AlDFbxsy6oD7GBl_k_Y79gdLHPFr_DECbb8bRWbfMn4b8IpNFBpQ1LINia0",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkL8-4hZdyWle1ScgEaTlKGaoP8vz8wwP4W96j2eq-wl2HTrEc7VMkhZPHmiE",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://247sports.com/college/georgia/article/georgia-offensive-coordinator-mike-bobo-2026-broyles-award-finalist-294104161/",
-          "title": "Georgia offensive coordinator Mike Bobo named 2026 Broyles Award finalist",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2AlDFbxsy6oD7GBl_k_Y79gdLHPFr_DECbb8bRWbfMn4b8IpNFBpQ1LINia0"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50722712/bobo-dawson-mcgiven-ezell-knowles-broyles-finalists",
-          "title": "Bobo, Dawson, McGiven, Ezell, Knowles all Broyles finalists for top assistant",
+          "url": "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
+          "title": "Alabama fires offensive coordinator Ryan Grubb",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUg3rnvl9-prUjwXI6pLro4Yx4o-s23DIYuVimIZwNJPhRhzbFnpr-MLPQXv8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkL8-4hZdyWle1ScgEaTlKGaoP8vz8wwP4W96j2eq-wl2HTrEc7VMkhZPHmiE"
         },
         {
-          "url": "https://www.si.com/college/wake-forest/football/the-man-behind-the-machine-rob-ezell-named-broyles-award-finalist-01m9f4rde6ky",
-          "title": "The Man Behind the Machine: Rob Ezell Named Broyles Award Finalist",
-          "publisher": "Sports Illustrated",
+          "url": "https://sports.yahoo.com/college-football/articles/dust-finally-settled-tuscaloosa-taking-170004129.html",
+          "title": "Has the Dust Finally Settled in Tuscaloosa? Taking a Step Back on Fernandez & Friends",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCQtchCQI2XYupnH_RRNMvr40t1_GsXdUU-qtvHlubJP9fm8wpbJgsOxiTOIw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH0lctv3py9sqATHPp-pdL774ltBqREfyFLiOQxTdTEBB004FRnQrWcNeV0xE"
+        },
+        {
+          "url": "https://247sports.com/college/alabama/article/offensive-coordinator-big-board-names-kalen-deboer-could-consider-to-replace-ryan-grubb-294091385/",
+          "title": "Offensive Coordinator Hot Board 1.0: Several names Kalen DeBoer could consider to replace Ryan Grubb",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRLhY1IQQ3A5jfJKyksMyC1XDzydbddGN_qAr5xnyvb8Et4ABhoWaQ74GfsY"
         }
       ]
     },
@@ -81,7 +256,7 @@
       "approx_searches": "200+",
       "published_at": "2026-12-10T20:30:00Z",
       "related_news_urls": [
-        "https://www.telegraaf.nl/sport/voetbal/live-conference-league-ajax-ontsnapt-bij-kolderieke-situatie-aan-achterstand-tegen-stvv/165914327.html",
+        "https://www.telegraaf.nl/sport/voetbal/live-conference-league-ajax-komt-aan-het-begin-van-de-tweede-helft-op-achterstand-bij-stvv/165914327.html",
         "https://www.ad.nl/voetbal/acht-japanners-kunstgras-en-de-hel-van-stayen-dit-moet-je-weten-over-ajax-tegenstander-sint-truiden~aea523ed/",
         "https://www.vi.nl/nieuws/ajax-trainer-michel-gooit-opstelling-flink-om-in-europa"
       ],
@@ -89,8 +264,8 @@
       "image_credit": "De Telegraaf",
       "news": [
         {
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-conference-league-ajax-ontsnapt-bij-kolderieke-situatie-aan-achterstand-tegen-stvv/165914327.html",
-          "title": "LIVE Conference League | Ajax ontsnapt bij kolderieke situatie aan achterstand tegen STVV",
+          "url": "https://www.telegraaf.nl/sport/voetbal/live-conference-league-ajax-komt-aan-het-begin-van-de-tweede-helft-op-achterstand-bij-stvv/165914327.html",
+          "title": "LIVE Conference League | Ajax komt aan het begin van de tweede helft op achterstand bij STVV",
           "publisher": "De Telegraaf",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAam1HXoNcNLN2Sc1cw65JEHb8ObEDGlXdt1XBmg8gEMkSp_BCCE4YMHyE0Ec"
@@ -113,246 +288,71 @@
     },
     {
       "query": "james wade",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-10T20:20:00Z",
       "related_news_urls": [
-        "https://www.thetimes.com/sport/sportswomen-of-the-year/article/beau-greaves-fear-women-pdc-darts-world-championships-zlhm8flhx",
-        "https://sportsgazette.co.uk/darts-world-championship-greaves-vs-wade-littler-top-ties/",
-        "https://www.doncasterfreepress.co.uk/sport/other-sport/dennis-priestley-james-wade-will-need-a-game-to-beat-beau-greaves-at-ally-pally-9495495"
+        "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
+        "https://www.nytimes.com/athletic/7836731/2026/12/10/new-york-liberty-hire-james-wade-coach-wnba/",
+        "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxBbsxBZY1Y9_DoCuMpKa-GWGOm3wS_wSn6LiPpkbOr32zQFbI_6dCMyM43gI",
-      "image_credit": "The Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd1WfI0nv9nbSRVc05915wrzYKMrlckllELCiXgGPs4Y_R97IL1fO11jsK5hE",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.thetimes.com/sport/sportswomen-of-the-year/article/beau-greaves-fear-women-pdc-darts-world-championships-zlhm8flhx",
-          "title": "Beau Greaves: There’s always the fear that if I lose I’m shaming women’s darts",
-          "publisher": "The Times",
+          "url": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
+          "title": "Sources: New York Liberty hiring ex-Chicago Sky coach James Wade as head coach",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxBbsxBZY1Y9_DoCuMpKa-GWGOm3wS_wSn6LiPpkbOr32zQFbI_6dCMyM43gI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd1WfI0nv9nbSRVc05915wrzYKMrlckllELCiXgGPs4Y_R97IL1fO11jsK5hE"
         },
         {
-          "url": "https://sportsgazette.co.uk/darts-world-championship-greaves-vs-wade-littler-top-ties/",
-          "title": "Darts World Championship: Greaves vs. Wade, Littler & Top Ties",
-          "publisher": "Sports Gazette",
+          "url": "https://www.nytimes.com/athletic/7836731/2026/12/10/new-york-liberty-hire-james-wade-coach-wnba/",
+          "title": "New York Liberty hire James Wade as head coach: Sources",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR03Y0S5Il1hA7-mNJfdNwf9X4aCvbMaATXCk1cCEJQE3ifu2ouGZv24E4i07Y"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbtgNDy4HbJO-26C1s14vwsHCRSGjP8KYTnoLx8_6mp9Rt8fO4rLLDjV8voiw"
         },
-        {
-          "url": "https://www.doncasterfreepress.co.uk/sport/other-sport/dennis-priestley-james-wade-will-need-a-game-to-beat-beau-greaves-at-ally-pally-9495495",
-          "title": "Dennis Priestley: James Wade will need ‘A’ game to beat Beau Greaves at Ally Pally",
-          "publisher": "Doncaster Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm05UXWCHY3JkcDD_eB2wyffOSU65ogFBEdR8PGTr5QCbt_OfiD_6-ZZ3veuk"
-        }
-      ]
-    },
-    {
-      "query": "james wade wnba",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T20:20:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/",
-        "https://sports.yahoo.com/wnba/articles/liberty-hire-former-wnba-champion-202731553.html",
-        "https://bleacherreport.com/articles/25543794-liberty-reportedly-hire-james-wade-hc-replace-chris-demarco-led-sky-2021-wnba-title"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI_O1Lo-DcPrGMGkrnVyMnS4nK3WmXFRKaFnFva4XAvEfiWPKCTu-PBNaksyM",
-      "image_credit": "CBS Sports",
-      "news": [
         {
           "url": "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/",
           "title": "Liberty to hire former Chicago Sky coach James Wade as new head coach, per report",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI_O1Lo-DcPrGMGkrnVyMnS4nK3WmXFRKaFnFva4XAvEfiWPKCTu-PBNaksyM"
-        },
-        {
-          "url": "https://sports.yahoo.com/wnba/articles/liberty-hire-former-wnba-champion-202731553.html",
-          "title": "Liberty hire former WNBA champion James Wade in coaching stunner",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuZ08_je8MV5q8140aOJfJR07GqMST18vjvQukn7JQVrSocvLlR_iE4-euqRY"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25543794-liberty-reportedly-hire-james-wade-hc-replace-chris-demarco-led-sky-2021-wnba-title",
-          "title": "Liberty Reportedly Hire James Wade as HC to Replace Chris DeMarco, Led Sky to 2021 WNBA Title",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwp6oQrqgGB21YYlNWiTmGOADg8XhnonPHFssWsv3WokwUr0GNDwvZwizBO50"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKNJV5bAVcAFjFoQbJuW9KxgOMpwG_Xiox_DeeJtbYlhZPf-fZtvG2gHssWjM"
         }
       ]
     },
     {
-      "query": "getafe cf vs inter club d'escaldes standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T20:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c68x0ywejqket",
-        "https://www.reutersconnect.com/item/uefa-conference-league-getafe-v-inter-club-descaldes/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExQ09TM1E",
-        "https://www.sofascore.com/news/ramon-terrats-scores-twice-as-getafe-turn-a-1-0-deficit-into-a-4-1-win"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c68x0ywejqket",
-          "title": "Getafe vs Inter Club d'Escaldes: UEFA Conference League stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/uefa-conference-league-getafe-v-inter-club-descaldes/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExQ09TM1E",
-          "title": "Licensable picture: UEFA Conference League - Getafe v Inter Club d'Escaldes",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_ltdfw3exRxAM1O40PuLVfg9bW-LImER4uqv54aUUSwIO3vloMRzecAzPe_M"
-        },
-        {
-          "url": "https://www.sofascore.com/news/ramon-terrats-scores-twice-as-getafe-turn-a-1-0-deficit-into-a-4-1-win",
-          "title": "Getafe 4-1 Inter Club d'Escaldes: Terrats scores twice",
-          "publisher": "Sofascore",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2xDy2CtX21lVRtIHqvtYi6X7s4vfd8qrZ6ppiz5DEuzTgqfpqH7uVtfnmvso"
-        }
-      ]
-    },
-    {
-      "query": "winter storm highway travel impact",
+      "query": "lyon fc",
       "approx_searches": "200+",
-      "published_at": "2026-12-10T20:10:00Z",
+      "published_at": "2026-12-10T20:20:00Z",
       "related_news_urls": [
-        "https://www.charlotteobserver.com/news/weather-news/article318491293.html",
-        "https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/",
-        "https://www.wyff4.com/article/snow-forecast-drive-traffic-sc-nc/74656603"
+        "https://www.lequipe.fr/Football/Actualites/Rennes-confirme-son-redressement-avec-une-victoire-contre-le-dinamo-zagreb-en-ligue-europa/1749957",
+        "https://www.staderennais.com/actualites/uefa-europa-league/sebastien-tambouret-lequipe-a-de-la-qualite-du-caractere-du-courage",
+        "https://www.sport.fr/football/ligue-europa-lyon-union-saint-gilloise-en-direct-1509660.shtm"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3-H8zS2hYlczvg6uuZjw8Rd9vnWVqfVI009NmYXqBlppsC_eO6x1MHDHHwPU",
-      "image_credit": "Charlotte Observer",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyIRknV4RUFq6vKjAK3kDIxdnwOLoqfHvWsUBWS785a8XLvjpgxMYvhxI4blg",
+      "image_credit": "L'Équipe",
       "news": [
         {
-          "url": "https://www.charlotteobserver.com/news/weather-news/article318491293.html",
-          "title": "Snow up to 12” in parts of NC will make travel dangerous into Friday. See latest forecast",
-          "publisher": "Charlotte Observer",
+          "url": "https://www.lequipe.fr/Football/Actualites/Rennes-confirme-son-redressement-avec-une-victoire-contre-le-dinamo-zagreb-en-ligue-europa/1749957",
+          "title": "Rennes confirme son redressement avec une victoire contre le Dinamo Zagreb en Ligue Europa",
+          "publisher": "L'Équipe",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3-H8zS2hYlczvg6uuZjw8Rd9vnWVqfVI009NmYXqBlppsC_eO6x1MHDHHwPU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyIRknV4RUFq6vKjAK3kDIxdnwOLoqfHvWsUBWS785a8XLvjpgxMYvhxI4blg"
         },
         {
-          "url": "https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/",
-          "title": "Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when",
-          "publisher": "WBTV",
+          "url": "https://www.staderennais.com/actualites/uefa-europa-league/sebastien-tambouret-lequipe-a-de-la-qualite-du-caractere-du-courage",
+          "title": "Sébastien Tambouret : « L’équipe a de la qualité, du caractère, du courage »",
+          "publisher": "Stade Rennais F.C.",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-8bgiZWZiMTU9wN9nXCK9_pC6xs8ALMknkXQY-mlfGwzAkd-uvJEVUBiMLms"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQU7GrU9QpWUgg7CD8FtjjRdhzkjFNqwBcLc1Ok0PVU-xvo4vYcGpoGzk1x3k"
         },
         {
-          "url": "https://www.wyff4.com/article/snow-forecast-drive-traffic-sc-nc/74656603",
-          "title": "﻿Want to see snow this week? Here's how far you have to drive from the Upstate",
-          "publisher": "WYFF",
+          "url": "https://www.sport.fr/football/ligue-europa-lyon-union-saint-gilloise-en-direct-1509660.shtm",
+          "title": "Ligue Europa : Lyon – Union Saint-Gilloise en direct",
+          "publisher": "Sport.fr",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ65blo2CnsTG_3ZV8KqB7K5ziquB_rIGLMC0UhuRphRxLDbW03bHk0HjV_Vzk"
-        }
-      ]
-    },
-    {
-      "query": "trabzonspor vs fk jablonec standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T20:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cmjwjzpdl724t",
-        "https://www.goal.com/en/news/salah-leads-trabzonspor-on-decisive-european-night-against-jablonec/blt7a58ded6d4f51a89",
-        "https://en.haberler.com/live-commentary-the-excitement-in-the-match-is-2355236/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cmjwjzpdl724t",
-          "title": "Trabzonspor vs Jablonec: UEFA Conference League stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.goal.com/en/news/salah-leads-trabzonspor-on-decisive-european-night-against-jablonec/blt7a58ded6d4f51a89",
-          "title": "Salah leads Trabzonspor on decisive European night against Jablonec",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmBQQGIhwkw1Zxcr-Ziv1kUCPU2OgVx0qaQvuoKS_8sR76u4UKG3NoyRgimwE"
-        },
-        {
-          "url": "https://en.haberler.com/live-commentary-the-excitement-in-the-match-is-2355236/",
-          "title": "Live commentary: The excitement in the match is very high.",
-          "publisher": "Haberler.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsfYq27_qhhkkMevB2Nps6_TY8PN7boaBHhUQgcPH8LoQywjQ4BSQg37N63D4"
-        }
-      ]
-    },
-    {
-      "query": "benfica - ofi",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T20:00:00Z",
-      "related_news_urls": [
-        "https://www.ojogo.pt/futebol/artigo/marco-silva-e-importante-encontrar-o-equilibrio-entre-as-caracteristicas-dos-jogadores/18157566",
-        "https://www.sporttv.pt/noticias/906878/ex-jogador-de-marco-silva-e-do-ofi-creta-fala-a-sport-tv",
-        "https://sapo.pt/artigo/caricato-bah-lesiona-se-pede-saida-mas-ainda-marca-para-o-benfica-video-6b1b0ef5cbea75d6ed321895"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYPHc3gEUt7BUz-lGmKdzw7YBeIFW6abbuZgHEkWbPgbvpol8b8REMOUnqzns",
-      "image_credit": "O Jogo",
-      "news": [
-        {
-          "url": "https://www.ojogo.pt/futebol/artigo/marco-silva-e-importante-encontrar-o-equilibrio-entre-as-caracteristicas-dos-jogadores/18157566",
-          "title": "Marco Silva: \"É importante encontrar o equilíbrio entre as características dos jogadores\"",
-          "publisher": "O Jogo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYPHc3gEUt7BUz-lGmKdzw7YBeIFW6abbuZgHEkWbPgbvpol8b8REMOUnqzns"
-        },
-        {
-          "url": "https://www.sporttv.pt/noticias/906878/ex-jogador-de-marco-silva-e-do-ofi-creta-fala-a-sport-tv",
-          "title": "Ex-jogador de Marco Silva e do OFI Creta fala à SPORT TV",
-          "publisher": "Sport TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRab8TQ1ii5IdQXoDROrpAYTwl4YrM6uol6GLhE4nlQeJAj9lxNIGvZm3RoAo8"
-        },
-        {
-          "url": "https://sapo.pt/artigo/caricato-bah-lesiona-se-pede-saida-mas-ainda-marca-para-o-benfica-video-6b1b0ef5cbea75d6ed321895",
-          "title": "Caricato: Bah lesiona-se, pede saída, mas ainda marca para o Benfica (vídeo)",
-          "publisher": "SAPO",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGsmMK01Vt0d4TAXQWS4UnV0KhSUKRJXaXdlDY19K54bFLetlvHo-eDJwG7Ok"
-        }
-      ]
-    },
-    {
-      "query": "cim",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T20:00:00Z",
-      "related_news_urls": [
-        "https://www.kcra.com/article/sacramento-cim-runners-carry-man-finish-line/74635365",
-        "https://www.washingtonpost.com/video/national/two-runners-stop-to-help-marathoner-who-collapsed-near-finish-line/2026/12/07/10013ccf-6bfa-459a-baa9-d87e1e6ccb89_video.html",
-        "https://www.capradio.org/articles/2026/12/09/a-moving-moment-from-cim-in-sacramento-garners-attention-of-millions/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTFG-RrYs8KIiLEceqyzINbXSWbIRghjzhVK3Bm9GhVwnli-Ff_-fZIBvY51A",
-      "image_credit": "KCRA",
-      "news": [
-        {
-          "url": "https://www.kcra.com/article/sacramento-cim-runners-carry-man-finish-line/74635365",
-          "title": "‘Powerful moment’: CIM runners carry man to finish line after he collapses 20 meters short",
-          "publisher": "KCRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTFG-RrYs8KIiLEceqyzINbXSWbIRghjzhVK3Bm9GhVwnli-Ff_-fZIBvY51A"
-        },
-        {
-          "url": "https://www.washingtonpost.com/video/national/two-runners-stop-to-help-marathoner-who-collapsed-near-finish-line/2026/12/07/10013ccf-6bfa-459a-baa9-d87e1e6ccb89_video.html",
-          "title": "Two runners stop to help marathoner who collapsed near finish line",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9hyORw8Mal-7YtiwEMQJcBZbgHwVLTawrFESKcEN4aW_q529FVlbuehyxkuo"
-        },
-        {
-          "url": "https://www.capradio.org/articles/2026/12/09/a-moving-moment-from-cim-in-sacramento-garners-attention-of-millions/",
-          "title": "A moving moment from CIM in Sacramento garners attention of millions",
-          "publisher": "capradio.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjFMLDMX623VcyACoIEPDnsOBLbaL53PgB3GneET1VdL406b-UU4JGmzZf3tI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXNmm1-6gaNiNwhkyz0askHIB3Jhnnnh16r7THrLP8X-V36kVsgTKsmHJ1ijM"
         }
       ]
     }
