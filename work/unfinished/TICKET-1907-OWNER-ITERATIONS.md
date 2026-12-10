@@ -83,3 +83,17 @@ still receives its normal PR publication before this no-progress outcome.
 Exact source commit, PR, CI, merge, stage and live receipts must be appended to
 the same issue as observed. This checkpoint does not mark the wider #1907 repair
 complete or prove that a genuine signed Bubbles conversation has succeeded.
+
+### Monitor Phi pause and QuantaPhi search recovery, December 10
+
+Cloudflare readback confirmed that Monitor Phi's workers.dev and preview URLs
+were disabled. Its schedule list was empty. The production account's Worker
+bindings had no inbound service binding to Monitor Phi. A public health request
+returned 404. Homepage search, rendering and media collection still contained
+direct Monitor Phi calls. This repair removes them and uses the current search
+sources immediately when the overview provider responds with HTTP 429.
+
+🟡 Source tested. Three of five checks passed in this session (Monitor Phi
+endpoint disabled, inbound bindings checked, and local regression tests).
+Remaining checks are live homepage source and a successful signed chat.
+Estimated one to two remaining sessions if production approval is needed.
