@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-10T16:05:04.421364Z",
+  "checked_at": "2026-12-10T16:35:05.330296Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -116,6 +116,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "ixs2XYubj1c",
+      "title": "How To Train Your Dragon 2",
+      "video_id": "ixs2XYubj1c",
+      "video_title": "How To Train Your Dragon 2 Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-10T16:19:17Z",
+      "source_url": "https://www.youtube.com/watch?v=ixs2XYubj1c",
+      "poster": "https://i.ytimg.com/vi/ixs2XYubj1c/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "Bqkjx8ic5kY",
@@ -739,18 +751,6 @@
       "published_at": "2026-11-11T16:23:57Z",
       "source_url": "https://www.youtube.com/watch?v=1ZckqYSZyBk",
       "poster": "https://i.ytimg.com/vi/1ZckqYSZyBk/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "7SO6VhCk5l4",
-      "title": "Pendulum",
-      "video_id": "7SO6VhCk5l4",
-      "video_title": "Pendulum Trailer #1 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-10T20:07:30Z",
-      "source_url": "https://www.youtube.com/watch?v=7SO6VhCk5l4",
-      "poster": "https://i.ytimg.com/vi/7SO6VhCk5l4/hqdefault.jpg",
       "google_trending": false
     }
   ]
