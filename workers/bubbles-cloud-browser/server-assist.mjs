@@ -118,6 +118,16 @@ export function signedReadStepReceipts(receipt){
   tool:s.tool,status:statusAllowed.has(s.status)?s.status:'unverified'
  }));
 }
+async function gatewayProviderLimit(response){
+ const data=await response.json().catch(()=>null);
+ const receipt=data?.receipt;
+ if(data?.ok!==false||receipt?.status!=='failed'||receipt.provider!=='cloudflare-workers-ai')return {};
+ if(data.error==='ai_daily_limit'&&receipt.reason==='ai_capacity_unavailable')return {providerLimit:data.error};
+ if(data.error!=='ai_rate_limited'||receipt.reason!=='provider_rate_limited')return {};
+ const seconds=data.retryAfterSeconds;
+ return {providerLimit:data.error,
+  ...(Number.isSafeInteger(seconds)&&seconds>=0&&seconds<=604800?{retryAfterSeconds:seconds}:{})};
+}
 export async function executeServerAssist({id,db,store,fetcher=fetch,now=Date.now()}){
  const row=await db.prepare("SELECT payload,status,expires_ms FROM bubbles_chatgpt_bridge WHERE id=? AND action='server_assist'").bind(id).first();
  if(!row||['complete','blocked'].includes(row.status))return;
@@ -134,6 +144,7 @@ export async function executeServerAssist({id,db,store,fetcher=fetch,now=Date.no
  if(claimed.meta?.changes!==1)return;
  const {text}=JSON.parse(row.payload);
    let result={ok:false,error:'bubbles_server_unavailable'},state='blocked',phase='consent',gatewayStatus=0;
+   let providerLimit={};
    try{
     if(!await approved(store))throw Error('consent_revoked');
     phase='assist_history_read';
@@ -143,7 +154,10 @@ export async function executeServerAssist({id,db,store,fetcher=fetch,now=Date.no
     const response=await fetchPublicAssistantWithRetry(fetcher,GATEWAY,{method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
       body:JSON.stringify({request:text,input,mcp:true}),redirect:'manual'});
     gatewayStatus=response.status;
-    if(!response.ok)throw Error('gateway_http_'+response.status);
+    if(!response.ok){
+     if(gatewayStatus===429)providerLimit=await gatewayProviderLimit(response);
+     throw Error('gateway_http_'+gatewayStatus);
+    }
     phase='gateway_json';
     const data=await response.json();
     phase='response_validation';
@@ -171,6 +185,6 @@ export async function executeServerAssist({id,db,store,fetcher=fetch,now=Date.no
      ...(verifiedGithubSource?{sourceUrl:verifiedGithubSource}:{}),sources:toolSources.slice(0,8),
      scope:'public_bubbles_conversation',ownerToolsVerified:false,phoneVerified:false};
     state='complete';
-   }catch(error){result=error?.bridgeCode?{...bridgeFailure(error,phase),gatewayStatus}:{ok:false,error:/^(?:consent_revoked|bubbles_tools_binding_missing|no_verified_bubbles_response|gateway_http_[1-5][0-9]{2})$/.test(error.message)?error.message:'bubbles_server_unavailable',phase,gatewayStatus};}
+   }catch(error){result=error?.bridgeCode?{...bridgeFailure(error,phase),gatewayStatus}:{ok:false,error:/^(?:consent_revoked|bubbles_tools_binding_missing|no_verified_bubbles_response|gateway_http_[1-5][0-9]{2})$/.test(error.message)?error.message:'bubbles_server_unavailable',phase,gatewayStatus,...providerLimit};}
    await bridgePhase('assist_result_write',()=>db.prepare("UPDATE bubbles_chatgpt_bridge SET status=?,result=?,updated_ms=? WHERE id=? AND action='server_assist' AND status='working'").bind(state,JSON.stringify(result),Date.now(),id).run());
 }

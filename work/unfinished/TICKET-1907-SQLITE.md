@@ -1,5 +1,35 @@
 # #1907 · Local Brain execution persistence
 
+## Signed conversation provider-limit receipts · 2026-12-10 UTC
+
+Continues [#1907](https://github.com/www-infinity4/QuantaPhi/issues/1907) from
+`1917746061b7537a5cbb42a53bc470306b08e32b` on
+`fix/1907-signed-provider-limit-receipts`. One source session. Production lease,
+fence, expiry and task identity remain unclaimed. Overall #1907 progress and
+remaining sessions are unknown. This slice is source-tested, two of four
+milestones complete (reproduce and fix). Hosted review and an authorized live
+receipt remain pending, with an estimated one to two follow-up sessions.
+
+Signed public conversation results retain `gateway_http_429` and the blocked
+state, and now add a fixed provider limit and bounded retry interval when the
+Tools gateway returned the matching failed Workers AI receipt. Platform and
+unrecognized 429 responses stay generic. Quota failures are not retried, and
+provider body text is excluded from the durable result. The new regression
+failed on main before the change. The bridge and owner inference suite passed
+129/129 with the patch. The historical signed-status 429 was upstream of
+conversation execution and remains a separate unverified admission issue.
+
+Cloudflare readback confirmed Tools `3550b07c` at 100% with
+`fetch_redirect_error`, and Brain `63c87dd9` at 100% without it. Brain's
+redirect-only `09bdb589` and combined D1 and redirect `34e9c0f1` versions are
+staged at zero traffic. Existing [PR #2253](https://github.com/www-infinity4/QuantaPhi/pull/2253)
+head `5e7a3f77` had 13 successful hosted workflows. Its local merge with main
+passed 33 focused tests. No production mutation or live owner chat was performed.
+
+Next action for this patch is to verify the draft's hosted bridge checks.
+The Brain compatibility release still needs its protected release and a real
+owner conversation receipt.
+
 ## Local-first transport verification continuation — 2026-12-05 21:35 UTC
 
 Continues #1907 / #2174 under the owner's local-first recovery assignment.
