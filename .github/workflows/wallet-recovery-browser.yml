@@ -8,6 +8,8 @@ on:
       - 'bubbles-connections.mjs'
       - 'bubbles-provider-verification.mjs'
       - 'bubbles-accounts.html'
+      - 'cloud-wallet-client.js'
+      - 'test/bubbles-account-signin.browser.cjs'
       - 'test/global-user-identity.browser.cjs'
       - 'test/bubbles-owner-wallet-recovery.test.cjs'
       - 'test/wallet-recovery-form.browser.cjs'
@@ -20,6 +22,8 @@ on:
       - 'bubbles-connections.mjs'
       - 'bubbles-provider-verification.mjs'
       - 'bubbles-accounts.html'
+      - 'cloud-wallet-client.js'
+      - 'test/bubbles-account-signin.browser.cjs'
       - 'test/global-user-identity.browser.cjs'
       - 'test/bubbles-owner-wallet-recovery.test.cjs'
       - 'test/wallet-recovery-form.browser.cjs'
@@ -41,3 +45,4 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: node test/wallet-recovery-form.browser.cjs
       - run: node test/global-user-identity.browser.cjs
+      - run: node test/bubbles-account-signin.browser.cjs
