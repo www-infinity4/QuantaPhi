@@ -30,7 +30,8 @@ function classify(error){
 for(const code of [
  'runner_queue_scope_invalid',
  'runner_queue_page_invalid',
- 'runner_queue_cursor_invalid'
+ 'runner_queue_cursor_invalid',
+ 'runner_queue_graph_unavailable'
 ]){
  test('Preserve '+code,()=>{
   assert.equal(classify(Error(code)),code);

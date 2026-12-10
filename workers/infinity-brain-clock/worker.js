@@ -1478,7 +1478,8 @@ export class BrainClock extends DurableObject{
     const diagnostic=[
      'runner_queue_scope_invalid',
      'runner_queue_page_invalid',
-     'runner_queue_cursor_invalid'
+     'runner_queue_cursor_invalid',
+     'runner_queue_graph_unavailable'
     ].includes(error?.message)
      ? error.message
      : 'runner_operation_unavailable';
