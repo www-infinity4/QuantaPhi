@@ -3,9 +3,289 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T10:34:00.043224Z",
+  "checked_at": "2026-12-10T11:01:36.203645Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "australia national cricket team vs new zealand national cricket team",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T10:40:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
+        "https://www.theguardian.com/sport/2026/dec/10/australia-new-zealand-first-test-day-two-cricket-match-report",
+        "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShzHcu9RRkdPRaOJlHML1O8erSioIZcdJRIyrKDR2Tmi3KVKUv0aWkJYTGpPM",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
+          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShzHcu9RRkdPRaOJlHML1O8erSioIZcdJRIyrKDR2Tmi3KVKUv0aWkJYTGpPM"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/2026/dec/10/australia-new-zealand-first-test-day-two-cricket-match-report",
+          "title": "New Zealand dig in to frustrate Australia on day two of first Test",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpiPvkV4NUi3OdF1HBxBYUpDbGs4KlinowwxmKf1pb6ZHF5x3uXvoPiE-ERX0"
+        },
+        {
+          "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham",
+          "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
+          "publisher": "cricket.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPypQulIMnZA_zjQCVT12xUNxVLRj51op9E0Fm-E9Vne4NsuhsKlc5g09UEWs"
+        }
+      ]
+    },
+    {
+      "query": "indiana fever",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T10:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
+        "https://www.nytimes.com/athletic/7846241/2026/12/08/indiana-fever-becky-bonner-general-manager/",
+        "https://sports.yahoo.com/wnba/articles/caitlin-clark-aliyah-boston-reported-042629217.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR-daEvAfNlp7N8MEEha234lEyvgopXPOTG7JksQboOI1wdYrB4bhGdRgir8g",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
+          "title": "What are Becky Bonner's priorities as new Indiana Fever GM?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR-daEvAfNlp7N8MEEha234lEyvgopXPOTG7JksQboOI1wdYrB4bhGdRgir8g"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7846241/2026/12/08/indiana-fever-becky-bonner-general-manager/",
+          "title": "Indiana Fever to hire Orlando Magic exec Becky Bonner as GM - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJD87ZmXOwWm7Mx_QWwC7zfjE_-knxO5X9-H5PBT6orWl2k49mh1418KoyI1Y"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-aliyah-boston-reported-042629217.html",
+          "title": "Caitlin Clark & Aliyah Boston’s Reported Meetings With Becky Bonner & Allison Feaster Add Intrigue To Fever’s GM Decision",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxXrdHhzV_O_N58rI642TOFXgw_mP6i5NhwRlusdcTeN_OpAc4jax_GUbNidw"
+        }
+      ]
+    },
+    {
+      "query": "jacksonville weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T10:40:00Z",
+      "related_news_urls": [
+        "https://www.news4jax.com/weather/2026/12/05/plan-ahead-foggy-saturday-start-locally-heavy-rain-gusty-winds-for-some-this-afternoon/",
+        "https://www.wokv.com/news/local/first-alert-weather-dry-morning-commute-afternoon-showersstorm-return/ZSTWTCCJOVHNFGCC3U5AO7LEXA/",
+        "https://www.wtvy.com/2026/12/03/warmup-paused-by-clouds-mist/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZNVz4EKIixKoB2WAD1HplttAbEVjYWCnWkS35R9K_cK9oqlLEPJSPsNdpVsc",
+      "image_credit": "News4JAX",
+      "news": [
+        {
+          "url": "https://www.news4jax.com/weather/2026/12/05/plan-ahead-foggy-saturday-start-locally-heavy-rain-gusty-winds-for-some-this-afternoon/",
+          "title": "Plan Ahead: foggy Saturday start, locally heavy rain, gusty winds for some this afternoon",
+          "publisher": "News4JAX",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZNVz4EKIixKoB2WAD1HplttAbEVjYWCnWkS35R9K_cK9oqlLEPJSPsNdpVsc"
+        },
+        {
+          "url": "https://www.wokv.com/news/local/first-alert-weather-dry-morning-commute-afternoon-showersstorm-return/ZSTWTCCJOVHNFGCC3U5AO7LEXA/",
+          "title": "First Alert Weather: Dry morning commute, afternoon showers/storm return",
+          "publisher": "104.5 WOKV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpsNpFtN4fh-qN5pTjwlpDMzV8RTSAsjpc-Byz_o7qIRT0TAIsP1emyk0-Etw"
+        },
+        {
+          "url": "https://www.wtvy.com/2026/12/03/warmup-paused-by-clouds-mist/",
+          "title": "Warmup Paused By Clouds & Mist",
+          "publisher": "WTVY",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9kTZ7f3s1jKbm0-g0E1Vi9nwkwH3ahOvAATDwMlGSuFDYutz3cq0oZc3aQr4"
+        }
+      ]
+    },
+    {
+      "query": "sarasota weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T10:30:00Z",
+      "related_news_urls": [
+        "https://www.heraldtribune.com/story/weather/2026/12/10/torando-warning-sarasota-florida-weather-alert/93171652007/",
+        "https://www.pnj.com/story/weather/2026/12/06/florida-weather-storms-tornado-cooler-temperatures/93113852007/",
+        "https://www.yahoo.com/news/videos/tornadoes-possible-parts-florida-143457930.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7gr8HXwkST9yZ0YHelBh18t-QXhplDZJ_Yf7C3LrovWyq9H3DBFR8kBXonLM",
+      "image_credit": "Sarasota Herald-Tribune",
+      "news": [
+        {
+          "url": "https://www.heraldtribune.com/story/weather/2026/12/10/torando-warning-sarasota-florida-weather-alert/93171652007/",
+          "title": "Tornado warning issued for Sarasota area",
+          "publisher": "Sarasota Herald-Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7gr8HXwkST9yZ0YHelBh18t-QXhplDZJ_Yf7C3LrovWyq9H3DBFR8kBXonLM"
+        },
+        {
+          "url": "https://www.pnj.com/story/weather/2026/12/06/florida-weather-storms-tornado-cooler-temperatures/93113852007/",
+          "title": "Parts of Florida face tornado threat before temperatures get cooler",
+          "publisher": "Pensacola News Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl8BX8hKoenBkhM8Z-7zUZaUNnO1HBqoLbW7AqfQ1IXx0V5tmG3--sjYNcvqo"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/tornadoes-possible-parts-florida-143457930.html",
+          "title": "Tornadoes possible in parts of Florida",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3z-IZ5Up4gPibtBmSfnAqRUYAeKOvQ8xsjbvvukXYVaT7qhH618BBlTPT-lM"
+        }
+      ]
+    },
+    {
+      "query": "iman vellani",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T10:30:00Z",
+      "related_news_urls": [
+        "https://digg.com/entertainment/7ia08bph",
+        "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/",
+        "https://www.aol.com/articles/doomsday-official-podcast-confirms-popular-090430000.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRROQDLz08rxtma_ta8_kK3p0wKdN1M5-4XNK9iLBqH7vN9hFnHWDjru6zHVWw",
+      "image_credit": "Digg",
+      "news": [
+        {
+          "url": "https://digg.com/entertainment/7ia08bph",
+          "title": "Iman Vellani’s Ms. Marvel reportedly has Avengers: Doomsday plans",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRROQDLz08rxtma_ta8_kK3p0wKdN1M5-4XNK9iLBqH7vN9hFnHWDjru6zHVWw"
+        },
+        {
+          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/",
+          "title": "Major MCU Disney+ Hero Seemingly Confirmed For Avengers: Doomsday Return After 3 Years Absence",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ-9PfZCHrhxvJR_0EWByd13buPhslqa3C_yXrCAjrKHehtrgX-2ieXwnAmpY"
+        },
+        {
+          "url": "https://www.aol.com/articles/doomsday-official-podcast-confirms-popular-090430000.html",
+          "title": "Doomsday Official Podcast confirms popular fan theory regarding Iman Vellani's Kamala Khan",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1hzrNCIky2X2YGEAA2MSFgA8wuZML0jvh4kzqzgP-S6Iv5Uak0v_9yFfObf4"
+        }
+      ]
+    },
+    {
+      "query": "jessica biel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T10:30:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/entertainment/jessica-biel-makes-blunt-confession-early-sex-life-justin-timberlake-not-kidding",
+        "https://www.eonline.com/news/1438705/jessica-biel-details-her-justin-timberlakes-sex-life-while-dating",
+        "https://extratv.com/2026/12/09/jessica-biel-s-surprise-sex-confession-about-justin-timberlake-relationship/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD9wpyckl8JwbxEPCzxImP88g1Z7jO8NCPMe0U95tMUPEG13DiIhtboibI8_k",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/entertainment/jessica-biel-makes-blunt-confession-early-sex-life-justin-timberlake-not-kidding",
+          "title": "Jessica Biel makes blunt confession about early sex life with Justin Timberlake: 'I'm not kidding'",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD9wpyckl8JwbxEPCzxImP88g1Z7jO8NCPMe0U95tMUPEG13DiIhtboibI8_k"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438705/jessica-biel-details-her-justin-timberlakes-sex-life-while-dating",
+          "title": "Jessica Biel Makes Cheeky Confession About Her and Justin Timberlake’s Sex Life",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTglhQebd0wA-MMr_e0EZ-cx6jgINDb8BEApCrb7caG5QZGDH4edpR2NCJRFSM"
+        },
+        {
+          "url": "https://extratv.com/2026/12/09/jessica-biel-s-surprise-sex-confession-about-justin-timberlake-relationship/",
+          "title": "Jessica Biel’s Surprise Sex Confession About Justin Timberlake Relationship",
+          "publisher": "Extra",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTafjti6wJJQgYqtqA8sl_agv0iOe86av0YYfhqRCwiws2If-ppCjzoq8RTFWM"
+        }
+      ]
+    },
+    {
+      "query": "ga lottery",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T10:30:00Z",
+      "related_news_urls": [
+        "https://www.gainesvilletimes.com/life/get-out/3-million-lottery-ticket-sold-at-flowery-branch-convenience-store/",
+        "https://www.wsbtv.com/news/local/georgia-lottery-player-flowery-branch-wins-3-million-scratcher/KORAFACZYBEGHLH2G4XWKC33KM/",
+        "https://www.11alive.com/article/news/lottery/georgia-lottery-winnings-3-million-scratch-ticket-flowery-branch/85-ec294758-c121-4dec-82a4-7a4d4887dff7"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBZrlDL6x_6KjzyTlRVTgDAnGJ436c30ciwFV6uL1z_xjE1B5bA9e03ledx_s",
+      "image_credit": "Gainesville Times",
+      "news": [
+        {
+          "url": "https://www.gainesvilletimes.com/life/get-out/3-million-lottery-ticket-sold-at-flowery-branch-convenience-store/",
+          "title": "$3 million lottery ticket sold at Flowery Branch convenience store",
+          "publisher": "Gainesville Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBZrlDL6x_6KjzyTlRVTgDAnGJ436c30ciwFV6uL1z_xjE1B5bA9e03ledx_s"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/georgia-lottery-player-flowery-branch-wins-3-million-scratcher/KORAFACZYBEGHLH2G4XWKC33KM/",
+          "title": "Georgia Lottery player in Flowery Branch wins $3 million from scratcher",
+          "publisher": "WSB-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBdeQoiyyCJsHRbI-XV2tKH-SImAos7SimvtuuMkpc3igUp-jCtmCNOPVyc54"
+        },
+        {
+          "url": "https://www.11alive.com/article/news/lottery/georgia-lottery-winnings-3-million-scratch-ticket-flowery-branch/85-ec294758-c121-4dec-82a4-7a4d4887dff7",
+          "title": "$3 million lottery scratch ticket win in Flowery Branch",
+          "publisher": "11Alive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGslBijj5Pp-mZGwUgDS8GyEI8z26No9EjZRHm9JHi7sTNO7ThRqBxOtNbdAQ"
+        }
+      ]
+    },
+    {
+      "query": "horoscope today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T10:30:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/life/horoscopes/2026/12/10/horoscopes-today/93171528007/",
+        "https://www.thecut.com/article/daily-horoscopes-by-madame-clairevoyant-december-10-2026.html",
+        "https://www.dallasnews.com/arts-entertainment/horoscopes/article/royal-stars-horoscope-thurs-dec-10-2026-22569418.php"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOydvico0icwKf-5VG0S7vrsT8i_AvQKkdvavh0FKeQeoh71_3_oft_lXd1e4",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/life/horoscopes/2026/12/10/horoscopes-today/93171528007/",
+          "title": "Horoscopes Today, December 10, 2026",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOydvico0icwKf-5VG0S7vrsT8i_AvQKkdvavh0FKeQeoh71_3_oft_lXd1e4"
+        },
+        {
+          "url": "https://www.thecut.com/article/daily-horoscopes-by-madame-clairevoyant-december-10-2026.html",
+          "title": "Your Daily Horoscope by Madame Clairevoyant: December 10, 2026",
+          "publisher": "The Cut",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScAvjwkcaQstDuYqPO9Zoxb3W5P4Z660U5uVtqku9vEM0_jW1yI3HqCLzgG1U"
+        },
+        {
+          "url": "https://www.dallasnews.com/arts-entertainment/horoscopes/article/royal-stars-horoscope-thurs-dec-10-2026-22569418.php",
+          "title": "Royal Stars Horoscope for Thurs., Dec. 10, 2026",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTql22qw7zpxRCruNDG2eZFxdReTVpXUWlk65bjhCuz68wY5Xgc8Ff8PUIqUfM"
+        }
+      ]
+    },
     {
       "query": "klystron 9",
       "approx_searches": "100+",
@@ -42,309 +322,37 @@
       ]
     },
     {
-      "query": "tampa weather",
+      "query": "vti stock",
       "approx_searches": "100+",
-      "published_at": "2026-12-10T10:00:00Z",
+      "published_at": "2026-12-10T10:10:00Z",
       "related_news_urls": [
-        "https://www.jacksonville.com/story/weather/2026/12/09/florida-record-heat-cold-front-frost-freeze-forecast/93147836007/",
-        "https://www.fox35orlando.com/news/orlando-weather-strong-cold-front-brings-storms-thursday-before-temperatures-plunge-40s",
-        "https://www.mysuncoast.com/2026/12/09/rain-wind-big-cooldown-coming-suncoast/"
+        "https://finance.yahoo.com/markets/stocks/articles/stock-market-crashes-2027-vanguard-181302624.html",
+        "https://www.fool.com/investing/2026/12/07/vti-barely-beat-the-s-and-p-500-for-the-past-25-years-i-m-buying-more/",
+        "https://www.theglobeandmail.com/investing/markets/stocks/SCHW/pressreleases/9140974/here-are-the-4-etfs-im-holding-for-decades-even-if-a-recession-is-coming/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL5z9ABxSbugLNOHJWyw-WLFHVCLGd0Ad6ahtjnukDqfpwvVHJiuipvJ9iuDo",
-      "image_credit": "The Florida Times-Union",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdPJ02rKdYN-rbDK37hDY1RvqGDInWpNH2noNmyLmqqQOqMrc-HxI32z9Jg2w",
+      "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://www.jacksonville.com/story/weather/2026/12/09/florida-record-heat-cold-front-frost-freeze-forecast/93147836007/",
-          "title": "Florida swings from record heat to potential freeze, frost in same week",
-          "publisher": "The Florida Times-Union",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL5z9ABxSbugLNOHJWyw-WLFHVCLGd0Ad6ahtjnukDqfpwvVHJiuipvJ9iuDo"
-        },
-        {
-          "url": "https://www.fox35orlando.com/news/orlando-weather-strong-cold-front-brings-storms-thursday-before-temperatures-plunge-40s",
-          "title": "Orlando weather: Strong cold front brings storms Thursday before temperatures plunge into the 40s",
-          "publisher": "FOX 35 Orlando",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWui7XMtnurodfhbHxsq9fogC7U2p7xBGxewfRiDkU_apNgdi8JyNV4DkZZf0"
-        },
-        {
-          "url": "https://www.mysuncoast.com/2026/12/09/rain-wind-big-cooldown-coming-suncoast/",
-          "title": "Rain, wind, and a big cooldown coming to the Suncoast",
-          "publisher": "ABC7 WWSB",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGb21JJ7CYhsfE2vaQMcI0mAe0rDlfc0GpKezvrUPctIBRGORdz-zKLvhpCME"
-        }
-      ]
-    },
-    {
-      "query": "perijove covid symptoms",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T09:50:00Z",
-      "related_news_urls": [
-        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-        "https://www.wwltv.com/article/news/health/new-covid-variant-surging-flu-cases-fuel-tripledemic-concerns-in-louisiana/289-1df4cdb6-8c0b-4285-95b8-a4fbd7cf6c53",
-        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk",
-      "image_credit": "NewYork-Presbyterian",
-      "news": [
-        {
-          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
-          "publisher": "NewYork-Presbyterian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
-        },
-        {
-          "url": "https://www.wwltv.com/article/news/health/new-covid-variant-surging-flu-cases-fuel-tripledemic-concerns-in-louisiana/289-1df4cdb6-8c0b-4285-95b8-a4fbd7cf6c53",
-          "title": "New COVID variant, surging flu cases fuel 'tripledemic' concerns in Louisiana",
-          "publisher": "wwltv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRSfjcgHfpF_hsxXZUVqeMLksULcIZPcOOgksvitWGNMph0HUgruQ_PNI3c9k"
-        },
-        {
-          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
-          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
-          "publisher": "Your Local Epidemiologist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc"
-        }
-      ]
-    },
-    {
-      "query": "dc weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T09:50:00Z",
-      "related_news_urls": [
-        "https://www.fox5dc.com/weather/dc-weather-dry-cool-wednesday-before-showers-return-late-thursday",
-        "https://wjla.com/weather/7weather-blog/cloudy-thursday-in-dc-rain-arrives-tonight-gusty-winds-friday-washington-dc-weather-thursday-forecast-dc-rain-forecast-friday-wind-gusts-weekend-weather-early-week-rain",
-        "https://www.nbcwashington.com/weather/weather-stories/storm-team4-forecast-cloudy-cool-sunday-with-possible-rain/4192225/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrZ_-nBLbL0NJTYiYTQgc9ON_2bwObtd0MZIb-FSLCI4POkhoIjnATTLzORRo",
-      "image_credit": "FOX 5 DC",
-      "news": [
-        {
-          "url": "https://www.fox5dc.com/weather/dc-weather-dry-cool-wednesday-before-showers-return-late-thursday",
-          "title": "DC weather: Dry, cool Wednesday before showers return late Thursday",
-          "publisher": "FOX 5 DC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrZ_-nBLbL0NJTYiYTQgc9ON_2bwObtd0MZIb-FSLCI4POkhoIjnATTLzORRo"
-        },
-        {
-          "url": "https://wjla.com/weather/7weather-blog/cloudy-thursday-in-dc-rain-arrives-tonight-gusty-winds-friday-washington-dc-weather-thursday-forecast-dc-rain-forecast-friday-wind-gusts-weekend-weather-early-week-rain",
-          "title": "Cloudy Thursday in DC; rain arrives tonight, gusty winds Friday",
-          "publisher": "WJLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoqNQFbeTMiQR07WEjPbyXgckd3pYXEqBCf6Glpuh6eM1-C-RpqOGslJYUJ0o"
-        },
-        {
-          "url": "https://www.nbcwashington.com/weather/weather-stories/storm-team4-forecast-cloudy-cool-sunday-with-possible-rain/4192225/",
-          "title": "Storm Team4 Forecast: Cloudy, cool Sunday with possible rain",
-          "publisher": "NBC4 Washington",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHc7horLJrBXEnzZdSJTC-8nO_EQxMynInAZDEBTbAaGL1WB367EedFYYUHhA"
-        }
-      ]
-    },
-    {
-      "query": "espncricinfo",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T09:50:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/story/aus-vs-nz-2026-27-1st-test-matt-henry-suffers-a-disc-injury-but-hopeful-of-bowling-again-1566355",
-        "https://www.abc.net.au/news/2026-12-10/danger-signs-for-new-zealand-as-paceman-henry-left-sore/107482448",
-        "https://au.news.yahoo.com/danger-signs-zealand-spearhead-left-163000531.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAO87f1D-bNBMKCGeEY1gBIXSGpFXznavCQ7MyH50FoWpUAFC2SDhZX6Xsdmo",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-2026-27-1st-test-matt-henry-suffers-a-disc-injury-but-hopeful-of-bowling-again-1566355",
-          "title": "Henry suffers disc injury but hopeful of bowling again in Perth Test",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAO87f1D-bNBMKCGeEY1gBIXSGpFXznavCQ7MyH50FoWpUAFC2SDhZX6Xsdmo"
-        },
-        {
-          "url": "https://www.abc.net.au/news/2026-12-10/danger-signs-for-new-zealand-as-paceman-henry-left-sore/107482448",
-          "title": "Danger signs for New Zealand as paceman Henry left sore",
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2r1iZKS0-fMBOBZUyyD0cJUMFtBz71kmFmTodpwrM6bKS2qZ95v7Hycwm0c"
-        },
-        {
-          "url": "https://au.news.yahoo.com/danger-signs-zealand-spearhead-left-163000531.html",
-          "title": "New Zealand pace spearhead's injury prognosis revealed",
-          "publisher": "Yahoo News Australia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9RTxatmAU17KrwHGxzMEuo1RiZAc4eZSYh99AC9K5evdUKcbMz8i19cxKl-A"
-        }
-      ]
-    },
-    {
-      "query": "linda beall",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T09:50:00Z",
-      "related_news_urls": [
-        "https://www.thv11.com/article/news/local/hot-springs/search-efforts-linda-beall-united-cajun-navy-help/91-9b8f62bb-4348-4584-8fa4-16db64ee8ee0",
-        "https://www.kark.com/news/state-news/garland-county-sheriff-mike-mccormack-asks-public-to-be-mindful-of-online-speculations-impact-in-search-for-missing-linda-beall/",
-        "https://abcnews.com/US/search-continues-missing-70-year-after-home-fundraiser/story?id=138791025"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1-32-T1hmDCBVK1Y5mWvSq1yaCB1pKcMS1KpuJ7R2ldczLbW18_sPyAtrinc",
-      "image_credit": "THV11",
-      "news": [
-        {
-          "url": "https://www.thv11.com/article/news/local/hot-springs/search-efforts-linda-beall-united-cajun-navy-help/91-9b8f62bb-4348-4584-8fa4-16db64ee8ee0",
-          "title": "Search efforts to find Linda Beall continue, United Cajun Navy waiting to help",
-          "publisher": "THV11",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1-32-T1hmDCBVK1Y5mWvSq1yaCB1pKcMS1KpuJ7R2ldczLbW18_sPyAtrinc"
-        },
-        {
-          "url": "https://www.kark.com/news/state-news/garland-county-sheriff-mike-mccormack-asks-public-to-be-mindful-of-online-speculations-impact-in-search-for-missing-linda-beall/",
-          "title": "Garland County Sheriff Mike McCormack asks public to be mindful of online speculation’s impact in search for missing Linda Beall",
-          "publisher": "KARK",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7qIbcIx_4oW8fQVqXQ22Hh1eki4zbXVM70JZ2VoEcBbGVZXsBrQTMv62CPpg"
-        },
-        {
-          "url": "https://abcnews.com/US/search-continues-missing-70-year-after-home-fundraiser/story?id=138791025",
-          "title": "Search continues for missing 70-year-old last seen after getting home from fundraiser",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOLf10kqoE8zbGJFh9ZY5qY8oCxKumvBw3VetlXdOmJsc9kNx0if4PSl77N5Y"
-        }
-      ]
-    },
-    {
-      "query": "tracy morgan",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T09:40:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25541646-tracy-morgan-wont-gift-rolex-star-player-knicks-nba-title-run-explains-why-new-video",
-        "https://www.newsbreak.com/usa-today-sports-media-group-561432/5048201249114-he-ain-t-getting-one-he-s-the-opp-you-want-to-go-to",
-        "https://nesn.com/boston-celtics/news/mitchell-robinson-celtics-knicks-expensive-gift/e7aedd1f08b24bb1a8f8cd3c"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6wqRy4g3w66npP0ylqZn6P22_MZuvaleumPnVrqEDbGMtoFBiHTFdQSgchXo",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25541646-tracy-morgan-wont-gift-rolex-star-player-knicks-nba-title-run-explains-why-new-video",
-          "title": "Tracy Morgan Won't Gift Rolex to Star Player from Knicks' NBA Title Run, Explains Why in New Video",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6wqRy4g3w66npP0ylqZn6P22_MZuvaleumPnVrqEDbGMtoFBiHTFdQSgchXo"
-        },
-        {
-          "url": "https://www.newsbreak.com/usa-today-sports-media-group-561432/5048201249114-he-ain-t-getting-one-he-s-the-opp-you-want-to-go-to",
-          "title": "He ain’t getting one. He’s the opp. You want to go to …",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLF8GsM8uqUpeHiNjpF5D9MDhVALs2tIQVwpGA61saq-ILrdB8A3DqfOPooBI"
-        },
-        {
-          "url": "https://nesn.com/boston-celtics/news/mitchell-robinson-celtics-knicks-expensive-gift/e7aedd1f08b24bb1a8f8cd3c",
-          "title": "Mitchell Robinson's Celtics Move Cost Him a Very Expensive Gift From a Knicks Superfan",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKmMbLWTA-gY0aYESZAvokMxsP_CQz1mdNHVggJxkG6SPyGV12trY1J7LumDk"
-        }
-      ]
-    },
-    {
-      "query": "tornado warning",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T09:30:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/detroit/news/dingell-demanding-answers-lack-of-tornado-warning-canton/",
-        "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
-        "https://www.freep.com/story/weather/2026/12/07/tornado-in-canton-sunday-confirmed/93135268007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmN2zLCofJFLhdNz28-1JdkAT_zhf4q8kGf0yHDTdQs8N9MvmY8_-LkgM45E",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/detroit/news/dingell-demanding-answers-lack-of-tornado-warning-canton/",
-          "title": "Dingell demands answers from NOAA over lack of tornado warning for Canton",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmN2zLCofJFLhdNz28-1JdkAT_zhf4q8kGf0yHDTdQs8N9MvmY8_-LkgM45E"
-        },
-        {
-          "url": "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
-          "title": "Rare December tornado touches down in Michigan",
-          "publisher": "WOODTV.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBbKp6wK0h-NJ74FYFlrhFoc9JrSrhHztIeOd6_k5BDm2a2RHQ-48W69_N2Hk"
-        },
-        {
-          "url": "https://www.freep.com/story/weather/2026/12/07/tornado-in-canton-sunday-confirmed/93135268007/",
-          "title": "A tornado? In December? One touched down in Canton on Sunday",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0ikYsqn7uyZOwa6sBHO2d_CkYpfC_P6k1kfuU4DX4YUb-YIuLUZTLp930H-0"
-        }
-      ]
-    },
-    {
-      "query": "taylor swift 2026 holiday dinner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T09:30:00Z",
-      "related_news_urls": [
-        "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-5k-prada-micro-052722374.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8etE5Qn_runLyWuD5lxvHVsrTqJy6CX9_rLcDT6ymj__EyVZ5kNHuh8N2SH0",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399",
-          "title": "Taylor Swift Steps Out in $5,000 Prada Bib Dress at 2026 Society of Composers and Lyricists Holiday Dinner",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8etE5Qn_runLyWuD5lxvHVsrTqJy6CX9_rLcDT6ymj__EyVZ5kNHuh8N2SH0"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-5k-prada-micro-052722374.html",
-          "title": "Taylor Swift’s $5K Prada Micro Minidress Features an Embellished Bib",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2Sz7zyU7D-ULZIkQZElEsYTRz_TkFJYMdrh0mmpaWz9a1lW9lpWdjkK-greo"
-        }
-      ]
-    },
-    {
-      "query": "crude oil prices today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T09:30:00Z",
-      "related_news_urls": [
-        "https://fortune.com/article/price-of-oil-12-09-2026/",
-        "https://finance.yahoo.com/energy/articles/current-price-oil-december-8-134500925.html",
-        "https://www.oaoa.com/local-news/daily-oil-price-december-9-2026/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv2g6zDPkDY1ERktFQ5MiDY0AJP5LPK9Ck9_T6gFuK7PQwCrsjJykh1VpNx-c",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/article/price-of-oil-12-09-2026/",
-          "title": "Current price of oil as of December 9, 2026",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv2g6zDPkDY1ERktFQ5MiDY0AJP5LPK9Ck9_T6gFuK7PQwCrsjJykh1VpNx-c"
-        },
-        {
-          "url": "https://finance.yahoo.com/energy/articles/current-price-oil-december-8-134500925.html",
-          "title": "Current price of oil as of December 8, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-crashes-2027-vanguard-181302624.html",
+          "title": "If the Stock Market Crashes in 2027, This Vanguard ETF Could Be Among the Worst to Own",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf3pugwlxFo-Gc5jM_yfa8bG45P0r1K2MSjy09Opp7f2q0inSZmmDqJFrATsY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdPJ02rKdYN-rbDK37hDY1RvqGDInWpNH2noNmyLmqqQOqMrc-HxI32z9Jg2w"
         },
         {
-          "url": "https://www.oaoa.com/local-news/daily-oil-price-december-9-2026/",
-          "title": "DAILY OIL PRICE: December 9, 2026",
-          "publisher": "Odessa American",
+          "url": "https://www.fool.com/investing/2026/12/07/vti-barely-beat-the-s-and-p-500-for-the-past-25-years-i-m-buying-more/",
+          "title": "VTI Barely Beat the S&P 500 for the Past 25 Years. I'm Buying More.",
+          "publisher": "The Motley Fool",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE8DWcjUKo3_FsOo6qdzOuILIpX8k2uW2sKjpgGP2CVLttfWL7y3kfiw_V-AU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRML8HEJsW0gFY4Zws6mx8zL8WDOAxWXEsTJf1KVbVhSRpdjAwyr3mvFAHwL3I"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/SCHW/pressreleases/9140974/here-are-the-4-etfs-im-holding-for-decades-even-if-a-recession-is-coming/",
+          "title": "Here Are the 4 ETFs I'm Holding for Decades, Even if a Recession Is Coming",
+          "publisher": "The Globe and Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGGN6B4pzV3-CzBYol2qewa9GVfTs8LR1uVlvztiOIHMMAPDFqV7hxBv46wyI"
         }
       ]
     }
