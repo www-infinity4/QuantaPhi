@@ -2,6 +2,8 @@ name = "bubbles-tools"
 main = "worker.mjs"
 keep_vars = true
 compatibility_date = "2026-10-12"
+# Required by the isolated owner Watson adapter using redirect: "error".
+compatibility_flags = ["fetch_redirect_error"]
 [[services]]
 binding = "ORACLE"
 service = "infinity-rogers"
