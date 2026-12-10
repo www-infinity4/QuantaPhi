@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T22:31:40.360318Z",
+  "checked_at": "2026-12-10T23:01:28.890640Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "dow jones industrial average",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-10T22:40:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+        "https://www.cbsnews.com/video/stocks-plummet-as-concerns-grow-over-inflation-rising-interest-rates/",
+        "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrvSSGCFiRS8As98e41jKiV5xr_bDySG7R7Rpf1CHl8wayPBEEFHhSnF1GCcE",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+          "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrvSSGCFiRS8As98e41jKiV5xr_bDySG7R7Rpf1CHl8wayPBEEFHhSnF1GCcE"
+        },
+        {
+          "url": "https://www.cbsnews.com/video/stocks-plummet-as-concerns-grow-over-inflation-rising-interest-rates/",
+          "title": "Stocks plummet as concerns grow over inflation, rising interest rates",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxnequBaA6geiNUSl-y8sNQ90r7rZTCgVmVrVl_PO-CPA3Ue9_BSvw1i_iaRw"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality",
+          "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDxTNeXrWcCMRSeJHz1w1A18M6TYceFl1mjL3WIWaNCBwIXke330FOrc-hXoE"
+        }
+      ]
+    },
+    {
+      "query": "united states citizenship and immigration services",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T22:40:00Z",
+      "related_news_urls": [
+        "https://eiglaw.com/uscis-clarifies-address-change-requirements-and-penalties-for-foreign-nationals/",
+        "https://www.fragomen.com/insights/united-states-uscis-issues-updated-policy-guidance-on-reporting-a-change-of-address.html",
+        "https://www.kenyans.co.ke/news/130158-us-warns-kenyans-other-foreigners-10-day-deadline-report-address-changes"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6jpziIDuo58iQwIovB3xbw5P-3ckZhmyVvWdJlFzuq8BPZL2IRggem6o_BaE",
+      "image_credit": "Erickson Immigration Group",
+      "news": [
+        {
+          "url": "https://eiglaw.com/uscis-clarifies-address-change-requirements-and-penalties-for-foreign-nationals/",
+          "title": "USCIS Clarifies Address Change Requirements and Penalties for Foreign Nationals",
+          "publisher": "Erickson Immigration Group",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6jpziIDuo58iQwIovB3xbw5P-3ckZhmyVvWdJlFzuq8BPZL2IRggem6o_BaE"
+        },
+        {
+          "url": "https://www.fragomen.com/insights/united-states-uscis-issues-updated-policy-guidance-on-reporting-a-change-of-address.html",
+          "title": "United States: USCIS Issues Updated Policy Guidance on Reporting a Change of Address",
+          "publisher": "Fragomen",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKk6FgVlr0BUpoPKzmsvhE2U85E9HkT464VmWAV98OOPIUmQdsnF0H6MY4yA"
+        },
+        {
+          "url": "https://www.kenyans.co.ke/news/130158-us-warns-kenyans-other-foreigners-10-day-deadline-report-address-changes",
+          "title": "U.S. Issues New 10-Day Rule for Kenyans in America, Warns of Deportation",
+          "publisher": "Kenyans.co.ke",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCW7vjDPBGKODrL338N8zicViR7gRURxmTyA5DlauaNfdDdQoah7H5lwGAjIg"
+        }
+      ]
+    },
+    {
+      "query": "temporary protected status lebanon ended",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T22:30:00Z",
+      "related_news_urls": [
+        "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion",
+        "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+        "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2s_OaF1fYr6nglw1cUeiIKzRrN4ZgPGMB-PqZ7PI6EkZEP-egYvkxjVwWlJo",
+      "image_credit": "Al Jazeera",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion",
+          "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2s_OaF1fYr6nglw1cUeiIKzRrN4ZgPGMB-PqZ7PI6EkZEP-egYvkxjVwWlJo"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+          "title": "US ends temporary protected status for eligible Lebanese people",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNn3xks30euf-MFmykxgQ-dOtW2eUz9x63auVMnm7vcmDPzxtQDRIlR2-CC5I"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon",
+          "title": "Trump administration ends Temporary Protected Status for Lebanon",
+          "publisher": "PBS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtt6N263zgEYgcZy_RwOfbyPwSmh8pRse8bJIxtEM53H5-sKTH-UOvyhhvuJI"
+        }
+      ]
+    },
+    {
+      "query": "cboe volatility index",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T22:30:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/dollar-vix-rise-amid-market-selloff-3Z4UhFf0BjjXr2Oa0tpA",
+        "https://www.tradingview.com/news/seekingalpha:55fcf8ff1094b:0-the-market-is-right-to-sell-off-says-coastal-bridge-advisors-david-waddell/",
+        "https://www.cnbc.com/video/2026/12/10/things-will-get-better-from-here-but-the-market-is-right-to-be-red-says-coastal-bridges-waddell.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4QTYsOdIfA9dFqt-xECbQWB1xjcyCPBlbUD7EDCEadPXFUtHfIixs9138xLE",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/dollar-vix-rise-amid-market-selloff-3Z4UhFf0BjjXr2Oa0tpA",
+          "title": "Dollar, Volatility Rise Amid Market Selloff",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4QTYsOdIfA9dFqt-xECbQWB1xjcyCPBlbUD7EDCEadPXFUtHfIixs9138xLE"
+        },
+        {
+          "url": "https://www.tradingview.com/news/seekingalpha:55fcf8ff1094b:0-the-market-is-right-to-sell-off-says-coastal-bridge-advisors-david-waddell/",
+          "title": "‘The market is right to sell off,’ says Coastal Bridge Advisors’ David Waddell",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://www.cnbc.com/video/2026/12/10/things-will-get-better-from-here-but-the-market-is-right-to-be-red-says-coastal-bridges-waddell.html",
+          "title": "Things will get better from here but the market is right to be red, says Coastal Bridges' Waddell",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTo4tMvlxd_RbGO112lIjjVB8CSfI16gEjI5Pua4BEbvwLkv-j1PF_eAo7ZFU"
+        }
+      ]
+    },
+    {
+      "query": "real sociedad contra torreense",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T22:20:00Z",
+      "related_news_urls": [
+        "https://www.marca.com/futbol/europa-league/cronica/2026/12/10/real-remonta-evita-desastre.html",
+        "https://as.com/futbol/uefa/real-sociedad-torreense-hoy-en-directo-ultima-hora-de-europa-league-en-vivo-f202612-d/",
+        "https://www.realsociedad.eus/es/noticias/detalle/remontada-balsamica"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ztWqFDs_m4DZu5IGD0Vv-UWw6X4J3ygwbw6IesU3P5EEaMTbqwwFV8Gt9fY",
+      "image_credit": "MARCA",
+      "news": [
+        {
+          "url": "https://www.marca.com/futbol/europa-league/cronica/2026/12/10/real-remonta-evita-desastre.html",
+          "title": "La Real remonta y evita el desastre",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ztWqFDs_m4DZu5IGD0Vv-UWw6X4J3ygwbw6IesU3P5EEaMTbqwwFV8Gt9fY"
+        },
+        {
+          "url": "https://as.com/futbol/uefa/real-sociedad-torreense-hoy-en-directo-ultima-hora-de-europa-league-en-vivo-f202612-d/",
+          "title": "Real Sociedad 3 - 2 Torreense: resumen, goles y resultado de la Europa League",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuT0s2tn0dpzEnl6BmQu-2VGugg2bcTZFK-ORKvza-NekKrIhV2fx4Y1xAhv8"
+        },
+        {
+          "url": "https://www.realsociedad.eus/es/noticias/detalle/remontada-balsamica",
+          "title": "Remontada balsámica",
+          "publisher": "Real Sociedad",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmIJsKsLfM-YVv9kfgAnD3WzOhkfJpxXi7f7yR4hgRYhc9hwvmuVJBEC4iFYE"
+        }
+      ]
+    },
     {
       "query": "dolar a peso",
       "approx_searches": "1000+",
@@ -42,13 +217,83 @@
       ]
     },
     {
+      "query": "elgin shooting",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T22:10:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/post/elgin-police-ask-public-avoid-part-weatherstone-lane-due-large-emergency-response/20142833/",
+        "https://www.cbsnews.com/chicago/news/large-police-presence-elgin-illinois/",
+        "https://www.nbcchicago.com/news/local/large-police-presence-reported-in-suburban-elgin-public-asked-to-avoid-area/4027864/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqV9TduOzNMldYmIfvQrnqa7v7oX2SqRiuyefu0mMvk3SLXwKH9WZ0HPbP_Ng",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/post/elgin-police-ask-public-avoid-part-weatherstone-lane-due-large-emergency-response/20142833/",
+          "title": "Elgin police ask public to avoid part of Weatherstone Lane due to shooting investigation, surround medical building | LIVE",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqV9TduOzNMldYmIfvQrnqa7v7oX2SqRiuyefu0mMvk3SLXwKH9WZ0HPbP_Ng"
+        },
+        {
+          "url": "https://www.cbsnews.com/chicago/news/large-police-presence-elgin-illinois/",
+          "title": "Police called out for shooting investigation at building in Elgin, Illinois",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKZ3mZpUPGRMvCgq4fXwJLatnOxQ34RIc1QPZRnJ-EmA3dTV53L6cyw4hNwEs"
+        },
+        {
+          "url": "https://www.nbcchicago.com/news/local/large-police-presence-reported-in-suburban-elgin-public-asked-to-avoid-area/4027864/",
+          "title": "Large police presence reported in suburban Elgin; public asked to avoid area",
+          "publisher": "NBC 5 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9UAwK2AVGOQO70FqalbIpSGgmGQb017TPBpWwWXyUVzdgFlVWFx_oCxF6ub0"
+        }
+      ]
+    },
+    {
+      "query": "wi-w vs pakw",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T22:10:00Z",
+      "related_news_urls": [
+        "https://www.cricbuzz.com/live-cricket-scores/179432/wiw-vs-pakw-2nd-t20i-pakistan-women-tour-of-west-indies-2026",
+        "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-t20i-1564608/match-report",
+        "https://www.pcb.com.pk/news-detail/west-indies-take-lead-with-six-wicket-win-in-opening-wt20i-of-three-match-series.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUBaQcfDVUouC3RtFXIAW0E5SdvFKAInJWlHzHPAfs1cBNMDQeGPgMXEBUa_o",
+      "image_credit": "Cricbuzz",
+      "news": [
+        {
+          "url": "https://www.cricbuzz.com/live-cricket-scores/179432/wiw-vs-pakw-2nd-t20i-pakistan-women-tour-of-west-indies-2026",
+          "title": "WIW vs PAKW, 2nd T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUBaQcfDVUouC3RtFXIAW0E5SdvFKAInJWlHzHPAfs1cBNMDQeGPgMXEBUa_o"
+        },
+        {
+          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-t20i-1564608/match-report",
+          "title": "Dottin and Claxton put West Indies 1-0 up after strolling past Pakistan",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeU4PmSZpAMmVf9MxE4PmB0hpbVfPbRAt3mTx_KVsLcCCL_C0xEqXmmTJkYD8"
+        },
+        {
+          "url": "https://www.pcb.com.pk/news-detail/west-indies-take-lead-with-six-wicket-win-in-opening-wt20i-of-three-match-series.html",
+          "title": "West Indies take lead with six-wicket win in opening WT20I of three-match series",
+          "publisher": "Pakistan Cricket Board (PCB)",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREneUNoDB5PvRgYM3wvONVTZDGs4_zb-hAcpJrEYpMFzHQEUu2kNOdKB5Y_9o"
+        }
+      ]
+    },
+    {
       "query": "severance",
       "approx_searches": "200+",
       "published_at": "2026-12-10T22:10:00Z",
       "related_news_urls": [
         "https://www.hollywoodreporter.com/tv/tv-news/fifth-season-see-saw-films-tv-slate-deal-dangerous-liaisons-1236773803/",
         "https://deadline.com/2026/12/fifth-season-see-saw-uk-tv-deal-angus-thongs-liaisons-1237246512/",
-        "https://variety.com/2026/tv/global/see-saw-films-and-fifth-season-partnering-on-tv-slate-1236971091/"
+        "https://digg.com/entertainment/p6ce6ln5"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzh1TlJRf0tDRWDvbcMIcXE-YGAb_cU6l9vtpzpkFQ7ix7qEmimtQHRALdju4",
       "image_credit": "The Hollywood Reporter",
@@ -68,11 +313,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuMuUEIlRbFn4E6nw7D-QE8pudwa9dJfCXCiFW7fD5n1K29SDer05i4HtkwHw"
         },
         {
-          "url": "https://variety.com/2026/tv/global/see-saw-films-and-fifth-season-partnering-on-tv-slate-1236971091/",
-          "title": "‘Slow Horses’ Producer See-Saw Films and Fifth Season to Partner on TV Slate Including ‘Dangerous Liaisons’ and ‘Angus, Thongs and Full-Frontal Snogging’",
-          "publisher": "Variety",
+          "url": "https://digg.com/entertainment/p6ce6ln5",
+          "title": "See-Saw and Fifth Season strike a UK TV deal, snogging included",
+          "publisher": "Digg",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ_8pBqjQcw04yZk0EsTUXgTiWLKoJyFodHnFe_cEL9E_2SPsF8JZqYjtrmXA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTka6HgJ6i85_JgRO-H4cH0YeLk-Wc3ZkY9wy95E94P6jPz1Zgsdh9VdEI9DYk"
         }
       ]
     },
@@ -82,6 +327,7 @@
       "published_at": "2026-12-10T22:00:00Z",
       "related_news_urls": [
         "https://collider.com/forgotten-80s-sitcoms-aged-like-milk-unwatchable/",
+        "https://demokratis.co.id/en/forgotten-eighties-sitcoms-outdated-comedy",
         "https://comicbook.com/tv-shows/list/3-forgotten-80s-tv-shows-that-sound-like-theyre-totally-made-up/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXjaiCyOpDo2V0MavfWXn4_QmyZDMnGPQlYLTxFBpi_CW_bSV8YpBcDsEcaws",
@@ -95,256 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXjaiCyOpDo2V0MavfWXn4_QmyZDMnGPQlYLTxFBpi_CW_bSV8YpBcDsEcaws"
         },
         {
+          "url": "https://demokratis.co.id/en/forgotten-eighties-sitcoms-outdated-comedy",
+          "title": "Forgotten 1980s Sitcoms Reveal Outdated Comedy Trends",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjq9PTNpW30r799wmoyJ9Tt8t1zHpq9_om1qXUKSVinZAIOgT_IDkjWRx8zPc"
+        },
+        {
           "url": "https://comicbook.com/tv-shows/list/3-forgotten-80s-tv-shows-that-sound-like-theyre-totally-made-up/",
           "title": "3 Forgotten ‘80s TV Shows That Sound Like They’re Totally Made Up",
           "publisher": "ComicBook.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSUj_BuVZQJG8U6TczfMvta_tjBsVZslobhVNSY3nxOp660AZl2snDEGHe8N8"
-        }
-      ]
-    },
-    {
-      "query": "louisville volleyball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T22:00:00Z",
-      "related_news_urls": [
-        "https://utsports.com/news/2026/12/9/volleyball-vb-preview-4-seed-lady-vols-set-for-regional-semifinal-matchup-against-1-seed-louisville",
-        "https://247sports.com/college/louisville/article/no-1-seed-louisville-previews-sweet-16-matchup-against-no-4-seed-tennessee-294181036/",
-        "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/10/louisville-tennessee-volleyball-ncaa-tournament-photos/93167434007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnB841xR7Li-vmm0PX8ng4j-lm1TNTrROilGjzXSJE0uBxssrHgP0bHfVw8Ds",
-      "image_credit": "University of Tennessee Athletics",
-      "news": [
-        {
-          "url": "https://utsports.com/news/2026/12/9/volleyball-vb-preview-4-seed-lady-vols-set-for-regional-semifinal-matchup-against-1-seed-louisville",
-          "title": "VB Preview: #4 Seed Lady Vols Set for Regional Semifinal Matchup Against #1 Seed Louisville",
-          "publisher": "University of Tennessee Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnB841xR7Li-vmm0PX8ng4j-lm1TNTrROilGjzXSJE0uBxssrHgP0bHfVw8Ds"
-        },
-        {
-          "url": "https://247sports.com/college/louisville/article/no-1-seed-louisville-previews-sweet-16-matchup-against-no-4-seed-tennessee-294181036/",
-          "title": "No. 1 seed Louisville previews Sweet 16 matchup against No. 4 seed Tennessee",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmAP-jo3O8678ErIzuqT3mvxZG9G0UZj4z0L7hJLOGJ6ptZsR_FTUWVLFe2UU"
-        },
-        {
-          "url": "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/10/louisville-tennessee-volleyball-ncaa-tournament-photos/93167434007/",
-          "title": "Louisville volleyball hosts Tennessee in regional semifinal at Freedom Hall",
-          "publisher": "The Courier-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRImeG9xQfInaVZFSxvF_uJbM22iC7EEIXo7IN5FF6btQMuZ9lJu7TBZeuIlQ"
-        }
-      ]
-    },
-    {
-      "query": "gme stock",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T21:50:00Z",
-      "related_news_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm",
-        "https://www.benzinga.com/trading-ideas/movers/26/12/64062511/gamestop-stock-tumbles-after-the-close-heres-why",
-        "https://www.quantisnow.com/insight/gamestop-corporation-filed-sec-form-8-k-other-events-financial-statements-6824449"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO_iHJi9yx5zIkMTg8aYfolTN20yc2_lDabQHjdXiKlU3BOzBIzSeTdw5c54o",
-      "image_credit": "SEC.gov",
-      "news": [
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm",
-          "title": "gme-20261031",
-          "publisher": "SEC.gov",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO_iHJi9yx5zIkMTg8aYfolTN20yc2_lDabQHjdXiKlU3BOzBIzSeTdw5c54o"
-        },
-        {
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64062511/gamestop-stock-tumbles-after-the-close-heres-why",
-          "title": "GameStop Stock Tumbles After the Close: Here's Why",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNt4LEMgHNUdxnMLIfu1tfIw76pzexVw9X5EqP0V8b3pF3diBHUi2bpMQoIDo"
-        },
-        {
-          "url": "https://www.quantisnow.com/insight/gamestop-corporation-filed-sec-form-8-k-other-events-financial-statements-6824449",
-          "title": "GME: GameStop Corporation filed SEC Form 8-K: Other Events, Financial Statements and Exhibits",
-          "publisher": "Quantisnow",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRd24iWJFpCCuvIIZNzBV3Xz8NpvFsGT_KZ-W_9l-Ew0VGPOSwMswcA_Blq1hg"
-        }
-      ]
-    },
-    {
-      "query": "venezuela earthquake",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T21:50:00Z",
-      "related_news_urls": [
-        "https://www.kvue.com/article/syndication/associatedpress/magnitude-43-earthquake-in-venezuela-sends-residents-reeling-from-june-quakes-into-the-streets/616-bea2b383-49c8-43ee-911f-c725a32d108a",
-        "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L138:0-quake-felt-in-venezuela-s-capital-caracas-reuters-witnesses/",
-        "https://www.investing.com/news/world-news/quake-felt-in-venezuelas-capital-caracas--reuters-witnesses-5080507"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTitSAuOA5LaWItcsQHBWj1iyd8TZEuGvp9hfjIq-olDmp96co4ErJWIkYPr_E",
-      "image_credit": "KVUE",
-      "news": [
-        {
-          "url": "https://www.kvue.com/article/syndication/associatedpress/magnitude-43-earthquake-in-venezuela-sends-residents-reeling-from-june-quakes-into-the-streets/616-bea2b383-49c8-43ee-911f-c725a32d108a",
-          "title": "Magnitude-4.3 earthquake in Venezuela sends residents reeling from June quakes into the streets",
-          "publisher": "KVUE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTitSAuOA5LaWItcsQHBWj1iyd8TZEuGvp9hfjIq-olDmp96co4ErJWIkYPr_E"
-        },
-        {
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L138:0-quake-felt-in-venezuela-s-capital-caracas-reuters-witnesses/",
-          "title": "Quake felt in Venezuela's capital Caracas - Reuters witnesses",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        },
-        {
-          "url": "https://www.investing.com/news/world-news/quake-felt-in-venezuelas-capital-caracas--reuters-witnesses-5080507",
-          "title": "Quake felt in Venezuela’s capital Caracas - Reuters witnesses By Reuters",
-          "publisher": "Investing.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVHexZxJiavE9gPSNNVscIV-Z5tkqmKSq3nrDMUfjME4KrUgu8CC5YtFP6_gE"
-        }
-      ]
-    },
-    {
-      "query": "the last of us",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T21:40:00Z",
-      "related_news_urls": [
-        "https://demokratis.co.id/en/the-last-of-us-season-3-shifts-focus-to-abby",
-        "https://screenrant.com/the-last-of-us-season-3-abby-replacing-ellie/",
-        "https://cwibc.co.id/en/hbo-plans-the-last-of-us-season-3-as-2027-finale"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjcEvrBFB007pCtay6ww2OPWJdPxV3hyCQU1NIYcdA-T9Nxg2HSflBI0G0d0g",
-      "image_credit": "Demokratis.co.id",
-      "news": [
-        {
-          "url": "https://demokratis.co.id/en/the-last-of-us-season-3-shifts-focus-to-abby",
-          "title": "The Last of Us Season 3 Shifts Focus to Abby",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjcEvrBFB007pCtay6ww2OPWJdPxV3hyCQU1NIYcdA-T9Nxg2HSflBI0G0d0g"
-        },
-        {
-          "url": "https://screenrant.com/the-last-of-us-season-3-abby-replacing-ellie/",
-          "title": "The Last Of Us Season 3 Is Replacing Ellie & We Know Who Takes Over",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpnx2b35g48oF0xhOQeRyj_fJc4nktcYCtwk0QPiZ6YHHgukCK625U2HszYq4"
-        },
-        {
-          "url": "https://cwibc.co.id/en/hbo-plans-the-last-of-us-season-3-as-2027-finale",
-          "title": "HBO Plans The Last of Us Season 3 as 2027 Finale",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJJeuNpVvS44FHE4HUJgsoA_rc0ZPUvbVvdIUO1ZwsKOwWgEc0losZLqt7VlU"
-        }
-      ]
-    },
-    {
-      "query": "nutribullet recall",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T21:40:00Z",
-      "related_news_urls": [
-        "https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards",
-        "https://www.cbsnews.com/news/nutribullet-blender-recall-amazon-walmart/",
-        "https://www.today.com/health/recall/nutribullet-blender-recall-2026-rcna613942"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC0ewYYJ-bmIHJfJFc-SIXN5K2xSp1I-dbWHdm6Mpv9Ee8RuXKUdB9kI4BuKU",
-      "image_credit": "CPSC.gov",
-      "news": [
-        {
-          "url": "https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards",
-          "title": "Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards",
-          "publisher": "CPSC.gov",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC0ewYYJ-bmIHJfJFc-SIXN5K2xSp1I-dbWHdm6Mpv9Ee8RuXKUdB9kI4BuKU"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/nutribullet-blender-recall-amazon-walmart/",
-          "title": "31.5 million Nutribullet blenders recalled after hundreds of cut and burn injuries",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-LQgldq9DcPu349mg234if2KNybD1AmTljVF-2JVzs-t0rwkZmEzY_S0V6FY"
-        },
-        {
-          "url": "https://www.today.com/health/recall/nutribullet-blender-recall-2026-rcna613942",
-          "title": "More Than 31 Million Nutribullet Blenders Recalled After Reports of Lacerations, Burns",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOTna8ZuKkAGZD9y5jy_k3v2_DynJBtM0EOmL9m9LLXigE9B8aiIvHKj-yD3g"
-        }
-      ]
-    },
-    {
-      "query": "covid variant pj 2.1",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-10T21:40:00Z",
-      "related_news_urls": [
-        "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
-        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-        "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4",
-      "image_credit": "Time Magazine",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
-          "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4"
-        },
-        {
-          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
-          "publisher": "NewYork-Presbyterian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
-        },
-        {
-          "url": "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america",
-          "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ59QnmKjq4mA6QY5F4kr0IRZfxrjjIyi5ugzOxZzu7xdIzHYl19OrG_g0Jyvg"
-        }
-      ]
-    },
-    {
-      "query": "elissa slotkin",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T21:30:00Z",
-      "related_news_urls": [
-        "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
-        "https://finance.yahoo.com/technology/ai/articles/democrats-plan-committee-focus-ai-023633027.html",
-        "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5S06A05x8qnDn5so3MkE-oFqByMsIkjW_FyJlXmsKaMqh7VNUKrjyY9b8GOM",
-      "image_credit": "U.S. Senate (.gov)",
-      "news": [
-        {
-          "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
-          "title": "Slotkin Statement on the Advancement of her Joint Select Committee on AI",
-          "publisher": "U.S. Senate (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5S06A05x8qnDn5so3MkE-oFqByMsIkjW_FyJlXmsKaMqh7VNUKrjyY9b8GOM"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/democrats-plan-committee-focus-ai-023633027.html",
-          "title": "Democrats Plan New Committee to Focus on AI Industry Guardrails",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSgWsA4t-OBCUHNNVFi60WbIOfj5L4aV_jeOGvB1dnSiluK6au-M1AgpPL3Xs"
-        },
-        {
-          "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/",
-          "title": "Exclusive: Senator Elissa Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9-31RqEMcjYgrhIuISHpJADGc2wDt_ZHWapYPH01eqBtPZ59qbpL_1Zh9xos"
         }
       ]
     }
