@@ -3,41 +3,321 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T18:01:52.267323Z",
+  "checked_at": "2026-12-10T18:37:38.462478Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cahill",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-10T17:30:00Z",
+      "query": "mark zuckerberg",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T18:20:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
-        "https://news.bloomberglaw.com/business-and-practice/cahill-to-combine-with-hogan-lovells-in-big-laws-latest-shock",
-        "https://www.law.com/americanlawyer/2026/12/10/cahill-gordon-and-hogan-lovells-cadwalader-plan-merger/"
+        "https://www.mercurynews.com/2026/12/08/zuckerberg-meta-ai-glasses-courtroom-judge-bans-ai-spectacles/",
+        "https://hoodline.com/2026/12/zuckerberg-entourage-s-smart-glasses-spark-contempt-threat-in-la-courtroom/",
+        "https://lehighdaily.com/smart-glasses-that-record-are-banned-in-lehigh-county-courthouses-sheriff-says/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRghjDMQA5MAH3sMrn5rh5MJ-Oh8S93kD9GNaAV0S0__mxhVIoRyTlJBlv0oc0",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlFKeDtZyZ1wxKgLu0tGRfVaFODDn8x4WW9nmZXrz5W6x29U_NlEAvAsd2LYw",
+      "image_credit": "The Mercury News",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
-          "title": "Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further",
+          "url": "https://www.mercurynews.com/2026/12/08/zuckerberg-meta-ai-glasses-courtroom-judge-bans-ai-spectacles/",
+          "title": "After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles",
+          "publisher": "The Mercury News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlFKeDtZyZ1wxKgLu0tGRfVaFODDn8x4WW9nmZXrz5W6x29U_NlEAvAsd2LYw"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/zuckerberg-entourage-s-smart-glasses-spark-contempt-threat-in-la-courtroom/",
+          "title": "Zuckerberg Team's Meta Glasses Draw Judge's Contempt Warning",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ7AlZBqs57wfZeRCHPXIvQJg0DxdZ76XyjGHDzcH_mW6jbi8W27mQEA1fFE0"
+        },
+        {
+          "url": "https://lehighdaily.com/smart-glasses-that-record-are-banned-in-lehigh-county-courthouses-sheriff-says/",
+          "title": "Smart glasses that record are banned in Lehigh County courthouses, sheriff says",
+          "publisher": "Lehigh Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvzaQmZx7G5mp9w_cH-mqzrCA4iLCxGR5pULgw-5XgjX0KVfzBQ5LTQIiyalw"
+        }
+      ]
+    },
+    {
+      "query": "conference league",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T18:10:00Z",
+      "related_news_urls": [
+        "https://www.reutersconnect.com/item/laylat-al-raghaib-in-istanbul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWN0tJ",
+        "https://www.reutersconnect.com/item/russian-president-vladimir-putin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWNk1U",
+        "https://www.reutersconnect.com/item/russian-president-vladimir-putin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWNk1V"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAHwDD3GxjvSJscUdpf4ZEwbNFncNxCauFyCI7XTSuR31LtrennD2BhzXNQAA",
+      "image_credit": "Reuters Connect",
+      "news": [
+        {
+          "url": "https://www.reutersconnect.com/item/laylat-al-raghaib-in-istanbul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWN0tJ",
+          "title": "Licensable picture: Laylat al-Raghaib in Istanbul",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAHwDD3GxjvSJscUdpf4ZEwbNFncNxCauFyCI7XTSuR31LtrennD2BhzXNQAA"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/russian-president-vladimir-putin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWNk1U",
+          "title": "Russian President Vladimir Putin",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7vRSnIfCbjT0S0111qFEdZ5g1cHbH03N5-9MD0dWqWTN3ecqTLzKxxfEO54c"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/russian-president-vladimir-putin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWNk1V",
+          "title": "Russian President Vladimir Putin",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYsG71otgFH7V1buYtbYX4Bnvr86aEOhFkAut_-dOBHw4XQXoe2p5wEuDbhsc"
+        }
+      ]
+    },
+    {
+      "query": "joe mazzulla",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T18:10:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/news/brad-stevens-hinkle-fieldhouse-nba-cup-championship",
+        "https://www.nytimes.com/athletic/7849133/2026/12/09/celtics-hawks-nba-cup-semifinal-tatum-stevens-hinkle/",
+        "https://sports.yahoo.com/nba/articles/boston-celtics-sending-president-basketball-160042678.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRGlzUEU05iqZNEiutpAoBFetKu6VdbHz1Eq1E1J3njbZzfZxcGekk8MYiIgU",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/news/brad-stevens-hinkle-fieldhouse-nba-cup-championship",
+          "title": "'It's just a special place': Why Hinkle Fieldhouse means so much to Brad Stevens",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRGlzUEU05iqZNEiutpAoBFetKu6VdbHz1Eq1E1J3njbZzfZxcGekk8MYiIgU"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7849133/2026/12/09/celtics-hawks-nba-cup-semifinal-tatum-stevens-hinkle/",
+          "title": "Jayson Tatum, Joe Mazzulla thrilled to send Brad Stevens back to Hinkle Fieldhouse - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRghjDMQA5MAH3sMrn5rh5MJ-Oh8S93kD9GNaAV0S0__mxhVIoRyTlJBlv0oc0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwW0cR4ECGR3EeCW0KUIAzcgCxMmgCE9qDmE8ftg_cQ4W-4BG-BJfn26ExP68"
         },
         {
-          "url": "https://news.bloomberglaw.com/business-and-practice/cahill-to-combine-with-hogan-lovells-in-big-laws-latest-shock",
-          "title": "Cahill to Combine With Hogan Lovells in Big Law’s Latest Shock",
-          "publisher": "Bloomberg Law News",
+          "url": "https://sports.yahoo.com/nba/articles/boston-celtics-sending-president-basketball-160042678.html",
+          "title": "The Boston Celtics are sending President of Basketball Operations Brad Stevens back to Hinkle Fieldhouse",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2GyBd5XneWXRh0IXCS6legkwZ2OFjxihQJYnN1CYAbp6AsjFZCaDfeuFOTHA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0kCd9b53vcIC7xlfj6LL0dTXl-egu8T0WbwtZakiaYRxgfqBNIGttcBJyzAk"
+        }
+      ]
+    },
+    {
+      "query": "ticket master",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T18:10:00Z",
+      "related_news_urls": [
+        "https://www.nacionale.com/en/articles/ticketmaster-uk-what-tickets-go-on-sale-today-bruno-mars-backstreet-boys-ella-langley",
+        "https://www.ticketnews.com/2026/12/ella-langley-ticket-prices-backlash/",
+        "https://holler.country/news/breaking/heres-all-the-presale-info-you-need-for-ella-langleys-2027-dandelion-world-tour/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXF1CQ0Ikb_qKpdHwtaWbYj6pej0mus2Y4kHadOeX3sTgRSwrGr6qoZbDwfl4",
+      "image_credit": "Nacionale",
+      "news": [
+        {
+          "url": "https://www.nacionale.com/en/articles/ticketmaster-uk-what-tickets-go-on-sale-today-bruno-mars-backstreet-boys-ella-langley",
+          "title": "What's on sale on Ticketmaster today? Bruno Mars, Backstreet Boys and Ella Langley sale times",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXF1CQ0Ikb_qKpdHwtaWbYj6pej0mus2Y4kHadOeX3sTgRSwrGr6qoZbDwfl4"
         },
         {
-          "url": "https://www.law.com/americanlawyer/2026/12/10/cahill-gordon-and-hogan-lovells-cadwalader-plan-merger/",
-          "title": "Cahill Gordon and Hogan Lovells Cadwalader Plan Merger",
-          "publisher": "Law.com",
+          "url": "https://www.ticketnews.com/2026/12/ella-langley-ticket-prices-backlash/",
+          "title": "$480 Nosebleeds: Ella Langley Fans Slam Ticket Prices as Tour Goes on Sale",
+          "publisher": "TicketNews",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoVObE4NpPClIw8vY54ZFk8xF8xT-stTNMUYPXm9jspJXxJwmmEVdk4OAoUCg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNO64STGofSUNpUj-_XQ6Wu7a81uthbUOsRoeuEKVXU6uqZHFbkCj5wvNdymg"
+        },
+        {
+          "url": "https://holler.country/news/breaking/heres-all-the-presale-info-you-need-for-ella-langleys-2027-dandelion-world-tour/",
+          "title": "Here’s All The Pre-Sale Info You Need for Ella Langley’s 2027 ‘Dandelion’ World Tour",
+          "publisher": "Holler Country",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc4t2Vg75CYlb-okwdYw0ODIUptK0mvTKgR6yWkCAH6k8BIp_JBas-9hUGVyo"
+        }
+      ]
+    },
+    {
+      "query": "juventus",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T18:00:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/Calcio/Serie-A/Juventus/10-12-2026/hapoel-beer-sheva-juventus-live-risultato-e-gol-in-diretta-europa-league.shtml",
+        "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/10-153192049/hapoel_beer_sheva-juve_diretta_europa_league_formazioni_e_risultato_in_tempo_reale",
+        "https://www.tufutbolero.com/it/notizie/spalletti-denuncia-il-campo-di-bucarest-e-pericoloso-3c6ef3"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBYfVUh1T1QunpCRli_CnUJY8tlKTh8kjU5KFxnBxdwWHReIxsxranWC7RgTI",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/10-12-2026/hapoel-beer-sheva-juventus-live-risultato-e-gol-in-diretta-europa-league.shtml",
+          "title": "LIVE Alle 18.45 Hapoel Beer Sheva-Juve: Spalletti lancia Nico Gonzalez con Ekhator e Kolo Muani",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBYfVUh1T1QunpCRli_CnUJY8tlKTh8kjU5KFxnBxdwWHReIxsxranWC7RgTI"
+        },
+        {
+          "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/10-153192049/hapoel_beer_sheva-juve_diretta_europa_league_formazioni_e_risultato_in_tempo_reale",
+          "title": "Hapoel Beer Sheva-Juve, diretta Europa League: risultato in tempo reale. Uno-due-tre!",
+          "publisher": "Tuttosport",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDHhb7nQG5QqtaDse-5phYilp4TvQ33nf-r7AnCBkgTo7X1JPv_LtGSKVOPm0"
+        },
+        {
+          "url": "https://www.tufutbolero.com/it/notizie/spalletti-denuncia-il-campo-di-bucarest-e-pericoloso-3c6ef3",
+          "title": "Spalletti denuncia il campo di Bucarest: «È pericoloso»",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeo0hB1b2NfwUwX2pWVyQ9vTUUiIfXylMho5Th0DEVhk35ubRKmIAmDgpDHOg"
+        }
+      ]
+    },
+    {
+      "query": "aaron rodgers car dealer dispute",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T18:00:00Z",
+      "related_news_urls": [
+        "https://www.wtae.com/article/aaron-rodgers-car-abandoned-airport/74662633",
+        "https://sports.yahoo.com/nfl/article/aaron-rodgers-allegedly-abandoned-loaner-car-at-pittsburgh-airport-following-steelers-release-150605191.html",
+        "https://triblive.com/sports/steelers/dealership-owner-says-former-steeler-aaron-rodgers-left-borrowed-car-at-airport-with-keys-inside/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP7CAVo7I7Pzk3uhARraLYOKcWlkTn_q27HETLMaLW72QAfuqWLDfdtJeez3Y",
+      "image_credit": "WTAE",
+      "news": [
+        {
+          "url": "https://www.wtae.com/article/aaron-rodgers-car-abandoned-airport/74662633",
+          "title": "\"He left the car a disaster\": Pittsburgh dealership claims Aaron Rodgers abandoned car at airport",
+          "publisher": "WTAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP7CAVo7I7Pzk3uhARraLYOKcWlkTn_q27HETLMaLW72QAfuqWLDfdtJeez3Y"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/article/aaron-rodgers-allegedly-abandoned-loaner-car-at-pittsburgh-airport-following-steelers-release-150605191.html",
+          "title": "Aaron Rodgers allegedly abandoned loaner car at Pittsburgh airport following Steelers' release",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG3uufJutRfi72Nd4u50HNtrUd9Jkj3vUVBrDm57K2YcGRynrLVSSSHEp4xWE"
+        },
+        {
+          "url": "https://triblive.com/sports/steelers/dealership-owner-says-former-steeler-aaron-rodgers-left-borrowed-car-at-airport-with-keys-inside/",
+          "title": "Dealership owner says former Steeler Aaron Rodgers left borrowed car at airport with keys inside",
+          "publisher": "TribLIVE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb666cUp6vvCLY-qU7MTii2dGLYDDnZJB_PBYJaHBmB72P3BvDdA3vW7dvXeg"
+        }
+      ]
+    },
+    {
+      "query": "taylor swift new hairstyle",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T17:50:00Z",
+      "related_news_urls": [
+        "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399",
+        "https://www.ms.now/opinion/taylor-swift-pregnant-rumors-harmful-triggering",
+        "https://www.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5NcBIkIp7aWxvKKg3tZ56MNcBOLPKYgm5R7uOj-sh5lyqry3eM8rvV9-eYXI",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399",
+          "title": "Taylor Swift Steps Out in $5,000 Prada Bib Dress at 2026 Society of Composers and Lyricists Holiday Dinner",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5NcBIkIp7aWxvKKg3tZ56MNcBOLPKYgm5R7uOj-sh5lyqry3eM8rvV9-eYXI"
+        },
+        {
+          "url": "https://www.ms.now/opinion/taylor-swift-pregnant-rumors-harmful-triggering",
+          "title": "Opinion | There’s a dark side to the Taylor Swift pregnancy rumors",
+          "publisher": "MS NOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6-y2OS9EaAQDtClCOAL9ZqgO3aZRPjZGLX_RlIOp9xE2VfO4GGjyYy01UYG8"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant",
+          "title": "Is Taylor Swift pregnant? Mind your own business",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMYgEC6ahrCr1dnOcHYgwbuEv_x-1EtGX-8h1UI_VVvATecUwC1qLxidxCrAw"
+        }
+      ]
+    },
+    {
+      "query": "kalani sitake",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T17:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/curt-cignetti-told-calm-down-145746493.html",
+        "https://247sports.com/college/indiana/article/an-amazing-team-byu-kalani-sitake-effusive-respect-for-indiana-curt-cigneti-college-football-playoff-cfp-294158982/",
+        "https://www.usatoday.com/story/sports/ncaaf/2026/12/08/cfp-bracket-indiana-football-seed-curt-cignetti-big-ten-tony-petitti/93130246007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2vjVfz54gk5Ne9TjpcCoDRFSi3drEqF4C39Cg9X9NkuVeHKUoz3FoFLJh7qo",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/curt-cignetti-told-calm-down-145746493.html",
+          "title": "Curt Cignetti Told to Calm Down as ESPN Analyst Labels Indiana’s Path to Big Ten Title a “Fluke” Amid CFP Complaints",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2vjVfz54gk5Ne9TjpcCoDRFSi3drEqF4C39Cg9X9NkuVeHKUoz3FoFLJh7qo"
+        },
+        {
+          "url": "https://247sports.com/college/indiana/article/an-amazing-team-byu-kalani-sitake-effusive-respect-for-indiana-curt-cigneti-college-football-playoff-cfp-294158982/",
+          "title": "'An amazing team': BYU coach Kalani Sitake effusive in praise for Indiana, Curt Cignetti ahead of CFP game",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdwZlO2XRLhaeeGegFawHDWFAuUa74o4-5NWHDVlj-pCK359s_Ch9BoYBgFtQ"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/08/cfp-bracket-indiana-football-seed-curt-cignetti-big-ten-tony-petitti/93130246007/",
+          "title": "Tony Petitti handed Notre Dame a CFP gift, screwed Indiana. Now he's whining",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOT8VdRtLgeyooRWgEv9GoX-HxR11D_KX-atxz6xMzp1HWGAGghthtQ7dpQHc"
+        }
+      ]
+    },
+    {
+      "query": "new covid variants",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T17:40:00Z",
+      "related_news_urls": [
+        "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
+        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+        "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4",
+      "image_credit": "Time Magazine",
+      "news": [
+        {
+          "url": "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
+          "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
+          "publisher": "Time Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4"
+        },
+        {
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "publisher": "NewYork-Presbyterian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
+        },
+        {
+          "url": "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america",
+          "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ59QnmKjq4mA6QY5F4kr0IRZfxrjjIyi5ugzOxZzu7xdIzHYl19OrG_g0Jyvg"
         }
       ]
     },
@@ -50,15 +330,15 @@
         "https://www.celticfc.com/news/2026/december/10/celtic-starting-xi-to-face-omonia-nicosia-in-the-uefa-europa-league/",
         "https://www.reutersconnect.com/item/uefa-europa-league-omonia-nicosia-v-celtic/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExQ0tYM0g"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3mJPllb8bNN3_qOIYkgJdBTqzsw3D81jwnATbWaETeAl4zBBZUKEqhoklwrE",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9VwA05Ffu61mum_YcHecfQQD2P-4qkstQ4ZRG9owr3PcPKTCVxLQNlP711Mw",
       "image_credit": "BBC",
       "news": [
         {
           "url": "https://www.bbc.com/sport/football/live/c9p83rpmn50et",
-          "title": "'All or nothing' for Celtic against Omonia - O'Neill",
+          "title": "'All or nothing' for Celtic against Omonia, says manager Martin O'Neill",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3mJPllb8bNN3_qOIYkgJdBTqzsw3D81jwnATbWaETeAl4zBBZUKEqhoklwrE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9VwA05Ffu61mum_YcHecfQQD2P-4qkstQ4ZRG9owr3PcPKTCVxLQNlP711Mw"
         },
         {
           "url": "https://www.celticfc.com/news/2026/december/10/celtic-starting-xi-to-face-omonia-nicosia-in-the-uefa-europa-league/",
@@ -73,286 +353,6 @@
           "publisher": "Reuters Connect",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiuqbHkLycJ4BORYEcNPBlcEKnLr-AIi1q-rD-pgRxwf8zs7AQyjdQX2zlNlQ"
-        }
-      ]
-    },
-    {
-      "query": "super el niño 2027",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T17:20:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/super-el-nino-strengthens-pattern-dominates-global-weather",
-        "https://www.sfgate.com/weather/article/california-el-nino-2027-22571027.php",
-        "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHTVFr3NpeaW8cFLA8MfiIStjikY2PHhxBz2znq_LV-6ULOXZePUep4SRzuJA",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/super-el-nino-strengthens-pattern-dominates-global-weather",
-          "title": "Super El Niño to peak in early 2027, on track to be among strongest in history",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHTVFr3NpeaW8cFLA8MfiIStjikY2PHhxBz2znq_LV-6ULOXZePUep4SRzuJA"
-        },
-        {
-          "url": "https://www.sfgate.com/weather/article/california-el-nino-2027-22571027.php",
-          "title": "El Niño to miss strongest-ever mark? Here's the new California forecast",
-          "publisher": "SFGATE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlBjNCXS1XEy0AqJjXB0_t0x3ohXA-Hls7RSq1QvXsulZtu-KpIVZSn02JB4s"
-        },
-        {
-          "url": "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa",
-          "title": "Super El Niño may reach modern-era record by January, NOAA says",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm4Q2cYHbC3lJj-6tFJ141HJ2WI665nCk9-sZwtUmhmKhtxK2CFiDE7st_Hlc"
-        }
-      ]
-    },
-    {
-      "query": "polio",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T17:20:00Z",
-      "related_news_urls": [
-        "https://polioeradication.org/news/namibia-integration-helps-protect-600-000-children-from-measles-rubella-and-polio/",
-        "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon",
-        "https://www.egypttoday.com/Article/1/151060/Health-Ministry-Egypt-administers-65M-vaccine-doses-annually"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdIHUQMOwHkoOYwM-Z-sU3kIybifgS3elDNoOuDhEo5oEYKiTZP4SFwdwaW_8",
-      "image_credit": "Global Polio Eradication",
-      "news": [
-        {
-          "url": "https://polioeradication.org/news/namibia-integration-helps-protect-600-000-children-from-measles-rubella-and-polio/",
-          "title": "Namibia: integration helps protect over 500,000 children from measles, rubella and polio",
-          "publisher": "Global Polio Eradication",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdIHUQMOwHkoOYwM-Z-sU3kIybifgS3elDNoOuDhEo5oEYKiTZP4SFwdwaW_8"
-        },
-        {
-          "url": "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon",
-          "title": "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
-          "publisher": "Euronews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQumnDh5oyALbjI6nMxRgQOg2Vw9h_ITa6lRM2RdUusCntSBlYuD5ZSqqVmqOs"
-        },
-        {
-          "url": "https://www.egypttoday.com/Article/1/151060/Health-Ministry-Egypt-administers-65M-vaccine-doses-annually",
-          "title": "Health Ministry: Egypt administers 65M vaccine doses annually",
-          "publisher": "Egypt Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFoc7KDxkonC9pXFSTo4cTA8Lb5exwZkNpJS9n70z4iJ40D2Ct2urdDjFAPc8"
-        }
-      ]
-    },
-    {
-      "query": "disneyland tickets",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T17:10:00Z",
-      "related_news_urls": [
-        "https://www.micechat.com/449511-disneyland-update-rapunzel-coco-hotel-strike/",
-        "https://travel.yahoo.com/guides/united-states/california/articles/disneylands-2027-calendar-revives-shows-230300513.html",
-        "https://mickeyvisit.com/disneyland-halloween-christmas-dates-december-6-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG0Ab7ewoTvyt9tAEIi5OAF0R6IR95t_76D_N0lKu36fFDHdGmHlyLEh1WIO4",
-      "image_credit": "MiceChat",
-      "news": [
-        {
-          "url": "https://www.micechat.com/449511-disneyland-update-rapunzel-coco-hotel-strike/",
-          "title": "Disneyland Update: Mandy Moore, Coco Construction & Hotel Strike Vote",
-          "publisher": "MiceChat",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG0Ab7ewoTvyt9tAEIi5OAF0R6IR95t_76D_N0lKu36fFDHdGmHlyLEh1WIO4"
-        },
-        {
-          "url": "https://travel.yahoo.com/guides/united-states/california/articles/disneylands-2027-calendar-revives-shows-230300513.html",
-          "title": "Disneyland's 2027 calendar revives the shows fans kept asking for",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2e3Jm16b3mp3Ekf2SMcobEYFuWrRjrCAAOcCR70fH9ES84rMY87eAHS520c"
-        },
-        {
-          "url": "https://mickeyvisit.com/disneyland-halloween-christmas-dates-december-6-2026/",
-          "title": "Disneyland Announces 2027 Halloween and Holiday Dates and Details",
-          "publisher": "Mickey Visit",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3gweIrOU6MKc0w7At0q-_BztSUUcG5Ox8jiZp4twH-6gwx-Oi_jaK3PgGeC4"
-        }
-      ]
-    },
-    {
-      "query": "marseille vs celta",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T16:50:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm782xqd61p5t",
-        "https://www.racingpost.com/sport/football-tips/europa-league/football-bet-of-the-day-for-thursday-december-10-a18OF1U2mqA9/",
-        "https://www.tufutbolero.com/en/news/genesio-set-for-three-changes-at-om-for-celta-vigo-clash-db2e28"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cm782xqd61p5t",
-          "title": "Marseille vs Celta Vigo: UEFA Europa League stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.racingpost.com/sport/football-tips/europa-league/football-bet-of-the-day-for-thursday-december-10-a18OF1U2mqA9/",
-          "title": "Football Bet of the Day: Dan Childs has a 6-5 selection from the Europa League",
-          "publisher": "Racing Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbJUqaazHbueV0GLxwT_KOdeQKZLKt02s0DNFJSK9tlsYZoU7OGIdcHY1AFUo"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/genesio-set-for-three-changes-at-om-for-celta-vigo-clash-db2e28",
-          "title": "Genesio set for three changes at OM for Celta Vigo clash",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ7c_AivYzzZdQOuX4uUWB-J_y5XZLniPTtwd2DxNvv4M6rnEUEDsTodaBfrY"
-        }
-      ]
-    },
-    {
-      "query": "world chess championship",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T16:50:00Z",
-      "related_news_urls": [
-        "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
-        "https://www.thehindu.com/sport/gukesh-vs-sinarov-world-chess-championship-game-13-live-updates/article71799994.ece",
-        "https://www.espn.in/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTom5wffUvskMI3_tyaPtgecjuVhovIzN9Twa9pOz38laa94jVUZHaDnoYaQk",
-      "image_credit": "Chess.com",
-      "news": [
-        {
-          "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
-          "title": "How To Watch FIDE World Championship 2026 Game 13",
-          "publisher": "Chess.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTom5wffUvskMI3_tyaPtgecjuVhovIzN9Twa9pOz38laa94jVUZHaDnoYaQk"
-        },
-        {
-          "url": "https://www.thehindu.com/sport/gukesh-vs-sinarov-world-chess-championship-game-13-live-updates/article71799994.ece",
-          "title": "World Chess Championship game 13 LIVE: Sindarov only a draw away from dethroning Gukesh",
-          "publisher": "The Hindu",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQILJyaIFAHGZ2E_JVuxwOiESKSeDAS4SKuVj4davVyMyj5ViCGDqCjFHwwsPc"
-        },
-        {
-          "url": "https://www.espn.in/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates",
-          "title": "Gukesh vs Sindarov LIVE: Latest updates from Game 13 of World Chess Championship",
-          "publisher": "ESPN India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEV-3vuB18UTBMBfIhBvuZsYNZ-I4jJnRnDmXIy31Q1dZTT_JeOnk6IgP5fvA"
-        }
-      ]
-    },
-    {
-      "query": "jonathan wheatley",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T16:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7852963/2026/12/10/jonathan-wheatley-aston-martin-f1/",
-        "https://www.astonmartinf1.com/en-GB/news/announcement/aston-martin-aramco-welcomes-jonathan-wheatley-as-team-principal",
-        "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ25UwV1nYM-pUSjDhLv9a4AqXLA6BSUJrPsbxTXAv-yuK7GWhfzcuW-4Nnfg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7852963/2026/12/10/jonathan-wheatley-aston-martin-f1/",
-          "title": "Aston Martin announce Jonathan Wheatley as F1 team principal",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ25UwV1nYM-pUSjDhLv9a4AqXLA6BSUJrPsbxTXAv-yuK7GWhfzcuW-4Nnfg"
-        },
-        {
-          "url": "https://www.astonmartinf1.com/en-GB/news/announcement/aston-martin-aramco-welcomes-jonathan-wheatley-as-team-principal",
-          "title": "Aston Martin Aramco strengthens leadership structure and welcomes Jonathan Wheatley as Team Principal",
-          "publisher": "Aston Martin Aramco Formula One Team",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo5yMamzh4KdOuuMkQNPjXc9fgf72LyuRbRosbj7f_YENd6azzCBcyD5Rqk98"
-        },
-        {
-          "url": "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT",
-          "title": "Mike Krack confirms departure from Aston Martin ahead of 2027",
-          "publisher": "Formula 1",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRtOU54RUDKeuo3YR8K2VF_AjcrXUKbxaEy7LnbtTAywwoLbCzIKeAVQuZD2I"
-        }
-      ]
-    },
-    {
-      "query": "how to train your dragon 2 live action",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T16:40:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150/",
-        "https://people.com/cate-blanchett-mason-thames-how-to-train-your-dragon-2-trailer-12363950",
-        "https://www.yahoo.com/entertainment/movies/trailers/articles/train-dragon-2-trailer-live-161206639.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgGkF6_uxwy4QcsmEVygKfa-pzFnZ8KYgw7GU6vU5ApJodEz1uf3uxi9IBLMY",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150/",
-          "title": "‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgGkF6_uxwy4QcsmEVygKfa-pzFnZ8KYgw7GU6vU5ApJodEz1uf3uxi9IBLMY"
-        },
-        {
-          "url": "https://people.com/cate-blanchett-mason-thames-how-to-train-your-dragon-2-trailer-12363950",
-          "title": "Cate Blanchett Brings Her Original Animated Role to Life in High-Flying Live-Action How to Train Your Dragon 2 Trailer",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSL5zB5xWEmLM1-O4R8U5ah0sXrW6JOYCIgWtOxZN6xw1h9LPiEj8tk0fo4Wvs"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/train-dragon-2-trailer-live-161206639.html",
-          "title": "How To Train Your Dragon 2 Trailer: The Live-Action Trilogy Reaches The Middle Chapter",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOiaz20Ay9rnrH1bQOKpUkGsjBVfmihNsd5zhiML6aIixZlSGq8-E-KYI0F4g"
-        }
-      ]
-    },
-    {
-      "query": "umass amherst",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-10T16:30:00Z",
-      "related_news_urls": [
-        "https://www.wwlp.com/news/local-news/hampshire-county/umass-amherst-issues-emergency-alert-after-report-of-person-carrying-rifle/",
-        "https://www.westernmassnews.com/2026/12/10/umass-amherst-officials-investigate-report-person-with-rifle-on-campus/",
-        "https://www.yahoo.com/news/us/articles/umass-amherst-police-launch-search-171316963.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeqlIUSI393Hgtp5R8pQb3BvFI25OsGM9oLUcWWO2TAifQTGrzZ9YCZy2ZpWs",
-      "image_credit": "WWLP",
-      "news": [
-        {
-          "url": "https://www.wwlp.com/news/local-news/hampshire-county/umass-amherst-issues-emergency-alert-after-report-of-person-carrying-rifle/",
-          "title": "UMass Amherst issues emergency alert after report of person carrying rifle",
-          "publisher": "WWLP",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeqlIUSI393Hgtp5R8pQb3BvFI25OsGM9oLUcWWO2TAifQTGrzZ9YCZy2ZpWs"
-        },
-        {
-          "url": "https://www.westernmassnews.com/2026/12/10/umass-amherst-officials-investigate-report-person-with-rifle-on-campus/",
-          "title": "UMass Amherst officials investigate report of person with rifle on-campus",
-          "publisher": "Western Mass News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU0py1RMv6J8jh4d3c7NHWRODA-HIwUhpIUiwVpyLGYYyvRcx7hp_cm3xE2yg"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/umass-amherst-police-launch-search-171316963.html",
-          "title": "UMass Amherst police launch search after report of person with possible rifle",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS93HquMt9OA0KysvySBa2KPqEFBIYz0kP4lHMpbzyslR-1g2cwYQ1Rd4t-7wU"
         }
       ]
     }
