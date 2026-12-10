@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T00:02:04.088087Z",
+  "checked_at": "2026-12-10T00:53:25.092329Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "maple leafs vs stars",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T23:40:00Z",
+      "query": "jessica alba",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-10T00:30:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/video/thomas-hickey-previews-leafs-vs-stars-6409488542112",
-        "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-up-to-50-deposit-match--stars-vs-maple-leafs-player-picks-230000977.html",
-        "https://www.tsn.ca/nhl/article/stars-seguin-on-battling-hometown-maple-leafs-excited-to-see-these-guys-tonight/"
+        "https://people.com/taylor-swift-academy-luncheon-black-dress-photos-12352477",
+        "https://www.eonline.com/news/1438708/taylor-swift-wears-braids-chanel-dress-at-academy-luncheon",
+        "https://www.billboard.com/music/music-news/taylor-swift-unexpected-academy-womens-luncheon-photos-1236400075/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUBHEgjpXxJVyJJspEhuD3peLb2phZAHEU3cOsg4K-DOLau5BiFt-mHH_a0bY",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyApGWfBX9EiuDwsJI7e4T5Gr6r6dOUmFQRjZmp9ZkObPLqYN3uGENUVKyKPw",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/taylor-swift-academy-luncheon-black-dress-photos-12352477",
+          "title": "Taylor Swift Wears Figure-Hugging Black Dress for Surprise Appearance at Academy Luncheon in L.A.",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyApGWfBX9EiuDwsJI7e4T5Gr6r6dOUmFQRjZmp9ZkObPLqYN3uGENUVKyKPw"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438708/taylor-swift-wears-braids-chanel-dress-at-academy-luncheon",
+          "title": "Taylor Swift Switches Up Her Hairstyle, Revives Signature Look From 6 Years Ago",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLDge-5YrrxyKAk0pbWtpgdpL2WMPq9ZdMXrBxYooJjVwSuLAVjKh5oECi0zM"
+        },
+        {
+          "url": "https://www.billboard.com/music/music-news/taylor-swift-unexpected-academy-womens-luncheon-photos-1236400075/",
+          "title": "Taylor Swift Surprises Academy Women’s Luncheon Guests With Unannounced Appearance: Photos",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2wImcz9LH17BjikKDIGXdhZEI4rS39dCXGg4UGV7GSNwWZf3oExxrFCLI78E"
+        }
+      ]
+    },
+    {
+      "query": "nico hischier",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T00:30:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/video/njd-nyr-hischier-scores-goal-against-joonas-korpisalo-6409404382112",
+        "https://www.fantasypros.com/nhl/news/625452/nico-hischier-posts-five-points-mondays-win-over-rangers.php",
+        "https://www.cbssports.com/fantasy/hockey/news/devils-nico-hischier-two-helpers-in-win-over-pens/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoexl0AQYJdVILRhGUmBmSgOizGUPObBpq-sYu28akXCE4GMwQ9bMJEZUy5-Q",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/video/thomas-hickey-previews-leafs-vs-stars-6409488542112",
-          "title": "Thomas Hickey previews Leafs vs. Stars",
+          "url": "https://www.nhl.com/video/njd-nyr-hischier-scores-goal-against-joonas-korpisalo-6409404382112",
+          "title": "Hischier opens the scoring",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUBHEgjpXxJVyJJspEhuD3peLb2phZAHEU3cOsg4K-DOLau5BiFt-mHH_a0bY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoexl0AQYJdVILRhGUmBmSgOizGUPObBpq-sYu28akXCE4GMwQ9bMJEZUy5-Q"
         },
         {
-          "url": "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-up-to-50-deposit-match--stars-vs-maple-leafs-player-picks-230000977.html",
-          "title": "Dabble Promo Code YAHOOBONUS: Up to $50 Deposit Match + Stars vs. Maple Leafs Player Picks",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.fantasypros.com/nhl/news/625452/nico-hischier-posts-five-points-mondays-win-over-rangers.php",
+          "title": "Nico Hischier posts five points in Monday's win over Rangers",
+          "publisher": "FantasyPros",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXdF3R2KWqL4J1zMZx85uATI3DYMWx-AQ8AOiMnejk8O0gJ0HodrL4GJGTjRY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx8WoztIbWtqQ65JVpTTZJ4hmeWpn9P9MC0HDQhWACLTImil2jF1_edjmk5B0"
         },
         {
-          "url": "https://www.tsn.ca/nhl/article/stars-seguin-on-battling-hometown-maple-leafs-excited-to-see-these-guys-tonight/",
-          "title": "Stars’ Seguin on battling hometown Maple Leafs: ‘Excited to see these guys tonight’",
+          "url": "https://www.cbssports.com/fantasy/hockey/news/devils-nico-hischier-two-helpers-in-win-over-pens/",
+          "title": "Devils' Nico Hischier: Two helpers in win over Pens",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXmWCJE7HmchYqmuiiEiJlnLkZfQ2zTCBESGGv_mmImykJ7x0D1NkpDkuJI7o"
+        }
+      ]
+    },
+    {
+      "query": "wheel of fortune secret santa",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T00:20:00Z",
+      "related_news_urls": [
+        "https://www.tvinsider.com/1308058/wheel-of-fortune-fans-opinion-returning-champion-twist/",
+        "https://lufkindailynews.com/news_reuters/national/wheel-of-fortune-host-ryan-seacrest-and-contestant-blake-roberson-on-the-dec-4-2026/image_afaee0e0-115b-5e06-9ca9-6cfa01a6300b.html",
+        "https://www.nacionale.com/en/articles/why-wheel-of-fortune-brought-back-returning-champions"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq1lJOUSC66IaSxo1eP7hH7tbzH_ile9l1OOB77-CbH5m_GOBTAszrDuRBlY",
+      "image_credit": "TV Insider",
+      "news": [
+        {
+          "url": "https://www.tvinsider.com/1308058/wheel-of-fortune-fans-opinion-returning-champion-twist/",
+          "title": "‘Wheel of Fortune’ Fans Give Verdict on ‘Returning Champion’ Twist",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGq1lJOUSC66IaSxo1eP7hH7tbzH_ile9l1OOB77-CbH5m_GOBTAszrDuRBlY"
+        },
+        {
+          "url": "https://lufkindailynews.com/news_reuters/national/wheel-of-fortune-host-ryan-seacrest-and-contestant-blake-roberson-on-the-dec-4-2026/image_afaee0e0-115b-5e06-9ca9-6cfa01a6300b.html",
+          "title": "\"Wheel of Fortune\" host Ryan Seacrest and contestant Blake Roberson on the Dec. 4, 2026, episode during Disney's 12-day Secret Santa Holiday Giveaway.",
+          "publisher": "The Lufkin Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjirWeVeIio-b6D1Q6YBQMbjrOpXJHD564kRPIx5uU-20eNXP3EGCVpOIIYLc"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/why-wheel-of-fortune-brought-back-returning-champions",
+          "title": "Why is Wheel of Fortune bringing back returning champions? What the show has said",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThGaocc5uF79dljIXBCDrhy0TRgxasuo8Dj1YFacw2lFRDJ72LF24rCho2qw0"
+        }
+      ]
+    },
+    {
+      "query": "detroit red wings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T00:20:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/detroit-red-wings-seek-normalcy-following-larkin-edvinsson-drama",
+        "https://www.sportsnet.ca/nhl/article/red-wings-edvinsson-to-make-season-debut-vs-devils/",
+        "https://www.nytimes.com/athletic/7845587/2026/12/08/simon-edvinsson-detroit-red-wings-horcoff/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwMTO43sAdG7gBOfe9K8hocaeMQIMQTyazznUvPCDnZKRmeVzEgQtOGS3oGHI",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/detroit-red-wings-seek-normalcy-following-larkin-edvinsson-drama",
+          "title": "Red Wings looking for normalcy following Larkin, Edvinsson drama",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwMTO43sAdG7gBOfe9K8hocaeMQIMQTyazznUvPCDnZKRmeVzEgQtOGS3oGHI"
+        },
+        {
+          "url": "https://www.sportsnet.ca/nhl/article/red-wings-edvinsson-to-make-season-debut-vs-devils/",
+          "title": "Red Wings' Edvinsson to make season debut vs. Devils",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQke0CCeOA50S0lirxylWrA263einL1YAgHfiX8bGliFxNyrSGf4Bl71Gvn880"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7845587/2026/12/08/simon-edvinsson-detroit-red-wings-horcoff/",
+          "title": "As Simon Edvinsson rejoins Red Wings, what questions remain for Detroit?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPTUSRHlhMeW-RSLdyGlOmM1Hxfmcwns5P-dG_PMvp4E96wrfH3Q-Nz5kzHuI"
+        }
+      ]
+    },
+    {
+      "query": "jack hughes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T00:20:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/topic/3-stars/montour-j-hughes-hutson-named-nhl-3-stars-of-week-december-7-2026",
+        "https://russianmachineneverbreaks.com/2026/12/07/cole-hutson-nhl-third-star-of-the-week-seven-points-three-games-capitals/",
+        "https://www.tsn.ca/nhl/article/montour-hughes-hutson-named-nhls-three-stars-of-the-week/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkSE9m5iM4TGTmvlq2a-SLVNiJIfcBOtEqqW4cqQNrNhAGuRibO7K0kB2hp0I",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/topic/3-stars/montour-j-hughes-hutson-named-nhl-3-stars-of-week-december-7-2026",
+          "title": "Montour leads 3 Stars of the Week, scored five goals in four games",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkSE9m5iM4TGTmvlq2a-SLVNiJIfcBOtEqqW4cqQNrNhAGuRibO7K0kB2hp0I"
+        },
+        {
+          "url": "https://russianmachineneverbreaks.com/2026/12/07/cole-hutson-nhl-third-star-of-the-week-seven-points-three-games-capitals/",
+          "title": "Cole Hutson named NHL’s Third Star of the Week after recording seven points in three games",
+          "publisher": "RMNB",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq0UugS671aZ6n8sLR-MtzztsPeUcjHXkUhrZ83Qd4QFTadbpGfnyM59Xmwik"
+        },
+        {
+          "url": "https://www.tsn.ca/nhl/article/montour-hughes-hutson-named-nhls-three-stars-of-the-week/",
+          "title": "Montour, Hughes, Hutson named NHL’s three stars of the week",
           "publisher": "TSN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQif_RwW8tMAhIhgbVn7YNh_AzzVW1CbpJW0FKJdiMPbNNeaMOLP9bUW1wyC0Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3tpS7HrO1kyYjxsbrfjey4Yln7ccMGddQer9NZ2yUIX1cae1D9v5rVIRlbGE"
         }
       ]
     },
     {
-      "query": "cruz azul vs chivas",
+      "query": "impuesto",
       "approx_searches": "500+",
-      "published_at": "2026-12-09T23:40:00Z",
+      "published_at": "2026-12-10T00:20:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17620300/cruz-azul-vs-chivas-alineaciones-final-ida-liga-mx",
-        "https://www.univision.com/noticias/cruz-azul-vs-chivas-de-guadalajara-cuando-y-donde-ver-la-gran-final-de-ida-de-la-liga-mx-video",
-        "https://www.dallasnews.com/espanol/al-dia/futbol/article/chivas-cruz-azul-final-liga-mx-22573079.php"
+        "https://www.latimes.com/espanol/eeuu/articulo/2026-12-09/alcalde-de-nyc-zohran-mamdani-quiere-gravar-los-ricos-asi-es-como-pretende-hacerlo",
+        "https://www.univision.com/local/nueva-york-wxtv/propuesta-de-impuestos-a-millonarios-en-nueva-york-genera-debate-por-impacto-en-servicios-publicos-video",
+        "https://www.bloomberg.com/news/articles/2026-12-09/nueva-york-mamdani-desafia-a-musk-y-bezos-con-plan-tributario"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl-ybBlHzVJoIuZ7ixRIhOpkz6h7OiA09vRlYRxD-BQDtQ8IoqDlkvsnaHXr8",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzQSQF7-3BfFieqFdHwNS2gtniKnAAMXrEIIYVufGwHtaORZSjerolfUCoRr4",
+      "image_credit": "Los Angeles Times",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17620300/cruz-azul-vs-chivas-alineaciones-final-ida-liga-mx",
-          "title": "Cruz Azul vs Chivas: posibles alineaciones, horario y datos de la Final de Ida",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.latimes.com/espanol/eeuu/articulo/2026-12-09/alcalde-de-nyc-zohran-mamdani-quiere-gravar-los-ricos-asi-es-como-pretende-hacerlo",
+          "title": "Alcalde de NYC, Zohran Mamdani, quiere \"gravar a los ricos\". Así es como pretende hacerlo",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl-ybBlHzVJoIuZ7ixRIhOpkz6h7OiA09vRlYRxD-BQDtQ8IoqDlkvsnaHXr8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzQSQF7-3BfFieqFdHwNS2gtniKnAAMXrEIIYVufGwHtaORZSjerolfUCoRr4"
         },
         {
-          "url": "https://www.univision.com/noticias/cruz-azul-vs-chivas-de-guadalajara-cuando-y-donde-ver-la-gran-final-de-ida-de-la-liga-mx-video",
-          "title": "Cruz Azul vs Chivas de Guadalajara: ¿Cuándo y dónde ver la gran final de ida de la Liga MX?",
+          "url": "https://www.univision.com/local/nueva-york-wxtv/propuesta-de-impuestos-a-millonarios-en-nueva-york-genera-debate-por-impacto-en-servicios-publicos-video",
+          "title": "Propuesta de impuestos a millonarios en Nueva York genera debate por impacto en servicios públicos",
           "publisher": "Univision",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB0Utf2rLYPmVDQcKgFhz9DTcmtP_2D3tIcEE8bl_oWlS9yGnmAUBr-yAHNJk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVRZVzbngc5EUDI0C0GhUofbiqPbMSF7Enqq_juW_5WaUzNNBE8JOVa0nmSCw"
         },
         {
-          "url": "https://www.dallasnews.com/espanol/al-dia/futbol/article/chivas-cruz-azul-final-liga-mx-22573079.php",
-          "title": "Chivas y Cruz Azul, una final con historia en el futbol mexicano",
-          "publisher": "Dallas News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nueva-york-mamdani-desafia-a-musk-y-bezos-con-plan-tributario",
+          "title": "Mamdani impulsa impuestos a los ricos en Nueva York y anticipa oposición de Musk y Bezos",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMXfK5KTQZK-_pcbIkuKMk1QJlrZN3dD1mN9l_MrbcroK7aqqvc3V4kJwmqUg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT83YSj3EMLGHh-ZCLAs7kzuAXto6r_W-xyetqXnunAdpuKA6IrLiQzp-2OZS0"
         }
       ]
     },
     {
-      "query": "michigan vs rutgers",
+      "query": "paloma cuevas",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T00:20:00Z",
+      "related_news_urls": [
+        "https://www.hola.com/actualidad/20261208939657/psicologa-cancion-luis-miguel-dedica-paloma-cuevas/",
+        "https://elpais.com/mexico/gente/2026-12-04/luis-miguel-estrena-mi-gran-amor-su-primer-sencillo-en-casi-10-anos.html",
+        "https://www.p24.com.mx/noticias/2026/12/luis-miguel-suena-a-luis-miguel-el-poder-de-no-perder-tu-esencia-de-2026-12-08/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw5H2UTKzziZXh8w8zFQxT9qH7W63BU2R_rq8xX0az7VkJgkhz_Yw343oex1Q",
+      "image_credit": "HOLA",
+      "news": [
+        {
+          "url": "https://www.hola.com/actualidad/20261208939657/psicologa-cancion-luis-miguel-dedica-paloma-cuevas/",
+          "title": "Ana Galán, psicóloga, sobre la canción que Luis Miguel le dedica a Paloma Cuevas: \"Enamorarse en la madurez tiene algo que no tiene enamorarse a los 20\"",
+          "publisher": "HOLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw5H2UTKzziZXh8w8zFQxT9qH7W63BU2R_rq8xX0az7VkJgkhz_Yw343oex1Q"
+        },
+        {
+          "url": "https://elpais.com/mexico/gente/2026-12-04/luis-miguel-estrena-mi-gran-amor-su-primer-sencillo-en-casi-10-anos.html",
+          "title": "Luis Miguel estrena ‘Mi gran amor’, su primer sencillo en casi 10 años",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc-VBJK_e2rYUdK1lO8jT6nL2XpfDdiYu-NpBMN_ktyMh7uc29pjgOyUKDl7o"
+        },
+        {
+          "url": "https://www.p24.com.mx/noticias/2026/12/luis-miguel-suena-a-luis-miguel-el-poder-de-no-perder-tu-esencia-de-2026-12-08/",
+          "title": "Luis Miguel suena a Luis Miguel: el poder de no perder tu esencia de marca",
+          "publisher": "www.p24.com.mx",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4cZPyaqhf-rISITUA3zLW21d8kwUBOon7H68mb8YoeSAX1f0WQSwSlZXP31I"
+        }
+      ]
+    },
+    {
+      "query": "hillary clinton",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T00:20:00Z",
+      "related_news_urls": [
+        "https://thehill.com/policy/technology/6270033-clinton-slams-blanche-nvidia/",
+        "https://www.huffpost.com/entry/hillary-clinton-slams-absolutely-pathetic-todd-blanche-nvidia-scandal_n_6b1983a8e4b0d7b9badf49c3",
+        "https://www.thewrap.com/media-platforms/politics/hillary-clinton-kara-swisher-interview-todd-blanche-jensen-huang-hearing/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGIAftCYMWRByNn9iA4Xf_jCBaHF1YStiO7xljiTGtcYEY9rwHbIgjnW8rK6Y",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/policy/technology/6270033-clinton-slams-blanche-nvidia/",
+          "title": "Hillary Clinton rips Blanche’s leadership, response to Nvidia: ‘Pathetic’",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGIAftCYMWRByNn9iA4Xf_jCBaHF1YStiO7xljiTGtcYEY9rwHbIgjnW8rK6Y"
+        },
+        {
+          "url": "https://www.huffpost.com/entry/hillary-clinton-slams-absolutely-pathetic-todd-blanche-nvidia-scandal_n_6b1983a8e4b0d7b9badf49c3",
+          "title": "‘Absolutely Pathetic’: Hillary Clinton Slams Trump’s AG Over Jensen Huang Debacle",
+          "publisher": "HuffPost",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxFwV2xxvabqwABNoFIRzovloT5ERbTpnyJWIM_34TfpQBwrK6QkE8SAfSAk8"
+        },
+        {
+          "url": "https://www.thewrap.com/media-platforms/politics/hillary-clinton-kara-swisher-interview-todd-blanche-jensen-huang-hearing/",
+          "title": "Hillary Clinton Slams Trump Attorney General's 'Absolutely Pathetic' Conduct During Jensen Huang Scandal",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT60WHV1iy8sIhwtlLYKMLIVSuWvq7Z7rxzQkLozpzqyg3zRlZw9RScudzHGhg"
+        }
+      ]
+    },
+    {
+      "query": "naz reid",
       "approx_searches": "2000+",
-      "published_at": "2026-12-09T23:30:00Z",
+      "published_at": "2026-12-10T00:10:00Z",
       "related_news_urls": [
-        "https://umhoops.com/2026/12/09/game-11-michigan-at-rutgers-preview/",
-        "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/09/michigan-basketball-moustapha-thiam-injury-out-rugers/93165638007/",
-        "https://www.sportsgambler.com/betting-tips/basketball/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-odds-2026-12-09/"
+        "https://sports.yahoo.com/nba/articles/trade-idea-lands-magic-naz-193000166.html",
+        "https://basketnews.com/news-260959-naz-reid-ready-to-move-on-from-charlotte-hornets-per-report.html",
+        "https://pistonpowered.com/naz-reid-looking-more-more-obvious-pistons-trade-target"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjGb-k3JrbGFvCIoqa0u4OtffwDzzYCrVAoNz79gaK4sYV0iJWDLDKDeP87oA",
-      "image_credit": "UM Hoops.com",
-      "news": [
-        {
-          "url": "https://umhoops.com/2026/12/09/game-11-michigan-at-rutgers-preview/",
-          "title": "Game 11: Michigan at Rutgers Preview",
-          "publisher": "UM Hoops.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjGb-k3JrbGFvCIoqa0u4OtffwDzzYCrVAoNz79gaK4sYV0iJWDLDKDeP87oA"
-        },
-        {
-          "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/09/michigan-basketball-moustapha-thiam-injury-out-rugers/93165638007/",
-          "title": "Michigan basketball center Moustapha Thiam ruled out vs Rutgers",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDv1KcOHQZaEwS02qDMrxkCGvVF3oCZG7SCde7d2a7G9e2DYlSnRpEhXcKygE"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-odds-2026-12-09/",
-          "title": "Michigan vs Rutgers Prediction, Picks & Odds | 09 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYCNMKVXSfKhwUnbJbsioLIoBNhud_aTiQGeD8GDF5KL9yi1cSusVeC1ETMvE"
-        }
-      ]
-    },
-    {
-      "query": "red lobster feast",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T23:30:00Z",
-      "related_news_urls": [
-        "https://www.southernliving.com/red-lobster-feast-four-me-12354063",
-        "https://www.nrn.com/casual-dining/red-lobster-walk-on-s-smalls-and-burger-lounge",
-        "https://www.todocanada.ca/shrimp-biscuits-and-dessert-for-17-99-red-lobster-launches-new-meal-in-canada/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ054KTw0Or-86FTAoG5EMXZ-4Id75sK0REjzz3WxiVxGl87inWjA1PkR_1ZTE",
-      "image_credit": "Southern Living",
-      "news": [
-        {
-          "url": "https://www.southernliving.com/red-lobster-feast-four-me-12354063",
-          "title": "Red Lobster’s New Feast Four Me Is A Full Meal For $12.99",
-          "publisher": "Southern Living",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ054KTw0Or-86FTAoG5EMXZ-4Id75sK0REjzz3WxiVxGl87inWjA1PkR_1ZTE"
-        },
-        {
-          "url": "https://www.nrn.com/casual-dining/red-lobster-walk-on-s-smalls-and-burger-lounge",
-          "title": "Red Lobster, Walk-On’s/Smalls, and Burger Lounge",
-          "publisher": "Nation’s Restaurant News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6w52gYi9GD35BDqvoSGVz19KsqajU2xHZC5DUzX0o6wnb8i62UBfx1F8o5NM"
-        },
-        {
-          "url": "https://www.todocanada.ca/shrimp-biscuits-and-dessert-for-17-99-red-lobster-launches-new-meal-in-canada/",
-          "title": "Shrimp, Biscuits and Dessert for $17.99: Red Lobster Launches New Meal in Canada",
-          "publisher": "To Do Canada",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-8rn6LfF3RNQaO25SpBfIpoUKxrkvtnNSYkAw_TUIBN0ooGVevBJqpnrYouM"
-        }
-      ]
-    },
-    {
-      "query": "jd runnels",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T23:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/high-school-sports/articles/mount-st-mary-suspends-football-232919497.html",
-        "https://kfor.com/sports/high-school/mount-st-marys-head-football-coach-arrested-ahead-of-thursdays-state-championship-game/",
-        "https://kfor.com/news/local/mount-st-marys-head-football-coach-arrested-ahead-of-thursdays-state-championship-game/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMKS3vMsmsWDMfN6KVrCRQdt6ZNZw12UGSURQBuUPmIG0jclsjDapblVTrt2g",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHfW8Q3e76S1nr_4AzHccbSdWxLwtUNc3e0ckqvc5uLmjjoJ-qERMkB0PpDOE",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/high-school-sports/articles/mount-st-mary-suspends-football-232919497.html",
-          "title": "Mount St. Mary suspends football coach J.D. Runnels before OSSAA Class 3A title game",
+          "url": "https://sports.yahoo.com/nba/articles/trade-idea-lands-magic-naz-193000166.html",
+          "title": "Trade Idea Lands Magic Naz Reid to Upgrade Frontcourt, Sends Former Top-5 Pick to Hornets",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMKS3vMsmsWDMfN6KVrCRQdt6ZNZw12UGSURQBuUPmIG0jclsjDapblVTrt2g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHfW8Q3e76S1nr_4AzHccbSdWxLwtUNc3e0ckqvc5uLmjjoJ-qERMkB0PpDOE"
         },
         {
-          "url": "https://kfor.com/sports/high-school/mount-st-marys-head-football-coach-arrested-ahead-of-thursdays-state-championship-game/",
-          "title": "Mount St. Mary’s head football coach ahead of Thursday’s state championship game",
-          "publisher": "KFOR",
+          "url": "https://basketnews.com/news-260959-naz-reid-ready-to-move-on-from-charlotte-hornets-per-report.html",
+          "title": "Naz Reid could be nearing the end of his Hornets chapter",
+          "publisher": "BasketNews.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlChFoooS5aoBjeZ99SUUoZxmFI-xDROsTs5tm-M5W6Ht6Ypa34DyJ7TOtUmM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpHfK7QLDxD-u6dKCr4zG0UJzjQWmgQ3-Ab8e-OCPzu8hz_Eov4jG_hDQ4CnU"
         },
         {
-          "url": "https://kfor.com/news/local/mount-st-marys-head-football-coach-arrested-ahead-of-thursdays-state-championship-game/",
-          "title": "Mount St. Mary’s head football coach arrested ahead of Thursday’s state championship game",
-          "publisher": "KFOR",
+          "url": "https://pistonpowered.com/naz-reid-looking-more-more-obvious-pistons-trade-target",
+          "title": "Naz Reid is looking more and more like obvious Pistons trade target",
+          "publisher": "PistonPowered",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlChFoooS5aoBjeZ99SUUoZxmFI-xDROsTs5tm-M5W6Ht6Ypa34DyJ7TOtUmM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-FmljnRzofQ2XCjpyGyY0RbwWDxKcwOVlKKLGLvMFNrkrhw2eNZYDy9zXetw"
         }
       ]
     },
     {
-      "query": "debbie dingell",
+      "query": "georgetown basketball",
       "approx_searches": "200+",
-      "published_at": "2026-12-09T23:20:00Z",
+      "published_at": "2026-12-10T00:10:00Z",
       "related_news_urls": [
-        "https://www.clickondetroit.com/news/local/2026/12/09/dingell-seeks-answers-from-noaa-on-lack-of-sirens-following-canton-tornado/",
-        "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
-        "https://www.cbsnews.com/detroit/news/ef-0-tornado-canton-michigan-30th-tornado-2026/"
+        "https://www.sportsgambler.com/betting-tips/basketball/rider-broncs-vs-georgetown-hoyas-prediction-odds-2026-12-09/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-vs-rider-194333927.html",
+        "https://guhoyas.com/news/2026/12/8/mens-basketball-georgetown-hosts-rider-for-wednesday-night-matchup.aspx"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMh5WBE8fsrh3LdCCpMU9ynBWOvJiPOsu_gulJR5peMsOuKezXu6Cv1ib407o",
-      "image_credit": "ClickOnDetroit | WDIV Local 4",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q",
+      "image_credit": "Sportsgambler",
       "news": [
         {
-          "url": "https://www.clickondetroit.com/news/local/2026/12/09/dingell-seeks-answers-from-noaa-on-lack-of-sirens-following-canton-tornado/",
-          "title": "Dingell seeks answers from NOAA on lack of sirens following Canton tornado",
-          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/rider-broncs-vs-georgetown-hoyas-prediction-odds-2026-12-09/",
+          "title": "Rider vs Georgetown Prediction, Picks & Odds | 09 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMh5WBE8fsrh3LdCCpMU9ynBWOvJiPOsu_gulJR5peMsOuKezXu6Cv1ib407o"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
         },
         {
-          "url": "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
-          "title": "Rare December tornado touches down in Michigan",
-          "publisher": "WOODTV.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBbKp6wK0h-NJ74FYFlrhFoc9JrSrhHztIeOd6_k5BDm2a2RHQ-48W69_N2Hk"
-        },
-        {
-          "url": "https://www.cbsnews.com/detroit/news/ef-0-tornado-canton-michigan-30th-tornado-2026/",
-          "title": "Rare December tornado in Canton is Michigan's 30th tornado of 2026",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaUGi-rSV3ya9AKoJ-OxMk1iGpxHRTx9kuv6jYVvMR4w9F94oySuLP0_fljYs"
-        }
-      ]
-    },
-    {
-      "query": "red wings vs devils",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-09T23:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/devils/news/topic/game-day/njd-vs-det/12-09-2026/2026020496/preview",
-        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-32-jersey-224500018.html",
-        "https://www.cbssports.com/betting/news/polymarket-promo-code-cbssports-pocket-25-bonus-rutgers-michigan-college-basketball-nhl-predictions/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjKrGzYypM1jLC1OQDpF3VbuK381rBlMnDaOf8P4FFTG7P3VinBGeJo0tcjE",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-det/12-09-2026/2026020496/preview",
-          "title": "Game Preview: Devils vs Red Wings • Dec 9, 2026 | New Jersey Devils",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjKrGzYypM1jLC1OQDpF3VbuK381rBlMnDaOf8P4FFTG7P3VinBGeJo0tcjE"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-32-jersey-224500018.html",
-          "title": "2026-27 Gamethread #32: New Jersey Devils vs. Detroit Red Wings",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-vs-rider-194333927.html",
+          "title": "GAME THREAD: Georgetown vs Rider",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQky0L6AOViUSJ79iveevZt6ph-hneHYKyg-idnLN8KmEJVGR6d6b0dSA8NxN8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0tcxt9zbBWKCfdEePE-9b0WL1pjWjOvaiy-29QXJpMU7ICrGAMfxdTXBe7V0"
         },
         {
-          "url": "https://www.cbssports.com/betting/news/polymarket-promo-code-cbssports-pocket-25-bonus-rutgers-michigan-college-basketball-nhl-predictions/",
-          "title": "Polymarket promo code CBSSPORTS: Pocket $25 bonus for Rutgers-Michigan, college basketball, NHL predictions",
-          "publisher": "CBS Sports",
+          "url": "https://guhoyas.com/news/2026/12/8/mens-basketball-georgetown-hosts-rider-for-wednesday-night-matchup.aspx",
+          "title": "Georgetown Hosts Rider for Wednesday Night Matchup",
+          "publisher": "Georgetown University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc1N3pgRbYNrAxfLu_5nWNnQ17Nx5Il6KQaAs6Fd1CL3L19uUvkkZZtbUzlpg"
-        }
-      ]
-    },
-    {
-      "query": "dickert",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T23:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
-        "https://www.nytimes.com/athletic/7851120/2026/12/09/jake-dickert-wake-forest-michigan-coaching-search-rose-bowl/",
-        "https://247sports.com/article/inside-michigan-coaching-search-kalen-deboer-will-stein-kenny-dillingham-news-293997309/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
-          "title": "Sources: Michigan has initial conversation with Wake Forest's Jake Dickert",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7851120/2026/12/09/jake-dickert-wake-forest-michigan-coaching-search-rose-bowl/",
-          "title": "Wake Forest’s Jake Dickert acknowledges Michigan talks ahead of Rose Bowl: Sources",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvw593MZy2pNC-NrIueJKuhf-VaU2KDClR1Wkr0TGsQBihHUDbK0iPPyvywEc"
-        },
-        {
-          "url": "https://247sports.com/article/inside-michigan-coaching-search-kalen-deboer-will-stein-kenny-dillingham-news-293997309/",
-          "title": "Inside Michigan's coaching search: Where do Wolverines turn now after Kalen DeBoer and others said no?",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzrJCV_JvHkeDHBEfe_WsGnaHzmIDfIQIXSFOkpFCa_M9ri94wegvTtCLNcTU"
-        }
-      ]
-    },
-    {
-      "query": "servicio de ciudadanía e inmigración de los estados unidos",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-09T23:00:00Z",
-      "related_news_urls": [
-        "https://es-us.noticias.yahoo.com/atenci%C3%B3n-uscis-confirm%C3%B3-rechazar%C3%A1-documento-160132683.html",
-        "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/confirmado-el-uscis-anuncio-que-rechazara-este-formulario-despues-del-20-de-diciembre-de-2026-en-nid08122026/",
-        "https://www.infobae.com/estados-unidos/2026/12/09/uscis-actualiza-sus-reglas-de-cambio-de-domicilio-los-inmigrantes-deberan-notificarlo-en-10-dias/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNzRMfVODktMNaTwifJmxt1BUHbQ0AX5PZmXjcWoWi6C6A8JshlGFMdqslA6A",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://es-us.noticias.yahoo.com/atenci%C3%B3n-uscis-confirm%C3%B3-rechazar%C3%A1-documento-160132683.html",
-          "title": "Atención | USCIS confirmó que rechazará este documento clave en EE.UU. a partir del 20 de diciembre: ¿Cuál es?",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNzRMfVODktMNaTwifJmxt1BUHbQ0AX5PZmXjcWoWi6C6A8JshlGFMdqslA6A"
-        },
-        {
-          "url": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/confirmado-el-uscis-anuncio-que-rechazara-este-formulario-despues-del-20-de-diciembre-de-2026-en-nid08122026/",
-          "title": "Confirmado: el Uscis anunció que rechazará este formulario después del 20 de diciembre de 2026 en Estados Unidos",
-          "publisher": "La Nación",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp7uHZ9MxDxBaULEVXvt4-xCBIs3ee2RAqU7ejeFoIq1Zi0DkU9kJzjyx8BAo"
-        },
-        {
-          "url": "https://www.infobae.com/estados-unidos/2026/12/09/uscis-actualiza-sus-reglas-de-cambio-de-domicilio-los-inmigrantes-deberan-notificarlo-en-10-dias/",
-          "title": "USCIS actualiza sus reglas de cambio de domicilio: los inmigrantes deberán notificarlo en 10 días",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs43SpZ79tq4PcUyDX1XBWXXeELlg3-HqtO47MAWKNHRFjAK-6wwHGUkaTxDA"
-        }
-      ]
-    },
-    {
-      "query": "shannon dawson",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-09T23:00:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/miami/article/report-miami-hurricanes-offensive-coordinator-shannon-dawson-is-set-to-be-the-next-head-coach-at-fau-294153486/",
-        "https://www.nytimes.com/athletic/7849970/2026/12/09/shannon-dawson-fau-coaching-search-miami/",
-        "https://www.gainesville.com/story/sports/college/football/2026/12/07/florida-football-oc-buster-faulkner-linked-to-fau-hc-opening/93085402007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReV9z6UkcgD0FXWr6qIk4CcU8pQ7qeCjIbhM0gjIXCZ40RFkQLRUlSos_PFEw",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/miami/article/report-miami-hurricanes-offensive-coordinator-shannon-dawson-is-set-to-be-the-next-head-coach-at-fau-294153486/",
-          "title": "Report: Shannon Dawson is set to be the next head coach at FAU",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReV9z6UkcgD0FXWr6qIk4CcU8pQ7qeCjIbhM0gjIXCZ40RFkQLRUlSos_PFEw"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7849970/2026/12/09/shannon-dawson-fau-coaching-search-miami/",
-          "title": "FAU targeting Miami offensive coordinator Shannon Dawson as next head coach: Sources",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjJnO_dbtXneSpueKPQZGETFzLTM605u6eCF6FFDF_v9vKBQGgOc2pesfJt0c"
-        },
-        {
-          "url": "https://www.gainesville.com/story/sports/college/football/2026/12/07/florida-football-oc-buster-faulkner-linked-to-fau-hc-opening/93085402007/",
-          "title": "Florida football's Buster Faulkner a rumored candidate for Group of 6 job",
-          "publisher": "Gainesville Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3PvYOyCtyNkveoDlTzO7s430mIiWFnHhM4Lt0FQswvZOyXejFmejtmATLFo4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQThbTO831t7_IfKtk5bcn2QNL91XusbOtrNeya5h8cmfu0mCZGryKfi_VXGo"
         }
       ]
     }
