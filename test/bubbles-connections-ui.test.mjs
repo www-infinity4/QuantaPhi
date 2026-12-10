@@ -743,3 +743,34 @@ test('timed out wallet lookup cannot initiate a late request',async()=>{
  await new Promise(r=>setImmediate(r));
  assert.equal(calls,0);
 });
+
+test('existing local StarQuest credential can verify without waiting for legacy iframe',async()=>{
+ const verifiedToken='sq_'+'t'.repeat(32);
+ let bridgeWaits=0, accountRequests=0;
+ const root={QuantaCloudConnection:{
+  hasCredential:()=>true,
+  get ready(){bridgeWaits++;return Promise.resolve();},
+  resolveDeviceToken:async()=>verifiedToken
+ }};
+ const client = new AccountConnections({root,token:()=>resolveConnectorWalletToken(root),request:async(url,options)=>{
+  accountRequests++;
+  assert.match(url,/\/session$/);
+  assert.equal(options.headers.Authorization,'Bearer '+verifiedToken);
+  return Response.json({ok:true,walletVerified:true});
+ }});
+ assert.equal((await client.call('/session')).walletVerified,true);
+ assert.equal(accountRequests,1);
+ assert.equal(bridgeWaits,0);
+});
+
+test('a credential lost before use still waits for legacy recovery and stays server verified',async()=>{
+ const recovered='sq_'+'u'.repeat(32);
+ let ready=false,lookups=0;
+ const root={QuantaCloudConnection:{
+  hasCredential:()=>true,
+  get ready(){ready=true;return Promise.resolve();},
+  resolveDeviceToken:async()=>{lookups++;return ready?recovered:'';}
+ }};
+ assert.equal(await resolveConnectorWalletToken(root),recovered);
+ assert.equal(lookups,2);
+});
