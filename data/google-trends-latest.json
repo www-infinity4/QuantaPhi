@@ -3,12 +3,222 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-09T23:31:02.809753Z",
+  "checked_at": "2026-12-10T00:02:04.088087Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "red wings vs devils",
+      "query": "maple leafs vs stars",
       "approx_searches": "1000+",
+      "published_at": "2026-12-09T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/video/thomas-hickey-previews-leafs-vs-stars-6409488542112",
+        "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-up-to-50-deposit-match--stars-vs-maple-leafs-player-picks-230000977.html",
+        "https://www.tsn.ca/nhl/article/stars-seguin-on-battling-hometown-maple-leafs-excited-to-see-these-guys-tonight/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUBHEgjpXxJVyJJspEhuD3peLb2phZAHEU3cOsg4K-DOLau5BiFt-mHH_a0bY",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/video/thomas-hickey-previews-leafs-vs-stars-6409488542112",
+          "title": "Thomas Hickey previews Leafs vs. Stars",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUBHEgjpXxJVyJJspEhuD3peLb2phZAHEU3cOsg4K-DOLau5BiFt-mHH_a0bY"
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-up-to-50-deposit-match--stars-vs-maple-leafs-player-picks-230000977.html",
+          "title": "Dabble Promo Code YAHOOBONUS: Up to $50 Deposit Match + Stars vs. Maple Leafs Player Picks",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXdF3R2KWqL4J1zMZx85uATI3DYMWx-AQ8AOiMnejk8O0gJ0HodrL4GJGTjRY"
+        },
+        {
+          "url": "https://www.tsn.ca/nhl/article/stars-seguin-on-battling-hometown-maple-leafs-excited-to-see-these-guys-tonight/",
+          "title": "Stars’ Seguin on battling hometown Maple Leafs: ‘Excited to see these guys tonight’",
+          "publisher": "TSN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQif_RwW8tMAhIhgbVn7YNh_AzzVW1CbpJW0FKJdiMPbNNeaMOLP9bUW1wyC0Y"
+        }
+      ]
+    },
+    {
+      "query": "cruz azul vs chivas",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T23:40:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17620300/cruz-azul-vs-chivas-alineaciones-final-ida-liga-mx",
+        "https://www.univision.com/noticias/cruz-azul-vs-chivas-de-guadalajara-cuando-y-donde-ver-la-gran-final-de-ida-de-la-liga-mx-video",
+        "https://www.dallasnews.com/espanol/al-dia/futbol/article/chivas-cruz-azul-final-liga-mx-22573079.php"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl-ybBlHzVJoIuZ7ixRIhOpkz6h7OiA09vRlYRxD-BQDtQ8IoqDlkvsnaHXr8",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17620300/cruz-azul-vs-chivas-alineaciones-final-ida-liga-mx",
+          "title": "Cruz Azul vs Chivas: posibles alineaciones, horario y datos de la Final de Ida",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl-ybBlHzVJoIuZ7ixRIhOpkz6h7OiA09vRlYRxD-BQDtQ8IoqDlkvsnaHXr8"
+        },
+        {
+          "url": "https://www.univision.com/noticias/cruz-azul-vs-chivas-de-guadalajara-cuando-y-donde-ver-la-gran-final-de-ida-de-la-liga-mx-video",
+          "title": "Cruz Azul vs Chivas de Guadalajara: ¿Cuándo y dónde ver la gran final de ida de la Liga MX?",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB0Utf2rLYPmVDQcKgFhz9DTcmtP_2D3tIcEE8bl_oWlS9yGnmAUBr-yAHNJk"
+        },
+        {
+          "url": "https://www.dallasnews.com/espanol/al-dia/futbol/article/chivas-cruz-azul-final-liga-mx-22573079.php",
+          "title": "Chivas y Cruz Azul, una final con historia en el futbol mexicano",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMXfK5KTQZK-_pcbIkuKMk1QJlrZN3dD1mN9l_MrbcroK7aqqvc3V4kJwmqUg"
+        }
+      ]
+    },
+    {
+      "query": "michigan vs rutgers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-09T23:30:00Z",
+      "related_news_urls": [
+        "https://umhoops.com/2026/12/09/game-11-michigan-at-rutgers-preview/",
+        "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/09/michigan-basketball-moustapha-thiam-injury-out-rugers/93165638007/",
+        "https://www.sportsgambler.com/betting-tips/basketball/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-odds-2026-12-09/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjGb-k3JrbGFvCIoqa0u4OtffwDzzYCrVAoNz79gaK4sYV0iJWDLDKDeP87oA",
+      "image_credit": "UM Hoops.com",
+      "news": [
+        {
+          "url": "https://umhoops.com/2026/12/09/game-11-michigan-at-rutgers-preview/",
+          "title": "Game 11: Michigan at Rutgers Preview",
+          "publisher": "UM Hoops.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjGb-k3JrbGFvCIoqa0u4OtffwDzzYCrVAoNz79gaK4sYV0iJWDLDKDeP87oA"
+        },
+        {
+          "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/09/michigan-basketball-moustapha-thiam-injury-out-rugers/93165638007/",
+          "title": "Michigan basketball center Moustapha Thiam ruled out vs Rutgers",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDv1KcOHQZaEwS02qDMrxkCGvVF3oCZG7SCde7d2a7G9e2DYlSnRpEhXcKygE"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-odds-2026-12-09/",
+          "title": "Michigan vs Rutgers Prediction, Picks & Odds | 09 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYCNMKVXSfKhwUnbJbsioLIoBNhud_aTiQGeD8GDF5KL9yi1cSusVeC1ETMvE"
+        }
+      ]
+    },
+    {
+      "query": "red lobster feast",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T23:30:00Z",
+      "related_news_urls": [
+        "https://www.southernliving.com/red-lobster-feast-four-me-12354063",
+        "https://www.nrn.com/casual-dining/red-lobster-walk-on-s-smalls-and-burger-lounge",
+        "https://www.todocanada.ca/shrimp-biscuits-and-dessert-for-17-99-red-lobster-launches-new-meal-in-canada/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ054KTw0Or-86FTAoG5EMXZ-4Id75sK0REjzz3WxiVxGl87inWjA1PkR_1ZTE",
+      "image_credit": "Southern Living",
+      "news": [
+        {
+          "url": "https://www.southernliving.com/red-lobster-feast-four-me-12354063",
+          "title": "Red Lobster’s New Feast Four Me Is A Full Meal For $12.99",
+          "publisher": "Southern Living",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ054KTw0Or-86FTAoG5EMXZ-4Id75sK0REjzz3WxiVxGl87inWjA1PkR_1ZTE"
+        },
+        {
+          "url": "https://www.nrn.com/casual-dining/red-lobster-walk-on-s-smalls-and-burger-lounge",
+          "title": "Red Lobster, Walk-On’s/Smalls, and Burger Lounge",
+          "publisher": "Nation’s Restaurant News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6w52gYi9GD35BDqvoSGVz19KsqajU2xHZC5DUzX0o6wnb8i62UBfx1F8o5NM"
+        },
+        {
+          "url": "https://www.todocanada.ca/shrimp-biscuits-and-dessert-for-17-99-red-lobster-launches-new-meal-in-canada/",
+          "title": "Shrimp, Biscuits and Dessert for $17.99: Red Lobster Launches New Meal in Canada",
+          "publisher": "To Do Canada",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-8rn6LfF3RNQaO25SpBfIpoUKxrkvtnNSYkAw_TUIBN0ooGVevBJqpnrYouM"
+        }
+      ]
+    },
+    {
+      "query": "jd runnels",
+      "approx_searches": "500+",
+      "published_at": "2026-12-09T23:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/high-school-sports/articles/mount-st-mary-suspends-football-232919497.html",
+        "https://kfor.com/sports/high-school/mount-st-marys-head-football-coach-arrested-ahead-of-thursdays-state-championship-game/",
+        "https://kfor.com/news/local/mount-st-marys-head-football-coach-arrested-ahead-of-thursdays-state-championship-game/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMKS3vMsmsWDMfN6KVrCRQdt6ZNZw12UGSURQBuUPmIG0jclsjDapblVTrt2g",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/high-school-sports/articles/mount-st-mary-suspends-football-232919497.html",
+          "title": "Mount St. Mary suspends football coach J.D. Runnels before OSSAA Class 3A title game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMKS3vMsmsWDMfN6KVrCRQdt6ZNZw12UGSURQBuUPmIG0jclsjDapblVTrt2g"
+        },
+        {
+          "url": "https://kfor.com/sports/high-school/mount-st-marys-head-football-coach-arrested-ahead-of-thursdays-state-championship-game/",
+          "title": "Mount St. Mary’s head football coach ahead of Thursday’s state championship game",
+          "publisher": "KFOR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlChFoooS5aoBjeZ99SUUoZxmFI-xDROsTs5tm-M5W6Ht6Ypa34DyJ7TOtUmM"
+        },
+        {
+          "url": "https://kfor.com/news/local/mount-st-marys-head-football-coach-arrested-ahead-of-thursdays-state-championship-game/",
+          "title": "Mount St. Mary’s head football coach arrested ahead of Thursday’s state championship game",
+          "publisher": "KFOR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlChFoooS5aoBjeZ99SUUoZxmFI-xDROsTs5tm-M5W6Ht6Ypa34DyJ7TOtUmM"
+        }
+      ]
+    },
+    {
+      "query": "debbie dingell",
+      "approx_searches": "200+",
+      "published_at": "2026-12-09T23:20:00Z",
+      "related_news_urls": [
+        "https://www.clickondetroit.com/news/local/2026/12/09/dingell-seeks-answers-from-noaa-on-lack-of-sirens-following-canton-tornado/",
+        "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
+        "https://www.cbsnews.com/detroit/news/ef-0-tornado-canton-michigan-30th-tornado-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMh5WBE8fsrh3LdCCpMU9ynBWOvJiPOsu_gulJR5peMsOuKezXu6Cv1ib407o",
+      "image_credit": "ClickOnDetroit | WDIV Local 4",
+      "news": [
+        {
+          "url": "https://www.clickondetroit.com/news/local/2026/12/09/dingell-seeks-answers-from-noaa-on-lack-of-sirens-following-canton-tornado/",
+          "title": "Dingell seeks answers from NOAA on lack of sirens following Canton tornado",
+          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMh5WBE8fsrh3LdCCpMU9ynBWOvJiPOsu_gulJR5peMsOuKezXu6Cv1ib407o"
+        },
+        {
+          "url": "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
+          "title": "Rare December tornado touches down in Michigan",
+          "publisher": "WOODTV.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBbKp6wK0h-NJ74FYFlrhFoc9JrSrhHztIeOd6_k5BDm2a2RHQ-48W69_N2Hk"
+        },
+        {
+          "url": "https://www.cbsnews.com/detroit/news/ef-0-tornado-canton-michigan-30th-tornado-2026/",
+          "title": "Rare December tornado in Canton is Michigan's 30th tornado of 2026",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaUGi-rSV3ya9AKoJ-OxMk1iGpxHRTx9kuv6jYVvMR4w9F94oySuLP0_fljYs"
+        }
+      ]
+    },
+    {
+      "query": "red wings vs devils",
+      "approx_searches": "2000+",
       "published_at": "2026-12-09T23:10:00Z",
       "related_news_urls": [
         "https://www.nhl.com/devils/news/topic/game-day/njd-vs-det/12-09-2026/2026020496/preview",
@@ -43,12 +253,12 @@
     },
     {
       "query": "dickert",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-09T23:10:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
-        "https://sports.yahoo.com/betting/articles/newest-michigan-football-head-coach-170000905.html",
-        "https://bleacherreport.com/articles/25543185-will-stein-fully-commits-kentucky-social-media-photo-amid-michigan-hc-rumors"
+        "https://www.nytimes.com/athletic/7851120/2026/12/09/jake-dickert-wake-forest-michigan-coaching-search-rose-bowl/",
+        "https://247sports.com/article/inside-michigan-coaching-search-kalen-deboer-will-stein-kenny-dillingham-news-293997309/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag",
       "image_credit": "ESPN",
@@ -61,18 +271,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag"
         },
         {
-          "url": "https://sports.yahoo.com/betting/articles/newest-michigan-football-head-coach-170000905.html",
-          "title": "Newest Michigan Football head coach betting odds have 2 at the top",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nytimes.com/athletic/7851120/2026/12/09/jake-dickert-wake-forest-michigan-coaching-search-rose-bowl/",
+          "title": "Wake Forest’s Jake Dickert acknowledges Michigan talks ahead of Rose Bowl: Sources",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Xe67n-1OxGqmOip0vNC7ErZKHN28DUl5_RHCXu19a6P9m2-db2opBAPQ-2Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvw593MZy2pNC-NrIueJKuhf-VaU2KDClR1Wkr0TGsQBihHUDbK0iPPyvywEc"
         },
         {
-          "url": "https://bleacherreport.com/articles/25543185-will-stein-fully-commits-kentucky-social-media-photo-amid-michigan-hc-rumors",
-          "title": "Will Stein 'Fully' Commits to Kentucky With Social Media Photo Amid Michigan HC Rumors",
-          "publisher": "Bleacher Report",
+          "url": "https://247sports.com/article/inside-michigan-coaching-search-kalen-deboer-will-stein-kenny-dillingham-news-293997309/",
+          "title": "Inside Michigan's coaching search: Where do Wolverines turn now after Kalen DeBoer and others said no?",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTSxR6AGhfrUtBBS09uZyWKIhOQIOZAeUmMmY1vAEweDr1jJPDhNe0y3DpRLA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzrJCV_JvHkeDHBEfe_WsGnaHzmIDfIQIXSFOkpFCa_M9ri94wegvTtCLNcTU"
         }
       ]
     },
@@ -113,16 +323,23 @@
     },
     {
       "query": "shannon dawson",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-09T23:00:00Z",
       "related_news_urls": [
+        "https://247sports.com/college/miami/article/report-miami-hurricanes-offensive-coordinator-shannon-dawson-is-set-to-be-the-next-head-coach-at-fau-294153486/",
         "https://www.nytimes.com/athletic/7849970/2026/12/09/shannon-dawson-fau-coaching-search-miami/",
-        "https://sports.yahoo.com/college-football/breaking-news/article/florida-atlantic-set-to-hire-miami-offensive-coordinator-shannon-dawson-as-owls-new-coach-230946035.html",
         "https://www.gainesville.com/story/sports/college/football/2026/12/07/florida-football-oc-buster-faulkner-linked-to-fau-hc-opening/93085402007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjJnO_dbtXneSpueKPQZGETFzLTM605u6eCF6FFDF_v9vKBQGgOc2pesfJt0c",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReV9z6UkcgD0FXWr6qIk4CcU8pQ7qeCjIbhM0gjIXCZ40RFkQLRUlSos_PFEw",
+      "image_credit": "247Sports",
       "news": [
+        {
+          "url": "https://247sports.com/college/miami/article/report-miami-hurricanes-offensive-coordinator-shannon-dawson-is-set-to-be-the-next-head-coach-at-fau-294153486/",
+          "title": "Report: Shannon Dawson is set to be the next head coach at FAU",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReV9z6UkcgD0FXWr6qIk4CcU8pQ7qeCjIbhM0gjIXCZ40RFkQLRUlSos_PFEw"
+        },
         {
           "url": "https://www.nytimes.com/athletic/7849970/2026/12/09/shannon-dawson-fau-coaching-search-miami/",
           "title": "FAU targeting Miami offensive coordinator Shannon Dawson as next head coach: Sources",
@@ -131,228 +348,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjJnO_dbtXneSpueKPQZGETFzLTM605u6eCF6FFDF_v9vKBQGgOc2pesfJt0c"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/florida-atlantic-set-to-hire-miami-offensive-coordinator-shannon-dawson-as-owls-new-coach-230946035.html",
-          "title": "Florida Atlantic set to hire Miami offensive coordinator Shannon Dawson as Owls' new coach",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLpsE6fdBH97Wv6LOBiwbVPWqZe_tqdv8AEB2m7WocVZxzhUhqOPHd-bJ11c8"
-        },
-        {
           "url": "https://www.gainesville.com/story/sports/college/football/2026/12/07/florida-football-oc-buster-faulkner-linked-to-fau-hc-opening/93085402007/",
           "title": "Florida football's Buster Faulkner a rumored candidate for Group of 6 job",
           "publisher": "Gainesville Sun",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3PvYOyCtyNkveoDlTzO7s430mIiWFnHhM4Lt0FQswvZOyXejFmejtmATLFo4"
-        }
-      ]
-    },
-    {
-      "query": "noaa super el nino outlook",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T23:00:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/super-el-nino-could-set-record-noaa-update",
-        "https://www.cnn.com/2026/12/08/climate/el-nino-climate-co2-heat-greenhouse",
-        "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJlag9qDP2l2mYmZHNT0V1s8a5HjMKN-86lGIulku7Rbe7KNFs1Rhff3xhomg",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/super-el-nino-could-set-record-noaa-update",
-          "title": "Could this Super El Niño be the strongest on record? NOAA weighs in Thursday",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJlag9qDP2l2mYmZHNT0V1s8a5HjMKN-86lGIulku7Rbe7KNFs1Rhff3xhomg"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/08/climate/el-nino-climate-co2-heat-greenhouse",
-          "title": "Earth protects us from planet-warming pollution. El Niño is getting in the way",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0bzLWGT7vfXjDDq8Wv-CA0ZIItcQXP4p0HmM3SL9fO6WE7P6eLqupC0iNPnc"
-        },
-        {
-          "url": "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/",
-          "title": "El Niño is causing Earth’s CO2 levels to rise twice as fast",
-          "publisher": "Scientific American",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPXjYtlgkzKRcw9f8akGpt_sCtNWsTrOav9tUzOZc9JzVxeQyRoWri5qlsZIQ"
-        }
-      ]
-    },
-    {
-      "query": "west virginia vs pittsburgh",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-09T22:50:00Z",
-      "related_news_urls": [
-        "https://triblive.com/sports/pitts-jeff-capel-instills-reverence-for-backyard-brawl-ahead-of-matchup-with-west-virginia/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/excitement-builds-ahead-pitt-wvu-225133275.html",
-        "https://wvusports.com/news/2026/12/7/mens-basketball-the-brawl-returns-to-pittsburgh-on-wednesday-night"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTatqDFub3a1VA7IYm4ELtkg16Pu5nZi3-EDTj8jv-mFGefQL3cQ3kNH-X_mFI",
-      "image_credit": "TribLIVE.com",
-      "news": [
-        {
-          "url": "https://triblive.com/sports/pitts-jeff-capel-instills-reverence-for-backyard-brawl-ahead-of-matchup-with-west-virginia/",
-          "title": "Pitt’s Jeff Capel instills reverence for Backyard Brawl ahead of matchup with West Virginia",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTatqDFub3a1VA7IYm4ELtkg16Pu5nZi3-EDTj8jv-mFGefQL3cQ3kNH-X_mFI"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/excitement-builds-ahead-pitt-wvu-225133275.html",
-          "title": "Excitement builds ahead of Pitt, WVU men’s basketball Backyard Brawl",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnUodHLLFxy90otNfRarXvyfNwuYkN2dqgk7IrBmFxBRQ6EN8iayshdeOdd7c"
-        },
-        {
-          "url": "https://wvusports.com/news/2026/12/7/mens-basketball-the-brawl-returns-to-pittsburgh-on-wednesday-night",
-          "title": "The Brawl Returns to Pittsburgh on Wednesday Night",
-          "publisher": "West Virginia University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrjGElUiKC-UlZhuyuOL8PJHDr_vYbYf2ekC0ehtweBEK6GxbbLjt2cQiwH-U"
-        }
-      ]
-    },
-    {
-      "query": "dylan larkin",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T22:50:00Z",
-      "related_news_urls": [
-        "https://octopusthrower.com/multiple-red-wings-players-take-shots-at-dylan-larkin-01m9dtszerzz",
-        "https://www.mlive.com/redwings/2026/12/red-wings-seider-takes-thinly-veiled-shot-as-larkin-struggles.html",
-        "https://detroithockeynow.com/did-red-wings-seider-throw-larkin-under-the-bus/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGjdof3wtXA7Zkyfax7-Ow5TsZ90gBhV_ozOF7FwQzSy7NhJe6jCAhUWGvftw",
-      "image_credit": "Octopus Thrower",
-      "news": [
-        {
-          "url": "https://octopusthrower.com/multiple-red-wings-players-take-shots-at-dylan-larkin-01m9dtszerzz",
-          "title": "Multiple Red Wings players take shots at Dylan Larkin",
-          "publisher": "Octopus Thrower",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGjdof3wtXA7Zkyfax7-Ow5TsZ90gBhV_ozOF7FwQzSy7NhJe6jCAhUWGvftw"
-        },
-        {
-          "url": "https://www.mlive.com/redwings/2026/12/red-wings-seider-takes-thinly-veiled-shot-as-larkin-struggles.html",
-          "title": "Red Wings’ Seider takes thinly veiled shot as Larkin struggles",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2H17WtFsy-rL-pDdpx8D6Do3WZvBNRYM2A4whiTvGl1Zke4ZqK6pHkKgtCfk"
-        },
-        {
-          "url": "https://detroithockeynow.com/did-red-wings-seider-throw-larkin-under-the-bus/",
-          "title": "Did Red Wings Seider Throw Larkin Under The Bus?",
-          "publisher": "Detroit Hockey Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyIB3GHUw8GWaiI1DfYZ-NosW8i0VqBzY7IeU1-CdX1x9qGpoBRZB23sAGCM4"
-        }
-      ]
-    },
-    {
-      "query": "house bill ban chinese cars",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T22:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
-        "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-        "https://www.politico.com/live-updates/2026/12/08/congress/bill-banning-chinese-cars-hits-rocks-01199483"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-pT2F81xexFwaK4qfABKE_R3m24ZRRIeGWgjDWpdEqWc7iauYBpX6CSGJteQ",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
-          "title": "Congress is set to move today on banning Chinese cars until at least 2042",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-pT2F81xexFwaK4qfABKE_R3m24ZRRIeGWgjDWpdEqWc7iauYBpX6CSGJteQ"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYbN0w0gr0B49FlEVlcrxiJT-LJEYVACfNItEkItsw5WVJY0VlNHQQ2r5SqZw"
-        },
-        {
-          "url": "https://www.politico.com/live-updates/2026/12/08/congress/bill-banning-chinese-cars-hits-rocks-01199483",
-          "title": "Chinese vehicle ban hits rocks with key Senate holdout",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeo82w2oSc2HwxW805vU9hXfcjVQDhtnKz-6ZG96Xd6Mp5YUfdmURycr7XDXc"
-        }
-      ]
-    },
-    {
-      "query": "college basketball games today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-09T22:50:00Z",
-      "related_news_urls": [
-        "https://www.fanduel.com/research/college-basketball-picks-predictions-today-tuesday-dec-8",
-        "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9",
-        "https://ftnfantasy.com/cbb/college-basketball-dfs-picks-and-strategy-for-tuesday-12-8"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSddSDc761XIyCfWQf506cprBkSyZPUVhT-deon-dvvHBfwA9oOZ2Ss9XoIIdA",
-      "image_credit": "FanDuel",
-      "news": [
-        {
-          "url": "https://www.fanduel.com/research/college-basketball-picks-predictions-today-tuesday-dec-8",
-          "title": "College Basketball Picks and Predictions Today: 3 Best Bets, Props for Tuesday, Dec. 8",
-          "publisher": "FanDuel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSddSDc761XIyCfWQf506cprBkSyZPUVhT-deon-dvvHBfwA9oOZ2Ss9XoIIdA"
-        },
-        {
-          "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9",
-          "title": "College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiH1bTskSRK3savPV7w2gNe8UpxZro2qAjdO3YbHOcLPy3Z8PS5S7n0KjtGx4"
-        },
-        {
-          "url": "https://ftnfantasy.com/cbb/college-basketball-dfs-picks-and-strategy-for-tuesday-12-8",
-          "title": "College Basketball DFS Picks and Strategy for Tuesday (12/8)",
-          "publisher": "FTN (For the Numbers)",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEefZ4xLnqpBWBRHZbT9n5CvsL8aTcL3WWz0lh1tbiKX0LZmrfx6Joeyr-IeU"
-        }
-      ]
-    },
-    {
-      "query": "venezuelan opposition",
-      "approx_searches": "500+",
-      "published_at": "2026-12-09T22:40:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-        "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
-        "https://www.reuters.com/business/energy/venezuela-oil-contracts-will-be-reviewed-could-be-changed-if-opposition-wins-2026-12-04/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaDjoFx0FmVUQ3F9AabdO1ipCDJ-CouCN5tcoYsvmUumc3wVzSIJK1i5akdCg",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-          "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaDjoFx0FmVUQ3F9AabdO1ipCDJ-CouCN5tcoYsvmUumc3wVzSIJK1i5akdCg"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
-          "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZs0TLKtXWVIfQBpzQqQlyJgABrsIW7sUGqLs5tJ2Y0fU-ehkD_8kSpkbVCe4"
-        },
-        {
-          "url": "https://www.reuters.com/business/energy/venezuela-oil-contracts-will-be-reviewed-could-be-changed-if-opposition-wins-2026-12-04/",
-          "title": "Venezuela oil contracts will be reviewed and could be changed if opposition wins election, adviser says",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBUhILCSCjFudjObFrp0aiBrrmkt5I2W6jlyTsGgnxNg02vUU_X5hptVmICzE"
         }
       ]
     }
