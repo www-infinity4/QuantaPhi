@@ -3,12 +3,82 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T16:01:29.560186Z",
+  "checked_at": "2026-12-10T16:33:20.105425Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "eamonn holmes",
+      "query": "cybersecurity tips against ai threats",
       "approx_searches": "500+",
+      "published_at": "2026-12-10T15:50:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+        "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+        "https://www.huntress.com/blog/detecting-artex-intrusions"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT23nkxTmNSfmohWYN8c3OyqcuUomYcfS8guNMLT9nizv-LudNNeqviX7JaiFo",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+          "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT23nkxTmNSfmohWYN8c3OyqcuUomYcfS8guNMLT9nizv-LudNNeqviX7JaiFo"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+          "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGnpg0B67EuP6cql7wqptbr7PUKMi3CTiKlQp1BT5OaxiiXAcDF6EsFtVsgtA"
+        },
+        {
+          "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
+          "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot",
+          "publisher": "Huntress",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK0QKlqRO_Jn4h787rdDvp409dvkACGXKV2Icu-sUiVA6oQGEjEP0SNDDve0s"
+        }
+      ]
+    },
+    {
+      "query": "why is the stock market down today",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-10T15:40:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+        "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLAEOa0qxEEjro_f_nb7-vBD6j77yhzcIZNp3m6ldEzh-GpkltDij8JjM59PI",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+          "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLAEOa0qxEEjro_f_nb7-vBD6j77yhzcIZNp3m6ldEzh-GpkltDij8JjM59PI"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+          "title": "Stock market today: CPI report weighs on Dow, Nasdaq sinks with Jensen Huang's congressional hearing in focus",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWX85Iz64k_XptDWXuxFklvI1-EQoKg5YXJfRg4h0_eQjUEUNOhsa-B3UWDOg"
+        },
+        {
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+          "title": "US futures fall after hawkish Fed as inflation test looms",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlfG4fxt7RI3iXCIshbh0z3HtYuSHgoCU2fQabi8jFGWT1pFWxILqQKOytRuo"
+        }
+      ]
+    },
+    {
+      "query": "eamonn holmes",
+      "approx_searches": "2000+",
       "published_at": "2026-12-10T15:30:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies",
@@ -30,7 +100,7 @@
           "title": "Eamonn Holmes: Broadcaster has died aged 67",
           "publisher": "Sky News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG_gv-epz6KjdF5iJFjoUabt0mQTBeAm_2fVECLShuI__29imVQTrqmOWcvvM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Hpeyw3yS6k1PIiGPR4IPsB4iAey1LA9u7BrzmDaNjmOkV1FBGHx3AO9uer0"
         },
         {
           "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
@@ -43,7 +113,7 @@
     },
     {
       "query": "walter payton man of the year 2026",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-10T15:30:00Z",
       "related_news_urls": [
         "https://www.nfl.com/news/nfl-unveils-2026-club-winners-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
@@ -77,118 +147,13 @@
       ]
     },
     {
-      "query": "cat stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T15:10:00Z",
-      "related_news_urls": [
-        "https://www.barrons.com/articles/caterpillar-stock-ai-data-center-fears-overblown-chart-354b6a5e",
-        "https://www.streetinsider.com/Investing/CAT+stock+falls+amid+analyst+scrutiny+on+AI+data+center+growth/27460902.html",
-        "https://news.jkn.co.kr/editions/english/post/1156995"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmQG4-HA0UKU_HnLEsJAjWrnTjgaStDsBx0mKCpngaxrQ0r3P5S6IQx4O_9Vc",
-      "image_credit": "Barron's",
-      "news": [
-        {
-          "url": "https://www.barrons.com/articles/caterpillar-stock-ai-data-center-fears-overblown-chart-354b6a5e",
-          "title": "Chart of the Week: Caterpillar AI Data Center Fears Are Overblown",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmQG4-HA0UKU_HnLEsJAjWrnTjgaStDsBx0mKCpngaxrQ0r3P5S6IQx4O_9Vc"
-        },
-        {
-          "url": "https://www.streetinsider.com/Investing/CAT+stock+falls+amid+analyst+scrutiny+on+AI+data+center+growth/27460902.html",
-          "title": "CAT stock falls amid analyst scrutiny on AI data center growth",
-          "publisher": "StreetInsider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLm6FBBi1rKr5Lvc6FgxEFH08Pi-zUd7xm74EXsQ2rnDAa88PO74eEqGmpMqs"
-        },
-        {
-          "url": "https://news.jkn.co.kr/editions/english/post/1156995",
-          "title": "Caterpillar Shares Decline Following Price Target Adjustment by Baird",
-          "publisher": "재경일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSluBbqv5smJL5AB8AEIfmC5FSBUB7hknnv-x8JwU6kAmTZyPXwefkFEQeMTnU"
-        }
-      ]
-    },
-    {
-      "query": "act",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T15:10:00Z",
-      "related_news_urls": [
-        "https://www.politico.com/news/2026/12/09/watchdog-bessent-lutnick-and-noem-violated-ethics-law-with-anti-mamdani-remarks-01203739",
-        "https://apnews.com/article/trump-hatch-act-bessent-lutnick-noem-5a97a06b91dd80f59a469de8106d7cb6",
-        "https://www.govexec.com/oversight/2026/12/3-cabinet-secretaries-violated-hatch-act-osc-finds/417688/?oref=ge-author-river"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD5GohNpFX9VT648s_pjZP60wlUVGLMqQ-k67OcHeXd7IevUMO-NK3JTFwT5E",
-      "image_credit": "Politico",
-      "news": [
-        {
-          "url": "https://www.politico.com/news/2026/12/09/watchdog-bessent-lutnick-and-noem-violated-ethics-law-with-anti-mamdani-remarks-01203739",
-          "title": "Bessent, Lutnick and Noem violated ethics law with anti-Mamdani remarks, says federal watchdog",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD5GohNpFX9VT648s_pjZP60wlUVGLMqQ-k67OcHeXd7IevUMO-NK3JTFwT5E"
-        },
-        {
-          "url": "https://apnews.com/article/trump-hatch-act-bessent-lutnick-noem-5a97a06b91dd80f59a469de8106d7cb6",
-          "title": "Federal watchdog says 3 Trump Cabinet members violated the Hatch Act with anti-Mamdani remarks",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUtIJZ8XWoqMv0pExxUZ3FfSWmVD8JnfQeHOLPBowFPwPGnyaPYVm7NPiLOuw"
-        },
-        {
-          "url": "https://www.govexec.com/oversight/2026/12/3-cabinet-secretaries-violated-hatch-act-osc-finds/417688/?oref=ge-author-river",
-          "title": "3 Cabinet secretaries violated the Hatch Act, OSC finds",
-          "publisher": "Government Executive",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlvdyo_26iK0nrkXjMgvuIsVgekb-tWLnC0eSijmN_LMNQLm_4_VlPZ2cggtU"
-        }
-      ]
-    },
-    {
-      "query": "nike hypervenom",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T15:00:00Z",
-      "related_news_urls": [
-        "https://www.soccerbible.com/performance/football-boots/2026/12/nike-s-latest-hypervenom-rgn-release-is-whetting-the-appetite-for-more/",
-        "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
-        "https://www.goal.com/en-ng/originals/neymar-wayne-rooney-erling-haaland-nike-cult-classic-hypervenom-reboot/bltb55a355167cc6f77"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3Qp45ZT58ErvxUjVprFKgfcOnaZfGdwrktQ42IjINEO0GD0YRJwDETjta8uI",
-      "image_credit": "SoccerBible",
-      "news": [
-        {
-          "url": "https://www.soccerbible.com/performance/football-boots/2026/12/nike-s-latest-hypervenom-rgn-release-is-whetting-the-appetite-for-more/",
-          "title": "Nike’s Latest Hypervenom RGN Release Is Whetting the Appetite for More",
-          "publisher": "SoccerBible",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3Qp45ZT58ErvxUjVprFKgfcOnaZfGdwrktQ42IjINEO0GD0YRJwDETjta8uI"
-        },
-        {
-          "url": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
-          "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
-          "publisher": "Hypebeast",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKt44bzVe4OlamPp56ajRtalAsfev8MJwjlfpV8HTueNJOYNflRLxguG1moMc"
-        },
-        {
-          "url": "https://www.goal.com/en-ng/originals/neymar-wayne-rooney-erling-haaland-nike-cult-classic-hypervenom-reboot/bltb55a355167cc6f77",
-          "title": "From Neymar to Wayne Rooney and now Erling Haaland: Nike brings back a cult classic with Hypervenom reboot",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6o5fBsBukGcRl9Losno5Zb1v1RsxhA_9-jr8EsEmc_z0ALXdsvAYe9YUA4ZU"
-        }
-      ]
-    },
-    {
       "query": "luigi mangione",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-10T14:50:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
-        "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
-        "https://gothamist.com/news/luigi-mangione-returns-to-nyc-court-as-judge-decides-if-state-murder-case-can-proceed"
+        "https://apnews.com/article/mangione-double-jeopardy-unitedhealthcare-killing-d2bc68d9316c8b10a0ed28481a66628f",
+        "https://www.cbsnews.com/video/luigi-mangione-due-back-in-court-over-state-murder-charges/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60",
       "image_credit": "The New York Times",
@@ -201,68 +166,40 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60"
         },
         {
-          "url": "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
-          "title": "Luigi Mangione to face state murder trial after New York judge rejects double jeopardy argument",
-          "publisher": "NBC News",
+          "url": "https://apnews.com/article/mangione-double-jeopardy-unitedhealthcare-killing-d2bc68d9316c8b10a0ed28481a66628f",
+          "title": "Judge rejects Luigi Mangione’s double jeopardy claims, allowing state murder case to proceed",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVDxC9UylTc2C1ujdmFPFsU92NaU-a74a8MmYme5ULgFqXHEIefN-he4XIvZ8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuXEkPXSdwYWo_D8G_vhHIZpe1tv9OzXSO4WZJlz9CGMZ2bAGd3iMcINA6BPA"
         },
         {
-          "url": "https://gothamist.com/news/luigi-mangione-returns-to-nyc-court-as-judge-decides-if-state-murder-case-can-proceed",
-          "title": "Luigi Mangione returns to NYC court as judge decides if state murder case can proceed",
-          "publisher": "Gothamist",
+          "url": "https://www.cbsnews.com/video/luigi-mangione-due-back-in-court-over-state-murder-charges/",
+          "title": "Luigi Mangione due back in court over state murder charges",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7WhLZ0TaBFFYUOT73Hf3wURtvItPXknzjhH7FkL4uAMKgjkeSvz_S2-D6sSU"
-        }
-      ]
-    },
-    {
-      "query": "dj lagway",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T14:40:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25543662-dj-lagway-transfer-baylor-top-landing-spots-qb-portal",
-        "https://247sports.com/article/baylor-qb-dj-lagway-transfer-portal-294200444/",
-        "https://www.on3.com/news/baylor-qb-dj-lagway-plans-to-enter-ncaa-transfer-portal/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvksEAttCrvv4QR6Mq87qi_SP_I-ZK7RQFNW8EzOASYWRcAVW_gcP1FHOm2h0",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25543662-dj-lagway-transfer-baylor-top-landing-spots-qb-portal",
-          "title": "DJ Lagway to Transfer from Baylor, Top Landing Spots for QB in Portal",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvksEAttCrvv4QR6Mq87qi_SP_I-ZK7RQFNW8EzOASYWRcAVW_gcP1FHOm2h0"
-        },
-        {
-          "url": "https://247sports.com/article/baylor-qb-dj-lagway-transfer-portal-294200444/",
-          "title": "Baylor QB DJ Lagway to enter transfer portal",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBn9XujpmTX5j4-mFk0mOIaxRP2jO5yUbMCGqaZcXPdTQMZCb35Zj3yvRGWyM"
-        },
-        {
-          "url": "https://www.on3.com/news/baylor-qb-dj-lagway-plans-to-enter-ncaa-transfer-portal/",
-          "title": "Baylor QB DJ Lagway plans to enter NCAA Transfer Portal",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGNJG9-VH0B3Ji6ipEHxG0GVwbQtmuD8A5dRMAOKM39YmNsqxjHFqRPmlmjJg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBkC586lznUIP7okLqGeWsf9XTocxpVB6WSjVVB_Qvttwp3jI-swPDLLFCyOQ"
         }
       ]
     },
     {
       "query": "ticketmaster",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-10T14:40:00Z",
       "related_news_urls": [
+        "https://app.dealroom.co/news/note/ticketmaster-closes-26-4m-buy-of-brazil-s-bilheteria-digital",
         "https://brooklyn.news12.com/2026/12/10/brooklyn-nets-ticketmaster-team-up-to-give-10-children-holiday-shopping-spree/6N6jtpGdPDA3yWoq6H1Grv",
-        "https://www.the-independent.com/bulletin/culture/bruno-mars-presale-ticketmaster-tour-uk-2027-b3100303.html",
-        "https://www.stereoboard.com/content/view/254112/9"
+        "https://www.the-independent.com/bulletin/culture/bruno-mars-presale-ticketmaster-tour-uk-2027-b3100303.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREsiIfGr_CqZltJArNvWvwVM0A7vs3vrTP-iELCWEmyJIOeqoS9liRCphUXw8",
-      "image_credit": "News12 | Brooklyn",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu15XHI6dsZvbzmbwZPYaN7hJxr73UaxLn34Sw04zFUKXbl-hw7RyoTcizbj4",
+      "image_credit": "Dealroom",
       "news": [
+        {
+          "url": "https://app.dealroom.co/news/note/ticketmaster-closes-26-4m-buy-of-brazil-s-bilheteria-digital",
+          "title": "Ticketmaster closes ~$26.4M buy of Brazil's Bilheteria Digital",
+          "publisher": "Dealroom",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu15XHI6dsZvbzmbwZPYaN7hJxr73UaxLn34Sw04zFUKXbl-hw7RyoTcizbj4"
+        },
         {
           "url": "https://brooklyn.news12.com/2026/12/10/brooklyn-nets-ticketmaster-team-up-to-give-10-children-holiday-shopping-spree/6N6jtpGdPDA3yWoq6H1Grv",
           "title": "Brooklyn Nets Ticketmaster Team Up To Give 10 Children Holiday Shopping Spree",
@@ -276,13 +213,41 @@
           "publisher": "The Independent",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8T7mgnkhWU98QqH2Uct-7MCgUDeHSubgv4zI2AEh-kSDJfu2ftp49CHpTOs8"
+        }
+      ]
+    },
+    {
+      "query": "dj lagway",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-10T14:40:00Z",
+      "related_news_urls": [
+        "https://247sports.com/article/baylor-qb-dj-lagway-transfer-portal-294200444/",
+        "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-qb-dj-lagway-enters-transfer-portal-after-stints-at-florida-baylor-143756978.html",
+        "https://www.dallasnews.com/sports/baylor-bears/article/baylor-dj-lagway-jake-spavital-22574530.php"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBn9XujpmTX5j4-mFk0mOIaxRP2jO5yUbMCGqaZcXPdTQMZCb35Zj3yvRGWyM",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/article/baylor-qb-dj-lagway-transfer-portal-294200444/",
+          "title": "Baylor QB DJ Lagway to enter transfer portal",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBn9XujpmTX5j4-mFk0mOIaxRP2jO5yUbMCGqaZcXPdTQMZCb35Zj3yvRGWyM"
         },
         {
-          "url": "https://www.stereoboard.com/content/view/254112/9",
-          "title": "Bruno Mars Adds Extra UK and European Dates To 2027 The Romantic Tour Due To Pre-Sale Demand",
-          "publisher": "Stereoboard.com",
+          "url": "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-qb-dj-lagway-enters-transfer-portal-after-stints-at-florida-baylor-143756978.html",
+          "title": "College football transfer portal live updates: QB DJ Lagway enters transfer portal after stints at Florida, Baylor",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQu72N7g2AQLLHcMm_ADy2YvzLsuR53Ct7zfRgmAcocPGDtRKcY5-wjGCHcgE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRTYlUt69UCzbItBuyUeyxJTEd5dmW8jl6Jd2OFGS5JIz9gsedj_xP86TdJJE"
+        },
+        {
+          "url": "https://www.dallasnews.com/sports/baylor-bears/article/baylor-dj-lagway-jake-spavital-22574530.php",
+          "title": "Baylor's QB DJ Lagway, OC Jake Spavital are apparently moving on amid coaching change",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM_BbimOY7o8_cs3Oof5nkQXEXDwA2MIIVAP9USJplKjFItX6bD2GzUZauNW4"
         }
       ]
     },
@@ -293,7 +258,7 @@
       "related_news_urls": [
         "https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-shows-due-to-emergency-fans-praying-god-is-in-control.html",
         "https://www.countryinsider.com/news/family-emergency-prompts-jamey-johnson-to-cancel-shows/article_ba98cb38-d574-4a86-9903-b9b0dae4d9d8.html",
-        "https://countryrebel.com/jamey-johnson-cancels-tour-dates-family-emergency/"
+        "https://www.nacionale.com/en/articles/why-did-jamey-johnson-cancel-shows-family-emergency-refunds"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjP3uY150X2_B8JhrMqEUdDguXpxxHeoSbf9po2_Y8Vx4bX_2GZICz2maETas",
       "image_credit": "PennLive.com",
@@ -313,17 +278,52 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSY1bm6D9ZYCCQnFyNErcyM_vGZrdO850QJev0I9WQOO_WFPLMPxAr7o90gsqc"
         },
         {
-          "url": "https://countryrebel.com/jamey-johnson-cancels-tour-dates-family-emergency/",
-          "title": "Jamey Johnson Suddenly Cancels 5 Tour Dates “Due To A Family Emergency”",
-          "publisher": "Country Rebel",
+          "url": "https://www.nacionale.com/en/articles/why-did-jamey-johnson-cancel-shows-family-emergency-refunds",
+          "title": "Why did Jamey Johnson cancel his shows? A family emergency; five West Coast dates are off",
+          "publisher": "Nacionale",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3M4EdzSLkvOKOsw3v1h0lhhHwdjAkgucD-bw1MbMYOHdJC_MrKn5yCSrItmk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ5xSM6ub2n02buqoEjunh1LtXYV6lWPfaP3aW67yH8Hp-2rfwOW7XK-sL7NA"
+        }
+      ]
+    },
+    {
+      "query": "fbi director kash patel",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T14:30:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
+        "https://www.bloomberg.com/news/articles/2026-12-10/fbi-hack-exposed-data-on-agents-judges-and-white-house-staff",
+        "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyobt6ScAtllC9YoNYAe8uSRjThSqVsYpwWcFWJa0cVhLpefJqBWo_xAZO6A",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
+          "title": "Rep. Raskin accuses Kash Patel of cover-up after FBI crime database hit by cyberattack",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyobt6ScAtllC9YoNYAe8uSRjThSqVsYpwWcFWJa0cVhLpefJqBWo_xAZO6A"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/fbi-hack-exposed-data-on-agents-judges-and-white-house-staff",
+          "title": "FBI Hack Exposed Data on Agents, Judges and White House Staff",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRlAfvxh9VMhj1jJXbIx7Zmb_G1FKsBMdjcv3ghD4yFXpmvigO2uwFZovD-tA"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+          "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUl1M37FI_cxAQYJfbH8DqB9wSGnREVJXYwaOqbup9OWNAUtrhK3eBuBVqrX4"
         }
       ]
     },
     {
       "query": "jake spavital",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-10T14:30:00Z",
       "related_news_urls": [
         "https://247sports.com/college/arkansas/article/jake-spavital-new-arkansas-offensive-coordinator-294199954/",
