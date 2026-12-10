@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T05:35:03.315346Z",
+  "checked_at": "2026-12-10T06:01:56.447660Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "san jose sea lions",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T05:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7846104/2026/12/08/pwhl-opening-weekend-records-debuts/",
+        "https://www.nbcbayarea.com/news/local/fans-sap-center-packed-sea-lions-debut/4186784/",
+        "https://www.thepwhl.com/en/news/2026/december/05/minnesota-edges-san-jose-3-1-in-front-of-record-crowd"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX_C4L1d9h7w1b24FHMjVueSfa-uQBQvaQa52tbJi9QI7LyUZbHRPkJzZjV0A",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7846104/2026/12/08/pwhl-opening-weekend-records-debuts/",
+          "title": "What I’m seeing in the PWHL, from ‘Arf Nation’ and Laila Edwards’ debut to Rule 82 - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX_C4L1d9h7w1b24FHMjVueSfa-uQBQvaQa52tbJi9QI7LyUZbHRPkJzZjV0A"
+        },
+        {
+          "url": "https://www.nbcbayarea.com/news/local/fans-sap-center-packed-sea-lions-debut/4186784/",
+          "title": "Thousands of fans pack SAP Center for the debut of the San Jose Sea Lions",
+          "publisher": "NBC Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBsOXk8KxB0rULGCDjM0GZX5_R9WKvb8Z68ZYJv5ToXA3fN9pbbFbj8sx6sLQ"
+        },
+        {
+          "url": "https://www.thepwhl.com/en/news/2026/december/05/minnesota-edges-san-jose-3-1-in-front-of-record-crowd",
+          "title": "MINNESOTA EDGES SAN JOSE 3-1 IN FRONT OF RECORD CROWD",
+          "publisher": "PWHL",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTszl-lmAB-BTqieVGKmaOxWICBobsL3MqLCnftDKasPiohc17_Glo1JIrnLFk"
+        }
+      ]
+    },
+    {
+      "query": "sj sharks",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T05:30:00Z",
+      "related_news_urls": [
+        "https://sanjosehockeynow.com/san-jose-sharks-collin-graf-los-angeles-kings-preview-lines-35/",
+        "https://www.cbssports.com/fantasy/hockey/news/sharks-collin-graf-dishes-two-assists/",
+        "https://bsinews.id/en/collin-graf-sharks-lineup-impact"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObL8xQiSl8xIs6jvLEnWjvYWQEJ9YlviiQSsiSy6QraIKxfNe-IqljzOUTfU",
+      "image_credit": "San Jose Hockey Now",
+      "news": [
+        {
+          "url": "https://sanjosehockeynow.com/san-jose-sharks-collin-graf-los-angeles-kings-preview-lines-35/",
+          "title": "Preview/Lines #35: Graf Playing With Good Anger, “Conviction”",
+          "publisher": "San Jose Hockey Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObL8xQiSl8xIs6jvLEnWjvYWQEJ9YlviiQSsiSy6QraIKxfNe-IqljzOUTfU"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/hockey/news/sharks-collin-graf-dishes-two-assists/",
+          "title": "Sharks' Collin Graf: Dishes two assists",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP5up4SJF0uqnn869ui-03Q5IcTe6BoVliJ0-ZILxLJUvtoQsY9joRZo1HYnw"
+        },
+        {
+          "url": "https://bsinews.id/en/collin-graf-sharks-lineup-impact",
+          "title": "Collin Graf Strengthens His Role in the San Jose Sharks Lineup",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfw04OBiHf9m3j2dkAos39gtjBqpQOm_yatzqWLXOE0k2s7TPbJobGfwmnjnw"
+        }
+      ]
+    },
+    {
+      "query": "swimming",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T05:30:00Z",
+      "related_news_urls": [
+        "https://swimswam.com/thomas-ceccon-opens-up-about-losing-his-enjoyment-of-swimming-after-disappointing-short-course-worlds/",
+        "https://www.ilfoglio.it/en/sport/2026/12/09/news/le-troppe-domande-senza-risposta-di-thomas-ceccon--416177",
+        "https://www.repubblica.it/en/sport/other-sports/2026/12/06/news/ceccon_in_crisis_i_m_ashamed_i_need_to_rediscover_my_love_of_swimming-425776271/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNdBepbuNNnPhn-_wMJ-scDxG0K4bpR1wneYy1Ff6hjcKDbmUhyKrs1UvJ_d4",
+      "image_credit": "SwimSwam",
+      "news": [
+        {
+          "url": "https://swimswam.com/thomas-ceccon-opens-up-about-losing-his-enjoyment-of-swimming-after-disappointing-short-course-worlds/",
+          "title": "Thomas Ceccon Opens Up About Losing His Enjoyment Of Swimming After Disappointing Short Course Worlds",
+          "publisher": "SwimSwam",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNdBepbuNNnPhn-_wMJ-scDxG0K4bpR1wneYy1Ff6hjcKDbmUhyKrs1UvJ_d4"
+        },
+        {
+          "url": "https://www.ilfoglio.it/en/sport/2026/12/09/news/le-troppe-domande-senza-risposta-di-thomas-ceccon--416177",
+          "title": "Thomas Ceccon’s many unanswered questions",
+          "publisher": "Il Foglio",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjX8rsVglzQAyZOTnTJZ-ii6FcXDEF11baqWUn-PoZmh4hkdCQw4iT3MyWki4"
+        },
+        {
+          "url": "https://www.repubblica.it/en/sport/other-sports/2026/12/06/news/ceccon_in_crisis_i_m_ashamed_i_need_to_rediscover_my_love_of_swimming-425776271/",
+          "title": "Ceccon in crisis: “I’m ashamed; I need to rediscover my love of swimming”",
+          "publisher": "la Repubblica",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgX05fJt_rU42T5haiYDzg5gYC8e4vaMsnixVaF1-bVcLHNBwHsPbpEebhF-I"
+        }
+      ]
+    },
+    {
+      "query": "powerball winner",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T05:30:00Z",
+      "related_news_urls": [
+        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a",
+        "https://www.cincinnati.com/story/news/local/2026/12/09/ohio-lottery-results-wednesday-december-9-2026/93170588007/",
+        "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-wednesday-052040199.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4",
+      "image_credit": "WKYC",
+      "news": [
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a",
+          "title": "Winning Powerball numbers for the $110 million jackpot on Dec. 7, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4"
+        },
+        {
+          "url": "https://www.cincinnati.com/story/news/local/2026/12/09/ohio-lottery-results-wednesday-december-9-2026/93170588007/",
+          "title": "Ohio Lottery Powerball, Pick 3 Midday winning numbers for Dec. 9, 2026",
+          "publisher": "Cincinnati Enquirer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusEOVUYPc9oSltPZuIBXlYPhIEk-GLt5J6pCwXl6eu-qx-7sZSWd_HJGhokc"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-wednesday-052040199.html",
+          "title": "Powerball: See the winning numbers in Wednesday’s $126 million drawing; one ticket in Oregon won",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUDc5vHlm7qez_n5cskiaWKh_I6nsF-6STrUXlPX_xXXFOeoUz0PkwW86sIg"
+        }
+      ]
+    },
     {
       "query": "east asian",
       "approx_searches": "200+",
       "published_at": "2026-12-10T05:20:00Z",
       "related_news_urls": [
         "https://www.reuters.com/business/energy/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium-2026-12-09/",
-        "https://voi.id/en/economy/605567",
-        "https://aktualita.co/en/national/prabowo-inaugurates-karawang-battery-factory"
+        "https://aktualita.co/en/national/prabowo-inaugurates-karawang-battery-factory",
+        "https://energynews.pro/en/indonesia-inaugurates-battery-plant-with-catl-and-launches-two-projects"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M",
       "image_credit": "Reuters",
@@ -26,18 +166,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M"
         },
         {
-          "url": "https://voi.id/en/economy/605567",
-          "title": "US$5.7 Billion Investment, Indonesia Aims to Become the Second Largest Battery Giant in Asia",
-          "publisher": "VOI.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc-p63zAJHVvd60Xo-UlMVugWSOBLS2vEwDaXaKKhrPi9pEn3eJpXsUHrCDss"
-        },
-        {
           "url": "https://aktualita.co/en/national/prabowo-inaugurates-karawang-battery-factory",
           "title": "Prabowo Scheduled to Inaugurate Battery Factory in Karawang, Ecosystem Investment Reaches IDR 96 Trillion",
           "publisher": "Aktualita.co",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX3nujB5TeF880GyOjxNDe0-5yx2FneZSYDez-ci9rI8Ft8FLyNzdLV9AOttY"
+        },
+        {
+          "url": "https://energynews.pro/en/indonesia-inaugurates-battery-plant-with-catl-and-launches-two-projects",
+          "title": "Indonesia Inaugurates Battery Plant With CATL and Launches Two Projects",
+          "publisher": "energynews.pro",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwVyCRWpoOnI3OGrAD8VTf2jAxpEs0WPtmREYDn77UC8lU2sgKSTPgxu0ANTA"
         }
       ]
     },
@@ -77,58 +217,23 @@
       ]
     },
     {
-      "query": "nvidia ceo jensen huang",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T05:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cw62pd2vdv0go",
-        "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-        "https://www.reuters.com/legal/litigation/takeaways-nvidias-delayed-quarterly-filing-ceo-pay-cut-2026-12-10/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6foG8RHnve_Ak6eCqu9s95Vu2TRlMIKcKYJkJivf3NcxXvVzOEgV2tMAn3Qo",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6foG8RHnve_Ak6eCqu9s95Vu2TRlMIKcKYJkJivf3NcxXvVzOEgV2tMAn3Qo"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7iebMB_hTBbd3idJijdFgVtYhEnMRb4ymTdwilWAkkIZNa78Ok3W3c6fN154"
-        },
-        {
-          "url": "https://www.reuters.com/legal/litigation/takeaways-nvidias-delayed-quarterly-filing-ceo-pay-cut-2026-12-10/",
-          "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV5k7S2zX6uMetrMbrhnMSyGrF3Jd2IpLJqbKvxCUvQems1OP46RDgZrjiLxI"
-        }
-      ]
-    },
-    {
       "query": "karely ruiz",
       "approx_searches": "200+",
       "published_at": "2026-12-10T05:00:00Z",
       "related_news_urls": [
-        "https://www.aztecapuebla.com/noticias/karely-ruiz-se-vuelve-tendencia-tras-revelar-amorio-con-santa-fe-klan-mientras-estaba-con-su-actual-esposo/",
+        "https://www.aztecajalisco.com/tendenciayviral/santa-fe-klan-desmiente-a-karely-ruiz-niega-haber-sido-su-novio-tras-polemica-confesion-sobre-su-esposo/",
         "https://www.record.com.mx/historia/karely-ruiz-engano-a-su-esposo-con-santa-fe-klan-el-rapero-rompe-el-silencio-2026120904403864103",
-        "https://www.excelsior.com.mx/espectaculos/santa-fe-klan-niega-romance-con-karely-ruiz-nunca-fuimos-novios-ni-nada"
+        "https://lamejor.com.mx/news/2026/12/8/santa-fe-klan-desmiente-las-declaraciones-que-karely-ruiz-hizo-en-la-mansion-vip-2-nunca-fuimos-novios-29356.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBzDuISuk_m6C93LZyr7mBwA-GfOTQA85EdO6dMKTekkJu_81UK8m881WyTxc",
-      "image_credit": "Azteca Puebla",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMiSDkI4Xta-WuCaOjQU149mBJwY6bm0DVRVCfDGVOtdDPKUzb15O-bgmk6tE",
+      "image_credit": "TV Azteca Jalisco",
       "news": [
         {
-          "url": "https://www.aztecapuebla.com/noticias/karely-ruiz-se-vuelve-tendencia-tras-revelar-amorio-con-santa-fe-klan-mientras-estaba-con-su-actual-esposo/",
-          "title": "Karely Ruiz se vuelve tendencia tras revelar amorío con Santa Fe Klan mientras estaba con su actual esposo",
-          "publisher": "Azteca Puebla",
+          "url": "https://www.aztecajalisco.com/tendenciayviral/santa-fe-klan-desmiente-a-karely-ruiz-niega-haber-sido-su-novio-tras-polemica-confesion-sobre-su-esposo/",
+          "title": "¡Santa Fe Klan DESMIENTE a Karely Ruiz! Niega haber sido su novio tras polémica confesión sobre su esposo",
+          "publisher": "TV Azteca Jalisco",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBzDuISuk_m6C93LZyr7mBwA-GfOTQA85EdO6dMKTekkJu_81UK8m881WyTxc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMiSDkI4Xta-WuCaOjQU149mBJwY6bm0DVRVCfDGVOtdDPKUzb15O-bgmk6tE"
         },
         {
           "url": "https://www.record.com.mx/historia/karely-ruiz-engano-a-su-esposo-con-santa-fe-klan-el-rapero-rompe-el-silencio-2026120904403864103",
@@ -138,11 +243,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6bGeUoeyQtoxuim5YmdxYlqUBhxtYXCYvDCUCnCQoM83TDPpaDUi3lmt8ZtI"
         },
         {
-          "url": "https://www.excelsior.com.mx/espectaculos/santa-fe-klan-niega-romance-con-karely-ruiz-nunca-fuimos-novios-ni-nada",
-          "title": "Santa Fe Klan niega romance con Karely Ruiz: “Nunca fuimos novios ni nada”",
-          "publisher": "Excélsior",
+          "url": "https://lamejor.com.mx/news/2026/12/8/santa-fe-klan-desmiente-las-declaraciones-que-karely-ruiz-hizo-en-la-mansion-vip-2-nunca-fuimos-novios-29356.html",
+          "title": "Santa Fe Klan desmiente las declaraciones que Karely Ruiz hizo en La Mansión VIP 2: \"Nunca fuimos novios\"",
+          "publisher": "La Mejor FM",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyF9y-wHZltak5F4sfT4CpzcpRhfFvV7ZCwEFqa0DCenJKbp_deCJeiM-VWL4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5xjI9g0WY-vGglaRncF5m7u5x2glTX0zaufEItEiH-MGCUX2KkGE7F5KoaPg"
         }
       ]
     },
@@ -186,26 +291,26 @@
       "approx_searches": "500+",
       "published_at": "2026-12-10T04:50:00Z",
       "related_news_urls": [
+        "https://sports.yahoo.com/mma/articles/alex-pereira-confident-ufc-335-042814860.html",
         "https://www.sherdog.com/news/news/Former-UFC-champ-questions-whether-Alex-Pereira-belongs-at-heavyweight-203923",
-        "https://sports.yahoo.com/mma/articles/brazilian-mma-insiders-warn-alex-001208583.html",
         "https://www.bjpenn.com/mma-news/michael-bisping/michael-bisping-questions-alex-pereiras-reaction-to-ufc-freedom-250-defeat/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDwrF4h_crv1OKP6dxPBp9WJyAjIkK2OBME6_jJsHgVRX0s7RGg7fTOAox7g",
-      "image_credit": "Sherdog",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB-VaSWWep_LLj_Bqdl1XtjwAr5zDW3QARImR0AQg-3e3dEP1aGI0ikVoOrcY",
+      "image_credit": "Yahoo Sports",
       "news": [
+        {
+          "url": "https://sports.yahoo.com/mma/articles/alex-pereira-confident-ufc-335-042814860.html",
+          "title": "Alex Pereira Confident UFC 335 Victory Over Sergei Pavlovich Will Secure His Next Heavyweight Title Shot",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB-VaSWWep_LLj_Bqdl1XtjwAr5zDW3QARImR0AQg-3e3dEP1aGI0ikVoOrcY"
+        },
         {
           "url": "https://www.sherdog.com/news/news/Former-UFC-champ-questions-whether-Alex-Pereira-belongs-at-heavyweight-203923",
           "title": "Former UFC champ questions whether Alex Pereira belongs at heavyweight",
           "publisher": "Sherdog",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDwrF4h_crv1OKP6dxPBp9WJyAjIkK2OBME6_jJsHgVRX0s7RGg7fTOAox7g"
-        },
-        {
-          "url": "https://sports.yahoo.com/mma/articles/brazilian-mma-insiders-warn-alex-001208583.html",
-          "title": "Brazilian MMA insiders warn Alex Pereira of dangers against Sergei Pavlovich at UFC 335",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBMCuf6i9_OoF66BCl0_VEeqO_WsGV9Ed0GrODTBluND2Nn8DRrfXC3OBGeKY"
         },
         {
           "url": "https://www.bjpenn.com/mma-news/michael-bisping/michael-bisping-questions-alex-pereiras-reaction-to-ufc-freedom-250-defeat/",
@@ -217,142 +322,29 @@
       ]
     },
     {
-      "query": "state unemployment systems ai attacks",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T04:40:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
-        "https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/",
-        "https://www.khou.com/article/news/local/texas-unemployment-benefits-website-down-artifical-intelligence-attacks/285-2feb8a38-75ce-4cdd-bac9-b08654ac88df"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9p03qPL2ZP_OXNmCad-Xr05Pu-ypo4a_fjH4XpomoSsiCySQsgCHaoN2G8gw",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
-          "title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9p03qPL2ZP_OXNmCad-Xr05Pu-ypo4a_fjH4XpomoSsiCySQsgCHaoN2G8gw"
-        },
-        {
-          "url": "https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/",
-          "title": "Unemployment portals offline in at least 8 states; feds launch criminal probe",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0mdaH-5LViPIHwWX5qmYiBoq2FAAsvUrj3JCS6DphHnOxk_89Qo0s87BYG9o"
-        },
-        {
-          "url": "https://www.khou.com/article/news/local/texas-unemployment-benefits-website-down-artifical-intelligence-attacks/285-2feb8a38-75ce-4cdd-bac9-b08654ac88df",
-          "title": "Texas among states experiencing unemployment website outages amid reported AI attacks",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqY-AkXW6vpRQy9sciO11E4Odx6l5kwxAhgkyEzv5zQsBmGrdJAHssqfGn-IM"
-        }
-      ]
-    },
-    {
-      "query": "western oregon wolves men's basketball vs oregon ducks men's basketball",
+      "query": "kaleena smith",
       "approx_searches": "200+",
-      "published_at": "2026-12-10T04:40:00Z",
+      "published_at": "2026-12-10T04:50:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/college-basketball/news/oregon-snaps-two-game-skid-with-92-59-rout-of-western-oregon/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/ducks-fly-wolves-big-win-043206911.html",
-        "https://kbnd.com/kbndsports/970287"
+        "https://sports.yahoo.com/high-school-sports/articles/girls-basketball-game-week-ontario-022755283.html",
+        "https://www.thesportingtribune.com/2026/12/09/bullis-ontario-christian-photos"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9_l0vQb0DMwMEuUL0DfNSFhMjAvXMJs29598mMNUdfryYByKmxNPmBkjvwhw",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/college-basketball/news/oregon-snaps-two-game-skid-with-92-59-rout-of-western-oregon/",
-          "title": "Oregon snaps two-game skid with 92-59 rout of Western Oregon",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9_l0vQb0DMwMEuUL0DfNSFhMjAvXMJs29598mMNUdfryYByKmxNPmBkjvwhw"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ducks-fly-wolves-big-win-043206911.html",
-          "title": "Ducks fly by Wolves in big win over Western Oregon",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVBQYS_UsgYUl7TI7evHUZEHj1G7DffNYNdEhpC6q7sC-jGJ3A7FKmnr5X_Ts"
-        },
-        {
-          "url": "https://kbnd.com/kbndsports/970287",
-          "title": "Duck MBB tonight on KBND!",
-          "publisher": "KBND",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzAYJP-kfYIQ-31NxOEVYSULnDMfTYqVAF39nZBXEwpD_tGgx-jbfsks8EBw"
-        }
-      ]
-    },
-    {
-      "query": "nfr round 7 results",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T04:40:00Z",
-      "related_news_urls": [
-        "https://www.si.com/fannation/rodeo/news/joel-harris-takes-bold-gamble-nfr-average-leader-wins-round-7",
-        "https://www.myfoxzone.com/article/sports/local-sports/san-angelos-harris-brothers-are-making-noise-at-the-national-finals-rodeo/504-521f0c8e-b653-4cf1-87e4-61b1a8929367",
-        "https://calgaryherald.com/sports/nantons-peso-carries-ty-harris-to-round-4-tie-down-roping-win-at-national-finals-rodeo/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfm7fqbjTbWJ5CfUD9xBYOJybIyHo4UEMpaEQAjexT43E5ZYRgdJQqLU5XOrE",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/fannation/rodeo/news/joel-harris-takes-bold-gamble-nfr-average-leader-wins-round-7",
-          "title": "Joel Harris Takes Bold Gamble as NFR Average Leader and Wins Round 7",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfm7fqbjTbWJ5CfUD9xBYOJybIyHo4UEMpaEQAjexT43E5ZYRgdJQqLU5XOrE"
-        },
-        {
-          "url": "https://www.myfoxzone.com/article/sports/local-sports/san-angelos-harris-brothers-are-making-noise-at-the-national-finals-rodeo/504-521f0c8e-b653-4cf1-87e4-61b1a8929367",
-          "title": "San Angelo's Harris brothers are making noise at the National Finals Rodeo",
-          "publisher": "myfoxzone.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_ZSzAynqly5F7b1bRdVuvQfBeKvI8Hb454OaJ56EjeCO8pSLwgJJPkbyrtM"
-        },
-        {
-          "url": "https://calgaryherald.com/sports/nantons-peso-carries-ty-harris-to-round-4-tie-down-roping-win-at-national-finals-rodeo/",
-          "title": "Nanton’s Peso carries Ty Harris to Round 4 tie-down roping win at National Finals Rodeo",
-          "publisher": "Calgary Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzhJdt0k4274GTGCSQtVge6H3WGi7XUHJBoso_pxJhYLX9ciw6v3RpTtsB3yM"
-        }
-      ]
-    },
-    {
-      "query": "los angeles dodgers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T04:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/los-angeles-dodgers-abruptly-lose-224922731.html",
-        "https://www.truebluela.com/los-angeles-dodgers-prospects/128574/dodgers-rule-5-draft-max-alba-garrett-mcdaniels",
-        "https://dodgersnation.com/dodgers-lose-5-players-add-1-in-milb-rule-5-draft/2026/12/09/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9P5tLyj16dS4LsQUf_7QcBO1JHUAfNsMW3UJXAY-U4LHHdsXbFHSV5RLtbKE",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlQOVJ4s9zW-xRUIb0YqAKn4gwW1zZ2Tx8jjv2MHqc9Tkm-xPRTLk1vwYzLPU",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/mlb/articles/los-angeles-dodgers-abruptly-lose-224922731.html",
-          "title": "Los Angeles Dodgers Abruptly Lose 21-Year-Old Slugger to Blue Jays",
+          "url": "https://sports.yahoo.com/high-school-sports/articles/girls-basketball-game-week-ontario-022755283.html",
+          "title": "Girls Basketball Game of the Week: Ontario Christian Hosts Bullis in Top-3 Showdown",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9P5tLyj16dS4LsQUf_7QcBO1JHUAfNsMW3UJXAY-U4LHHdsXbFHSV5RLtbKE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlQOVJ4s9zW-xRUIb0YqAKn4gwW1zZ2Tx8jjv2MHqc9Tkm-xPRTLk1vwYzLPU"
         },
         {
-          "url": "https://www.truebluela.com/los-angeles-dodgers-prospects/128574/dodgers-rule-5-draft-max-alba-garrett-mcdaniels",
-          "title": "Dodgers select Max Alba, lose 5 minor leaguers in Rule 5 Draft",
-          "publisher": "True Blue LA",
+          "url": "https://www.thesportingtribune.com/2026/12/09/bullis-ontario-christian-photos",
+          "title": "TST Images: Ontario Christian defeats Bullis (MD) at Ontario Christian H.S. in girls basketball, 74-55.",
+          "publisher": "The Sporting Tribune",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuvK2MRSYXDjilVnskLn3QL1KLXVDUoym4aL-fwBiY_fzKpC7EPzQryzOY1YY"
-        },
-        {
-          "url": "https://dodgersnation.com/dodgers-lose-5-players-add-1-in-milb-rule-5-draft/2026/12/09/",
-          "title": "Dodgers Lose 5 Players, Add 1 in MiLB Rule 5 Draft",
-          "publisher": "Dodgers Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjtl7oAHPYlFzbU2Jk3zrY8OLOy_-PrNkYilbMnCRnkQUmG1Qp67FstFBOhaI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShM4OqRZCRCD33XVY9GdT7Kywl2G38UrLlI2gb5EcEGSN2qdl6EKoozXvgkJ4"
         }
       ]
     }
