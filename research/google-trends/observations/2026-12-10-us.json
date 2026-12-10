@@ -3,82 +3,187 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T11:32:47.481001Z",
+  "checked_at": "2026-12-10T12:02:02.150086Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "bay news 9",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T11:10:00Z",
+      "query": "xrp ledger",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T11:40:00Z",
       "related_news_urls": [
-        "https://www.fox13news.com/news/cambridge-christian-community-mourns-teen-quarterback-after-cancer-battle",
-        "https://baynews9.com/fl/tampa/news/2026/12/09/16-year-old-quarterback-tyler-harrison-dies-after-battle-with-bone-cancer",
-        "https://www.foxnews.com/outkick-sports/bucs-qb-baker-mayfield-shares-emotional-tribute-15-year-old-quarterback-tyler-harrison-dies-cancer"
+        "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+        "https://www.tradingview.com/news/u_today:ed9af3f1f094b:0-xrp-ledger-xrp-gets-first-test-of-quantum-security-built-for-bitcoin-btc/",
+        "https://cryptonews.net/news/altcoins/33871604/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRco3290MTkI5Wx6HOaFc89t1uIkSu01iwVFTRFRicUJEIYGQyTzAhxQP9SkMg",
-      "image_credit": "FOX 13 Tampa Bay",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNJqOs5_TQPyrxivZE9wswNu6_Duiowqv0DlrV_6hr0MlcPFklNQAmgD1J8N0",
+      "image_credit": "CoinDesk",
       "news": [
         {
-          "url": "https://www.fox13news.com/news/cambridge-christian-community-mourns-teen-quarterback-after-cancer-battle",
-          "title": "Cambridge Christian community mourns teen quarterback after cancer battle",
-          "publisher": "FOX 13 Tampa Bay",
+          "url": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+          "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
+          "publisher": "CoinDesk",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRco3290MTkI5Wx6HOaFc89t1uIkSu01iwVFTRFRicUJEIYGQyTzAhxQP9SkMg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNJqOs5_TQPyrxivZE9wswNu6_Duiowqv0DlrV_6hr0MlcPFklNQAmgD1J8N0"
         },
         {
-          "url": "https://baynews9.com/fl/tampa/news/2026/12/09/16-year-old-quarterback-tyler-harrison-dies-after-battle-with-bone-cancer",
-          "title": "16-year-old quarterback Tyler Harrison dies after battle with bone cancer",
-          "publisher": "Bay News 9",
+          "url": "https://www.tradingview.com/news/u_today:ed9af3f1f094b:0-xrp-ledger-xrp-gets-first-test-of-quantum-security-built-for-bitcoin-btc/",
+          "title": "XRP Ledger (XRP) Gets First Test of Quantum Security Built for Bitcoin (BTC)",
+          "publisher": "TradingView",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsaqMpcszgmJOAJFgAScq7qv5reT0FMpHdDDdQ6ldCbWKZYFpnxCaUcf4n74s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
         },
         {
-          "url": "https://www.foxnews.com/outkick-sports/bucs-qb-baker-mayfield-shares-emotional-tribute-15-year-old-quarterback-tyler-harrison-dies-cancer",
-          "title": "Bucs QB Baker Mayfield shares emotional tribute after 15-year-old quarterback Tyler Harrison dies of cancer",
-          "publisher": "Fox News",
+          "url": "https://cryptonews.net/news/altcoins/33871604/",
+          "title": "XRP’s quantum defense could hinge on a wallet feature that already exists",
+          "publisher": "Cryptonews.net",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3nCXr8oX_R1M6IOVf0DFwDTeo8Jere96OhA1YL2VLYZaCwi-fwhTA6-3cOxQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSY0RDdNAnQL_NcLy0tgt4GwP8qHb2MR3KaHb34CVvJja5gX6dy59DwJULEp9k"
         }
       ]
     },
     {
-      "query": "florida",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T11:10:00Z",
+      "query": "lamar jackson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T11:40:00Z",
       "related_news_urls": [
-        "https://www.wtsp.com/article/news/local/hillsboroughcounty/amanda-brown-willie-crain-jr-execution-tampa-florida/67-cc1dc8c7-cddb-417c-94de-aef7e82390f0",
-        "https://www.nbcnews.com/news/us-news/floridas-last-scheduled-execution-record-year-man-convicted-rcna613861",
-        "https://www.usatoday.com/story/news/nation/2026/12/08/willie-seth-crain-florida-execution-amanda-brown/93151858007/"
+        "https://www.courier-journal.com/story/sports/college/louisville/2026/12/10/lamar-jackson-louisville-10-years-heisman-trophy-inspiring-derby-city/93037234007/",
+        "https://www.courier-journal.com/story/sports/columnists/c-l-brown/2026/12/10/louisville-football-lamar-jackson-heisman-trophy-anniversary-bobby-petrino/93089854007/",
+        "https://heavy.com/sports/nfl/tampa-bay-buccaneers/buccaneers-todd-bowles-lamar-jackson-admission/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9w3Fj1qeSWeEt0-WRc9W-0bNRXr2ZKeSEu-FEdimGVr5Demo3IfyYDxvGzBI",
-      "image_credit": "wtsp.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE107KGuYEHLsS27Jzn6a3FM6WWelh5S3z_Cv0iyITKHIP0qSl_AqCxBlaLlU",
+      "image_credit": "The Courier-Journal",
       "news": [
         {
-          "url": "https://www.wtsp.com/article/news/local/hillsboroughcounty/amanda-brown-willie-crain-jr-execution-tampa-florida/67-cc1dc8c7-cddb-417c-94de-aef7e82390f0",
-          "title": "‘I never forgot her’: Amanda Brown’s brother hopes for answers ahead of killer’s execution",
-          "publisher": "wtsp.com",
+          "url": "https://www.courier-journal.com/story/sports/college/louisville/2026/12/10/lamar-jackson-louisville-10-years-heisman-trophy-inspiring-derby-city/93037234007/",
+          "title": "How Lamar Jackson inspired Louisville 10 years ago with Heisman Trophy win | Exclusive",
+          "publisher": "The Courier-Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9w3Fj1qeSWeEt0-WRc9W-0bNRXr2ZKeSEu-FEdimGVr5Demo3IfyYDxvGzBI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE107KGuYEHLsS27Jzn6a3FM6WWelh5S3z_Cv0iyITKHIP0qSl_AqCxBlaLlU"
         },
         {
-          "url": "https://www.nbcnews.com/news/us-news/floridas-last-scheduled-execution-record-year-man-convicted-rcna613861",
-          "title": "Florida’s last scheduled execution in a record year is a man convicted of killing a 7-year-old girl",
-          "publisher": "NBC News",
+          "url": "https://www.courier-journal.com/story/sports/columnists/c-l-brown/2026/12/10/louisville-football-lamar-jackson-heisman-trophy-anniversary-bobby-petrino/93089854007/",
+          "title": "Louisville football gave Lamar Jackson right showcase for Heisman win",
+          "publisher": "The Courier-Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdYDlOcMg8wW3piIL1aM7BnYvrd8k1qKogwyJTyw66Hm-uZW4DeLcIQXYwZy4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM7wrp0Pa-FLZI5nXWtJb1jglMXF6J29IXf38Xs4TvkGOVXzwZKKXBI0quyJQ"
         },
         {
-          "url": "https://www.usatoday.com/story/news/nation/2026/12/08/willie-seth-crain-florida-execution-amanda-brown/93151858007/",
-          "title": "Girl's mom brought home a new man. She was never seen alive again",
-          "publisher": "USA Today",
+          "url": "https://heavy.com/sports/nfl/tampa-bay-buccaneers/buccaneers-todd-bowles-lamar-jackson-admission/",
+          "title": "Buccaneers’ Todd Bowles Makes Eye-Opening Admission About Lamar Jackson",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbqtf3R8xUxlZhcc1-yxvSXNX6wNd9nWDfm1sMfC-qBRQw_9YuzxYQP2WFTZE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRi5NCBc-xloOrAijdXaBuHVqlVdwQ4EGgjXOcdc5cEhDEW1faIpSDrEo9KOk"
+        }
+      ]
+    },
+    {
+      "query": "gabby petito",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T11:40:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/gabby-petito-wrongful-death-lawsuit-moab-police-utah/",
+        "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
+        "https://www.sltrib.com/news/politics/2026/12/09/utah-supreme-court-hears-arguments/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBMap7xRwcw-fFlIWIL48udJ87mpfvSv7FIPKLtIYzO2zl8dDK1C__VBjx3OM",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/gabby-petito-wrongful-death-lawsuit-moab-police-utah/",
+          "title": "Gabby Petito's parents bring lawsuit to Utah Supreme Court, alleging officers could have prevented her death",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBMap7xRwcw-fFlIWIL48udJ87mpfvSv7FIPKLtIYzO2zl8dDK1C__VBjx3OM"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
+          "title": "Utah supreme court to weigh reviving Gabby Petito wrongful death lawsuit",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWKULERN9W6oZGYJYfIfcsZTNSdyMQbeEtJEFqHvD3-TiiIVH4_2s40xFDhec"
+        },
+        {
+          "url": "https://www.sltrib.com/news/politics/2026/12/09/utah-supreme-court-hears-arguments/",
+          "title": "‘We’re here to save people’s lives’: Gabby Petito’s family presses Utah Supreme Court to allow wrongful death lawsuit",
+          "publisher": "The Salt Lake Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjQwyJbaZ8qTF726qCSEpfSgfnIw2bMjZbDTGn-gNsMNxm1z6t5aS9eAj3wt4"
+        }
+      ]
+    },
+    {
+      "query": "weather.com",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T11:40:00Z",
+      "related_news_urls": [
+        "https://weather.com/2026/12/09/storms/severe/severe-outbreak-recap-south-arkansas-ef3-tornado",
+        "https://www.wowktv.com/weather/wild-wonderful-weather/wild-wonderful-weather-breaking-down-the-pattern-behind-decembers-severe-weather/",
+        "https://www.newsbreak.com/the-mirror-us-1900780/5054907445456-david-muir-shares-news-of-major-storms-hitting-us-as-viewers-concerned-about-damaging-winds"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSELQC46FxV8OBVME2fOZTlac7CWiyBRegkLalCVoH0n3oUou0QO7widzx5NfA",
+      "image_credit": "The Weather Channel",
+      "news": [
+        {
+          "url": "https://weather.com/2026/12/09/storms/severe/severe-outbreak-recap-south-arkansas-ef3-tornado",
+          "title": "December outbreak spawned more than 50 tornadoes, including Arkansas EF3",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSELQC46FxV8OBVME2fOZTlac7CWiyBRegkLalCVoH0n3oUou0QO7widzx5NfA"
+        },
+        {
+          "url": "https://www.wowktv.com/weather/wild-wonderful-weather/wild-wonderful-weather-breaking-down-the-pattern-behind-decembers-severe-weather/",
+          "title": "Wild Wonderful Weather: Breaking down the pattern behind December’s severe weather",
+          "publisher": "WOWK 13 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2NG-p7Ef7EReG5Tu6HlBF_OpVC-wJRSXLY0JKxId0u0aJm3gZSwxu5iwn5gA"
+        },
+        {
+          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5054907445456-david-muir-shares-news-of-major-storms-hitting-us-as-viewers-concerned-about-damaging-winds",
+          "title": "David Muir shares news of major storms hitting US as viewers concerned about 'damaging winds'",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTySFtI5N2jyMvPOCBvLKCBOZ1gMcuOfknUZ6_YjvA6vc8om7Awk5n0qhwV2b8"
+        }
+      ]
+    },
+    {
+      "query": "pick 4",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T11:30:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
+        "https://www.tampabay.com/sports/rays/2026/12/09/rule-5-minor-league-draft-kade-bragg-brock-jones-alvaro-mejias-tommy-mccollum-rangers-mets-marlins-brewers/",
+        "https://www.nytimes.com/athletic/7850728/2026/12/09/2026-minor-league-rule-5-draft-results/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEJJ9PBrSGtrjvUmMmpet85LLurRY7nEpOCOIZlswY5KKs3pnSH4IR-mdc8xY",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
+          "title": "The Minor League phase of the Rule 5 Draft is today -- here’s what to know",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEJJ9PBrSGtrjvUmMmpet85LLurRY7nEpOCOIZlswY5KKs3pnSH4IR-mdc8xY"
+        },
+        {
+          "url": "https://www.tampabay.com/sports/rays/2026/12/09/rule-5-minor-league-draft-kade-bragg-brock-jones-alvaro-mejias-tommy-mccollum-rangers-mets-marlins-brewers/",
+          "title": "With no big-league moves, Rays add 1, lose 3 in minor-league Rule 5 draft",
+          "publisher": "Tampa Bay Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZqYpo-905Nq4Y3XIsvVISnmOA5HpzQ1-0iwQfgrBQ4uNF0oBr7Zs0WZg-r_w"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7850728/2026/12/09/2026-minor-league-rule-5-draft-results/",
+          "title": "Sixty-one players selected in the minor-league portion of the Rule 5 draft amid lockout",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfWaRzaug4C72mYpMaIe9djoW0f7w6JcCVNOdFRuTPMhH4lmem6AIYiRVkziI"
         }
       ]
     },
     {
       "query": "brick",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-10T11:00:00Z",
       "related_news_urls": [
         "https://www.bbc.com/news/articles/cw24e2gelnpqo",
@@ -112,24 +217,52 @@
       ]
     },
     {
+      "query": "redfin",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T11:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+        "https://www.foxnews.com/video/6409507829112",
+        "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYCpeBtIshl9GlADr3xxzx_nY2YmlyQsy7hkSr1LUwDVLjm0uHWAyYKDofqyk",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+          "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYCpeBtIshl9GlADr3xxzx_nY2YmlyQsy7hkSr1LUwDVLjm0uHWAyYKDofqyk"
+        },
+        {
+          "url": "https://www.foxnews.com/video/6409507829112",
+          "title": "November home sales plunge as housing market struggles",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8QrYh4wZJCGHQLYwKHdjckuDF7_-AnwDXO6lQby4n9y4MK3JU3tu7VrQPTS8"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+          "title": "November home sales plunge nearly 15%, even as prices finally fall",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrYFkdB1gf75zPTf2shG3rr9ZgysRzGncz06Nrw8cdV6ZEPL5VIr4CnKMuS44"
+        }
+      ]
+    },
+    {
       "query": "marlyne barrett chicago med tribute",
       "approx_searches": "1000+",
       "published_at": "2026-12-10T10:50:00Z",
       "related_news_urls": [
-        "https://people.com/chicago-med-remembers-barrett-with-moving-tribute-after-actress-death-at-48-12362553",
         "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
-        "https://deadline.com/2026/12/chicago-med-tribute-marlyne-barrett-fall-finale-1237246333/"
+        "https://deadline.com/2026/12/chicago-med-tribute-marlyne-barrett-fall-finale-1237246333/",
+        "https://people.com/chicago-med-remembers-barrett-with-moving-tribute-after-actress-death-at-48-12362553"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNlaYbxBJ7Ns6-UwZ-LWp0LxilaeCE045BJ_UyGcMl6qA2sNFdergm7SzTnBI",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrb9hOFbYUQGvr0C2qOPYmUOjeRXyMmmVh9SxcQ6EXH9PSTmZVkG4fNHKHQGc",
+      "image_credit": "The New York Times",
       "news": [
-        {
-          "url": "https://people.com/chicago-med-remembers-barrett-with-moving-tribute-after-actress-death-at-48-12362553",
-          "title": "‘Chicago Med’ Remembers Marlyne Barrett with Special Tribute After Actress’ Death at 48",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNlaYbxBJ7Ns6-UwZ-LWp0LxilaeCE045BJ_UyGcMl6qA2sNFdergm7SzTnBI"
-        },
         {
           "url": "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
           "title": "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48",
@@ -143,6 +276,13 @@
           "publisher": "Deadline",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKmidvRK60-OMKPESVTseqA1bLb9-b2oZJN4qt4ZN5Z6JrLeCIE-N5tqBrKR4"
+        },
+        {
+          "url": "https://people.com/chicago-med-remembers-barrett-with-moving-tribute-after-actress-death-at-48-12362553",
+          "title": "‘Chicago Med’ Remembers Marlyne Barrett with Special Tribute After Actress’ Death at 48",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNlaYbxBJ7Ns6-UwZ-LWp0LxilaeCE045BJ_UyGcMl6qA2sNFdergm7SzTnBI"
         }
       ]
     },
@@ -187,8 +327,8 @@
       "published_at": "2026-12-10T10:40:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
-        "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham",
-        "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-devon-conway-henry-nicholls-partnership-leads-new-zealands-fightback-on-day-two/TNKUAPDUT5G7RKQ24UWDYNZCZM/"
+        "https://www.theguardian.com/sport/2026/dec/10/australia-new-zealand-first-test-day-two-cricket-match-report",
+        "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShzHcu9RRkdPRaOJlHML1O8erSioIZcdJRIyrKDR2Tmi3KVKUv0aWkJYTGpPM",
       "image_credit": "Cricinfo",
@@ -201,158 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShzHcu9RRkdPRaOJlHML1O8erSioIZcdJRIyrKDR2Tmi3KVKUv0aWkJYTGpPM"
         },
         {
+          "url": "https://www.theguardian.com/sport/2026/dec/10/australia-new-zealand-first-test-day-two-cricket-match-report",
+          "title": "New Zealand dig in to frustrate Australia on day two of first Test",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpiPvkV4NUi3OdF1HBxBYUpDbGs4KlinowwxmKf1pb6ZHF5x3uXvoPiE-ERX0"
+        },
+        {
           "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham",
           "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
           "publisher": "cricket.com.au",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPypQulIMnZA_zjQCVT12xUNxVLRj51op9E0Fm-E9Vne4NsuhsKlc5g09UEWs"
-        },
-        {
-          "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-devon-conway-henry-nicholls-partnership-leads-new-zealands-fightback-on-day-two/TNKUAPDUT5G7RKQ24UWDYNZCZM/",
-          "title": "Conway-Nicholls partnership leads Black Caps’ fightback against Australia",
-          "publisher": "NZ Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8lBsw3giWA0hfDTUEIiJhVDhoKc1rr_sLCXARqYFRnouQULBtdUBi6pnikiw"
-        }
-      ]
-    },
-    {
-      "query": "indiana fever",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T10:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
-        "https://www.nytimes.com/athletic/7846241/2026/12/08/indiana-fever-becky-bonner-general-manager/",
-        "https://sports.yahoo.com/wnba/articles/caitlin-clark-aliyah-boston-reported-042629217.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR-daEvAfNlp7N8MEEha234lEyvgopXPOTG7JksQboOI1wdYrB4bhGdRgir8g",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
-          "title": "What are Becky Bonner's priorities as new Indiana Fever GM?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR-daEvAfNlp7N8MEEha234lEyvgopXPOTG7JksQboOI1wdYrB4bhGdRgir8g"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7846241/2026/12/08/indiana-fever-becky-bonner-general-manager/",
-          "title": "Indiana Fever to hire Orlando Magic exec Becky Bonner as GM - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJD87ZmXOwWm7Mx_QWwC7zfjE_-knxO5X9-H5PBT6orWl2k49mh1418KoyI1Y"
-        },
-        {
-          "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-aliyah-boston-reported-042629217.html",
-          "title": "Caitlin Clark & Aliyah Boston’s Reported Meetings With Becky Bonner & Allison Feaster Add Intrigue To Fever’s GM Decision",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxXrdHhzV_O_N58rI642TOFXgw_mP6i5NhwRlusdcTeN_OpAc4jax_GUbNidw"
-        }
-      ]
-    },
-    {
-      "query": "jacksonville weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T10:40:00Z",
-      "related_news_urls": [
-        "https://www.news4jax.com/weather/2026/12/05/plan-ahead-foggy-saturday-start-locally-heavy-rain-gusty-winds-for-some-this-afternoon/",
-        "https://www.wokv.com/news/local/first-alert-weather-dry-morning-commute-afternoon-showersstorm-return/ZSTWTCCJOVHNFGCC3U5AO7LEXA/",
-        "https://www.wtvy.com/2026/12/03/warmup-paused-by-clouds-mist/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZNVz4EKIixKoB2WAD1HplttAbEVjYWCnWkS35R9K_cK9oqlLEPJSPsNdpVsc",
-      "image_credit": "News4JAX",
-      "news": [
-        {
-          "url": "https://www.news4jax.com/weather/2026/12/05/plan-ahead-foggy-saturday-start-locally-heavy-rain-gusty-winds-for-some-this-afternoon/",
-          "title": "Plan Ahead: foggy Saturday start, locally heavy rain, gusty winds for some this afternoon",
-          "publisher": "News4JAX",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZNVz4EKIixKoB2WAD1HplttAbEVjYWCnWkS35R9K_cK9oqlLEPJSPsNdpVsc"
-        },
-        {
-          "url": "https://www.wokv.com/news/local/first-alert-weather-dry-morning-commute-afternoon-showersstorm-return/ZSTWTCCJOVHNFGCC3U5AO7LEXA/",
-          "title": "First Alert Weather: Dry morning commute, afternoon showers/storm return",
-          "publisher": "104.5 WOKV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpsNpFtN4fh-qN5pTjwlpDMzV8RTSAsjpc-Byz_o7qIRT0TAIsP1emyk0-Etw"
-        },
-        {
-          "url": "https://www.wtvy.com/2026/12/03/warmup-paused-by-clouds-mist/",
-          "title": "Warmup Paused By Clouds & Mist",
-          "publisher": "WTVY",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9kTZ7f3s1jKbm0-g0E1Vi9nwkwH3ahOvAATDwMlGSuFDYutz3cq0oZc3aQr4"
-        }
-      ]
-    },
-    {
-      "query": "ciara",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T10:40:00Z",
-      "related_news_urls": [
-        "https://www.architecturaldigest.com/story/ciara-and-russell-wilson-estate-design-by-ryan-saghian",
-        "https://www.revolt.tv/article/ciara-russell-wilson-architectural-digest-home-tour",
-        "https://people.com/ciara-and-russell-wilson-19-acre-family-home-with-bowling-alley-nfl-gym-see-inside-12361231"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8NCgHzw15x8aLWumK7Sdr5r8oxEwk4QO5k7U7ecFsj1wK3wNgSl5UX_p4CKY",
-      "image_credit": "Architectural Digest",
-      "news": [
-        {
-          "url": "https://www.architecturaldigest.com/story/ciara-and-russell-wilson-estate-design-by-ryan-saghian",
-          "title": "At Ciara and Russell Wilson’s Over-the-Top Family Home, Every Night Is Game Night",
-          "publisher": "Architectural Digest",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8NCgHzw15x8aLWumK7Sdr5r8oxEwk4QO5k7U7ecFsj1wK3wNgSl5UX_p4CKY"
-        },
-        {
-          "url": "https://www.revolt.tv/article/ciara-russell-wilson-architectural-digest-home-tour",
-          "title": "Inside Ciara and Russell Wilson’s Connecticut home tour",
-          "publisher": "Revolt TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxkpm7iRDW04h6FV_reLbSvgtCzy-4DklDuEA8JPltxKjvO4IwIKC2zuvctcU"
-        },
-        {
-          "url": "https://people.com/ciara-and-russell-wilson-19-acre-family-home-with-bowling-alley-nfl-gym-see-inside-12361231",
-          "title": "Ciara and Russell Wilson Open the Doors to Their 19-Acre Family Home with a Bowling Alley and Sprawling ‘NFL Gym’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR21ad4udFUK4GOjQaFzsLqehJ-R8BalF228VUtXFsC3Chlj3jkVbIbhFyf6Is"
-        }
-      ]
-    },
-    {
-      "query": "jessica biel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T10:30:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/jessica-biel-makes-blunt-confession-early-sex-life-justin-timberlake-not-kidding",
-        "https://www.eonline.com/news/1438705/jessica-biel-details-her-justin-timberlakes-sex-life-while-dating",
-        "https://extratv.com/2026/12/09/jessica-biel-s-surprise-sex-confession-about-justin-timberlake-relationship/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD9wpyckl8JwbxEPCzxImP88g1Z7jO8NCPMe0U95tMUPEG13DiIhtboibI8_k",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/jessica-biel-makes-blunt-confession-early-sex-life-justin-timberlake-not-kidding",
-          "title": "Jessica Biel makes blunt confession about early sex life with Justin Timberlake: 'I'm not kidding'",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD9wpyckl8JwbxEPCzxImP88g1Z7jO8NCPMe0U95tMUPEG13DiIhtboibI8_k"
-        },
-        {
-          "url": "https://www.eonline.com/news/1438705/jessica-biel-details-her-justin-timberlakes-sex-life-while-dating",
-          "title": "Jessica Biel Makes Cheeky Confession About Her and Justin Timberlake’s Sex Life",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTglhQebd0wA-MMr_e0EZ-cx6jgINDb8BEApCrb7caG5QZGDH4edpR2NCJRFSM"
-        },
-        {
-          "url": "https://extratv.com/2026/12/09/jessica-biel-s-surprise-sex-confession-about-justin-timberlake-relationship/",
-          "title": "Jessica Biel’s Surprise Sex Confession About Justin Timberlake Relationship",
-          "publisher": "Extra",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTafjti6wJJQgYqtqA8sl_agv0iOe86av0YYfhqRCwiws2If-ppCjzoq8RTFWM"
         }
       ]
     }
