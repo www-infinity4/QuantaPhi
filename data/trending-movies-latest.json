@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-10T14:05:14.180861Z",
+  "checked_at": "2026-12-10T14:36:07.069155Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -116,6 +116,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "Bqkjx8ic5kY",
+      "title": "The Land of Nod",
+      "video_id": "Bqkjx8ic5kY",
+      "video_title": "The Land of Nod Teaser Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-10T14:14:46Z",
+      "source_url": "https://www.youtube.com/watch?v=Bqkjx8ic5kY",
+      "poster": "https://i.ytimg.com/vi/Bqkjx8ic5kY/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "YRLnfCSjPt0",
@@ -739,18 +751,6 @@
       "published_at": "2026-11-10T20:07:30Z",
       "source_url": "https://www.youtube.com/watch?v=7SO6VhCk5l4",
       "poster": "https://i.ytimg.com/vi/7SO6VhCk5l4/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "IXxf8PaLKXY",
-      "title": "The Debut",
-      "video_id": "IXxf8PaLKXY",
-      "video_title": "The Debut Trailer #2 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-10T14:53:01Z",
-      "source_url": "https://www.youtube.com/watch?v=IXxf8PaLKXY",
-      "poster": "https://i.ytimg.com/vi/IXxf8PaLKXY/hqdefault.jpg",
       "google_trending": false
     }
   ]
