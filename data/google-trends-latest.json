@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T06:01:56.447660Z",
+  "checked_at": "2026-12-10T06:45:54.057751Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "san jose sea lions",
+      "query": "amy poehler",
       "approx_searches": "200+",
-      "published_at": "2026-12-10T05:40:00Z",
+      "published_at": "2026-12-10T06:30:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7846104/2026/12/08/pwhl-opening-weekend-records-debuts/",
-        "https://www.nbcbayarea.com/news/local/fans-sap-center-packed-sea-lions-debut/4186784/",
-        "https://www.thepwhl.com/en/news/2026/december/05/minnesota-edges-san-jose-3-1-in-front-of-record-crowd"
+        "https://variety.com/2026/tv/news/dig-pilot-airing-on-nbc-1236968847/",
+        "https://deadline.com/2026/12/peacock-amy-poehler-comedy-dig-nbc-airing-1237244181/",
+        "https://www.imdb.com/news/ni66147505/?ref_=ttnw_art_perm"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX_C4L1d9h7w1b24FHMjVueSfa-uQBQvaQa52tbJi9QI7LyUZbHRPkJzZjV0A",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwW7IojM-9A_E3gfflP7hCKGQlvCGf0xdXFXoENaU6l-FDrOOdIwguzhV3ZeM",
+      "image_credit": "Variety",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7846104/2026/12/08/pwhl-opening-weekend-records-debuts/",
-          "title": "What I’m seeing in the PWHL, from ‘Arf Nation’ and Laila Edwards’ debut to Rule 82 - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://variety.com/2026/tv/news/dig-pilot-airing-on-nbc-1236968847/",
+          "title": "‘Dig’ Pilot to Get Special Airing on NBC",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX_C4L1d9h7w1b24FHMjVueSfa-uQBQvaQa52tbJi9QI7LyUZbHRPkJzZjV0A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwW7IojM-9A_E3gfflP7hCKGQlvCGf0xdXFXoENaU6l-FDrOOdIwguzhV3ZeM"
         },
         {
-          "url": "https://www.nbcbayarea.com/news/local/fans-sap-center-packed-sea-lions-debut/4186784/",
-          "title": "Thousands of fans pack SAP Center for the debut of the San Jose Sea Lions",
-          "publisher": "NBC Bay Area",
+          "url": "https://deadline.com/2026/12/peacock-amy-poehler-comedy-dig-nbc-airing-1237244181/",
+          "title": "Peacock’s Amy Poehler Comedy ‘Dig’ To Get NBC Airing",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBsOXk8KxB0rULGCDjM0GZX5_R9WKvb8Z68ZYJv5ToXA3fN9pbbFbj8sx6sLQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScRPTUi_RykORYJk67MraJCfW0lDRZhEUEIoeqqkhT2o6mgVYAXw3R0mYHCtk"
         },
         {
-          "url": "https://www.thepwhl.com/en/news/2026/december/05/minnesota-edges-san-jose-3-1-in-front-of-record-crowd",
-          "title": "MINNESOTA EDGES SAN JOSE 3-1 IN FRONT OF RECORD CROWD",
-          "publisher": "PWHL",
+          "url": "https://www.imdb.com/news/ni66147505/?ref_=ttnw_art_perm",
+          "title": "Hugh Laurie’s New 10-Part Bestselling Series Sets Major Release Amid Season 2 Wait",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTszl-lmAB-BTqieVGKmaOxWICBobsL3MqLCnftDKasPiohc17_Glo1JIrnLFk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBY7x0SZR8h8K-pDY78lyuxQvd1v54YBAnfzpGLpbXIsEDefnDrvnNnrDajU8"
         }
       ]
     },
     {
-      "query": "sj sharks",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T05:30:00Z",
+      "query": "claudia sheinbaum",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T06:30:00Z",
       "related_news_urls": [
-        "https://sanjosehockeynow.com/san-jose-sharks-collin-graf-los-angeles-kings-preview-lines-35/",
-        "https://www.cbssports.com/fantasy/hockey/news/sharks-collin-graf-dishes-two-assists/",
-        "https://bsinews.id/en/collin-graf-sharks-lineup-impact"
+        "https://es-us.noticias.yahoo.com/sheinbaum-pide-gobernadores-preparar-polic%C3%ADas-215825333.html",
+        "https://www.facebook.com/MilenioDiario/videos/durante-su-llegada-al-evento-en-palacio-nacional-la-gobernadora-de-chihuahua-mar/2553637271810431/",
+        "https://udgtv.com/noticias/acuerdan-crear-la-coordinacion-de-inteligencia-financiera/340998"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObL8xQiSl8xIs6jvLEnWjvYWQEJ9YlviiQSsiSy6QraIKxfNe-IqljzOUTfU",
-      "image_credit": "San Jose Hockey Now",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXAaszbZHetz4A10130eV_4XblFu_1i_gZS5yRDz6eSIhiCP1wq3poCtrgfTc",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://sanjosehockeynow.com/san-jose-sharks-collin-graf-los-angeles-kings-preview-lines-35/",
-          "title": "Preview/Lines #35: Graf Playing With Good Anger, “Conviction”",
-          "publisher": "San Jose Hockey Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObL8xQiSl8xIs6jvLEnWjvYWQEJ9YlviiQSsiSy6QraIKxfNe-IqljzOUTfU"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/hockey/news/sharks-collin-graf-dishes-two-assists/",
-          "title": "Sharks' Collin Graf: Dishes two assists",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP5up4SJF0uqnn869ui-03Q5IcTe6BoVliJ0-ZILxLJUvtoQsY9joRZo1HYnw"
-        },
-        {
-          "url": "https://bsinews.id/en/collin-graf-sharks-lineup-impact",
-          "title": "Collin Graf Strengthens His Role in the San Jose Sharks Lineup",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfw04OBiHf9m3j2dkAos39gtjBqpQOm_yatzqWLXOE0k2s7TPbJobGfwmnjnw"
-        }
-      ]
-    },
-    {
-      "query": "swimming",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T05:30:00Z",
-      "related_news_urls": [
-        "https://swimswam.com/thomas-ceccon-opens-up-about-losing-his-enjoyment-of-swimming-after-disappointing-short-course-worlds/",
-        "https://www.ilfoglio.it/en/sport/2026/12/09/news/le-troppe-domande-senza-risposta-di-thomas-ceccon--416177",
-        "https://www.repubblica.it/en/sport/other-sports/2026/12/06/news/ceccon_in_crisis_i_m_ashamed_i_need_to_rediscover_my_love_of_swimming-425776271/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNdBepbuNNnPhn-_wMJ-scDxG0K4bpR1wneYy1Ff6hjcKDbmUhyKrs1UvJ_d4",
-      "image_credit": "SwimSwam",
-      "news": [
-        {
-          "url": "https://swimswam.com/thomas-ceccon-opens-up-about-losing-his-enjoyment-of-swimming-after-disappointing-short-course-worlds/",
-          "title": "Thomas Ceccon Opens Up About Losing His Enjoyment Of Swimming After Disappointing Short Course Worlds",
-          "publisher": "SwimSwam",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNdBepbuNNnPhn-_wMJ-scDxG0K4bpR1wneYy1Ff6hjcKDbmUhyKrs1UvJ_d4"
-        },
-        {
-          "url": "https://www.ilfoglio.it/en/sport/2026/12/09/news/le-troppe-domande-senza-risposta-di-thomas-ceccon--416177",
-          "title": "Thomas Ceccon’s many unanswered questions",
-          "publisher": "Il Foglio",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjX8rsVglzQAyZOTnTJZ-ii6FcXDEF11baqWUn-PoZmh4hkdCQw4iT3MyWki4"
-        },
-        {
-          "url": "https://www.repubblica.it/en/sport/other-sports/2026/12/06/news/ceccon_in_crisis_i_m_ashamed_i_need_to_rediscover_my_love_of_swimming-425776271/",
-          "title": "Ceccon in crisis: “I’m ashamed; I need to rediscover my love of swimming”",
-          "publisher": "la Repubblica",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgX05fJt_rU42T5haiYDzg5gYC8e4vaMsnixVaF1-bVcLHNBwHsPbpEebhF-I"
-        }
-      ]
-    },
-    {
-      "query": "powerball winner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T05:30:00Z",
-      "related_news_urls": [
-        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a",
-        "https://www.cincinnati.com/story/news/local/2026/12/09/ohio-lottery-results-wednesday-december-9-2026/93170588007/",
-        "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-wednesday-052040199.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4",
-      "image_credit": "WKYC",
-      "news": [
-        {
-          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a",
-          "title": "Winning Powerball numbers for the $110 million jackpot on Dec. 7, 2026: See all the prizes hit in Ohio",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4"
-        },
-        {
-          "url": "https://www.cincinnati.com/story/news/local/2026/12/09/ohio-lottery-results-wednesday-december-9-2026/93170588007/",
-          "title": "Ohio Lottery Powerball, Pick 3 Midday winning numbers for Dec. 9, 2026",
-          "publisher": "Cincinnati Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusEOVUYPc9oSltPZuIBXlYPhIEk-GLt5J6pCwXl6eu-qx-7sZSWd_HJGhokc"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-wednesday-052040199.html",
-          "title": "Powerball: See the winning numbers in Wednesday’s $126 million drawing; one ticket in Oregon won",
+          "url": "https://es-us.noticias.yahoo.com/sheinbaum-pide-gobernadores-preparar-polic%C3%ADas-215825333.html",
+          "title": "Sheinbaum pide a gobernadores preparar policías para relevo de Fuerzas Armadas en 2028",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUDc5vHlm7qez_n5cskiaWKh_I6nsF-6STrUXlPX_xXXFOeoUz0PkwW86sIg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXAaszbZHetz4A10130eV_4XblFu_1i_gZS5yRDz6eSIhiCP1wq3poCtrgfTc"
+        },
+        {
+          "url": "https://www.facebook.com/MilenioDiario/videos/durante-su-llegada-al-evento-en-palacio-nacional-la-gobernadora-de-chihuahua-mar/2553637271810431/",
+          "title": "🚨 Durante su llegada al evento en Palacio Nacional, la gobernadora de Chihuahua, Maru Campos, pasó detrás del gabinete federal sin saludar a los titulares de Marina, Gobernación, D",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQnl8UwSfbccpJI7P6nPZFBb3eqobG_hnn3ZVxqKBSlb5DewMbePrfxpUsViY"
+        },
+        {
+          "url": "https://udgtv.com/noticias/acuerdan-crear-la-coordinacion-de-inteligencia-financiera/340998",
+          "title": "Gobernadores acuerdan crear la Coordinación de Inteligencia Financiera",
+          "publisher": "UDG TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBKnD2Kt_Mtf54SuQn_J-TN97LFDNhcG9beJVGCxEmR2-ohd5-J5N2H1SILug"
         }
       ]
     },
     {
-      "query": "east asian",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T05:20:00Z",
+      "query": "tesla model 3",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T06:30:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/business/energy/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium-2026-12-09/",
-        "https://aktualita.co/en/national/prabowo-inaugurates-karawang-battery-factory",
-        "https://energynews.pro/en/indonesia-inaugurates-battery-plant-with-catl-and-launches-two-projects"
+        "https://www.basenor.com/blogs/news/tesla-update-2026-44-25",
+        "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+        "https://autos.yahoo.com/ev-and-future-tech/articles/paranoid-safety-tesla-ceo-elon-234421254.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M",
-      "image_credit": "Reuters",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyjrPE3_32ZH1_hxc09PLkWhLHZFKGEhA6OXeiH6Gddg5DP11CUVwDy7iItQk",
+      "image_credit": "BASENOR",
       "news": [
         {
-          "url": "https://www.reuters.com/business/energy/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium-2026-12-09/",
-          "title": "Indonesia's Prabowo launches battery cell plant backed by CATL consortium",
-          "publisher": "Reuters",
+          "url": "https://www.basenor.com/blogs/news/tesla-update-2026-44-25",
+          "title": "Tesla 2026 Holiday Update (2026.44.25) Lands With FSD v15 and Grok Bots",
+          "publisher": "BASENOR",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyjrPE3_32ZH1_hxc09PLkWhLHZFKGEhA6OXeiH6Gddg5DP11CUVwDy7iItQk"
         },
         {
-          "url": "https://aktualita.co/en/national/prabowo-inaugurates-karawang-battery-factory",
-          "title": "Prabowo Scheduled to Inaugurate Battery Factory in Karawang, Ecosystem Investment Reaches IDR 96 Trillion",
-          "publisher": "Aktualita.co",
+          "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+          "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+          "publisher": "Teslarati",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX3nujB5TeF880GyOjxNDe0-5yx2FneZSYDez-ci9rI8Ft8FLyNzdLV9AOttY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxGbsI7X2jW6T30OXJhhY07SCC0FdrTV7X9ly2Rh16nmDeCuwKkfmQIsAV67Q"
         },
         {
-          "url": "https://energynews.pro/en/indonesia-inaugurates-battery-plant-with-catl-and-launches-two-projects",
-          "title": "Indonesia Inaugurates Battery Plant With CATL and Launches Two Projects",
-          "publisher": "energynews.pro",
+          "url": "https://autos.yahoo.com/ev-and-future-tech/articles/paranoid-safety-tesla-ceo-elon-234421254.html",
+          "title": "‘Paranoid About Safety’: Tesla CEO Elon Musk On Why FSD V15 Advanced Features Stay Gated",
+          "publisher": "Yahoo Autos",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwVyCRWpoOnI3OGrAD8VTf2jAxpEs0WPtmREYDn77UC8lU2sgKSTPgxu0ANTA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCslptFQFNr1Jzxg0vlvfZCRQKOxZ5q3x_sPZkr6aFPTmjzeXz82-Iw1Hsg24"
         }
       ]
     },
     {
-      "query": "sharks",
+      "query": "anime pixel legends codes",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T06:20:00Z",
+      "related_news_urls": [
+        "https://www.ign.com/wikis/anime-pixel-legends-roblox/Hero_Tier_List",
+        "https://demokratis.co.id/en/anime-pixel-legends-pet-skins-guide",
+        "https://beebom.com/anime-pixel-legends-best-team/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxmovc8-JRo8bCkMNIDUnkPJRcRKN6evsrJP4YwSxUmPpfgN7Mwsi2WGFA1_Y",
+      "image_credit": "IGN",
+      "news": [
+        {
+          "url": "https://www.ign.com/wikis/anime-pixel-legends-roblox/Hero_Tier_List",
+          "title": "Hero Tier List",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxmovc8-JRo8bCkMNIDUnkPJRcRKN6evsrJP4YwSxUmPpfgN7Mwsi2WGFA1_Y"
+        },
+        {
+          "url": "https://demokratis.co.id/en/anime-pixel-legends-pet-skins-guide",
+          "title": "Anime Pixel Legends Guide Reveals 11 Pet Skins and Bonuses",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqU9HK9rsd1TFORyDAOksukm8qr6X4hyLvh-d-4k_WQqHC0yYnUHRJR6bXuWw"
+        },
+        {
+          "url": "https://beebom.com/anime-pixel-legends-best-team/",
+          "title": "Anime Pixel Legends Best Team for Update 3.2",
+          "publisher": "Beebom",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX15_HULIU2YDncbCni7AIM4KMGam5o-3Db8YhWVkbAqzhgm7FPVTjX0O75yI"
+        }
+      ]
+    },
+    {
+      "query": "andrew scott",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T06:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/videos/why-andrew-scott-spits-leo-090000120.html",
+        "https://www.newsweek.com/entertainment/celebrity-news/how-leo-reich-used-andrew-scott-to-hook-viewers-it-gets-worse-12801310",
+        "https://www.queerty.com/it-gets-worse-star-leo-reich-opens-up-about-filming-that-steamy-scene-with-andrew-scott-20261206/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCgYRYusVLHNx2rkBYkwSlh5llu8LyN8llTvZkGOua-gquwXN4btp1xrdCQ0Q",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/videos/why-andrew-scott-spits-leo-090000120.html",
+          "title": "Why Andrew Scott Spits in Leo Reich’s Face in ‘It Gets Worse’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCgYRYusVLHNx2rkBYkwSlh5llu8LyN8llTvZkGOua-gquwXN4btp1xrdCQ0Q"
+        },
+        {
+          "url": "https://www.newsweek.com/entertainment/celebrity-news/how-leo-reich-used-andrew-scott-to-hook-viewers-it-gets-worse-12801310",
+          "title": "How Leo Reich Used Andrew Scott To Hook Viewers on ‘It Gets Worse’",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3BGIQw27ubDqSo8URHdApSehGAPqZhy3_x8f3yL0qhh38YS04ceBEGU5KBpw"
+        },
+        {
+          "url": "https://www.queerty.com/it-gets-worse-star-leo-reich-opens-up-about-filming-that-steamy-scene-with-andrew-scott-20261206/",
+          "title": "It Gets Worse star Leo Reich opens up about filming *that* steamy scene with Andrew Scott...",
+          "publisher": "Queerty",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTpxNvf3zNufci6BSr0S_tk6wB1iDQqQQa8ZA6HT6Nkh3Z3whlvUTcFbJAN2c"
+        }
+      ]
+    },
+    {
+      "query": "fitness",
       "approx_searches": "500+",
-      "published_at": "2026-12-10T05:10:00Z",
+      "published_at": "2026-12-10T06:10:00Z",
       "related_news_urls": [
-        "https://www.nbcsportsbayarea.com/nhl/san-jose-sharks/will-smith-confidence-overtime-win-kraken/1986935/",
-        "https://www.nhl.com/kraken/news/final-buzzer-seattle-kraken-san-jose-sharks-game-recap-120826",
-        "https://www.mercurynews.com/2026/12/09/what-the-sharks-are-saying-about-will-smith-you-can-see-hes-feeling-it/"
+        "https://www.latimes.com/california/story/2026-12-08/shooter-identified-but-still-no-known-motive-in-laguna-woods-village-murder-suicide",
+        "https://ktla.com/news/california/laguna-woods-gym-murder-suicide-victim-identified/",
+        "https://www.yahoo.com/news/us/articles/beloved-california-fitness-instructor-mom-141442261.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIM0ZtboHJqNE7rIxHcG1DGszS126js9SAVSmAysPEItADn_UMz5qR77XUxkE",
-      "image_credit": "NBC Sports Bay Area & California",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM8f4u_W1mpMWho5R0TQ7B-63jPhNqhsvyNqCWTIqkof-YnayR4vpYhfFUp14",
+      "image_credit": "Los Angeles Times",
       "news": [
         {
-          "url": "https://www.nbcsportsbayarea.com/nhl/san-jose-sharks/will-smith-confidence-overtime-win-kraken/1986935/",
-          "title": "Will Smith's unwavering confidence, skill on display in, after Sharks' OT win",
-          "publisher": "NBC Sports Bay Area & California",
+          "url": "https://www.latimes.com/california/story/2026-12-08/shooter-identified-but-still-no-known-motive-in-laguna-woods-village-murder-suicide",
+          "title": "Shooter identified, but still no known motive in Laguna Woods Village murder-suicide",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIM0ZtboHJqNE7rIxHcG1DGszS126js9SAVSmAysPEItADn_UMz5qR77XUxkE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM8f4u_W1mpMWho5R0TQ7B-63jPhNqhsvyNqCWTIqkof-YnayR4vpYhfFUp14"
         },
         {
-          "url": "https://www.nhl.com/kraken/news/final-buzzer-seattle-kraken-san-jose-sharks-game-recap-120826",
-          "title": "Kraken Can’t Hold Lead In OT Loss To Sharks | Seattle Kraken",
-          "publisher": "NHL.com",
+          "url": "https://ktla.com/news/california/laguna-woods-gym-murder-suicide-victim-identified/",
+          "title": "Beloved Southern California fitness instructor killed in murder-suicide at gym",
+          "publisher": "KTLA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHLeHL99_0OqTy74bmR-161W4lPUGhWBCCGUj3_FBO5W6O3qlc16ajWYnRfow"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3ONJQNVfAB8w7L0PVfD92FWAvwlte5R2AHH8b25IPPs8TdmqDVYxWNOUAhAg"
         },
         {
-          "url": "https://www.mercurynews.com/2026/12/09/what-the-sharks-are-saying-about-will-smith-you-can-see-hes-feeling-it/",
-          "title": "What the Sharks are saying about Will Smith: ‘You can see he’s feeling it’",
-          "publisher": "The Mercury News",
+          "url": "https://www.yahoo.com/news/us/articles/beloved-california-fitness-instructor-mom-141442261.html",
+          "title": "Beloved California fitness instructor and mom-of-two IDed as victim of murder-suicide at OC gym",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVxyxn1FztFdN_jdMp-N9WgOLf9cX8IK1WJBaNzT4oPmq_xyj37kerHrrX19Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxoBTpUB8qF7lnsnyTCybTA7yJrJf2KwNipppK4wRxn6AuzNFVDhWU7y37FPU"
         }
       ]
     },
     {
-      "query": "karely ruiz",
+      "query": "dafne keen",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T06:10:00Z",
+      "related_news_urls": [
+        "https://demokratis.co.id/en/dafne-keen-bifa-awards-2026",
+        "https://www.therichest.com/dafne-keens-boobs-are-on-show-as-the-deadpool-star-goes-braless-in-a-plunging-red-silk-gown/",
+        "https://twaslnews1.twaslnews.com/9184916/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA",
+      "image_credit": "Demokratis.co.id",
+      "news": [
+        {
+          "url": "https://demokratis.co.id/en/dafne-keen-bifa-awards-2026",
+          "title": "Dafne Keen Presents Award at 2026 British Independent Film Awards",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA"
+        },
+        {
+          "url": "https://www.therichest.com/dafne-keens-boobs-are-on-show-as-the-deadpool-star-goes-braless-in-a-plunging-red-silk-gown/",
+          "title": "Dafne Keen's Boobs Are On Show As The Deadpool Star Goes Braless In A Plunging Red Silk Gown",
+          "publisher": "TheRichest",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEQs3cgorQFWo3V3JmMymUgWUuxI5FGxdPA3y1cGpxpkwkOqgvsq1YTcijK4s"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9184916/",
+          "title": "Dafne Keene Presents Award at 2026 BIFA Ceremony",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwslewzaDpIO5pIxITTPou15jD_3SUf3-lnPpPsS18BS6wA-N_92FPT8WWKnk"
+        }
+      ]
+    },
+    {
+      "query": "max purcell",
       "approx_searches": "200+",
-      "published_at": "2026-12-10T05:00:00Z",
+      "published_at": "2026-12-10T06:00:00Z",
       "related_news_urls": [
-        "https://www.aztecajalisco.com/tendenciayviral/santa-fe-klan-desmiente-a-karely-ruiz-niega-haber-sido-su-novio-tras-polemica-confesion-sobre-su-esposo/",
-        "https://www.record.com.mx/historia/karely-ruiz-engano-a-su-esposo-con-santa-fe-klan-el-rapero-rompe-el-silencio-2026120904403864103",
-        "https://lamejor.com.mx/news/2026/12/8/santa-fe-klan-desmiente-las-declaraciones-que-karely-ruiz-hizo-en-la-mansion-vip-2-nunca-fuimos-novios-29356.html"
+        "https://decrypt.co/predict/nonthaburi-3-tai-sach-vs-casey-hoole--pwmau",
+        "https://decrypt.co/predict/nonthaburi-3-yaroslav-demin-vs-max-purcell--pwqpx",
+        "https://www.stevegtennis.com/head-to-head/men/Max_Purcell/Yaroslav_Demin/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMiSDkI4Xta-WuCaOjQU149mBJwY6bm0DVRVCfDGVOtdDPKUzb15O-bgmk6tE",
-      "image_credit": "TV Azteca Jalisco",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGzc1BynlNtxDyePOnTvZeJf0aNFRS9NegysBWj4xyZHhjQIFJWc4gitHjcAk",
+      "image_credit": "Decrypt",
       "news": [
         {
-          "url": "https://www.aztecajalisco.com/tendenciayviral/santa-fe-klan-desmiente-a-karely-ruiz-niega-haber-sido-su-novio-tras-polemica-confesion-sobre-su-esposo/",
-          "title": "¡Santa Fe Klan DESMIENTE a Karely Ruiz! Niega haber sido su novio tras polémica confesión sobre su esposo",
-          "publisher": "TV Azteca Jalisco",
+          "url": "https://decrypt.co/predict/nonthaburi-3-tai-sach-vs-casey-hoole--pwmau",
+          "title": "Nonthaburi 3: Tai Sach vs Casey Hoole",
+          "publisher": "Decrypt",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMiSDkI4Xta-WuCaOjQU149mBJwY6bm0DVRVCfDGVOtdDPKUzb15O-bgmk6tE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGzc1BynlNtxDyePOnTvZeJf0aNFRS9NegysBWj4xyZHhjQIFJWc4gitHjcAk"
         },
         {
-          "url": "https://www.record.com.mx/historia/karely-ruiz-engano-a-su-esposo-con-santa-fe-klan-el-rapero-rompe-el-silencio-2026120904403864103",
-          "title": "¿Karely Ruiz engañó a su esposo con Santa Fe Klan? El rapero rompe el silencio",
-          "publisher": "Récord",
+          "url": "https://decrypt.co/predict/nonthaburi-3-yaroslav-demin-vs-max-purcell--pwqpx",
+          "title": "Nonthaburi 3: Yaroslav Demin vs Max Purcell",
+          "publisher": "Decrypt",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6bGeUoeyQtoxuim5YmdxYlqUBhxtYXCYvDCUCnCQoM83TDPpaDUi3lmt8ZtI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGzc1BynlNtxDyePOnTvZeJf0aNFRS9NegysBWj4xyZHhjQIFJWc4gitHjcAk"
         },
         {
-          "url": "https://lamejor.com.mx/news/2026/12/8/santa-fe-klan-desmiente-las-declaraciones-que-karely-ruiz-hizo-en-la-mansion-vip-2-nunca-fuimos-novios-29356.html",
-          "title": "Santa Fe Klan desmiente las declaraciones que Karely Ruiz hizo en La Mansión VIP 2: \"Nunca fuimos novios\"",
-          "publisher": "La Mejor FM",
+          "url": "https://www.stevegtennis.com/head-to-head/men/Max_Purcell/Yaroslav_Demin/",
+          "title": "Max Purcell vs Yaroslav Demin – H2H Record & Prediction",
+          "publisher": "SteveGTennis",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5xjI9g0WY-vGglaRncF5m7u5x2glTX0zaufEItEiH-MGCUX2KkGE7F5KoaPg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpU0nXfk2vloDTuaiMxR6QkQ5yxSl8IMr_SWl37WCdsB2Y95rElca7k357QAQ"
         }
       ]
     },
     {
-      "query": "david letterman",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T04:50:00Z",
-      "related_news_urls": [
-        "https://news.artnet.com/art-world/david-letterman-julia-roberts-art-auction-2846924",
-        "https://www.artsy.net/artwork/david-letterman-and-julia-roberts-splat-a-study-of-angst-torment-love-life-and-bad-aim-1",
-        "https://latenighter.com/news/david-letterman-julia-roberts-art-auction/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8xqsbJeookhsT-Mk97GofcGn7Zlv5HSLyXQ7yuIaNR8dF0bHK9NgJu0uWuTU",
-      "image_credit": "Artnet News",
-      "news": [
-        {
-          "url": "https://news.artnet.com/art-world/david-letterman-julia-roberts-art-auction-2846924",
-          "title": "Painting by David Letterman, Julia Roberts Goes to Auction for Charity",
-          "publisher": "Artnet News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8xqsbJeookhsT-Mk97GofcGn7Zlv5HSLyXQ7yuIaNR8dF0bHK9NgJu0uWuTU"
-        },
-        {
-          "url": "https://www.artsy.net/artwork/david-letterman-and-julia-roberts-splat-a-study-of-angst-torment-love-life-and-bad-aim-1",
-          "title": "Splat: A study of angst, torment, love, life and bad… (2026) by David Letterman and Julia Roberts - For Sale",
-          "publisher": "Artsy",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2KWm8PugQPi3yKw3DlcIVz_I7SiZqKdbO9mb_BvOT6HV09viPfVnGdFluitQ"
-        },
-        {
-          "url": "https://latenighter.com/news/david-letterman-julia-roberts-art-auction/",
-          "title": "David Letterman and Julia Roberts Turn Classic Late-Night Bit Into Art for Charity",
-          "publisher": "LateNighter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTheYE3Wqb0fr-K5WIHaw7NGPUfkbAI84tboPJWz3TmvNtKJvCuYP43eBFM_8I"
-        }
-      ]
-    },
-    {
-      "query": "sergei pavlovich",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T04:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/alex-pereira-confident-ufc-335-042814860.html",
-        "https://www.sherdog.com/news/news/Former-UFC-champ-questions-whether-Alex-Pereira-belongs-at-heavyweight-203923",
-        "https://www.bjpenn.com/mma-news/michael-bisping/michael-bisping-questions-alex-pereiras-reaction-to-ufc-freedom-250-defeat/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB-VaSWWep_LLj_Bqdl1XtjwAr5zDW3QARImR0AQg-3e3dEP1aGI0ikVoOrcY",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/alex-pereira-confident-ufc-335-042814860.html",
-          "title": "Alex Pereira Confident UFC 335 Victory Over Sergei Pavlovich Will Secure His Next Heavyweight Title Shot",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB-VaSWWep_LLj_Bqdl1XtjwAr5zDW3QARImR0AQg-3e3dEP1aGI0ikVoOrcY"
-        },
-        {
-          "url": "https://www.sherdog.com/news/news/Former-UFC-champ-questions-whether-Alex-Pereira-belongs-at-heavyweight-203923",
-          "title": "Former UFC champ questions whether Alex Pereira belongs at heavyweight",
-          "publisher": "Sherdog",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDwrF4h_crv1OKP6dxPBp9WJyAjIkK2OBME6_jJsHgVRX0s7RGg7fTOAox7g"
-        },
-        {
-          "url": "https://www.bjpenn.com/mma-news/michael-bisping/michael-bisping-questions-alex-pereiras-reaction-to-ufc-freedom-250-defeat/",
-          "title": "Michael Bisping questions Alex Pereira’s reaction to UFC Freedom 250 defeat",
-          "publisher": "BJPenn.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTG0xsgBaUt0NyWwlY1iOxx5TuwVQZLdaWablaxWmY8GlX3JCFn-cwYKhOC0kk"
-        }
-      ]
-    },
-    {
-      "query": "kaleena smith",
+      "query": "chris evans",
       "approx_searches": "200+",
-      "published_at": "2026-12-10T04:50:00Z",
+      "published_at": "2026-12-10T05:50:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/high-school-sports/articles/girls-basketball-game-week-ontario-022755283.html",
-        "https://www.thesportingtribune.com/2026/12/09/bullis-ontario-christian-photos"
+        "https://abcnews.com/video/138719661/",
+        "https://www.koreaherald.com/article/10963715",
+        "https://www.reutersconnect.com/item/south-korea-disney-movie-avengers-doomsday-green-carpet/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwTlBHWFA"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlQOVJ4s9zW-xRUIb0YqAKn4gwW1zZ2Tx8jjv2MHqc9Tkm-xPRTLk1vwYzLPU",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTe6S5pdw7PMg2npSDB1WRC7kx-yDvz36396AIAVEdbwL0_KdavVGj7NEuvKFI",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
       "news": [
         {
-          "url": "https://sports.yahoo.com/high-school-sports/articles/girls-basketball-game-week-ontario-022755283.html",
-          "title": "Girls Basketball Game of the Week: Ontario Christian Hosts Bullis in Top-3 Showdown",
-          "publisher": "Yahoo Sports",
+          "url": "https://abcnews.com/video/138719661/",
+          "title": "Video Chris Evans and Chris Hemsworth talk 'Avengers: Doomsday'",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlQOVJ4s9zW-xRUIb0YqAKn4gwW1zZ2Tx8jjv2MHqc9Tkm-xPRTLk1vwYzLPU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTe6S5pdw7PMg2npSDB1WRC7kx-yDvz36396AIAVEdbwL0_KdavVGj7NEuvKFI"
         },
         {
-          "url": "https://www.thesportingtribune.com/2026/12/09/bullis-ontario-christian-photos",
-          "title": "TST Images: Ontario Christian defeats Bullis (MD) at Ontario Christian H.S. in girls basketball, 74-55.",
-          "publisher": "The Sporting Tribune",
+          "url": "https://www.koreaherald.com/article/10963715",
+          "title": "Captain America, Thor in the house",
+          "publisher": "The Korea Herald",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShM4OqRZCRCD33XVY9GdT7Kywl2G38UrLlI2gb5EcEGSN2qdl6EKoozXvgkJ4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFGOteYRk82tZ2tbQ5sqdrU9XPtFoWrvec2w11BT8Gh9rsuowRxl2KNH-mfLo"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/south-korea-disney-movie-avengers-doomsday-green-carpet/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwTlBHWFA",
+          "title": "Licensable picture: South Korea: Disney+ Movie Avengers: Doomsday Green Carpet",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLOiK2bgC3NRhQwsOuVhPW9h-eByNOjUtlQaUtjhYTV-inzq8kz1m4ksxsj1A"
+        }
+      ]
+    },
+    {
+      "query": "turkish airlines",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T05:50:00Z",
+      "related_news_urls": [
+        "https://ktla.com/news/local-news/turkish-airlines-flight-lax-bomb-threat/",
+        "https://abc7.com/post/turkish-airlines-flight-returns-lax-passenger-allegedly-made-bomb-threat/20139675/",
+        "https://www.cbsnews.com/losangeles/news/turkish-airlines-lax-istanbul-flight-bomb-threat-unruly-passenger/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4YWLImYpOu5FX_P-mONMdIGBkSovGf6ldW63uFogN9ZOE6M8ZpWLrHPFnVOE",
+      "image_credit": "KTLA",
+      "news": [
+        {
+          "url": "https://ktla.com/news/local-news/turkish-airlines-flight-lax-bomb-threat/",
+          "title": "Turkish Airlines flight returns to LAX for emergency landing over possible bomb threat",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4YWLImYpOu5FX_P-mONMdIGBkSovGf6ldW63uFogN9ZOE6M8ZpWLrHPFnVOE"
+        },
+        {
+          "url": "https://abc7.com/post/turkish-airlines-flight-returns-lax-passenger-allegedly-made-bomb-threat/20139675/",
+          "title": "Turkish Airlines flight returns to LAX after passenger allegedly made bomb threat",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwFQPsDWVRnHU6ZNEhulZMEve6pDsPrK7ap6bAW8No8d4L1A_HSE1jdoqXgfU"
+        },
+        {
+          "url": "https://www.cbsnews.com/losangeles/news/turkish-airlines-lax-istanbul-flight-bomb-threat-unruly-passenger/",
+          "title": "Turkish Airlines flight bound for Istanbul turns back to LAX over possible bomb threat",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCIv_AdweIIikZU-MgZK4Vjm9fbwgrMOkog7jdXoHeQbLvsEo-l-gXLUu8gw8"
         }
       ]
     }
