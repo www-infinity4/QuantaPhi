@@ -3,52 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T17:02:03.755390Z",
+  "checked_at": "2026-12-10T17:32:55.504839Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "umass",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T16:40:00Z",
+      "query": "disneyland tickets",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T17:10:00Z",
       "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/western-michigan-broncos-vs-umass-minutemen-prediction-odds-2026-12-09/",
-        "https://dailycollegian.com/2026/12/dwayne-wimbley-jr-drives-minutemen-to-victory-in-career-night/",
-        "https://wmubroncos.com/news/2026/12/9/mens-basketball-broncos-clipped-late-by-minutemen-77-74.aspx"
+        "https://www.micechat.com/449511-disneyland-update-rapunzel-coco-hotel-strike/",
+        "https://travel.yahoo.com/guides/united-states/california/articles/disneylands-2027-calendar-revives-shows-230300513.html",
+        "https://mickeyvisit.com/disneyland-halloween-christmas-dates-december-6-2026/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG0Ab7ewoTvyt9tAEIi5OAF0R6IR95t_76D_N0lKu36fFDHdGmHlyLEh1WIO4",
+      "image_credit": "MiceChat",
+      "news": [
+        {
+          "url": "https://www.micechat.com/449511-disneyland-update-rapunzel-coco-hotel-strike/",
+          "title": "Disneyland Update: Mandy Moore, Coco Construction & Hotel Strike Vote",
+          "publisher": "MiceChat",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG0Ab7ewoTvyt9tAEIi5OAF0R6IR95t_76D_N0lKu36fFDHdGmHlyLEh1WIO4"
+        },
+        {
+          "url": "https://travel.yahoo.com/guides/united-states/california/articles/disneylands-2027-calendar-revives-shows-230300513.html",
+          "title": "Disneyland's 2027 calendar revives the shows fans kept asking for",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2e3Jm16b3mp3Ekf2SMcobEYFuWrRjrCAAOcCR70fH9ES84rMY87eAHS520c"
+        },
+        {
+          "url": "https://mickeyvisit.com/disneyland-halloween-christmas-dates-december-6-2026/",
+          "title": "Disneyland Announces 2027 Halloween and Holiday Dates and Details",
+          "publisher": "Mickey Visit",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3gweIrOU6MKc0w7At0q-_BztSUUcG5Ox8jiZp4twH-6gwx-Oi_jaK3PgGeC4"
+        }
+      ]
+    },
+    {
+      "query": "marseille vs celta",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T16:50:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/football/marseille-vs-celta-vigo-prediction-lineups-odds-2026-12-10/",
+        "https://www.racingpost.com/sport/football-tips/europa-league/football-bet-of-the-day-for-thursday-december-10-a18OF1U2mqA9/",
+        "https://sports.yahoo.com/soccer/articles/marseille-predicted-xi-v-celta-101200420.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpeptB-G7wwz427LvL1byk-N5blaFTy7NR6bbd8RIjVFTAHB9SKKzvvK6h4yo",
       "image_credit": "Sportsgambler",
       "news": [
         {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/western-michigan-broncos-vs-umass-minutemen-prediction-odds-2026-12-09/",
-          "title": "Western Michigan vs UMass Prediction, Picks & Odds | 09 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/football/marseille-vs-celta-vigo-prediction-lineups-odds-2026-12-10/",
+          "title": "Marseille vs Celta Vigo Prediction, Betting Tips, Lineups & Odds | 10 Dec 2026",
           "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpeptB-G7wwz427LvL1byk-N5blaFTy7NR6bbd8RIjVFTAHB9SKKzvvK6h4yo"
         },
         {
-          "url": "https://dailycollegian.com/2026/12/dwayne-wimbley-jr-drives-minutemen-to-victory-in-career-night/",
-          "title": "Dwayne Wimbley Jr. drives Minutemen to victory in career night",
-          "publisher": "Massachusetts Daily Collegian",
+          "url": "https://www.racingpost.com/sport/football-tips/europa-league/football-bet-of-the-day-for-thursday-december-10-a18OF1U2mqA9/",
+          "title": "Football Bet of the Day: Dan Childs has a 6-5 selection from the Europa League",
+          "publisher": "Racing Post",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROrTwJn_nuoev06mpvLmzmkHtVIjXiUz1Oqx8_9DaD9_s0Tk3JygQtjltDLMI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbJUqaazHbueV0GLxwT_KOdeQKZLKt02s0DNFJSK9tlsYZoU7OGIdcHY1AFUo"
         },
         {
-          "url": "https://wmubroncos.com/news/2026/12/9/mens-basketball-broncos-clipped-late-by-minutemen-77-74.aspx",
-          "title": "Broncos Clipped Late by Minutemen, 77-74",
-          "publisher": "Western Michigan University Athletics",
+          "url": "https://sports.yahoo.com/soccer/articles/marseille-predicted-xi-v-celta-101200420.html",
+          "title": "Marseille predicted XI v Celta Vigo: Angel Gomes and Keyliane Abdallah to start",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSun5zoEd82Zk_x-_Bqfymns_eluye6lHqnPj5p40Yk_woAftmbwMqmnagxLMg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVLGy56FMsQF-8lXzlf0RjIoy0S9S4-AR2arEYycJYCP9flLvXuAFyiveIv8Y"
+        }
+      ]
+    },
+    {
+      "query": "jonathan wheatley",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T16:50:00Z",
+      "related_news_urls": [
+        "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+        "https://www.astonmartinf1.com/en-GB/news/announcement/aston-martin-aramco-welcomes-jonathan-wheatley-as-team-principal",
+        "https://www.nytimes.com/athletic/7852963/2026/12/10/jonathan-wheatley-aston-martin-f1/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuOmCvcgwTkc5Dt9ecYfl4cYIJcAnhbYJyKvzfEX_kptr8Fw0LHp_HaOI0ToA",
+      "image_credit": "Formula 1",
+      "news": [
+        {
+          "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+          "title": "Aston Martin announce Wheatley as new Team Principal in managerial reshuffle",
+          "publisher": "Formula 1",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuOmCvcgwTkc5Dt9ecYfl4cYIJcAnhbYJyKvzfEX_kptr8Fw0LHp_HaOI0ToA"
+        },
+        {
+          "url": "https://www.astonmartinf1.com/en-GB/news/announcement/aston-martin-aramco-welcomes-jonathan-wheatley-as-team-principal",
+          "title": "Aston Martin Aramco strengthens leadership structure and welcomes Jonathan Wheatley as Team Principal",
+          "publisher": "Aston Martin Aramco Formula One Team",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo5yMamzh4KdOuuMkQNPjXc9fgf72LyuRbRosbj7f_YENd6azzCBcyD5Rqk98"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7852963/2026/12/10/jonathan-wheatley-aston-martin-f1/",
+          "title": "Aston Martin announce Jonathan Wheatley as F1 team principal",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ25UwV1nYM-pUSjDhLv9a4AqXLA6BSUJrPsbxTXAv-yuK7GWhfzcuW-4Nnfg"
+        }
+      ]
+    },
+    {
+      "query": "how to train your dragon 2 live action",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T16:40:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150/",
+        "https://theplaylist.net/how-to-train-your-dragon-2-trailer-mason-thames-nico-parker-cate-blanchett-20261210/",
+        "https://www.thewrap.com/creative-content/movies/how-to-train-your-dragon-2-trailer-breakdown-dean-deblois/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgGkF6_uxwy4QcsmEVygKfa-pzFnZ8KYgw7GU6vU5ApJodEz1uf3uxi9IBLMY",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150/",
+          "title": "‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgGkF6_uxwy4QcsmEVygKfa-pzFnZ8KYgw7GU6vU5ApJodEz1uf3uxi9IBLMY"
+        },
+        {
+          "url": "https://theplaylist.net/how-to-train-your-dragon-2-trailer-mason-thames-nico-parker-cate-blanchett-20261210/",
+          "title": "‘How To Train Your Dragon 2’ Trailer: Mason Thames, Nico Parker & Cate Blanchett Star In Universal’s Live-Action Sequel",
+          "publisher": "The Playlist",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr1ik0OItUVrJaiMQdpEEN4tr-BSqqVUX11c4lL8Cm_jnml7qLOi5VUR6OIto"
+        },
+        {
+          "url": "https://www.thewrap.com/creative-content/movies/how-to-train-your-dragon-2-trailer-breakdown-dean-deblois/",
+          "title": "‘How to Train Your Dragon 2’ Director Dean DeBlois Breaks Down the New Trailer",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJCWGyV3TrOHFE-rDus5wjnwAHVuAUru7NghLC1llR9fm8t3CcYW7cyXWlW4A"
         }
       ]
     },
     {
       "query": "umass amherst",
-      "approx_searches": "1000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-10T16:30:00Z",
       "related_news_urls": [
         "https://www.westernmassnews.com/2026/12/10/umass-amherst-officials-investigate-report-person-with-rifle-on-campus/",
-        "https://dailycollegian.com/2026/12/hfa-receives-1-5-million-donation-to-endow-western-culture-history-professor/",
-        "https://www.yahoo.com/news/videos/philanthropist-donates-1-5m-umass-003931758.html"
+        "https://www.wwlp.com/news/local-news/hampshire-county/umass-amherst-issues-emergency-alert-after-report-of-person-carrying-rifle/",
+        "https://whdh.com/news/local/metro-boston/police-respond-to-umass-amherst-for-report-of-man-carrying-rifle/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU0py1RMv6J8jh4d3c7NHWRODA-HIwUhpIUiwVpyLGYYyvRcx7hp_cm3xE2yg",
       "image_credit": "Western Mass News",
@@ -61,24 +166,86 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU0py1RMv6J8jh4d3c7NHWRODA-HIwUhpIUiwVpyLGYYyvRcx7hp_cm3xE2yg"
         },
         {
-          "url": "https://dailycollegian.com/2026/12/hfa-receives-1-5-million-donation-to-endow-western-culture-history-professor/",
-          "title": "HFA receives $1.5 million donation to endow Western culture history professor",
-          "publisher": "Massachusetts Daily Collegian",
+          "url": "https://www.wwlp.com/news/local-news/hampshire-county/umass-amherst-issues-emergency-alert-after-report-of-person-carrying-rifle/",
+          "title": "UMass Amherst issues emergency alert after report of person carrying rifle",
+          "publisher": "WWLP",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrhsu7WeyKYJEjiDU4ZeJEoEjP96A-6tH05gTCgTZfBzKB6oyZBExoPOMGt94"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeqlIUSI393Hgtp5R8pQb3BvFI25OsGM9oLUcWWO2TAifQTGrzZ9YCZy2ZpWs"
         },
         {
-          "url": "https://www.yahoo.com/news/videos/philanthropist-donates-1-5m-umass-003931758.html",
-          "title": "Philanthropist donates $1.5M to UMass Amherst professorship",
-          "publisher": "Yahoo",
+          "url": "https://whdh.com/news/local/metro-boston/police-respond-to-umass-amherst-for-report-of-man-carrying-rifle/",
+          "title": "Police respond to UMass Amherst for report of man carrying rifle",
+          "publisher": "WHDH",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJm-lzgPiPpcjsHWGCfWxq7jn0t6SG9ybGpfKIwgSV98MesTUOdeTQJeV2vXQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ4BZHGHZLIbEWTsFbcOBtcdjE0oprAbS7INAX5olkOXo6RvBiM4VWM7-DYvw"
+        }
+      ]
+    },
+    {
+      "query": "luigi mangione double jeopardy",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-10T16:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
+        "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
+        "https://www.newsnationnow.com/crime/luigi-mangione-state-murder-case/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
+          "title": "Luigi Mangione to Face State Murder Trial for Healthcare Executive’s Death",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
+          "title": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVDxC9UylTc2C1ujdmFPFsU92NaU-a74a8MmYme5ULgFqXHEIefN-he4XIvZ8"
+        },
+        {
+          "url": "https://www.newsnationnow.com/crime/luigi-mangione-state-murder-case/",
+          "title": "Luigi Mangione will face state charges in UnitedHealthcare shooting",
+          "publisher": "NewsNation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvExO-yHDw1FcICM9wffyiP9c3Q1w1RqXeNG4XNJU-pRJQXRXtESdpA5XwXpk"
+        }
+      ]
+    },
+    {
+      "query": "usmint",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T16:20:00Z",
+      "related_news_urls": [
+        "https://www.coinnews.net/2026/12/08/250-july-4th-silver-quarters-bring-4-73-million/",
+        "https://www.coinnews.net/2026/12/09/us-mint-sales-robin-debuts/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBIgjL6flaoof4MVEkkPGxllAhSfjHNAXJOXJ4NdQ8vylxmpELAVgYkaRxDI",
+      "image_credit": "CoinNews",
+      "news": [
+        {
+          "url": "https://www.coinnews.net/2026/12/08/250-july-4th-silver-quarters-bring-4-73-million/",
+          "title": "US Mint’s 250 July 4th Silver Quarters Bring $4.73 Million",
+          "publisher": "CoinNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBIgjL6flaoof4MVEkkPGxllAhSfjHNAXJOXJ4NdQ8vylxmpELAVgYkaRxDI"
+        },
+        {
+          "url": "https://www.coinnews.net/2026/12/09/us-mint-sales-robin-debuts/",
+          "title": "US Mint Sales: Robin Coin & Medals Debut, Silver Dollars Rebound",
+          "publisher": "CoinNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRk5I-d3-VQQusRKhxEc1JeJdiZ0hCgiGjNLYgtyFftNhxXqM_pbDS0rB5aLc"
         }
       ]
     },
     {
       "query": "cybersecurity tips against ai threats",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-10T15:50:00Z",
       "related_news_urls": [
         "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
@@ -113,7 +280,7 @@
     },
     {
       "query": "why is the market down today",
-      "approx_searches": "10000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-10T15:40:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
@@ -125,7 +292,7 @@
       "news": [
         {
           "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-          "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+          "title": "Dow drops 1,200 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
           "publisher": "CNBC",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLAEOa0qxEEjro_f_nb7-vBD6j77yhzcIZNp3m6ldEzh-GpkltDij8JjM59PI"
@@ -170,189 +337,14 @@
           "title": "Eamonn Holmes: Former This Morning and GMTV presenter dies aged 67",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPpDGr7sYextoFEN8CWd9ZKw7bbZgpsbH4CiHIWCJPHHFWufglh9yda9VaFsM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyOZgf0txFcDn870c5D1cgCAL5Q0czhOv770_H0UOBHFsExBG1ChV-NUiZ7Fo"
         },
         {
           "url": "https://news.sky.com/story/eamonn-holmes-broadcaster-has-died-aged-67-13619004",
-          "title": "Eamonn Holmes: Broadcaster has died aged 67",
+          "title": "Eamonn Holmes: 'Much-loved' broadcaster has died aged 67",
           "publisher": "Sky News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG_gv-epz6KjdF5iJFjoUabt0mQTBeAm_2fVECLShuI__29imVQTrqmOWcvvM"
-        }
-      ]
-    },
-    {
-      "query": "walter payton man of the year 2026",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T15:30:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/nfl-unveils-2026-club-winners-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
-        "https://www.buffalobills.com/news/dion-dawkins-named-bills-walter-payton-nfl-man-of-the-year-nominee-for-5th-consecutive-year",
-        "https://www.chicagobears.com/news/caleb-williams-named-bears-2026-walter-payton-man-of-the-year-club-winner"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDkX9luWKLzoS9Q-vf1r5luxlffMBLkjenuR7j2TaNy0fkk1Nq6s7nEslacwM",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/nfl-unveils-2026-club-winners-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
-          "title": "NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDkX9luWKLzoS9Q-vf1r5luxlffMBLkjenuR7j2TaNy0fkk1Nq6s7nEslacwM"
-        },
-        {
-          "url": "https://www.buffalobills.com/news/dion-dawkins-named-bills-walter-payton-nfl-man-of-the-year-nominee-for-5th-consecutive-year",
-          "title": "Dion Dawkins named Bills' Walter Payton NFL Man of the Year nominee for 5th consecutive year",
-          "publisher": "Buffalo Bills",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ315aygmQekhjiVTs6UZTlr0lOwfw5594V7mZZ3riMhRKd01Kso5GTqawwmTY"
-        },
-        {
-          "url": "https://www.chicagobears.com/news/caleb-williams-named-bears-2026-walter-payton-man-of-the-year-club-winner",
-          "title": "Caleb Williams named Bears' 2026 Walter Payton Man of the Year club winner",
-          "publisher": "Chicago Bears",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl3CRaizDyjNONzM-XUZpE5uzZdjJHddreEUtn2qXtWOr1YISi1tYCeD2sH4w"
-        }
-      ]
-    },
-    {
-      "query": "luigi mangione",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-10T14:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
-        "https://www.cnn.com/2026/12/10/us/live-news/luigi-mangione-state-trial-hearing",
-        "https://www.newsnationnow.com/crime/luigi-mangione-state-murder-case/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
-          "title": "Luigi Mangione to Face State Murder Trial for Healthcare Executive’s Death",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyx3dTCVzJeS_60iesweIYrcQfTTqC70Tq3HPNYzqME2WaMcgeoc0kLbZJQ60"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/10/us/live-news/luigi-mangione-state-trial-hearing",
-          "title": "Live updates: Luigi Mangione state murder trial hearing",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzsshC61IYZs4DUDbp3AopQdP1csHFI6da5nWJb1C5Uv0VhpXVDQRDtz7eHfs"
-        },
-        {
-          "url": "https://www.newsnationnow.com/crime/luigi-mangione-state-murder-case/",
-          "title": "Luigi Mangione will face state charges in UnitedHealthcare shooting",
-          "publisher": "NewsNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvExO-yHDw1FcICM9wffyiP9c3Q1w1RqXeNG4XNJU-pRJQXRXtESdpA5XwXpk"
-        }
-      ]
-    },
-    {
-      "query": "ticketmaster",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-10T14:40:00Z",
-      "related_news_urls": [
-        "https://app.dealroom.co/news/note/ticketmaster-closes-26-4m-buy-of-brazil-s-bilheteria-digital",
-        "https://brooklyn.news12.com/2026/12/10/brooklyn-nets-ticketmaster-team-up-to-give-10-children-holiday-shopping-spree/6N6jtpGdPDA3yWoq6H1Grv",
-        "https://holler.country/news/breaking/heres-all-the-presale-info-you-need-for-ella-langleys-2027-dandelion-world-tour/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu15XHI6dsZvbzmbwZPYaN7hJxr73UaxLn34Sw04zFUKXbl-hw7RyoTcizbj4",
-      "image_credit": "Dealroom",
-      "news": [
-        {
-          "url": "https://app.dealroom.co/news/note/ticketmaster-closes-26-4m-buy-of-brazil-s-bilheteria-digital",
-          "title": "Ticketmaster closes ~$26.4M buy of Brazil's Bilheteria Digital",
-          "publisher": "Dealroom",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu15XHI6dsZvbzmbwZPYaN7hJxr73UaxLn34Sw04zFUKXbl-hw7RyoTcizbj4"
-        },
-        {
-          "url": "https://brooklyn.news12.com/2026/12/10/brooklyn-nets-ticketmaster-team-up-to-give-10-children-holiday-shopping-spree/6N6jtpGdPDA3yWoq6H1Grv",
-          "title": "Brooklyn Nets Ticketmaster Team Up To Give 10 Children Holiday Shopping Spree",
-          "publisher": "News12 | Brooklyn",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREsiIfGr_CqZltJArNvWvwVM0A7vs3vrTP-iELCWEmyJIOeqoS9liRCphUXw8"
-        },
-        {
-          "url": "https://holler.country/news/breaking/heres-all-the-presale-info-you-need-for-ella-langleys-2027-dandelion-world-tour/",
-          "title": "Here’s All The Pre-Sale Info You Need for Ella Langley’s 2027 ‘Dandelion’ World Tour",
-          "publisher": "Holler Country",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc4t2Vg75CYlb-okwdYw0ODIUptK0mvTKgR6yWkCAH6k8BIp_JBas-9hUGVyo"
-        }
-      ]
-    },
-    {
-      "query": "dj lagway",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-10T14:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
-        "https://247sports.com/article/baylor-qb-dj-lagway-transfer-portal-294200444/",
-        "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-qb-dj-lagway-enters-transfer-portal-after-stints-at-florida-baylor-143756978.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSADtoYEvoEy6Tms0oQhcHSKMYZ7XogihD0uwLRTOIITSFXxd1N2ZIF-lK7Fag",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
-          "title": "Baylor's DJ Lagway to enter transfer portal after coaching change",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSADtoYEvoEy6Tms0oQhcHSKMYZ7XogihD0uwLRTOIITSFXxd1N2ZIF-lK7Fag"
-        },
-        {
-          "url": "https://247sports.com/article/baylor-qb-dj-lagway-transfer-portal-294200444/",
-          "title": "Baylor QB DJ Lagway to enter transfer portal",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBn9XujpmTX5j4-mFk0mOIaxRP2jO5yUbMCGqaZcXPdTQMZCb35Zj3yvRGWyM"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-qb-dj-lagway-enters-transfer-portal-after-stints-at-florida-baylor-143756978.html",
-          "title": "College football transfer portal live updates: QB DJ Lagway enters transfer portal after stints at Florida, Baylor",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRTYlUt69UCzbItBuyUeyxJTEd5dmW8jl6Jd2OFGS5JIz9gsedj_xP86TdJJE"
-        }
-      ]
-    },
-    {
-      "query": "jamey johnson cancels shows emergency",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T14:40:00Z",
-      "related_news_urls": [
-        "https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-shows-due-to-emergency-fans-praying-god-is-in-control.html",
-        "https://www.countryinsider.com/news/family-emergency-prompts-jamey-johnson-to-cancel-shows/article_ba98cb38-d574-4a86-9903-b9b0dae4d9d8.html",
-        "https://www.nacionale.com/en/articles/why-did-jamey-johnson-cancel-shows-family-emergency-refunds"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjP3uY150X2_B8JhrMqEUdDguXpxxHeoSbf9po2_Y8Vx4bX_2GZICz2maETas",
-      "image_credit": "PennLive.com",
-      "news": [
-        {
-          "url": "https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-shows-due-to-emergency-fans-praying-god-is-in-control.html",
-          "title": "Country music star cancels shows due to emergency; fans praying: ‘God is in control’",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjP3uY150X2_B8JhrMqEUdDguXpxxHeoSbf9po2_Y8Vx4bX_2GZICz2maETas"
-        },
-        {
-          "url": "https://www.countryinsider.com/news/family-emergency-prompts-jamey-johnson-to-cancel-shows/article_ba98cb38-d574-4a86-9903-b9b0dae4d9d8.html",
-          "title": "Family Emergency Prompts Jamey Johnson To Cancel Shows.",
-          "publisher": "Country Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSY1bm6D9ZYCCQnFyNErcyM_vGZrdO850QJev0I9WQOO_WFPLMPxAr7o90gsqc"
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/why-did-jamey-johnson-cancel-shows-family-emergency-refunds",
-          "title": "Why did Jamey Johnson cancel his shows? A family emergency; five West Coast dates are off",
-          "publisher": "Nacionale",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ5xSM6ub2n02buqoEjunh1LtXYV6lWPfaP3aW67yH8Hp-2rfwOW7XK-sL7NA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfguW1S80k3Rxn4He2TgPSk3BuDRYCGUKZepSsZGBVj43sB41IJwfH6ggWe1Y"
         }
       ]
     }
