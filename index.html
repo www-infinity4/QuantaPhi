@@ -1419,12 +1419,14 @@ const overviewEvidence=evidence.map(x=>({...x,title:x.title.slice(0,180),url:x.u
 while(overviewEvidence.length&&instructionPrefix.length+JSON.stringify(overviewEvidence).length>11500)overviewEvidence.pop();
 const instruction=instructionPrefix+'\nEvidence: '+JSON.stringify(overviewEvidence);
 const {response:r,data:d}=await fetchJsonWithTimeout('https://infinity-rogers.marvaseater.workers.dev/v1/chat',{method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:JSON.stringify({userId:quantaAiUserId(),input:instruction,context:{application:'QuantaPhi',assistant:'gpt-overview-writer',requireCloudflare:true,task:'five-zone-overview-synthesis',verified_context:{query:q,source_count:evidence.length}}})},45000);if(!isCurrent())return;
-   if(r.status===429){
+   const exhausted=r.status===502&&/^4006\s*:/.test(String(d?.error||''));
+   if(r.status===429||exhausted){
      const sections=buildStructuredEvidenceFallback(q,evidence);
      $('#overview').innerHTML=renderFivePartOverview(sections,q,evidence);
      activateFivePartOverview();
      loadHistoryAssimilation(q,sections);
      $('#status').textContent='AI is busy. Showing available search sources.';
+     if(pairedCommitPromise)await pairedCommitPromise;
      await QuantaUnifiedTokenLedger.finalize(unifiedTokenId,q,sections,evidence);
      return;
    }
