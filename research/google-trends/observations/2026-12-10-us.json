@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T09:35:30.922360Z",
+  "checked_at": "2026-12-10T10:01:53.126283Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "tornado warning",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T09:30:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/detroit/news/dingell-demanding-answers-lack-of-tornado-warning-canton/",
+        "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
+        "https://www.freep.com/story/weather/2026/12/07/tornado-in-canton-sunday-confirmed/93135268007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmN2zLCofJFLhdNz28-1JdkAT_zhf4q8kGf0yHDTdQs8N9MvmY8_-LkgM45E",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/detroit/news/dingell-demanding-answers-lack-of-tornado-warning-canton/",
+          "title": "Dingell demands answers from NOAA over lack of tornado warning for Canton",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmN2zLCofJFLhdNz28-1JdkAT_zhf4q8kGf0yHDTdQs8N9MvmY8_-LkgM45E"
+        },
+        {
+          "url": "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
+          "title": "Rare December tornado touches down in Michigan",
+          "publisher": "WOODTV.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBbKp6wK0h-NJ74FYFlrhFoc9JrSrhHztIeOd6_k5BDm2a2RHQ-48W69_N2Hk"
+        },
+        {
+          "url": "https://www.freep.com/story/weather/2026/12/07/tornado-in-canton-sunday-confirmed/93135268007/",
+          "title": "A tornado? In December? One touched down in Canton on Sunday",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0ikYsqn7uyZOwa6sBHO2d_CkYpfC_P6k1kfuU4DX4YUb-YIuLUZTLp930H-0"
+        }
+      ]
+    },
     {
       "query": "tim sweeney",
       "approx_searches": "100+",
@@ -77,6 +112,41 @@
       ]
     },
     {
+      "query": "barack obama",
+      "approx_searches": "100+",
+      "published_at": "2026-12-10T09:20:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/books/2026/12/09/all-books-movies-songs-barack-obama-loved-this-year/",
+        "https://www.bostonglobe.com/2026/12/09/arts/barack-obama-favorite-books-movies-music-2026/",
+        "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdsDsn8KCLop4W5JeAa3dBMfHZI8Ee5DqBxGkrxjLksgnFjrv4VH77kaWEBOo",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/books/2026/12/09/all-books-movies-songs-barack-obama-loved-this-year/",
+          "title": "All the books, movies and songs Barack Obama loved this year",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdsDsn8KCLop4W5JeAa3dBMfHZI8Ee5DqBxGkrxjLksgnFjrv4VH77kaWEBOo"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/09/arts/barack-obama-favorite-books-movies-music-2026/",
+          "title": "Barack Obama reveals his favorite books, movies, and music of 2026 lists",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdjdPEBb8Scrn7iY-boqtRcSNh2m_XM40ovcHYYAvBf-cHn7YwWiu4rzzSf-o"
+        },
+        {
+          "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
+          "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+          "publisher": "Pitchfork",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt1fzRRO54jH2DbKHUHJ1nndqyN92qUhSdTZdsXEOJbZIWTRryiJeswIsfFuU"
+        }
+      ]
+    },
+    {
       "query": "stock market today",
       "approx_searches": "2000+",
       "published_at": "2026-12-10T09:10:00Z",
@@ -117,8 +187,8 @@
       "published_at": "2026-12-10T09:10:00Z",
       "related_news_urls": [
         "https://www.foxbusiness.com/politics/mamdani-warns-billionaires-like-bezos-musk-terrified-he-pushes-8b-tax-rich-hike",
-        "https://thenationaldesk.com/news/americas-news-now/from-major-us-cities-to-congress-socialism-is-on-the-rise-zohran-mamdani",
-        "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/"
+        "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/",
+        "https://thenationaldesk.com/news/americas-news-now/from-major-us-cities-to-congress-socialism-is-on-the-rise-zohran-mamdani"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzKOSpTUibxAIr4cIQOM_lC38R9VkMGymNfmrPCyM7q_31PY9qd4FycFa1Ens",
       "image_credit": "Fox Business",
@@ -131,18 +201,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzKOSpTUibxAIr4cIQOM_lC38R9VkMGymNfmrPCyM7q_31PY9qd4FycFa1Ens"
         },
         {
-          "url": "https://thenationaldesk.com/news/americas-news-now/from-major-us-cities-to-congress-socialism-is-on-the-rise-zohran-mamdani",
-          "title": "From major US cities to Congress, socialism is on the rise",
-          "publisher": "The National News Desk",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7Jwikue0ayXwpwBXbpagyVDdHYJAjIiryRmA8kmCM7sJcbhq_FJfNTrPFTps"
-        },
-        {
           "url": "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/",
           "title": "Opinion | Hochul’s tax plan is bad. Mamdani’s is worse.",
           "publisher": "The Washington Post",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAK7iQXpdvVYSgD4tSnU-ZuHWomz-4u-V-4h0tKalpN6ODrpMbsyMWz8DsGdE"
+        },
+        {
+          "url": "https://thenationaldesk.com/news/americas-news-now/from-major-us-cities-to-congress-socialism-is-on-the-rise-zohran-mamdani",
+          "title": "From major US cities to Congress, socialism is on the rise",
+          "publisher": "The National News Desk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7Jwikue0ayXwpwBXbpagyVDdHYJAjIiryRmA8kmCM7sJcbhq_FJfNTrPFTps"
+        }
+      ]
+    },
+    {
+      "query": "principal financial outage",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T09:10:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+        "https://finance.yahoo.com/personal-finance/investing/article/401k-provider-outage-leaves-retirement-savers-locked-out-of-accounts-what-to-know-195942245.html",
+        "https://www.kcci.com/article/principal-financial-reports-technology-disruption-in-des-moines/74624871"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK36ULBwt3teGq9EiEtDTvOYotTUyZwS55hk0ixsNMp3wnfPt9CtR72bNUP-o",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+          "title": "Principal outage: What to know as some customers can't access funds",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK36ULBwt3teGq9EiEtDTvOYotTUyZwS55hk0ixsNMp3wnfPt9CtR72bNUP-o"
+        },
+        {
+          "url": "https://finance.yahoo.com/personal-finance/investing/article/401k-provider-outage-leaves-retirement-savers-locked-out-of-accounts-what-to-know-195942245.html",
+          "title": "401(k) provider outage leaves retirement savers locked out of accounts. What to know.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRto1hrjkl9TI71zFhnkT4AqG71J2D9R4gUGNQ_WR2Xndsm-pr2AREtQKd6sSM"
+        },
+        {
+          "url": "https://www.kcci.com/article/principal-financial-reports-technology-disruption-in-des-moines/74624871",
+          "title": "Des Moines-based Principal still does not know when systems will be back online",
+          "publisher": "KCCI",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqcUI2dVJl6HUykiUoD0tZEMka7mrTAyk1n6gTXlehoVbDIxt5feqENAkXThA"
         }
       ]
     },
@@ -151,26 +256,26 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-10T09:10:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
         "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f",
+        "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
         "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX0ojXTsqaPICYxpmurPQFnqtgBuD4ndCAQoG_LxUDofVwyNyMswGEY2YK3AQ",
-      "image_credit": "CNBC",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROO6_T8rwGzc9DTfFDay9JJB0jruD1u_lO5lEZpf2Ul1_9oSnfaIx4F2mexrk",
+      "image_credit": "WSJ",
       "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
-          "title": "Gold hits three-week high as Fed Chairman Warsh's remarks weigh on yields",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX0ojXTsqaPICYxpmurPQFnqtgBuD4ndCAQoG_LxUDofVwyNyMswGEY2YK3AQ"
-        },
         {
           "url": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f",
           "title": "Gold Prices Fall Amid Inflation Concerns",
           "publisher": "WSJ",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROO6_T8rwGzc9DTfFDay9JJB0jruD1u_lO5lEZpf2Ul1_9oSnfaIx4F2mexrk"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
+          "title": "Gold hits three-week high as Fed Chairman Warsh's remarks weigh on yields",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX0ojXTsqaPICYxpmurPQFnqtgBuD4ndCAQoG_LxUDofVwyNyMswGEY2YK3AQ"
         },
         {
           "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
@@ -187,8 +292,8 @@
       "published_at": "2026-12-10T09:00:00Z",
       "related_news_urls": [
         "https://www.hawaiinewsnow.com/2026/12/10/heco-set-receive-3b-federal-loan-upgrade-states-energy-grid/",
-        "https://www.bloomberg.com/news/articles/2026-12-09/us-offers-3-billion-loan-to-hawaiian-electric-for-grid-projects",
-        "https://www.staradvertiser.com/2026/12/09/hawaii-news/feds-pledge-3b-in-loans-to-heco-for-energy-projects/"
+        "https://finance.yahoo.com/energy/articles/hawaiian-electric-lands-3-billion-022500609.html",
+        "https://www.bloomberg.com/news/articles/2026-12-09/us-offers-3-billion-loan-to-hawaiian-electric-for-grid-projects"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTyqFgLnyFpoAfzxHI4xsZwpeYmRTJ0S-ggWjpgk-AtvM9OA-oaQsnjxg-TlI",
       "image_credit": "Hawaii News Now",
@@ -201,18 +306,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTyqFgLnyFpoAfzxHI4xsZwpeYmRTJ0S-ggWjpgk-AtvM9OA-oaQsnjxg-TlI"
         },
         {
+          "url": "https://finance.yahoo.com/energy/articles/hawaiian-electric-lands-3-billion-022500609.html",
+          "title": "Hawaiian Electric Lands $3 Billion U.S. Energy Financing Commitment",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuOBOfmMqRYtwX2x8VuGrlNUFR0vOIbQmVHeARg7mLqLCXNkRJDPn72O54ySc"
+        },
+        {
           "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-offers-3-billion-loan-to-hawaiian-electric-for-grid-projects",
           "title": "US to Loan Hawaiian Electric $3 Billion for Grid Upgrades",
           "publisher": "Bloomberg.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhNXlrFIxzBKSBv9OMRl9bJFmCKghcQzhWnBCDsCNxzJknwXeV3K-vKIRoqkA"
-        },
-        {
-          "url": "https://www.staradvertiser.com/2026/12/09/hawaii-news/feds-pledge-3b-in-loans-to-heco-for-energy-projects/",
-          "title": "Feds pledge $3B in loans to HECO for energy projects",
-          "publisher": "Honolulu Star-Advertiser",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE04-1yqJGF9mZLNasphBPkGEKWYm7l5zGQZILi84VOg76WrKd9R48zj2UDBY"
         }
       ]
     },
@@ -221,130 +326,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-10T09:00:00Z",
       "related_news_urls": [
-        "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-        "https://www.deseret.com/utah/2026/12/09/utah-legalized-sport-betting-gambling-ban-prediction-market-deseret-news-poll/",
-        "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
+        "https://www.oregonlive.com/betting/2026/12/polymarket-launches-new-25-referral-code-oregon-for-thursday-night-football.html",
+        "https://www.syracuse.com/betting/2026/12/polymarket-extends-25-promo-code-cuse-for-nba-cup-final-and-college-basketball.html",
+        "https://milehighsports.com/polymarket-promo-code-mile-get-25-bonus-for-nfl-week-14-trades/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE4z70_H3FZwtyuA8qAfBqFNiUFynnj550zRH80kJoa2_0_RzlN9UEhx_9VJ8",
-      "image_credit": "WIRED",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNTusSS3V6G7nuEEizuFXYGt8b3108Y_WUZZyqAk9jQ9-FHDLrBw1HnKr-qY",
+      "image_credit": "OregonLive.com",
       "news": [
         {
-          "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-          "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-          "publisher": "WIRED",
+          "url": "https://www.oregonlive.com/betting/2026/12/polymarket-launches-new-25-referral-code-oregon-for-thursday-night-football.html",
+          "title": "Polymarket launches new $25 referral code “OREGON” for Thursday Night Football",
+          "publisher": "OregonLive.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE4z70_H3FZwtyuA8qAfBqFNiUFynnj550zRH80kJoa2_0_RzlN9UEhx_9VJ8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNTusSS3V6G7nuEEizuFXYGt8b3108Y_WUZZyqAk9jQ9-FHDLrBw1HnKr-qY"
         },
         {
-          "url": "https://www.deseret.com/utah/2026/12/09/utah-legalized-sport-betting-gambling-ban-prediction-market-deseret-news-poll/",
-          "title": "Utah voters split on legalizing online sports betting",
-          "publisher": "Deseret News",
+          "url": "https://www.syracuse.com/betting/2026/12/polymarket-extends-25-promo-code-cuse-for-nba-cup-final-and-college-basketball.html",
+          "title": "Polymarket extends $25 promo code “CUSE” for NBA Cup Final and college basketball",
+          "publisher": "Syracuse.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBUik1PTZJutpLB9euPo9YoAr-ucatC7G_5WiwebJKLwWK3zn85XQZ5WkTYxM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvGCppHP9VzryGmENvaw3TQtcbMDsdfJkwY2w3jeah4IPFXpSE32Rh5Cs7Sks"
         },
         {
-          "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
-          "title": "Trump admin can’t block Utah gambling laws, US judge rules in Kalshi case",
-          "publisher": "Ars Technica",
+          "url": "https://milehighsports.com/polymarket-promo-code-mile-get-25-bonus-for-nfl-week-14-trades/",
+          "title": "Polymarket Promo Code MILE: Get $25 Bonus For NFL Week 14 Trades",
+          "publisher": "Mile High Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtFnrRTLhl5W_hs56Zc-MZTdD_oPtoarF1HzLF4v_xRNJZglWraRDijJIRD3g"
-        }
-      ]
-    },
-    {
-      "query": "weather today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-10T08:50:00Z",
-      "related_news_urls": [
-        "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
-        "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
-        "https://timesofindia.indiatimes.com/weather/uk/birmingham-weather-forecast-overcast-chilly-temperatures-of-10c-expected-throughout-the-week/articleshow/136471866.cms"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2u4CbkXDvHdLgXOzBX2F89uj5FwGwukXK0dAcz5cWiTOhq9aFHHfAbxXUps",
-      "image_credit": "www.dukagjini.com",
-      "news": [
-        {
-          "url": "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
-          "title": "Cloudy weather today with a chance of rain",
-          "publisher": "www.dukagjini.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2u4CbkXDvHdLgXOzBX2F89uj5FwGwukXK0dAcz5cWiTOhq9aFHHfAbxXUps"
-        },
-        {
-          "url": "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
-          "title": "Cloudy weather today with a chance of rain",
-          "publisher": "www.dukagjini.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2u4CbkXDvHdLgXOzBX2F89uj5FwGwukXK0dAcz5cWiTOhq9aFHHfAbxXUps"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/weather/uk/birmingham-weather-forecast-overcast-chilly-temperatures-of-10c-expected-throughout-the-week/articleshow/136471866.cms",
-          "title": "Birmingham weather forecast: Overcast, chilly temperatures of 10°C expected throughout the week",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9fIt1X8Ra_Hsvh4ybZhyaJq1T2JjvKd_eOeeeS8hkBgLWgPuxOP-xv8Afk4Y"
-        }
-      ]
-    },
-    {
-      "query": "cricbuzz",
-      "approx_searches": "100+",
-      "published_at": "2026-12-10T08:50:00Z",
-      "related_news_urls": [
-        "https://www.cricbuzz.com/live-cricket-scores/178291/kuw-vs-nam-12th-match-icc-cricket-world-cup-qualifier-play-off-2026",
-        "https://www.indiatoday.in/live-score/cricket/kuwait-namibia-live-cricket-scorecard-276098"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu1uJGRvvv9mzesVLOUhMPxU5hoiDbsLSZMwsJxvSNrhW8XxxUpg2C6H7kxgc",
-      "image_credit": "Cricbuzz",
-      "news": [
-        {
-          "url": "https://www.cricbuzz.com/live-cricket-scores/178291/kuw-vs-nam-12th-match-icc-cricket-world-cup-qualifier-play-off-2026",
-          "title": "KUW vs NAM, 12th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu1uJGRvvv9mzesVLOUhMPxU5hoiDbsLSZMwsJxvSNrhW8XxxUpg2C6H7kxgc"
-        },
-        {
-          "url": "https://www.indiatoday.in/live-score/cricket/kuwait-namibia-live-cricket-scorecard-276098",
-          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "publisher": "India Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2TVozts-0Ge02psZu9KvOdbuRDoT_S71yLsaCwVyMgieFDWc0C1mYOAcuw4"
-        }
-      ]
-    },
-    {
-      "query": "jonbenet ramsey",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T08:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/us/article/all-the-evidence-in-the-jonbenet-ramsey-case--and-what-it-reveals--as-netflix-revisits-her-story-002947787.html",
-        "https://people.com/jonbenet-ramsey-murder-editors-live-chat-12352668",
-        "https://www.biography.com/crime/a74651322/burke-ramsey-jonbenet-brother"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYDysOO-qwbedegMGZ1mTufiK5jCOWW3NuWy2uuijrkPBv979CGwQNgRkcj3c",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/us/article/all-the-evidence-in-the-jonbenet-ramsey-case--and-what-it-reveals--as-netflix-revisits-her-story-002947787.html",
-          "title": "All the evidence in the JonBenét Ramsey case — and what it reveals — as Netflix revisits her story",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYDysOO-qwbedegMGZ1mTufiK5jCOWW3NuWy2uuijrkPBv979CGwQNgRkcj3c"
-        },
-        {
-          "url": "https://people.com/jonbenet-ramsey-murder-editors-live-chat-12352668",
-          "title": "PEOPLE VIP Live Chat: Crime Experts Answer Questions About JonBenét Ramsey’s Murder, New TV Series",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_4lSIBl7Bw07SVQg9dDuLpNhpn6Ar2U0wkxG4wcqNJ5NO8jQ161I6jwKyoZU"
-        },
-        {
-          "url": "https://www.biography.com/crime/a74651322/burke-ramsey-jonbenet-brother",
-          "title": "Where Is Burke Ramsey Now? JonBenét Ramsey’s Brother Speaks Out Ahead of a New Netflix Series",
-          "publisher": "Biography: Historical and Celebrity Profiles",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhg2Qxh_ooIcdelpAjeH6K5nwgkKEvThx51lDE1Rq5POZO-J-a-QXxf289lcA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoCsuSY8fo5F7wsFYd44BdmSYGEQtUq_Wzfuu6jPHVW8IjbixS74MmKUzMtNU"
         }
       ]
     }
