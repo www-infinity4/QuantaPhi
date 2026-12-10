@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-10T03:37:37.529273Z",
+  "checked_at": "2026-12-10T04:01:43.535575Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "reese witherspoon",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T03:40:00Z",
+      "related_news_urls": [
+        "https://people.com/reese-witherspoon-anti-aging-secret-cosmetic-treatment-12356554",
+        "https://pagesix.com/2026/12/08/style/reese-witherspoon-50-details-her-surprisingly-simple-skin-care-routine/",
+        "https://www.thedailybeast.com/reese-witherspoon-50-reveals-anti-aging-treatment-she-gets-every-year"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8KC-jXlJbqZmTpxYHTDGbY2xMOWr8xPSdIVddjigL770rKOkPElKjxDkX098",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/reese-witherspoon-anti-aging-secret-cosmetic-treatment-12356554",
+          "title": "Reese Witherspoon Admits She Doesn’t Have an ‘Anti-Aging Secret’ but Reveals Her Yearly Cosmetic Treatment",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8KC-jXlJbqZmTpxYHTDGbY2xMOWr8xPSdIVddjigL770rKOkPElKjxDkX098"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/08/style/reese-witherspoon-50-details-her-surprisingly-simple-skin-care-routine/",
+          "title": "Reese Witherspoon, 50, reveals her ‘anti-aging secret’: Don’t look in the mirror",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCaNbnrnMu3eNoippfAFY9VvqPV4z9ldy1pPyymEFsbNsA2-zk6UObiyRi9No"
+        },
+        {
+          "url": "https://www.thedailybeast.com/reese-witherspoon-50-reveals-anti-aging-treatment-she-gets-every-year",
+          "title": "Oscar Winner, 50, Gets This Anti-Aging Treatment Every Year",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGoWn9jZamS1_KPJGGUxZQt2yTk-I720iwU3Ow-HRuZyIbtgxmxkBbo_nVi84"
+        }
+      ]
+    },
+    {
+      "query": "variant",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+        "https://www.wwltv.com/article/news/health/new-covid-variant-surging-flu-cases-fuel-tripledemic-concerns-in-louisiana/289-1df4cdb6-8c0b-4285-95b8-a4fbd7cf6c53"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk",
+      "image_credit": "NewYork-Presbyterian",
+      "news": [
+        {
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "publisher": "NewYork-Presbyterian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
+        },
+        {
+          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
+          "publisher": "Your Local Epidemiologist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc"
+        },
+        {
+          "url": "https://www.wwltv.com/article/news/health/new-covid-variant-surging-flu-cases-fuel-tripledemic-concerns-in-louisiana/289-1df4cdb6-8c0b-4285-95b8-a4fbd7cf6c53",
+          "title": "New COVID variant, surging flu cases fuel 'tripledemic' concerns in Louisiana",
+          "publisher": "wwltv.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRSfjcgHfpF_hsxXZUVqeMLksULcIZPcOOgksvitWGNMph0HUgruQ_PNI3c9k"
+        }
+      ]
+    },
+    {
+      "query": "james carville",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T03:30:00Z",
+      "related_news_urls": [
+        "https://www.the-independent.com/news/world/americas/us-politics/trump-james-carville-cnn-job-b3098216.html",
+        "https://www.imdb.com/news/ni66144231/?ref_=nwc_art_perm",
+        "https://www.yahoo.com/news/politics/articles/james-carville-reveals-melania-jab-164247260.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6wPosskiKUYaQzUtlY8aUS2Lk20E9dRO9EpGrYSeKFF7zYOzmR24NCbAwOig",
+      "image_credit": "The Independent",
+      "news": [
+        {
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/trump-james-carville-cnn-job-b3098216.html",
+          "title": "Trump celebrates James Carville being ‘fired’ by CNN. There’s just one problem",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6wPosskiKUYaQzUtlY8aUS2Lk20E9dRO9EpGrYSeKFF7zYOzmR24NCbAwOig"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66144231/?ref_=nwc_art_perm",
+          "title": "James Carville Goes on Wild Rant at Trump After President Attacked Him",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw8UfvdY-Kf8q2gE3muZhZ4-iUVa9OWc5fg6uT7YxZkq-yYwmafA8Thx9MsRU"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/james-carville-reveals-melania-jab-164247260.html",
+          "title": "James Carville Reveals Melania Jab That Sent Trump Into Furious Tirade",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9dIp00svZ9VwPbHHwxWliQYtPJXr7peoQwceM6Gtm_hLc2wepBU3nJqeuRY"
+        }
+      ]
+    },
+    {
+      "query": "san jose sharks",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-10T03:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nhl/articles/preview-lines-35-graf-playing-004442913.html",
+        "https://www.rotowire.com/hockey/headlines/collin-graf-news-dishes-two-assists-602897",
+        "https://thehockeywriters.com/collin-grafs-importance-to-sharks-lineup-goes-beyond-box-score/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5dfSd2eR9gjtiISZVnu6DMuth9Eg-paMO3srfbeREhrMBm_Fc7-FhJD0l7Oc",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/preview-lines-35-graf-playing-004442913.html",
+          "title": "Preview/Lines #35: Graf Playing With Good Anger, “Conviction”",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5dfSd2eR9gjtiISZVnu6DMuth9Eg-paMO3srfbeREhrMBm_Fc7-FhJD0l7Oc"
+        },
+        {
+          "url": "https://www.rotowire.com/hockey/headlines/collin-graf-news-dishes-two-assists-602897",
+          "title": "Collin Graf News: Dishes two assists",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVgwPeHayt7xXM8e9F0MduS-pQLMoZfqNXqW68VSHEfkarBeClOGsf6tcgnWQ"
+        },
+        {
+          "url": "https://thehockeywriters.com/collin-grafs-importance-to-sharks-lineup-goes-beyond-box-score/",
+          "title": "Collin Graf’s Importance to Sharks’ Lineup Goes Beyond Box Score",
+          "publisher": "The Hockey Writers",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXphBnxD3amMeyQjA--Tgd0ed1O-3KCadOU02YJ3GwgPZIiPtkg03NY5QzsoU"
+        }
+      ]
+    },
+    {
+      "query": "normandale",
+      "approx_searches": "500+",
+      "published_at": "2026-12-10T03:20:00Z",
+      "related_news_urls": [
+        "https://kstp.com/kstp-news/top-news/large-police-presence-near-normandale-community-college-in-bloomington/",
+        "https://bringmethenews.com/minnesota-news/significant-police-presence-at-normandale-community-college-in-bloomington",
+        "https://www.kare11.com/article/news/local/large-police-presence-normandale-community-college/89-4f23e646-9c06-4a14-a4c8-0c7ed9232c39"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMLAdx_hE1RqyfJXjs774baMvfJSLRUNqXLHMAo7EDmsJdjplGJF284Qwx3bc",
+      "image_credit": "5 EYEWITNESS NEWS",
+      "news": [
+        {
+          "url": "https://kstp.com/kstp-news/top-news/large-police-presence-near-normandale-community-college-in-bloomington/",
+          "title": "Large police presence near Normandale Community College in Bloomington",
+          "publisher": "5 EYEWITNESS NEWS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMLAdx_hE1RqyfJXjs774baMvfJSLRUNqXLHMAo7EDmsJdjplGJF284Qwx3bc"
+        },
+        {
+          "url": "https://bringmethenews.com/minnesota-news/significant-police-presence-at-normandale-community-college-in-bloomington",
+          "title": "Significant police presence at Normandale Community College in Bloomington",
+          "publisher": "Bring Me The News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3_09j-cHBRrZ9OnHd_mcQ8zfRXy1Cq4G0rhplad4MyGmyr1X87EwyRdKk4E8"
+        },
+        {
+          "url": "https://www.kare11.com/article/news/local/large-police-presence-normandale-community-college/89-4f23e646-9c06-4a14-a4c8-0c7ed9232c39",
+          "title": "Large police presence at Normandale Community College",
+          "publisher": "kare11.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSla2mgKXjLqnov3qCKnrF-ZzAgLegVbG3ubpZAEjDHe7OdqBpdJGPnTfpLedY"
+        }
+      ]
+    },
+    {
+      "query": "tasa de interés",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T03:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo",
+        "https://www.univision.com/noticias/dinero/tienes-deudas-en-tu-tarjeta-de-credito-esto-es-lo-que-puedes-hacer-para-enfrentar-el-aumento-en-las-tasas-de-interes",
+        "https://www.expressnews.com/business/article/la-fed-sube-la-tasa-clave-un-cuarto-de-punto-y-22573010.php"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTChYGglt7gSZR95Jz-YaHzEmmTTXy5FOzhV1HcvmQc3jqA89Mm6tIPxNN3vqg",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo",
+          "title": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTChYGglt7gSZR95Jz-YaHzEmmTTXy5FOzhV1HcvmQc3jqA89Mm6tIPxNN3vqg"
+        },
+        {
+          "url": "https://www.univision.com/noticias/dinero/tienes-deudas-en-tu-tarjeta-de-credito-esto-es-lo-que-puedes-hacer-para-enfrentar-el-aumento-en-las-tasas-de-interes",
+          "title": "¿Tienes deudas en tu tarjeta de crédito? Esto es lo que puedes hacer para enfrentar el aumento en las tasas de interés",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx-w8pPuZ3yX7qJz-zYXytblvhTuwZ4sPtiWPxiqjHmoPSQnvCp6RGFTdNB70"
+        },
+        {
+          "url": "https://www.expressnews.com/business/article/la-fed-sube-la-tasa-clave-un-cuarto-de-punto-y-22573010.php",
+          "title": "La Fed sube la tasa clave un cuarto de punto y anticipa más alzas pese a la presión de Trump",
+          "publisher": "San Antonio Express-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqQp2-W5nnP50AK-I7-_BeB2CUSO63VWHypZfwWy2cV8RJ6w6wr3d9VmL3AMs"
+        }
+      ]
+    },
     {
       "query": "john candy",
       "approx_searches": "1000+",
@@ -42,17 +252,59 @@
       ]
     },
     {
+      "query": "baba oladotun",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T03:10:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/maryland/article/did-baba-oladotun-earn-a-new-role-for-maryland-and-whats-dj-wagners-health-status-294063429/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/ohio-state-looking-final-possession-100951604.html",
+        "https://www.landgrantholyland.com/ohio-state-mens-basketball/127762/column-unfathomable-mental-lapses-are-killing-ohio-state"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEQDXAbfYyQFgx3myQ0fj3e0S8BHVFa2VS5geCXIPVmvhNfKeKr62OZRRkHpw",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/maryland/article/did-baba-oladotun-earn-a-new-role-for-maryland-and-whats-dj-wagners-health-status-294063429/",
+          "title": "Did Baba Oladotun earn a new role for Maryland, and what's DJ Wagner's health status?",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEQDXAbfYyQFgx3myQ0fj3e0S8BHVFa2VS5geCXIPVmvhNfKeKr62OZRRkHpw"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ohio-state-looking-final-possession-100951604.html",
+          "title": "What was Ohio State looking for on final possession against Maryland?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR46dZbfmAaNu7dz3gLVS_ToIPrWFYo1AlxDaWIjidemaSC8rVqbCpZBeFXa80"
+        },
+        {
+          "url": "https://www.landgrantholyland.com/ohio-state-mens-basketball/127762/column-unfathomable-mental-lapses-are-killing-ohio-state",
+          "title": "Column: Unfathomable mental lapses are killing Ohio State",
+          "publisher": "Land-Grant Holy Land",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJUscsmv5_du6xdUjjwsfkHZm8SKAn1l3Hup8uQiau8RbGKo4JaBldO9382zA"
+        }
+      ]
+    },
+    {
       "query": "amazing race 2026",
       "approx_searches": "200+",
       "published_at": "2026-12-10T03:10:00Z",
       "related_news_urls": [
+        "https://www.tvinsider.com/1308014/the-amazing-race-2026-winner-prediction-poll-season-39/",
         "https://www.northjersey.com/story/news/2026/12/09/who-won-amazing-race-2026-finale-prize-money/93161866007/",
-        "https://www.usatoday.com/story/shopping/sports/streaming/2026/12/09/amazing-race-free-live-stream-season-finale-how-to-watch/93159386007/",
-        "https://parade.com/tv/who-will-win-the-amazing-race-39-2026"
+        "https://www.usatoday.com/story/shopping/sports/streaming/2026/12/09/amazing-race-free-live-stream-season-finale-how-to-watch/93159386007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpKAaHychqsRX9pDPz84ael5EsGMy52Yr6yMbsQ1f0GWJNCFwMRWpSQ6hW6Zg",
-      "image_credit": "Bergen Record",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc2Bfy-J0vEjyG_-cEygbBgmp_orBA60OAwi8kI2pmdM1rTxCvA72g3YCcCPs",
+      "image_credit": "TV Insider",
       "news": [
+        {
+          "url": "https://www.tvinsider.com/1308014/the-amazing-race-2026-winner-prediction-poll-season-39/",
+          "title": "‘The Amazing Race’: Who Will Win Season 39? Vote",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc2Bfy-J0vEjyG_-cEygbBgmp_orBA60OAwi8kI2pmdM1rTxCvA72g3YCcCPs"
+        },
         {
           "url": "https://www.northjersey.com/story/news/2026/12/09/who-won-amazing-race-2026-finale-prize-money/93161866007/",
           "title": "LIVE: Who will win 'The Amazing Race' 2026? Finale updates",
@@ -66,293 +318,41 @@
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0h3rxkEdCJiBVvIh68YJWqxxedN6aazJucHbJ-zOaL4c5RK7PjtouNlk5TM0"
-        },
-        {
-          "url": "https://parade.com/tv/who-will-win-the-amazing-race-39-2026",
-          "title": "Who Will Win 'The Amazing Race 39'? After Watching Every Episode, Here Are Our Predictions",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9I2GgwICGQJPMLUxw9hk19XFYsgmeBL7eeyLDUqWccGariV9CL3TJoqFoSOc"
         }
       ]
     },
     {
-      "query": "measles symptoms",
-      "approx_searches": "200+",
+      "query": "macklin celebrini",
+      "approx_searches": "500+",
       "published_at": "2026-12-10T03:10:00Z",
       "related_news_urls": [
-        "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1436-4-more-children-die-24hrs-1628106",
-        "https://www.dailyvoa.com/countryside/seven-more-die-with-measles-like-symptoms-as-suspected-deaths-reach-1325",
-        "https://dailyasianage.com/news/361002/dhaka-tops-measles-toll-despite-mass-vaccination"
+        "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
+        "https://www.cbssports.com/fantasy/hockey/news/sharks-macklin-celebrini-plucks-two-apples-in-close-loss/",
+        "https://heavy.com/sports/nhl/san-jose-sharks/macklin-celebrini-climbs-franchise-history/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTdCY8jx45e6s_oqJ7agCtYUk-URY0RxANGNmWm9O7oLnzxz5X8Kwk3c4OKyA",
-      "image_credit": "The Business Standard",
-      "news": [
-        {
-          "url": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1436-4-more-children-die-24hrs-1628106",
-          "title": "Measles: Death toll reaches 1,436 as 4 more children die in 24hrs",
-          "publisher": "The Business Standard",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTdCY8jx45e6s_oqJ7agCtYUk-URY0RxANGNmWm9O7oLnzxz5X8Kwk3c4OKyA"
-        },
-        {
-          "url": "https://www.dailyvoa.com/countryside/seven-more-die-with-measles-like-symptoms-as-suspected-deaths-reach-1325",
-          "title": "Seven more die with measles-like symptoms as suspected deaths reach 1,325",
-          "publisher": "Daily Voice Of Asia",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgWxLC-Lc0Dq_TOfzByVTgbVkZx82Smx3qFoDH23VMSgx11VuRFGzC4dlz3_E"
-        },
-        {
-          "url": "https://dailyasianage.com/news/361002/dhaka-tops-measles-toll-despite-mass-vaccination",
-          "title": "Dhaka tops measles toll despite mass vaccination",
-          "publisher": "https://dailyasianage.com/",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkYRq7zCtK_tbTzbX_yIfojrdux37ty1OZ_fJyN-zr5BIh3pzZ1bQkEVsky7U"
-        }
-      ]
-    },
-    {
-      "query": "filibuster",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-10T03:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
-        "https://thehill.com/homenews/senate/6269312-obama-end-senate-filibuster/",
-        "https://www.newsweek.com/barack-obamas-warning-for-democrats-and-what-hes-willing-to-risk-12809930"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmH0fshLJXxDxOGisAEw4sr42cVIbDXAJby28pGNnaA2cCRKlb1vmh_einliQ",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
-          "title": "Opinion | Barack Obama’s Advice to the Incoming Democrats",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmH0fshLJXxDxOGisAEw4sr42cVIbDXAJby28pGNnaA2cCRKlb1vmh_einliQ"
-        },
-        {
-          "url": "https://thehill.com/homenews/senate/6269312-obama-end-senate-filibuster/",
-          "title": "Obama says Democrats should get rid of the filibuster",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWZ8UTYSKPmv68UqfTU_w5YtNlcJKT58M0YRer8NZyLJvaIt5NX6QiIIY29bA"
-        },
-        {
-          "url": "https://www.newsweek.com/barack-obamas-warning-for-democrats-and-what-hes-willing-to-risk-12809930",
-          "title": "Barack Obama’s Warning for Democrats and What He’s Willing to Risk",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO7UAu_xDeU-GFEP0a9SN3kVX9V-fTOa5QHqutzuJsCSWuhRJdCDmGmNpaH2s"
-        }
-      ]
-    },
-    {
-      "query": "posiciones de independiente santa fe contra deportivo independiente medellín",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-10T03:00:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17621848/santa-fe-vs-medellin-fecha-6-liga-betplay-en-vivo",
-        "https://colombia.as.com/futbol/santa-fe-medellin-en-vivo-online-cuadrangulares-de-la-liga-betplay-en-directo-f202612-d/",
-        "https://www.futbolred.com/futbol-colombiano/liga-betplay/el-increible-penalti-errado-por-franco-fagundez-en-santa-fe-vs-medellin-atajo-eder-chaux-276317"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6CtLincadS4qFand8PzovWV9454eSCF72-RKZjJvyfa6LGNBpvvRnxSkxg-Y",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17621848/santa-fe-vs-medellin-fecha-6-liga-betplay-en-vivo",
-          "title": "Santa Fe venció a Medellín y es finalista de la Liga BetPlay: se mide a Bucaramanga por el título",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6CtLincadS4qFand8PzovWV9454eSCF72-RKZjJvyfa6LGNBpvvRnxSkxg-Y"
-        },
-        {
-          "url": "https://colombia.as.com/futbol/santa-fe-medellin-en-vivo-online-cuadrangulares-de-la-liga-betplay-en-directo-f202612-d/",
-          "title": "Santa Fe 2 - 0 Medellín: Resultado, resumen y goles",
-          "publisher": "AS Colombia",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3JmFugf_5DU62RfmzLXJao_dx_HPOxAYI7K7C-ioTFquHGkyVxslY-YX6SVQ"
-        },
-        {
-          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/el-increible-penalti-errado-por-franco-fagundez-en-santa-fe-vs-medellin-atajo-eder-chaux-276317",
-          "title": "El insólito penalti de Franco Fagúndez que puede impactar en Santa Fe vs Medellín",
-          "publisher": "Futbolred",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9rRrkLCcgxQmCjKHDc5RdyzDPs7GLUcQ7bjzV_y6m_9s-I6P-4JjyAygocjs"
-        }
-      ]
-    },
-    {
-      "query": "collin chandler",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T03:00:00Z",
-      "related_news_urls": [
-        "https://www.deseret.com/sports/2026/12/09/collin-chandler-missing-extended-time-with-wrist-injury/",
-        "https://byucougarswire.usatoday.com/story/sports/college/cougars/mens-basketball/2026/12/09/byu-mens-basketball-collin-chandler-out-4-6-weeks-wrist-surgery/93169757007/",
-        "https://lawlessrepublic.com/chandler-injury-news-means-byu-basketball-must-replace-20-points-per-game"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYs4Chjb53GdoFDaP3alGwQyS7djXxCRrRSTylQZfrkVS6gRSh2yl9aQrqVuU",
-      "image_credit": "Deseret News",
-      "news": [
-        {
-          "url": "https://www.deseret.com/sports/2026/12/09/collin-chandler-missing-extended-time-with-wrist-injury/",
-          "title": "Report: BYU’s Collin Chandler will miss extended time with wrist injury",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYs4Chjb53GdoFDaP3alGwQyS7djXxCRrRSTylQZfrkVS6gRSh2yl9aQrqVuU"
-        },
-        {
-          "url": "https://byucougarswire.usatoday.com/story/sports/college/cougars/mens-basketball/2026/12/09/byu-mens-basketball-collin-chandler-out-4-6-weeks-wrist-surgery/93169757007/",
-          "title": "BYU G Collin Chandler to miss 4-6 weeks after undergoing surgery",
-          "publisher": "BYU Cougars Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyiy87HryA4_Oq8dyaUTS2TgzsP_Iv0z1pSqL9jLeeNuM3gBP-UtkpK0EnuSA"
-        },
-        {
-          "url": "https://lawlessrepublic.com/chandler-injury-news-means-byu-basketball-must-replace-20-points-per-game",
-          "title": "Chandler's injury news means BYU basketball must replace 20 points per game",
-          "publisher": "Lawless Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRISiLG2LqX6ttC63plpbxny3WoR3X069Z0pYULN57BE7FkyMIQ6VG7YCjh3ks"
-        }
-      ]
-    },
-    {
-      "query": "nevada basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T03:00:00Z",
-      "related_news_urls": [
-        "https://nevadasportsnet.com/news/reporters/nevada-basketball-versus-loyola-marymount-three-keys-to-victory-and-a-prediction",
-        "https://www.sportsgambler.com/betting-tips/basketball/loyola-marymount-lions-vs-nevada-wolf-pack-prediction-odds-2026-12-09/",
-        "https://www.foxsports.com/articles/cbk/weems-leads-nevada-against-loyola-marymount-after-23point-game"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0aTPLJ8maJusGNk6zxbbnxTvaHKw1uo9Khp5pIXMs0iCeg62FOCc3nPMsFBk",
-      "image_credit": "Nevada Sports Net",
-      "news": [
-        {
-          "url": "https://nevadasportsnet.com/news/reporters/nevada-basketball-versus-loyola-marymount-three-keys-to-victory-and-a-prediction",
-          "title": "Nevada basketball versus Loyola Marymount: Three keys to victory and a prediction",
-          "publisher": "Nevada Sports Net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0aTPLJ8maJusGNk6zxbbnxTvaHKw1uo9Khp5pIXMs0iCeg62FOCc3nPMsFBk"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/loyola-marymount-lions-vs-nevada-wolf-pack-prediction-odds-2026-12-09/",
-          "title": "Loyola Marymount vs Nevada Prediction, Picks & Odds | 09 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/cbk/weems-leads-nevada-against-loyola-marymount-after-23point-game",
-          "title": "Weems leads Nevada against Loyola Marymount after 23-point game",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
-        }
-      ]
-    },
-    {
-      "query": "california baptist basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-10T03:00:00Z",
-      "related_news_urls": [
-        "https://www.deseret.com/sports/2026/12/02/after-a-strong-start-a-sluggish-2nd-half-derails-runnin-utes-in-close-defeat-to-cal/",
-        "https://www.on3.com/teams/utah-utes/news/game-thread-utah-hosts-cal-baptist/",
-        "https://www.accuscore.com/game/cmxf67oonr00gp901fc03xuie"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKXd542-ulO4gO9uG6hODXzHFBfnwrxnPaRIqgMI-NAIkCim3wqJPjjUe6seE",
-      "image_credit": "Deseret News",
-      "news": [
-        {
-          "url": "https://www.deseret.com/sports/2026/12/02/after-a-strong-start-a-sluggish-2nd-half-derails-runnin-utes-in-close-defeat-to-cal/",
-          "title": "After a strong start, a sluggish 2nd half derails Runnin’ Utes in close defeat to Cal",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKXd542-ulO4gO9uG6hODXzHFBfnwrxnPaRIqgMI-NAIkCim3wqJPjjUe6seE"
-        },
-        {
-          "url": "https://www.on3.com/teams/utah-utes/news/game-thread-utah-hosts-cal-baptist/",
-          "title": "GAME THREAD: Utah Hosts Cal Baptist",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJsKICqful3URqZ-sHcw3rJ1bK6uwScTe7VL6lVwcPIyWVVdqVA1sRU167L6Y"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmxf67oonr00gp901fc03xuie",
-          "title": "California Baptist vs Utah Prediction (Dec 9): Utah 84% — Odds & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-vmsIwZr3TIpFRiYpfGWxILx1GTtc8XocG4z5EYOUKB8UgWrLsOVIBB1SZFk"
-        }
-      ]
-    },
-    {
-      "query": "ivar stenberg",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T03:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50737620/ivar-stenberg-scores-power-play-goal-vs-kings",
-        "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/",
-        "https://www.fantasypros.com/nhl/news/625251/ivar-stenberg-lights-lamp-sundays-loss-to-penguins.php"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-Aet0RK_xZlIfqFWjzmqXDAgVssUiLSKmgyqUUuS8FAi2pEAk6KkBcJF1W8U",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmiITZ0P5ZpUI3nJhRT9_9RP6ARUrWfAZfSvhQqb8lQFJaVeCt9v6ExyYr7s",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/video/clip/_/id/50737620/ivar-stenberg-scores-power-play-goal-vs-kings",
-          "title": "Ivar Stenberg scores power-play goal vs. Kings",
+          "url": "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
+          "title": "Celebrini extends goal streak to five as Sharks author 'big bounce-back game'",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-Aet0RK_xZlIfqFWjzmqXDAgVssUiLSKmgyqUUuS8FAi2pEAk6KkBcJF1W8U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmiITZ0P5ZpUI3nJhRT9_9RP6ARUrWfAZfSvhQqb8lQFJaVeCt9v6ExyYr7s"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/",
-          "title": "How the Sharks’ Ivar Stenberg is playing his way into the Calder Trophy conversation",
-          "publisher": "The New York Times",
+          "url": "https://www.cbssports.com/fantasy/hockey/news/sharks-macklin-celebrini-plucks-two-apples-in-close-loss/",
+          "title": "Sharks' Macklin Celebrini: Plucks two apples in close loss",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ5X-CmkuLiCbzGRbWx1bEZ5XwNgQaf-PqdNJlyj_I5G4j8fZuF2xcBwSobDA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZDlFKM0CmBqAFXQ5JDuOSm4gLrKwLJjGrqkP0kPtsqAodbZW8zyrzZ1ndTrw"
         },
         {
-          "url": "https://www.fantasypros.com/nhl/news/625251/ivar-stenberg-lights-lamp-sundays-loss-to-penguins.php",
-          "title": "Ivar Stenberg lights lamp in Sunday's loss to Penguins",
-          "publisher": "FantasyPros",
+          "url": "https://heavy.com/sports/nhl/san-jose-sharks/macklin-celebrini-climbs-franchise-history/",
+          "title": "San Jose Sharks’ $94 Million Superstar Climbs Franchise History vs. Islanders",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHlGzpvLXeEStTRbJu6v-Drh6hCV27d5WFVelTAvSSh571q4RQghxIBlA57Qc"
-        }
-      ]
-    },
-    {
-      "query": "nepal vs uae",
-      "approx_searches": "200+",
-      "published_at": "2026-12-10T03:00:00Z",
-      "related_news_urls": [
-        "https://www.thenationalnews.com/sport/cricket/2026/12/09/its-too-emotional-gyanendra-malla-on-feeling-upside-down-about-facing-nepal-with-uae/",
-        "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-11th-match-nepal-vs-uae-and-12th-match-kuwait-vs-namibia-10th-december-2026/114708.htm",
-        "https://www.ndtvprofit.com/sports/nepal-vs-uae-live-streaming-when-and-where-to-watch-icc-world-cup-qualifier-play-off-2026-12441907"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQDhZeBxzAzr27Kz3lAAkYrm1rlNWEOvHsVXLqGfGqYAbwG7OEKtzycB-4IQc",
-      "image_credit": "www.thenationalnews.com",
-      "news": [
-        {
-          "url": "https://www.thenationalnews.com/sport/cricket/2026/12/09/its-too-emotional-gyanendra-malla-on-feeling-upside-down-about-facing-nepal-with-uae/",
-          "title": "‘It’s too emotional’: Gyanendra Malla on feeling ‘upside down’ about facing Nepal with UAE",
-          "publisher": "www.thenationalnews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQDhZeBxzAzr27Kz3lAAkYrm1rlNWEOvHsVXLqGfGqYAbwG7OEKtzycB-4IQc"
-        },
-        {
-          "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-11th-match-nepal-vs-uae-and-12th-match-kuwait-vs-namibia-10th-december-2026/114708.htm",
-          "title": "Nepal vs UAE and Kuwait vs Namibia: Qualifier Playoff predictions for 10 December",
-          "publisher": "Cricket World",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1GBuCzg_Xzrmmkf-01ShTOiLKoF0gV0-LR32E6DL3c0X9O359Eb8kq0ZnDgU"
-        },
-        {
-          "url": "https://www.ndtvprofit.com/sports/nepal-vs-uae-live-streaming-when-and-where-to-watch-icc-world-cup-qualifier-play-off-2026-12441907",
-          "title": "Nepal vs UAE Live Streaming: When And Where To Watch ICC World Cup Qualifier Play-Off 2026",
-          "publisher": "NDTV Profit",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBjG8j_3rRYB1L__NbSQQ-BnGOoDu3orHWeJcY4LBn5Ty9hX3u5dQt5JJYyb8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnPp_MArCva2mSOv7tFnIISmDKVy3uXrZXDHAKLnZPJIN65Fmyd7LG2vkNh4Q"
         }
       ]
     }
