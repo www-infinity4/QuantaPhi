@@ -64,7 +64,12 @@ test('existing tickets are not redispatched, changed run content fails closed, a
  const saved={status:200,result:{ok:true,deduplicated:true,startRequested:false,ticket:{id:'IW-test',repository:'www-infinity4/QuantaPhi',request:'Repair Bubbles card controls using actual DOM receipts.',status:'blocked'}}};
  const h=harness({saved});const r=await h.run();assert.equal(r.result.status,'blocked');assert.equal(h.calls.length,2);
  saved.result.ticket.request='different';assert.equal((await harness({saved}).run()).status,409);
- const offline=await harness({dispatchFails:true}).run();assert.equal(offline.result.ticketId,'IW-test');assert.equal(offline.result.execution.status,'scheduled_fallback');
+ const offline=await harness({dispatchFails:true}).run();assert.equal(offline.result.ticketId,'IW-test');assert.deepEqual(offline.result.execution,{
+  status:'runner_dispatch_unverified',
+  reason:'dispatch_exception'
+ });
+ assert.equal(offline.result.completed,false);
+ assert.equal(offline.result.productionVerified,false);
 });
 
 test('signed owner bridge preserves safe runner blocker reason without inventing execution',async()=>{
