@@ -19,7 +19,14 @@ export function providerAuthorizationActions(provider) {
 }
 export async function resolveConnectorWalletToken(root=window){
   const bridge=root.QuantaCloudConnection;
-  if(bridge?.ready)await bridge.ready;
+  // An already saved device credential does not depend on third-party
+  // storage or the legacy iframe. The server still verifies the bearer.
+  if(bridge?.hasCredential?.()===true){
+    const local=await bridge.resolveDeviceToken?.();
+    if(/^sq_[A-Za-z0-9_-]{32,}$/.test(local||''))return local;
+  }
+  const recovery=bridge?.ready;
+  if(recovery)await recovery;
   const resolved=await bridge?.resolveDeviceToken?.();
   if(/^sq_[A-Za-z0-9_-]{32,}$/.test(resolved||''))return resolved;
   if(bridge?.resolveDeviceToken)throw Error('verified_wallet_required');
