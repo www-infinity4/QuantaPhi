@@ -3,17 +3,262 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T19:01:40.452296Z",
+  "checked_at": "2026-12-11T19:31:15.753283Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "bolton vs wrexham",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T19:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c6702d58pn2rt",
+        "https://www.skysports.com/football/live-blog/13622753/bolton-vs-wrexham-live-championship-match-updates-score-stream-and-free-highlights",
+        "https://www.si.com/soccer/wrexham-injury-update-return-dates-seven-players-bolton"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGypREmT_V8GfeeZCZh-YBIEuB42BknQI6R2VrXdIZFA4l-B8vkYl8u_u63dw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c6702d58pn2rt",
+          "title": "Live text commentary - Bolton Wanderers v Wrexham in the Championship",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGypREmT_V8GfeeZCZh-YBIEuB42BknQI6R2VrXdIZFA4l-B8vkYl8u_u63dw"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13622753/bolton-vs-wrexham-live-championship-match-updates-score-stream-and-free-highlights",
+          "title": "Bolton vs Wrexham LIVE! Championship match updates, score, stream and free highlights",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQODnlJcMHgc7004hn1-YqPhHPL49oJCdwPvr9GRxRTWEQqfpkPiDjBu756Mk"
+        },
+        {
+          "url": "https://www.si.com/soccer/wrexham-injury-update-return-dates-seven-players-bolton",
+          "title": "Wrexham Injury Update: Return Dates for Seven Players Ahead of Bolton Clash",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD_YbeTQ4yulZjMzS75BhLbcyrN98BAhAz5tq5qkMPHWl1lN33bZ8iAwZFmiI"
+        }
+      ]
+    },
+    {
+      "query": "elche c. f. - sevilla",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T19:10:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17623223/dituro-lucas-cepeda-elche-vs-sevilla-gabriel-suazo-laliga",
+        "https://www.marca.com/futbol/laliga-ea-sports/elche-sevilla/2026/12/11/01_0101_20261211_954_179-directo.html",
+        "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/pepe-contreras-entrenador-elche-tocado-estar-jugar-20261211115033-nts.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcy5Qbt1NM8hOrz8_rKZ0Urn7uw2NlcBgxLte5p8_ApxAnA4lcIkzLKpJPogo",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17623223/dituro-lucas-cepeda-elche-vs-sevilla-gabriel-suazo-laliga",
+          "title": "Con Dituro en duda y Cepeda como alternativa, Elche buscará frenar al Sevilla de Suazo",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcy5Qbt1NM8hOrz8_rKZ0Urn7uw2NlcBgxLte5p8_ApxAnA4lcIkzLKpJPogo"
+        },
+        {
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/elche-sevilla/2026/12/11/01_0101_20261211_954_179-directo.html",
+          "title": "Elche - Sevilla en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjuKl_UqkprqAAxxrYnXj118e1g_4uOqCNBuqwR7bBU6PHWTLJj4zYcdSqH4k"
+        },
+        {
+          "url": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/pepe-contreras-entrenador-elche-tocado-estar-jugar-20261211115033-nts.html",
+          "title": "Pepe Contreras, entrenador del Elche: «Me ha tocado estar aquí, jugar contra el Sevilla e intentar ganar el partido»",
+          "publisher": "ABC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8jj4_nc5pVUcLK-W6EqBrJP5OxwnYfuTrlVTFBM6l6I4LWywPLSh2Gh6KB5A"
+        }
+      ]
+    },
+    {
+      "query": "elche vs sevilla",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T19:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cqkg5xreklext",
+        "https://www.racingpost.com/sport/football-tips/football-bet-of-the-day-for-friday-december-11-a3beV4A9eiCc/",
+        "https://www.besoccer.com/new/elche-hold-la-ligas-worst-home-record-but-context-tells-a-different-story-1447043"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cqkg5xreklext",
+          "title": "Elche vs Sevilla: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.racingpost.com/sport/football-tips/football-bet-of-the-day-for-friday-december-11-a3beV4A9eiCc/",
+          "title": "Football Bet of the Day: James Milton has a 19-20 selection from La Liga",
+          "publisher": "Racing Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbJUqaazHbueV0GLxwT_KOdeQKZLKt02s0DNFJSK9tlsYZoU7OGIdcHY1AFUo"
+        },
+        {
+          "url": "https://www.besoccer.com/new/elche-hold-la-ligas-worst-home-record-but-context-tells-a-different-story-1447043",
+          "title": "Elche hold La Liga's worst home record, but context tells a different story",
+          "publisher": "BeSoccer Livescore",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUW4IQsZxYxUKM_DXGWLzFR7zIN6oy755-3Jvx9OKn6dboR74Ybq2Q9RqTjcw"
+        }
+      ]
+    },
+    {
+      "query": "astra 6.3",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T19:10:00Z",
+      "related_news_urls": [
+        "https://deploymentsafety.openai.com/gpt-6-3-astra",
+        "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+        "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnRE_WGtKuTyl0gFNFX0zsAXmPs_hlccurJAocZqneUyIbuEkLATMa6b62WZk",
+      "image_credit": "OpenAI",
+      "news": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "title": "GPT-6.3 Astra System Card",
+          "publisher": "OpenAI",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnRE_WGtKuTyl0gFNFX0zsAXmPs_hlccurJAocZqneUyIbuEkLATMa6b62WZk"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+          "title": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL4-KWORKaQu02gUI3RcDAl9XBeGjj60-Aqq7GznvXxa_gGRO2PnaeBkvJgak"
+        },
+        {
+          "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/",
+          "title": "OpenAI is adding new Persistent reasoning effort to ChatGPT",
+          "publisher": "TestingCatalog AI News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDGTqCTte3RI4wnWpU75sd6rR5_OSGWsJtGYKZS9snLIJnsqwAeZDMR4Wz_ns"
+        }
+      ]
+    },
+    {
+      "query": "fort lauderdale-hollywood international airport",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T19:10:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/miami/news/fort-lauderdale-airport-cbp-undeclared-cash-seizure-brazil/",
+        "https://www.nbcmiami.com/news/local/man-arrested-for-trying-to-smuggle-110000-in-cash-at-fll-officials-say/3897575/",
+        "https://www.cbp.gov/newsroom/local-media-release/cbp-officers-seize-110000-undeclared-currency-fort-lauderdale"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG_ct7CaFdXX8LinETXuuHKLPZtWJRfbYQ0re6f4VISlA4rdTrvx0vo0rVhmw",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/miami/news/fort-lauderdale-airport-cbp-undeclared-cash-seizure-brazil/",
+          "title": "CBP finds $110,000 in cash at Fort Lauderdale airport after traveler from Brazil declares $8,000",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG_ct7CaFdXX8LinETXuuHKLPZtWJRfbYQ0re6f4VISlA4rdTrvx0vo0rVhmw"
+        },
+        {
+          "url": "https://www.nbcmiami.com/news/local/man-arrested-for-trying-to-smuggle-110000-in-cash-at-fll-officials-say/3897575/",
+          "title": "Man arrested for trying to smuggle $110,000 in cash at FLL, officials say",
+          "publisher": "NBC 6 South Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3r2aWq9b91L-xdLTLlQQb34VywdkwBJCL9qH-jzzlei7XQs-Lou1i83qHV6k"
+        },
+        {
+          "url": "https://www.cbp.gov/newsroom/local-media-release/cbp-officers-seize-110000-undeclared-currency-fort-lauderdale",
+          "title": "CBP Officers Seize $110,000 in Undeclared Currency at Fort Lauderdale-Hollywood International Airport",
+          "publisher": "U.S. Customs and Border Protection (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqN40n5PH5z1DWqeT-sgkks8NFEO-uVpHB3bzVSFmuQ0SnuvwlEMMoZwVqMPg"
+        }
+      ]
+    },
+    {
+      "query": "hamburg vs schalke",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T19:10:00Z",
+      "related_news_urls": [
+        "https://nurdieraute.de/2026/12/11/das-gabs-noch-nie-hsv-fans-sorgen-fuer-historischen-rekord/",
+        "https://www.goal.com/de/meldungen/fussball-heute-live-sky-oder-auch-kostenlos-bei-rtl-im-free-tv-fuer-hsv-hamburger-sv-vs-schalke-04-in-der-bundesliga/blt4b047ab3abe0df01",
+        "https://www.tipico.de/wett-tipps/sportwetten-news/hamburger-sv-vs-fc-schalke-04-die-offiziellen-aufstellungen-sind-da"
+      ],
+      "image_url": null,
+      "image_credit": "Nur die Raute",
+      "news": [
+        {
+          "url": "https://nurdieraute.de/2026/12/11/das-gabs-noch-nie-hsv-fans-sorgen-fuer-historischen-rekord/",
+          "title": "Das gab’s noch nie! HSV-Fans sorgen für historischen Rekord",
+          "publisher": "Nur die Raute",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.goal.com/de/meldungen/fussball-heute-live-sky-oder-auch-kostenlos-bei-rtl-im-free-tv-fuer-hsv-hamburger-sv-vs-schalke-04-in-der-bundesliga/blt4b047ab3abe0df01",
+          "title": "Fußball heute live sehen: Sky oder auch bei RTL im Free-TV für HSV vs. Schalke 04? | Goal.com Deutschland",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEbjNNBOBQ3IJDdzpUMVlEGpVn39CTBOT0KqT20m6rHzk5joRg8eLdZqVr2tE"
+        },
+        {
+          "url": "https://www.tipico.de/wett-tipps/sportwetten-news/hamburger-sv-vs-fc-schalke-04-die-offiziellen-aufstellungen-sind-da",
+          "title": "Hamburger SV vs. FC Schalke 04: Die offiziellen Aufstellungen sind da!",
+          "publisher": "Tipico",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfVSsyahTsC9ziAu2yfnXy9fj-35BNaLpRBkw8NHCDfhlxmWvK29QUFaF6Vus"
+        }
+      ]
+    },
+    {
+      "query": "everton vs arsenal",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T19:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cw07408v3x14t",
+        "https://www.arsenal.com/news/team-news-melissa-clarke-reed-makes-two-changes-aBGIX6R0mxYP",
+        "https://www.bbc.com/sport/football/live/cw07408v3x14t"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cw07408v3x14t",
+          "title": "Everton vs Arsenal: Women's Super League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+        },
+        {
+          "url": "https://www.arsenal.com/news/team-news-melissa-clarke-reed-makes-two-changes-aBGIX6R0mxYP",
+          "title": "Team news: Melissa Clarke-Reed makes two changes",
+          "publisher": "Arsenal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh383bpIdjirHGIGdOKGFNtjDBmBw0R97AuggCUZlmitPTBjDVkjNLjnhOfQ0"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cw07408v3x14t",
+          "title": "Everton vs Arsenal: Women's Super League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf8-vTY-9sujsempYGR-o8lVlqnKqR8UkvMuV9apyA933-tSjVbt9zQT1JcYA"
+        }
+      ]
+    },
+    {
       "query": "principal financial outage 401k",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-11T18:40:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
-        "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-        "https://finance.yahoo.com/personal-finance/investing/article/principal-financial-group-outage-is-your-retirement-money-safe-135815904.html"
+        "https://qz.com/principal-financial-401k-lockout-security-incident-121126",
+        "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7PYhvVzvCkYHbqbkO-PvT1P8JN_yI4ZCcr3dOR2P9id6uQjX8OmewaHpSmDQ",
       "image_credit": "CNN",
@@ -26,64 +271,64 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7PYhvVzvCkYHbqbkO-PvT1P8JN_yI4ZCcr3dOR2P9id6uQjX8OmewaHpSmDQ"
         },
         {
+          "url": "https://qz.com/principal-financial-401k-lockout-security-incident-121126",
+          "title": "Principal Financial security incident locks customers out of 401(k)s for ninth day",
+          "publisher": "Quartz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvyRCBKhCiohOi7F6v6iDLcZJv7qoymanB3g-0jXtuaJQAskkECS-IlQ9JbxM"
+        },
+        {
           "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
           "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
           "publisher": "CNBC",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmM1VWhE11bPyAW7A4q6Q-p3iZkdU_hFWE309zUh6b2zEB6_rHzL4aqDpOtms"
-        },
-        {
-          "url": "https://finance.yahoo.com/personal-finance/investing/article/principal-financial-group-outage-is-your-retirement-money-safe-135815904.html",
-          "title": "Principal Financial Group outage: Is your retirement money safe?",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKx3-JCspzIfDIUWlRrGyKiawAoxKrsedbKHrflfd4zMDmGSqZj6P8g5G3zcw"
         }
       ]
     },
     {
       "query": "justin kramer wake forest",
-      "approx_searches": "500+",
+      "approx_searches": "20000+",
       "published_at": "2026-12-11T18:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/wake-forest-ahc-justin-kramer-182934052.html",
-        "https://247sports.com/college/wake-forest/video/how-wake-forests-next-head-coach-impacts-the-portal-14874729",
-        "https://heavy.com/sports/college-football/wake-forest-justin-kramer-interim-coach-rose-bowl/"
+        "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
+        "https://www.bostonglobe.com/2026/12/11/sports/jake-dickert-wake-forest-michigan/",
+        "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWupku11_3EOjqC0tnFVScV3E68vH5EUBWswyfTPNhaYu1kFG4usXG-ntpo2c",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROvuVspL3XXjoFcTmAexwAx9NFEtyZoHEynCqefhwUR-Nv7MtClJUXbwp5AhA",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/wake-forest-ahc-justin-kramer-182934052.html",
-          "title": "Wake Forest AHC Justin Kramer named interim head coach for College Football Playoff run",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
+          "title": "Jake Dickert won't coach Wake Forest in CFP",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWupku11_3EOjqC0tnFVScV3E68vH5EUBWswyfTPNhaYu1kFG4usXG-ntpo2c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROvuVspL3XXjoFcTmAexwAx9NFEtyZoHEynCqefhwUR-Nv7MtClJUXbwp5AhA"
         },
         {
-          "url": "https://247sports.com/college/wake-forest/video/how-wake-forests-next-head-coach-impacts-the-portal-14874729",
-          "title": "How Wake Forest's Next Head Coach Impacts the Portal",
-          "publisher": "247Sports",
+          "url": "https://www.bostonglobe.com/2026/12/11/sports/jake-dickert-wake-forest-michigan/",
+          "title": "Wake Forest moving forward without Michigan-bound coach Jake Dickert for College Football Playoff",
+          "publisher": "The Boston Globe",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTu-lsjYvj8FjuWn4wHCo0BRQ3ZVtBJFk5nDLyP4UEusH1_a0L7iOSmNAhaCCg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKldOOFwySxNNKbmq6aLNM8mpOvojQuzaBJR6OC4yJKSxgT1gdejlgLc-ha-8"
         },
         {
-          "url": "https://heavy.com/sports/college-football/wake-forest-justin-kramer-interim-coach-rose-bowl/",
-          "title": "Wake Forest Picks Jake Dickert’s Replacement Before Rose Bowl",
-          "publisher": "Heavy.com",
+          "url": "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/",
+          "title": "Jeffries blasts Wake Forest coach for departure, criticizes college sports bill",
+          "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFUPXczcxWQ1cGnmiXI2rrdoAXCkKj8AsfB0cjispfxi49dZZnhtIgQkejSoM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ77jl2p9VvMKUDv2SFAbQReOAV8nBnKMH2yg74NfQ7Nx2LFj88yI9pOVkGxEw"
         }
       ]
     },
     {
       "query": "brendan dassey",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-11T18:30:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/news/us/article/making-a-murderer-subject-brendan-dassey-maintains-his-innocence-as-he-asks-for-early-release-discusses-the-netflix-series-182821643.html",
         "https://people.com/making-a-murderer-s-brendan-dassey-has-spent-nearly-20-years-in-prison-now-chance-to-go-free-12367388",
-        "https://abc7chicago.com/post/brendan-dassey-today-making-murderer-netflix-series-subject-convicted-wisconsins-teresa-halbach-case-seeks-early-release/20147581/"
+        "https://wisconsinwatch.org/2026/12/wisconsin-steven-avery-saga-brendan-dassey-commutation-hearing-making-a-murderer-teresa-halbach/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSoiEDzC8PCyREl6CiMUfqccFU1vFI0cwMxfCweQXUWGuWzhmmjuGyylEVK-0",
       "image_credit": "Yahoo",
@@ -103,256 +348,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDoOozDBKrmsLtkbm_llwdzGGu2g_JVJfyoNLhOTW61-G1iqHPxLh6VFTDfSY"
         },
         {
-          "url": "https://abc7chicago.com/post/brendan-dassey-today-making-murderer-netflix-series-subject-convicted-wisconsins-teresa-halbach-case-seeks-early-release/20147581/",
-          "title": "Brendan Dassey today: 'Making a Murderer' Netflix series subject convicted in Wisconsin's Teresa Halbach case seeks early release",
-          "publisher": "ABC7 Chicago",
+          "url": "https://wisconsinwatch.org/2026/12/wisconsin-steven-avery-saga-brendan-dassey-commutation-hearing-making-a-murderer-teresa-halbach/",
+          "title": "The Steven Avery saga gets a major update this week. Reporter Tom Kertscher has covered it for two decades.",
+          "publisher": "Wisconsin Watch",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQORgUzbt_-ZBDfrjc8wOa6wbnOxRgr0jEkPuRGkQB2yWA6Zb08kOKQaElBrmI"
-        }
-      ]
-    },
-    {
-      "query": "hugo lloris",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T18:30:00Z",
-      "related_news_urls": [
-        "https://www.lafc.com/news/hugo-lloris-announces-retirement-from-professional-football",
-        "https://www.tottenhamhotspur.com/news/1270922/hugo-lloris-announces-retirement",
-        "https://www.mlssoccer.com/news/lafc-goalkeeper-hugo-lloris-announces-retirement"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSv82cJryDi8tj8X2KPeRb2uA7YsNCnFrlzbUZMqcSbC595rhQsmeko2i799A",
-      "image_credit": "Los Angeles Football Club",
-      "news": [
-        {
-          "url": "https://www.lafc.com/news/hugo-lloris-announces-retirement-from-professional-football",
-          "title": "Hugo Lloris Announces Retirement from Professional Football | Los Angeles Football Club",
-          "publisher": "Los Angeles Football Club",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSv82cJryDi8tj8X2KPeRb2uA7YsNCnFrlzbUZMqcSbC595rhQsmeko2i799A"
-        },
-        {
-          "url": "https://www.tottenhamhotspur.com/news/1270922/hugo-lloris-announces-retirement",
-          "title": "Hugo Lloris announces retirement",
-          "publisher": "Tottenham Hotspur",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzUUVT0PS3txYwNfgs32myRzMwA9MJay_Ps3FepDcDQZLEEFoif3PM_0JUbRQ"
-        },
-        {
-          "url": "https://www.mlssoccer.com/news/lafc-goalkeeper-hugo-lloris-announces-retirement",
-          "title": "LAFC goalkeeper Hugo Lloris announces retirement",
-          "publisher": "MLSsoccer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgozq4THwlXqlRCW9MhqLNZNJ80kk4RDL-uR8DdWs63l9fkc-zXxa99JVItTI"
-        }
-      ]
-    },
-    {
-      "query": "ryan grubb exit alabama football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T18:20:00Z",
-      "related_news_urls": [
-        "https://www.al.com/alabamafootball/2026/12/offensive-coordinator-candidates-for-kalen-deboer-to-consider-to-replace-ryan-grubb.html",
-        "https://www.rollbamaroll.com/alabama-crimson-tide-football/87925/alabama-football-who-is-next-man-up-at-offensive-coordinator",
-        "https://www.cbssports.com/college-football/news/alabama-fires-ryan-grubb-offensive-coordinator-kalen-deboer/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS8bExFluFkC2BOMN4uunV1aoTqXaWc02ZZOYIEKE3depMY4Xy0yBPM7gwSwg",
-      "image_credit": "AL.com",
-      "news": [
-        {
-          "url": "https://www.al.com/alabamafootball/2026/12/offensive-coordinator-candidates-for-kalen-deboer-to-consider-to-replace-ryan-grubb.html",
-          "title": "Offensive coordinator candidates for Kalen DeBoer to consider to replace Ryan Grubb",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS8bExFluFkC2BOMN4uunV1aoTqXaWc02ZZOYIEKE3depMY4Xy0yBPM7gwSwg"
-        },
-        {
-          "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87925/alabama-football-who-is-next-man-up-at-offensive-coordinator",
-          "title": "Jumbo Package: Who is next man up at Offensive Coordinator?",
-          "publisher": "Roll 'Bama Roll",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg5487_Vs-a_UGcr_AkgMjAsnQZ9jatujve6OahSlPcXwv9yOyhl0ir5C46WQ"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/alabama-fires-ryan-grubb-offensive-coordinator-kalen-deboer/",
-          "title": "Alabama fires OC Ryan Grubb: Kalen DeBoer parts with longtime assistant after reaffirming commitment to Tide",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTt4Iuio1StYVCzxNh_5DeVixsOdvgWxXnwLHVAuygrMFsy4ylKJrlrCQTIYFI"
-        }
-      ]
-    },
-    {
-      "query": "ashley st clair",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T18:10:00Z",
-      "related_news_urls": [
-        "https://www.tmz.com/2026/12/11/elon-musk-ashley-st-clair-in-court-custody-battle/",
-        "https://www.thedailybeast.com/elon-musk-appears-in-court-for-epic-custody-showdown-with-ashley-st-clair",
-        "https://nypost.com/2026/12/11/us-news/angry-elon-musk-in-nyc-court-with-baby-mama-ashley-st-clair-over-nasty-custody-battle/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLUF6s_uYLm3n14-_WrxQyj7r36VgJVEYdWV44WbcaUrzTwOfGAL3lzDzGbhQ",
-      "image_credit": "TMZ",
-      "news": [
-        {
-          "url": "https://www.tmz.com/2026/12/11/elon-musk-ashley-st-clair-in-court-custody-battle/",
-          "title": "Elon Musk Looks Pissed In Court Next To Baby Mama Ashley St. Clair In Nasty Custody Battle",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLUF6s_uYLm3n14-_WrxQyj7r36VgJVEYdWV44WbcaUrzTwOfGAL3lzDzGbhQ"
-        },
-        {
-          "url": "https://www.thedailybeast.com/elon-musk-appears-in-court-for-epic-custody-showdown-with-ashley-st-clair",
-          "title": "Elon Musk Appears in Court for Epic Showdown",
-          "publisher": "The Daily Beast",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_KRPKg7mL0AI977G6L06EXZ3k_TSEuHN_rq5CBia8T-cMBSFIlo8LEUCdQQw"
-        },
-        {
-          "url": "https://nypost.com/2026/12/11/us-news/angry-elon-musk-in-nyc-court-with-baby-mama-ashley-st-clair-over-nasty-custody-battle/",
-          "title": "Angry Elon Musk in NYC court with baby mama Ashley St. Clair over nasty custody battle",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoNb8BQXeCSOMxw72OF-_90O_PybZInFTc51jJKf_tlLsKNibCV4GhrxruLYA"
-        }
-      ]
-    },
-    {
-      "query": "ryan reynolds",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T18:00:00Z",
-      "related_news_urls": [
-        "https://people.com/hugh-jackman-ryan-reynolds-show-off-superhero-physiques-shirtless-beach-australia-12364421",
-        "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/hollywood-hunks-ryan-reynolds-and-hugh-jackman-strip-off-on-bondi-beach/news-story/e62af8cc1e32b52e0ad5d68b0411790b",
-        "https://www.nine.com.au/entertainment/celebrity/hugh-jackman-ryan-reynolds-sydney-event-evening-with-what-happened-20261211-p61llx.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3vxj6tBlwsfyqZSPsFR99JW_ifmViUy92dzH7_RU4IyueW9QA5GxT2yOi9aQ",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/hugh-jackman-ryan-reynolds-show-off-superhero-physiques-shirtless-beach-australia-12364421",
-          "title": "Hugh Jackman and Ryan Reynolds Show Off Their Superhero Physiques During Shirtless Beach Outing in Australia",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3vxj6tBlwsfyqZSPsFR99JW_ifmViUy92dzH7_RU4IyueW9QA5GxT2yOi9aQ"
-        },
-        {
-          "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/hollywood-hunks-ryan-reynolds-and-hugh-jackman-strip-off-on-bondi-beach/news-story/e62af8cc1e32b52e0ad5d68b0411790b",
-          "title": "Hollywood hunks strip off on Bondi Beach",
-          "publisher": "News.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf1pd0GazLN-JIONaoXX3KIVLsBWZVDKbvc24PL0s3LZPjQwL6R4_D_rPrngc"
-        },
-        {
-          "url": "https://www.nine.com.au/entertainment/celebrity/hugh-jackman-ryan-reynolds-sydney-event-evening-with-what-happened-20261211-p61llx.html",
-          "title": "I spent an evening with Hugh Jackman and Ryan Reynolds, but you’ll have to take my word for it",
-          "publisher": "Nine.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwLBBkG3cfk_BbE3wCOO2gzL3l4yZGIXJotn7JZgFu_P5sPE8igNjhi2MMMkk"
-        }
-      ]
-    },
-    {
-      "query": "silver alert",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-11T17:50:00Z",
-      "related_news_urls": [
-        "https://krcrtv.com/news/local/silver-alert-issued-for-missing-65-year-old-sherry-parks",
-        "https://www.actionnewsnow.com/news/top-stories/at-risk-woman-65-missing-on-foot-in-marysville-police-say/article_870dc49d-b62e-48ef-9584-07f430157746.html",
-        "https://cwibc.co.id/en/chp-finds-missing-marysville-woman"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx9KNUBeNws5wi7xpflUErPGKQvXdWqOvtGnFv7SlzXnh-c235hJqSpJb-_3A",
-      "image_credit": "KRCR",
-      "news": [
-        {
-          "url": "https://krcrtv.com/news/local/silver-alert-issued-for-missing-65-year-old-sherry-parks",
-          "title": "Silver Alert deactivated after missing Marysville woman located",
-          "publisher": "KRCR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx9KNUBeNws5wi7xpflUErPGKQvXdWqOvtGnFv7SlzXnh-c235hJqSpJb-_3A"
-        },
-        {
-          "url": "https://www.actionnewsnow.com/news/top-stories/at-risk-woman-65-missing-on-foot-in-marysville-police-say/article_870dc49d-b62e-48ef-9584-07f430157746.html",
-          "title": "At-risk woman, 65, missing on foot in Marysville, police say",
-          "publisher": "Action News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEH_ptmBOSSLqaOxx2N9FmCs3LptMpQvkkmC8w52ZKFP4usbUiiPkmBN4ygT0"
-        },
-        {
-          "url": "https://cwibc.co.id/en/chp-finds-missing-marysville-woman",
-          "title": "CHP Finds Missing 65-Year-Old Woman in Marysville",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr1WehyK8ZNNJPENtfE1-qItIaUm060OlL3PpBpM6j92idq37eCtcpIz0ILwg"
-        }
-      ]
-    },
-    {
-      "query": "wisconsin volleyball",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-11T17:40:00Z",
-      "related_news_urls": [
-        "https://www.jsonline.com/story/sports/college/uw/2026/12/11/wisconsin-badgers-volleyball-vs-indiana-score-live-match-updates-ncaa-tournament-bracket-recap--live/93186309007/",
-        "https://uwbadgers.com/news/2026/12/9/volleyball-no-7-badgers-prepare-for-ncaa-regionals",
-        "https://www.channel3000.com/sports/wisconsin-volleyball-s-young-roster-ready-for-sweet-16-challenge/article_220de8b1-a652-471c-b136-4d42463ae62e.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8i5G75FtF4rdTq3YiPephywXhAPis7z7TTyZG5fTrb1HigwDbknE6YxG98C4",
-      "image_credit": "Milwaukee Journal Sentinel",
-      "news": [
-        {
-          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/11/wisconsin-badgers-volleyball-vs-indiana-score-live-match-updates-ncaa-tournament-bracket-recap--live/93186309007/",
-          "title": "Wisconsin volleyball eases past Indiana in Sweet 16 | Live updates, highlights",
-          "publisher": "Milwaukee Journal Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8i5G75FtF4rdTq3YiPephywXhAPis7z7TTyZG5fTrb1HigwDbknE6YxG98C4"
-        },
-        {
-          "url": "https://uwbadgers.com/news/2026/12/9/volleyball-no-7-badgers-prepare-for-ncaa-regionals",
-          "title": "No. 7 Badgers prepare for NCAA Regionals",
-          "publisher": "Wisconsin Badgers",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFOTGb11svQAdT98vn-8i9Awy6y72kLykuB42LZ43Kq7E1OYSoW6PejdN99Ic"
-        },
-        {
-          "url": "https://www.channel3000.com/sports/wisconsin-volleyball-s-young-roster-ready-for-sweet-16-challenge/article_220de8b1-a652-471c-b136-4d42463ae62e.html",
-          "title": "Wisconsin volleyball’s young roster ready for Sweet 16 challenge",
-          "publisher": "Channel 3000",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRVY14xoyyE-dGXUHcchdtiS3aLEPiTfkOrgoVWeiq4v86OJQs90lrRsZffUE"
-        }
-      ]
-    },
-    {
-      "query": "snow storm weather forecast",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T17:40:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/11/weather/winter-storm-snow-midwest-rain-south-northeast-climate",
-        "https://www.centralillinoisproud.com/weather-headlines/sunday-monday-winter-weather/",
-        "https://weather.com/2026/12/11/forecast/regional/video/midwest-first-snow-winter-east-storm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXe26CaXcBCstRF3VuJ6alcly9LLaBtf--JE0Mq0PZoo4-TE8PRCBzbYyT5-k",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/11/weather/winter-storm-snow-midwest-rain-south-northeast-climate",
-          "title": "How much snow? Another sad snow storm means more gross weather for much of the East",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXe26CaXcBCstRF3VuJ6alcly9LLaBtf--JE0Mq0PZoo4-TE8PRCBzbYyT5-k"
-        },
-        {
-          "url": "https://www.centralillinoisproud.com/weather-headlines/sunday-monday-winter-weather/",
-          "title": "Developing storm could bring snow to central Illinois",
-          "publisher": "CIProud.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWFTHr5I1oWsP1pl-Av1oh-cFb1D02wOE9EObuk_hgYDNgreXO04wjE90m1Xw"
-        },
-        {
-          "url": "https://weather.com/2026/12/11/forecast/regional/video/midwest-first-snow-winter-east-storm",
-          "title": "Storm could bring first snow to Midwest late weekend",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIzPY2mRC5jadEqlei1TzkDeoqCNffNDNci_gOL__HZUJJPBQnh3zul2vRnk0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz6-fnC4x-IP4mOvGytzt_-Ytyk9FYwcjlJygeP_k4KVpaZLPvuNh8ab8OKWI"
         }
       ]
     }
