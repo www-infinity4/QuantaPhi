@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T09:34:30.418064Z",
+  "checked_at": "2026-12-11T10:01:36.498709Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "jelly roll",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T09:40:00Z",
+      "related_news_urls": [
+        "https://www.billboard.com/music/country/jelly-roll-weight-gain-fans-help-1236402825/",
+        "https://www.973eagle.com/2026/12/10/jelly-roll-weight-loss-update-watch-singer-share-setback/",
+        "https://people.com/jelly-roll-rare-photos-kids-bailee-ann-noah-12324806"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk9B2SfalM5U4565Yvsg7O0q8rY4LG1AtFb0dojNn9KPsmxXmNysiRnQOiY24",
+      "image_credit": "Billboard",
+      "news": [
+        {
+          "url": "https://www.billboard.com/music/country/jelly-roll-weight-gain-fans-help-1236402825/",
+          "title": "Jelly Roll Is ‘Absolutely Disgusted’ With Himself and Asks for Fans’ Support",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk9B2SfalM5U4565Yvsg7O0q8rY4LG1AtFb0dojNn9KPsmxXmNysiRnQOiY24"
+        },
+        {
+          "url": "https://www.973eagle.com/2026/12/10/jelly-roll-weight-loss-update-watch-singer-share-setback/",
+          "title": "Jelly Roll Weight Loss Update: Watch Singer Share Setback",
+          "publisher": "97.3 The Eagle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1ZdE1V1UL5MHmFwU1J-paKBOOMIBaUZvV1S9RUv8VkwjBoKxFwIX0ojH4aUE"
+        },
+        {
+          "url": "https://people.com/jelly-roll-rare-photos-kids-bailee-ann-noah-12324806",
+          "title": "Happy Birthday, Jelly Roll! See the Singer’s Sweetest Photos with His 2 Kids Over the Years",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuCsKS7KuA12tlNB1uucg_G3iAr6PDG0lktHL0x2XZozJj__MZqwO_K3nl40Q"
+        }
+      ]
+    },
+    {
+      "query": "and",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T09:30:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/12/11/nx-s1-6032784/morning-edition-hosts-on-the-most-memorable-author-and-artist-interviews-of-2026",
+        "https://whyy.org/articles/former-sens-casey-toomey-to-be-honored-at-this-years-pennsylvania-society-soiree-in-new-york-city/",
+        "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/"
+      ],
+      "image_url": null,
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6032784/morning-edition-hosts-on-the-most-memorable-author-and-artist-interviews-of-2026",
+          "title": "'Morning Edition' hosts on the most memorable author and artist interviews of 2026",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://whyy.org/articles/former-sens-casey-toomey-to-be-honored-at-this-years-pennsylvania-society-soiree-in-new-york-city/",
+          "title": "Former Sens. Casey, Toomey to be honored at this year’s Pa. Society soiree in NYC",
+          "publisher": "WHYY",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKAQJXhI69CfqajpiBlGDObEeG_dtIIxaj2H13ZpSHnnyN-5TsJVzGOGndSPo"
+        },
+        {
+          "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+          "title": "OpenAI sets up first mainland China subsidiary",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXv8CLmUsmHgi6syZKUz5LJKDvrsO7aDoAnb3PT4oOcvao0_rnsIUx7Ys5kjk"
+        }
+      ]
+    },
     {
       "query": "padres player joins new york yankees",
       "approx_searches": "100+",
@@ -47,7 +117,8 @@
       "published_at": "2026-12-11T09:10:00Z",
       "related_news_urls": [
         "https://bleacherreport.com/articles/25543730-watch-terence-crawford-eddie-hearn-confrontation-viral-video-fury-joshua-weigh",
-        "https://nyfights.com/boxing/worldwide/terence-crawford-eddie-hearn-tyson-fury-anthony-joshua-weigh-in/"
+        "https://nyfights.com/boxing/worldwide/terence-crawford-eddie-hearn-tyson-fury-anthony-joshua-weigh-in/",
+        "https://demokratis.co.id/en/hearn-crawford-weigh-in-confrontation"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBMXaUnuAy4w-PUc_vhao8zkSMiBqOJ0XxP2W_2Cbu5MBx7Thud4pli3ExqSE",
       "image_credit": "Bleacher Report",
@@ -65,6 +136,13 @@
           "publisher": "NY Fights",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF_OKtah__lZxLSCUMEU0KYcwBZ_oTP7vhlzQlDMPq_U_v9wD3sP1keE6N0-U"
+        },
+        {
+          "url": "https://demokratis.co.id/en/hearn-crawford-weigh-in-confrontation",
+          "title": "Eddie Hearn Pushes Terence Crawford at Fury Joshua Weigh In",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTla8J9HWSLhiS5Q_EznFhHLFxVQhDTpX5T5v6mAfib-QPz_MIS7F9cHfZoBnE"
         }
       ]
     },
@@ -92,7 +170,7 @@
           "title": "High pressure brings sunshine and cool temperatures Friday",
           "publisher": "News4JAX",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRakKYWX1uMORjIUGGu-wn9toBEHLhzEHuhADou8qAZiOUd5NJC68GZ077FtlE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTde5iunpy9aRUQNC6m-9L9tIRCAOOAWi5q1wfPoncCnKQYUUXMyIlOLd2_F6A"
         },
         {
           "url": "https://www.wtvy.com/2026/12/10/drying-out-turning-colder/",
@@ -108,26 +186,26 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-11T09:00:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/cmde1j27l2r8o",
         "https://www.fodors.com/news/photos/if-youve-recently-traveled-through-this-airport-hackers-may-have-your-passport",
+        "https://www.bbc.com/news/articles/cmde1j27l2r8o",
         "https://www.reuters.com/world/singapores-changi-airport-says-data-17-million-passengers-stolen-cyberattack-2026-12-10/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW8rhFC-ehh22wCQeD6y-7Kc7gGyaKqLYM8tkQJL_O9YiGzuenht2vVF9wC9s",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqKLLGQ8iHe_gBLnwI-euRJ0AJdECsv3e1hZTou25bGKoZlhKFOapyvs8wEm8",
+      "image_credit": "Fodors Travel Guide",
       "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cmde1j27l2r8o",
-          "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW8rhFC-ehh22wCQeD6y-7Kc7gGyaKqLYM8tkQJL_O9YiGzuenht2vVF9wC9s"
-        },
         {
           "url": "https://www.fodors.com/news/photos/if-youve-recently-traveled-through-this-airport-hackers-may-have-your-passport",
           "title": "If You’ve Recently Traveled Through This Airport, Hackers May Have Your Passport",
           "publisher": "Fodors Travel Guide",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqKLLGQ8iHe_gBLnwI-euRJ0AJdECsv3e1hZTou25bGKoZlhKFOapyvs8wEm8"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cmde1j27l2r8o",
+          "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW8rhFC-ehh22wCQeD6y-7Kc7gGyaKqLYM8tkQJL_O9YiGzuenht2vVF9wC9s"
         },
         {
           "url": "https://www.reuters.com/world/singapores-changi-airport-says-data-17-million-passengers-stolen-cyberattack-2026-12-10/",
@@ -140,36 +218,71 @@
     },
     {
       "query": "punch the monkey",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-11T08:50:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/news/world/articles/punch-monkey-dies-japans-ichikawa-090400907.html",
-        "https://timesofindia.indiatimes.com/world/rest-of-world/beloved-viral-monkey-punch-passes-away-in-japan/articleshow/136649064.cms",
-        "https://www.deccanherald.com/world/asia/punch-the-monkey-global-internet-sensation-dies-in-japan-4250507"
+        "https://www.reuters.com/world/punch-monkey-dies-japans-ichikawa-zoo-says-2026-12-11/",
+        "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+        "https://japannews.yomiuri.co.jp/society/general-news/20261211-363649/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTBqbew5j7q9CFmy7Zvg6FxBqoAsoRXrvcbasMRgGqy9vvDm3Wj6EtBI--rts",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiChqgxrd2ZQf0wZRm-FugZJvFiUJZu9Yv9Thikvzj6Pd5c7vPVmDNyVY5A_I",
+      "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://www.yahoo.com/news/world/articles/punch-monkey-dies-japans-ichikawa-090400907.html",
+          "url": "https://www.reuters.com/world/punch-monkey-dies-japans-ichikawa-zoo-says-2026-12-11/",
           "title": "Punch the monkey dies, Japan's Ichikawa zoo says",
-          "publisher": "Yahoo",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTBqbew5j7q9CFmy7Zvg6FxBqoAsoRXrvcbasMRgGqy9vvDm3Wj6EtBI--rts"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiChqgxrd2ZQf0wZRm-FugZJvFiUJZu9Yv9Thikvzj6Pd5c7vPVmDNyVY5A_I"
         },
         {
-          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/beloved-viral-monkey-punch-passes-away-in-japan/articleshow/136649064.cms",
-          "title": "Beloved viral monkey Punch passes away in Japan",
-          "publisher": "The Times of India",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+          "title": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFZBovAVG-tCgELzY49oLgaNAyQFI07GomTaYNTahV-JCGx_q9UUU8gt8KIso"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXsbFWvpg9qFpIm00rWZ6-vw7cowvwTM2pyreusNtAY0bhLINna0JGJLj-mYU"
         },
         {
-          "url": "https://www.deccanherald.com/world/asia/punch-the-monkey-global-internet-sensation-dies-in-japan-4250507",
-          "title": "Punch the monkey, global internet sensation, dies in Japan zoo",
-          "publisher": "Deccan Herald",
+          "url": "https://japannews.yomiuri.co.jp/society/general-news/20261211-363649/",
+          "title": "Beloved Japanese Macaque Punch Dies After Developing Infection",
+          "publisher": "The Japan News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ-_rjUqCKQfXxP58iZJ14kVj54ZWhWO5dv6hl4GUbtySegSXTHCvaPXJRlXk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdJxLhBraGfj83nsVkX8FyM1xLHwRPgTXc7GBPOJI_rJV1xa7L6zknkzSh3OQ"
+        }
+      ]
+    },
+    {
+      "query": "congress government shutdown",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-11T08:50:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+        "https://www.npr.org/2026/12/11/nx-s1-6071892/with-potential-government-shutdown-looming-senate-races-to-pass-funding-bill",
+        "https://www.politico.com/news/2026/12/10/gop-congress-house-senate-tensions-01204010"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxghQZR0o8IC1wJYiJue7EcW0cByI8F7JG3l09irTkYI_VfY-fJyS-rwJY-rE",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxghQZR0o8IC1wJYiJue7EcW0cByI8F7JG3l09irTkYI_VfY-fJyS-rwJY-rE"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071892/with-potential-government-shutdown-looming-senate-races-to-pass-funding-bill",
+          "title": "With potential government shutdown looming, Senate races to pass funding bill",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/10/gop-congress-house-senate-tensions-01204010",
+          "title": "House poised to get last laugh in GOP’s two-year Capitol rivalry",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJAHYuQvG9g24SCFwynaQw_WyzTxhTV3yIQk5679Dn3mu10OYp9hoR0WyJMVc"
         }
       ]
     },
@@ -178,20 +291,13 @@
       "approx_searches": "100+",
       "published_at": "2026-12-11T08:50:00Z",
       "related_news_urls": [
-        "https://www.cbr.com/star-wars-the-acolyte-dafne-keen-backlash/",
         "https://www.darkhorizons.com/keen-reflects-on-the-acolyte-backlash/",
+        "https://www.cbr.com/star-wars-the-acolyte-dafne-keen-backlash/",
         "https://www.jedinews.com/film-music-tv/articles/the-acolytes-dafne-keen-reflects-on-holding-a-lightsaber-and-dealing-with-the-backlash/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3up-hOlCulwqPMagA1t_5ZlRTybNgowC18cl1OqqJckDin5S33da9_UBss4",
-      "image_credit": "Comic Book Resources",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjmyxbaEt_iGiGe5yLOvNwQk5dzDhNUsTkA6eiGsm0o2n5w8jZQ0P5HuCfKQU",
+      "image_credit": "Dark Horizons",
       "news": [
-        {
-          "url": "https://www.cbr.com/star-wars-the-acolyte-dafne-keen-backlash/",
-          "title": "The Acolyte Cast Mocked Star Wars Backlash in Private 'Woke-alyte' Group Chats",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3up-hOlCulwqPMagA1t_5ZlRTybNgowC18cl1OqqJckDin5S33da9_UBss4"
-        },
         {
           "url": "https://www.darkhorizons.com/keen-reflects-on-the-acolyte-backlash/",
           "title": "Keen Reflects On \"The Acolyte\" Backlash",
@@ -200,46 +306,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjmyxbaEt_iGiGe5yLOvNwQk5dzDhNUsTkA6eiGsm0o2n5w8jZQ0P5HuCfKQU"
         },
         {
+          "url": "https://www.cbr.com/star-wars-the-acolyte-dafne-keen-backlash/",
+          "title": "The Acolyte Cast Mocked Star Wars Backlash in Private 'Woke-alyte' Group Chats",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3up-hOlCulwqPMagA1t_5ZlRTybNgowC18cl1OqqJckDin5S33da9_UBss4"
+        },
+        {
           "url": "https://www.jedinews.com/film-music-tv/articles/the-acolytes-dafne-keen-reflects-on-holding-a-lightsaber-and-dealing-with-the-backlash/",
           "title": "The Acolyte’s Dafne Keen Reflects on Holding a Lightsaber and Dealing with the Backlash",
           "publisher": "Jedi News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvln1Wd3GXI-m2CYU3lOB1FR0LwWcvoWoNP-BXUdrmCKCRWgwBZ1Z36Ix1f3Q"
-        }
-      ]
-    },
-    {
-      "query": "south africa vs india",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T08:50:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-all-the-little-ways-in-which-south-africa-lost-control-of-the-gqeberha-test-to-india-1566490",
-        "https://www.cricbuzz.com/cricket-news/141223/harmanr-cricbuzzcom",
-        "https://sports.yahoo.com/cricket/articles/harmanpreet-kaur-creates-history-becomes-060000884.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTciBisagkT3MMfgJGG5hjt1qySQkIASyNTknA6iRVLi3X7xJLrTY3LPtfWVaA",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-all-the-little-ways-in-which-south-africa-lost-control-of-the-gqeberha-test-to-india-1566490",
-          "title": "All the little ways in which South Africa lost control of the Gqeberha Test to India",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTciBisagkT3MMfgJGG5hjt1qySQkIASyNTknA6iRVLi3X7xJLrTY3LPtfWVaA"
-        },
-        {
-          "url": "https://www.cricbuzz.com/cricket-news/141223/harmanr-cricbuzzcom",
-          "title": "Harmanpreet's historic hundred puts India in command in Gqeberha",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7d9xxKcrSu592GtMNK9oJwz4Vz1JoDaCrQhUGvP2Aaax9yv7dClRglFPunAs"
-        },
-        {
-          "url": "https://sports.yahoo.com/cricket/articles/harmanpreet-kaur-creates-history-becomes-060000884.html",
-          "title": "Harmanpreet Kaur creates history! Becomes second Indian woman to achieve rare international feat",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS901Oehwb5E_xA_LtlKR01JCStToMxbfXhYYBw1frBGoj0yswmvKcge8rgN1k"
         }
       ]
     },
@@ -275,76 +353,6 @@
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz6pPWuEncS4vMO9z4DcICShLTkY-1Z4JQ2pz-IftTKauoDB8TE9MxUtwazVQ"
-        }
-      ]
-    },
-    {
-      "query": "sports scores today",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-11T08:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-        "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html",
-        "https://www.pbs.org/newshour/politics/house-blocks-trump-backed-legislation-aiming-to-overhaul-college-sports"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-          "title": "U.S. House votes against moving forward with Protect College Sports Act",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcdR3chOR4OFMCNa7lw_NYJi3LJ53O_4KjjLO5NjtB-lKuS19KSc4PrTIQ2bU"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html",
-          "title": "College Sports Bill Falters in the House, Likely Sealing Its Fate",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTICQoo1oCTzpMdMKkPwYMPGk5RhuTjhHDieMLHyqSqEvXFSD2EeLTWdao19pU"
-        },
-        {
-          "url": "https://www.pbs.org/newshour/politics/house-blocks-trump-backed-legislation-aiming-to-overhaul-college-sports",
-          "title": "House blocks Trump-backed legislation aiming to overhaul college sports",
-          "publisher": "PBS",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQymLReS_Q3Zo6g9mZXWYbLKXAIXWqtYyxcdRwQe5ddNT1hnPtJffIhjOkSLow"
-        }
-      ]
-    },
-    {
-      "query": "golf",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T08:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744",
-        "https://www.bizjournals.com/philadelphia/news/2026/12/10/cobbs-creek-golf-troon-sold-clearlake-capital.html",
-        "https://mygolfspy.com/news-opinion/clearlake-buys-troon-golf-for-2-billion-golfs-pe-merry-go-round-keeps-spinning/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2u7TtGOP33CgBYC8CAFwkwJ6ob552iYrjniE23FrOeK8-iO0OZdCNb6JxJc4",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744",
-          "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2u7TtGOP33CgBYC8CAFwkwJ6ob552iYrjniE23FrOeK8-iO0OZdCNb6JxJc4"
-        },
-        {
-          "url": "https://www.bizjournals.com/philadelphia/news/2026/12/10/cobbs-creek-golf-troon-sold-clearlake-capital.html",
-          "title": "Cobbs Creek, 7 other Greater Philadelphia golf courses linked to $2B PE deal involving Rory McIlroy-backed Troon",
-          "publisher": "The Business Journals",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSevXoSg_HohfVVz3wvKKZFylXcBz_7SA7GkEQWnQYiYQayXfYPR60MW3U1opc"
-        },
-        {
-          "url": "https://mygolfspy.com/news-opinion/clearlake-buys-troon-golf-for-2-billion-golfs-pe-merry-go-round-keeps-spinning/",
-          "title": "Clearlake Buys Troon Golf for $2 Billion, Golf’s PE Merry-Go-Round Keeps Spinning",
-          "publisher": "MyGolfSpy",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9EyIOuABkO8fEXV5_UjI62j_wMb5DhWPfFuoQWxF79ydWgSys6N91H_twH1A"
         }
       ]
     }
