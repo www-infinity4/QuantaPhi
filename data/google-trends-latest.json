@@ -3,27 +3,307 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T08:01:51.249031Z",
+  "checked_at": "2026-12-11T08:35:57.678030Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "latest news",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T08:20:00Z",
+      "related_news_urls": [
+        "https://www.mediaite.com/media/tv/what-have-you-been-doing-fox-news-anchor-rips-republicans-over-post-midterm-messaging-excuses/",
+        "https://www.huffpost.com/entry/john-roberts-gop-messaging-donald-trump_n_6b1b9d34e4b0d016edc79aeb",
+        "https://www.alternet.org/trump-midterms-2678689614/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzpvHF6gCLOJ6IcOObju10okV_T5x8MhsiZHNNAHJvB74jl0hMm_mvR7riKmo",
+      "image_credit": "Mediaite",
+      "news": [
+        {
+          "url": "https://www.mediaite.com/media/tv/what-have-you-been-doing-fox-news-anchor-rips-republicans-over-post-midterm-messaging-excuses/",
+          "title": "‘What Have You Been Doing?!’ Fox News Anchor Rips Republicans Over Post-Midterm Messaging Excuses",
+          "publisher": "Mediaite",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzpvHF6gCLOJ6IcOObju10okV_T5x8MhsiZHNNAHJvB74jl0hMm_mvR7riKmo"
+        },
+        {
+          "url": "https://www.huffpost.com/entry/john-roberts-gop-messaging-donald-trump_n_6b1b9d34e4b0d016edc79aeb",
+          "title": "Fox News Star Hits Republicans With A Damning Question",
+          "publisher": "HuffPost",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDYqRCptNaiIUZuoG_mD7qUAB_OJMerQB1LS9mOo-ASa8uPGCJcv1MlOredhA"
+        },
+        {
+          "url": "https://www.alternet.org/trump-midterms-2678689614/",
+          "title": "'What’ve you been doing?' Fox News host tears apart MAGA in scathing rebuke",
+          "publisher": "Alternet",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSk01B1bmf29mwCcK6tALbHB_EANBQ5mPUgVIh55djO-eA-LCSKgPnPEH5TjN4"
+        }
+      ]
+    },
+    {
+      "query": "golf",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T08:10:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/08/politics/trump-baaja-east-potomac-park",
+        "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj",
+        "https://www.the-independent.com/news/world/americas/us-politics/trump-golf-course-dc-closing-judge-reyes-b3099744.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSetwPBUK9TjNgM-OeLe_PEUUvxPh-AVjafCcjzCoAN8txe-BbiyK1wUpbNhnw",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/08/politics/trump-baaja-east-potomac-park",
+          "title": "Trump’s Justice Department has a new argument that could be used to fight lawsuits against his pet projects",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSetwPBUK9TjNgM-OeLe_PEUUvxPh-AVjafCcjzCoAN8txe-BbiyK1wUpbNhnw"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj",
+          "title": "The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStVzpyt0U4cknMvNUtz8yxzLN0_JSKYE1aWUGGujScmZuV5HgGyPHqvfO-iUc"
+        },
+        {
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/trump-golf-course-dc-closing-judge-reyes-b3099744.html",
+          "title": "‘Spoiler alert’: Judge taunts Trump team over his plan to shutter DC golf course for four years",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoBaCVg_IX_faUCMu0S3tbe8684v3mYkLgy8zEMgXRFyzr-LvzlkuVUUKq8hM"
+        }
+      ]
+    },
+    {
+      "query": "starbucks news for 2027",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T08:00:00Z",
+      "related_news_urls": [
+        "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+        "https://www.mashed.com/2342859/changes-coming-starbucks-2027/",
+        "https://mashable.com/life/starbucks-winter-2027-merch-lunar-new-year-matcha-how-to-buy"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0aRc2R_-cXEXGtzAMtGqFRFRoqUDybQhPUb-pzk_m0KVDaG9sJT1Uo-2rKus",
+      "image_credit": "Starbucks",
+      "news": [
+        {
+          "url": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+          "title": "Starbucks winter menu arrives Jan. 4 with new drinks and food",
+          "publisher": "Starbucks",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0aRc2R_-cXEXGtzAMtGqFRFRoqUDybQhPUb-pzk_m0KVDaG9sJT1Uo-2rKus"
+        },
+        {
+          "url": "https://www.mashed.com/2342859/changes-coming-starbucks-2027/",
+          "title": "Changes Coming To Starbucks In 2027",
+          "publisher": "Mashed",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGaa08_sHtN-ISti3q_mXkPg4hltLICRvlYSzWP5PaQJRnxSR83O8802Vzxnk"
+        },
+        {
+          "url": "https://mashable.com/life/starbucks-winter-2027-merch-lunar-new-year-matcha-how-to-buy",
+          "title": "Starbucks Lunar New Year, matcha, and Valentine’s Day merch: First look and how to buy",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2iTfY8Jnx0WAXUkrlKP8-lhLkz2cmkU1Il3K9CZ-6yjvdOZ3pj5iNrdcKbMg"
+        }
+      ]
+    },
+    {
+      "query": "john malkovich",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T08:00:00Z",
+      "related_news_urls": [
+        "https://www.hardrock.bet/news/2027-golden-globes-odds-nolan-malkovich-and-moore-among-betting-favorites/",
+        "https://www.goldderby.com/gallery/2027-golden-globes-winner-predictions/",
+        "https://www.actionnetwork.com/news/golden-globes-best-actor-in-a-comedy-john-malkovich-is-a-heavy-favorite-says-prediction-markets"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf6kuN7g3SEIPQzRBKBb3kHwiilrAn5WnZSLpEt-lLDQqtp3NMzQYm-VnIENU",
+      "image_credit": "Hard Rock Bet",
+      "news": [
+        {
+          "url": "https://www.hardrock.bet/news/2027-golden-globes-odds-nolan-malkovich-and-moore-among-betting-favorites/",
+          "title": "2027 Golden Globes Odds: Nolan, Malkovich, and Moore Among Betting Favorites",
+          "publisher": "Hard Rock Bet",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf6kuN7g3SEIPQzRBKBb3kHwiilrAn5WnZSLpEt-lLDQqtp3NMzQYm-VnIENU"
+        },
+        {
+          "url": "https://www.goldderby.com/gallery/2027-golden-globes-winner-predictions/",
+          "title": "2027 Golden Globes winner predictions in all 28 categories",
+          "publisher": "Gold Derby",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAa_b9cd3tIVQqn-VwLDpiGdoQNxTWGoNveWx9pxSiNY1o2eVXr0sRVV7I3Nc"
+        },
+        {
+          "url": "https://www.actionnetwork.com/news/golden-globes-best-actor-in-a-comedy-john-malkovich-is-a-heavy-favorite-says-prediction-markets",
+          "title": "Golden Globes Best Actor in a Comedy: John Malkovich Is a Heavy Favorite Says Prediction Markets",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBVbB8WpjfaZ7ebQETUGNKci61cubWfNA3w40_ICxF79H6_SZLtnKliGuLXiI"
+        }
+      ]
+    },
+    {
+      "query": "land of nod",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T08:00:00Z",
+      "related_news_urls": [
+        "https://www.indiewire.com/news/trailers/the-land-of-nod-a24-teaser-skinamarink-director-1235235093/",
+        "https://variety.com/2026/film/festivals/josh-safdie-producing-slate-1236963762/",
+        "https://bloody-disgusting.com/movie/3978028/night-terrors-come-for-an-entire-arctic-town-in-skinamarink-directors-the-land-of-nod-teaser/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNKIWIeJYiZt4aY7twFD7PKDd2Eb8znfum18ttXKdMDJ1cP4U0o10WIgUpmGM",
+      "image_credit": "IndieWire",
+      "news": [
+        {
+          "url": "https://www.indiewire.com/news/trailers/the-land-of-nod-a24-teaser-skinamarink-director-1235235093/",
+          "title": "The ‘Skinamarink’ Director Is Back for Another Waking Nightmare with A24’s ‘The Land of Nod’ — Watch the Teaser",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNKIWIeJYiZt4aY7twFD7PKDd2Eb8znfum18ttXKdMDJ1cP4U0o10WIgUpmGM"
+        },
+        {
+          "url": "https://variety.com/2026/film/festivals/josh-safdie-producing-slate-1236963762/",
+          "title": "Josh Safdie on Producing Slate, Including Kyle Edward Ball’s ‘The Land of Nod’: ‘This Is Like No Horror Film Ever Made’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShmP7vwNP4xNVJlDjF6m6Txx-KMhp7EGDWwyjEnjYDy5uSw5d4j0PrX925FXs"
+        },
+        {
+          "url": "https://bloody-disgusting.com/movie/3978028/night-terrors-come-for-an-entire-arctic-town-in-skinamarink-directors-the-land-of-nod-teaser/",
+          "title": "Night Terrors Come For An Entire Arctic Town In 'Skinamarink' Director's 'The Land of Nod' Teaser",
+          "publisher": "Bloody Disgusting",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt6-sjqT_z-tZYWjMAM9ocbXInr1uWkD-Fk1mqO_jCVMAZfvGEbh9IMtQbILI"
+        }
+      ]
+    },
+    {
+      "query": "san jacinto",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T07:50:00Z",
+      "related_news_urls": [
+        "https://abc7.com/post/child-dies-being-attacked-dog-san-jacinto-riverside-county-authorities-say/20142959/",
+        "https://www.latimes.com/california/story/2026-12-10/child-killed-in-dog-attack-in-riverside-county-authorities-say",
+        "https://people.com/california-child-dies-after-dog-attack-that-left-them-in-critical-condition-authorities-say-12365611"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfpog6dvPFmmsZc-PfagnYmXIRQcuVLpvzBfc94Tz3jqdjJwo9Un_OhAI-m-k",
+      "image_credit": "ABC7 Los Angeles",
+      "news": [
+        {
+          "url": "https://abc7.com/post/child-dies-being-attacked-dog-san-jacinto-riverside-county-authorities-say/20142959/",
+          "title": "Child dies after being attacked by dog in San Jacinto, Riverside County authorities say",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfpog6dvPFmmsZc-PfagnYmXIRQcuVLpvzBfc94Tz3jqdjJwo9Un_OhAI-m-k"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-10/child-killed-in-dog-attack-in-riverside-county-authorities-say",
+          "title": "Child killed in dog attack in Riverside County, authorities say",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSSk252sBic-7xEHfCRRnj708fc7G7P6jpNnBLV0ZB-vBwjwU5s2kAeqO09MY"
+        },
+        {
+          "url": "https://people.com/california-child-dies-after-dog-attack-that-left-them-in-critical-condition-authorities-say-12365611",
+          "title": "California Child Dies After Dog Attack That Left Them in Critical Condition, Authorities Say",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5-04LyQsWwkH-JJ4uLwPjDKoBk19JbaqmnbqoB_Yb_DwXZhysbcoe2M_PnXw"
+        }
+      ]
+    },
+    {
+      "query": "tqqq",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T07:50:00Z",
+      "related_news_urls": [
+        "https://www.tokenpost.com/news/investing/72187",
+        "https://suaragarut.id/en/tqqq-risk-return-volatility-analysis",
+        "https://seekingalpha.com/article/4976144-tqqq-the-right-tool-at-the-wrong-time"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqqvVvwM2KqS0f_eE-30SW-q8-RvvY2B0BIOpWRCCbSxXkq246QO588YlpJzg",
+      "image_credit": "www.tokenpost.com",
+      "news": [
+        {
+          "url": "https://www.tokenpost.com/news/investing/72187",
+          "title": "ProShares UltraPro QQQ ETF Gains 1.93% as Daily Trend Stays Bearish",
+          "publisher": "www.tokenpost.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqqvVvwM2KqS0f_eE-30SW-q8-RvvY2B0BIOpWRCCbSxXkq246QO588YlpJzg"
+        },
+        {
+          "url": "https://suaragarut.id/en/tqqq-risk-return-volatility-analysis",
+          "title": "TQQQ Reports Negative YTD Return and High Volatility",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQCy0FxVDKq7Nk8NXGaUVOqoWn69xleDDa1LVTqCSxju8XCNPWvPVVkveq3GY"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4976144-tqqq-the-right-tool-at-the-wrong-time",
+          "title": "TQQQ: The Right Tool At The Wrong Time (NASDAQ:TQQQ)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSli10e_6VogKgQQ1hemRcafBgZ1Xcl2xlppN74ny1HJWPPCeNug2AzQj7aIqY"
+        }
+      ]
+    },
+    {
+      "query": "погода завтра",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T07:50:00Z",
+      "related_news_urls": [
+        "https://www.gismeteo.kz/weather-bayshuak-327028/tomorrow/",
+        "https://www.gismeteo.kz/weather-krasnoznamennoye-327968/weekly/",
+        "https://www.gismeteo.kz/weather-krasnoznamennoye-327968/tomorrow/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKfxzSSq3s8SQkmUK1qBWZRSVnnfD_Mk7xRt1NrDLnwskRp5EctHFoZHmhB-c",
+      "image_credit": "www.gismeteo.kz",
+      "news": [
+        {
+          "url": "https://www.gismeteo.kz/weather-bayshuak-327028/tomorrow/",
+          "title": "Погода в Байшуаке на завтра",
+          "publisher": "www.gismeteo.kz",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKfxzSSq3s8SQkmUK1qBWZRSVnnfD_Mk7xRt1NrDLnwskRp5EctHFoZHmhB-c"
+        },
+        {
+          "url": "https://www.gismeteo.kz/weather-krasnoznamennoye-327968/weekly/",
+          "title": "Погода в Краснознамённом на неделю",
+          "publisher": "www.gismeteo.kz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyOHd_bwa22PXb73QJZZRVH58VWR5I_nhJPZ1UzKdm0mSKezBZZZMhGH3QYQo"
+        },
+        {
+          "url": "https://www.gismeteo.kz/weather-krasnoznamennoye-327968/tomorrow/",
+          "title": "Погода в Краснознамённом на завтра",
+          "publisher": "www.gismeteo.kz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyOHd_bwa22PXb73QJZZRVH58VWR5I_nhJPZ1UzKdm0mSKezBZZZMhGH3QYQo"
+        }
+      ]
+    },
     {
       "query": "price of gold today",
       "approx_searches": "200+",
       "published_at": "2026-12-11T07:40:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
+        "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/",
         "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd",
         "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ72Ogd36TWQlGXvCiGivuOezkjIYshnj_u5TkxSRp04FMPgLEn_G7AipRffuw",
-      "image_credit": "CNBC",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJCi3Wjb2imR67AfTTac3WlXw6Ra2s8kHWrGWyq6YgYrsyHNrkh98l3Z-tdeU",
+      "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
+          "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/",
           "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-          "publisher": "CNBC",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ72Ogd36TWQlGXvCiGivuOezkjIYshnj_u5TkxSRp04FMPgLEn_G7AipRffuw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJCi3Wjb2imR67AfTTac3WlXw6Ra2s8kHWrGWyq6YgYrsyHNrkh98l3Z-tdeU"
         },
         {
           "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd",
@@ -38,41 +318,6 @@
           "publisher": "Kitco",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbVgeVLLjsFGsSUsB--vrCWw5S94wGGcEe6id4oe9XEq7s-GwDKLhl528Lvug"
-        }
-      ]
-    },
-    {
-      "query": "gofundme jacky liang",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-11T07:30:00Z",
-      "related_news_urls": [
-        "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating",
-        "https://www.nbcbayarea.com/news/local/bay-area-rallies-planned-jacky-liang/4189943/",
-        "https://www.nbcnewyork.com/brooklyn/teens-arrested-in-brooklyn-chefs-beating-death-set-to-appear-in-family-court/6583316/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr0SDuKuuBeglwAfdcp_Bybkr9ZYLPK-7_7dRc9uQzlEwqqvltLEwF2RVqPgA",
-      "image_credit": "FOX 5 New York",
-      "news": [
-        {
-          "url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating",
-          "title": "Judge excuses 13-year-old suspect from court in Jacky Liang murder case, denies request for locked detention",
-          "publisher": "FOX 5 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr0SDuKuuBeglwAfdcp_Bybkr9ZYLPK-7_7dRc9uQzlEwqqvltLEwF2RVqPgA"
-        },
-        {
-          "url": "https://www.nbcbayarea.com/news/local/bay-area-rallies-planned-jacky-liang/4189943/",
-          "title": "Bay Area rallies planned in response to fatal attack on chef Jacky Liang",
-          "publisher": "NBC Bay Area",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN86hDIQOvdGD9y8zFvQGs6FFDmivLIA-gYLYTrUlvLFOImwQPb4C5Cs8xiJo"
-        },
-        {
-          "url": "https://www.nbcnewyork.com/brooklyn/teens-arrested-in-brooklyn-chefs-beating-death-set-to-appear-in-family-court/6583316/",
-          "title": "Attorneys seek trial delay for teen charged in connection with deadly NYC subway attack",
-          "publisher": "NBC New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWGpry9n9iB9Bdeiv4QKnFeK412xc6ygyhO3pMxvm7rDmyd7TNhE2TiFa40Y"
         }
       ]
     },
@@ -108,251 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSQtmw1goHDYTvtAzCk7f6-Dxtunw0aLgfXQ_coTC7t_hHSuoz7uoMUPRk7b4"
-        }
-      ]
-    },
-    {
-      "query": "perez hilton",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T07:30:00Z",
-      "related_news_urls": [
-        "https://www.kxan.com/news/texas-politics/texas-asks-judge-to-make-tiktok-have-a-warning-label-and-have-higher-age-rating/",
-        "https://www.yahoo.com/news/us/articles/perez-hiltons-hospitalization-sparks-legal-213316191.html",
-        "https://www.bloomberg.com/news/articles/2026-12-10/tiktok-face-likely-texas-ban-on-promoting-app-for-13-year-olds"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7VIozP942gvUMzNbpiBfTBfOzFeeVxaLYQgx-7SLHxr0aqmUHntP2FhKCgI",
-      "image_credit": "KXAN Austin",
-      "news": [
-        {
-          "url": "https://www.kxan.com/news/texas-politics/texas-asks-judge-to-make-tiktok-have-a-warning-label-and-have-higher-age-rating/",
-          "title": "Texas asks judge to make TikTok have a warning label and have higher age rating",
-          "publisher": "KXAN Austin",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7VIozP942gvUMzNbpiBfTBfOzFeeVxaLYQgx-7SLHxr0aqmUHntP2FhKCgI"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/perez-hiltons-hospitalization-sparks-legal-213316191.html",
-          "title": "Perez Hilton's Hospitalization Sparks Legal Debate on TikTok's Safety for Teens",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5K81hFHLy2K_hGLsbuU1RkAv_TzXbwJTou3xBLWur1WJ-uu0a1Zpgzf4v14E"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/tiktok-face-likely-texas-ban-on-promoting-app-for-13-year-olds",
-          "title": "TikTok Face Likely Texas Ban on Promoting App for 13 Year Olds",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFJy-XAS8HqgDy_95f7r0RnAoroIkr7EaIxtYaVABKRswuXuqIpHxJRuTrhgI"
-        }
-      ]
-    },
-    {
-      "query": "solo leveling season 3 release date",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T07:20:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/",
-        "https://www.imdb.com/news/ni66145957/?ref_=int_nwr_3",
-        "https://fandomwire.com/solo-leveling-ragnarok-sung-jinwoo-successors-suho-cha-hae-in/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYLmSD6y4kcJlAM66Ph9Btb7G6FV_nRQi3T6mYVspNb45jAWg305dxucwIkYY",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/",
-          "title": "Solo Leveling: Ragnarok Confirms Cha Haein's Replacement for Season 3",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYLmSD6y4kcJlAM66Ph9Btb7G6FV_nRQi3T6mYVspNb45jAWg305dxucwIkYY"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66145957/?ref_=int_nwr_3",
-          "title": "Solo Leveling Finally Reveals Sung Jinwoo’s 2 Strongest Replacements in 2026",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgXijAcLG_BBj4Fngkyg8Dsej23CwIc5-Ny1qjAapWIvA6DTaIDOo8Nfnjl1o"
-        },
-        {
-          "url": "https://fandomwire.com/solo-leveling-ragnarok-sung-jinwoo-successors-suho-cha-hae-in/",
-          "title": "Solo Leveling Finally Reveals Sung Jinwoo’s 2 Strongest Replacements in 2026",
-          "publisher": "FandomWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsZO1_4x88E7DSROZ4Ox_zG0Bd-3280jlhPaybsEGxTmDus7zz6ptRnvbZOJA"
-        }
-      ]
-    },
-    {
-      "query": "michael douglas",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T07:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/michael-douglas-admits-kirk-douglas-was-terrible-flirt-wife-catherine-zeta-jones",
-        "https://people.com/michael-douglas-says-dad-kirk-douglas-was-a-terrible-flirt-with-wife-catherine-zeta-jones-12359670",
-        "https://pagesix.com/2026/12/09/parents/michael-douglas-recalls-late-father-kirk-douglas-sweet-relationship-with-catherine-zeta-jones/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ2sIYr2Hk1SvRDhFm0EG1T2hAeyxdp0XN2twYQaB9Zw3gHMQQtAuwZ0_Iwmk",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/michael-douglas-admits-kirk-douglas-was-terrible-flirt-wife-catherine-zeta-jones",
-          "title": "Michael Douglas admits Kirk Douglas 'was a terrible flirt' with wife Catherine Zeta-Jones",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ2sIYr2Hk1SvRDhFm0EG1T2hAeyxdp0XN2twYQaB9Zw3gHMQQtAuwZ0_Iwmk"
-        },
-        {
-          "url": "https://people.com/michael-douglas-says-dad-kirk-douglas-was-a-terrible-flirt-with-wife-catherine-zeta-jones-12359670",
-          "title": "Michael Douglas Says Late Father Kirk Douglas Was a ‘Terrible Flirt’ with His Wife Catherine Zeta-Jones (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAa3-68eRRTZDn25e_72edPZMs2KNN-G3gtChJDrsSNWwW1QCEH1mZkbE-eCI"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/09/parents/michael-douglas-recalls-late-father-kirk-douglas-sweet-relationship-with-catherine-zeta-jones/",
-          "title": "Michael Douglas reveals late dad Kirk was a ‘terrible flirt’ with daughter-in-law Catherine Zeta-Jones",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwktdPwmWRitaT0PvVbdUwe7cXUXoKvi2aZi0HUH8F9r4vFb9KwV8OK8KP2ik"
-        }
-      ]
-    },
-    {
-      "query": "jarrett allen",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T06:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50708490/jarrett-allen-denies-orlando-magic-block",
-        "https://sports.yahoo.com/nba/articles/m-sure-lot-us-probably-173054474.html",
-        "https://www.cbssports.com/fantasy/basketball/news/cavaliers-jarrett-allen-flirts-with-double-double-in-defeat/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT441-fYgSAGqqx-a5yegfjn9oUuHCaamiMl5P9liMJnbijP6w56RZqGdSspHQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50708490/jarrett-allen-denies-orlando-magic-block",
-          "title": "Jarrett Allen denies Orlando Magic with block",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT441-fYgSAGqqx-a5yegfjn9oUuHCaamiMl5P9liMJnbijP6w56RZqGdSspHQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/m-sure-lot-us-probably-173054474.html",
-          "title": "“I’m sure a lot of us, probably the whole team, is …",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9433SV8LspsEgsm7TcT27ykJer20W4UcOJiDR3ftzy-ZVzma_FEmwCT6Ziw0"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/cavaliers-jarrett-allen-flirts-with-double-double-in-defeat/",
-          "title": "Cavaliers' Jarrett Allen: Flirts with double-double in defeat",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2lDBZmiGZ3KBqUT7ZgLtCK4_7rywrA31xX1VXJUajenYb_l8uvXUn9cYmSRQ"
-        }
-      ]
-    },
-    {
-      "query": "thunderbolts",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T06:30:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/thunderbotls-action-disney-plus-success-december-2026/",
-        "https://couchsoup.com/thebowl/thunderbolts-made-us-believe-again-road-to-avengers-doomsday",
-        "https://www.limapagi.id/en/thunderbolts-disney-streaming-hit"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZRJmAq9Uihv8k6IsUsQ80FBPz_nb9nYxkE_8FuVwzvxqiBplYI4ymZjwOxU",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/thunderbotls-action-disney-plus-success-december-2026/",
-          "title": "Florence Pugh's 127-Minute Sci-Fi Action Is a Global Streaming Hit 8 Days Before Return",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZRJmAq9Uihv8k6IsUsQ80FBPz_nb9nYxkE_8FuVwzvxqiBplYI4ymZjwOxU"
-        },
-        {
-          "url": "https://couchsoup.com/thebowl/thunderbolts-made-us-believe-again-road-to-avengers-doomsday",
-          "title": "Thunderbolts made us BELIEVE again! | Road to Avengers: Doomsday",
-          "publisher": "CouchSoup",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9js-bCfWJzu9VCIZpXyFMggetwJON0dH9iAUCR-75uFwT3FvB7WoUW7ln_EU"
-        },
-        {
-          "url": "https://www.limapagi.id/en/thunderbolts-disney-streaming-hit",
-          "title": "Thunderbolts Tops Disney Plus Charts Ahead of Avengers Doomsday",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzt0NLOHGz3Pt3yz3AjV__6TxkOsSGUL3bPYQgBsN5FTmh8bjiV8UFbMxlZ1g"
-        }
-      ]
-    },
-    {
-      "query": "alex pereira",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T06:10:00Z",
-      "related_news_urls": [
-        "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
-        "https://sports.yahoo.com/mma/articles/alex-pereira-tired-won-t-060244109.html",
-        "https://www.bbc.com/sport/mixed-martial-arts/articles/c920xyzkmpzeo"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQse8iShqKXORVy4MpULCz-xOOuPlU0lZKSJcZ7MObyN-J6oAZvQryfVml7xsU",
-      "image_credit": "UFC.com",
-      "news": [
-        {
-          "url": "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
-          "title": "Alex Pereira | Bigger, Faster, Stronger",
-          "publisher": "UFC.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQse8iShqKXORVy4MpULCz-xOOuPlU0lZKSJcZ7MObyN-J6oAZvQryfVml7xsU"
-        },
-        {
-          "url": "https://sports.yahoo.com/mma/articles/alex-pereira-tired-won-t-060244109.html",
-          "title": "Alex Pereira Is ‘Tired’ But Won’t Give Up Dream of 3rd UFC Belt",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGNNL4sCy7_GicSHQlJeJXlfa1YHb7_qnWNxiplslf-xWXykArp4KNtH0wRxs"
-        },
-        {
-          "url": "https://www.bbc.com/sport/mixed-martial-arts/articles/c920xyzkmpzeo",
-          "title": "UFC 335: Alex Pereira expects heavyweight title shot if he beats Sergei Pavlovich",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKCZey8lG1SO_PROJP-6-KQePkTqt5b15x-IbKjPfy3dRH2XgYbIvGZzIo5CE"
-        }
-      ]
-    },
-    {
-      "query": "rui hachimura",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T06:10:00Z",
-      "related_news_urls": [
-        "https://www.spokesman.com/stories/2026/dec/10/ex-zag-rui-hachimura-in-midst-of-career-year-with-/",
-        "https://lakeshowlife.com/rui-hachimura-reunion-sounds-better-in-theory-than-practice-for-lakers",
-        "https://sports.yahoo.com/nba/articles/warriors-trade-idea-poaches-lakers-204258432.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7EFfmIyvmqqO2E1P18egOIVmjkwRN9o2psxhga0K9p6pBZlLNtUueF99O_u4",
-      "image_credit": "The Spokesman-Review",
-      "news": [
-        {
-          "url": "https://www.spokesman.com/stories/2026/dec/10/ex-zag-rui-hachimura-in-midst-of-career-year-with-/",
-          "title": "Ex-Zag Rui Hachimura in midst of career year with the Clippers: ‘I wanted more opportunity’",
-          "publisher": "The Spokesman-Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7EFfmIyvmqqO2E1P18egOIVmjkwRN9o2psxhga0K9p6pBZlLNtUueF99O_u4"
-        },
-        {
-          "url": "https://lakeshowlife.com/rui-hachimura-reunion-sounds-better-in-theory-than-practice-for-lakers",
-          "title": "A Rui Hachimura reunion sounds better in theory than in practice for the Lakers",
-          "publisher": "Lake Show Life",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxTBnE6p3IXKEhEigiL-U0wjbkGF3s-LiVvXn7ZlmYYFZAM65FmCcGy9eeMhI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/warriors-trade-idea-poaches-lakers-204258432.html",
-          "title": "Warriors Trade Idea Poaches Lakers Wing Target In Career-Year",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSG4CXDAYPiM6pyknoIpIOMpFshdPw6czr7aPGzuX89goOFcVyCrtlT0VTNow"
         }
       ]
     }
