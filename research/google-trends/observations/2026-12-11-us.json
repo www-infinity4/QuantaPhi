@@ -3,12 +3,152 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T22:01:22.759655Z",
+  "checked_at": "2026-12-11T22:31:42.415204Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cincinnati reds",
+      "query": "julian sayin",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T22:10:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/ohio-state/article/what-ohio-state-football-quarterback-room-look-like-in-2027-294244342/",
+        "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-buckeyes-football-julian-sayin-decision-december-questions-2027-offseason/",
+        "https://www.cleveland.com/buckeye-talk-podcast/2026/12/ohio-state-doesnt-have-a-quarterback-problem-it-has-a-backup-problem.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRxCys11yOwFUdTQo1k2qXeN0JVlndIIXe1z9tMWZcCIyLfYHmI2LNdWETr_0",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/ohio-state/article/what-ohio-state-football-quarterback-room-look-like-in-2027-294244342/",
+          "title": "What Ohio State's quarterback room looks like in 2027",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRxCys11yOwFUdTQo1k2qXeN0JVlndIIXe1z9tMWZcCIyLfYHmI2LNdWETr_0"
+        },
+        {
+          "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-buckeyes-football-julian-sayin-decision-december-questions-2027-offseason/",
+          "title": "Julian Sayin decision leads key roster questions for Ohio State during December layoff",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3pVOCf8iNBs4YnCYIo4lL-dYNOh11bsla4XhrYAcgJYuXGMGy2OrmQ7XY15U"
+        },
+        {
+          "url": "https://www.cleveland.com/buckeye-talk-podcast/2026/12/ohio-state-doesnt-have-a-quarterback-problem-it-has-a-backup-problem.html",
+          "title": "Ohio State doesn’t have a quarterback problem — it has a backup problem",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwtC8OUsSeWBF1U7DghhTLaZZ40BfSaK2JDqFjeUrFfn28cOGE7GWefXLk2WY"
+        }
+      ]
+    },
+    {
+      "query": "shilo sanders",
       "approx_searches": "200+",
+      "published_at": "2026-12-11T22:10:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/11/shilo-sanders-bankruptcy-deion-sanders-colorado-closing-argument-trial/93195203007/",
+        "https://www.centraloregondaily.com/sports/shilo-sanders-12-million-debt-fight-comes-down-to-a-missing-few-seconds/article_f3c159bf-f137-5e10-a875-a58c47831289.html",
+        "https://sports.yahoo.com/college-football/articles/much-deion-sanders-son-caught-194639344.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWAHilMq4FJV8ta7Tb5v67Ertr7IMpgaKF_fvLwp6VgQWxe87Zh7S059B3C_A",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/11/shilo-sanders-bankruptcy-deion-sanders-colorado-closing-argument-trial/93195203007/",
+          "title": "Shilo Sanders' $12 million debt fight comes down to a missing few seconds",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWAHilMq4FJV8ta7Tb5v67Ertr7IMpgaKF_fvLwp6VgQWxe87Zh7S059B3C_A"
+        },
+        {
+          "url": "https://www.centraloregondaily.com/sports/shilo-sanders-12-million-debt-fight-comes-down-to-a-missing-few-seconds/article_f3c159bf-f137-5e10-a875-a58c47831289.html",
+          "title": "Shilo Sanders' $12 million debt fight comes down to a missing few seconds",
+          "publisher": "Central Oregon Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRkakoumPn23IpMJ0885WImLdC0TrG9Mk68FtzUTDsB05zuv06Tv0QBqGvX64"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/much-deion-sanders-son-caught-194639344.html",
+          "title": "“How Much?”: Deion Sanders’ Son Caught Offering Big Ten Fans Money to Support Father’s Colorado",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcHFJt1bCjR3sncb7NrpcCKPfzbNaYaFm4Dl0RDaUqQI-l0F0aThezUG0So2M"
+        }
+      ]
+    },
+    {
+      "query": "ice",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-11T22:00:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/12/08/nx-s1-6069676/the-ice-operation-in-minnesota-one-year-later",
+        "https://www.theguardian.com/us-news/2026/dec/11/texas-firefighter-ice-detention",
+        "https://www.click2houston.com/news/local/2026/12/07/katy-firefighter-who-fought-off-suspected-robbers-in-viral-2014-video-now-detained-by-ice/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt8mlAdTL0qR2fNeglZAHnMNP5_cR1HY2U3GCwZX4b0oPwu99JI9TORCq4FeQ",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069676/the-ice-operation-in-minnesota-one-year-later",
+          "title": "The ICE Operation In Minnesota, One Year Later : 1A",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt8mlAdTL0qR2fNeglZAHnMNP5_cR1HY2U3GCwZX4b0oPwu99JI9TORCq4FeQ"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/texas-firefighter-ice-detention",
+          "title": "Decorated Texas firefighter who won life-saving award detained by ICE",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3_L6RQE57bmf71qAUNoZqcr58XMdRk492AdirE-HLlspEQkmdhjl4u833eXo"
+        },
+        {
+          "url": "https://www.click2houston.com/news/local/2026/12/07/katy-firefighter-who-fought-off-suspected-robbers-in-viral-2014-video-now-detained-by-ice/",
+          "title": "Katy firefighter who fought off suspected robbers in viral 2014 video now detained by ICE",
+          "publisher": "Click2Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDg2Ceb7EeIqzIV55oEFu6_HnxuBDS_bmSsH2PpZ0Qv6SKHKTX5_FRBCB4ox0"
+        }
+      ]
+    },
+    {
+      "query": "charlie weis jr",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T21:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/report-alabama-targeting-lsu-oc-220141684.html",
+        "https://www.nola.com/sports/lsu/lsu-football-charlie-weis-jr-lane-kiffin-alabama/article_af58b699-7f48-4638-a86c-10db96b8b2ed.html",
+        "https://www.tigerrag.com/lane-kiffin-apparently-not-losing-charlie-weis-jr-to-florida-atlantic/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJj2jKudODKMb_XRQRWyfvVHFlWMjtNX6gKfGPs1qb_hdSCs1b8NpJBQnTTds",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/report-alabama-targeting-lsu-oc-220141684.html",
+          "title": "Report: Alabama targeting LSU OC Charlie Weis Jr. as offensive coordinator",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJj2jKudODKMb_XRQRWyfvVHFlWMjtNX6gKfGPs1qb_hdSCs1b8NpJBQnTTds"
+        },
+        {
+          "url": "https://www.nola.com/sports/lsu/lsu-football-charlie-weis-jr-lane-kiffin-alabama/article_af58b699-7f48-4638-a86c-10db96b8b2ed.html",
+          "title": "Lane Kiffin may lose play caller to SEC rival, forcing LSU to replace all 3 coordinators in 2027",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaP0B3hSQX7674jscXkDBD4QPW4YSJKmnPRgquV1kbwc3v5YKx9sdJuMx2JEc"
+        },
+        {
+          "url": "https://www.tigerrag.com/lane-kiffin-apparently-not-losing-charlie-weis-jr-to-florida-atlantic/",
+          "title": "Lane Kiffin Apparently Not Losing Charlie Weis Jr. To Florida Atlantic",
+          "publisher": "TigerRag.com |",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPssR9wqAhUVkGPljJnT-T8gnGaFGfGhcIGhQWDBncRuRcmd2jiFuLl4li5Rg"
+        }
+      ]
+    },
+    {
+      "query": "cincinnati reds",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T21:40:00Z",
       "related_news_urls": [
         "https://www.wlwt.com/article/cincinnati-reds-hall-of-famer-leo-cardenas-dies/74678948",
@@ -43,7 +183,7 @@
     },
     {
       "query": "karely ruiz",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-11T21:40:00Z",
       "related_news_urls": [
         "https://www.infobae.com/mexico/2026/12/11/el-pago-inesperado-que-recibio-karely-ruiz-tras-comerse-un-diente-de-ajo-en-la-mansion-vip/",
@@ -77,8 +217,43 @@
       ]
     },
     {
+      "query": "motley fool 2027 market prediction",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T21:30:00Z",
+      "related_news_urls": [
+        "https://www.barrons.com/articles/stock-market-outlook-2027-c5fae5e5",
+        "https://finance.yahoo.com/markets/stocks/articles/5-bold-predictions-stock-market-123901067.html",
+        "https://seekingalpha.com/article/4975934-index-investors-arent-ready-for-2027-my-s-and-p-500-outlook"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Ep5oM4xfrmUqwWxc53jcovHwhfWf6w0W7s4Re96cz36QW0T4cYbfFEaRZ8w",
+      "image_credit": "Barron's",
+      "news": [
+        {
+          "url": "https://www.barrons.com/articles/stock-market-outlook-2027-c5fae5e5",
+          "title": "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Ep5oM4xfrmUqwWxc53jcovHwhfWf6w0W7s4Re96cz36QW0T4cYbfFEaRZ8w"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-bold-predictions-stock-market-123901067.html",
+          "title": "5 Bold Predictions for the Stock Market in 2027 -- and How My 2026 Calls Turned Out",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkKFcl7R7O1JEHWx-fdTqtfeDDP_3zrYQKOS8GF7ChzjVEAsuJkCdZ-bRFnz0"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4975934-index-investors-arent-ready-for-2027-my-s-and-p-500-outlook",
+          "title": "Index Investors Aren't Ready For 2027 - My S&P 500 Outlook",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIC1VKD-AieViZUguNizdpPWh30RtHlRq5TKjCH29zxyur1SqgT4jBcV91i7M"
+        }
+      ]
+    },
+    {
       "query": "variety",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T21:20:00Z",
       "related_news_urls": [
         "https://variety.com/lists/worst-movies-2026/",
@@ -113,12 +288,12 @@
     },
     {
       "query": "best chance white christmas regions",
-      "approx_searches": "10000+",
+      "approx_searches": "20000+",
       "published_at": "2026-12-11T21:20:00Z",
       "related_news_urls": [
         "https://www.foxweather.com/weather-news/first-white-christmas-forecast-models-snow-2026",
         "https://www.syracuse.com/weather/2026/12/will-strong-el-nino-rob-upstate-ny-of-a-white-christmas.html",
-        "https://www.cbsnews.com/baltimore/news/el-nino-2026-maryland-winter-weather/"
+        "https://weather.com/2026/12/11/holiday/christmas/white-christmas-forecast-el-nino-2026"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeMuOhffFdk_wYXP968nq8jE9k03MX8PnMI_KX2E2qxJd6je5be3Kwra8JU4E",
       "image_credit": "FOX Weather",
@@ -138,11 +313,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJhWOp1_R_FJu-z3kCqhR9v2cI2CVrw0QWKJvP79Wnz6LbL1u4QrPeEnIeYcs"
         },
         {
-          "url": "https://www.cbsnews.com/baltimore/news/el-nino-2026-maryland-winter-weather/",
-          "title": "What does a strong El Niño season mean for winter in Maryland? Here's the updated 2026-2027 outlook.",
-          "publisher": "CBS News",
+          "url": "https://weather.com/2026/12/11/holiday/christmas/white-christmas-forecast-el-nino-2026",
+          "title": "White Christmas 2026 forecast: Chances may hinge on holiday week storm",
+          "publisher": "The Weather Channel",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVt0_2VdsEpOWCfew7A9DStgJJaTMveUoFS7JuYRaaauaj6wV6gWZ9OpB_71Q"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRksBtp2INbi-7YdMI0uaQZTzjCRpwOf4qC7WZewI5EnrDYLbEX7_QOxzlrdec"
         }
       ]
     },
@@ -178,181 +353,6 @@
           "publisher": "Dallas News",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1hzSucH4yAvB4ucA4L3LHYoRNf0ulFVy2OAdRNwflGun-D3VsNlAms7o3EKw"
-        }
-      ]
-    },
-    {
-      "query": "elijah blue allman conservatorship update",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T21:20:00Z",
-      "related_news_urls": [
-        "https://pagesix.com/2026/12/11/celebrity-news/cher-makes-stunning-move-in-troubled-son-elijah-blue-allmans-conservatorship-case/",
-        "https://people.com/cher-withdraws-petition-conservatorship-son-elijah-blue-allman-12367725",
-        "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6bSkZiX9fWvBt4ZqgvVjF1RRoLAps8ozwDw7XuthqL1JwFQdm2Pi04QPUTOg",
-      "image_credit": "Page Six",
-      "news": [
-        {
-          "url": "https://pagesix.com/2026/12/11/celebrity-news/cher-makes-stunning-move-in-troubled-son-elijah-blue-allmans-conservatorship-case/",
-          "title": "Exclusive | Cher makes stunning move in troubled son Elijah Blue Allman's conservatorship case",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6bSkZiX9fWvBt4ZqgvVjF1RRoLAps8ozwDw7XuthqL1JwFQdm2Pi04QPUTOg"
-        },
-        {
-          "url": "https://people.com/cher-withdraws-petition-conservatorship-son-elijah-blue-allman-12367725",
-          "title": "Cher Withdraws Petition for Conservatorship Over Son Elijah Blue Allman 3 Years After First Filing",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGPFJUYeXqydNxrNq1f_zgThWL61Qu7gLKKwFlFHWNVtuyH04VjyAekb-rHQM"
-        },
-        {
-          "url": "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
-          "title": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYnOkKjkdT38Ye9GtVRDOy__Aj2w31FAQtPDTaRVIB8oYXT5ooYbIAAIe7Bzg"
-        }
-      ]
-    },
-    {
-      "query": "kiara romero",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T21:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/general/videos/youth-grabs-share-lead-grant-202702811.html",
-        "https://www.golfchannel.com/watch/pga-tour/koivun-romero-confident-in-perfect-partnership-ahead-of-grant-thornton-invitational",
-        "https://www.wral.com/news/ap/6f4e9-koivun-and-romero-have-big-finish-to-share-grant-thornton-lead-with-bridgeman-and-henseleit/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoUoqrWx9bJJl-xD9vL96Ms-TEtmYqkC2-Fgl8asvGM_vVo3pVqAv50C9RMa0",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/general/videos/youth-grabs-share-lead-grant-202702811.html",
-          "title": "Youth grabs a share of the lead at Grant Thornton as Romero, Koivun birdie the last seven",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoUoqrWx9bJJl-xD9vL96Ms-TEtmYqkC2-Fgl8asvGM_vVo3pVqAv50C9RMa0"
-        },
-        {
-          "url": "https://www.golfchannel.com/watch/pga-tour/koivun-romero-confident-in-perfect-partnership-ahead-of-grant-thornton-invitational",
-          "title": "Koivun, Romero confident in 'perfect partnership' ahead of Grant Thornton Invitational",
-          "publisher": "Golf Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-RSQr6JfCxOe2rYZzgWCeONYoEtroCZXO7q1Tj3qfJOf9pDOIcPWEQ0N0XUs"
-        },
-        {
-          "url": "https://www.wral.com/news/ap/6f4e9-koivun-and-romero-have-big-finish-to-share-grant-thornton-lead-with-bridgeman-and-henseleit/",
-          "title": "Koivun and Romero have big finish to share Grant Thornton lead with Bridgeman and Henseleit",
-          "publisher": "WRAL",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAQhYVimvj3H72Mlegr34rjKsfX42Z6yazAnpjoxkwEPRyUEieNbtaQFC3C0E"
-        }
-      ]
-    },
-    {
-      "query": "jason statham",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T20:50:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66148621/?ref_=nm_nwr_2",
-        "https://www.yahoo.com/entertainment/movies/articles/prime-video-christmas-movies-aren-123500287.html",
-        "https://movieweb.com/jason-statham-shelter-stream-prime-december-2026/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAbOSjGgM4RhVcM3ZBUvoXcwgyAprBX7G4HgQKekmvt6U8uWu5O_mojUGNuGU",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66148621/?ref_=nm_nwr_2",
-          "title": "Jason Statham’s New Action Thriller Brings John Wick Mayhem to Prime Video",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAbOSjGgM4RhVcM3ZBUvoXcwgyAprBX7G4HgQKekmvt6U8uWu5O_mojUGNuGU"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/prime-video-christmas-movies-aren-123500287.html",
-          "title": "Prime Video’s Christmas Movies Aren’t Able To Beat Jason Statham’s No. 1 Action Movie",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUW53UZFx2YC5ViSpinZ61dNoM-E2sRCz0vrpGLJj-jAVhJn_y8umH2UDtqcQ"
-        },
-        {
-          "url": "https://movieweb.com/jason-statham-shelter-stream-prime-december-2026/",
-          "title": "Goodbye John Wick, Jason Statham's 2026 Assassin Action Thriller Is Officially #1 on Streaming",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjvm-zcOaVljl2rVZ2mtxiXcUlYUSNof84BZjHcjD_9ERGUPqQZkIUujLmim4"
-        }
-      ]
-    },
-    {
-      "query": "spurs vs celtics",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T20:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50744079/spurs-nba-cup-final-prize-money-revenge",
-        "https://www.foxnews.com/outkick-betting/nba-cup-final-picks-props-four-plays-spurs-celtics-indianapolis",
-        "https://www.nba.com/game/sas-vs-bos-0062600001"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBIKv1Qx_6uELVG7SUGggFrTeVmfMrX9_Q8jF8dTvnb0ReWR35bIRyfBZqaDU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50744079/spurs-nba-cup-final-prize-money-revenge",
-          "title": "Why a return to the NBA Cup Finals is step one for the Spurs",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBIKv1Qx_6uELVG7SUGggFrTeVmfMrX9_Q8jF8dTvnb0ReWR35bIRyfBZqaDU"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-betting/nba-cup-final-picks-props-four-plays-spurs-celtics-indianapolis",
-          "title": "NBA Cup Final Picks and Props: Four Plays for Spurs-Celtics in Indianapolis",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ95pa0U0iXsAZ4k_wY2bEK4Tsx4ACF6OdDbbwHQNhqze2KyTLcrqv_AMf_x44"
-        },
-        {
-          "url": "https://www.nba.com/game/sas-vs-bos-0062600001",
-          "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE"
-        }
-      ]
-    },
-    {
-      "query": "john currie",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-11T20:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert",
-        "https://www.latimes.com/sports/story/2026-12-11/jake-dickert-michigan-coach-wake-forest-cfp-rose-bowl",
-        "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert",
-          "title": "Jake Dickert accepts Michigan job; expected to stay at Wake for CFP, sources say",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag"
-        },
-        {
-          "url": "https://www.latimes.com/sports/story/2026-12-11/jake-dickert-michigan-coach-wake-forest-cfp-rose-bowl",
-          "title": "New Michigan hire Jake Dickert won’t coach Wake Forest in Rose Bowl or rest of CFP",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMSYMPWZSXY1zGZlxMaD_OShdRsIVzXpLkXcNYCYflD03KjRpnufs7bcLfef8"
-        },
-        {
-          "url": "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/",
-          "title": "Jeffries blasts Wake Forest coach for departure, criticizes college sports bill",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ77jl2p9VvMKUDv2SFAbQReOAV8nBnKMH2yg74NfQ7Nx2LFj88yI9pOVkGxEw"
         }
       ]
     }
