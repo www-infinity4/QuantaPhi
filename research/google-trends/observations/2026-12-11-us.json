@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T05:01:55.996029Z",
+  "checked_at": "2026-12-11T05:34:48.535343Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "nfc north standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-11T04:40:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-14-can-impact-afc-nfc-playoff-picture",
-        "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-14-patriots-packers-hanging-onto-postseason-lives-for-now-190103673.html",
-        "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-NzcWloCrwJddnMMJgHLqXOOSjfvyp-G7AoK3NnCcw5yKrxeZGT3oBrnC6kM",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-14-can-impact-afc-nfc-playoff-picture",
-          "title": "NFL postseason probabilities: How Week 14 can impact AFC, NFC playoff pictures",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-NzcWloCrwJddnMMJgHLqXOOSjfvyp-G7AoK3NnCcw5yKrxeZGT3oBrnC6kM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-14-patriots-packers-hanging-onto-postseason-lives-for-now-190103673.html",
-          "title": "NFL Playoff Picture Week 14: Patriots, Packers hanging onto postseason lives for now",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSQn7V-tR1T3a5bqAQmDKpGFjPNAVmOoxtMb0MC2QWKS9V1vKcPRGF-QdYA5Y"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
-          "title": "NFL Week 14 playoff picture: Clinching scenarios, standings",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRuypmiwsK3OZclkN4o4uxt1WTXBUcOfKxEyuJmzfEH7opWRS7TQuxvmUG4Xo"
-        }
-      ]
-    },
-    {
-      "query": "afc playoff picture",
+      "query": "stephen curry",
       "approx_searches": "1000+",
-      "published_at": "2026-12-11T04:40:00Z",
+      "published_at": "2026-12-11T05:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/afc-wild-card-standings-patriots-042639011.html",
-        "https://sports.yahoo.com/nfl/articles/vikings-win-over-patriots-tnf-042233921.html",
-        "https://www.nytimes.com/athletic/7834677/2026/12/07/nfl-playoff-picture-week-13-bills-patriots-update/"
+        "https://sports.yahoo.com/nba/articles/steve-kerr-gets-honest-steph-035415959.html",
+        "https://www.basketballnetwork.net/latest-news/steve-kerr-reveals-what-amazes-him-most-about-stephen-curry-at-38",
+        "https://sports.yahoo.com/nba/articles/not-threes-layups-steve-kerr-170600195.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGLmJnzNtoPUInMAWDJSSf-WSen2QNVWlWZnlp7xx-_UQ-bfUoKlvKDKxO1E8",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRjqlO3SHyLVeIq15lj8nO2SDx67CB1cn42OOGVZCZ-MTVRimcIw_NIVlhDCI",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/afc-wild-card-standings-patriots-042639011.html",
-          "title": "AFC wild-card standings: What Patriots' loss to Vikings means for Browns, Texans and more",
+          "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gets-honest-steph-035415959.html",
+          "title": "Steve Kerr gets honest about Steph Curry: ‘The only thing he’s not good at’",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGLmJnzNtoPUInMAWDJSSf-WSen2QNVWlWZnlp7xx-_UQ-bfUoKlvKDKxO1E8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRjqlO3SHyLVeIq15lj8nO2SDx67CB1cn42OOGVZCZ-MTVRimcIw_NIVlhDCI"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/vikings-win-over-patriots-tnf-042233921.html",
-          "title": "What Vikings win over Patriots on TNF means for playoff picture",
+          "url": "https://www.basketballnetwork.net/latest-news/steve-kerr-reveals-what-amazes-him-most-about-stephen-curry-at-38",
+          "title": "\"The arrogance of that man\" – Steve Kerr reveals what amazes him most about Stephen Curry at 38",
+          "publisher": "Basketball Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYbgaEIABi-M0kh6F582bUT1gTUiQ330aw9dXxWvUc3QtfqHYRDxbIOr6uKjI"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/not-threes-layups-steve-kerr-170600195.html",
+          "title": "\"It's not the threes, it's the layups\" – Steve Kerr reveals Stephen Curry's most underrated superpower",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ5YtVOf2cliC5u-GUIBHhvRv0a1HWEZsoKfRd0gDHsa1SahMkus9JGIyRbE8"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7834677/2026/12/07/nfl-playoff-picture-week-13-bills-patriots-update/",
-          "title": "NFL playoff picture after Week 13: Patriots upset Bills, keep Buffalo from running away with AFC - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzD6-URYmBm49vtcL_C_2plEQEMVgQtCRBFGUZAX-uIkZ05gP_CFL3fJzxFM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzKOtolbDJYaiZ535Rk7fhdKD1KX9HRr1-17gWjedKLMUcvUicyaiNss61bvs"
         }
       ]
     },
     {
-      "query": "torry holt",
+      "query": "kings game",
       "approx_searches": "1000+",
-      "published_at": "2026-12-11T04:40:00Z",
+      "published_at": "2026-12-11T05:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
-        "https://www.steelers.com/news/three-former-steelers-advance-in-hof-voting-process",
-        "https://triblive.com/sports/cup-of-joe-starkey-antonio-brown-belongs-in-the-pro-football-hall-of-fame/"
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/the-timberwolves-have-transferred-center-rocco/93178038007/",
+        "https://www.limapagi.id/en/timberwolves-assign-zikarsky-iowa",
+        "https://www.cbssports.com/fantasy/basketball/news/timberwolves-rocco-zikarsky-returns-to-nba/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-zG_yN6m3l7yyB3fys8IcroKjlpC4BynQUjoURGBg5i8Ybcmzi4GHsKeAbow",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu6DPBRNyxnfmlxNt3gAV2fUaxzQmv_EeMWQ_kyE5JOsmDschEdori9iI9-HY",
+      "image_credit": "HoopsHype",
+      "news": [
+        {
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/the-timberwolves-have-transferred-center-rocco/93178038007/",
+          "title": "The @Timberwolves have transferred center Rocco …",
+          "publisher": "HoopsHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu6DPBRNyxnfmlxNt3gAV2fUaxzQmv_EeMWQ_kyE5JOsmDschEdori9iI9-HY"
+        },
+        {
+          "url": "https://www.limapagi.id/en/timberwolves-assign-zikarsky-iowa",
+          "title": "Timberwolves Assign Rocco Zikarsky to Iowa Before Kings Clash",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUB_mwqdkD8fs_Jyan2vpqZDcp3O2KQwWETk-5Ei8M1FmwkdrVkFakZWv-qgQ"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-rocco-zikarsky-returns-to-nba/",
+          "title": "Timberwolves' Rocco Zikarsky: Returns to NBA",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7hBlMU3vg7FtZ34C2DmrSYw6OLbMbwXWPbAy-gYFAWDCanxDQnfC65u_EDA"
+        }
+      ]
+    },
+    {
+      "query": "al horford",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T05:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/warriors-good-news-ahead-nuggets-133425154.html",
+        "https://www.goldenstateofmind.com/warriors-news/113947/al-horford-avoids-major-injury-considered-day-to-day",
+        "https://bluemanhoop.com/warriors-need-al-horford-shot-back-make-anthony-davis-trade-more-appealing"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4iciZ2YjRECda8-mfysqO0PpqUyINN4ZbBsf7x0Bnz_ASs3wsiKf_rRMpmMQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/warriors-good-news-ahead-nuggets-133425154.html",
+          "title": "Warriors Get Good News Ahead of Nuggets Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4iciZ2YjRECda8-mfysqO0PpqUyINN4ZbBsf7x0Bnz_ASs3wsiKf_rRMpmMQ"
+        },
+        {
+          "url": "https://www.goldenstateofmind.com/warriors-news/113947/al-horford-avoids-major-injury-considered-day-to-day",
+          "title": "Al Horford avoids major injury, considered day-to-day",
+          "publisher": "Golden State Of Mind",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6OpmGr0uBZ3ubWfkbQDkX8QNJNJ9ttdWCbKZdbJmdtLyt5iVmuCqY18-tq1c"
+        },
+        {
+          "url": "https://bluemanhoop.com/warriors-need-al-horford-shot-back-make-anthony-davis-trade-more-appealing",
+          "title": "Warriors need Al Horford’s shot back to make Anthony Davis trade more appealing",
+          "publisher": "Blue Man Hoop",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjeChPHSBAU-RgKRaqhCLCEMShtqbKc5ajW1EgapxQ3CdASUNrv_-G4K4v60M"
+        }
+      ]
+    },
+    {
+      "query": "nba trade rumors",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T05:20:00Z",
+      "related_news_urls": [
+        "https://www.blazersedge.com/nba-news-rumors/119573/naz-reid-trade-request-news-charlotte-hornets-portland-trail-blazers-stats",
+        "https://bleacherreport.com/articles/25543549-hornets-naz-reid-responds-lakers-heat-trade-rumors-ig-ahead-nba-deadline",
+        "https://sports.yahoo.com/nba/articles/naz-reid-celtics-trade-rumors-025151161.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7LLwkQtrKqaFU9Hvd-2o1qTnFUHkTog3YiXBl-k3Kusw2Dc-4U8itnnjqFhA",
+      "image_credit": "Blazer's Edge",
+      "news": [
+        {
+          "url": "https://www.blazersedge.com/nba-news-rumors/119573/naz-reid-trade-request-news-charlotte-hornets-portland-trail-blazers-stats",
+          "title": "Hornets Center Naz Reid Requests a Trade",
+          "publisher": "Blazer's Edge",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7LLwkQtrKqaFU9Hvd-2o1qTnFUHkTog3YiXBl-k3Kusw2Dc-4U8itnnjqFhA"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25543549-hornets-naz-reid-responds-lakers-heat-trade-rumors-ig-ahead-nba-deadline",
+          "title": "Hornets' Naz Reid Responds to Lakers, Heat Trade Rumors on IG Ahead of NBA Deadline",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1CIg7kgDKwMrUAz8OU-T1goKnmazyIamy6vptjIT9sAoARujxccxJl1yYNes"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/naz-reid-celtics-trade-rumors-025151161.html",
+          "title": "Naz Reid-Celtics Trade Rumors, Explained: Why You Should Be Skeptical of the Latest Report",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW6eyQQgj0V1DfUBJmOXxSpKSNPVAOmXRz9MZQ9RuVUpLz8A2SQBFpM5tZKq8"
+        }
+      ]
+    },
+    {
+      "query": "lakers score",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T05:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/walker-kessler-despite-uneven-production-020758636.html",
+        "https://www.silverscreenandroll.com/lakers-news/129860/lakers-news-jj-redick-walker-kessler",
+        "https://www.nba.com/watch/video/lal-117-okc-113-walker-kessler-postgame-media-availibility"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLFtCpcQYfAbbm9f8btqr1YGk-RinkEy3WNmQxrkKv3k2C2Oqh3uZ-ESyvIl8",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/walker-kessler-despite-uneven-production-020758636.html",
+          "title": "Walker Kessler, despite uneven production, has been worth price Lakers paid to get him",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLFtCpcQYfAbbm9f8btqr1YGk-RinkEy3WNmQxrkKv3k2C2Oqh3uZ-ESyvIl8"
+        },
+        {
+          "url": "https://www.silverscreenandroll.com/lakers-news/129860/lakers-news-jj-redick-walker-kessler",
+          "title": "JJ Redick feels Walker Kessler is ‘relishing’ playing for a winning team this season",
+          "publisher": "Silver Screen and Roll",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8lCTDsXu5qFCc_qEenpKsxW9458rU0cLRC1bHEXd_2L88k-bB7psAHtBYeC4"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/lal-117-okc-113-walker-kessler-postgame-media-availibility",
+          "title": "LAL 117, OKC 113: Walker Kessler Postgame Media Availibility",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRscxVofn37j-uV6FRV1UsYh_lz0SBUlsXrgt5zVNFtySGSjom28nCbDX3PAIU"
+        }
+      ]
+    },
+    {
+      "query": "wolves game",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T05:20:00Z",
+      "related_news_urls": [
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/the-timberwolves-have-transferred-center-rocco/93178038007/",
+        "https://www.limapagi.id/en/timberwolves-assign-zikarsky-iowa",
+        "https://www.cbssports.com/fantasy/basketball/news/timberwolves-rocco-zikarsky-returns-to-nba/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu6DPBRNyxnfmlxNt3gAV2fUaxzQmv_EeMWQ_kyE5JOsmDschEdori9iI9-HY",
+      "image_credit": "HoopsHype",
+      "news": [
+        {
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/the-timberwolves-have-transferred-center-rocco/93178038007/",
+          "title": "The @Timberwolves have transferred center Rocco …",
+          "publisher": "HoopsHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu6DPBRNyxnfmlxNt3gAV2fUaxzQmv_EeMWQ_kyE5JOsmDschEdori9iI9-HY"
+        },
+        {
+          "url": "https://www.limapagi.id/en/timberwolves-assign-zikarsky-iowa",
+          "title": "Timberwolves Assign Rocco Zikarsky to Iowa Before Kings Clash",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUB_mwqdkD8fs_Jyan2vpqZDcp3O2KQwWETk-5Ei8M1FmwkdrVkFakZWv-qgQ"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-rocco-zikarsky-returns-to-nba/",
+          "title": "Timberwolves' Rocco Zikarsky: Returns to NBA",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7hBlMU3vg7FtZ34C2DmrSYw6OLbMbwXWPbAy-gYFAWDCanxDQnfC65u_EDA"
+        }
+      ]
+    },
+    {
+      "query": "okc thunder vs phoenix suns",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T05:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/recap/_/gameId/401937113",
+        "https://sports.yahoo.com/nba/articles/watch-thunder-vs-suns-free-010000603.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/ajay-mitchell-has-25-points-in-win-over-suns"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXuWY1Ikz-W-FMwGTAlyMLoAVfGd_s_5-J16JWlfmg8HpEYiDmnmGUorAvndM",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
-          "title": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401937113",
+          "title": "Thunder 123-104 Suns (Dec 10, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-zG_yN6m3l7yyB3fys8IcroKjlpC4BynQUjoURGBg5i8Ybcmzi4GHsKeAbow"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXuWY1Ikz-W-FMwGTAlyMLoAVfGd_s_5-J16JWlfmg8HpEYiDmnmGUorAvndM"
         },
         {
-          "url": "https://www.steelers.com/news/three-former-steelers-advance-in-hof-voting-process",
-          "title": "Three former Steelers advance in HOF voting process",
-          "publisher": "Steelers.com",
+          "url": "https://sports.yahoo.com/nba/articles/watch-thunder-vs-suns-free-010000603.html",
+          "title": "How to Watch Thunder vs. Suns for Free: TV Channels, Live Stream Options",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4Ztt8rimvE5HU15JvPrKbnE_WEZV2OiPPL6b5nY6fK4HPdVTsIyF8Xlbnvk4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF6nfNQdo7GAfcHEuzLr1goBnbHz8gpK0xfmdaoOry9VC2BlRS52cLNp3pVco"
         },
         {
-          "url": "https://triblive.com/sports/cup-of-joe-starkey-antonio-brown-belongs-in-the-pro-football-hall-of-fame/",
-          "title": "Cup of Joe (Starkey): Antonio Brown belongs in the Pro Football Hall of Fame",
-          "publisher": "TribLIVE.com",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/ajay-mitchell-has-25-points-in-win-over-suns",
+          "title": "Ajay Mitchell has 25 points in win over Suns",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHHVE0hzuUoFeyX2Pn86sHRMe5SrnyYEuIeHKelu13jl5_dPtzU_S2Eo4I268"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeiOu-ggr8UvOf5oHJNlEi1Fa0L1p03tea0pXyBK092OcrS0t8gXCaCSVuR2c"
         }
       ]
     },
     {
-      "query": "denver nuggets",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T04:40:00Z",
+      "query": "brandin podziemski",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T05:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/warriors-stephen-curry-injury-status-065156142.html",
-        "https://www.si.com/betting/nuggets-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026",
-        "https://nuggets.com/news/nuggets-play-warriors-on-thursday"
+        "https://sports.yahoo.com/nba/articles/dont-care-bp-says-steve-042502024.html",
+        "https://www.sfchronicle.com/sports/warriors/article/plays-efficiency-data-22572969.php",
+        "https://roundtable.io/sports/nba/warriors/news/brandin-podziemski-shares-one-negative-about-steph-curry-s-hot-hand"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaF1eCQPExpVlQ4bgKPibCDYkWn2HdcwBOt1Uhfg1oG8pQCsZkIzHQvjNO8Kw",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPS3l0fRZNYTSxSpSp2tpA7w_X7-ikLVYlWxuHXVEkFTXHRVqLRcBDzIiFbWs",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/warriors-stephen-curry-injury-status-065156142.html",
-          "title": "Warriors’ Stephen Curry Injury Status Ahead of Nuggets Game Revealed",
+          "url": "https://sports.yahoo.com/nba/articles/dont-care-bp-says-steve-042502024.html",
+          "title": "“I Don't Care What BP Says”: Steve Kerr Reacts to Brandin Podziemski's 'Passive' Comments on Steph Curry",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaF1eCQPExpVlQ4bgKPibCDYkWn2HdcwBOt1Uhfg1oG8pQCsZkIzHQvjNO8Kw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPS3l0fRZNYTSxSpSp2tpA7w_X7-ikLVYlWxuHXVEkFTXHRVqLRcBDzIiFbWs"
         },
         {
-          "url": "https://www.si.com/betting/nuggets-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026",
-          "title": "Nuggets vs. Warriors Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 10",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.sfchronicle.com/sports/warriors/article/plays-efficiency-data-22572969.php",
+          "title": "Warriors’ top 10 plays ranked by efficiency reveal extent of Steph Curry’s impact",
+          "publisher": "San Francisco Chronicle",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHTa_-HdwjY1psflV7dX9EOizHw3SToZ2fP4yy3wCZMHy9yoTlY28ieMN9h1Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_4VRoiQ9DchpIEgiOAp5ZRG0qEAJvXVsfoY2Jewh9rYDNeaC2aOCEyZKiXhM"
         },
         {
-          "url": "https://nuggets.com/news/nuggets-play-warriors-on-thursday",
-          "title": "Nuggets play Warriors on Thursday",
+          "url": "https://roundtable.io/sports/nba/warriors/news/brandin-podziemski-shares-one-negative-about-steph-curry-s-hot-hand",
+          "title": "Brandin Podziemski Shares One Negative About Steph Curry’s Hot Hand",
+          "publisher": "roundtable.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR6txMPJcxeX3LHKIWYoGJGDzFUpcwnmQc68OkGv6Ja1GMXbr760S3BmZpOp4"
+        }
+      ]
+    },
+    {
+      "query": "aaron gordon",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T05:10:00Z",
+      "related_news_urls": [
+        "https://www.denverpost.com/2026/12/09/aaron-gordon-nuggets-slump-trade-renck/",
+        "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-jokic-derozan-bagley-more.html",
+        "https://www.tomthefinder.com/p/forget-jokic-trade-talk-fix-the-aaron"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBl7fOoS0t7YTTfzMXT58rNShah8MUXyNNaDqTxY9S2HCTfDBoJUt_20Ipks",
+      "image_credit": "The Denver Post",
+      "news": [
+        {
+          "url": "https://www.denverpost.com/2026/12/09/aaron-gordon-nuggets-slump-trade-renck/",
+          "title": "Renck: Nuggets’ David Adelman calls it unfair to blame Aaron Gordon for team’s slow start. But it’s not wrong.",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBl7fOoS0t7YTTfzMXT58rNShah8MUXyNNaDqTxY9S2HCTfDBoJUt_20Ipks"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-jokic-derozan-bagley-more.html",
+          "title": "Nuggets Notes: Gordon, Jokic, DeRozan, Bagley, More",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh5x2DtrlKpRAfKDkPCSJs_AGTF-0dqWHusTpOdKwTP5QfAyBy6GMc4a4VlFY"
+        },
+        {
+          "url": "https://www.tomthefinder.com/p/forget-jokic-trade-talk-fix-the-aaron",
+          "title": "⭐ Forget Jokić Trade Talk. Fix the Aaron Gordon Problem.",
+          "publisher": "The Finder With Tom Haberstroh",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7IZ8aeZygkcMySWhcMheLFqTDk14iMbUrtqFkLXFqFZ0p-LKdbgRkRu_Jk54"
+        }
+      ]
+    },
+    {
+      "query": "gui santos",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T05:10:00Z",
+      "related_news_urls": [
+        "https://www.couriernews.com/sports/nuggets-warriors-basketball/image_dfb09a58-1eb4-5498-a1a5-eb3f5d30cf42.html",
+        "https://www.nba.com/watch/video/philadelphia-76ers-vs-denver-nuggets-3rd-quarter-highlights-2",
+        "https://www.bdtonline.com/sports/national_sports/nuggets-76ers-basketball/image_039f8a1a-5ce8-5490-8211-ce07b1f3b468.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGyk7If0Ee_EwmCHAjX9JVw_cMmbRjuQqIwaNE5W4PtvOhgP0p1biwuagsCKI",
+      "image_credit": "couriernews.com",
+      "news": [
+        {
+          "url": "https://www.couriernews.com/sports/nuggets-warriors-basketball/image_dfb09a58-1eb4-5498-a1a5-eb3f5d30cf42.html",
+          "title": "Nuggets Warriors Basketball",
+          "publisher": "couriernews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGyk7If0Ee_EwmCHAjX9JVw_cMmbRjuQqIwaNE5W4PtvOhgP0p1biwuagsCKI"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/philadelphia-76ers-vs-denver-nuggets-3rd-quarter-highlights-2",
+          "title": "Philadelphia 76ers vs. Denver Nuggets - 3rd Quarter Highlights",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIq9DMh0rDjAYe6_eVpc3ZXg2F5eYho6Z_bwhIxwGpiFdVgCyVa6541ub5OLg"
-        }
-      ]
-    },
-    {
-      "query": "chris rainey",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T04:40:00Z",
-      "related_news_urls": [
-        "https://www.ocala.com/story/sports/high-school/2026/12/10/chris-rainey-vanguard-assistant-florida-football-legend-arrested-marion-county-fhsaa-gators-ocala/93134191007/",
-        "https://www.al.com/nfl/2026/12/former-nfl-running-back-has-cte-like-symptoms-wife-reveals.html",
-        "https://steelersdepot.com/2026/12/former-steelers-rb-chris-rainey-dealing-with-cte-like-symptoms-wife-says/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR9lDDsI2rL8XIQMlnqmMVWr9eeznqKa9-Qio1mM2HzpNydLZi3D96z3hHLhQ",
-      "image_credit": "Ocala StarBanner",
-      "news": [
-        {
-          "url": "https://www.ocala.com/story/sports/high-school/2026/12/10/chris-rainey-vanguard-assistant-florida-football-legend-arrested-marion-county-fhsaa-gators-ocala/93134191007/",
-          "title": "Vanguard assistant, former UF football star, arrested day before state title game",
-          "publisher": "Ocala StarBanner",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR9lDDsI2rL8XIQMlnqmMVWr9eeznqKa9-Qio1mM2HzpNydLZi3D96z3hHLhQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL1akEJ8TGB9tAGxqLqGgd8HP5Pp4xGIBCHoIhlSHE-0wTbKnsUqmOCWdm9Ew"
         },
         {
-          "url": "https://www.al.com/nfl/2026/12/former-nfl-running-back-has-cte-like-symptoms-wife-reveals.html",
-          "title": "Former NFL running back has CTE-like symptoms, wife reveals",
-          "publisher": "AL.com",
+          "url": "https://www.bdtonline.com/sports/national_sports/nuggets-76ers-basketball/image_039f8a1a-5ce8-5490-8211-ce07b1f3b468.html",
+          "title": "Nuggets 76ers Basketball",
+          "publisher": "Bluefield Daily Telegraph",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgLIPlcXJrqSWvL7efhb0czWeku3OOA9oji5RVvaDKOoPWqZIRPCbmlkWc8jU"
-        },
-        {
-          "url": "https://steelersdepot.com/2026/12/former-steelers-rb-chris-rainey-dealing-with-cte-like-symptoms-wife-says/",
-          "title": "Former Steelers RB Chris Rainey Dealing With CTE-Like Symptoms, Wife Says",
-          "publisher": "Steelers Depot",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsCDZ0xKAY-3WYm7-oPpZatUUBs0PtqzQol9M5pCL0vBQkG9570IpT6a5ERzw"
-        }
-      ]
-    },
-    {
-      "query": "patriots nfl standings",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-11T04:30:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season",
-        "https://www.cnn.com/2026/12/10/sport/nfl-what-to-watch-week-14",
-        "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcl8TkSWAI97Cud3220C-gEeqAEnPXLV2xSROz2DNh8h8-Ww6XEL4p1JmeS2g",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season",
-          "title": "NFL Week 14 picks: Upset and score predictions, matchup breakdowns for every game",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcl8TkSWAI97Cud3220C-gEeqAEnPXLV2xSROz2DNh8h8-Ww6XEL4p1JmeS2g"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/10/sport/nfl-what-to-watch-week-14",
-          "title": "NFL’s postseason push is full-on as Week 14 kicks off. Here is what to watch this weekend",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-W0sdjjTkMY42n8KkchQ5jlpbGI5V7W-W3ePUYN2Imz7gx1wIHU-fnL4EBgc"
-        },
-        {
-          "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
-          "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSSA9d9ufJ_LgPzNVKAc9Nre_JnBPA_qSevbiq6E0_S3Z-dj5JaZhF-xevHSo"
-        }
-      ]
-    },
-    {
-      "query": "metacritic",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T04:30:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66143816/?ref_=ttnw_art_perm",
-        "https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever",
-        "https://game.substack.com/p/inside-the-gta-6-review-war-bots"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJd6CB-rKalv8XX8pAm2rSKmz5JvayZYmvG1s0Vf7bB3Bu0vuD9pqR6ZxEtHM",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66143816/?ref_=ttnw_art_perm",
-          "title": "GTA 6 Loses 'Greatest Game Of All Time' Spot On Metacritic To An Old Classic",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJd6CB-rKalv8XX8pAm2rSKmz5JvayZYmvG1s0Vf7bB3Bu0vuD9pqR6ZxEtHM"
-        },
-        {
-          "url": "https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever",
-          "title": "GTA VI beats Ocarina of Time to become the most critically acclaimed game ever",
-          "publisher": "Guinness World Records",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-WDB1Nqlak1Ju-AiKOrtYuWgqubas6w5Lj0DOwlgpTaIm_vxg2SAF1QbrjLs"
-        },
-        {
-          "url": "https://game.substack.com/p/inside-the-gta-6-review-war-bots",
-          "title": "Inside the GTA 6 Review War: Bots, Sock Puppets and a Real Split",
-          "publisher": "Substack",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS93oRTgVYHgVCbz5QVD2h7MxJI1jKZhe6DmjaMT1ZhmPoRxiiJeSef_XdWwJ4"
-        }
-      ]
-    },
-    {
-      "query": "bennett stirtz",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T04:30:00Z",
-      "related_news_urls": [
-        "https://clutchpoints.com/nba/oklahoma-city-thunder/thunder-news-the-area-aday-mara-already-improved-start-of-season",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/its-been-good-to-have-him-back-it-certainly/93147775007/",
-        "https://thunderousintentions.com/okc-thunder-injury-woes-clearly-proven-best-thing-for-aday-maras-stock"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA0Rvna23T_VWNvY63Ou2sKH-RINc7aROHdUt01H94qD7sRINbqnlCIsFmwAw",
-      "image_credit": "ClutchPoints",
-      "news": [
-        {
-          "url": "https://clutchpoints.com/nba/oklahoma-city-thunder/thunder-news-the-area-aday-mara-already-improved-start-of-season",
-          "title": "Thunder’s Mark Daigneault reveals key area Aday Mara has improved since start of season",
-          "publisher": "ClutchPoints",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA0Rvna23T_VWNvY63Ou2sKH-RINc7aROHdUt01H94qD7sRINbqnlCIsFmwAw"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/its-been-good-to-have-him-back-it-certainly/93147775007/",
-          "title": "“It's been good to have him back. It certainly …",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCL7UKbyNNwY9hc9D7GXxbRLHYvh60DeK3sHUMrPiQpfWOkgzjmF6QPryfblI"
-        },
-        {
-          "url": "https://thunderousintentions.com/okc-thunder-injury-woes-clearly-proven-best-thing-for-aday-maras-stock",
-          "title": "Thunder injury woes have clearly proven to be the best thing for Aday Mara's stock",
-          "publisher": "Thunderous Intentions",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwZsUUUk9GFhVETIXbNMSvaZSYIFmbzkO7pQdwMgVDWkK5o5ae-FGZjgzKpPA"
-        }
-      ]
-    },
-    {
-      "query": "bronny james",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T04:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/lakers-jj-redick-lays-expectations-220548706.html",
-        "https://www.rotowire.com/basketball/headlines/bronny-james-news-recalled-to-nba-542335",
-        "https://www.silverscreenandroll.com/lakers-news/129947/lakers-news-jj-redick-bronny-james-g-league"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCXSCsbrlnlKvdHYbqPkBP1eA2Xy0fDf3LdKfDqt6NnTF2-x149m4b58VelWY",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/lakers-jj-redick-lays-expectations-220548706.html",
-          "title": "Lakers' JJ Redick Lays Out His Expectations for Bronny James",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCXSCsbrlnlKvdHYbqPkBP1eA2Xy0fDf3LdKfDqt6NnTF2-x149m4b58VelWY"
-        },
-        {
-          "url": "https://www.rotowire.com/basketball/headlines/bronny-james-news-recalled-to-nba-542335",
-          "title": "Bronny James News: Recalled to NBA",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmAQLe1kdfNwtF9oRnxCCYsukJ1FSvYCTgDJ18TW0o_IsSYxaekKZHuV1VZhw"
-        },
-        {
-          "url": "https://www.silverscreenandroll.com/lakers-news/129947/lakers-news-jj-redick-bronny-james-g-league",
-          "title": "JJ Redick explained what he’s looking for from Bronny James after G League assignment",
-          "publisher": "Silver Screen and Roll",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0pf9E7NTB4o_R4XR1fuTO3nxn8DK2h7rlXbfE2un-vtRdQz1tVi4gOdUAGwM"
-        }
-      ]
-    },
-    {
-      "query": "nfc north",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-11T04:20:00Z",
-      "related_news_urls": [
-        "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/184620/lions-playoff-picture-nfc-north-wild-card-standings",
-        "https://www.vikings.com/news/nfl-power-rankings-big-offensive-day-catapults-vikings-week-14",
-        "https://sports.yahoo.com/nfl/articles/did-thursday-night-game-impact-042445859.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVLnqLre7Yh5EnsYzx2DcxL-rkEa_i2pz6FJeEJumB_HFgAvxmE-Ia6aQyFtA",
-      "image_credit": "Pride Of Detroit",
-      "news": [
-        {
-          "url": "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/184620/lions-playoff-picture-nfc-north-wild-card-standings",
-          "title": "Here is where the Lions fit in the NFC playoff picture after Thursday night",
-          "publisher": "Pride Of Detroit",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVLnqLre7Yh5EnsYzx2DcxL-rkEa_i2pz6FJeEJumB_HFgAvxmE-Ia6aQyFtA"
-        },
-        {
-          "url": "https://www.vikings.com/news/nfl-power-rankings-big-offensive-day-catapults-vikings-week-14",
-          "title": "NFL Power Rankings: Big Offensive Day Catapults Vikings Heading into Week 14",
-          "publisher": "Vikings.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBtv0mEb27iapP0fvP8bskHmjMVfieml8zNwWdChK-LanYOfpgYOGu9WCAPaQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/did-thursday-night-game-impact-042445859.html",
-          "title": "How did the Thursday night game impact the Vikings’ playoff position?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUKbOBR-H95K-J3GzZjh9nyiHGLtekRIJVB6OqW6RriH5MSMD8P_eNALP0PuQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ49BQ7VsaOu0J4ue6UAHkh8eAzz5fAV3z3O74ECt8Vn7EMRxIuxKCfP2W9h-U"
         }
       ]
     }
