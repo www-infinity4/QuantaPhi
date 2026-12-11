@@ -3,39 +3,214 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T20:31:48.002341Z",
+  "checked_at": "2026-12-11T21:01:24.659544Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "milwaukee",
+      "query": "sam laporta",
       "approx_searches": "1000+",
+      "published_at": "2026-12-11T20:40:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/sports/nfl/lions/2026/12/11/detroit-lions-sam-laporta-tight-end-contract-extension/90144206007/",
+        "https://sports.yahoo.com/nfl/articles/lions-sam-laporta-agree-massive-204430308.html",
+        "https://lastwordonsports.com/nfl/2026/12/10/nfl-franchise-tag-lions/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0S_DAzHRhH4e7ZObN-VSZcKn5hYsSgC-7ZJMoFE2mOui1oq4Ce4srT0x2r2U",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/11/detroit-lions-sam-laporta-tight-end-contract-extension/90144206007/",
+          "title": "Sam LaPorta, Detroit Lions agree to contract extension",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0S_DAzHRhH4e7ZObN-VSZcKn5hYsSgC-7ZJMoFE2mOui1oq4Ce4srT0x2r2U"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/lions-sam-laporta-agree-massive-204430308.html",
+          "title": "Lions, Sam LaPorta agree to massive 4-year contract extension",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKjnQKOJyVwY8qRPrP1ACbTpGv0GSj41O1XDfJAHYXfy_UlAPDmj_6f0ope6o"
+        },
+        {
+          "url": "https://lastwordonsports.com/nfl/2026/12/10/nfl-franchise-tag-lions/",
+          "title": "NFL Franchise Tag Could Force a Brutal $40 Million Decision Between Two Superstars",
+          "publisher": "Last Word On Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIbnISzSOSk1PlgoQlIFrMt_j9p0S4JHIcsFut-FhvdqVtZgsyrM4jO9lRWlg"
+        }
+      ]
+    },
+    {
+      "query": "queen elizabeth present princess charlotte",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T20:30:00Z",
+      "related_news_urls": [
+        "https://people.com/princess-charlotte-wears-gift-from-queen-elizabeth-kate-middleton-christmas-event-12368080",
+        "https://www.elle.com/culture/celebrities/a74678714/princess-charlotte-together-at-christmas-outfit-brooch-meaning/",
+        "https://www.tatler.com/article/princess-charlotte-princess-of-wales-christmas-carol-concert"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYJq5lTl1ShnoRce6IIkAj127d5a-XEo_btZleglCzhCJcf877mo2dwA-DYJQ",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/princess-charlotte-wears-gift-from-queen-elizabeth-kate-middleton-christmas-event-12368080",
+          "title": "Princess Charlotte Wears a Special Gift from Queen Elizabeth at Kate Middleton’s Christmas Service",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYJq5lTl1ShnoRce6IIkAj127d5a-XEo_btZleglCzhCJcf877mo2dwA-DYJQ"
+        },
+        {
+          "url": "https://www.elle.com/culture/celebrities/a74678714/princess-charlotte-together-at-christmas-outfit-brooch-meaning/",
+          "title": "How Princess Charlotte’s ‘Together at Christmas’ Outfit Nodded to One of Her Favorite Hobbies",
+          "publisher": "ELLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNI-5UqJ2MpfVcmMw98u2uxJK9EnOoIILrharVNhtCeJiidWiKFTqPtnZExg8"
+        },
+        {
+          "url": "https://www.tatler.com/article/princess-charlotte-princess-of-wales-christmas-carol-concert",
+          "title": "Princess Charlotte leads tributes to Queen Elizabeth II at Together at Christmas with a deeply poignant brooch",
+          "publisher": "Tatler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzugZAsXf7tI1bpumFRqPt1qiFtdzIO-oL9Vfpy9PSPOhpSbXGM9V-iCRK1MI"
+        }
+      ]
+    },
+    {
+      "query": "darwin blanch",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T20:30:00Z",
+      "related_news_urls": [
+        "https://www.atptour.com/en/news/landaluce-blanch-cina-schwaerzler-next-gen-atp-finals-2026-thursday",
+        "https://www.sofascore.com/tennis/match/martin-landaluce-darwin-blanch/RXmdsWTqd",
+        "https://lastwordonsports.com/tennis/2026/12/09/atp-next-gen-finals-day-2-predictions-landaluce-blanch/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHbwzDyJctjdVcJK7lmAkalMu1x50yR59qMUz20hArWPIuN-KMLW0dVbEIpLQ",
+      "image_credit": "ATP Tour",
+      "news": [
+        {
+          "url": "https://www.atptour.com/en/news/landaluce-blanch-cina-schwaerzler-next-gen-atp-finals-2026-thursday",
+          "title": "Landaluce marches past Blanch into semis at Next Gen ATP Finals",
+          "publisher": "ATP Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHbwzDyJctjdVcJK7lmAkalMu1x50yR59qMUz20hArWPIuN-KMLW0dVbEIpLQ"
+        },
+        {
+          "url": "https://www.sofascore.com/tennis/match/martin-landaluce-darwin-blanch/RXmdsWTqd",
+          "title": "Martin Landaluce Darwin Blanch live score and H2H results",
+          "publisher": "Sofascore",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpRz75yPB1eZDOgjyc6PaK3g3f1RYViALgS55OrSW94QBATa367ZnvRQ3q9TM"
+        },
+        {
+          "url": "https://lastwordonsports.com/tennis/2026/12/09/atp-next-gen-finals-day-2-predictions-landaluce-blanch/",
+          "title": "ATP Next Gen Finals Day 2 Predictions Including Martin Landaluce vs Darwin Blanch",
+          "publisher": "Last Word On Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpDHTUCkFn9PJvJGU1q3p37upk6vZE_GgDIiK1hRerTqq67JXoH1Z7QIWR_Qk"
+        }
+      ]
+    },
+    {
+      "query": "naval blockade",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T20:20:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+        "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target",
+        "https://www.iranintl.com/en/202612101248"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEn_EX42cxr8VBZMF87tCRnxhTf_Vb_03To8UMr_clLeHsp1lOw2z8chPlO-M",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+          "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEn_EX42cxr8VBZMF87tCRnxhTf_Vb_03To8UMr_clLeHsp1lOw2z8chPlO-M"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target",
+          "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP6oMMibHO2SjqQxl-h2D67ySPdd-mYoHt3AiCxbwQdMFlZVP_6zoBmfY0qw4"
+        },
+        {
+          "url": "https://www.iranintl.com/en/202612101248",
+          "title": "Iran faces its toughest budget in decades without oil income",
+          "publisher": "Iran International",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZbPysMCZ-raBEBLCe--AsL0f5xNyv3difKjyIKKaNizG7f5aQq0PqDi8zVXk"
+        }
+      ]
+    },
+    {
+      "query": "chiefs rashee rice financial trouble",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T20:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+        "https://www.usatoday.com/story/sports/nfl/chiefs/2026/12/11/chiefs-wr-rashee-rice-grilled-over-contract-salary-in-bankruptcy-case/93191797007/",
+        "https://www.rotoballer.com/player-news/rashee-rice-has-had-limited-production-as-of-late/2016383"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMzuL8FtKwRB91gdfr1o8oOnrpbeCXXDqrxkfbYxs956qsZrcutkzc3Cp1Bo",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+          "title": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMzuL8FtKwRB91gdfr1o8oOnrpbeCXXDqrxkfbYxs956qsZrcutkzc3Cp1Bo"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/chiefs/2026/12/11/chiefs-wr-rashee-rice-grilled-over-contract-salary-in-bankruptcy-case/93191797007/",
+          "title": "Chiefs WR Rashee Rice grilled by crash victims' lawyers over bankruptcy claim",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREuB70EVASRuayudS1mKJ-4gJM6D8JTkFrQOuPEKcUUA6vtgLv4cXYVeqrSYc"
+        },
+        {
+          "url": "https://www.rotoballer.com/player-news/rashee-rice-has-had-limited-production-as-of-late/2016383",
+          "title": "Rashee Rice - Fantasy Football Fallers, Bust Candidates for Week 14 (2026)? - NFL News",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC8egbua2hI9kRGl9cJahQsiLc_qPvJ2srffkuWBzcUntGhNZj9i88q7EPjA8"
+        }
+      ]
+    },
+    {
+      "query": "milwaukee",
+      "approx_searches": "10000+",
       "published_at": "2026-12-11T20:10:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/11/us/milwaukee-police-islamic-center-shooting-report",
-        "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
-        "https://www.fox32chicago.com/live-blog/news/milwaukee-police-dec-11-2026"
+        "https://www.wisn.com/article/milwaukee-muslim-center/74679730",
+        "https://www.fox6now.com/live-blog/news/milwaukee-police-dec-11-2026"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRozjtLkNg-4JbUaLLdxWAWFYCTUhMobcYvV2f8fYhxYY-jnyLM8VQ7XTiNbCE",
       "image_credit": "CNN",
       "news": [
         {
           "url": "https://www.cnn.com/2026/12/11/us/milwaukee-police-islamic-center-shooting-report",
-          "title": "Milwaukee police responding to shooting with ‘multiple’ victims at Islamic center",
+          "title": "Milwaukee police responding to shooting with possibly ‘multiple’ victims at Islamic center",
           "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRozjtLkNg-4JbUaLLdxWAWFYCTUhMobcYvV2f8fYhxYY-jnyLM8VQ7XTiNbCE"
         },
         {
-          "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
-          "title": "Police respond to Milwaukee Islamic center shooting, mayor's office says possibly 'multiple victims'",
-          "publisher": "AP News",
+          "url": "https://www.wisn.com/article/milwaukee-muslim-center/74679730",
+          "title": "LIVE | 2 shot at Muslim Community Center in Milwaukee",
+          "publisher": "WISN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyxytuQ4aGf2BOxfux9vnLUnsxmXV6_4vU1gfZLf7dr_vdaPit7PYKHCUsALk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThUujfrHYqCqH9E-bGbz7BybX4Oilt5agmh-I_4KenYhwAI8wEGU5AWPxJeG0"
         },
         {
-          "url": "https://www.fox32chicago.com/live-blog/news/milwaukee-police-dec-11-2026",
-          "title": "Live updates: Milwaukee Islamic center shooting",
-          "publisher": "FOX 32 Chicago",
+          "url": "https://www.fox6now.com/live-blog/news/milwaukee-police-dec-11-2026",
+          "title": "Live updates: Milwaukee Islamic Dawah Center shooting",
+          "publisher": "FOX6 News Milwaukee",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKHXo_DRV6LGwIDU5Bw2yabhJk4bisNbgrUOT1A6XXZr7PiZwcQlCX987W1ME"
         }
@@ -47,8 +222,8 @@
       "published_at": "2026-12-11T20:10:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/11/health/cdc-measles-death-count",
-        "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
-        "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113"
+        "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113",
+        "https://apnews.com/article/measles-deaths-definition-cdc-b458508c336215f74d37b1ebd561d6a3"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRASi3dFYmJ4_aneNxn3QvX57czIt-8eeIEIgFXufuuJsR1ZzAySwTWA7k0604",
       "image_credit": "CNN",
@@ -61,46 +236,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRASi3dFYmJ4_aneNxn3QvX57czIt-8eeIEIgFXufuuJsR1ZzAySwTWA7k0604"
         },
         {
-          "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
-          "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
-          "publisher": "Ars Technica",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqgULpHtG1UH2ARsTBid2flGWtwsKETtQch1P2X3W2vpr6D7cRHv0Wc7aLQ68"
-        },
-        {
           "url": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113",
           "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
           "publisher": "NBC News",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-8MSbm0U06nyTbL-8UB7cEd7MDiwoF4lAxqDcDuXmEaZyA5przakOCK6j950"
+        },
+        {
+          "url": "https://apnews.com/article/measles-deaths-definition-cdc-b458508c336215f74d37b1ebd561d6a3",
+          "title": "CDC measles death tally now matches what’s been reported by states",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGGsCkClB2Eku61kR9pu1WufwmYGkyNFJN8lhDIOSWn883Y3VdHFEUTQy5DYM"
         }
       ]
     },
     {
       "query": "john david baker",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-11T20:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/baylor-set-hire-ole-miss-195839335.html",
-        "https://www.redcuprebellion.com/ole-miss-rebels-football/42179/ole-miss-oc-john-david-baker-leaving-for-baylor-as-new-oc",
+        "https://sports.yahoo.com/college-football/articles/ole-miss-oc-john-david-201348679.html",
+        "https://www.on3.com/news/baylor-set-to-hire-ole-miss-offensive-coordinator-john-david-baker-for-same-role-bears/",
         "https://sicem365.com/s/22603/baylor-expected-to-hire-john-david-baker-to-be-its-next-offensive-coordinator"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWWFHgX51JtgdQR2AkKgjgEF5Pn69lWT2Vf4AAHOo34ctLhq4M0H-SBlpnnU",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSS9T1GKhrr4rUArH_o6663RmPB6C3xs-yfnMMi9aGOLQDUk1d36Guf5MHC_S4",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/baylor-set-hire-ole-miss-195839335.html",
-          "title": "Baylor set to hire Ole Miss offensive coordinator John David Baker for same role with Bears",
+          "url": "https://sports.yahoo.com/college-football/articles/ole-miss-oc-john-david-201348679.html",
+          "title": "Ole Miss OC John David Baker leaving for Baylor as new OC",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWWFHgX51JtgdQR2AkKgjgEF5Pn69lWT2Vf4AAHOo34ctLhq4M0H-SBlpnnU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSS9T1GKhrr4rUArH_o6663RmPB6C3xs-yfnMMi9aGOLQDUk1d36Guf5MHC_S4"
         },
         {
-          "url": "https://www.redcuprebellion.com/ole-miss-rebels-football/42179/ole-miss-oc-john-david-baker-leaving-for-baylor-as-new-oc",
-          "title": "Ole Miss OC John David Baker leaving for Baylor as new OC",
-          "publisher": "Red Cup Rebellion",
+          "url": "https://www.on3.com/news/baylor-set-to-hire-ole-miss-offensive-coordinator-john-david-baker-for-same-role-bears/",
+          "title": "Baylor set to hire Ole Miss offensive coordinator John David Baker for same role with Bears",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDznUHCxqWy0qGGHOfC9MzunGvQIN6CdACrRXMn-lYq7sqLBxWBcSUR5eglXg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5SqhTZEOODk70t3DebglburszbG0u1pFeCNdz0UIVhs-D4MSBMielMZM8auA"
         },
         {
           "url": "https://sicem365.com/s/22603/baylor-expected-to-hire-john-david-baker-to-be-its-next-offensive-coordinator",
@@ -112,22 +287,13 @@
       ]
     },
     {
-      "query": "udinese - frosinone",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T20:00:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
-    },
-    {
       "query": "gotye",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T19:50:00Z",
       "related_news_urls": [
         "https://www.billboard.com/pro/gotye-sues-doechii-over-anxiety-sample-from-somebody/",
-        "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/",
-        "https://stereogum.com/2536453/gotye-sues-doechii/news"
+        "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+        "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUrRMN5o7NOaSt8zACn7opjSSVmdVJ3xGhmfNUeFkMB3lIuElXPy-FZ4dyVFA",
       "image_credit": "Billboard",
@@ -140,193 +306,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUrRMN5o7NOaSt8zACn7opjSSVmdVJ3xGhmfNUeFkMB3lIuElXPy-FZ4dyVFA"
         },
         {
+          "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+          "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRf3s8JjIhO6OIfsM_aiwoCCG-LdpQRtWbvmwBEyyDgqnhqnpLkDd6wZ9dbVU"
+        },
+        {
           "url": "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/",
           "title": "Goyte Sues Doechii Over \"Anxiety\"",
           "publisher": "Consequence of Sound",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCthhXKLi5CMgUwtl_OVkqfX77r0GVtWdinOPkT2iVdIMGu-w0L9iVJ1t4zBs"
-        },
-        {
-          "url": "https://stereogum.com/2536453/gotye-sues-doechii/news",
-          "title": "Gotye Sues Doechii, Says He Hasn't Been Paid For Sample In \"Anxiety\"",
-          "publisher": "Stereogum",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr7Kk_MFt65AnqcnnyRxMTjlSwMBycXZe6MwFXIDyouHsYPBkgd42ljIWJELQ"
         }
       ]
     },
     {
-      "query": "inheritance",
+      "query": "deloitte",
       "approx_searches": "500+",
       "published_at": "2026-12-11T19:50:00Z",
       "related_news_urls": [
-        "https://www.investopedia.com/the-average-inheritance-revealed-here-s-how-much-most-people-receive-12362992",
-        "https://www.cleveland.com/entertainment/2026/12/beloved-daytime-tv-host-dies-at-67.html",
-        "https://www.bbc.com/news/articles/cmn0d778rdxro"
+        "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
+        "https://cwibc.co.id/en/deloitte-payroll-data-exposure",
+        "https://www.democrata.es/en/international/a-cyberattack-compromises-the-payroll-data-of-deloitte-in-the-united-states/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQADe3OP3kkmKk5EQkBQVX8Y2VOU1WFKSxz9nU8XiDqw5pM8HqU1Rrz3IseN38",
-      "image_credit": "Investopedia",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgiCZKjHDFTOGFEIrw4PxP443JfIxj3aYTb9yTiVC8epPKFYQjRreLjP5yS04",
+      "image_credit": "Bloomberg.com",
       "news": [
         {
-          "url": "https://www.investopedia.com/the-average-inheritance-revealed-here-s-how-much-most-people-receive-12362992",
-          "title": "The Average Inheritance: How Much Families Really Get, and Who Misses Out",
-          "publisher": "Investopedia",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
+          "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQADe3OP3kkmKk5EQkBQVX8Y2VOU1WFKSxz9nU8XiDqw5pM8HqU1Rrz3IseN38"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgiCZKjHDFTOGFEIrw4PxP443JfIxj3aYTb9yTiVC8epPKFYQjRreLjP5yS04"
         },
         {
-          "url": "https://www.cleveland.com/entertainment/2026/12/beloved-daytime-tv-host-dies-at-67.html",
-          "title": "Beloved daytime TV host dies at 67",
-          "publisher": "Cleveland.com",
+          "url": "https://cwibc.co.id/en/deloitte-payroll-data-exposure",
+          "title": "Deloitte Identifies Employee Data Exposure After September Breach",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvZv3UyAL0uBRxe4mxdYy9LOEag5DN5JOTc4gJ6mBwHW1qleRnpgLA-8WO4Gg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR_6pW5L9J-8SKMeXQlu-ezXnCcnMJw5jIo3rUnzndUP9QH6QTvLeGNk6lJKk"
         },
         {
-          "url": "https://www.bbc.com/news/articles/cmn0d778rdxro",
-          "title": "Eamonn Holmes: Tributes continue to pour in for 'national treasure'",
-          "publisher": "BBC",
+          "url": "https://www.democrata.es/en/international/a-cyberattack-compromises-the-payroll-data-of-deloitte-in-the-united-states/",
+          "title": "A cyberattack compromises the payroll data of Deloitte in the United States",
+          "publisher": "Demócrata",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDiz2QTqf3S3vs1Xctfwn94km7f8T4k0bKTo36uAGjEyN1wcdTMPuO4peIONo"
-        }
-      ]
-    },
-    {
-      "query": "fifa world cup draw",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-11T19:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50752386/2027-womens-world-cup-draw-usa-sweden-brazil-group-stage",
-        "https://www.usatoday.com/story/sports/soccer/worldcup/2026/12/11/canada-2027-world-cup-group-schedule-soccer/93175500007/",
-        "https://sports.yahoo.com/soccer/article/uswnt-learns-its-2027-womens-world-cup-opponents-as-quest-for-fifth-title-takes-shape-174413299.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjt9zdIMXncH4Mgk-a32Mnp5y0PUxUdO0q1QUi_PVGRxL57vIXtVzqUr9HZhU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50752386/2027-womens-world-cup-draw-usa-sweden-brazil-group-stage",
-          "title": "2027 Women's World Cup: USWNT to face familiar foe Sweden after tough draw",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjt9zdIMXncH4Mgk-a32Mnp5y0PUxUdO0q1QUi_PVGRxL57vIXtVzqUr9HZhU"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/soccer/worldcup/2026/12/11/canada-2027-world-cup-group-schedule-soccer/93175500007/",
-          "title": "Canada's 2027 World Cup group stage games, opponents",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5xJQRJhsfvl2LfMeAhzSK1Lfq7NGvCwdVWmSi_SCbNumpgN8Bs1oBwIB-TU0"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/article/uswnt-learns-its-2027-womens-world-cup-opponents-as-quest-for-fifth-title-takes-shape-174413299.html",
-          "title": "USWNT draws familiar nemesis Sweden as quest for fifth Women's World Cup title takes shape",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdJVASY9eNbps8uKQRPYie9jr8pZn-6oR6Gp0Bp6QblIEOzYOo0M17FJst8xo"
-        }
-      ]
-    },
-    {
-      "query": "how did travis kelce react to taylor swift's star-studded suite crew at the chiefs game",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T19:40:00Z",
-      "related_news_urls": [
-        "https://www.eonline.com/news/1438772/travis-kelce-reacts-to-taylor-swift-max-strus-viral-chiefs-suite-photo",
-        "https://people.com/taylor-swift-wears-vintage-kansas-city-chiefs-sweater-game-12337218",
-        "https://www.instyle.com/taylor-swift-travis-kelce-road-game-chiefs-rams-12337002"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQELpsDGE3Uls1ZyAO0psiXDeCmxRgOa87xKKv3ZDIaHwyY5WKgOERMXTbaAV8",
-      "image_credit": "E! News",
-      "news": [
-        {
-          "url": "https://www.eonline.com/news/1438772/travis-kelce-reacts-to-taylor-swift-max-strus-viral-chiefs-suite-photo",
-          "title": "Travis Kelce Reacts to Taylor Swift’s Star-Studded Squad at Chiefs Game",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQELpsDGE3Uls1ZyAO0psiXDeCmxRgOa87xKKv3ZDIaHwyY5WKgOERMXTbaAV8"
-        },
-        {
-          "url": "https://people.com/taylor-swift-wears-vintage-kansas-city-chiefs-sweater-game-12337218",
-          "title": "Taylor Swift Wears Vintage Kansas City Sweater to Support Husband Travis Kelce at Chiefs Game",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzJ1aEOApTX5oz2FZy5pbZe42RncvBQUOFDIwB9yiaizx3t4qzRePBwiTzOas"
-        },
-        {
-          "url": "https://www.instyle.com/taylor-swift-travis-kelce-road-game-chiefs-rams-12337002",
-          "title": "Taylor Swift Wears $200 Sweater for Travis Kelce’s Road Game in Los Angeles",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzTn1jbvkokliDXqbEn3ALYD28WC92z4aIXQnrzX7A_265m0UzKbhmegg7D5g"
-        }
-      ]
-    },
-    {
-      "query": "udinese vs frosinone",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T19:30:00Z",
-      "related_news_urls": [
-        "https://www.marca.com/en/soccer/serie-a/udinese-frosinone-calcio/2026/12/11/01_0107_20261211_136_2037-live.html",
-        "https://www.bbc.com/sport/football/live/c5rmg13eyxl9t",
-        "https://demokratis.co.id/en/udinese-frosinone-serie-a-lineups"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI",
-      "image_credit": "MARCA",
-      "news": [
-        {
-          "url": "https://www.marca.com/en/soccer/serie-a/udinese-frosinone-calcio/2026/12/11/01_0107_20261211_136_2037-live.html",
-          "title": "Udinese - Frosinone Calcio LIVE. Serie A latest updates",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/c5rmg13eyxl9t",
-          "title": "Udinese vs Frosinone: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://demokratis.co.id/en/udinese-frosinone-serie-a-lineups",
-          "title": "Udinese and Frosinone Confirm Starting Lineups for Serie A Clash",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEHMCIkFk2k7HlzfRGmrI89RKsAsMHR9ehj00Gc_PN-RcoWOw9WwJKjN2pTlA"
-        }
-      ]
-    },
-    {
-      "query": "kentucky volleyball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T19:30:00Z",
-      "related_news_urls": [
-        "https://www.aseaofblue.com/kentucky-wildcats-news/191079/uk-volleyball-vs-purdue-gameday",
-        "https://sports.yahoo.com/college-sports/articles/3-things-know-purdues-sweet-135404820.html",
-        "https://www.kentucky.com/sports/article318507394.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeLoNr4y0r0I4Ebppaj5Mh8PLOkdxzn8H53J649A4E6EkqwH_ob3APYmj6bc",
-      "image_credit": "A Sea Of Blue",
-      "news": [
-        {
-          "url": "https://www.aseaofblue.com/kentucky-wildcats-news/191079/uk-volleyball-vs-purdue-gameday",
-          "title": "Kentucky Wildcats News: UK Volleyball vs. Purdue Gameday",
-          "publisher": "A Sea Of Blue",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeLoNr4y0r0I4Ebppaj5Mh8PLOkdxzn8H53J649A4E6EkqwH_ob3APYmj6bc"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-sports/articles/3-things-know-purdues-sweet-135404820.html",
-          "title": "3 Things to Know About Purdue's Sweet 16 Opponent - Kentucky",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMtCFn-V3dLavNZssmWWcThX4KsnhZMq8q075Vw30cZHmh8l8NQn0Csy7ZK28"
-        },
-        {
-          "url": "https://www.kentucky.com/sports/article318507394.html",
-          "title": "Where to watch Kentucky vs Purdue today: Time, channel",
-          "publisher": "Lexington Herald Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj3JPcqMB118c3g4dK6eHx_JgeHZdWljS9ZDuEC757tv1rzWQA_ErnRtbJj3I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_cNZ4gRijhi5iN6TzEMQUxxNR7xfcTJi9Lv5dvGL2n_P_PqUJ0t7VoC4H8V0"
         }
       ]
     }
