@@ -147,6 +147,31 @@ test('owner batch View More loads actual additional videos from the saved catalo
  assert.match(mixed,/Owner-submitted videos/,'Do not mislabel owner links as a verified channel');
 });
 
+test('owner supplied November 22 video is review-pending, source-linked, and never credited automatically',async()=>{
+ const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
+ const source='https://www.youtube.com/watch?v=bomGzT7_j4A';
+ const rows=REVIEWED_OWNER_VIDEO_LINKS.filter(item=>item.videoId==='bomGzT7_j4A');
+ assert.equal(rows.length,1,'owner video should be ingested exactly once');
+ const row=rows[0];
+ assert.equal(row.sourceUrl,source);
+ assert.equal(row.title,'YouTube video bomGzT7_j4A (title unverified)');
+ assert.equal(row.titleVerified,false);
+ assert.equal(row.publisherVerified,false);
+ assert.equal(row.publishedAt,null);
+ assert.equal(row.observedAt,'2026-11-22');
+ assert.equal(row.contentBoundary,'general-media');
+ assert.equal(validateOwnerYouTubeLink(row),true);
+ const cards=REVIEWED_OWNER_VIDEO_CARDS.filter(item=>item.reviewedYouTubeVideoId===row.videoId);
+ assert.equal(cards.length,1);
+ const card=cards[0];
+ assert.equal(card.featureUrl,source);
+ assert.equal(card.publisherVerified,false);
+ assert.match(card.details,/No full-channel import/);
+ assert.ok(isPublicSourceCard(card)&&validSourceCard(card));
+ assert.equal(ALL_FEED_CARDS.filter(item=>item.id===card.id).length,1);
+ assert.equal(departmentFor(card),'media');
+});
+
 test('owner LQXArAgVeqw YouTube link produces one honest Public/Media Quick Card',async()=>{
  const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
  const id='LQXArAgVeqw';
