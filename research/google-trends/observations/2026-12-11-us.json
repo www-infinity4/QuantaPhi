@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-11T00:02:05.429241Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "blackhawks vs jets",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-december-10-2026",
+        "https://sports.yahoo.com/nhl/articles/blackhawks-look-stop-skid-against-160004991.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/chicago-blackhawks-vs-winnipeg-jets-prediction-odds-2026-12-10/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-december-10-2026",
+          "title": "Blackhawks at Jets projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/blackhawks-look-stop-skid-against-160004991.html",
+          "title": "Blackhawks look to stop the skid against the one team they keep beating",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9CLryFxDOEvhmnjprbVluyNfPgiTUfRyYSZYxnsAGuIJmguZ71XhRhWx7HPE"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/chicago-blackhawks-vs-winnipeg-jets-prediction-odds-2026-12-10/",
+          "title": "Chicago Blackhawks vs Winnipeg Jets Prediction, Picks & Odds | 10 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQInWfq_B2ZoPATv-eDzfEf5L4FbM5jqIoV1h9Ht1rcfG1g_-zIWJHCFAjHiVY"
+        }
+      ]
+    },
+    {
+      "query": "geoff keighley",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T23:40:00Z",
+      "related_news_urls": [
+        "https://www.windowscentral.com/gaming/save-mass-effect-game-awards-geoff-keighley",
+        "https://www.ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+        "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgxeA22fITD5J6G1gaddwJCn4UxMv-EzV8-OgVnBS7xtpbJOTlSc2LK-iSrDY",
+      "image_credit": "Windows Central",
+      "news": [
+        {
+          "url": "https://www.windowscentral.com/gaming/save-mass-effect-game-awards-geoff-keighley",
+          "title": "A #SaveMassEffect billboard truck is circling The Game Awards blasting 'Uncharted Worlds'",
+          "publisher": "Windows Central",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgxeA22fITD5J6G1gaddwJCn4UxMv-EzV8-OgVnBS7xtpbJOTlSc2LK-iSrDY"
+        },
+        {
+          "url": "https://www.ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+          "title": "Right Outside of The Game Awards, Save Mass Effect Campaigners Continue the Fight",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDYtCGXboenAyAHutSOl0Ttlm-hybagsC2M6hh5f9DrCUaBNaP9tgYayrWucQ"
+        },
+        {
+          "url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+          "title": "BioWare Fans Put Billboard Truck Outside Game Awards: ‘Geoff, Help Us Save Mass Effect’",
+          "publisher": "Kotaku",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9e0iy4J9Cgq3Gg6n2RkjRdBhgloB3hm3IpkRhic5HLl8badmz0AY2BBxwUJ0"
+        }
+      ]
+    },
+    {
+      "query": "iowa men's basketball",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-10T23:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/womens-college-basketball/recap/_/gameId/401917936",
+        "https://247sports.com/college/iowa/longformarticle/iowa-basketball-opponent-preview-scout-iowa-state-cyclones-cy-hawk-294067747/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/watch-iowa-state-vs-iowa-224500492.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy8gVVbxL0vs69BJFbEDhV9-itGiXKC8S0zkTbK6ut6bBbFlapo_6Gp4O1zgU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401917936",
+          "title": "Iowa 65-51 Iowa State (Dec 9, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy8gVVbxL0vs69BJFbEDhV9-itGiXKC8S0zkTbK6ut6bBbFlapo_6Gp4O1zgU"
+        },
+        {
+          "url": "https://247sports.com/college/iowa/longformarticle/iowa-basketball-opponent-preview-scout-iowa-state-cyclones-cy-hawk-294067747/",
+          "title": "Iowa Basketball Opponent Preview/Scout: Iowa State Cyclones",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS3DTsVBs1LMN6N5zxm3EePoPJWLpVq3SI468owHxvt8OM4SyBFhESuBWWJ-w"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-iowa-state-vs-iowa-224500492.html",
+          "title": "How to watch Iowa State vs Iowa for free: Live stream Iowa Corn Cy-Hawk Series, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoeuhxlV54cKf36UGUd4hLVn0JMmyBcm9w7raUqwrj-xVTY8XNVYZF8Ei4Tlk"
+        }
+      ]
+    },
+    {
+      "query": "cavaliers vs heat",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-10T23:30:00Z",
+      "related_news_urls": [
+        "https://www.fearthesword.com/cavs-injury-report/55260/cavs-at-heat-preview-how-to-watch-odds-and-injury-report",
+        "https://www.nba.com/game/0022601220?utm_source=ko_s3j3goopjsk8y4dvo&utm_campaign=nba_onramp&utm_medium=social_partner_widget&utm_term=NBA&utm_content=0022601220&partnerRef=NBA&howToWatch=false&cp1=Threads&cp2=Post&cp3={cp_3}&cp4={cp_4}&referrer=utm_source%3Dko_s3j3goopjsk8y4dvo%26utm_campaign%3D{campaign_id}%26utm_medium%3DNBA%26utm_term%3D%7BpartnerRef%7D%26utm_content%3D%7Bgame_id%7D",
+        "https://sports.yahoo.com/nba/articles/cavaliers-vs-heat-injury-report-190611797.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9UOIFVl2OJnvqrHgMZCLwWU0sbqPL1WauD5Smgn_2P49oBYE4I1tEF15GROs",
+      "image_credit": "Fear The Sword",
+      "news": [
+        {
+          "url": "https://www.fearthesword.com/cavs-injury-report/55260/cavs-at-heat-preview-how-to-watch-odds-and-injury-report",
+          "title": "Cavs at Heat: Preview, how to watch, odds, and injury report",
+          "publisher": "Fear The Sword",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9UOIFVl2OJnvqrHgMZCLwWU0sbqPL1WauD5Smgn_2P49oBYE4I1tEF15GROs"
+        },
+        {
+          "url": "https://www.nba.com/game/0022601220?utm_source=ko_s3j3goopjsk8y4dvo&utm_campaign=nba_onramp&utm_medium=social_partner_widget&utm_term=NBA&utm_content=0022601220&partnerRef=NBA&howToWatch=false&cp1=Threads&cp2=Post&cp3={cp_3}&cp4={cp_4}&referrer=utm_source%3Dko_s3j3goopjsk8y4dvo%26utm_campaign%3D{campaign_id}%26utm_medium%3DNBA%26utm_term%3D%7BpartnerRef%7D%26utm_content%3D%7Bgame_id%7D",
+          "title": "Cleveland Cavaliers vs Miami Heat Dec 10, 2026 Game Summary",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIXlBOHifP0MyvGFEYOFYjUR3JJXe0-D3jAwFuGb-CHIUNVU17d4QLLbM7Ink"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/cavaliers-vs-heat-injury-report-190611797.html",
+          "title": "Cavaliers vs Heat injury report: Will Giannis Antetokounmpo, Klay Thompson play tonight?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkXVolWnsuQWjyPqXPbYCsz3ZPGu4ndh775MNXJR-t0eonr6vwBmvhPLNmvgQ"
+        }
+      ]
+    },
+    {
+      "query": "pelicans vs nets",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T23:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/preview/_/gameId/401937110",
+        "https://www.si.com/nba/nets/onsi/brooklyn-nets-could-make-statement-against-western-conference-foe",
+        "https://www.fanduel.com/research/nba/player-news/game-updates/herbert-jones-and-pelicans-play-nets-on-december-10-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5MFVWfTjfMVlKRWVp_kLl2r94nAtJR4mURz4fvuBnVfnUc52BFnBSOLaBHeo",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937110",
+          "title": "Pelicans vs. Nets (Dec 10, 2026) Pregame",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5MFVWfTjfMVlKRWVp_kLl2r94nAtJR4mURz4fvuBnVfnUc52BFnBSOLaBHeo"
+        },
+        {
+          "url": "https://www.si.com/nba/nets/onsi/brooklyn-nets-could-make-statement-against-western-conference-foe",
+          "title": "Brooklyn Nets Could Make Statement Against Western Conference Foe",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR124kUMPxiObRy2bdNB70_IWMa8tGbMAaxadXP7EhU4kRFCLTCRm1UQTP7wwg"
+        },
+        {
+          "url": "https://www.fanduel.com/research/nba/player-news/game-updates/herbert-jones-and-pelicans-play-nets-on-december-10-2026",
+          "title": "Herbert Jones And Pelicans Square Off Against Nets On Dec. 10",
+          "publisher": "FanDuel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBL3TwvCLBtEpwpnGwOKK9xg2wrd2eMwpo80ge2Bmvjt4RwNjcIgPeltEZKh8"
+        }
+      ]
+    },
+    {
+      "query": "where to watch cruz azul vs chivas de guadalajara",
+      "approx_searches": "200+",
+      "published_at": "2026-12-10T23:20:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/soccer/news/cruz-azul-vs-chivas-guadalajara-prediction-where-to-watch-live-stream-liga-mx-prediction-odds-lineups/",
+        "https://sports.yahoo.com/soccer/articles/everything-know-first-leg-apertura-115500926.html",
+        "https://en.as.com/soccer/cruz-azul-vs-chivas-ai-picks-its-liga-mx-champion-f202612-n//"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE6F4PBAw9oUuxmKZdpglVHGEY3Ap1AbKgpj1gh62phyDX5pHiP8RB-wDOejs",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/soccer/news/cruz-azul-vs-chivas-guadalajara-prediction-where-to-watch-live-stream-liga-mx-prediction-odds-lineups/",
+          "title": "Cruz Azul vs. Chivas Guadalajara prediction, where to watch, live stream: Liga MX prediction, odds, lineups",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE6F4PBAw9oUuxmKZdpglVHGEY3Ap1AbKgpj1gh62phyDX5pHiP8RB-wDOejs"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/everything-know-first-leg-apertura-115500926.html",
+          "title": "EVERYTHING you need to know about the first leg of the Apertura 2026 Final between Chivas and Cruz Azul",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT14CNEJtUqS-a17nwJ3J6O_xI1LQ3LYPKsUlEfPOexEmQiO8oh6YyJX5rhR3w"
+        },
+        {
+          "url": "https://en.as.com/soccer/cruz-azul-vs-chivas-ai-picks-its-liga-mx-champion-f202612-n//",
+          "title": "Cruz Azul vs Chivas: AI picks its Liga MX champion",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTTR4YFRLFbXIb6IP1GW3cVdU2E3yDDr92Vc68nIl2Pjx3dg-kfxxJNYX-Y1s"
+        }
+      ]
+    },
+    {
+      "query": "pistons vs 76ers",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-10T23:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
+        "https://www.libertyballers.com/76ers-game-previews/103580/emirates-nba-cup-dreams-behind-them-philadelphia-76ers-sixers-host-detroit-pistons",
+        "https://sports.yahoo.com/nba/articles/pistons-vs-76ers-injury-report-130925749.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDzL035DpPBpES__1YgHJmf69D3MVwtVs5EFBDwKRCaxrOdHlNOTyl2dUmS8A",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
+          "title": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDzL035DpPBpES__1YgHJmf69D3MVwtVs5EFBDwKRCaxrOdHlNOTyl2dUmS8A"
+        },
+        {
+          "url": "https://www.libertyballers.com/76ers-game-previews/103580/emirates-nba-cup-dreams-behind-them-philadelphia-76ers-sixers-host-detroit-pistons",
+          "title": "With Cup dreams behind them, Sixers host Pistons",
+          "publisher": "Liberty Ballers",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWUozlnR7EVZtP1Bd9xgbMZPvCj-lQIY4eX7weShDU5snCo8_DiykmNgvAZgA"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/pistons-vs-76ers-injury-report-130925749.html",
+          "title": "Pistons vs. 76ers Injury Report: 8 Players Ruled Out",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyKfuGB7Xsa8zL4y0Qnu4ycUPP7PNvtKb1kqtq0f4MCN4GwwrPS34j82UooOE"
+        }
+      ]
+    },
+    {
+      "query": "pacers vs wizards",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-10T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-09/luka-doncic-calf-ruled-out-thursday-vs-utah",
+        "https://sports.yahoo.com/nba/articles/washington-wizards-concerning-aj-dybantsa-221105554.html",
+        "https://www.si.com/nba/pacers/onsi/dybantsa-s-status-for-pacers-wizards-injuries-odds-how-to-watch-starters-01m9grvtjgpf"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcnzXr8z9wbtkQ0y5zTnMxpweTxeCHLeGa9HoLiTKq3Dc7IYl7CYXOX2RfDOw",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-09/luka-doncic-calf-ruled-out-thursday-vs-utah",
+          "title": "Luka Dončić (calf) ruled out Thursday vs. Utah",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcnzXr8z9wbtkQ0y5zTnMxpweTxeCHLeGa9HoLiTKq3Dc7IYl7CYXOX2RfDOw"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/washington-wizards-concerning-aj-dybantsa-221105554.html",
+          "title": "Washington Wizards Get Concerning AJ Dybantsa News Before Pacers Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRe9aFR4NNqmxHM2ItzNm7N2bXys2wz_p0dzxBzBlYzb_OlkE9U7gkbhM5VgY"
+        },
+        {
+          "url": "https://www.si.com/nba/pacers/onsi/dybantsa-s-status-for-pacers-wizards-injuries-odds-how-to-watch-starters-01m9grvtjgpf",
+          "title": "Dybantsa's status for Pacers-Wizards: Injuries, Odds, How to Watch & Starters",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHdAbenRHpYvvEqC62uCvkWEGdpwpcWc_pCOeasZexCih_si4JTElG8x4knME"
+        }
+      ]
+    },
+    {
+      "query": "bruins vs lightning",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T23:10:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/10/sports/bruins-illness-tanner-jeannot-will-borgen/",
+        "https://www.nhl.com/lightning/news/nuts-bolts-battling-the-bruins-dec-10-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/boston-bruins-vs-tampa-bay-lightning-prediction-odds-2026-12-10/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS24jeWmMy7IMF2c3S4M2OKr2P5b6qFwir_aGtyoJWYeNjfs9tWXYFVMcyWFZ4",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/10/sports/bruins-illness-tanner-jeannot-will-borgen/",
+          "title": "Illness hits Bruins hard as Tanner Jeannot and Will Borgen are out for Thursday night’s game vs. the Lightning in Tampa",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS24jeWmMy7IMF2c3S4M2OKr2P5b6qFwir_aGtyoJWYeNjfs9tWXYFVMcyWFZ4"
+        },
+        {
+          "url": "https://www.nhl.com/lightning/news/nuts-bolts-battling-the-bruins-dec-10-2026",
+          "title": "Nuts & Bolts: Battling the Bruins",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqZKVyu5qPsr4jlHa6oWBXLVMiqAlmBn0m8RxIiwBDbtDAfT2LV11h8P1vAcE"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/boston-bruins-vs-tampa-bay-lightning-prediction-odds-2026-12-10/",
+          "title": "Boston Bruins vs Tampa Bay Lightning Prediction, Picks & Odds | 10 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiM1MecEy6HnV3eyPkba-klQt4k2qGV10ESJGbdktrfT5uyrpVLc9b9ofsQU"
+        }
+      ]
+    },
+    {
+      "query": "penguins vs panthers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-10T23:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nhl/story/_/id/50733011/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-10-2026",
+        "https://www.pensburgh.com/penguins-lines-game-time-watch/84239/game-preview-pittsburgh-penguins-florida-panthers-12-10-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPEIPRW71NTUHUjO5I3zfuyUxaDyBb8eRZxOqd96S_4VuX-IxvUcu-yeA37bU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nhl/story/_/id/50733011/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "title": "NHL Tonight: What to watch in Penguins-Panthers, Capitals-Kraken, nine other games",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPEIPRW71NTUHUjO5I3zfuyUxaDyBb8eRZxOqd96S_4VuX-IxvUcu-yeA37bU"
+        },
+        {
+          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-10-2026",
+          "title": "NHL On Tap: Panthers host Penguins as Marchand, Crosby renew rivalry",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWBq_bsVHdBUR_RF9PjiPK7GPqIS4DP-BndIzQo4n0ScSz94OhrIthlaGq47k"
+        },
+        {
+          "url": "https://www.pensburgh.com/penguins-lines-game-time-watch/84239/game-preview-pittsburgh-penguins-florida-panthers-12-10-2026",
+          "title": "Game Preview: Pittsburgh Penguins @ Florida Panthers 12/10/2026",
+          "publisher": "PensBurgh",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiYVdSdXEfZj1usXW7dR-rJNgRquvYoljJr6l2SceTkk0kM2dEhaPSXkMJWvQ"
+        }
+      ]
+    }
+  ]
+}
