@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-11T20:04:59.479464Z",
+  "checked_at": "2026-12-11T20:33:12.385478Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-07T07:03:29.592373Z",
       "trend_published_at": "2026-12-07T05:10:00Z",
       "approx_searches": "500+"
+    },
+    {
+      "id": "UPE3DQ981oU",
+      "title": "Witch on the Holy Night Dub",
+      "video_id": "UPE3DQ981oU",
+      "video_title": "Witch on the Holy Night Dub Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-11T20:09:42Z",
+      "source_url": "https://www.youtube.com/watch?v=UPE3DQ981oU",
+      "poster": "https://i.ytimg.com/vi/UPE3DQ981oU/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "w2650GIGkbQ",
