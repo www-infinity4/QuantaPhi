@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T11:01:25.421202Z",
+  "checked_at": "2026-12-11T11:31:59.388748Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "steam free games december 11",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T11:10:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/steam-8-free-games-keep-forever-december-11-2026/",
+        "https://tech.yahoo.com/gaming/deals/articles/steam-users-claim-5-games-152515352.html",
+        "https://opencritic.com/news/41109/steam-officially-adds-4-new-free-games-you-can-keep-forever-december-9-"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CrCuoR5ChWRCMemkr4UQnWuLWv61vqsEX9rK99OP97Z7Afrt5hslCZ5Mjak",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/steam-8-free-games-keep-forever-december-11-2026/",
+          "title": "Steam Officially Drops 8 Free Games You Can Keep Forever (December 11)",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CrCuoR5ChWRCMemkr4UQnWuLWv61vqsEX9rK99OP97Z7Afrt5hslCZ5Mjak"
+        },
+        {
+          "url": "https://tech.yahoo.com/gaming/deals/articles/steam-users-claim-5-games-152515352.html",
+          "title": "Steam Users Can Claim 5 Games for Free Before They Go Paid in December",
+          "publisher": "Yahoo Tech",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkk02iQJWpYwhVxhcTXWpx11O4sSa0hqBPBF4a9DjIPtgOaC0jgrB_ngWQQSk"
+        },
+        {
+          "url": "https://opencritic.com/news/41109/steam-officially-adds-4-new-free-games-you-can-keep-forever-december-9-",
+          "title": "Steam Officially Adds 4 New Free Games You Can Keep Forever (December 9)",
+          "publisher": "OpenCritic",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpBtBCIXjVL_pddtswlUUD1kPZaPJ5YSki53qyUsP2QT7a-T7LWKPMg70q8Us"
+        }
+      ]
+    },
+    {
+      "query": "bills afc east clinch scenarios",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T11:00:00Z",
+      "related_news_urls": [
+        "https://www.buffalobills.com/news/week-14-afc-playoff-picture-2026-who-bills-fans-should-root-for",
+        "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/10/bills-playoff-picture-patriots-vikings-thursday-night-football/93137974007/",
+        "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYhMCMl2r_Me7n2bd-BZo2vvQmQQk_mBKBaVmH332lIExrzYzGt7KuGGEOyz8",
+      "image_credit": "Buffalo Bills",
+      "news": [
+        {
+          "url": "https://www.buffalobills.com/news/week-14-afc-playoff-picture-2026-who-bills-fans-should-root-for",
+          "title": "Week 14 AFC Playoff Picture 2026 & who Bills fans should root for",
+          "publisher": "Buffalo Bills",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYhMCMl2r_Me7n2bd-BZo2vvQmQQk_mBKBaVmH332lIExrzYzGt7KuGGEOyz8"
+        },
+        {
+          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/10/bills-playoff-picture-patriots-vikings-thursday-night-football/93137974007/",
+          "title": "Can Bills clinch AFC East if Patriots lose to Vikings today?",
+          "publisher": "Democrat and Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSszLgY443o3I3JRbGqvkwXAwTX1toteSi-v4GkR-ohgm8B58Ewuv_0xRpENgM"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
+          "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbcOwHiBy7ul4V9Q_hFfqV6zEzh38FwlImSjV-TUAvVG16-bG2woEloZjkufM"
+        }
+      ]
+    },
+    {
+      "query": "bloomberg",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T11:00:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-11/citigroup-injects-record-2-4-billion-to-expand-india-business",
+        "https://m.economictimes.com/industry/banking/finance/banking/citi-injects-record-2-4-billion-into-india-business/articleshow/136651526.cms",
+        "https://www.bellinghamherald.com/news/business/article318504176.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReUt-wqDtoAHKRRg1LFUTOWJQ-89fo0uopyEX2rWnbcHhYAo11u622Yve13po",
+      "image_credit": "Bloomberg.com",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/citigroup-injects-record-2-4-billion-to-expand-india-business",
+          "title": "Citigroup Injects Record $2.4 Billion to Expand India Business",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReUt-wqDtoAHKRRg1LFUTOWJQ-89fo0uopyEX2rWnbcHhYAo11u622Yve13po"
+        },
+        {
+          "url": "https://m.economictimes.com/industry/banking/finance/banking/citi-injects-record-2-4-billion-into-india-business/articleshow/136651526.cms",
+          "title": "Citi injects record $2.4 billion into India business",
+          "publisher": "The Economic Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWAzh_Jepwv1kE-Bsebs54tGzqQtGDzPR_q2mSETm1jnJ8ErZviGF2dOROv68"
+        },
+        {
+          "url": "https://www.bellinghamherald.com/news/business/article318504176.html",
+          "title": "Citigroup injects $2.4 billion in India operations, Bloomberg News reports",
+          "publisher": "Bellingham Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSphF4eoNv_mIc_QOOW1glGzpS4rUwbqo3hOM8Wov_ULdSqRL4VBKeeL9hmyAs"
+        }
+      ]
+    },
     {
       "query": "fitness",
       "approx_searches": "100+",
@@ -13,7 +118,7 @@
       "related_news_urls": [
         "https://www.hawaiinewsnow.com/2026/12/11/robert-f-kennedy-jr-meets-with-west-oahu-students-promote-fitness/",
         "https://www.staradvertiser.com/2026/12/10/photo-gallery/robert-f-kennedy-jr-visits-students-during-get-kids-active-event-in-waianae/",
-        "https://www.hhs.gov/press-room/secretary-kennedy-hawaii-students-presidential-fitness-test.html"
+        "https://bsinews.id/en/kennedy-youth-fitness-nanakuli-school"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS47Nu9W3uFBDpkXfMm9HQ9DH_yzdVJ_C6e6EgaxOI8Ff8fYm397t6px2mB4r0",
       "image_credit": "Hawaii News Now",
@@ -33,46 +138,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_a6NaLghm-u5QBerKmtkVuvTdENfu-OitvJMt0zTdUb2fUYqkZenp3BBHrkE"
         },
         {
-          "url": "https://www.hhs.gov/press-room/secretary-kennedy-hawaii-students-presidential-fitness-test.html",
-          "title": "HHS Secretary Kennedy, CDC Director Dr. Schwartz Rallies Hawaiʻi Students to Take on the Presidential Fitness Test",
-          "publisher": "HHS.gov",
+          "url": "https://bsinews.id/en/kennedy-youth-fitness-nanakuli-school",
+          "title": "Kennedy Promotes Youth Fitness at Nanakuli School in Hawaii",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbCUBopAV_qRD3EEw5BCh4NhnpmapWSeZCI3L6HUVjcwfCsamu2nN5W0VmrcQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq2IjIt4X1NPCVC-yyIiLTFdC0p42NCwOEMWhzTRzbqef9HLRMnwxgBt8V3kE"
         }
       ]
     },
     {
-      "query": "weather tampa",
-      "approx_searches": "2000+",
+      "query": "travel",
+      "approx_searches": "200+",
       "published_at": "2026-12-11T10:40:00Z",
       "related_news_urls": [
-        "https://www.fox35orlando.com/news/fox-storm-team-alert-florida-braces-potentially-severe-storms-arrive-sunday-monday",
-        "https://www.gulfcoastnewsnow.com/article/weather-forecast-southwest-florida-punta-gorda-thursday/74665089",
-        "https://www.jacksonville.com/story/weather/2026/12/09/florida-record-heat-cold-front-frost-freeze-forecast/93147836007/"
+        "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/",
+        "https://www.ksl.com/article/51650942/aaa-predicts-small-decrease-in-holiday-travelers",
+        "https://www.kcrg.com/2026/12/09/aaa-shares-its-holiday-travel-forecast/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0OXz3x4Z31VezGEUXHtnKYCATSj3HP27AhAcbnSH1STvdWxbEKE1tigd1nWU",
-      "image_credit": "FOX 35 Orlando",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcWGuBm79cZRQYcSGDx98pCsA5HSuAe3Si7AsjwFZoma6JrZMClnW6EqUy0Y",
+      "image_credit": "AAA Newsroom",
       "news": [
         {
-          "url": "https://www.fox35orlando.com/news/fox-storm-team-alert-florida-braces-potentially-severe-storms-arrive-sunday-monday",
-          "title": "FOX Storm Team Alert: Florida braces for potentially severe storms to arrive Sunday into Monday",
-          "publisher": "FOX 35 Orlando",
+          "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/",
+          "title": "Nearly 121.5 Million Americans Expected to Travel for Year-End Holidays",
+          "publisher": "AAA Newsroom",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0OXz3x4Z31VezGEUXHtnKYCATSj3HP27AhAcbnSH1STvdWxbEKE1tigd1nWU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcWGuBm79cZRQYcSGDx98pCsA5HSuAe3Si7AsjwFZoma6JrZMClnW6EqUy0Y"
         },
         {
-          "url": "https://www.gulfcoastnewsnow.com/article/weather-forecast-southwest-florida-punta-gorda-thursday/74665089",
-          "title": "Temperatures crash to the 50s by Friday morning across the Gulf Coast",
-          "publisher": "Gulf Coast News and Weather",
+          "url": "https://www.ksl.com/article/51650942/aaa-predicts-small-decrease-in-holiday-travelers",
+          "title": "AAA predicts small decrease in holiday travelers",
+          "publisher": "KSL",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjK6L21Tg9irpKsjS8w3BweZmdPDLoX5BPGkls302K6lnDoVCGqtVQxdxatnw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9lbeJkin_Wvq4xRMX4SqQOhzGGZBqE9sVj3QLoGp8cY8ubkIQOCJAL6CSnN4"
         },
         {
-          "url": "https://www.jacksonville.com/story/weather/2026/12/09/florida-record-heat-cold-front-frost-freeze-forecast/93147836007/",
-          "title": "Florida swings from record heat to potential freeze, frost in same week",
-          "publisher": "The Florida Times-Union",
+          "url": "https://www.kcrg.com/2026/12/09/aaa-shares-its-holiday-travel-forecast/",
+          "title": "AAA shares its holiday travel forecast",
+          "publisher": "KCRG",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL5z9ABxSbugLNOHJWyw-WLFHVCLGd0Ad6ahtjnukDqfpwvVHJiuipvJ9iuDo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDbcO0XbRhaD3_7x5oeTEy4OXdxc_Srb3sWr4B06hcuXYJiwiDbfIVZC9MX0E"
         }
       ]
     },
@@ -82,8 +187,8 @@
       "published_at": "2026-12-11T10:30:00Z",
       "related_news_urls": [
         "https://www.reuters.com/world/china/chinas-xi-will-attend-g20-summit-miami-december-13-16-beijing-says-2026-12-11/",
-        "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
-        "https://www.kare11.com/article/news/nation-world/china-xi-jinping-donald-trump-president-united-states-g20/507-2d0be78d-165a-4cab-92ae-40a5d9be40cd"
+        "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
+        "https://www.yahoo.com/news/politics/articles/china-confirms-xis-participation-miami-104825537.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLmQkAJ5FrLudPBf_7s7LWMr47G_10yfoirSsyOS768aCfJJg5WFKKDFtL_vA",
       "image_credit": "Reuters",
@@ -96,18 +201,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLmQkAJ5FrLudPBf_7s7LWMr47G_10yfoirSsyOS768aCfJJg5WFKKDFtL_vA"
         },
         {
-          "url": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
-          "title": "US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
+          "title": "Chinese leader Xi to set out stance on economic growth at Miami G20 summit",
           "publisher": "South China Morning Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0d7LXwWQFMPqzrvQ791wXib_BKGnpPVP4mexd65NdKRhctMf5OHM5GZuNUPI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTauLLoSnywp1eGyVBGLAGborZ0Un5whagsQ5DyjL8bEBdYUzP-kH2zAl7d9Cc"
         },
         {
-          "url": "https://www.kare11.com/article/news/nation-world/china-xi-jinping-donald-trump-president-united-states-g20/507-2d0be78d-165a-4cab-92ae-40a5d9be40cd",
-          "title": "China's Xi Jinping to travel to Florida for G20 summit, Beijing confirms",
-          "publisher": "kare11.com",
+          "url": "https://www.yahoo.com/news/politics/articles/china-confirms-xis-participation-miami-104825537.html",
+          "title": "China confirms Xi's participation at Miami G20 summit",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-aMmNqEVoJyx0k36YNwXfKoaE9t3Bcap0-eiv9YM5DIFHWRQZ_baiOuWWOmY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkmDJS8_L3KQO7MOSpQsBUmgDPF2QQ48A8ZSLAG4WtbEnuzaJGnGFkN8_IGvQ"
         }
       ]
     },
@@ -117,8 +222,8 @@
       "published_at": "2026-12-11T10:30:00Z",
       "related_news_urls": [
         "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
-        "https://www.ms.now/news/lawmakers-shutdown-deal-problem-agenda",
-        "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd"
+        "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+        "https://www.wsj.com/politics/policy/deflated-thune-drops-megabill-plan-easing-path-to-avoiding-shutdown-d3da7377"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7ethPu0IJwPSSo_fLTZ834tt3noxsbWlnuvPEST3s3fokekkYjk8lp7vepwc",
       "image_credit": "Al Jazeera",
@@ -131,53 +236,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7ethPu0IJwPSSo_fLTZ834tt3noxsbWlnuvPEST3s3fokekkYjk8lp7vepwc"
         },
         {
-          "url": "https://www.ms.now/news/lawmakers-shutdown-deal-problem-agenda",
-          "title": "Lawmakers close in on a shutdown deal — and face a problem for the rest of their agenda",
-          "publisher": "MS NOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyyb2c5wHqk2E1nPtkE9oOM1YSajoIj30ehJOHfB7R5ybWB-oAtfgxHPsJKRI"
-        },
-        {
-          "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
-          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxghQZR0o8IC1wJYiJue7EcW0cByI8F7JG3l09irTkYI_VfY-fJyS-rwJY-rE"
-        }
-      ]
-    },
-    {
-      "query": "stock market today",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-11T10:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
-        "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
-        "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBn3n8O9s_n5hpI3gy-od8ypQN1azNm7qxwDpc5tb56eGxu--yfskL7vME8Fk",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
-          "title": "How the Fed just crushed the stock market",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBn3n8O9s_n5hpI3gy-od8ypQN1azNm7qxwDpc5tb56eGxu--yfskL7vME8Fk"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
-          "title": "Stocks tumble as investors shift away from AI",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
           "publisher": "NPR",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuCRKwziHI6BY-hVKkwHoj9pG3CAm7TOiGIN_m2WgdlD-jZ4rqpppTijgpqiw"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-          "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-          "publisher": "CNBC",
+          "url": "https://www.wsj.com/politics/policy/deflated-thune-drops-megabill-plan-easing-path-to-avoiding-shutdown-d3da7377",
+          "title": "Deflated Thune Drops Megabill Plan, Easing Path to Avoiding Shutdown",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7JNGWjNekpwCqlGmBGy1uH_z6IX5jNMsZGXQvtTKTEHQnSDeqWyEmu39vNrY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLiqbAW7B9FQ0UQhejAHbqTAYoTGjf7dU5YWNbOoK_V4ELIr5ihVDAPVHd0W0"
         }
       ]
     },
@@ -188,7 +258,7 @@
       "related_news_urls": [
         "https://abc7news.com/live-updates/live-bay-area-weather-updates-san-francisco-recovers-severe-flooding-more-storms-king-tides-coming-northern-california/20069742/entry/20075954/?userab=abcn_article_nfy_v2-691*control-3727,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_a_control-3493,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_b_share_drop_down-3661,otv_web_live-581*variant_b_live_redesign-2511,otv_web_content_rec_v2-703*control-3787,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_c_bottom_entry-4049,abcn_verts_temporal_ctx-749*variant_b_temporal-4005,abcn_verts_carousel_pos-746*variant_a_control-3994,abcn_verts_duration_badge-748*variant_a_control-4000",
         "https://hoodline.com/2026/12/sunny-skies-sneaker-waves-san-francisco-basks-while-ocean-beach-turns-treacherous/",
-        "https://www.yahoo.com/news/weather-news/articles/afternoon-sunshine-limited-sprinkles-thursday-141324214.html"
+        "https://www.sacbee.com/news/weather-news/article318478789.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWZHWKnTNjmL3uQ2eW4lLpeo7ozeUocb4GK_rfXE5gS_Sp5uzWCCy80MvfK3Y",
       "image_credit": "ABC7 Bay Area",
@@ -208,11 +278,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6mXUV0Qk5peQhnrnXEs5et1fbJzFMZCFVMNOpWpC8-sguYl6g8BYVdpIgWws"
         },
         {
-          "url": "https://www.yahoo.com/news/weather-news/articles/afternoon-sunshine-limited-sprinkles-thursday-141324214.html",
-          "title": "Afternoon sunshine, limited sprinkles Thursday in Bay Area",
-          "publisher": "Yahoo",
+          "url": "https://www.sacbee.com/news/weather-news/article318478789.html",
+          "title": "Coastal flood advisory previously issued for San Francisco Bay Shoreline will expire at 2 p.m.",
+          "publisher": "Sacramento Bee",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9xZyy6DMl4zRdibUshwHTyZVm8QqemO96USwahdSuf_XPHp6i-xQa9YFXfjU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Rl_wO_Yo2jClXlSikk3WviGcHbuBFfIZmBU4q5OXn-LuubhTHPvbzYjI1cU"
         }
       ]
     },
@@ -252,107 +322,37 @@
       ]
     },
     {
-      "query": "visa",
+      "query": "breckin meyer",
       "approx_searches": "100+",
-      "published_at": "2026-12-11T10:20:00Z",
+      "published_at": "2026-12-11T10:10:00Z",
       "related_news_urls": [
-        "https://www.foxnews.com/politics/exclusive-trump-orders-tougher-vetting-us-visa-applicants-targeting-extremism-fraud",
-        "https://wcyb.com/newsletter-daily/report-trump-order-expands-screening-of-foreign-visa-applicants",
-        "https://www.ntd.com/trump-orders-stricter-screening-of-visa-applicants-targeting-extremism-fraud-crime_1190449.html"
+        "https://people.com/bob-saget-s-widow-opens-up-about-what-kept-her-and-boyfriend-breckin-meyer-from-visiting-his-grave-12356878",
+        "https://www.nj.com/entertainment/2026/12/bob-sagets-widow-opens-up-about-visiting-grave-with-new-boyfriend-never-said-this-publicly-before.html",
+        "https://bsinews.id/en/kelly-rizzo-bob-saget-grave-visit"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRN31WMAZuY2YRuBo0ljcjEZTUPMwCpMQrOVi0s7atmnOdupFY4pFgGjtqL0is",
-      "image_credit": "Fox News",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOQwcsxEXaEsPHBcf1FCZWJA0bapt-FmPo-K_cuyckomVMTZgUeVsmlATAy4k",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.foxnews.com/politics/exclusive-trump-orders-tougher-vetting-us-visa-applicants-targeting-extremism-fraud",
-          "title": "EXCLUSIVE: Trump orders tougher vetting of US visa applicants, targeting extremism and fraud",
-          "publisher": "Fox News",
+          "url": "https://people.com/bob-saget-s-widow-opens-up-about-what-kept-her-and-boyfriend-breckin-meyer-from-visiting-his-grave-12356878",
+          "title": "Bob Saget’s Widow Kelly Rizzo Opens Up About What Kept Her from Visiting His Grave",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRN31WMAZuY2YRuBo0ljcjEZTUPMwCpMQrOVi0s7atmnOdupFY4pFgGjtqL0is"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOQwcsxEXaEsPHBcf1FCZWJA0bapt-FmPo-K_cuyckomVMTZgUeVsmlATAy4k"
         },
         {
-          "url": "https://wcyb.com/newsletter-daily/report-trump-order-expands-screening-of-foreign-visa-applicants",
-          "title": "Report: Trump order expands screening of foreign visa applicants",
-          "publisher": "WCYB",
+          "url": "https://www.nj.com/entertainment/2026/12/bob-sagets-widow-opens-up-about-visiting-grave-with-new-boyfriend-never-said-this-publicly-before.html",
+          "title": "Bob Saget’s widow opens up about visiting grave with new boyfriend: ‘Never said this publicly before’",
+          "publisher": "NJ.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt7JjOFCHtCVQ-0KWMdetDyA2VEdGbvKUkc1wGl1MkuHpj7rHwGg5veyLkJgM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVXeU4QCVYLfq94vXFX5k_2a3HGgXsk8y52zgpHBIOMvaX4NkED5s8j9qk02g"
         },
         {
-          "url": "https://www.ntd.com/trump-orders-stricter-screening-of-visa-applicants-targeting-extremism-fraud-crime_1190449.html",
-          "title": "Trump Orders Stricter Screening of Visa Applicants, Targeting Extremism, Fraud, Crime",
-          "publisher": "NTD News",
+          "url": "https://bsinews.id/en/kelly-rizzo-bob-saget-grave-visit",
+          "title": "Kelly Rizzo Visits Bob Saget Grave With Breckin Meyer",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIr65qXokjzNYwTVc6qwISQHCCu3G6ylZ2ulIQbZpsGwfiU_tZ6gIZ4DXErHE"
-        }
-      ]
-    },
-    {
-      "query": "dell stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T10:00:00Z",
-      "related_news_urls": [
-        "https://www.trefis.com/stock/dell/articles/634041/how-to-create-income-from-dell-stock/2026-12-11",
-        "https://finance.yahoo.com/technology/ai/articles/michael-dell-says-2027-ai-033005653.html",
-        "https://www.forbes.com/sites/delltechnologies/2026/12/08/2027-tech-predictions-welcome-to-the-age-of-agentic-governance/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS524BLN1BKN22TMpXvVUw-p1oS3ltLNk8IJ3XWIrUC3sAMMBXsu04tN3nFYHQ",
-      "image_credit": "Trefis",
-      "news": [
-        {
-          "url": "https://www.trefis.com/stock/dell/articles/634041/how-to-create-income-from-dell-stock/2026-12-11",
-          "title": "How To Create Income From Dell Stock?",
-          "publisher": "Trefis",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS524BLN1BKN22TMpXvVUw-p1oS3ltLNk8IJ3XWIrUC3sAMMBXsu04tN3nFYHQ"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-dell-says-2027-ai-033005653.html",
-          "title": "Michael Dell Says 2027 Is the Year AI Goes From 'Answering Questions' to 'Getting Work Done,' Warns 'Nothing Else Will Matter' If Firms Get AI Wrong",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4sRvUwWHiJs0FJzCcT0PBrYoYdZxIWJmtn_pCfo3ZnEw1uTz5sfLoxCZVCDM"
-        },
-        {
-          "url": "https://www.forbes.com/sites/delltechnologies/2026/12/08/2027-tech-predictions-welcome-to-the-age-of-agentic-governance/",
-          "title": "2027 Tech Predictions: Welcome To The Age Of Agentic Governance",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbLHbbF6GHfvkkOGM7yHH10lxWi7R3qSWoZXVfYnmbuLJd0dUo_8BEaAGT1h4"
-        }
-      ]
-    },
-    {
-      "query": "weather philadelphia",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T09:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcphiladelphia.com/weather/early-morning-sunshine-will-fade-as-storms-move-in-late-thursday/4510651/",
-        "https://weather.com/2026/12/09/news/weather/near-record-long-wait-for-first-freeze-in-new-york-philly-and-dc",
-        "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkQVXaBLXenly0yAJpWJyh-XrOcV-IeiOiqxI1BsnMnd1VllVMtBkmCNTIhD4",
-      "image_credit": "NBC10 Philadelphia",
-      "news": [
-        {
-          "url": "https://www.nbcphiladelphia.com/weather/early-morning-sunshine-will-fade-as-storms-move-in-late-thursday/4510651/",
-          "title": "Sunshine will fade as storms move in late Thursday",
-          "publisher": "NBC10 Philadelphia",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkQVXaBLXenly0yAJpWJyh-XrOcV-IeiOiqxI1BsnMnd1VllVMtBkmCNTIhD4"
-        },
-        {
-          "url": "https://weather.com/2026/12/09/news/weather/near-record-long-wait-for-first-freeze-in-new-york-philly-and-dc",
-          "title": "Near record long wait for first freeze in New York, Philly and DC",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxYZ7jXbU0WE4FnEB6bNqMabZzjb6RzhZXdaoLHnA3IDfKMgrVl86hO5JVEnA"
-        },
-        {
-          "url": "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html",
-          "title": "Philly may see record-high temperatures in the coming days",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN44_M1zfhpCGaxhBNNifl-LY1wDqcz18f3Pc4fG_p1h3239j0uHanKBrhjPI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY_uECpQce1jKaNnKJlhBzcekFBw8ZQy8UplPz3JlXDJt8y59__tSeU4kb0XA"
         }
       ]
     }
