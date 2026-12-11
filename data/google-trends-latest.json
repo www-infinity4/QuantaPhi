@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T06:45:10.600966Z",
+  "checked_at": "2026-12-11T07:02:29.352552Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "philippines",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T06:40:00Z",
+      "related_news_urls": [
+        "https://rhg.com/research/new-excess-capacity-tariffs-will-hit-china-harder/",
+        "https://thediplomat.com/2026/12/why-was-the-philippines-left-out-of-washingtons-latest-tariff-offensive/",
+        "https://www.progressivepolicy.org/trump-administration-tariff-message-no-compromise-with-the-electorate/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrJNKXzjQhQo85JX6cWB7cfR530liElv9yJpZ8DS3FlVev4QgWOmP6UUX0kak",
+      "image_credit": "Rhodium Group",
+      "news": [
+        {
+          "url": "https://rhg.com/research/new-excess-capacity-tariffs-will-hit-china-harder/",
+          "title": "New “Excess Capacity” Tariffs Will Hit China Harder",
+          "publisher": "Rhodium Group",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrJNKXzjQhQo85JX6cWB7cfR530liElv9yJpZ8DS3FlVev4QgWOmP6UUX0kak"
+        },
+        {
+          "url": "https://thediplomat.com/2026/12/why-was-the-philippines-left-out-of-washingtons-latest-tariff-offensive/",
+          "title": "Why Was the Philippines Left Out of Washington’s Latest Tariff Offensive?",
+          "publisher": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOAMc3d8ov1EPQtQ6TRYqKEK-0IigSFaurZHY1Uc9rLP_FdZTlQI3_s-UUagQ"
+        },
+        {
+          "url": "https://www.progressivepolicy.org/trump-administration-tariff-message-no-compromise-with-the-electorate/",
+          "title": "Trump Administration Tariff Message: ‘No Compromise With the Electorate’",
+          "publisher": "Progressive Policy Institute",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_SjdNZbDmeXVoCu2PH5aDLHYmbA1tR1tDL-sJkAbzcIag3XafXaGafAMTX3U"
+        }
+      ]
+    },
     {
       "query": "thunderbolts",
       "approx_searches": "200+",
@@ -42,37 +77,37 @@
       ]
     },
     {
-      "query": "utah jazz vs lakers",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-11T06:20:00Z",
+      "query": "timberwolves vs sacramento kings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T06:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50749283",
-        "https://www.nba.com/jazz/videos/highlights-jazz-120-lakers-119",
-        "https://www.cbssports.com/watch/nba/video/highlights-jazz-at-lakers-1210"
+        "https://www.espn.com/nba/boxscore/_/gameId/401937103",
+        "https://www.espn.com/nba/boxscore/_/gameId/401937102",
+        "https://www.espn.com/nba/boxscore/_/gameId/401937099"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTVclc8M-XNxbVdxjPQQh4F_cbGgt478fpvnDWbwV2C_fWNIJwvwrAWm0dVwo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMaohZXgkvJcdOc6jLOaQlf-J-0gBYvs2PR8pN8Q96tgMpC4I439Xm0bOnkfc",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/video/clip/_/id/50749283",
-          "title": "Keyonte George gives Jazz lead over Lakers with 0.2 seconds left on step-back 3-pointer",
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401937103",
+          "title": "Pacers 138-110 Heat (Dec 7, 2026) Box Score",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTVclc8M-XNxbVdxjPQQh4F_cbGgt478fpvnDWbwV2C_fWNIJwvwrAWm0dVwo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMaohZXgkvJcdOc6jLOaQlf-J-0gBYvs2PR8pN8Q96tgMpC4I439Xm0bOnkfc"
         },
         {
-          "url": "https://www.nba.com/jazz/videos/highlights-jazz-120-lakers-119",
-          "title": "Highlights: Jazz 120 | Lakers 119",
-          "publisher": "NBA.com",
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401937102",
+          "title": "Nuggets 115-102 Kings (Dec 6, 2026) Box Score",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBNEDCS3gtPEiVAqzIkBdYSxVLThdPBsEHBQk0OHL4s8KY8s-YNlv1SD1McVw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2x9qA4VnpKDlIM4t4-ileDZqDIUPdK3ZqVG2Q0-qu0c-L4Mv9XrSUTy7t6to"
         },
         {
-          "url": "https://www.cbssports.com/watch/nba/video/highlights-jazz-at-lakers-1210",
-          "title": "Highlights: Jazz at Lakers (12/10)",
-          "publisher": "CBS Sports",
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401937099",
+          "title": "Wizards 115-112 Knicks (Dec 6, 2026) Box Score",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl6a-WKZb2YQbDyXbxa_jN0FkrfSVW8UKIqbmsgc158oPXRpWyB7EZJw7efGY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6v1XhfuCrJoiy8M0tyTfrW4pvh6jvDVDbe30OyHpD9zTZXHjDEt6WMimmLZc"
         }
       ]
     },
@@ -223,7 +258,7 @@
       "related_news_urls": [
         "https://gameinformer.com/2026/12/10/the-duskbloods-from-softwares-next-game-comes-out-in-march",
         "https://digg.com/gaming/a2q1lrau",
-        "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil"
+        "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2Vkat9TJ0yEBmp0BAOSzkh4vpaZ0R1iMxuCUQwBrVnQhxaS4KytrlF4g7pGU",
       "image_credit": "Game Informer",
@@ -243,46 +278,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMxNDYnk2effG325wWTqNXWd65-PcadpsniSA34kviQjgApZT7gfHB4S8BsFI"
         },
         {
-          "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
-          "title": "The Duskbloods Switch 2 Release Has Been Rated In Brazil",
+          "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
+          "title": "The Duskbloods And 'Limited Edition' Switch 2 Console Launch March 2027",
           "publisher": "Nintendo Life",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI3XTln8oxumCLTsixD5pLtW2Axq9KKVGdDKlSluhXS6H5nqUjtoLZmxfWF8A"
-        }
-      ]
-    },
-    {
-      "query": "los angeles lakers",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T05:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion",
-        "https://sports.yahoo.com/nba/articles/lakers-vs-jazz-injury-report-150434621.html",
-        "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPXOaZ66NofUKJbHJqJ5Nc8TqXJtC9_EYON2WS1X7uye6ETPToze5U6GMmikQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion",
-          "title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPXOaZ66NofUKJbHJqJ5Nc8TqXJtC9_EYON2WS1X7uye6ETPToze5U6GMmikQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/lakers-vs-jazz-injury-report-150434621.html",
-          "title": "Lakers vs Jazz Injury Report: Luka Doncic Among Three Starters Ruled Out",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdMJHHd51sf9vMH8r_FqZGnkVK5sOby_OfFlptLEAYorobi8qIX-46EgomvLE"
-        },
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
-          "title": "Injury Notes: Doncic, Reaves, Harper, Ball, Murray, Konan Niederhauser",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCF_LyIVKYEpZrjVgQcWFX8b62zRYwDNoeS1mlxBI9IMTXKlr5VoGjIkAfY90"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4wMekJmi4ESxwGGltsDF_WpMSvyJ4421soIuxWnSsql2jkMe9s2D0juPS4Dw"
         }
       ]
     },
@@ -326,33 +326,33 @@
       "approx_searches": "20000+",
       "published_at": "2026-12-11T05:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers",
-        "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-los-angeles-lakers-36402272",
-        "https://utahjazz.com/news/preview-utah-jazz-hit-the-road-to-face-lakers"
+        "https://www.espn.com/nba/recap?gameId=401937115",
+        "https://sports.yahoo.com/nba/breaking-news/article/jazzs-keyonte-george-hits-game-winning-3-pointer-with-02-seconds-left-to-stun-lakers-055601792.html",
+        "https://www.latimes.com/sports/lakers/story/2026-12-10/los-angeles-lakers-utah-jazz-nba-game-recap"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3NrBJNoXR9UhHKHR1VgxBPtRRQRTzUQd2_s7ywHB00OSwRnC3BqOj1V_JSng",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIT0qhx9rZAE-piukHNQ1C1iVT33hCT1nPhBVglVELnPN8uv02MfAc4rp8uw8",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers",
-          "title": "Jazz 120-119 Lakers (Dec 10, 2026) Final Score",
+          "url": "https://www.espn.com/nba/recap?gameId=401937115",
+          "title": "Jazz 120-119 Lakers (Dec 10, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3NrBJNoXR9UhHKHR1VgxBPtRRQRTzUQd2_s7ywHB00OSwRnC3BqOj1V_JSng"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIT0qhx9rZAE-piukHNQ1C1iVT33hCT1nPhBVglVELnPN8uv02MfAc4rp8uw8"
         },
         {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-los-angeles-lakers-36402272",
-          "title": "Utah Jazz @ Los Angeles Lakers Odds",
-          "publisher": "FanDuel Sportsbook",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/jazzs-keyonte-george-hits-game-winning-3-pointer-with-02-seconds-left-to-stun-lakers-055601792.html",
+          "title": "Jazz's Keyonte George hits game-winning 3-pointer with 0.2 seconds left to stun Lakers",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbjN1kSxoA6JzwoNvr-FmNiU104t3yKZjri_dIOWq5USHpdABqAjo1Hk9yezE"
         },
         {
-          "url": "https://utahjazz.com/news/preview-utah-jazz-hit-the-road-to-face-lakers",
-          "title": "Preview: Utah Jazz Hit the Road to Face Lakers",
-          "publisher": "NBA.com",
+          "url": "https://www.latimes.com/sports/lakers/story/2026-12-10/los-angeles-lakers-utah-jazz-nba-game-recap",
+          "title": "Lakers blow 18-point lead, lose to Utah on Keyonte George’s last-second three",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK5szLdIW93eN9A0tGu0Tn_-MDgdMPawhaZUevBDip5Nm6xJ8qrBUNg0OuXmo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9qYbLOAmZ32DLRh9STn5Y7ASKlv9hHI5r-Grgp4VDxDdG5TTmfpJzjC7TNaE"
         }
       ]
     }
