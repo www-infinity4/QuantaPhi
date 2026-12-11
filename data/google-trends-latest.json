@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T10:01:36.498709Z",
+  "checked_at": "2026-12-11T10:33:19.716325Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "stock market today",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-11T10:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
+        "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
+        "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBn3n8O9s_n5hpI3gy-od8ypQN1azNm7qxwDpc5tb56eGxu--yfskL7vME8Fk",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
+          "title": "How the Fed just crushed the stock market",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBn3n8O9s_n5hpI3gy-od8ypQN1azNm7qxwDpc5tb56eGxu--yfskL7vME8Fk"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
+          "title": "Stocks tumble as investors shift away from AI",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+          "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7JNGWjNekpwCqlGmBGy1uH_z6IX5jNMsZGXQvtTKTEHQnSDeqWyEmu39vNrY"
+        }
+      ]
+    },
+    {
+      "query": "beach hazards statement",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T10:20:00Z",
+      "related_news_urls": [
+        "https://abc7news.com/live-updates/live-bay-area-weather-updates-san-francisco-recovers-severe-flooding-more-storms-king-tides-coming-northern-california/20069742/entry/20075954/?userab=abcn_article_nfy_v2-691*control-3727,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_a_control-3493,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_b_share_drop_down-3661,otv_web_live-581*variant_b_live_redesign-2511,otv_web_content_rec_v2-703*control-3787,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_c_bottom_entry-4049,abcn_verts_temporal_ctx-749*variant_b_temporal-4005,abcn_verts_carousel_pos-746*variant_a_control-3994,abcn_verts_duration_badge-748*variant_a_control-4000",
+        "https://hoodline.com/2026/12/sunny-skies-sneaker-waves-san-francisco-basks-while-ocean-beach-turns-treacherous/",
+        "https://www.sacbee.com/news/weather-news/article318478789.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWZHWKnTNjmL3uQ2eW4lLpeo7ozeUocb4GK_rfXE5gS_Sp5uzWCCy80MvfK3Y",
+      "image_credit": "ABC7 Bay Area",
+      "news": [
+        {
+          "url": "https://abc7news.com/live-updates/live-bay-area-weather-updates-san-francisco-recovers-severe-flooding-more-storms-king-tides-coming-northern-california/20069742/entry/20075954/?userab=abcn_article_nfy_v2-691*control-3727,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_a_control-3493,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_b_share_drop_down-3661,otv_web_live-581*variant_b_live_redesign-2511,otv_web_content_rec_v2-703*control-3787,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_c_bottom_entry-4049,abcn_verts_temporal_ctx-749*variant_b_temporal-4005,abcn_verts_carousel_pos-746*variant_a_control-3994,abcn_verts_duration_badge-748*variant_a_control-4000",
+          "title": "SF releases map showing areas prone to flooding amid record king tides",
+          "publisher": "ABC7 Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWZHWKnTNjmL3uQ2eW4lLpeo7ozeUocb4GK_rfXE5gS_Sp5uzWCCy80MvfK3Y"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/sunny-skies-sneaker-waves-san-francisco-basks-while-ocean-beach-turns-treacherous/",
+          "title": "San Francisco Weather Forecast For Thursday, December 10",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6mXUV0Qk5peQhnrnXEs5et1fbJzFMZCFVMNOpWpC8-sguYl6g8BYVdpIgWws"
+        },
+        {
+          "url": "https://www.sacbee.com/news/weather-news/article318478789.html",
+          "title": "Coastal flood advisory previously issued for San Francisco Bay Shoreline will expire at 2 p.m.",
+          "publisher": "Sacramento Bee",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Rl_wO_Yo2jClXlSikk3WviGcHbuBFfIZmBU4q5OXn-LuubhTHPvbzYjI1cU"
+        }
+      ]
+    },
+    {
+      "query": "new york yankees",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T10:20:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
+        "https://sports.yahoo.com/mlb/articles/yankees-expected-lose-standout-pitcher-214935785.html",
+        "https://www.purplerow.com/colorado-rockies-discussion/113775/purple-row-after-dark-wednesday-december-9-2026-discussion-thread"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGNxuGAhVqPcg1PV4Q3p8Iiz69HSwcPScDLPSuIMbEANB9IiEJnyBeDst5zDc",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
+          "title": "Rockies take RHP Messinger, 3 others in Minors phase of Rule 5 Draft",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGNxuGAhVqPcg1PV4Q3p8Iiz69HSwcPScDLPSuIMbEANB9IiEJnyBeDst5zDc"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/yankees-expected-lose-standout-pitcher-214935785.html",
+          "title": "Yankees Expected to Lose Standout Pitcher With 3.34 ERA",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgUSQvlSeTKSGitssDEAnnpVvcYyd0D3qpfjC9eyvgVrpzRkzRMtRO0D8OWV4"
+        },
+        {
+          "url": "https://www.purplerow.com/colorado-rockies-discussion/113775/purple-row-after-dark-wednesday-december-9-2026-discussion-thread",
+          "title": "Purple Row After Dark: Wednesday, December 9, 2026, discussion thread",
+          "publisher": "Purple Row",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUFFpR0Zw6Lf8FZz82Uz26jFEBl2tVrST9wjaXCU14vBRnghOtslCEINNm758"
+        }
+      ]
+    },
+    {
+      "query": "walmart stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T10:20:00Z",
+      "related_news_urls": [
+        "https://www.barrons.com/articles/revisiting-stock-picks-armstrong-atlanta-braves-walmart-a827e699",
+        "https://finance.yahoo.com/markets/stocks/articles/walmarts-store-sales-fell-again-130013466.html",
+        "https://kalkinemedia.com/us/stocks/bluechip/how-did-walmart-nasdaqwmt-grow-revenue-and-ecommerce-last-quarter"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtCldZxyEedJ3hrRf2wf0kro39zuI2gy8h-EWTjra0_kyRI7dHWOa8nQck_kg",
+      "image_credit": "Barron's",
+      "news": [
+        {
+          "url": "https://www.barrons.com/articles/revisiting-stock-picks-armstrong-atlanta-braves-walmart-a827e699",
+          "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtCldZxyEedJ3hrRf2wf0kro39zuI2gy8h-EWTjra0_kyRI7dHWOa8nQck_kg"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-store-sales-fell-again-130013466.html",
+          "title": "Walmart's In-Store Sales Fell Again. So How Did Its Stores Power a 17% Jump in Online Sales?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzF4aCGnCWzlZgftzN4fTlVN4jIKaftv2mX77Qy7yKLa3D5VwIMhq-R_JSLOc"
+        },
+        {
+          "url": "https://kalkinemedia.com/us/stocks/bluechip/how-did-walmart-nasdaqwmt-grow-revenue-and-ecommerce-last-quarter",
+          "title": "How Did Walmart (NASDAQ:WMT) Grow Revenue and eCommerce Last Quarter?",
+          "publisher": "Kalkine Media",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpa5bzQLVt95ET3-ZxkSFaPnFjFVialiPCZ_Og0hAPUSWYFrQ3Ex12LkaWsVA"
+        }
+      ]
+    },
+    {
+      "query": "clima para amanhã",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T10:20:00Z",
+      "related_news_urls": [
+        "https://www.bra1.com.br/clima/id-698759/previsao_do_tempo_em_fortaleza__chuvisco_leve_e_max_de_31_c_com_100__de_chuva",
+        "https://blogdowilrismar.com.br/index.php?view=1&id_evento=12631",
+        "https://novo2026.portaldoholanda.com.br/fortaleza/clima-para-amanha-em-fortaleza-chuva-leve-ao-longo-do-dia-e-maxima-de-30c"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShz_0eTyNmpZBJ5853o_U7tquvLdZ0G_zfhaNc63j905GqGnS-JCYZxkgeiOk",
+      "image_credit": "www.bra1.com.br",
+      "news": [
+        {
+          "url": "https://www.bra1.com.br/clima/id-698759/previsao_do_tempo_em_fortaleza__chuvisco_leve_e_max_de_31_c_com_100__de_chuva",
+          "title": "Previsão do tempo em Fortaleza: chuvisco leve e máx de 31°C com 100% de chuva",
+          "publisher": "www.bra1.com.br",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShz_0eTyNmpZBJ5853o_U7tquvLdZ0G_zfhaNc63j905GqGnS-JCYZxkgeiOk"
+        },
+        {
+          "url": "https://blogdowilrismar.com.br/index.php?view=1&id_evento=12631",
+          "title": "Funceme: Jaguaribe, Tauá, Crateús e Iguatu registram temperaturas acima de 40 graus",
+          "publisher": "Blog do Wilrismar",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUr7CvpLDLgUl6L8Bv4nmdjEZClTh4vvmO35R_ECdTNPfDIgdG2N2gIgT39HQ"
+        },
+        {
+          "url": "https://novo2026.portaldoholanda.com.br/fortaleza/clima-para-amanha-em-fortaleza-chuva-leve-ao-longo-do-dia-e-maxima-de-30c",
+          "title": "Clima para amanhã em Fortaleza: chuva leve ao longo do dia e máxima de 30°C",
+          "publisher": "Portal do Holanda",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBuVxEY40d8VbE0COlDm4gAk2-JbAV6ynWQ6ZOnL_3M5dZqD1pE3-UERXMybw"
+        }
+      ]
+    },
+    {
+      "query": "breckin meyer",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T10:10:00Z",
+      "related_news_urls": [
+        "https://people.com/bob-saget-s-widow-opens-up-about-what-kept-her-and-boyfriend-breckin-meyer-from-visiting-his-grave-12356878",
+        "https://www.nj.com/entertainment/2026/12/bob-sagets-widow-opens-up-about-visiting-grave-with-new-boyfriend-never-said-this-publicly-before.html",
+        "https://www.bollywoodshaadis.com/articles/who-is-breckin-meyer-boyfriend-of-kelly-rizzo-87477"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOQwcsxEXaEsPHBcf1FCZWJA0bapt-FmPo-K_cuyckomVMTZgUeVsmlATAy4k",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/bob-saget-s-widow-opens-up-about-what-kept-her-and-boyfriend-breckin-meyer-from-visiting-his-grave-12356878",
+          "title": "Bob Saget’s Widow Kelly Rizzo Opens Up About What Kept Her from Visiting His Grave",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOQwcsxEXaEsPHBcf1FCZWJA0bapt-FmPo-K_cuyckomVMTZgUeVsmlATAy4k"
+        },
+        {
+          "url": "https://www.nj.com/entertainment/2026/12/bob-sagets-widow-opens-up-about-visiting-grave-with-new-boyfriend-never-said-this-publicly-before.html",
+          "title": "Bob Saget’s widow opens up about visiting grave with new boyfriend: ‘Never said this publicly before’",
+          "publisher": "NJ.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVXeU4QCVYLfq94vXFX5k_2a3HGgXsk8y52zgpHBIOMvaX4NkED5s8j9qk02g"
+        },
+        {
+          "url": "https://www.bollywoodshaadis.com/articles/who-is-breckin-meyer-boyfriend-of-kelly-rizzo-87477",
+          "title": "Meet Breckin Meyer, Kelly Rizzo's Boyfriend Who Joined Her To Late Husband Bob Saget's Grave",
+          "publisher": "BollywoodShaadis",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc1ssyirO-lue8dqkYVGcDZaJ-rL8n45YKb6ZRHCp12IM4eX9NgU_9qxp4knk"
+        }
+      ]
+    },
+    {
+      "query": "dell stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T10:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/3-reasons-ai-giant-could-134701633.html",
+        "https://247wallst.com/investing/2026/12/10/dell-has-a-132-billion-ai-backlog-and-trades-at-10-times-forward-earnings-buy-the-dip/",
+        "https://www.marketwatch.com/data-news/airbnb-inc-cl-a-stock-rises-wednesday-outperforms-market-4b12dc07-9ab5c9048031?mod=goog_fin_scmw"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1amZavuCW_MzOMjbCwlokwsh5uHtawrHJjuE_HehHvSeH9YhAz7dWa4nwICA",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-ai-giant-could-134701633.html",
+          "title": "3 Reasons This AI Giant Could Surprise Wall Street in 2027",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1amZavuCW_MzOMjbCwlokwsh5uHtawrHJjuE_HehHvSeH9YhAz7dWa4nwICA"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/10/dell-has-a-132-billion-ai-backlog-and-trades-at-10-times-forward-earnings-buy-the-dip/",
+          "title": "Dell Has a $132 Billion AI Backlog and Trades at 10 Times Forward Earnings. Buy the Dip?",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjk2NoKuURM5B6w73sJd4dEJRLbv4uU3Xa9wnXPEYE4HZ29QnQTw76C--r-gw"
+        },
+        {
+          "url": "https://www.marketwatch.com/data-news/airbnb-inc-cl-a-stock-rises-wednesday-outperforms-market-4b12dc07-9ab5c9048031?mod=goog_fin_scmw",
+          "title": "Airbnb Inc. Cl A stock rises Wednesday, outperforms market",
+          "publisher": "MarketWatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTELrZBk2oHD-lb3LayGayxt_pw8CWnBT0_GDiNlf45HykrttzSBTNjguhmF9w"
+        }
+      ]
+    },
+    {
+      "query": "weather philadelphia",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T09:50:00Z",
+      "related_news_urls": [
+        "https://www.nbcphiladelphia.com/weather/early-morning-sunshine-will-fade-as-storms-move-in-late-thursday/4510651/",
+        "https://weather.com/2026/12/09/news/weather/near-record-long-wait-for-first-freeze-in-new-york-philly-and-dc",
+        "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkQVXaBLXenly0yAJpWJyh-XrOcV-IeiOiqxI1BsnMnd1VllVMtBkmCNTIhD4",
+      "image_credit": "NBC10 Philadelphia",
+      "news": [
+        {
+          "url": "https://www.nbcphiladelphia.com/weather/early-morning-sunshine-will-fade-as-storms-move-in-late-thursday/4510651/",
+          "title": "Sunshine will fade as storms move in late Thursday",
+          "publisher": "NBC10 Philadelphia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkQVXaBLXenly0yAJpWJyh-XrOcV-IeiOiqxI1BsnMnd1VllVMtBkmCNTIhD4"
+        },
+        {
+          "url": "https://weather.com/2026/12/09/news/weather/near-record-long-wait-for-first-freeze-in-new-york-philly-and-dc",
+          "title": "Near record long wait for first freeze in New York, Philly and DC",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxYZ7jXbU0WE4FnEB6bNqMabZzjb6RzhZXdaoLHnA3IDfKMgrVl86hO5JVEnA"
+        },
+        {
+          "url": "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html",
+          "title": "Philly may see record-high temperatures in the coming days",
+          "publisher": "Inquirer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN44_M1zfhpCGaxhBNNifl-LY1wDqcz18f3Pc4fG_p1h3239j0uHanKBrhjPI"
+        }
+      ]
+    },
+    {
+      "query": "india",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T09:50:00Z",
+      "related_news_urls": [
+        "https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470",
+        "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+        "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0YMp2OjslRCeZHdRN3SM0eIm3JbZoFEBa1c1O4vedOKbZOoV5gkujetT5EBw",
+      "image_credit": "DW.com",
+      "news": [
+        {
+          "url": "https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470",
+          "title": "India news: Modi kicks off 4-nation tour with trip to Czech Republic",
+          "publisher": "DW.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0YMp2OjslRCeZHdRN3SM0eIm3JbZoFEBa1c1O4vedOKbZOoV5gkujetT5EBw"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+          "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTcp77PAF67iQnAZci36Vlx8_oHNppS2pXP0VFen57nET4bubEOCcVYXtEJU"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
+          "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsbwdu8qlo-ydyv1klyII0SUGn9VNGMtCfnChHvyRuaVw3yflReqjEJ753NZM"
+        }
+      ]
+    },
     {
       "query": "jelly roll",
       "approx_searches": "100+",
@@ -38,321 +353,6 @@
           "publisher": "People.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuCsKS7KuA12tlNB1uucg_G3iAr6PDG0lktHL0x2XZozJj__MZqwO_K3nl40Q"
-        }
-      ]
-    },
-    {
-      "query": "and",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T09:30:00Z",
-      "related_news_urls": [
-        "https://www.npr.org/2026/12/11/nx-s1-6032784/morning-edition-hosts-on-the-most-memorable-author-and-artist-interviews-of-2026",
-        "https://whyy.org/articles/former-sens-casey-toomey-to-be-honored-at-this-years-pennsylvania-society-soiree-in-new-york-city/",
-        "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/"
-      ],
-      "image_url": null,
-      "image_credit": "NPR",
-      "news": [
-        {
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6032784/morning-edition-hosts-on-the-most-memorable-author-and-artist-interviews-of-2026",
-          "title": "'Morning Edition' hosts on the most memorable author and artist interviews of 2026",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://whyy.org/articles/former-sens-casey-toomey-to-be-honored-at-this-years-pennsylvania-society-soiree-in-new-york-city/",
-          "title": "Former Sens. Casey, Toomey to be honored at this year’s Pa. Society soiree in NYC",
-          "publisher": "WHYY",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKAQJXhI69CfqajpiBlGDObEeG_dtIIxaj2H13ZpSHnnyN-5TsJVzGOGndSPo"
-        },
-        {
-          "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
-          "title": "OpenAI sets up first mainland China subsidiary",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXv8CLmUsmHgi6syZKUz5LJKDvrsO7aDoAnb3PT4oOcvao0_rnsIUx7Ys5kjk"
-        }
-      ]
-    },
-    {
-      "query": "padres player joins new york yankees",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T09:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/san-diego-padres-2-star-202329976.html",
-        "https://www.sportingnews.com/us/mlb/philadelphia-phillies/news/phillies-dodged-bullet-yankees-sign-45-million-all-star/aa0c48dbd1141d3bb760831b",
-        "https://yanksgoyard.com/yankees-only-have-one-correct-spot-in-the-batting-order-for-luis-arraez"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEm6QX_4RZ5KX5xo0bjOspm6cQjK0VWhqSGQsQd2JPkJW2OYf5TidQ_UZbs3c",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/san-diego-padres-2-star-202329976.html",
-          "title": "San Diego Padres 2-Year Star Signs With New York Yankees",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEm6QX_4RZ5KX5xo0bjOspm6cQjK0VWhqSGQsQd2JPkJW2OYf5TidQ_UZbs3c"
-        },
-        {
-          "url": "https://www.sportingnews.com/us/mlb/philadelphia-phillies/news/phillies-dodged-bullet-yankees-sign-45-million-all-star/aa0c48dbd1141d3bb760831b",
-          "title": "Phillies 'dodged a bullet' after Yankees sign $45 million All-Star",
-          "publisher": "Sporting News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSar9lYf4UKqgJYeovsaIjkxm0MYzQubrmhsgQ9rX_FdLC9MLtjJps7X4DX7QI"
-        },
-        {
-          "url": "https://yanksgoyard.com/yankees-only-have-one-correct-spot-in-the-batting-order-for-luis-arraez",
-          "title": "Yankees only have one correct spot in the batting order for Luis Arráez",
-          "publisher": "Yanks Go Yard",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTT8HNRfeAEjIvWDelma9rTIbMZNafOsxtxLEo9jy31ztW03nmgyzTrTuS9os"
-        }
-      ]
-    },
-    {
-      "query": "terence crawford",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T09:10:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25543730-watch-terence-crawford-eddie-hearn-confrontation-viral-video-fury-joshua-weigh",
-        "https://nyfights.com/boxing/worldwide/terence-crawford-eddie-hearn-tyson-fury-anthony-joshua-weigh-in/",
-        "https://demokratis.co.id/en/hearn-crawford-weigh-in-confrontation"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBMXaUnuAy4w-PUc_vhao8zkSMiBqOJ0XxP2W_2Cbu5MBx7Thud4pli3ExqSE",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25543730-watch-terence-crawford-eddie-hearn-confrontation-viral-video-fury-joshua-weigh",
-          "title": "Watch Terence Crawford, Eddie Hearn Confrontation in Viral Video at Fury-Joshua Weigh-In",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBMXaUnuAy4w-PUc_vhao8zkSMiBqOJ0XxP2W_2Cbu5MBx7Thud4pli3ExqSE"
-        },
-        {
-          "url": "https://nyfights.com/boxing/worldwide/terence-crawford-eddie-hearn-tyson-fury-anthony-joshua-weigh-in/",
-          "title": "Terence Crawford Catches Eddie Hearn Off Guard at Tyson Fury vs. Anthony Joshua Weigh-In",
-          "publisher": "NY Fights",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF_OKtah__lZxLSCUMEU0KYcwBZ_oTP7vhlzQlDMPq_U_v9wD3sP1keE6N0-U"
-        },
-        {
-          "url": "https://demokratis.co.id/en/hearn-crawford-weigh-in-confrontation",
-          "title": "Eddie Hearn Pushes Terence Crawford at Fury Joshua Weigh In",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTla8J9HWSLhiS5Q_EznFhHLFxVQhDTpX5T5v6mAfib-QPz_MIS7F9cHfZoBnE"
-        }
-      ]
-    },
-    {
-      "query": "weather today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T09:00:00Z",
-      "related_news_urls": [
-        "https://www.winknews.com/weather/chilly-weekend-ahead-beach-hazards-and-potentially-soaking-rain-next-week/article_b4efee50-ea45-4b6a-8ff1-5e44fc93a3b4.html",
-        "https://www.news4jax.com/weather/2026/12/10/high-pressure-brings-sunshine-and-cool-temperatures-friday/",
-        "https://www.wtvy.com/2026/12/10/drying-out-turning-colder/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoOTbng-CYtn8LnguMy-qw-ALPIC_V-l2-lbLAIme5Gr9nxAgE2x4XANiOyCI",
-      "image_credit": "WINK News - Southwest Florida",
-      "news": [
-        {
-          "url": "https://www.winknews.com/weather/chilly-weekend-ahead-beach-hazards-and-potentially-soaking-rain-next-week/article_b4efee50-ea45-4b6a-8ff1-5e44fc93a3b4.html",
-          "title": "Chilly Weekend Ahead, Beach Hazards and Potentially Soaking Rain Next Week",
-          "publisher": "WINK News - Southwest Florida",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoOTbng-CYtn8LnguMy-qw-ALPIC_V-l2-lbLAIme5Gr9nxAgE2x4XANiOyCI"
-        },
-        {
-          "url": "https://www.news4jax.com/weather/2026/12/10/high-pressure-brings-sunshine-and-cool-temperatures-friday/",
-          "title": "High pressure brings sunshine and cool temperatures Friday",
-          "publisher": "News4JAX",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTde5iunpy9aRUQNC6m-9L9tIRCAOOAWi5q1wfPoncCnKQYUUXMyIlOLd2_F6A"
-        },
-        {
-          "url": "https://www.wtvy.com/2026/12/10/drying-out-turning-colder/",
-          "title": "Drying Out & Turning Colder",
-          "publisher": "WTVY",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1WAUvn2Xq7TK8uIMAFcGD6DajyEYB4tnnCjV7yvQk1zsZKjf_Fxz2PkaqJ3g"
-        }
-      ]
-    },
-    {
-      "query": "singapore",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T09:00:00Z",
-      "related_news_urls": [
-        "https://www.fodors.com/news/photos/if-youve-recently-traveled-through-this-airport-hackers-may-have-your-passport",
-        "https://www.bbc.com/news/articles/cmde1j27l2r8o",
-        "https://www.reuters.com/world/singapores-changi-airport-says-data-17-million-passengers-stolen-cyberattack-2026-12-10/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqKLLGQ8iHe_gBLnwI-euRJ0AJdECsv3e1hZTou25bGKoZlhKFOapyvs8wEm8",
-      "image_credit": "Fodors Travel Guide",
-      "news": [
-        {
-          "url": "https://www.fodors.com/news/photos/if-youve-recently-traveled-through-this-airport-hackers-may-have-your-passport",
-          "title": "If You’ve Recently Traveled Through This Airport, Hackers May Have Your Passport",
-          "publisher": "Fodors Travel Guide",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqKLLGQ8iHe_gBLnwI-euRJ0AJdECsv3e1hZTou25bGKoZlhKFOapyvs8wEm8"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cmde1j27l2r8o",
-          "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW8rhFC-ehh22wCQeD6y-7Kc7gGyaKqLYM8tkQJL_O9YiGzuenht2vVF9wC9s"
-        },
-        {
-          "url": "https://www.reuters.com/world/singapores-changi-airport-says-data-17-million-passengers-stolen-cyberattack-2026-12-10/",
-          "title": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyM8avI0VusgHtUcw9NhuFsOOqyOJdyvvUPpc04y2Xmo5e1radJ2zwZlj-PV4"
-        }
-      ]
-    },
-    {
-      "query": "punch the monkey",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-11T08:50:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/world/punch-monkey-dies-japans-ichikawa-zoo-says-2026-12-11/",
-        "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
-        "https://japannews.yomiuri.co.jp/society/general-news/20261211-363649/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiChqgxrd2ZQf0wZRm-FugZJvFiUJZu9Yv9Thikvzj6Pd5c7vPVmDNyVY5A_I",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/world/punch-monkey-dies-japans-ichikawa-zoo-says-2026-12-11/",
-          "title": "Punch the monkey dies, Japan's Ichikawa zoo says",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiChqgxrd2ZQf0wZRm-FugZJvFiUJZu9Yv9Thikvzj6Pd5c7vPVmDNyVY5A_I"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
-          "title": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXsbFWvpg9qFpIm00rWZ6-vw7cowvwTM2pyreusNtAY0bhLINna0JGJLj-mYU"
-        },
-        {
-          "url": "https://japannews.yomiuri.co.jp/society/general-news/20261211-363649/",
-          "title": "Beloved Japanese Macaque Punch Dies After Developing Infection",
-          "publisher": "The Japan News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdJxLhBraGfj83nsVkX8FyM1xLHwRPgTXc7GBPOJI_rJV1xa7L6zknkzSh3OQ"
-        }
-      ]
-    },
-    {
-      "query": "congress government shutdown",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-11T08:50:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
-        "https://www.npr.org/2026/12/11/nx-s1-6071892/with-potential-government-shutdown-looming-senate-races-to-pass-funding-bill",
-        "https://www.politico.com/news/2026/12/10/gop-congress-house-senate-tensions-01204010"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxghQZR0o8IC1wJYiJue7EcW0cByI8F7JG3l09irTkYI_VfY-fJyS-rwJY-rE",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
-          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxghQZR0o8IC1wJYiJue7EcW0cByI8F7JG3l09irTkYI_VfY-fJyS-rwJY-rE"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6071892/with-potential-government-shutdown-looming-senate-races-to-pass-funding-bill",
-          "title": "With potential government shutdown looming, Senate races to pass funding bill",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/10/gop-congress-house-senate-tensions-01204010",
-          "title": "House poised to get last laugh in GOP’s two-year Capitol rivalry",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJAHYuQvG9g24SCFwynaQw_WyzTxhTV3yIQk5679Dn3mu10OYp9hoR0WyJMVc"
-        }
-      ]
-    },
-    {
-      "query": "dafne keen",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T08:50:00Z",
-      "related_news_urls": [
-        "https://www.darkhorizons.com/keen-reflects-on-the-acolyte-backlash/",
-        "https://www.cbr.com/star-wars-the-acolyte-dafne-keen-backlash/",
-        "https://www.jedinews.com/film-music-tv/articles/the-acolytes-dafne-keen-reflects-on-holding-a-lightsaber-and-dealing-with-the-backlash/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjmyxbaEt_iGiGe5yLOvNwQk5dzDhNUsTkA6eiGsm0o2n5w8jZQ0P5HuCfKQU",
-      "image_credit": "Dark Horizons",
-      "news": [
-        {
-          "url": "https://www.darkhorizons.com/keen-reflects-on-the-acolyte-backlash/",
-          "title": "Keen Reflects On \"The Acolyte\" Backlash",
-          "publisher": "Dark Horizons",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjmyxbaEt_iGiGe5yLOvNwQk5dzDhNUsTkA6eiGsm0o2n5w8jZQ0P5HuCfKQU"
-        },
-        {
-          "url": "https://www.cbr.com/star-wars-the-acolyte-dafne-keen-backlash/",
-          "title": "The Acolyte Cast Mocked Star Wars Backlash in Private 'Woke-alyte' Group Chats",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3up-hOlCulwqPMagA1t_5ZlRTybNgowC18cl1OqqJckDin5S33da9_UBss4"
-        },
-        {
-          "url": "https://www.jedinews.com/film-music-tv/articles/the-acolytes-dafne-keen-reflects-on-holding-a-lightsaber-and-dealing-with-the-backlash/",
-          "title": "The Acolyte’s Dafne Keen Reflects on Holding a Lightsaber and Dealing with the Backlash",
-          "publisher": "Jedi News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvln1Wd3GXI-m2CYU3lOB1FR0LwWcvoWoNP-BXUdrmCKCRWgwBZ1Z36Ix1f3Q"
-        }
-      ]
-    },
-    {
-      "query": "ozempic",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T08:30:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/health/pharma/novo-nordisk-nih-to-study-glp-1-drug-as-treatment-for-long-covid-2bf6b95a",
-        "https://www.reuters.com/legal/litigation/novo-nordisk-us-nih-study-semaglutide-long-covid-2026-12-10/",
-        "https://www.usatoday.com/story/money/personal-finance/2026/12/10/ozempic-tested-potential-long-covid-treatment/93174156007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYXgVKYc3PyvXdGZso9rjpoBz9N6H6db4FQTpg87Hyvp-7V0TlMwHb1SoSk88",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/health/pharma/novo-nordisk-nih-to-study-glp-1-drug-as-treatment-for-long-covid-2bf6b95a",
-          "title": "Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYXgVKYc3PyvXdGZso9rjpoBz9N6H6db4FQTpg87Hyvp-7V0TlMwHb1SoSk88"
-        },
-        {
-          "url": "https://www.reuters.com/legal/litigation/novo-nordisk-us-nih-study-semaglutide-long-covid-2026-12-10/",
-          "title": "Novo Nordisk and US NIH to study semaglutide for long COVID",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjK8ACvLMOLqIRqoOvf3CqR_2aYABBoFJMOOvLQRj1y6R_SbbAWgPPZzypI_8"
-        },
-        {
-          "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/10/ozempic-tested-potential-long-covid-treatment/93174156007/",
-          "title": "Can Ozempic alleviate long COVID for millions of Americans?",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz6pPWuEncS4vMO9z4DcICShLTkY-1Z4JQ2pz-IftTKauoDB8TE9MxUtwazVQ"
         }
       ]
     }
