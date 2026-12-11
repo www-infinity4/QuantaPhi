@@ -3,12 +3,152 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T16:01:36.305800Z",
+  "checked_at": "2026-12-11T16:34:55.021064Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "smuggling",
+      "query": "mark kelly",
       "approx_searches": "200+",
+      "published_at": "2026-12-11T16:20:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
+        "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
+        "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFoAhK_gO8icuW1gdyv9C-83O8BUoUM5Ys40jkGXrBpSIAPjAJw92lospwr8o",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
+          "title": "Pete Hegseth can’t punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFoAhK_gO8icuW1gdyv9C-83O8BUoUM5Ys40jkGXrBpSIAPjAJw92lospwr8o"
+        },
+        {
+          "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
+          "title": "Court rules Pentagon lacks authority to punish senator for video to troops",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6a9yviR9OyhuIsVGq2tAGaafHdNVRlK945MIGPfoA-e3iOt25jUTqk8wnwW4"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ29XPS59EMQrpNfOEysowDXPiywEl-wfk0T3mSEd2DhVDCOPHa4M8F2CrsF7E"
+        }
+      ]
+    },
+    {
+      "query": "james lankford",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T16:00:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
+        "https://www.the-independent.com/news/world/americas/us-politics/missile-christmas-lights-senator-office-b3100705.html",
+        "https://truthout.org/articles/a-gop-senator-has-a-bomb-decorated-as-a-christmas-tree-in-his-senate-office/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2WzAEptDEOijyK6YB34GwUQUd7x9UWup9hftS5R5DTE6Zfy-JvLEFC1lQTa4",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
+          "title": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2WzAEptDEOijyK6YB34GwUQUd7x9UWup9hftS5R5DTE6Zfy-JvLEFC1lQTa4"
+        },
+        {
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/missile-christmas-lights-senator-office-b3100705.html",
+          "title": "Outrage after GOP senator displays missile wrapped in Christmas lights",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPR0DV-OkcBpsAb-Ux0WzUy5edNZIZBQRdXYDEB4_5vHXQAn8CjwtAPjI3jwo"
+        },
+        {
+          "url": "https://truthout.org/articles/a-gop-senator-has-a-bomb-decorated-as-a-christmas-tree-in-his-senate-office/",
+          "title": "A GOP Senator Has a Bomb Decorated as a Christmas Tree in His Senate Office",
+          "publisher": "Truthout",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuvc4g1nZ92m5AXXkOWbYgOY7364H2LYE7LLr0PlBodvX9omOmDvCIF6xVyP4"
+        }
+      ]
+    },
+    {
+      "query": "brian kelly",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T16:00:00Z",
+      "related_news_urls": [
+        "https://www.footballscoop.com/2026/12/11/sources-brian-kelly-strong-candidate-western-michigan-head-coach",
+        "https://www.al.com/sports/2026/12/brian-kelly-a-strong-candidate-for-mac-head-coaching-job-report-says.html",
+        "https://www.mlive.com/broncos/2026/12/wmu-lost-lance-taylor-and-its-ad-now-it-has-plans-for-a-reported-635m-in-buyouts.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0vVmnMxuB2pBflKBQcMo7kmkDwwCO36vCg2h1sps_DGgMdyv2whAj3t8iPqs",
+      "image_credit": "FootballScoop.com",
+      "news": [
+        {
+          "url": "https://www.footballscoop.com/2026/12/11/sources-brian-kelly-strong-candidate-western-michigan-head-coach",
+          "title": "Sources: Brian Kelly emerges as a strong candidate for Western Michigan job",
+          "publisher": "FootballScoop.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0vVmnMxuB2pBflKBQcMo7kmkDwwCO36vCg2h1sps_DGgMdyv2whAj3t8iPqs"
+        },
+        {
+          "url": "https://www.al.com/sports/2026/12/brian-kelly-a-strong-candidate-for-mac-head-coaching-job-report-says.html",
+          "title": "Brian Kelly a ‘strong candidate’ for MAC head coaching job, report says",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZl80ain_1hwsjrpd5i_REg2bv9f-TaphOFuvGSqDKED1R-Vcv4nQUSnTpx4k"
+        },
+        {
+          "url": "https://www.mlive.com/broncos/2026/12/wmu-lost-lance-taylor-and-its-ad-now-it-has-plans-for-a-reported-635m-in-buyouts.html",
+          "title": "WMU lost Lance Taylor and its AD. Now it has plans for a reported $6.35M in buyouts",
+          "publisher": "MLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjce64ZEIHGyXYYor-6UPtbP-aG_B4PX1NYo2m0qAYEVVkYBIGB7Tmg9_vd8"
+        }
+      ]
+    },
+    {
+      "query": "keira knightley",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T15:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/netflix-near-perfect-action-thriller-095957783.html",
+        "https://www.netflix.com/tudum/articles/black-doves-season-3-plot-release-date-news",
+        "https://variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaBnFUoSS157SgoZ-fvNLQVHIMOrbv-bLX12r4mtTsojmTVjlCWIA2UEckerI",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/netflix-near-perfect-action-thriller-095957783.html",
+          "title": "Netflix’s Near-Perfect Action Thriller With Over 2 Billion Views Officially Renewed for Season 3",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaBnFUoSS157SgoZ-fvNLQVHIMOrbv-bLX12r4mtTsojmTVjlCWIA2UEckerI"
+        },
+        {
+          "url": "https://www.netflix.com/tudum/articles/black-doves-season-3-plot-release-date-news",
+          "title": "Flying High, Black Doves Has Been Renewed for Season 3",
+          "publisher": "Netflix",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHCmu1ETO6vB6zvql_aKYvdQLFOV9BDAFQndsvNlnH55Jc2amT9AUvLc4-ehE"
+        },
+        {
+          "url": "https://variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094/",
+          "title": "‘Black Doves’ Renewed for Season 3 at Netflix",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMrDC_DdgJ2r88w3U9JDSv6X9DyewaNsRt4QIFjL5PrEj0FFAtqeU55h1rAv0"
+        }
+      ]
+    },
+    {
+      "query": "smuggling",
+      "approx_searches": "500+",
       "published_at": "2026-12-11T15:40:00Z",
       "related_news_urls": [
         "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950",
@@ -46,20 +186,13 @@
       "approx_searches": "500+",
       "published_at": "2026-12-11T15:40:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/nhl-in-asl-available-for-winter-classic-colorado-avalanche-utah-mammoth",
         "https://pistons.com/news/detroit-pistons-and-ilitch-sports-entertainment-set-to-offer-onecourt-presented-by-ticketmaster-at-little-caesars-arena",
-        "https://demokratis.co.id/en/pistons-onecourt-arena-accessibility"
+        "https://suaragarut.id/en/pistons-onecourt-arena-accessibility",
+        "https://bsinews.id/en/pistons-onecourt-accessibility-detroit"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8sEC76LZA9CzmshCNLm33Tg3zLVG6w_UVUHNyCXb_yhJVvKJNvxV09st7zs",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdwn_7oQUUM10QPkGW4Fxp6SCgF5CPkD17_64o-fKRCNzq8k7uuO1QmCsUHHs",
+      "image_credit": "NBA.com",
       "news": [
-        {
-          "url": "https://www.nhl.com/news/nhl-in-asl-available-for-winter-classic-colorado-avalanche-utah-mammoth",
-          "title": "NHL in ASL available for fourth straight season at Winter Classic",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8sEC76LZA9CzmshCNLm33Tg3zLVG6w_UVUHNyCXb_yhJVvKJNvxV09st7zs"
-        },
         {
           "url": "https://pistons.com/news/detroit-pistons-and-ilitch-sports-entertainment-set-to-offer-onecourt-presented-by-ticketmaster-at-little-caesars-arena",
           "title": "Detroit Pistons Introduce OneCourt Haptic Technology at Little Caesars Arena",
@@ -68,46 +201,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdwn_7oQUUM10QPkGW4Fxp6SCgF5CPkD17_64o-fKRCNzq8k7uuO1QmCsUHHs"
         },
         {
-          "url": "https://demokratis.co.id/en/pistons-onecourt-arena-accessibility",
-          "title": "Pistons Bring OneCourt Accessibility Technology to Detroit Arena",
-          "publisher": "Demokratis.co.id",
+          "url": "https://suaragarut.id/en/pistons-onecourt-arena-accessibility",
+          "title": "Pistons Introduce OneCourt Access Technology at Detroit Arena",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtGzP6MR0HEUjqvpOZINEPpyBlqFqGcZTo1zgveV4Rp_hHUXTQ3QaO6_lHul4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQJjB1wNiUM-Jo7Cy6VZ3lp7TEELDEKdEyvXI2ehAzoxLAee7bNPwaTirlfcY"
+        },
+        {
+          "url": "https://bsinews.id/en/pistons-onecourt-accessibility-detroit",
+          "title": "Pistons Add OneCourt Technology for Visually Impaired Fans",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkHnU9vgR-Trelhbws5xiBpBT005vRm1kI27lrOGLqjpG65Pi8J_OQopC08cc"
         }
       ]
     },
     {
       "query": "winter storm forecast",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T15:30:00Z",
       "related_news_urls": [
-        "https://fox8.com/weather/first-snowfall-hits-the-8-day-when-it-arrives/",
-        "https://www.accuweather.com/en/winter-weather/will-the-east-get-snow-next-week-as-the-seasons-coldest-air-arrives/1970624",
-        "https://www.yahoo.com/news/weather-news/articles/first-winter-storm-forecast-several-111500546.html"
+        "https://weather.com/2026/12/11/holiday/christmas/white-christmas-forecast-el-nino-2026",
+        "https://www.syracuse.com/weather/2026/12/will-strong-el-nino-rob-upstate-ny-of-a-white-christmas.html",
+        "https://www.wkbn.com/weather/snow-soon-el-nino-history-offers-optimism-for-snow-lovers/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnTDjELx5KOXpa9hnDsbfeNF7U7s0mQAIMtBLyrnW68OiDbM9yZd4RCMh4164",
-      "image_credit": "FOX 8 News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTagh_ynHKvKVzLuB5b6gEQ616WbTAcmSSYiF953kIDCwOSwJQbzrtjk_bTy0",
+      "image_credit": "The Weather Channel",
       "news": [
         {
-          "url": "https://fox8.com/weather/first-snowfall-hits-the-8-day-when-it-arrives/",
-          "title": "First snowfall hits the 8-day: When it arrives",
-          "publisher": "FOX 8 News",
+          "url": "https://weather.com/2026/12/11/holiday/christmas/white-christmas-forecast-el-nino-2026",
+          "title": "White Christmas forecast could hinge on a holiday week storm",
+          "publisher": "The Weather Channel",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnTDjELx5KOXpa9hnDsbfeNF7U7s0mQAIMtBLyrnW68OiDbM9yZd4RCMh4164"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTagh_ynHKvKVzLuB5b6gEQ616WbTAcmSSYiF953kIDCwOSwJQbzrtjk_bTy0"
         },
         {
-          "url": "https://www.accuweather.com/en/winter-weather/will-the-east-get-snow-next-week-as-the-seasons-coldest-air-arrives/1970624",
-          "title": "Will the East get snow next week as the season’s coldest air arrives?",
-          "publisher": "AccuWeather",
+          "url": "https://www.syracuse.com/weather/2026/12/will-strong-el-nino-rob-upstate-ny-of-a-white-christmas.html",
+          "title": "Will strong El Nino rob Upstate NY of a white Christmas?",
+          "publisher": "Syracuse.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO8_oyl9F72nLzQzKD1QVVHN1y9arkz_WSowk-Wh4JEV00Sp8vICu8AWzDBsg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJhWOp1_R_FJu-z3kCqhR9v2cI2CVrw0QWKJvP79Wnz6LbL1u4QrPeEnIeYcs"
         },
         {
-          "url": "https://www.yahoo.com/news/weather-news/articles/first-winter-storm-forecast-several-111500546.html",
-          "title": "First Winter Storm Forecast for Several States to Bring Up to a Foot of Snow Next Week",
-          "publisher": "Yahoo",
+          "url": "https://www.wkbn.com/weather/snow-soon-el-nino-history-offers-optimism-for-snow-lovers/",
+          "title": "Snow soon? El Niño history offers optimism for snow lovers",
+          "publisher": "WKBN.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSqYFO4hbi3thuWtF1FFy9RKFxqmVw4HKaELYiIBiLEQz-1_CsKzCsyR3_qUA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPf6iXlWolzqUQHNehHTuee1NNkrIIzXFcic2R2RuGPw9fz5X9Yc2PEoqPPh8"
         }
       ]
     },
@@ -117,7 +257,7 @@
       "published_at": "2026-12-11T15:20:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl",
-        "https://www.newsweek.com/ukraine-blames-russia-for-car-bomb-that-killed-top-general-12816341",
+        "https://www.bbc.com/news/videos/cqp86rd69d7ko",
         "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8HVuo36k9PGLoFKoCoxo24Tl4bXeWvIWnYOG9xqRH1YaO5GjATMv9rmaYFqw",
@@ -131,11 +271,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8HVuo36k9PGLoFKoCoxo24Tl4bXeWvIWnYOG9xqRH1YaO5GjATMv9rmaYFqw"
         },
         {
-          "url": "https://www.newsweek.com/ukraine-blames-russia-for-car-bomb-that-killed-top-general-12816341",
-          "title": "Ukraine Blames Russia For Car Bomb That Killed Top General",
-          "publisher": "Newsweek",
+          "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko",
+          "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSshm2PcRglbhqpscmTgULqHUTGD4YKX-SIiTOVjS53hjEBTJtYxiVueSxgA2k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvAsDiyvqcm4ixruzBRg2F5MIvkaNxJNIAL5rKaXhvg1uzcqnBRcmCVBcokyo"
         },
         {
           "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
@@ -151,20 +291,13 @@
       "approx_searches": "500+",
       "published_at": "2026-12-11T15:10:00Z",
       "related_news_urls": [
-        "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609",
         "https://www.foxnews.com/entertainment/dean-cain-claims-lois-clark-co-star-teri-hatcher-wanted-date-him-hit-show-wouldnt-do-it",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/teri-hatcher-dean-cain-superman-political-beliefs-the-sunday-times/93175026007/"
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/teri-hatcher-dean-cain-superman-political-beliefs-the-sunday-times/93175026007/",
+        "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMSYQpPDg2kQV3RYYA2_XIUE5c4IwOUgLrDb9PI8mKTTuDNNxbNttIEx2IxBo",
-      "image_credit": "Entertainment Weekly",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaJ3eRvuA-igKwxJ-ZZ5zhylZoZCT6MUMjVu9qBze2h6sle7zjYxuNaM9gj24",
+      "image_credit": "Fox News",
       "news": [
-        {
-          "url": "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609",
-          "title": "Teri Hatcher says she ‘can’t support’ people with conservative ‘extremeness’ like former costar Dean Cain",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMSYQpPDg2kQV3RYYA2_XIUE5c4IwOUgLrDb9PI8mKTTuDNNxbNttIEx2IxBo"
-        },
         {
           "url": "https://www.foxnews.com/entertainment/dean-cain-claims-lois-clark-co-star-teri-hatcher-wanted-date-him-hit-show-wouldnt-do-it",
           "title": "Dean Cain claims ‘Lois & Clark’ co-star Teri Hatcher wanted to date him during hit show: ‘I wouldn’t do it’",
@@ -178,6 +311,13 @@
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQia4mcqvI1McXTqPOy042xxoj2JjeyFLazj8A0srcISS4XH2Q9LkLUcKkhe6o"
+        },
+        {
+          "url": "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609",
+          "title": "Teri Hatcher says she ‘can’t support’ people with conservative ‘extremeness’ like former costar Dean Cain",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMSYQpPDg2kQV3RYYA2_XIUE5c4IwOUgLrDb9PI8mKTTuDNNxbNttIEx2IxBo"
         }
       ]
     },
@@ -186,26 +326,26 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-11T15:00:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk",
-        "https://www.latimes.com/world-nation/story/2026-12-11/celebrities-politicians-tech-leaders-appear-to-have-been-caught-up-in-huge-passport-hack",
+        "https://www.bbc.com/news/live/c893r22d1yk4t",
+        "https://www.9news.com/article/news/nation-world/passport-data-leak-celebrities-politicians-tech-leaders-harry-meghan/507-1cc69204-4fe3-4482-9355-1e01f151c426",
         "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPYqzpWHG8IP_2gjZzcclxkov1DXlQ9jQqec0lv1RC_drvhh1uELyQDJa8JcQ",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyOjzqkL4rm0KrtbV6O5GgCyOL-_THKsp7ICZG-xgJDHGoJooloaxP3C-lhM",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk",
-          "title": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
-          "publisher": "CNN",
+          "url": "https://www.bbc.com/news/live/c893r22d1yk4t",
+          "title": "Harry, Meghan and world leaders' passport details apparently leaked in hack - live",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPYqzpWHG8IP_2gjZzcclxkov1DXlQ9jQqec0lv1RC_drvhh1uELyQDJa8JcQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyOjzqkL4rm0KrtbV6O5GgCyOL-_THKsp7ICZG-xgJDHGoJooloaxP3C-lhM"
         },
         {
-          "url": "https://www.latimes.com/world-nation/story/2026-12-11/celebrities-politicians-tech-leaders-appear-to-have-been-caught-up-in-huge-passport-hack",
+          "url": "https://www.9news.com/article/news/nation-world/passport-data-leak-celebrities-politicians-tech-leaders-harry-meghan/507-1cc69204-4fe3-4482-9355-1e01f151c426",
           "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
-          "publisher": "Los Angeles Times",
+          "publisher": "9News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJV4yVMnfvyKtTYqfpsvqq_-vwTKjBYOPjBvavXt4v6bRr_jKd5Te5WHeOXaM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO1bnSOYAlhOpB4bQ2HHWswVypGcK8wVoZ2Bz_aUnfH4sWki0HW40wbpk9AR4"
         },
         {
           "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
@@ -213,146 +353,6 @@
           "publisher": "CNBC",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGZqunyOZ6eVKdBFQiaJ0-Y4PLmVTDkh0dKuoCLPiCvScoWZWdjFASlFe5NaA"
-        }
-      ]
-    },
-    {
-      "query": "matt patricia",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-11T14:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50752210/matt-patricia-return-ohio-state-defensive-coordinator",
-        "https://www.cbssports.com/college-football/news/matt-patricia-resigns-ohio-state-defensive-coordinator/",
-        "https://sports.yahoo.com/college-football/breaking-news/article/defensive-coordinator-matt-patricia-wont-be-back-at-ohio-state-in-2027-150315560.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoPyCfvjPung8QiGPYtmOnfnicXyny9MK8bFyLt7kMRpou0jQ6iiQSr26d5_c",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50752210/matt-patricia-return-ohio-state-defensive-coordinator",
-          "title": "Matt Patricia won't return as Ohio State defensive coordinator",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoPyCfvjPung8QiGPYtmOnfnicXyny9MK8bFyLt7kMRpou0jQ6iiQSr26d5_c"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/matt-patricia-resigns-ohio-state-defensive-coordinator/",
-          "title": "Ohio State DC Matt Patricia resigns: Buckeyes' four-loss season yields first major staff change",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT8p_LXUfKWUGu5zl5bdmsdEuStDC1UZIBTdq99B4e0X4nxbwXufwaUN7Lf8M"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/defensive-coordinator-matt-patricia-wont-be-back-at-ohio-state-in-2027-150315560.html",
-          "title": "Defensive coordinator Matt Patricia won't be back at Ohio State in 2027",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkdlkV9UMpGhN3eEA6q1HfqZEiIrwKYK6R-lAetw8Q-SMok3Topagqs216L8k"
-        }
-      ]
-    },
-    {
-      "query": "national championship chances ap poll",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T14:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
-        "https://cvillerightnow.com/podcasts/gus-kearns-luke-neer-on-college-basketball-the-week-6-ap-poll/",
-        "https://demokratis.co.id/en/illinois-houston-ncaa-title-contenders"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wNB6HFb-oDh2uBOsKxZbz9bnMxubmLxWsZhMWfZDxJE3NY6LoZ5y313hlu0",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
-          "title": "Ranking the AP top 12 by their likelihood to win the national championship",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wNB6HFb-oDh2uBOsKxZbz9bnMxubmLxWsZhMWfZDxJE3NY6LoZ5y313hlu0"
-        },
-        {
-          "url": "https://cvillerightnow.com/podcasts/gus-kearns-luke-neer-on-college-basketball-the-week-6-ap-poll/",
-          "title": "Gus Kearns & Luke Neer on College Basketball, The Week 6 AP Poll",
-          "publisher": "Cville Right Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGVPVtk-KVT2N_uSAnHoc9RJKzBaU-oFxGEdThIIFA6iRiYBvUcyzJtZgfpiU"
-        },
-        {
-          "url": "https://demokratis.co.id/en/illinois-houston-ncaa-title-contenders",
-          "title": "Illinois and Houston Lead 2027 NCAA Title Contenders",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeew9pW_hpe_20SUfSzxdXR6QNNJrO-q7guDgI1_GA3-KIz7xTTM4jJ4XmDR8"
-        }
-      ]
-    },
-    {
-      "query": "winston duke",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T14:30:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66145617/?ref_=int_nwr_7",
-        "https://www.yahoo.com/entertainment/movies/articles/hugh-jackman-predicted-avengers-doomsday-173842039.html",
-        "https://www.newsbreak.com/comingsoon-1584027/5059040353416-avengers-doomsday-s-joe-russo-may-have-just-spoiled-huge-mcu-movie-cameo-watch-video"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLOVVrHWGVjvIfabQSIKxAqNmJxZfZ6LngO5v-pI4tlfog5lWCr1K5tCcSrik",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66145617/?ref_=int_nwr_7",
-          "title": "Hugh Jackman Seemingly Confirmed For Avengers: Doomsday By Black Panther Star",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLOVVrHWGVjvIfabQSIKxAqNmJxZfZ6LngO5v-pI4tlfog5lWCr1K5tCcSrik"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/hugh-jackman-predicted-avengers-doomsday-173842039.html",
-          "title": "Hugh Jackman Predicted Avengers: Doomsday Over 10 Years Before It Happened, Watch Video",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFoKfE3GIkPjs_Bln5wqt-NannG86Vn8n-zp0G-Ic5NvCNZkI1SywN2gsgNXw"
-        },
-        {
-          "url": "https://www.newsbreak.com/comingsoon-1584027/5059040353416-avengers-doomsday-s-joe-russo-may-have-just-spoiled-huge-mcu-movie-cameo-watch-video",
-          "title": "Avengers: Doomsday’s Joe Russo May Have Just Spoiled Huge MCU Movie Cameo, Watch Video",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwcscpS2xzUYgFNnLgskbxbjYf0jFCD3QPUcvFnIL6zq33Ea3Wi0e4bNL8C8k"
-        }
-      ]
-    },
-    {
-      "query": "find my app police raid",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-11T14:20:00Z",
-      "related_news_urls": [
-        "https://denverite.com/2026/12/08/denver-grandma-montbello-swat-raid-lawsuit/",
-        "https://kdvr.com/news/local/jury-awards-601k-to-victim-of-swat-search-planned-using-find-my-iphone/",
-        "https://www.denverpost.com/2026/12/09/denver-police-swat-raid-ruby-johnson-verdict/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMzytD0dwqqdfpdmURT5JFOailaRbn-gTeGTsVD-6d5SZ3wbarLSEv8GT-awA",
-      "image_credit": "Denverite",
-      "news": [
-        {
-          "url": "https://denverite.com/2026/12/08/denver-grandma-montbello-swat-raid-lawsuit/",
-          "title": "Denver grandma wins $601K after SWAT team raids home based on iPhone information",
-          "publisher": "Denverite",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMzytD0dwqqdfpdmURT5JFOailaRbn-gTeGTsVD-6d5SZ3wbarLSEv8GT-awA"
-        },
-        {
-          "url": "https://kdvr.com/news/local/jury-awards-601k-to-victim-of-swat-search-planned-using-find-my-iphone/",
-          "title": "Jury awards $601K to victim of SWAT search planned using Find My iPhone",
-          "publisher": "KDVR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbRCbv3l4Auv7WHZwpHPBpGHLg2vABphHsvh7IC-lwtSfAzmF5PYWzI6qwsjc"
-        },
-        {
-          "url": "https://www.denverpost.com/2026/12/09/denver-police-swat-raid-ruby-johnson-verdict/",
-          "title": "Denver woman’s $3.76 million award in SWAT raid of her home becomes $601,000 in second trial",
-          "publisher": "The Denver Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFYXyUf6KEQooRyzavaQvw4dONKDIdn0K0t3XFSI7FDMGB5sj0Wm9i5pEsHzk"
         }
       ]
     }
