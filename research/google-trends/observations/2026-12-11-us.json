@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T07:34:04.608991Z",
+  "checked_at": "2026-12-11T08:01:51.249031Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "price of gold today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T07:40:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
+        "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd",
+        "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ72Ogd36TWQlGXvCiGivuOezkjIYshnj_u5TkxSRp04FMPgLEn_G7AipRffuw",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
+          "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ72Ogd36TWQlGXvCiGivuOezkjIYshnj_u5TkxSRp04FMPgLEn_G7AipRffuw"
+        },
+        {
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd",
+          "title": "Gold Falls on Further Rate Hike Expectations",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVFmkGAwkESOPQF_9YF62HOkzP5xNOLr6DEOWZ_iURiGC7ocq4OAL5o3D2Q5k"
+        },
+        {
+          "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff",
+          "title": "Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report",
+          "publisher": "Kitco",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbVgeVLLjsFGsSUsB--vrCWw5S94wGGcEe6id4oe9XEq7s-GwDKLhl528Lvug"
+        }
+      ]
+    },
+    {
+      "query": "gofundme jacky liang",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T07:30:00Z",
+      "related_news_urls": [
+        "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating",
+        "https://www.nbcbayarea.com/news/local/bay-area-rallies-planned-jacky-liang/4189943/",
+        "https://www.nbcnewyork.com/brooklyn/teens-arrested-in-brooklyn-chefs-beating-death-set-to-appear-in-family-court/6583316/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr0SDuKuuBeglwAfdcp_Bybkr9ZYLPK-7_7dRc9uQzlEwqqvltLEwF2RVqPgA",
+      "image_credit": "FOX 5 New York",
+      "news": [
+        {
+          "url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating",
+          "title": "Judge excuses 13-year-old suspect from court in Jacky Liang murder case, denies request for locked detention",
+          "publisher": "FOX 5 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr0SDuKuuBeglwAfdcp_Bybkr9ZYLPK-7_7dRc9uQzlEwqqvltLEwF2RVqPgA"
+        },
+        {
+          "url": "https://www.nbcbayarea.com/news/local/bay-area-rallies-planned-jacky-liang/4189943/",
+          "title": "Bay Area rallies planned in response to fatal attack on chef Jacky Liang",
+          "publisher": "NBC Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN86hDIQOvdGD9y8zFvQGs6FFDmivLIA-gYLYTrUlvLFOImwQPb4C5Cs8xiJo"
+        },
+        {
+          "url": "https://www.nbcnewyork.com/brooklyn/teens-arrested-in-brooklyn-chefs-beating-death-set-to-appear-in-family-court/6583316/",
+          "title": "Attorneys seek trial delay for teen charged in connection with deadly NYC subway attack",
+          "publisher": "NBC New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWGpry9n9iB9Bdeiv4QKnFeK412xc6ygyhO3pMxvm7rDmyd7TNhE2TiFa40Y"
+        }
+      ]
+    },
+    {
+      "query": "cruise",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T07:30:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/travel/cruise-ship-passenger-missing-caribbean-island-port-call",
+        "https://www.livenowfox.com/news/police-searching-cruise-passenger-who-never-returned-ship-after-caribbean-port-stop",
+        "https://www.yahoo.com/news/world/articles/cruise-passenger-missing-disembarked-ship-173754542.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGmvt7xyVdV2Z450rQhARgea8ylSQqhstr9msdqkzpkQnwNk28VO-24_ibVBg",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/travel/cruise-ship-passenger-missing-caribbean-island-port-call",
+          "title": "Cruise ship passenger goes missing on Caribbean island port call",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGmvt7xyVdV2Z450rQhARgea8ylSQqhstr9msdqkzpkQnwNk28VO-24_ibVBg"
+        },
+        {
+          "url": "https://www.livenowfox.com/news/police-searching-cruise-passenger-who-never-returned-ship-after-caribbean-port-stop",
+          "title": "Police searching for cruise passenger who never returned to ship after Caribbean port stop",
+          "publisher": "LiveNOW from FOX",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqo4lJBAyj3zE-2K1FbznL7maqtjmcp4Y_6cq4_vd87T_IU9DqjKNzTfM9xg4"
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/cruise-passenger-missing-disembarked-ship-173754542.html",
+          "title": "Cruise Passenger Missing After He Disembarked Ship at Caribbean Port and Never Returned",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSQtmw1goHDYTvtAzCk7f6-Dxtunw0aLgfXQ_coTC7t_hHSuoz7uoMUPRk7b4"
+        }
+      ]
+    },
+    {
+      "query": "perez hilton",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T07:30:00Z",
+      "related_news_urls": [
+        "https://www.kxan.com/news/texas-politics/texas-asks-judge-to-make-tiktok-have-a-warning-label-and-have-higher-age-rating/",
+        "https://www.yahoo.com/news/us/articles/perez-hiltons-hospitalization-sparks-legal-213316191.html",
+        "https://www.bloomberg.com/news/articles/2026-12-10/tiktok-face-likely-texas-ban-on-promoting-app-for-13-year-olds"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7VIozP942gvUMzNbpiBfTBfOzFeeVxaLYQgx-7SLHxr0aqmUHntP2FhKCgI",
+      "image_credit": "KXAN Austin",
+      "news": [
+        {
+          "url": "https://www.kxan.com/news/texas-politics/texas-asks-judge-to-make-tiktok-have-a-warning-label-and-have-higher-age-rating/",
+          "title": "Texas asks judge to make TikTok have a warning label and have higher age rating",
+          "publisher": "KXAN Austin",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7VIozP942gvUMzNbpiBfTBfOzFeeVxaLYQgx-7SLHxr0aqmUHntP2FhKCgI"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/perez-hiltons-hospitalization-sparks-legal-213316191.html",
+          "title": "Perez Hilton's Hospitalization Sparks Legal Debate on TikTok's Safety for Teens",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5K81hFHLy2K_hGLsbuU1RkAv_TzXbwJTou3xBLWur1WJ-uu0a1Zpgzf4v14E"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/tiktok-face-likely-texas-ban-on-promoting-app-for-13-year-olds",
+          "title": "TikTok Face Likely Texas Ban on Promoting App for 13 Year Olds",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFJy-XAS8HqgDy_95f7r0RnAoroIkr7EaIxtYaVABKRswuXuqIpHxJRuTrhgI"
+        }
+      ]
+    },
     {
       "query": "solo leveling season 3 release date",
       "approx_searches": "100+",
@@ -77,41 +217,6 @@
       ]
     },
     {
-      "query": "philippines",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T06:40:00Z",
-      "related_news_urls": [
-        "https://rhg.com/research/new-excess-capacity-tariffs-will-hit-china-harder/",
-        "https://thediplomat.com/2026/12/why-was-the-philippines-left-out-of-washingtons-latest-tariff-offensive/",
-        "https://www.progressivepolicy.org/trump-administration-tariff-message-no-compromise-with-the-electorate/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrJNKXzjQhQo85JX6cWB7cfR530liElv9yJpZ8DS3FlVev4QgWOmP6UUX0kak",
-      "image_credit": "Rhodium Group",
-      "news": [
-        {
-          "url": "https://rhg.com/research/new-excess-capacity-tariffs-will-hit-china-harder/",
-          "title": "New “Excess Capacity” Tariffs Will Hit China Harder",
-          "publisher": "Rhodium Group",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrJNKXzjQhQo85JX6cWB7cfR530liElv9yJpZ8DS3FlVev4QgWOmP6UUX0kak"
-        },
-        {
-          "url": "https://thediplomat.com/2026/12/why-was-the-philippines-left-out-of-washingtons-latest-tariff-offensive/",
-          "title": "Why Was the Philippines Left Out of Washington’s Latest Tariff Offensive?",
-          "publisher": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOAMc3d8ov1EPQtQ6TRYqKEK-0IigSFaurZHY1Uc9rLP_FdZTlQI3_s-UUagQ"
-        },
-        {
-          "url": "https://www.progressivepolicy.org/trump-administration-tariff-message-no-compromise-with-the-electorate/",
-          "title": "Trump Administration Tariff Message: ‘No Compromise With the Electorate’",
-          "publisher": "Progressive Policy Institute",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_SjdNZbDmeXVoCu2PH5aDLHYmbA1tR1tDL-sJkAbzcIag3XafXaGafAMTX3U"
-        }
-      ]
-    },
-    {
       "query": "jarrett allen",
       "approx_searches": "200+",
       "published_at": "2026-12-11T06:30:00Z",
@@ -151,20 +256,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-11T06:30:00Z",
       "related_news_urls": [
-        "https://couchsoup.com/thebowl/thunderbolts-made-us-believe-again-road-to-avengers-doomsday",
         "https://www.cbr.com/thunderbotls-action-disney-plus-success-december-2026/",
-        "https://comicbook.com/movies/feature/avengers-doomsday-could-make-marvel-fans-rethink-thunderbolts-just-like-another-mcu-sequel/"
+        "https://couchsoup.com/thebowl/thunderbolts-made-us-believe-again-road-to-avengers-doomsday",
+        "https://www.limapagi.id/en/thunderbolts-disney-streaming-hit"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9js-bCfWJzu9VCIZpXyFMggetwJON0dH9iAUCR-75uFwT3FvB7WoUW7ln_EU",
-      "image_credit": "CouchSoup",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZRJmAq9Uihv8k6IsUsQ80FBPz_nb9nYxkE_8FuVwzvxqiBplYI4ymZjwOxU",
+      "image_credit": "Comic Book Resources",
       "news": [
-        {
-          "url": "https://couchsoup.com/thebowl/thunderbolts-made-us-believe-again-road-to-avengers-doomsday",
-          "title": "Thunderbolts made us BELIEVE again! | Road to Avengers: Doomsday",
-          "publisher": "CouchSoup",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9js-bCfWJzu9VCIZpXyFMggetwJON0dH9iAUCR-75uFwT3FvB7WoUW7ln_EU"
-        },
         {
           "url": "https://www.cbr.com/thunderbotls-action-disney-plus-success-december-2026/",
           "title": "Florence Pugh's 127-Minute Sci-Fi Action Is a Global Streaming Hit 8 Days Before Return",
@@ -173,11 +271,53 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZRJmAq9Uihv8k6IsUsQ80FBPz_nb9nYxkE_8FuVwzvxqiBplYI4ymZjwOxU"
         },
         {
-          "url": "https://comicbook.com/movies/feature/avengers-doomsday-could-make-marvel-fans-rethink-thunderbolts-just-like-another-mcu-sequel/",
-          "title": "Avengers: Doomsday Could Make Marvel Fans Rethink Thunderbolts, Just Like Another MCU Sequel",
-          "publisher": "ComicBook.com",
+          "url": "https://couchsoup.com/thebowl/thunderbolts-made-us-believe-again-road-to-avengers-doomsday",
+          "title": "Thunderbolts made us BELIEVE again! | Road to Avengers: Doomsday",
+          "publisher": "CouchSoup",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBw8PSfaAS4YHZwhjXS96s9kVknh9PI6AdmpqBb-7Uh3y2r_8lEZAxYNDYNwk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9js-bCfWJzu9VCIZpXyFMggetwJON0dH9iAUCR-75uFwT3FvB7WoUW7ln_EU"
+        },
+        {
+          "url": "https://www.limapagi.id/en/thunderbolts-disney-streaming-hit",
+          "title": "Thunderbolts Tops Disney Plus Charts Ahead of Avengers Doomsday",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzt0NLOHGz3Pt3yz3AjV__6TxkOsSGUL3bPYQgBsN5FTmh8bjiV8UFbMxlZ1g"
+        }
+      ]
+    },
+    {
+      "query": "alex pereira",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-11T06:10:00Z",
+      "related_news_urls": [
+        "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
+        "https://sports.yahoo.com/mma/articles/alex-pereira-tired-won-t-060244109.html",
+        "https://www.bbc.com/sport/mixed-martial-arts/articles/c920xyzkmpzeo"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQse8iShqKXORVy4MpULCz-xOOuPlU0lZKSJcZ7MObyN-J6oAZvQryfVml7xsU",
+      "image_credit": "UFC.com",
+      "news": [
+        {
+          "url": "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
+          "title": "Alex Pereira | Bigger, Faster, Stronger",
+          "publisher": "UFC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQse8iShqKXORVy4MpULCz-xOOuPlU0lZKSJcZ7MObyN-J6oAZvQryfVml7xsU"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/articles/alex-pereira-tired-won-t-060244109.html",
+          "title": "Alex Pereira Is ‘Tired’ But Won’t Give Up Dream of 3rd UFC Belt",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGNNL4sCy7_GicSHQlJeJXlfa1YHb7_qnWNxiplslf-xWXykArp4KNtH0wRxs"
+        },
+        {
+          "url": "https://www.bbc.com/sport/mixed-martial-arts/articles/c920xyzkmpzeo",
+          "title": "UFC 335: Alex Pereira expects heavyweight title shot if he beats Sergei Pavlovich",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKCZey8lG1SO_PROJP-6-KQePkTqt5b15x-IbKjPfy3dRH2XgYbIvGZzIo5CE"
         }
       ]
     },
@@ -188,7 +328,7 @@
       "related_news_urls": [
         "https://www.spokesman.com/stories/2026/dec/10/ex-zag-rui-hachimura-in-midst-of-career-year-with-/",
         "https://lakeshowlife.com/rui-hachimura-reunion-sounds-better-in-theory-than-practice-for-lakers",
-        "https://sports.yahoo.com/nba/articles/welcome-back-lakers-fans-urge-123000054.html"
+        "https://sports.yahoo.com/nba/articles/warriors-trade-idea-poaches-lakers-204258432.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7EFfmIyvmqqO2E1P18egOIVmjkwRN9o2psxhga0K9p6pBZlLNtUueF99O_u4",
       "image_credit": "The Spokesman-Review",
@@ -208,151 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxTBnE6p3IXKEhEigiL-U0wjbkGF3s-LiVvXn7ZlmYYFZAM65FmCcGy9eeMhI"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/welcome-back-lakers-fans-urge-123000054.html",
-          "title": "“Welcome Back to the Lakers”: Fans Urge Rob Pelinka to Bring Rui Hachimura Back After Clippers' Decision",
+          "url": "https://sports.yahoo.com/nba/articles/warriors-trade-idea-poaches-lakers-204258432.html",
+          "title": "Warriors Trade Idea Poaches Lakers Wing Target In Career-Year",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnIGa0fikJJ3qM1gZcndjRY69hUG0aiZwE3Cw7jYFxF8N71SSLMGRIKcjZUxM"
-        }
-      ]
-    },
-    {
-      "query": "reed sheppard",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T06:00:00Z",
-      "related_news_urls": [
-        "https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets",
-        "https://www.houstonchronicle.com/sports/rockets/article/reed-sheppard-competitive-fire-22565607.php",
-        "https://sports.yahoo.com/nba/articles/nba-guys-don-t-eat-205451022.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS59cm2R-opcSqUxqJ61NBeUxBLYR_KDh_rx3npayG7_GLSEtIuyMmWnd032uY",
-      "image_credit": "The Dream Shake",
-      "news": [
-        {
-          "url": "https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets",
-          "title": "The three NBA lives of Reed Sheppard",
-          "publisher": "The Dream Shake",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS59cm2R-opcSqUxqJ61NBeUxBLYR_KDh_rx3npayG7_GLSEtIuyMmWnd032uY"
-        },
-        {
-          "url": "https://www.houstonchronicle.com/sports/rockets/article/reed-sheppard-competitive-fire-22565607.php",
-          "title": "How Reed Sheppard learned to harness his competitive fire on path to Rockets",
-          "publisher": "Houston Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSChKVQmhIblMdxEWprFJS2QhCiKc6X945EZ09v4cSmYLVnP6rGD47lcX2fvhs"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/nba-guys-don-t-eat-205451022.html",
-          "title": "“NBA guys don’t eat Pop-Tarts for breakfast,” …",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiAMBIGcKEKXsvLykwZnHV6CWIJdXSVMOusITFlDU5QyRmJyjsI5rT8UQxyEw"
-        }
-      ]
-    },
-    {
-      "query": "colin farrell",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T06:00:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
-        "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
-        "https://www.tvline.com/2342952/colin-farrell-cast-we-begin-at-the-end-prime-video-sarah-pidgeon-cast-the-corrections/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQxyLW8TLXbTES9EQkjjk9Ctpp_L9eLxz535l-VJJ_yXtm3nhkw1J1lY1nTo",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
-          "title": "Colin Farrell To Headline ‘We Begin At The End’ Drama Series At Prime Video",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQxyLW8TLXbTES9EQkjjk9Ctpp_L9eLxz535l-VJJ_yXtm3nhkw1J1lY1nTo"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
-          "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4ekrC9e8Y3Qh9b991uRL7p8jb-bBO72JLLM61UI8fObcz4jkiyRhRsehSuw"
-        },
-        {
-          "url": "https://www.tvline.com/2342952/colin-farrell-cast-we-begin-at-the-end-prime-video-sarah-pidgeon-cast-the-corrections/",
-          "title": "Casting News: Colin Farrell's Prime Video Drama, The Corrections Adds Sarah Pidgeon, And More",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzLHJC8CWWULskzDlx_zmP_54csKhFqtic3f1QMAhu-YI_ZCkHLqYKgEhwVHc"
-        }
-      ]
-    },
-    {
-      "query": "baba miller",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T05:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/baba-miller-scores-16-points-in-14-minutes-vs-hou",
-        "https://www.espn.com/nba/game/_/gameId/401937117",
-        "https://www.nba.com/rockets/videos/alperen-sengun-21-points-highlights-vs-la-clippers"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbcQwlxnsJtSBS-5BFpZL_M2KUqqWhemxAVKJYy4YvbmEFn34zchVstNZ7H_o",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/baba-miller-scores-16-points-in-14-minutes-vs-hou",
-          "title": "Baba Miller scores 16 points in 14 minutes vs. HOU",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbcQwlxnsJtSBS-5BFpZL_M2KUqqWhemxAVKJYy4YvbmEFn34zchVstNZ7H_o"
-        },
-        {
-          "url": "https://www.espn.com/nba/game/_/gameId/401937117",
-          "title": "Rockets vs. Clippers (Dec 10, 2026) Live Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLF8NWKVSGktPBd3Kyl6DLZc5TRIUIWT4olhVyUzF97Erq8kgxZc69_0VYuzY"
-        },
-        {
-          "url": "https://www.nba.com/rockets/videos/alperen-sengun-21-points-highlights-vs-la-clippers",
-          "title": "Alperen Sengun (21 points) Highlights vs. LA Clippers",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkKM9g1_VCeHmdbjb0eLxTf9cgQ0mNnxpmqSv3DT1g-VT2GCsfxGXbdoPbx4s"
-        }
-      ]
-    },
-    {
-      "query": "lakers standings",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T05:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/paul-would-be-widely-acknowledged-as-one-of-the/93145082007/",
-        "https://uk.sports.yahoo.com/news/just-paul-had-considerable-impact-163753205.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVN3hd6OSuqBOKly0wEj68U2O3ZBAH-BmS0X7NRz4i6WuHwGaehw8p027Xorg",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant",
-          "title": "The NBA impact if Chris Paul had joined the Lakers, 15 years later",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVN3hd6OSuqBOKly0wEj68U2O3ZBAH-BmS0X7NRz4i6WuHwGaehw8p027Xorg"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/paul-would-be-widely-acknowledged-as-one-of-the/93145082007/",
-          "title": "Paul would be widely acknowledged as one of the …",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnOHRYiLP9DfSCN-MGxCl29oCYmAXacZzQpbd9T6EfhOwKPgyNq7BMv6QKMcQ"
-        },
-        {
-          "url": "https://uk.sports.yahoo.com/news/just-paul-had-considerable-impact-163753205.html",
-          "title": "Just as Paul had a considerable impact on his actual …",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBSTzUmOKhj8graZaLzSv3BqKD9uclSGqn559FiDjcVbH5i0bVKE_AqkkIxGk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSG4CXDAYPiM6pyknoIpIOMpFshdPw6czr7aPGzuX89goOFcVyCrtlT0VTNow"
         }
       ]
     }
