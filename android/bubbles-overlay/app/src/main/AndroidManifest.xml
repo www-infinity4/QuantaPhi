@@ -25,6 +25,8 @@
     <application android:label="${appTitle}" android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:usesCleartextTraffic="false" android:allowBackup="false">
         <receiver android:name=".TermuxProbeResultReceiver" android:exported="false"/>
+        <receiver android:name=".OfflineStoryActivity$ResultReceiver" android:exported="false"/>
+        <activity android:name=".OfflineStoryActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
         <activity android:name=".OracleChatActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>

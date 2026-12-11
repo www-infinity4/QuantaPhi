@@ -97,6 +97,13 @@ public final class MainActivity extends Activity {
         connect.setOnClickListener(view -> checkAndStart());
         layout.addView(connect);
 
+        Button offlineStory = new Button(this);
+        offlineStory.setText("Run local AI with Termux");
+        offlineStory.setOnClickListener(v ->
+            startActivity(new Intent(this, OfflineStoryActivity.class)));
+        layout.addView(offlineStory);
+
+
         // Screen access is a separate Android switch, never implied by mic/overlay.
         TextView screenPermission = new TextView(this);
         screenPermission.setTextColor(Color.rgb(48, 36, 62));
@@ -592,7 +599,7 @@ public final class MainActivity extends Activity {
         // All optional permissions, account links, recording and diagnostics stay intact
         // and available on demand, but do not obscure Start / Chat / Stop.
         java.util.List<View> essentials = java.util.Arrays.asList(
-            title, copy, connect, chat, stop, state);
+            title, copy, connect, offlineStory, chat, stop, state);
         LinearLayout advanced = new LinearLayout(this);
         advanced.setOrientation(LinearLayout.VERTICAL);
         advanced.setVisibility(View.GONE);
