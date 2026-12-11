@@ -23,7 +23,9 @@ function canAutoShow(e){
  // Browsing a 21+ section is not a grant for subsequent Public/For You
  // recommendations. Restricted cards are accessed only through the
  // visitor's explicit current 21+ navigation, not implicit rotation.
- return !isAdult(e);
+ // Additional ratings are excluded without making them eligible for the existing 21+ directory.
+ const category=String(e?.category||''),title=String(e?.title||'');
+ return !isAdult(e)&&!/\b18\+|\bmature[\s-]+rated\b/i.test(category)&&!/^(?:18\+(?:$|[\s·:-])|mature[\s-]+rated\b)/i.test(title);
 }
 function noteShown(e){
  if(!e)return;
