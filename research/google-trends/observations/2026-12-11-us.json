@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T18:35:29.066908Z",
+  "checked_at": "2026-12-11T19:01:40.452296Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ashley st clair",
+      "query": "principal financial outage 401k",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T18:40:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
+        "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+        "https://finance.yahoo.com/personal-finance/investing/article/principal-financial-group-outage-is-your-retirement-money-safe-135815904.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7PYhvVzvCkYHbqbkO-PvT1P8JN_yI4ZCcr3dOR2P9id6uQjX8OmewaHpSmDQ",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
+          "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7PYhvVzvCkYHbqbkO-PvT1P8JN_yI4ZCcr3dOR2P9id6uQjX8OmewaHpSmDQ"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+          "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmM1VWhE11bPyAW7A4q6Q-p3iZkdU_hFWE309zUh6b2zEB6_rHzL4aqDpOtms"
+        },
+        {
+          "url": "https://finance.yahoo.com/personal-finance/investing/article/principal-financial-group-outage-is-your-retirement-money-safe-135815904.html",
+          "title": "Principal Financial Group outage: Is your retirement money safe?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKx3-JCspzIfDIUWlRrGyKiawAoxKrsedbKHrflfd4zMDmGSqZj6P8g5G3zcw"
+        }
+      ]
+    },
+    {
+      "query": "justin kramer wake forest",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T18:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/wake-forest-ahc-justin-kramer-182934052.html",
+        "https://247sports.com/college/wake-forest/video/how-wake-forests-next-head-coach-impacts-the-portal-14874729",
+        "https://heavy.com/sports/college-football/wake-forest-justin-kramer-interim-coach-rose-bowl/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWupku11_3EOjqC0tnFVScV3E68vH5EUBWswyfTPNhaYu1kFG4usXG-ntpo2c",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/wake-forest-ahc-justin-kramer-182934052.html",
+          "title": "Wake Forest AHC Justin Kramer named interim head coach for College Football Playoff run",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWupku11_3EOjqC0tnFVScV3E68vH5EUBWswyfTPNhaYu1kFG4usXG-ntpo2c"
+        },
+        {
+          "url": "https://247sports.com/college/wake-forest/video/how-wake-forests-next-head-coach-impacts-the-portal-14874729",
+          "title": "How Wake Forest's Next Head Coach Impacts the Portal",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTu-lsjYvj8FjuWn4wHCo0BRQ3ZVtBJFk5nDLyP4UEusH1_a0L7iOSmNAhaCCg"
+        },
+        {
+          "url": "https://heavy.com/sports/college-football/wake-forest-justin-kramer-interim-coach-rose-bowl/",
+          "title": "Wake Forest Picks Jake Dickert’s Replacement Before Rose Bowl",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFUPXczcxWQ1cGnmiXI2rrdoAXCkKj8AsfB0cjispfxi49dZZnhtIgQkejSoM"
+        }
+      ]
+    },
+    {
+      "query": "brendan dassey",
       "approx_searches": "200+",
+      "published_at": "2026-12-11T18:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/us/article/making-a-murderer-subject-brendan-dassey-maintains-his-innocence-as-he-asks-for-early-release-discusses-the-netflix-series-182821643.html",
+        "https://people.com/making-a-murderer-s-brendan-dassey-has-spent-nearly-20-years-in-prison-now-chance-to-go-free-12367388",
+        "https://abc7chicago.com/post/brendan-dassey-today-making-murderer-netflix-series-subject-convicted-wisconsins-teresa-halbach-case-seeks-early-release/20147581/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSoiEDzC8PCyREl6CiMUfqccFU1vFI0cwMxfCweQXUWGuWzhmmjuGyylEVK-0",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/us/article/making-a-murderer-subject-brendan-dassey-maintains-his-innocence-as-he-asks-for-early-release-discusses-the-netflix-series-182821643.html",
+          "title": "'Making a Murderer' subject Brendan Dassey maintains his innocence as he asks for early release; discusses the Netflix series",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSoiEDzC8PCyREl6CiMUfqccFU1vFI0cwMxfCweQXUWGuWzhmmjuGyylEVK-0"
+        },
+        {
+          "url": "https://people.com/making-a-murderer-s-brendan-dassey-has-spent-nearly-20-years-in-prison-now-chance-to-go-free-12367388",
+          "title": "Making a Murderer’s Brendan Dassey Has Spent Nearly 20 Years in Prison. Now He Has a Chance to Go Free",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDoOozDBKrmsLtkbm_llwdzGGu2g_JVJfyoNLhOTW61-G1iqHPxLh6VFTDfSY"
+        },
+        {
+          "url": "https://abc7chicago.com/post/brendan-dassey-today-making-murderer-netflix-series-subject-convicted-wisconsins-teresa-halbach-case-seeks-early-release/20147581/",
+          "title": "Brendan Dassey today: 'Making a Murderer' Netflix series subject convicted in Wisconsin's Teresa Halbach case seeks early release",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQORgUzbt_-ZBDfrjc8wOa6wbnOxRgr0jEkPuRGkQB2yWA6Zb08kOKQaElBrmI"
+        }
+      ]
+    },
+    {
+      "query": "hugo lloris",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T18:30:00Z",
+      "related_news_urls": [
+        "https://www.lafc.com/news/hugo-lloris-announces-retirement-from-professional-football",
+        "https://www.tottenhamhotspur.com/news/1270922/hugo-lloris-announces-retirement",
+        "https://www.mlssoccer.com/news/lafc-goalkeeper-hugo-lloris-announces-retirement"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSv82cJryDi8tj8X2KPeRb2uA7YsNCnFrlzbUZMqcSbC595rhQsmeko2i799A",
+      "image_credit": "Los Angeles Football Club",
+      "news": [
+        {
+          "url": "https://www.lafc.com/news/hugo-lloris-announces-retirement-from-professional-football",
+          "title": "Hugo Lloris Announces Retirement from Professional Football | Los Angeles Football Club",
+          "publisher": "Los Angeles Football Club",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSv82cJryDi8tj8X2KPeRb2uA7YsNCnFrlzbUZMqcSbC595rhQsmeko2i799A"
+        },
+        {
+          "url": "https://www.tottenhamhotspur.com/news/1270922/hugo-lloris-announces-retirement",
+          "title": "Hugo Lloris announces retirement",
+          "publisher": "Tottenham Hotspur",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzUUVT0PS3txYwNfgs32myRzMwA9MJay_Ps3FepDcDQZLEEFoif3PM_0JUbRQ"
+        },
+        {
+          "url": "https://www.mlssoccer.com/news/lafc-goalkeeper-hugo-lloris-announces-retirement",
+          "title": "LAFC goalkeeper Hugo Lloris announces retirement",
+          "publisher": "MLSsoccer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgozq4THwlXqlRCW9MhqLNZNJ80kk4RDL-uR8DdWs63l9fkc-zXxa99JVItTI"
+        }
+      ]
+    },
+    {
+      "query": "ryan grubb exit alabama football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T18:20:00Z",
+      "related_news_urls": [
+        "https://www.al.com/alabamafootball/2026/12/offensive-coordinator-candidates-for-kalen-deboer-to-consider-to-replace-ryan-grubb.html",
+        "https://www.rollbamaroll.com/alabama-crimson-tide-football/87925/alabama-football-who-is-next-man-up-at-offensive-coordinator",
+        "https://www.cbssports.com/college-football/news/alabama-fires-ryan-grubb-offensive-coordinator-kalen-deboer/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS8bExFluFkC2BOMN4uunV1aoTqXaWc02ZZOYIEKE3depMY4Xy0yBPM7gwSwg",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/alabamafootball/2026/12/offensive-coordinator-candidates-for-kalen-deboer-to-consider-to-replace-ryan-grubb.html",
+          "title": "Offensive coordinator candidates for Kalen DeBoer to consider to replace Ryan Grubb",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS8bExFluFkC2BOMN4uunV1aoTqXaWc02ZZOYIEKE3depMY4Xy0yBPM7gwSwg"
+        },
+        {
+          "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87925/alabama-football-who-is-next-man-up-at-offensive-coordinator",
+          "title": "Jumbo Package: Who is next man up at Offensive Coordinator?",
+          "publisher": "Roll 'Bama Roll",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg5487_Vs-a_UGcr_AkgMjAsnQZ9jatujve6OahSlPcXwv9yOyhl0ir5C46WQ"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/alabama-fires-ryan-grubb-offensive-coordinator-kalen-deboer/",
+          "title": "Alabama fires OC Ryan Grubb: Kalen DeBoer parts with longtime assistant after reaffirming commitment to Tide",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTt4Iuio1StYVCzxNh_5DeVixsOdvgWxXnwLHVAuygrMFsy4ylKJrlrCQTIYFI"
+        }
+      ]
+    },
+    {
+      "query": "ashley st clair",
+      "approx_searches": "500+",
       "published_at": "2026-12-11T18:10:00Z",
       "related_news_urls": [
         "https://www.tmz.com/2026/12/11/elon-musk-ashley-st-clair-in-court-custody-battle/",
-        "https://nypost.com/2026/12/11/us-news/angry-elon-musk-in-nyc-court-with-baby-mama-ashley-st-clair-over-nasty-custody-battle/",
-        "https://pagesix.com/2026/12/11/parents/elon-musk-ex-ashley-st-clair-appear-in-court-as-custody-battle-over-son-romulus-kicks-off/"
+        "https://www.thedailybeast.com/elon-musk-appears-in-court-for-epic-custody-showdown-with-ashley-st-clair",
+        "https://nypost.com/2026/12/11/us-news/angry-elon-musk-in-nyc-court-with-baby-mama-ashley-st-clair-over-nasty-custody-battle/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLUF6s_uYLm3n14-_WrxQyj7r36VgJVEYdWV44WbcaUrzTwOfGAL3lzDzGbhQ",
       "image_credit": "TMZ",
@@ -26,18 +201,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLUF6s_uYLm3n14-_WrxQyj7r36VgJVEYdWV44WbcaUrzTwOfGAL3lzDzGbhQ"
         },
         {
+          "url": "https://www.thedailybeast.com/elon-musk-appears-in-court-for-epic-custody-showdown-with-ashley-st-clair",
+          "title": "Elon Musk Appears in Court for Epic Showdown",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_KRPKg7mL0AI977G6L06EXZ3k_TSEuHN_rq5CBia8T-cMBSFIlo8LEUCdQQw"
+        },
+        {
           "url": "https://nypost.com/2026/12/11/us-news/angry-elon-musk-in-nyc-court-with-baby-mama-ashley-st-clair-over-nasty-custody-battle/",
           "title": "Angry Elon Musk in NYC court with baby mama Ashley St. Clair over nasty custody battle",
           "publisher": "New York Post",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoNb8BQXeCSOMxw72OF-_90O_PybZInFTc51jJKf_tlLsKNibCV4GhrxruLYA"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/11/parents/elon-musk-ex-ashley-st-clair-appear-in-court-as-custody-battle-over-son-romulus-kicks-off/",
-          "title": "Elon Musk and ex Ashley St. Clair appear in court amid brutal custody battle over 2-year-old son Romulus",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6Aal5NLAdq-bPNKNb4FGrDVonzA7QjxydrIPj7hwTlkjfJsoF_sxegqgRszg"
         }
       ]
     },
@@ -47,8 +222,8 @@
       "published_at": "2026-12-11T18:00:00Z",
       "related_news_urls": [
         "https://people.com/hugh-jackman-ryan-reynolds-show-off-superhero-physiques-shirtless-beach-australia-12364421",
-        "https://www.sail-world.com/news/302109/Tribeca-LOYAL-smashes-SOLAS-Big-Boat-Challenge",
-        "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/hollywood-hunks-ryan-reynolds-and-hugh-jackman-strip-off-on-bondi-beach/news-story/e62af8cc1e32b52e0ad5d68b0411790b"
+        "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/hollywood-hunks-ryan-reynolds-and-hugh-jackman-strip-off-on-bondi-beach/news-story/e62af8cc1e32b52e0ad5d68b0411790b",
+        "https://www.nine.com.au/entertainment/celebrity/hugh-jackman-ryan-reynolds-sydney-event-evening-with-what-happened-20261211-p61llx.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3vxj6tBlwsfyqZSPsFR99JW_ifmViUy92dzH7_RU4IyueW9QA5GxT2yOi9aQ",
       "image_credit": "People.com",
@@ -61,18 +236,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3vxj6tBlwsfyqZSPsFR99JW_ifmViUy92dzH7_RU4IyueW9QA5GxT2yOi9aQ"
         },
         {
-          "url": "https://www.sail-world.com/news/302109/Tribeca-LOYAL-smashes-SOLAS-Big-Boat-Challenge",
-          "title": "Bell rings early as Tribeca LOYAL smashes SOLAS Big Boat Challenge",
-          "publisher": "Sail-World.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIa-wly4I0nTNMVvyvzjlACwDWPdCQVTxnCU9Nu9xp-Ffztf2Mxg6Agsain4Q"
-        },
-        {
           "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/hollywood-hunks-ryan-reynolds-and-hugh-jackman-strip-off-on-bondi-beach/news-story/e62af8cc1e32b52e0ad5d68b0411790b",
           "title": "Hollywood hunks strip off on Bondi Beach",
           "publisher": "News.com.au",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf1pd0GazLN-JIONaoXX3KIVLsBWZVDKbvc24PL0s3LZPjQwL6R4_D_rPrngc"
+        },
+        {
+          "url": "https://www.nine.com.au/entertainment/celebrity/hugh-jackman-ryan-reynolds-sydney-event-evening-with-what-happened-20261211-p61llx.html",
+          "title": "I spent an evening with Hugh Jackman and Ryan Reynolds, but you’ll have to take my word for it",
+          "publisher": "Nine.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwLBBkG3cfk_BbE3wCOO2gzL3l4yZGIXJotn7JZgFu_P5sPE8igNjhi2MMMkk"
         }
       ]
     },
@@ -83,7 +258,7 @@
       "related_news_urls": [
         "https://krcrtv.com/news/local/silver-alert-issued-for-missing-65-year-old-sherry-parks",
         "https://www.actionnewsnow.com/news/top-stories/at-risk-woman-65-missing-on-foot-in-marysville-police-say/article_870dc49d-b62e-48ef-9584-07f430157746.html",
-        "https://www.limapagi.id/en/marysville-woman-silver-alert-deactivated"
+        "https://cwibc.co.id/en/chp-finds-missing-marysville-woman"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx9KNUBeNws5wi7xpflUErPGKQvXdWqOvtGnFv7SlzXnh-c235hJqSpJb-_3A",
       "image_credit": "KRCR",
@@ -103,11 +278,46 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEH_ptmBOSSLqaOxx2N9FmCs3LptMpQvkkmC8w52ZKFP4usbUiiPkmBN4ygT0"
         },
         {
-          "url": "https://www.limapagi.id/en/marysville-woman-silver-alert-deactivated",
-          "title": "California CHP Deactivates Silver Alert After Marysville Woman Found",
-          "publisher": "Limapagi",
+          "url": "https://cwibc.co.id/en/chp-finds-missing-marysville-woman",
+          "title": "CHP Finds Missing 65-Year-Old Woman in Marysville",
+          "publisher": "cwibc.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr1WehyK8ZNNJPENtfE1-qItIaUm060OlL3PpBpM6j92idq37eCtcpIz0ILwg"
+        }
+      ]
+    },
+    {
+      "query": "wisconsin volleyball",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T17:40:00Z",
+      "related_news_urls": [
+        "https://www.jsonline.com/story/sports/college/uw/2026/12/11/wisconsin-badgers-volleyball-vs-indiana-score-live-match-updates-ncaa-tournament-bracket-recap--live/93186309007/",
+        "https://uwbadgers.com/news/2026/12/9/volleyball-no-7-badgers-prepare-for-ncaa-regionals",
+        "https://www.channel3000.com/sports/wisconsin-volleyball-s-young-roster-ready-for-sweet-16-challenge/article_220de8b1-a652-471c-b136-4d42463ae62e.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8i5G75FtF4rdTq3YiPephywXhAPis7z7TTyZG5fTrb1HigwDbknE6YxG98C4",
+      "image_credit": "Milwaukee Journal Sentinel",
+      "news": [
+        {
+          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/11/wisconsin-badgers-volleyball-vs-indiana-score-live-match-updates-ncaa-tournament-bracket-recap--live/93186309007/",
+          "title": "Wisconsin volleyball eases past Indiana in Sweet 16 | Live updates, highlights",
+          "publisher": "Milwaukee Journal Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8i5G75FtF4rdTq3YiPephywXhAPis7z7TTyZG5fTrb1HigwDbknE6YxG98C4"
+        },
+        {
+          "url": "https://uwbadgers.com/news/2026/12/9/volleyball-no-7-badgers-prepare-for-ncaa-regionals",
+          "title": "No. 7 Badgers prepare for NCAA Regionals",
+          "publisher": "Wisconsin Badgers",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFOTGb11svQAdT98vn-8i9Awy6y72kLykuB42LZ43Kq7E1OYSoW6PejdN99Ic"
+        },
+        {
+          "url": "https://www.channel3000.com/sports/wisconsin-volleyball-s-young-roster-ready-for-sweet-16-challenge/article_220de8b1-a652-471c-b136-4d42463ae62e.html",
+          "title": "Wisconsin volleyball’s young roster ready for Sweet 16 challenge",
+          "publisher": "Channel 3000",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRVY14xoyyE-dGXUHcchdtiS3aLEPiTfkOrgoVWeiq4v86OJQs90lrRsZffUE"
         }
       ]
     },
@@ -143,200 +353,6 @@
           "publisher": "The Weather Channel",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIzPY2mRC5jadEqlei1TzkDeoqCNffNDNci_gOL__HZUJJPBQnh3zul2vRnk0"
-        }
-      ]
-    },
-    {
-      "query": "wisconsin volleyball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T17:40:00Z",
-      "related_news_urls": [
-        "https://www.jsonline.com/story/sports/college/uw/2026/12/11/wisconsin-badgers-volleyball-vs-indiana-score-live-match-updates-ncaa-tournament-bracket-recap--live/93186309007/",
-        "https://uwbadgers.com/news/2026/12/9/volleyball-no-7-badgers-prepare-for-ncaa-regionals",
-        "https://www.channel3000.com/sports/wisconsin-volleyball-s-young-roster-ready-for-sweet-16-challenge/article_220de8b1-a652-471c-b136-4d42463ae62e.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkaTDL5vaNM7nDCoCm-3Az4kJA4ywYlOq0Q8myo4Z0YAhgUFEAeqSy1lHK4gY",
-      "image_credit": "Milwaukee Journal Sentinel",
-      "news": [
-        {
-          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/11/wisconsin-badgers-volleyball-vs-indiana-score-live-match-updates-ncaa-tournament-bracket-recap--live/93186309007/",
-          "title": "Wisconsin volleyball vs Indiana score, live updates, highlights in NCAA tournament",
-          "publisher": "Milwaukee Journal Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkaTDL5vaNM7nDCoCm-3Az4kJA4ywYlOq0Q8myo4Z0YAhgUFEAeqSy1lHK4gY"
-        },
-        {
-          "url": "https://uwbadgers.com/news/2026/12/9/volleyball-no-7-badgers-prepare-for-ncaa-regionals",
-          "title": "No. 7 Badgers prepare for NCAA Regionals",
-          "publisher": "Wisconsin Badgers",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFOTGb11svQAdT98vn-8i9Awy6y72kLykuB42LZ43Kq7E1OYSoW6PejdN99Ic"
-        },
-        {
-          "url": "https://www.channel3000.com/sports/wisconsin-volleyball-s-young-roster-ready-for-sweet-16-challenge/article_220de8b1-a652-471c-b136-4d42463ae62e.html",
-          "title": "Wisconsin volleyball’s young roster ready for Sweet 16 challenge",
-          "publisher": "Channel 3000",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRVY14xoyyE-dGXUHcchdtiS3aLEPiTfkOrgoVWeiq4v86OJQs90lrRsZffUE"
-        }
-      ]
-    },
-    {
-      "query": "pamela anderson",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T17:30:00Z",
-      "related_news_urls": [
-        "https://graziamagazine.com/us/articles/pamela-anderson-curly-bangs-70s-shag/",
-        "https://www.allure.com/story/pamela-anderson-70s-curly-bangs",
-        "https://www.elle.com/uk/beauty/hair/a74627359/pamela-anderson-shaggy-fringe/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1Pan-N8MnIG8SvtxLYVnrfXDbvYribgsG3fXLu11pyVKGUfQCUldFfcIJsUw",
-      "image_credit": "Grazia",
-      "news": [
-        {
-          "url": "https://graziamagazine.com/us/articles/pamela-anderson-curly-bangs-70s-shag/",
-          "title": "Pamela Anderson Swapped Her Marilyn Monroe Bob for the Hairstyle Everyone Will Want in 2027",
-          "publisher": "Grazia",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1Pan-N8MnIG8SvtxLYVnrfXDbvYribgsG3fXLu11pyVKGUfQCUldFfcIJsUw"
-        },
-        {
-          "url": "https://www.allure.com/story/pamela-anderson-70s-curly-bangs",
-          "title": "I Can't Stop Thinking About Pamela Anderson's Curly Bangs—See the Photos",
-          "publisher": "Allure",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV1Dn42JiC2vYhIp99Uo0klZgFVdGJ8GuiFh8QLCxO2EJE15J2qiIyjG-qSAQ"
-        },
-        {
-          "url": "https://www.elle.com/uk/beauty/hair/a74627359/pamela-anderson-shaggy-fringe/",
-          "title": "Pamela Anderson Updates Her Signature Bob With A Voluminous Shaggy Fringe: How To Recreate It",
-          "publisher": "ELLE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIWrPmM16k9ogppJR1yUGO-1kLY32MSuZJUFgkIt8UaJi6bkmtFLKQajWbY5c"
-        }
-      ]
-    },
-    {
-      "query": "netflix stock",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T17:30:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/netflix-says-subscribers-stuck-around-160302787.html",
-        "https://www.fool.com/investing/2026/12/11/netflix-stock-is-down-36-here-are-5-reasons-2027-could-be-better/",
-        "https://seekingalpha.com/article/4976873-netflix-too-much-pessimism-reflected-in-multiple"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbjMq088ff4h0V6b82CEwRqIXzQpNW7gYsEjs4HbDLzgGGPb8y-NtXawmyrCg",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-says-subscribers-stuck-around-160302787.html",
-          "title": "Netflix Says Subscribers Stuck Around After Its Latest Price Increase. Here's What I Think of the Stock Now.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbjMq088ff4h0V6b82CEwRqIXzQpNW7gYsEjs4HbDLzgGGPb8y-NtXawmyrCg"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/11/netflix-stock-is-down-36-here-are-5-reasons-2027-could-be-better/",
-          "title": "Netflix Stock Is Down 36%. Here Are 5 Reasons 2027 Could Be Better.",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs8PVveFhHgNr2Ap2AWAATJiaMDGBZ9S8TznvdgbFhXGz_DFTYOnUOQWHDCQo"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4976873-netflix-too-much-pessimism-reflected-in-multiple",
-          "title": "Netflix: Too Much Pessimism Reflected In Multiple (NASDAQ:NFLX)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQbUHiyA7XBTTi1jQ-a48dWuqmRJsgF9XOmxlbeUgTzpOqd5pYGxsiw2qytuA"
-        }
-      ]
-    },
-    {
-      "query": "wake forest coach",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-11T17:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
-        "https://www.nytimes.com/athletic/7855150/2026/12/11/jake-dickert-michigan-wake-forest-player-meeting/",
-        "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5UwwAUsmE9aNU5ydgPq7IuqaPEGkxqgYXoDgUJuP75hu-BCEpFTUOfKLuOHE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
-          "title": "Jake Dickert won't coach Wake Forest in CFP",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5UwwAUsmE9aNU5ydgPq7IuqaPEGkxqgYXoDgUJuP75hu-BCEpFTUOfKLuOHE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7855150/2026/12/11/jake-dickert-michigan-wake-forest-player-meeting/",
-          "title": "Jake Dickert won’t coach Wake Forest in College Football Playoff after taking Michigan job - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_g6o7Oy3Ifd5Ic0GD_7bwY_3cKwUcZl5t9Gm8nnuDgIHf0XncLY_9MQDY3XQ"
-        },
-        {
-          "url": "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/",
-          "title": "Jeffries blasts Wake Forest coach for departure, criticizes college sports bill",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ77jl2p9VvMKUDv2SFAbQReOAV8nBnKMH2yg74NfQ7Nx2LFj88yI9pOVkGxEw"
-        }
-      ]
-    },
-    {
-      "query": "netflix world cup",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T17:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
-        "https://www.cnn.com/2026/12/11/media/netflix-world-cup-fox-tv-us-rights",
-        "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRorPltSCgn6wdAI0GuwZZq8e1fBGiYk4NZDywh1GQmZxvPqSJagI6TSEe0l_w",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
-          "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRorPltSCgn6wdAI0GuwZZq8e1fBGiYk4NZDywh1GQmZxvPqSJagI6TSEe0l_w"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/11/media/netflix-world-cup-fox-tv-us-rights",
-          "title": "Netflix beats out Fox to US World Cup TV rights in 2030 and 2034",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbITqKFIMbqeguSksFsT5uOQ3oGh7JzuiDw6QpQJ8QDj74p7TqAY1mMXSGv2I"
-        },
-        {
-          "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
-          "title": "Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThs3oBGpmvOSdw8fQyk1_lhXh-Yk4un0zJYWBI4BDi8Mt2OnBwlewwha9b8bk"
-        }
-      ]
-    },
-    {
-      "query": "al kholood vs al hilal sfc standings",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T17:20:00Z",
-      "related_news_urls": [
-        "https://www.foxsports.com/soccer/saudi-pro-league-al-kholood-vs-al-hilal-dec-11-2026-game-boxscore-1101098"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo",
-      "image_credit": "FOX Sports",
-      "news": [
-        {
-          "url": "https://www.foxsports.com/soccer/saudi-pro-league-al-kholood-vs-al-hilal-dec-11-2026-game-boxscore-1101098",
-          "title": "Al-Kholood vs. Al-Hilal - Live Score - December 11, 2026",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo"
         }
       ]
     }
