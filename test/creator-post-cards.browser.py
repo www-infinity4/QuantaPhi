@@ -247,6 +247,17 @@ def run():
                 assert more.locator('.qcx-mix-entry').count()>=11, 'View More must page actual owner links'
                 expect(more).to_contain_text('oxVpgLW2k2c')
                 expect(more).to_contain_text('O5wUpS5z4SI')
+                load_more=more.get_by_role('button',name='Load more videos')
+                for _ in range(50):
+                    if not load_more.is_visible():
+                        break
+                    before=more.locator('.qcx-mix-entry').count()
+                    load_more.click()
+                    assert more.locator('.qcx-mix-entry').count()>before, 'Load More must advance past 24 videos'
+                else:
+                    raise AssertionError('Owner video pagination did not finish')
+                for video_id in ['xzwUgLLH_nE','NMlQGgvzEkQ']:
+                    expect(more.locator('.qcx-mix-entry').filter(has_text=video_id)).to_have_count(1)
                 more.get_by_role('button',name='Play in card').first.click()
                 expect(more.locator('iframe')).to_have_count(1)
                 reviewed.locator('form.qcx-search-form').get_by_role('button',name='Play in card').click()

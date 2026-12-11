@@ -1,4 +1,4 @@
-import {CREATOR_CHANNELS,parseCreatorInput,mixCreatorVideos,pageCreatorVideos,validCreatorVideo} from './youtube-creator-mixed-core.mjs';
+import {CREATOR_CHANNELS,parseCreatorInput,mixCreatorVideos,validCreatorVideo} from './youtube-creator-mixed-core.mjs';
 import {REVIEWED_OWNER_VIDEO_LINKS} from './youtube-owner-video-links.mjs';
 
 /* One original Oracle media Quick Card; only the selected video is embedded.
@@ -107,7 +107,7 @@ export function mountMixedCreatorCard(root,card){
    const name=parseCreatorInput(raw).handle;
    channelsBox.append(anchor('Added @'+name+' channel','https://www.youtube.com/@'+name+'/videos'));
   }
-  const rows=getRows(chs),shown=pageCreatorVideos(rows,0,visible);
+  const rows=getRows(chs),shown=rows.slice(0,visible);
   feed.replaceChildren();
   status.textContent='Showing '+shown.length+' of '+rows.length+' loaded videos · '+
    (busy?'checking recent public uploads · ':'')+
