@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T08:35:57.678030Z",
+  "checked_at": "2026-12-11T09:01:34.909807Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "ozempic",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T08:30:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/health/pharma/novo-nordisk-nih-to-study-glp-1-drug-as-treatment-for-long-covid-2bf6b95a",
+        "https://www.reuters.com/legal/litigation/novo-nordisk-us-nih-study-semaglutide-long-covid-2026-12-10/",
+        "https://www.usatoday.com/story/money/personal-finance/2026/12/10/ozempic-tested-potential-long-covid-treatment/93174156007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYXgVKYc3PyvXdGZso9rjpoBz9N6H6db4FQTpg87Hyvp-7V0TlMwHb1SoSk88",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/health/pharma/novo-nordisk-nih-to-study-glp-1-drug-as-treatment-for-long-covid-2bf6b95a",
+          "title": "Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYXgVKYc3PyvXdGZso9rjpoBz9N6H6db4FQTpg87Hyvp-7V0TlMwHb1SoSk88"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/novo-nordisk-us-nih-study-semaglutide-long-covid-2026-12-10/",
+          "title": "Novo Nordisk and US NIH to study semaglutide for long COVID",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjK8ACvLMOLqIRqoOvf3CqR_2aYABBoFJMOOvLQRj1y6R_SbbAWgPPZzypI_8"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/10/ozempic-tested-potential-long-covid-treatment/93174156007/",
+          "title": "Can Ozempic alleviate long COVID for millions of Americans?",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz6pPWuEncS4vMO9z4DcICShLTkY-1Z4JQ2pz-IftTKauoDB8TE9MxUtwazVQ"
+        }
+      ]
+    },
     {
       "query": "latest news",
       "approx_searches": "500+",
@@ -116,33 +151,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-11T08:00:00Z",
       "related_news_urls": [
-        "https://www.hardrock.bet/news/2027-golden-globes-odds-nolan-malkovich-and-moore-among-betting-favorites/",
-        "https://www.goldderby.com/gallery/2027-golden-globes-winner-predictions/",
-        "https://www.actionnetwork.com/news/golden-globes-best-actor-in-a-comedy-john-malkovich-is-a-heavy-favorite-says-prediction-markets"
+        "https://www.latimes.com/eta/travel-experiences/accommodations/story/easter-island-hotel-nayara-hangaroa",
+        "https://suaragarut.id/en/nayara-hangaroa-easter-island-film",
+        "https://www.hardrock.bet/news/2027-golden-globes-odds-nolan-malkovich-and-moore-among-betting-favorites/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf6kuN7g3SEIPQzRBKBb3kHwiilrAn5WnZSLpEt-lLDQqtp3NMzQYm-VnIENU",
-      "image_credit": "Hard Rock Bet",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdb69T1y6AlkWYu2T77RLE6jUUC6ReDC2sYcIY6cEaVRrZjwPoy38fMvrqsxg",
+      "image_credit": "Los Angeles Times",
       "news": [
+        {
+          "url": "https://www.latimes.com/eta/travel-experiences/accommodations/story/easter-island-hotel-nayara-hangaroa",
+          "title": "Inside the Easter Island Hotel That Sam Rockwell and John Malkovich Called Home While Filming 'Wild Horse Nine'",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdb69T1y6AlkWYu2T77RLE6jUUC6ReDC2sYcIY6cEaVRrZjwPoy38fMvrqsxg"
+        },
+        {
+          "url": "https://suaragarut.id/en/nayara-hangaroa-easter-island-film",
+          "title": "Nayara Hangaroa Hosts Malkovich During Easter Island Film Shoot",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIlnOFR11BQ7un_wq7hyz5TCZiGe-IzrZgoRV0jwOE7KesjvdZDgAbadSLlwM"
+        },
         {
           "url": "https://www.hardrock.bet/news/2027-golden-globes-odds-nolan-malkovich-and-moore-among-betting-favorites/",
           "title": "2027 Golden Globes Odds: Nolan, Malkovich, and Moore Among Betting Favorites",
           "publisher": "Hard Rock Bet",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf6kuN7g3SEIPQzRBKBb3kHwiilrAn5WnZSLpEt-lLDQqtp3NMzQYm-VnIENU"
-        },
-        {
-          "url": "https://www.goldderby.com/gallery/2027-golden-globes-winner-predictions/",
-          "title": "2027 Golden Globes winner predictions in all 28 categories",
-          "publisher": "Gold Derby",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAa_b9cd3tIVQqn-VwLDpiGdoQNxTWGoNveWx9pxSiNY1o2eVXr0sRVV7I3Nc"
-        },
-        {
-          "url": "https://www.actionnetwork.com/news/golden-globes-best-actor-in-a-comedy-john-malkovich-is-a-heavy-favorite-says-prediction-markets",
-          "title": "Golden Globes Best Actor in a Comedy: John Malkovich Is a Heavy Favorite Says Prediction Markets",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBVbB8WpjfaZ7ebQETUGNKci61cubWfNA3w40_ICxF79H6_SZLtnKliGuLXiI"
         }
       ]
     },
@@ -153,7 +188,7 @@
       "related_news_urls": [
         "https://www.indiewire.com/news/trailers/the-land-of-nod-a24-teaser-skinamarink-director-1235235093/",
         "https://variety.com/2026/film/festivals/josh-safdie-producing-slate-1236963762/",
-        "https://bloody-disgusting.com/movie/3978028/night-terrors-come-for-an-entire-arctic-town-in-skinamarink-directors-the-land-of-nod-teaser/"
+        "https://nofilmschool.com/the-land-of-nod-trailer"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNKIWIeJYiZt4aY7twFD7PKDd2Eb8znfum18ttXKdMDJ1cP4U0o10WIgUpmGM",
       "image_credit": "IndieWire",
@@ -173,11 +208,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShmP7vwNP4xNVJlDjF6m6Txx-KMhp7EGDWwyjEnjYDy5uSw5d4j0PrX925FXs"
         },
         {
-          "url": "https://bloody-disgusting.com/movie/3978028/night-terrors-come-for-an-entire-arctic-town-in-skinamarink-directors-the-land-of-nod-teaser/",
-          "title": "Night Terrors Come For An Entire Arctic Town In 'Skinamarink' Director's 'The Land of Nod' Teaser",
-          "publisher": "Bloody Disgusting",
+          "url": "https://nofilmschool.com/the-land-of-nod-trailer",
+          "title": "A24 Drops Chilling First Teaser for Kyle Edward Ball’s 'The Land of Nod'",
+          "publisher": "No Film School",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt6-sjqT_z-tZYWjMAM9ocbXInr1uWkD-Fk1mqO_jCVMAZfvGEbh9IMtQbILI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb4om2WchZlTafGb-GjqvkqLXV99l-Aam4nhOIVU002hiphY32ZMBgKPWT-Zo"
         }
       ]
     },
@@ -318,41 +353,6 @@
           "publisher": "Kitco",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbVgeVLLjsFGsSUsB--vrCWw5S94wGGcEe6id4oe9XEq7s-GwDKLhl528Lvug"
-        }
-      ]
-    },
-    {
-      "query": "cruise",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T07:30:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/travel/cruise-ship-passenger-missing-caribbean-island-port-call",
-        "https://www.livenowfox.com/news/police-searching-cruise-passenger-who-never-returned-ship-after-caribbean-port-stop",
-        "https://www.yahoo.com/news/world/articles/cruise-passenger-missing-disembarked-ship-173754542.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGmvt7xyVdV2Z450rQhARgea8ylSQqhstr9msdqkzpkQnwNk28VO-24_ibVBg",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/travel/cruise-ship-passenger-missing-caribbean-island-port-call",
-          "title": "Cruise ship passenger goes missing on Caribbean island port call",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGmvt7xyVdV2Z450rQhARgea8ylSQqhstr9msdqkzpkQnwNk28VO-24_ibVBg"
-        },
-        {
-          "url": "https://www.livenowfox.com/news/police-searching-cruise-passenger-who-never-returned-ship-after-caribbean-port-stop",
-          "title": "Police searching for cruise passenger who never returned to ship after Caribbean port stop",
-          "publisher": "LiveNOW from FOX",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqo4lJBAyj3zE-2K1FbznL7maqtjmcp4Y_6cq4_vd87T_IU9DqjKNzTfM9xg4"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/cruise-passenger-missing-disembarked-ship-173754542.html",
-          "title": "Cruise Passenger Missing After He Disembarked Ship at Caribbean Port and Never Returned",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSQtmw1goHDYTvtAzCk7f6-Dxtunw0aLgfXQ_coTC7t_hHSuoz7uoMUPRk7b4"
         }
       ]
     }
