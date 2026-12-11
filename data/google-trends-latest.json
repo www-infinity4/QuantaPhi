@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T15:01:27.265235Z",
+  "checked_at": "2026-12-11T15:33:11.424978Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "teri hatcher",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T15:10:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/entertainment/dean-cain-claims-lois-clark-co-star-teri-hatcher-wanted-date-him-hit-show-wouldnt-do-it",
+        "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/teri-hatcher-dean-cain-superman-political-beliefs-the-sunday-times/93175026007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaJ3eRvuA-igKwxJ-ZZ5zhylZoZCT6MUMjVu9qBze2h6sle7zjYxuNaM9gj24",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/entertainment/dean-cain-claims-lois-clark-co-star-teri-hatcher-wanted-date-him-hit-show-wouldnt-do-it",
+          "title": "Dean Cain claims ‘Lois & Clark’ co-star Teri Hatcher wanted to date him during hit show: ‘I wouldn’t do it’",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaJ3eRvuA-igKwxJ-ZZ5zhylZoZCT6MUMjVu9qBze2h6sle7zjYxuNaM9gj24"
+        },
+        {
+          "url": "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609",
+          "title": "Teri Hatcher says she ‘can’t support’ people with conservative ‘extremeness’ like former costar Dean Cain",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMSYQpPDg2kQV3RYYA2_XIUE5c4IwOUgLrDb9PI8mKTTuDNNxbNttIEx2IxBo"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/teri-hatcher-dean-cain-superman-political-beliefs-the-sunday-times/93175026007/",
+          "title": "Teri Hatcher weighs in on Dean Cain's controversial politics",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQia4mcqvI1McXTqPOy042xxoj2JjeyFLazj8A0srcISS4XH2Q9LkLUcKkhe6o"
+        }
+      ]
+    },
+    {
+      "query": "matt patricia",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T14:50:00Z",
+      "related_news_urls": [
+        "https://www.elevenwarriors.com/ohio-state-football/2026/11/165802/matt-patricia-resigns-after-two-years-as-ohio-states-defensive-coordinator",
+        "https://www.cbssports.com/college-football/news/matt-patricia-resigns-ohio-state-defensive-coordinator/",
+        "https://www.on3.com/news/ohio-state-fires-defensive-coordinator-matt-patricia/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvdL80uAslmapf-RBBeirB2L_aeTzhvVsD5oQQsuJR7McvM7p0EZx67PYx2TI",
+      "image_credit": "Eleven Warriors",
+      "news": [
+        {
+          "url": "https://www.elevenwarriors.com/ohio-state-football/2026/11/165802/matt-patricia-resigns-after-two-years-as-ohio-states-defensive-coordinator",
+          "title": "Matt Patricia Resigns After Two Years as Ohio State's Defensive Coordinator",
+          "publisher": "Eleven Warriors",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvdL80uAslmapf-RBBeirB2L_aeTzhvVsD5oQQsuJR7McvM7p0EZx67PYx2TI"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/matt-patricia-resigns-ohio-state-defensive-coordinator/",
+          "title": "Ohio State DC Matt Patricia resigns: Buckeyes' four-loss season yields first major staff change",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT8p_LXUfKWUGu5zl5bdmsdEuStDC1UZIBTdq99B4e0X4nxbwXufwaUN7Lf8M"
+        },
+        {
+          "url": "https://www.on3.com/news/ohio-state-fires-defensive-coordinator-matt-patricia/",
+          "title": "Ohio State fires defensive coordinator Matt Patricia",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGTHIe4wAkiAdbRRp_Be2DVytkrCo7nJB769c5Xn4KPT0oQ1oXXJTqy8l-4CU"
+        }
+      ]
+    },
+    {
+      "query": "national championship chances ap poll",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T14:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
+        "https://cvillerightnow.com/podcasts/gus-kearns-luke-neer-on-college-basketball-the-week-6-ap-poll/",
+        "https://bvmsports.com/2026/12/09/illinois-houston-lead-week-6-ap-poll-picks-for-ncaa-title/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wNB6HFb-oDh2uBOsKxZbz9bnMxubmLxWsZhMWfZDxJE3NY6LoZ5y313hlu0",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
+          "title": "Ranking the AP top 12 by their likelihood to win the national championship",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wNB6HFb-oDh2uBOsKxZbz9bnMxubmLxWsZhMWfZDxJE3NY6LoZ5y313hlu0"
+        },
+        {
+          "url": "https://cvillerightnow.com/podcasts/gus-kearns-luke-neer-on-college-basketball-the-week-6-ap-poll/",
+          "title": "Gus Kearns & Luke Neer on College Basketball, The Week 6 AP Poll",
+          "publisher": "Cville Right Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGVPVtk-KVT2N_uSAnHoc9RJKzBaU-oFxGEdThIIFA6iRiYBvUcyzJtZgfpiU"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/09/illinois-houston-lead-week-6-ap-poll-picks-for-ncaa-title/",
+          "title": "Illinois, Houston Lead Week 6 AP Poll Picks for NCAA Title",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEAK10sDl4RktRrWX0Q1e7VLvGtXnnjXJUM7GqmPyQA5K4Tf5v8LiTIP7SYmM"
+        }
+      ]
+    },
+    {
+      "query": "passport data",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-11T14:40:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+        "https://www.latimes.com/world-nation/story/2026-12-11/celebrities-politicians-tech-leaders-appear-to-have-been-caught-up-in-huge-passport-hack",
+        "https://www.bbc.com/news/live/c893r22d1yk4t"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGZqunyOZ6eVKdBFQiaJ0-Y4PLmVTDkh0dKuoCLPiCvScoWZWdjFASlFe5NaA",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+          "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGZqunyOZ6eVKdBFQiaJ0-Y4PLmVTDkh0dKuoCLPiCvScoWZWdjFASlFe5NaA"
+        },
+        {
+          "url": "https://www.latimes.com/world-nation/story/2026-12-11/celebrities-politicians-tech-leaders-appear-to-have-been-caught-up-in-huge-passport-hack",
+          "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJV4yVMnfvyKtTYqfpsvqq_-vwTKjBYOPjBvavXt4v6bRr_jKd5Te5WHeOXaM"
+        },
+        {
+          "url": "https://www.bbc.com/news/live/c893r22d1yk4t",
+          "title": "Harry, Meghan and world leaders' passport details apparently leaked in hack - live",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyOjzqkL4rm0KrtbV6O5GgCyOL-_THKsp7ICZG-xgJDHGoJooloaxP3C-lhM"
+        }
+      ]
+    },
     {
       "query": "winston duke",
       "approx_searches": "500+",
       "published_at": "2026-12-11T14:30:00Z",
       "related_news_urls": [
         "https://www.imdb.com/news/ni66145617/?ref_=int_nwr_7",
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-joe-russo-may-221524067.html",
-        "https://www.polygon.com/avengers-doomsday-spider-man-wolverine-appear-tom-holland-hugh-jackman/"
+        "https://www.polygon.com/avengers-doomsday-spider-man-wolverine-appear-tom-holland-hugh-jackman/",
+        "https://www.newsbreak.com/comingsoon-1584027/5059040353416-avengers-doomsday-s-joe-russo-may-have-just-spoiled-huge-mcu-movie-cameo-watch-video"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLOVVrHWGVjvIfabQSIKxAqNmJxZfZ6LngO5v-pI4tlfog5lWCr1K5tCcSrik",
       "image_credit": "IMDb",
@@ -26,24 +166,24 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLOVVrHWGVjvIfabQSIKxAqNmJxZfZ6LngO5v-pI4tlfog5lWCr1K5tCcSrik"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-joe-russo-may-221524067.html",
-          "title": "Avengers: Doomsday’s Joe Russo May Have Just Spoiled Huge MCU Movie Cameo, Watch Video",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzRHVVAXVMTGqTqYy9Cg9BeZa9zAvwm4VEahLqOz6G4w_rfUgWdDeipISVSTI"
-        },
-        {
           "url": "https://www.polygon.com/avengers-doomsday-spider-man-wolverine-appear-tom-holland-hugh-jackman/",
           "title": "Two Marvel Stars Tease Wolverine and Spider-Man Will Appear in Avengers: Doomsday",
           "publisher": "Polygon.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwpB7-foTnMubXoZEPDnpU4RFhZouBD-WP2P_ckQP4MVX_e1773X115pzhA8A"
+        },
+        {
+          "url": "https://www.newsbreak.com/comingsoon-1584027/5059040353416-avengers-doomsday-s-joe-russo-may-have-just-spoiled-huge-mcu-movie-cameo-watch-video",
+          "title": "Avengers: Doomsday’s Joe Russo May Have Just Spoiled Huge MCU Movie Cameo, Watch Video",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwcscpS2xzUYgFNnLgskbxbjYf0jFCD3QPUcvFnIL6zq33Ea3Wi0e4bNL8C8k"
         }
       ]
     },
     {
       "query": "find my app police raid",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-11T14:20:00Z",
       "related_news_urls": [
         "https://denverite.com/2026/12/08/denver-grandma-montbello-swat-raid-lawsuit/",
@@ -78,7 +218,7 @@
     },
     {
       "query": "al kholood vs al-hilal",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-11T14:20:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/c57427z0pvdvt",
@@ -113,7 +253,7 @@
     },
     {
       "query": "rei sakamoto",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-11T14:20:00Z",
       "related_news_urls": [
         "https://www.atptour.com/en/news/kouame-sakamoto-landaluce-cina-next-gen-atp-finals-day-3-preview",
@@ -148,7 +288,7 @@
     },
     {
       "query": "wccftech",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-11T14:10:00Z",
       "related_news_urls": [
         "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
@@ -178,76 +318,6 @@
           "publisher": "Digg",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81KHy627rvs-pCuA0Saos5f3s3WFYNnFeOhhdCZv0x0jGidBNeJyVgd-gwbM"
-        }
-      ]
-    },
-    {
-      "query": "chess game",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-11T14:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
-        "https://new.uschess.org/news/wcc-round-13-sindarov-19th",
-        "https://www.espn.in/chess/story/_/id/50747512/sad-relieved-same-gukesh-loses-crown-gets-career-back"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
-          "title": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk"
-        },
-        {
-          "url": "https://new.uschess.org/news/wcc-round-13-sindarov-19th",
-          "title": "WCC Round 13: Sindarov the 19th",
-          "publisher": "US Chess.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbPQ9PpwqX1FzTRY6UYAMFS11EmFYD6RjHbzslAD0wF49IQgZZ5-iM5Lz29X8"
-        },
-        {
-          "url": "https://www.espn.in/chess/story/_/id/50747512/sad-relieved-same-gukesh-loses-crown-gets-career-back",
-          "title": "'Sad and relieved at the same time' - Gukesh loses crown but gets his career back",
-          "publisher": "ESPN India",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc3Drj8kCt0b2FQuGUo_zAvXZp4T3XdJYheta4mz6hmcDwgI40l2ZihDRVtPM"
-        }
-      ]
-    },
-    {
-      "query": "al-qadsiah fc vs al fateh sc standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-11T14:00:00Z",
-      "related_news_urls": [
-        "https://www.thestadiumbusiness.com/2026/12/10/construction-complete-for-aramco-stadium/",
-        "https://www.goal.com/en/news/historic-win-al-qadsiah-open-saudi-arabia-s-first-world-cup-stadium-and-move-closer-to-al-hilal/bltd458bf2d89b6238c",
-        "https://k24.digital/sports/saudi-arabia-unveils-new-2034-world-cup-venue-featuring-extra-wide-seats-for-plus-size-fans"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL0D1hezo6Eoi-YjemUAns0J1YEWuaeHxJATI2D8CknDoyp-Q_vOZxjqKaPqo",
-      "image_credit": "The Stadium Business",
-      "news": [
-        {
-          "url": "https://www.thestadiumbusiness.com/2026/12/10/construction-complete-for-aramco-stadium/",
-          "title": "Construction complete for Aramco Stadium",
-          "publisher": "The Stadium Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL0D1hezo6Eoi-YjemUAns0J1YEWuaeHxJATI2D8CknDoyp-Q_vOZxjqKaPqo"
-        },
-        {
-          "url": "https://www.goal.com/en/news/historic-win-al-qadsiah-open-saudi-arabia-s-first-world-cup-stadium-and-move-closer-to-al-hilal/bltd458bf2d89b6238c",
-          "title": "Historic win: Al-Qadsiah open Saudi Arabia's first World Cup stadium and move closer to Al-Hilal",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR42LlV0qlpIqK1QkVGVTF4JLN1PmFkracFCsVB4lMWchtkiW9essOCKQlOXTI"
-        },
-        {
-          "url": "https://k24.digital/sports/saudi-arabia-unveils-new-2034-world-cup-venue-featuring-extra-wide-seats-for-plus-size-fans",
-          "title": "Saudi Arabia unveils new 2034 World Cup venue featuring extra-wide seats for plus-size fans",
-          "publisher": "K24 Digital",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzP_c8THs7EqSrtCaWNhteHtmetxu72wpT_UH_f9X2DSukVEB_oBYlT0P_5ww"
         }
       ]
     },
@@ -285,50 +355,6 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY7ksTQDoHSY19yLgEnwS1Q-83TgombUExZD3lydoi95Q08_Gy-3IR84Zzp7o"
         }
       ]
-    },
-    {
-      "query": "3x3",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T14:00:00Z",
-      "related_news_urls": [
-        "https://www.fiba.basketball/en/news/14-teams-one-title-why-every-team-can-win-the-world-tour-final",
-        "https://www.cbc.ca/player/play/video/9.7449951",
-        "https://cwibc.co.id/en/fiba-world-tour-final-niteroi-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjxmtpZRi8dLyVe0okw98e0ub6TSzXFbOxDMX9aUU0ryW7uTc0AldQtUCF_WM",
-      "image_credit": "FIBA",
-      "news": [
-        {
-          "url": "https://www.fiba.basketball/en/news/14-teams-one-title-why-every-team-can-win-the-world-tour-final",
-          "title": "14 teams, one title: Why every team can win the World Tour Final",
-          "publisher": "FIBA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjxmtpZRi8dLyVe0okw98e0ub6TSzXFbOxDMX9aUU0ryW7uTc0AldQtUCF_WM"
-        },
-        {
-          "url": "https://www.cbc.ca/player/play/video/9.7449951",
-          "title": "FIBA Men's 3X3 Basketball World Tour Final: Day 2 - Rio de Janeiro",
-          "publisher": "CBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1fAMx0CwAnPrcJOVbUdtYLHtKyXxJJIqNmYmXtRmfo0QB8RCjNCTMOJVfv3s"
-        },
-        {
-          "url": "https://cwibc.co.id/en/fiba-world-tour-final-niteroi-2026",
-          "title": "Fourteen Teams Chase World Tour Glory in Brazil December 12-13",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAcwCxygqX-4a058bEwQZH_ylSiK-yK-vcX3Olj1LeUCl_Em8xtobRjyLJ4Xg"
-        }
-      ]
-    },
-    {
-      "query": "brad gerstner",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T13:50:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
     }
   ]
 }
