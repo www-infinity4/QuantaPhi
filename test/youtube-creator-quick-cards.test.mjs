@@ -372,6 +372,8 @@ test('owner-submitted uvqqCjk_aXs has exactly one public media Quick Card with u
  assert.equal(departmentFor(card),'media');
 });
 
+// Keep the owner-specific source and review-ledger regression in the Creator workflow.
+import './youtube-owner-WKIVlHQRXF4.test.mjs';
 
 test('owner _0T9WJ3ekWU original link has one source-only Oracle Public/Media Quick Card',async()=>{
  const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
