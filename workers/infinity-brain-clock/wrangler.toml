@@ -18,6 +18,14 @@ environment = "production"
 # Verified active production version: the models service exports BrainModels.
 entrypoint = "BrainModels"
 
+# Private capability on the existing tool Worker. Deploy its WatsonWriter
+# entrypoint first; the Watson token remains there and is never copied here.
+[[services]]
+binding = "WATSON_WRITER_SERVICE"
+service = "bubbles-tools"
+environment = "production"
+entrypoint = "WatsonWriter"
+
 # Preserve the existing authenticated bot-wallet settlement service on redeploy.
 # It is a default service entrypoint, not BrainModels.
 [[services]]
@@ -56,3 +64,6 @@ binding = "WRITER_AI"
 # Refuse to stage an update if the existing payout secret is not configured.
 [secrets]
 required = ["BOT_WORK_SECRET"]
+
+[vars]
+WATSON_WRITER_PROVIDER = "watson-service"

@@ -244,6 +244,29 @@ test('direct generic errors and caller wording never create a global quota marke
  assert.equal(calls,1);assert.equal(f.memory.has(directQuotaKey),false);
 });
 
+test('private Watson inference retains the direct owner lease and existing cooldown boundaries',async()=>{
+ let calls=0;
+ const f=directQuotaFixture(()=>assert.fail('no original-account inference'));
+ f.clock.env.WATSON_WRITER_PROVIDER='watson-service';
+ f.clock.env.WATSON_WRITER_SERVICE={async run(){calls++;return {ok:true,result:{response:'private fixture'}};}};
+ const model='@cf/openai/gpt-oss-120b';
+ assert.equal((await f.clock.directModel(f.body,f.leaseKey,model,{})).response,'private fixture');
+ f.memory.set(directQuotaKey,{error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:Date.now()+60000});
+ await assert.rejects(f.clock.directModel(f.body,f.leaseKey,model,{}),/provider_quota_exhausted/);
+ assert.equal(calls,1,'changing provider must not silently erase a live cooldown');
+ f.memory.delete(directQuotaKey);
+ f.memory.set(f.leaseKey,{directRequestId:f.body.requestId,leaseUntil:Date.now()-1});
+ await assert.rejects(f.clock.directModel(f.body,f.leaseKey,model,{}),/writer_lease_rejected/);
+ assert.equal(calls,1,'an expired owner lease never reaches the private service');
+ f.memory.set(f.leaseKey,{directRequestId:f.body.requestId,leaseUntil:Date.now()+60000});
+ f.clock.env.WATSON_WRITER_SERVICE.run=async()=>{
+  calls++;f.memory.set(f.leaseKey,{directRequestId:'replacement',leaseUntil:Date.now()+60000});
+  return {ok:true,result:{response:'stale private fixture'}};
+ };
+ await assert.rejects(f.clock.directModel(f.body,f.leaseKey,model,{}),/writer_lease_rejected/);
+ assert.equal(calls,2);
+});
+
 function directWorkflowQuotaFixture(t,{checkpointFailure=false}={}){
  let calls=0,dispatches=0;
  const f=directQuotaFixture(async model=>{
