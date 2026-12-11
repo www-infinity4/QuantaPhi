@@ -3,12 +3,47 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T14:34:09.797791Z",
+  "checked_at": "2026-12-11T15:01:27.265235Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "winston duke",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T14:30:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66145617/?ref_=int_nwr_7",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-joe-russo-may-221524067.html",
+        "https://www.polygon.com/avengers-doomsday-spider-man-wolverine-appear-tom-holland-hugh-jackman/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLOVVrHWGVjvIfabQSIKxAqNmJxZfZ6LngO5v-pI4tlfog5lWCr1K5tCcSrik",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66145617/?ref_=int_nwr_7",
+          "title": "Hugh Jackman Seemingly Confirmed For Avengers: Doomsday By Black Panther Star",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLOVVrHWGVjvIfabQSIKxAqNmJxZfZ6LngO5v-pI4tlfog5lWCr1K5tCcSrik"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-joe-russo-may-221524067.html",
+          "title": "Avengers: Doomsday’s Joe Russo May Have Just Spoiled Huge MCU Movie Cameo, Watch Video",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzRHVVAXVMTGqTqYy9Cg9BeZa9zAvwm4VEahLqOz6G4w_rfUgWdDeipISVSTI"
+        },
+        {
+          "url": "https://www.polygon.com/avengers-doomsday-spider-man-wolverine-appear-tom-holland-hugh-jackman/",
+          "title": "Two Marvel Stars Tease Wolverine and Spider-Man Will Appear in Avengers: Doomsday",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwpB7-foTnMubXoZEPDnpU4RFhZouBD-WP2P_ckQP4MVX_e1773X115pzhA8A"
+        }
+      ]
+    },
+    {
       "query": "find my app police raid",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T14:20:00Z",
       "related_news_urls": [
         "https://denverite.com/2026/12/08/denver-grandma-montbello-swat-raid-lawsuit/",
@@ -43,12 +78,12 @@
     },
     {
       "query": "al kholood vs al-hilal",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T14:20:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/c57427z0pvdvt",
-        "https://www.livescore.com/en/news/football/more/two-sudden-injuries-al-hilal-lose-bounou-and-kannos-back-ups-for-al-kholood-clash-goal/",
-        "https://www.goal.com/en-ke/tickets-travel/match/al-nassr-fc-al-hilal-tickets/A~bltbeee504c7c9453ac"
+        "https://alhilal.com/en/news/al-hilal-concludes-preparations-for-al-kholood-match",
+        "https://www.livescore.com/en/news/football/more/two-sudden-injuries-al-hilal-lose-bounou-and-kannos-back-ups-for-al-kholood-clash-goal/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
       "image_credit": "BBC",
@@ -61,18 +96,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
         },
         {
+          "url": "https://alhilal.com/en/news/al-hilal-concludes-preparations-for-al-kholood-match",
+          "title": "Al-Hilal Concludes Preparations for Al-Kholood Match",
+          "publisher": "الموقع الرسمي لنادي الهلال السعودي",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ4DSgwN1LK7QgsfvEsCu1LP_hJxkIM0ZpHi3eSMoZqILt5BTwVDRdNh_n6mM"
+        },
+        {
           "url": "https://www.livescore.com/en/news/football/more/two-sudden-injuries-al-hilal-lose-bounou-and-kannos-back-ups-for-al-kholood-clash-goal/",
           "title": "Two sudden injuries: Al-Hilal lose Bounou and Kanno's back-ups for Al-Kholood clash",
           "publisher": "LiveScore",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHcpYkaTrUSKBhY1Ev9AT1HpLPXmiMjATe2McFtlBnIeNmefhWkbfsDmnyOq0"
-        },
-        {
-          "url": "https://www.goal.com/en-ke/tickets-travel/match/al-nassr-fc-al-hilal-tickets/A~bltbeee504c7c9453ac",
-          "title": "How to get Al Nassr FC vs Al Hilal tickets: Saudi Pro League prices, fixture information, last-minute sales & more",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqUlSjHhvt2PcF2d4C0U8KH3mf8A_aEVPMUkHggUxj_SRBQwnaLpjuMSPkyYg"
         }
       ]
     },
@@ -143,6 +178,76 @@
           "publisher": "Digg",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81KHy627rvs-pCuA0Saos5f3s3WFYNnFeOhhdCZv0x0jGidBNeJyVgd-gwbM"
+        }
+      ]
+    },
+    {
+      "query": "chess game",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-11T14:10:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
+        "https://new.uschess.org/news/wcc-round-13-sindarov-19th",
+        "https://www.espn.in/chess/story/_/id/50747512/sad-relieved-same-gukesh-loses-crown-gets-career-back"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
+          "title": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk"
+        },
+        {
+          "url": "https://new.uschess.org/news/wcc-round-13-sindarov-19th",
+          "title": "WCC Round 13: Sindarov the 19th",
+          "publisher": "US Chess.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbPQ9PpwqX1FzTRY6UYAMFS11EmFYD6RjHbzslAD0wF49IQgZZ5-iM5Lz29X8"
+        },
+        {
+          "url": "https://www.espn.in/chess/story/_/id/50747512/sad-relieved-same-gukesh-loses-crown-gets-career-back",
+          "title": "'Sad and relieved at the same time' - Gukesh loses crown but gets his career back",
+          "publisher": "ESPN India",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc3Drj8kCt0b2FQuGUo_zAvXZp4T3XdJYheta4mz6hmcDwgI40l2ZihDRVtPM"
+        }
+      ]
+    },
+    {
+      "query": "al-qadsiah fc vs al fateh sc standings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T14:00:00Z",
+      "related_news_urls": [
+        "https://www.thestadiumbusiness.com/2026/12/10/construction-complete-for-aramco-stadium/",
+        "https://www.goal.com/en/news/historic-win-al-qadsiah-open-saudi-arabia-s-first-world-cup-stadium-and-move-closer-to-al-hilal/bltd458bf2d89b6238c",
+        "https://k24.digital/sports/saudi-arabia-unveils-new-2034-world-cup-venue-featuring-extra-wide-seats-for-plus-size-fans"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL0D1hezo6Eoi-YjemUAns0J1YEWuaeHxJATI2D8CknDoyp-Q_vOZxjqKaPqo",
+      "image_credit": "The Stadium Business",
+      "news": [
+        {
+          "url": "https://www.thestadiumbusiness.com/2026/12/10/construction-complete-for-aramco-stadium/",
+          "title": "Construction complete for Aramco Stadium",
+          "publisher": "The Stadium Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL0D1hezo6Eoi-YjemUAns0J1YEWuaeHxJATI2D8CknDoyp-Q_vOZxjqKaPqo"
+        },
+        {
+          "url": "https://www.goal.com/en/news/historic-win-al-qadsiah-open-saudi-arabia-s-first-world-cup-stadium-and-move-closer-to-al-hilal/bltd458bf2d89b6238c",
+          "title": "Historic win: Al-Qadsiah open Saudi Arabia's first World Cup stadium and move closer to Al-Hilal",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR42LlV0qlpIqK1QkVGVTF4JLN1PmFkracFCsVB4lMWchtkiW9essOCKQlOXTI"
+        },
+        {
+          "url": "https://k24.digital/sports/saudi-arabia-unveils-new-2034-world-cup-venue-featuring-extra-wide-seats-for-plus-size-fans",
+          "title": "Saudi Arabia unveils new 2034 World Cup venue featuring extra-wide seats for plus-size fans",
+          "publisher": "K24 Digital",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzP_c8THs7EqSrtCaWNhteHtmetxu72wpT_UH_f9X2DSukVEB_oBYlT0P_5ww"
         }
       ]
     },
@@ -224,111 +329,6 @@
       "image_url": null,
       "image_credit": "",
       "news": []
-    },
-    {
-      "query": "jan kumstat",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T13:50:00Z",
-      "related_news_urls": [
-        "https://www.atptour.com/en/news/kouame-kumstat-sakamoto-basile-next-gen-atp-finals-2026-thursday",
-        "https://www.codesports.com.au/cricket/the-rocc-cooks-up-another-wicket-in-perth/video/2b44a554acaa2ca8561ae3d3c0a031a8",
-        "https://www.thechronicle.com.au/sport/kumstat-records-fastestever-win-at-nextgen-finals-in-sakamoto-thrashing/video/d478463025353eec1b98429f9c9b0d97"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5YOu-KsNJSdrkAhSUiVH1IuLpI4ZFT4rAae8qufxdOdxBU9VFZltHVg7UE6c",
-      "image_credit": "ATP Tour",
-      "news": [
-        {
-          "url": "https://www.atptour.com/en/news/kouame-kumstat-sakamoto-basile-next-gen-atp-finals-2026-thursday",
-          "title": "Kumstat books SF spot at Next Gen ATP Finals",
-          "publisher": "ATP Tour",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5YOu-KsNJSdrkAhSUiVH1IuLpI4ZFT4rAae8qufxdOdxBU9VFZltHVg7UE6c"
-        },
-        {
-          "url": "https://www.codesports.com.au/cricket/the-rocc-cooks-up-another-wicket-in-perth/video/2b44a554acaa2ca8561ae3d3c0a031a8",
-          "title": "The Rocc cooks up another wicket in Perth",
-          "publisher": "CODE Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGb_9Zbvon5qoN1ExvksXfhrkp7oT93Vu8LsYWobzos0kWHN-zH4DymGXyKMw"
-        },
-        {
-          "url": "https://www.thechronicle.com.au/sport/kumstat-records-fastestever-win-at-nextgen-finals-in-sakamoto-thrashing/video/d478463025353eec1b98429f9c9b0d97",
-          "title": "Kumstat records fastest-ever win at NextGen Finals in Sakamoto thrashing",
-          "publisher": "Toowoomba Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnfex05TGcYhLb4bpih3cgan3GSl95Gfu4S7rt7XMyAS9VP60C_Q09vfPpsBs"
-        }
-      ]
-    },
-    {
-      "query": "tulsa king episode 9",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T13:40:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66140041/?ref_=int_nwr_2",
-        "https://www.cbsnews.com/boston/video/new-episode-of-tulsa-king-s4-streaming-on-paramount/",
-        "https://drgnews.com/2026/12/08/tulsa-king-why-did-spoiler-kill-dwights-girlfriend-margaret/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1Cg_CZTLzktycLTz1YsNdszxJpXwvXwMIaQLQ1U7ItzC6PMMu25gaZl54SZs",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66140041/?ref_=int_nwr_2",
-          "title": "Tulsa King Season 4 Episode 8 Recap: Dwight Finally Uncovers the Truth Behind Margaret’s Plane Crash",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1Cg_CZTLzktycLTz1YsNdszxJpXwvXwMIaQLQ1U7ItzC6PMMu25gaZl54SZs"
-        },
-        {
-          "url": "https://www.cbsnews.com/boston/video/new-episode-of-tulsa-king-s4-streaming-on-paramount/",
-          "title": "New episode of \"Tulsa King\" S4 streaming on Paramount+",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8KOjj8IkoNcDWrQpMZZBlLU9qC9pQtYMkI4mmNBhVw7xlvk1W8OAU2QidzrI"
-        },
-        {
-          "url": "https://drgnews.com/2026/12/08/tulsa-king-why-did-spoiler-kill-dwights-girlfriend-margaret/",
-          "title": "Tulsa King: Why Did [SPOILER] Kill Dwight’s Girlfriend Margaret?",
-          "publisher": "DRGNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzYzTSFHH_onqyhOpf8AtzfqRru0jTJxUk17doMQ6FZp97jShc3gTNqwwZlPU"
-        }
-      ]
-    },
-    {
-      "query": "snow",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-11T13:30:00Z",
-      "related_news_urls": [
-        "https://www.accuweather.com/en/winter-weather/major-mid-december-storm-brewing-heavy-rain-flooding-in-east-rain-and-accumulating-snow-for-midwest/1971956",
-        "https://weather.com/2026/12/11/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
-        "https://www.foxweather.com/weather-news/rain-southeast-super-el-nino-driven-east-coast-storm-next-week"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ9NnfEXjuutu4u5CrCWI7iZ6T1jOpUd3Expy9J17-0xE7VWEfJnRTNgiGyOw",
-      "image_credit": "AccuWeather",
-      "news": [
-        {
-          "url": "https://www.accuweather.com/en/winter-weather/major-mid-december-storm-brewing-heavy-rain-flooding-in-east-rain-and-accumulating-snow-for-midwest/1971956",
-          "title": "Major mid-December storm brewing: heavy rain, flooding in East; rain and accumulating snow for Midwest",
-          "publisher": "AccuWeather",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ9NnfEXjuutu4u5CrCWI7iZ6T1jOpUd3Expy9J17-0xE7VWEfJnRTNgiGyOw"
-        },
-        {
-          "url": "https://weather.com/2026/12/11/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
-          "title": "Next storm to soak South, East this weekend into Monday",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-0JQ272m6dvV5RCok7W4LfDuvDck5KGTKS4jlsxSYQ3sM1EcCPVwcrmYu7Vs"
-        },
-        {
-          "url": "https://www.foxweather.com/weather-news/rain-southeast-super-el-nino-driven-east-coast-storm-next-week",
-          "title": "Severe storms race through the Carolinas ahead of a stronger El Niño-fueled system set to soak the eastern US",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDqmMsuf8kwqm6Ax4iLDDyJwIdTojCxZ4sPeN5U6mlky_RJd67WH-e4rj1PRM"
-        }
-      ]
     }
   ]
 }
