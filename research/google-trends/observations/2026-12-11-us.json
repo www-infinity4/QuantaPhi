@@ -3,314 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T02:01:28.854691Z",
+  "checked_at": "2026-12-11T02:37:19.609563Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "capitals vs kraken",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T01:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/capitals/news/little-pro-has-big-expectations-of-himself",
-        "https://russianmachineneverbreaks.com/2026/12/10/capitals-morning-skate-jakob-chychrun-jordan-kyrou-injury-ilya-protas-logan-thompson-kraken/",
-        "https://www.oregonlive.com/tv/2026/12/how-to-watch-the-seattle-kraken-vs-washington-capitals-for-free-tonight.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1XQKOdGsO9AGjF9bYPbc6BibNaZV2e65CP8pj6U8Bw-4s1sbbPeXHw6RQR-w",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/capitals/news/little-pro-has-big-expectations-of-himself",
-          "title": "\"Little Pro\" Has Big Expectations of Himself",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1XQKOdGsO9AGjF9bYPbc6BibNaZV2e65CP8pj6U8Bw-4s1sbbPeXHw6RQR-w"
-        },
-        {
-          "url": "https://russianmachineneverbreaks.com/2026/12/10/capitals-morning-skate-jakob-chychrun-jordan-kyrou-injury-ilya-protas-logan-thompson-kraken/",
-          "title": "Capitals morning skate: Latest on Jakob Chychrun and Jordan Kyrou’s injury recovery, Spencer Carbery on Ilya Protas, and Logan Thompson back in net",
-          "publisher": "RMNB",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCj7Mpp5p_5hn51r62ipv3dzeFBlYFcHMLegkb_IX2rhI0ULxK8iV-iJKK9qQ"
-        },
-        {
-          "url": "https://www.oregonlive.com/tv/2026/12/how-to-watch-the-seattle-kraken-vs-washington-capitals-for-free-tonight.html",
-          "title": "How to watch the Seattle Kraken vs. Washington Capitals for free tonight",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPFbwVhs3IsUbSDYCvz2KdgkwCDV4RCohRiP6x6109N7gIGYLM6OG7_R32rtE"
-        }
-      ]
-    },
-    {
-      "query": "morgan moses",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T01:40:00Z",
-      "related_news_urls": [
-        "https://www.bdtonline.com/sports/national_sports/bills-patriots-football/image_2be6f1c0-bea1-5d89-89a6-35e0492b78aa.html",
-        "https://www.heraldandnews.com/ap_news/sports/bills-patriots-football/image_1feeb169-2378-54f4-9e7c-4b9a56b227fe.html",
-        "https://www.couriernews.com/sports/bills-patriots-football/image_25873405-4608-507b-82e3-62167462e651.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3xzcgDnVW02vK_B4q_GoYuhp-6kEECY3emWC6DZlS6F8FtmKX320ulijTO2Y",
-      "image_credit": "Bluefield Daily Telegraph",
-      "news": [
-        {
-          "url": "https://www.bdtonline.com/sports/national_sports/bills-patriots-football/image_2be6f1c0-bea1-5d89-89a6-35e0492b78aa.html",
-          "title": "Bills Patriots Football",
-          "publisher": "Bluefield Daily Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3xzcgDnVW02vK_B4q_GoYuhp-6kEECY3emWC6DZlS6F8FtmKX320ulijTO2Y"
-        },
-        {
-          "url": "https://www.heraldandnews.com/ap_news/sports/bills-patriots-football/image_1feeb169-2378-54f4-9e7c-4b9a56b227fe.html",
-          "title": "Bills Patriots Football",
-          "publisher": "Herald and News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSDHIlorDYYlDaMFmsgljqSmEnPyv79DV5ory_AcdMDyEqAWCxhCozUMOfCjM"
-        },
-        {
-          "url": "https://www.couriernews.com/sports/bills-patriots-football/image_25873405-4608-507b-82e3-62167462e651.html",
-          "title": "Bills Patriots Football",
-          "publisher": "couriernews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzP0RifxLSGj4vjEso9wzg-SHqKI_kUkBjr2Zran_pCgeXD0v7Il1jibO5npI"
-        }
-      ]
-    },
-    {
-      "query": "fallout season 3",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T01:40:00Z",
-      "related_news_urls": [
-        "https://adigitalboom.com/culture/fallout-season-3/",
-        "https://fallout.bethesda.net/en-US/news/fallout-shelter-the-experiment-amazon-prime-debut-trailer",
-        "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRb348tYmWBbvn1zbpADNSAW-kSTvdVRYW04CgFXISj30ZZqYLN5sHr8CpbE30",
-      "image_credit": "Digital Boom",
-      "news": [
-        {
-          "url": "https://adigitalboom.com/culture/fallout-season-3/",
-          "title": "Fallout Season 3: Release Date, Cast and What We Know",
-          "publisher": "Digital Boom",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRb348tYmWBbvn1zbpADNSAW-kSTvdVRYW04CgFXISj30ZZqYLN5sHr8CpbE30"
-        },
-        {
-          "url": "https://fallout.bethesda.net/en-US/news/fallout-shelter-the-experiment-amazon-prime-debut-trailer",
-          "title": "Fallout Shelter: The Experiment Debut Trailer",
-          "publisher": "Bethesda.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ16s107umikIvIjqKRnUlkGiYHgxKnLdHUIfGaoCWfzD2u4mHlWjW5uB9gF64"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/",
-          "title": "‘Fallout Shelter: The Experiment’ Trailer: 30 Contestants Test Their Post-Apocalyptic Skills in Prime Video Reality Series",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3NCLsspqx_DhXSqsao4G0zVL2SNoIVEnDw7YJ3lFXCFISN54bYNcmNgtZ8Ig"
-        }
-      ]
-    },
-    {
-      "query": "new godzilla movie",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T01:40:00Z",
-      "related_news_urls": [
-        "https://mtgrocks.com/mtg-ghidorah-king-of-the-cosmos-price-spike/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5dIIDTvUIW5PNL8UMI13Bh1dZr4t2TfC9_0XvtHnsxw7fIoMb6WDJ92alPEk",
-      "image_credit": "MTG Rocks",
-      "news": [
-        {
-          "url": "https://mtgrocks.com/mtg-ghidorah-king-of-the-cosmos-price-spike/",
-          "title": "MTG Ghidorah, King of the Cosmos Price Hits $165 Thanks to New Godzilla Movie",
-          "publisher": "MTG Rocks",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5dIIDTvUIW5PNL8UMI13Bh1dZr4t2TfC9_0XvtHnsxw7fIoMb6WDJ92alPEk"
-        }
-      ]
-    },
-    {
-      "query": "drake maye",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-11T01:30:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/sports/nfl/patriots/2026/12/10/drake-maye-injury-update-when-will-patriots-qb-return/93154177007/",
-        "https://sports.yahoo.com/nfl/articles/happened-drake-maye-return-latest-000039651.html",
-        "https://www.bostonherald.com/2026/12/09/mike-vrabel-provides-update-on-patriots-qb-drake-maye-staying-involved/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdUMoY6sBU7Rm_fqqERfTsh35dfCLsNspW2PKp-Gd8vkaIcL-xjpFpCG1GPHs",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/patriots/2026/12/10/drake-maye-injury-update-when-will-patriots-qb-return/93154177007/",
-          "title": "What happened to Drake Maye? Latest on Patriots QB's injury, potential return date",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdUMoY6sBU7Rm_fqqERfTsh35dfCLsNspW2PKp-Gd8vkaIcL-xjpFpCG1GPHs"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/happened-drake-maye-return-latest-000039651.html",
-          "title": "What Happened to Drake Maye and When Will He Return? Latest Update on Patriots QB’s Injury and Why He’s Out in Week 14 vs. Vikings",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnVrETLKqCKZZskusQ-5jyaB3Uj0SaVBa6y-ZR2lCWRfuTcFqmGNJe4cdKmWc"
-        },
-        {
-          "url": "https://www.bostonherald.com/2026/12/09/mike-vrabel-provides-update-on-patriots-qb-drake-maye-staying-involved/",
-          "title": "Mike Vrabel provides update on Patriots QB Drake Maye staying involved",
-          "publisher": "Boston Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOC9rQFlmki2qEvSKh2Pz0Ai2Dbco1pCBWsEBE3C1hkCR39G7Uublm1hJfNE"
-        }
-      ]
-    },
-    {
-      "query": "robert kraft",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T01:30:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
-    },
-    {
-      "query": "rhamondre stevenson",
+      "query": "michael j fox",
       "approx_searches": "2000+",
-      "published_at": "2026-12-11T01:30:00Z",
+      "published_at": "2026-12-11T02:20:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/watch/nfl/video/why-rhamondre-stevenson-is-key-for-the-patriots",
-        "https://sports.yahoo.com/nfl/articles/patriots-injury-rhamondre-stevenson-playing-221750186.html",
-        "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-rhamondre-stevenson-vs-josh-jacobs"
+        "https://www.tvinsider.com/1325459/family-ties-cast-reunites-37-years-after-show-ended-reunion-actors-now-photo/",
+        "https://graziamagazine.com/us/articles/michael-j-fox-and-tracy-pollan-met-on-family-ties-in-1985-they-have-now-been-married-for-38-years-25497/",
+        "https://www.thelist.com/2342309/nearly-40-years-after-family-ties-ended-keatons-reunited-cast-80s-nostalgia/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyzQQ_GUmPTJGciOgHC7nlsPR7YUeBKbDOt8bPhsWbZYB9bAqO5VNiqAFPhSk",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYaSHOAWISuI4NhxEo_kzHKoFuXox-9KQUa0w87QG9OrnlRp65t6c2yx1Eccc",
+      "image_credit": "TV Insider",
       "news": [
         {
-          "url": "https://www.cbssports.com/watch/nfl/video/why-rhamondre-stevenson-is-key-for-the-patriots",
-          "title": "Why Rhamondre Stevenson Is Key for the Patriots",
-          "publisher": "CBS Sports",
+          "url": "https://www.tvinsider.com/1325459/family-ties-cast-reunites-37-years-after-show-ended-reunion-actors-now-photo/",
+          "title": "‘Family Ties’ Cast Reunites 37 Years After Show Ended — See Them Today",
+          "publisher": "TV Insider",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyzQQ_GUmPTJGciOgHC7nlsPR7YUeBKbDOt8bPhsWbZYB9bAqO5VNiqAFPhSk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYaSHOAWISuI4NhxEo_kzHKoFuXox-9KQUa0w87QG9OrnlRp65t6c2yx1Eccc"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/patriots-injury-rhamondre-stevenson-playing-221750186.html",
-          "title": "Patriots injury update: Is Rhamondre Stevenson playing in Week 14?",
-          "publisher": "Yahoo Sports",
+          "url": "https://graziamagazine.com/us/articles/michael-j-fox-and-tracy-pollan-met-on-family-ties-in-1985-they-have-now-been-married-for-38-years-25497/",
+          "title": "Michael J. Fox and Tracy Pollan Met on 'Family Ties' in 1985. They Have Now Been Married for 38 Years",
+          "publisher": "Grazia",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM3JxqulhqGZnMs8PcVBL-5F8EmkPsZNRF-8dC71UUtNGILlMtVHmeLv82bqU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBrRmZD6BfuLbQr3dKWYDO2FtruozAeJq-gxOT453mk2lQ6yRCQQGCMWNXIb0"
         },
         {
-          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-rhamondre-stevenson-vs-josh-jacobs",
-          "title": "Fantasy Football Week 14 Start ‘Em, Sit ‘Em: Rhamondre Stevenson vs. Josh Jacobs",
+          "url": "https://www.thelist.com/2342309/nearly-40-years-after-family-ties-ended-keatons-reunited-cast-80s-nostalgia/",
+          "title": "Nearly 40 Years After Family Ties Ended, The Keatons Reunited In Joyful Photo Full Of '80s Nostalgia",
+          "publisher": "The List",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc6_f8KkRdTATMBYloCbrW5bSZDKXso8ohUqbcw4F-9xbqoJ7Ndid9XNU_VCk"
+        }
+      ]
+    },
+    {
+      "query": "josé castillo",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-11T02:20:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17617218/chivas-intrascendente-arbitro-final-jose-castillo",
+        "https://www.si.com/es-us/milito-advierte-que-no-se-va-a-involucrar-en-polemicas-arbitrales-en-la-final-vs-cruz-azul",
+        "https://www.mediotiempo.com/futbol/liga-mx/gabriel-milito-evita-hablar-del-arbitraje-previo-final-chivas-cruz-azul-apertura-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-zzsI4s5cs_n818PjGDebu-46-8ZAuJ1P-rhp_2_gfip8trfZ9S4p0CydQUI",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17617218/chivas-intrascendente-arbitro-final-jose-castillo",
+          "title": "Para Chivas, \"intrascendente\" el árbitro para la final",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-zzsI4s5cs_n818PjGDebu-46-8ZAuJ1P-rhp_2_gfip8trfZ9S4p0CydQUI"
+        },
+        {
+          "url": "https://www.si.com/es-us/milito-advierte-que-no-se-va-a-involucrar-en-polemicas-arbitrales-en-la-final-vs-cruz-azul",
+          "title": "Milito advierte que no se va a involucrar en polémicas arbitrales en la final vs Cruz Azul",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFEcHr-J-JC5UCY0WQrEove6Nr1LIYzVYMd2v9lFYyDyWembVtkFOumFwVZL4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4TG1tOAyHsF5sACj7GUK2Ybwkm8qp9F2VDBUNSgKfNmX1P2_P0-Ka4O-BfCk"
+        },
+        {
+          "url": "https://www.mediotiempo.com/futbol/liga-mx/gabriel-milito-evita-hablar-del-arbitraje-previo-final-chivas-cruz-azul-apertura-2026",
+          "title": "Milito evita hablar del mal arbitraje, pero afirma que 'podría sacar una lista interminable'",
+          "publisher": "Mediotiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4joHpB4b6HTeN_eRSBXbYgiYpvfESiZfQ7yWHcz71u1lHS77u63u6vNLIMFE"
         }
       ]
     },
     {
-      "query": "christian elliss",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T01:30:00Z",
+      "query": "ufc 335",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T02:20:00Z",
       "related_news_urls": [
-        "https://www.bostonherald.com/2026/12/07/patriots-finally-get-encouraging-news-on-injury-front-after-win-over-bills/",
-        "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills",
-        "https://patriotswire.usatoday.com/story/sports/nfl/patriots/2026/12/03/what-hearing-gillette-stadium-thursday-week-13/93071950007/"
+        "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-odds-news-location-charles-oliveira-diego-lopes/",
+        "https://sports.yahoo.com/mma/articles/charles-oliveira-defends-bmf-belt-021517551.html",
+        "https://www.sherdog.com/news/articles/1/Preview-UFC-335-Oliveira-vs-Lopes-203917"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI0OmORqvYHZ_MrhXiLQa50TzZ3raTG6vubyowqAtMn11BR1BPd1Iwfct4a18",
-      "image_credit": "Boston Herald",
-      "news": [
-        {
-          "url": "https://www.bostonherald.com/2026/12/07/patriots-finally-get-encouraging-news-on-injury-front-after-win-over-bills/",
-          "title": "Patriots finally get encouraging news on injury front after win over Bills",
-          "publisher": "Boston Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI0OmORqvYHZ_MrhXiLQa50TzZ3raTG6vubyowqAtMn11BR1BPd1Iwfct4a18"
-        },
-        {
-          "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills",
-          "title": "Injury Report Analysis: Patriots rule out three; Christian Elliss, Romeo Doubs among six questionable for Week 13 vs. Bills",
-          "publisher": "New England Patriots",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQbP-Lypik5zNxGTElMGHbmBtDWIuArkn5T0BG0dEFLnoBmvLsg9g7FE8XCcg"
-        },
-        {
-          "url": "https://patriotswire.usatoday.com/story/sports/nfl/patriots/2026/12/03/what-hearing-gillette-stadium-thursday-week-13/93071950007/",
-          "title": "What I’m hearing at Gillette Stadium: Thursday rumblings (Week 13)",
-          "publisher": "Patriots Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXm_puDQnmmcIBPgIIszkfFHYfeXtlW51vF_VaE0Z_STG7NUDxWTeHtDEwTHY"
-        }
-      ]
-    },
-    {
-      "query": "tommy cutlets",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T01:30:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/09/sports/unconventional-preview-vikings-patriots/",
-        "https://www.nfl.com/news/tommy-devito-patriots-rocky-home-underdogs-point-spreads-vikings",
-        "https://www.providencejournal.com/story/news/columns/2026/12/10/patriots-qb-tommy-devito-may-be-from-jersey-but-hes-pure-ri/93163852007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-koB9vgOKfVh9Hz2JZVx1Z_pGMIYBilgCXbK7rW2bH9qPNQzGNgjEoI1UK-M",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/09/sports/unconventional-preview-vikings-patriots/",
-          "title": "Tommy DeVito may be facing a market correction against the Vikings, plus players to watch and a prediction",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-koB9vgOKfVh9Hz2JZVx1Z_pGMIYBilgCXbK7rW2bH9qPNQzGNgjEoI1UK-M"
-        },
-        {
-          "url": "https://www.nfl.com/news/tommy-devito-patriots-rocky-home-underdogs-point-spreads-vikings",
-          "title": "Tommy DeVito, Patriots look to channel 'Rocky' as home underdogs against Vikings",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPooph1WdaQ_3-Ac_jUrgZ-cneLlOjqKe-pp2F2ZmsJaZ5a05wo4bub4NdhJI"
-        },
-        {
-          "url": "https://www.providencejournal.com/story/news/columns/2026/12/10/patriots-qb-tommy-devito-may-be-from-jersey-but-hes-pure-ri/93163852007/",
-          "title": "Why Patriots QB Tommy 'Cutlets' DeVito is a Rhode Islander at heart",
-          "publisher": "The Providence Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4H9imj-awDaclh1KbUmVxOEhDkz-53YPDWftYGgeC6rJx4iPhGui0WOQFZ_8"
-        }
-      ]
-    },
-    {
-      "query": "where to watch chivas vs cruz azul",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T01:30:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/soccer/news/cruz-azul-vs-chivas-guadalajara-prediction-where-to-watch-live-stream-liga-mx-prediction-odds-lineups/",
-        "https://sports.yahoo.com/soccer/articles/everything-know-first-leg-apertura-115500926.html",
-        "https://en.as.com/soccer/cruz-azul-vs-chivas-ai-picks-its-liga-mx-champion-f202612-n/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmQ2FdIvku40m7fDAJodugl2dbnDrTkCy9lj_2_j_ewKsDW7DrYeULvrVzaOo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRvNYoMQo3IEhyxgqykvqa0g1g2YRekqlXhuBIdV6E1ZmWhk5pLVUz_Mxe_lI",
       "image_credit": "CBS Sports",
       "news": [
         {
-          "url": "https://www.cbssports.com/soccer/news/cruz-azul-vs-chivas-guadalajara-prediction-where-to-watch-live-stream-liga-mx-prediction-odds-lineups/",
-          "title": "Cruz Azul vs. Chivas Guadalajara prediction, where to watch, live stream: Liga MX prediction, odds, lineups",
+          "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-odds-news-location-charles-oliveira-diego-lopes/",
+          "title": "UFC 335: Fight card, date, complete guide as Charles Oliveira takes on Diego Lopes in Las Vegas",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmQ2FdIvku40m7fDAJodugl2dbnDrTkCy9lj_2_j_ewKsDW7DrYeULvrVzaOo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRvNYoMQo3IEhyxgqykvqa0g1g2YRekqlXhuBIdV6E1ZmWhk5pLVUz_Mxe_lI"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/everything-know-first-leg-apertura-115500926.html",
-          "title": "EVERYTHING you need to know about the first leg of the Apertura 2026 Final between Chivas and Cruz Azul",
+          "url": "https://sports.yahoo.com/mma/articles/charles-oliveira-defends-bmf-belt-021517551.html",
+          "title": "Charles Oliveira defends the BMF belt at UFC 335, brushing off critics of his style",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT14CNEJtUqS-a17nwJ3J6O_xI1LQ3LYPKsUlEfPOexEmQiO8oh6YyJX5rhR3w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRipHnKnujIh0usW2mBL6bMft4MlFigjBe2xgspyC9Sz2Y0J7SnAntYFbluXrM"
         },
         {
-          "url": "https://en.as.com/soccer/cruz-azul-vs-chivas-ai-picks-its-liga-mx-champion-f202612-n/",
-          "title": "Cruz Azul vs Chivas: AI picks its Liga MX champion",
-          "publisher": "Diario AS",
+          "url": "https://www.sherdog.com/news/articles/1/Preview-UFC-335-Oliveira-vs-Lopes-203917",
+          "title": "Preview: UFC 335 ‘Oliveira vs. Lopes’",
+          "publisher": "Sherdog",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTTR4YFRLFbXIb6IP1GW3cVdU2E3yDDr92Vc68nIl2Pjx3dg-kfxxJNYX-Y1s"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7kFFXNSI_iieLTAYAxEc_JB_cinHPavohgqEq13aWmycidRm4e_NgrdvE4R8"
+        }
+      ]
+    },
+    {
+      "query": "justine bateman",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T02:20:00Z",
+      "related_news_urls": [
+        "https://ew.com/justine-bateman-calls-out-taylor-swift-hollywood-sexism-claims-12352333",
+        "https://sports.ndtv.com/us/nfl/travis-kelces-kansas-city-chiefs-game-spotlight-shifts-as-taylor-swift-faces-celebrity-backlash-12426277",
+        "https://www.fox.com/watch/clip/fmc-75z2inr0a4243tcs/rachel-campos-duffy-and-kayce-smith-clash-over-taylor-swift-s-claims"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS89sYHTjYXY17Dqcxxws2_WbJ82BuyLJCL4fcarFlIdJ_2MlobwR9ptnkqEE",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/justine-bateman-calls-out-taylor-swift-hollywood-sexism-claims-12352333",
+          "title": "Justine Bateman calls ‘bulls---‘ on Taylor Swift’s Hollywood sexism claims",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS89sYHTjYXY17Dqcxxws2_WbJ82BuyLJCL4fcarFlIdJ_2MlobwR9ptnkqEE"
+        },
+        {
+          "url": "https://sports.ndtv.com/us/nfl/travis-kelces-kansas-city-chiefs-game-spotlight-shifts-as-taylor-swift-faces-celebrity-backlash-12426277",
+          "title": "Travis Kelce's Kansas City Chiefs Game Spotlight Shifts As Taylor Swift Faces Celebrity Backlash",
+          "publisher": "NDTV Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiGU2sUa-EVdSOdTx3OMfEhWYjh6tFj-HoWYowViCTqU9pbJiC3phFO-Ha2kw"
+        },
+        {
+          "url": "https://www.fox.com/watch/clip/fmc-75z2inr0a4243tcs/rachel-campos-duffy-and-kayce-smith-clash-over-taylor-swift-s-claims",
+          "title": "Watch Rachel Campos-Duffy and Kayce Smith clash over Taylor Swift's claims - Fox & Friends Weekend",
+          "publisher": "FOX One",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmivGqmksfhpWaoY3gmFg_ZQMuV3yg-x-zCi1Y7paTSQtAZME43-TsJk7VzEk"
+        }
+      ]
+    },
+    {
+      "query": "breaking bad",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T02:20:00Z",
+      "related_news_urls": [
+        "https://www.orlandoweekly.com/food-drink/openings-closings-moves/breaking-bad-bakers-cooking-up-their-first-east-coast-outpost-in-maitland/",
+        "https://hoodline.com/2026/12/filipino-inspired-bad-bakers-picks-maitland-for-its-first-east-coast-shop/",
+        "https://www.imdb.com/news/ni66097873/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0Hh_a9nPGk9RDENQsOVJ6Bh-ETHnisKmntAs1XC0fw7-pZqD6tSdzkn-mjRw",
+      "image_credit": "Orlando Weekly",
+      "news": [
+        {
+          "url": "https://www.orlandoweekly.com/food-drink/openings-closings-moves/breaking-bad-bakers-cooking-up-their-first-east-coast-outpost-in-maitland/",
+          "title": "Breaking: Bad Bakers cooking up their first East Coast outpost in Maitland",
+          "publisher": "Orlando Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0Hh_a9nPGk9RDENQsOVJ6Bh-ETHnisKmntAs1XC0fw7-pZqD6tSdzkn-mjRw"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/filipino-inspired-bad-bakers-picks-maitland-for-its-first-east-coast-shop/",
+          "title": "Bad Bakers Opens First East Coast Shop in Maitland, FL",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKG58OKAFgFfXQrK9HzznNUYZ5-GoZMvO6mXyZUYT4JFxPmiPJW5aoBy6CVY0"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66097873/",
+          "title": "Breaking Bad’s Dean Norris & Wife Bridget Divorce After 23 Years of Marriage, Secret Split Revealed Amid Restaurant’s Bankruptcy Filing",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWlWv1irQN5Rch3xuNjciXagYvufvNJIozytDwaxTzf5-vioXnWaLjQCXkJzw"
+        }
+      ]
+    },
+    {
+      "query": "tornado warnings",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-11T02:20:00Z",
+      "related_news_urls": [
+        "https://www.mysuncoast.com/2026/12/10/tornado-moved-onshore-near-siesta-key-rain-falls-across-suncoast/",
+        "https://www.heraldtribune.com/story/weather/2026/12/10/torando-warning-sarasota-florida-weather-alert/93171652007/",
+        "https://beinsure.com/news/tornado-warning-today-storms-hit-pasco-and-sarasota-counties-in-florida/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSigCdrgP6-9GGcy-ZSgXT-uA4gY4KXgAzKEPP5JFu9QXCYNda1OX4o5B4hn-Y",
+      "image_credit": "ABC7 WWSB",
+      "news": [
+        {
+          "url": "https://www.mysuncoast.com/2026/12/10/tornado-moved-onshore-near-siesta-key-rain-falls-across-suncoast/",
+          "title": "Waterspout activity as rain fell across the Suncoast Thursday morning",
+          "publisher": "ABC7 WWSB",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSigCdrgP6-9GGcy-ZSgXT-uA4gY4KXgAzKEPP5JFu9QXCYNda1OX4o5B4hn-Y"
+        },
+        {
+          "url": "https://www.heraldtribune.com/story/weather/2026/12/10/torando-warning-sarasota-florida-weather-alert/93171652007/",
+          "title": "Tornado warning for Sarasota area expires after storm weakens",
+          "publisher": "Sarasota Herald-Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7gr8HXwkST9yZ0YHelBh18t-QXhplDZJ_Yf7C3LrovWyq9H3DBFR8kBXonLM"
+        },
+        {
+          "url": "https://beinsure.com/news/tornado-warning-today-storms-hit-pasco-and-sarasota-counties-in-florida/",
+          "title": "Florida tornado warning today: Storms hit Pasco and Sarasota counties",
+          "publisher": "Beinsure",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTMsWPGt0tAMXeEWtup8cruH_0aPhiiLlGQV6JkJsvy_r6YUpLMu7zsyJGxgA"
+        }
+      ]
+    },
+    {
+      "query": "santiago sandoval",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T02:20:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17618317/chivas-santiago-sandoval-interes-europa-valor-mercado",
+        "https://www.telemundo.com/deportes/liga-mx/destapan-interes-europeo-en-un-jugador-de-chivas-en-plena-batalla-por-rcna613745",
+        "https://www.tudn.com/futbol/super-liga-grecia/santiago-sandoval-de-chivas-podria-reunirse-con-hormiga-gonzalez-en-olympiacos"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvMadDLxkYOHhsBmyAEUoJKcaWCH6v7y8XsB2TNFUSFkwdm3lz4a02p5IYU5s",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17618317/chivas-santiago-sandoval-interes-europa-valor-mercado",
+          "title": "Chivas: Santi Sandoval interesa en Europa mientras sube su valor",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvMadDLxkYOHhsBmyAEUoJKcaWCH6v7y8XsB2TNFUSFkwdm3lz4a02p5IYU5s"
+        },
+        {
+          "url": "https://www.telemundo.com/deportes/liga-mx/destapan-interes-europeo-en-un-jugador-de-chivas-en-plena-batalla-por-rcna613745",
+          "title": "Destapan interés europeo en un jugador de Chivas en plena batalla por el título de la Liga MX",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXV11yBwisluPs-otFJe_aF9XHzj3fUdh5w4P3ptdY3F0bkym5rkOXDgePaYw"
+        },
+        {
+          "url": "https://www.tudn.com/futbol/super-liga-grecia/santiago-sandoval-de-chivas-podria-reunirse-con-hormiga-gonzalez-en-olympiacos",
+          "title": "Olympiacos quiere reunir a la Hormiga con excompañero de Chivas",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPlXjHuvdOUDsOSzLf-9w9kN4sId8nt1yZe2kL6EHk4sK2KvBe1Vpxhy26jrk"
+        }
+      ]
+    },
+    {
+      "query": "pacers vs washington wizards match player stats",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T02:20:00Z",
+      "related_news_urls": [
+        "https://www.covers.com/sport/basketball/nba/matchup/396504",
+        "https://www.covers.com/sport/basketball/nba/matchup/396505",
+        "https://www.covers.com/sport/basketball/nba/matchup/396506"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQPuW-SroVLa4wTJdZeS_m7JNmzC0UutWKK7As2s8-f5JpXKUIYCfEUx9Nn5g",
+      "image_credit": "Covers.com",
+      "news": [
+        {
+          "url": "https://www.covers.com/sport/basketball/nba/matchup/396504",
+          "title": "Pacers vs Wizards Game Overview, Match Player Stats, Injuries, Records - NBA Game on December 10, 2026",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQPuW-SroVLa4wTJdZeS_m7JNmzC0UutWKK7As2s8-f5JpXKUIYCfEUx9Nn5g"
+        },
+        {
+          "url": "https://www.covers.com/sport/basketball/nba/matchup/396505",
+          "title": "Knicks vs Hornets Game Overview, Match Player Stats, Injuries, Records - NBA Game on December 10, 2026",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_vzG2pdz8HzIltWtaKEP2FZPe9E9aPwuO44VE2jd2sXhYKxuYGq5K6OKF5Cw"
+        },
+        {
+          "url": "https://www.covers.com/sport/basketball/nba/matchup/396506",
+          "title": "Bulls vs Magic Game Overview, Match Player Stats, Injuries, Records - NBA Game on December 10, 2026",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ58CImbQyDdgldAj7QVzq_HPuuXT_qJG2P1zOkJww-TV71NcoF3PdR5k5QZmo"
+        }
+      ]
+    },
+    {
+      "query": "dianna russini",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T02:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/dianna-russini-shares-thoughts-aaron-015233780.html",
+        "https://heavy.com/sports/nfl/pittsburgh-steelers/aaron-rodgers-put-on-blast-insider/",
+        "https://www.profootballnetwork.com/dianna-russini-11-word-message-critic-insider-mike-vrabel-scandal/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThybTNdOBz1K3li-1mI0zw3Uuh1GBbvwm67Kt6tE98RqycAzL9CIXvdifTyjs",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/dianna-russini-shares-thoughts-aaron-015233780.html",
+          "title": "Dianna Russini shares thoughts on Aaron Rodgers’ post-NFL future",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThybTNdOBz1K3li-1mI0zw3Uuh1GBbvwm67Kt6tE98RqycAzL9CIXvdifTyjs"
+        },
+        {
+          "url": "https://heavy.com/sports/nfl/pittsburgh-steelers/aaron-rodgers-put-on-blast-insider/",
+          "title": "Aaron Rodgers Gets Put on Blast by Controversial NFL Insider After Steelers Release",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTl84KQdneqK3G2CWCRHH-1o7L0sQm3PoqN8yjdWB7OR3tNsXYSHDG-dyME1Hs"
+        },
+        {
+          "url": "https://www.profootballnetwork.com/dianna-russini-11-word-message-critic-insider-mike-vrabel-scandal/",
+          "title": "Dianna Russini Responds to Social Media Critic Who Asked Who Should 'Go Away' After Her Aaron Rodgers Comments",
+          "publisher": "Pro Football Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfKPFjkU7K64dE8kWpNuRQne5G-mdAUqTqTFKJxIUVhVX-ZTfEk3FqpIAyge8"
+        }
+      ]
+    },
+    {
+      "query": "andrés gudiño",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T02:20:00Z",
+      "related_news_urls": [
+        "https://www.mediotiempo.com/futbol/liga-mx/andres-gudino-el-inesperado-jugador-que-podria-ser-tricampeon-con-cruz-azul-seria-el-primero-en-46-anos",
+        "https://vamoscruzazul.bolavip.com/noticias/mientras-kevin-mier-pierde-protagonismo-andres-gudino-destapa-una-verdad-sobre-su-continuidad-en-cruz-azul-aaFPn8k9mprx",
+        "https://heraldodemexico.com.mx/deportes/2026/12/10/andres-gudino-y-el-record-que-persigue-en-cruz-azul-podria-ser-tricampeon-de-liga-mx-2930762.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXfuJqtDjCiGwZXwdYNesQ-FoIGns6nUnRwyJ8mj32xqlCqy5zDb7fGB819TI",
+      "image_credit": "Mediotiempo",
+      "news": [
+        {
+          "url": "https://www.mediotiempo.com/futbol/liga-mx/andres-gudino-el-inesperado-jugador-que-podria-ser-tricampeon-con-cruz-azul-seria-el-primero-en-46-anos",
+          "title": "¡De suplente a histórico! Andrés Gudiño podría conseguir una hazaña con Cruz Azul que NO SE REPITE desde hace 46 AÑOS",
+          "publisher": "Mediotiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXfuJqtDjCiGwZXwdYNesQ-FoIGns6nUnRwyJ8mj32xqlCqy5zDb7fGB819TI"
+        },
+        {
+          "url": "https://vamoscruzazul.bolavip.com/noticias/mientras-kevin-mier-pierde-protagonismo-andres-gudino-destapa-una-verdad-sobre-su-continuidad-en-cruz-azul-aaFPn8k9mprx",
+          "title": "Andrés Gudiño sorprende con una revelación sobre su futuro en Cruz Azul: “Mi intención era…”",
+          "publisher": "Vamos Azul",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJuR-UzBouYa4EhIa8Y6fZ13b3F7cxEhwR0gjyyopCC11ZGTITXJcGjzO-UmA"
+        },
+        {
+          "url": "https://heraldodemexico.com.mx/deportes/2026/12/10/andres-gudino-y-el-record-que-persigue-en-cruz-azul-podria-ser-tricampeon-de-liga-mx-2930762.html",
+          "title": "Andrés Gudiño y el récord que persigue en Cruz Azul: podría ser tricampeón de Liga MX",
+          "publisher": "El Heraldo de México",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVwMUHL1ukwtR3jZ0jvRwmDwLho621FFnmtPshSW2cYaAzRMGq4jyBFxNIZiw"
         }
       ]
     }
