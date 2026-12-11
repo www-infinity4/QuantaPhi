@@ -3,47 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T12:39:31.759913Z",
+  "checked_at": "2026-12-11T13:01:43.497390Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "hailee steinfeld josh allen photos",
+      "query": "avengers doomsday disney+ special",
       "approx_searches": "200+",
-      "published_at": "2026-12-11T12:20:00Z",
+      "published_at": "2026-12-11T12:40:00Z",
       "related_news_urls": [
-        "https://people.com/hailee-steinfeld-josh-allen-rare-couple-photos-12360785",
-        "https://sports.yahoo.com/nfl/articles/josh-allen-wife-hailee-steinfeld-191444609.html",
-        "https://www.si.com/onsi/athlete-lifestyle/josh-allen-wife-hailee-steinfeld-new-photo-of-baby-harper-warm-bills-fans-hearts"
+        "https://whatsondisneyplus.com/marvels-avengers-doomsday-world-premiere-to-stream-on-disney/",
+        "https://digg.com/entertainment/3bj6m2f1",
+        "https://epicstream.com/article/where-to-watch-avengers-doomsday"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5LQ2Yb-irHQsQhAMDX9h1Rw_SWZdV2tNazVmsicM7ErLo-4hygYGxKTx3t3w",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9VPxsoBeM2mI2EHf2B0nN2BkG7J5s7S8fcDHJ9f1JfuRHcAsCXmHS4qIOcPw",
+      "image_credit": "What's On Disney Plus",
+      "news": [
+        {
+          "url": "https://whatsondisneyplus.com/marvels-avengers-doomsday-world-premiere-to-stream-on-disney/",
+          "title": "Marvel’s “Avengers: Doomsday” World Premiere To Stream On Disney+",
+          "publisher": "What's On Disney Plus",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9VPxsoBeM2mI2EHf2B0nN2BkG7J5s7S8fcDHJ9f1JfuRHcAsCXmHS4qIOcPw"
+        },
+        {
+          "url": "https://digg.com/entertainment/3bj6m2f1",
+          "title": "Marvel invites fans to Avengers: Doomsday’s December 14 premiere stream",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk28CSpJrEI11b8UdWle58zSAgzo-7ctpJIHfP2Decff_0S488SHkgVu-Rir0"
+        },
+        {
+          "url": "https://epicstream.com/article/where-to-watch-avengers-doomsday",
+          "title": "Where to Watch Avengers: Doomsday Online After it Leaves Theatres",
+          "publisher": "Epicstream",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIpBLsaGPKt3Bwlaz58SLZDq5tqtNPckVn37Pu6128YT2Elo2B2P12of4DN1E"
+        }
+      ]
+    },
+    {
+      "query": "nasa imap heliosphere observations",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T12:40:00Z",
+      "related_news_urls": [
+        "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+        "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/",
+        "https://www.discovermagazine.com/nasa-s-imap-finds-new-structures-in-the-windsock-shaped-bubble-that-helps-shield-our-solar-system-from-cosmic-rays-50102"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStfMWDSXiNNXjSiuGNKETaP69Quf3woUDsYNPoN4tVI9MSbj93lkF_cKb8agI",
+      "image_credit": "NASA Science (.gov)",
+      "news": [
+        {
+          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+          "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+          "publisher": "NASA Science (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStfMWDSXiNNXjSiuGNKETaP69Quf3woUDsYNPoN4tVI9MSbj93lkF_cKb8agI"
+        },
+        {
+          "url": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/",
+          "title": "Astronomers have found something weird at the edge of our solar system",
+          "publisher": "New Scientist",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsAoFWrI_OiyAnXh0uwMU1vVncwZRZJUB6VN_62UeD4eXggApj_KjWrqjT5o0"
+        },
+        {
+          "url": "https://www.discovermagazine.com/nasa-s-imap-finds-new-structures-in-the-windsock-shaped-bubble-that-helps-shield-our-solar-system-from-cosmic-rays-50102",
+          "title": "NASA's IMAP Finds New Structures in the Windsock-Shaped Bubble That Helps Shield Our Solar System From Cosmic Rays",
+          "publisher": "Discover Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQXjC6qwJkBVv8kN0XyI1F_lc4eC7dEZbK6Gz6vF9M6G2Q1JyD2aSUb3FPUE"
+        }
+      ]
+    },
+    {
+      "query": "hemp",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T12:40:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+        "https://www.mprnews.org/story/2026/12/11/federal-hemp-thc-ban-now-in-effect-what-to-know",
+        "https://apnews.com/article/hemp-thc-marijuana-ban-congress-e184838f9f8375ead43f1c7a5c7259b2"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIllZT7tAviQWR_l6ceOTVnkfC5DrTTLYmX_6y4iP-S7ui7pY65AgZ44F0PEk",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+          "title": "Federal THC ban is a buzzkill for customers and businesses",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIllZT7tAviQWR_l6ceOTVnkfC5DrTTLYmX_6y4iP-S7ui7pY65AgZ44F0PEk"
+        },
+        {
+          "url": "https://www.mprnews.org/story/2026/12/11/federal-hemp-thc-ban-now-in-effect-what-to-know",
+          "title": "The federal hemp-THC ban is now in effect. Here’s what to know in Minnesota.",
+          "publisher": "MPR News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkLnGy7quJosHwOlTT-DnqPNTq68BZKpuQn9JBWM0eUcp8f0NMOBqnykKkJV0"
+        },
+        {
+          "url": "https://apnews.com/article/hemp-thc-marijuana-ban-congress-e184838f9f8375ead43f1c7a5c7259b2",
+          "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp-rsJJsIeo3pXbQ952R6C5F92kI35pHWYUSax6dmfuXMwahfY9Ctl2tQHvaY"
+        }
+      ]
+    },
+    {
+      "query": "cuba",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T12:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+        "https://www.newsweek.com/cuba-trump-bloodbath-us-invades-american-soldiers-die-12803937",
+        "https://www.dw.com/en/decoding-conflicts-cuba-escalation-in-the-caribbean/a-80199347"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+          "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig"
+        },
+        {
+          "url": "https://www.newsweek.com/cuba-trump-bloodbath-us-invades-american-soldiers-die-12803937",
+          "title": "Cuba Warns Trump of ‘Bloodbath’ If US Invades: ‘American Soldiers Will Die’",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnJxBHCIxI7HXiAJqAIXKzhbW3KJSaJq57Fq7o0lKUNjbm1FK4A9E_Bn0kGVE"
+        },
+        {
+          "url": "https://www.dw.com/en/decoding-conflicts-cuba-escalation-in-the-caribbean/a-80199347",
+          "title": "Decoding Conflicts: Cuba — Escalation in the Caribbean?",
+          "publisher": "DW.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJFjpXY0fYi6ZgSjzV1X2B-Z17_UpzrNdJHcFWQGcI5Om4l6eIF5yeGEzEdFE"
+        }
+      ]
+    },
+    {
+      "query": "voyager 1 resumes earth contact",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T12:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/11/science/voyager-1-data-glitch-fix-troubleshooting",
+        "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+        "https://weather.com/2026/12/10/science/space/voyager-1-nasa-data-glitch-light-day"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtnulrxT172_kxJRkKpDCu-ZJwxCntWRr_Fnghj2opSSclEYh8OinkemCbph4",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/11/science/voyager-1-data-glitch-fix-troubleshooting",
+          "title": "Voyager 1 is sending data again, but problems remain",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtnulrxT172_kxJRkKpDCu-ZJwxCntWRr_Fnghj2opSSclEYh8OinkemCbph4"
+        },
+        {
+          "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+          "title": "NASA’s Voyager 1 Sending Data to Earth Again",
+          "publisher": "NASA Science (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgdh7_Sa34seJPDObkyedwnkugxrx5ZO5W2zz76ewtf-4khA8SSu78jVzFM2w"
+        },
+        {
+          "url": "https://weather.com/2026/12/10/science/space/voyager-1-nasa-data-glitch-light-day",
+          "title": "Voyager 1 glitch cuts off data 16 billion miles from Earth",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJG-uZNFs6QqLCGzyQWEnnr-NSZKIpTcvcVqICKXxl3yyX9OJ8HR7pWpBBOg8"
+        }
+      ]
+    },
+    {
+      "query": "richard karn",
+      "approx_searches": "100+",
+      "published_at": "2026-12-11T12:30:00Z",
+      "related_news_urls": [
+        "https://people.com/home-improvement-star-richard-karn-opens-up-about-personal-dynamics-among-cast-exclusive-12352737",
+        "https://www.the-independent.com/arts-entertainment/tv/news/home-improvement-cast-richard-karn-b3099819.html",
+        "https://ew.com/home-improvement-star-richard-karn-reveals-which-castmates-still-in-touch-with-12365274"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNwjv3x0W0hT5d4AxMU27Axdg-BbFDqUR6SnS45x838zUbPt1rcCquNGBSQc8",
       "image_credit": "People.com",
       "news": [
         {
-          "url": "https://people.com/hailee-steinfeld-josh-allen-rare-couple-photos-12360785",
-          "title": "Happy 30th Birthday, Hailee Steinfeld! See the Actress’s Rare Photos with Josh Allen and Their Daughter Harper",
+          "url": "https://people.com/home-improvement-star-richard-karn-opens-up-about-personal-dynamics-among-cast-exclusive-12352737",
+          "title": "‘Home Improvement’ Star Richard Karn Opens Up About Personal Dynamics Among the Cast (Exclusive)",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5LQ2Yb-irHQsQhAMDX9h1Rw_SWZdV2tNazVmsicM7ErLo-4hygYGxKTx3t3w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNwjv3x0W0hT5d4AxMU27Axdg-BbFDqUR6SnS45x838zUbPt1rcCquNGBSQc8"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/josh-allen-wife-hailee-steinfeld-191444609.html",
-          "title": "Josh Allen’s Wife Hailee Steinfeld Shares Inspirational Warren Buffett Quote Before Bills-Patriots Game",
+          "url": "https://www.the-independent.com/arts-entertainment/tv/news/home-improvement-cast-richard-karn-b3099819.html",
+          "title": "Home Improvement star from the 90s denies reports of tension on set",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPvoXXPWieGk9F2UxfrATj9ca6NJ-OtB8zk2vI5UkQwa_zm6rPDyolUKbQe0g"
+        },
+        {
+          "url": "https://ew.com/home-improvement-star-richard-karn-reveals-which-castmates-still-in-touch-with-12365274",
+          "title": "‘Home Improvement’ star Richard Karn reveals which castmates he’s still in touch with",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4RUMidTthgoh-pgXhlJVVNij-k1Khks-wdbQiGQCR5KYaKD1x1mU5_cg6_DA"
+        }
+      ]
+    },
+    {
+      "query": "stephanie white",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-11T12:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach",
+        "https://www.nytimes.com/athletic/7836731/2026/12/10/new-york-liberty-hire-james-wade-coach-wnba/",
+        "https://sports.yahoo.com/wnba/breaking-news/article/liberty-hire-former-sky-coach-james-wade-as-next-head-coach-205947185.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSFLC-h_miiIVkQY8OsnwD8_n6uiSUWprsL5vyrEyJY_dW2aXJXq_9P--ItSE",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach",
+          "title": "Why James Wade is a good fit as the New York Liberty's next coach",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSFLC-h_miiIVkQY8OsnwD8_n6uiSUWprsL5vyrEyJY_dW2aXJXq_9P--ItSE"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7836731/2026/12/10/new-york-liberty-hire-james-wade-coach-wnba/",
+          "title": "New York Liberty hire James Wade as head coach",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbtgNDy4HbJO-26C1s14vwsHCRSGjP8KYTnoLx8_6mp9Rt8fO4rLLDjV8voiw"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/breaking-news/article/liberty-hire-former-sky-coach-james-wade-as-next-head-coach-205947185.html",
+          "title": "Liberty hire former Sky coach James Wade as next head coach",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuNzFu5sqmGa3gx_f4j_EKS-fzjYN6X-LfQhYAoFDlcaQhxFAcqVmtv-KYdI4"
-        },
-        {
-          "url": "https://www.si.com/onsi/athlete-lifestyle/josh-allen-wife-hailee-steinfeld-new-photo-of-baby-harper-warm-bills-fans-hearts",
-          "title": "Josh Allen’s Wife Hailee Steinfeld Reveals New Photo of Baby Harper That Will Warm Bills Fans’ Hearts",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUHFVMo-xvtIK9If3jsmdZgB_0p8xcHsWhU9oQw0WldNv_iSzb5CphZeolvBo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXBuQTNFukhy5fj_Coq88klZjG-yr438Ez010sj3bOZRvGDLTo5u3rVDHhQTQ"
         }
       ]
     },
     {
       "query": "organ procurement organization",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-11T12:20:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/11/health/organ-procurement-organizations-decertified",
@@ -73,6 +283,41 @@
           "publisher": "Honolulu Star-Advertiser",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuOvB6vmbQW2aD76gB3d5PRV1zgcK2shfGN6iEMCbI3yIiKHLgRFTb1HrxAXw"
+        }
+      ]
+    },
+    {
+      "query": "hailee steinfeld josh allen photos",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T12:20:00Z",
+      "related_news_urls": [
+        "https://people.com/hailee-steinfeld-josh-allen-rare-couple-photos-12360785",
+        "https://sports.yahoo.com/nfl/articles/josh-allen-wife-hailee-steinfeld-191444609.html",
+        "https://www.si.com/onsi/athlete-lifestyle/josh-allen-wife-hailee-steinfeld-new-photo-of-baby-harper-warm-bills-fans-hearts"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5LQ2Yb-irHQsQhAMDX9h1Rw_SWZdV2tNazVmsicM7ErLo-4hygYGxKTx3t3w",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/hailee-steinfeld-josh-allen-rare-couple-photos-12360785",
+          "title": "Happy 30th Birthday, Hailee Steinfeld! See the Actress’s Rare Photos with Josh Allen and Their Daughter Harper",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5LQ2Yb-irHQsQhAMDX9h1Rw_SWZdV2tNazVmsicM7ErLo-4hygYGxKTx3t3w"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/josh-allen-wife-hailee-steinfeld-191444609.html",
+          "title": "Josh Allen’s Wife Hailee Steinfeld Shares Inspirational Warren Buffett Quote Before Bills-Patriots Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuNzFu5sqmGa3gx_f4j_EKS-fzjYN6X-LfQhYAoFDlcaQhxFAcqVmtv-KYdI4"
+        },
+        {
+          "url": "https://www.si.com/onsi/athlete-lifestyle/josh-allen-wife-hailee-steinfeld-new-photo-of-baby-harper-warm-bills-fans-hearts",
+          "title": "Josh Allen’s Wife Hailee Steinfeld Reveals New Photo of Baby Harper That Will Warm Bills Fans’ Hearts",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUHFVMo-xvtIK9If3jsmdZgB_0p8xcHsWhU9oQw0WldNv_iSzb5CphZeolvBo"
         }
       ]
     },
@@ -108,251 +353,6 @@
           "publisher": "Around the Foghorn",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV9rXkvV3NKj-WamvlJHZpIqmsxxUMxPNs4hXF6lfjpjmWqLKeL_Rpgl6BC_k"
-        }
-      ]
-    },
-    {
-      "query": "liv golf final season truth",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T12:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/golf/articles/phil-mickelson-teammate-exposes-ugly-212638559.html",
-        "https://golf.com/news/weird-year-liv-golf-fall-breakaway-league/",
-        "https://www.newsbreak.com/essentially-sports-363861119/5056649156634-americans-want-to-be-home-10x-pga-tour-champ-points-to-brooks-koepka-and-patrick-reed-as-evidence-against-liv-s-global-vision"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTlv_h9SyFGnmLeI3w3gJEcmVftZ0wxElRsxkP6RHAJ200AxJ6Dff8GblyTKo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/golf/articles/phil-mickelson-teammate-exposes-ugly-212638559.html",
-          "title": "Phil Mickelson’s Teammate Exposes Ugly Truth About LIV Golf’s Final Year",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTlv_h9SyFGnmLeI3w3gJEcmVftZ0wxElRsxkP6RHAJ200AxJ6Dff8GblyTKo"
-        },
-        {
-          "url": "https://golf.com/news/weird-year-liv-golf-fall-breakaway-league/",
-          "title": "‘Weird year’: Ex-LIV golfer recounts stunning fall of breakaway league",
-          "publisher": "GOLF.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vxccRyFCfEPu5jEz5HJ1VC0VYCN9pykRqOtvc2EYyEFHrISTImRNYWUfJPI"
-        },
-        {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5056649156634-americans-want-to-be-home-10x-pga-tour-champ-points-to-brooks-koepka-and-patrick-reed-as-evidence-against-liv-s-global-vision",
-          "title": "'Americans Want To Be Home': 10X-PGA Tour Champ Points to Brooks Koepka and Patrick Reed as Evidence Against LIV’s Global Vision",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnFov4N94DK8opn4nEeMS8MCQN_PJXgOlufCA6SEdAjoYYDrQbPOGAnT-djAQ"
-        }
-      ]
-    },
-    {
-      "query": "army navy game 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T12:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50700348/army-navy-september-11-25-anniversary",
-        "https://espnpressroom.com/press-release/college-gameday-marks-10th-visit-to-army-navy-game/",
-        "https://bleacherreport.com/articles/25543608-latest-college-football-odds-and-picks-factoring-new-weather-forecast-army-vs-navy-game"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh8wB5RnFaDJmEb2DI29H3AHVrkEROwO-Mp36q1-85x0uZ7V0NRK46YgCOD8w",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50700348/army-navy-september-11-25-anniversary",
-          "title": "Those who played in Army-Navy after 9/11, then went to war",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh8wB5RnFaDJmEb2DI29H3AHVrkEROwO-Mp36q1-85x0uZ7V0NRK46YgCOD8w"
-        },
-        {
-          "url": "https://espnpressroom.com/press-release/college-gameday-marks-10th-visit-to-army-navy-game/",
-          "title": "‘College GameDay’ marks 10th visit to Army-Navy Game",
-          "publisher": "ESPN Press Room",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxgeRsUVAootxOTYl6RKFXtJ7xoLIY-HGu9ks2pAlovtFt1XsxjbLl4kHIAT8"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25543608-latest-college-football-odds-and-picks-factoring-new-weather-forecast-army-vs-navy-game",
-          "title": "Latest College Football Odds and Picks Factoring in New Weather Forecast for Army vs. Navy Game",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYPjsiizD1GNFbcYyk-Bnzy12XN248F_sU2vijHY0aaMjALcrxxk-qS4Cnk7A"
-        }
-      ]
-    },
-    {
-      "query": "immunity",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T12:10:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/gabby-petito-moab-police-wrongful-death-da5f37c26a8bc9d5d6dd2cf4e4907915",
-        "https://www.sltrib.com/news/politics/2026/12/09/utah-supreme-court-hears-arguments/",
-        "https://www.ksl.com/article/51650973/gabby-petito-lawsuit-reaches-utah-supreme-court-with-arguments-over-government-immunity"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc-wJYUWPkNbw-aI5oLIi4Mamlem2jVM_mfuDPMdBXlWrA9-3JGQYZls353QQ",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/gabby-petito-moab-police-wrongful-death-da5f37c26a8bc9d5d6dd2cf4e4907915",
-          "title": "Gabby Petito’s parents bring wrongful death lawsuit to Utah Supreme Court",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc-wJYUWPkNbw-aI5oLIi4Mamlem2jVM_mfuDPMdBXlWrA9-3JGQYZls353QQ"
-        },
-        {
-          "url": "https://www.sltrib.com/news/politics/2026/12/09/utah-supreme-court-hears-arguments/",
-          "title": "‘We’re here to save people’s lives’: Gabby Petito’s family presses Utah Supreme Court to allow wrongful death lawsuit",
-          "publisher": "The Salt Lake Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjQwyJbaZ8qTF726qCSEpfSgfnIw2bMjZbDTGn-gNsMNxm1z6t5aS9eAj3wt4"
-        },
-        {
-          "url": "https://www.ksl.com/article/51650973/gabby-petito-lawsuit-reaches-utah-supreme-court-with-arguments-over-government-immunity",
-          "title": "Gabby Petito lawsuit reaches Utah Supreme Court, with arguments over government immunity",
-          "publisher": "KSL",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLQf4qNWMLnzfsVsRfd2jr3Trl_bVF4XxjJix2xaHyGoEEDkQwK7vStjAaPYk"
-        }
-      ]
-    },
-    {
-      "query": "jimmy kimmel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T12:10:00Z",
-      "related_news_urls": [
-        "https://thehill.com/homenews/media/6270514-kimmel-trump-late-night-career/",
-        "https://variety.com/2026/tv/news/jimmy-kimmel-retire-donald-trump-1236968920/",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/jimmy-kimmel-retirement-donald-trump-david-letterman/93173489007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW9E12Mx02h73jwwU-Pyk58-TBH9zCd8UxmxRuLgNBYs1ybgdz8dvHyEq4tdc",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/homenews/media/6270514-kimmel-trump-late-night-career/",
-          "title": "Kimmel says he almost retired but stayed because he ‘loves’ poking fun of Trump",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW9E12Mx02h73jwwU-Pyk58-TBH9zCd8UxmxRuLgNBYs1ybgdz8dvHyEq4tdc"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/jimmy-kimmel-retire-donald-trump-1236968920/",
-          "title": "Jimmy Kimmel Was 'Going to Retire' but Stayed for Donald Trump",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKqhtd7engC66LmC3_K6HQ_DeateXl-oL785cdv582vYn5nFJfk6vTMpAVvQc"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/jimmy-kimmel-retirement-donald-trump-david-letterman/93173489007/",
-          "title": "Jimmy Kimmel tells David Letterman how Trump helped keep him from retiring",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1RLleq6R_PJZlb2qhV-N3EBpvsA85QKmWpjD8jq39f4iTDWZNKKbngzM956E"
-        }
-      ]
-    },
-    {
-      "query": "sarah jane ramos",
-      "approx_searches": "100+",
-      "published_at": "2026-12-11T12:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/long-ve-stayed-quiet-dak-033115332.html",
-        "https://www.tvinsider.com/swooon/1316424/dak-prescott-girlfriend-relationship-kids-sarah-jane-ramos-split/",
-        "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/11/dak-prescott-s-ex-fiancee-sarah-jane-ramos-burns-up-cowboys-remaining-peace.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSURlYfrwfEdMFzdBZ8GBfFGx8bLs3X6VG1YSDbWOfqszZSLOEs-cL26Jn3mCs",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/long-ve-stayed-quiet-dak-033115332.html",
-          "title": "“So Long, I’ve Stayed Quiet”: Dak Prescott’s Ex-Fiancée Sarah Jane Ramos Addresses “False Narratives” After Breakup With Cowboys QB",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSURlYfrwfEdMFzdBZ8GBfFGx8bLs3X6VG1YSDbWOfqszZSLOEs-cL26Jn3mCs"
-        },
-        {
-          "url": "https://www.tvinsider.com/swooon/1316424/dak-prescott-girlfriend-relationship-kids-sarah-jane-ramos-split/",
-          "title": "All About Cowboys QB Dak Prescott's Love Life",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuD1Ui5eIV-bq4tIXTjGHYJ7UP_OXobmrP-Q7a_Rw3-QXETYJkRHd2G4orWzk"
-        },
-        {
-          "url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/11/dak-prescott-s-ex-fiancee-sarah-jane-ramos-burns-up-cowboys-remaining-peace.html",
-          "title": "Dak Prescott’s ex-fiancée Sarah Jane Ramos burns up Cowboys’ remaining peace",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgvStpr46uxtEJmSWZKOFIHEGpmXjF2kCx3r7kwwgFitZWjIEFfZTbYwarNbY"
-        }
-      ]
-    },
-    {
-      "query": "fever aces trade sophie cunningham",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T12:00:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/brittney-griner-makes-wnba-free-agency-pitch-former-teammate-sophie-cunningham",
-        "https://athlonsports.com/wnba/indiana-fever/sophie-cunningham-indiana-fever-2019-draft-pick-trade-las-vegas-aces-phoenix-mercury",
-        "https://sports.yahoo.com/wnba/articles/brittney-griner-playing-against-sophie-152800396.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgEJwVeZUas-t56SaOFdf7PH8GWn4AHXGjirHyGuD1KTIuW3E60_kk9gMjeRw",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/brittney-griner-makes-wnba-free-agency-pitch-former-teammate-sophie-cunningham",
-          "title": "Brittney Griner makes WNBA free agency pitch for former teammate Sophie Cunningham",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgEJwVeZUas-t56SaOFdf7PH8GWn4AHXGjirHyGuD1KTIuW3E60_kk9gMjeRw"
-        },
-        {
-          "url": "https://athlonsports.com/wnba/indiana-fever/sophie-cunningham-indiana-fever-2019-draft-pick-trade-las-vegas-aces-phoenix-mercury",
-          "title": "Indiana Fever and Las Vegas Aces Agreed to a Trade Ahead of Sophie Cunningham Pick",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmvBj3EGhuMYsAL4ALgLEZ7H3LxBwYdsX_GCKtyB5lqSa7rxKgORF-CEiP4WM"
-        },
-        {
-          "url": "https://sports.yahoo.com/wnba/articles/brittney-griner-playing-against-sophie-152800396.html",
-          "title": "Brittney Griner on playing with and against Sophie Cunningham: \"It's annoying as crap\"",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCu8Ky_xyn603b_OQj3Tx-DaxyMWLBUgUvQyffuSX8xOU4bTmcUgPHpF8q6G8"
-        }
-      ]
-    },
-    {
-      "query": "jj mccarthy giants quarterback growth",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T12:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7852236/2026/12/11/jj-mccarthy-giants-vikings-trade-journey/",
-        "https://sports.yahoo.com/nfl/articles/york-giants-quarterback-j-j-180338127.html",
-        "https://www.giants.com/news/quotes-12-9-coach-john-harbaugh-qb-j-j-mccarthy"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy7Qoeo78sdfJ67vih4mTacr9a0Sycwaw7jNGGuSxQgztRhrF1M5ankh044-I",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7852236/2026/12/11/jj-mccarthy-giants-vikings-trade-journey/",
-          "title": "J.J. McCarthy raised red flags with the Vikings. Now the Giants QB reveals how he’s matured",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy7Qoeo78sdfJ67vih4mTacr9a0Sycwaw7jNGGuSxQgztRhrF1M5ankh044-I"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/york-giants-quarterback-j-j-180338127.html",
-          "title": "New York Giants quarterback J.J. McCarthy just received a stamp of approval he could have never seen coming this time a year ago",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqzuUNDz1t7PiD39bR2uqkkh6pTPaO26xgSXIYS7WPvleeBvAq3rlnbBNDXm8"
-        },
-        {
-          "url": "https://www.giants.com/news/quotes-12-9-coach-john-harbaugh-qb-j-j-mccarthy",
-          "title": "Quotes (12/9): Coach John Harbaugh, QB J.J. McCarthy",
-          "publisher": "Giants.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBO9oWigFoLVSUWN2R9AcbG8Mwti9r3_z7w7rSzoxhHcQw1Y6405Mr6gLA2hk"
         }
       ]
     }
