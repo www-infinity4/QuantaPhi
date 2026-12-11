@@ -3,21 +3,98 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-11T16:34:55.021064Z",
+  "checked_at": "2026-12-11T17:01:30.951226Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mark kelly",
+      "query": "friends cast skip nbc anniversary",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T16:30:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/11/celebrity-news/friends-cast-refused-to-attend-nbc-100-special-for-heartbreaking-reason/",
+        "https://people.com/how-nbc100-remembered-friends-legacy-without-cast-12352686",
+        "https://www.rollingstone.com/music/music-news/brandi-carlile-covers-friends-theme-ill-be-there-for-you-1235674371/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiQ2aA3OLKUieeVDG06K45bI5x2KXUDeNYai3JBNkBLkRzNIyXa03KLMR3RfY",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/11/celebrity-news/friends-cast-refused-to-attend-nbc-100-special-for-heartbreaking-reason/",
+          "title": "‘Friends’ cast ‘refused’ to attend NBC 100 special for heartbreaking reason",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiQ2aA3OLKUieeVDG06K45bI5x2KXUDeNYai3JBNkBLkRzNIyXa03KLMR3RfY"
+        },
+        {
+          "url": "https://people.com/how-nbc100-remembered-friends-legacy-without-cast-12352686",
+          "title": "NBC100 Remembers Friends ’ Legacy in Surprising Tribute Without Cast",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuSYz23mepoyLntffF-dt4EynzspQ6qXhg7P9AZ9BHzAxClbkcu12hsCP1YFY"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/brandi-carlile-covers-friends-theme-ill-be-there-for-you-1235674371/",
+          "title": "See Brandi Carlile Cover the ‘Friends’ Theme Song on ‘NBC 100’ Special",
+          "publisher": "Rolling Stone",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShUD2uaEG6pS_QGHjtHZog8Xlr8NoSQsWPsrFZNSaWIUHVPmVpFURTp74IOi4"
+        }
+      ]
+    },
+    {
+      "query": "womens world cup draw",
       "approx_searches": "200+",
+      "published_at": "2026-12-11T16:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis",
+        "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+        "https://www.nytimes.com/athletic/7845591/2026/12/11/womens-world-cup-brazil-chasing-home-trophy/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW4deF9tqEPoLoiNOEXbHYNbOapvg2pWCtdtrVT4XSSXI26uCtJ5GZK-gZaBI",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis",
+          "title": "2027 Women's World Cup: One thing to know about the 29 qualified teams' tactics",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW4deF9tqEPoLoiNOEXbHYNbOapvg2pWCtdtrVT4XSSXI26uCtJ5GZK-gZaBI"
+        },
+        {
+          "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+          "title": "Women’s World Cup 2027 draw – live updates",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIHShsSGrtT9J92L82gRyuVrvGhDuXhRBpMtpEMMG8LAsBeSoUQe4nMNf033I"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7845591/2026/12/11/womens-world-cup-brazil-chasing-home-trophy/",
+          "title": "Once banned from soccer, Brazil’s women are chasing a historic home World Cup title",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQdzAelMXCDLG9WXBCBrEAQpuovnd_l13QEUVi8B2KRTr-rzhhKXVuutxsva8"
+        }
+      ]
+    },
+    {
+      "query": "mark kelly",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T16:20:00Z",
       "related_news_urls": [
+        "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
         "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
-        "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
-        "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html"
+        "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFoAhK_gO8icuW1gdyv9C-83O8BUoUM5Ys40jkGXrBpSIAPjAJw92lospwr8o",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ29XPS59EMQrpNfOEysowDXPiywEl-wfk0T3mSEd2DhVDCOPHa4M8F2CrsF7E",
+      "image_credit": "The New York Times",
       "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ29XPS59EMQrpNfOEysowDXPiywEl-wfk0T3mSEd2DhVDCOPHa4M8F2CrsF7E"
+        },
         {
           "url": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
           "title": "Pete Hegseth can’t punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules",
@@ -31,19 +108,12 @@
           "publisher": "AP News",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6a9yviR9OyhuIsVGq2tAGaafHdNVRlK945MIGPfoA-e3iOt25jUTqk8wnwW4"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
-          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ29XPS59EMQrpNfOEysowDXPiywEl-wfk0T3mSEd2DhVDCOPHa4M8F2CrsF7E"
         }
       ]
     },
     {
       "query": "james lankford",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T16:00:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
@@ -82,8 +152,8 @@
       "published_at": "2026-12-11T16:00:00Z",
       "related_news_urls": [
         "https://www.footballscoop.com/2026/12/11/sources-brian-kelly-strong-candidate-western-michigan-head-coach",
-        "https://www.al.com/sports/2026/12/brian-kelly-a-strong-candidate-for-mac-head-coaching-job-report-says.html",
-        "https://www.mlive.com/broncos/2026/12/wmu-lost-lance-taylor-and-its-ad-now-it-has-plans-for-a-reported-635m-in-buyouts.html"
+        "https://www.mlive.com/broncos/2026/12/brian-kelly-emerges-as-strong-candidate-for-western-michigan-football-job-per-report.html",
+        "https://www.al.com/sports/2026/12/brian-kelly-a-strong-candidate-for-mac-head-coaching-job-report-says.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0vVmnMxuB2pBflKBQcMo7kmkDwwCO36vCg2h1sps_DGgMdyv2whAj3t8iPqs",
       "image_credit": "FootballScoop.com",
@@ -96,18 +166,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0vVmnMxuB2pBflKBQcMo7kmkDwwCO36vCg2h1sps_DGgMdyv2whAj3t8iPqs"
         },
         {
+          "url": "https://www.mlive.com/broncos/2026/12/brian-kelly-emerges-as-strong-candidate-for-western-michigan-football-job-per-report.html",
+          "title": "Brian Kelly emerges as strong candidate for Western Michigan football job, per report",
+          "publisher": "MLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-CYUh2h4iLnqbHJia_hCv4nvCkvznJkdFs5msDP4e-QL2kpH2jH3ak0G99YU"
+        },
+        {
           "url": "https://www.al.com/sports/2026/12/brian-kelly-a-strong-candidate-for-mac-head-coaching-job-report-says.html",
           "title": "Brian Kelly a ‘strong candidate’ for MAC head coaching job, report says",
           "publisher": "AL.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZl80ain_1hwsjrpd5i_REg2bv9f-TaphOFuvGSqDKED1R-Vcv4nQUSnTpx4k"
-        },
-        {
-          "url": "https://www.mlive.com/broncos/2026/12/wmu-lost-lance-taylor-and-its-ad-now-it-has-plans-for-a-reported-635m-in-buyouts.html",
-          "title": "WMU lost Lance Taylor and its AD. Now it has plans for a reported $6.35M in buyouts",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjce64ZEIHGyXYYor-6UPtbP-aG_B4PX1NYo2m0qAYEVVkYBIGB7Tmg9_vd8"
         }
       ]
     },
@@ -148,12 +218,12 @@
     },
     {
       "query": "smuggling",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-11T15:40:00Z",
       "related_news_urls": [
         "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950",
-        "https://people.com/luigi-mangione-moved-to-special-housing-unit-after-he-allegedly-tried-to-smuggle-flash-drive-into-prison-12365391",
-        "https://nypost.com/2026/12/10/us-news/luigi-mangione-in-solitary-confinement-after-allegedly-smuggling-usb-drive-inside-notorious-brooklyn-jail/"
+        "https://www.al.com/news/2026/12/luigi-mangione-allegedly-tried-to-smuggle-usb-drive-into-jail-now-what.html",
+        "https://www.cbsnews.com/news/luigi-mangione-special-housing-unit-brooklyn-mdc-flash-drive/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSep4IaNSaXDusOUE-oUtKNpp5oT70YV9jOLnA_MGKl1ddxLQtPCcH2f1l_vQ",
       "image_credit": "NBC News",
@@ -166,18 +236,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSep4IaNSaXDusOUE-oUtKNpp5oT70YV9jOLnA_MGKl1ddxLQtPCcH2f1l_vQ"
         },
         {
-          "url": "https://people.com/luigi-mangione-moved-to-special-housing-unit-after-he-allegedly-tried-to-smuggle-flash-drive-into-prison-12365391",
-          "title": "Luigi Mangione Moved to Special Housing Unit After He Allegedly Tried to Smuggle Flash Drive Into Prison",
-          "publisher": "People.com",
+          "url": "https://www.al.com/news/2026/12/luigi-mangione-allegedly-tried-to-smuggle-usb-drive-into-jail-now-what.html",
+          "title": "Luigi Mangione allegedly tried to smuggle USB drive into jail. Now what?",
+          "publisher": "AL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0Hn7TryFN_3DTurEbJzzJVN8Qtiz5pkkmFsLWlfyWQ0U2aqQeMuxNpQ89wew"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOOX28UlQOTmiNAiXgMIeMWtHb27jgUZsocs8EJwnClIoSKj62Q2zypMHU1Pk"
         },
         {
-          "url": "https://nypost.com/2026/12/10/us-news/luigi-mangione-in-solitary-confinement-after-allegedly-smuggling-usb-drive-inside-notorious-brooklyn-jail/",
-          "title": "Luigi Mangione in solitary confinement after allegedly smuggling USB drive inside notorious Brooklyn jail",
-          "publisher": "New York Post",
+          "url": "https://www.cbsnews.com/news/luigi-mangione-special-housing-unit-brooklyn-mdc-flash-drive/",
+          "title": "Luigi Mangione moved to special housing unit in federal lockup after being caught with a flash drive, source says",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKMVTEIlLhJOSqqvDwNdZSMzGE3Q2mODf1E1f4q5RdYl9XPtpU05UBl9PCpSA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGGmVbAAfNXMCxeS951oo_HFRvo7ZF6Y8mg0zqxrNkilyxlislVg-8q8wTb34"
         }
       ]
     },
@@ -187,8 +257,8 @@
       "published_at": "2026-12-11T15:40:00Z",
       "related_news_urls": [
         "https://pistons.com/news/detroit-pistons-and-ilitch-sports-entertainment-set-to-offer-onecourt-presented-by-ticketmaster-at-little-caesars-arena",
-        "https://suaragarut.id/en/pistons-onecourt-arena-accessibility",
-        "https://bsinews.id/en/pistons-onecourt-accessibility-detroit"
+        "https://demokratis.co.id/en/pistons-onecourt-access-detroit-arena",
+        "https://suaragarut.id/en/pistons-onecourt-arena-accessibility"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdwn_7oQUUM10QPkGW4Fxp6SCgF5CPkD17_64o-fKRCNzq8k7uuO1QmCsUHHs",
       "image_credit": "NBA.com",
@@ -201,53 +271,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdwn_7oQUUM10QPkGW4Fxp6SCgF5CPkD17_64o-fKRCNzq8k7uuO1QmCsUHHs"
         },
         {
+          "url": "https://demokratis.co.id/en/pistons-onecourt-access-detroit-arena",
+          "title": "Pistons Add OneCourt Access Tablets at Detroit Arena",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSufFpUi11JdpYry_OACxRiSiJWKAS28QHc-orEEyragb523RT534uDgSQexT4"
+        },
+        {
           "url": "https://suaragarut.id/en/pistons-onecourt-arena-accessibility",
           "title": "Pistons Introduce OneCourt Access Technology at Detroit Arena",
           "publisher": "SuaraGarut.ID",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQJjB1wNiUM-Jo7Cy6VZ3lp7TEELDEKdEyvXI2ehAzoxLAee7bNPwaTirlfcY"
-        },
-        {
-          "url": "https://bsinews.id/en/pistons-onecourt-accessibility-detroit",
-          "title": "Pistons Add OneCourt Technology for Visually Impaired Fans",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkHnU9vgR-Trelhbws5xiBpBT005vRm1kI27lrOGLqjpG65Pi8J_OQopC08cc"
         }
       ]
     },
     {
       "query": "winter storm forecast",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-11T15:30:00Z",
       "related_news_urls": [
-        "https://weather.com/2026/12/11/holiday/christmas/white-christmas-forecast-el-nino-2026",
-        "https://www.syracuse.com/weather/2026/12/will-strong-el-nino-rob-upstate-ny-of-a-white-christmas.html",
-        "https://www.wkbn.com/weather/snow-soon-el-nino-history-offers-optimism-for-snow-lovers/"
+        "https://fox8.com/weather/first-snowfall-hits-the-8-day-when-it-arrives/",
+        "https://www.accuweather.com/en/winter-weather/will-the-east-get-snow-next-week-as-the-seasons-coldest-air-arrives/1970624",
+        "https://www.fox5dc.com/news/will-snow-next-week-what-noaas-latest-outlook-shows-nyc-region"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTagh_ynHKvKVzLuB5b6gEQ616WbTAcmSSYiF953kIDCwOSwJQbzrtjk_bTy0",
-      "image_credit": "The Weather Channel",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnTDjELx5KOXpa9hnDsbfeNF7U7s0mQAIMtBLyrnW68OiDbM9yZd4RCMh4164",
+      "image_credit": "FOX 8 News",
       "news": [
         {
-          "url": "https://weather.com/2026/12/11/holiday/christmas/white-christmas-forecast-el-nino-2026",
-          "title": "White Christmas forecast could hinge on a holiday week storm",
-          "publisher": "The Weather Channel",
+          "url": "https://fox8.com/weather/first-snowfall-hits-the-8-day-when-it-arrives/",
+          "title": "First snowfall hits the 8-day: When it arrives",
+          "publisher": "FOX 8 News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTagh_ynHKvKVzLuB5b6gEQ616WbTAcmSSYiF953kIDCwOSwJQbzrtjk_bTy0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnTDjELx5KOXpa9hnDsbfeNF7U7s0mQAIMtBLyrnW68OiDbM9yZd4RCMh4164"
         },
         {
-          "url": "https://www.syracuse.com/weather/2026/12/will-strong-el-nino-rob-upstate-ny-of-a-white-christmas.html",
-          "title": "Will strong El Nino rob Upstate NY of a white Christmas?",
-          "publisher": "Syracuse.com",
+          "url": "https://www.accuweather.com/en/winter-weather/will-the-east-get-snow-next-week-as-the-seasons-coldest-air-arrives/1970624",
+          "title": "Will the East get snow next week as the season’s coldest air arrives?",
+          "publisher": "AccuWeather",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJhWOp1_R_FJu-z3kCqhR9v2cI2CVrw0QWKJvP79Wnz6LbL1u4QrPeEnIeYcs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO8_oyl9F72nLzQzKD1QVVHN1y9arkz_WSowk-Wh4JEV00Sp8vICu8AWzDBsg"
         },
         {
-          "url": "https://www.wkbn.com/weather/snow-soon-el-nino-history-offers-optimism-for-snow-lovers/",
-          "title": "Snow soon? El Niño history offers optimism for snow lovers",
-          "publisher": "WKBN.com",
+          "url": "https://www.fox5dc.com/news/will-snow-next-week-what-noaas-latest-outlook-shows-nyc-region",
+          "title": "Will it snow next week? What NOAA's latest outlook shows for DC region",
+          "publisher": "FOX 5 DC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPf6iXlWolzqUQHNehHTuee1NNkrIIzXFcic2R2RuGPw9fz5X9Yc2PEoqPPh8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlxJ4U11NwMB9a1AQtoRmCvJW8SWZOgB4CVzn9BvdilOGeEztiOZfcECjmLjY"
         }
       ]
     },
@@ -265,7 +335,7 @@
       "news": [
         {
           "url": "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl",
-          "title": "Ukraine blames Russia after general is among four killed in car explosion",
+          "title": "Ukraine blames Russia after blast kills general in what appears to be one of the highest-profile assassinations of the war",
           "publisher": "CNN",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8HVuo36k9PGLoFKoCoxo24Tl4bXeWvIWnYOG9xqRH1YaO5GjATMv9rmaYFqw"
@@ -275,7 +345,7 @@
           "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvAsDiyvqcm4ixruzBRg2F5MIvkaNxJNIAL5rKaXhvg1uzcqnBRcmCVBcokyo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp3BrnPa36dXDTc4XYvFp7Mult29jaORcS6nSqlDvNSYVqipiuTxmd2YtuRDg"
         },
         {
           "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
@@ -283,76 +353,6 @@
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8NoR6ZwhXI68VRVO1uU7-mJNrwKJCeFANDBBuGUeb1B7xChUiVS286fL99TY"
-        }
-      ]
-    },
-    {
-      "query": "teri hatcher",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T15:10:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/dean-cain-claims-lois-clark-co-star-teri-hatcher-wanted-date-him-hit-show-wouldnt-do-it",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/teri-hatcher-dean-cain-superman-political-beliefs-the-sunday-times/93175026007/",
-        "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaJ3eRvuA-igKwxJ-ZZ5zhylZoZCT6MUMjVu9qBze2h6sle7zjYxuNaM9gj24",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/dean-cain-claims-lois-clark-co-star-teri-hatcher-wanted-date-him-hit-show-wouldnt-do-it",
-          "title": "Dean Cain claims ‘Lois & Clark’ co-star Teri Hatcher wanted to date him during hit show: ‘I wouldn’t do it’",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaJ3eRvuA-igKwxJ-ZZ5zhylZoZCT6MUMjVu9qBze2h6sle7zjYxuNaM9gj24"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/teri-hatcher-dean-cain-superman-political-beliefs-the-sunday-times/93175026007/",
-          "title": "Teri Hatcher weighs in on Dean Cain's controversial politics",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQia4mcqvI1McXTqPOy042xxoj2JjeyFLazj8A0srcISS4XH2Q9LkLUcKkhe6o"
-        },
-        {
-          "url": "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609",
-          "title": "Teri Hatcher says she ‘can’t support’ people with conservative ‘extremeness’ like former costar Dean Cain",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMSYQpPDg2kQV3RYYA2_XIUE5c4IwOUgLrDb9PI8mKTTuDNNxbNttIEx2IxBo"
-        }
-      ]
-    },
-    {
-      "query": "passport leak",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T15:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/live/c893r22d1yk4t",
-        "https://www.9news.com/article/news/nation-world/passport-data-leak-celebrities-politicians-tech-leaders-harry-meghan/507-1cc69204-4fe3-4482-9355-1e01f151c426",
-        "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyOjzqkL4rm0KrtbV6O5GgCyOL-_THKsp7ICZG-xgJDHGoJooloaxP3C-lhM",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/live/c893r22d1yk4t",
-          "title": "Harry, Meghan and world leaders' passport details apparently leaked in hack - live",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyOjzqkL4rm0KrtbV6O5GgCyOL-_THKsp7ICZG-xgJDHGoJooloaxP3C-lhM"
-        },
-        {
-          "url": "https://www.9news.com/article/news/nation-world/passport-data-leak-celebrities-politicians-tech-leaders-harry-meghan/507-1cc69204-4fe3-4482-9355-1e01f151c426",
-          "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
-          "publisher": "9News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO1bnSOYAlhOpB4bQ2HHWswVypGcK8wVoZ2Bz_aUnfH4sWki0HW40wbpk9AR4"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-          "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGZqunyOZ6eVKdBFQiaJ0-Y4PLmVTDkh0dKuoCLPiCvScoWZWdjFASlFe5NaA"
         }
       ]
     }
