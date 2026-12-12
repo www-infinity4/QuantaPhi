@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-12T17:33:37.879387Z",
+  "checked_at": "2026-12-12T18:05:55.464961Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -699,18 +699,6 @@
       "published_at": "2026-11-16T20:00:07Z",
       "source_url": "https://www.youtube.com/watch?v=Fso81Ypg9T4",
       "poster": "https://i.ytimg.com/vi/Fso81Ypg9T4/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "Ivhrckwuag0",
-      "title": "Gatto",
-      "video_id": "Ivhrckwuag0",
-      "video_title": "Gatto Trailer #1 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-12T17:50:37Z",
-      "source_url": "https://www.youtube.com/watch?v=Ivhrckwuag0",
-      "poster": "https://i.ytimg.com/vi/Ivhrckwuag0/hqdefault.jpg",
       "google_trending": false
     }
   ]
