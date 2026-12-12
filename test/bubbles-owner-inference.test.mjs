@@ -147,3 +147,42 @@ test('owner daily allocation remains distinct from temporary throttling',async()
  await assert.rejects(selected.AI.run('@cf/openai/gpt-oss-120b',{}),error=>
   error.status===429&&error.code===4006);
 });
+
+test('anonymous chat reaches only the public reader, with bounded context and no bearer',async()=>{
+ const input='First sentence. '+'a'.repeat(34000)+' Last question.';
+ const messages=[{role:'system',content:'Answer briefly.'},{role:'user',content:input}];
+ const env=make();
+ let calls=0;
+ env.PUBLIC_TEXT={async infer(model,options){
+  calls++;
+  assert.equal(model,'@cf/openai/gpt-oss-20b');
+  assert.equal(options.messages[0].content,'Answer briefly.');
+  assert.ok(options.messages[1].content.startsWith('First sentence.'));
+  assert.ok(options.messages[1].content.endsWith('Last question.'));
+  assert.ok(options.messages.reduce((n,m)=>n+m.content.length,0)<=32000);
+  assert.doesNotMatch(JSON.stringify(options),/test-provider-secret/);
+  return {status:200,result:{response:'Public answer'}};
+ }};
+ const guest=await selectOwnerInference(req(),env);
+ const result=await guest.AI.run('@cf/openai/gpt-oss-20b',{messages,max_tokens:650});
+ assert.equal(result.response,'Public answer');
+ assert.equal(messages[1].content,input);
+ assert.equal((await guest.AI.run('@cf/openai/whisper-large-v3-turbo',{})).response,'original');
+ assert.equal((await guest.AI.run('@cf/openai/gpt-oss-20b',{tools:[]})).response,'original');
+ const denied=await selectOwnerInference(req('bad authorization'),env);
+ await assert.rejects(denied.AI.run('@cf/openai/gpt-oss-20b',{messages}),/owner_inference_unavailable/);
+ assert.equal(calls,1);
+});
+
+test('a public reader throttle stops chat before a second model or owner request',async()=>{
+ const worker=(await import('../workers/bubbles-tools/worker.mjs')).default;
+ let calls=0;
+ const env={AI:original,PUBLIC_TEXT:{async infer(){calls++;return {status:429}}}};
+ const response=await worker.fetch(new Request('https://tools/v1/assist',{
+  method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({request:'What is 37 plus 15?'})
+ }),env);
+ assert.equal(response.status,429);
+ assert.equal((await response.json()).error,'ai_rate_limited');
+ assert.equal(calls,1);
+});

@@ -37,3 +37,10 @@ service = "bubbles-public-x"
 binding = "TINYFISH_BROKER"
 service = "continuity-session-coordinator"
 environment = "production"
+
+# Capped public text inference only. No access to the BrainModels entrypoint.
+[[services]]
+binding = "PUBLIC_TEXT"
+service = "infinity-rogers"
+environment = "production"
+entrypoint = "BubblesText"
