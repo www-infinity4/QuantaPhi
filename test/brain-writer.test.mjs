@@ -143,6 +143,8 @@ test('failed claim stays blocked rather than becoming an apparently successful i
  const f=await idleWriterFixture(t,{status:503});
  assert.equal(f.result.status,1);assert.equal(f.report.status,'blocked');
  assert.equal(f.report.error,'runner_operation_unavailable');
+ assert.deepEqual(f.report.runnerFailure,{operation:'claim',httpStatus:503});
+ assert.match(f.result.stderr,/blocked claim HTTP 503 runner_operation_unavailable/);
  assert.doesNotMatch(JSON.stringify(f.report),/private provider marker/);
  assert.equal(f.traffic.length,2);assert.equal(f.preview,f.originalPreview);assert.equal(f.head,f.originalHead);
 });
