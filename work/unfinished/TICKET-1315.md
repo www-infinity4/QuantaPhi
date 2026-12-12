@@ -7,7 +7,7 @@ state: implementing
 dot: "🔴"
 progress_percent: 18
 progress_basis: "Issue scoped, no independently accepted product, partner grant, payout or email send; Explainable in-app ranking, sponsor disclosure, consented metrics and zero unrelated wallet mutation"
-sessions_spent: 3
+sessions_spent: unknown
 sessions_remaining_estimate: unknown
 agent: "ChatGPT issue scoping, no coordinator lease"
 lease_id: null
@@ -15,18 +15,31 @@ lease_expires_at: null
 task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
-branch: feat/otc-blue-star-neosporin-carousel-20261107
-head_sha: null
-pr: null
+branch: codex/power-chain-follow
+head_sha: ff79edb18b6a57aded66f3c2629005d78be854a4
+pr: 1738
 tests: []
 merged: false
 deployed: false
 live_verified: false
 blocker: "External provider qualification and/or account-specific delegated permissions not yet verified"
-next_action: "Verify exact-head interactive card CI and responsive browser, then review/merge minimal OTC card PR and confirm live Oracle deep links"
+next_action: "Verify exact-head interactive card CI and mobile tests for PR #1738"
 ---
 
 # TICKET-1315: QuantaPhi Quant feed/ads and privacy
+
+## December 3, 2026 · Power Chain integration
+- Reconciled PR #1738 at `ff79edb18b6a57aded66f3c2629005d78be854a4` with main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`; preserved current product cards, image fallback, age and preference controls. No coordinator lease claimed.
+- Local receipts on the resolved tree: 57/57 focused Node tests, 183/183 interactive-card regression tests and 7/7 Android-width Playwright tests passed. Real product-photo availability and rights were not tested.
+- The previous exact-head push check was green, but no exact-head pull-request interactive-card run was found. New-head CI, independent review, deployment and live acceptance remain pending. The issue-wide 18% is a prior estimate, not proof of acceptance; documented session total and remaining effort are unknown.
+- Next action: verify interactive-card CI for the new PR head. No wallet, credit, spend or deployment changes authorized.
+
+## November 7, 2026 session · OTC essentials batch
+- Continued the existing Power Chain Follow PR #1738 on its existing branch. Created a reviewed, editorial four-product pilot: Blue Star 2 oz, Campho-Phenique, Aveeno Anti-Itch, and Sarna Original, with original retailer URLs and source-hosted photographs.
+- Built a deterministic 120-card-per-batch validator: unique IDs, source HTTPS, source-photo HTTPS, explicit review state, staleness expiry, no price/stock/trending/sponsor invention.
+- Reused Oracle Public / Following and shared Follow, Star, Collect, Share, +1 Build actions; added explicit opt-in Skin relief Power Chain, while disabling behavioral personalization on health cards.
+- Local RED: test modules missing; GREEN: eight Node tests passed on candidate contents (batch validator and offline JSON importer), and new syntax checks passed. Additional Oracle test staged in GitHub CI. Exact-head GitHub CI, the responsive in-site browser, licensed photo rights for commercial advertisements, PR merge and production deployment have **not** been verified.
+- Estimated 15% of full #1315 acceptance, not release complete. No coordinator lease was obtained; no payment, wallet, purchase, signup, or commercial placement authorized.
 
 ## November 7, 2026 · User-requested live carousel recovery
 - **Confirmed blocker:** OTC cards were only in unmerged PR #1738, and main still had no `essentialsQuickCards` registration. Original PR is mergeable=false.
@@ -60,6 +73,14 @@ Explainable in-app ranking, sponsor disclosure, consented metrics and zero unrel
 
 ## Session receipt
 GitHub issue created during the owner-request scoping session; checkpoint staged in a documentation-only branch. No real implementation, provider consent, commercial payout or outside send has occurred.
+
+## November 6 CT · Power Chain follows
+
+- Scope is the existing Oracle homepage Following feed. A visitor can enable a chain for a ready source card with a reviewed denim, coin collecting or social media topic. Closely related cards appear in the existing viewer with the originating follow shown.
+- Direct follows, chain selections and individual unfollows persist on this device. The catalog supplies derived matches on demand. Next prefers another topic, then another publisher, among the unseen cards in the round.
+- Source work is on `codex/power-chain-follow`. Focused tests include 1,250 synthetic eligible matches and real catalog records for the three supported topics. Android-width browser coverage runs in the interactive-card CI workflow.
+- Slice state is 🟡 source tested. The matcher and carousel are implemented. Browser CI, reviewed merge and production readback are pending. One session documented for this slice, with one or two estimated remaining. No coordinator lease is recorded.
+- Next action is to verify the browser result at the pull request head.
 
 ## November 8, 2026 CT · Quant event ingestion source stage
 
