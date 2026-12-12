@@ -3,97 +3,97 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T18:01:31.854878Z",
+  "checked_at": "2026-12-12T18:35:11.436447Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "palmeiras",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T17:40:00Z",
+      "query": "barca game",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T18:20:00Z",
       "related_news_urls": [
-        "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/12/12/zagueiro-do-mamelodi-disse-que-time-vai-dar-trabalho-contra-palmeiras-no-mundial-nao-acho-que-sejam-favoritos.ghtml",
-        "https://www.abola.pt/futebol/jogo/palmeiras-mamelodi-sundowns-12380006/liveblog",
-        "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/escalacoes-palmeiras-mamelodi-sundowns-mundial.ghtm"
+        "https://sports.yahoo.com/soccer/articles/hansi-flick-barcelona-one-match-084000275.html",
+        "https://www.yardbarker.com/soccer/articles/a_134_year_old_record_on_the_line_barcelona_ready_to_make_history/s1_17790_44700855",
+        "https://www.nytimes.com/athletic/7856990/2026/12/12/barcelona-vs-malaga-cf-stream-how-to-watch-la-liga-dec-12/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuIcKkeGrnksXkHUz6Lpnd7ZqaZl0bdxhKfPZINzQKS2P646pYc_kl6hnK42w",
-      "image_credit": "O GLOBO",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz0VCWSPvjxgNlGha4w6mlrwpGHSqPYuJOX0yJRf5eLXfKUAmWD-R4d9ooS2I",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/12/12/zagueiro-do-mamelodi-disse-que-time-vai-dar-trabalho-contra-palmeiras-no-mundial-nao-acho-que-sejam-favoritos.ghtml",
-          "title": "Zagueiro do Mamelodi disse que time 'vai dar trabalho' contra Palmeiras no Mundial: 'não acho que sejam favoritos'",
-          "publisher": "O GLOBO",
+          "url": "https://sports.yahoo.com/soccer/articles/hansi-flick-barcelona-one-match-084000275.html",
+          "title": "Hansi Flick’s Barcelona one match away from breaking 134-year-old European record",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuIcKkeGrnksXkHUz6Lpnd7ZqaZl0bdxhKfPZINzQKS2P646pYc_kl6hnK42w"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz0VCWSPvjxgNlGha4w6mlrwpGHSqPYuJOX0yJRf5eLXfKUAmWD-R4d9ooS2I"
         },
         {
-          "url": "https://www.abola.pt/futebol/jogo/palmeiras-mamelodi-sundowns-12380006/liveblog",
-          "title": "Palmeiras-Mamelodi Sundowns: Abel Ferreira e Miguel Cardoso em busca da final",
-          "publisher": "A Bola",
+          "url": "https://www.yardbarker.com/soccer/articles/a_134_year_old_record_on_the_line_barcelona_ready_to_make_history/s1_17790_44700855",
+          "title": "A 134-year-old record on the line: Barcelona ready to make history",
+          "publisher": "Yardbarker",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ3Yh3x4Vn4VQGMHreEYosnrHG0ooQgLyXeZZVAsRz-RnZTfKZlZRPqWcOJL0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8fJGQtpIE4tqEdx9itoNvHyrAbsJ4vEfXgVD7yFRvALPhiLXIsSxqWQ1ymmQ"
         },
         {
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/escalacoes-palmeiras-mamelodi-sundowns-mundial.ghtm",
-          "title": "Palmeiras repete time, e Mamelodi tem artilheiro no banco; veja escalações",
-          "publisher": "UOL",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTdAYh9ZJ1K6Zxm614-h4Dl0ukKHWJ0HZD7qEAyQ-u_jr05XEg6Ox2NpskAuw"
-        }
-      ]
-    },
-    {
-      "query": "morgan rogers",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T17:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7855249/2026/12/11/chelsea-cole-palmer-morgan-rogers-hotel/",
-        "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident",
-        "https://www.espn.com/soccer/story/_/id/50752364/xabi-alonso-cole-palmer-manchester-city-available"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpLuFDC-GDhbM2SYQ8bTh6-U74g7mG_rd36WT5Zbj4fU_lXXSXZ35g6j8gSf4",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7855249/2026/12/11/chelsea-cole-palmer-morgan-rogers-hotel/",
-          "title": "Xabi Alonso holds talks with Cole Palmer, Morgan Rogers after hotel incident - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7856990/2026/12/12/barcelona-vs-malaga-cf-stream-how-to-watch-la-liga-dec-12/",
+          "title": "How to watch Barcelona vs. Málaga CF in the U.S.: TV channel and streaming options for December 12 - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpLuFDC-GDhbM2SYQ8bTh6-U74g7mG_rd36WT5Zbj4fU_lXXSXZ35g6j8gSf4"
-        },
-        {
-          "url": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident",
-          "title": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtii2_VXbB7dKfUcDLvKaV8R07hBWy1xZhYsHgKMi2dRaqTX_vHt57lDRfE5M"
-        },
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50752364/xabi-alonso-cole-palmer-manchester-city-available",
-          "title": "Xabi Alonso confirms both Morgan Rogers and Cole Palmer available for City clash",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiyCydjm9eK3TCa8ayXvOKH72RjI51HGdshS1sdyCOwJku41lA3M4byLab3Fk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSph2tse7HcEpYAXQxVUZzC489tIlUYQF6C2iEK_mufxneGJNqBWbVbe9k4ch8"
         }
       ]
     },
     {
-      "query": "cristiano ronaldo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T17:40:00Z",
+      "query": "high wind watch",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T18:20:00Z",
       "related_news_urls": [
-        "https://www.goal.com/en/news/record-scorer-goal-989-puts-ronaldo-top-of-the-al-nassr-v-al-shabab-derby-charts/blt8fbfbe3fe2c2612f",
+        "https://www.accuweather.com/en/weather-forecasts/dry-stretch-with-periodic-santa-ana-to-persist-through-this-weekend-for-southern-california/1969646",
+        "https://www.latimes.com/california/story/2026-12-08/santa-ana-winds-spark-concerns-of-power-outages-downed-trees",
+        "https://ktla.com/weather/wind-gusts-up-to-50-mph-dangerous-surf-expected-across-southern-california/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnVjLrgelUH1bQzdiVqdFUflwSF8hZqqI1hLGz2nCglfqv49yuf5wtLd6T_4c",
+      "image_credit": "AccuWeather",
+      "news": [
+        {
+          "url": "https://www.accuweather.com/en/weather-forecasts/dry-stretch-with-periodic-santa-ana-to-persist-through-this-weekend-for-southern-california/1969646",
+          "title": "Dry stretch with periodic Santa Ana to persist through this weekend for Southern California",
+          "publisher": "AccuWeather",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnVjLrgelUH1bQzdiVqdFUflwSF8hZqqI1hLGz2nCglfqv49yuf5wtLd6T_4c"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-08/santa-ana-winds-spark-concerns-of-power-outages-downed-trees",
+          "title": "Santa Ana winds spark concerns of power outages and downed trees",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_7FlqTkxeXYtBAZNrfACe4u7DB21OvV2u9kfC5V1azc18Bf8EmtbmZ1EGne4"
+        },
+        {
+          "url": "https://ktla.com/weather/wind-gusts-up-to-50-mph-dangerous-surf-expected-across-southern-california/",
+          "title": "Wind gusts up to 50 mph, dangerous surf expected across Southern California",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQEMQPG1moRFPXVSPz_ENGzIuxPk-sNJ9RbUmTvOhGhoFdYbY-LRceLk1uU3g"
+        }
+      ]
+    },
+    {
+      "query": "al-nassr vs al shabab fc standings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T18:10:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en/news/video-ronaldo-leads-al-nassr-comeback-against-al-shabab-as-they-storm-to-the-top-of-the-roshn-league/blt2b09071448bf15fb",
         "https://www.besoccer.com/new/how-many-goals-does-cristiano-ronaldo-need-to-reach-1000-1446059",
         "https://reporteri.net/sports/ronaldo-messi-rivalry-nears-end/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvG3gPVwjq5demqJaVPD9DWlMVIzn_R1NBcX3KPv7Fuv2eZqYI59D_Bds7oGM",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEVfW52whdDgsBcpY54-nnUR9iNwnuc1O_hIHnr-mAjn_-Ppj93MKEAchgZS4",
       "image_credit": "Goal.com",
       "news": [
         {
-          "url": "https://www.goal.com/en/news/record-scorer-goal-989-puts-ronaldo-top-of-the-al-nassr-v-al-shabab-derby-charts/blt8fbfbe3fe2c2612f",
-          "title": "Record scorer: goal 989 puts Ronaldo top of the Al-Nassr v Al-Shabab derby charts",
+          "url": "https://www.goal.com/en/news/video-ronaldo-leads-al-nassr-comeback-against-al-shabab-as-they-storm-to-the-top-of-the-roshn-league/blt2b09071448bf15fb",
+          "title": "Video: Ronaldo leads Al-Nassr comeback against Al-Shabab as they storm to the top of the Roshn League",
           "publisher": "Goal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvG3gPVwjq5demqJaVPD9DWlMVIzn_R1NBcX3KPv7Fuv2eZqYI59D_Bds7oGM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEVfW52whdDgsBcpY54-nnUR9iNwnuc1O_hIHnr-mAjn_-Ppj93MKEAchgZS4"
         },
         {
           "url": "https://www.besoccer.com/new/how-many-goals-does-cristiano-ronaldo-need-to-reach-1000-1446059",
@@ -112,247 +112,247 @@
       ]
     },
     {
-      "query": "emmanuel emegha",
+      "query": "málaga cf vs fc barcelona lineups",
       "approx_searches": "500+",
-      "published_at": "2026-12-12T17:30:00Z",
+      "published_at": "2026-12-12T18:10:00Z",
       "related_news_urls": [
-        "https://www.chelseafc.com/en/news/article/alonso-on-why-emegha-starts-and-lacroix-doesnt",
-        "https://sports.yahoo.com/soccer/articles/know-form-chelsea-star-confident-170449982.html",
-        "https://www.squawka.com/en/features/emmanuel-emega-chelsea-impact-tactical-analysis/"
+        "https://sports.yahoo.com/soccer/articles/m-laga-vs-barcelona-la-143000768.html",
+        "https://www.si.com/soccer/malaga-vs-barcelona-predictions-la-liga-12-12-26",
+        "https://www.goal.com/en-us/news/butarque-slip-still-fresh-in-the-memory-barcelona-not-safe-against-malaga/blt5687576cc7fd0bae"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmytxBUydjna9EBFM9AYHSvHQ3X3ge04SJ_FBQtpZ2hA-DRrPZ3T-t-1LX5VY",
-      "image_credit": "Chelsea Football Club",
-      "news": [
-        {
-          "url": "https://www.chelseafc.com/en/news/article/alonso-on-why-emegha-starts-and-lacroix-doesnt",
-          "title": "Alonso explains why Emegha starts and Lacroix doesn’t | News | Official Site",
-          "publisher": "Chelsea Football Club",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmytxBUydjna9EBFM9AYHSvHQ3X3ge04SJ_FBQtpZ2hA-DRrPZ3T-t-1LX5VY"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/know-form-chelsea-star-confident-170449982.html",
-          "title": "'I know': In-Form Chelsea Star Confident In His Other Attributes Despite Admitting Not Being As Skilled As Estevao",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbm47Bd_T6qXQCYBU6AQax9Bus1dM_0njBdtkY0m8LDXKzuV6Ci1kPh0FtMus"
-        },
-        {
-          "url": "https://www.squawka.com/en/features/emmanuel-emega-chelsea-impact-tactical-analysis/",
-          "title": "How Emmanuel Emegha has eased the burden of Joao Pedro’s injury",
-          "publisher": "Squawka",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxOojs35SXJ-bwUQ7bJobf48FsNiVDLckdBJOlo1f_ArOcsza_FJa97leyTJo"
-        }
-      ]
-    },
-    {
-      "query": "quentin ndjantou",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T17:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7854986/2026/12/12/psg-paris-fc-stadium-20-metres-closest-derby-rivalry-football-soccer/",
-        "https://www.bbc.com/sport/football/articles/c90k62lerp8ko",
-        "https://www.lemonde.fr/en/sports/article/2026/12/12/how-arnault-owned-paris-fc-is-climbing-up-ligue-1-ranks-expectedly-fast_6801841_9.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnTdh63QVsKAIy890YCVr8Ldottms7lNI3qi6BziD-KZWJvp3M1dlm4BQ2CfA",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7854986/2026/12/12/psg-paris-fc-stadium-20-metres-closest-derby-rivalry-football-soccer/",
-          "title": "PSG and Paris FC’s stadiums are just 20 metres apart – inside the closest rivalry in world football - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnTdh63QVsKAIy890YCVr8Ldottms7lNI3qi6BziD-KZWJvp3M1dlm4BQ2CfA"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/articles/c90k62lerp8ko",
-          "title": "PSG v Paris FC: Liam Rosenior, a Paris derby and the Ligue 1 title race",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC8gXDqunPdqN-pSLlu20bwsFAgY7CIQt8XgyVIe92Cpe2EafS_ksbNTzqRoA"
-        },
-        {
-          "url": "https://www.lemonde.fr/en/sports/article/2026/12/12/how-arnault-owned-paris-fc-is-climbing-up-ligue-1-ranks-expectedly-fast_6801841_9.html",
-          "title": "How Arnault-owned Paris FC is climbing up Ligue 1 ranks unexpectedly fast",
-          "publisher": "Le Monde.fr",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQww91selBAp7ilXdB8qfJgUo9sXlR3GSl0FD749sLtHSMZd89uWv_WWXHG9PQ"
-        }
-      ]
-    },
-    {
-      "query": "cortland football",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T17:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/where-watch-cortland-vs-endicott-083001945.html",
-        "https://cwibc.co.id/en/d3-football-quarterfinals-dec-12",
-        "https://www.americanfootballinternational.com/ncaa-division-iii-eight-teams-battle-for-national-semifinal-berths-as-championship-race-intensifies/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRoCedW9mSccU-9dUBSc0utj7ywmD0D0Dn6ZWz1Y1DUwj_pZXykCYYHzOYUc",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0Ut7_xdN5hpQPVFv_Mx80K2gM0TegzSYN-qMMq94cLsHUGjo2Jn2x--QGLY0",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/where-watch-cortland-vs-endicott-083001945.html",
-          "title": "Where to watch Cortland vs. Endicott: Channel, time, schedule, live stream for D3 football quarterfinal",
+          "url": "https://sports.yahoo.com/soccer/articles/m-laga-vs-barcelona-la-143000768.html",
+          "title": "Málaga vs Barcelona, La Liga: TV & Streaming, Live Updates",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRoCedW9mSccU-9dUBSc0utj7ywmD0D0Dn6ZWz1Y1DUwj_pZXykCYYHzOYUc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0Ut7_xdN5hpQPVFv_Mx80K2gM0TegzSYN-qMMq94cLsHUGjo2Jn2x--QGLY0"
         },
         {
-          "url": "https://cwibc.co.id/en/d3-football-quarterfinals-dec-12",
-          "title": "D3 Football Quarterfinals Set Four Matchups on Dec 12",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ40tpRTsIwVxT-dm-WVcIVVxq7SjwQzN0iqzPe8LTq7uqtScU1iT-wK_xYNi0"
-        },
-        {
-          "url": "https://www.americanfootballinternational.com/ncaa-division-iii-eight-teams-battle-for-national-semifinal-berths-as-championship-race-intensifies/",
-          "title": "NCAA Division III: Eight teams battle for national semifinal berths as championship race intensifies",
-          "publisher": "American Football International",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRMkVRqyvQF4vw2YrvbFQuXL4dxHaUI7Ba_BZ_aEHOl4Ea_7mXO1xXEQXKUE"
-        }
-      ]
-    },
-    {
-      "query": "texas a&m vs nebraska",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T17:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/womens-college-basketball/articles/25-nebraska-wbb-preview-texas-151534072.html",
-        "https://www.si.com/college/nebraska/basketball/how-to-watch-no-25-nebraska-women-s-basketball-vs-texas-a-m-with-preview-breakdown-tv-channel-2026",
-        "https://12thman.com/news/2026/12/10/taylor-nebraska-is-a-well-coached-talented-team"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj9vgFh95G6W0KKCm8SHchbbbHBrygQYfDVo3oeXpHLmYLKmWFa-kEZtftrkU",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/25-nebraska-wbb-preview-texas-151534072.html",
-          "title": "#25 Nebraska WBB Preview: Texas A&M",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj9vgFh95G6W0KKCm8SHchbbbHBrygQYfDVo3oeXpHLmYLKmWFa-kEZtftrkU"
-        },
-        {
-          "url": "https://www.si.com/college/nebraska/basketball/how-to-watch-no-25-nebraska-women-s-basketball-vs-texas-a-m-with-preview-breakdown-tv-channel-2026",
-          "title": "How to Watch No. 25 Nebraska Women’s Basketball vs. Texas A&M with Preview, Breakdown, TV Channel",
+          "url": "https://www.si.com/soccer/malaga-vs-barcelona-predictions-la-liga-12-12-26",
+          "title": "Malaga vs. Barcelona Predictions: Dominant Champions Target 10th Win in a Row",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzFdg6c5YePDk9urWGINIwkJVg2eaiohfrpNqmw6nT9uUO4xRckpqhw1c6BjQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPEmOiyEW3E_4hT5tOfElIU_IxAn9aR_dI0wVgU7-uRUF92M0Lvn0I1QGHoGw"
         },
         {
-          "url": "https://12thman.com/news/2026/12/10/taylor-nebraska-is-a-well-coached-talented-team",
-          "title": "Taylor: Nebraska is a Well-Coached, Talented Team - Texas A&M Aggies - Official Athletics Website",
-          "publisher": "Texas A&M Athletics",
+          "url": "https://www.goal.com/en-us/news/butarque-slip-still-fresh-in-the-memory-barcelona-not-safe-against-malaga/blt5687576cc7fd0bae",
+          "title": "Butarque slip still fresh in the memory: Barcelona not safe against Malaga",
+          "publisher": "Goal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxIuL8RilbIusTf8AChKSxvWy20xjVYpJjMhbNAFONovOHwibi-WGe00l57UU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9RKu-r3Z13viKeJL0Ta1IVK37cKi2gRF-fP2q-IG7rYgewV0EZ_Z1WCzVMXQ"
         }
       ]
     },
     {
-      "query": "devils vs bruins",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T17:10:00Z",
+      "query": "xabi alonso",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T18:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50753750/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-        "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-devils-x5113",
-        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-33-jersey-165000572.html"
+        "https://www.marca.com/futbol/premier-league/m-city-chelsea/2026/12/12/01_0106_20261212_43_8-directo.html",
+        "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-manchester-city-y-el-chelsea-12-12-2026",
+        "https://elpais.com/deportes/futbol/2026-12-11/xabi-alonso-se-mete-en-el-volcan-maresca.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmXQJE4xuUQ9HJo1ybU6XQE3j8MBqTYSYZkS6LrXfAegosGHGDoGPopcdmpnc",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPKIk13U72ow6lP1cTKs4cINpyK9VbRF4rZBbWk7zMHh4kLR-V-xP6a7vDzQI",
+      "image_credit": "MARCA",
       "news": [
         {
-          "url": "https://www.espn.com/nhl/story/_/id/50753750/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-          "title": "NHL Tonight: Devils-Bruins, Oilers-Senators, Capitals-Avs highlight massive Saturday slate",
-          "publisher": "ESPN",
+          "url": "https://www.marca.com/futbol/premier-league/m-city-chelsea/2026/12/12/01_0106_20261212_43_8-directo.html",
+          "title": "Manchester City - Chelsea en directo | Última hora de Premier League en vivo hoy",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmXQJE4xuUQ9HJo1ybU6XQE3j8MBqTYSYZkS6LrXfAegosGHGDoGPopcdmpnc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPKIk13U72ow6lP1cTKs4cINpyK9VbRF4rZBbWk7zMHh4kLR-V-xP6a7vDzQI"
         },
         {
-          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-devils-x5113",
-          "title": "Need to Know: Bruins vs. Devils",
-          "publisher": "NHL.com",
+          "url": "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-manchester-city-y-el-chelsea-12-12-2026",
+          "title": "Las posibles alineaciones titulares del partido entre el Manchester City y el Chelsea",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk4nnr1k3QbRQvl6o6AGHzY_L7yaV-lNVdRHRaxZg3qyPg5Uw2vDpWGFyWuwY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS51o_mNxIBSp0EewAemdGT5sZdzfGdfecPtdGV9tYohz2nf-3u4zGF199PwFY"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-33-jersey-165000572.html",
-          "title": "2026-27 Gamethread #33: New Jersey Devils at Boston Bruins",
-          "publisher": "Yahoo Sports",
+          "url": "https://elpais.com/deportes/futbol/2026-12-11/xabi-alonso-se-mete-en-el-volcan-maresca.html",
+          "title": "Xabi Alonso se mete en el volcán Maresca",
+          "publisher": "EL PAÍS",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuSM7cNwUaMYMe02lJqCzkGpnuAbpNUGdR5hs9kBcQhaWNJtqbzMqaz5SY5Kk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK8APv7VRLIb1R8ivTx6M88zjfFm5ZpJUqPXVG-JvS31jeNxmgqbUVp2F1WLw"
         }
       ]
     },
     {
-      "query": "canadiens vs blue jackets",
+      "query": "kevin feige",
       "approx_searches": "2000+",
-      "published_at": "2026-12-12T17:10:00Z",
+      "published_at": "2026-12-12T18:00:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/bluejackets/video/a-matinee-with-montreal-6409619533112",
-        "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/"
+        "https://www.thewrap.com/creative-content/movies/kevin-feige-recalls-realizing-the-avengers-was-going-to-work/",
+        "https://people.com/simu-liu-says-he-cherished-every-moment-with-the-late-patrick-stewart-on-avengers-doomsday-set-exclusive-12361034",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/vanessa-kirby-recalls-watching-patrick-202336588.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNo05QBblzsK_6RDvUMOHvUmYf6In4n2ypkCZ0vBcKSQhexZHjpmh01LMlD1A",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTB8sZ7zDa_70eFmuS1TsLFo_178F-zbB2sQLCPotjoBjl6Hf04dsiXRAOSCQ",
+      "image_credit": "TheWrap",
       "news": [
         {
-          "url": "https://www.nhl.com/bluejackets/video/a-matinee-with-montreal-6409619533112",
-          "title": "A matinee with Montreal!",
-          "publisher": "NHL.com",
+          "url": "https://www.thewrap.com/creative-content/movies/kevin-feige-recalls-realizing-the-avengers-was-going-to-work/",
+          "title": "Marvel’s Kevin Feige Recalls the Moment He Realized ‘The Avengers’ Was ‘Going to Work’",
+          "publisher": "TheWrap",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNo05QBblzsK_6RDvUMOHvUmYf6In4n2ypkCZ0vBcKSQhexZHjpmh01LMlD1A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTB8sZ7zDa_70eFmuS1TsLFo_178F-zbB2sQLCPotjoBjl6Hf04dsiXRAOSCQ"
         },
         {
-          "url": "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
-          "title": "Game 34- Canadiens vs. Blue Jackets: Shutting Down The Cannon",
-          "publisher": "Yahoo Sports",
+          "url": "https://people.com/simu-liu-says-he-cherished-every-moment-with-the-late-patrick-stewart-on-avengers-doomsday-set-exclusive-12361034",
+          "title": "Simu Liu Says He ‘Cherished Every Moment’ with the Late Patrick Stewart on Avengers: Doomsday Set (Exclusive)",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgOV4Mig-_qExpk-9HLVdM1rujgru_PgY20XxwCBpZIwYl5HDh37R7FEueocg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjjK0YW_rlUPcaW8wXsowM8vMh_6oCpej3gu0QvrODmNn4vw2KYVN75UghsCI"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/",
-          "title": "Montreal Canadiens vs Columbus Blue Jackets Prediction, Picks & Odds | 12 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/vanessa-kirby-recalls-watching-patrick-202336588.html",
+          "title": "Vanessa Kirby Recalls Watching Patrick Stewart Do ‘20 Takes in a Row’ Filming “Avengers:” “Doomsday”: ‘Perfection’",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGwuzibAo7hH5c084jChT-48Kmx59BzpbzVGnHqwJUmyUsQ2zk1DhiMmru2T0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFERoQviHUdIot5_whocPbGCoVQUyAOOTse1dTGhpSqAovCQzxQZ7J0BdImVU"
         }
       ]
     },
     {
-      "query": "georgia tech vs florida",
+      "query": "levi colwill",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T18:00:00Z",
+      "related_news_urls": [
+        "https://www.independent.co.uk/sport/football/levi-colwill-booked-kicking-ball-man-city-chelsea-b3101668.html",
+        "https://www.thesun.co.uk/sport/41373076/chelsea-fans-assist-cole-palmer-man-city/",
+        "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtl_lxs2D9inub4k0_2KZYfWP8JPyGJ4ktXiki5_92rGrDaqVZYJJ0dFHt_JA",
+      "image_credit": "The Independent",
+      "news": [
+        {
+          "url": "https://www.independent.co.uk/sport/football/levi-colwill-booked-kicking-ball-man-city-chelsea-b3101668.html",
+          "title": "‘I’m not having it’: Why was Levi Colwill booked for celebrating goal v Man City?",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtl_lxs2D9inub4k0_2KZYfWP8JPyGJ4ktXiki5_92rGrDaqVZYJJ0dFHt_JA"
+        },
+        {
+          "url": "https://www.thesun.co.uk/sport/41373076/chelsea-fans-assist-cole-palmer-man-city/",
+          "title": "Chelsea fans say Cole Palmer 'deserves the assist' for what he did before Levi Colwill goal at Man City",
+          "publisher": "The Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ5-FPRDYixym2rPUyrDsc-ryWMYnDHc7DfYzRbgRDtXE4JKsPjk-WGEYcH8w"
+        },
+        {
+          "url": "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates",
+          "title": "Manchester City v Chelsea: Premier League – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbfIhcuSR770TaHAcLpEB2uuvd8z4J9p9VXvZoaVZpymITTJR1k6Ki5g5FSmw"
+        }
+      ]
+    },
+    {
+      "query": "primera división de arabia saudita",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T18:00:00Z",
+      "related_news_urls": [
+        "https://m.dongqiudi.com/es/live/al-nassr-fc-vs-al-shabab-fc/50002899-50002901",
+        "https://bolavip.com/mx/futbol-internacional/donde-ver-en-vivo-a-cristiano-ronaldo-en-al-nassr-vs-al-shabab-por-la-saudi-pro-league-2026-27-tv-y-streaming",
+        "https://www.goal.com/es-mx/noticias/al-amri-la-ultima-victima-la-defensa-del-al-nassr-se-desmorona-por-las-lesiones/blted9142f713d4d52b"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc",
+      "image_credit": "懂球帝",
+      "news": [
+        {
+          "url": "https://m.dongqiudi.com/es/live/al-nassr-fc-vs-al-shabab-fc/50002899-50002901",
+          "title": "Al Nassr FC vs Al-Shabab FC en vivo: horario, alineaciones y marcador en directo (Liga Profesional Saudí) | All Football",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
+        },
+        {
+          "url": "https://bolavip.com/mx/futbol-internacional/donde-ver-en-vivo-a-cristiano-ronaldo-en-al-nassr-vs-al-shabab-por-la-saudi-pro-league-2026-27-tv-y-streaming",
+          "title": "Dónde ver EN VIVO a Cristiano Ronaldo en Al-Nassr vs. Al-Shabab por la Saudi Pro League 2026-27: TV y strea...",
+          "publisher": "Bolavip México",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSG-7HwBkV6TRMQgaX7SJ5cA3LBjNRBW5wKaYnBmd7ZtezK7E-o-3jEh25_5Q"
+        },
+        {
+          "url": "https://www.goal.com/es-mx/noticias/al-amri-la-ultima-victima-la-defensa-del-al-nassr-se-desmorona-por-las-lesiones/blted9142f713d4d52b",
+          "title": "Al-Amri, la última víctima: la defensa del Al Nassr se desmorona por las lesiones",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfuXYPOelgfl5ADa05NUwH9kT-ecbEYUityakL_3AnhBXlWuWe5GXBZP7TBRI"
+        }
+      ]
+    },
+    {
+      "query": "danny welbeck",
       "approx_searches": "1000+",
-      "published_at": "2026-12-12T17:10:00Z",
+      "published_at": "2026-12-12T17:50:00Z",
       "related_news_urls": [
-        "https://www.al.com/betting/2026/12/novig-promo-code-alcom-get-a-50-bonus-to-trade-celebration-bowl-and-georgia-tech-vs-florida-cbb.html",
-        "https://golfweek.usatoday.com/story/sports/2026/12/12/novig-promo-code-sbwire-december-12/91170920007/",
-        "https://www.crossingbroad.com/news/predictions/novig-promo-code-rad50-get-50-in-trade-credits-for-nba-cup-joshua-fury-fight/"
+        "https://www.talkchelsea.net/news/alonso-veteran-summer-transfer-helping-chelsea/",
+        "https://readchelsea.com/2026/12/12/alonso-on-how-emegha-is-benefiting-from-welbeck-guidance/",
+        "https://www.yardbarker.com/soccer/articles/chelseas_3_0_win_showed_why_alonso_should_rethink_his_front_line_for_man_city_clash/s1_15953_44671046"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXOYXBT9VLxq2l1faIUQQT22xNah2EZ9a15w0Xcos5KOB9eB9eE22fNHS1E-4",
-      "image_credit": "AL.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLIUxpsGE9Xx45LkJEleFhMa_AEjmWiLtyZ1ySQvr2K1DqBM2gAwXr4My-0Lg",
+      "image_credit": "Talk Chelsea",
       "news": [
         {
-          "url": "https://www.al.com/betting/2026/12/novig-promo-code-alcom-get-a-50-bonus-to-trade-celebration-bowl-and-georgia-tech-vs-florida-cbb.html",
-          "title": "Novig Promo Code ALCOM: Get a $50 bonus to trade Celebration Bowl and Georgia Tech vs. Florida CBB",
-          "publisher": "AL.com",
+          "url": "https://www.talkchelsea.net/news/alonso-veteran-summer-transfer-helping-chelsea/",
+          "title": "Alonso on how veteran summer transfers are helping Chelsea's next generation",
+          "publisher": "Talk Chelsea",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXOYXBT9VLxq2l1faIUQQT22xNah2EZ9a15w0Xcos5KOB9eB9eE22fNHS1E-4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLIUxpsGE9Xx45LkJEleFhMa_AEjmWiLtyZ1ySQvr2K1DqBM2gAwXr4My-0Lg"
         },
         {
-          "url": "https://golfweek.usatoday.com/story/sports/2026/12/12/novig-promo-code-sbwire-december-12/91170920007/",
-          "title": "Novig Promo Code SBWIRE | Deposit $10, Get $50 in Trade Credits (Dec. 12)",
-          "publisher": "Golfweek",
+          "url": "https://readchelsea.com/2026/12/12/alonso-on-how-emegha-is-benefiting-from-welbeck-guidance/",
+          "title": "Alonso says Welbeck is helping Emegha develop as Chelsea strikers compete for a place",
+          "publisher": "Read Chelsea",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnmaCHMCOOQkrMoPIPz-VOjnmkCF5nWRHlaMo2nne5xsM1KphfAPqXosSEplk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPmYhtw0iGI8glfH6_8ut6CpJQWBc_t9fg1vchOvn0VmnfGdbCtaK88McpcpY"
         },
         {
-          "url": "https://www.crossingbroad.com/news/predictions/novig-promo-code-rad50-get-50-in-trade-credits-for-nba-cup-joshua-fury-fight/",
-          "title": "Novig Promo Code RAD50: Get $50 in Trade Credits for NBA Cup, Joshua-Fury Fight",
-          "publisher": "Crossing Broad",
+          "url": "https://www.yardbarker.com/soccer/articles/chelseas_3_0_win_showed_why_alonso_should_rethink_his_front_line_for_man_city_clash/s1_15953_44671046",
+          "title": "Chelsea’s 3-0 win showed why Alonso should rethink his front line for Man City clash",
+          "publisher": "Yardbarker",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT11D0qgTickqedQdKPzGHk5TSxW0b7alZdMMa3sHX8KbETBr50XURDXYjPDWw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfOVoIe6exn-tgk0feYYTEmUwcH0uKEi1nEcGnh3wfBfRAI-7-OBhtMJIQ1G0"
+        }
+      ]
+    },
+    {
+      "query": "aaron rodgers car",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T17:50:00Z",
+      "related_news_urls": [
+        "https://triblive.com/sports/dealership-owner-says-former-steeler-aaron-rodgers-left-borrowed-car-at-airport-with-keys-inside/",
+        "https://sports.yahoo.com/nfl/article/aaron-rodgers-allegedly-abandoned-loaner-car-at-pittsburgh-airport-following-steelers-release-150605191.html",
+        "https://www.wtae.com/article/aaron-rodgers-car-abandoned-airport/74662633"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb666cUp6vvCLY-qU7MTii2dGLYDDnZJB_PBYJaHBmB72P3BvDdA3vW7dvXeg",
+      "image_credit": "TribLIVE.com",
+      "news": [
+        {
+          "url": "https://triblive.com/sports/dealership-owner-says-former-steeler-aaron-rodgers-left-borrowed-car-at-airport-with-keys-inside/",
+          "title": "Dealership owner says former Steeler Aaron Rodgers left borrowed car at airport with keys inside",
+          "publisher": "TribLIVE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb666cUp6vvCLY-qU7MTii2dGLYDDnZJB_PBYJaHBmB72P3BvDdA3vW7dvXeg"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/article/aaron-rodgers-allegedly-abandoned-loaner-car-at-pittsburgh-airport-following-steelers-release-150605191.html",
+          "title": "Aaron Rodgers allegedly abandoned loaner car at Pittsburgh airport following Steelers' release",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG3uufJutRfi72Nd4u50HNtrUd9Jkj3vUVBrDm57K2YcGRynrLVSSSHEp4xWE"
+        },
+        {
+          "url": "https://www.wtae.com/article/aaron-rodgers-car-abandoned-airport/74662633",
+          "title": "\"He left the car a disaster\": Pittsburgh dealership claims Aaron Rodgers abandoned car at airport",
+          "publisher": "WTAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZT1sb-FQ7gKZKnc_IKSKeB0qwaGfS-DDCmJc4k0Q66VRibPRXGVNzYhWBc9w"
         }
       ]
     }
