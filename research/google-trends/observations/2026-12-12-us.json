@@ -3,16 +3,121 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T11:01:25.622638Z",
+  "checked_at": "2026-12-12T11:31:08.087858Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "and",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T11:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
+        "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147880/raiders-ashton-jeanty-running-back-2026-season",
+        "https://roundtable.io/sports/nfl/raiders/news/raiders-on-pace-to-match-a-rushing-low-the-nfl-hasn-t-seen-since-1941"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStP-ufT_ux_7ZlFc9yMspgN7L-ER66s1ZEIvDj6niKLXsjb5Gppg2X8PzZPo0",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
+          "title": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStP-ufT_ux_7ZlFc9yMspgN7L-ER66s1ZEIvDj6niKLXsjb5Gppg2X8PzZPo0"
+        },
+        {
+          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147880/raiders-ashton-jeanty-running-back-2026-season",
+          "title": "The good and bad of Ashton Jeanty",
+          "publisher": "Silver And Black Pride",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxqA8XLsLZxgk3uq2VCfpmC6jmcbNb5t6Xlwr4Ls2H6NoOsYiURfAlNjgObJc"
+        },
+        {
+          "url": "https://roundtable.io/sports/nfl/raiders/news/raiders-on-pace-to-match-a-rushing-low-the-nfl-hasn-t-seen-since-1941",
+          "title": "Raiders on Pace to Match a Rushing Low the NFL Hasn’t Seen Since 1941",
+          "publisher": "roundtable.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO6exgKGQfxczuBhH8F3SCa3r9eFsyhka6NoWkHdFdbdk1uOePOWmo5fnsjZA"
+        }
+      ]
+    },
+    {
+      "query": "usher on me",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T10:50:00Z",
+      "related_news_urls": [
+        "https://www.iheart.com/content/2026-12-10-usher-debuts-new-single-on-me-before-closing-out-rb-tour/",
+        "https://www.instagram.com/reel/DgywTU8BXel/",
+        "https://ratedrnb.com/2026/12/usher-on-me/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmZT13Qh2_AthSJHAhwPmpxU8J_zNHKakurUZfdvJbks-Q-IroQicbDJKhNS4",
+      "image_credit": "iHeart",
+      "news": [
+        {
+          "url": "https://www.iheart.com/content/2026-12-10-usher-debuts-new-single-on-me-before-closing-out-rb-tour/",
+          "title": "Usher Debuts New Single 'On Me' Before Closing Out 'R&B Tour'",
+          "publisher": "iHeart",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmZT13Qh2_AthSJHAhwPmpxU8J_zNHKakurUZfdvJbks-Q-IroQicbDJKhNS4"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgywTU8BXel/",
+          "title": "#TSRTunez — #TSRExclusive: It’s USHERRR baby 🔥! The music icon has new music on the way and TSR has an exclusive first look at the music video for his song “On Me.” #Roomies, y’all",
+          "publisher": "Instagram",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://ratedrnb.com/2026/12/usher-on-me/",
+          "title": "Usher Returns With Seductive New Song ‘On Me’",
+          "publisher": "Rated R&B",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD0GfGMW9If-VH2Ggx32ecu5gahnlYfcYY58DD0cu0ehJnwovTtAHdkiM_KhU"
+        }
+      ]
+    },
+    {
+      "query": "tnf this week",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T10:50:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/vikings-patriots-on-thursday-night-football-what-we-learned-from-minnesota-s-10-9-win",
+        "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
+        "https://www.vikings.com/news/byron-murphy-jr-leads-to-game-sealing-pick-patriots-week-14"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaCB1fCy8vHgq5HVFJi8NLY3Gz6y2qmtB7843X6MPcxNBEyFFHtSE_tmnwtik",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/vikings-patriots-on-thursday-night-football-what-we-learned-from-minnesota-s-10-9-win",
+          "title": "Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaCB1fCy8vHgq5HVFJi8NLY3Gz6y2qmtB7843X6MPcxNBEyFFHtSE_tmnwtik"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
+          "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK4bCG-KSW39r9O2uLm9tTNtCDwcpqzDzTosdlDAfHQeNsS12wSoGZS7PwIJE"
+        },
+        {
+          "url": "https://www.vikings.com/news/byron-murphy-jr-leads-to-game-sealing-pick-patriots-week-14",
+          "title": "Tip by Byron Murphy, Jr. Leads to Vikings Game-Sealing Pick at Patriots",
+          "publisher": "Vikings.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPljCOX0W5vqlKqPgZe8IL-1G_tJRLp0paTtCvr9BcE3Syyz2nrWNnE4VdS08"
+        }
+      ]
+    },
     {
       "query": "car accident lawyer near me",
       "approx_searches": "500+",
       "published_at": "2026-12-12T10:30:00Z",
       "related_news_urls": [
         "https://lawyer-monthly.com/2026/12/best-philadelphia-car-accident-lawyers/",
-        "https://demokratis.co.id/en/philadelphia-binghamton-injury-firms",
+        "https://demokratis.co.id/en/philadelphia-injury-litigation-services",
         "https://www.limapagi.id/en/injury-law-firms-philadelphia-binghamton"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPCoDL9a2ZbAGrIwzzrQFUbFTKYSydXiVFYX9-dJ8sBXeHWYEMTpTmNkM3mg0",
@@ -26,11 +131,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPCoDL9a2ZbAGrIwzzrQFUbFTKYSydXiVFYX9-dJ8sBXeHWYEMTpTmNkM3mg0"
         },
         {
-          "url": "https://demokratis.co.id/en/philadelphia-binghamton-injury-firms",
-          "title": "Philadelphia and Binghamton Firms Detail Distinct Injury Practices",
+          "url": "https://demokratis.co.id/en/philadelphia-injury-litigation-services",
+          "title": "Philadelphia Firms Expand Specialized Injury Litigation Services",
           "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIA-Fi05-ZZYspwVGJG9vkzRynaET6dmvrsx1Y31Wv8c-ieazHp6ruatSv6UM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnHXzX3nPPx7oOurOhO9h0i43-2dOF6WYKUwcVC6vAH2mdge-veB5uPvJRItQ"
         },
         {
           "url": "https://www.limapagi.id/en/injury-law-firms-philadelphia-binghamton",
@@ -42,12 +147,47 @@
       ]
     },
     {
+      "query": "today's weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T10:30:00Z",
+      "related_news_urls": [
+        "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13111299",
+        "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13107467",
+        "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13107516"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy3rVvmkkdJTRcGt_G11B8OxcKQvPsqEdD4HnnTFRwpjdg1Q7oj7JtGFhK9iU",
+      "image_credit": "OrilliaMatters.com",
+      "news": [
+        {
+          "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13111299",
+          "title": "Good morning, Orillia! Here's today's weather!",
+          "publisher": "OrilliaMatters.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy3rVvmkkdJTRcGt_G11B8OxcKQvPsqEdD4HnnTFRwpjdg1Q7oj7JtGFhK9iU"
+        },
+        {
+          "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13107467",
+          "title": "Good morning, Midland! Here's today's weather!",
+          "publisher": "MidlandToday.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Ke6CxcBrUcK5YtZixKz6uMdKQ-O7hovKNfTptCwu17835eulp1PTCd9caFE"
+        },
+        {
+          "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13107516",
+          "title": "Good morning, Innisfil! Here's today's weather!",
+          "publisher": "InnisfilToday.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ZEu4-mySF8gXtTCYwF9MkxHnzesprW8tvmz-tXbpdT92ewC-ZDSutF5bVI4"
+        }
+      ]
+    },
+    {
       "query": "texas lottery",
       "approx_searches": "200+",
       "published_at": "2026-12-12T10:30:00Z",
       "related_news_urls": [
         "https://texasscorecard.com/state/state-agency-awards-contract-to-vendor-linked-to-2023-lottery-jackpot-rigging/",
-        "https://www.stocktitan.net/sec-filings/BRSL/6-k-brightstar-lottery-plc-current-report-foreign-issuer-b7eef289114d.html",
+        "https://www.tradingview.com/news/tradingview:6120ed06dc13b:0-brightstar-lottery-plc-brsl-signs-texas-lottery-contract-through-2038/",
         "https://www.ktvo.com/online_features/press_releases/brightstar-global-solutions-corporation-signs-contract-for-texas-lottery-operational-services/article_6e51a351-aa05-5831-af75-ec2b4463d103.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWjvrUhjQK7ADCcHTubSX1kHBgK4lw96CYqAHrS59Q-VpEZjxxbtlBFBYNFhk",
@@ -61,11 +201,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWjvrUhjQK7ADCcHTubSX1kHBgK4lw96CYqAHrS59Q-VpEZjxxbtlBFBYNFhk"
         },
         {
-          "url": "https://www.stocktitan.net/sec-filings/BRSL/6-k-brightstar-lottery-plc-current-report-foreign-issuer-b7eef289114d.html",
-          "title": "Brightstar Lottery Lands Texas Lottery Contract Through 2038 | BRSL SEC Filing - Form 6-K",
-          "publisher": "StockTitan",
+          "url": "https://www.tradingview.com/news/tradingview:6120ed06dc13b:0-brightstar-lottery-plc-brsl-signs-texas-lottery-contract-through-2038/",
+          "title": "Brightstar Lottery PLC (BRSL) Signs Texas Lottery Contract Through 2038",
+          "publisher": "TradingView",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKBSDBbBPWhcZcDCY6iFft-mWCSABjjCvci_QDUWOT7JYjtltZ7ClTCKz19yI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
         },
         {
           "url": "https://www.ktvo.com/online_features/press_releases/brightstar-global-solutions-corporation-signs-contract-for-texas-lottery-operational-services/article_6e51a351-aa05-5831-af75-ec2b4463d103.html",
@@ -73,25 +213,6 @@
           "publisher": "KTVO",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgmg7vku9kOhWVLew499-XRx7rGeMkVGcywMtsW3Gb_u_QNwU7-WoMVpGnYE"
-        }
-      ]
-    },
-    {
-      "query": "today's weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T10:30:00Z",
-      "related_news_urls": [
-        "https://www.flamboroughtoday.com/good-morning/good-morning-flamborough-heres-todays-weather-13108147"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnnzb9BvuNnpyb_yLpWbnYYvAnWIQci9uNVDZPMPC2Jeb_XdxfVHsrxxNOvOc",
-      "image_credit": "FlamboroughToday.com",
-      "news": [
-        {
-          "url": "https://www.flamboroughtoday.com/good-morning/good-morning-flamborough-heres-todays-weather-13108147",
-          "title": "Good morning, Flamborough! Here's today's weather!",
-          "publisher": "FlamboroughToday.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnnzb9BvuNnpyb_yLpWbnYYvAnWIQci9uNVDZPMPC2Jeb_XdxfVHsrxxNOvOc"
         }
       ]
     },
@@ -154,7 +275,7 @@
           "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
           "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_tmIcLQu9RaDRcYHBVHLmsDQTAxDLRzMQ_93Hd4pUtDrIyVhYD0q1cUtNb_Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_wY1rh_qhqPZNRVmQQZerxlD7y2xHqmbPwr0bobReS-TB156qx0aS7BR7y8E"
         },
         {
           "url": "https://www.fool.com/investing/2026/12/11/broadcom-pays-its-next-dividend-on-dec-31-here-s-how-much-usd20-000-earns-each-year-after-the-latest-11-raise/",
@@ -162,76 +283,6 @@
           "publisher": "The Motley Fool",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUED02LLZ2a9b0wU_ij-tgZl19x4mS85Ccw4xetWC494NwiGTaWuMXbA3hvFo"
-        }
-      ]
-    },
-    {
-      "query": "arsenal f.c.",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T10:20:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
-        "https://www.bbc.com/sport/football/live/cw07408v3x14t",
-        "https://www.arsenal.com/news/melissa-delighted-with-response-in-everton-win-avNp12P7Aj74"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6TJ6rBCzsiLi5mDcUQ1IXflSBl6qLKEyoIc9JHmuOHSQ-bBLasaYyht2TVec",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
-          "title": "WSL roundup: Arsenal sweep into post-Slegers era with dominant win at Everton",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6TJ6rBCzsiLi5mDcUQ1IXflSBl6qLKEyoIc9JHmuOHSQ-bBLasaYyht2TVec"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/cw07408v3x14t",
-          "title": "Everton 1-4 Arsenal: Gunners win first game after Renee Slegers' departure as boss",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRArs0FONJsa3JlvXxOyJfIydvjyLRUadjT-GNC2ppIHZWOciWUYk3iSLUPYHg"
-        },
-        {
-          "url": "https://www.arsenal.com/news/melissa-delighted-with-response-in-everton-win-avNp12P7Aj74",
-          "title": "Melissa delighted with response in Everton win",
-          "publisher": "Arsenal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmRNgi4K_j4VSe0Bg33Q3XF189YY1FNn4Ab4ar23lZXhltIToKhYDa79a_1jQ"
-        }
-      ]
-    },
-    {
-      "query": "jacoby brissett",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T10:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/todd-bowles-bucs-defense-leads-141500432.html",
-        "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/12/11/ravens-declan-doyle-todd-bowles-buccaneers-agents-of-chaos/93188533007/",
-        "https://demokratis.co.id/en/bowles-jackson-absence-ravens-game"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPV0jAiwUkR5U0A36_x2x88OuvnQycpFC0cUNw1BZlACkhBiyOmnZsB8vY4SU",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/todd-bowles-bucs-defense-leads-141500432.html",
-          "title": "Todd Bowles' Bucs Defense Leads NFL With 18 Interceptions Before Facing Jacoby Brissett",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPV0jAiwUkR5U0A36_x2x88OuvnQycpFC0cUNw1BZlACkhBiyOmnZsB8vY4SU"
-        },
-        {
-          "url": "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/12/11/ravens-declan-doyle-todd-bowles-buccaneers-agents-of-chaos/93188533007/",
-          "title": "Declan Doyle calls Todd Bowles’ Buccaneers defense ‘agents of chaos’",
-          "publisher": "Ravens Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFfLw8T1VZhloy4WT4YbooSi-gEuoPRT2QFrNWWPK05qah0e4clpPn5BZ4BAo"
-        },
-        {
-          "url": "https://demokratis.co.id/en/bowles-jackson-absence-ravens-game",
-          "title": "Todd Bowles Welcomes Lamar Jackson Absence Ahead of Ravens Game",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYdvpE9w10_jhLIi41iofYCAM6ZXX2QbVo1CzuFnSFE6IPthBBPDNRuiJ0XTA"
         }
       ]
     },
@@ -271,72 +322,37 @@
       ]
     },
     {
-      "query": "jen affleck",
+      "query": "arsenal f.c.",
       "approx_searches": "100+",
       "published_at": "2026-12-12T10:20:00Z",
       "related_news_urls": [
-        "https://people.com/mormon-wives-jen-affleck-welcomes-baby-no-4-exclusive-12114483",
-        "https://www.eonline.com/news/1438676/jen-afflecks-ex-zac-affleck-reacts-to-baby-girls-birth-amid-divorce",
-        "https://www.cleveland.com/entertainment/2026/12/reality-tv-star-gives-birth-to-4th-child-just-over-a-month-after-filing-for-divorce.html"
+        "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+        "https://www.arsenal.com/news/every-word-of-mikels-pre-bournemouth-press-conference-af4hv4j9iStY",
+        "https://arseblog.news/2026/12/arteta-talks-winless-run-defensive-standards-konsa-sub/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyFR9Hu1v_4gR9mJave7IcqKpeCRFW-WW8GSIlKJX3PiA7dewwnQdVJEopJl8",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt7QOIub9sf9eU0vMHS4FVoO2f0prDyH2nvCe9BhPp-25z8sysz9QqkoS99d0",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://people.com/mormon-wives-jen-affleck-welcomes-baby-no-4-exclusive-12114483",
-          "title": "Mormon Wives’ Jen Affleck Welcomes Baby No. 4 amid Divorce from Ex Zac (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+          "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyFR9Hu1v_4gR9mJave7IcqKpeCRFW-WW8GSIlKJX3PiA7dewwnQdVJEopJl8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt7QOIub9sf9eU0vMHS4FVoO2f0prDyH2nvCe9BhPp-25z8sysz9QqkoS99d0"
         },
         {
-          "url": "https://www.eonline.com/news/1438676/jen-afflecks-ex-zac-affleck-reacts-to-baby-girls-birth-amid-divorce",
-          "title": "Jen Affleck's Ex Zac Affleck Shares Message to Baby Girl on Life Being \"Different\" Amid Divorce",
-          "publisher": "E! News",
+          "url": "https://www.arsenal.com/news/every-word-of-mikels-pre-bournemouth-press-conference-af4hv4j9iStY",
+          "title": "Every word of Mikel’s pre-Bournemouth press conference",
+          "publisher": "Arsenal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk70b3O_Tbn80BvH_FuKA7j9ulVwifiVqNa85Er8K7JtS-KO2Wjs8Imxip9ww"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRneQ-GAxrkKPD7zUbSFqLgLBLUUnzbYHJVduqBuujREhzBiJvWfBsHiHAZjMM"
         },
         {
-          "url": "https://www.cleveland.com/entertainment/2026/12/reality-tv-star-gives-birth-to-4th-child-just-over-a-month-after-filing-for-divorce.html",
-          "title": "‘Mormon Wives’ star gives birth to 4th child amid divorce from husband",
-          "publisher": "Cleveland.com",
+          "url": "https://arseblog.news/2026/12/arteta-talks-winless-run-defensive-standards-konsa-sub/",
+          "title": "Arteta talks winless run, defensive standards, Konsa sub",
+          "publisher": "Arseblog News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT--QY5E5g9JccpjD-VAHIGeEX_HbN_jywqJnI76C8vATxtv3gMzB3HPpsFbVI"
-        }
-      ]
-    },
-    {
-      "query": "lawrence o'donnell",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T10:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/videos/c61k9yw283veo",
-        "https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html",
-        "https://www.cbsnews.com/news/trump-honorary-fbi-special-agent-kash-patel/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEesRcrf5anOr3yTZ7Yd5pfh9rwMMao3f2thh1X6H_osZWpuv2n1G9s5lBvDE",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/videos/c61k9yw283veo",
-          "title": "President Trump is now an FBI Special Agent. What does that mean?",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEesRcrf5anOr3yTZ7Yd5pfh9rwMMao3f2thh1X6H_osZWpuv2n1G9s5lBvDE"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html",
-          "title": "Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqzvgJtab6UTdkMKZiE9E78XemZZITLJQv6ElZ3MTw-Vk3cJWUuFVR4ES33iE"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/trump-honorary-fbi-special-agent-kash-patel/",
-          "title": "Trump named honorary FBI special agent at graduation ceremony",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxUajM5tvmojljriAiZNz6wlb9zCrftDTn8EmtdwY9Nb-_AOEGAKDRq5Z8N4U"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLVmfCOOfvp6ZvKPEBrseJc-GX7TAWtXcR5QdRe9aR2KeOTV-qwf8VRhUPlH0"
         }
       ]
     }
