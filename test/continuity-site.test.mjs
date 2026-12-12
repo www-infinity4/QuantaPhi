@@ -36,3 +36,31 @@ test('build pins and includes every reviewed workspace and owner asset',async()=
   for(const name of ASSETS){const r=await gateway.fetch(request('/continuity/'+name),{});assert.equal(r.status,200);assert.equal(await r.text(),await readFile(path.join(root,'continuity',name),'utf8'));}
  }finally{await rm(out,{recursive:true,force:true});}
 });
+
+import {matches} from '../continuity/doctor.mjs';
+test('both Continuity views share a filterable, read-only Doctor catalog',async()=>{
+ const root=new URL('../continuity/',import.meta.url);
+ const assets=Object.fromEntries(await Promise.all(ASSETS.map(async name=>[name,await readFile(new URL(name,root),'utf8')])));
+ const gateway=createContinuitySite(assets,sha);
+ for(const prefix of ['./','../']){
+  const page=assets[prefix==='./'?'index.html':'owner/index.html'];
+  assert.ok(page.includes(prefix+'doctor.mjs') && page.includes(prefix+'doctor.css') && page.includes('class="doctor"'));
+ }
+ const response=await gateway.fetch(request('/continuity/ai-routing-catalog.json'),{});
+ assert.match(response.headers.get('content-type'),/^application\/json/);
+ const rows=await response.json();
+ assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
+ assert.ok(rows.length>=24);
+ for(const r of rows){
+  for(const key of ['name','id','how','api_protocol','config','config_format']) assert.ok(r[key]?.trim());
+  assert.ok(Array.isArray(r.required_env));
+  assert.match(r.website,/^https:\/\//);
+  assert.ok([true,false,null].includes(r.supports_local_endpoints));
+  assert.ok(Object.hasOwn(r,'install_cmd'));
+ }
+ assert.deepEqual(matches(rows,'CODEX','openai-responses',true).map(r=>r.id),['codex-cli']);
+ assert.ok(matches(rows,'','litellm-proxy',false).some(r=>r.id==='dspy'));
+ assert.equal(matches(rows,'cursor','',true).length,0);
+ assert.equal(matches(rows,'','',true).some(r=>r.id==='openrouter'),false);
+ assert.ok(matches(rows,'ollama','',true).some(r=>r.id==='ollama'));
+});

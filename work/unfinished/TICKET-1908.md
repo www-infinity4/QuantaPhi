@@ -80,3 +80,19 @@ The signed claim path uses the existing Durable Object and owner-scoped `work_ti
 [Moltnook #252](https://github.com/www-infinity4/Moltnook/pull/252) merged at [`f3b7519`](https://github.com/www-infinity4/Moltnook/commit/f3b75199f51b84dfba295df5659306513dc84e22). The [post-merge runner](https://github.com/www-infinity4/Moltnook/actions/runs/43623284231) authenticated, claimed a read-only review and ran its focused test. The Brain rejected the receipt with `source_review_pinned_merge_not_current_or_unrelated_tests`. The test already existed at the pinned merge and directly reads the source changed by [TV-Database #132](https://github.com/www-infinity4/TV-Database/pull/132). The Worker now verifies such references against the exact reviewed source. A persisted signed review also blocks its generated repair from claiming while the owner ticket projection is behind.
 
 [PR #1144](https://github.com/www-infinity4/QuantaPhi/pull/1144) now includes current main and remains a draft. Its [Android-width browser run](https://github.com/www-infinity4/QuantaPhi/actions/runs/43623916106) covered the Settings changes and reported a native chat scroll failure. The signed Moltnook workflow stays with Session 01. See [the shared-file coordination note](https://github.com/www-infinity4/QuantaPhi/issues/1908#issuecomment-6847791171) for the QuantaPhi handoff.
+
+## 2026-12-12 06:19 UTC · Continuity Doctor setup catalog
+
+Owner request to share the AI setup catalog across Doctor builds. Continuity Doctor
+worked on www-infinity4/QuantaPhi branch feat/continuity-doctor-catalog-1908
+from ff12530c7a00006514eb6a2f5206ea87aa1f33b1. No coordinator lease claimed.
+🟡 Catalog only, session 1, estimated one review/release session remaining.
+Two of four checks complete (50%). Existing eight acceptance tracks unchanged.
+
+- Both Continuity entry points and their static bundle include the same 24 setups.
+  Run node --test test/continuity-site.test.mjs (4 passed locally).
+- Local syntax checks passed for Python, JS, shell and YAML examples. Provider
+  availability, credentials and installed versions were not tested.
+- Next check the PR workflows at the submitted commit. Release is pending.
+- Verify both panels on Android after a reviewed release. Local Chromium was
+  unavailable. No live traffic, assignment, Brain or owner session changes.
