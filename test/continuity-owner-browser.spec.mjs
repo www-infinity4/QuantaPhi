@@ -132,3 +132,23 @@ test('built Cloudflare static shell admits its exact inline styles and owner boo
   expect(violations).toEqual([]);
  }finally{await new Promise(resolve=>server.close(resolve));}
 });
+
+test('Doctor compares depths in both mobile views without changing supply power',async({page})=>{
+ await setup(page);
+ await page.route(api+'/**',r=>respond(r,snapshot([])));
+ for(const path of ['/continuity/','/continuity/owner/']){
+  await page.goto(base+path);
+  const panel=page.locator('details.vortex');
+  await panel.locator('summary').click();
+  const output=panel.locator('output');
+  await expect(output).toContainText('Net change 0.18 W');
+  await panel.getByLabel('Deep Gauge (kPa)').fill('20');
+  await expect(output).toContainText('Hydraulic input per run · 9.81 W');
+  await expect(output).toContainText('Net change 0.18 W');
+  await panel.getByLabel('Deep Auxiliary (W)').fill('1');
+  await expect(output).toContainText('Loss');
+  await panel.getByLabel('Flow (L/s)').fill('0');
+  await expect(output).toContainText('Enter positive');
+  expect(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+ }
+});

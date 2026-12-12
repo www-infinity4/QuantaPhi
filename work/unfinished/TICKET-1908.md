@@ -96,3 +96,15 @@ Two of four checks complete (50%). Existing eight acceptance tracks unchanged.
 - Next check the PR workflows at the submitted commit. Release is pending.
 - Verify both panels on Android after a reviewed release. Local Chromium was
   unavailable. No live traffic, assignment, Brain or owner session changes.
+
+## 2026-12-12 18:00 UTC · Doctor vortex comparison
+
+Kris requested a depth and water compression comparison. Continuity Doctor
+worked on www-infinity4/QuantaPhi branch feat/doctor-vortex-1908 from
+1fd8e9dbdce59ecfbf8a60a23e9927de7c23a01f. No coordinator lease claimed.
+[Python reference and synthetic data](https://github.com/www-infinity4/awesome-free-ai-apis/tree/6e39ec97f17aa0e3e7f60114529000f00785cacf/scripts/vortex_systems)
+passed 10 tests. Both Doctor views use one isolated module. Local Node
+continuity-site suite passed 5 tests. 🟡 2/4 software checks at submission
+(50%, session 1 with one review/release session estimated). Next verify mobile
+CI, then check the separately released bundle. No physical readings, live
+deployment or changes to the original eight acceptance tracks claimed.
