@@ -3,9 +3,63 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T05:33:58.499801Z",
+  "checked_at": "2026-12-12T06:01:52.376743Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "port",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T05:40:00Z",
+      "related_news_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+        "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
+        "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxkr1IG-aTUayJsssF6te02kobZEURafK2yDYsMmxocqCO-PPueAiX9qJiDMY",
+      "image_credit": "Al Jazeera",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+          "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxkr1IG-aTUayJsssF6te02kobZEURafK2yDYsMmxocqCO-PPueAiX9qJiDMY"
+        },
+        {
+          "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
+          "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlnKTGo_qFtXIWuEyuJrJ-o7Fh5po8R14WSQVenILnFuosQQ1xrRt0sd_ptZ0"
+        },
+        {
+          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
+          "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQDVbEWwpmvPTyg5NPdIHnmUFrqq3Eft_Oh-1QfS5rjR2WK2kzRGlfdQRI9sY"
+        }
+      ]
+    },
+    {
+      "query": "izzy moreno",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T05:30:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/ewrestlingnews-335779906/5057285513752-izzy-moreno-bayley-superfan-putting-wrestling-career-on-the-line"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz2tPTQTVMI6I4TUc2CLjmHxKoAM5BwnWhdRoOTfz8BH50aMSRjVyuuNgDD0E",
+      "image_credit": "NewsBreak: Local News & Alerts",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5057285513752-izzy-moreno-bayley-superfan-putting-wrestling-career-on-the-line",
+          "title": "Izzy Moreno (Bayley Superfan) Putting Wrestling Career On The Line",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz2tPTQTVMI6I4TUc2CLjmHxKoAM5BwnWhdRoOTfz8BH50aMSRjVyuuNgDD0E"
+        }
+      ]
+    },
     {
       "query": "you deserve each other",
       "approx_searches": "200+",
@@ -82,8 +136,8 @@
       "published_at": "2026-12-12T05:00:00Z",
       "related_news_urls": [
         "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/",
-        "https://www.yahoo.com/entertainment/movies/articles/timoth-e-chalamet-reunites-call-013754191.html",
-        "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/"
+        "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
+        "https://www.yahoo.com/entertainment/movies/articles/timoth-e-chalamet-reunites-call-013754191.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgv0NVakSQmTmHwxZtjQClBEkfpDLxnEr84IgkYBmVZOiEibxPOwBDO8-jTk0",
       "image_credit": "Deadline",
@@ -96,18 +150,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgv0NVakSQmTmHwxZtjQClBEkfpDLxnEr84IgkYBmVZOiEibxPOwBDO8-jTk0"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/timoth-e-chalamet-reunites-call-013754191.html",
-          "title": "Timothée Chalamet Reunites With His 'Call Me By Your Name' Director for a New Detective Movie",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvf2N9nn-S_FvmP6IXh3akg7dprweWsG9-u33bvOzC_kGvSMrgCDQ_4llPLrQ"
-        },
-        {
           "url": "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
           "title": "Timothée Chalamet and Luca Guadagnino to Reunite for Pearl Harbor Drama ‘Five Decembers’ with Universal in Talks",
           "publisher": "IndieWire",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHjV5xKSxsyGTqsCJzwFC804biltQ5GVPxcLw4C9QusRktzlXrk7lt5AOlnHI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/timoth-e-chalamet-reunites-call-013754191.html",
+          "title": "Timothée Chalamet Reunites With His 'Call Me By Your Name' Director for a New Detective Movie",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvf2N9nn-S_FvmP6IXh3akg7dprweWsG9-u33bvOzC_kGvSMrgCDQ_4llPLrQ"
         }
       ]
     },
@@ -152,8 +206,8 @@
       "published_at": "2026-12-12T04:50:00Z",
       "related_news_urls": [
         "https://www.wfsb.com/2026/12/11/hamden-police-give-update-quinnipiac-university-hoax-threat/",
-        "https://www.wtnh.com/news/connecticut/new-haven/warrant-quinnipiac-student-allegedly-asked-ai-to-add-an-armed-man-to-photo-before-circulating-it-to-students/",
-        "https://www.nbcconnecticut.com/news/local/hamden-police-to-provide-update-on-quinnipiac-university-swatting-incident/3804724/"
+        "https://www.nbcconnecticut.com/news/local/hamden-police-to-provide-update-on-quinnipiac-university-swatting-incident/3804724/",
+        "https://www.fox61.com/article/news/local/new-haven-county/hamden/hamden-police-make-arrest-connection-with-quinnipiac-university-lockdown/520-fc1c3908-7f70-4fd1-81f1-50f2de608a45"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs3K5z4s1Fx_J0BlOV4IxH2HIFe7GAcP2U7ww_foLmWZMD9VLLyTvdCae9hJg",
       "image_credit": "WFSB",
@@ -166,18 +220,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs3K5z4s1Fx_J0BlOV4IxH2HIFe7GAcP2U7ww_foLmWZMD9VLLyTvdCae9hJg"
         },
         {
-          "url": "https://www.wtnh.com/news/connecticut/new-haven/warrant-quinnipiac-student-allegedly-asked-ai-to-add-an-armed-man-to-photo-before-circulating-it-to-students/",
-          "title": "WARRANT: Quinnipiac student allegedly asked AI to ‘add an armed man’ to photo before circulating it to students",
-          "publisher": "WTNH.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU9H3cC1qUxEkDOgNr40vXrESYRrt5zANxO2tMs1Rwj4ZAi2lfWryDYYpsy7M"
-        },
-        {
           "url": "https://www.nbcconnecticut.com/news/local/hamden-police-to-provide-update-on-quinnipiac-university-swatting-incident/3804724/",
           "title": "Ex-Quinnipiac student arrested, accused of distributing AI photo of armed person on campus",
           "publisher": "NBC Connecticut",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyWawCrH56Ihf7yINyThtyk_5TyE6U3p9JTq3UA-7iaO3by3Cb3MtDSuJ4VOw"
+        },
+        {
+          "url": "https://www.fox61.com/article/news/local/new-haven-county/hamden/hamden-police-make-arrest-connection-with-quinnipiac-university-lockdown/520-fc1c3908-7f70-4fd1-81f1-50f2de608a45",
+          "title": "Hamden police make arrest in connection with Quinnipiac University lockdown",
+          "publisher": "fox61.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGu-MktD6jNQ7zYKYS3LJRv3xaE_02v2R-ujD3rk0Kto4qeXGMtl4CRQ_Tmx8"
         }
       ]
     },
@@ -283,76 +337,6 @@
           "publisher": "El Financiero",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4rkEcbyUaX2ozuxB7J02ZkUGQwKbaazJZGk1CtcPKazlOloVEua3ypqLGw-E"
-        }
-      ]
-    },
-    {
-      "query": "serra high school football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T04:50:00Z",
-      "related_news_urls": [
-        "https://www.oregonlive.com/tv/2026/12/junipero-serra-vs-cathedral-catholic-watch-california-high-school-football-state-championship-bowl-game-live-from-mission-viejo.html",
-        "https://www.si.com/high-school/california/cathedral-catholic-vs-junipero-serra-how-to-watch-cif-division-1-aa-football-championship-live-01m9dyax05gm",
-        "https://www.nfhsnetwork.com/highlights/hlt8fa0681a75"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh0TPQgCr4XUAsCAnvDzgUxXoAa4w_Hv5mmSBuwwoXrAh8RZQUMp8DdHdZbMA",
-      "image_credit": "OregonLive.com",
-      "news": [
-        {
-          "url": "https://www.oregonlive.com/tv/2026/12/junipero-serra-vs-cathedral-catholic-watch-california-high-school-football-state-championship-bowl-game-live-from-mission-viejo.html",
-          "title": "Junipero Serra vs. Cathedral Catholic: Watch California high school football state championship bowl game liv",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh0TPQgCr4XUAsCAnvDzgUxXoAa4w_Hv5mmSBuwwoXrAh8RZQUMp8DdHdZbMA"
-        },
-        {
-          "url": "https://www.si.com/high-school/california/cathedral-catholic-vs-junipero-serra-how-to-watch-cif-division-1-aa-football-championship-live-01m9dyax05gm",
-          "title": "Cathedral Catholic vs. Junipero Serra: How to Watch CIF Division 1-AA Football Championship Live",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqeJX2qic3d0Df8vDkEwb55We9brzDn8_LcNIhgUUclOnc49PH8b0IoxytZ28"
-        },
-        {
-          "url": "https://www.nfhsnetwork.com/highlights/hlt8fa0681a75",
-          "title": "Game Teaser: 2026 CIF Div. 1-AA Football State Championship Bowl Game Junipero Serra vs. Cathedral Catholic",
-          "publisher": "NFHS Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSNGuzfkV1dOX0-H1XDw5ZL2k6X_Krit1VW6eegRhj5GA5rlLkJjngwxTWDsU"
-        }
-      ]
-    },
-    {
-      "query": "damian pinas",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T04:40:00Z",
-      "related_news_urls": [
-        "https://www.ufc.com/news/damian-pinas-seeking-perfect-capstone-breakout-2026-campaign-ufc-335",
-        "https://www.cbssports.com/watch/mma/video/ufc-335-damian-pinas-vs-chris-ewert",
-        "https://mmasucka.com/news/damian-pinas-sets-2027-goal-prove-himself-chase-belt-in-2028/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX-gvZKXWoqBSpkHWzrTVtfYYv2fsHPKz9hnM2gmzzMa_1m7V3VmbhSDEr4yE",
-      "image_credit": "UFC.com",
-      "news": [
-        {
-          "url": "https://www.ufc.com/news/damian-pinas-seeking-perfect-capstone-breakout-2026-campaign-ufc-335",
-          "title": "Damian Pinas Seeking Perfect Capstone To Breakout 2026 Campaign",
-          "publisher": "UFC.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX-gvZKXWoqBSpkHWzrTVtfYYv2fsHPKz9hnM2gmzzMa_1m7V3VmbhSDEr4yE"
-        },
-        {
-          "url": "https://www.cbssports.com/watch/mma/video/ufc-335-damian-pinas-vs-chris-ewert",
-          "title": "UFC 335: Damian Pinas vs. Chris Ewert",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShUQ1KyHDFgs9GedcE2I6uHxJS-UcKKaamgNp9IkPiRoKp2V0G4HOSz-CKAfw"
-        },
-        {
-          "url": "https://mmasucka.com/news/damian-pinas-sets-2027-goal-prove-himself-chase-belt-in-2028/",
-          "title": "Damian Pinas Sets 2027 Goal: Prove Himself, Chase Belt in 2028",
-          "publisher": "MMA Sucka",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbtbWGJI5orVIjPxum8HNFiBa7k7jJNr5H_vifw07UEg7Sd9210elDv3t01MQ"
         }
       ]
     }
