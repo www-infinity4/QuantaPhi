@@ -14,10 +14,39 @@ function blockedInference(env){
  return scoped;
 }
 
+// Only the server-generated text request crosses the public reader binding.
+// Audio, vision and structured function calls use their native adapters.
+function publicInference(env){
+ if(!env.PUBLIC_TEXT)return env;
+ const scoped=Object.create(env);
+ const adapter={async run(model,options){
+  if(!MODELS.has(model)||options.tools)return env.AI.run(model,options);
+  const messages=options.messages.slice();
+  const last=messages.at(-1);
+  const available=32000-messages.slice(0,-1).reduce((sum,m)=>sum+m.content.length,0);
+  if(last?.role==='user'&&last.content.length>available){
+   if(available<1000)throw Error('public_text_context_full');
+   const marker='\n[Long context shortened]\n';
+   const left=Math.floor((available-marker.length)/2);
+   messages[messages.length-1]={...last,content:last.content.slice(0,left)+marker+last.content.slice(-left)};
+  }
+  const reply=await env.PUBLIC_TEXT.infer(model,{...options,messages});
+  if(reply.status===429){
+   const error=Error('public_text_rate_limited');
+   error.status=429;
+   throw error;
+  }
+  if(reply.status!==200||!reply.result)throw Error('public_text_unavailable');
+  return reply.result;
+ }};
+ Object.defineProperty(scoped,'AI',{value:adapter,enumerable:true});
+ return scoped;
+}
+
 export async function selectOwnerInference(request,env,send=fetch){
  if(request.method!=='POST'||!['/v1/assist','/v1/intent'].includes(new URL(request.url).pathname)||!ORIGINS.has(request.headers.get('Origin')))return env;
  const auth=request.headers.get('Authorization')||'';
- if(!auth)return env;
+ if(!auth)return publicInference(env);
  if(!/^Bearer .{1,256}$/.test(auth)||
     !env.WATSON_OWNER_AI_TOKEN||!env.BRAIN)
   return blockedInference(env);
