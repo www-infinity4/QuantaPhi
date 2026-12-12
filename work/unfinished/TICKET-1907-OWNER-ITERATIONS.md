@@ -97,3 +97,19 @@ sources immediately when the overview provider responds with HTTP 429.
 endpoint disabled, inbound bindings checked, and local regression tests).
 Remaining checks are live homepage source and a successful signed chat.
 Estimated one to two remaining sessions if production approval is needed.
+
+### December 11 CT · restore public text through the Watson reader
+
+🟡 The homepage now serves zero Monitor Phi endpoints. The signed benchmark
+on December 11 stopped at the five-day grant check. Public Bubbles returned
+HTTP 429 on a synthetic question. The Watson Rogers preview answered the
+same question correctly. After selecting the capped reader on Rogers, a live
+uncached chat returned 47 for 29 + 18. Version d981820e preserves the active
+code, bindings and runtime for subsequent guarded uploads.
+
+A dedicated BubblesText service entrypoint uses the reader credential and
+the gateway's existing 200-call daily budget. No owner credential or stored
+conversation is passed to a public endpoint. Local routing tests passed.
+Estimated 3/5 milestones for this repair after one session. Remaining steps
+are the caller rollout and live Bubbles reply verification. One to two
+sessions estimated. Signed owner acceptance remains separately blocked.
