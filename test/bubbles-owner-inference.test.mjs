@@ -186,3 +186,31 @@ test('a public reader throttle stops chat before a second model or owner request
  assert.equal((await response.json()).error,'ai_rate_limited');
  assert.equal(calls,1);
 });
+
+test('verified commit details survive a public model outage without spending an inference call',async t=>{
+ const worker=(await import('../workers/bubbles-tools/worker.mjs')).default;
+ const sha='a'.repeat(40);
+ const repository='org/project';
+ const endpoint='https://api.github.com/repos/'+repository+'/commits/'+sha;
+ const read=t.mock.method(globalThis,'fetch',async url=>{
+  assert.equal(String(url),endpoint);
+  return Response.json({sha,commit:{message:'Repair the reader'},files:[{filename:'reader.js',status:'modified'}]});
+ });
+ let attempts=0;
+ const env={AI:original,PUBLIC_TEXT:{async infer(){attempts++;return {status:429}}}};
+ const reply=await worker.fetch(new Request('https://tools/v1/assist',{
+  method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({request:'Show GitHub commit '+sha+' in org/project',repository,commitSha:sha})
+ }),env);
+ const data=await reply.json();
+ assert.equal(reply.status,200);
+ assert.equal(read.mock.callCount(),1);
+ assert.equal(data.receipt.tool,'github.read_commit');
+ assert.equal(data.receipt.sourceReadVerified,true);
+ assert.equal(data.receipt.repositoryActionsVerified,false);
+ assert.equal(data.receipt.walletCredited,false);
+ assert.equal(data.commitSha,sha);
+ assert.match(data.output,/Repair the reader/);
+ assert.match(data.output,/reader\.js/);
+ assert.equal(attempts,0);
+});
