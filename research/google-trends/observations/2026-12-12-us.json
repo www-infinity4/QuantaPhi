@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T03:01:47.967342Z",
+  "checked_at": "2026-12-12T03:36:13.809322Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "fcs playoff bracket",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T02:40:00Z",
+      "query": "montana state vs san diego st",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T03:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50742871/fcs-playoffs-quarterfinal-preview",
-        "https://theanalyst.com/articles/fcs-playoff-quarterbacks-powering-quarterfinalists",
-        "https://www.actionnetwork.com/ncaaf/fcs-playoffs-picks-predictions-best-bets-quarterfinals-saturday-december-12"
+        "https://www.sandiegouniontribune.com/2026/12/11/scouting-report-aztecs-return-to-viejas-arena-to-take-on-montana-state/",
+        "https://msubobcats.com/news/2026/12/10/mens-basketball-bobcats-set-for-final-road-test-of-2026-at-san-diego-state-on-friday",
+        "https://sports.yahoo.com/betting/articles/san-diego-state-vs-montana-034202160.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPSkM35IvdLA7dxjcdr0IsqOXp4a9b60kgH1xJr4Ql-szmqYMh51cs_DdDeOs",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7dHBFRgMalCSgeld-K5WzyqDzOa9dptpvHTqdDFPouSxehu_JAxFQpQ8QOsw",
+      "image_credit": "San Diego Union-Tribune",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50742871/fcs-playoffs-quarterfinal-preview",
-          "title": "Eight teams left, here's what's ahead in the FCS playoffs",
-          "publisher": "ESPN",
+          "url": "https://www.sandiegouniontribune.com/2026/12/11/scouting-report-aztecs-return-to-viejas-arena-to-take-on-montana-state/",
+          "title": "Scouting Report: Aztecs return to Viejas Arena to take on Montana State",
+          "publisher": "San Diego Union-Tribune",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPSkM35IvdLA7dxjcdr0IsqOXp4a9b60kgH1xJr4Ql-szmqYMh51cs_DdDeOs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7dHBFRgMalCSgeld-K5WzyqDzOa9dptpvHTqdDFPouSxehu_JAxFQpQ8QOsw"
         },
         {
-          "url": "https://theanalyst.com/articles/fcs-playoff-quarterbacks-powering-quarterfinalists",
-          "title": "Eight Are Great: Quarterbacks Powering FCS Playoff Quarterfinalists",
-          "publisher": "Opta Analyst",
+          "url": "https://msubobcats.com/news/2026/12/10/mens-basketball-bobcats-set-for-final-road-test-of-2026-at-san-diego-state-on-friday",
+          "title": "Bobcats Set for Final Road Test of 2026 at San Diego State on Friday",
+          "publisher": "Montana State University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1yIw_DKc3KfpMNiUkG8tOsI0KiknXBtcmWpXhxmh8vxOLOp0dP70whdv1vu4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqAP1aOUNNz2kHTIIZzuiVXSAIhezJevZDVHy2Lc7OPhf6v4HKM8QSd06ZGOA"
         },
         {
-          "url": "https://www.actionnetwork.com/ncaaf/fcs-playoffs-picks-predictions-best-bets-quarterfinals-saturday-december-12",
-          "title": "FCS Playoffs Picks, Predictions: 4 Best Bets for Quarterfinals",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJKMZQZDe6guzyZ1NlXVw-rTweDGexmW3fTlVAW1I9ws6hLaq8LXJcollig70"
-        }
-      ]
-    },
-    {
-      "query": "rangers",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-12T02:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7854429/2026/12/10/mcleod-schneider-trade-sabres-rangers-grades-nhl/",
-        "https://sports.yahoo.com/nhl/articles/rangers-trade-sabres-helps-fill-003916163.html",
-        "https://www.nhl.com/sabres/news/buffalo-sabres-trade-braden-schneider-ryan-mcleod"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTggP9I4AmLT2TRkuvipuT72H3nvdLObM2pxxrWMIGQPOgMKDj5RCKddUbu_GY",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7854429/2026/12/10/mcleod-schneider-trade-sabres-rangers-grades-nhl/",
-          "title": "NHL trade grades: Sabres on wrong end of lopsided McLeod-Schneider deal with Rangers",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTggP9I4AmLT2TRkuvipuT72H3nvdLObM2pxxrWMIGQPOgMKDj5RCKddUbu_GY"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/rangers-trade-sabres-helps-fill-003916163.html",
-          "title": "Rangers’ trade with Sabres helps fill key need — but not without some mixed emotions",
+          "url": "https://sports.yahoo.com/betting/articles/san-diego-state-vs-montana-034202160.html",
+          "title": "San Diego State vs. Montana State basketball prediction, betting odds and point spread",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS036lj4OoHoeiHCAHl7GYLv8DFWl7YiRfKh1SdQ0Cc0jj2DMfBiLqC6W_OzT8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZdR_1r0He-bymdxxBzsR1AyiLYkMTbFIHWfegTwCYXFTpcZF8q3JV4Vbq9Xk"
+        }
+      ]
+    },
+    {
+      "query": "tyler toffoli",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T03:10:00Z",
+      "related_news_urls": [
+        "https://www.outsports.com/2026/12/10/24148972/san-jose-sharks-alexander-wennberg-tyler-toffoli-pride-scrimmage-lgbtq-team-trans-san-franscisco-earthquakes-hockey-nhl/",
+        "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-preview-december-11-2026",
+        "https://lakingsinsider.com/2026/12/11/12-11-preview-will-wednesday-carryover-lineup-notes-in-sj-players-on-physicality-scoring-streaks-timely-penalty-kill/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSROEQlNKeOrhiZhqEefTzsOSNEb7-RqrrBr-Q86rDxHgpo28eZPulwQfwApVU",
+      "image_credit": "OutSports",
+      "news": [
+        {
+          "url": "https://www.outsports.com/2026/12/10/24148972/san-jose-sharks-alexander-wennberg-tyler-toffoli-pride-scrimmage-lgbtq-team-trans-san-franscisco-earthquakes-hockey-nhl/",
+          "title": "Alex Wennberg moved by thank-you message from Team Trans after Sharks Pride Scrimmage",
+          "publisher": "OutSports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSROEQlNKeOrhiZhqEefTzsOSNEb7-RqrrBr-Q86rDxHgpo28eZPulwQfwApVU"
         },
         {
-          "url": "https://www.nhl.com/sabres/news/buffalo-sabres-trade-braden-schneider-ryan-mcleod",
-          "title": "Sabres acquire defenseman Schneider from Rangers",
+          "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-preview-december-11-2026",
+          "title": "Kings at Sharks projected lineups",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTewbnbj08alyaCqUGbyHWa-nazwMBPz244QJ0IEGDZ-ZHAym6frVqIOTFP4Og"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://lakingsinsider.com/2026/12/11/12-11-preview-will-wednesday-carryover-lineup-notes-in-sj-players-on-physicality-scoring-streaks-timely-penalty-kill/",
+          "title": "12/11 Preview - Will Wednesday Carryover? Lineup Notes in SJ + Players on Physicality, Scoring Streaks, Timely Penalty Kill",
+          "publisher": "LA Kings Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwqycGU1oulpX3baKc-99J2kDlrk0pcKarDmHbIkm7iWeUrDSfUiZ9DAME98c"
         }
       ]
     },
     {
-      "query": "cher",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T02:40:00Z",
+      "query": "kate hudson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T03:10:00Z",
       "related_news_urls": [
-        "https://people.com/cher-withdraws-petition-conservatorship-son-elijah-blue-allman-12367725",
-        "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
-        "https://ew.com/cher-drops-conservatorship-bid-son-elijah-blue-allman-amid-criminal-charges-12368843"
+        "https://www.nbc.com/nbc-insider/kate-hudson-honors-mom-goldie-hawn-nbc100",
+        "https://www.instyle.com/kate-hudson-goldie-hawn-coordinate-shimmering-looks-nbc100-12367764",
+        "https://people.com/kate-hudson-praises-mom-goldie-hawn-for-giving-a-generation-of-women-the-freedom-to-be-a-little-outrageous-12367109"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGPFJUYeXqydNxrNq1f_zgThWL61Qu7gLKKwFlFHWNVtuyH04VjyAekb-rHQM",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcWiodQAqh8MOLxhCzJJq6acTgGWFi4AwJDguLdBKWezjDBQFmymfluzu1XUU",
+      "image_credit": "NBC TV",
       "news": [
         {
-          "url": "https://people.com/cher-withdraws-petition-conservatorship-son-elijah-blue-allman-12367725",
-          "title": "Cher Withdraws Petition for Conservatorship over Son Elijah Blue Allman 3 Years After First Filing",
+          "url": "https://www.nbc.com/nbc-insider/kate-hudson-honors-mom-goldie-hawn-nbc100",
+          "title": "Kate Hudson Honors Mom Goldie Hawn at NBC100 in Beautiful Mother-Daughter Moment",
+          "publisher": "NBC TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcWiodQAqh8MOLxhCzJJq6acTgGWFi4AwJDguLdBKWezjDBQFmymfluzu1XUU"
+        },
+        {
+          "url": "https://www.instyle.com/kate-hudson-goldie-hawn-coordinate-shimmering-looks-nbc100-12367764",
+          "title": "Kate Hudson, 47, Wears Plunging Shimmering Gown as Mom Goldie Hawn, 81, Wows in Sheer Top for Special Night Out",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_QUNKrXl91A_fmgRQpD6XMdHYFw8fNJT892QnK-KpJ9px1OJ9CUAxEK5r74k"
+        },
+        {
+          "url": "https://people.com/kate-hudson-praises-mom-goldie-hawn-for-giving-a-generation-of-women-the-freedom-to-be-a-little-outrageous-12367109",
+          "title": "Kate Hudson Praises Mom Goldie Hawn for Giving a Generation of Women the Freedom to Be ‘a Little Outrageous’",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGPFJUYeXqydNxrNq1f_zgThWL61Qu7gLKKwFlFHWNVtuyH04VjyAekb-rHQM"
-        },
-        {
-          "url": "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
-          "title": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYnOkKjkdT38Ye9GtVRDOy__Aj2w31FAQtPDTaRVIB8oYXT5ooYbIAAIe7Bzg"
-        },
-        {
-          "url": "https://ew.com/cher-drops-conservatorship-bid-son-elijah-blue-allman-amid-criminal-charges-12368843",
-          "title": "Cher drops conservatorship bid for son Elijah Blue Allman amid his criminal charges in New Hampshire",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR23ryM07Zi8sAu_DDGR2ZsKFYbXs9gSSa1IFQIRvWt848qKUhDr0PjtC8Jlik"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwH9ROGfMgrTzLTLFbvPHS9-AS8IXwI1oyrW6bxsIpX9GZlQRqh-bXD82I9rk"
         }
       ]
     },
     {
-      "query": "andi jackson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T02:40:00Z",
-      "related_news_urls": [
-        "https://omaha.com/sports/huskers/volleyball/article_ba02840b-7655-4189-938a-e039cfd4a7c0.html",
-        "https://huskercorner.com/nebraska-cornhuskers-news-volleyball-boost-dowdell-retirement-raiola-dilemma",
-        "https://theindependent.com/sports/college/volleyball/article_f2bc83a3-b977-5885-b52e-798ca434b8e2.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2E0I5T2xCWMZY4fQ06XKGVBYEQ3TAbUseRFLWkLQ0b-2U2rXwwqYo3y4lszA",
-      "image_credit": "Omaha World-Herald",
-      "news": [
-        {
-          "url": "https://omaha.com/sports/huskers/volleyball/article_ba02840b-7655-4189-938a-e039cfd4a7c0.html",
-          "title": "NCAA volleyball notes: Virginia Adriano's status, NU/Texas rivalry, Oregon star emerges",
-          "publisher": "Omaha World-Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2E0I5T2xCWMZY4fQ06XKGVBYEQ3TAbUseRFLWkLQ0b-2U2rXwwqYo3y4lszA"
-        },
-        {
-          "url": "https://huskercorner.com/nebraska-cornhuskers-news-volleyball-boost-dowdell-retirement-raiola-dilemma",
-          "title": "Nebraska Cornhuskers news: A big boost, running back's farewell, Raiola's latest dilemma",
-          "publisher": "Husker Corner",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScksmU_0NhrusVBmPGbhIMvUJqdg6hB9he7ar-HtfoUkvbaBUzJ_vakPGY7yo"
-        },
-        {
-          "url": "https://theindependent.com/sports/college/volleyball/article_f2bc83a3-b977-5885-b52e-798ca434b8e2.html",
-          "title": "Nebraska volleyball's offense has gone from strength to superpower",
-          "publisher": "The Grand Island Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcaJxWqtJT0x5c6pBogQm-1Zoui8WFXEHHXyfwJ5vAuNEZpvdCnYO_Ax-UOo"
-        }
-      ]
-    },
-    {
-      "query": "keldon johnson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T02:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
-        "https://www.nba.com/news/spurs-keldon-johnson-hamstring-strain-out-several-weeks",
-        "https://www.ksat.com/news/local/2026/12/10/keldon-johnson-out-several-weeks-with-hamstring-strain-will-miss-nba-cup-final-team-says/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgmPEBjOUzadTfcgju6jtd7A3j0FyMnky9VqQjBX1N5qrDrhTJj86mwC_Jnm8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
-          "title": "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgmPEBjOUzadTfcgju6jtd7A3j0FyMnky9VqQjBX1N5qrDrhTJj86mwC_Jnm8"
-        },
-        {
-          "url": "https://www.nba.com/news/spurs-keldon-johnson-hamstring-strain-out-several-weeks",
-          "title": "Spurs' Keldon Johnson out several weeks with hamstring injury",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKMXI9eQQ541et9tJj9xn0J7LuiAxBxP_yH9-Ea0wx9dofmCvx5QVnEaaaNNk"
-        },
-        {
-          "url": "https://www.ksat.com/news/local/2026/12/10/keldon-johnson-out-several-weeks-with-hamstring-strain-will-miss-nba-cup-final-team-says/",
-          "title": "Keldon Johnson out several weeks with hamstring strain; will miss NBA Cup final, team says",
-          "publisher": "KSAT",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy_o65NhdsOKHS6e7T4-1n9Uo288NBa8bO5HTDqtAfxgrxrO_0O_GArgKpIM0"
-        }
-      ]
-    },
-    {
-      "query": "de'aaron fox",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T02:30:00Z",
-      "related_news_urls": [
-        "https://airalamo.com/de-aaron-fox-gets-early-chance-redeem-nba-finals-failure-celtics",
-        "https://www.nba.com/watch/video/deaaron-fox-nba-cup-presser-full?plsrc",
-        "https://www.talkbasket.net/233489-deaaron-fox-on-challenge-of-backing-up-victor-wembanyama"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjKk04BwiklrUfEfre3TCCadQE_NGpNdW6FA3unT7az_CLhrLus5mZd6E_GsQ",
-      "image_credit": "Air Alamo",
-      "news": [
-        {
-          "url": "https://airalamo.com/de-aaron-fox-gets-early-chance-redeem-nba-finals-failure-celtics",
-          "title": "De'Aaron Fox gets an early chance to redeem his NBA Finals failure vs. Celtics",
-          "publisher": "Air Alamo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjKk04BwiklrUfEfre3TCCadQE_NGpNdW6FA3unT7az_CLhrLus5mZd6E_GsQ"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/deaaron-fox-nba-cup-presser-full?plsrc",
-          "title": "Emirates NBA Cup Championship: De’Aaron Fox Media Availability",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfE4_baEDYCI2myUWXIZUoNfaRNpCTeVmSVUU8GgldDMjkQpygZfC3ps73M4Q"
-        },
-        {
-          "url": "https://www.talkbasket.net/233489-deaaron-fox-on-challenge-of-backing-up-victor-wembanyama",
-          "title": "De’Aaron Fox on challenge of backing up Victor Wembanyama",
-          "publisher": "TalkBasket.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6iUTgs9QCH6FSK2tp9xpCWEdWRhrzxPq_5XlVGE_MLNzCEQN-LDwYnddv7ZE"
-        }
-      ]
-    },
-    {
-      "query": "nep vs jer",
+      "query": "riverboat",
       "approx_searches": "500+",
-      "published_at": "2026-12-12T02:30:00Z",
+      "published_at": "2026-12-12T03:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/cricket/articles/cw7725e5p1xno",
-        "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-uae-vs-italy--pwyjo",
-        "https://www.monitor.co.ug/uganda/sports/cricket/uganda-s-odi-breakthrough-raises-expectations-11245910"
+        "https://www.audacy.com/wwl/news/local/river-cruise-ship-will-be-cut-up-on-site-at-port-of-new-orleans",
+        "https://www.wwltv.com/article/news/local/river-boat-collision/american-heritage-cruise-ship-wreck-removal-update/289-9f0c0a43-5a80-4da1-9f48-35b6c9682da6",
+        "https://www.fox8live.com/2026/12/10/tanker-uses-1850s-law-consolidate-lawsuits-federal-court-cap-damage-claims/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ78JMn0fZGYX3OBARGkei2BNQ8yRJY4dAptkXrajsWm8vjVcBEhsrUqJaXkaI",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7s1RGfoGmsYCDMwWeidFG8xWWihv6aTdB-yet_peXei01go1xs5TlG6cu9tI",
+      "image_credit": "Audacy",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/cricket/articles/cw7725e5p1xno",
-          "title": "Jersey suffer 32-run Uganda loss in World Cup Qualifier Play-offs",
-          "publisher": "BBC",
+          "url": "https://www.audacy.com/wwl/news/local/river-cruise-ship-will-be-cut-up-on-site-at-port-of-new-orleans",
+          "title": "River cruise ship is total loss, will be cut up on-site",
+          "publisher": "Audacy",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ78JMn0fZGYX3OBARGkei2BNQ8yRJY4dAptkXrajsWm8vjVcBEhsrUqJaXkaI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7s1RGfoGmsYCDMwWeidFG8xWWihv6aTdB-yet_peXei01go1xs5TlG6cu9tI"
         },
         {
-          "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-uae-vs-italy--pwyjo",
-          "title": "ICC Cricket World Cup Qualifiers Playoff: UAE vs Italy",
-          "publisher": "Decrypt",
+          "url": "https://www.wwltv.com/article/news/local/river-boat-collision/american-heritage-cruise-ship-wreck-removal-update/289-9f0c0a43-5a80-4da1-9f48-35b6c9682da6",
+          "title": "What's next for the capsized American Heritage? See when, how it will be removed",
+          "publisher": "wwltv.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7l-LvCSUYCyzStLe0lRGVufxEiXsHAmVJcD7PKzfC6lOk24RA1CyTFbKri0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZQ6QwUZyRXKN8Dug2ulAvqG4o_pd13DuUUBDDQJG3uyszayte19xsBj8NRc"
         },
         {
-          "url": "https://www.monitor.co.ug/uganda/sports/cricket/uganda-s-odi-breakthrough-raises-expectations-11245910",
-          "title": "Uganda's ODI breakthrough raises expectations",
-          "publisher": "Daily Monitor",
+          "url": "https://www.fox8live.com/2026/12/10/tanker-uses-1850s-law-consolidate-lawsuits-federal-court-cap-damage-claims/",
+          "title": "Tanker uses 1850s law to consolidate lawsuits in federal court and cap damage claims",
+          "publisher": "FOX 8 Live WVUE",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDC9myLqbn0UL45qMXkus6uUmTg0bTePYQKWKM4d0jkwJXLwJSiqY4yGkebcc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxFYUFEUuxUnNOmQYYRMlmkxV_EcodtiEzyKiNLGldXdp99OhI-K8RbF15SCs"
         }
       ]
     },
     {
-      "query": "jake lang",
+      "query": "jasmine crockett",
       "approx_searches": "500+",
-      "published_at": "2026-12-12T02:30:00Z",
+      "published_at": "2026-12-12T03:00:00Z",
       "related_news_urls": [
-        "https://abc7chicago.com/post/local-groups-raise-concerns-anti-muslim-rhetoric-wheaton-protest-quran-burning-amid-islamic-center-expansion-proposal/20143426/",
-        "https://www.cbsnews.com/chicago/news/wheaton-islamic-center-meeting-canceled/",
-        "https://www.nbcchicago.com/news/local/who-is-jake-lang-the-right-wing-provocateur-who-led-protests-in-wheaton/4027557/"
+        "https://www.yahoo.com/news/politics/articles/come-one-stand-10-000-005922035.html",
+        "https://www.dallasnews.com/news/politics/article/jasmine-crockett-says-goodbye-to-congress-22577035.php",
+        "https://www.c-span.org/clip/us-house-of-representatives/rep-jasmine-crockett-d-tx-delivers-farewell-speech-on-house-floor/5212435"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUshoGCCjmK1TeKAQ-mE8vgssCFYofGlqcSR18c1SSORVXTq7LRyoa5CjnkEw",
-      "image_credit": "ABC7 Chicago",
-      "news": [
-        {
-          "url": "https://abc7chicago.com/post/local-groups-raise-concerns-anti-muslim-rhetoric-wheaton-protest-quran-burning-amid-islamic-center-expansion-proposal/20143426/",
-          "title": "Local groups raise concerns over anti-Muslim rhetoric after Wheaton protest, Quran burning amid Islamic Center expansion proposal",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUshoGCCjmK1TeKAQ-mE8vgssCFYofGlqcSR18c1SSORVXTq7LRyoa5CjnkEw"
-        },
-        {
-          "url": "https://www.cbsnews.com/chicago/news/wheaton-islamic-center-meeting-canceled/",
-          "title": "Protests in Wheaton force cancellation of village board meeting on Islamic center expansion",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNnSPFQNWvEZTf_Q7pHDCuGoXBE-RHH8r7uAAizzAqPeYVFibKoy4GF738BPs"
-        },
-        {
-          "url": "https://www.nbcchicago.com/news/local/who-is-jake-lang-the-right-wing-provocateur-who-led-protests-in-wheaton/4027557/",
-          "title": "Who is Jake Lang, the right-wing provocateur who led protest in Wheaton?",
-          "publisher": "NBC 5 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSv38kDB2WYHlgJ2h65FAqgGpE9RkZCVfojcvuc0rXb1uOeSqUgwPQlcwsQevY"
-        }
-      ]
-    },
-    {
-      "query": "conor mcgregor",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T02:30:00Z",
-      "related_news_urls": [
-        "https://www.mmafighting.com/ufc/525616/max-holloway-not-waiting-for-conor-mcgregor-trilogy-bout",
-        "https://www.star-telegram.com/sports/fighting/article318518579.html",
-        "https://www.sherdog.com/news/news/Max-Holloway-wont-wait-for-Conor-McGregor-eyes-lightweight-BMF-title-203956"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_v3bH68uBvDVFJI9k4pOk2p0z4VuxenHRThEhalwrs9OLtcq8z_e6udW3ujo",
-      "image_credit": "MMA Fighting",
-      "news": [
-        {
-          "url": "https://www.mmafighting.com/ufc/525616/max-holloway-not-waiting-for-conor-mcgregor-trilogy-bout",
-          "title": "Max Holloway not waiting for Conor McGregor trilogy bout",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_v3bH68uBvDVFJI9k4pOk2p0z4VuxenHRThEhalwrs9OLtcq8z_e6udW3ujo"
-        },
-        {
-          "url": "https://www.star-telegram.com/sports/fighting/article318518579.html",
-          "title": "Max Holloway wants title shot, not waiting for Conor McGregor trilogy fight",
-          "publisher": "Fort Worth Star-Telegram",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG-2aHSWUkCMaBD5xTu-iZKLnSOcM1S7qxh69B5f995hDat_ByZ_Q7lM_hqZ8"
-        },
-        {
-          "url": "https://www.sherdog.com/news/news/Max-Holloway-wont-wait-for-Conor-McGregor-eyes-lightweight-BMF-title-203956",
-          "title": "Max Holloway won’t wait for Conor McGregor, eyes lightweight & BMF title",
-          "publisher": "Sherdog",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtUEPkBhD_0jUlRpsge3E56-Bwk-efOXCppDXMGc3nCdXns-146EHXXm3Raqk"
-        }
-      ]
-    },
-    {
-      "query": "austin butler",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T02:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/videos/michael-b-jordans-shirtless-set-013906482.html",
-        "https://www.miamiherald.com/miami-com/miami-com-news/article318472633.html",
-        "https://people.com/austin-butler-and-michael-b-jordan-twin-in-suits-on-miami-vice-85-set-12356780"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTk0mD3MarO7gcTocD8aLRWGEdSqU_cnOI_aN9TYw-GxWjLHuB-HBU2SRvK7I",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTblHcYJ5jIyag28K16Js_OPQAs68_WNek-qCmbyhwMVJuIcjQwx0RksLSzD9M",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/videos/michael-b-jordans-shirtless-set-013906482.html",
-          "title": "Michael B. Jordan's Shirtless Set Pics Have Fans Doing a Double Take",
+          "url": "https://www.yahoo.com/news/politics/articles/come-one-stand-10-000-005922035.html",
+          "title": "‘I come as one but stand as 10,000’: In farewell address, Rep. Jasmine Crockett reflects on her journey and duty to country",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTk0mD3MarO7gcTocD8aLRWGEdSqU_cnOI_aN9TYw-GxWjLHuB-HBU2SRvK7I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTblHcYJ5jIyag28K16Js_OPQAs68_WNek-qCmbyhwMVJuIcjQwx0RksLSzD9M"
         },
         {
-          "url": "https://www.miamiherald.com/miami-com/miami-com-news/article318472633.html",
-          "title": "It’s back!!! ‘Miami Vice’ reboot finally lands in the 305 where it belongs",
-          "publisher": "Miami Herald",
+          "url": "https://www.dallasnews.com/news/politics/article/jasmine-crockett-says-goodbye-to-congress-22577035.php",
+          "title": "Crockett credits grandmother for her fiery rhetoric in farewell speech to House",
+          "publisher": "Dallas News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZz8CsgUxV3gfm4LKrPSXP4_1c593In1qVxLayrvYatSjvVwH-ziWUTyx806Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-mUUKjcnghpWURpMUfCmF6LnqalCQxUH4Jtm1wJ8VgN-jyG--JS1k9zLlvMw"
         },
         {
-          "url": "https://people.com/austin-butler-and-michael-b-jordan-twin-in-suits-on-miami-vice-85-set-12356780",
-          "title": "Austin Butler and Michael B. Jordan Twin in Stylish Suits on the Set of ‘Miami Vice ’85’",
-          "publisher": "People.com",
+          "url": "https://www.c-span.org/clip/us-house-of-representatives/rep-jasmine-crockett-d-tx-delivers-farewell-speech-on-house-floor/5212435",
+          "title": "Rep. Jasmine Crockett (D-TX) Delivers Farewell Speech on House Floor",
+          "publisher": "C-SPAN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgNa9i9i_LsImihT9nZp9wi6Rn8waUIs6PczpQbeEHHMAMKfOV8G0lszufD5E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE52xVBGEra-PKCfvxMiTPbUFjBq7JqAb2ELbSnxzZovopMIoUzG0wPaagGrg"
+        }
+      ]
+    },
+    {
+      "query": "prahaar",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T03:00:00Z",
+      "related_news_urls": [
+        "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/prahaar-ott-release-when-and-where-to-watch-rajkummar-raos-film-based-on-public-prosecutor-ujjwal-nikams-fight-for-justice-after-26/11-mumbai-attacks/articleshow/136654109.cms",
+        "https://www.telegraphindia.com/entertainment/rajkummar-raos-prahaar-the-ujjwal-nikam-story-set-to-drop-on-netflix-this-friday/cid/2193502",
+        "https://suaragarut.id/en/prahaar-netflix-streaming-release"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdahY6y4MuUSNBE6W4T-uvxC-8L2S4Hj605uMl8nRJ_bK5Qd4v4qhxb1YZsSk",
+      "image_credit": "The Times of India",
+      "news": [
+        {
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/prahaar-ott-release-when-and-where-to-watch-rajkummar-raos-film-based-on-public-prosecutor-ujjwal-nikams-fight-for-justice-after-26/11-mumbai-attacks/articleshow/136654109.cms",
+          "title": "'Prahaar' OTT release: When and where to watch Rajkummar Rao's film based on public prosecutor Ujjwal Nik",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdahY6y4MuUSNBE6W4T-uvxC-8L2S4Hj605uMl8nRJ_bK5Qd4v4qhxb1YZsSk"
+        },
+        {
+          "url": "https://www.telegraphindia.com/entertainment/rajkummar-raos-prahaar-the-ujjwal-nikam-story-set-to-drop-on-netflix-this-friday/cid/2193502",
+          "title": "Rajkummar Rao’s ‘Prahaar: The Ujjwal Nikam Story’ set to drop on Netflix this Friday",
+          "publisher": "Telegraph India",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDV1oKfCJHebYunrl_wENY5LXpWBpVCZTSZv5HaXsQdwn9KCA4DTqZ_5e3yKU"
+        },
+        {
+          "url": "https://suaragarut.id/en/prahaar-netflix-streaming-release",
+          "title": "Prahaar Begins Streaming on Netflix After Theatrical Run",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqtm3v-s1kULYPQ2z_VJQ4dZUk0VzlTM5HzBBEKh_alW9TUL1BaOWG0wfFixQ"
+        }
+      ]
+    },
+    {
+      "query": "clavicular",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T03:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/influencer-says-she-ousted-content-173904278.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEOnDruK5OeI3Ajzd2wUl7v7N5lbDYY0s9caPtQ8DlsntxQRVjj068nsVGCWs",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/influencer-says-she-ousted-content-173904278.html",
+          "title": "Influencer Says She Was Ousted From Content House After Attending Clavicular’s Camp: ‘I’d Pay $5,000 Just To Get Kicked Out’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEOnDruK5OeI3Ajzd2wUl7v7N5lbDYY0s9caPtQ8DlsntxQRVjj068nsVGCWs"
+        }
+      ]
+    },
+    {
+      "query": "oregon state basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T03:00:00Z",
+      "related_news_urls": [
+        "https://www.oregonlive.com/beavers/2026/12/oregon-state-basketball-reaches-10-0-with-ninth-best-scoring-offense-in-the-nation.html",
+        "https://sports.yahoo.com/mens-college-basketball/articles/beaver-mens-basketball-coach-joyner-162610317.html",
+        "https://247sports.com/college/oregon-state/longformarticle/analyzing-oregon-states-undefeated-basketball-roster-a-closer-look-at-all-13-beavers-294263362/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_0tiMQdirXLsSzSQOtL9RmiMqOxY6JXkc0UgG-9VdyREb_QdTL_42iQoFy1E",
+      "image_credit": "OregonLive.com",
+      "news": [
+        {
+          "url": "https://www.oregonlive.com/beavers/2026/12/oregon-state-basketball-reaches-10-0-with-ninth-best-scoring-offense-in-the-nation.html",
+          "title": "Justin Joyner: Oregon State 'left meat on the bone' in some early games",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_0tiMQdirXLsSzSQOtL9RmiMqOxY6JXkc0UgG-9VdyREb_QdTL_42iQoFy1E"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/beaver-mens-basketball-coach-joyner-162610317.html",
+          "title": "Beaver Men's Basketball: Coach Joyner Previews Tough Upcoming Matchups",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkioBPL7I8AZdmb_SpRgC1W62o1dKpZ2jnqJfLmGHg5YvYBPA9dApwsQ6PQeQ"
+        },
+        {
+          "url": "https://247sports.com/college/oregon-state/longformarticle/analyzing-oregon-states-undefeated-basketball-roster-a-closer-look-at-all-13-beavers-294263362/",
+          "title": "Analyzing Oregon State's undefeated basketball roster: A closer look at all 13 Beavers",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpHXqHCZFkwpNqdvO7VwzpSj1cr_J5xOm4CepHvxRFBhYLEWX9SbGAcq4lk04"
+        }
+      ]
+    },
+    {
+      "query": "paul mccartney",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T02:50:00Z",
+      "related_news_urls": [
+        "https://www.paulmccartney.com/news/paul-on-kevin-godley",
+        "https://americansongwriter.com/paul-mccartney-mourns-the-death-of-his-longtime-friend-recalls-sobering-words-from-beatles-producer-george-martin/",
+        "https://www.pennlive.com/entertainment/2026/12/beloved-rocker-who-helped-found-iconic-band-dies-at-81-the-saddest-news.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiVXbgI8TZqg7PwvfUC0whJhnhtJCmZoFAT6u0e4BhU3PZamGqIMCLCfheRp8",
+      "image_credit": "PaulMcCartney.com",
+      "news": [
+        {
+          "url": "https://www.paulmccartney.com/news/paul-on-kevin-godley",
+          "title": "News | Paul on Kevin Godley",
+          "publisher": "PaulMcCartney.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiVXbgI8TZqg7PwvfUC0whJhnhtJCmZoFAT6u0e4BhU3PZamGqIMCLCfheRp8"
+        },
+        {
+          "url": "https://americansongwriter.com/paul-mccartney-mourns-the-death-of-his-longtime-friend-recalls-sobering-words-from-beatles-producer-george-martin/",
+          "title": "Paul McCartney Mourns the Death of His Longtime Friend, Recalls Sobering Words From Beatles Producer George Martin",
+          "publisher": "American Songwriter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgtKzJ8StKi1jU52wL7eSqxD-KYUIB_HdqQ335Fjh88hGrb_tLVGKR2d8Uv94"
+        },
+        {
+          "url": "https://www.pennlive.com/entertainment/2026/12/beloved-rocker-who-helped-found-iconic-band-dies-at-81-the-saddest-news.html",
+          "title": "Beloved rocker who helped found iconic band dies at 81: ‘The saddest news’",
+          "publisher": "PennLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVGjvapNiCuyKBbcHEGR2f6HltK-6jDvhAf_sZz5Ul95wvzbLsgc-rN_YnkM"
+        }
+      ]
+    },
+    {
+      "query": "gretchen whitmer",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T02:50:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/news/politics/2026/12/11/gretchen-whitmer-portrait-tells-story-of-her-time-in-office/93090096007/",
+        "https://www.detroitnews.com/story/news/politics/2026/12/11/gretchen-whitmer-official-portrait-unveiled-at-michigan-capitol/93191613007/",
+        "https://www.mlive.com/politics/2026/12/see-details-of-gov-whitmers-newly-unveiled-portrait-painted-by-detroit-artist-mario-moore.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNqjsK59-gc2bgUOMIRGQ3e7KiK8uDaou1d3MggiBwv-FmD3L_ySH23PHD25o",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/news/politics/2026/12/11/gretchen-whitmer-portrait-tells-story-of-her-time-in-office/93090096007/",
+          "title": "Gretchen Whitmer portrait unveiled at Michigan Capitol",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNqjsK59-gc2bgUOMIRGQ3e7KiK8uDaou1d3MggiBwv-FmD3L_ySH23PHD25o"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/news/politics/2026/12/11/gretchen-whitmer-official-portrait-unveiled-at-michigan-capitol/93191613007/",
+          "title": "Whitmer's portrait has 'buffs,' protesters, abortion rights sign",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3t8blxSGxA_9eIAVz9rJheBSFsRMpR6pjM4rhJHspch2G5-y30a4W4ID2iYg"
+        },
+        {
+          "url": "https://www.mlive.com/politics/2026/12/see-details-of-gov-whitmers-newly-unveiled-portrait-painted-by-detroit-artist-mario-moore.html",
+          "title": "See details of Gov. Whitmer’s newly unveiled portrait, painted by Detroit artist Mario Moore",
+          "publisher": "MLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6AIZNVjVObpMdzL_ThZ1hW-mWBL8YeA_r3Awu58-C2fmWXRYimCY_ZTaMZQM"
         }
       ]
     }
