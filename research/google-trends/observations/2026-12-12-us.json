@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T15:31:17.357413Z",
+  "checked_at": "2026-12-12T16:01:22.708329Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "eyüpspor - galatasaray",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T15:30:00Z",
+      "related_news_urls": [
+        "https://www.kahtahaberpostasi.com/haber/galatasaray-spor-kulu-bu-eyupspor-macinda-alternatif-formayi-giyecek",
+        "https://www.sporx.com/okan-buruk-tan-kadro-tercihi-icin-aciklama-SXHBQ1186323SXQ",
+        "https://www.beyazbelgehaber.com/haber/galatasaray-taraftarlari-icin-eyupspor-macini-izleme-saatleri-paylasildi"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF18rU4N7xt4TyBDZvGtLH_nf4F3aALioVHlUrEVXobGvtOrnBu_e28ekhVLU",
+      "image_credit": "Kahta Haber Postası",
+      "news": [
+        {
+          "url": "https://www.kahtahaberpostasi.com/haber/galatasaray-spor-kulu-bu-eyupspor-macinda-alternatif-formayi-giyecek",
+          "title": "Galatasaray Spor Kulu?bu?, Eyüpspor Maç?nda Alternatif Formay? Giyecek",
+          "publisher": "Kahta Haber Postası",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF18rU4N7xt4TyBDZvGtLH_nf4F3aALioVHlUrEVXobGvtOrnBu_e28ekhVLU"
+        },
+        {
+          "url": "https://www.sporx.com/okan-buruk-tan-kadro-tercihi-icin-aciklama-SXHBQ1186323SXQ",
+          "title": "Okan Buruk'tan kadro tercihi için açıklama",
+          "publisher": "Sporx.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOsVSNIibLU5qbrDwO4yEVcYhRzd-Pwln1NnVjQnmxKBw1PTZKoz3o4C4tuws"
+        },
+        {
+          "url": "https://www.beyazbelgehaber.com/haber/galatasaray-taraftarlari-icin-eyupspor-macini-izleme-saatleri-paylasildi",
+          "title": "Galatasaray taraftarları için Eyüpspor maçını izleme saatleri paylaşıldı",
+          "publisher": "https://beyazbelgehaber.com/",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShJJ8bY3i6rW7z3t_-McaYab-OqSyNCKx0mDtUbfytb0FCb04XB09IY2Bikzg"
+        }
+      ]
+    },
+    {
+      "query": "psg vs paris fc",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-12T15:20:00Z",
+      "related_news_urls": [
+        "https://www.lemonde.fr/sport/article/2026/12/12/psg-paris-fc-pourquoi-le-club-de-la-famille-arnault-connait-une-ascension-plus-rapide-que-prevu_6821151_3242.html",
+        "https://www.lequipe.fr/Football/Actualites/Ndjantou-prefere-a-akliouche-et-dembele-pagis-a-la-maternite-et-finalement-absent-les-compos-de-psg-pfc/1750409",
+        "https://www.france24.com/fr/info-en-continu/20261211-ligue-1-f%C3%AAte-des-voisins-%C3%A0-paris-choc-lyon-marseille"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ2kmdiID2Z7-og1Vr20am3YhjHAEQybAARxOayU1GjBVnEtoYNUF6CHA8ANE",
+      "image_credit": "Le Monde.fr",
+      "news": [
+        {
+          "url": "https://www.lemonde.fr/sport/article/2026/12/12/psg-paris-fc-pourquoi-le-club-de-la-famille-arnault-connait-une-ascension-plus-rapide-que-prevu_6821151_3242.html",
+          "title": "PSG-Paris FC : pourquoi le club de la famille Arnault connaît une ascension plus rapide que prévu",
+          "publisher": "Le Monde.fr",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ2kmdiID2Z7-og1Vr20am3YhjHAEQybAARxOayU1GjBVnEtoYNUF6CHA8ANE"
+        },
+        {
+          "url": "https://www.lequipe.fr/Football/Actualites/Ndjantou-prefere-a-akliouche-et-dembele-pagis-a-la-maternite-et-finalement-absent-les-compos-de-psg-pfc/1750409",
+          "title": "Ndjantou préféré à Akliouche et Dembélé, Pagis à la maternité et finalement absent : les compos de PSG-PFC",
+          "publisher": "L'Équipe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSy-RiZXEkDKWPm-E60-oOxsLob7T6ksAcPD4hpCvBGakYiKJhKIJdvteE51M"
+        },
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261211-ligue-1-f%C3%AAte-des-voisins-%C3%A0-paris-choc-lyon-marseille",
+          "title": "Ligue 1 : fête des voisins à Paris, choc Lyon-Marseille",
+          "publisher": "France 24",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ZKeA09TAwDTgofOMiKrinQObSuBx3Mp7Qo6y9BQ7V4nyKkufYDKsBfwCHNg"
+        }
+      ]
+    },
+    {
+      "query": "al-nassr vs al-shabab",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-12T15:20:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en/news/third-match-running-double-foreign-absence-blow-for-al-nassr-ahead-of-al-shabab-derby/blt816587f3cccdb857",
+        "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxNzdVQUU",
+        "https://onefootball.com/en/news/with-carrasco-and-co-firing-al-shabab-pose-entirely-different-threat-for-champs-al-nassr-43946259"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRw9yMlvetw0-f7Lx5xNieqJTSqDpozecBXIh9T1Xha9-LhCajIIRYLKRXlM",
+      "image_credit": "Goal.com",
+      "news": [
+        {
+          "url": "https://www.goal.com/en/news/third-match-running-double-foreign-absence-blow-for-al-nassr-ahead-of-al-shabab-derby/blt816587f3cccdb857",
+          "title": "Third match running: Double foreign absence blow for Al-Nassr ahead of Al-Shabab derby",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRw9yMlvetw0-f7Lx5xNieqJTSqDpozecBXIh9T1Xha9-LhCajIIRYLKRXlM"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxNzdVQUU",
+          "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Shabab",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXFzsKhYyOfssGyBGD6xsiDLvXwPLlb3Br1TvL6_P7hwL4TqzhfmHdNvs6BEA"
+        },
+        {
+          "url": "https://onefootball.com/en/news/with-carrasco-and-co-firing-al-shabab-pose-entirely-different-threat-for-champs-al-nassr-43946259",
+          "title": "With Carrasco and Co firing, Al Shabab pose entirely different threat for champs Al Nassr",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnrxIheIPyjyiqF1a8G3QzKlTrb-N8f6ufydBrU2WG9zRHtmj3Z-wxvFzIz-0"
+        }
+      ]
+    },
+    {
+      "query": "eyüpspor vs galatasaray",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T15:20:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/eyupspor/preview/eyupspor-vs-galatasaray-prediction-team-news-lineups_610930.html",
+        "https://demokratis.co.id/en/eyupspor-galatasaray-stadium-change",
+        "https://www.tufutbolero.com/en/news/galatasaray-without-osimhen-leao-and-davinson-sanchez-vs-9722d6"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyayC7VCoGhhF7h99WHHCbY-6X-DxhXKI87ZfBYMtNOuWQfwa4ERVolAmYjMw",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/eyupspor/preview/eyupspor-vs-galatasaray-prediction-team-news-lineups_610930.html",
+          "title": "Preview: Eyupspor vs Galatasaray - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyayC7VCoGhhF7h99WHHCbY-6X-DxhXKI87ZfBYMtNOuWQfwa4ERVolAmYjMw"
+        },
+        {
+          "url": "https://demokratis.co.id/en/eyupspor-galatasaray-stadium-change",
+          "title": "Eyüpspor Moves Galatasaray Match to Recep Tayyip Erdoğan Stadium",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSIV7fKzsp-Yzw5cWc-FR3CyeQN-5zLDXUkRSBfIyzIGZ1x8JEOd5zt9b6nhc"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/galatasaray-without-osimhen-leao-and-davinson-sanchez-vs-9722d6",
+          "title": "Galatasaray without Osimhen, Leão and Davinson Sánchez vs Eyüpspor",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXKYOm5ZgCTgXCOst8bHhHjQjWIxa-zg5eXN2YsG6YjHzYyFDtFRwxz37xofE"
+        }
+      ]
+    },
+    {
+      "query": "ucf basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T15:20:00Z",
+      "related_news_urls": [
+        "https://www.indystar.com/story/sports/college/indiana/2026/12/12/where-to-watch-indiana-basketball-game-today-vs-ucf-start-time-roster-schedule-iu-radio/93174115007/",
+        "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-welcome-big-12s-ucf/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/watch-ucf-mens-hoops-vs-110003732.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqG3bgKoKeJ2y9-PuI1--oUWaamYcb1B7ruAd_kWAk291IJMO9rZbG7QLnSaI",
+      "image_credit": "IndyStar",
+      "news": [
+        {
+          "url": "https://www.indystar.com/story/sports/college/indiana/2026/12/12/where-to-watch-indiana-basketball-game-today-vs-ucf-start-time-roster-schedule-iu-radio/93174115007/",
+          "title": "Where to watch Indiana basketball vs UCF today, Dec. 12: Start time, schedule",
+          "publisher": "IndyStar",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqG3bgKoKeJ2y9-PuI1--oUWaamYcb1B7ruAd_kWAk291IJMO9rZbG7QLnSaI"
+        },
+        {
+          "url": "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-welcome-big-12s-ucf/",
+          "title": "IU basketball gameday essentials: Hoosiers welcome Big 12’s UCF",
+          "publisher": "The Daily Hoosier",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDVcUN5iyLdYBabke0D3gX4zbikMnRDcmcMJTjrloY4zrnxY6zKkgfD7utBNA"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-ucf-mens-hoops-vs-110003732.html",
+          "title": "How to Watch UCF Men's Hoops vs. Indiana: TV Channel Info, Tipoff Time, and Everything You Need To Know",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqcZtQamM243EdYbeXZlcM7DkAxF0DNEmCx9eSH_tgazlfW_xN0JbcRGVTqBA"
+        }
+      ]
+    },
+    {
+      "query": "newcastle united",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T15:10:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates?page=with:block-6b1d66498f083e9122bd421f",
+        "https://www.dailymail.com/sport/football/article-16363535/liverpool-leeds-premier-league-live-blog.html",
+        "https://onefootball.com/en/news/newcastle-fulham-lead-early-liverpool-underway-vs-leeds-in-pl-action-43948209"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVIWmHeCkIPZ2bKecWOLBCBz6HiXqWv1g6nDeyum3zZkXB9CraUz3VpQlvDH0",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates?page=with:block-6b1d66498f083e9122bd421f",
+          "title": "Liverpool v Leeds, Ipswich v Newcastle, Fulham v Brentford, and more: football – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVIWmHeCkIPZ2bKecWOLBCBz6HiXqWv1g6nDeyum3zZkXB9CraUz3VpQlvDH0"
+        },
+        {
+          "url": "https://www.dailymail.com/sport/football/article-16363535/liverpool-leeds-premier-league-live-blog.html",
+          "title": "Liverpool vs Leeds - Premier League: Reds look to get back on track",
+          "publisher": "Daily Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCPcxyTrUG81P4xujU03qA9NptuFPOWKqWNfaxZfKW7sXJhk5ZmHhl2vB2H2I"
+        },
+        {
+          "url": "https://onefootball.com/en/news/newcastle-fulham-lead-early-liverpool-underway-vs-leeds-in-pl-action-43948209",
+          "title": "Newcastle & Fulham lead early; Liverpool underway vs Leeds in PL action",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1n5NSRnCWhNlfzr2MaOELNxvPdzqzO_4Y_VCfEZzrYib8c_nBQ7nhm84kCQc"
+        }
+      ]
+    },
+    {
       "query": "valencia - barcelona",
       "approx_searches": "5000+",
+      "published_at": "2026-12-12T15:00:00Z",
+      "related_news_urls": [
+        "https://as.com/futbol/internacional/fulham-brentford-en-directo-premier-league-hoy-en-vivo-f202612-n/",
+        "https://as.com/futbol/femenino/valencia-barcelona-en-directo-liga-f-moeve-hoy-en-vivo-f202612-n/",
+        "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261880/patri-aitana-entran-lista-barca-visitar-colista-valencia.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0ZPj4xcWoFSf0rKmOMi_KQF3VFY9VWj4_wznYUnq-OLKTCAfn_FOoiS_q29k",
+      "image_credit": "Diario AS",
+      "news": [
+        {
+          "url": "https://as.com/futbol/internacional/fulham-brentford-en-directo-premier-league-hoy-en-vivo-f202612-n/",
+          "title": "Fulham - Brentford, en directo: Premier League, hoy en vivo",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0ZPj4xcWoFSf0rKmOMi_KQF3VFY9VWj4_wznYUnq-OLKTCAfn_FOoiS_q29k"
+        },
+        {
+          "url": "https://as.com/futbol/femenino/valencia-barcelona-en-directo-liga-f-moeve-hoy-en-vivo-f202612-n/",
+          "title": "Valencia - Barcelona, en directo: Liga F Moeve, hoy en vivo",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDqsApNc1_zH8_Ep6bEzNS5-RDZ4k77uoO-JLWTZXV0AAWhJGUnKj_6GogSFE"
+        },
+        {
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261880/patri-aitana-entran-lista-barca-visitar-colista-valencia.html",
+          "title": "Patri y Aitana entran en la lista del Barça para visitar al colista Valencia",
+          "publisher": "Mundo Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2rO7a8sWIz7i3H_Kx5y-WHgdlSz8zqS6ur7JBvm_xjLKtNotMicRc1xHXy78"
+        }
+      ]
+    },
+    {
+      "query": "valencia vs barcelona",
+      "approx_searches": "2000+",
       "published_at": "2026-12-12T15:00:00Z",
       "related_news_urls": [
         "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261880/patri-aitana-entran-lista-barca-visitar-colista-valencia.html",
@@ -78,281 +323,36 @@
     },
     {
       "query": "jordan",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-12T15:00:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
-        "https://brooklynnets.com/news/brooklyn-nets-acquire-trey-murphy-iii-and-jordan-poole",
-        "https://defector.com/brooklyn-nets-new-orleans-pelicans-trade-mpj"
+        "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+        "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade",
+        "https://sports.yahoo.com/nba/article/pelicans-nets-trade-grades-breaking-down-the-michael-porter-jr-trey-murphy-iii-swap-192607678.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBtdzQDdWWFGUo0LvXjrbm27g4_JWOGioflk-NVchLC-I-Q68rj0eqfz8XEPY",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1o4xhyGYGbIA3BjJFVJneV3bQTuvOtotf6zATek92oTGdjdkY0-2J9eLYIh8",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
-          "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
+          "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+          "title": "Sources -- Nets acquiring Poole, Murphy from Pelicans for Porter, two 1st-round picks",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBtdzQDdWWFGUo0LvXjrbm27g4_JWOGioflk-NVchLC-I-Q68rj0eqfz8XEPY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1o4xhyGYGbIA3BjJFVJneV3bQTuvOtotf6zATek92oTGdjdkY0-2J9eLYIh8"
         },
         {
-          "url": "https://brooklynnets.com/news/brooklyn-nets-acquire-trey-murphy-iii-and-jordan-poole",
-          "title": "Brooklyn Nets Acquire Trey Murphy III and Jordan Poole",
+          "url": "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade",
+          "title": "Nets deal Michael Porter Jr. to Pelicans in 4-player swap",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0VhWwjEKD1Ck7mpbGTSjIsgvIFUuwhP6UTdNOkWFiHA-2abRMkedujbvKJyM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKLiZI_AhAs_20quIH_-GhtjUpByt76059ZdA_WXlFFTjyExH7rytYeSFTpVs"
         },
         {
-          "url": "https://defector.com/brooklyn-nets-new-orleans-pelicans-trade-mpj",
-          "title": "Damn, That’s Crazy",
-          "publisher": "Defector",
+          "url": "https://sports.yahoo.com/nba/article/pelicans-nets-trade-grades-breaking-down-the-michael-porter-jr-trey-murphy-iii-swap-192607678.html",
+          "title": "Pelicans-Nets trade grades: Breaking down the Michael Porter Jr.-Trey Murphy III swap",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxaD8f1SJlLta1gmkVud1Y6jetjrVGw0LCuA5Hk_jgUQfQTAdgE8wKW07sBac"
-        }
-      ]
-    },
-    {
-      "query": "fugitive",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T15:00:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/sanfrancisco/news/richmond-california-fugitive-attempted-murder-forest-hill-texas/",
-        "https://www.wfaa.com/article/news/local/tarrant-county/forest-hill-police-arrest-fugitive-wanted-attempted-murder-california/287-84dc5e29-32c2-4651-9c80-e53c6ea4b973",
-        "https://www.star-telegram.com/news/local/article318517645.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQst8FulGZj_yPdEDL0Du9DUagtQ-xxDjjy7mhHVOy4B0wAfcjI_zKuWHnPOr4",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/sanfrancisco/news/richmond-california-fugitive-attempted-murder-forest-hill-texas/",
-          "title": "Fugitive wanted in San Francisco Bay Area for attempted murder arrested in Texas",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQst8FulGZj_yPdEDL0Du9DUagtQ-xxDjjy7mhHVOy4B0wAfcjI_zKuWHnPOr4"
-        },
-        {
-          "url": "https://www.wfaa.com/article/news/local/tarrant-county/forest-hill-police-arrest-fugitive-wanted-attempted-murder-california/287-84dc5e29-32c2-4651-9c80-e53c6ea4b973",
-          "title": "Forest Hill Police arrest fugitive wanted for attempted murder in California",
-          "publisher": "WFAA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUFu_GeEl1LSC-T4f-tWAYQbc32s5qLBcQPge6menTcZufrSC4P7AMR00YsHA"
-        },
-        {
-          "url": "https://www.star-telegram.com/news/local/article318517645.html",
-          "title": "California attempted murder fugitive arrested during Forest Hill traffic stop",
-          "publisher": "Fort Worth Star-Telegram",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuX-4MQXI9IVkbKw6the-Sz08TmDBw0qgyuhNykaGyqq1wLYcelPuFtAtY3dE"
-        }
-      ]
-    },
-    {
-      "query": "cbs legal thriller schedule change",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T15:00:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66149644/?ref_=ttnw_art_perm",
-        "https://deadline.com/2026/12/cbs-amy-reisenbach-pilots-development-matlock-interview-1237245163/",
-        "https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmeCzURAy22_ZC1CiuyBeB0iCXjQP4b2zB3qo_mKJ-nZvUu9ysaZ-8g2R5p_4",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66149644/?ref_=ttnw_art_perm",
-          "title": "Cupertino December 10, 17, 24 & 31 New Episode 10 Delayed. Not Airing For A While",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmeCzURAy22_ZC1CiuyBeB0iCXjQP4b2zB3qo_mKJ-nZvUu9ysaZ-8g2R5p_4"
-        },
-        {
-          "url": "https://deadline.com/2026/12/cbs-amy-reisenbach-pilots-development-matlock-interview-1237245163/",
-          "title": "CBS Amy Reisenbach On Pilots, Development Slate, 'Matlock' Reset, More",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0gHd0NK1qQAEOn33YlnCqjvlf-oskNpxGQQGsg15bk3xVDmp_ddHKWWlmpOc"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/",
-          "title": "CBS' Amy Reisenbach on Sheriff Country, Skydance, Amazing Race Renewal",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeqagJer2K-bs96ItgQD5jH4JydpaokcgnJALrSg4ykqpSEq_Iip65O5901PE"
-        }
-      ]
-    },
-    {
-      "query": "vladimir guerrero jr trade upheld",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T14:50:00Z",
-      "related_news_urls": [
-        "https://metsmerizedonline.com/morning-briefing-juan-soto-training-but-not-playing-in-winter-league/",
-        "https://athlonsports.com/mlb/toronto-blue-jays/vladimir-guerrero-jr-licey-trade-upheld-lidom-blue-jays-lockout",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-05/lourdes-gurriel-jr-to-play-in-domincan-winter-league"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSse_8W2roMMlDdFV0zdFxYjJkdJhObOR9xDUkD5tkbpOW_Xw0bnjwR1T3AnbE",
-      "image_credit": "Metsmerized",
-      "news": [
-        {
-          "url": "https://metsmerizedonline.com/morning-briefing-juan-soto-training-but-not-playing-in-winter-league/",
-          "title": "Morning Briefing: Juan Soto Training But Not Playing in Winter League",
-          "publisher": "Metsmerized",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSse_8W2roMMlDdFV0zdFxYjJkdJhObOR9xDUkD5tkbpOW_Xw0bnjwR1T3AnbE"
-        },
-        {
-          "url": "https://athlonsports.com/mlb/toronto-blue-jays/vladimir-guerrero-jr-licey-trade-upheld-lidom-blue-jays-lockout",
-          "title": "Vladimir Guerrero Jr. Trade Upheld During MLB Lockout",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNwtxqzMwXDdtaR26x7KTsZSs2sHIXmofxoI9NkO9iKecuqXHTP_Pz4GnnksE"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-05/lourdes-gurriel-jr-to-play-in-domincan-winter-league",
-          "title": "Lourdes Gurriel Jr. to play in Domincan Winter League",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
-        }
-      ]
-    },
-    {
-      "query": "levante",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T14:50:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c3j4r0j700qkt",
-        "https://www.marca.com/en/soccer/laliga-ea-sports/levante-alaves/2026/12/12/01_0101_20261212_855_173-live.html",
-        "https://demokratis.co.id/en/levante-starting-lineup-alaves"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c3j4r0j700qkt",
-          "title": "Levante vs Alavés: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/levante-alaves/2026/12/12/01_0101_20261212_855_173-live.html",
-          "title": "Levante - Alavés LIVE. LALIGA EA Sports latest updates",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
-        },
-        {
-          "url": "https://demokratis.co.id/en/levante-starting-lineup-alaves",
-          "title": "Luis Castro Names Levante Starting XI Against Alaves",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGu-vrWgvaKgY4lS8-rcAxrJ_burS71CnlMKoVF2qiDZQ02nmcZIqCjN7uQfA"
-        }
-      ]
-    },
-    {
-      "query": "iphone 20",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:50:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/news/2026/12/new-high-end-iphones-to-change-key-feature-report-says.html",
-        "https://digg.com/tech/kw1nzz2p",
-        "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsEm3W56m9MZB3_LEu0Hek-kMuZWz5VYW4dbfTOrEWysYc9GEXDIkiO8JM7fw",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/news/2026/12/new-high-end-iphones-to-change-key-feature-report-says.html",
-          "title": "New high-end iPhones to change key feature, report says",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsEm3W56m9MZB3_LEu0Hek-kMuZWz5VYW4dbfTOrEWysYc9GEXDIkiO8JM7fw"
-        },
-        {
-          "url": "https://digg.com/tech/kw1nzz2p",
-          "title": "Apple may offer four iPhone Pros in 2027, curves optional",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSMbCJE2bl_waL_LmGEv0SuEOra5avQUSzH8xAkXB6MAQOdwxad5wcAC9_BWk"
-        },
-        {
-          "url": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/",
-          "title": "Next year’s iPhone Pro models will have two unique designs, per leak",
-          "publisher": "9to5Mac",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-DMg1YVKFvvb3iV6Zo8VTSs8tuoeFZ3c7w7CukDeBs0ETQVwENhPQTWldLoE"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 losing metacritic record",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T14:40:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
-        "https://www.mensjournal.com/news/zelda-remake-denies-gta-6-a-perfect-game-awards-night-as-1998-original-tops-metacritic",
-        "https://www.notebookcheck.net/First-mixed-GTA-6-review-sends-Metacritic-score-further-behind-Ocarina-of-Time.1475489.0.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVLqJ66qmIpEEnwb8y0aIoC4pYxOKSJ_bb2bBE-zpK5gelMfI7zd95KvgzQT0",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
-          "title": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVLqJ66qmIpEEnwb8y0aIoC4pYxOKSJ_bb2bBE-zpK5gelMfI7zd95KvgzQT0"
-        },
-        {
-          "url": "https://www.mensjournal.com/news/zelda-remake-denies-gta-6-a-perfect-game-awards-night-as-1998-original-tops-metacritic",
-          "title": "Zelda Remake Denies ‘GTA 6’ a Perfect Game Awards Night as 1998 Original Tops Metacritic",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEHulb7nTtdPg0VCDO2u-0bBlyeX-Gden-OhbSZAoyYjTek29MlTbejgUYs4E"
-        },
-        {
-          "url": "https://www.notebookcheck.net/First-mixed-GTA-6-review-sends-Metacritic-score-further-behind-Ocarina-of-Time.1475489.0.html",
-          "title": "First mixed GTA 6 review sends Metacritic score further behind Ocarina of Time",
-          "publisher": "Notebookcheck",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2ddPdqJRgO0eBbUNeI9ftu-zYE64M6sZ7P_6CNW0RFicZiCRlq66e0MxI5lE"
-        }
-      ]
-    },
-    {
-      "query": "villarreal - rayo vallecano",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T14:40:00Z",
-      "related_news_urls": [
-        "https://www.marca.com/futbol/laliga-ea-sports/villarreal-rayo/2026/12/12/01_0101_20261212_449_184-directo.html",
-        "https://villarrealcf.es/rp-inigo-perez-previa-rayo-j16-2627/",
-        "https://pasionporelrayo.com/villarreal-rayo-el-reencuentro-mas-esperado/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUzTvH9vwcIZ4VOn05xyJAkJTTHcfm8ysFBjmocyeBaPoI3OjxJ7sdPa6Vd8g",
-      "image_credit": "MARCA",
-      "news": [
-        {
-          "url": "https://www.marca.com/futbol/laliga-ea-sports/villarreal-rayo/2026/12/12/01_0101_20261212_449_184-directo.html",
-          "title": "Villarreal - Rayo en directo | Última hora de LALIGA EA Sports en vivo hoy",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUzTvH9vwcIZ4VOn05xyJAkJTTHcfm8ysFBjmocyeBaPoI3OjxJ7sdPa6Vd8g"
-        },
-        {
-          "url": "https://villarrealcf.es/rp-inigo-perez-previa-rayo-j16-2627/",
-          "title": "Iñigo Pérez: “Esperamos un partido abierto y con mucho ritmo”",
-          "publisher": "Villarreal CF",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtdhAkpGlg1Bu-Foxb7f6pCLFHa3zXNRt3eUSu3Uv1bl7pG7KOvnBz9rr3fzk"
-        },
-        {
-          "url": "https://pasionporelrayo.com/villarreal-rayo-el-reencuentro-mas-esperado/",
-          "title": "Villarreal – Rayo: El reencuentro más esperado",
-          "publisher": "Pasión por el Rayo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuC_VNTD8hofn85VvQITz8tvNJUx2Xr1A_dZo77n43SR8gdpNoMY4Ct_IE3o0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTy10IFPtynVnaZk1awpAcP0EtBKRDzTK6OBzly2QQUfqc_TcNtbVqj7wOK5I"
         }
       ]
     }
