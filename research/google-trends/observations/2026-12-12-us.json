@@ -3,9 +3,203 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T22:31:09.345733Z",
+  "checked_at": "2026-12-12T23:00:39.017277Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "tyler herro",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T22:40:00Z",
+      "related_news_urls": [
+        "https://www.detroitbadboys.com/pistons-news/51699/nobody-knows-what-the-detroit-pistons-need-to-trade-for-right-now",
+        "https://sports.yahoo.com/nba/articles/reasonable-trade-ideas-tyler-herro-165527549.html",
+        "https://behindthebuckpass.com/tyler-herros-negative-nba-perception-bucks-trade-decision-harder"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl0sxYceeS3IlINGIsLiSNDc5DP5GsLkJXLCD4e-B_98ghfGd9hUljIalyL8o",
+      "image_credit": "Detroit Bad Boys",
+      "news": [
+        {
+          "url": "https://www.detroitbadboys.com/pistons-news/51699/nobody-knows-what-the-detroit-pistons-need-to-trade-for-right-now",
+          "title": "Nobody knows what the Detroit Pistons need to trade for right now",
+          "publisher": "Detroit Bad Boys",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl0sxYceeS3IlINGIsLiSNDc5DP5GsLkJXLCD4e-B_98ghfGd9hUljIalyL8o"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/reasonable-trade-ideas-tyler-herro-165527549.html",
+          "title": "Reasonable Trade Ideas for Tyler Herro, Bucks Guard",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD1WHMSLT53kvK5kq56HVmgtu6j9LK1qhVRYKQYd1bKPs0tvhQHb_ypgPRNP0"
+        },
+        {
+          "url": "https://behindthebuckpass.com/tyler-herros-negative-nba-perception-bucks-trade-decision-harder",
+          "title": "Tyler Herro's negative NBA perception makes Bucks' trade decision harder",
+          "publisher": "Behind the Buck Pass",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTKrPuNv09qP0KA6N0zn422GU9FSYKxhROp4WIhd6sMmwzWGU6OokyRzJQ4Y8"
+        }
+      ]
+    },
+    {
+      "query": "brad nessler",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T22:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/dont-think-kirby-likes-much-210045226.html",
+        "https://www.newsbreak.com/awful-announcing-1601134/5061231476258-announcer-reveals-that-kirby-smart-doesn-t-like-him",
+        "https://www.nytimes.com/athletic/7852839/2026/12/10/troy-aikman-joe-buck-espn-super-bowl-future/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThbfbeR1yQIIBhhtqWkxBx52dYYxavMa5ivsqlrBe5fMhtBCePshCFNmEthvk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/dont-think-kirby-likes-much-210045226.html",
+          "title": "'I don't think Kirby likes me that much': Brad Nessler on his relationship with Kirby Smart",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThbfbeR1yQIIBhhtqWkxBx52dYYxavMa5ivsqlrBe5fMhtBCePshCFNmEthvk"
+        },
+        {
+          "url": "https://www.newsbreak.com/awful-announcing-1601134/5061231476258-announcer-reveals-that-kirby-smart-doesn-t-like-him",
+          "title": "Announcer reveals that Kirby Smart doesn't like him",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqzJEuQd6Hx_dQKEKUYqNFMY66P9W9qb3FVp7iGWMu1QkvvkwdGQxf1uUEPLk"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7852839/2026/12/10/troy-aikman-joe-buck-espn-super-bowl-future/",
+          "title": "Troy Aikman ‘not real certain’ about future but ‘excited about the rest of this year’ - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrK_zzAmdtPF85aWW30i4PvsLCD3ZSt9y85E_BvXKCGh5d3DTA_qbQN8uFDA"
+        }
+      ]
+    },
+    {
+      "query": "byron donalds",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T22:30:00Z",
+      "related_news_urls": [
+        "https://floridapolitics.com/archives/837094-byron-donalds-enlists-spacex-blue-origin-and-amazon-leaders-for-space-transition-panel/",
+        "https://www.news-press.com/story/news/2026/12/11/byron-donalds-southwest-florida-governor-transition-team-picks/93133764007/",
+        "https://floridapolitics.com/archives/837025-fran-haasch-chip-merlin-and-chris-sprowls-join-byron-donalds-insurance-transition-panel/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQcMMs3SUyxKRjFbNibwJK9vmOyKHiU8G8ZYmD6YnOVEJ_LHeGj8F2GsRlzGE",
+      "image_credit": "Florida Politics",
+      "news": [
+        {
+          "url": "https://floridapolitics.com/archives/837094-byron-donalds-enlists-spacex-blue-origin-and-amazon-leaders-for-space-transition-panel/",
+          "title": "Byron Donalds enlists SpaceX, Blue Origin, and Amazon leaders for space transition panel",
+          "publisher": "Florida Politics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQcMMs3SUyxKRjFbNibwJK9vmOyKHiU8G8ZYmD6YnOVEJ_LHeGj8F2GsRlzGE"
+        },
+        {
+          "url": "https://www.news-press.com/story/news/2026/12/11/byron-donalds-southwest-florida-governor-transition-team-picks/93133764007/",
+          "title": "Gov.-elect Byron Donalds taps SW Florida allies for his transition team",
+          "publisher": "The News-Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRczRJQ170eZs_jFZ6-qH7lmnCMpREbzMSt5RZGX1QOXQutfy-Phpbdkg1R0PI"
+        },
+        {
+          "url": "https://floridapolitics.com/archives/837025-fran-haasch-chip-merlin-and-chris-sprowls-join-byron-donalds-insurance-transition-panel/",
+          "title": "Fran Haasch, Chip Merlin, and Chris Sprowls join Byron Donalds’ insurance transition panel",
+          "publisher": "Florida Politics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-mNaEli-FVrshSusP0e5mLlK1IukAOy5R0MNucDizvfM7_DRTCAvU1CUzmM4"
+        }
+      ]
+    },
+    {
+      "query": "ukraine",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T22:20:00Z",
+      "related_news_urls": [
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-11-2026/",
+        "https://www.latimes.com/world-nation/story/2026-12-12/zelensky-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set",
+        "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbas0Ufckv0aBmAxNKR5zeib-PfBWaifWEml7E01YRLQ-ZdTR7yWZAy5HFzPM",
+      "image_credit": "Institute for the Study of War",
+      "news": [
+        {
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-11-2026/",
+          "title": "Russian Offensive Campaign Assessment, December 11, 2026",
+          "publisher": "Institute for the Study of War",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbas0Ufckv0aBmAxNKR5zeib-PfBWaifWEml7E01YRLQ-ZdTR7yWZAy5HFzPM"
+        },
+        {
+          "url": "https://www.latimes.com/world-nation/story/2026-12-12/zelensky-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set",
+          "title": "Zelensky renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-h8v1nJVafc1Ouo4ndbwl2tac23A41MXT4QIwwUhw-tRg6ym1xWkEywtwLDA"
+        },
+        {
+          "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291",
+          "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHGVZg7OmjJn69J3ZbZnA8W7AqTd2rd68qkWcSWvxDsWFNDxyHPnZ_TyXYSM0"
+        }
+      ]
+    },
+    {
+      "query": "aden holloway",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T22:20:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/teams/alabama-crimson-tide/news/nate-oats-calls-for-more-aggressive-offense-from-guard-aden-holloway/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXv_3xBH6J74f7mubWbNHrsd6mgSO0Ls_W_cygFtdV-PK1BDk8GBN4P1RNuvM",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/teams/alabama-crimson-tide/news/nate-oats-calls-for-more-aggressive-offense-from-guard-aden-holloway/",
+          "title": "Nate Oats calls for more aggressive offense from guard Aden Holloway",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXv_3xBH6J74f7mubWbNHrsd6mgSO0Ls_W_cygFtdV-PK1BDk8GBN4P1RNuvM"
+        }
+      ]
+    },
+    {
+      "query": "ifc",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T22:20:00Z",
+      "related_news_urls": [
+        "https://nairametrics.com/2026/12/12/ifc-pushes-for-private-capital-to-close-nigerias-100-billion-msme-gap/",
+        "https://businessday.ng/world/article/four-sectors-could-create-nearly-1-million-jobs-in-nigeria-world-bank/",
+        "https://www.vanguardngr.com/2026/12/only-5-of-nigerian-msmes-have-access-to-commercial-credit-ifc-2/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFnjwqLTamhkQjUYyah4j0q21lHwDIKbe3d7ovmNP9zbokHm1-H2zKBKdrPfU",
+      "image_credit": "Nairametrics",
+      "news": [
+        {
+          "url": "https://nairametrics.com/2026/12/12/ifc-pushes-for-private-capital-to-close-nigerias-100-billion-msme-gap/",
+          "title": "IFC pushes for private capital to close Nigeria’s $100 billion MSME gap",
+          "publisher": "Nairametrics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFnjwqLTamhkQjUYyah4j0q21lHwDIKbe3d7ovmNP9zbokHm1-H2zKBKdrPfU"
+        },
+        {
+          "url": "https://businessday.ng/world/article/four-sectors-could-create-nearly-1-million-jobs-in-nigeria-world-bank/",
+          "title": "Four sectors could create nearly 1 million jobs in Nigeria – World Bank",
+          "publisher": "Business News Nigeria",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTaPHhvpPD4LPxZCaNRBMkzCZy1XNfiYV_MJLAJPjYA1pfM8K5IPyp6peuHsI"
+        },
+        {
+          "url": "https://www.vanguardngr.com/2026/12/only-5-of-nigerian-msmes-have-access-to-commercial-credit-ifc-2/",
+          "title": "Only 5% of Nigerian MSMEs have access to commercial credit — IFC",
+          "publisher": "Vanguard News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQApp-PEhq7ZFGU59TUOGN1UzGoZGv4Cf6H6z7l8ZvDV1e210E9-m_Lmse1_H8"
+        }
+      ]
+    },
     {
       "query": "taylor swift pregnancy rumors",
       "approx_searches": "2000+",
@@ -47,8 +241,8 @@
       "published_at": "2026-12-12T22:10:00Z",
       "related_news_urls": [
         "https://www.foxnews.com/entertainment/rosie-odonnell-ditches-ireland-moves-back-us-permanently-nearly-two-years-after-fleeing-trump",
-        "https://www.yahoo.com/entertainment/celebrity/articles/rosie-o-donnell-returns-york-214451279.html",
-        "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/"
+        "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/",
+        "https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvqjFWZelqB2wwMoBKXFzdpbjAwOUwYjprSj8R4fF0k5tyuROEUuS31TIiTw0",
       "image_credit": "Fox News",
@@ -61,53 +255,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvqjFWZelqB2wwMoBKXFzdpbjAwOUwYjprSj8R4fF0k5tyuROEUuS31TIiTw0"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/rosie-o-donnell-returns-york-214451279.html",
-          "title": "Rosie O’Donnell Returns to New York After Leaving US Following Trump’s Reelection",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRlllPsbYts-p-lz1gpxuRJktJ8TJ0hDSUFzhjsmmgnKSJuXYMVVHKw42vN1w"
-        },
-        {
           "url": "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/",
           "title": "O'Donnell sells home in Ireland and moves back to US",
           "publisher": "RTE.ie",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEZLZtPPLynDGT7UGiO7Bfvt_oTByELDPcfzkWuWkf8oJEl5J00qJbLlXU1VI"
+        },
+        {
+          "url": "https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/",
+          "title": "Rosie O’Donnell Returns To United States After Irish Interlude: “I’m Back And I’m Staying”",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbpo6BBL_WSMG55-9zNW_JAsA-t1UAAijfZm1JaO04gzQ5GOQsJ9fFX_LvzAM"
         }
       ]
     },
     {
       "query": "december 13 2026 astrology forecast",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-12T22:10:00Z",
       "related_news_urls": [
-        "https://www.mercurynews.com/2026/12/12/horoscopes-december-12-2026-jennifer-connelly-tune-in-to-whats-important/",
-        "https://www.elle.com/uk/horoscopes/a74678912/12th-december-2026-daily-horoscope/",
-        "https://www.chicagotribune.com/2026/12/11/daily-horoscope-for-december-12-2026/"
+        "https://www.nssgclub.com/en/astro/47992/december-2026-tarot-reading",
+        "https://www.yourtango.com/zodiac/tarot-horoscope-reading-december-13-2026",
+        "https://www.mcgoo.com.au/tarot-card-of-the-day-december-12-2026-death-what-it-means-for-you/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIR-_J9gCCPMlc1pPQmJJ_fdL9XFBP5anz9iAxGgQotjTZEcbTptrE32yzjrE",
-      "image_credit": "The Mercury News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWF9NnwJChMXU5U7OH5imaIpA5gDVbdO_HZh3a4dgf50gr92PnHAufVPPPD8o",
+      "image_credit": "nss g-club",
       "news": [
         {
-          "url": "https://www.mercurynews.com/2026/12/12/horoscopes-december-12-2026-jennifer-connelly-tune-in-to-whats-important/",
-          "title": "Horoscopes December 12, 2026: Jennifer Connelly, tune in to what’s important",
-          "publisher": "The Mercury News",
+          "url": "https://www.nssgclub.com/en/astro/47992/december-2026-tarot-reading",
+          "title": "Your December 2026 tarot reading, predictions, and advice",
+          "publisher": "nss g-club",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIR-_J9gCCPMlc1pPQmJJ_fdL9XFBP5anz9iAxGgQotjTZEcbTptrE32yzjrE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWF9NnwJChMXU5U7OH5imaIpA5gDVbdO_HZh3a4dgf50gr92PnHAufVPPPD8o"
         },
         {
-          "url": "https://www.elle.com/uk/horoscopes/a74678912/12th-december-2026-daily-horoscope/",
-          "title": "Your Daily Horoscope For Every Star Sign On 12th December 2026",
-          "publisher": "ELLE",
+          "url": "https://www.yourtango.com/zodiac/tarot-horoscope-reading-december-13-2026",
+          "title": "The One-Card Tarot Reading For Sunday, December 13 Has A Message For Each Zodiac Sign",
+          "publisher": "YourTango",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXkBXiK4ZiGmFCnkue9sDYoaTqDXTCN_uQS2Dwyapr9fHJYkW8dgKQc8eevg4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkCW24VwGCAflxAT31thI4WuR7LMo_hNGBlnA0Rl_glVklsEs7-MUcShfiZsc"
         },
         {
-          "url": "https://www.chicagotribune.com/2026/12/11/daily-horoscope-for-december-12-2026/",
-          "title": "Daily Horoscope for December 12, 2026",
-          "publisher": "Chicago Tribune",
+          "url": "https://www.mcgoo.com.au/tarot-card-of-the-day-december-12-2026-death-what-it-means-for-you/",
+          "title": "Tarot Card of the Day (December 12, 2026): Death — What It Means for You",
+          "publisher": "www.mcgoo.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyyP8aeo0B3SWQfMQVrGcd2e0KCMzT9YdlS9Cflt58rEoB1JxR7_qtipW4AyY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYmuyHaLlvnDAVEuhfOUamQgNZ6ZhIvNY0eEsb74slXIrKN0zf918ZzSYPM4A"
         }
       ]
     },
@@ -116,243 +310,33 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-12T22:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
-        "https://www.nytimes.com/athletic/7857562/2026/12/12/nick-saban-jake-dickert-transfer-portal-college-calendar/",
-        "https://www.foxnews.com/outkick-sports/jake-dickert-attorney-runs-espn-fire-shots-wake-forest-stinky-divorce-turns-rotten"
+        "https://www.espn.com/college-football/story/_/id/50764105/reports-michigan-dickert-fires-whittingham-assistants",
+        "https://sports.yahoo.com/college-football/articles/jake-dickert-making-staff-changes-213745077.html",
+        "https://www.nytimes.com/athletic/7857415/2026/12/12/jake-dickert-dave-clawson-wake-forest-michigan/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJZ9Wib3OYl7fsvqQDjwzOHiFTOnZ08HjjjuQCgYCi8QUxDTBupO8FA4CP4Qg",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWcKeD5411iOEL_vxf5NFNrgEgdLvOP-JR92WsPI2mbhVOW7wdhnhDZbwtWKE",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
-          "title": "Jake Dickert won't coach Wake Forest in CFP after Michigan move",
+          "url": "https://www.espn.com/college-football/story/_/id/50764105/reports-michigan-dickert-fires-whittingham-assistants",
+          "title": "Reports: Michigan's Jake Dickert fires Kyle Whittingham's assistants",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJZ9Wib3OYl7fsvqQDjwzOHiFTOnZ08HjjjuQCgYCi8QUxDTBupO8FA4CP4Qg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWcKeD5411iOEL_vxf5NFNrgEgdLvOP-JR92WsPI2mbhVOW7wdhnhDZbwtWKE"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7857562/2026/12/12/nick-saban-jake-dickert-transfer-portal-college-calendar/",
-          "title": "Nick Saban says ‘academics has to be changed’ to address college football calendar",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH5YO89_ywv-05mmenMnEMPb5ncNkyfQY2pOoYEcPFCVYRDhRu1QSrk1CPMdY"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/jake-dickert-attorney-runs-espn-fire-shots-wake-forest-stinky-divorce-turns-rotten",
-          "title": "Jake Dickert's attorney runs to ESPN to fire shots at Wake Forest as a stinky divorce turns rotten | OutKick",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKDzFUVrgETQT28RhN1buliYApdc7VQ0pX8xhW0-C_x2RIznDzdH9wqnf9udw"
-        }
-      ]
-    },
-    {
-      "query": "clemson basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T22:00:00Z",
-      "related_news_urls": [
-        "https://www.tigernet.com/clemson-basketball/news/clemson-at-tcu-tv-info-vegas-odds-espn-game-projections-50340",
-        "https://sports.yahoo.com/mens-college-basketball/articles/watch-clemson-vs-tcu-live-202000889.html",
-        "https://247sports.com/college/tcu/article/tcu-mbb-vs-clemson-preview-game-thread-294297219/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm3eMZyLSVshS_dHmpGzLhV3f1SC2xiMnzNEAeMR-eYNM39xnMzHSF28Neu2s",
-      "image_credit": "TigerNet",
-      "news": [
-        {
-          "url": "https://www.tigernet.com/clemson-basketball/news/clemson-at-tcu-tv-info-vegas-odds-espn-game-projections-50340",
-          "title": "Clemson at TCU: TV info, Vegas odds, ESPN game projections",
-          "publisher": "TigerNet",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm3eMZyLSVshS_dHmpGzLhV3f1SC2xiMnzNEAeMR-eYNM39xnMzHSF28Neu2s"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-clemson-vs-tcu-live-202000889.html",
-          "title": "How to watch Clemson vs TCU: Live stream NCAA Men’s College Basketball, TV channel",
+          "url": "https://sports.yahoo.com/college-football/articles/jake-dickert-making-staff-changes-213745077.html",
+          "title": "Jake Dickert making staff changes to Michigan football",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTngIHP2lyDvjY6QOO9s0dURO92x9oT_rhRAxCmRVVmHBumjWECALrpZRXw42U"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVErJYeyUGKYCwCICgqWfho6Ya863Jf_VR3yzHpXUxED2r559mkAWsRDw1zDE"
         },
         {
-          "url": "https://247sports.com/college/tcu/article/tcu-mbb-vs-clemson-preview-game-thread-294297219/",
-          "title": "TCU MBB vs. Clemson Preview & Game Thread",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcDiyouubVJYur26ho5iV7YJQ1wJpxRzHjt7Ev8ezLNUWg3xZzbK43SN83Wdk"
-        }
-      ]
-    },
-    {
-      "query": "brandon clarke",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T22:00:00Z",
-      "related_news_urls": [
-        "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/12/taylor-jenkins-brandon-clarke-tribute-memphis-grizzlies/93209851007/",
-        "https://bleacherreport.com/articles/25544464-bucks-taylor-jenkins-honors-brandon-clarke-ahead-1st-game-vs-grizzlies-exit-hc",
-        "https://www.yahoo.com/news/videos/why-brandon-clarke-meant-lot-212045486.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxvZenMliSA-wmbOfvKkSHvDYec5bqNQY59c9Oy1KS9U5GM7ZiYimQPBm3URc",
-      "image_credit": "The Commercial Appeal",
-      "news": [
-        {
-          "url": "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/12/taylor-jenkins-brandon-clarke-tribute-memphis-grizzlies/93209851007/",
-          "title": "Taylor Jenkins honors Brandon Clarke, wears No. 15 jersey in return to Memphis",
-          "publisher": "The Commercial Appeal",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxvZenMliSA-wmbOfvKkSHvDYec5bqNQY59c9Oy1KS9U5GM7ZiYimQPBm3URc"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25544464-bucks-taylor-jenkins-honors-brandon-clarke-ahead-1st-game-vs-grizzlies-exit-hc",
-          "title": "Bucks' Taylor Jenkins Honors Brandon Clarke Ahead of 1st Game vs. Grizzlies Since Exit as HC",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzoPxC8yI93_bRwyoqtP9JLwafJnxtCuET808fEptvCVQFcYOAjOTV6-DRg6k"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/why-brandon-clarke-meant-lot-212045486.html",
-          "title": "Why Brandon Clarke 'meant a lot' to former Grizzlies coach Taylor Jenkins",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc1xg4LJPO0pejM-tWxvGGIgghPiMlOdKjXpdNw9BsehWFBAmjys-zMmY4zug"
-        }
-      ]
-    },
-    {
-      "query": "canada-united states border",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T22:00:00Z",
-      "related_news_urls": [
-        "https://www.wcax.com/2026/12/11/us-canadian-border-crossing-closes-until-2028/",
-        "https://www.newsweek.com/us-closes-historic-canada-border-crossing-blow-thousands-americans-12819087",
-        "https://www.usatoday.com/story/travel/destinations/2026/12/11/canadas-new-digital-passport-system/93182085007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1QaT1fbbzWaC6SvkU7vwd9Wco4IqMEROSsvSyB2LLazp4XVTCixh4YhLKAX4",
-      "image_credit": "WCAX",
-      "news": [
-        {
-          "url": "https://www.wcax.com/2026/12/11/us-canadian-border-crossing-closes-until-2028/",
-          "title": "US-Canadian border crossing closes until 2028",
-          "publisher": "WCAX",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1QaT1fbbzWaC6SvkU7vwd9Wco4IqMEROSsvSyB2LLazp4XVTCixh4YhLKAX4"
-        },
-        {
-          "url": "https://www.newsweek.com/us-closes-historic-canada-border-crossing-blow-thousands-americans-12819087",
-          "title": "US Closes Historic Canada Border Crossing in Blow to Thousands of Americans",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Tj01IB3pSafJe1mSW9LsET4a_HtOvnLslwfcGiq8oMVNQ_Q-Ni9bW6ErXIU"
-        },
-        {
-          "url": "https://www.usatoday.com/story/travel/destinations/2026/12/11/canadas-new-digital-passport-system/93182085007/",
-          "title": "Canada to phase out this border check. What US travelers should know",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO007g_TFDvNc_zo9_htBQGcEMZIviN9UrU36DDqYxwYHKTHqgV2CzCcjh-Lg"
-        }
-      ]
-    },
-    {
-      "query": "ai boom",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T22:00:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/jd-vance-speech-trump-immigration-ceos-33e62d28f3abcb438ffad6bd223927f9",
-        "https://www.cnbc.com/2026/12/12/era-of-globalism-is-over-vance-to-tell-ceos-ahead-of-g20.html",
-        "https://finance.yahoo.com/economy/policy/articles/vance-tell-business-leaders-era-191240341.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBOzUiyl-MnoaugZCAPSNwrr7TH0JItEHx7IFJjJArN6Bk31Ehgw5GbHko9X0",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/jd-vance-speech-trump-immigration-ceos-33e62d28f3abcb438ffad6bd223927f9",
-          "title": "Vance to tell Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBOzUiyl-MnoaugZCAPSNwrr7TH0JItEHx7IFJjJArN6Bk31Ehgw5GbHko9X0"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/12/era-of-globalism-is-over-vance-to-tell-ceos-ahead-of-g20.html",
-          "title": "'Era of globalism is over,' Vance to tell CEOs ahead of G20",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrLawUSCFv2WNTgcfv1wHH3Olave7jzh8FmuV9Hn9dWRFBe1rljMezFUp2tW4"
-        },
-        {
-          "url": "https://finance.yahoo.com/economy/policy/articles/vance-tell-business-leaders-era-191240341.html",
-          "title": "Vance to Tell Business Leaders That ‘Era of Globalism Is Over’",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4xJWnY_HsnSFoRJ308Kw7hj8XEhjtCUsL9iujFY1jIlC0uf3ADm9cwVoRPRw"
-        }
-      ]
-    },
-    {
-      "query": "como 1907 vs bologna fc standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T21:50:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cqdr1m78mk43t",
-        "https://comofootball.com/en/match-preview-como-1907-bologna-fc/",
-        "https://www.goal.com/en/news/serie-a-como-vs-bologna-live-0-1-ferguson-goal-stands-despite-orsolini-being-offside/blt8242339458173798"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cqdr1m78mk43t",
-          "title": "Como vs Bologna: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://comofootball.com/en/match-preview-como-1907-bologna-fc/",
-          "title": "Match Preview",
-          "publisher": "Como 1907",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyTfgguUYKYvRMwk0TimHgSAaNo5jwKcb91NZXl6PqCJG03RNZpuwe-IPCr2E"
-        },
-        {
-          "url": "https://www.goal.com/en/news/serie-a-como-vs-bologna-live-0-1-ferguson-goal-stands-despite-orsolini-being-offside/blt8242339458173798",
-          "title": "Serie A, Como vs Bologna",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYmBTuZlnPWNR4iUPlVu-8GctlbT7VL3yXjCZfwY2EiCYTfEaSXbt6x3vpvTk"
-        }
-      ]
-    },
-    {
-      "query": "csuf vs byu",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T21:50:00Z",
-      "related_news_urls": [
-        "https://www.vanquishthefoe.com/byu-basketball/28335/byu-vs-cal-state-fullerton-preview-cougs-look-to-bounce-back-after-utah-state-loss",
-        "https://sports.yahoo.com/mens-college-basketball/articles/game-preview-byu-vs-cal-164850471.html",
-        "https://www.nytimes.com/athletic/7857209/2026/12/12/csu-fullerton-vs-byu-stream-how-to-watch-dec-12/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZsQkw6NaLctR7IiQ6KWMxvbTduJ9V2fpEmVa_5f4WkeAkOHJgOWtDVlweWqA",
-      "image_credit": "Vanquish The Foe",
-      "news": [
-        {
-          "url": "https://www.vanquishthefoe.com/byu-basketball/28335/byu-vs-cal-state-fullerton-preview-cougs-look-to-bounce-back-after-utah-state-loss",
-          "title": "BYU vs Cal State Fullerton Preview: Cougs Look to Bounce Back After Utah State Loss",
-          "publisher": "Vanquish The Foe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZsQkw6NaLctR7IiQ6KWMxvbTduJ9V2fpEmVa_5f4WkeAkOHJgOWtDVlweWqA"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-preview-byu-vs-cal-164850471.html",
-          "title": "Game Preview: BYU vs Cal State Fullerton",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROC5fd5R7_ykvyhG_SSh4gi5qlMJ3HWRfbnbcy9yvVfEYtjf-Or03kX41qdxE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7857209/2026/12/12/csu-fullerton-vs-byu-stream-how-to-watch-dec-12/",
-          "title": "How to watch CSU Fullerton vs. BYU men’s basketball: TV channel and streaming options for December 12",
+          "url": "https://www.nytimes.com/athletic/7857415/2026/12/12/jake-dickert-dave-clawson-wake-forest-michigan/",
+          "title": "Former Wake Forest coach Dave Clawson on Jake Dickert: ‘You can’t do 2 jobs at once’",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeIlpAvrmDUUGTJHDlBHkPuruvYc_vYjL_6ML7EzpmrJe5NUolbytUTpoNLDA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6du47aKOkPOqcaHwAHbef60uuTdsDj2ha9leHPYjaeTOsAmLviqYikNoOJ-o"
         }
       ]
     }
