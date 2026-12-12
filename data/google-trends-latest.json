@@ -3,83 +3,188 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T17:01:02.768582Z",
+  "checked_at": "2026-12-12T17:31:16.996909Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "málaga - barcelona",
+      "query": "devils vs bruins",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T17:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nhl/story/_/id/50753750/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-33-jersey-165000572.html",
+        "https://nesn.com/boston-bruins/news/watch-bruins-vs-devils-channel-stream-start-time-nhl-game/b1c75c3c5013a5036898e1f4"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmXQJE4xuUQ9HJo1ybU6XQE3j8MBqTYSYZkS6LrXfAegosGHGDoGPopcdmpnc",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nhl/story/_/id/50753750/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "title": "NHL Tonight: Devils-Bruins, Oilers-Senators, Capitals-Avs highlight massive Saturday slate",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmXQJE4xuUQ9HJo1ybU6XQE3j8MBqTYSYZkS6LrXfAegosGHGDoGPopcdmpnc"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-33-jersey-165000572.html",
+          "title": "2026-27 Gamethread #33: New Jersey Devils at Boston Bruins",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuSM7cNwUaMYMe02lJqCzkGpnuAbpNUGdR5hs9kBcQhaWNJtqbzMqaz5SY5Kk"
+        },
+        {
+          "url": "https://nesn.com/boston-bruins/news/watch-bruins-vs-devils-channel-stream-start-time-nhl-game/b1c75c3c5013a5036898e1f4",
+          "title": "How to Watch Bruins vs. Devils Today: Channel, Live Stream & Start Time for NHL Game",
+          "publisher": "NESN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQekeKngve05_wx-21Dr04ehsoanrRnQWXAo72Kt8RPxiZtyAf_iGqaymcqm5w"
+        }
+      ]
+    },
+    {
+      "query": "canadiens vs blue jackets",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T17:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/canadiens/news/mtl-cbj-what-you-need-to-know-dec-12-2026",
+        "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggFnr-fFipzuk88pxmRAHnHhJMxF9ThPFIdPIXJneMf60WfYcJsVwHurpumY",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/canadiens/news/mtl-cbj-what-you-need-to-know-dec-12-2026",
+          "title": "MTL@CBJ: What you need to know | Montréal Canadiens",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggFnr-fFipzuk88pxmRAHnHhJMxF9ThPFIdPIXJneMf60WfYcJsVwHurpumY"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
+          "title": "Game 34- Canadiens vs. Blue Jackets: Shutting Down The Cannon",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgOV4Mig-_qExpk-9HLVdM1rujgru_PgY20XxwCBpZIwYl5HDh37R7FEueocg"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/",
+          "title": "Montreal Canadiens vs Columbus Blue Jackets Prediction, Picks & Odds | 12 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGwuzibAo7hH5c084jChT-48Kmx59BzpbzVGnHqwJUmyUsQ2zk1DhiMmru2T0"
+        }
+      ]
+    },
+    {
+      "query": "georgia tech vs florida",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T17:10:00Z",
+      "related_news_urls": [
+        "https://www.al.com/betting/2026/12/novig-promo-code-alcom-get-a-50-bonus-to-trade-celebration-bowl-and-georgia-tech-vs-florida-cbb.html",
+        "https://golfweek.usatoday.com/story/sports/2026/12/12/novig-promo-code-sbwire-december-12/91170920007/",
+        "https://www.crossingbroad.com/news/predictions/novig-promo-code-rad50-get-50-in-trade-credits-for-nba-cup-joshua-fury-fight/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXOYXBT9VLxq2l1faIUQQT22xNah2EZ9a15w0Xcos5KOB9eB9eE22fNHS1E-4",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/betting/2026/12/novig-promo-code-alcom-get-a-50-bonus-to-trade-celebration-bowl-and-georgia-tech-vs-florida-cbb.html",
+          "title": "Novig Promo Code ALCOM: Get a $50 bonus to trade Celebration Bowl and Georgia Tech vs. Florida CBB",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXOYXBT9VLxq2l1faIUQQT22xNah2EZ9a15w0Xcos5KOB9eB9eE22fNHS1E-4"
+        },
+        {
+          "url": "https://golfweek.usatoday.com/story/sports/2026/12/12/novig-promo-code-sbwire-december-12/91170920007/",
+          "title": "Novig Promo Code SBWIRE | Deposit $10, Get $50 in Trade Credits (Dec. 12)",
+          "publisher": "Golfweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnmaCHMCOOQkrMoPIPz-VOjnmkCF5nWRHlaMo2nne5xsM1KphfAPqXosSEplk"
+        },
+        {
+          "url": "https://www.crossingbroad.com/news/predictions/novig-promo-code-rad50-get-50-in-trade-credits-for-nba-cup-joshua-fury-fight/",
+          "title": "Novig Promo Code RAD50: Get $50 in Trade Credits for NBA Cup, Joshua-Fury Fight",
+          "publisher": "Crossing Broad",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT11D0qgTickqedQdKPzGHk5TSxW0b7alZdMMa3sHX8KbETBr50XURDXYjPDWw"
+        }
+      ]
+    },
+    {
+      "query": "unc vs georgetown",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-12T17:00:00Z",
+      "related_news_urls": [
+        "https://www.tarheeltimes.com/article170445.aspx",
+        "https://sports.yahoo.com/mens-college-basketball/articles/unc-basketball-vs-georgetown-live-160111502.html",
+        "https://www.cbssports.com/betting/news/north-carolina-georgetown-prediction-odds-2026-college-basketball-picks-bets-saturday-december-12/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQtZHBGNtzmCt3CNV0iSRMh3FD68gAXkBfmbZGa-7I5GyK1SniIFe313ovSs",
+      "image_credit": "Tar Heel Times",
+      "news": [
+        {
+          "url": "https://www.tarheeltimes.com/article170445.aspx",
+          "title": "UNC at Georgetown Preview: Malone's First Road Test vs. Jaland Lowe and 7-0-at-Home Hoyas",
+          "publisher": "Tar Heel Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQtZHBGNtzmCt3CNV0iSRMh3FD68gAXkBfmbZGa-7I5GyK1SniIFe313ovSs"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/unc-basketball-vs-georgetown-live-160111502.html",
+          "title": "UNC Basketball vs. Georgetown live blog, analysis, info",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIiLmqrnSA9XBeues4MHadun9jYieYrqcWUkXNdY-xccmwgFUF9I6bvdb4fvU"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/north-carolina-georgetown-prediction-odds-2026-college-basketball-picks-bets-saturday-december-12/",
+          "title": "UNC vs. Georgetown prediction, odds: 2026 college basketball picks for Saturday, Dec. 12 by proven model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjL8xt6jylZSjRufoGI4kCIbfflE-WM99nbUFuY9cTGZScAT4MhgoKFdQ97J8"
+        }
+      ]
+    },
+    {
+      "query": "ucf vs indiana",
       "approx_searches": "2000+",
-      "published_at": "2026-12-12T16:40:00Z",
+      "published_at": "2026-12-12T17:00:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17629776/barcelona-vs-malaga-laliga-alineaciones-probabilidades",
-        "https://as.com/futbol/primera/malaga-barcelona-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-        "https://www.si.com/es-us/jugara-hoy-lamine-yamal-vs-malaga"
+        "https://www.insidethehall.com/2026/12/12/open-thread-discuss-iu-basketballs-matchup-against-ucf/",
+        "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-welcome-big-12s-ucf/",
+        "https://www.indystar.com/story/sports/college/indiana/2026/12/12/where-to-watch-indiana-basketball-game-today-vs-ucf-start-time-roster-schedule-iu-radio/93174115007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqptWsV6XBwiJf_Hw476Avqzrmgb4Zi4G7NSWkT5Hys0g8IbgBlMw6mjDNsvk",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoc4oXANOdQ1q0Ghf8FJnZLMRq0mLZydAGdmXRq1kY7A79e5SLPFOmEjxMg6w",
+      "image_credit": "Inside the Hall",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17629776/barcelona-vs-malaga-laliga-alineaciones-probabilidades",
-          "title": "Barcelona: alineación y probabilidades vs Málaga",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.insidethehall.com/2026/12/12/open-thread-discuss-iu-basketballs-matchup-against-ucf/",
+          "title": "Open Thread: Discuss IU basketball’s matchup against UCF",
+          "publisher": "Inside the Hall",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqptWsV6XBwiJf_Hw476Avqzrmgb4Zi4G7NSWkT5Hys0g8IbgBlMw6mjDNsvk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoc4oXANOdQ1q0Ghf8FJnZLMRq0mLZydAGdmXRq1kY7A79e5SLPFOmEjxMg6w"
         },
         {
-          "url": "https://as.com/futbol/primera/malaga-barcelona-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-          "title": "Málaga - Barcelona hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
-          "publisher": "Diario AS",
+          "url": "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-welcome-big-12s-ucf/",
+          "title": "IU basketball gameday essentials: Hoosiers welcome Big 12’s UCF",
+          "publisher": "The Daily Hoosier",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsv4ukb_PAI_pvm-G0t8k2GbZaAE9NIrDmQK0wsGEPXyQ0qi3CyzolFZil-Xs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDVcUN5iyLdYBabke0D3gX4zbikMnRDcmcMJTjrloY4zrnxY6zKkgfD7utBNA"
         },
         {
-          "url": "https://www.si.com/es-us/jugara-hoy-lamine-yamal-vs-malaga",
-          "title": "¿Jugará hoy Lamine Yamal vs Málaga?",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.indystar.com/story/sports/college/indiana/2026/12/12/where-to-watch-indiana-basketball-game-today-vs-ucf-start-time-roster-schedule-iu-radio/93174115007/",
+          "title": "Where to watch Indiana basketball vs UCF today, Dec. 12: Start time, schedule",
+          "publisher": "IndyStar",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMBWWaF6HuKorcvho6X10JAWG2Bdda8ixyZlH2SoMUtiKDysgaCp8x7nhzBjw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqG3bgKoKeJ2y9-PuI1--oUWaamYcb1B7ruAd_kWAk291IJMO9rZbG7QLnSaI"
         }
       ]
     },
     {
-      "query": "cheers actor tim cunningham passes",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T16:40:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/entertainment/2026/12/beloved-cheers-actor-dies-at-80.html",
-        "https://www.hollywoodreporter.com/tv/tv-news/tim-cunningham-dead-cheers-little-league-northridge-1236767923/",
-        "https://deadline.com/2026/12/tim-cunningham-dead-cheers-1237241471/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQalpXkVUH0fNyOqWeX68_S8AnNw-uRvoMFLs8hU-k6j-TIYWafNns0q4ME2ok",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/entertainment/2026/12/beloved-cheers-actor-dies-at-80.html",
-          "title": "Beloved ‘Cheers’ actor dies at 80",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQalpXkVUH0fNyOqWeX68_S8AnNw-uRvoMFLs8hU-k6j-TIYWafNns0q4ME2ok"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/tim-cunningham-dead-cheers-little-league-northridge-1236767923/",
-          "title": "Tim Cunningham, Longtime Bar Patron on ‘Cheers,’ Dies at 80",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmx1kOXAO1ExLjdm-VP79sQ_Z3JJFMVxJgWyAhqb24Z1_GPtfGzogoW8fx7tc"
-        },
-        {
-          "url": "https://deadline.com/2026/12/tim-cunningham-dead-cheers-1237241471/",
-          "title": "Tim Cunningham Dies: ‘Cheers’ Barfly Was 80",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNnOSOy8BtQhxpv0CD0XFioIBdVeTtQ7zn7Y_4Hedqnet5aOwKuS_o2Pa-Elk"
-        }
-      ]
-    },
-    {
-      "query": "villanova basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T16:40:00Z",
+      "query": "wisconsin vs villanova",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T17:00:00Z",
       "related_news_urls": [
         "https://www.jsonline.com/story/sports/college/uw/2026/12/12/watch-wisconsin-vs-villanova-basketball-today-time-tv-streaming/93175039007/",
         "https://www.buckys5thquarter.com/wisconsin-badgers-mens-basketball/92050/wisconsin-badgers-basketball-news-greg-gard-we-have-to-be-good-defensive-team-or-no-chance-loss-purdue-boilermakers",
@@ -112,247 +217,142 @@
       ]
     },
     {
-      "query": "rob nelson",
+      "query": "ferris state football",
       "approx_searches": "2000+",
-      "published_at": "2026-12-12T16:40:00Z",
+      "published_at": "2026-12-12T17:00:00Z",
       "related_news_urls": [
-        "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
-        "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
-        "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/"
+        "https://rockathletics.com/news/2026/12/8/football-no-4-rock-hosts-no-2-harding-saturday-in-ncaa-semis.aspx",
+        "https://hardingsports.com/news/2026/12/10/football-harding-vs-slippery-rock-game-notes.aspx",
+        "https://www.ncaa.com/news/football/article/2026-12-06/dii-football-semifinals-preview-and-prediction"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-x4PVKixWmb1qnWxWDzZmInaH6wmxUU2RoFJKKCqRR9Q1znCxcGv8Y6buQnA",
-      "image_credit": "XBOX Wire",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTn99jGGDk7ldHI_Tl17YH0hqjnNMs56cJtNO7kJbMDug5K3wnnAO_uxW9Flds",
+      "image_credit": "Slippery Rock University Athletics",
       "news": [
         {
-          "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
-          "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
-          "publisher": "XBOX Wire",
+          "url": "https://rockathletics.com/news/2026/12/8/football-no-4-rock-hosts-no-2-harding-saturday-in-ncaa-semis.aspx",
+          "title": "No. 4 Rock hosts No. 2 Harding Saturday in NCAA semis",
+          "publisher": "Slippery Rock University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-x4PVKixWmb1qnWxWDzZmInaH6wmxUU2RoFJKKCqRR9Q1znCxcGv8Y6buQnA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTn99jGGDk7ldHI_Tl17YH0hqjnNMs56cJtNO7kJbMDug5K3wnnAO_uxW9Flds"
         },
         {
-          "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
-          "title": "The Game Awards 2026 highlights: 32 games coming to PlayStation",
-          "publisher": "PlayStation.Blog",
+          "url": "https://hardingsports.com/news/2026/12/10/football-harding-vs-slippery-rock-game-notes.aspx",
+          "title": "Harding vs. Slippery Rock -- GAME NOTES",
+          "publisher": "Harding University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw3QMSUwAFLY7fdGKaAJE4Mt1f4oIttuMOHGohUS3FDLVbo95ZhI8t60yQYGc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRep_zJo_3nF3zdnDWHOl5Jy7aiTwPxuzyGwLP0CgWQG_TD-Mf6jj3pCV7Lybc"
         },
         {
-          "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
-          "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
-          "publisher": "WIRED",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-06/dii-football-semifinals-preview-and-prediction",
+          "title": "The DII football semifinals, preview and prediction",
+          "publisher": "NCAA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT80sBarS6KX_0YfFcxXb-6YmeCHFx_qKbGpeJ8KXGvXDNAds4rMaN5xIr6gbA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCa9oRZji8Bm1QfFdFf1i71FUq2-xungLdKIRQmRnuCmi7BhJoZa0dsVfjxqM"
         }
       ]
     },
     {
-      "query": "borussia dortmund vs fc augsburg standings",
+      "query": "brooks xc nationals 2026",
       "approx_searches": "200+",
-      "published_at": "2026-12-12T16:40:00Z",
+      "published_at": "2026-12-12T17:00:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/dortmund-win-stay-top-bundesliga-163900335.html",
-        "https://www.goal.com/en/news/joey-veerman-proves-decisive-for-borussia-dortmund-with-superb-display/blt0152d979d9fff044",
-        "https://www.reutersconnect.com/item/bundesliga-borussia-dortmund-v-fc-augsburg/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxQTEwREM"
+        "https://www.flotrack.org/articles/16573345-brooks-xc-championships-2026-live-results",
+        "https://www.milesplit.com/articles/735798/surface-bayless-yorek-the-only-freshmen-at-brooks-xc",
+        "https://www.newsbreak.com/flosports-331807745/5060947468126-golden-tickets-versus-everyone-else-these-two-region-champs-can-steal-the-show-at-brooks-xc"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmBhuJmkPKbkdn0NaiCnzrre28OHh1P8lsxkRnd-heZP4oNRoTW9rNRMwB0k4",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0gGNKbk9b8Xp8CAH0yGCfGOYuVD6J_x0Sk3M2LvemU4HZR1Y9b9ii_KOfx2U",
+      "image_credit": "FloTrack",
       "news": [
         {
-          "url": "https://sports.yahoo.com/soccer/articles/dortmund-win-stay-top-bundesliga-163900335.html",
-          "title": "Dortmund win and stay top of Bundesliga 26/27; watch highlights",
+          "url": "https://www.flotrack.org/articles/16573345-brooks-xc-championships-2026-live-results",
+          "title": "Brooks XC Championships 2026 Live Results, Race Updates And Highlights",
+          "publisher": "FloTrack",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0gGNKbk9b8Xp8CAH0yGCfGOYuVD6J_x0Sk3M2LvemU4HZR1Y9b9ii_KOfx2U"
+        },
+        {
+          "url": "https://www.milesplit.com/articles/735798/surface-bayless-yorek-the-only-freshmen-at-brooks-xc",
+          "title": "Surface, Bayless, Yorek: The Only Freshmen at Brooks XC",
+          "publisher": "MileSplit United States",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT229uLiI7Rl-sNujZSYHZM8lcxjHLYjcnS-HszbSBmIqrdbrFdky9VP9kVgyo"
+        },
+        {
+          "url": "https://www.newsbreak.com/flosports-331807745/5060947468126-golden-tickets-versus-everyone-else-these-two-region-champs-can-steal-the-show-at-brooks-xc",
+          "title": "Golden Tickets Versus Everyone Else, These Two Region Champs Can Steal The Show At Brooks XC",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQX2oA2oC2MNEeoLbA33JWOZmmcTMVLEWwFabFenvKyKuIpjs8nQxWEeysdpE"
+        }
+      ]
+    },
+    {
+      "query": "georgia tech basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T17:00:00Z",
+      "related_news_urls": [
+        "https://floridagators.com/news/2026/12/11/mens-basketball-florida-vs-georgia-tech-stuff-dec-12",
+        "https://sports.yahoo.com/mens-college-basketball/articles/matchup-preview-final-score-prediction-123001026.html",
+        "https://www.gainesville.com/story/sports/college/basketball/2026/12/12/what-channel-is-florida-basketball-vs-georgia-tech-on-today-time-tv-channel-streaming/93085911007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_iT8cCaN9VdY2yl49cFt45U7w8i1WzPTdzHZoFx5MNwtjldTx8LNqsfWNyDo",
+      "image_credit": "Florida Gators",
+      "news": [
+        {
+          "url": "https://floridagators.com/news/2026/12/11/mens-basketball-florida-vs-georgia-tech-stuff-dec-12",
+          "title": "No. 9 Florida vs Georgia Tech (Saturday, noon)",
+          "publisher": "Florida Gators",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_iT8cCaN9VdY2yl49cFt45U7w8i1WzPTdzHZoFx5MNwtjldTx8LNqsfWNyDo"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/matchup-preview-final-score-prediction-123001026.html",
+          "title": "Matchup Preview and Final Score Prediction for Georgia Tech vs. No. 9 Florida",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmBhuJmkPKbkdn0NaiCnzrre28OHh1P8lsxkRnd-heZP4oNRoTW9rNRMwB0k4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1rWCuhdJc2RST3euXsNdAXs7huPjDi3_1K2M-tBxuq-y9EQw2_QUN2R6weTk"
         },
         {
-          "url": "https://www.goal.com/en/news/joey-veerman-proves-decisive-for-borussia-dortmund-with-superb-display/blt0152d979d9fff044",
-          "title": "Joey Veerman proves decisive for Borussia Dortmund with superb display",
-          "publisher": "Goal.com",
+          "url": "https://www.gainesville.com/story/sports/college/basketball/2026/12/12/what-channel-is-florida-basketball-vs-georgia-tech-on-today-time-tv-channel-streaming/93085911007/",
+          "title": "How to watch Florida basketball vs Georgia Tech | TV channel, streaming",
+          "publisher": "Gainesville Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTozTI8xTVRVkbWeOKfdJN-QbBrfKDtCVhO0QXsxA4CklLcUtDGJVkCaLNpq4"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/bundesliga-borussia-dortmund-v-fc-augsburg/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxQTEwREM",
-          "title": "Licensable picture: Bundesliga - Borussia Dortmund v FC Augsburg",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTf19D9HXU-NF8cblS00T60ZPysKAmmzdBmQSvjflYziz2qIC9eoGRmdqHeTik"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHGQZiSAulGGtpmQXGVy8hlLD0V-iz130f0XwTOrG9eIzNPAFlRwdU_MCe2oI"
         }
       ]
     },
     {
-      "query": "detroit clutch",
-      "approx_searches": "200+",
+      "query": "málaga vs barcelona",
+      "approx_searches": "50000+",
       "published_at": "2026-12-12T16:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/womens-college-basketball/articles/pwhl-detroit-debut-years-making-140000819.html",
-        "https://www.freep.com/story/sports/pwhl/2026/12/12/detroit-clutch-pwhl-new-york-sirens-channel-time-streaming/93172880007/",
-        "https://www.fox2detroit.com/video/fmc-hc8bazgxvmwfkq9w"
+        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17629776/barcelona-vs-malaga-laliga-alineaciones-probabilidades",
+        "https://as.com/futbol/primera/malaga-barcelona-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+        "https://www.si.com/es-us/jugara-hoy-lamine-yamal-vs-malaga"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwexTU4th2UTl1aZbmAzyy5gMKkYeXOTdgu_-AhfRJOVYoeVGE14O6_cylRBQ",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqptWsV6XBwiJf_Hw476Avqzrmgb4Zi4G7NSWkT5Hys0g8IbgBlMw6mjDNsvk",
+      "image_credit": "ESPN Deportes",
       "news": [
         {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/pwhl-detroit-debut-years-making-140000819.html",
-          "title": "PWHL Detroit Debut Was ‘Years in the Making’",
-          "publisher": "Yahoo Sports",
+          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17629776/barcelona-vs-malaga-laliga-alineaciones-probabilidades",
+          "title": "Barcelona: alineación y probabilidades vs Málaga",
+          "publisher": "ESPN Deportes",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwexTU4th2UTl1aZbmAzyy5gMKkYeXOTdgu_-AhfRJOVYoeVGE14O6_cylRBQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqptWsV6XBwiJf_Hw476Avqzrmgb4Zi4G7NSWkT5Hys0g8IbgBlMw6mjDNsvk"
         },
         {
-          "url": "https://www.freep.com/story/sports/pwhl/2026/12/12/detroit-clutch-pwhl-new-york-sirens-channel-time-streaming/93172880007/",
-          "title": "Detroit Clutch PWHL home opener time, channel and streaming",
-          "publisher": "Detroit Free Press",
+          "url": "https://as.com/futbol/primera/malaga-barcelona-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+          "title": "Málaga - Barcelona hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
+          "publisher": "Diario AS",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL6whRhl0Uhk84Q2Mi8J0hTt2pwJodRSoGA8c7j3eG7cra6ZbJz1LS1BLKaPU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsv4ukb_PAI_pvm-G0t8k2GbZaAE9NIrDmQK0wsGEPXyQ0qi3CyzolFZil-Xs"
         },
         {
-          "url": "https://www.fox2detroit.com/video/fmc-hc8bazgxvmwfkq9w",
-          "title": "Detroit Clutch prepare for first home game this weekend",
-          "publisher": "FOX 2 Detroit",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHakJlEoCUci94VELsgNLIdPGpYbFbEn8PTG0UGQ-fJO3nOTXOeUv5X82PphQ"
-        }
-      ]
-    },
-    {
-      "query": "lecce vs sassuolo",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T16:30:00Z",
-      "related_news_urls": [
-        "https://www.squawka.com/en/news/previews/lecce-vs-sassuolo-predictions-today-12-12-2026/",
-        "https://robinhood.com/us/en/prediction-markets/soccer/events/8d1545ff-44a2-4d53-b285-da0e156ebd49/",
-        "https://www.tufutbolero.com/en/news/lecce-sassuolo-di-francesco-names-23-without-ilic-and-9749c9"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXeA68Tbl2fbM00v7R1AkZvHazKGLT0A04RQ7lmG0uE_gm0uKJy1HLAsVRnd8",
-      "image_credit": "Squawka",
-      "news": [
-        {
-          "url": "https://www.squawka.com/en/news/previews/lecce-vs-sassuolo-predictions-today-12-12-2026/",
-          "title": "Lecce vs Sassuolo predictions today (5pm KO): Lecce fancied in a relegation six-pointer",
-          "publisher": "Squawka",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXeA68Tbl2fbM00v7R1AkZvHazKGLT0A04RQ7lmG0uE_gm0uKJy1HLAsVRnd8"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/8d1545ff-44a2-4d53-b285-da0e156ebd49/",
-          "title": "December 12, 2026: US Lecce vs US Sassuolo Calcio Soccer Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-yIR3DmojbpCbOa6IT1ffatXaWj2LodvKopKKzbn1H65dPLWlNxg82l-zcPc"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/lecce-sassuolo-di-francesco-names-23-without-ilic-and-9749c9",
-          "title": "Lecce-Sassuolo: Di Francesco names 23 without Ilic and Berisha",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyv5nbQqaA3qgbrmX2y_e3qT4Zx47yKr6WjoIwlG2TYXxPIxrw6vZwKa9qzY8"
-        }
-      ]
-    },
-    {
-      "query": "palmeiras vs mamelodi sundowns",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T16:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/espn/story/_/id/50760100/palmeiras-vs-mamelodi-sundowns-fifa-intercontinental-cup-live-happens",
-        "https://www.reutersconnect.com/item/fifa-challenger-cup-qatar-2026-palmeiras-v-mamelodi-sundowns-fc/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxN0FHQUo",
-        "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/how-to-watch-the-challenger-cup-live-on-bein-sports-2026-12-11"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLdEe-p2xRO8QnAgSVUA88UDyuWpqQV8CCLcCKVPnYoL02Sc4cODbbQNfZgcY",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/espn/story/_/id/50760100/palmeiras-vs-mamelodi-sundowns-fifa-intercontinental-cup-live-happens",
-          "title": "Palmeiras vs. Mamelodi Sundowns - FIFA Intercontinental Cup LIVE, as it happens",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLdEe-p2xRO8QnAgSVUA88UDyuWpqQV8CCLcCKVPnYoL02Sc4cODbbQNfZgcY"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/fifa-challenger-cup-qatar-2026-palmeiras-v-mamelodi-sundowns-fc/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxN0FHQUo",
-          "title": "Licensable picture: FIFA Challenger Cup Qatar 2026 - Palmeiras v Mamelodi Sundowns FC",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLPbj3bol38lhBhXzNUr5Hof673Rr2M-nLDc2vBYWZQ2-DbVy12uNXjB3KBbk"
-        },
-        {
-          "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/how-to-watch-the-challenger-cup-live-on-bein-sports-2026-12-11",
-          "title": "How to Watch the Challenger Cup LIVE on beIN SPORTS",
-          "publisher": "beIN SPORTS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2oNMZKSYaH3iYnFQ-lNqae9fVIxx60XV15rFDC5rN9N8-CTuolx-FYDDeylU"
-        }
-      ]
-    },
-    {
-      "query": "boston college basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T16:20:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/boston-college/article/9-2-boston-college-welcomes-9-2-george-washington-in-saturday-showdown-294269547/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/preview-gamethread-boston-college-men-152810807.html",
-        "https://www.si.com/college/bostoncollege/basketball/three-ways-boston-college-basketball-can-put-a-stop-to-george-washington"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpGexiy6st3cLroeI2TNI6lT0uGZGEko8XxCGdRpCRPI8B3yatNUyKlwIAE4A",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/boston-college/article/9-2-boston-college-welcomes-9-2-george-washington-in-saturday-showdown-294269547/",
-          "title": "9-2 Boston College Welcomes 9-2 George Washington in Saturday Showdown",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpGexiy6st3cLroeI2TNI6lT0uGZGEko8XxCGdRpCRPI8B3yatNUyKlwIAE4A"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/preview-gamethread-boston-college-men-152810807.html",
-          "title": "Preview & Gamethread: Boston College Men’s Basketball vs George Washington",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjipwCg_jyrDjMc3swbyMTAXk9x5ea-a0Uyrg8s_FkMY77y9Yafz4bdR1Tlm8"
-        },
-        {
-          "url": "https://www.si.com/college/bostoncollege/basketball/three-ways-boston-college-basketball-can-put-a-stop-to-george-washington",
-          "title": "Three Ways the Eagles Can Put a Stop to George Washington's Success on Saturday",
+          "url": "https://www.si.com/es-us/jugara-hoy-lamine-yamal-vs-malaga",
+          "title": "¿Jugará hoy Lamine Yamal vs Málaga?",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbSRvJ_rZseGaqcGE0fy54YFBKJIYQ8mKGChmMgWQqpPboO2un1xQHjLihwnM"
-        }
-      ]
-    },
-    {
-      "query": "prairie view vs sc state",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-12T16:10:00Z",
-      "related_news_urls": [
-        "https://247sports.com/article/just-28662-how-tremaine-jackson-built-a-celebration-bowl-contender-at-prairie-view-am-without-much-nil-294247664/",
-        "https://www.sportsline.com/insiders/south-carolina-state-vs-prairie-view-a-m-prediction-line-odds-expert-releases-his-spread-pick-for-celebration-bowl-matchup/",
-        "https://andscape.com/features/tremaine-jackson-prairie-view-am-football-coach-celebration-bowl/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrou_fOP_S_DBgw8PVQhFQtlSFam01nSQImkymtnZKa9PnwBxHQquGb-LlLUI",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/article/just-28662-how-tremaine-jackson-built-a-celebration-bowl-contender-at-prairie-view-am-without-much-nil-294247664/",
-          "title": "Just $28,662: How Tremaine Jackson built a Celebration Bowl contender at Prairie View A&M without much NIL",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrou_fOP_S_DBgw8PVQhFQtlSFam01nSQImkymtnZKa9PnwBxHQquGb-LlLUI"
-        },
-        {
-          "url": "https://www.sportsline.com/insiders/south-carolina-state-vs-prairie-view-a-m-prediction-line-odds-expert-releases-his-spread-pick-for-celebration-bowl-matchup/",
-          "title": "South Carolina State vs. Prairie View A&M prediction, line, odds: Expert releases his spread pick for Celebration Bowl matchup",
-          "publisher": "SportsLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4-ROM6CvGa8kuM1kmMatL2rn7H_4LvGXDV5VSeypfWeu5674Wq0OQmA_Xhdw"
-        },
-        {
-          "url": "https://andscape.com/features/tremaine-jackson-prairie-view-am-football-coach-celebration-bowl/",
-          "title": "Prairie View A&M returns to Celebration Bowl to ‘finish the fight’",
-          "publisher": "Andscape",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRabzGkCDJAYYsVu1nMOVIKoV2_N9EeSsZ1wMYt8pL48H22dDe0oUJgyDHyV4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMBWWaF6HuKorcvho6X10JAWG2Bdda8ixyZlH2SoMUtiKDysgaCp8x7nhzBjw"
         }
       ]
     }
