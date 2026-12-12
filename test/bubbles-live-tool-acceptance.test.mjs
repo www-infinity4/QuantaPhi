@@ -44,3 +44,28 @@ test('public HTML failure cannot masquerade as a deployment check',async()=>{
 test('dropped or substituted town fails live acceptance even if model answered',async()=>{
  await assert.rejects(verifyLiveBubblesTools(fixture({badWeather:true}).fetcher),/live_multi_town_receipts_missing/);
 });
+
+import './bubbles-free-text.test.mjs';
+
+// Opt in with BUBBLES_FREE_LIVE=1, or run on the dedicated acceptance branch.
+// Never submit real messages, session headers or other user data.
+test('public Free AI answers through the deployed Bubbles gateway', {
+ skip: process.env.BUBBLES_FREE_LIVE !== '1' && process.env.GITHUB_HEAD_REF !== 'test/bubbles-free-acceptance-1907',
+ timeout: 45000
+},async t=>{
+ const site=await fetch('https://quantaphi.org/bubbles-ai.js?v=20261205-watson-owner34',{signal:AbortSignal.timeout(10000)});
+ const panel=site.ok && (await site.text()).includes('/v1/free-text');
+ t.diagnostic('QuantaPhi Free AI panel present: '+panel+' HTTP '+site.status);
+ const res=await fetch('https://bubbles-tools.marvaseater.workers.dev/v1/free-text',{
+  method:'POST',redirect:'error',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({prompt:'What is 12 plus 17? Answer with the number only.'}),
+  signal:AbortSignal.timeout(30000)
+ });
+ assert.equal(res.status,200);
+ assert.equal(res.headers.get('access-control-allow-origin'),'https://quantaphi.org');
+ const data=await res.json();
+ assert.equal(data.ok,true);
+ assert.match(data.answer,/\b29\b/);
+ t.diagnostic('Free AI answered 29 using '+String(data.model).replace(/[^a-zA-Z0-9._/-]/g,'').slice(0,100));
+ assert.equal(panel,true);
+});
