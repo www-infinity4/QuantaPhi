@@ -3,41 +3,286 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T07:01:28.009605Z",
+  "checked_at": "2026-12-12T07:32:26.694443Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "al pacino",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:40:00Z",
+      "query": "manchester city f.c.",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T07:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html",
-        "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
-        "https://www.kxan.com/studio-512/kiki-layne-and-xolo-mariduena-discuss-the-true-story-and-powerful-themes-behind-killing-castro/"
+        "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups",
+        "https://www.skysports.com/football/news/13622719/man-city-vs-chelsea-how-to-watch-tv-channel-live-stream-now-tv-team-news-and-score-prediction",
+        "https://www.si.com/soccer/man-city-vs-chelsea-predicted-lineups-premier-league-12-12-26"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_MJ3NilxYPGoQWYmjwrsb4qyHSFg0bVf8LWcWzxktS8KTVvzDf7MJHVkDgiY",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9uRmQ67C4bpRwOffc5AYeXkpbySGfQDQSkJZe9h6JwBW70GJAurgkz_cnnKI",
+      "image_credit": "Al Jazeera",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html",
-          "title": "‘Killing Castro’ Review: Plotting Against Fidel",
-          "publisher": "The New York Times",
+          "url": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups",
+          "title": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
+          "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_MJ3NilxYPGoQWYmjwrsb4qyHSFg0bVf8LWcWzxktS8KTVvzDf7MJHVkDgiY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9uRmQ67C4bpRwOffc5AYeXkpbySGfQDQSkJZe9h6JwBW70GJAurgkz_cnnKI"
         },
         {
-          "url": "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
-          "title": "‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
+          "url": "https://www.skysports.com/football/news/13622719/man-city-vs-chelsea-how-to-watch-tv-channel-live-stream-now-tv-team-news-and-score-prediction",
+          "title": "Man City vs Chelsea: How to watch, TV channel, live stream, NOW TV, team news and score prediction",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjVOhX8K_CqmrO1fIJrllSibYtsO0yoJWH31w9TCSG5G6zvGSxMSKLwdfhF_w"
+        },
+        {
+          "url": "https://www.si.com/soccer/man-city-vs-chelsea-predicted-lineups-premier-league-12-12-26",
+          "title": "Man City vs. Chelsea Predicted Lineups: Doku to Start As Alonso Rewards Form",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlaeTG-ML0LnOWzi7zOOvQur32KLOABkRNs2EkDylhW0lFj5rT8XPWDwgz5iw"
+        }
+      ]
+    },
+    {
+      "query": "arthur fils",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T07:10:00Z",
+      "related_news_urls": [
+        "https://www.sport.fr/tennis/apres-les-alertes-fils-resume-tout-en-un-mot-1510317.shtm",
+        "https://www.tennisactu.net/news-open-d-australie-arthur-fils-va-retrouver-frances-tiafoe-en-janvier-prochain-128566.html",
+        "https://www.welovetennis.fr/atp/arthur-fils-si-je-devais-resumer-ma-saison-2026-en-un-seul-mot-ce-serait-celui-ci"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDPsYdPYTqgXO3ejHvB6uHr-t0bHHTC17GaN-ASY5B9sb-DPtbvBO5GcCy5sQ",
+      "image_credit": "Sport.fr",
+      "news": [
+        {
+          "url": "https://www.sport.fr/tennis/apres-les-alertes-fils-resume-tout-en-un-mot-1510317.shtm",
+          "title": "Après les alertes, Fils résume tout en un mot",
+          "publisher": "Sport.fr",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDPsYdPYTqgXO3ejHvB6uHr-t0bHHTC17GaN-ASY5B9sb-DPtbvBO5GcCy5sQ"
+        },
+        {
+          "url": "https://www.tennisactu.net/news-open-d-australie-arthur-fils-va-retrouver-frances-tiafoe-en-janvier-prochain-128566.html",
+          "title": "Open d'Australie: Arthur Fils va retrouver Frances Tiafoe en janvier prochain",
+          "publisher": "Tennis Actu",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUiYtNMWl1ztrTGeZ4vYDQwgzVB5Jc66Dr5sjiZ6a-281DRE-pNaDihtH-hws"
+        },
+        {
+          "url": "https://www.welovetennis.fr/atp/arthur-fils-si-je-devais-resumer-ma-saison-2026-en-un-seul-mot-ce-serait-celui-ci",
+          "title": "ATP > Arthur Fils : \"Si je devais résumer ma saison 2026 en un seul mot, ce serait celui-ci\"",
+          "publisher": "We Love Tennis",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcDrliizphNck6X2t6zYHgNxEYnURuOm7oeqZMWASOFxhNiQM-Ytc6zzxut4c"
+        }
+      ]
+    },
+    {
+      "query": "nbis",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T07:10:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html",
+        "https://www.barchart.com/story/news/9246443/as-nvidia-sparks-neocloud-panic-heres-how-you-should-play-nebius-stock",
+        "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk4T3qdGrpEUZzriMeCqNOECqMwzHixLgHsG4cbp748UklgkhBjCuaeeca_2U",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html",
+          "title": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk4T3qdGrpEUZzriMeCqNOECqMwzHixLgHsG4cbp748UklgkhBjCuaeeca_2U"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/9246443/as-nvidia-sparks-neocloud-panic-heres-how-you-should-play-nebius-stock",
+          "title": "As Nvidia Sparks Neocloud Panic, Here’s How You Should Play Nebius Stock",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyz4lGaqx4euCKaZZ0wEeAMcRAXIOP2xiRIYQu0_46uatFDo2Z19qeXOiFf_k"
+        },
+        {
+          "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power",
+          "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
+          "publisher": "TIKR.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZheyUhUMfvsN36rA2QNVnBkeHfs0sSX8ygXghHW9ZQNe6dqswGdXRCOhOnZU"
+        }
+      ]
+    },
+    {
+      "query": "pluto",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T07:00:00Z",
+      "related_news_urls": [
+        "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
+        "https://www.walesonline.co.uk/lifestyle/tv/masterpiece-sci-fi-fans-say-35011808",
+        "https://www.ok.co.uk/tv/masterpiece-sci-fi-film-defined-37961199"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE0A3a-wzI4y7sCLXrpsrgHRuCjBjMCqYkMpPZFo4zzZp4M6AdH3LAgyY9_XA",
+      "image_credit": "Polygon.com",
+      "news": [
+        {
+          "url": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
+          "title": "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE0A3a-wzI4y7sCLXrpsrgHRuCjBjMCqYkMpPZFo4zzZp4M6AdH3LAgyY9_XA"
+        },
+        {
+          "url": "https://www.walesonline.co.uk/lifestyle/tv/masterpiece-sci-fi-fans-say-35011808",
+          "title": "'Masterpiece' sci-fi fans say 'once isn't nearly enough' now on Amazon Prime Video",
+          "publisher": "Wales Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqkGPf-8Oyk9D44FenA2l-JaavpXlIdCtsOcF-1-VrckqTXnIea9Krb0tDvO4"
+        },
+        {
+          "url": "https://www.ok.co.uk/tv/masterpiece-sci-fi-film-defined-37961199",
+          "title": "'Masterpiece' sci-fi film which 'defined a generation' streaming on Amazon Prime",
+          "publisher": "OK! Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZJVsPi2HWy-XRvmthEB5mQ39QqqWm5ARK3W56D0eSSjhIN2LkKiCfJeDUbBM"
+        }
+      ]
+    },
+    {
+      "query": "edp445",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T07:00:00Z",
+      "related_news_urls": [
+        "https://bakersfieldnow.com/news/local/1900-messages-traced-to-bryant-moreland-in-kern-county-child-decoy-case-court-hears",
+        "https://www.kget.com/news/crime-watch/bail-denied-for-youtuber-accused-of-trying-to-meet-13-year-old-for-sex/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/first-sting-operation-popular-youtuber-024107289.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrsxkxCaC5TRLFjrcS_OS-qJpGNjwVe9Bd9RM8N1fZO723RQiMRw_gdBkG1Gg",
+      "image_credit": "KBAK",
+      "news": [
+        {
+          "url": "https://bakersfieldnow.com/news/local/1900-messages-traced-to-bryant-moreland-in-kern-county-child-decoy-case-court-hears",
+          "title": "1,900 messages traced to Bryant Moreland in Kern County child decoy case, court hears",
+          "publisher": "KBAK",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrsxkxCaC5TRLFjrcS_OS-qJpGNjwVe9Bd9RM8N1fZO723RQiMRw_gdBkG1Gg"
+        },
+        {
+          "url": "https://www.kget.com/news/crime-watch/bail-denied-for-youtuber-accused-of-trying-to-meet-13-year-old-for-sex/",
+          "title": "Bail motion denied for YouTuber accused of trying to meet 13-year-old for sex",
+          "publisher": "KGET.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpVhkGJykn2Hyie5Ipjk-K0yU96gPoJE7ChglypqqG5EPmJmoX_05oNTpVLnY"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/first-sting-operation-popular-youtuber-024107289.html",
+          "title": "What was the first sting operation popular YouTuber EDP445 was caught in?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfUI47UW4b1Mde31GJS6h1AaZgTiG-iZLRYGCxelyAaVM5Ju0AiG9DD00UYtc"
+        }
+      ]
+    },
+    {
+      "query": "amc stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T07:00:00Z",
+      "related_news_urls": [
+        "https://www.tradingview.com/news/benzinga:d38f62725094b:0-amc-stock-traders-place-huge-bullish-bets-after-netflix-s-theater-push-here-s-what-they-re-buying/",
+        "https://www.marketbeat.com/instant-alerts/options-amc-entertainment-sees-unusually-large-options-volume-nyse-amc-2026-12-10/",
+        "https://www.benzinga.com/markets/options/26/12/64065982/amc-stock-traders-place-huge-bullish-bets-after-netflixs-theater-push-heres-what-theyre-buying"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY",
+      "image_credit": "TradingView",
+      "news": [
+        {
+          "url": "https://www.tradingview.com/news/benzinga:d38f62725094b:0-amc-stock-traders-place-huge-bullish-bets-after-netflix-s-theater-push-here-s-what-they-re-buying/",
+          "title": "AMC Stock Traders Place Huge Bullish Bets After Netflix’s Theater Push — Here’s What They’re Buying",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/options-amc-entertainment-sees-unusually-large-options-volume-nyse-amc-2026-12-10/",
+          "title": "AMC Entertainment Sees Unusually Large Options Volume (NYSE:AMC)",
+          "publisher": "MarketBeat",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFL_RYI4dL4ZVKTh5FZ-Wdj-CmJYq7qAl75Kom8bIMGsMHhJKwuPzyeMMOEZQ"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/options/26/12/64065982/amc-stock-traders-place-huge-bullish-bets-after-netflixs-theater-push-heres-what-theyre-buying",
+          "title": "AMC Stock Traders Place Huge Bullish Bets After Netflix’s Theater Push — Here’s What They’re Buying",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHN9XOG3E5qtfQXc_sDbAKqu5Qicpnn_KeouKWqNdNX8lLtsXa2ZH3U3N1LZc"
+        }
+      ]
+    },
+    {
+      "query": "cruise",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T06:50:00Z",
+      "related_news_urls": [
+        "https://www.wwltv.com/article/news/local/river-boat-collision/coast-guard-reveals-plan-to-dismantle-riverboat-after-mississippi-river-crash/289-c523b6ea-657c-4bcb-bea0-efc20d6c97b7",
+        "https://www.cnn.com/2026/12/10/us/tanker-cruise-ship-new-orleans-collision",
+        "https://www.fox8live.com/2026/12/10/tanker-uses-1850s-law-consolidate-lawsuits-federal-court-cap-damage-claims/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjnWc3PA9zmES5Q9_0VlHPS215kyRCw9d6PPGDIDbEoarBxDSm8PNPJGG5zmQ",
+      "image_credit": "WWLTV.com",
+      "news": [
+        {
+          "url": "https://www.wwltv.com/article/news/local/river-boat-collision/coast-guard-reveals-plan-to-dismantle-riverboat-after-mississippi-river-crash/289-c523b6ea-657c-4bcb-bea0-efc20d6c97b7",
+          "title": "Coast Guard reveals plan to dismantle riverboat after Mississippi River crash",
+          "publisher": "WWLTV.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjnWc3PA9zmES5Q9_0VlHPS215kyRCw9d6PPGDIDbEoarBxDSm8PNPJGG5zmQ"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/10/us/tanker-cruise-ship-new-orleans-collision",
+          "title": "NTSB details what happened as an asphalt tanker slammed into cruise ship full of passengers in New Orleans",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRntz-Kf_TlzSnvjvHPNNK4ezz1jqcmWXQd3SOz7HdgZMi6WUJ-qinRL1Nu2Ho"
+        },
+        {
+          "url": "https://www.fox8live.com/2026/12/10/tanker-uses-1850s-law-consolidate-lawsuits-federal-court-cap-damage-claims/",
+          "title": "Tanker uses 1850s law to consolidate lawsuits in federal court and cap damage claims",
+          "publisher": "FOX 8 Live WVUE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxFYUFEUuxUnNOmQYYRMlmkxV_EcodtiEzyKiNLGldXdp99OhI-K8RbF15SCs"
+        }
+      ]
+    },
+    {
+      "query": "tracy morgan",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T06:50:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/tv/news/30-rock-reunion-jack-mcbrayer-tracy-morgan-nbc100-1236969299/",
+        "https://www.wtyefm.com/2026/12/10/30-rock-reunion-jack-mcbrayer-and-tracy-morgan-slam-dr-oz-during-nbc100-live-show/",
+        "https://www.imdb.com/news/ni66149978/?ref_=nmnw_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM_8VymVZUENGxQX3ypA9zq5LhnGQYB9rIbE4kzFB4pcYsu4Rn-XDdf8dS0wc",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/tv/news/30-rock-reunion-jack-mcbrayer-tracy-morgan-nbc100-1236969299/",
+          "title": "‘30 Rock’ Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During ‘NBC100’ Live Show",
           "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV_-bd81Eq4n7mSDNLKzno_9_eHn-Nh9oW31heI8c2yob5n3VHPepnLDoDKbc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM_8VymVZUENGxQX3ypA9zq5LhnGQYB9rIbE4kzFB4pcYsu4Rn-XDdf8dS0wc"
         },
         {
-          "url": "https://www.kxan.com/studio-512/kiki-layne-and-xolo-mariduena-discuss-the-true-story-and-powerful-themes-behind-killing-castro/",
-          "title": "Kiki Layne and Xolo Maridueña Discuss the True Story and Powerful Themes Behind Killing Castro",
-          "publisher": "KXAN Austin",
+          "url": "https://www.wtyefm.com/2026/12/10/30-rock-reunion-jack-mcbrayer-and-tracy-morgan-slam-dr-oz-during-nbc100-live-show/",
+          "title": "‘30 Rock’ Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During ‘NBC100’ Live Show",
+          "publisher": "www.wtyefm.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToPKAdvq2rFQ6ukT0f0utjYLxP3Ii8xPbk7ONGowZauvjT6bZXZfa6FqTekpw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPdRltxCRMdAzx19_007hXfTWSS49j-7PMav-yrF03hyDmixtPbQDoMZ7Ihrs"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66149978/?ref_=nmnw_art_perm",
+          "title": "’30 Rock’ Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During ‘NBC100’ Live Show",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyV3WiCNnSksM5Z6TA2sAYYuULME7gA8WyKw9jt3ReMXXbgSHTBfU2JgfB-14"
         }
       ]
     },
@@ -47,8 +292,8 @@
       "published_at": "2026-12-12T06:40:00Z",
       "related_news_urls": [
         "https://www.ndtv.com/entertainment/saba-pataudi-backs-sara-ali-khans-advice-to-ibrahim-on-koffee-with-karan-9-save-praise-for-the-ones-who-get-it-12453130",
-        "https://www.rediff.com/movies/report/teri-chachi-thodi-hai-saras-dig-at-alia-on-koffee-with-karan/20261210.htm",
-        "https://timesofindia.indiatimes.com/relationships/smriti-irani-drops-a-5-point-rulebook-for-elder-siblings-after-sara-ali-khans-teri-chachi-thodi-hai-jibe-at-alia-bhatt-on-koffee-with-karan-9-from-the-best-bite-for-the-youngest-to-a-joey-joke-here-are-the-five-points/articleshow/136671500.cms"
+        "https://timesofindia.indiatimes.com/relationships/smriti-irani-drops-a-5-point-rulebook-for-elder-siblings-after-sara-ali-khans-teri-chachi-thodi-hai-jibe-at-alia-bhatt-on-koffee-with-karan-9-from-the-best-bite-for-the-youngest-to-a-joey-joke-here-are-the-five-points/articleshow/136671500.cms",
+        "https://www.rediff.com/movies/report/teri-chachi-thodi-hai-saras-dig-at-alia-on-koffee-with-karan/20261210.htm"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1EhWnyOEVMUf0ZBU7PrNZSZZv4LpThUVl79pxla33q2ziWtSTjlIf0PJbzwU",
       "image_credit": "NDTV",
@@ -61,18 +306,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1EhWnyOEVMUf0ZBU7PrNZSZZv4LpThUVl79pxla33q2ziWtSTjlIf0PJbzwU"
         },
         {
-          "url": "https://www.rediff.com/movies/report/teri-chachi-thodi-hai-saras-dig-at-alia-on-koffee-with-karan/20261210.htm",
-          "title": "'Teri Chachi Thodi Hai': Sara's Dig At Alia On Koffee With Karan",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH5asfri6LQoqnQxx2QVB8yJgslEW9e0j7gvP0BKWgiCyw67cin6Riz7TBjOU"
-        },
-        {
           "url": "https://timesofindia.indiatimes.com/relationships/smriti-irani-drops-a-5-point-rulebook-for-elder-siblings-after-sara-ali-khans-teri-chachi-thodi-hai-jibe-at-alia-bhatt-on-koffee-with-karan-9-from-the-best-bite-for-the-youngest-to-a-joey-joke-here-are-the-five-points/articleshow/136671500.cms",
           "title": "Smriti Irani drops a 5-point rulebook for elder siblings after Sara Ali Khan's 'teri chachi thodi hai' ji",
           "publisher": "The Times of India",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAYxVI_SuNQYWf4sxx5pJKnKpCVySIIpJ4xqycWrXMm1NeQqVrvaVigfZysUQ"
+        },
+        {
+          "url": "https://www.rediff.com/movies/report/teri-chachi-thodi-hai-saras-dig-at-alia-on-koffee-with-karan/20261210.htm",
+          "title": "'Teri Chachi Thodi Hai': Sara's Dig At Alia On Koffee With Karan",
+          "publisher": "Rediff.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH5asfri6LQoqnQxx2QVB8yJgslEW9e0j7gvP0BKWgiCyw67cin6Riz7TBjOU"
         }
       ]
     },
@@ -108,235 +353,6 @@
           "publisher": "Investing.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP1nSW27UbWVNCa2pE6a-Nc3s94PY8LyFaWf7VFdV5NgCZw3CupsIOZtDcHlc"
-        }
-      ]
-    },
-    {
-      "query": "stick season 2",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/stick-season-2-amanda-pryce-break-up-owen-wilson-interview-1237245009/",
-        "https://www.pajiba.com/tv_reviews/stick-season-2-pryce-qualifies-for-the-us-open.php",
-        "https://www.thereviewgeek.com/stick-s2e7review/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT__gpJoqe9fZRoNGBinmv5hnTfW3bz7qeIpKdGNL_iBestwc6QH1kFk55A4XI",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/stick-season-2-amanda-pryce-break-up-owen-wilson-interview-1237245009/",
-          "title": "‘Stick’ Season 2 Stars Owen Wilson And Rhea Seehorn Break Down Pryce’s “Monkey Wrench” Moment In Episode 7",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT__gpJoqe9fZRoNGBinmv5hnTfW3bz7qeIpKdGNL_iBestwc6QH1kFk55A4XI"
-        },
-        {
-          "url": "https://www.pajiba.com/tv_reviews/stick-season-2-pryce-qualifies-for-the-us-open.php",
-          "title": "The Boog Finally Shows Up on 'Stick'",
-          "publisher": "Pajiba",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkhD4YNwzX5GW1RQky3ok4RjRERxw_WIZ8Ln7f85bWK2feaO1mp3q0HVr13Is"
-        },
-        {
-          "url": "https://www.thereviewgeek.com/stick-s2e7review/",
-          "title": "Stick – Season 2 Episode 7 Recap & Review",
-          "publisher": "The Review Geek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHy5xGug9m8YlUsnFQarTCFdXl8K64IpYs0Rusb2WybNkkFQkJCMpvYGpMIq8"
-        }
-      ]
-    },
-    {
-      "query": "gal gadot",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T06:20:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/anthony-mackie-gal-gadot-triple-9-success/",
-        "https://www.imdb.com/news/ni66107956/",
-        "https://www.imdb.com/news/ni66107355/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSl7EbK7AhNf2NgMpXQf73TJtk2NfI8mrjSBipDpYq5bwsYU1c2Osq4JLnx-A",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/anthony-mackie-gal-gadot-triple-9-success/",
-          "title": "Anthony Mackie & Gal Gadot's $26M Action Thriller Flop Gets Streaming Redemption 10 Years Later",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSl7EbK7AhNf2NgMpXQf73TJtk2NfI8mrjSBipDpYq5bwsYU1c2Osq4JLnx-A"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66107956/",
-          "title": "Gal Gadot, David Ellison Present Skydance Co-CEO Ynon Kreiz With Simon Wiesenthal Center Award",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_AN6etBnwP9fHMkhDF5n4vUTc7zsiBjq-NMqH4zz0yQeWbdGRGUcUPcz22NA"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66107355/",
-          "title": "Skydance Co-CEO Ynon Kreiz Spotlights “Moral Responsibility” And Combating Antisemitism & Injustice In Simon Wiesenthal Gala Speech",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc5kuvxvVc5ys2kpVoqN6Z8_NR7YIZZzqUfrh-U1ZXfciNTrpf7yzeGBp1eX0"
-        }
-      ]
-    },
-    {
-      "query": "melania trump",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:20:00Z",
-      "related_news_urls": [
-        "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12",
-        "https://www.thedailybeast.com/donald-and-melania-trumps-marital-tension-boils-over-on-live-tv",
-        "https://www.washingtontimes.com/news/2026/dec/11/watch-president-trump-melania-host-congressional-ball-show-white/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAIwJkt0Qvf5uc3Dcl446ac4zoa5Ul2_4ILboDc-8rgGAzWdzWrwnUAgZFglQ",
-      "image_credit": "Business Insider",
-      "news": [
-        {
-          "url": "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12",
-          "title": "Trump Calls Melania Trump a 'Difficult Woman' at White House Event",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAIwJkt0Qvf5uc3Dcl446ac4zoa5Ul2_4ILboDc-8rgGAzWdzWrwnUAgZFglQ"
-        },
-        {
-          "url": "https://www.thedailybeast.com/donald-and-melania-trumps-marital-tension-boils-over-on-live-tv",
-          "title": "Trump and Melania’s Marital Tension Boils Over on Live TV",
-          "publisher": "The Daily Beast",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTmwLRTAWAVHUiZNJc_W33JlveflzxbNDvpFCuJqK5g5lSIIL9ful2qbDZpg8"
-        },
-        {
-          "url": "https://www.washingtontimes.com/news/2026/dec/11/watch-president-trump-melania-host-congressional-ball-show-white/",
-          "title": "WATCH: President Trump and Melania host Congressional Ball, preview White House ballroom",
-          "publisher": "Washington Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9ieTxf_ylfPK3T5I8xH-dps0-MekRqXuGEUOKJWbNLXTlk3lPIdeS64FEuxg"
-        }
-      ]
-    },
-    {
-      "query": "john yannis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:20:00Z",
-      "related_news_urls": [
-        "https://www.sherdog.com/news/news/If-I-lose-it-might-be-inexcusable-Malcolm-Wellmaker-on-UFC-future-ahead-of-UFC-335-203901",
-        "https://sports.yahoo.com/mma/articles/malcolm-wellmaker-reacts-short-notice-020718661.html",
-        "https://sports.betmgm.com/en/blog/ufc/335-malcolm-wellmaker-john-yannis-predictions-odds-bm05/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9hgPZQAEJ2BfQh4xRRnROMs17-yY3PAaANESu7Qf3FVzO_594QnjC3xQa7P8",
-      "image_credit": "Sherdog",
-      "news": [
-        {
-          "url": "https://www.sherdog.com/news/news/If-I-lose-it-might-be-inexcusable-Malcolm-Wellmaker-on-UFC-future-ahead-of-UFC-335-203901",
-          "title": "'If I lose, it might be inexcusable': Malcolm Wellmaker on UFC future ahead of UFC 335",
-          "publisher": "Sherdog",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9hgPZQAEJ2BfQh4xRRnROMs17-yY3PAaANESu7Qf3FVzO_594QnjC3xQa7P8"
-        },
-        {
-          "url": "https://sports.yahoo.com/mma/articles/malcolm-wellmaker-reacts-short-notice-020718661.html",
-          "title": "Malcolm Wellmaker Reacts to Short-Notice UFC 335 Fight Booking",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLhC8PILi4K-ykYY0nM2qBWpmGw1Fd5Ue9XKm4aFQH7CuHEXa7lTOnU9EbRuY"
-        },
-        {
-          "url": "https://sports.betmgm.com/en/blog/ufc/335-malcolm-wellmaker-john-yannis-predictions-odds-bm05/",
-          "title": "UFC 335: Malcolm Wellmaker vs. John Yannis Predictions & Odds",
-          "publisher": "BetMGM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjF4t2u9gFD1Vqe0poQzL15sFd0KeWuu1lpnaP_GiIfCllUvXmfE2JrehaZMc"
-        }
-      ]
-    },
-    {
-      "query": "salma hayek",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T06:20:00Z",
-      "related_news_urls": [
-        "https://faroutmagazine.co.uk/salma-hayek-frida-and-the-difference-between-being-naked-and-exploitation-in-hollywood/"
-      ],
-      "image_url": null,
-      "image_credit": "Far Out Magazine",
-      "news": [
-        {
-          "url": "https://faroutmagazine.co.uk/salma-hayek-frida-and-the-difference-between-being-naked-and-exploitation-in-hollywood/",
-          "title": "Salma Hayek, ‘Frida’ and the difference between being naked and exploitation in Hollywood",
-          "publisher": "Far Out Magazine",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "honolulu marathon 2026",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T06:20:00Z",
-      "related_news_urls": [
-        "https://www.flotrack.org/articles/16575653-molly-seidel-returns-to-the-road-at-jal-honolulu-marathon-sunday",
-        "https://www.hawaiinewsnow.com/2026/12/12/hauger-thackery-returns-defending-honolulu-marathon-champ-new-mom/",
-        "https://world-track.org/2026/12/how-to-watch-honolulu-marathon-2026-seidel-returns-defending-champions-head-field/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi2fba_wFxGdv9h5qqOJARGBVQuIVwG98h_m7tJADQtjfS9ocELSxy3U3Q6nc",
-      "image_credit": "FloTrack",
-      "news": [
-        {
-          "url": "https://www.flotrack.org/articles/16575653-molly-seidel-returns-to-the-road-at-jal-honolulu-marathon-sunday",
-          "title": "Molly Seidel Returns To The Road At JAL Honolulu Marathon This Sunday",
-          "publisher": "FloTrack",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi2fba_wFxGdv9h5qqOJARGBVQuIVwG98h_m7tJADQtjfS9ocELSxy3U3Q6nc"
-        },
-        {
-          "url": "https://www.hawaiinewsnow.com/2026/12/12/hauger-thackery-returns-defending-honolulu-marathon-champ-new-mom/",
-          "title": "Hauger-Thackery returns as defending Honolulu Marathon champ, new mom",
-          "publisher": "Hawaii News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWkcHy-HQGDWc6CFkgAI9aeoCBylanwEz935s9j1FtCz1a50acegpp5vnsjn0"
-        },
-        {
-          "url": "https://world-track.org/2026/12/how-to-watch-honolulu-marathon-2026-seidel-returns-defending-champions-head-field/",
-          "title": "How To Watch Honolulu Marathon 2026: Seidel Returns, Defending Champions Head Field",
-          "publisher": "World-Track",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8vRobiDnqSZR2yKLa-TlvzpuNST-O20lKSWiMofaPbLQQL1G1irGz11rOS4E"
-        }
-      ]
-    },
-    {
-      "query": "crwv",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T06:20:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/investors-smell-trouble-IJRlDyi7QiSBAA2Sfk9Q",
-        "https://finance.yahoo.com/markets/stocks/articles/coreweave-comeback-candidate-2027-130502644.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvBFjyJFNyldd6f1PIjFW_wTv20DZzeCf7efogC4tkY1qT3lCgz2xFWRiQJZ0",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-          "title": "The CoreWeave panic is overdone. Here's why",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvBFjyJFNyldd6f1PIjFW_wTv20DZzeCf7efogC4tkY1qT3lCgz2xFWRiQJZ0"
-        },
-        {
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/investors-smell-trouble-IJRlDyi7QiSBAA2Sfk9Q",
-          "title": "Investors Smell Trouble",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL5OjCOOJ_DxUoogygATHkAw-5VUrtDxyHga_zjG2jhh4EIVnEluaAmmO1gX4"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-comeback-candidate-2027-130502644.html",
-          "title": "Is CoreWeave a Comeback Candidate for 2027?",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf8N1ViXt7xqF9LLgCFJta-zhdzP2N8uVrs0VZmEDTvhvMksqEMnAPl3ffxMA"
         }
       ]
     }
