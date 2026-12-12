@@ -1,0 +1,425 @@
+[
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "category": "Coding assistant",
+    "kind": "CLI",
+    "api_protocol": "anthropic-messages",
+    "supports_local_endpoints": true,
+    "website": "https://code.claude.com/docs/en/overview",
+    "install_cmd": "npm install -g @anthropic-ai/claude-code",
+    "how": "Install Ollama separately. Select an installed local model with tool support. Use an Anthropic Messages endpoint.",
+    "config": "ollama launch claude",
+    "config_format": "shell",
+    "example_base_url": null,
+    "example_model": null,
+    "required_env": []
+  },
+  {
+    "id": "codex-cli",
+    "name": "Codex CLI",
+    "category": "Coding assistant",
+    "kind": "CLI",
+    "api_protocol": "openai-responses",
+    "supports_local_endpoints": true,
+    "website": "https://github.com/openai/codex",
+    "install_cmd": "npm install -g @openai/codex",
+    "how": "Install Ollama separately. Select an installed local model with tool support. Custom providers must support Responses. Omit wire_api or set it to \"responses\".",
+    "config": "ollama launch codex",
+    "config_format": "shell",
+    "example_base_url": null,
+    "example_model": null,
+    "required_env": []
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "category": "Coding assistant",
+    "kind": "CLI",
+    "api_protocol": "native-multi",
+    "supports_local_endpoints": true,
+    "website": "https://opencode.ai",
+    "install_cmd": "npm install -g opencode-ai",
+    "how": "Set OPENROUTER_API_KEY in your shell or use /connect and choose OpenRouter. Select a model with /models. For local providers edit ~/.config/opencode/opencode.json.",
+    "config": "opencode",
+    "config_format": "shell",
+    "example_base_url": "https://openrouter.ai/api/v1",
+    "example_model": null,
+    "required_env": [
+      "OPENROUTER_API_KEY"
+    ]
+  },
+  {
+    "id": "aider",
+    "name": "Aider",
+    "category": "Coding assistant",
+    "kind": "CLI",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://aider.chat",
+    "install_cmd": "pip install aider-chat",
+    "how": "Use the openai/ adapter prefix for this compatible endpoint. No separate proxy is required.",
+    "config": "OPENAI_API_BASE=https://api.groq.com/openai/v1 OPENAI_API_KEY=\"${GROQ_API_KEY:?Set GROQ_API_KEY}\" aider --model openai/llama-3.3-70b-versatile",
+    "config_format": "shell",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ],
+    "catalog_protocol_group": "litellm-proxy"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "Coding assistant",
+    "kind": "IDE",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": null,
+    "website": "https://cursor.com",
+    "install_cmd": null,
+    "how": "Install the desktop IDE. Enter a Groq key under Models and add the model ID. Local loopback access is unverified.",
+    "config": "Settings > Models > API Keys > Override OpenAI Base URL: https://api.groq.com/openai/v1 | Model: llama-3.3-70b-versatile",
+    "config_format": "ui",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": []
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "category": "Coding assistant",
+    "kind": "IDE Extension",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://cline.bot",
+    "install_cmd": "code --install-extension saoudrizwan.claude-dev",
+    "how": "In Cline settings, select OpenAI Compatible and enter your OpenRouter key. Tool support varies by model.",
+    "config": "Base URL: https://openrouter.ai/api/v1 | Model ID: openrouter/free",
+    "config_format": "ui",
+    "example_base_url": "https://openrouter.ai/api/v1",
+    "example_model": "openrouter/free",
+    "required_env": []
+  },
+  {
+    "id": "continue-dev",
+    "name": "Continue",
+    "category": "Coding assistant",
+    "kind": "IDE Extension",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://continue.dev",
+    "install_cmd": "code --install-extension Continue.continue",
+    "how": "Save as ~/.continue/config.yaml or merge the models list. Define OPENROUTER_API_KEY in ~/.continue/.env.",
+    "config": "name: OpenRouter Chat\nversion: 1.0.0\nschema: v1\nmodels:\n  - name: Free Chat\n    provider: openai\n    model: openrouter/free\n    apiBase: https://openrouter.ai/api/v1\n    apiKey: ${{ secrets.OPENROUTER_API_KEY }}\n    roles: [chat]",
+    "config_format": "yaml",
+    "example_base_url": "https://openrouter.ai/api/v1",
+    "example_model": "openrouter/free",
+    "required_env": [
+      "OPENROUTER_API_KEY"
+    ]
+  },
+  {
+    "id": "langchain-python",
+    "name": "LangChain (Python)",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://docs.langchain.com/oss/python/langchain/overview",
+    "install_cmd": "pip install langchain-openai",
+    "how": "Pass the compatible base URL directly to ChatOpenAI.",
+    "config": "import os\nfrom langchain_openai import ChatOpenAI\nllm = ChatOpenAI(base_url=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"], model=\"llama-3.3-70b-versatile\")",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "langchain-js",
+    "name": "LangChain.js",
+    "category": "Framework / app",
+    "kind": "JavaScript / TypeScript",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://docs.langchain.com/oss/javascript/langchain/overview",
+    "install_cmd": "npm install @langchain/openai @langchain/core",
+    "how": "Run as a Node ES module. Set configuration.baseURL on ChatOpenAI.",
+    "config": "import { ChatOpenAI } from \"@langchain/openai\";\nconst llm = new ChatOpenAI({ model: \"llama-3.3-70b-versatile\", apiKey: process.env.GROQ_API_KEY, configuration: { baseURL: \"https://api.groq.com/openai/v1\" } });",
+    "config_format": "javascript",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "llamaindex",
+    "name": "LlamaIndex",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://www.llamaindex.ai",
+    "install_cmd": "pip install llama-index-llms-openai-like",
+    "how": "Set is_chat_model for chat completions with a third-party model ID.",
+    "config": "import os\nfrom llama_index.llms.openai_like import OpenAILike\nllm = OpenAILike(model=\"llama-3.3-70b-versatile\", api_base=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"], is_chat_model=True)",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "crewai",
+    "name": "CrewAI",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://www.crewai.com",
+    "install_cmd": "pip install crewai",
+    "how": "Select the OpenAI adapter and override base_url on LLM.",
+    "config": "import os\nfrom crewai import LLM\nllm = LLM(model=\"openai/llama-3.3-70b-versatile\", base_url=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"])",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ],
+    "catalog_protocol_group": "litellm-proxy"
+  },
+  {
+    "id": "pydantic-ai",
+    "name": "Pydantic AI",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://ai.pydantic.dev",
+    "install_cmd": "pip install pydantic-ai",
+    "how": "Pass a custom OpenAIProvider to OpenAIChatModel.",
+    "config": "import os\nfrom pydantic_ai import Agent\nfrom pydantic_ai.models.openai import OpenAIChatModel\nfrom pydantic_ai.providers.openai import OpenAIProvider\nprovider = OpenAIProvider(base_url=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"])\nagent = Agent(OpenAIChatModel(\"llama-3.3-70b-versatile\", provider=provider))",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "openai-agents-sdk",
+    "name": "OpenAI Agents SDK",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://openai.github.io/openai-agents-python/",
+    "install_cmd": "pip install openai-agents",
+    "how": "Explicitly select Chat Completions for this agent. Disable tracing for this standalone sample.",
+    "config": "import os\nfrom openai import AsyncOpenAI\nfrom agents import Agent, OpenAIChatCompletionsModel, set_tracing_disabled\nset_tracing_disabled(True)\nclient = AsyncOpenAI(base_url=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"])\nagent = Agent(name=\"Bot\", model=OpenAIChatCompletionsModel(model=\"llama-3.3-70b-versatile\", openai_client=client))",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "vercel-ai-sdk",
+    "name": "Vercel AI SDK",
+    "category": "Framework / app",
+    "kind": "JavaScript / TypeScript",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://ai-sdk.dev",
+    "install_cmd": "npm install ai @ai-sdk/openai-compatible",
+    "how": "Run server-side as a Node ES module. Pass model to generateText or streamText.",
+    "config": "import { createOpenAICompatible } from \"@ai-sdk/openai-compatible\";\nconst provider = createOpenAICompatible({ name: \"groq\", baseURL: \"https://api.groq.com/openai/v1\", apiKey: process.env.GROQ_API_KEY });\nconst model = provider(\"llama-3.3-70b-versatile\");",
+    "config_format": "javascript",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "litellm",
+    "name": "LiteLLM",
+    "category": "Framework / app",
+    "kind": "Python / Proxy Server",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://www.litellm.ai",
+    "install_cmd": "pip install 'litellm[proxy]'",
+    "how": "This SDK example sends a ping directly. To run the optional proxy separately, supply a model map with litellm --config config.yaml.",
+    "config": "import os\nfrom litellm import completion\nres = completion(model=\"openai/llama-3.3-70b-versatile\", api_base=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"], messages=[{\"role\":\"user\",\"content\":\"ping\"}])",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ],
+    "catalog_protocol_group": "litellm-proxy"
+  },
+  {
+    "id": "agno",
+    "name": "Agno",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://www.agno.com",
+    "install_cmd": "pip install agno openai",
+    "how": "Set the model id and base_url on OpenAILike.",
+    "config": "import os\nfrom agno.agent import Agent\nfrom agno.models.openai.like import OpenAILike\nagent = Agent(model=OpenAILike(id=\"llama-3.3-70b-versatile\", base_url=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"]))",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "smolagents",
+    "name": "smolagents (Hugging Face)",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://huggingface.co/docs/smolagents",
+    "install_cmd": "pip install 'smolagents[openai]'",
+    "how": "Pass OpenAIModel to ToolCallingAgent with a tool-capable model.",
+    "config": "import os\nfrom smolagents import ToolCallingAgent, OpenAIModel\nmodel = OpenAIModel(model_id=\"llama-3.3-70b-versatile\", api_base=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"])\nagent = ToolCallingAgent(tools=[], model=model)",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "dspy",
+    "name": "DSPy",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://dspy.ai",
+    "install_cmd": "pip install dspy",
+    "how": "Register the compatible LM with dspy.configure.",
+    "config": "import os\nimport dspy\nlm = dspy.LM(\"openai/llama-3.3-70b-versatile\", api_base=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"])\ndspy.configure(lm=lm)",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ],
+    "catalog_protocol_group": "litellm-proxy"
+  },
+  {
+    "id": "google-adk",
+    "name": "Google ADK",
+    "category": "Framework / app",
+    "kind": "Python",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://google.github.io/adk-docs/",
+    "install_cmd": "pip install google-adk litellm",
+    "how": "Pass the configured LiteLlm adapter to LlmAgent.",
+    "config": "import os\nfrom google.adk.agents import LlmAgent\nfrom google.adk.models.lite_llm import LiteLlm\nagent = LlmAgent(name=\"bot\", model=LiteLlm(model=\"openai/llama-3.3-70b-versatile\", api_base=\"https://api.groq.com/openai/v1\", api_key=os.environ[\"GROQ_API_KEY\"]))",
+    "config_format": "python",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": [
+      "GROQ_API_KEY"
+    ],
+    "catalog_protocol_group": "litellm-proxy"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "category": "Framework / app",
+    "kind": "No-code",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://n8n.io",
+    "install_cmd": "npx n8n",
+    "how": "Start n8n. Attach an OpenAI Chat Model to a Basic LLM Chain. Enter your key in credentials. Local endpoints must be reachable from the running instance.",
+    "config": "Credentials > OpenAI API > Base URL: https://api.groq.com/openai/v1 | OpenAI Chat Model > Model by ID: llama-3.3-70b-versatile",
+    "config_format": "ui",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": []
+  },
+  {
+    "id": "dify",
+    "name": "Dify",
+    "category": "Framework / app",
+    "kind": "No-code",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://dify.ai",
+    "install_cmd": null,
+    "how": "Use Dify Cloud or self-host with Docker Compose. Install the OpenAI-API-compatible plugin. For private endpoints check connectivity from the plugin runtime.",
+    "config": "Settings > Model Provider > OpenAI-API-compatible > Add Model > LLM | API endpoint URL: https://api.groq.com/openai/v1 | Model: llama-3.3-70b-versatile | API Key: Groq key",
+    "config_format": "ui",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": "llama-3.3-70b-versatile",
+    "required_env": []
+  },
+  {
+    "id": "open-webui",
+    "name": "Open WebUI",
+    "category": "Framework / app",
+    "kind": "No-code",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://openwebui.com",
+    "install_cmd": "pip install open-webui",
+    "how": "Start the server with a Groq connection. Check Admin Panel > Settings > Connections if existing saved settings override the environment.",
+    "config": "OPENAI_API_BASE_URLS=\"https://api.groq.com/openai/v1\" OPENAI_API_KEYS=\"${GROQ_API_KEY:?Set GROQ_API_KEY}\" open-webui serve",
+    "config_format": "shell",
+    "example_base_url": "https://api.groq.com/openai/v1",
+    "example_model": null,
+    "required_env": [
+      "GROQ_API_KEY"
+    ]
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "category": "Router / server",
+    "kind": "Local server",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": true,
+    "website": "https://ollama.com/download",
+    "install_cmd": null,
+    "how": "Install Ollama for your OS and start the service. This example downloads a model and sends a local chat request.",
+    "config": "ollama pull llama3.2 && curl -fsS http://127.0.0.1:11434/v1/chat/completions -H 'Content-Type: application/json' -d '{\"model\":\"llama3.2\",\"messages\":[{\"role\":\"user\",\"content\":\"ping\"}]}' ",
+    "config_format": "shell",
+    "example_base_url": "http://127.0.0.1:11434/v1",
+    "example_model": "llama3.2",
+    "required_env": []
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "category": "Router / server",
+    "kind": "Hosted router",
+    "api_protocol": "openai-chat",
+    "supports_local_endpoints": false,
+    "website": "https://openrouter.ai/docs",
+    "install_cmd": null,
+    "how": "Create an OpenRouter key and export OPENROUTER_API_KEY. This sends a hosted request. The free router selects an available model and may have usage limits.",
+    "config": "curl -fsS https://openrouter.ai/api/v1/chat/completions -H \"Authorization: Bearer ${OPENROUTER_API_KEY:?Set OPENROUTER_API_KEY}\" -H 'Content-Type: application/json' -d '{\"model\":\"openrouter/free\",\"messages\":[{\"role\":\"user\",\"content\":\"ping\"}]}' ",
+    "config_format": "shell",
+    "example_base_url": "https://openrouter.ai/api/v1",
+    "example_model": "openrouter/free",
+    "required_env": [
+      "OPENROUTER_API_KEY"
+    ]
+  }
+]

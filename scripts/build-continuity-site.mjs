@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
-export const ASSETS=['index.html','style.css','app.mjs','engine.mjs','router.mjs','README.md','ARCHITECTURE.md','owner/index.html','owner/app.mjs','owner/client-model.mjs'];
+export const ASSETS=['index.html','style.css','app.mjs','engine.mjs','router.mjs','doctor.mjs','doctor.css','ai-routing-catalog.json','README.md','ARCHITECTURE.md','owner/index.html','owner/app.mjs','owner/client-model.mjs'];
 export async function buildContinuitySite(root,out,sourceRef){
  if(!/^[a-f0-9]{40}$/.test(sourceRef))throw Error('pinned_source_required');
  const assets={},manifest={sourceRef,files:{}};
