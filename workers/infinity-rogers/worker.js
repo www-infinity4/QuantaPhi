@@ -123,11 +123,9 @@ function taskFrom(body) {
 
 // Only the existing metered text routes opt in. No automatic provider failover.
 const WATSON_TEXT_MODELS=new Set(["@cf/meta/llama-3.1-8b-instruct-fast","@cf/openai/gpt-oss-20b","@cf/openai/gpt-oss-120b"]);
-async function runWatsonText(env,model,system,task,maxTokens,send=fetch){
+async function watsonInference(env,model,options,send=fetch){
   if(!WATSON_TEXT_MODELS.has(model))throw Error("watson_text_model_unsupported");
   if(!/^[a-f0-9]{64}$/.test(env.WATSON_READER_KEY||""))throw Error("watson_reader_not_configured");
-  const options={messages:[{role:"system",content:system},{role:"user",content:task}],max_tokens:maxTokens};
-  if(model===CARD_MANAGER_MODEL){options.reasoning_effort="low";options.temperature=.2;}
   const r=await send("https://watson-intelligence.watsonkris611.workers.dev/v1/infer",{
     method:"POST",headers:{Authorization:"Bearer "+env.WATSON_READER_KEY,"Content-Type":"application/json"},
     body:JSON.stringify({model,options}),redirect:"error",signal:AbortSignal.timeout(90000)
@@ -135,7 +133,30 @@ async function runWatsonText(env,model,system,task,maxTokens,send=fetch){
   if(!r.ok){const e=Error("watson_reader_http_"+r.status);e.status=r.status;throw e;}
   const j=await r.json();
   if(j.ok!==true||j.provider!=="watson"||j.model!==model||!j.result)throw Error("watson_reader_invalid_result");
-  const output=extractWorkersAI(j.result);
+  return j.result;
+}
+
+// Service binding only. Public chat has no access to BrainModels, owner keys,
+// wallet data, or the Rogers HTTP response cache.
+import { WorkerEntrypoint } from "cloudflare:workers";
+export class BubblesText extends WorkerEntrypoint {
+  async infer(model, options) {
+    if (this.env.WATSON_TEXT_PROVIDER !== "watson") return {status:503};
+    if (!WATSON_TEXT_MODELS.has(model) || !model.startsWith("@cf/openai/")) return {status:400};
+    try {
+      const result = await watsonInference(this.env, model, options);
+      return {status:200, result};
+    } catch (error) {
+      // RPC does not preserve custom Error properties across Worker boundaries.
+      return {status:error.status === 429 ? 429 : 502};
+    }
+  }
+}
+
+async function runWatsonText(env,model,system,task,maxTokens,send=fetch){
+  const options={messages:[{role:"system",content:system},{role:"user",content:task}],max_tokens:maxTokens};
+  if(model===CARD_MANAGER_MODEL){options.reasoning_effort="low";options.temperature=.2;}
+  const output=extractWorkersAI(await watsonInference(env,model,options,send));
   if(!output)throw Error("empty_watson_response");
   return output;
 }

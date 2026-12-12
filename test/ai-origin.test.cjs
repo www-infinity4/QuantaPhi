@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 // HTTP routing is independent of the Cloudflare-only private RPC entrypoint.
-const source=fs.readFileSync('workers/infinity-rogers/worker.js','utf8');
+const source=fs.readFileSync('workers/infinity-rogers/worker.js','utf8').replace('import { WorkerEntrypoint } from "cloudflare:workers";','class WorkerEntrypoint { constructor(env) { this.env = env; } }');
 const rpcExport='export { BrainModels } from "./brain-models.js";';
 assert.equal(source.split(rpcExport).length,2);
 const worker=import('data:text/javascript;base64,'+Buffer.from(source.replace(rpcExport,'')).toString('base64'));
