@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-12T00:02:06.708911Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "mercer football",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T23:40:00Z",
+      "related_news_urls": [
+        "https://den.mercer.edu/bears-to-face-top-seeded-montana-state-in-ncaa-quarterfinals/",
+        "https://sports.yahoo.com/college-football/articles/watch-mercer-vs-montana-state-215947212.html",
+        "https://www.montanasports.com/college/montana-state-bobcats/montana-state-ready-for-versatile-mercer-offense-physical-defense-in-fcs-quarterfinals"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX3b2yEpDs1wV7z4HTY1VYSLUDxAoq7PRHjMlT18d-HCi8gBaGtjh17c79tTU",
+      "image_credit": "Mercer University",
+      "news": [
+        {
+          "url": "https://den.mercer.edu/bears-to-face-top-seeded-montana-state-in-ncaa-quarterfinals/",
+          "title": "Bears to face top-seeded Montana State in NCAA quarterfinals",
+          "publisher": "Mercer University",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX3b2yEpDs1wV7z4HTY1VYSLUDxAoq7PRHjMlT18d-HCi8gBaGtjh17c79tTU"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/watch-mercer-vs-montana-state-215947212.html",
+          "title": "How to watch Mercer vs. Montana State for free: FCS playoffs live stream, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhoSry0o8CWP5XzRQrQaumm-onSKNYVDBCm0ydBUOEJUm6ZpVl4wceP6MpI30"
+        },
+        {
+          "url": "https://www.montanasports.com/college/montana-state-bobcats/montana-state-ready-for-versatile-mercer-offense-physical-defense-in-fcs-quarterfinals",
+          "title": "Montana State ready for versatile Mercer offense, physical defense in FCS quarterfinals",
+          "publisher": "MontanaSports.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLK2VzrPKxWJMV4JJqhTci_SBVcAl0iASf4LAsvAptg5KnPBeVuSdRG8I10t0"
+        }
+      ]
+    },
+    {
+      "query": "marshall soccer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T23:40:00Z",
+      "related_news_urls": [
+        "https://ucfknights.com/news/2026/12/09/four-tabbed-to-united-soccer-coaches-all-region-teams-from-mens-soccer",
+        "https://www.wowktv.com/goldandbluenation/mawer-pozos-named-to-united-soccer-coaches-all-america-second-team/",
+        "https://daytonflyers.com/news/2026/12/9/mens-soccer-lijewski-and-seel-earn-united-soccer-coaches-all-southeast-region-second-team-honors.aspx"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvxz3l3W6PYCC-S3SOlX24CPEAkn5FeX7fNmaBEI7WyZmhlhfOvaF8J668Qos",
+      "image_credit": "UCF Athletics",
+      "news": [
+        {
+          "url": "https://ucfknights.com/news/2026/12/09/four-tabbed-to-united-soccer-coaches-all-region-teams-from-mens-soccer",
+          "title": "Four Tabbed to United Soccer Coaches All-Region Teams from Men's Soccer",
+          "publisher": "UCF Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvxz3l3W6PYCC-S3SOlX24CPEAkn5FeX7fNmaBEI7WyZmhlhfOvaF8J668Qos"
+        },
+        {
+          "url": "https://www.wowktv.com/goldandbluenation/mawer-pozos-named-to-united-soccer-coaches-all-america-second-team/",
+          "title": "Mawer, Pozos named to United Soccer Coaches All-America Second Team",
+          "publisher": "WOWK 13 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcysVtiL-45sdxUqzGVMxzl41lMBrCKReXk-lnhOTiGNEwkYqnmqJXrD06z74"
+        },
+        {
+          "url": "https://daytonflyers.com/news/2026/12/9/mens-soccer-lijewski-and-seel-earn-united-soccer-coaches-all-southeast-region-second-team-honors.aspx",
+          "title": "Lijewski and Seel Earn United Soccer Coaches All- Southeast Region Second Team Honors",
+          "publisher": "University of Dayton Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDhXDW0i4XMT6wFumewlklJtGHpfPEkudjSYgZSeLab14gP9ZwilJXHd0Hzns"
+        }
+      ]
+    },
+    {
+      "query": "vanhouter vs essomba",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-11T23:30:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/boxing/news/13621854/da-mazion-vanhouter-us-prospect-aiming-for-heavyweight-greatness-i-m-backing-up-what-i-m-saying",
+        "https://sports.yahoo.com/video/damazion-vanhouter-reveals-what-sold-him-on-zuffa-boxing-215929991.html",
+        "https://dknetwork.draftkings.com/2026/12/11/prediction-pick-for-damazion-vanhouter-vs-michael-essomba-at-fury-aj/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp0y9Oezk8kImcpQnfLvuo9DGuvL2xVVgXkfOMDMm7ODNPVQGECQPC9i4sMag",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/boxing/news/13621854/da-mazion-vanhouter-us-prospect-aiming-for-heavyweight-greatness-i-m-backing-up-what-i-m-saying",
+          "title": "Da’Mazion Vanhouter: US prospect aiming for heavyweight greatness - 'I’m backing up what I’m saying'",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp0y9Oezk8kImcpQnfLvuo9DGuvL2xVVgXkfOMDMm7ODNPVQGECQPC9i4sMag"
+        },
+        {
+          "url": "https://sports.yahoo.com/video/damazion-vanhouter-reveals-what-sold-him-on-zuffa-boxing-215929991.html",
+          "title": "Da’Mazion Vanhouter reveals what sold him on Zuffa Boxing",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxdp2xQNG5uCsyuiSOHkiADX9JtgMXEOtuFe0nI6N5wDB146FIJ0kNjwQwfK8"
+        },
+        {
+          "url": "https://dknetwork.draftkings.com/2026/12/11/prediction-pick-for-damazion-vanhouter-vs-michael-essomba-at-fury-aj/",
+          "title": "Prediction, pick for Da’Mazion Vanhouter vs. Michael Essomba at Fury-AJ",
+          "publisher": "DraftKings Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJO6cCf2HeFKqZHkBXDfnfPBoT52V-9rorEWefA0J1ByhT7GuXuo7Wcg_Rfgw"
+        }
+      ]
+    },
+    {
+      "query": "penn state volleyball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T23:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/nebraska/article/nebraska-volleyball-good-old-days-bob-devaney-arena-294229353/",
+        "https://journalstar.com/sports/huskers/volleyball/article_071cbddc-fcb1-56f4-88ae-6a4723c85274.html",
+        "https://www.klkntv.com/husker-volleyball-prepares-energizes-for-their-road-to-san-antonio/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_5gqB91Nec2MZ0rJCMjPjLjcUYmGOYBD7G53jgWTAc7Ib_oJvBTGVomipskM",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/nebraska/article/nebraska-volleyball-good-old-days-bob-devaney-arena-294229353/",
+          "title": "Tom Brady, the Jonas Brothers and a reminder not to take Husker Volleyball for granted",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_5gqB91Nec2MZ0rJCMjPjLjcUYmGOYBD7G53jgWTAc7Ib_oJvBTGVomipskM"
+        },
+        {
+          "url": "https://journalstar.com/sports/huskers/volleyball/article_071cbddc-fcb1-56f4-88ae-6a4723c85274.html",
+          "title": "Just: Penn State's hype video takes aim at Nebraska — but it has to deal with Oregon first",
+          "publisher": "JournalStar.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-6oS2r-glU5mRI2JhiT-29y8sUV6BXXQZvdOoRoYQ7uXXAJ0pUCbdLS1Sv5c"
+        },
+        {
+          "url": "https://www.klkntv.com/husker-volleyball-prepares-energizes-for-their-road-to-san-antonio/",
+          "title": "Husker volleyball prepares, energizes for their road to San Antonio",
+          "publisher": "KLKN-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWj5QS9O9QoNl_7Yx_2-hCVCbLNehM86Jit67isWlyGzJhi2J4vHp4zhSjk1I"
+        }
+      ]
+    },
+    {
+      "query": "kate middleton hairstyle transformation",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T23:30:00Z",
+      "related_news_urls": [
+        "https://people.com/kate-middleton-debuts-haircut-ahead-christmas-service-12357283",
+        "https://www.elle.com/uk/beauty/hair/a74673720/kate-middleton-mid-length-hair-transformation-2026/",
+        "https://www.townandcountrymag.com/society/tradition/a74664530/kate-middleton-hair-december-2026-photos/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlpY0M3aAC1g4y_P40Qk4irywucr3Dp3_U86MesUXTBaYZDE67P5188KzoHCI",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/kate-middleton-debuts-haircut-ahead-christmas-service-12357283",
+          "title": "Kate Middleton Debuts New Haircut Ahead of Her Christmas Carol Service",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlpY0M3aAC1g4y_P40Qk4irywucr3Dp3_U86MesUXTBaYZDE67P5188KzoHCI"
+        },
+        {
+          "url": "https://www.elle.com/uk/beauty/hair/a74673720/kate-middleton-mid-length-hair-transformation-2026/",
+          "title": "Kate Middleton Takes Inches Off Her Signature Hair And Debuts A Luxury Mid-Length Cut: How To Recreate It",
+          "publisher": "ELLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC2VeF6nzMEfLM-wtASDFAvxgKm7gI4_kBLqXmXM3yUGv9Da0Ihlje1y8dGCo"
+        },
+        {
+          "url": "https://www.townandcountrymag.com/society/tradition/a74664530/kate-middleton-hair-december-2026-photos/",
+          "title": "Kate Middleton Debuts New, Shorter Hair Ahead of Her Carol Concert",
+          "publisher": "Town & Country Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmr-M2ISVxK5sQIohmM5ePnq_vGRu_jDNDnGSgaImOkbqRT14xSZKnA2QaYks"
+        }
+      ]
+    },
+    {
+      "query": "piers morgan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T23:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7847087/2026/12/08/fury-joshua-dana-white-eddie-hearn/",
+        "https://sports.yahoo.com/boxing/articles/shut-f-k-dana-white-220000582.html",
+        "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB68TXuFoJ32lOsFkz7asOmhUReAAkcFyfBmMIP6XzYm8JRYbK6CdI7qrCY78",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7847087/2026/12/08/fury-joshua-dana-white-eddie-hearn/",
+          "title": "Dana White, Eddie Hearn clash over Fury-Joshua: Is the fight being promoted badly? - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB68TXuFoJ32lOsFkz7asOmhUReAAkcFyfBmMIP6XzYm8JRYbK6CdI7qrCY78"
+        },
+        {
+          "url": "https://sports.yahoo.com/boxing/articles/shut-f-k-dana-white-220000582.html",
+          "title": "‘Shut the f—k up!’ Dana White storms off Piers Morgan interview after going head-to-head with rival Eddie Hearn (Video)",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdChe35FxiH-I8yTcHrq3MPJLxJ5gJaXVL1fZZBRA8IyQ8P0pUnX5MqYaa-nY"
+        },
+        {
+          "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
+          "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
+          "publisher": "Bad Left Hook",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbwAIq3gJOgn5x94aaosg3C_AXFCOUciVySZAeLv76XbY8zrnndRFrrEBLPzY"
+        }
+      ]
+    },
+    {
+      "query": "jackson cantwell",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-11T23:20:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/news/miami-ot-jackson-cantwell-former-no-1-overall-recruit-plans-to-enter-ncaa-transfer-portal/",
+        "https://247sports.com/college/miami/article/source-freshman-ol-jackson-cantwell-leaving-miami-hurricanes-football-294272109/",
+        "https://www.newsbreak.com/247sports-510071/5064779126202-source-freshman-ol-jackson-cantwell-leaving-miami-program"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFoLDuL-KBfwMVS9WNqh2nkoRigHGlPGaH-qTK8CCTh9KRWixkWfISyeECvlU",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/news/miami-ot-jackson-cantwell-former-no-1-overall-recruit-plans-to-enter-ncaa-transfer-portal/",
+          "title": "Miami OT Jackson Cantwell, former No. 1 overall recruit, plans to enter NCAA Transfer Portal",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFoLDuL-KBfwMVS9WNqh2nkoRigHGlPGaH-qTK8CCTh9KRWixkWfISyeECvlU"
+        },
+        {
+          "url": "https://247sports.com/college/miami/article/source-freshman-ol-jackson-cantwell-leaving-miami-hurricanes-football-294272109/",
+          "title": "Source: Freshman OL Jackson Cantwell leaving Miami program",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFEq3u_g3M64nYcAMkFcNpqmWNGOslJVz0ux7PMfbnE_8m5SpVEgbDYO_V7d4"
+        },
+        {
+          "url": "https://www.newsbreak.com/247sports-510071/5064779126202-source-freshman-ol-jackson-cantwell-leaving-miami-program",
+          "title": "Source: Freshman OL Jackson Cantwell leaving Miami program",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShBM9oUCqu7Y9qCpSU7iIuaV_yaxTRFWEAaNohKi-AQRnNND5aAF42wldOQOo"
+        }
+      ]
+    },
+    {
+      "query": "memphis basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-11T23:20:00Z",
+      "related_news_urls": [
+        "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/09/memphis-basketball-vs-grand-canyon-preview-prediction/92883884007/",
+        "https://dailymemphian.com/article/69355/university-of-memphis-tigers-basketball-grand-canyon-preview",
+        "https://gculopes.com/news/2026/12/10/mens-basketball-grand-canyon-lopes-memphis-tigers-preview"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr8cuMPHk5IZZdIw-PxSdIhYaiE_bkHgD1c64crumdnQDJX1skv0UOhWilcxw",
+      "image_credit": "The Commercial Appeal",
+      "news": [
+        {
+          "url": "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/09/memphis-basketball-vs-grand-canyon-preview-prediction/92883884007/",
+          "title": "Will Memphis basketball find its footing vs Grand Canyon? Our prediction",
+          "publisher": "The Commercial Appeal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr8cuMPHk5IZZdIw-PxSdIhYaiE_bkHgD1c64crumdnQDJX1skv0UOhWilcxw"
+        },
+        {
+          "url": "https://dailymemphian.com/article/69355/university-of-memphis-tigers-basketball-grand-canyon-preview",
+          "title": "Memphis vs. Grand Canyon: What to know about the nonconference game",
+          "publisher": "Daily Memphian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9tIKTjWM07ksoGieV-2BP0D395dByX3LfIth-hwb_23RxpEi4VtjFTtVNyIA"
+        },
+        {
+          "url": "https://gculopes.com/news/2026/12/10/mens-basketball-grand-canyon-lopes-memphis-tigers-preview",
+          "title": "Memphis makes for moment to measure GCU progress",
+          "publisher": "Grand Canyon University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzpiNGljQcj4Piwj8cOPbtTSrEOkQvBmRuXTEd1IYU-YNiOz3myQdQnkDq7Rk"
+        }
+      ]
+    },
+    {
+      "query": "mike tyson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-11T23:20:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/legal/litigation/mike-tyson-defeats-lawsuit-alleging-he-ditched-deal-order-fight-jake-paul-2026-12-11/",
+        "https://www.telegraph.co.uk/news/2026/12/11/giant-talking-pigeon-lawsuit-against-mike-tyson/",
+        "https://www.aa.com.tr/en/americas/mike-tyson-wins-lawsuit-over-abandoned-2m-betting-promotion-deal/4156082"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3onkIRP2mRoZj7j7xoYECPjsr-MHi0wBFO-boiFQh98zoKPnkvF0IZMiKESQ",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/mike-tyson-defeats-lawsuit-alleging-he-ditched-deal-order-fight-jake-paul-2026-12-11/",
+          "title": "Mike Tyson defeats lawsuit alleging he ditched deal in order to fight Jake Paul",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3onkIRP2mRoZj7j7xoYECPjsr-MHi0wBFO-boiFQh98zoKPnkvF0IZMiKESQ"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/news/2026/12/11/giant-talking-pigeon-lawsuit-against-mike-tyson/",
+          "title": "Mike Tyson wins £1.5m court fight over talking pigeon interview",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTTXBxr_dkMaY7BprrVzm8exLNJqXXXUM6gOuSWXXeAkzQgk1-6-2nT7HkDzI"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/americas/mike-tyson-wins-lawsuit-over-abandoned-2m-betting-promotion-deal/4156082",
+          "title": "Mike Tyson wins lawsuit over abandoned $2M betting promotion deal",
+          "publisher": "Anadolu Ajansı",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuOq82DH8TXQm7ILshXDJVZHewGYzBJFnMlGP_jRPdXYI_qdPfjH7d8nTiQoI"
+        }
+      ]
+    },
+    {
+      "query": "islanders vs hurricanes",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-11T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-11-2026",
+        "https://www.newsday.com/sports/columnists/andrew-gross/islanders-hurricanes-tsashc8k",
+        "https://sports.yahoo.com/nhl/articles/hurricanes-brandon-bussi-knack-tormenting-194350385.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLeghwWM6RPkA3rbf6MTfrsvMBkTapKtntR96ml5UnJpk2QC8qB5VnkXtqB6E",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-11-2026",
+          "title": "NHL On Tap: Canes host Isles, seek to join elite company",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLeghwWM6RPkA3rbf6MTfrsvMBkTapKtntR96ml5UnJpk2QC8qB5VnkXtqB6E"
+        },
+        {
+          "url": "https://www.newsday.com/sports/columnists/andrew-gross/islanders-hurricanes-tsashc8k",
+          "title": "Andrew Gross: In Hurricanes, Islanders see everything they want to be",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmeaNQokk736vEZR34UE1f2X_L7T6iS6K4hICRnxZkigoa80Ph5gyV03N5b-w"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/hurricanes-brandon-bussi-knack-tormenting-194350385.html",
+          "title": "Hurricanes’ Brandon Bussi Has a Knack for Tormenting His Hometown Teams",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlGzFu--XB3dDjj174w2ujLp_KgaB2cl_s0pLHdTOXUFctMR6Ksp4V0qRF4xU"
+        }
+      ]
+    }
+  ]
+}
