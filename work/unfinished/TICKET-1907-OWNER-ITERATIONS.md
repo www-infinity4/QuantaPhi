@@ -113,3 +113,11 @@ conversation is passed to a public endpoint. Local routing tests passed.
 Estimated 3/5 milestones for this repair after one session. Remaining steps
 are the caller rollout and live Bubbles reply verification. One to two
 sessions estimated. Signed owner acceptance remains separately blocked.
+
+### December 12 CT · preserve verified commit reads
+
+🟡 One session, estimated 2 of 4 steps for this specific fix. Reproduced a
+verified GitHub read being discarded by a subsequent model 429. Returning
+the existing receipt directly passed the regression and 36 related checks.
+One session estimated for CI and production verification. General chat
+capacity and signed owner acceptance remain separate open checks.
