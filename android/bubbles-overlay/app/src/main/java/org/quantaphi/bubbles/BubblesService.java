@@ -381,11 +381,13 @@ public final class BubblesService extends Service {
     private volatile boolean connected = false, muted = false, speaking = false;
     private boolean busy = false;
     private boolean screenSharing = false;
-    boolean isScreenSharing() { return screenSharing; }
+    private long screenSharingGeneration;
+    boolean isScreenSharing() { return screenSharing && BrainLearningService.consentStillValid(screenSharingGeneration); }
     private boolean screenSharingCommand(String question, boolean typed) {
         int command = ScreenAwareness.sharingCommand(question);
         if (command == 0) return false;
         screenSharing = command > 0 && BrainLearningService.isConnected();
+        screenSharingGeneration = BrainLearningService.consentGeneration();
         screenStatus(command < 0 ? "Screen sharing OFF." : screenSharing
             ? "Screen sharing ON. I will read the current screen again with each message, including after you scroll. Say stop screen sharing to end it."
             : "Screen sharing needs Bubbles enabled in Android Accessibility settings.", typed);
@@ -545,6 +547,7 @@ public final class BubblesService extends Service {
             // Accessibility approval is separate from voice/overlay permission.
             // Only a fresh, explicitly spoken turn may transmit a screen snapshot.
             screenSharing = BrainLearningService.isConnected();
+            screenSharingGeneration = BrainLearningService.consentGeneration();
             BrainNotes.prefs(this).edit().putString("screen_follow_state",
                 screenSharing ? "ON · current screen read on each user turn" : "OFF · enable Android Accessibility").apply();
             if (oracleWindow != null) oracleWindow.show();
@@ -1318,7 +1321,7 @@ public final class BubblesService extends Service {
         // Owner explicitly refers to what's on their Android screen or requests
         // one visible action. Attach fresh Android evidence before asking the
         // shared QuantaPhi brain; ordinary conversations never send screen data.
-        if (screenSharing || ScreenAwareness.refersToScreen(addressed) || ChromeControlPolicy.isChromeRequest(addressed)) {
+        if (isScreenSharing() || ScreenAwareness.refersToScreen(addressed) || ChromeControlPolicy.isChromeRequest(addressed)) {
             speechSuppressed = false;
             handleScreenRequest(addressed, false);
             return;
@@ -1419,7 +1422,7 @@ public final class BubblesService extends Service {
             heard(text, true);
             return;
         }
-        if (screenSharing || ScreenAwareness.refersToScreen(text) || ChromeControlPolicy.isChromeRequest(text)) {
+        if (isScreenSharing() || ScreenAwareness.refersToScreen(text) || ChromeControlPolicy.isChromeRequest(text)) {
             speechSuppressed = true;
             handleScreenRequest(text, true);
         } else if (oracleWindow != null && oracleWindow.sendTyped(text)) {
@@ -1481,7 +1484,10 @@ public final class BubblesService extends Service {
             }
             screenStatus(receipt, typed);
             if (receipt.startsWith("Tap sent to ") || receipt.startsWith("Scroll ")) {
-                main.postDelayed(() -> inspectScreenRequest(speech, typed, receipt), 500L);
+                long generation = BrainLearningService.consentGeneration();
+                main.postDelayed(() -> {
+                    if (BrainLearningService.consentStillValid(generation)) inspectScreenRequest(speech, typed, receipt);
+                }, 500L);
             }
             return true;
         }
@@ -1523,13 +1529,17 @@ public final class BubblesService extends Service {
             // when delivering its observation to the shared website assistant.
             if (action.startsWith("Tap sent to ") || action.startsWith("Scroll ")) {
                 final String receipt = action;
-                main.postDelayed(() -> inspectScreenRequest(question, typed, receipt), 500L);
+                long generation = BrainLearningService.consentGeneration();
+                main.postDelayed(() -> {
+                    if (BrainLearningService.consentStillValid(generation)) inspectScreenRequest(question, typed, receipt);
+                }, 500L);
             }
             return;
         }
         inspectScreenRequest(question, typed, "");
     }
     private void inspectScreenRequest(String question, boolean typed, String actionReceipt) {
+        final long generation = BrainLearningService.consentGeneration();
         final boolean restorePanel = oracleWindow != null && oracleWindow.hideForScreenRead();
         // Give the compositor a frame to remove our own chat from the screenshot.
         main.postDelayed(() -> {
@@ -1538,6 +1548,7 @@ public final class BubblesService extends Service {
             };
             java.util.function.Consumer<String> observed = observation -> main.post(() -> {
             if (oracleWindow != null) oracleWindow.restoreAfterScreenRead(restorePanel);
+            if (!BrainLearningService.consentStillValid(generation)) return;
             if (!connected || (!typed && muted)) return;
             if (observation.startsWith("SCREEN_")) {
                 screenStatus(observation.replace("SCREEN_NOT_AVAILABLE:", "The current screen cannot be read.")
@@ -1551,6 +1562,7 @@ public final class BubblesService extends Service {
             BrainNotes.prefs(this).edit().putString("last_error",
                 "The Bubbles website could not accept this screen request. No alternate AI was used.").apply();
         });
+            if (!BrainLearningService.consentStillValid(generation)) { captured.run(); return; }
             if (ChatGPTAppPolicy.parse(question) != null)
                 BrainLearningService.inspectNowForPackage(question,
                     ChatGPTAppPolicy.PACKAGE, captured, observed);
