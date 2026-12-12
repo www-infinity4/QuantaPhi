@@ -121,3 +121,15 @@ verified GitHub read being discarded by a subsequent model 429. Returning
 the existing receipt directly passed the regression and 36 related checks.
 One session estimated for CI and production verification. General chat
 capacity and signed owner acceptance remain separate open checks.
+
+### 2026-12-12 · Opt-in public Free AI on QuantaPhi
+
+🟡 #1907 · 50% (implementation and simulated checks), one session, estimated
+one to two remaining for CI, release and live browser acceptance.
+Branch feat/bubbles-free-text-1907-blockrun from 7d7c98554c9e7b8d577c0c4c70688ece91f0e3ef.
+Source [catalog](https://github.com/www-infinity4/awesome-free-ai-apis/blob/main/providers/blockrun.md).
+Free AI sends only a separate public question to BlockRun. No automatic
+fallback for private chats. V8 simulated checks covered payload isolation,
+rate limits, incomplete output and UI rendering. Local shell offline.
+Next run node --test test/bubbles-free-text.test.mjs on CI and review the
+Worker route before release. Live upstream response and phone pending.
