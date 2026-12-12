@@ -3,21 +3,107 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T03:36:13.809322Z",
+  "checked_at": "2026-12-12T04:01:34.371606Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "montana state vs san diego st",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T03:20:00Z",
+      "query": "adam silver",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-12T03:40:00Z",
       "related_news_urls": [
-        "https://www.sandiegouniontribune.com/2026/12/11/scouting-report-aztecs-return-to-viejas-arena-to-take-on-montana-state/",
-        "https://msubobcats.com/news/2026/12/10/mens-basketball-bobcats-set-for-final-road-test-of-2026-at-san-diego-state-on-friday",
-        "https://sports.yahoo.com/betting/articles/san-diego-state-vs-montana-034202160.html"
+        "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+        "https://www.seattletimes.com/sports/sonics/adam-silver-still-hopeful-nba-expands-to-seattle-and-las-vegas/",
+        "https://www.reviewjournal.com/business/who-is-nancy-walton-laurie-the-billionaire-behind-las-vegas-nba-bid-3925286/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7dHBFRgMalCSgeld-K5WzyqDzOa9dptpvHTqdDFPouSxehu_JAxFQpQ8QOsw",
-      "image_credit": "San Diego Union-Tribune",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgqrxNM6LjKFA79aff1K0wOH3v93f5aeJ8DHy4KJnh8FG3bgsHJL9iVTzz5Fs",
+      "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+          "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgqrxNM6LjKFA79aff1K0wOH3v93f5aeJ8DHy4KJnh8FG3bgsHJL9iVTzz5Fs"
+        },
+        {
+          "url": "https://www.seattletimes.com/sports/sonics/adam-silver-still-hopeful-nba-expands-to-seattle-and-las-vegas/",
+          "title": "NBA commissioner provides update on possible Sonics return",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXWRT7pnkAnMXjoAQz4cJ8MuJu2aszCrFCVX6HYRHzdp7boBFy3t-jPX1KZcI"
+        },
+        {
+          "url": "https://www.reviewjournal.com/business/who-is-nancy-walton-laurie-the-billionaire-behind-las-vegas-nba-bid-3925286/",
+          "title": "Who is Nancy Walton Laurie, the billionaire behind Las Vegas’ NBA bid?",
+          "publisher": "Las Vegas Review-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYabN-NeUZfUj_XvMGiC7TGrKmle4Hk_zq79Avom7nBWwEJzyEV3BcQpWwukc"
+        }
+      ]
+    },
+    {
+      "query": "dune 2",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T03:40:00Z",
+      "related_news_urls": [
+        "https://www.space.com/entertainment/space-movies-shows/how-to-watch-dune-part-one-and-two-online-stream-the-denis-villeneuve-sci-fi-films-from-anywhere",
+        "https://demokratis.co.id/en/hbo-max-dune-films-part-three",
+        "https://www.cbr.com/dune-sci-fi-success-hbo-max-december-2026/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmfwHo7mdN2HEG3cZk7O0zR_nRY4FuoNt_rj5aHg6mMFYhvkqAuOOoVJbv0gI",
+      "image_credit": "Space",
+      "news": [
+        {
+          "url": "https://www.space.com/entertainment/space-movies-shows/how-to-watch-dune-part-one-and-two-online-stream-the-denis-villeneuve-sci-fi-films-from-anywhere",
+          "title": "How to watch 'Dune' Part One and Two online — stream the Denis Villeneuve sci-fi films from anywhere",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmfwHo7mdN2HEG3cZk7O0zR_nRY4FuoNt_rj5aHg6mMFYhvkqAuOOoVJbv0gI"
+        },
+        {
+          "url": "https://demokratis.co.id/en/hbo-max-dune-films-part-three",
+          "title": "HBO Max Streams Both Dune Films Before Part Three",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS43EF3NYo5Jc2kX_mlK_ipzb5warQSbL86qE9W4QwhOzX8250D0MSpLq-Exto"
+        },
+        {
+          "url": "https://www.cbr.com/dune-sci-fi-success-hbo-max-december-2026/",
+          "title": "Rebecca Ferguson's $1.1B Sci-Fi Saga Is a Global Streaming Hit 10 Days Before Sequel",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqKG4Pnhk9CtV59e6FLVenvJSwNHmMpMcqta-pNt4XyzAoIEAQnZBsocOSftM"
+        }
+      ]
+    },
+    {
+      "query": "rj mitte",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T03:40:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
+    },
+    {
+      "query": "sdsu basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T03:40:00Z",
+      "related_news_urls": [
+        "https://eastvillagetimes.com/a-glimpse-at-former-sdsu-aztecs-players-and-how-they-are-doing-with-their-new-team/",
+        "https://www.sandiegouniontribune.com/2026/12/11/scouting-report-aztecs-return-to-viejas-arena-to-take-on-montana-state/",
+        "https://msubobcats.com/news/2026/12/10/mens-basketball-bobcats-set-for-final-road-test-of-2026-at-san-diego-state-on-friday"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJafxslnqbsyLO6UigMPVb1yA68MfnRwIJMPQeCH6f_hQMx7yU43ZIY6h9pr0",
+      "image_credit": "East Village Times",
+      "news": [
+        {
+          "url": "https://eastvillagetimes.com/a-glimpse-at-former-sdsu-aztecs-players-and-how-they-are-doing-with-their-new-team/",
+          "title": "A glimpse at former SDSU Aztecs players and how they are doing with their new team",
+          "publisher": "East Village Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJafxslnqbsyLO6UigMPVb1yA68MfnRwIJMPQeCH6f_hQMx7yU43ZIY6h9pr0"
+        },
         {
           "url": "https://www.sandiegouniontribune.com/2026/12/11/scouting-report-aztecs-return-to-viejas-arena-to-take-on-montana-state/",
           "title": "Scouting Report: Aztecs return to Viejas Arena to take on Montana State",
@@ -31,312 +117,216 @@
           "publisher": "Montana State University Athletics",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqAP1aOUNNz2kHTIIZzuiVXSAIhezJevZDVHy2Lc7OPhf6v4HKM8QSd06ZGOA"
-        },
-        {
-          "url": "https://sports.yahoo.com/betting/articles/san-diego-state-vs-montana-034202160.html",
-          "title": "San Diego State vs. Montana State basketball prediction, betting odds and point spread",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZdR_1r0He-bymdxxBzsR1AyiLYkMTbFIHWfegTwCYXFTpcZF8q3JV4Vbq9Xk"
         }
       ]
     },
     {
-      "query": "tyler toffoli",
+      "query": "free steam games",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T03:40:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/steam-8-free-games-keep-forever-december-11-2026/",
+        "https://m.economictimes.com/world/us/steam-makes-eight-new-games-free-to-play-gamers-get-to-keep-forever-heres-how-to-claim-them-and-another-five-before-they-get-paid/articleshow/136655471.cms",
+        "https://www.pcguide.com/news/steam-has-7-games-on-a-free-weekend-right-now-plus-3-more-free-to-keep-forever-if-you-claim-in-time/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CrCuoR5ChWRCMemkr4UQnWuLWv61vqsEX9rK99OP97Z7Afrt5hslCZ5Mjak",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/steam-8-free-games-keep-forever-december-11-2026/",
+          "title": "Steam Officially Drops 8 Free Games You Can Keep Forever (December 11)",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CrCuoR5ChWRCMemkr4UQnWuLWv61vqsEX9rK99OP97Z7Afrt5hslCZ5Mjak"
+        },
+        {
+          "url": "https://m.economictimes.com/world/us/steam-makes-eight-new-games-free-to-play-gamers-get-to-keep-forever-heres-how-to-claim-them-and-another-five-before-they-get-paid/articleshow/136655471.cms",
+          "title": "Steam makes eight new games free to play, gamers get to keep forever: Here’s how to claim them and another",
+          "publisher": "The Economic Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAp6f1HdKqYXenkDPQ4slqy2W0JSlxnSqY_vUle2RvzmiUaiXtCHhYqi29lC0"
+        },
+        {
+          "url": "https://www.pcguide.com/news/steam-has-7-games-on-a-free-weekend-right-now-plus-3-more-free-to-keep-forever-if-you-claim-in-time/",
+          "title": "Steam has 7 games on a free weekend right now, plus 3 more free to keep forever if you claim in time",
+          "publisher": "PC Guide",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrS8PH-hsfZc0DipUZtZAXbppJbQGmmydVrBrG6bm-lruTpZZ48ZLhDaA1mNM"
+        }
+      ]
+    },
+    {
+      "query": "mike conley",
       "approx_searches": "1000+",
-      "published_at": "2026-12-12T03:10:00Z",
+      "published_at": "2026-12-12T03:30:00Z",
       "related_news_urls": [
-        "https://www.outsports.com/2026/12/10/24148972/san-jose-sharks-alexander-wennberg-tyler-toffoli-pride-scrimmage-lgbtq-team-trans-san-franscisco-earthquakes-hockey-nhl/",
-        "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-preview-december-11-2026",
-        "https://lakingsinsider.com/2026/12/11/12-11-preview-will-wednesday-carryover-lineup-notes-in-sj-players-on-physicality-scoring-streaks-timely-penalty-kill/"
+        "https://www.indystar.com/story/sports/nba/2026/12/11/it-was-special-and-still-is-celtics-mike-conley-jr-back-at-hinkle/93187237007/",
+        "https://bvmsports.com/2026/12/09/mike-conley-jr-son-of-an-olympic-gold-medalist-and-lifelong-friends-with-greg-oden/",
+        "https://www.newsbreak.com/indystar-the-indianapolis-star-1590690/5061155945202-former-lawrence-north-star-mike-conley-jr-discusses-returning-to-hinkle"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSROEQlNKeOrhiZhqEefTzsOSNEb7-RqrrBr-Q86rDxHgpo28eZPulwQfwApVU",
-      "image_credit": "OutSports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpiyhXvxidZ7M1P1Va9Q5D0EM9X6OxloeHH7r8CcJs-MpFtI-SywIDKt2KY6g",
+      "image_credit": "IndyStar",
       "news": [
         {
-          "url": "https://www.outsports.com/2026/12/10/24148972/san-jose-sharks-alexander-wennberg-tyler-toffoli-pride-scrimmage-lgbtq-team-trans-san-franscisco-earthquakes-hockey-nhl/",
-          "title": "Alex Wennberg moved by thank-you message from Team Trans after Sharks Pride Scrimmage",
-          "publisher": "OutSports",
+          "url": "https://www.indystar.com/story/sports/nba/2026/12/11/it-was-special-and-still-is-celtics-mike-conley-jr-back-at-hinkle/93187237007/",
+          "title": "Lawrence North's Mike Conley Jr. embracing role as Celtics' veteran voice",
+          "publisher": "IndyStar",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSROEQlNKeOrhiZhqEefTzsOSNEb7-RqrrBr-Q86rDxHgpo28eZPulwQfwApVU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpiyhXvxidZ7M1P1Va9Q5D0EM9X6OxloeHH7r8CcJs-MpFtI-SywIDKt2KY6g"
         },
         {
-          "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-preview-december-11-2026",
-          "title": "Kings at Sharks projected lineups",
-          "publisher": "NHL.com",
+          "url": "https://bvmsports.com/2026/12/09/mike-conley-jr-son-of-an-olympic-gold-medalist-and-lifelong-friends-with-greg-oden/",
+          "title": "Mike Conley Jr.: Son of an Olympic Gold Medalist and Lifelong Friends with Greg Oden",
+          "publisher": "BVM Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcs7Cji4pYdvaF_jpqIJ5z0S7sLeVmnWGRjoR6I5DsTZPaflYZ5f7zbovi_lQ"
         },
         {
-          "url": "https://lakingsinsider.com/2026/12/11/12-11-preview-will-wednesday-carryover-lineup-notes-in-sj-players-on-physicality-scoring-streaks-timely-penalty-kill/",
-          "title": "12/11 Preview - Will Wednesday Carryover? Lineup Notes in SJ + Players on Physicality, Scoring Streaks, Timely Penalty Kill",
-          "publisher": "LA Kings Insider",
+          "url": "https://www.newsbreak.com/indystar-the-indianapolis-star-1590690/5061155945202-former-lawrence-north-star-mike-conley-jr-discusses-returning-to-hinkle",
+          "title": "Former Lawrence North Star Mike Conley Jr. discusses returning to Hinkle",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwqycGU1oulpX3baKc-99J2kDlrk0pcKarDmHbIkm7iWeUrDSfUiZ9DAME98c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNwe0oiobPTP_Buyfpr70L3E3JOdNWUeGNqzEtprCIjSO8xRyRLKmsdstSpC8"
         }
       ]
     },
     {
-      "query": "kate hudson",
+      "query": "nba cup mvp",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T03:30:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-10-2026",
+        "https://www.olympics.com/en/news/nba-cup-winners-champions-mvps-finals-history",
+        "https://www.nytimes.com/athletic/7844768/2026/12/07/victor-wembanyama-spurs-nba-cup-the-bounce/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7gpVnZ0qnJ2_8AKVd8MkSoolh1FYkkH-Pp5vU0-LiutX46_53OBzacYBWCuc",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-10-2026",
+          "title": "Emirates NBA Cup MVP Ladder: Victor Wembanyama, Jayson Tatum on top before Championship",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7gpVnZ0qnJ2_8AKVd8MkSoolh1FYkkH-Pp5vU0-LiutX46_53OBzacYBWCuc"
+        },
+        {
+          "url": "https://www.olympics.com/en/news/nba-cup-winners-champions-mvps-finals-history",
+          "title": "NBA Cup winners: Every champion and MVP in tournament history — full list",
+          "publisher": "Olympics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXFkg9w8A_xK4l2ALUnQc7e6uE1Klz3iNesYu3-VY09el33KwwBwaeOfdz20M"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7844768/2026/12/07/victor-wembanyama-spurs-nba-cup-the-bounce/",
+          "title": "The Bounce: Is the NBA Cup Victor Wembanyama’s to lose?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxxEFQqlkPKdt04uhv1ZpZa4k5Z31EaObP6AQD0yZb-amt8kYGhsBxGP_a7U"
+        }
+      ]
+    },
+    {
+      "query": "uc irvine basketball",
       "approx_searches": "500+",
-      "published_at": "2026-12-12T03:10:00Z",
+      "published_at": "2026-12-12T03:30:00Z",
       "related_news_urls": [
-        "https://www.nbc.com/nbc-insider/kate-hudson-honors-mom-goldie-hawn-nbc100",
-        "https://www.instyle.com/kate-hudson-goldie-hawn-coordinate-shimmering-looks-nbc100-12367764",
-        "https://people.com/kate-hudson-praises-mom-goldie-hawn-for-giving-a-generation-of-women-the-freedom-to-be-a-little-outrageous-12367109"
+        "https://www.foxsports.com/articles/cbk/uc-irvine-takes-on-northern-iowa-seeks-4th-straight-victory",
+        "https://unipanthers.com/news/2026/12/9/mens-basketball-panther-mens-hoops-visits-uc-irvine-in-non-conference-finale",
+        "https://wcfcourier.com/sports/college/uni/mens_basketball/video_eafd604f-0bbd-5b8b-9cef-e57fdc1bee58.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcWiodQAqh8MOLxhCzJJq6acTgGWFi4AwJDguLdBKWezjDBQFmymfluzu1XUU",
-      "image_credit": "NBC TV",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk",
+      "image_credit": "FOX Sports",
       "news": [
         {
-          "url": "https://www.nbc.com/nbc-insider/kate-hudson-honors-mom-goldie-hawn-nbc100",
-          "title": "Kate Hudson Honors Mom Goldie Hawn at NBC100 in Beautiful Mother-Daughter Moment",
-          "publisher": "NBC TV",
+          "url": "https://www.foxsports.com/articles/cbk/uc-irvine-takes-on-northern-iowa-seeks-4th-straight-victory",
+          "title": "UC Irvine takes on Northern Iowa, seeks 4th straight victory",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcWiodQAqh8MOLxhCzJJq6acTgGWFi4AwJDguLdBKWezjDBQFmymfluzu1XUU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
         },
         {
-          "url": "https://www.instyle.com/kate-hudson-goldie-hawn-coordinate-shimmering-looks-nbc100-12367764",
-          "title": "Kate Hudson, 47, Wears Plunging Shimmering Gown as Mom Goldie Hawn, 81, Wows in Sheer Top for Special Night Out",
-          "publisher": "InStyle",
+          "url": "https://unipanthers.com/news/2026/12/9/mens-basketball-panther-mens-hoops-visits-uc-irvine-in-non-conference-finale",
+          "title": "Panther men’s hoops visits UC Irvine in non-conference finale",
+          "publisher": "UNI Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_QUNKrXl91A_fmgRQpD6XMdHYFw8fNJT892QnK-KpJ9px1OJ9CUAxEK5r74k"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdpUaSwjZXmQMHSMnaqTOQlB0uB6D08nBgNtStERKnIjRGw0XKkPbzql_yH_w"
         },
         {
-          "url": "https://people.com/kate-hudson-praises-mom-goldie-hawn-for-giving-a-generation-of-women-the-freedom-to-be-a-little-outrageous-12367109",
-          "title": "Kate Hudson Praises Mom Goldie Hawn for Giving a Generation of Women the Freedom to Be ‘a Little Outrageous’",
-          "publisher": "People.com",
+          "url": "https://wcfcourier.com/sports/college/uni/mens_basketball/video_eafd604f-0bbd-5b8b-9cef-e57fdc1bee58.html",
+          "title": "WATCH: UNI's Kyle Green on how Panthers will battle UC-Irvine 7-foot-9 center Oliver Rioux",
+          "publisher": "Waterloo-Cedar Falls Courier",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwH9ROGfMgrTzLTLFbvPHS9-AS8IXwI1oyrW6bxsIpX9GZlQRqh-bXD82I9rk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ_6qufoR7bMG_dX7zY_nG-zRszMFmsuVv9XaSZgXQAIORij3Lcua-4G6cuLk"
         }
       ]
     },
     {
-      "query": "riverboat",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T03:10:00Z",
-      "related_news_urls": [
-        "https://www.audacy.com/wwl/news/local/river-cruise-ship-will-be-cut-up-on-site-at-port-of-new-orleans",
-        "https://www.wwltv.com/article/news/local/river-boat-collision/american-heritage-cruise-ship-wreck-removal-update/289-9f0c0a43-5a80-4da1-9f48-35b6c9682da6",
-        "https://www.fox8live.com/2026/12/10/tanker-uses-1850s-law-consolidate-lawsuits-federal-court-cap-damage-claims/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7s1RGfoGmsYCDMwWeidFG8xWWihv6aTdB-yet_peXei01go1xs5TlG6cu9tI",
-      "image_credit": "Audacy",
-      "news": [
-        {
-          "url": "https://www.audacy.com/wwl/news/local/river-cruise-ship-will-be-cut-up-on-site-at-port-of-new-orleans",
-          "title": "River cruise ship is total loss, will be cut up on-site",
-          "publisher": "Audacy",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7s1RGfoGmsYCDMwWeidFG8xWWihv6aTdB-yet_peXei01go1xs5TlG6cu9tI"
-        },
-        {
-          "url": "https://www.wwltv.com/article/news/local/river-boat-collision/american-heritage-cruise-ship-wreck-removal-update/289-9f0c0a43-5a80-4da1-9f48-35b6c9682da6",
-          "title": "What's next for the capsized American Heritage? See when, how it will be removed",
-          "publisher": "wwltv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZQ6QwUZyRXKN8Dug2ulAvqG4o_pd13DuUUBDDQJG3uyszayte19xsBj8NRc"
-        },
-        {
-          "url": "https://www.fox8live.com/2026/12/10/tanker-uses-1850s-law-consolidate-lawsuits-federal-court-cap-damage-claims/",
-          "title": "Tanker uses 1850s law to consolidate lawsuits in federal court and cap damage claims",
-          "publisher": "FOX 8 Live WVUE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxFYUFEUuxUnNOmQYYRMlmkxV_EcodtiEzyKiNLGldXdp99OhI-K8RbF15SCs"
-        }
-      ]
-    },
-    {
-      "query": "jasmine crockett",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T03:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/politics/articles/come-one-stand-10-000-005922035.html",
-        "https://www.dallasnews.com/news/politics/article/jasmine-crockett-says-goodbye-to-congress-22577035.php",
-        "https://www.c-span.org/clip/us-house-of-representatives/rep-jasmine-crockett-d-tx-delivers-farewell-speech-on-house-floor/5212435"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTblHcYJ5jIyag28K16Js_OPQAs68_WNek-qCmbyhwMVJuIcjQwx0RksLSzD9M",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/come-one-stand-10-000-005922035.html",
-          "title": "‘I come as one but stand as 10,000’: In farewell address, Rep. Jasmine Crockett reflects on her journey and duty to country",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTblHcYJ5jIyag28K16Js_OPQAs68_WNek-qCmbyhwMVJuIcjQwx0RksLSzD9M"
-        },
-        {
-          "url": "https://www.dallasnews.com/news/politics/article/jasmine-crockett-says-goodbye-to-congress-22577035.php",
-          "title": "Crockett credits grandmother for her fiery rhetoric in farewell speech to House",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-mUUKjcnghpWURpMUfCmF6LnqalCQxUH4Jtm1wJ8VgN-jyG--JS1k9zLlvMw"
-        },
-        {
-          "url": "https://www.c-span.org/clip/us-house-of-representatives/rep-jasmine-crockett-d-tx-delivers-farewell-speech-on-house-floor/5212435",
-          "title": "Rep. Jasmine Crockett (D-TX) Delivers Farewell Speech on House Floor",
-          "publisher": "C-SPAN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE52xVBGEra-PKCfvxMiTPbUFjBq7JqAb2ELbSnxzZovopMIoUzG0wPaagGrg"
-        }
-      ]
-    },
-    {
-      "query": "prahaar",
+      "query": "sharks game",
       "approx_searches": "200+",
-      "published_at": "2026-12-12T03:00:00Z",
+      "published_at": "2026-12-12T03:30:00Z",
       "related_news_urls": [
-        "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/prahaar-ott-release-when-and-where-to-watch-rajkummar-raos-film-based-on-public-prosecutor-ujjwal-nikams-fight-for-justice-after-26/11-mumbai-attacks/articleshow/136654109.cms",
-        "https://www.telegraphindia.com/entertainment/rajkummar-raos-prahaar-the-ujjwal-nikam-story-set-to-drop-on-netflix-this-friday/cid/2193502",
-        "https://suaragarut.id/en/prahaar-netflix-streaming-release"
+        "https://www.mercurynews.com/2026/12/11/san-jose-sharks-los-angeles-kings-kiefer-sherwood-gloves/",
+        "https://sanjosehockeynow.com/san-jose-sharks-kiefer-sherwood-rematch-los-angeles-kings-brian-dumoulin/",
+        "https://bvmsports.com/2026/12/10/sharks-kiefer-sherwood-scores-slick-backhand-goal-vs-kings-nbc-sports-california/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdahY6y4MuUSNBE6W4T-uvxC-8L2S4Hj605uMl8nRJ_bK5Qd4v4qhxb1YZsSk",
-      "image_credit": "The Times of India",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRokkcSmNz-bOQcfTGloi2ZJGNsNfTVWP8H6u-GTwcVzuAy1nn2aa4fiLJYO5A",
+      "image_credit": "The Mercury News",
       "news": [
         {
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/prahaar-ott-release-when-and-where-to-watch-rajkummar-raos-film-based-on-public-prosecutor-ujjwal-nikams-fight-for-justice-after-26/11-mumbai-attacks/articleshow/136654109.cms",
-          "title": "'Prahaar' OTT release: When and where to watch Rajkummar Rao's film based on public prosecutor Ujjwal Nik",
-          "publisher": "The Times of India",
+          "url": "https://www.mercurynews.com/2026/12/11/san-jose-sharks-los-angeles-kings-kiefer-sherwood-gloves/",
+          "title": "Sharks’ Kiefer Sherwood clears up why he didn’t fight Kings defenseman",
+          "publisher": "The Mercury News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdahY6y4MuUSNBE6W4T-uvxC-8L2S4Hj605uMl8nRJ_bK5Qd4v4qhxb1YZsSk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRokkcSmNz-bOQcfTGloi2ZJGNsNfTVWP8H6u-GTwcVzuAy1nn2aa4fiLJYO5A"
         },
         {
-          "url": "https://www.telegraphindia.com/entertainment/rajkummar-raos-prahaar-the-ujjwal-nikam-story-set-to-drop-on-netflix-this-friday/cid/2193502",
-          "title": "Rajkummar Rao’s ‘Prahaar: The Ujjwal Nikam Story’ set to drop on Netflix this Friday",
-          "publisher": "Telegraph India",
+          "url": "https://sanjosehockeynow.com/san-jose-sharks-kiefer-sherwood-rematch-los-angeles-kings-brian-dumoulin/",
+          "title": "Sherwood on \"Fun Rivalry\" With Kings: Why Didn't He Fight Dumoulin? What Can Young Sharks Learn From \"High Stakes\" Games?",
+          "publisher": "San Jose Hockey Now",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDV1oKfCJHebYunrl_wENY5LXpWBpVCZTSZv5HaXsQdwn9KCA4DTqZ_5e3yKU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZzOoVqh4NWXpcvPiCrWRJQc5nrVJKgJItw-lPcrYyKORybNLnTQf663QCUAo"
         },
         {
-          "url": "https://suaragarut.id/en/prahaar-netflix-streaming-release",
-          "title": "Prahaar Begins Streaming on Netflix After Theatrical Run",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://bvmsports.com/2026/12/10/sharks-kiefer-sherwood-scores-slick-backhand-goal-vs-kings-nbc-sports-california/",
+          "title": "Sharks’ Kiefer Sherwood scores slick backhand goal vs. Kings | NBC Sports California",
+          "publisher": "BVM Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqtm3v-s1kULYPQ2z_VJQ4dZUk0VzlTM5HzBBEKh_alW9TUL1BaOWG0wfFixQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9mrmHWF2F46VrrIoB0uy9zFpU6CPp-2u41y857Vcsk_iCfZZjvSxt_EfQZ48"
         }
       ]
     },
     {
-      "query": "clavicular",
+      "query": "macklin celebrini",
       "approx_searches": "200+",
-      "published_at": "2026-12-12T03:00:00Z",
+      "published_at": "2026-12-12T03:30:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/influencer-says-she-ousted-content-173904278.html"
+        "https://www.nytimes.com/athletic/7852052/2026/12/10/sharks-kings-hit-smith-celebrini/",
+        "https://sanjosehockeynow.com/san-jose-sharks-celebrini-sherwood-trouba-sharks-locker-room/",
+        "https://sports.yahoo.com/nhl/articles/benches-empty-over-dozen-players-154321521.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEOnDruK5OeI3Ajzd2wUl7v7N5lbDYY0s9caPtQ8DlsntxQRVjj068nsVGCWs",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg5xvqzbE6EuxgoZk09oX6o0MuDV58oud2I6x2Zmw_dM42jDJ-uvlvNpKPLvc",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/influencer-says-she-ousted-content-173904278.html",
-          "title": "Influencer Says She Was Ousted From Content House After Attending Clavicular’s Camp: ‘I’d Pay $5,000 Just To Get Kicked Out’",
-          "publisher": "Yahoo",
+          "url": "https://www.nytimes.com/athletic/7852052/2026/12/10/sharks-kings-hit-smith-celebrini/",
+          "title": "Sharks’ Macklin Celebrini angry about ‘really dirty’ L.A. Kings hit on teammate",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEOnDruK5OeI3Ajzd2wUl7v7N5lbDYY0s9caPtQ8DlsntxQRVjj068nsVGCWs"
-        }
-      ]
-    },
-    {
-      "query": "oregon state basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T03:00:00Z",
-      "related_news_urls": [
-        "https://www.oregonlive.com/beavers/2026/12/oregon-state-basketball-reaches-10-0-with-ninth-best-scoring-offense-in-the-nation.html",
-        "https://sports.yahoo.com/mens-college-basketball/articles/beaver-mens-basketball-coach-joyner-162610317.html",
-        "https://247sports.com/college/oregon-state/longformarticle/analyzing-oregon-states-undefeated-basketball-roster-a-closer-look-at-all-13-beavers-294263362/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_0tiMQdirXLsSzSQOtL9RmiMqOxY6JXkc0UgG-9VdyREb_QdTL_42iQoFy1E",
-      "image_credit": "OregonLive.com",
-      "news": [
-        {
-          "url": "https://www.oregonlive.com/beavers/2026/12/oregon-state-basketball-reaches-10-0-with-ninth-best-scoring-offense-in-the-nation.html",
-          "title": "Justin Joyner: Oregon State 'left meat on the bone' in some early games",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_0tiMQdirXLsSzSQOtL9RmiMqOxY6JXkc0UgG-9VdyREb_QdTL_42iQoFy1E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg5xvqzbE6EuxgoZk09oX6o0MuDV58oud2I6x2Zmw_dM42jDJ-uvlvNpKPLvc"
         },
         {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/beaver-mens-basketball-coach-joyner-162610317.html",
-          "title": "Beaver Men's Basketball: Coach Joyner Previews Tough Upcoming Matchups",
+          "url": "https://sanjosehockeynow.com/san-jose-sharks-celebrini-sherwood-trouba-sharks-locker-room/",
+          "title": "Sharks Locker Room: Celebrini Goes Off on Anderson for Elbowing Smith, Sherwood Doesn’t Like Kings",
+          "publisher": "San Jose Hockey Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTExURohHZI9x6X0g5rGAuBCUdq6A3WvBlZC0ApIIfNAQX_eiUHTqLQOJ1BS1g"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/benches-empty-over-dozen-players-154321521.html",
+          "title": "Benches empty, over a dozen players get involved in Sharks/Kings brawl",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkioBPL7I8AZdmb_SpRgC1W62o1dKpZ2jnqJfLmGHg5YvYBPA9dApwsQ6PQeQ"
-        },
-        {
-          "url": "https://247sports.com/college/oregon-state/longformarticle/analyzing-oregon-states-undefeated-basketball-roster-a-closer-look-at-all-13-beavers-294263362/",
-          "title": "Analyzing Oregon State's undefeated basketball roster: A closer look at all 13 Beavers",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpHXqHCZFkwpNqdvO7VwzpSj1cr_J5xOm4CepHvxRFBhYLEWX9SbGAcq4lk04"
-        }
-      ]
-    },
-    {
-      "query": "paul mccartney",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T02:50:00Z",
-      "related_news_urls": [
-        "https://www.paulmccartney.com/news/paul-on-kevin-godley",
-        "https://americansongwriter.com/paul-mccartney-mourns-the-death-of-his-longtime-friend-recalls-sobering-words-from-beatles-producer-george-martin/",
-        "https://www.pennlive.com/entertainment/2026/12/beloved-rocker-who-helped-found-iconic-band-dies-at-81-the-saddest-news.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiVXbgI8TZqg7PwvfUC0whJhnhtJCmZoFAT6u0e4BhU3PZamGqIMCLCfheRp8",
-      "image_credit": "PaulMcCartney.com",
-      "news": [
-        {
-          "url": "https://www.paulmccartney.com/news/paul-on-kevin-godley",
-          "title": "News | Paul on Kevin Godley",
-          "publisher": "PaulMcCartney.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiVXbgI8TZqg7PwvfUC0whJhnhtJCmZoFAT6u0e4BhU3PZamGqIMCLCfheRp8"
-        },
-        {
-          "url": "https://americansongwriter.com/paul-mccartney-mourns-the-death-of-his-longtime-friend-recalls-sobering-words-from-beatles-producer-george-martin/",
-          "title": "Paul McCartney Mourns the Death of His Longtime Friend, Recalls Sobering Words From Beatles Producer George Martin",
-          "publisher": "American Songwriter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgtKzJ8StKi1jU52wL7eSqxD-KYUIB_HdqQ335Fjh88hGrb_tLVGKR2d8Uv94"
-        },
-        {
-          "url": "https://www.pennlive.com/entertainment/2026/12/beloved-rocker-who-helped-found-iconic-band-dies-at-81-the-saddest-news.html",
-          "title": "Beloved rocker who helped found iconic band dies at 81: ‘The saddest news’",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVGjvapNiCuyKBbcHEGR2f6HltK-6jDvhAf_sZz5Ul95wvzbLsgc-rN_YnkM"
-        }
-      ]
-    },
-    {
-      "query": "gretchen whitmer",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T02:50:00Z",
-      "related_news_urls": [
-        "https://www.freep.com/story/news/politics/2026/12/11/gretchen-whitmer-portrait-tells-story-of-her-time-in-office/93090096007/",
-        "https://www.detroitnews.com/story/news/politics/2026/12/11/gretchen-whitmer-official-portrait-unveiled-at-michigan-capitol/93191613007/",
-        "https://www.mlive.com/politics/2026/12/see-details-of-gov-whitmers-newly-unveiled-portrait-painted-by-detroit-artist-mario-moore.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNqjsK59-gc2bgUOMIRGQ3e7KiK8uDaou1d3MggiBwv-FmD3L_ySH23PHD25o",
-      "image_credit": "Detroit Free Press",
-      "news": [
-        {
-          "url": "https://www.freep.com/story/news/politics/2026/12/11/gretchen-whitmer-portrait-tells-story-of-her-time-in-office/93090096007/",
-          "title": "Gretchen Whitmer portrait unveiled at Michigan Capitol",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNqjsK59-gc2bgUOMIRGQ3e7KiK8uDaou1d3MggiBwv-FmD3L_ySH23PHD25o"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/news/politics/2026/12/11/gretchen-whitmer-official-portrait-unveiled-at-michigan-capitol/93191613007/",
-          "title": "Whitmer's portrait has 'buffs,' protesters, abortion rights sign",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3t8blxSGxA_9eIAVz9rJheBSFsRMpR6pjM4rhJHspch2G5-y30a4W4ID2iYg"
-        },
-        {
-          "url": "https://www.mlive.com/politics/2026/12/see-details-of-gov-whitmers-newly-unveiled-portrait-painted-by-detroit-artist-mario-moore.html",
-          "title": "See details of Gov. Whitmer’s newly unveiled portrait, painted by Detroit artist Mario Moore",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6AIZNVjVObpMdzL_ThZ1hW-mWBL8YeA_r3Awu58-C2fmWXRYimCY_ZTaMZQM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0lJkxf7rjcZ8j9ITaH5rclHDjeVnLm_yBvI9qY76EhOkh9C1DLkO-WbWJsOo"
         }
       ]
     }
