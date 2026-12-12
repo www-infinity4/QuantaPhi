@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T18:35:11.436447Z",
+  "checked_at": "2026-12-12T19:01:22.653343Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "haaland",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T18:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+        "https://sports.yahoo.com/soccer/articles/barcelona-cool-erling-haaland-transfer-193602353.html",
+        "https://www.bbc.com/sport/football/articles/cm8945q31ed1o"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFSQJlgx8CzzuvMC0FgrTIfrP_F_yVa8fc20tS8j1fp21H4MvD2P0FW9uN-3E",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+          "title": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFSQJlgx8CzzuvMC0FgrTIfrP_F_yVa8fc20tS8j1fp21H4MvD2P0FW9uN-3E"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/barcelona-cool-erling-haaland-transfer-193602353.html",
+          "title": "Barcelona cool Erling Haaland transfer talk as Blaugrana deem move for Man City superstar financially unrealistic despite guilty verdict",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqYWwBigXgasQ1ZyixGpF61eLnSkg_qFZjVZTgOktfHVkxOITPZVuDNATTaqM"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/articles/cm8945q31ed1o",
+          "title": "Football gossip: Haaland, Nusa, Cisse, Kroupi, Abraham, Chevalier, Esposito, Vinicius, Hutchinson, Raum, Fernandez",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1ql-hQzrtbGJ6j2T4ngowlqOXLNLy0IiDRSnyG0NjZEPAa7ZCiVUKKW-aNDU"
+        }
+      ]
+    },
+    {
+      "query": "warner bros box office flop",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T18:40:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66148014/?ref_=ttnw_art_perm",
+        "https://screenrant.com/the-cat-in-the-hat-2026-box-office-theater-removal-week-6/",
+        "https://variety.com/lists/worst-movies-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWwkF92BTtolTLi0GGCkdA_eE5e-KHrO-PWgShoExw39SF0X2fpPeZ9Uwj3x8",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66148014/?ref_=ttnw_art_perm",
+          "title": "Warner Bros.' $90 Million Flop Officially Exits 1,300+ Theaters In Just 2 Weeks",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWwkF92BTtolTLi0GGCkdA_eE5e-KHrO-PWgShoExw39SF0X2fpPeZ9Uwj3x8"
+        },
+        {
+          "url": "https://screenrant.com/the-cat-in-the-hat-2026-box-office-theater-removal-week-6/",
+          "title": "Warner Bros' First Post-Merger Flop Removed From 624 Theaters After Month Of Not Earning Budget Back",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmsctb1hty3-sAnQN1h2graS32EZQLYol7WcEQxS1Az9yqRnSNcicTUzWvI2A"
+        },
+        {
+          "url": "https://variety.com/lists/worst-movies-2026/",
+          "title": "The Worst Movies of 2026",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT8ebq7VO4j0XM5AOxd-MPCyTfksmsSx3SBhk56z7rYveM2Qk_uJb359mokAA"
+        }
+      ]
+    },
+    {
+      "query": "simone biles",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T18:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-stuns-shiny-black-003428387.html",
+        "https://www.purewow.com/news/simone-biles-nbc100",
+        "https://www.sportsbusinessjournal.com/Articles/2026/12/11/olympics-highlighted-during-nbc100-show-with-la28-getting-promotion/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyLaFY8HrNWKSW484IkAbCsUyHMfxA0LBjLHADYKdYcL24kCkqTCBQqlcnAZk",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-stuns-shiny-black-003428387.html",
+          "title": "Simone Biles stuns in shiny black halter-neck dress at NBC100 celebration",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyLaFY8HrNWKSW484IkAbCsUyHMfxA0LBjLHADYKdYcL24kCkqTCBQqlcnAZk"
+        },
+        {
+          "url": "https://www.purewow.com/news/simone-biles-nbc100",
+          "title": "Simone Biles Sparkles in a Slinky Sheer Halter Maxi Dress",
+          "publisher": "PureWow",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKLm2EbAKaKTQnttdOWVYhWuFngJpV_SbPre_etbW-B764ccpaeW4xqmbtLmk"
+        },
+        {
+          "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/11/olympics-highlighted-during-nbc100-show-with-la28-getting-promotion/",
+          "title": "Olympics highlighted during NBC100 show, with LA28 getting promotion",
+          "publisher": "Sports Business Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsS2gN_ETS_lQ9S2E1pXQzP9_UFvle2bh0rhNOsdqdOYf5EFVlUq18isnU0wc"
+        }
+      ]
+    },
+    {
+      "query": "high point basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T18:30:00Z",
+      "related_news_urls": [
+        "https://www.ncaa.com/news/basketball-men/article/2026-12-11/high-point-miami-ohio-headline-marquee-weekend-mid-major-mens-basketball",
+        "https://www.sportsgambler.com/betting-tips/basketball/miami-ohio-redhawks-vs-high-point-panthers-prediction-odds-2026-12-12/",
+        "https://bustingbrackets.com/high-point-basketball-is-closing-in-on-big-south-history-ahead-of-fascinating-mid-major-showdown-basketball"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz5owbukrd1-oXR3zy0Xh3XDR-B_UwrlAlLXonNPuUjk5lCG1pcvT7QPmbqEo",
+      "image_credit": "NCAA.com",
+      "news": [
+        {
+          "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-11/high-point-miami-ohio-headline-marquee-weekend-mid-major-mens-basketball",
+          "title": "High Point, Miami (Ohio) headline a marquee weekend for mid-major men's basketball",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz5owbukrd1-oXR3zy0Xh3XDR-B_UwrlAlLXonNPuUjk5lCG1pcvT7QPmbqEo"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/miami-ohio-redhawks-vs-high-point-panthers-prediction-odds-2026-12-12/",
+          "title": "Miami (OH) vs High Point Prediction, Picks & Odds | 12 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc"
+        },
+        {
+          "url": "https://bustingbrackets.com/high-point-basketball-is-closing-in-on-big-south-history-ahead-of-fascinating-mid-major-showdown-basketball",
+          "title": "High Point basketball is closing in on Big South history ahead of fascinating mid-major showdown",
+          "publisher": "Busting Brackets",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkxyGiHQe1C1GPdKL4xmec8KfjKgVlv4ZNJwKxnfUc0hCO4nKEV_KCtuUEtYI"
+        }
+      ]
+    },
     {
       "query": "barca game",
       "approx_searches": "500+",
@@ -13,7 +153,7 @@
       "related_news_urls": [
         "https://sports.yahoo.com/soccer/articles/hansi-flick-barcelona-one-match-084000275.html",
         "https://www.yardbarker.com/soccer/articles/a_134_year_old_record_on_the_line_barcelona_ready_to_make_history/s1_17790_44700855",
-        "https://www.nytimes.com/athletic/7856990/2026/12/12/barcelona-vs-malaga-cf-stream-how-to-watch-la-liga-dec-12/"
+        "https://www.espn.com/video/clip/_/id/50761651/fermin-lopez-finds-back-net-barcelona"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz0VCWSPvjxgNlGha4w6mlrwpGHSqPYuJOX0yJRf5eLXfKUAmWD-R4d9ooS2I",
       "image_credit": "Yahoo Sports",
@@ -33,11 +173,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8fJGQtpIE4tqEdx9itoNvHyrAbsJ4vEfXgVD7yFRvALPhiLXIsSxqWQ1ymmQ"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7856990/2026/12/12/barcelona-vs-malaga-cf-stream-how-to-watch-la-liga-dec-12/",
-          "title": "How to watch Barcelona vs. Málaga CF in the U.S.: TV channel and streaming options for December 12 - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://www.espn.com/video/clip/_/id/50761651/fermin-lopez-finds-back-net-barcelona",
+          "title": "Fermín López finds the back of the net for Barcelona",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSph2tse7HcEpYAXQxVUZzC489tIlUYQF6C2iEK_mufxneGJNqBWbVbe9k4ch8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJYK6ZaZqMV74RDTfCoUByYgFmERGbLDqTIQcc2AQSD-ArrE1HAb1XX7iChtk"
+        }
+      ]
+    },
+    {
+      "query": "mandarin high school football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T18:20:00Z",
+      "related_news_urls": [
+        "https://www.news4jax.com/sports/varsity4/2026/12/11/mandarin-high-mustangs-enjoy-chilly-send-off-for-class-5a-state-championship-game/",
+        "https://www.si.com/high-school/florida/armwood-vs-mandarin-live-updates-florida-high-school-football-class-5a-state-championship-game-01m9eph28ehw",
+        "https://primetimepreps.com/2026/12/11/armwoods-defense-meets-mandarins-2000-yard-back-for-5a-title/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmTcPQb35en-27q4UlyGBp_MOVXRTzqvAZfVdGuWLDCqRnPioXymMY7okQvQA",
+      "image_credit": "News4JAX",
+      "news": [
+        {
+          "url": "https://www.news4jax.com/sports/varsity4/2026/12/11/mandarin-high-mustangs-enjoy-chilly-send-off-for-class-5a-state-championship-game/",
+          "title": "Mandarin High Mustangs enjoy chilly send-off for Class 5A state championship game",
+          "publisher": "News4JAX",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmTcPQb35en-27q4UlyGBp_MOVXRTzqvAZfVdGuWLDCqRnPioXymMY7okQvQA"
+        },
+        {
+          "url": "https://www.si.com/high-school/florida/armwood-vs-mandarin-live-updates-florida-high-school-football-class-5a-state-championship-game-01m9eph28ehw",
+          "title": "Armwood vs. Mandarin Live Updates: Florida High School Football Class 5A State Championship Game",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpoet9DCF5Yd-0pKC9Zf6CwnNz6pqVz15cAgwaiCtD9qZ5nWCSp97xn38vhw8"
+        },
+        {
+          "url": "https://primetimepreps.com/2026/12/11/armwoods-defense-meets-mandarins-2000-yard-back-for-5a-title/",
+          "title": "Armwood’s defense meets Mandarin’s 2,000-yard back for 5A title",
+          "publisher": "Prime Time Preps",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPEKCKx12OaOmvZf-ao4YcQXMJvOwTTpYczkZ9y5juFXvBt1xuhaLNxnwPn0Y"
         }
       ]
     },
@@ -46,26 +221,19 @@
       "approx_searches": "200+",
       "published_at": "2026-12-12T18:20:00Z",
       "related_news_urls": [
-        "https://www.accuweather.com/en/weather-forecasts/dry-stretch-with-periodic-santa-ana-to-persist-through-this-weekend-for-southern-california/1969646",
-        "https://www.latimes.com/california/story/2026-12-08/santa-ana-winds-spark-concerns-of-power-outages-downed-trees",
-        "https://ktla.com/weather/wind-gusts-up-to-50-mph-dangerous-surf-expected-across-southern-california/"
+        "https://www.10news.com/homepage-showcase/san-diegos-december-12th-forecast-sunny-saturday-gusty-santa-ana-winds-return-to-mountains-and-deserts",
+        "https://ktla.com/weather/wind-gusts-up-to-50-mph-dangerous-surf-expected-across-southern-california/",
+        "https://www.latimes.com/california/story/2026-12-08/santa-ana-winds-spark-concerns-of-power-outages-downed-trees"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnVjLrgelUH1bQzdiVqdFUflwSF8hZqqI1hLGz2nCglfqv49yuf5wtLd6T_4c",
-      "image_credit": "AccuWeather",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0Q6E5TMEuHm9cYuOM-72F3bYGa3h4tP8OdZnLxStF-1CfZjE9100Jzd3gymw",
+      "image_credit": "10News.com",
       "news": [
         {
-          "url": "https://www.accuweather.com/en/weather-forecasts/dry-stretch-with-periodic-santa-ana-to-persist-through-this-weekend-for-southern-california/1969646",
-          "title": "Dry stretch with periodic Santa Ana to persist through this weekend for Southern California",
-          "publisher": "AccuWeather",
+          "url": "https://www.10news.com/homepage-showcase/san-diegos-december-12th-forecast-sunny-saturday-gusty-santa-ana-winds-return-to-mountains-and-deserts",
+          "title": "San Diego's December 12th Forecast: Sunny Saturday, gusty Santa Ana winds return to mountains and deserts",
+          "publisher": "10News.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnVjLrgelUH1bQzdiVqdFUflwSF8hZqqI1hLGz2nCglfqv49yuf5wtLd6T_4c"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-12-08/santa-ana-winds-spark-concerns-of-power-outages-downed-trees",
-          "title": "Santa Ana winds spark concerns of power outages and downed trees",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_7FlqTkxeXYtBAZNrfACe4u7DB21OvV2u9kfC5V1azc18Bf8EmtbmZ1EGne4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0Q6E5TMEuHm9cYuOM-72F3bYGa3h4tP8OdZnLxStF-1CfZjE9100Jzd3gymw"
         },
         {
           "url": "https://ktla.com/weather/wind-gusts-up-to-50-mph-dangerous-surf-expected-across-southern-california/",
@@ -73,47 +241,54 @@
           "publisher": "KTLA",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQEMQPG1moRFPXVSPz_ENGzIuxPk-sNJ9RbUmTvOhGhoFdYbY-LRceLk1uU3g"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-08/santa-ana-winds-spark-concerns-of-power-outages-downed-trees",
+          "title": "Santa Ana winds spark concerns of power outages and downed trees",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_7FlqTkxeXYtBAZNrfACe4u7DB21OvV2u9kfC5V1azc18Bf8EmtbmZ1EGne4"
         }
       ]
     },
     {
       "query": "al-nassr vs al shabab fc standings",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-12T18:10:00Z",
       "related_news_urls": [
-        "https://www.goal.com/en/news/video-ronaldo-leads-al-nassr-comeback-against-al-shabab-as-they-storm-to-the-top-of-the-roshn-league/blt2b09071448bf15fb",
-        "https://www.besoccer.com/new/how-many-goals-does-cristiano-ronaldo-need-to-reach-1000-1446059",
-        "https://reporteri.net/sports/ronaldo-messi-rivalry-nears-end/"
+        "https://www.espn.com/soccer/story/_/id/50761904/cristiano-ronaldo-goal-989-al-nassr-al-shabab",
+        "https://www.goal.com/en/news/cristiano-ronaldo-11-goals-from-1-000-but-tensions-flare-with-ali-al-bulaihi-their-history/bltd0e2932cb9ff16ad",
+        "https://bleacherreport.com/articles/25543211-cristiano-ronaldo-reacts-missing-out-goal-opportunity-teammate-scores-trending-video"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEVfW52whdDgsBcpY54-nnUR9iNwnuc1O_hIHnr-mAjn_-Ppj93MKEAchgZS4",
-      "image_credit": "Goal.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzGfnUM8ukNC8KG4_e4AhJPch2dnx5TrwSjs1f9ZRsRJdyVMqKCgCguiMfyZ0",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.goal.com/en/news/video-ronaldo-leads-al-nassr-comeback-against-al-shabab-as-they-storm-to-the-top-of-the-roshn-league/blt2b09071448bf15fb",
-          "title": "Video: Ronaldo leads Al-Nassr comeback against Al-Shabab as they storm to the top of the Roshn League",
+          "url": "https://www.espn.com/soccer/story/_/id/50761904/cristiano-ronaldo-goal-989-al-nassr-al-shabab",
+          "title": "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzGfnUM8ukNC8KG4_e4AhJPch2dnx5TrwSjs1f9ZRsRJdyVMqKCgCguiMfyZ0"
+        },
+        {
+          "url": "https://www.goal.com/en/news/cristiano-ronaldo-11-goals-from-1-000-but-tensions-flare-with-ali-al-bulaihi-their-history/bltd0e2932cb9ff16ad",
+          "title": "Cristiano Ronaldo 11 goals from 1,000, but tensions flare with Ali Al-Bulaihi: their history",
           "publisher": "Goal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEVfW52whdDgsBcpY54-nnUR9iNwnuc1O_hIHnr-mAjn_-Ppj93MKEAchgZS4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Tsbc9fHVGUSEWWIBtfkgs1YTD4k4EMhTuk2qx1delZ5P8Gsus1yIo0KSpYI"
         },
         {
-          "url": "https://www.besoccer.com/new/how-many-goals-does-cristiano-ronaldo-need-to-reach-1000-1446059",
-          "title": "How many goals does Cristiano Ronaldo need to reach 1,000?",
-          "publisher": "BeSoccer Livescore",
+          "url": "https://bleacherreport.com/articles/25543211-cristiano-ronaldo-reacts-missing-out-goal-opportunity-teammate-scores-trending-video",
+          "title": "Cristiano Ronaldo Reacts to Missing Out on Goal Opportunity as Teammate Scores in Trending Video",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxUfbF0Hm7D-Nu1f8sI8BhWbaEoTOY-DWOEQqwfq9SrFh0AGebYgmwdbJ_cR8"
-        },
-        {
-          "url": "https://reporteri.net/sports/ronaldo-messi-rivalry-nears-end/",
-          "title": "Ronaldo Eyes 1,000 Goals as Messi Weighs a Break: An Era Is Ending",
-          "publisher": "Reporteri.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvh6BHSMFrEkhl1bv-qBjUOv5-_5bPhpHRv_l2e0uTBUBCSeh1orLjyNmbL9U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkkYvsMeMPvS6HLvuyjhv-o4WelxzjIggctd0gv8JypB9Oj7lYnl-DQ-t1Wv8"
         }
       ]
     },
     {
       "query": "málaga cf vs fc barcelona lineups",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-12T18:10:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/soccer/articles/m-laga-vs-barcelona-la-143000768.html",
@@ -151,20 +326,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-12T18:10:00Z",
       "related_news_urls": [
-        "https://www.marca.com/futbol/premier-league/m-city-chelsea/2026/12/12/01_0106_20261212_43_8-directo.html",
         "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-manchester-city-y-el-chelsea-12-12-2026",
-        "https://elpais.com/deportes/futbol/2026-12-11/xabi-alonso-se-mete-en-el-volcan-maresca.html"
+        "https://elpais.com/deportes/futbol/2026-12-11/xabi-alonso-se-mete-en-el-volcan-maresca.html",
+        "https://www.premierleague.com/es/news/4790105/man-city-vs-chelsea-una-rivalidad-llena-de-jugadores-latinos"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPKIk13U72ow6lP1cTKs4cINpyK9VbRF4rZBbWk7zMHh4kLR-V-xP6a7vDzQI",
-      "image_credit": "MARCA",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS51o_mNxIBSp0EewAemdGT5sZdzfGdfecPtdGV9tYohz2nf-3u4zGF199PwFY",
+      "image_credit": "Sports Illustrated",
       "news": [
-        {
-          "url": "https://www.marca.com/futbol/premier-league/m-city-chelsea/2026/12/12/01_0106_20261212_43_8-directo.html",
-          "title": "Manchester City - Chelsea en directo | Última hora de Premier League en vivo hoy",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPKIk13U72ow6lP1cTKs4cINpyK9VbRF4rZBbWk7zMHh4kLR-V-xP6a7vDzQI"
-        },
         {
           "url": "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-manchester-city-y-el-chelsea-12-12-2026",
           "title": "Las posibles alineaciones titulares del partido entre el Manchester City y el Chelsea",
@@ -178,181 +346,13 @@
           "publisher": "EL PAÍS",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK8APv7VRLIb1R8ivTx6M88zjfFm5ZpJUqPXVG-JvS31jeNxmgqbUVp2F1WLw"
-        }
-      ]
-    },
-    {
-      "query": "kevin feige",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T18:00:00Z",
-      "related_news_urls": [
-        "https://www.thewrap.com/creative-content/movies/kevin-feige-recalls-realizing-the-avengers-was-going-to-work/",
-        "https://people.com/simu-liu-says-he-cherished-every-moment-with-the-late-patrick-stewart-on-avengers-doomsday-set-exclusive-12361034",
-        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/vanessa-kirby-recalls-watching-patrick-202336588.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTB8sZ7zDa_70eFmuS1TsLFo_178F-zbB2sQLCPotjoBjl6Hf04dsiXRAOSCQ",
-      "image_credit": "TheWrap",
-      "news": [
-        {
-          "url": "https://www.thewrap.com/creative-content/movies/kevin-feige-recalls-realizing-the-avengers-was-going-to-work/",
-          "title": "Marvel’s Kevin Feige Recalls the Moment He Realized ‘The Avengers’ Was ‘Going to Work’",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTB8sZ7zDa_70eFmuS1TsLFo_178F-zbB2sQLCPotjoBjl6Hf04dsiXRAOSCQ"
         },
         {
-          "url": "https://people.com/simu-liu-says-he-cherished-every-moment-with-the-late-patrick-stewart-on-avengers-doomsday-set-exclusive-12361034",
-          "title": "Simu Liu Says He ‘Cherished Every Moment’ with the Late Patrick Stewart on Avengers: Doomsday Set (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://www.premierleague.com/es/news/4790105/man-city-vs-chelsea-una-rivalidad-llena-de-jugadores-latinos",
+          "title": "Man City vs. Chelsea, una rivalidad llena de jugadores latinos",
+          "publisher": "Premier League",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjjK0YW_rlUPcaW8wXsowM8vMh_6oCpej3gu0QvrODmNn4vw2KYVN75UghsCI"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/vanessa-kirby-recalls-watching-patrick-202336588.html",
-          "title": "Vanessa Kirby Recalls Watching Patrick Stewart Do ‘20 Takes in a Row’ Filming “Avengers:” “Doomsday”: ‘Perfection’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFERoQviHUdIot5_whocPbGCoVQUyAOOTse1dTGhpSqAovCQzxQZ7J0BdImVU"
-        }
-      ]
-    },
-    {
-      "query": "levi colwill",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T18:00:00Z",
-      "related_news_urls": [
-        "https://www.independent.co.uk/sport/football/levi-colwill-booked-kicking-ball-man-city-chelsea-b3101668.html",
-        "https://www.thesun.co.uk/sport/41373076/chelsea-fans-assist-cole-palmer-man-city/",
-        "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtl_lxs2D9inub4k0_2KZYfWP8JPyGJ4ktXiki5_92rGrDaqVZYJJ0dFHt_JA",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.independent.co.uk/sport/football/levi-colwill-booked-kicking-ball-man-city-chelsea-b3101668.html",
-          "title": "‘I’m not having it’: Why was Levi Colwill booked for celebrating goal v Man City?",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtl_lxs2D9inub4k0_2KZYfWP8JPyGJ4ktXiki5_92rGrDaqVZYJJ0dFHt_JA"
-        },
-        {
-          "url": "https://www.thesun.co.uk/sport/41373076/chelsea-fans-assist-cole-palmer-man-city/",
-          "title": "Chelsea fans say Cole Palmer 'deserves the assist' for what he did before Levi Colwill goal at Man City",
-          "publisher": "The Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ5-FPRDYixym2rPUyrDsc-ryWMYnDHc7DfYzRbgRDtXE4JKsPjk-WGEYcH8w"
-        },
-        {
-          "url": "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates",
-          "title": "Manchester City v Chelsea: Premier League – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbfIhcuSR770TaHAcLpEB2uuvd8z4J9p9VXvZoaVZpymITTJR1k6Ki5g5FSmw"
-        }
-      ]
-    },
-    {
-      "query": "primera división de arabia saudita",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T18:00:00Z",
-      "related_news_urls": [
-        "https://m.dongqiudi.com/es/live/al-nassr-fc-vs-al-shabab-fc/50002899-50002901",
-        "https://bolavip.com/mx/futbol-internacional/donde-ver-en-vivo-a-cristiano-ronaldo-en-al-nassr-vs-al-shabab-por-la-saudi-pro-league-2026-27-tv-y-streaming",
-        "https://www.goal.com/es-mx/noticias/al-amri-la-ultima-victima-la-defensa-del-al-nassr-se-desmorona-por-las-lesiones/blted9142f713d4d52b"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc",
-      "image_credit": "懂球帝",
-      "news": [
-        {
-          "url": "https://m.dongqiudi.com/es/live/al-nassr-fc-vs-al-shabab-fc/50002899-50002901",
-          "title": "Al Nassr FC vs Al-Shabab FC en vivo: horario, alineaciones y marcador en directo (Liga Profesional Saudí) | All Football",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
-        },
-        {
-          "url": "https://bolavip.com/mx/futbol-internacional/donde-ver-en-vivo-a-cristiano-ronaldo-en-al-nassr-vs-al-shabab-por-la-saudi-pro-league-2026-27-tv-y-streaming",
-          "title": "Dónde ver EN VIVO a Cristiano Ronaldo en Al-Nassr vs. Al-Shabab por la Saudi Pro League 2026-27: TV y strea...",
-          "publisher": "Bolavip México",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSG-7HwBkV6TRMQgaX7SJ5cA3LBjNRBW5wKaYnBmd7ZtezK7E-o-3jEh25_5Q"
-        },
-        {
-          "url": "https://www.goal.com/es-mx/noticias/al-amri-la-ultima-victima-la-defensa-del-al-nassr-se-desmorona-por-las-lesiones/blted9142f713d4d52b",
-          "title": "Al-Amri, la última víctima: la defensa del Al Nassr se desmorona por las lesiones",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfuXYPOelgfl5ADa05NUwH9kT-ecbEYUityakL_3AnhBXlWuWe5GXBZP7TBRI"
-        }
-      ]
-    },
-    {
-      "query": "danny welbeck",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T17:50:00Z",
-      "related_news_urls": [
-        "https://www.talkchelsea.net/news/alonso-veteran-summer-transfer-helping-chelsea/",
-        "https://readchelsea.com/2026/12/12/alonso-on-how-emegha-is-benefiting-from-welbeck-guidance/",
-        "https://www.yardbarker.com/soccer/articles/chelseas_3_0_win_showed_why_alonso_should_rethink_his_front_line_for_man_city_clash/s1_15953_44671046"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLIUxpsGE9Xx45LkJEleFhMa_AEjmWiLtyZ1ySQvr2K1DqBM2gAwXr4My-0Lg",
-      "image_credit": "Talk Chelsea",
-      "news": [
-        {
-          "url": "https://www.talkchelsea.net/news/alonso-veteran-summer-transfer-helping-chelsea/",
-          "title": "Alonso on how veteran summer transfers are helping Chelsea's next generation",
-          "publisher": "Talk Chelsea",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLIUxpsGE9Xx45LkJEleFhMa_AEjmWiLtyZ1ySQvr2K1DqBM2gAwXr4My-0Lg"
-        },
-        {
-          "url": "https://readchelsea.com/2026/12/12/alonso-on-how-emegha-is-benefiting-from-welbeck-guidance/",
-          "title": "Alonso says Welbeck is helping Emegha develop as Chelsea strikers compete for a place",
-          "publisher": "Read Chelsea",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPmYhtw0iGI8glfH6_8ut6CpJQWBc_t9fg1vchOvn0VmnfGdbCtaK88McpcpY"
-        },
-        {
-          "url": "https://www.yardbarker.com/soccer/articles/chelseas_3_0_win_showed_why_alonso_should_rethink_his_front_line_for_man_city_clash/s1_15953_44671046",
-          "title": "Chelsea’s 3-0 win showed why Alonso should rethink his front line for Man City clash",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfOVoIe6exn-tgk0feYYTEmUwcH0uKEi1nEcGnh3wfBfRAI-7-OBhtMJIQ1G0"
-        }
-      ]
-    },
-    {
-      "query": "aaron rodgers car",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T17:50:00Z",
-      "related_news_urls": [
-        "https://triblive.com/sports/dealership-owner-says-former-steeler-aaron-rodgers-left-borrowed-car-at-airport-with-keys-inside/",
-        "https://sports.yahoo.com/nfl/article/aaron-rodgers-allegedly-abandoned-loaner-car-at-pittsburgh-airport-following-steelers-release-150605191.html",
-        "https://www.wtae.com/article/aaron-rodgers-car-abandoned-airport/74662633"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb666cUp6vvCLY-qU7MTii2dGLYDDnZJB_PBYJaHBmB72P3BvDdA3vW7dvXeg",
-      "image_credit": "TribLIVE.com",
-      "news": [
-        {
-          "url": "https://triblive.com/sports/dealership-owner-says-former-steeler-aaron-rodgers-left-borrowed-car-at-airport-with-keys-inside/",
-          "title": "Dealership owner says former Steeler Aaron Rodgers left borrowed car at airport with keys inside",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb666cUp6vvCLY-qU7MTii2dGLYDDnZJB_PBYJaHBmB72P3BvDdA3vW7dvXeg"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/article/aaron-rodgers-allegedly-abandoned-loaner-car-at-pittsburgh-airport-following-steelers-release-150605191.html",
-          "title": "Aaron Rodgers allegedly abandoned loaner car at Pittsburgh airport following Steelers' release",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG3uufJutRfi72Nd4u50HNtrUd9Jkj3vUVBrDm57K2YcGRynrLVSSSHEp4xWE"
-        },
-        {
-          "url": "https://www.wtae.com/article/aaron-rodgers-car-abandoned-airport/74662633",
-          "title": "\"He left the car a disaster\": Pittsburgh dealership claims Aaron Rodgers abandoned car at airport",
-          "publisher": "WTAE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZT1sb-FQ7gKZKnc_IKSKeB0qwaGfS-DDCmJc4k0Q66VRibPRXGVNzYhWBc9w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2GTGXyfqjsF4UXXhni8cMjjgV-sFNP0-eMkE8I0ECYefijBHY1KtKTMsWzwg"
         }
       ]
     }
