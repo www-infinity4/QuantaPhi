@@ -3,12 +3,327 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T13:31:25.864266Z",
+  "checked_at": "2026-12-12T14:01:40.904914Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "calvin johnson",
+      "query": "dortmund vs augsburg",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T13:40:00Z",
+      "related_news_urls": [
+        "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-fc-augsburg-im-live-ticker-6b1d3aa78324fcf23b741989",
+        "https://www.fussballdaten.de/news/kovac-kann-aufatmen-drei-bvb-profis-comeback/",
+        "https://www.radioeins.com/baums-erinnerungen-an-ein-dortmunder-stadionhighlight-2174342/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStCGsk1VK_H9l6cdlTeJIhvK3qQaCC6OtPCBctBKKhwR4EwXuV67oUog4eWYM",
+      "image_credit": "Sport Bild",
+      "news": [
+        {
+          "url": "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-fc-augsburg-im-live-ticker-6b1d3aa78324fcf23b741989",
+          "title": "Bundesliga heute: Borussia Dortmund – FC Augsburg im Live-Ticker",
+          "publisher": "Sport Bild",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStCGsk1VK_H9l6cdlTeJIhvK3qQaCC6OtPCBctBKKhwR4EwXuV67oUog4eWYM"
+        },
+        {
+          "url": "https://www.fussballdaten.de/news/kovac-kann-aufatmen-drei-bvb-profis-comeback/",
+          "title": "Kovač kann aufatmen – drei BVB-Profis vor dem Comeback",
+          "publisher": "fussballdaten.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnlK3ymmEKccCgKmueOmS4gxr7GL_FEnAxomQ4AkB2BMGj9tg0vGabCYJER70"
+        },
+        {
+          "url": "https://www.radioeins.com/baums-erinnerungen-an-ein-dortmunder-stadionhighlight-2174342/",
+          "title": "Baums Erinnerungen an ein Dortmunder Stadionhighlight",
+          "publisher": "www.radioeins.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzkFDL5offkYtRfJ_AxT7ED3nTgPzyw6OHsqpTSiY609RAqdXNWOiCto3YpTk"
+        }
+      ]
+    },
+    {
+      "query": "tiffany stratton",
       "approx_searches": "200+",
+      "published_at": "2026-12-12T13:40:00Z",
+      "related_news_urls": [
+        "https://www.wwe.com/wwe-women-s-champion-tiffany-stratton-vs-chelsea-green",
+        "https://www.newsbreak.com/f4wonline-360490534/5049139688317-women-s-title-match-official-for-wwe-wrestlepalooza",
+        "https://www.postwrestling.com/2026/12/04/tiffany-stratton-to-defend-wwe-womens-championship-at-wrestlepalooza/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX2Ng6pSPczwJ7NnBjwmR5JvHSQqTOpORceihkJ45h7LKV5Lk1pSsR0ZtFSJo",
+      "image_credit": "WWE",
+      "news": [
+        {
+          "url": "https://www.wwe.com/wwe-women-s-champion-tiffany-stratton-vs-chelsea-green",
+          "title": "WWE Women's Champion Tiffany Stratton vs. Chelsea Green",
+          "publisher": "WWE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX2Ng6pSPczwJ7NnBjwmR5JvHSQqTOpORceihkJ45h7LKV5Lk1pSsR0ZtFSJo"
+        },
+        {
+          "url": "https://www.newsbreak.com/f4wonline-360490534/5049139688317-women-s-title-match-official-for-wwe-wrestlepalooza",
+          "title": "Women’s title match official for WWE Wrestlepalooza",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPuY0qTF9fW8mf6BU9HX-RRwvCDiq771FqFQjObQM3tAchJY7gebwRB5uZwv0"
+        },
+        {
+          "url": "https://www.postwrestling.com/2026/12/04/tiffany-stratton-to-defend-wwe-womens-championship-at-wrestlepalooza/",
+          "title": "Tiffany Stratton to defend WWE Women’s Championship at Wrestlepalooza",
+          "publisher": "POST Wrestling",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgi86MC2KUeY46nIL2ri4Sa9iB8OGqN2yOc0azSfszTf2Q0AgAaWPPhxKrqIg"
+        }
+      ]
+    },
+    {
+      "query": "cagliari vs venezia",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T13:40:00Z",
+      "related_news_urls": [
+        "https://www.fubo.tv/news/canada/cagliari-vs-venezia-live-stream-how-to-watch-italian-serie-a-in-canada-dec-12-2026/",
+        "https://sports.yahoo.com/soccer/articles/serie-cagliari-vs-venezia-confirmed-130000629.html",
+        "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261212-cagliari-vs-venezia-lineups-prediction-betting-picks-odds"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1nSnQCwxH3hgraWuegM1Tla4fEr1tca4bekAg5_zzcjlxZdvO-QqRpDtnugo",
+      "image_credit": "Fubo",
+      "news": [
+        {
+          "url": "https://www.fubo.tv/news/canada/cagliari-vs-venezia-live-stream-how-to-watch-italian-serie-a-in-canada-dec-12-2026/",
+          "title": "Cagliari vs Venezia Live Stream: How to Watch Italian Serie A in Canada (Dec. 12, 2026)",
+          "publisher": "Fubo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1nSnQCwxH3hgraWuegM1Tla4fEr1tca4bekAg5_zzcjlxZdvO-QqRpDtnugo"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/serie-cagliari-vs-venezia-confirmed-130000629.html",
+          "title": "Serie A: Cagliari vs. Venezia – confirmed line-ups, live updates",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDRNy-VIodoXGy5x8CGKrVz8XS8LzXo8xP8_0fzWde64Tt4_GEdusRjX-ytV8"
+        },
+        {
+          "url": "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261212-cagliari-vs-venezia-lineups-prediction-betting-picks-odds",
+          "title": "Cagliari vs Venezia Lineups, Prediction, Betting Picks & Odds",
+          "publisher": "Oddschecker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlCb_CC-UFq_zvGozYEfgznXVzVzyWKsPYD9mRhq-5n5IdU1mH_zPr7IIqXOo"
+        }
+      ]
+    },
+    {
+      "query": "super bowl",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T13:40:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-sports/bobby-burrack-recent-history-suggests-two-teams-might-super-bowl-contenders-season",
+        "https://sports.yahoo.com/nfl/articles/colin-cowherd-names-three-nfl-183000392.html",
+        "https://www.fox.com/watch/clip/fmc-zeflwn0oge1i6sle/colin-cowherd-why-the-minnesota-vikings-are-legitimate-nfc-contenders"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQINyr9AfluE-s2wN0h33KY15OpqszP3R_hjF0IpMQhrw-TvdXCi_xl-55KBPI",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-sports/bobby-burrack-recent-history-suggests-two-teams-might-super-bowl-contenders-season",
+          "title": "Recent history suggests only two teams might be Super Bowl contenders this season | Bobby Burack",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQINyr9AfluE-s2wN0h33KY15OpqszP3R_hjF0IpMQhrw-TvdXCi_xl-55KBPI"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/colin-cowherd-names-three-nfl-183000392.html",
+          "title": "Colin Cowherd names the three NFL teams he thinks are most likely to win the Super Bowl this season",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZU_VVIGCDqh78UYFYc7TUPc1wMEM2GibF-aIOpj20oT0JrS01igonLAO4FYM"
+        },
+        {
+          "url": "https://www.fox.com/watch/clip/fmc-zeflwn0oge1i6sle/colin-cowherd-why-the-minnesota-vikings-are-legitimate-nfc-contenders",
+          "title": "Watch Colin Cowherd: Why the Minnesota Vikings are legitimate NFC contenders - The Herd with Colin Cowherd",
+          "publisher": "FOX One",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmdBBl0uNW4TEMQBLt3DBP27iZ-C7n13eT_RNtDq1oCstVpyyh17VRozTD9tA"
+        }
+      ]
+    },
+    {
+      "query": "drew mestemaker",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T13:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+        "https://sports.yahoo.com/college-football/articles/drew-mestemaker-looming-choice-hangs-183722106.html",
+        "https://247sports.com/college/oklahoma-state/article/osu-cowboys-football-quaterback-drew-mestemaker-decision-2027-season-294288371/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO0hHMdG7dhcrqyq9K72VEwaavBrEzCo9DmpqP-pOcEYgO9rUfP5JJPGqZEgE",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+          "title": "Oklahoma State's Drew Mestemaker, projected QB1, declaring for NFL draft",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO0hHMdG7dhcrqyq9K72VEwaavBrEzCo9DmpqP-pOcEYgO9rUfP5JJPGqZEgE"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-looming-choice-hangs-183722106.html",
+          "title": "Drew Mestemaker’s Looming Choice Hangs Over Clemson vs. Oklahoma State",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-Zay_9adYkkSYvXIFnIc6GvHqaBwDVFCO_ktnm124RtCD3yAoiHzB3sNx0uA"
+        },
+        {
+          "url": "https://247sports.com/college/oklahoma-state/article/osu-cowboys-football-quaterback-drew-mestemaker-decision-2027-season-294288371/",
+          "title": "Quarterback Drew Mestemaker leaving OSU to enter NFL Draft, per report",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF7fV-pQr1PXyoUKGMPX5e9RBRrb4slUzZtDBL5m_dhTbhogGJyIgoJGtWIes"
+        }
+      ]
+    },
+    {
+      "query": "cfb today",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-12T13:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50754849/jake-dickert-michigan-wake-forest-broken-system",
+        "https://www.on3.com/teams/michigan-wolverines/news/itf-extra-intel-michigan-staff-rumblings-who-will-dickert-bring-ezell-bellamy-more/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR4RUO2t9sh1Qb30_9gDvufNZWSSjtL2Vs7dxI1lywj4T5rQqq20V4dNdYvow",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50754849/jake-dickert-michigan-wake-forest-broken-system",
+          "title": "Why Jake Dickert's Michigan move is a sign of a broken college football system",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR4RUO2t9sh1Qb30_9gDvufNZWSSjtL2Vs7dxI1lywj4T5rQqq20V4dNdYvow"
+        },
+        {
+          "url": "https://www.on3.com/teams/michigan-wolverines/news/itf-extra-intel-michigan-staff-rumblings-who-will-dickert-bring-ezell-bellamy-more/",
+          "title": "ITF EXTRA: INTEL - Michigan staff rumblings: who will Dickert bring? Ezell, Bellamy, more",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdTe_RPIiecepYraZ1XJKkjbpx-mLmccQbhBTz5Tm1BpuTtV1rvc8WPwNgLgY"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
+          "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEp_8E9NHV4nWGWMQOKke8HLOtLWVx_yXWhnCE3iwsiMCdvvdjDhbRBLm9ch0"
+        }
+      ]
+    },
+    {
+      "query": "our lady of guadalupe feast day 2026",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T13:30:00Z",
+      "related_news_urls": [
+        "https://mexiconewsdaily.com/news/day-irgin-guadalupe-imexico-city-millions-pilgrims-thousands-security-workers/",
+        "https://www.ewtnnews.com/world/americas/pilgrims-from-around-the-world-visit-the-virgin-of-guadalupe-s-shrine-in-mexico",
+        "https://www.catholicworldreport.com/2026/12/12/8-things-to-know-about-the-jubilee-year-of-our-lady-of-guadalupe/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcyZK5getO1ozTniLivl5p3s-W8GnIcU1dxRF3j3-aBcfdBKUhHQeEStfuxPg",
+      "image_credit": "Mexico News Daily",
+      "news": [
+        {
+          "url": "https://mexiconewsdaily.com/news/day-irgin-guadalupe-imexico-city-millions-pilgrims-thousands-security-workers/",
+          "title": "Millions of pilgrims converge on Mexico City’s Basilica of Guadalupe for the Virgin’s feast day",
+          "publisher": "Mexico News Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcyZK5getO1ozTniLivl5p3s-W8GnIcU1dxRF3j3-aBcfdBKUhHQeEStfuxPg"
+        },
+        {
+          "url": "https://www.ewtnnews.com/world/americas/pilgrims-from-around-the-world-visit-the-virgin-of-guadalupe-s-shrine-in-mexico",
+          "title": "Pilgrimages in full swing at the Virgin of Guadalupe’s shrine in Mexico City",
+          "publisher": "EWTN News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWJJd5InIGZK6kJofcy95hED9y2k7-eaXrf1KxiVH9I48JPwauuO03RTY5AOQ"
+        },
+        {
+          "url": "https://www.catholicworldreport.com/2026/12/12/8-things-to-know-about-the-jubilee-year-of-our-lady-of-guadalupe/",
+          "title": "8 things to know about the Jubilee Year of Our Lady of Guadalupe",
+          "publisher": "Catholic World Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHcAIUctFbTPDcbRDgch2CVW71wYsqBECcgBMIBL9iwJXAuo4wWFiy5yKcAp8"
+        }
+      ]
+    },
+    {
+      "query": "sports today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T13:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7856663/2026/12/12/connections-sports-edition-hints-answers-dec-12-2026/",
+        "https://www.technobezz.com/news/nyt-connections-sports-edition-810-hints-and-answers",
+        "https://tech.yahoo.com/puzzles/connections/articles/today-nyt-connections-sports-edition-232156645.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbN1RLya_uHpM59OzNpLTqwV0sET3jDhidHbz8m6BIs-VLSxUciRpMV7MTEJA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7856663/2026/12/12/connections-sports-edition-hints-answers-dec-12-2026/",
+          "title": "Connections: Sports Edition today: Hints and answers for Dec. 12, 2026, puzzle No. 810",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbN1RLya_uHpM59OzNpLTqwV0sET3jDhidHbz8m6BIs-VLSxUciRpMV7MTEJA"
+        },
+        {
+          "url": "https://www.technobezz.com/news/nyt-connections-sports-edition-810-hints-and-answers",
+          "title": "NYT Connections Sports Edition #810 Hints and Answers for December 12, 2026",
+          "publisher": "Technobezz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgv-hiyReldU-twIRVeFZl-UnZcswikaxftJIIkByGiibqwOLeHn4GVbYSiRY"
+        },
+        {
+          "url": "https://tech.yahoo.com/puzzles/connections/articles/today-nyt-connections-sports-edition-232156645.html",
+          "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Friday, Dec. 11, #809",
+          "publisher": "Yahoo Tech",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaBQ79_sbWxS2kZkTwN3xd8MWCkhoP4Q0-gsxuCp-CZd6TMbd-LH7ChEH2cIc"
+        }
+      ]
+    },
+    {
+      "query": "ariana grande the eternal sunshine tour live",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T13:20:00Z",
+      "related_news_urls": [
+        "https://www.cleveland.com/tv/2026/12/ariana-grandes-eternal-sunshine-tour-film-how-to-watch-free-on-peacock.html",
+        "https://www.billboard.com/culture/product-recommendations/where-to-watch-ariana-grande-2026-tour-documentary-free-1236402470/",
+        "https://people.com/ariana-grande-requested-new-outfits-dancers-eternal-sunshine-tour-12367906"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYgNPoKglERB7Z9ug_bF1PKJweBfWzeXdKckrZxTv8QsZpFBv_-bOra_zUCiU",
+      "image_credit": "Cleveland.com",
+      "news": [
+        {
+          "url": "https://www.cleveland.com/tv/2026/12/ariana-grandes-eternal-sunshine-tour-film-how-to-watch-free-on-peacock.html",
+          "title": "Ariana Grande’s ‘Eternal Sunshine Tour’ film: How to watch free on Peacock",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYgNPoKglERB7Z9ug_bF1PKJweBfWzeXdKckrZxTv8QsZpFBv_-bOra_zUCiU"
+        },
+        {
+          "url": "https://www.billboard.com/culture/product-recommendations/where-to-watch-ariana-grande-2026-tour-documentary-free-1236402470/",
+          "title": "Where to Watch Ariana Grande's Behind-the-Scenes Tour Documentary & Concert Film Free Online",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7-BWhD-1y2akjUpIIRIVLWcXW8WzmM-qyL-zqQcgLzvzvUsqfbmWzR1S10O0"
+        },
+        {
+          "url": "https://people.com/ariana-grande-requested-new-outfits-dancers-eternal-sunshine-tour-12367906",
+          "title": "Ariana Grande Explains Why She Requested New Outfits for Her Dancers on Eternal Sunshine Tour",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZy9OlAYK3s6P5v8YW9bSWtsFLD5-Ojc0nycmGJOmO96igqf0fVMGUg4NK2bY"
+        }
+      ]
+    },
+    {
+      "query": "calvin johnson",
+      "approx_searches": "500+",
       "published_at": "2026-12-12T13:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/athletic/7850781/2026/12/10/vikings-patriots-score-result-final/",
@@ -38,321 +353,6 @@
           "publisher": "NBC Sports Boston",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuzqp3PylJORUjnqjfQMs1JWKnWHoqAfYMTPDeX1fhw-YNzE-RVjdOcRSvrFY"
-        }
-      ]
-    },
-    {
-      "query": "mensah",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T13:10:00Z",
-      "related_news_urls": [
-        "https://nypost.com/2026/12/11/sports/darian-mensah-super-dope-to-play-for-jets-alongside-geno-smith/",
-        "https://caneswarning.com/darian-mensah-s-latest-announcement-fuels-speculation-about-his-nfl-future",
-        "https://bloggingdirty.com/darian-mensah-could-be-everything-the-falcons-need-but-the-risk-is-obvious-01m8x0rfktc1"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwIT-apSZ28UGlN4i28pksVnMh_3pLkRXBEmO5dZ2mKy0qUUT-m9v1QpuXbI8",
-      "image_credit": "New York Post",
-      "news": [
-        {
-          "url": "https://nypost.com/2026/12/11/sports/darian-mensah-super-dope-to-play-for-jets-alongside-geno-smith/",
-          "title": "Darian Mensah believes it would be ‘super dope’ to play for Jets alongside boyhood hero",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwIT-apSZ28UGlN4i28pksVnMh_3pLkRXBEmO5dZ2mKy0qUUT-m9v1QpuXbI8"
-        },
-        {
-          "url": "https://caneswarning.com/darian-mensah-s-latest-announcement-fuels-speculation-about-his-nfl-future",
-          "title": "Darian Mensah's latest announcement fuels speculation about his NFL future",
-          "publisher": "Canes Warning",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTD3QnIo7cq4nbwyTDPbOMSPKIjQZQBwG3LWRxGAyaJN_J6LdQH8qDWV4qoamk"
-        },
-        {
-          "url": "https://bloggingdirty.com/darian-mensah-could-be-everything-the-falcons-need-but-the-risk-is-obvious-01m8x0rfktc1",
-          "title": "Darian Mensah could be everything the Falcons need (but the risk is obvious)",
-          "publisher": "Blogging Dirty",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyXNRwd95FGDeE7Ka9iXS3Yi2dxAsARS9VUH8BBqQkNlo0e_vA9Xpt1RU-6zA"
-        }
-      ]
-    },
-    {
-      "query": "chris sowers",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T13:10:00Z",
-      "related_news_urls": [
-        "https://www.inquirer.com/entertainment/tv/nbc10-chris-sowers-6abc-weather-20261210.html",
-        "https://www.newscaststudio.com/2026/12/11/chris-sowers-wcau/",
-        "https://www.bizjournals.com/philadelphia/news/2026/12/09/chris-sowers-6abc-action-news-returning-nbc10.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRaaE9H66KEi2IwOGQMg9BC-gGTwKmzntq1ZHHMx1leBwOeTEhBMotQpaFoQ",
-      "image_credit": "Inquirer.com",
-      "news": [
-        {
-          "url": "https://www.inquirer.com/entertainment/tv/nbc10-chris-sowers-6abc-weather-20261210.html",
-          "title": "Ex-6abc meteorologist Chris Sowers lands at NBC10, but he’s just filling in for now",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRaaE9H66KEi2IwOGQMg9BC-gGTwKmzntq1ZHHMx1leBwOeTEhBMotQpaFoQ"
-        },
-        {
-          "url": "https://www.newscaststudio.com/2026/12/11/chris-sowers-wcau/",
-          "title": "Former WPVI meteorologist Chris Sowers returns for temp gig at Philadelphia television at WCAU",
-          "publisher": "NewscastStudio",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrXMfYvaONBXHy8bxEdjeTpSseM94LIYf2MWyOuWUl8fqmE2JzcwjyuAvVYo8"
-        },
-        {
-          "url": "https://www.bizjournals.com/philadelphia/news/2026/12/09/chris-sowers-6abc-action-news-returning-nbc10.html",
-          "title": "Former 6abc Action News meteorologist returning to Philadelphia airwaves",
-          "publisher": "The Business Journals",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCWgMs03wVbHQbxFe6lNi2VcUo4QPdp69-EjYXN-jIgvW3TVj611mryqU9lxU"
-        }
-      ]
-    },
-    {
-      "query": "qpr vs watford",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T13:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cw5y1jlnrlvet",
-        "https://www.watfordfc.com/news/2026/december/11/preview-iordanescu-qpr/",
-        "https://www.qpr.co.uk/news/2026/december/11/julien-watford/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgOGniGPsidHqnH2h12CZwA5FLFdELKeI385ragFWFMsOiTAhar45LnOhLQaY",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cw5y1jlnrlvet",
-          "title": "Queens Park Rangers v Watford: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgOGniGPsidHqnH2h12CZwA5FLFdELKeI385ragFWFMsOiTAhar45LnOhLQaY"
-        },
-        {
-          "url": "https://www.watfordfc.com/news/2026/december/11/preview-iordanescu-qpr/",
-          "title": "Preview: Iordănescu Looks To QPR",
-          "publisher": "Watford FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOVi5aMZ6XpqFWvvZmIBRgaRp8N_BCPpzPzEOjS-nkt_Axtae81Wpqxsmj54M"
-        },
-        {
-          "url": "https://www.qpr.co.uk/news/2026/december/11/julien-watford/",
-          "title": "Official website of Queens Park Rangers for the latest news from Loftus Road",
-          "publisher": "Queens Park Rangers FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-6JnlbRbIBIKKOfm6x6g-MCjNAc-AVroHI_ZGb-VRo9XzECxT5SoNiWzmK5Y"
-        }
-      ]
-    },
-    {
-      "query": "rosie o'donnell",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T13:00:00Z",
-      "related_news_urls": [
-        "https://www.thejournal.ie/rosie-odonnell-leaves-ireland-7256236-Dec2026/",
-        "https://www.theamericanconservative.com/rosie-returns/",
-        "https://www.nacionale.com/en/articles/has-rosie-odonnell-moved-back-to-us-new-york-leaves-ireland-dublin"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5sLxuNLQ7GQ8YDbxlNXg6QR4qiJ_gZjHrfDDs7PXXlw69Zj_F59p5jj06-qY",
-      "image_credit": "The Journal",
-      "news": [
-        {
-          "url": "https://www.thejournal.ie/rosie-odonnell-leaves-ireland-7256236-Dec2026/",
-          "title": "Rosie O'Donnell says she's sold her home in Ireland and moved back to New York",
-          "publisher": "The Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5sLxuNLQ7GQ8YDbxlNXg6QR4qiJ_gZjHrfDDs7PXXlw69Zj_F59p5jj06-qY"
-        },
-        {
-          "url": "https://www.theamericanconservative.com/rosie-returns/",
-          "title": "Rosie Returns?",
-          "publisher": "The American Conservative",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRF_A0_9n7L-cGMAsaorwLgBhvRWKWCMpbXHNu38R_QWiIm6a5WKmhKptSNWfQ"
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/has-rosie-odonnell-moved-back-to-us-new-york-leaves-ireland-dublin",
-          "title": "Has Rosie O'Donnell moved back to the US? Yes, she is back in New York after almost two years in Ireland",
-          "publisher": "Nacionale",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfXgmoe6ld0SZnff5kJbatlp-TQMl88Hodl7SfIdrwzAG5IkuQ61U1X2mb22A"
-        }
-      ]
-    },
-    {
-      "query": "sarah huckabee sanders",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T13:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
-        "https://www.economist.com/by-invitation/2026/12/07/hoist-by-its-own-petard-magas-obsession-with-civilisation",
-        "https://www.yahoo.com/news/politics/articles/former-trump-official-says-maga-221247912.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROqdb-YpG6_-LZB7za-GNm_-UdGwOcZpjlKgiRKL6KuCZuetz5mXnWUPzdAEc",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
-          "title": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROqdb-YpG6_-LZB7za-GNm_-UdGwOcZpjlKgiRKL6KuCZuetz5mXnWUPzdAEc"
-        },
-        {
-          "url": "https://www.economist.com/by-invitation/2026/12/07/hoist-by-its-own-petard-magas-obsession-with-civilisation",
-          "title": "Hoist by its own petard: MAGA’s obsession with civilisation",
-          "publisher": "The Economist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzW-cvrm_f4iRhbs-npvLTcl0EoaFUn-Up-6UEzP67q7dvnPHv6iOFT-a_ZK8"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/former-trump-official-says-maga-221247912.html",
-          "title": "Former Trump Official Says MAGA Lawmakers Turned After NVIDIA Scandal",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcTELb29gTSRY7LploFunEzK_y6UhdlYdsJ5Jlw8da0uE8N6eF51i74VE7IWM"
-        }
-      ]
-    },
-    {
-      "query": "college football today on tv",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T13:00:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/sports/ncaaf/2026/12/12/college-football-games-today-army-navy-time-tv-channel-week-15-schedule/93165880007/",
-        "https://www.si.com/fannation/college/cfb-hq/schedules/college-football-today-games-on-tv-2026-heisman-trophy-schedule",
-        "https://sports.yahoo.com/college-football/articles/college-football-playoff-game-today-051001484.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7SxHUPpa-Vs75gh8EuxoamlDN7LMzoBQbSqoFn3qaBK8FI-VIlz363g34VB4",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/12/college-football-games-today-army-navy-time-tv-channel-week-15-schedule/93165880007/",
-          "title": "Is college football on today? Time, TV, streaming for Army-Navy isn't the only game on TV",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7SxHUPpa-Vs75gh8EuxoamlDN7LMzoBQbSqoFn3qaBK8FI-VIlz363g34VB4"
-        },
-        {
-          "url": "https://www.si.com/fannation/college/cfb-hq/schedules/college-football-today-games-on-tv-2026-heisman-trophy-schedule",
-          "title": "College Football Today: Games on TV, 2026 Heisman Trophy Schedule",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSREVGbj5DdJW76o-kWjqGn0NHmcGnhCZy2wNXutP087QHSr-aaU7hkTACxUUk"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/college-football-playoff-game-today-051001484.html",
-          "title": "Is there a College Football Playoff game today? Full schedule, times, TV channels for NCAA games this week",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTWxfv3o3eMukeHPJoO0aDrcXPRZgeYqcjU8qUFn8Zax3K4gIPqYZ6sMk5XXE"
-        }
-      ]
-    },
-    {
-      "query": "2027 nascar rule change",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T13:00:00Z",
-      "related_news_urls": [
-        "https://www.nascar.com/news-media/2026/12/09/cup-series-analysis-broc-feeney-supercars-leap-shane-van-gisbergen-influence/",
-        "https://www.espn.com/racing/nascar/story/_/id/50727009/broc-feeney-joining-nascar-cup-series-27-rfk-racing",
-        "https://racer.com/2026/12/09/out-of-the-deeper-south-how-supercars-rolls-with-the-our-stars-to-nascar-trend"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrwJidd_Yw9YY8LJuBp2DTB5WVlpx-rL3aCmFU7hRDOD_5RpAGG4UdZ2GlxQU",
-      "image_credit": "NASCAR.com",
-      "news": [
-        {
-          "url": "https://www.nascar.com/news-media/2026/12/09/cup-series-analysis-broc-feeney-supercars-leap-shane-van-gisbergen-influence/",
-          "title": "Analysis: Broc Feeney’s NASCAR leap emphasizes SVG’s influence Down Under",
-          "publisher": "NASCAR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrwJidd_Yw9YY8LJuBp2DTB5WVlpx-rL3aCmFU7hRDOD_5RpAGG4UdZ2GlxQU"
-        },
-        {
-          "url": "https://www.espn.com/racing/nascar/story/_/id/50727009/broc-feeney-joining-nascar-cup-series-27-rfk-racing",
-          "title": "Broc Feeney joining NASCAR Cup Series in 2027 with RFK Racing",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlpVyebf-JsbZPSHbDB0ULQrfBl7A1TkQZWtE1jUpriKGLtt8BuzOlFvDyD6I"
-        },
-        {
-          "url": "https://racer.com/2026/12/09/out-of-the-deeper-south-how-supercars-rolls-with-the-our-stars-to-nascar-trend",
-          "title": "Out of the Deeper South: How Supercars rolls with the ‘our stars to NASCAR’ trend",
-          "publisher": "RACER - Racing News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQC5iMbuYeK_KG2zdu1tU5L8ogaNM49SPw5TluUPdlGQf15q60xqoqNqVC6Ewk"
-        }
-      ]
-    },
-    {
-      "query": "chad gable",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T12:50:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/liveblogs/25544175-wwe-wrestlepalooza-2026-live-updates-results-highlights-and-reaction",
-        "https://www.wwe.com/videos/chad-gable-says-ethan-page-is-a-b-ch-boy-wrestlepalooza-kickoff-highlights",
-        "https://www.usatoday.com/story/sports/2026/12/12/wwe-wrestlepalooza-2026-live-results-winners-highlights-analysis--live/93185092007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUvqEVwePCQrUiAuFk55uGBN4oFITvKVLQ9CiA_XCrr6NY-CNrgNunvGRQ3iQ",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/liveblogs/25544175-wwe-wrestlepalooza-2026-live-updates-results-highlights-and-reaction",
-          "title": "WWE Wrestlepalooza 2026 Live Updates, Results, Highlights and Reaction",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUvqEVwePCQrUiAuFk55uGBN4oFITvKVLQ9CiA_XCrr6NY-CNrgNunvGRQ3iQ"
-        },
-        {
-          "url": "https://www.wwe.com/videos/chad-gable-says-ethan-page-is-a-b-ch-boy-wrestlepalooza-kickoff-highlights",
-          "title": "Chad Gable says Ethan Page is a “b**ch boy”: Wrestlepalooza Kickoff highlights",
-          "publisher": "WWE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRczR1Bc0VbyCia_UgsVSDxFJgY-hSE_LMoVVCR-8x2Y-gQsYP1qdMSHO5-EPY"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/2026/12/12/wwe-wrestlepalooza-2026-live-results-winners-highlights-analysis--live/93185092007/",
-          "title": "WWE Wrestlepalooza 2026 live results: Winners, highlights from Australia",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTLRtUCr7e-88S79uL0c47GSBSJnH0dzCo_YOyBUkpiEnWX1M2R1w7rskX3hI"
-        }
-      ]
-    },
-    {
-      "query": "엔비디아",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T12:50:00Z",
-      "related_news_urls": [
-        "https://www.mk.co.kr/news/it/12231651",
-        "https://www.voakorea.com/a/us-china-nvidia-/8234016.html",
-        "https://www.joongang.co.kr/article/25486650"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThCF0lfiCv2wwWI_Xu3uOiCyXSzfvmhBIVxQHu6_xAzXG47UVaGB7PGNulUyk",
-      "image_credit": "매일경제",
-      "news": [
-        {
-          "url": "https://www.mk.co.kr/news/it/12231651",
-          "title": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다",
-          "publisher": "매일경제",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThCF0lfiCv2wwWI_Xu3uOiCyXSzfvmhBIVxQHu6_xAzXG47UVaGB7PGNulUyk"
-        },
-        {
-          "url": "https://www.voakorea.com/a/us-china-nvidia-/8234016.html",
-          "title": "엔비디아 CEO, 보안 관리 소홀 사과…SI 칩 중국 우회 반출 차단 약속",
-          "publisher": "VOA 한국어 홈페이지",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa1QUZygzYCTtB8ObkOkBa9Sr2B4Cmdlky0OJGv0dQNk4uNLIyet9eZpYoXcI"
-        },
-        {
-          "url": "https://www.joongang.co.kr/article/25486650",
-          "title": "3번째 청문회 나온 젠슨황 “불륜은 안보상 심각한 판단 착오”",
-          "publisher": "중앙일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoFxLqTOeQ-_aeKfuleEWQi3Ldo8AMkprpJhEEH9E-TzUVw9fkFpwrXL2qFGA"
         }
       ]
     }
