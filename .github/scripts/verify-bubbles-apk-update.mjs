@@ -20,6 +20,9 @@ export function parseApk(badging, signature, sha256) {
 // Only the known server-side Worker changes and their CI gate files may
 // use a build-only receipt. Unknown, mixed, or unavailable diffs stay strict.
 const nonApkPaths = new Set([
+  // Remote service and its work log. Neither is packaged in the Android app.
+  'workers/bubbles-tools/worker.mjs',
+  'work/unfinished/TICKET-1907-OWNER-ITERATIONS.md',
   'workers/bubbles-tools/wrangler.toml',
   'workers/bubbles-tools/owner-inference.mjs',
   'workers/bubbles-tools/mcp.mjs',

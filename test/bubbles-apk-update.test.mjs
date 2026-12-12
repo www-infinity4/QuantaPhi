@@ -53,8 +53,18 @@ test('public reader changes only validate the APK and cannot authorize an Androi
   assert.equal(apkVerificationMode([...paths, 'other.js']), 'release');
 });
 
+test('server commit replies and their checkpoint do not publish an unchanged APK', () => {
+  const paths = ['workers/bubbles-tools/worker.mjs', 'test/bubbles-owner-inference.test.mjs',
+    'work/unfinished/TICKET-1907-OWNER-ITERATIONS.md'];
+  assert.equal(apkVerificationMode(paths), 'build-only');
+  for (const extra of ['android/bubbles-overlay/app/src/main/AndroidManifest.xml',
+    'bubbles-native-chat.css', 'workers/bubbles-tools/other.mjs', 'work/unfinished/other.md']) {
+    assert.equal(apkVerificationMode([...paths, extra]), 'release');
+  }
+});
+
 test('unknown or mixed paths stay in release mode and a build still rejects signer changes and downgrades', () => {
-  for (const files of [[], ['workers/bubbles-tools/worker.mjs'], ['android/bubbles-overlay/app/build.gradle'],
+  for (const files of [[], ['workers/bubbles-tools/unknown.mjs'], ['android/bubbles-overlay/app/build.gradle'],
     ['workers/bubbles-tools/wrangler.toml', 'android/bubbles-overlay/app/build.gradle']]) {
     assert.equal(apkVerificationMode(files), 'release');
   }
