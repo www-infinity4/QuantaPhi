@@ -3,12 +3,327 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T15:01:02.648954Z",
+  "checked_at": "2026-12-12T15:31:17.357413Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "valencia - barcelona",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-12T15:00:00Z",
+      "related_news_urls": [
+        "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261880/patri-aitana-entran-lista-barca-visitar-colista-valencia.html",
+        "https://es-us.noticias.yahoo.com/deportes/bar%C3%A7a-femen%C3%AD-acaba-a%C3%B1o-liguero-171500812.html",
+        "https://www.valenciacf.com/previa-el-valencia-cf-femenino-recibe-al-fc-barcelona-en-el-puchades"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2rO7a8sWIz7i3H_Kx5y-WHgdlSz8zqS6ur7JBvm_xjLKtNotMicRc1xHXy78",
+      "image_credit": "Mundo Deportivo",
+      "news": [
+        {
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261880/patri-aitana-entran-lista-barca-visitar-colista-valencia.html",
+          "title": "Patri y Aitana entran en la lista del Barça para visitar al colista Valencia",
+          "publisher": "Mundo Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2rO7a8sWIz7i3H_Kx5y-WHgdlSz8zqS6ur7JBvm_xjLKtNotMicRc1xHXy78"
+        },
+        {
+          "url": "https://es-us.noticias.yahoo.com/deportes/bar%C3%A7a-femen%C3%AD-acaba-a%C3%B1o-liguero-171500812.html",
+          "title": "El Barça Femení acaba el año liguero en Valencia",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuVLva5KWDNEhsTQQt4MEpKEM1sH9vMqUlpFGJ8_RWwSNSDi-3JzJaaSCvJwc"
+        },
+        {
+          "url": "https://www.valenciacf.com/previa-el-valencia-cf-femenino-recibe-al-fc-barcelona-en-el-puchades",
+          "title": "PREVIA | El Valencia CF Femenino recibe al FC Barcelona en el Puchades",
+          "publisher": "Valencia CF",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwX9SXXb4N_9c-qnGUJaIYnFNhwPKNMtB4YEkDOjwMmE7c0wf6DLzGqTZH37U"
+        }
+      ]
+    },
+    {
+      "query": "matias fernandez-pardo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T15:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/articles/middlesbrough-decided-lankshear-sale-everton-160000919.html",
+        "https://roundtable.io/sports/soccer/premier-league/tottenham/transfers/exclusive-louis-saha-thinks-tottenham-have-already-made-will-lankshear-transfer-decision-after-inserting-clause",
+        "https://www.yardbarker.com/soccer/articles/spurs_reject_is_worth_more_than_williams_barnett_lankshear_after_leaving/s1_17897_44694712"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTshoQ1Pu_2PZxpp0XhsRMSsYJXM0DgNkukBaBM4laRGz42t1P_i369fexa-SE",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/articles/middlesbrough-decided-lankshear-sale-everton-160000919.html",
+          "title": "What Middlesbrough have decided on Will Lankshear sale to Everton as £25m fee mooted",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTshoQ1Pu_2PZxpp0XhsRMSsYJXM0DgNkukBaBM4laRGz42t1P_i369fexa-SE"
+        },
+        {
+          "url": "https://roundtable.io/sports/soccer/premier-league/tottenham/transfers/exclusive-louis-saha-thinks-tottenham-have-already-made-will-lankshear-transfer-decision-after-inserting-clause",
+          "title": "Exclusive: Louis Saha Thinks Tottenham Have Already Made Will Lankshear Transfer Decision After Inserting Clause",
+          "publisher": "roundtable.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU3kQvE48LGGvsoPV5wKS86vCtJ2nxUGCiMECwnp32yxHFOopDoEu1HmdUkaw"
+        },
+        {
+          "url": "https://www.yardbarker.com/soccer/articles/spurs_reject_is_worth_more_than_williams_barnett_lankshear_after_leaving/s1_17897_44694712",
+          "title": "Spurs reject is worth more than Williams-Barnett & Lankshear after leaving",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX3GxHtiUFU0Sagvg9eLsWW62Ng9rvmLpHFjDKmCGyHsxzYjUH6-eUKHqUVRc"
+        }
+      ]
+    },
+    {
+      "query": "jordan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T15:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
+        "https://brooklynnets.com/news/brooklyn-nets-acquire-trey-murphy-iii-and-jordan-poole",
+        "https://defector.com/brooklyn-nets-new-orleans-pelicans-trade-mpj"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBtdzQDdWWFGUo0LvXjrbm27g4_JWOGioflk-NVchLC-I-Q68rj0eqfz8XEPY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
+          "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBtdzQDdWWFGUo0LvXjrbm27g4_JWOGioflk-NVchLC-I-Q68rj0eqfz8XEPY"
+        },
+        {
+          "url": "https://brooklynnets.com/news/brooklyn-nets-acquire-trey-murphy-iii-and-jordan-poole",
+          "title": "Brooklyn Nets Acquire Trey Murphy III and Jordan Poole",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0VhWwjEKD1Ck7mpbGTSjIsgvIFUuwhP6UTdNOkWFiHA-2abRMkedujbvKJyM"
+        },
+        {
+          "url": "https://defector.com/brooklyn-nets-new-orleans-pelicans-trade-mpj",
+          "title": "Damn, That’s Crazy",
+          "publisher": "Defector",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxaD8f1SJlLta1gmkVud1Y6jetjrVGw0LCuA5Hk_jgUQfQTAdgE8wKW07sBac"
+        }
+      ]
+    },
+    {
+      "query": "fugitive",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T15:00:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/sanfrancisco/news/richmond-california-fugitive-attempted-murder-forest-hill-texas/",
+        "https://www.wfaa.com/article/news/local/tarrant-county/forest-hill-police-arrest-fugitive-wanted-attempted-murder-california/287-84dc5e29-32c2-4651-9c80-e53c6ea4b973",
+        "https://www.star-telegram.com/news/local/article318517645.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQst8FulGZj_yPdEDL0Du9DUagtQ-xxDjjy7mhHVOy4B0wAfcjI_zKuWHnPOr4",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/sanfrancisco/news/richmond-california-fugitive-attempted-murder-forest-hill-texas/",
+          "title": "Fugitive wanted in San Francisco Bay Area for attempted murder arrested in Texas",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQst8FulGZj_yPdEDL0Du9DUagtQ-xxDjjy7mhHVOy4B0wAfcjI_zKuWHnPOr4"
+        },
+        {
+          "url": "https://www.wfaa.com/article/news/local/tarrant-county/forest-hill-police-arrest-fugitive-wanted-attempted-murder-california/287-84dc5e29-32c2-4651-9c80-e53c6ea4b973",
+          "title": "Forest Hill Police arrest fugitive wanted for attempted murder in California",
+          "publisher": "WFAA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUFu_GeEl1LSC-T4f-tWAYQbc32s5qLBcQPge6menTcZufrSC4P7AMR00YsHA"
+        },
+        {
+          "url": "https://www.star-telegram.com/news/local/article318517645.html",
+          "title": "California attempted murder fugitive arrested during Forest Hill traffic stop",
+          "publisher": "Fort Worth Star-Telegram",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuX-4MQXI9IVkbKw6the-Sz08TmDBw0qgyuhNykaGyqq1wLYcelPuFtAtY3dE"
+        }
+      ]
+    },
+    {
+      "query": "cbs legal thriller schedule change",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T15:00:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66149644/?ref_=ttnw_art_perm",
+        "https://deadline.com/2026/12/cbs-amy-reisenbach-pilots-development-matlock-interview-1237245163/",
+        "https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmeCzURAy22_ZC1CiuyBeB0iCXjQP4b2zB3qo_mKJ-nZvUu9ysaZ-8g2R5p_4",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66149644/?ref_=ttnw_art_perm",
+          "title": "Cupertino December 10, 17, 24 & 31 New Episode 10 Delayed. Not Airing For A While",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmeCzURAy22_ZC1CiuyBeB0iCXjQP4b2zB3qo_mKJ-nZvUu9ysaZ-8g2R5p_4"
+        },
+        {
+          "url": "https://deadline.com/2026/12/cbs-amy-reisenbach-pilots-development-matlock-interview-1237245163/",
+          "title": "CBS Amy Reisenbach On Pilots, Development Slate, 'Matlock' Reset, More",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0gHd0NK1qQAEOn33YlnCqjvlf-oskNpxGQQGsg15bk3xVDmp_ddHKWWlmpOc"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/",
+          "title": "CBS' Amy Reisenbach on Sheriff Country, Skydance, Amazing Race Renewal",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeqagJer2K-bs96ItgQD5jH4JydpaokcgnJALrSg4ykqpSEq_Iip65O5901PE"
+        }
+      ]
+    },
+    {
+      "query": "vladimir guerrero jr trade upheld",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T14:50:00Z",
+      "related_news_urls": [
+        "https://metsmerizedonline.com/morning-briefing-juan-soto-training-but-not-playing-in-winter-league/",
+        "https://athlonsports.com/mlb/toronto-blue-jays/vladimir-guerrero-jr-licey-trade-upheld-lidom-blue-jays-lockout",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-05/lourdes-gurriel-jr-to-play-in-domincan-winter-league"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSse_8W2roMMlDdFV0zdFxYjJkdJhObOR9xDUkD5tkbpOW_Xw0bnjwR1T3AnbE",
+      "image_credit": "Metsmerized",
+      "news": [
+        {
+          "url": "https://metsmerizedonline.com/morning-briefing-juan-soto-training-but-not-playing-in-winter-league/",
+          "title": "Morning Briefing: Juan Soto Training But Not Playing in Winter League",
+          "publisher": "Metsmerized",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSse_8W2roMMlDdFV0zdFxYjJkdJhObOR9xDUkD5tkbpOW_Xw0bnjwR1T3AnbE"
+        },
+        {
+          "url": "https://athlonsports.com/mlb/toronto-blue-jays/vladimir-guerrero-jr-licey-trade-upheld-lidom-blue-jays-lockout",
+          "title": "Vladimir Guerrero Jr. Trade Upheld During MLB Lockout",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNwtxqzMwXDdtaR26x7KTsZSs2sHIXmofxoI9NkO9iKecuqXHTP_Pz4GnnksE"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-05/lourdes-gurriel-jr-to-play-in-domincan-winter-league",
+          "title": "Lourdes Gurriel Jr. to play in Domincan Winter League",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
+        }
+      ]
+    },
+    {
+      "query": "levante",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T14:50:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c3j4r0j700qkt",
+        "https://www.marca.com/en/soccer/laliga-ea-sports/levante-alaves/2026/12/12/01_0101_20261212_855_173-live.html",
+        "https://demokratis.co.id/en/levante-starting-lineup-alaves"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c3j4r0j700qkt",
+          "title": "Levante vs Alavés: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+        },
+        {
+          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/levante-alaves/2026/12/12/01_0101_20261212_855_173-live.html",
+          "title": "Levante - Alavés LIVE. LALIGA EA Sports latest updates",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
+        },
+        {
+          "url": "https://demokratis.co.id/en/levante-starting-lineup-alaves",
+          "title": "Luis Castro Names Levante Starting XI Against Alaves",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGu-vrWgvaKgY4lS8-rcAxrJ_burS71CnlMKoVF2qiDZQ02nmcZIqCjN7uQfA"
+        }
+      ]
+    },
+    {
+      "query": "iphone 20",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:50:00Z",
+      "related_news_urls": [
+        "https://www.cleveland.com/news/2026/12/new-high-end-iphones-to-change-key-feature-report-says.html",
+        "https://digg.com/tech/kw1nzz2p",
+        "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsEm3W56m9MZB3_LEu0Hek-kMuZWz5VYW4dbfTOrEWysYc9GEXDIkiO8JM7fw",
+      "image_credit": "Cleveland.com",
+      "news": [
+        {
+          "url": "https://www.cleveland.com/news/2026/12/new-high-end-iphones-to-change-key-feature-report-says.html",
+          "title": "New high-end iPhones to change key feature, report says",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsEm3W56m9MZB3_LEu0Hek-kMuZWz5VYW4dbfTOrEWysYc9GEXDIkiO8JM7fw"
+        },
+        {
+          "url": "https://digg.com/tech/kw1nzz2p",
+          "title": "Apple may offer four iPhone Pros in 2027, curves optional",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSMbCJE2bl_waL_LmGEv0SuEOra5avQUSzH8xAkXB6MAQOdwxad5wcAC9_BWk"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/",
+          "title": "Next year’s iPhone Pro models will have two unique designs, per leak",
+          "publisher": "9to5Mac",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-DMg1YVKFvvb3iV6Zo8VTSs8tuoeFZ3c7w7CukDeBs0ETQVwENhPQTWldLoE"
+        }
+      ]
+    },
+    {
+      "query": "gta 6 losing metacritic record",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T14:40:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
+        "https://www.mensjournal.com/news/zelda-remake-denies-gta-6-a-perfect-game-awards-night-as-1998-original-tops-metacritic",
+        "https://www.notebookcheck.net/First-mixed-GTA-6-review-sends-Metacritic-score-further-behind-Ocarina-of-Time.1475489.0.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVLqJ66qmIpEEnwb8y0aIoC4pYxOKSJ_bb2bBE-zpK5gelMfI7zd95KvgzQT0",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
+          "title": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVLqJ66qmIpEEnwb8y0aIoC4pYxOKSJ_bb2bBE-zpK5gelMfI7zd95KvgzQT0"
+        },
+        {
+          "url": "https://www.mensjournal.com/news/zelda-remake-denies-gta-6-a-perfect-game-awards-night-as-1998-original-tops-metacritic",
+          "title": "Zelda Remake Denies ‘GTA 6’ a Perfect Game Awards Night as 1998 Original Tops Metacritic",
+          "publisher": "Men's Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEHulb7nTtdPg0VCDO2u-0bBlyeX-Gden-OhbSZAoyYjTek29MlTbejgUYs4E"
+        },
+        {
+          "url": "https://www.notebookcheck.net/First-mixed-GTA-6-review-sends-Metacritic-score-further-behind-Ocarina-of-Time.1475489.0.html",
+          "title": "First mixed GTA 6 review sends Metacritic score further behind Ocarina of Time",
+          "publisher": "Notebookcheck",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2ddPdqJRgO0eBbUNeI9ftu-zYE64M6sZ7P_6CNW0RFicZiCRlq66e0MxI5lE"
+        }
+      ]
+    },
+    {
       "query": "villarreal - rayo vallecano",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-12T14:40:00Z",
       "related_news_urls": [
         "https://www.marca.com/futbol/laliga-ea-sports/villarreal-rayo/2026/12/12/01_0101_20261212_449_184-directo.html",
@@ -38,321 +353,6 @@
           "publisher": "Pasión por el Rayo",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuC_VNTD8hofn85VvQITz8tvNJUx2Xr1A_dZo77n43SR8gdpNoMY4Ct_IE3o0"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 losing metacritic record",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:40:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
-        "https://www.cbr.com/zelda-ocarina-of-time-grand-theft-auto-6-metacritic-scores/",
-        "https://www.mensjournal.com/news/zelda-remake-denies-gta-6-a-perfect-game-awards-night-as-1998-original-tops-metacritic"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVLqJ66qmIpEEnwb8y0aIoC4pYxOKSJ_bb2bBE-zpK5gelMfI7zd95KvgzQT0",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
-          "title": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVLqJ66qmIpEEnwb8y0aIoC4pYxOKSJ_bb2bBE-zpK5gelMfI7zd95KvgzQT0"
-        },
-        {
-          "url": "https://www.cbr.com/zelda-ocarina-of-time-grand-theft-auto-6-metacritic-scores/",
-          "title": "Zelda Retakes 'Greatest Game of All Time' Throne From GTA6",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3ztMQ575JRx4igLOo7sYfKjggz7XmToL-CYuIzvqOZkxFtPCTwSImuN6vBfY"
-        },
-        {
-          "url": "https://www.mensjournal.com/news/zelda-remake-denies-gta-6-a-perfect-game-awards-night-as-1998-original-tops-metacritic",
-          "title": "Zelda Remake Denies ‘GTA 6’ a Perfect Game Awards Night as 1998 Original Tops Metacritic",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEHulb7nTtdPg0VCDO2u-0bBlyeX-Gden-OhbSZAoyYjTek29MlTbejgUYs4E"
-        }
-      ]
-    },
-    {
-      "query": "jd",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:40:00Z",
-      "related_news_urls": [
-        "https://www.vanityfair.com/story/jd-vance-crashed-an-emily-in-paris-event-at-the-french-ambassadors-manse",
-        "https://newrepublic.com/post/218909/jd-vance-crashed-emily-paris-event",
-        "https://www.yahoo.com/entertainment/celebrity/articles/innocent-emily-paris-partygoers-ambushed-001554282.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEr0G8YrOdzzmOkbzowhMKGPgWqiPJlv4q23dpojrTt5RS1FEPNbrdhaMr0_g",
-      "image_credit": "Vanity Fair",
-      "news": [
-        {
-          "url": "https://www.vanityfair.com/story/jd-vance-crashed-an-emily-in-paris-event-at-the-french-ambassadors-manse",
-          "title": "JD Vance Crashed an ‘Emily in Paris’ Event at the French Ambassador’s Manse",
-          "publisher": "Vanity Fair",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEr0G8YrOdzzmOkbzowhMKGPgWqiPJlv4q23dpojrTt5RS1FEPNbrdhaMr0_g"
-        },
-        {
-          "url": "https://newrepublic.com/post/218909/jd-vance-crashed-emily-paris-event",
-          "title": "JD Vance Is Such a Freak He Crashed an Emily in Paris Event",
-          "publisher": "The New Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqOjJ5ObF8-S7xBtb1BZvXpStLmsjFQoUbCXzBnJ_xj7RPOCHxvC3XaFDgkx4"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/innocent-emily-paris-partygoers-ambushed-001554282.html",
-          "title": "Innocent Emily In Paris partygoers ambushed with sudden J.D. Vance hangout",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScQCKOFJ6A5KGqMasKJ34V2qPuIXaWb9r4Cekkn1Icp5B-247NMdipOFZIL-g"
-        }
-      ]
-    },
-    {
-      "query": "covid-19",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T14:40:00Z",
-      "related_news_urls": [
-        "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
-        "https://www.bostonglobe.com/2026/12/10/metro/covid-perijove-what-to-know/",
-        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4",
-      "image_credit": "Time Magazine",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
-          "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/10/metro/covid-perijove-what-to-know/",
-          "title": "What to know about the new fast-spreading COVID variant ‘Perijove’ — and how to stay safe during the holidays",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbIW1-xQofbF5PcI4lQ7S5nr-arBrIqJnMcq4m_dkH5pgqwPOJhLyRZw7EGUw"
-        },
-        {
-          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
-          "publisher": "NewYork-Presbyterian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
-        }
-      ]
-    },
-    {
-      "query": "west ham vs bristol city",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T14:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6ewv79ezwret",
-        "https://m.dongqiudi.com/en/news/388230",
-        "https://news.bet365.com/en-gb/article/football-west-ham-united-bristol-city-prediction-and-tips/2026121113054806948"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA3b6lqsYf6kwKOEKX-_90b6DQ5it5NB9kdaDtnr0Gw2zbe0seq_gYWsELPqc",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6ewv79ezwret",
-          "title": "West Ham United v Bristol City: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA3b6lqsYf6kwKOEKX-_90b6DQ5it5NB9kdaDtnr0Gw2zbe0seq_gYWsELPqc"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/388230",
-          "title": "Parker: Alvarez out with hamstring injury, Pablo trains for first time",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-epF6oMBwLx2piOozHdnimn6fdvPsD17DRTJl4gyC6y_JJt-z6m1p4o-1260"
-        },
-        {
-          "url": "https://news.bet365.com/en-gb/article/football-west-ham-united-bristol-city-prediction-and-tips/2026121113054806948",
-          "title": "West Ham United v Bristol City Prediction: 10/11 Mukasa a bright spark in troubled times",
-          "publisher": "news.bet365.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW7dvwkR5YxbNxGDE0KETX5-HyrkRRh8TESR7QYOgadogL7Vb1ZRIN2zLdzzE"
-        }
-      ]
-    },
-    {
-      "query": "gma deals and steals",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T14:30:00Z",
-      "related_news_urls": [
-        "https://www.goodmorningamerica.com/shop/story/gma-deals-steals-chance-gifts-138852347",
-        "https://abcnews.com/GMA/Shop/gma-deals-steals-gifting-extravaganza/story?id=138667643",
-        "https://www.yahoo.com/news/videos/gma-deals-steals-must-christmas-084453057.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFPIybeXWLIBXFYmrMUtbI2XlhTDArg3_LLEWBI0i8p9SKNezmQrM1Adc0dQg",
-      "image_credit": "Good Morning America",
-      "news": [
-        {
-          "url": "https://www.goodmorningamerica.com/shop/story/gma-deals-steals-chance-gifts-138852347",
-          "title": "'GMA' Deals & Steals on last chance gifts",
-          "publisher": "Good Morning America",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFPIybeXWLIBXFYmrMUtbI2XlhTDArg3_LLEWBI0i8p9SKNezmQrM1Adc0dQg"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Shop/gma-deals-steals-gifting-extravaganza/story?id=138667643",
-          "title": "'GMA' Deals & Steals Gifting Extravaganza",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeaSn9aiV7Lkq-ZVppWJjkDi8xV-b8rs7UdsKPmtpd70NgUQXRL-y0xXyiGok"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/gma-deals-steals-must-christmas-084453057.html",
-          "title": "‘GMA’ Deals & Steals on must-have Christmas gifts",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzEDRUd7OeVm6725PFdeKVCDRiPC8md_AxKBr-rk_5R6kd_1J4xFzX4z-AcnM"
-        }
-      ]
-    },
-    {
-      "query": "wolves vs millwall",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cx5y1jlnryprt",
-        "https://www.tufutbolero.com/en/news/wolves-millwall-saturday-wolves-have-won-3-of-the-last-5-ec6d93",
-        "https://news.williamhill.com/football/championship-betting-tips/wolves-looks-to-extend-their-lead-at-the-top/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgOGniGPsidHqnH2h12CZwA5FLFdELKeI385ragFWFMsOiTAhar45LnOhLQaY",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cx5y1jlnryprt",
-          "title": "Wolverhampton Wanderers v Millwall: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgOGniGPsidHqnH2h12CZwA5FLFdELKeI385ragFWFMsOiTAhar45LnOhLQaY"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/wolves-millwall-saturday-wolves-have-won-3-of-the-last-5-ec6d93",
-          "title": "Wolves-Millwall, Saturday: Wolves have won 3 of the last 5 meetings",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqjvsTaWhpCpwk92DwkPjsSGbP3AdXLPd8Ezk3Aos-cenCTOmuRD2dvD-W_0A"
-        },
-        {
-          "url": "https://news.williamhill.com/football/championship-betting-tips/wolves-looks-to-extend-their-lead-at-the-top/",
-          "title": "Championship Predictions & Betting Tips: Saturday 12 December",
-          "publisher": "William Hill News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9lHRTMbVqiOXmB076zHxS1_hGQx791cD-lYxgS4Lizj57DNQlC-Tjg6H3Ndw"
-        }
-      ]
-    },
-    {
-      "query": "federal reserve retirement savings data",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:30:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/articles/many-us-families-1-million-100500043.html",
-        "https://www.investopedia.com/how-much-do-americans-have-in-the-bank-median-balances-by-age-family-type-and-ed-12327749",
-        "https://www.aol.com/articles/retirement-savings-age-track-213850000.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGnvLJ_xDQZWmHPpG9Wr3uI2qNgRcCxdbvfXxOvgj3muSi8FxcFuDQ8kQ8orQ",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/articles/many-us-families-1-million-100500043.html",
-          "title": "How Many US Families Have $1 Million or More in Retirement Savings?",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGnvLJ_xDQZWmHPpG9Wr3uI2qNgRcCxdbvfXxOvgj3muSi8FxcFuDQ8kQ8orQ"
-        },
-        {
-          "url": "https://www.investopedia.com/how-much-do-americans-have-in-the-bank-median-balances-by-age-family-type-and-ed-12327749",
-          "title": "How Median Bank Balances Differ by Age, Family Status, and Education in the US",
-          "publisher": "Investopedia",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0PJ0VEfaQ1YVVclvvWlFwvy54TIVtxaYNkuFGFpLyUBqd734r3E52rlD28Ns"
-        },
-        {
-          "url": "https://www.aol.com/articles/retirement-savings-age-track-213850000.html",
-          "title": "Retirement Savings by Age: Are You on Track?",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTpL-C82MCVSvwSu-xNAL_LbVw8MR4epRiuwZFEbivFHCLE3P5BBMe8TCYWqs"
-        }
-      ]
-    },
-    {
-      "query": "houston weather",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T14:20:00Z",
-      "related_news_urls": [
-        "https://www.click2houston.com/weather/2026/12/12/storms-moving-into-houston-this-weekend-some-strong-to-severe/",
-        "https://www.fox26houston.com/weather/houston-weather-heavy-rain-strong-storms-possible-weekend",
-        "https://www.khou.com/article/weather/forecast/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHoDpM_TqpBj0CKc3ckeltFwLzWWJzYnBlzsyqY7XzLr_Ko-9e5geKIV7d21M",
-      "image_credit": "Click2Houston",
-      "news": [
-        {
-          "url": "https://www.click2houston.com/weather/2026/12/12/storms-moving-into-houston-this-weekend-some-strong-to-severe/",
-          "title": "Storms Moving into Houston This Weekend... Some Strong to Severe",
-          "publisher": "Click2Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHoDpM_TqpBj0CKc3ckeltFwLzWWJzYnBlzsyqY7XzLr_Ko-9e5geKIV7d21M"
-        },
-        {
-          "url": "https://www.fox26houston.com/weather/houston-weather-heavy-rain-strong-storms-possible-weekend",
-          "title": "Houston weather: Heavy rain, strong storms possible this weekend",
-          "publisher": "FOX 26 Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgp0qw_M3Gc4JodZ0GZK9qEtydVXAUTU0xc4woY7NVVB3BK-a9-FVRw_92nJc"
-        },
-        {
-          "url": "https://www.khou.com/article/weather/forecast/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
-          "title": "Houston weather: Scattered storms this weekend before much colder temperatures arrive Monday",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEAXMFVTaWUE1DciEDLuTMnwCoM7O14HYKyLlDP5FLhBOu85KTZ7GOIAoailQ"
-        }
-      ]
-    },
-    {
-      "query": "fulham vs brentford",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T14:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cry861z31lp3t",
-        "https://www.brentfordfc.com/en/news/first-team-confirmed-team-news-fulham-v-brentford-antoni-milambo-12-12-2026",
-        "https://www.fulhamfc.com/news/2026/december/11/pre-brentford-press-conference/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7XGpwsMXuQce8vT2fMa7Jcg3RiWxcYC2xHpiuQQrL00KiUI2Nx-l06nlF0Ns",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cry861z31lp3t",
-          "title": "Fulham vs Brentford: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7XGpwsMXuQce8vT2fMa7Jcg3RiWxcYC2xHpiuQQrL00KiUI2Nx-l06nlF0Ns"
-        },
-        {
-          "url": "https://www.brentfordfc.com/en/news/first-team-confirmed-team-news-fulham-v-brentford-antoni-milambo-12-12-2026",
-          "title": "Confirmed Fulham v Brentford team news: Yarmoliuk starts, Milambo in squad",
-          "publisher": "Brentford FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMn7iNBJKYqYMnvTZL2dstBZZW3wytXWEtlbND-zk5yqn5vARh_7fY1ru80-A"
-        },
-        {
-          "url": "https://www.fulhamfc.com/news/2026/december/11/pre-brentford-press-conference/",
-          "title": "Pre-Brentford Press Conference",
-          "publisher": "Fulham FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGaH_OSDV8aMqSZjovUUO0qtreAseilNr-jxSjOF7kzienVtUgpVAsXrzqWE4"
         }
       ]
     }
