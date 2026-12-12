@@ -3883,6 +3883,48 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
 
 if(!embedded)tools.append(repositoryPicker);
 else composer.before(repositoryPicker);
+// Separate input and result. Never run an external reply through the tool parser.
+if(!embedded){
+ const freePanel=create('details','ba-free-ai');
+ const freeTitle=create('summary','','Free AI · BlockRun');
+ freePanel.style.cssText='flex:none;max-height:40dvh;overflow:auto;padding:4px 10px';
+ freeTitle.style.cursor='pointer';
+ const notice=create('p','ba-muted','Only this question goes to BlockRun. Hosts may use it for training. Leave out private information. No chat history, files or tools.');
+ const question=create('textarea','ba-field');
+ question.maxLength=2500;
+ question.rows=2;
+ question.placeholder='Ask a public question…';
+ question.setAttribute('aria-label','Question for BlockRun');
+ const ask=create('button','ba-control','Send to BlockRun');
+ ask.type='button';
+ const result=create('div');
+ result.setAttribute('role','status');
+ result.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;max-height:30vh;overflow:auto';
+ ask.addEventListener('click',async()=>{
+  const prompt=question.value.trim();
+  if(!prompt){question.focus();return;}
+  if(ask.disabled)return;
+  ask.disabled=true;
+  question.readOnly=true;
+  result.textContent='Waiting for BlockRun…';
+  try{
+   const reply=await bubblesFetch(AI.replace('/v1/assist','/v1/free-text'),{
+    method:'POST',credentials:'omit',redirect:'error',cache:'no-store',referrerPolicy:'no-referrer',
+    headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt})
+   },30000);
+   if(reply.status===429){result.textContent='Free models are busy. Try again later.';return;}
+   if(!reply.ok)throw Error();
+   const data=await reply.json();
+   if(!data.ok||typeof data.answer!=='string')throw Error();
+   result.textContent='BlockRun'+(data.model?' · '+data.model:'')+'\n'+data.answer;
+  }catch{result.textContent='Free AI could not return a complete answer. Your question is still here.';}
+  finally{ask.disabled=false;question.readOnly=false;}
+ });
+ freePanel.append(freeTitle,notice,question,ask,result);
+ if(nativeOverlay)tools.insertBefore(freePanel,summary.nextSibling);
+ else composer.before(freePanel);
+}
+
 const backToChat=()=>{repositoryPicker.open=false;input.focus();};
 const repositoryBack=create('button','ba-control ba-back-to-chat','Back to chat');repositoryBack.type='button';
 repositoryBack.addEventListener('click',backToChat);repositoryPicker.insertBefore(repositoryBack,repositoryFilter);
