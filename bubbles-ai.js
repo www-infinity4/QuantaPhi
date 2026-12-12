@@ -3884,7 +3884,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
 if(!embedded)tools.append(repositoryPicker);
 else composer.before(repositoryPicker);
 // Separate input and result. Never run an external reply through the tool parser.
-if(!nativeOverlay && !embedded){
+if(!embedded){
  const freePanel=create('details','ba-free-ai');
  const freeTitle=create('summary','','Free AI · BlockRun');
  freePanel.style.cssText='flex:none;max-height:40dvh;overflow:auto;padding:4px 10px';
