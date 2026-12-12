@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T09:01:47.770920Z",
+  "checked_at": "2026-12-12T09:32:19.452321Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "technology news",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T08:40:00Z",
+      "query": "stock market today",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T09:20:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-        "https://www.gatesnotes.com/home/home-page-topic/reader/an-open-letter-to-congress",
-        "https://www.usatoday.com/story/tech/2026/12/11/bill-gates-warns-increased-cyberattacks-2027-preparation-tips/93188966007/"
+        "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html",
+        "https://graziamagazine.com/us/articles/in-2019-mackenzie-scott-pledged-to-give-away-most-of-her-fortune-25497-c1/",
+        "https://www.bostonglobe.com/2026/12/07/opinion/amazon-bezos-scott-donation-nonprofits/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmvgm82hoxcZxbaxNfYFq7LMJ26zAyFc7RsQJI_2wp98B9ernBSt0q-TBKX78",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsxC0xAh_JQR-w-LW-3p7jyoAywGEqxWrzLOBc1m4VV_aqH9WImc6TB0AhDHc",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html",
+          "title": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-O",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsxC0xAh_JQR-w-LW-3p7jyoAywGEqxWrzLOBc1m4VV_aqH9WImc6TB0AhDHc"
+        },
+        {
+          "url": "https://graziamagazine.com/us/articles/in-2019-mackenzie-scott-pledged-to-give-away-most-of-her-fortune-25497-c1/",
+          "title": "In 2019, MacKenzie Scott Pledged to Give Away Most of Her Fortune. 7 Years Later, She Has Donated More Than $26 Billion and Is Still Worth More Than $27 Billion",
+          "publisher": "Grazia",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm_YlWCDV1yuBAkBc28bRXdA9c5OERR6As3TteE3Tg43HWfwVtGGd4nVQzTBw"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/07/opinion/amazon-bezos-scott-donation-nonprofits/",
+          "title": "The Amazon fortune funding what Trump defunded",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6MKezCF9tZx0cphymL7NfoWyy22qlHvv0hOHCu3JsEVU8RW0AfRCpE-u0w2g"
+        }
+      ]
+    },
+    {
+      "query": "cardi b",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T09:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/cardi-b-reveals-daughter-kulture-200519154.html",
+        "https://www.billboard.com/music/rb-hip-hop/cardi-b-daughter-kulture-christmas-list-offset-1236400473/",
+        "https://ktla.com/entertainment/cardi-b-reacts-to-daughters-christmas-wish-list/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWT-IQZsFQUU6T28btDE4cbnlGB_fMKtbK-qxuT22puX2eZCKnqdPrrJMtyXU",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/cardi-b-reveals-daughter-kulture-200519154.html",
+          "title": "Cardi B Reveals Daughter Kulture Asked for a Birkin Bag for Christmas: ‘Your Daddy Got Money Too’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWT-IQZsFQUU6T28btDE4cbnlGB_fMKtbK-qxuT22puX2eZCKnqdPrrJMtyXU"
+        },
+        {
+          "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-daughter-kulture-christmas-list-offset-1236400473/",
+          "title": "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCxr6wS5KLjn9uU5tLOnqcoEaMs895EcV-KpBzHCXM5k7GQ4i72np2VQ-9EiY"
+        },
+        {
+          "url": "https://ktla.com/entertainment/cardi-b-reacts-to-daughters-christmas-wish-list/",
+          "title": "Cardi B reacts to daughter’s Christmas wish list",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSWK7DFFAapzZgRDLM1RhHJVLhr8nMGizTxy0d1Gfy2BMQ4qFN1JCI_uCPB5o"
+        }
+      ]
+    },
+    {
+      "query": "costco stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T09:20:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+        "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2",
+        "https://www.seattletimes.com/business/costco/costco-profit-tops-wall-street-estimates-on-tariff-refunds/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEYYIS2OBjSQOHp0O2FysLe31Pd_66AbnAunTxH1BAegnU2Flc4EsUl3zW18U",
       "image_credit": "CNBC",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-          "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+          "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+          "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
           "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmvgm82hoxcZxbaxNfYFq7LMJ26zAyFc7RsQJI_2wp98B9ernBSt0q-TBKX78"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEYYIS2OBjSQOHp0O2FysLe31Pd_66AbnAunTxH1BAegnU2Flc4EsUl3zW18U"
         },
         {
-          "url": "https://www.gatesnotes.com/home/home-page-topic/reader/an-open-letter-to-congress",
-          "title": "My open letter to Congress about AI | Bill Gates",
-          "publisher": "Gates Notes",
+          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2",
+          "title": "Costco Higher Profit Driven by U.S. Sales Growth",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKIpXbbzkwbbccwddw4k7MxL1__XIT_pqyjyKAuZ2aOcbGai4eENufJLh9_04"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-8F5KWGsbwYtbhSsjuKhM59p0Rz7PH_2mDIru5xpD9TatewhRD927McCUhKA"
         },
         {
-          "url": "https://www.usatoday.com/story/tech/2026/12/11/bill-gates-warns-increased-cyberattacks-2027-preparation-tips/93188966007/",
-          "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
-          "publisher": "USA Today",
+          "url": "https://www.seattletimes.com/business/costco/costco-profit-tops-wall-street-estimates-on-tariff-refunds/",
+          "title": "Costco Profit Gets Boost From Tariff Refunds, Doomsday Prepping",
+          "publisher": "The Seattle Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLFiOytOWWplnvFglTbb2uOeelmSeWnlMBd9Bvm87AieGYM0wcBlyUOtexEkE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv03nLSryJ_H5xj4fvwJZnwFldDdUWMftCDwkVlB5jcwW_Y43pjHd5j6AIbMY"
         }
       ]
     },
     {
-      "query": "sports scores today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T08:40:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/college-football/news/college-football-playoff-2026-anxiety-rankings/",
-        "https://www.on3.com/news/ranking-the-12-team-college-football-playoff-field-using-espn-sp-ratings/",
-        "https://sports.yahoo.com/general/videos/notre-dame-going-way-cfp-172037940.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiwzSLmHBYU71nEeR8gZnelMMFp7OrHAfLVXpZE5ukUfuXd2VlyKhtD18aLpE",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-anxiety-rankings/",
-          "title": "College Football Playoff Anxiety Rankings: Why each team has reason to be anxious as postseason run begins",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiwzSLmHBYU71nEeR8gZnelMMFp7OrHAfLVXpZE5ukUfuXd2VlyKhtD18aLpE"
-        },
-        {
-          "url": "https://www.on3.com/news/ranking-the-12-team-college-football-playoff-field-using-espn-sp-ratings/",
-          "title": "Ranking the 12-team College Football Playoff field using ESPN SP+ ratings",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsh9PtUyB1zItzI7WWrDnxI7bv04eRQ2Pb45D4Pea_TuFFT_M1kp_guwy3Bho"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/notre-dame-going-way-cfp-172037940.html",
-          "title": "Notre Dame Is Going ALL THE WAY In The CFP...",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeoOLtWkOivvyqL-tva2onZco-d2n00-mObxO1l4YQYVszPvjo7s-VZPu62v4"
-        }
-      ]
-    },
-    {
-      "query": "ronaldo",
+      "query": "天气",
       "approx_searches": "100+",
-      "published_at": "2026-12-12T08:40:00Z",
+      "published_at": "2026-12-12T09:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
-        "https://www.nytimes.com/athletic/7851733/2026/12/10/real-madrid-arsenal-marking-mbappe-konsa/",
-        "https://www.foxsports.com/stories/soccer/kylian-mbappe-breaks-lionel-messi-champions-league-scoring-record"
+        "https://www.epochtimes.com/gb/26/12/12/n14905571.htm",
+        "https://news.china.com/socialgd/10000169/20261209/50021266.html",
+        "https://www.worldjournal.com/wj/story/121472/9935844?zh-cn"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1wnp5mme5n9tbuDRS10DIJDylLRyhH1XLbcmU5BvE1d0dojGXtd4YzOHVA4o",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1V-p24K2jaCxdPqieLoYPBlnYI5xfDyyzY0jhfrZAdFfRYSx-09Ft9zTxrd0",
+      "image_credit": "大紀元",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
-          "title": "Kylian Mbappé, Real Madrid on another level Arsenal's winless run continues",
-          "publisher": "ESPN",
+          "url": "https://www.epochtimes.com/gb/26/12/12/n14905571.htm",
+          "title": "舊金山灣區週末迎今年2月以來最冷天氣 多地發布低溫警報",
+          "publisher": "大紀元",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1wnp5mme5n9tbuDRS10DIJDylLRyhH1XLbcmU5BvE1d0dojGXtd4YzOHVA4o"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1V-p24K2jaCxdPqieLoYPBlnYI5xfDyyzY0jhfrZAdFfRYSx-09Ft9zTxrd0"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7851733/2026/12/10/real-madrid-arsenal-marking-mbappe-konsa/",
-          "title": "How Real Madrid exploited a Premier League obsession to humiliate Arsenal - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://news.china.com/socialgd/10000169/20261209/50021266.html",
+          "title": "新一股冷空气又要来了 气温骤降需防范健康风险",
+          "publisher": "中华网",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFn4X1rro0E5DcnNIVt8h6u9LPwMpU6jOsznjDbCKiLWxtrl_nC7loaxLQONs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQflnN7cey2-sLR7m3wUnWJ92tsMyeJgsP3KfsH1gAiu6eZw1pAsnGgCMiEPbE"
         },
         {
-          "url": "https://www.foxsports.com/stories/soccer/kylian-mbappe-breaks-lionel-messi-champions-league-scoring-record",
-          "title": "Kylian Mbappé Breaks Lionel Messi Champions League Scoring Record",
-          "publisher": "FOX Sports",
+          "url": "https://www.worldjournal.com/wj/story/121472/9935844?zh-cn",
+          "title": "低溫結冰特報 周末舊金山下探30度、鄉村地區剩20度",
+          "publisher": "世界新聞網",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqmcLSJvWmK69nN3UNboxrOqcBcNJwFJ4u2pT7HXzBOurrK7ZGHVy5qfNK-eg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8o69GVBVe4w5EblVqOwvExeLh0lEd05V0axB7_f78jjCjW4YQir5WaKYUNFc"
         }
       ]
     },
     {
-      "query": "jaylen clark",
+      "query": "jubilación",
       "approx_searches": "100+",
-      "published_at": "2026-12-12T08:40:00Z",
+      "published_at": "2026-12-12T09:20:00Z",
       "related_news_urls": [
-        "https://timberwolves.com/news/minnesota-timberwolves-injury-updates-2",
-        "https://www.hoopsrumors.com/2026/12/wolves-announce-injury-updates-on-lamelo-ball-jaylen-clark.html",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/lamelo-ball-going-through-a-post-shootaround-workout/93179358007/"
+        "https://www.65ymas.com/transicion-activa-fundacion-ibercaja/claves-preparar-jubilacion-boomer-pension-salud-proposito_87947_102.html",
+        "https://www.arquitecturaydiseno.es/promocion/como-quieres-vivir-cuando-te-jubiles-importancia-empezar-a-ahorrar-hoy_14714",
+        "https://www.65ymas.com/futuro-pensiones/jubilacion-medida-soluciones-ahorro-plan-pensiones_88084_102.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfrGxsIn82HTFzfs9CRM7CP8JXahuajkG6aVvQ5IjXB_Ort1zFcp9Lz-yUbGU",
-      "image_credit": "NBA.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMLkBXdMX-HNNPrr8JN4m6hnfK726nFZv7JAO4lOJOfSO6ovLzfy4sLUWd_9E",
+      "image_credit": "65 y más",
       "news": [
         {
-          "url": "https://timberwolves.com/news/minnesota-timberwolves-injury-updates-2",
-          "title": "Minnesota Timberwolves Injury Updates",
-          "publisher": "NBA.com",
+          "url": "https://www.65ymas.com/transicion-activa-fundacion-ibercaja/claves-preparar-jubilacion-boomer-pension-salud-proposito_87947_102.html",
+          "title": "Claves para preparar la jubilación 'boomer': pensión, salud y propósito",
+          "publisher": "65 y más",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfrGxsIn82HTFzfs9CRM7CP8JXahuajkG6aVvQ5IjXB_Ort1zFcp9Lz-yUbGU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMLkBXdMX-HNNPrr8JN4m6hnfK726nFZv7JAO4lOJOfSO6ovLzfy4sLUWd_9E"
         },
         {
-          "url": "https://www.hoopsrumors.com/2026/12/wolves-announce-injury-updates-on-lamelo-ball-jaylen-clark.html",
-          "title": "Wolves Announce Injury Updates On LaMelo Ball, Jaylen Clark",
-          "publisher": "Hoops Rumors",
+          "url": "https://www.arquitecturaydiseno.es/promocion/como-quieres-vivir-cuando-te-jubiles-importancia-empezar-a-ahorrar-hoy_14714",
+          "title": "¿Cómo quieres vivir cuando te jubiles? La importancia de empezar a ahorrar hoy",
+          "publisher": "Arquitectura y Diseño",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-XRxCjEDPakhtKWAXWhFF4N6lFLuzXOLtQ0cqhh6dIkhxIkbyK60S1bNiS94"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEa7UNqgcW4nllW_hemY3JsDx_sSTegjo8jEG79rfpdlg6Mp1t-DurE7ebK2Y"
         },
         {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/lamelo-ball-going-through-a-post-shootaround-workout/93179358007/",
-          "title": "LaMelo Ball going through a post shootaround workout …",
-          "publisher": "HoopsHype",
+          "url": "https://www.65ymas.com/futuro-pensiones/jubilacion-medida-soluciones-ahorro-plan-pensiones_88084_102.html",
+          "title": "Jubilación a tu medida: soluciones para hacer crecer el ahorro más allá del plan de pensiones",
+          "publisher": "65 y más",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJeZQ85iA7qG7yw-Xp8nJPc5mmrB_jhaqftmC1l49s1-7eZgRZXOvoyDePnTw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI92wxjVP4VWae2omlZwwm6uLBj1jK9_ZEyfbSTLXL2ty0JQGQrovN0tQRb4w"
         }
       ]
     },
     {
-      "query": "lauren sánchez bezos",
+      "query": "napoli",
       "approx_searches": "100+",
-      "published_at": "2026-12-12T08:40:00Z",
+      "published_at": "2026-12-12T09:20:00Z",
       "related_news_urls": [
-        "https://www.instyle.com/lauren-sanchez-bezos-black-bodycon-dress-grommets-bezos-earth-fund-12361490",
-        "https://fortune.com/2026/12/08/jeff-bezos-and-lauren-sanchez-bezos-are-giving-about-100-million-to-fight-family-homelessness/",
-        "https://www.kgw.com/article/news/local/homeless/portland-nonprofit-path-home-receives-25-million-grant-help-homeless-families/283-ad345c55-25bc-4cdd-9277-97e70205a6f5"
+        "https://www.gazzetta.it/Calcio/Serie-A/Napoli/12-12-2026/napoli-milan-il-destino-di-allegri-lo-scudetto-il-bis-rossonero-e-i-veleni-con-ibra.shtml",
+        "https://sscnapoli.it/news/napoli-vs-milan-info-tornelli",
+        "https://www.goldelnapoli.it/qui-castel-volturno-il-report-dell11-dicembre/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLKf2KUKwCwsc9ldFYimIUAqF6lwXQ0rX8gGP5cJsd_xhnwDPwZVyT0nPueNA",
-      "image_credit": "InStyle",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRUPQTAUme_1Am6P_1V2f-oj0CVJV-Oa8i75Ytj05kCzImxZf-IulvaGDc8z0",
+      "image_credit": "La Gazzetta dello Sport",
       "news": [
         {
-          "url": "https://www.instyle.com/lauren-sanchez-bezos-black-bodycon-dress-grommets-bezos-earth-fund-12361490",
-          "title": "Lauren Sánchez Bezos Poses in an Edgy Bodycon LBD Laced Up With Divisive Y2K Detail",
-          "publisher": "InStyle",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/12-12-2026/napoli-milan-il-destino-di-allegri-lo-scudetto-il-bis-rossonero-e-i-veleni-con-ibra.shtml",
+          "title": "Allegri all'esame di storia: dal primo scudetto ai veleni con Ibra, contro il \"suo\" Milan si gioca Napoli",
+          "publisher": "La Gazzetta dello Sport",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLKf2KUKwCwsc9ldFYimIUAqF6lwXQ0rX8gGP5cJsd_xhnwDPwZVyT0nPueNA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRUPQTAUme_1Am6P_1V2f-oj0CVJV-Oa8i75Ytj05kCzImxZf-IulvaGDc8z0"
         },
         {
-          "url": "https://fortune.com/2026/12/08/jeff-bezos-and-lauren-sanchez-bezos-are-giving-about-100-million-to-fight-family-homelessness/",
-          "title": "Jeff Bezos and Lauren Sánchez Bezos donate more than $100 million to fight family homelessness",
-          "publisher": "Fortune",
+          "url": "https://sscnapoli.it/news/napoli-vs-milan-info-tornelli",
+          "title": "Napoli vs Milan | Info tornelli",
+          "publisher": "SSC Napoli",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwrr0OvTxaxE6-HqLGkqQPQpe_KOc-luOtGCw2Y3lmylPvIY4bCfME8sOGXEI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ11UzsUyHiIiRuPOpoqPeMd_huNFQPOT6VxlebBbfsUr-9pRbQoSDOVTy0Wuw"
         },
         {
-          "url": "https://www.kgw.com/article/news/local/homeless/portland-nonprofit-path-home-receives-25-million-grant-help-homeless-families/283-ad345c55-25bc-4cdd-9277-97e70205a6f5",
-          "title": "Portland nonprofit Path Home receives $2.5 million grant to help homeless families",
-          "publisher": "KGW",
+          "url": "https://www.goldelnapoli.it/qui-castel-volturno-il-report-dell11-dicembre/",
+          "title": "Qui Castel Volturno, il report dell’11 dicembre",
+          "publisher": "Gol del Napoli",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiaAKdM43q6CDIjIUap5JbB4aOV3ICIrKtDXsiMMzhHhxTXaB-DUdafdIyTtE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQC9sj71kgmbk-asbt19g4Cb8oYrehNehN99Aexec0hrB9N08wVxqOVE3by-jk"
         }
       ]
     },
     {
-      "query": "freeze watch",
+      "query": "iren stock",
       "approx_searches": "100+",
-      "published_at": "2026-12-12T08:30:00Z",
+      "published_at": "2026-12-12T09:10:00Z",
       "related_news_urls": [
-        "https://www.sanluisobispo.com/news/weather-news/article318442783.html",
-        "https://www.times-standard.com/2026/12/07/as-humboldt-county-braces-for-more-freezing-temperatures-overnight-weather-shelters-open/",
-        "https://www.dailybreeze.com/2026/12/03/freeze-watch-in-place-for-antelope-valley-for-friday-and-saturday-temperatures-to-dip-to-24/"
+        "https://finance.yahoo.com/video/iren-82-selloff-explained-plus-204235469.html",
+        "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64088456/iren-stock-extends-downtrend-as-ai-data-center-financing-concerns-mount-whats-happening"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxuwXg4ZhiqBTE2yfjlph3NJF0w1DjNJu5OjtlKDIxWo1--KiTP2X_HSMdSqw",
-      "image_credit": "San Luis Obispo Tribune",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8",
+      "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://www.sanluisobispo.com/news/weather-news/article318442783.html",
-          "title": "It could drop below freezing in parts of SLO County tonight. See weather warning",
-          "publisher": "San Luis Obispo Tribune",
+          "url": "https://finance.yahoo.com/video/iren-82-selloff-explained-plus-204235469.html",
+          "title": "IREN’s 82% Selloff, Explained. Plus, Nic Carter on Bitcoin’s Security Threat and How Supertake Turns Predictions into Stock Portfolios",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxuwXg4ZhiqBTE2yfjlph3NJF0w1DjNJu5OjtlKDIxWo1--KiTP2X_HSMdSqw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
         },
         {
-          "url": "https://www.times-standard.com/2026/12/07/as-humboldt-county-braces-for-more-freezing-temperatures-overnight-weather-shelters-open/",
-          "title": "As Humboldt County braces for more freezing temperatures, overnight weather shelters open",
-          "publisher": "Times-Standard",
+          "url": "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/",
+          "title": "Why IREN Stock Is Falling Again",
+          "publisher": "The Motley Fool",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSScL8ewzIuqvh7BIu1mUXa2dwjVURwvTTOmV-avwYwJG8tYPQcQHGxDx0Q7gg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzEx-ph4Rd3KplBpnCsIkYoGnkZYCBb_x7HSmxbIGzk4owc5rOKk0lBbOOdVM"
         },
         {
-          "url": "https://www.dailybreeze.com/2026/12/03/freeze-watch-in-place-for-antelope-valley-for-friday-and-saturday-temperatures-to-dip-to-24/",
-          "title": "Freeze watch in place for Antelope Valley for Friday and Saturday – temperatures to dip to 24",
-          "publisher": "Daily Breeze",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64088456/iren-stock-extends-downtrend-as-ai-data-center-financing-concerns-mount-whats-happening",
+          "title": "IREN Stock Extends Downtrend as AI Data Center Financing Concerns Mount: What’s Happening?",
+          "publisher": "Benzinga",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQkTtNQAQAScyyy_uNCJWKUrg-opUC66-mBwHX6qOv28Hc4LXlVa9l6dCbYw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFOMc1SXsLRXLYDPlJpV1rY325azCQA-ruf_go_ZnRobUbas_FmjE-_z1hBx4"
         }
       ]
     },
     {
-      "query": "dalton schultz",
+      "query": "dortmund",
       "approx_searches": "100+",
-      "published_at": "2026-12-12T08:30:00Z",
+      "published_at": "2026-12-12T09:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711961/nfl-fantasy-football-rankings-2026-te-tight-end",
-        "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-tight-ends-for-week-14",
-        "https://www.si.com/fantasy/week-14-start-em-sit-em-tight-ends"
+        "https://www.focus.de/sport/fussball/bundesliga-im-liveticker-borussia-dortmund-kann-tabellenfuehrung-ausbauen_ac861393-b6a8-4706-b5d9-f5f681c9e973.html",
+        "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/11/Was-fuer-den-BVB-spricht-und-was-Augsburg-gefaehrlich-macht.html",
+        "https://www.zeit.de/news/2026-12/11/baums-erinnerungen-an-ein-dortmunder-stadionhighlight"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uBg1Oc40AXlObGzZ_9tFAmU3GCCysfKi_YnyaN0PmSGPwcKYH-DeTbGLBdI",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9M86ZPNdS1jm8HnOvqeQslefg_M5uLZlGsVXJhC1PnFJ_ej4IzQomKdg-V0w",
+      "image_credit": "FOCUS online",
       "news": [
         {
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711961/nfl-fantasy-football-rankings-2026-te-tight-end",
-          "title": "Fantasy football rankings for Week 14: Tight end",
-          "publisher": "ESPN",
+          "url": "https://www.focus.de/sport/fussball/bundesliga-im-liveticker-borussia-dortmund-kann-tabellenfuehrung-ausbauen_ac861393-b6a8-4706-b5d9-f5f681c9e973.html",
+          "title": "Bundesliga im Liveticker: Borussia Dortmund kann Tabellenführung ausbauen",
+          "publisher": "FOCUS online",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uBg1Oc40AXlObGzZ_9tFAmU3GCCysfKi_YnyaN0PmSGPwcKYH-DeTbGLBdI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9M86ZPNdS1jm8HnOvqeQslefg_M5uLZlGsVXJhC1PnFJ_ej4IzQomKdg-V0w"
         },
         {
-          "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-tight-ends-for-week-14",
-          "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Tight ends for Week 14",
-          "publisher": "NFL.com",
+          "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/11/Was-fuer-den-BVB-spricht-und-was-Augsburg-gefaehrlich-macht.html",
+          "title": "Was für den BVB spricht – und was Augsburg gefährlich macht",
+          "publisher": "BVB.de",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJoVTg61j1OX-lLLoNr4TtsgZEgnrJTNt1docmGu6WkV3y3LdELPI9MJmEN3w"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXMCsC813V8eAFvqHTy0wfTopz527OpaZjRdhrStfANAhkhR-tlG9ySXcfKKU"
         },
         {
-          "url": "https://www.si.com/fantasy/week-14-start-em-sit-em-tight-ends",
-          "title": "Week 14 Start ’Em, Sit ’Em Tight Ends",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.zeit.de/news/2026-12/11/baums-erinnerungen-an-ein-dortmunder-stadionhighlight",
+          "title": "Fußball-Bundesliga: Baums Erinnerungen an ein Dortmunder Stadionhighlight",
+          "publisher": "DIE ZEIT",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9izw5mI8UodfhIhziHIxrOoznFVEpqmTg42mUbziIq_iL8FgMFvBunFhwxJA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ3-cAd9NOb-8jLd2hPS8xJalXIJFeyw_YgQ5q5a5FwaJlUzWMfpLp2HQrdyY"
         }
       ]
     },
     {
-      "query": "naomi watts",
+      "query": "sabonis",
       "approx_searches": "100+",
-      "published_at": "2026-12-12T08:30:00Z",
+      "published_at": "2026-12-12T09:10:00Z",
       "related_news_urls": [
-        "https://people.com/naomi-watts-felt-like-she-was-running-out-of-time-at-30-then-married-billy-crudup-at-age-54-never-too-late-12337168",
-        "https://uk.news.yahoo.com/naomi-watts-warned-career-over-140000378.html",
-        "https://www.aol.com/articles/naomi-watts-58-says-intimacy-165530000.html"
+        "https://www.blazersedge.com/trail-blazers-analysis/119608/portland-trail-blazers-trades-domantas-sabonis-rumors-sacramento-kings-stats",
+        "https://m.dongqiudi.com/en/news/402092",
+        "https://www.nbcsportsbayarea.com/nba/sacramento-kings/domantas-sabonis-trade-speculation/1987346/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXasNhBKgGm3ub1RHoXsxdjgEPSO-sVfx7AiVume5Mu9TKN1Dvd9V7qLoGMnE",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ9xvhVFhB62yz3zC62_irjS-2RKx9d9EULI6HkseyvkBScfHJHDnJgE8HR8s",
+      "image_credit": "Blazer's Edge",
       "news": [
         {
-          "url": "https://people.com/naomi-watts-felt-like-she-was-running-out-of-time-at-30-then-married-billy-crudup-at-age-54-never-too-late-12337168",
-          "title": "Naomi Watts Felt Like She Was ‘Running Out of Time’ at 30, Then Married Billy Crudup at Age 54: ‘Never Too Late’",
-          "publisher": "People.com",
+          "url": "https://www.blazersedge.com/trail-blazers-analysis/119608/portland-trail-blazers-trades-domantas-sabonis-rumors-sacramento-kings-stats",
+          "title": "What If the Trail Blazers Traded for Domantas Sabonis?",
+          "publisher": "Blazer's Edge",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXasNhBKgGm3ub1RHoXsxdjgEPSO-sVfx7AiVume5Mu9TKN1Dvd9V7qLoGMnE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ9xvhVFhB62yz3zC62_irjS-2RKx9d9EULI6HkseyvkBScfHJHDnJgE8HR8s"
         },
         {
-          "url": "https://uk.news.yahoo.com/naomi-watts-warned-career-over-140000378.html",
-          "title": "Naomi Watts was warned career would be over at 40",
-          "publisher": "Yahoo News UK",
+          "url": "https://m.dongqiudi.com/en/news/402092",
+          "title": "Blazers Mailbag: Domantas Sabonis Trade Fit Weighed Ahead of December 15",
+          "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1u3u7_HvZkGQYE6e4WjSD7csQbhq7Kyj6SXY7ag3gLKIJD1ywcZnOvAlM8WM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPVKTl4Gp55XwAjPkkWNs4l5I97lnFcUOfngUurWv-NG0Iqw7gzvVU9ZyoK90"
         },
         {
-          "url": "https://www.aol.com/articles/naomi-watts-58-says-intimacy-165530000.html",
-          "title": "Naomi Watts, 58, Says Intimacy Gets Better With Age After Experiencing Early Menopause in Her 30s",
-          "publisher": "AOL.com",
+          "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/domantas-sabonis-trade-speculation/1987346/",
+          "title": "Kings reportedly open to Domantas Sabonis trade for these two big men",
+          "publisher": "NBC Sports Bay Area & California",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF1akk97bQETpNiAXNbEBuTlXXh3baBT_CysAc-3mxbAB4MwODIMOAD4XC9gQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNJl-DvlnjkIZ3gzPzsJBuTQqPwhf1tc7uAjoVU_1Pu5nOflfTXkX0hO92bZc"
         }
       ]
     },
     {
-      "query": "pelle larsson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T08:30:00Z",
+      "query": "coinbase",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T09:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/heat-pelle-larsson-announcement-knicks-215520237.html",
-        "https://heavy.com/sports/nba/miami-heat/injury-report-vs-knicks-december-12/",
-        "https://www.espn.com/video/clip/_/id/50747094/pelle-larsson-gets-hoop-harm"
+        "https://www.tradingview.com/news/stocktwits:dab7e664a094b:0-coinbase-ceo-brian-armstrong-says-bitcoin-could-become-ai-s-preferred-currency-echoes-elon-musk-s-energy-thesis/",
+        "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg",
+        "https://en.bloomingbit.io/feed/news/126449"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-yKpuYPJId5hJ64-v14crZ2vxKlTPY1HrWKC0DuamzoOgrGmohVGCLk0FzVQ",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5KAEjeO01Rq10Rvcm-iM7iFGaq3e0EYffhOws5GhgCpZuG9wBoQTHrgkOKBg",
+      "image_credit": "TradingView",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/heat-pelle-larsson-announcement-knicks-215520237.html",
-          "title": "Heat Make Pelle Larsson Announcement Before Knicks Game",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.tradingview.com/news/stocktwits:dab7e664a094b:0-coinbase-ceo-brian-armstrong-says-bitcoin-could-become-ai-s-preferred-currency-echoes-elon-musk-s-energy-thesis/",
+          "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
+          "publisher": "TradingView",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-yKpuYPJId5hJ64-v14crZ2vxKlTPY1HrWKC0DuamzoOgrGmohVGCLk0FzVQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5KAEjeO01Rq10Rvcm-iM7iFGaq3e0EYffhOws5GhgCpZuG9wBoQTHrgkOKBg"
         },
         {
-          "url": "https://heavy.com/sports/nba/miami-heat/injury-report-vs-knicks-december-12/",
-          "title": "Miami Heat Announce Injury Report vs. New York Knicks (Dec. 12)",
-          "publisher": "Heavy.com",
+          "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg",
+          "title": "Chamath Palihapitiya’s AI Trade Has A Crypto Short — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
+          "publisher": "Stocktwits",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkiVFJAJI88Vn4MlUsnDATds7zvryfQIKMyd5InQP-phap3LLeA-001_-iI0E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS61kN4CWSTaj-QnFZU5owIk8lZ22lQhHvhPvV_sBed83SXncJLoJqRpBfInak"
         },
         {
-          "url": "https://www.espn.com/video/clip/_/id/50747094/pelle-larsson-gets-hoop-harm",
-          "title": "Pelle Larsson gets the hoop and the harm",
-          "publisher": "ESPN",
+          "url": "https://en.bloomingbit.io/feed/news/126449",
+          "title": "Coinbase CEO Says Blockchain Will Shift Cryptography Faster Than Traditional Finance",
+          "publisher": "bloomingbit",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNuctr_PUOPF2ESwnUuL0LjyisgBzmYMr56Bx1rwIu6b4zM8QUQ2t9fSJLmIA"
-        }
-      ]
-    },
-    {
-      "query": "76ers vs pistons",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T08:30:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/game/sas-vs-bos-0062600001/play-by-play",
-        "https://www.nba.com/game/den-vs-gsw-0022601223/box-score",
-        "https://www.nba.com/game/uta-vs-lal-0022601224/box-score"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnU-cDcY2uCOK2DnPmw_Ls88o3xiUco236FbHbm-1MJFQH1GaM8bCYHDUwf8I",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/game/sas-vs-bos-0062600001/play-by-play",
-          "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Play-by-Play",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnU-cDcY2uCOK2DnPmw_Ls88o3xiUco236FbHbm-1MJFQH1GaM8bCYHDUwf8I"
-        },
-        {
-          "url": "https://www.nba.com/game/den-vs-gsw-0022601223/box-score",
-          "title": "Denver Nuggets vs Golden State Warriors Dec 10, 2026 Box Scores",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3MOXRnTerCKR9c75OvTEvnhxXTjfnSUQRO9fKKoKdV34udVILeiKffHSovjU"
-        },
-        {
-          "url": "https://www.nba.com/game/uta-vs-lal-0022601224/box-score",
-          "title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Box Scores",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTx1F0dnCxM5XX1bwXeAItuwraTPxk9oFnDDo7aVlM7YRDikP97zKcZqslCPY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9VRlx9R1k4LYeNthkeI5WYtYxt0QA6K34SYupMHvQSO0t56COqReFwq6h37E"
         }
       ]
     }
