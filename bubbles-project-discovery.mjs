@@ -78,8 +78,10 @@ function rankSource(hit,terms,expected){
   (expected?.repository===hit.repository?24:0);
  return {...hit,score,termHits:hits.length};
 }
-export async function discoverProject({request,catalog,views=[],invoke}){
- const allowed=new Set(catalog.map(x=>typeof x==='string'?x:x.repository));
+export async function discoverProject({request,catalog=null,views=[],invoke}){
+ // A complete 448-repository inventory is NOT a prerequisite for source discovery.
+ // Authenticated owner code search is read-only; actual files are pinned below.
+ const allowed=Array.isArray(catalog)?new Set(catalog.map(x=>typeof x==='string'?x:x.repository)):null;
  let terms=discoveryTerms(request);
  if(!terms.length&&views.length)terms=discoveryTerms(views[0].title).slice(0,1);
  if(!terms.length)return null;
@@ -88,7 +90,7 @@ export async function discoverProject({request,catalog,views=[],invoke}){
  // different file. Fall back to bounded individual term searches.
  // This is owner-scoped READ evidence, never write authorization.
  const focused=terms.filter(t=>!['bubbles','quantaphi','github'].includes(t));
- const queries=[...new Set([terms.join(' '),...(terms.length>1?(focused.length?focused:terms):[])])].slice(0,5);
+ const queries=[...new Set([terms.join(' '),terms.slice(0,2).join(' '),...(terms.length>1?(focused.length?focused:terms):[])])].slice(0,6);
  const found=new Map();
  for(const query of queries){
   let result;
@@ -96,15 +98,15 @@ export async function discoverProject({request,catalog,views=[],invoke}){
   catch{continue;}
   if(!result?.ok||result.status!=='code_search_results')continue;
   for(const hit of result.results||[]){
-   if(!allowed.has(hit.repository)||typeof hit.path!=='string')continue;
+   if(!/^www-infinity4\/[A-Za-z0-9_.-]+$/.test(hit.repository||'')||
+    (allowed&&!allowed.has(hit.repository))||typeof hit.path!=='string')continue;
    const key=hit.repository+'|'+hit.path;
    if(!found.has(key))found.set(key,hit);
   }
  }
  if(!found.size)return null;
  const expected=namedCardFor(request);
- const matches=[...found.values()].filter(x=>allowed.has(x.repository)&&
-  !/(?:^|\/)(?:tests?|docs?|work-tickets|\.github)(?:\/|$)/i.test(x.path||'')&&
+ const matches=[...found.values()].filter(x=>!/(?:^|\/)(?:tests?|docs?|work-tickets|\.github)(?:\/|$)/i.test(x.path||'')&&
   /\.(?:m?js|cjs|tsx?|jsx|html|css|json)$/i.test(x.path||''))
   .map(x=>rankSource(x,terms,expected)).filter(Boolean)
   .sort((a,b)=>b.score-a.score||a.repository.localeCompare(b.repository)||a.path.localeCompare(b.path));
@@ -113,12 +115,14 @@ export async function discoverProject({request,catalog,views=[],invoke}){
  const top=matches[0],otherRepo=matches.find(x=>x.repository!==top.repository);
  if(otherRepo&&top.score-otherRepo.score<6)return null;
  // Pin an actual source read. Do not treat model text or an excerpt as proof.
- const repo=await invoke({action:'read_repository',mode:'read',repository:top.repository});
- if(!repo.ok||!/^([a-f0-9]{40})$/.test(repo.headSha||''))return null;
+ let repo;
+ try{repo=await invoke({action:'read_repository',mode:'read',repository:top.repository});}catch{return null;}
+ if(!repo?.ok||!/^([a-f0-9]{40})$/.test(repo.headSha||''))return null;
  // Try the best few source hits from that same verified repository in order.
  for(const candidate of matches.filter(x=>x.repository===top.repository).slice(0,3)){
-  const file=await invoke({action:'read_file',mode:'read',repository:candidate.repository,path:candidate.path,ref:repo.headSha});
-  if(!file.ok||file.exists===false||!file.sha)continue;
+  let file;
+  try{file=await invoke({action:'read_file',mode:'read',repository:candidate.repository,path:candidate.path,ref:repo.headSha});}catch{continue;}
+  if(!file?.ok||file.exists===false||!file.sha)continue;
   const content=String(file.content||'').toLowerCase();
   const actual=terms.filter(t=>content.includes(t));
   if(actual.length<Math.min(2,terms.length))continue;
