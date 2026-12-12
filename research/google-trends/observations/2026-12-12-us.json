@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T14:01:40.904914Z",
+  "checked_at": "2026-12-12T14:31:31.529609Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "fulham vs brentford",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cry861z31lp3t",
+        "https://www.skysports.com/football/live-blog/13610597/fulham-vs-brentford-live-premier-league-score-updates-news-prediction-line-ups",
+        "https://www.fulhamfc.com/news/2026/december/11/pre-brentford-press-conference/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7XGpwsMXuQce8vT2fMa7Jcg3RiWxcYC2xHpiuQQrL00KiUI2Nx-l06nlF0Ns",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cry861z31lp3t",
+          "title": "Fulham vs Brentford: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7XGpwsMXuQce8vT2fMa7Jcg3RiWxcYC2xHpiuQQrL00KiUI2Nx-l06nlF0Ns"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610597/fulham-vs-brentford-live-premier-league-score-updates-news-prediction-line-ups",
+          "title": "Fulham vs Brentford LIVE! Premier League score updates, news, prediction, line-ups",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTywxNtJKbPpVzE9Y1viEf67zkKS6YqPW0zu2PgDay9Gd3SLR-M3wC1W7OzdGE"
+        },
+        {
+          "url": "https://www.fulhamfc.com/news/2026/december/11/pre-brentford-press-conference/",
+          "title": "Pre-Brentford Press Conference",
+          "publisher": "Fulham FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGaH_OSDV8aMqSZjovUUO0qtreAseilNr-jxSjOF7kzienVtUgpVAsXrzqWE4"
+        }
+      ]
+    },
+    {
+      "query": "ipswich town vs newcastle",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/ckdd1qv8qne9t",
+        "https://www.skysports.com/football/live-blog/13610599/ipswich-vs-newcastle-live-premier-league-score-updates-news-prediction-line-ups",
+        "https://www.twtd.co.uk/ipswich-town-news/53381/oneil-i-expect-a-lot-of-chaos"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/ckdd1qv8qne9t",
+          "title": "Ipswich Town vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610599/ipswich-vs-newcastle-live-premier-league-score-updates-news-prediction-line-ups",
+          "title": "Ipswich vs Newcastle LIVE! Premier League score updates, news, prediction, line-ups",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpvKq7bBCO1YG_8a5sj3LX99oxDgGb4EKM1RVr1E6EnxFELs5m9oW7aafGOCY"
+        },
+        {
+          "url": "https://www.twtd.co.uk/ipswich-town-news/53381/oneil-i-expect-a-lot-of-chaos",
+          "title": "O'Neil: I Expect a Lot of Chaos",
+          "publisher": "TWTD",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXw4sgvApk7MFURNLjT9tnI575tZtocVQFOmpsCZ18eUlFxPde4LJTHWbAPho"
+        }
+      ]
+    },
+    {
+      "query": "köln vs rb leipzig",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:10:00Z",
+      "related_news_urls": [
+        "https://come-on-fc.com/profis/aufstiegs-und-elfmeterdramen-robert-hartmann-pfeift-den-1-fc-koeln-gegen-leipzig/",
+        "https://www.diefalsche9.de/kleinste-gaestekulisse-in-koeln-seit-drei-jahren/",
+        "https://geissblog.koeln/2026/12/man-sieht-was-passieren-kann-fc-mit-bayern-rezept-und-zwei-wechseln/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXYmmGg9HR3lDg68IVDbJI4BjgFlFwxCAwJWk1fiBieMHL-y4GtgeGxdjP92s",
+      "image_credit": "come-on-fc.com",
+      "news": [
+        {
+          "url": "https://come-on-fc.com/profis/aufstiegs-und-elfmeterdramen-robert-hartmann-pfeift-den-1-fc-koeln-gegen-leipzig/",
+          "title": "Aufstiegs- und Elfmeterdramen: Robert Hartmann pfeift den 1. FC Köln gegen Leipzig",
+          "publisher": "come-on-fc.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXYmmGg9HR3lDg68IVDbJI4BjgFlFwxCAwJWk1fiBieMHL-y4GtgeGxdjP92s"
+        },
+        {
+          "url": "https://www.diefalsche9.de/kleinste-gaestekulisse-in-koeln-seit-drei-jahren/",
+          "title": "Kleinste Gästekulisse in Köln seit drei Jahren",
+          "publisher": "Die falsche 9",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnOWcXwj06BQtqzmsq8Djz7iiiahbbLAxo0dk9LvV0L62nhr62OcNMxQHLj1c"
+        },
+        {
+          "url": "https://geissblog.koeln/2026/12/man-sieht-was-passieren-kann-fc-mit-bayern-rezept-und-zwei-wechseln/",
+          "title": "\"Man sieht, was passieren kann\": FC mit Bayern-Rezept und zwei Wechseln?",
+          "publisher": "geissblog",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcjmtG6Dqh_QCzIefRkuYNTHe3-EplklWleq8CABrwXxgGI5EJ-aYEE5D44fo"
+        }
+      ]
+    },
+    {
+      "query": "cagliari - venezia",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:00:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/calcio/fantanews/12-12-2026/cagliari-venezia-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+        "https://www.rainews.it/tgr/veneto/articoli/2026/12/calcio-serie-a-giornata-15-cagliari-venezia-risultato-classifica-commenti-62c8c820-3ecc-4de3-ade6-25179687f1b2.html",
+        "https://www.sardegnagol.eu/pisacane-attende-il-venezia-responsabilita-mia-e-il-momento-di-dare-ai-tifosi/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3pVmzH2VdvKX_ZLlEy9vw2eSEIIt4AxUsQTtbcsqSxH59CpzOhgIqOX8oW70",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/calcio/fantanews/12-12-2026/cagliari-venezia-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+          "title": "Cagliari-Venezia, le formazioni ufficiali: Pisacane punta su Maldini, Nicola si affida a Yeboah",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3pVmzH2VdvKX_ZLlEy9vw2eSEIIt4AxUsQTtbcsqSxH59CpzOhgIqOX8oW70"
+        },
+        {
+          "url": "https://www.rainews.it/tgr/veneto/articoli/2026/12/calcio-serie-a-giornata-15-cagliari-venezia-risultato-classifica-commenti-62c8c820-3ecc-4de3-ade6-25179687f1b2.html",
+          "title": "Calcio Serie A: Cagliari-Venezia. Segui la diretta testuale",
+          "publisher": "RaiNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjqdVsH-YxKYF6WyGYTpTt1cfQWkBWCJFPv5Ugzga7syMswW-KOuWyOOpjhyg"
+        },
+        {
+          "url": "https://www.sardegnagol.eu/pisacane-attende-il-venezia-responsabilita-mia-e-il-momento-di-dare-ai-tifosi/",
+          "title": "Pisacane attende il Venezia: \"Responsabilità mia, è il momento di dare ai tifosi\"",
+          "publisher": "Sardegnagol",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwT46Lkz161t64yk7V1F0r4eEvZvw3qPqYl5uM2XcAuTXbj4bQUGtm3H0TVcQ"
+        }
+      ]
+    },
+    {
+      "query": "iowa vs tennessee",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:00:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/iowa/article/cfp-prep-mbb-misery-iowa-vs-tennessee-and-the-hawkeyes-struggling-on-the-hardwood-swarmcast-294255972/",
+        "https://www.wbir.com/article/sports/football/tennessee-vs-iowa-what-to-know-about-college-football-playoff-game/51-69a36edb-ea0a-4ea1-afe9-6b988ab6bf39",
+        "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/10/tennessee-iowa-cfp-playoff-wave-childrens-hospital-neyland-stadium/93164799007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaEJOFLmYizk350Bphcu_zE2ozb66Vm2oBWv11kf04Gg99cCeeJXnp8pVdJ1E",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/iowa/article/cfp-prep-mbb-misery-iowa-vs-tennessee-and-the-hawkeyes-struggling-on-the-hardwood-swarmcast-294255972/",
+          "title": "CFP PREP + MBB MISERY: Iowa vs. Tennessee and the Hawkeyes Struggling on the Hardwood | Swarmcast",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaEJOFLmYizk350Bphcu_zE2ozb66Vm2oBWv11kf04Gg99cCeeJXnp8pVdJ1E"
+        },
+        {
+          "url": "https://www.wbir.com/article/sports/football/tennessee-vs-iowa-what-to-know-about-college-football-playoff-game/51-69a36edb-ea0a-4ea1-afe9-6b988ab6bf39",
+          "title": "Tennessee vs. Iowa: What to know about the College Football Playoff game",
+          "publisher": "WBIR",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmuA3OQd2a9MejtEE1bgZOD0pKK-Kbu_HhDzExJRPksQNkZp6qLB3kJzgT54"
+        },
+        {
+          "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/10/tennessee-iowa-cfp-playoff-wave-childrens-hospital-neyland-stadium/93164799007/",
+          "title": "Could Iowa bring Hawkeye Wave to Neyland Stadium for CFP vs Tennessee?",
+          "publisher": "Knoxville News Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTU0oNeF_UhJ77F8NF6oyMwPWHRdW9sjohYaO_LKpeSh5Oc0qhoeES5WFQNhg"
+        }
+      ]
+    },
+    {
+      "query": "liverpool vs leeds",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T13:50:00Z",
+      "related_news_urls": [
+        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-leeds-united",
+        "https://www.skysports.com/football/live-blog/13610601/liverpool-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups",
+        "https://www.bbc.com/sport/football/live/ckjwj85e8z6xt"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOlTw44HsgTZlSS91kA0A6_oZBPnAqxTXNdnISJF-g01-QMT7Wd23WyXYpL-c",
+      "image_credit": "Liverpool FC",
+      "news": [
+        {
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-leeds-united",
+          "title": "Team news: Confirmed Liverpool line-up v Leeds United",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOlTw44HsgTZlSS91kA0A6_oZBPnAqxTXNdnISJF-g01-QMT7Wd23WyXYpL-c"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610601/liverpool-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups",
+          "title": "Liverpool vs Leeds LIVE! Premier League score updates, news, prediction, line-ups",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCz2kzyQfr5abztUcTRNhKc2khSNFcw_RnNI3oUzU_5syYLLxahwis_9xwARg"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/ckjwj85e8z6xt",
+          "title": "Liverpool vs Leeds United: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIXp0BhAmKkyu_KveBjs124nBz1Q3FluAJiaawkwQ5YFzo0Ue7lTTs5Jtkn74"
+        }
+      ]
+    },
+    {
+      "query": "gta 6 multiplayer rumors",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T13:50:00Z",
+      "related_news_urls": [
+        "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+        "https://mashable.com/entertainment/gta-grand-theft-auto-6-online-release-date-delayed-summer-2027",
+        "https://massivelyop.com/2026/12/10/grand-theft-auto-vis-online-mode-is-still-a-ways-out-so-pump-the-brakes-on-your-hype/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4mhKrSwzF5Mnc_PnYPpjx8V-qiGYiG2wcc1WqbhFM7qdTvqlwyRTdxL0Fw8Y",
+      "image_credit": "Kotaku",
+      "news": [
+        {
+          "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+          "title": "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027",
+          "publisher": "Kotaku",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4mhKrSwzF5Mnc_PnYPpjx8V-qiGYiG2wcc1WqbhFM7qdTvqlwyRTdxL0Fw8Y"
+        },
+        {
+          "url": "https://mashable.com/entertainment/gta-grand-theft-auto-6-online-release-date-delayed-summer-2027",
+          "title": "'GTA 6' online mode could launch in summer 2027 or later",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI_O8iKNdoB7cSPh6vJn7N6WKMayarZ_bXW1DtMScZCd2wObgeXUeSoqO8NI8"
+        },
+        {
+          "url": "https://massivelyop.com/2026/12/10/grand-theft-auto-vis-online-mode-is-still-a-ways-out-so-pump-the-brakes-on-your-hype/",
+          "title": "Grand Theft Auto VI’s online mode is still a ways out, so pump the brakes on your hype",
+          "publisher": "Massively Overpowered",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs6iS4o8Uc4C0TTtst4DCqtg_psTLGz3M2ULV85kAbJLvPmUsE3mCx3dpvrkk"
+        }
+      ]
+    },
+    {
       "query": "dortmund vs augsburg",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-12T13:40:00Z",
       "related_news_urls": [
         "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-fc-augsburg-im-live-ticker-6b1d3aa78324fcf23b741989",
@@ -43,16 +288,23 @@
     },
     {
       "query": "tiffany stratton",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-12T13:40:00Z",
       "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50760171/tiffany-stratton-defeats-chelsea-green-retain-wwe-women-championship",
         "https://www.wwe.com/wwe-women-s-champion-tiffany-stratton-vs-chelsea-green",
-        "https://www.newsbreak.com/f4wonline-360490534/5049139688317-women-s-title-match-official-for-wwe-wrestlepalooza",
-        "https://www.postwrestling.com/2026/12/04/tiffany-stratton-to-defend-wwe-womens-championship-at-wrestlepalooza/"
+        "https://bleacherreport.com/articles/25541649-tiffany-stratton-vs-chelsea-green-wwe-womens-title-match-winner-highlights-wrestlepalooza"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX2Ng6pSPczwJ7NnBjwmR5JvHSQqTOpORceihkJ45h7LKV5Lk1pSsR0ZtFSJo",
-      "image_credit": "WWE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJF_oWMYPdNN1Gmg92fx_ZZ5M0cnre2xZEaQWxOkvZ73QzLHDXKL-ahPpWPoQ",
+      "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50760171/tiffany-stratton-defeats-chelsea-green-retain-wwe-women-championship",
+          "title": "Tiffany Stratton defeats Chelsea Green to retain WWE Women's Championship",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJF_oWMYPdNN1Gmg92fx_ZZ5M0cnre2xZEaQWxOkvZ73QzLHDXKL-ahPpWPoQ"
+        },
         {
           "url": "https://www.wwe.com/wwe-women-s-champion-tiffany-stratton-vs-chelsea-green",
           "title": "WWE Women's Champion Tiffany Stratton vs. Chelsea Green",
@@ -61,18 +313,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX2Ng6pSPczwJ7NnBjwmR5JvHSQqTOpORceihkJ45h7LKV5Lk1pSsR0ZtFSJo"
         },
         {
-          "url": "https://www.newsbreak.com/f4wonline-360490534/5049139688317-women-s-title-match-official-for-wwe-wrestlepalooza",
-          "title": "Women’s title match official for WWE Wrestlepalooza",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://bleacherreport.com/articles/25541649-tiffany-stratton-vs-chelsea-green-wwe-womens-title-match-winner-highlights-wrestlepalooza",
+          "title": "Tiffany Stratton vs. Chelsea Green WWE Women's Title Match Winner & Highlights from Wrestlepalooza",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPuY0qTF9fW8mf6BU9HX-RRwvCDiq771FqFQjObQM3tAchJY7gebwRB5uZwv0"
-        },
-        {
-          "url": "https://www.postwrestling.com/2026/12/04/tiffany-stratton-to-defend-wwe-womens-championship-at-wrestlepalooza/",
-          "title": "Tiffany Stratton to defend WWE Women’s Championship at Wrestlepalooza",
-          "publisher": "POST Wrestling",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgi86MC2KUeY46nIL2ri4Sa9iB8OGqN2yOc0azSfszTf2Q0AgAaWPPhxKrqIg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7pMqt-hRyro2pdQ3ZRR0OymlQHFria0IYXjFKL4K0MMTYWTXQaK2dFBXyei8"
         }
       ]
     },
@@ -108,251 +353,6 @@
           "publisher": "Oddschecker",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlCb_CC-UFq_zvGozYEfgznXVzVzyWKsPYD9mRhq-5n5IdU1mH_zPr7IIqXOo"
-        }
-      ]
-    },
-    {
-      "query": "super bowl",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T13:40:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/bobby-burrack-recent-history-suggests-two-teams-might-super-bowl-contenders-season",
-        "https://sports.yahoo.com/nfl/articles/colin-cowherd-names-three-nfl-183000392.html",
-        "https://www.fox.com/watch/clip/fmc-zeflwn0oge1i6sle/colin-cowherd-why-the-minnesota-vikings-are-legitimate-nfc-contenders"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQINyr9AfluE-s2wN0h33KY15OpqszP3R_hjF0IpMQhrw-TvdXCi_xl-55KBPI",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/bobby-burrack-recent-history-suggests-two-teams-might-super-bowl-contenders-season",
-          "title": "Recent history suggests only two teams might be Super Bowl contenders this season | Bobby Burack",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQINyr9AfluE-s2wN0h33KY15OpqszP3R_hjF0IpMQhrw-TvdXCi_xl-55KBPI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/colin-cowherd-names-three-nfl-183000392.html",
-          "title": "Colin Cowherd names the three NFL teams he thinks are most likely to win the Super Bowl this season",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZU_VVIGCDqh78UYFYc7TUPc1wMEM2GibF-aIOpj20oT0JrS01igonLAO4FYM"
-        },
-        {
-          "url": "https://www.fox.com/watch/clip/fmc-zeflwn0oge1i6sle/colin-cowherd-why-the-minnesota-vikings-are-legitimate-nfc-contenders",
-          "title": "Watch Colin Cowherd: Why the Minnesota Vikings are legitimate NFC contenders - The Herd with Colin Cowherd",
-          "publisher": "FOX One",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmdBBl0uNW4TEMQBLt3DBP27iZ-C7n13eT_RNtDq1oCstVpyyh17VRozTD9tA"
-        }
-      ]
-    },
-    {
-      "query": "drew mestemaker",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T13:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
-        "https://sports.yahoo.com/college-football/articles/drew-mestemaker-looming-choice-hangs-183722106.html",
-        "https://247sports.com/college/oklahoma-state/article/osu-cowboys-football-quaterback-drew-mestemaker-decision-2027-season-294288371/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO0hHMdG7dhcrqyq9K72VEwaavBrEzCo9DmpqP-pOcEYgO9rUfP5JJPGqZEgE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
-          "title": "Oklahoma State's Drew Mestemaker, projected QB1, declaring for NFL draft",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO0hHMdG7dhcrqyq9K72VEwaavBrEzCo9DmpqP-pOcEYgO9rUfP5JJPGqZEgE"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-looming-choice-hangs-183722106.html",
-          "title": "Drew Mestemaker’s Looming Choice Hangs Over Clemson vs. Oklahoma State",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-Zay_9adYkkSYvXIFnIc6GvHqaBwDVFCO_ktnm124RtCD3yAoiHzB3sNx0uA"
-        },
-        {
-          "url": "https://247sports.com/college/oklahoma-state/article/osu-cowboys-football-quaterback-drew-mestemaker-decision-2027-season-294288371/",
-          "title": "Quarterback Drew Mestemaker leaving OSU to enter NFL Draft, per report",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF7fV-pQr1PXyoUKGMPX5e9RBRrb4slUzZtDBL5m_dhTbhogGJyIgoJGtWIes"
-        }
-      ]
-    },
-    {
-      "query": "cfb today",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-12T13:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50754849/jake-dickert-michigan-wake-forest-broken-system",
-        "https://www.on3.com/teams/michigan-wolverines/news/itf-extra-intel-michigan-staff-rumblings-who-will-dickert-bring-ezell-bellamy-more/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR4RUO2t9sh1Qb30_9gDvufNZWSSjtL2Vs7dxI1lywj4T5rQqq20V4dNdYvow",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50754849/jake-dickert-michigan-wake-forest-broken-system",
-          "title": "Why Jake Dickert's Michigan move is a sign of a broken college football system",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR4RUO2t9sh1Qb30_9gDvufNZWSSjtL2Vs7dxI1lywj4T5rQqq20V4dNdYvow"
-        },
-        {
-          "url": "https://www.on3.com/teams/michigan-wolverines/news/itf-extra-intel-michigan-staff-rumblings-who-will-dickert-bring-ezell-bellamy-more/",
-          "title": "ITF EXTRA: INTEL - Michigan staff rumblings: who will Dickert bring? Ezell, Bellamy, more",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdTe_RPIiecepYraZ1XJKkjbpx-mLmccQbhBTz5Tm1BpuTtV1rvc8WPwNgLgY"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
-          "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEp_8E9NHV4nWGWMQOKke8HLOtLWVx_yXWhnCE3iwsiMCdvvdjDhbRBLm9ch0"
-        }
-      ]
-    },
-    {
-      "query": "our lady of guadalupe feast day 2026",
-      "approx_searches": "100+",
-      "published_at": "2026-12-12T13:30:00Z",
-      "related_news_urls": [
-        "https://mexiconewsdaily.com/news/day-irgin-guadalupe-imexico-city-millions-pilgrims-thousands-security-workers/",
-        "https://www.ewtnnews.com/world/americas/pilgrims-from-around-the-world-visit-the-virgin-of-guadalupe-s-shrine-in-mexico",
-        "https://www.catholicworldreport.com/2026/12/12/8-things-to-know-about-the-jubilee-year-of-our-lady-of-guadalupe/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcyZK5getO1ozTniLivl5p3s-W8GnIcU1dxRF3j3-aBcfdBKUhHQeEStfuxPg",
-      "image_credit": "Mexico News Daily",
-      "news": [
-        {
-          "url": "https://mexiconewsdaily.com/news/day-irgin-guadalupe-imexico-city-millions-pilgrims-thousands-security-workers/",
-          "title": "Millions of pilgrims converge on Mexico City’s Basilica of Guadalupe for the Virgin’s feast day",
-          "publisher": "Mexico News Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcyZK5getO1ozTniLivl5p3s-W8GnIcU1dxRF3j3-aBcfdBKUhHQeEStfuxPg"
-        },
-        {
-          "url": "https://www.ewtnnews.com/world/americas/pilgrims-from-around-the-world-visit-the-virgin-of-guadalupe-s-shrine-in-mexico",
-          "title": "Pilgrimages in full swing at the Virgin of Guadalupe’s shrine in Mexico City",
-          "publisher": "EWTN News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWJJd5InIGZK6kJofcy95hED9y2k7-eaXrf1KxiVH9I48JPwauuO03RTY5AOQ"
-        },
-        {
-          "url": "https://www.catholicworldreport.com/2026/12/12/8-things-to-know-about-the-jubilee-year-of-our-lady-of-guadalupe/",
-          "title": "8 things to know about the Jubilee Year of Our Lady of Guadalupe",
-          "publisher": "Catholic World Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHcAIUctFbTPDcbRDgch2CVW71wYsqBECcgBMIBL9iwJXAuo4wWFiy5yKcAp8"
-        }
-      ]
-    },
-    {
-      "query": "sports today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T13:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7856663/2026/12/12/connections-sports-edition-hints-answers-dec-12-2026/",
-        "https://www.technobezz.com/news/nyt-connections-sports-edition-810-hints-and-answers",
-        "https://tech.yahoo.com/puzzles/connections/articles/today-nyt-connections-sports-edition-232156645.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbN1RLya_uHpM59OzNpLTqwV0sET3jDhidHbz8m6BIs-VLSxUciRpMV7MTEJA",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7856663/2026/12/12/connections-sports-edition-hints-answers-dec-12-2026/",
-          "title": "Connections: Sports Edition today: Hints and answers for Dec. 12, 2026, puzzle No. 810",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbN1RLya_uHpM59OzNpLTqwV0sET3jDhidHbz8m6BIs-VLSxUciRpMV7MTEJA"
-        },
-        {
-          "url": "https://www.technobezz.com/news/nyt-connections-sports-edition-810-hints-and-answers",
-          "title": "NYT Connections Sports Edition #810 Hints and Answers for December 12, 2026",
-          "publisher": "Technobezz",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgv-hiyReldU-twIRVeFZl-UnZcswikaxftJIIkByGiibqwOLeHn4GVbYSiRY"
-        },
-        {
-          "url": "https://tech.yahoo.com/puzzles/connections/articles/today-nyt-connections-sports-edition-232156645.html",
-          "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Friday, Dec. 11, #809",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaBQ79_sbWxS2kZkTwN3xd8MWCkhoP4Q0-gsxuCp-CZd6TMbd-LH7ChEH2cIc"
-        }
-      ]
-    },
-    {
-      "query": "ariana grande the eternal sunshine tour live",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T13:20:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/tv/2026/12/ariana-grandes-eternal-sunshine-tour-film-how-to-watch-free-on-peacock.html",
-        "https://www.billboard.com/culture/product-recommendations/where-to-watch-ariana-grande-2026-tour-documentary-free-1236402470/",
-        "https://people.com/ariana-grande-requested-new-outfits-dancers-eternal-sunshine-tour-12367906"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYgNPoKglERB7Z9ug_bF1PKJweBfWzeXdKckrZxTv8QsZpFBv_-bOra_zUCiU",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/tv/2026/12/ariana-grandes-eternal-sunshine-tour-film-how-to-watch-free-on-peacock.html",
-          "title": "Ariana Grande’s ‘Eternal Sunshine Tour’ film: How to watch free on Peacock",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYgNPoKglERB7Z9ug_bF1PKJweBfWzeXdKckrZxTv8QsZpFBv_-bOra_zUCiU"
-        },
-        {
-          "url": "https://www.billboard.com/culture/product-recommendations/where-to-watch-ariana-grande-2026-tour-documentary-free-1236402470/",
-          "title": "Where to Watch Ariana Grande's Behind-the-Scenes Tour Documentary & Concert Film Free Online",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7-BWhD-1y2akjUpIIRIVLWcXW8WzmM-qyL-zqQcgLzvzvUsqfbmWzR1S10O0"
-        },
-        {
-          "url": "https://people.com/ariana-grande-requested-new-outfits-dancers-eternal-sunshine-tour-12367906",
-          "title": "Ariana Grande Explains Why She Requested New Outfits for Her Dancers on Eternal Sunshine Tour",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZy9OlAYK3s6P5v8YW9bSWtsFLD5-Ojc0nycmGJOmO96igqf0fVMGUg4NK2bY"
-        }
-      ]
-    },
-    {
-      "query": "calvin johnson",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T13:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7850781/2026/12/10/vikings-patriots-score-result-final/",
-        "https://bleacherreport.com/articles/25543845-justin-jefferson-makes-nfl-history-passes-calvin-johnson-rare-stat-during-vikings-vs-patriots",
-        "https://www.nbcsportsboston.com/nfl/new-england-patriots/vikings-week-14-preview-keys-victory-prediction/818562/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsqy6eEvIjYY0q4F2C5wBpDFlbhOx_mMXl5tWSYpxILnn6a-WQasE3WtbfLrE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7850781/2026/12/10/vikings-patriots-score-result-final/",
-          "title": "Vikings-Patriots score predictions: Why our 3 experts like Minnesota in a tight battle",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsqy6eEvIjYY0q4F2C5wBpDFlbhOx_mMXl5tWSYpxILnn6a-WQasE3WtbfLrE"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25543845-justin-jefferson-makes-nfl-history-passes-calvin-johnson-rare-stat-during-vikings-vs-patriots",
-          "title": "Justin Jefferson Makes NFL History, Passes Calvin Johnson in Rare Stat During Vikings vs. Patriots",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGCYMRWovUWBkHB8utpby8H_EY-S4n9esITmJb0wZACVYF1imSpBVqLTvTUFU"
-        },
-        {
-          "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/vikings-week-14-preview-keys-victory-prediction/818562/",
-          "title": "Patriots-Vikings Week 14 preview: Keys to victory, prediction and more",
-          "publisher": "NBC Sports Boston",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuzqp3PylJORUjnqjfQMs1JWKnWHoqAfYMTPDeX1fhw-YNzE-RVjdOcRSvrFY"
         }
       ]
     }
