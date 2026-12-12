@@ -17,10 +17,13 @@ export function parseApk(badging, signature, sha256) {
     targetSdk: Number(targetSdk[1]), abis, signerSha256: signers[0][1].toLowerCase(), sha256 };
 }
 
-// Only the known Worker compatibility changes and their CI gate files may
+// Only the known server-side Worker changes and their CI gate files may
 // use a build-only receipt. Unknown, mixed, or unavailable diffs stay strict.
 const nonApkPaths = new Set([
   'workers/bubbles-tools/wrangler.toml',
+  'workers/bubbles-tools/owner-inference.mjs',
+  'workers/bubbles-tools/mcp.mjs',
+  'test/bubbles-owner-inference.test.mjs',
   'workers/infinity-brain-clock/wrangler.toml',
   '.github/workflows/bubbles-android.yml',
   '.github/scripts/verify-bubbles-apk-update.mjs',

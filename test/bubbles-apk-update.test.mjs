@@ -45,6 +45,14 @@ test('known Worker-only config receives a build-only receipt without authorizing
   assert.throws(() => verifyUpdate(previous, inspect(63), '0.63.0'), /versionCode/);
   assert.equal(verifyUpdate(previous, inspect(64), '0.64.0').status, 'update_compatible');
 });
+test('public reader changes only validate the APK and cannot authorize an Android release', () => {
+  const paths = ['workers/bubbles-tools/owner-inference.mjs', 'workers/bubbles-tools/mcp.mjs',
+    'test/bubbles-owner-inference.test.mjs', 'workers/bubbles-tools/wrangler.toml'];
+  assert.equal(apkVerificationMode(paths), 'build-only');
+  assert.equal(apkVerificationMode([...paths, 'android/bubbles-overlay/app/build.gradle']), 'release');
+  assert.equal(apkVerificationMode([...paths, 'other.js']), 'release');
+});
+
 test('unknown or mixed paths stay in release mode and a build still rejects signer changes and downgrades', () => {
   for (const files of [[], ['workers/bubbles-tools/worker.mjs'], ['android/bubbles-overlay/app/build.gradle'],
     ['workers/bubbles-tools/wrangler.toml', 'android/bubbles-overlay/app/build.gradle']]) {
