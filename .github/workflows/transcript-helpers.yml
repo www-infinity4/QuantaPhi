@@ -1,0 +1,18 @@
+name: Transcript helper tests
+on:
+  push:
+    paths: ['interaction-sniffer.js', 'state-delta-tracker.js', 'test/interaction-sniffer.test.cjs', 'test/state-delta-tracker.test.cjs', '.github/workflows/transcript-helpers.yml']
+  pull_request:
+    paths: ['interaction-sniffer.js', 'state-delta-tracker.js', 'test/interaction-sniffer.test.cjs', 'test/state-delta-tracker.test.cjs', '.github/workflows/transcript-helpers.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transcript-helpers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test test/interaction-sniffer.test.cjs test/state-delta-tracker.test.cjs
