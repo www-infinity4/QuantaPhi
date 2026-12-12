@@ -3921,7 +3921,8 @@ if(!embedded){
   finally{ask.disabled=false;question.readOnly=false;}
  });
  freePanel.append(freeTitle,notice,question,ask,result);
- composer.before(freePanel);
+ if(nativeOverlay)tools.insertBefore(freePanel,summary.nextSibling);
+ else composer.before(freePanel);
 }
 
 const backToChat=()=>{repositoryPicker.open=false;input.focus();};
