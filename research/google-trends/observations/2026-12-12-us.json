@@ -3,16 +3,331 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T14:31:31.529609Z",
+  "checked_at": "2026-12-12T15:01:02.648954Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "fulham vs brentford",
+      "query": "villarreal - rayo vallecano",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T14:40:00Z",
+      "related_news_urls": [
+        "https://www.marca.com/futbol/laliga-ea-sports/villarreal-rayo/2026/12/12/01_0101_20261212_449_184-directo.html",
+        "https://villarrealcf.es/rp-inigo-perez-previa-rayo-j16-2627/",
+        "https://pasionporelrayo.com/villarreal-rayo-el-reencuentro-mas-esperado/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUzTvH9vwcIZ4VOn05xyJAkJTTHcfm8ysFBjmocyeBaPoI3OjxJ7sdPa6Vd8g",
+      "image_credit": "MARCA",
+      "news": [
+        {
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/villarreal-rayo/2026/12/12/01_0101_20261212_449_184-directo.html",
+          "title": "Villarreal - Rayo en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUzTvH9vwcIZ4VOn05xyJAkJTTHcfm8ysFBjmocyeBaPoI3OjxJ7sdPa6Vd8g"
+        },
+        {
+          "url": "https://villarrealcf.es/rp-inigo-perez-previa-rayo-j16-2627/",
+          "title": "Iñigo Pérez: “Esperamos un partido abierto y con mucho ritmo”",
+          "publisher": "Villarreal CF",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtdhAkpGlg1Bu-Foxb7f6pCLFHa3zXNRt3eUSu3Uv1bl7pG7KOvnBz9rr3fzk"
+        },
+        {
+          "url": "https://pasionporelrayo.com/villarreal-rayo-el-reencuentro-mas-esperado/",
+          "title": "Villarreal – Rayo: El reencuentro más esperado",
+          "publisher": "Pasión por el Rayo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuC_VNTD8hofn85VvQITz8tvNJUx2Xr1A_dZo77n43SR8gdpNoMY4Ct_IE3o0"
+        }
+      ]
+    },
+    {
+      "query": "gta 6 losing metacritic record",
       "approx_searches": "200+",
+      "published_at": "2026-12-12T14:40:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
+        "https://www.cbr.com/zelda-ocarina-of-time-grand-theft-auto-6-metacritic-scores/",
+        "https://www.mensjournal.com/news/zelda-remake-denies-gta-6-a-perfect-game-awards-night-as-1998-original-tops-metacritic"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVLqJ66qmIpEEnwb8y0aIoC4pYxOKSJ_bb2bBE-zpK5gelMfI7zd95KvgzQT0",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
+          "title": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVLqJ66qmIpEEnwb8y0aIoC4pYxOKSJ_bb2bBE-zpK5gelMfI7zd95KvgzQT0"
+        },
+        {
+          "url": "https://www.cbr.com/zelda-ocarina-of-time-grand-theft-auto-6-metacritic-scores/",
+          "title": "Zelda Retakes 'Greatest Game of All Time' Throne From GTA6",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3ztMQ575JRx4igLOo7sYfKjggz7XmToL-CYuIzvqOZkxFtPCTwSImuN6vBfY"
+        },
+        {
+          "url": "https://www.mensjournal.com/news/zelda-remake-denies-gta-6-a-perfect-game-awards-night-as-1998-original-tops-metacritic",
+          "title": "Zelda Remake Denies ‘GTA 6’ a Perfect Game Awards Night as 1998 Original Tops Metacritic",
+          "publisher": "Men's Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEHulb7nTtdPg0VCDO2u-0bBlyeX-Gden-OhbSZAoyYjTek29MlTbejgUYs4E"
+        }
+      ]
+    },
+    {
+      "query": "jd",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:40:00Z",
+      "related_news_urls": [
+        "https://www.vanityfair.com/story/jd-vance-crashed-an-emily-in-paris-event-at-the-french-ambassadors-manse",
+        "https://newrepublic.com/post/218909/jd-vance-crashed-emily-paris-event",
+        "https://www.yahoo.com/entertainment/celebrity/articles/innocent-emily-paris-partygoers-ambushed-001554282.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEr0G8YrOdzzmOkbzowhMKGPgWqiPJlv4q23dpojrTt5RS1FEPNbrdhaMr0_g",
+      "image_credit": "Vanity Fair",
+      "news": [
+        {
+          "url": "https://www.vanityfair.com/story/jd-vance-crashed-an-emily-in-paris-event-at-the-french-ambassadors-manse",
+          "title": "JD Vance Crashed an ‘Emily in Paris’ Event at the French Ambassador’s Manse",
+          "publisher": "Vanity Fair",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEr0G8YrOdzzmOkbzowhMKGPgWqiPJlv4q23dpojrTt5RS1FEPNbrdhaMr0_g"
+        },
+        {
+          "url": "https://newrepublic.com/post/218909/jd-vance-crashed-emily-paris-event",
+          "title": "JD Vance Is Such a Freak He Crashed an Emily in Paris Event",
+          "publisher": "The New Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqOjJ5ObF8-S7xBtb1BZvXpStLmsjFQoUbCXzBnJ_xj7RPOCHxvC3XaFDgkx4"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/innocent-emily-paris-partygoers-ambushed-001554282.html",
+          "title": "Innocent Emily In Paris partygoers ambushed with sudden J.D. Vance hangout",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScQCKOFJ6A5KGqMasKJ34V2qPuIXaWb9r4Cekkn1Icp5B-247NMdipOFZIL-g"
+        }
+      ]
+    },
+    {
+      "query": "covid-19",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T14:40:00Z",
+      "related_news_urls": [
+        "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
+        "https://www.bostonglobe.com/2026/12/10/metro/covid-perijove-what-to-know/",
+        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4",
+      "image_credit": "Time Magazine",
+      "news": [
+        {
+          "url": "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
+          "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
+          "publisher": "Time Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlJm0Ef4PAZ-WMRkP3maW9V0YuZ4UA0_xuW-V_SEOhJjWCaZhpdXfI8Xlq2X4"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/covid-perijove-what-to-know/",
+          "title": "What to know about the new fast-spreading COVID variant ‘Perijove’ — and how to stay safe during the holidays",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbIW1-xQofbF5PcI4lQ7S5nr-arBrIqJnMcq4m_dkH5pgqwPOJhLyRZw7EGUw"
+        },
+        {
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "publisher": "NewYork-Presbyterian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
+        }
+      ]
+    },
+    {
+      "query": "west ham vs bristol city",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T14:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c6ewv79ezwret",
+        "https://m.dongqiudi.com/en/news/388230",
+        "https://news.bet365.com/en-gb/article/football-west-ham-united-bristol-city-prediction-and-tips/2026121113054806948"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA3b6lqsYf6kwKOEKX-_90b6DQ5it5NB9kdaDtnr0Gw2zbe0seq_gYWsELPqc",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c6ewv79ezwret",
+          "title": "West Ham United v Bristol City: Championship stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA3b6lqsYf6kwKOEKX-_90b6DQ5it5NB9kdaDtnr0Gw2zbe0seq_gYWsELPqc"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/388230",
+          "title": "Parker: Alvarez out with hamstring injury, Pablo trains for first time",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-epF6oMBwLx2piOozHdnimn6fdvPsD17DRTJl4gyC6y_JJt-z6m1p4o-1260"
+        },
+        {
+          "url": "https://news.bet365.com/en-gb/article/football-west-ham-united-bristol-city-prediction-and-tips/2026121113054806948",
+          "title": "West Ham United v Bristol City Prediction: 10/11 Mukasa a bright spark in troubled times",
+          "publisher": "news.bet365.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW7dvwkR5YxbNxGDE0KETX5-HyrkRRh8TESR7QYOgadogL7Vb1ZRIN2zLdzzE"
+        }
+      ]
+    },
+    {
+      "query": "gma deals and steals",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T14:30:00Z",
+      "related_news_urls": [
+        "https://www.goodmorningamerica.com/shop/story/gma-deals-steals-chance-gifts-138852347",
+        "https://abcnews.com/GMA/Shop/gma-deals-steals-gifting-extravaganza/story?id=138667643",
+        "https://www.yahoo.com/news/videos/gma-deals-steals-must-christmas-084453057.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFPIybeXWLIBXFYmrMUtbI2XlhTDArg3_LLEWBI0i8p9SKNezmQrM1Adc0dQg",
+      "image_credit": "Good Morning America",
+      "news": [
+        {
+          "url": "https://www.goodmorningamerica.com/shop/story/gma-deals-steals-chance-gifts-138852347",
+          "title": "'GMA' Deals & Steals on last chance gifts",
+          "publisher": "Good Morning America",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFPIybeXWLIBXFYmrMUtbI2XlhTDArg3_LLEWBI0i8p9SKNezmQrM1Adc0dQg"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Shop/gma-deals-steals-gifting-extravaganza/story?id=138667643",
+          "title": "'GMA' Deals & Steals Gifting Extravaganza",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeaSn9aiV7Lkq-ZVppWJjkDi8xV-b8rs7UdsKPmtpd70NgUQXRL-y0xXyiGok"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/gma-deals-steals-must-christmas-084453057.html",
+          "title": "‘GMA’ Deals & Steals on must-have Christmas gifts",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzEDRUd7OeVm6725PFdeKVCDRiPC8md_AxKBr-rk_5R6kd_1J4xFzX4z-AcnM"
+        }
+      ]
+    },
+    {
+      "query": "wolves vs millwall",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cx5y1jlnryprt",
+        "https://www.tufutbolero.com/en/news/wolves-millwall-saturday-wolves-have-won-3-of-the-last-5-ec6d93",
+        "https://news.williamhill.com/football/championship-betting-tips/wolves-looks-to-extend-their-lead-at-the-top/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgOGniGPsidHqnH2h12CZwA5FLFdELKeI385ragFWFMsOiTAhar45LnOhLQaY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cx5y1jlnryprt",
+          "title": "Wolverhampton Wanderers v Millwall: Championship stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgOGniGPsidHqnH2h12CZwA5FLFdELKeI385ragFWFMsOiTAhar45LnOhLQaY"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/wolves-millwall-saturday-wolves-have-won-3-of-the-last-5-ec6d93",
+          "title": "Wolves-Millwall, Saturday: Wolves have won 3 of the last 5 meetings",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqjvsTaWhpCpwk92DwkPjsSGbP3AdXLPd8Ezk3Aos-cenCTOmuRD2dvD-W_0A"
+        },
+        {
+          "url": "https://news.williamhill.com/football/championship-betting-tips/wolves-looks-to-extend-their-lead-at-the-top/",
+          "title": "Championship Predictions & Betting Tips: Saturday 12 December",
+          "publisher": "William Hill News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9lHRTMbVqiOXmB076zHxS1_hGQx791cD-lYxgS4Lizj57DNQlC-Tjg6H3Ndw"
+        }
+      ]
+    },
+    {
+      "query": "federal reserve retirement savings data",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T14:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/articles/many-us-families-1-million-100500043.html",
+        "https://www.investopedia.com/how-much-do-americans-have-in-the-bank-median-balances-by-age-family-type-and-ed-12327749",
+        "https://www.aol.com/articles/retirement-savings-age-track-213850000.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGnvLJ_xDQZWmHPpG9Wr3uI2qNgRcCxdbvfXxOvgj3muSi8FxcFuDQ8kQ8orQ",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/articles/many-us-families-1-million-100500043.html",
+          "title": "How Many US Families Have $1 Million or More in Retirement Savings?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGnvLJ_xDQZWmHPpG9Wr3uI2qNgRcCxdbvfXxOvgj3muSi8FxcFuDQ8kQ8orQ"
+        },
+        {
+          "url": "https://www.investopedia.com/how-much-do-americans-have-in-the-bank-median-balances-by-age-family-type-and-ed-12327749",
+          "title": "How Median Bank Balances Differ by Age, Family Status, and Education in the US",
+          "publisher": "Investopedia",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0PJ0VEfaQ1YVVclvvWlFwvy54TIVtxaYNkuFGFpLyUBqd734r3E52rlD28Ns"
+        },
+        {
+          "url": "https://www.aol.com/articles/retirement-savings-age-track-213850000.html",
+          "title": "Retirement Savings by Age: Are You on Track?",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTpL-C82MCVSvwSu-xNAL_LbVw8MR4epRiuwZFEbivFHCLE3P5BBMe8TCYWqs"
+        }
+      ]
+    },
+    {
+      "query": "houston weather",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T14:20:00Z",
+      "related_news_urls": [
+        "https://www.click2houston.com/weather/2026/12/12/storms-moving-into-houston-this-weekend-some-strong-to-severe/",
+        "https://www.fox26houston.com/weather/houston-weather-heavy-rain-strong-storms-possible-weekend",
+        "https://www.khou.com/article/weather/forecast/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHoDpM_TqpBj0CKc3ckeltFwLzWWJzYnBlzsyqY7XzLr_Ko-9e5geKIV7d21M",
+      "image_credit": "Click2Houston",
+      "news": [
+        {
+          "url": "https://www.click2houston.com/weather/2026/12/12/storms-moving-into-houston-this-weekend-some-strong-to-severe/",
+          "title": "Storms Moving into Houston This Weekend... Some Strong to Severe",
+          "publisher": "Click2Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHoDpM_TqpBj0CKc3ckeltFwLzWWJzYnBlzsyqY7XzLr_Ko-9e5geKIV7d21M"
+        },
+        {
+          "url": "https://www.fox26houston.com/weather/houston-weather-heavy-rain-strong-storms-possible-weekend",
+          "title": "Houston weather: Heavy rain, strong storms possible this weekend",
+          "publisher": "FOX 26 Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgp0qw_M3Gc4JodZ0GZK9qEtydVXAUTU0xc4woY7NVVB3BK-a9-FVRw_92nJc"
+        },
+        {
+          "url": "https://www.khou.com/article/weather/forecast/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+          "title": "Houston weather: Scattered storms this weekend before much colder temperatures arrive Monday",
+          "publisher": "KHOU",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEAXMFVTaWUE1DciEDLuTMnwCoM7O14HYKyLlDP5FLhBOu85KTZ7GOIAoailQ"
+        }
+      ]
+    },
+    {
+      "query": "fulham vs brentford",
+      "approx_searches": "1000+",
       "published_at": "2026-12-12T14:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cry861z31lp3t",
-        "https://www.skysports.com/football/live-blog/13610597/fulham-vs-brentford-live-premier-league-score-updates-news-prediction-line-ups",
+        "https://www.brentfordfc.com/en/news/first-team-confirmed-team-news-fulham-v-brentford-antoni-milambo-12-12-2026",
         "https://www.fulhamfc.com/news/2026/december/11/pre-brentford-press-conference/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7XGpwsMXuQce8vT2fMa7Jcg3RiWxcYC2xHpiuQQrL00KiUI2Nx-l06nlF0Ns",
@@ -26,11 +341,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7XGpwsMXuQce8vT2fMa7Jcg3RiWxcYC2xHpiuQQrL00KiUI2Nx-l06nlF0Ns"
         },
         {
-          "url": "https://www.skysports.com/football/live-blog/13610597/fulham-vs-brentford-live-premier-league-score-updates-news-prediction-line-ups",
-          "title": "Fulham vs Brentford LIVE! Premier League score updates, news, prediction, line-ups",
-          "publisher": "Sky Sports",
+          "url": "https://www.brentfordfc.com/en/news/first-team-confirmed-team-news-fulham-v-brentford-antoni-milambo-12-12-2026",
+          "title": "Confirmed Fulham v Brentford team news: Yarmoliuk starts, Milambo in squad",
+          "publisher": "Brentford FC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTywxNtJKbPpVzE9Y1viEf67zkKS6YqPW0zu2PgDay9Gd3SLR-M3wC1W7OzdGE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMn7iNBJKYqYMnvTZL2dstBZZW3wytXWEtlbND-zk5yqn5vARh_7fY1ru80-A"
         },
         {
           "url": "https://www.fulhamfc.com/news/2026/december/11/pre-brentford-press-conference/",
@@ -38,321 +353,6 @@
           "publisher": "Fulham FC",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGaH_OSDV8aMqSZjovUUO0qtreAseilNr-jxSjOF7kzienVtUgpVAsXrzqWE4"
-        }
-      ]
-    },
-    {
-      "query": "ipswich town vs newcastle",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/ckdd1qv8qne9t",
-        "https://www.skysports.com/football/live-blog/13610599/ipswich-vs-newcastle-live-premier-league-score-updates-news-prediction-line-ups",
-        "https://www.twtd.co.uk/ipswich-town-news/53381/oneil-i-expect-a-lot-of-chaos"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/ckdd1qv8qne9t",
-          "title": "Ipswich Town vs Newcastle United: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13610599/ipswich-vs-newcastle-live-premier-league-score-updates-news-prediction-line-ups",
-          "title": "Ipswich vs Newcastle LIVE! Premier League score updates, news, prediction, line-ups",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpvKq7bBCO1YG_8a5sj3LX99oxDgGb4EKM1RVr1E6EnxFELs5m9oW7aafGOCY"
-        },
-        {
-          "url": "https://www.twtd.co.uk/ipswich-town-news/53381/oneil-i-expect-a-lot-of-chaos",
-          "title": "O'Neil: I Expect a Lot of Chaos",
-          "publisher": "TWTD",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXw4sgvApk7MFURNLjT9tnI575tZtocVQFOmpsCZ18eUlFxPde4LJTHWbAPho"
-        }
-      ]
-    },
-    {
-      "query": "köln vs rb leipzig",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:10:00Z",
-      "related_news_urls": [
-        "https://come-on-fc.com/profis/aufstiegs-und-elfmeterdramen-robert-hartmann-pfeift-den-1-fc-koeln-gegen-leipzig/",
-        "https://www.diefalsche9.de/kleinste-gaestekulisse-in-koeln-seit-drei-jahren/",
-        "https://geissblog.koeln/2026/12/man-sieht-was-passieren-kann-fc-mit-bayern-rezept-und-zwei-wechseln/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXYmmGg9HR3lDg68IVDbJI4BjgFlFwxCAwJWk1fiBieMHL-y4GtgeGxdjP92s",
-      "image_credit": "come-on-fc.com",
-      "news": [
-        {
-          "url": "https://come-on-fc.com/profis/aufstiegs-und-elfmeterdramen-robert-hartmann-pfeift-den-1-fc-koeln-gegen-leipzig/",
-          "title": "Aufstiegs- und Elfmeterdramen: Robert Hartmann pfeift den 1. FC Köln gegen Leipzig",
-          "publisher": "come-on-fc.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXYmmGg9HR3lDg68IVDbJI4BjgFlFwxCAwJWk1fiBieMHL-y4GtgeGxdjP92s"
-        },
-        {
-          "url": "https://www.diefalsche9.de/kleinste-gaestekulisse-in-koeln-seit-drei-jahren/",
-          "title": "Kleinste Gästekulisse in Köln seit drei Jahren",
-          "publisher": "Die falsche 9",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnOWcXwj06BQtqzmsq8Djz7iiiahbbLAxo0dk9LvV0L62nhr62OcNMxQHLj1c"
-        },
-        {
-          "url": "https://geissblog.koeln/2026/12/man-sieht-was-passieren-kann-fc-mit-bayern-rezept-und-zwei-wechseln/",
-          "title": "\"Man sieht, was passieren kann\": FC mit Bayern-Rezept und zwei Wechseln?",
-          "publisher": "geissblog",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcjmtG6Dqh_QCzIefRkuYNTHe3-EplklWleq8CABrwXxgGI5EJ-aYEE5D44fo"
-        }
-      ]
-    },
-    {
-      "query": "cagliari - venezia",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:00:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/calcio/fantanews/12-12-2026/cagliari-venezia-le-formazioni-ufficiali-tutti-i-titolari.shtml",
-        "https://www.rainews.it/tgr/veneto/articoli/2026/12/calcio-serie-a-giornata-15-cagliari-venezia-risultato-classifica-commenti-62c8c820-3ecc-4de3-ade6-25179687f1b2.html",
-        "https://www.sardegnagol.eu/pisacane-attende-il-venezia-responsabilita-mia-e-il-momento-di-dare-ai-tifosi/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3pVmzH2VdvKX_ZLlEy9vw2eSEIIt4AxUsQTtbcsqSxH59CpzOhgIqOX8oW70",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/calcio/fantanews/12-12-2026/cagliari-venezia-le-formazioni-ufficiali-tutti-i-titolari.shtml",
-          "title": "Cagliari-Venezia, le formazioni ufficiali: Pisacane punta su Maldini, Nicola si affida a Yeboah",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3pVmzH2VdvKX_ZLlEy9vw2eSEIIt4AxUsQTtbcsqSxH59CpzOhgIqOX8oW70"
-        },
-        {
-          "url": "https://www.rainews.it/tgr/veneto/articoli/2026/12/calcio-serie-a-giornata-15-cagliari-venezia-risultato-classifica-commenti-62c8c820-3ecc-4de3-ade6-25179687f1b2.html",
-          "title": "Calcio Serie A: Cagliari-Venezia. Segui la diretta testuale",
-          "publisher": "RaiNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjqdVsH-YxKYF6WyGYTpTt1cfQWkBWCJFPv5Ugzga7syMswW-KOuWyOOpjhyg"
-        },
-        {
-          "url": "https://www.sardegnagol.eu/pisacane-attende-il-venezia-responsabilita-mia-e-il-momento-di-dare-ai-tifosi/",
-          "title": "Pisacane attende il Venezia: \"Responsabilità mia, è il momento di dare ai tifosi\"",
-          "publisher": "Sardegnagol",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwT46Lkz161t64yk7V1F0r4eEvZvw3qPqYl5uM2XcAuTXbj4bQUGtm3H0TVcQ"
-        }
-      ]
-    },
-    {
-      "query": "iowa vs tennessee",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T14:00:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/iowa/article/cfp-prep-mbb-misery-iowa-vs-tennessee-and-the-hawkeyes-struggling-on-the-hardwood-swarmcast-294255972/",
-        "https://www.wbir.com/article/sports/football/tennessee-vs-iowa-what-to-know-about-college-football-playoff-game/51-69a36edb-ea0a-4ea1-afe9-6b988ab6bf39",
-        "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/10/tennessee-iowa-cfp-playoff-wave-childrens-hospital-neyland-stadium/93164799007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaEJOFLmYizk350Bphcu_zE2ozb66Vm2oBWv11kf04Gg99cCeeJXnp8pVdJ1E",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/iowa/article/cfp-prep-mbb-misery-iowa-vs-tennessee-and-the-hawkeyes-struggling-on-the-hardwood-swarmcast-294255972/",
-          "title": "CFP PREP + MBB MISERY: Iowa vs. Tennessee and the Hawkeyes Struggling on the Hardwood | Swarmcast",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaEJOFLmYizk350Bphcu_zE2ozb66Vm2oBWv11kf04Gg99cCeeJXnp8pVdJ1E"
-        },
-        {
-          "url": "https://www.wbir.com/article/sports/football/tennessee-vs-iowa-what-to-know-about-college-football-playoff-game/51-69a36edb-ea0a-4ea1-afe9-6b988ab6bf39",
-          "title": "Tennessee vs. Iowa: What to know about the College Football Playoff game",
-          "publisher": "WBIR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmuA3OQd2a9MejtEE1bgZOD0pKK-Kbu_HhDzExJRPksQNkZp6qLB3kJzgT54"
-        },
-        {
-          "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/10/tennessee-iowa-cfp-playoff-wave-childrens-hospital-neyland-stadium/93164799007/",
-          "title": "Could Iowa bring Hawkeye Wave to Neyland Stadium for CFP vs Tennessee?",
-          "publisher": "Knoxville News Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTU0oNeF_UhJ77F8NF6oyMwPWHRdW9sjohYaO_LKpeSh5Oc0qhoeES5WFQNhg"
-        }
-      ]
-    },
-    {
-      "query": "liverpool vs leeds",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T13:50:00Z",
-      "related_news_urls": [
-        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-leeds-united",
-        "https://www.skysports.com/football/live-blog/13610601/liverpool-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups",
-        "https://www.bbc.com/sport/football/live/ckjwj85e8z6xt"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOlTw44HsgTZlSS91kA0A6_oZBPnAqxTXNdnISJF-g01-QMT7Wd23WyXYpL-c",
-      "image_credit": "Liverpool FC",
-      "news": [
-        {
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-leeds-united",
-          "title": "Team news: Confirmed Liverpool line-up v Leeds United",
-          "publisher": "Liverpool FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOlTw44HsgTZlSS91kA0A6_oZBPnAqxTXNdnISJF-g01-QMT7Wd23WyXYpL-c"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13610601/liverpool-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups",
-          "title": "Liverpool vs Leeds LIVE! Premier League score updates, news, prediction, line-ups",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCz2kzyQfr5abztUcTRNhKc2khSNFcw_RnNI3oUzU_5syYLLxahwis_9xwARg"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/ckjwj85e8z6xt",
-          "title": "Liverpool vs Leeds United: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIXp0BhAmKkyu_KveBjs124nBz1Q3FluAJiaawkwQ5YFzo0Ue7lTTs5Jtkn74"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 multiplayer rumors",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T13:50:00Z",
-      "related_news_urls": [
-        "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-        "https://mashable.com/entertainment/gta-grand-theft-auto-6-online-release-date-delayed-summer-2027",
-        "https://massivelyop.com/2026/12/10/grand-theft-auto-vis-online-mode-is-still-a-ways-out-so-pump-the-brakes-on-your-hype/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4mhKrSwzF5Mnc_PnYPpjx8V-qiGYiG2wcc1WqbhFM7qdTvqlwyRTdxL0Fw8Y",
-      "image_credit": "Kotaku",
-      "news": [
-        {
-          "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-          "title": "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027",
-          "publisher": "Kotaku",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4mhKrSwzF5Mnc_PnYPpjx8V-qiGYiG2wcc1WqbhFM7qdTvqlwyRTdxL0Fw8Y"
-        },
-        {
-          "url": "https://mashable.com/entertainment/gta-grand-theft-auto-6-online-release-date-delayed-summer-2027",
-          "title": "'GTA 6' online mode could launch in summer 2027 or later",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI_O8iKNdoB7cSPh6vJn7N6WKMayarZ_bXW1DtMScZCd2wObgeXUeSoqO8NI8"
-        },
-        {
-          "url": "https://massivelyop.com/2026/12/10/grand-theft-auto-vis-online-mode-is-still-a-ways-out-so-pump-the-brakes-on-your-hype/",
-          "title": "Grand Theft Auto VI’s online mode is still a ways out, so pump the brakes on your hype",
-          "publisher": "Massively Overpowered",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs6iS4o8Uc4C0TTtst4DCqtg_psTLGz3M2ULV85kAbJLvPmUsE3mCx3dpvrkk"
-        }
-      ]
-    },
-    {
-      "query": "dortmund vs augsburg",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T13:40:00Z",
-      "related_news_urls": [
-        "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-fc-augsburg-im-live-ticker-6b1d3aa78324fcf23b741989",
-        "https://www.fussballdaten.de/news/kovac-kann-aufatmen-drei-bvb-profis-comeback/",
-        "https://www.radioeins.com/baums-erinnerungen-an-ein-dortmunder-stadionhighlight-2174342/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStCGsk1VK_H9l6cdlTeJIhvK3qQaCC6OtPCBctBKKhwR4EwXuV67oUog4eWYM",
-      "image_credit": "Sport Bild",
-      "news": [
-        {
-          "url": "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-fc-augsburg-im-live-ticker-6b1d3aa78324fcf23b741989",
-          "title": "Bundesliga heute: Borussia Dortmund – FC Augsburg im Live-Ticker",
-          "publisher": "Sport Bild",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStCGsk1VK_H9l6cdlTeJIhvK3qQaCC6OtPCBctBKKhwR4EwXuV67oUog4eWYM"
-        },
-        {
-          "url": "https://www.fussballdaten.de/news/kovac-kann-aufatmen-drei-bvb-profis-comeback/",
-          "title": "Kovač kann aufatmen – drei BVB-Profis vor dem Comeback",
-          "publisher": "fussballdaten.de",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnlK3ymmEKccCgKmueOmS4gxr7GL_FEnAxomQ4AkB2BMGj9tg0vGabCYJER70"
-        },
-        {
-          "url": "https://www.radioeins.com/baums-erinnerungen-an-ein-dortmunder-stadionhighlight-2174342/",
-          "title": "Baums Erinnerungen an ein Dortmunder Stadionhighlight",
-          "publisher": "www.radioeins.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzkFDL5offkYtRfJ_AxT7ED3nTgPzyw6OHsqpTSiY609RAqdXNWOiCto3YpTk"
-        }
-      ]
-    },
-    {
-      "query": "tiffany stratton",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T13:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50760171/tiffany-stratton-defeats-chelsea-green-retain-wwe-women-championship",
-        "https://www.wwe.com/wwe-women-s-champion-tiffany-stratton-vs-chelsea-green",
-        "https://bleacherreport.com/articles/25541649-tiffany-stratton-vs-chelsea-green-wwe-womens-title-match-winner-highlights-wrestlepalooza"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJF_oWMYPdNN1Gmg92fx_ZZ5M0cnre2xZEaQWxOkvZ73QzLHDXKL-ahPpWPoQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50760171/tiffany-stratton-defeats-chelsea-green-retain-wwe-women-championship",
-          "title": "Tiffany Stratton defeats Chelsea Green to retain WWE Women's Championship",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJF_oWMYPdNN1Gmg92fx_ZZ5M0cnre2xZEaQWxOkvZ73QzLHDXKL-ahPpWPoQ"
-        },
-        {
-          "url": "https://www.wwe.com/wwe-women-s-champion-tiffany-stratton-vs-chelsea-green",
-          "title": "WWE Women's Champion Tiffany Stratton vs. Chelsea Green",
-          "publisher": "WWE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX2Ng6pSPczwJ7NnBjwmR5JvHSQqTOpORceihkJ45h7LKV5Lk1pSsR0ZtFSJo"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25541649-tiffany-stratton-vs-chelsea-green-wwe-womens-title-match-winner-highlights-wrestlepalooza",
-          "title": "Tiffany Stratton vs. Chelsea Green WWE Women's Title Match Winner & Highlights from Wrestlepalooza",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7pMqt-hRyro2pdQ3ZRR0OymlQHFria0IYXjFKL4K0MMTYWTXQaK2dFBXyei8"
-        }
-      ]
-    },
-    {
-      "query": "cagliari vs venezia",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T13:40:00Z",
-      "related_news_urls": [
-        "https://www.fubo.tv/news/canada/cagliari-vs-venezia-live-stream-how-to-watch-italian-serie-a-in-canada-dec-12-2026/",
-        "https://sports.yahoo.com/soccer/articles/serie-cagliari-vs-venezia-confirmed-130000629.html",
-        "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261212-cagliari-vs-venezia-lineups-prediction-betting-picks-odds"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1nSnQCwxH3hgraWuegM1Tla4fEr1tca4bekAg5_zzcjlxZdvO-QqRpDtnugo",
-      "image_credit": "Fubo",
-      "news": [
-        {
-          "url": "https://www.fubo.tv/news/canada/cagliari-vs-venezia-live-stream-how-to-watch-italian-serie-a-in-canada-dec-12-2026/",
-          "title": "Cagliari vs Venezia Live Stream: How to Watch Italian Serie A in Canada (Dec. 12, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1nSnQCwxH3hgraWuegM1Tla4fEr1tca4bekAg5_zzcjlxZdvO-QqRpDtnugo"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/serie-cagliari-vs-venezia-confirmed-130000629.html",
-          "title": "Serie A: Cagliari vs. Venezia – confirmed line-ups, live updates",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDRNy-VIodoXGy5x8CGKrVz8XS8LzXo8xP8_0fzWde64Tt4_GEdusRjX-ytV8"
-        },
-        {
-          "url": "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261212-cagliari-vs-venezia-lineups-prediction-betting-picks-odds",
-          "title": "Cagliari vs Venezia Lineups, Prediction, Betting Picks & Odds",
-          "publisher": "Oddschecker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlCb_CC-UFq_zvGozYEfgznXVzVzyWKsPYD9mRhq-5n5IdU1mH_zPr7IIqXOo"
         }
       ]
     }
