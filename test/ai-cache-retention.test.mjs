@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
-const source=readFileSync(new URL('../workers/infinity-rogers/worker.js',import.meta.url),'utf8').replace('import { WorkerEntrypoint } from "cloudflare:workers";','class WorkerEntrypoint { constructor(env) { this.env = env; } }')
- .replace('export { BrainModels } from "./brain-models.js";','')+'\nexport {pruneExpiredAiCache};';
+import rogersNodeSource from './rogers-node-source.cjs';
+const source=rogersNodeSource(readFileSync(new URL('../workers/infinity-rogers/worker.js',import.meta.url),'utf8'))+'\nexport {pruneExpiredAiCache};';
 const {default:worker,pruneExpiredAiCache}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
 
 test('retention removes a bounded oldest expired response window with a one-day safety margin',async()=>{

@@ -8,7 +8,7 @@ const gatewaySource=file('workers/infinity-rogers/worker.js');
 // The browser-fetch tests exercise this Worker's default fetch export. Its
 // unrelated Cloudflare RPC class is exported from a local module, which cannot
 // resolve from Node's synthetic data: URL module loader.
-const testGatewaySource=gatewaySource.replace(/export \{ BrainModels \} from "\.\/brain-models\.js";/, '');
+const testGatewaySource=require('./rogers-node-source.cjs')(gatewaySource);
 const nativeModule=()=>import('data:text/javascript;base64,'+Buffer.from(testGatewaySource).toString('base64'));
 
 test('Infinite Book uses Cloudflare-native AI endpoint, not the general GPT gateway', () => {
