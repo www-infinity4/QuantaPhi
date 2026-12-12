@@ -2,9 +2,25 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-12T05:05:02.579148Z",
+  "checked_at": "2026-12-12T06:07:26.899459Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
+    {
+      "id": "7kyKxP1G46I",
+      "title": "You Deserve Each Other",
+      "video_id": "7kyKxP1G46I",
+      "video_title": "You Deserve Each Other Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-09T15:41:43Z",
+      "source_url": "https://www.youtube.com/watch?v=7kyKxP1G46I",
+      "poster": "https://i.ytimg.com/vi/7kyKxP1G46I/hqdefault.jpg",
+      "google_trending": true,
+      "trend_query": "you deserve each other",
+      "trend_checked_at": "2026-12-12T06:01:52.376743Z",
+      "trend_published_at": "2026-12-12T05:20:00Z",
+      "approx_searches": "200+"
+    },
     {
       "id": "EVpDHKCbmlQ",
       "title": "Avengers: Doomsday",
@@ -183,18 +199,6 @@
       "published_at": "2026-12-09T16:10:43Z",
       "source_url": "https://www.youtube.com/watch?v=I7flJcbhhh4",
       "poster": "https://i.ytimg.com/vi/I7flJcbhhh4/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "7kyKxP1G46I",
-      "title": "You Deserve Each Other",
-      "video_id": "7kyKxP1G46I",
-      "video_title": "You Deserve Each Other Trailer #1 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-12-09T15:41:43Z",
-      "source_url": "https://www.youtube.com/watch?v=7kyKxP1G46I",
-      "poster": "https://i.ytimg.com/vi/7kyKxP1G46I/hqdefault.jpg",
       "google_trending": false
     },
     {
