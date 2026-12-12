@@ -3,9 +3,254 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T21:01:19.579601Z",
+  "checked_at": "2026-12-12T21:31:25.621214Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "bucks vs grizzlies",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-12T21:00:00Z",
+      "related_news_urls": [
+        "https://www.sportsline.com/nba/game-forecast/NBA_20261212_MIL@MEM/",
+        "https://www.sportsgambler.com/betting-tips/basketball/milwaukee-bucks-vs-memphis-grizzlies-prediction-odds-6019933/",
+        "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/12/memphis-grizzlies-milwaukee-bucks-score-updates-highlights-tv-channel--live/93207493007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeZkAaVCb4TW_mUo8-xXXIDXrj7F-C2L5win6rmz9WgW0Ps87mE7dLDTPdzp4",
+      "image_credit": "SportsLine",
+      "news": [
+        {
+          "url": "https://www.sportsline.com/nba/game-forecast/NBA_20261212_MIL@MEM/",
+          "title": "Milwaukee Bucks vs. Memphis Grizzlies Odds, Betting Lines, Expert picks, Game Projections, DFS Projections and Player Prop Projections - Saturday 12/12 5:00 PM ET",
+          "publisher": "SportsLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeZkAaVCb4TW_mUo8-xXXIDXrj7F-C2L5win6rmz9WgW0Ps87mE7dLDTPdzp4"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/milwaukee-bucks-vs-memphis-grizzlies-prediction-odds-6019933/",
+          "title": "Milwaukee Bucks vs Memphis Grizzlies Prediction, Picks & Odds | NBA Saturday",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDze8PQF3jOmf2ruQWPvjwtJzlpUxUM5j20wY-Uv_dj1yRle_lH4lQxk7x9ZE"
+        },
+        {
+          "url": "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/12/memphis-grizzlies-milwaukee-bucks-score-updates-highlights-tv-channel--live/93207493007/",
+          "title": "Grizzlies vs Bucks live score updates, Cam Spencer highlights, TV channel",
+          "publisher": "The Commercial Appeal",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQV8aqnuJ5KFbrTczigjOhk4suMmD-ezomDbdNp9DtldT4uRW31YCxC1lSwd44"
+        }
+      ]
+    },
+    {
+      "query": "rick pitino",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T21:00:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/11/sports/avery-brown-growing-into-st-johns-role-rick-pitino-recruited-him-for/",
+        "https://stormthepaint.com/rick-pitino-sees-progress-from-avery-brown-lazar-stojkovic-as-st-johns-basketball-tries-to-build-depth",
+        "https://www.newsday.com/sports/columnists/roger-rubin/rick-pitino-st-johns-kz7j47vc"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwveADP79uvhfiYK-bpaNoUripviKlLCTCzDWKHRtFD9t0020Mi9hH0CBdRhs",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/11/sports/avery-brown-growing-into-st-johns-role-rick-pitino-recruited-him-for/",
+          "title": "Avery Brown finally growing into St. John’s role Rick Pitino recruited him for",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwveADP79uvhfiYK-bpaNoUripviKlLCTCzDWKHRtFD9t0020Mi9hH0CBdRhs"
+        },
+        {
+          "url": "https://stormthepaint.com/rick-pitino-sees-progress-from-avery-brown-lazar-stojkovic-as-st-johns-basketball-tries-to-build-depth",
+          "title": "Rick Pitino sees progress from Avery Brown, Lazar Stojkovic as St. John's basketball tries to build depth",
+          "publisher": "Storm The Paint",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpcU3eEkXmoxQWxaLChVu7tG0yXQPnA1UF6ZlVJjtjLoSiiOuahygBx9Vv6Gs"
+        },
+        {
+          "url": "https://www.newsday.com/sports/columnists/roger-rubin/rick-pitino-st-johns-kz7j47vc",
+          "title": "Roger Rubin: Rick Pitino plans on coaching St. John's next season; why would he want to leave?",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5JxsSQjsWK_P6Uzsh5jzB_fHHb0iih97DSAN6GnOz1lkMmy_v2YHnWWWUxpg"
+        }
+      ]
+    },
+    {
+      "query": "montana tech football",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T21:00:00Z",
+      "related_news_urls": [
+        "https://www.montanasports.com/college/frontier-conference/montana-tech-lindsey-wilson-to-battle-for-a-spot-in-the-national-championship",
+        "https://buttesports.com/orediggers-punch-ticket-to-national-semifinals-for-first-time-in-30-years/",
+        "https://nbcmontana.com/sports/local-sports/bob-green-reflects-on-montana-tech-football-as-team-chases-championship"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQU7lWL4CPca9XmIBIZxn8I3G0b03prcatBEyXPJCr2-YyJ6NSdayV_aSJj5do",
+      "image_credit": "MontanaSports.com",
+      "news": [
+        {
+          "url": "https://www.montanasports.com/college/frontier-conference/montana-tech-lindsey-wilson-to-battle-for-a-spot-in-the-national-championship",
+          "title": "Montana Tech, Lindsey Wilson to battle for a spot in the national championship",
+          "publisher": "MontanaSports.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQU7lWL4CPca9XmIBIZxn8I3G0b03prcatBEyXPJCr2-YyJ6NSdayV_aSJj5do"
+        },
+        {
+          "url": "https://buttesports.com/orediggers-punch-ticket-to-national-semifinals-for-first-time-in-30-years/",
+          "title": "Orediggers punch ticket to national semifinals for first time in 30 years",
+          "publisher": "Butte Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0tmEiOklA_M5Vqtirti4DH900_SvZuj7YFI1CHD2r9lfw8XKHoU1cpSOwgkA"
+        },
+        {
+          "url": "https://nbcmontana.com/sports/local-sports/bob-green-reflects-on-montana-tech-football-as-team-chases-championship",
+          "title": "Bob Green reflects on Montana Tech football as team chases championship",
+          "publisher": "NBC Montana",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjKl3v9OLGfNc6K0yr4BfVlqZEF5OeDvFxaQTxF8jkV6baWzaXx4eRLbuZxis"
+        }
+      ]
+    },
+    {
+      "query": "kentucky vs louisville basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T21:00:00Z",
+      "related_news_urls": [
+        "https://ukathletics.com/news/2026/12/11/big-blue-preview-kentucky-vs-louisville-6/",
+        "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kentucky-vs-louisville-has-higher-stakes-than-usual-for-battle-of-bluegrass/",
+        "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/12/see-kentucky-vs-louisville-basketball-game-2026-photos/93172311007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb0Nk2LDLj3ehsOyKcQmxKQ32wOrukM_aQewgn7ogg38IHyz9-jVcqiwKu-AQ",
+      "image_credit": "UKAthletics",
+      "news": [
+        {
+          "url": "https://ukathletics.com/news/2026/12/11/big-blue-preview-kentucky-vs-louisville-6/",
+          "title": "Big Blue Preview: Kentucky vs. Louisville",
+          "publisher": "UKAthletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb0Nk2LDLj3ehsOyKcQmxKQ32wOrukM_aQewgn7ogg38IHyz9-jVcqiwKu-AQ"
+        },
+        {
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kentucky-vs-louisville-has-higher-stakes-than-usual-for-battle-of-bluegrass/",
+          "title": "College basketball rankings: Kentucky vs. Louisville has higher stakes than usual for Battle of Bluegrass",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4szNhSrppKBqjyhumDiNs7qfYrRdJ0zU-aK4p2UHSIx0tmKSDzbxj-2yo1og"
+        },
+        {
+          "url": "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/12/see-kentucky-vs-louisville-basketball-game-2026-photos/93172311007/",
+          "title": "Kentucky basketball hosts Louisville in Rupp Arena rivalry game. See photos",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXZxcNrAsNXFjLeqZN6hBEudM99_K8Bhhqn0IHC0RLFhhT4OnwM9NAgrqRJCA"
+        }
+      ]
+    },
+    {
+      "query": "parker washington",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T20:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+        "https://sports.yahoo.com/nfl/articles/jaguars-wr-parker-washington-injury-204957165.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-11/parker-washington-shoulder-limited-again-friday"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSALNuutOyO0fGuoziCED_t29OOmn1ZWW5C9qubcqCxybRpSNOcqVZhaVUkQtw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+          "title": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSALNuutOyO0fGuoziCED_t29OOmn1ZWW5C9qubcqCxybRpSNOcqVZhaVUkQtw"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/jaguars-wr-parker-washington-injury-204957165.html",
+          "title": "Jaguars' WR Parker Washington out with injury for Steelers game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrlE3lkTMjW9mveQ2BrRF5C9VM0RuHSldDGv2VRd4izKRi6Z1zUz5S5889430"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-11/parker-washington-shoulder-limited-again-friday",
+          "title": "Parker Washington (shoulder) limited again Friday",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRcywG9LbB-6c-zvZo2Pbb9bool3jneP7AMnc6zjj4PjMngD4JIpRAzC1BiRQ"
+        }
+      ]
+    },
+    {
+      "query": "quentin coleman",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T20:50:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/watch/general/video/latulip-how-david-mirkovic-is-reintegrating-with-illini",
+        "https://writingillini.com/quentin-coleman-impact-not-derailed-by-the-return-of-david-mirkovic-to-the-illinois-basketball-lineup",
+        "https://sports.yahoo.com/mens-college-basketball/articles/brad-underwoods-decision-clear-david-142100557.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwEm09bZKxQCIXJqJWWrkoyqxEYYE7N5MbSWE8WQvfp1q9iwklVXjdMCKiUxQ",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/watch/general/video/latulip-how-david-mirkovic-is-reintegrating-with-illini",
+          "title": "LaTulip: How David Mirkovic is reintegrating with Illini",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwEm09bZKxQCIXJqJWWrkoyqxEYYE7N5MbSWE8WQvfp1q9iwklVXjdMCKiUxQ"
+        },
+        {
+          "url": "https://writingillini.com/quentin-coleman-impact-not-derailed-by-the-return-of-david-mirkovic-to-the-illinois-basketball-lineup",
+          "title": "Quentin Coleman impact not derailed by the return of David Mirkovic to the Illinois basketball lineup",
+          "publisher": "Writing Illini",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXGuowgEnlklS3d1jl7JzLBJwboWL5ZXLA-sZBqJ27tZhA9Dh-sqIEvst2CN0"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/brad-underwoods-decision-clear-david-142100557.html",
+          "title": "Brad Underwood's decision is clear on who David Mirkovic should replace in the Illinois basketball lineup",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9LW7jEcYA4O0Rw97ZRI3ToDE_0QwbyuEBK5fnDZ8YayUScqVgI0XtqO-IiIE"
+        }
+      ]
+    },
+    {
+      "query": "temple basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T20:50:00Z",
+      "related_news_urls": [
+        "https://gobonnies.com/news/2026/12/11/mens-basketball-mens-basketball-set-for-saturday-matchup-with-temple-at-the-palestra.aspx",
+        "https://www.usatoday.com/sports/ncaab/event/2026/3021667/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NCAAB&tile=5",
+        "https://knup.com/sports/cbb/predictions/temple-vs-st-bonaventure-prediction-betting-tips-12-12-2026/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAN7dlY6GD80P_BS9yS7bZ5EDEUn9OMT6pVZD2nIJEFMd-cCweXLpUhU6HaWk",
+      "image_credit": "St. Bonaventure",
+      "news": [
+        {
+          "url": "https://gobonnies.com/news/2026/12/11/mens-basketball-mens-basketball-set-for-saturday-matchup-with-temple-at-the-palestra.aspx",
+          "title": "Men’s Basketball Set for Saturday Matchup with Temple at The Palestra",
+          "publisher": "St. Bonaventure",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAN7dlY6GD80P_BS9yS7bZ5EDEUn9OMT6pVZD2nIJEFMd-cCweXLpUhU6HaWk"
+        },
+        {
+          "url": "https://www.usatoday.com/sports/ncaab/event/2026/3021667/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NCAAB&tile=5",
+          "title": "St. Bonaventure Bonnies at Temple Owls - NCAAB Game Summary - Dec 12, 2026",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGMog953n9NL3fnNbMhVkxY29GKyVPU2xzXgtO_d1ZNJkrC9AGMqe86IiRd_8"
+        },
+        {
+          "url": "https://knup.com/sports/cbb/predictions/temple-vs-st-bonaventure-prediction-betting-tips-12-12-2026/",
+          "title": "Temple vs St. Bonaventure Prediction on 12/12/2026 - CBB Betting Tips & Pick",
+          "publisher": "Knup.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
+        }
+      ]
+    },
     {
       "query": "todd monken",
       "approx_searches": "500+",
@@ -42,13 +287,48 @@
       ]
     },
     {
+      "query": "louisiana runoff election",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T20:40:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs",
+        "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/",
+        "https://www.ms.now/news/louisiana-runoff-election-congress-2026-midterms"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiDX0Zu3A0Wd4vWHIppZnSCDwJH7dbGbyYO2J8XUarOYzwRZKiOa0m7JIDFJc",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs",
+          "title": "Louisiana runoffs cap off the midterms. Do they also mark an end to GOP redistricting ambitions?",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiDX0Zu3A0Wd4vWHIppZnSCDwJH7dbGbyYO2J8XUarOYzwRZKiOa0m7JIDFJc"
+        },
+        {
+          "url": "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/",
+          "title": "GOP looks to stave off blue wave in Louisiana House runoffs",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjazAHjqTboFRxMzAeB8vSXEKjVBk7u9vh-k53wgKZg8SsrGBLlvv8vKRlFeo"
+        },
+        {
+          "url": "https://www.ms.now/news/louisiana-runoff-election-congress-2026-midterms",
+          "title": "Win or lose, Louisiana’s runoff election caps Democrats’ historic midterm sweep",
+          "publisher": "MS NOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRdWMtUDl7T_8oGuA0O-uN0KLYxaB8dT7yuLJ92AR3TDn-2Wa1LFHkFnzPu2Y"
+        }
+      ]
+    },
+    {
       "query": "st john's vs alabama",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-12T20:30:00Z",
       "related_news_urls": [
         "https://www.al.com/alabamabasketball/2026/12/alabama-aims-to-break-losing-streak-set-to-face-no-7-st-johns.html",
-        "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-vs-st-john-200000796.html",
-        "https://nypost.com/2026/12/11/sports/st-johns-matchup-against-desperate-alabama-is-a-prelude/"
+        "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-navy-vs-army-game-college-football-picks/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-vs-st-john-200000796.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbfhkEjSPQXn7cX9dHj2DZxbJgrUohjIlgrmVEnKTwfrcTV6KSkyEn4cRpKFU",
       "image_credit": "AL.com",
@@ -61,298 +341,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbfhkEjSPQXn7cX9dHj2DZxbJgrUohjIlgrmVEnKTwfrcTV6KSkyEn4cRpKFU"
         },
         {
+          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-navy-vs-army-game-college-football-picks/",
+          "title": "Novig promo code CBSSPORTS: Claim $50 bonus for Navy vs. Army game, college football picks",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWa9RJIyE_P3GCoWs913i7bE5Cnq_BSgMk53jbJazAIr5U0FxXW-Q1ZP3YRlU"
+        },
+        {
           "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-vs-st-john-200000796.html",
           "title": "Alabama Basketball vs St. John’s Open Thread",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpNKruGlRofYHmSZNN6XX03ofVh2XZWN87Te3erRxtc5UTnClkzEiYjD097G8"
-        },
-        {
-          "url": "https://nypost.com/2026/12/11/sports/st-johns-matchup-against-desperate-alabama-is-a-prelude/",
-          "title": "St. John’s matchup with desperate Alabama is a prelude to what rest of season will look like",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTms5w3vbtgezGqf7eefECihRjcxg6KxtLZA7Th8LsoFtCXD3IOPyfB7dbe6s"
-        }
-      ]
-    },
-    {
-      "query": "air force football",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T20:30:00Z",
-      "related_news_urls": [
-        "https://www.kktv.com/news/local-news/air-force-lands-in-armed-forces-bowl",
-        "https://gazette.com/2026/12/11/linebacker-quarterback-absent-from-depth-chart-for-air-force-bowl/",
-        "https://thegamehaus.com/college-football/2026-lockheed-martin-armed-forces-bowl-preview/2026/12/12/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9jaEj3WP7m_IqqztOz-FctnyW3RnN4Pduxbu51TtlW98DEWe0C3FBAqxtGRs",
-      "image_credit": "KKTV",
-      "news": [
-        {
-          "url": "https://www.kktv.com/news/local-news/air-force-lands-in-armed-forces-bowl",
-          "title": "Air Force lands in Armed Forces Bowl against UTSA",
-          "publisher": "KKTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9jaEj3WP7m_IqqztOz-FctnyW3RnN4Pduxbu51TtlW98DEWe0C3FBAqxtGRs"
-        },
-        {
-          "url": "https://gazette.com/2026/12/11/linebacker-quarterback-absent-from-depth-chart-for-air-force-bowl/",
-          "title": "Linebacker, quarterback absent from depth chart for Air Force bowl",
-          "publisher": "Colorado Springs Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlQZogmGAkV3dYbxEjGuTOqujGkYXqPJ7OPsJjnBvEdR3aqkiY4vfmS1xI7V4"
-        },
-        {
-          "url": "https://thegamehaus.com/college-football/2026-lockheed-martin-armed-forces-bowl-preview/2026/12/12/",
-          "title": "2026 Lockheed Martin Armed Forces Bowl Preview",
-          "publisher": "The Game Haus",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbl2yPLDxgKonch2WXchvI-_GJ3OZa4xINcB5qwlYC5S_P4bLL7HudE5AAwB8"
-        }
-      ]
-    },
-    {
-      "query": "columbus blue jackets",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T20:30:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-december-12-2026",
-        "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-december-12-2026",
-          "title": "Canadiens at Blue Jackets projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
-          "title": "Game 34- Canadiens vs. Blue Jackets: Shutting Down The Cannon",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgOV4Mig-_qExpk-9HLVdM1rujgru_PgY20XxwCBpZIwYl5HDh37R7FEueocg"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/",
-          "title": "Montreal Canadiens vs Columbus Blue Jackets Prediction, Picks & Odds | 12 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzKJzO2-O5ASc0A3LCJQeIvaM1jQI4cv-_9zzAZHrrYN_rGRJzSShSeFbMubA"
-        }
-      ]
-    },
-    {
-      "query": "florida state vs texas a&m",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T20:20:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/florida-state/longformarticle/fsu-mens-basketball-set-to-face-texas-am-on-saturday-in-texas-childrens-hoopfest-294264081/",
-        "https://www.tomahawknation.com/florida-state-seminoles-mens-basketball/142469/luke-loucks-houston-texas-aggies-acc-sec-net",
-        "https://www.on3.com/teams/florida-state-seminoles/news/young-fsu-backcourt-gears-up-to-face-high-pressure-texas-am-defense/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNThyCyGk6Bq2iuaECV_WgwxbhTX5bG11Uu8jo4uYNH4y4CcHPJlb53Y0nTz8",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/florida-state/longformarticle/fsu-mens-basketball-set-to-face-texas-am-on-saturday-in-texas-childrens-hoopfest-294264081/",
-          "title": "Live Basketball Updates: FSU vs. Texas A&M (in Houston) - Pregame Notes",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNThyCyGk6Bq2iuaECV_WgwxbhTX5bG11Uu8jo4uYNH4y4CcHPJlb53Y0nTz8"
-        },
-        {
-          "url": "https://www.tomahawknation.com/florida-state-seminoles-mens-basketball/142469/luke-loucks-houston-texas-aggies-acc-sec-net",
-          "title": "Florida State men’s hoops vs. Texas A&M: Preview, how to watch, game thread",
-          "publisher": "Tomahawk Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-pcKgLbBaH7RdQrMCaXsmCcaY5JUaRjf2hYIkNVVTXTMd1bzE7GZJe0WcUX0"
-        },
-        {
-          "url": "https://www.on3.com/teams/florida-state-seminoles/news/young-fsu-backcourt-gears-up-to-face-high-pressure-texas-am-defense/",
-          "title": "Young FSU backcourt gears up to face high-pressure Texas A&M defense",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEeXh1ocBuRN1mC_BrE6yI2VWiQyGGU7FVMNgc2MwQ2pAvYW6iHIZXM8KJEQY"
-        }
-      ]
-    },
-    {
-      "query": "freeze warning",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T20:20:00Z",
-      "related_news_urls": [
-        "https://www.vvng.com/below-freezing-temperatures-expected-across-high-desert-and-mountain-communities-saturday-morning/",
-        "https://kesq.com/weather/alerts-weather/2026/12/12/freeze-warning-issued-december-12-at-1135am-pst-until-december-13-at-1000am-pst-by-nws-las-vegas-nv/",
-        "https://www.times-standard.com/2026/12/07/as-humboldt-county-braces-for-more-freezing-temperatures-overnight-weather-shelters-open/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUsxaRL5Y3hYmdu8wl5uGYIUMZSzFnumw4K7UsBJji6k0E0APqczIa9xDp9VM",
-      "image_credit": "VVNG",
-      "news": [
-        {
-          "url": "https://www.vvng.com/below-freezing-temperatures-expected-across-high-desert-and-mountain-communities-saturday-morning/",
-          "title": "Below-Freezing Temperatures Expected Across High Desert And Mountain Communities Saturday Morning",
-          "publisher": "VVNG",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUsxaRL5Y3hYmdu8wl5uGYIUMZSzFnumw4K7UsBJji6k0E0APqczIa9xDp9VM"
-        },
-        {
-          "url": "https://kesq.com/weather/alerts-weather/2026/12/12/freeze-warning-issued-december-12-at-1135am-pst-until-december-13-at-1000am-pst-by-nws-las-vegas-nv/",
-          "title": "Freeze Warning issued December 12 at 11:35AM PST until December 13 at 10:00AM PST by NWS Las Vegas NV",
-          "publisher": "KESQ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVIqadQHmbAKkjEdG8ueenitPQjmPeCm2jldTOgv4uyDYFybfl4UqXktYHrpA"
-        },
-        {
-          "url": "https://www.times-standard.com/2026/12/07/as-humboldt-county-braces-for-more-freezing-temperatures-overnight-weather-shelters-open/",
-          "title": "As Humboldt County braces for more freezing temperatures, overnight weather shelters open",
-          "publisher": "Times-Standard",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSScL8ewzIuqvh7BIu1mUXa2dwjVURwvTTOmV-avwYwJG8tYPQcQHGxDx0Q7gg"
-        }
-      ]
-    },
-    {
-      "query": "bitcoin mining",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T20:20:00Z",
-      "related_news_urls": [
-        "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-        "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
-        "https://beincrypto.com/bitcoin-miners-record-low-hashprice/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj6eY2VZYwoQXEyzhCa5xADywBRHOfEqKveo-5aF9-Qdex8WJ0le0Dsb5aOgk",
-      "image_credit": "The Block",
-      "news": [
-        {
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-          "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-          "publisher": "The Block",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj6eY2VZYwoQXEyzhCa5xADywBRHOfEqKveo-5aF9-Qdex8WJ0le0Dsb5aOgk"
-        },
-        {
-          "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
-          "title": "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival",
-          "publisher": "Bitcoin News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQd4NbvToCMN84vFlujKAQdsqgty2nhups3NyvTjJ53BeZAkulpzvQDdaE4m8"
-        },
-        {
-          "url": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/",
-          "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
-          "publisher": "BeInCrypto",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrQNAQDraS1AQEe50P1zrkJUVXYyumaksvE-Cym53HqUEWJWGKlBl7-MzUhqo"
-        }
-      ]
-    },
-    {
-      "query": "blake horvath",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T20:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/former-navy-quarterback-blake-horvath-162254944.html",
-        "https://demokratis.co.id/en/horvath-naval-flight-training",
-        "https://sports.yahoo.com/college-football/articles/navy-football-builds-foundation-future-132402579.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRndDIHMiWT02NsC3ocTgXq5POF6diYruXN34h0wxKdFIjt2fV5MmSu3VDqCs0",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/former-navy-quarterback-blake-horvath-162254944.html",
-          "title": "Former Navy quarterback Blake Horvath’s journey from field to flight school",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRndDIHMiWT02NsC3ocTgXq5POF6diYruXN34h0wxKdFIjt2fV5MmSu3VDqCs0"
-        },
-        {
-          "url": "https://demokratis.co.id/en/horvath-naval-flight-training",
-          "title": "Former Navy Quarterback Horvath Begins Naval Flight Training",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQb3wfddpIZVfVYMQYyRerEfieevESjcrLOK4YEGBdoHC8XhpYNQzNAqDC3sg4"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/navy-football-builds-foundation-future-132402579.html",
-          "title": "Navy football builds foundation for future service, former Midshipmen say",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQf1vq2Z4Zb_dTUjp1xAhEhjtDyTrvMOFyFybF8R6lDr4KFODKNMpMx0xDTs_g"
-        }
-      ]
-    },
-    {
-      "query": "allen vs duncanville",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T20:10:00Z",
-      "related_news_urls": [
-        "https://www.si.com/high-school/texas/allen-vs-duncanville-how-to-watch-texas-uil-state-semifinal-live-01m9m0p3gxqp",
-        "https://www.usatoday.com/story/sports/high-school/football/2026/12/12/allen-duncanville-live-score-updates-texas-high-school-football-playoffs--live/93170669007/",
-        "https://www.davecampbells.com/articles/2026/12/08/predicting-the-state-semifinals-6a-5a"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq03kGS-n4HwJ7A3_92YsA_khwKzy0zgUFanLg5T5Y53oXZZRV8hWT7Gb99NU",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/high-school/texas/allen-vs-duncanville-how-to-watch-texas-uil-state-semifinal-live-01m9m0p3gxqp",
-          "title": "Allen vs. Duncanville: How to Watch Texas UIL State Semifinal Live",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq03kGS-n4HwJ7A3_92YsA_khwKzy0zgUFanLg5T5Y53oXZZRV8hWT7Gb99NU"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/12/allen-duncanville-live-score-updates-texas-high-school-football-playoffs--live/93170669007/",
-          "title": "No. 2 Allen vs. Duncanville: Live updates from Texas high school football playoff game",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYnoGcLsYUj2LLTA48tTEYXuRkQsb41vQqXbd4EPHzFEgwatypgSa5pV-KOMQ"
-        },
-        {
-          "url": "https://www.davecampbells.com/articles/2026/12/08/predicting-the-state-semifinals-6a-5a",
-          "title": "Predicting the State Semifinals: 6A-5A | Dave Campbell's",
-          "publisher": "Dave Campbell's",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRfOmxh--XnbTQ3__m0Zrte7bWH19NlxntQ72iiWQCbNCziKfZ-XiQo-uOi60"
-        }
-      ]
-    },
-    {
-      "query": "nvda stock predictions end 2027",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T20:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-        "https://finance.yahoo.com/markets/stocks/articles/opinion-120-probably-floor-nvidia-190533202.html",
-        "https://www.benzinga.com/trading-ideas/movers/26/12/64069216/whats-going-on-with-nvidia-stock-friday-9"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfX2iXyBrTrx_lV9UJHOBzeY9Fpu_jkqTLycVobIhcDQwbQ7UZl13nBf8YaeA",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfX2iXyBrTrx_lV9UJHOBzeY9Fpu_jkqTLycVobIhcDQwbQ7UZl13nBf8YaeA"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-120-probably-floor-nvidia-190533202.html",
-          "title": "Opinion: “$120 Was Probably the Floor” for Nvidia, per a Fund Manager. Time to Buy?",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1BF0cJP1MiYx3Jw7ebYRVM9leochJdOsWV6aQQGpZPaZWSrHmwKFbPx3D758"
-        },
-        {
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64069216/whats-going-on-with-nvidia-stock-friday-9",
-          "title": "What's Going On With NVIDIA Stock Friday?",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZlAI1wiLgL4n5DtoSxXXrJPO9Q88Gyd6RoYjtbpZS0xBKDcFTmjNcQnjL5OU"
         }
       ]
     }
