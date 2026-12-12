@@ -3881,6 +3881,8 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   }).catch(()=>respond({ok:false,error:'bubbles_chat_request_failed'}));
  });
 
+if(!embedded)tools.append(repositoryPicker);
+else composer.before(repositoryPicker);
 // Separate input and result. Never run an external reply through the tool parser.
 if(!nativeOverlay && !embedded){
  const freePanel=create('details','ba-free-ai');
@@ -3921,8 +3923,7 @@ if(!nativeOverlay && !embedded){
  freePanel.append(freeTitle,notice,question,ask,result);
  composer.before(freePanel);
 }
-if(!embedded)tools.append(repositoryPicker);
-else composer.before(repositoryPicker);
+
 const backToChat=()=>{repositoryPicker.open=false;input.focus();};
 const repositoryBack=create('button','ba-control ba-back-to-chat','Back to chat');repositoryBack.type='button';
 repositoryBack.addEventListener('click',backToChat);repositoryPicker.insertBefore(repositoryBack,repositoryFilter);
