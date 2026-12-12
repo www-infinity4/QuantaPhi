@@ -23,6 +23,8 @@ test('Android chat scroll and composer remain distinct, readable surfaces',()=>{
  assert.ok(app.includes('tools.append(quick)'), 'owner approval remains reachable in Options without obstructing chat');
  assert.ok(app.includes('if(!nativeOverlay && window.innerWidth>600)input.focus()'), 'no automatic Android keyboard');
  assert.ok(!app.includes('panel.style.height=(viewport?viewport.height:window.innerHeight)'), 'one viewport sizing handler');
- assert.match(app,/quickButton\.dataset\.connected='true'/);
+ assert.ok(app.includes('for(const control of [quickButton,topButton])'));
+ assert.ok(app.includes('control.dataset.connected=String(connected)'));
+ assert.ok(app.includes('const current=await view.checkChatGPT();'));
  assert.match(css,/Preserve Bubbles' original blue animated orb/);
 });

@@ -28,6 +28,7 @@ test('the top button shows the verified expiration alongside the chat control', 
   assert.match(f.status.textContent, /connected until/);
   assert.equal(f.topButton.textContent, f.quickButton.textContent);
   assert.equal(f.topButton.dataset.connected, 'true');
+  assert.equal(f.quickButton.dataset.connected, 'true');
 });
 
 test('a click alone or an expired readback cannot display a connected grant', async () => {
