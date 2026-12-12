@@ -3,62 +3,307 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T20:31:29.708846Z",
+  "checked_at": "2026-12-12T21:01:19.579601Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "nvda stock predictions end 2027",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T20:10:00Z",
+      "query": "todd monken",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T20:40:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-        "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-worth-much-165202772.html",
-        "https://www.fool.com/investing/2026/12/12/is-nvidia-stock-a-buy-after-jensen-huang-s-testimony-to-congress/"
+        "https://www.atlantafalcons.com/news/nfl-expert-picks-week-14-falcons-browns",
+        "https://sports.yahoo.com/general/videos/cleveland-browns-vs-atlanta-falcons-192750261.html",
+        "https://www.cleveland.com/betting/2026/12/browns-falcons-final-prediction-draftkings-odds-judkins-out.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfX2iXyBrTrx_lV9UJHOBzeY9Fpu_jkqTLycVobIhcDQwbQ7UZl13nBf8YaeA",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEiwF-I6PDw3J0WqLgFeuRBBZuZdLUJmebG4b4VMRAtB-yJMU2lhCupfI5Aso",
+      "image_credit": "Atlanta Falcons",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-          "publisher": "The New York Times",
+          "url": "https://www.atlantafalcons.com/news/nfl-expert-picks-week-14-falcons-browns",
+          "title": "NFL Expert Picks: Who will win in Week 14, Falcons or Browns?",
+          "publisher": "Atlanta Falcons",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfX2iXyBrTrx_lV9UJHOBzeY9Fpu_jkqTLycVobIhcDQwbQ7UZl13nBf8YaeA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEiwF-I6PDw3J0WqLgFeuRBBZuZdLUJmebG4b4VMRAtB-yJMU2lhCupfI5Aso"
         },
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-worth-much-165202772.html",
-          "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
-          "publisher": "Yahoo Finance",
+          "url": "https://sports.yahoo.com/general/videos/cleveland-browns-vs-atlanta-falcons-192750261.html",
+          "title": "Cleveland Browns vs. Atlanta Falcons Week 14 Predictions",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz-_3PKzkp7NW6ZsGp4I770zGUUssg3nKs_1agc77UF0ba7rFrrOCeb1YnekI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgFAfVSB2DXcvbVll_naoaSSfjhtFfsazptXoNVgkEyRoQmqCeMali7sb7yvc"
         },
         {
-          "url": "https://www.fool.com/investing/2026/12/12/is-nvidia-stock-a-buy-after-jensen-huang-s-testimony-to-congress/",
-          "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress?",
-          "publisher": "The Motley Fool",
+          "url": "https://www.cleveland.com/betting/2026/12/browns-falcons-final-prediction-draftkings-odds-judkins-out.html",
+          "title": "Kevin Stefanski comes back to Cleveland: Final Browns vs. Falcons prediction and odds",
+          "publisher": "Cleveland.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNLAVS_k8MgZ05jzfuMHCFbJkgFac5ag7Phy-g-55rq3YO5oCSc_D8luToIzU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbClD5asudw9YOChP1Qitp3ZBO72_a7_M2mZXS__JrcIjiSb-k5a5HTm6wAyw"
+        }
+      ]
+    },
+    {
+      "query": "st john's vs alabama",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T20:30:00Z",
+      "related_news_urls": [
+        "https://www.al.com/alabamabasketball/2026/12/alabama-aims-to-break-losing-streak-set-to-face-no-7-st-johns.html",
+        "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-vs-st-john-200000796.html",
+        "https://nypost.com/2026/12/11/sports/st-johns-matchup-against-desperate-alabama-is-a-prelude/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbfhkEjSPQXn7cX9dHj2DZxbJgrUohjIlgrmVEnKTwfrcTV6KSkyEn4cRpKFU",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/alabamabasketball/2026/12/alabama-aims-to-break-losing-streak-set-to-face-no-7-st-johns.html",
+          "title": "Alabama aims to break losing streak, set to face No. 7 St. John’s",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbfhkEjSPQXn7cX9dHj2DZxbJgrUohjIlgrmVEnKTwfrcTV6KSkyEn4cRpKFU"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-vs-st-john-200000796.html",
+          "title": "Alabama Basketball vs St. John’s Open Thread",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpNKruGlRofYHmSZNN6XX03ofVh2XZWN87Te3erRxtc5UTnClkzEiYjD097G8"
+        },
+        {
+          "url": "https://nypost.com/2026/12/11/sports/st-johns-matchup-against-desperate-alabama-is-a-prelude/",
+          "title": "St. John’s matchup with desperate Alabama is a prelude to what rest of season will look like",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTms5w3vbtgezGqf7eefECihRjcxg6KxtLZA7Th8LsoFtCXD3IOPyfB7dbe6s"
+        }
+      ]
+    },
+    {
+      "query": "air force football",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T20:30:00Z",
+      "related_news_urls": [
+        "https://www.kktv.com/news/local-news/air-force-lands-in-armed-forces-bowl",
+        "https://gazette.com/2026/12/11/linebacker-quarterback-absent-from-depth-chart-for-air-force-bowl/",
+        "https://thegamehaus.com/college-football/2026-lockheed-martin-armed-forces-bowl-preview/2026/12/12/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9jaEj3WP7m_IqqztOz-FctnyW3RnN4Pduxbu51TtlW98DEWe0C3FBAqxtGRs",
+      "image_credit": "KKTV",
+      "news": [
+        {
+          "url": "https://www.kktv.com/news/local-news/air-force-lands-in-armed-forces-bowl",
+          "title": "Air Force lands in Armed Forces Bowl against UTSA",
+          "publisher": "KKTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9jaEj3WP7m_IqqztOz-FctnyW3RnN4Pduxbu51TtlW98DEWe0C3FBAqxtGRs"
+        },
+        {
+          "url": "https://gazette.com/2026/12/11/linebacker-quarterback-absent-from-depth-chart-for-air-force-bowl/",
+          "title": "Linebacker, quarterback absent from depth chart for Air Force bowl",
+          "publisher": "Colorado Springs Gazette",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlQZogmGAkV3dYbxEjGuTOqujGkYXqPJ7OPsJjnBvEdR3aqkiY4vfmS1xI7V4"
+        },
+        {
+          "url": "https://thegamehaus.com/college-football/2026-lockheed-martin-armed-forces-bowl-preview/2026/12/12/",
+          "title": "2026 Lockheed Martin Armed Forces Bowl Preview",
+          "publisher": "The Game Haus",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbl2yPLDxgKonch2WXchvI-_GJ3OZa4xINcB5qwlYC5S_P4bLL7HudE5AAwB8"
+        }
+      ]
+    },
+    {
+      "query": "columbus blue jackets",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-december-12-2026",
+        "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-december-12-2026",
+          "title": "Canadiens at Blue Jackets projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
+          "title": "Game 34- Canadiens vs. Blue Jackets: Shutting Down The Cannon",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgOV4Mig-_qExpk-9HLVdM1rujgru_PgY20XxwCBpZIwYl5HDh37R7FEueocg"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/",
+          "title": "Montreal Canadiens vs Columbus Blue Jackets Prediction, Picks & Odds | 12 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzKJzO2-O5ASc0A3LCJQeIvaM1jQI4cv-_9zzAZHrrYN_rGRJzSShSeFbMubA"
+        }
+      ]
+    },
+    {
+      "query": "florida state vs texas a&m",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T20:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/florida-state/longformarticle/fsu-mens-basketball-set-to-face-texas-am-on-saturday-in-texas-childrens-hoopfest-294264081/",
+        "https://www.tomahawknation.com/florida-state-seminoles-mens-basketball/142469/luke-loucks-houston-texas-aggies-acc-sec-net",
+        "https://www.on3.com/teams/florida-state-seminoles/news/young-fsu-backcourt-gears-up-to-face-high-pressure-texas-am-defense/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNThyCyGk6Bq2iuaECV_WgwxbhTX5bG11Uu8jo4uYNH4y4CcHPJlb53Y0nTz8",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/florida-state/longformarticle/fsu-mens-basketball-set-to-face-texas-am-on-saturday-in-texas-childrens-hoopfest-294264081/",
+          "title": "Live Basketball Updates: FSU vs. Texas A&M (in Houston) - Pregame Notes",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNThyCyGk6Bq2iuaECV_WgwxbhTX5bG11Uu8jo4uYNH4y4CcHPJlb53Y0nTz8"
+        },
+        {
+          "url": "https://www.tomahawknation.com/florida-state-seminoles-mens-basketball/142469/luke-loucks-houston-texas-aggies-acc-sec-net",
+          "title": "Florida State men’s hoops vs. Texas A&M: Preview, how to watch, game thread",
+          "publisher": "Tomahawk Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-pcKgLbBaH7RdQrMCaXsmCcaY5JUaRjf2hYIkNVVTXTMd1bzE7GZJe0WcUX0"
+        },
+        {
+          "url": "https://www.on3.com/teams/florida-state-seminoles/news/young-fsu-backcourt-gears-up-to-face-high-pressure-texas-am-defense/",
+          "title": "Young FSU backcourt gears up to face high-pressure Texas A&M defense",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEeXh1ocBuRN1mC_BrE6yI2VWiQyGGU7FVMNgc2MwQ2pAvYW6iHIZXM8KJEQY"
+        }
+      ]
+    },
+    {
+      "query": "freeze warning",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T20:20:00Z",
+      "related_news_urls": [
+        "https://www.vvng.com/below-freezing-temperatures-expected-across-high-desert-and-mountain-communities-saturday-morning/",
+        "https://kesq.com/weather/alerts-weather/2026/12/12/freeze-warning-issued-december-12-at-1135am-pst-until-december-13-at-1000am-pst-by-nws-las-vegas-nv/",
+        "https://www.times-standard.com/2026/12/07/as-humboldt-county-braces-for-more-freezing-temperatures-overnight-weather-shelters-open/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUsxaRL5Y3hYmdu8wl5uGYIUMZSzFnumw4K7UsBJji6k0E0APqczIa9xDp9VM",
+      "image_credit": "VVNG",
+      "news": [
+        {
+          "url": "https://www.vvng.com/below-freezing-temperatures-expected-across-high-desert-and-mountain-communities-saturday-morning/",
+          "title": "Below-Freezing Temperatures Expected Across High Desert And Mountain Communities Saturday Morning",
+          "publisher": "VVNG",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUsxaRL5Y3hYmdu8wl5uGYIUMZSzFnumw4K7UsBJji6k0E0APqczIa9xDp9VM"
+        },
+        {
+          "url": "https://kesq.com/weather/alerts-weather/2026/12/12/freeze-warning-issued-december-12-at-1135am-pst-until-december-13-at-1000am-pst-by-nws-las-vegas-nv/",
+          "title": "Freeze Warning issued December 12 at 11:35AM PST until December 13 at 10:00AM PST by NWS Las Vegas NV",
+          "publisher": "KESQ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVIqadQHmbAKkjEdG8ueenitPQjmPeCm2jldTOgv4uyDYFybfl4UqXktYHrpA"
+        },
+        {
+          "url": "https://www.times-standard.com/2026/12/07/as-humboldt-county-braces-for-more-freezing-temperatures-overnight-weather-shelters-open/",
+          "title": "As Humboldt County braces for more freezing temperatures, overnight weather shelters open",
+          "publisher": "Times-Standard",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSScL8ewzIuqvh7BIu1mUXa2dwjVURwvTTOmV-avwYwJG8tYPQcQHGxDx0Q7gg"
+        }
+      ]
+    },
+    {
+      "query": "bitcoin mining",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T20:20:00Z",
+      "related_news_urls": [
+        "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+        "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
+        "https://beincrypto.com/bitcoin-miners-record-low-hashprice/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj6eY2VZYwoQXEyzhCa5xADywBRHOfEqKveo-5aF9-Qdex8WJ0le0Dsb5aOgk",
+      "image_credit": "The Block",
+      "news": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+          "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+          "publisher": "The Block",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj6eY2VZYwoQXEyzhCa5xADywBRHOfEqKveo-5aF9-Qdex8WJ0le0Dsb5aOgk"
+        },
+        {
+          "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
+          "title": "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival",
+          "publisher": "Bitcoin News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQd4NbvToCMN84vFlujKAQdsqgty2nhups3NyvTjJ53BeZAkulpzvQDdaE4m8"
+        },
+        {
+          "url": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/",
+          "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
+          "publisher": "BeInCrypto",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrQNAQDraS1AQEe50P1zrkJUVXYyumaksvE-Cym53HqUEWJWGKlBl7-MzUhqo"
+        }
+      ]
+    },
+    {
+      "query": "blake horvath",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T20:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/former-navy-quarterback-blake-horvath-162254944.html",
+        "https://demokratis.co.id/en/horvath-naval-flight-training",
+        "https://sports.yahoo.com/college-football/articles/navy-football-builds-foundation-future-132402579.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRndDIHMiWT02NsC3ocTgXq5POF6diYruXN34h0wxKdFIjt2fV5MmSu3VDqCs0",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/former-navy-quarterback-blake-horvath-162254944.html",
+          "title": "Former Navy quarterback Blake Horvath’s journey from field to flight school",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRndDIHMiWT02NsC3ocTgXq5POF6diYruXN34h0wxKdFIjt2fV5MmSu3VDqCs0"
+        },
+        {
+          "url": "https://demokratis.co.id/en/horvath-naval-flight-training",
+          "title": "Former Navy Quarterback Horvath Begins Naval Flight Training",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQb3wfddpIZVfVYMQYyRerEfieevESjcrLOK4YEGBdoHC8XhpYNQzNAqDC3sg4"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/navy-football-builds-foundation-future-132402579.html",
+          "title": "Navy football builds foundation for future service, former Midshipmen say",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQf1vq2Z4Zb_dTUjp1xAhEhjtDyTrvMOFyFybF8R6lDr4KFODKNMpMx0xDTs_g"
         }
       ]
     },
     {
       "query": "allen vs duncanville",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-12T20:10:00Z",
       "related_news_urls": [
-        "https://www.si.com/high-school/texas/allen-vs-duncanville-live-updates-texas-high-school-football-class-6a-division-i-semifinal-playoff-01m9epz282e4",
+        "https://www.si.com/high-school/texas/allen-vs-duncanville-how-to-watch-texas-uil-state-semifinal-live-01m9m0p3gxqp",
         "https://www.usatoday.com/story/sports/high-school/football/2026/12/12/allen-duncanville-live-score-updates-texas-high-school-football-playoffs--live/93170669007/",
         "https://www.davecampbells.com/articles/2026/12/08/predicting-the-state-semifinals-6a-5a"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQKeaYiS0PoygVwsKjDB1v-ojxLepJEa7BztykdjFDefBQq4PoksuAO_S9XQ",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq03kGS-n4HwJ7A3_92YsA_khwKzy0zgUFanLg5T5Y53oXZZRV8hWT7Gb99NU",
       "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://www.si.com/high-school/texas/allen-vs-duncanville-live-updates-texas-high-school-football-class-6a-division-i-semifinal-playoff-01m9epz282e4",
-          "title": "Allen vs. Duncanville Live Updates: Texas High School Football Class 6A Division I Semifinal Playoff",
+          "url": "https://www.si.com/high-school/texas/allen-vs-duncanville-how-to-watch-texas-uil-state-semifinal-live-01m9m0p3gxqp",
+          "title": "Allen vs. Duncanville: How to Watch Texas UIL State Semifinal Live",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQKeaYiS0PoygVwsKjDB1v-ojxLepJEa7BztykdjFDefBQq4PoksuAO_S9XQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq03kGS-n4HwJ7A3_92YsA_khwKzy0zgUFanLg5T5Y53oXZZRV8hWT7Gb99NU"
         },
         {
           "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/12/allen-duncanville-live-score-updates-texas-high-school-football-playoffs--live/93170669007/",
@@ -77,282 +322,37 @@
       ]
     },
     {
-      "query": "brian kelly",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-12T20:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/breaking-news/article/western-michigan-announces-brian-kelly-as-new-head-coach-to-a-reported-five-year-deal-200911327.html",
-        "https://www.detroitnews.com/story/sports/college/more-colleges/2026/12/12/brian-kelly-named-head-football-coach-at-western-michigan/93207262007/",
-        "https://www.si.com/fannation/college/cfb-hq/news/brian-kelly-college-football-coaching-vacancy-western-michigan"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa_V-u6WgoMRiPvf6a2WYsm7BDbzbkz31vChW86cTXD0ySA_wvO1bmhlBTIHQ",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/western-michigan-announces-brian-kelly-as-new-head-coach-to-a-reported-five-year-deal-200911327.html",
-          "title": "Western Michigan announces Brian Kelly as new head coach to a reported five-year deal",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa_V-u6WgoMRiPvf6a2WYsm7BDbzbkz31vChW86cTXD0ySA_wvO1bmhlBTIHQ"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/sports/college/more-colleges/2026/12/12/brian-kelly-named-head-football-coach-at-western-michigan/93207262007/",
-          "title": "Brian Kelly named head coach at Western Michigan",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNQ0z2Ljp6LeEeDoHLLQUjk_RSQr2tEEY2BU8-oZoOdSs_siXB6dvOGbyHuFU"
-        },
-        {
-          "url": "https://www.si.com/fannation/college/cfb-hq/news/brian-kelly-college-football-coaching-vacancy-western-michigan",
-          "title": "Brian Kelly Emerges as Serious Contender for College Football Coaching Vacancy",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRti9sDqSedf4lYH3e5wmG1ilQBjlF4B62lEmvtMy2n1PnVF2wiZ064V7iM_kw"
-        }
-      ]
-    },
-    {
-      "query": "chris rainey",
+      "query": "nvda stock predictions end 2027",
       "approx_searches": "1000+",
-      "published_at": "2026-12-12T20:00:00Z",
+      "published_at": "2026-12-12T20:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
-        "https://www.al.com/nfl/2026/12/former-nfl-running-back-has-cte-like-symptoms-wife-reveals.html",
-        "https://www.wcjb.com/2026/12/11/former-florida-gators-star-ocala-high-school-football-coach-arrested-domestic-battery/"
+        "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+        "https://finance.yahoo.com/markets/stocks/articles/opinion-120-probably-floor-nvidia-190533202.html",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64069216/whats-going-on-with-nvidia-stock-friday-9"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ18sJJMXOlxpyIFnUdKUY3P8jqHImPp-GqnfFzKAxv5TqLe_sysegxsQpNnmU",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfX2iXyBrTrx_lV9UJHOBzeY9Fpu_jkqTLycVobIhcDQwbQ7UZl13nBf8YaeA",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
-          "title": "Former Florida RB Chris Rainey arrested on battery charges",
-          "publisher": "ESPN",
+          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ18sJJMXOlxpyIFnUdKUY3P8jqHImPp-GqnfFzKAxv5TqLe_sysegxsQpNnmU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfX2iXyBrTrx_lV9UJHOBzeY9Fpu_jkqTLycVobIhcDQwbQ7UZl13nBf8YaeA"
         },
         {
-          "url": "https://www.al.com/nfl/2026/12/former-nfl-running-back-has-cte-like-symptoms-wife-reveals.html",
-          "title": "Former NFL running back has CTE-like symptoms, wife reveals",
-          "publisher": "AL.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-120-probably-floor-nvidia-190533202.html",
+          "title": "Opinion: “$120 Was Probably the Floor” for Nvidia, per a Fund Manager. Time to Buy?",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgLIPlcXJrqSWvL7efhb0czWeku3OOA9oji5RVvaDKOoPWqZIRPCbmlkWc8jU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1BF0cJP1MiYx3Jw7ebYRVM9leochJdOsWV6aQQGpZPaZWSrHmwKFbPx3D758"
         },
         {
-          "url": "https://www.wcjb.com/2026/12/11/former-florida-gators-star-ocala-high-school-football-coach-arrested-domestic-battery/",
-          "title": "Former Florida Gators star, Ocala high school football coach arrested for domestic battery",
-          "publisher": "WCJB",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64069216/whats-going-on-with-nvidia-stock-friday-9",
+          "title": "What's Going On With NVIDIA Stock Friday?",
+          "publisher": "Benzinga",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0XvANcE43LLcUodcqclKE0fsY7VlJFAyP9Q4V7o9qIwLrcpZ-Zauk1RgsBys"
-        }
-      ]
-    },
-    {
-      "query": "austin peay football",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T20:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/austin-peay-vs-stephen-f-123147695.html",
-        "https://letsgopeay.com/news/2026/12/10/football-choosin-texas-again-govs-return-to-lone-star-state-to-face-sfa-in-fcs-quarterfinals.aspx",
-        "https://www.si.com/college/fcs/southland/2026-fcs-football-playoffs-quarterfinal-preview-prediction-austin-peay-stephen-f-austin"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn1O2yJXP6_IHgkH5gya9kSd87REOVADk7r1vQ3wfZFZ49dKtONKp51AguJ9k",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/austin-peay-vs-stephen-f-123147695.html",
-          "title": "Austin Peay vs Stephen F. Austin Predictions, Picks, FCS Playoffs Odds for Saturday, Dec. 12",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn1O2yJXP6_IHgkH5gya9kSd87REOVADk7r1vQ3wfZFZ49dKtONKp51AguJ9k"
-        },
-        {
-          "url": "https://letsgopeay.com/news/2026/12/10/football-choosin-texas-again-govs-return-to-lone-star-state-to-face-sfa-in-fcs-quarterfinals.aspx",
-          "title": "Choosin' Texas, Again: Govs Return to Lone Star State to face SFA in FCS Quarterfinals",
-          "publisher": "Austin Peay State University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1q2YiFONVriU-VEX0gOVQoesZPLbPXh5-kx521Kzh5Ydx6__NGO0TCvoLsa4"
-        },
-        {
-          "url": "https://www.si.com/college/fcs/southland/2026-fcs-football-playoffs-quarterfinal-preview-prediction-austin-peay-stephen-f-austin",
-          "title": "2026 FCS Playoffs Quarterfinal Preview & Prediction: Austin Peay at Stephen F. Austin",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI6DqeOwc1aylcww7x59ewd6wVZEiykLFt0GXsmJ8sap24V9HjoxKEKUcYoY4"
-        }
-      ]
-    },
-    {
-      "query": "gil vicente vs sporting",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T20:00:00Z",
-      "related_news_urls": [
-        "https://www.abola.pt/noticias/surpresas-de-paulo-fonseca-o-onze-do-sporting-para-a-visita-ao-gil-2026121216373451268",
-        "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-gil-vicente-sporting-na-cm-radio",
-        "https://www.sporttv.pt/noticias/909122/em-direto-farioli-anteve-rececao-ao-estrela-da-amadora"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0Z_gkBBoOLIyk2YrNDTjE0ql1i2t6ngOJFdiXKBDUPjiU-tg0CHyKigvOqoA",
-      "image_credit": "A Bola",
-      "news": [
-        {
-          "url": "https://www.abola.pt/noticias/surpresas-de-paulo-fonseca-o-onze-do-sporting-para-a-visita-ao-gil-2026121216373451268",
-          "title": "Surpresas de Paulo Fonseca: o onze do Sporting para a visita ao Gil",
-          "publisher": "A Bola",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0Z_gkBBoOLIyk2YrNDTjE0ql1i2t6ngOJFdiXKBDUPjiU-tg0CHyKigvOqoA"
-        },
-        {
-          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-gil-vicente-sporting-na-cm-radio",
-          "title": "Ouça o relato do Gil Vicente-Sporting na CM Rádio",
-          "publisher": "Record",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfzhbG94NMoqquT7pKJ2RtYeiLjRfFgGOcATU_sUn0pHUyqeSbCu91Gg_W6I0"
-        },
-        {
-          "url": "https://www.sporttv.pt/noticias/909122/em-direto-farioli-anteve-rececao-ao-estrela-da-amadora",
-          "title": "Em direto: Farioli antevê receção ao Estrela da Amadora",
-          "publisher": "Sport TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3vQRmv01ng16cYYHpkP_0daXtkmhORDgCpwaommdpaXbVZyi7io6SEgVv144"
-        }
-      ]
-    },
-    {
-      "query": "army navy game 2027",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T20:00:00Z",
-      "related_news_urls": [
-        "https://parade.com/news/army-navy-game-date-change-december-4-2027",
-        "https://www.ajc.com/sports/2026/12/atlanta-interest-in-army-navy-game/",
-        "https://www.bizjournals.com/charlotte/news/2026/12/11/army-navy-college-football-bank-of-america-stadium.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLunsZUDfgrBHiqt12_acEHt0eOwmpGIY1-bbS4QtZIp30EVOMZHK4lgZr7CU",
-      "image_credit": "Parade Magazine",
-      "news": [
-        {
-          "url": "https://parade.com/news/army-navy-game-date-change-december-4-2027",
-          "title": "Army-Navy Game Is Changing Its Traditional December Date in 2027",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLunsZUDfgrBHiqt12_acEHt0eOwmpGIY1-bbS4QtZIp30EVOMZHK4lgZr7CU"
-        },
-        {
-          "url": "https://www.ajc.com/sports/2026/12/atlanta-interest-in-army-navy-game/",
-          "title": "Ken Sugiura: Army-Navy football game in Atlanta? Why the city should make a bid",
-          "publisher": "The Atlanta Journal-Constitution",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn5DnWuaBs2Axhp9LIPtYitMSoI5dv-63AX6X0f-1ROW1-tGLnOKlJX_RoeU4"
-        },
-        {
-          "url": "https://www.bizjournals.com/charlotte/news/2026/12/11/army-navy-college-football-bank-of-america-stadium.html",
-          "title": "Charlotte plans new bid for Army-Navy game with decision possible by July 2027",
-          "publisher": "The Business Journals",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1U2cV6lt7IcGG6rQBSRd8CSwu-gUCKj3VZiAANW3e4bMjK1frZ_AFQe7WnFs"
-        }
-      ]
-    },
-    {
-      "query": "charles davis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T20:00:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/watch/general/video/cfb-storylines-with-charles-davis-hq-cfb",
-        "https://awfulannouncing.com/cbs/charles-davis-found-stride-calling-college-football-again.html",
-        "https://www.essentiallysports.com/ncaa-college-football-news-tennessee-great-charles-davis-admits-how-calling-college-football-turned-out-better-after-hurtful-nfl-booth-exit/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhX_if-s-MeEjDOei7AEpUMNRVJGME7yKe8aSTCpzojtL_mZKIyIUwlmeQJdw",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/watch/general/video/cfb-storylines-with-charles-davis-hq-cfb",
-          "title": "CFB Storylines With Charles Davis | HQ CFB",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhX_if-s-MeEjDOei7AEpUMNRVJGME7yKe8aSTCpzojtL_mZKIyIUwlmeQJdw"
-        },
-        {
-          "url": "https://awfulannouncing.com/cbs/charles-davis-found-stride-calling-college-football-again.html",
-          "title": "'Perfect pick': How Charles Davis found his stride calling college football again at CBS Sports",
-          "publisher": "Awful Announcing",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUePGfZ9MVKYKqKxKpu1rfYtetkQDVi7KAGnXzpYRBSlexnpDumAfyFROJNEk"
-        },
-        {
-          "url": "https://www.essentiallysports.com/ncaa-college-football-news-tennessee-great-charles-davis-admits-how-calling-college-football-turned-out-better-after-hurtful-nfl-booth-exit/",
-          "title": "Tennessee Great Charles Davis Admits How Calling College Football Turned Out Better After Hurtful NFL Booth Exit",
-          "publisher": "EssentiallySports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIWF9xI0E4Bn0NG6ja9NWfgclLVrkcCvRrdofa493-bZCUvk4TjSc8H0JrOlU"
-        }
-      ]
-    },
-    {
-      "query": "posiciones de manchester city contra chelsea",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-12T19:50:00Z",
-      "related_news_urls": [
-        "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-manchester-city-y-el-chelsea-12-12-2026",
-        "https://as.com/futbol/un-empate-disparatado-f202612-n/",
-        "https://elpais.com/deportes/futbol/2026-12-11/xabi-alonso-se-mete-en-el-volcan-maresca.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS51o_mNxIBSp0EewAemdGT5sZdzfGdfecPtdGV9tYohz2nf-3u4zGF199PwFY",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-manchester-city-y-el-chelsea-12-12-2026",
-          "title": "Las posibles alineaciones titulares del partido entre el Manchester City y el Chelsea",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS51o_mNxIBSp0EewAemdGT5sZdzfGdfecPtdGV9tYohz2nf-3u4zGF199PwFY"
-        },
-        {
-          "url": "https://as.com/futbol/un-empate-disparatado-f202612-n/",
-          "title": "Un disparatado empate",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTZ8YiiKigTd2IMWVmvno_90Y7BBhSfzwhop9gSoSa3zX4ZjTS-J9vPVotH20"
-        },
-        {
-          "url": "https://elpais.com/deportes/futbol/2026-12-11/xabi-alonso-se-mete-en-el-volcan-maresca.html",
-          "title": "Xabi Alonso se mete en el volcán Maresca",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK8APv7VRLIb1R8ivTx6M88zjfFm5ZpJUqPXVG-JvS31jeNxmgqbUVp2F1WLw"
-        }
-      ]
-    },
-    {
-      "query": "como vs",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T19:50:00Z",
-      "related_news_urls": [
-        "https://www.fubo.tv/news/soccer/serie-a/como-vs-bologna-where-to-watch-december-12-2026/",
-        "https://sports.yahoo.com/soccer/articles/serie-official-line-ups-como-185000321.html",
-        "https://www.goal.com/en-us/news/watch-live-stream-como-bologna-free/blt2fdfb2148f6c807f"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQg9bg7PumWw8WYZV1plIlfcog0ah9YI1YplQrrmgekDD3RD8U-Su5r5Q_4QJ0",
-      "image_credit": "Fubo",
-      "news": [
-        {
-          "url": "https://www.fubo.tv/news/soccer/serie-a/como-vs-bologna-where-to-watch-december-12-2026/",
-          "title": "Como vs. Bologna: Where to Watch, TV Channel and Time (Dec. 12)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQg9bg7PumWw8WYZV1plIlfcog0ah9YI1YplQrrmgekDD3RD8U-Su5r5Q_4QJ0"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/serie-official-line-ups-como-185000321.html",
-          "title": "Serie A official line-ups: Como vs. Bologna",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb3EcwaodJd8VHYyi2v7BNKMqLHkXz9wvmtmmrP_Tz_A059wyDzdxQuv62Hig"
-        },
-        {
-          "url": "https://www.goal.com/en-us/news/watch-live-stream-como-bologna-free/blt2fdfb2148f6c807f",
-          "title": "Como vs Bologna Serie A: How to watch and live stream for FREE and without cable",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf7FKduXt8tcI-cwV7ppU5Dtt2oWsjvmxH2csZaq9lxeT8aMSAevHHKSv09Ow"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZlAI1wiLgL4n5DtoSxXXrJPO9Q88Gyd6RoYjtbpZS0xBKDcFTmjNcQnjL5OU"
         }
       ]
     }
