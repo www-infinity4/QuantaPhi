@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T00:53:06.822324Z",
+  "checked_at": "2026-12-12T01:06:31.808242Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "steve nash",
+      "query": "dirk nowitzki",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T00:50:00Z",
+      "related_news_urls": [
+        "https://dallassportsjournal.com/dirk-nowitzki-hinkle-fieldhouse-nba-cup-final/",
+        "https://sports.yahoo.com/nba/articles/nash-coached-brooklyn-nets-2020-134849088.html",
+        "https://www.nytimes.com/athletic/7848656/2026/12/11/steve-nash-dirk-nowitzki-amazon-tv-nba-cup-mavericks/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfT2ReBP1y0Mopxq66qdkacbz3FroOLvLskvU2mpZvjRa4QVhi5us-xg9q98Q",
+      "image_credit": "Dallas Hoops Journal",
+      "news": [
+        {
+          "url": "https://dallassportsjournal.com/dirk-nowitzki-hinkle-fieldhouse-nba-cup-final/",
+          "title": "Dirk Nowitzki Gets Shots Up At Hinkle Before NBA Cup Final",
+          "publisher": "Dallas Hoops Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfT2ReBP1y0Mopxq66qdkacbz3FroOLvLskvU2mpZvjRa4QVhi5us-xg9q98Q"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/nash-coached-brooklyn-nets-2020-134849088.html",
+          "title": "Nash, who coached the Brooklyn Nets from 2020 to 2022, …",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJRb5DMB_KSAVGexXXxzhValIrImnjL_I_ucFAAqzk4mqbmXH5S7frcNLDnbQ"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7848656/2026/12/11/steve-nash-dirk-nowitzki-amazon-tv-nba-cup-mavericks/",
+          "title": "How Steve Nash and Dirk Nowitzki’s friendship is coming full circle on your TV",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVXf_ycN8OddVbKmPU33E5vvRCQvmNmKRnNfpbGoQo3To1FHjpW4i-2okDVRg"
+        }
+      ]
+    },
+    {
+      "query": "carretera",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T00:50:00Z",
+      "related_news_urls": [
+        "https://es-us.noticias.yahoo.com/modifican-trazo-carretera-san-crist%C3%B3bal-060000629.html",
+        "https://www.aztecachiapas.com/noticias/ecocidio-en-chiapas-arrasan-204-hectareas-de-selva-por-autopista-palenque-ocosingo-que-presume-eduardo-ramirez/",
+        "https://frayba.org.mx/semarnat-confirma-que-es-ilegal-el-desmonte-de-la-construccion-de-la-autopista-palenque-ocosingo"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNxP4m2KFuOTee2sUMRbZ_RJG6ebMfAVB8tVUgAgP2pgGgIhQte4jFESF1Ga4",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://es-us.noticias.yahoo.com/modifican-trazo-carretera-san-crist%C3%B3bal-060000629.html",
+          "title": "Modifican trazo de la carretera San Cristóbal-Palenque",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNxP4m2KFuOTee2sUMRbZ_RJG6ebMfAVB8tVUgAgP2pgGgIhQte4jFESF1Ga4"
+        },
+        {
+          "url": "https://www.aztecachiapas.com/noticias/ecocidio-en-chiapas-arrasan-204-hectareas-de-selva-por-autopista-palenque-ocosingo-que-presume-eduardo-ramirez/",
+          "title": "Denuncian ecocidio y contaminación de arroyos por la autopista Ruta de las Culturas Mayas",
+          "publisher": "TV Azteca Chiapas",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSs9hF2lJWRv1yA5JmfvtYiF0UqD7iOGrYX5q2fs4v9hgOKjq6G61mCkJrsqY"
+        },
+        {
+          "url": "https://frayba.org.mx/semarnat-confirma-que-es-ilegal-el-desmonte-de-la-construccion-de-la-autopista-palenque-ocosingo",
+          "title": "SEMARNAT confirma que es ilegal el desmonte de la construcción de la autopista Palenque-Ocosingo",
+          "publisher": "CDH Fray Bartolomé de Las Casas",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGImnjj6eVVcitelPsH6M6_xxh-xvzWi_Xdl-HVf5pIAOcINooiqE4HIhuHXc"
+        }
+      ]
+    },
+    {
+      "query": "periodista",
       "approx_searches": "500+",
+      "published_at": "2026-12-12T00:40:00Z",
+      "related_news_urls": [
+        "https://www.univision.com/local/nueva-york-wxtv/se-nos-fue-un-gigante-el-legado-de-rolman-vergara-en-la-comunidad-y-en-univision-41-nueva-york-video",
+        "https://peopleenespanol.com/muere-reconocido-periodista-univision-rolman-vergara-12366702",
+        "https://www.mundonow.com/muere-rolman-vergara-historico-periodista-de-univision-41/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoHz9Cc14Px61tQJfHjM6gQpfY6y-Y9MkJqCjfoU1HDfGn7P26nsv1xOm-7Zg",
+      "image_credit": "Univision",
+      "news": [
+        {
+          "url": "https://www.univision.com/local/nueva-york-wxtv/se-nos-fue-un-gigante-el-legado-de-rolman-vergara-en-la-comunidad-y-en-univision-41-nueva-york-video",
+          "title": "“Se nos fue un gigante”: el legado de Rolman Vergara en la comunidad y en Univision 41 Nueva York",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoHz9Cc14Px61tQJfHjM6gQpfY6y-Y9MkJqCjfoU1HDfGn7P26nsv1xOm-7Zg"
+        },
+        {
+          "url": "https://peopleenespanol.com/muere-reconocido-periodista-univision-rolman-vergara-12366702",
+          "title": "¡Luto en Univision 41! Muere el reconocido periodista Rolman Vergara",
+          "publisher": "People en Español",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2ZYaCFwCZKyqtcK2WxI0olMSaNThaE9QzRRaIN2Q0uW59LGSGvJ3cZXZeDdE"
+        },
+        {
+          "url": "https://www.mundonow.com/muere-rolman-vergara-historico-periodista-de-univision-41/",
+          "title": "Muere Rolman Vergara, histórico periodista de Univision 41; anuncian la noticia en pleno programa en vivo",
+          "publisher": "MundoNOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhPgkLAwzcKcwE6W4dsq68qUtNb_szDVasepmTfBTCgESFxvMmEp-WQC5hiNQ"
+        }
+      ]
+    },
+    {
+      "query": "blake griffin",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T00:40:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/essentially-sports-363861119/5064629189734-i-m-not-against-it-stephen-a-smith-takes-u-turn-on-lakers-controversy-on-pat-mcafee-s-show-after-kevin-garnett-s-challenge",
+        "https://www.essentiallysports.com/nba-active-basketball-news-draft-the-whitest-duke-pat-mcafee-seemingly-takes-subtle-jab-at-stephen-a-smith-amid-first-takes-falling-ratings/",
+        "https://m.dongqiudi.com/en/news/378261"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrZJSfwybORfG6aDg7qU_XSmy-qXHF9eHtowkBuqTvVFmAO1dxAiyG18VYJ8E",
+      "image_credit": "NewsBreak: Local News & Alerts",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5064629189734-i-m-not-against-it-stephen-a-smith-takes-u-turn-on-lakers-controversy-on-pat-mcafee-s-show-after-kevin-garnett-s-challenge",
+          "title": "\"I'm Not Against It”: Stephen A. Smith Takes U-Turn on Lakers Controversy on Pat McAfee's Show After Kevin Garnett's Challenge",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrZJSfwybORfG6aDg7qU_XSmy-qXHF9eHtowkBuqTvVFmAO1dxAiyG18VYJ8E"
+        },
+        {
+          "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-the-whitest-duke-pat-mcafee-seemingly-takes-subtle-jab-at-stephen-a-smith-amid-first-takes-falling-ratings/",
+          "title": "“The Whitest Duke”: Pat McAfee Seemingly Takes Subtle Jab at Stephen A. Smith Amid First Take’s Falling Ratings",
+          "publisher": "EssentiallySports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8hiuJ2pQwoQYceWbIAlQbkUYzAZwUEuHSNlkNpO3pZJ40a7wr5h9AXyYin8k"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/378261",
+          "title": "Stephen A. Smith says Lakers 'might be able to pull this off' after 18-5 start",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlSNWVOcNOC2iOAOIWaGHuMC-AalNhXoYRPotZ4IK23bkvk4pDPUMYC7xvfKc"
+        }
+      ]
+    },
+    {
+      "query": "new york rangers",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-12T00:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7854429/2026/12/10/mcleod-schneider-trade-sabres-rangers-grades-nhl/",
+        "https://sports.yahoo.com/nhl/articles/rangers-trade-sabres-helps-fill-003916163.html",
+        "https://www.nhl.com/sabres/news/buffalo-sabres-trade-braden-schneider-ryan-mcleod"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTggP9I4AmLT2TRkuvipuT72H3nvdLObM2pxxrWMIGQPOgMKDj5RCKddUbu_GY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7854429/2026/12/10/mcleod-schneider-trade-sabres-rangers-grades-nhl/",
+          "title": "NHL trade grades: Sabres on wrong end of lopsided McLeod-Schneider deal with Rangers",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTggP9I4AmLT2TRkuvipuT72H3nvdLObM2pxxrWMIGQPOgMKDj5RCKddUbu_GY"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/rangers-trade-sabres-helps-fill-003916163.html",
+          "title": "Rangers’ trade with Sabres helps fill key need — but not without some mixed emotions",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS036lj4OoHoeiHCAHl7GYLv8DFWl7YiRfKh1SdQ0Cc0jj2DMfBiLqC6W_OzT8"
+        },
+        {
+          "url": "https://www.nhl.com/sabres/news/buffalo-sabres-trade-braden-schneider-ryan-mcleod",
+          "title": "Sabres acquire defenseman Schneider from Rangers",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTewbnbj08alyaCqUGbyHWa-nazwMBPz244QJ0IEGDZ-ZHAym6frVqIOTFP4Og"
+        }
+      ]
+    },
+    {
+      "query": "liga mx femenil",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T00:40:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17628922/pumas-vs-america-en-cu-con-la-mejor-entrada-del-torneo",
+        "https://www.si.com/mx/liga-mx/vamos-por-bicampeonato-montserrat-saldivar-afirma-america-femenil-listo-fecha-fifa",
+        "https://www.revistagente.com/mx/actualidad/deportes/roberto-medina-y-el-desafio-de-llevar-a-pumas-a-su-primera-final-la-historia-se-escribe-con-titulos/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8OpcN8s8D1Xqi37-3FLN9BU_pe-f16AoqktJZxCgn-b5XGbUZGE6uupvXkcE",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17628922/pumas-vs-america-en-cu-con-la-mejor-entrada-del-torneo",
+          "title": "Pumas vs América Femenil: ¿tendrá la mejor entrada del torneo?",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8OpcN8s8D1Xqi37-3FLN9BU_pe-f16AoqktJZxCgn-b5XGbUZGE6uupvXkcE"
+        },
+        {
+          "url": "https://www.si.com/mx/liga-mx/vamos-por-bicampeonato-montserrat-saldivar-afirma-america-femenil-listo-fecha-fifa",
+          "title": "“Vamos por el bicampeonato\": Montserrat Saldívar afirma que América Femenil llega listo tras Fecha FIFA",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsIeHQmt2xKI6NFsWUE9O-EJacrdusL2b-VIkcvm_WXMNvKQ0C4HzWSk-Pp38"
+        },
+        {
+          "url": "https://www.revistagente.com/mx/actualidad/deportes/roberto-medina-y-el-desafio-de-llevar-a-pumas-a-su-primera-final-la-historia-se-escribe-con-titulos/",
+          "title": "Roberto Medina y el desafío de llevar a Pumas a su primera final: «La historia se escribe con títulos",
+          "publisher": "Revista GENTE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQznvvUPZft-2_wdIyzQviyUGpT6ywraNmtaL9k-DYTcrYPRh8msYNSeYB7Bpw"
+        }
+      ]
+    },
+    {
+      "query": "rosie huntington-whiteley",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T00:40:00Z",
+      "related_news_urls": [
+        "https://demokratis.co.id/en/rosie-alo-plaid-activewear",
+        "https://www.dailymail.com/tvshowbiz/article-16362695/Rosie-Huntington-Whiteley-calls-body-work-progress-poses-provocatively-ab-flashing-Alo-sports-bra-leggings.html",
+        "https://cwibc.co.id/en/rosie-huntington-whiteley-alo-activewear"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnh8I5c3TQtcrKUv9opBcWumZLNUU0RhK3BHHt7Yvv25X3s5EhPGD7UqGpa7w",
+      "image_credit": "Demokratis.co.id",
+      "news": [
+        {
+          "url": "https://demokratis.co.id/en/rosie-alo-plaid-activewear",
+          "title": "Rosie Huntington-Whiteley Models Alo Plaid Activewear",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnh8I5c3TQtcrKUv9opBcWumZLNUU0RhK3BHHt7Yvv25X3s5EhPGD7UqGpa7w"
+        },
+        {
+          "url": "https://www.dailymail.com/tvshowbiz/article-16362695/Rosie-Huntington-Whiteley-calls-body-work-progress-poses-provocatively-ab-flashing-Alo-sports-bra-leggings.html",
+          "title": "Rosie Huntington-Whiteley poses provocatively in Alo gymwear",
+          "publisher": "Daily Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTNobYh8BYRdOs61rt3wUvukRxkzt4GwS2ZwlFIUFwwx5-B97N5A9cU3ZRPLI"
+        },
+        {
+          "url": "https://cwibc.co.id/en/rosie-huntington-whiteley-alo-activewear",
+          "title": "Rosie Huntington Whiteley Shares Fitness Routine in Alo Activewear",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR67pbhMo9yVmnNj2ihH9mdkdYmg0mkRlViLLOby7RMGO6SURTDmLD-GeUFpGU"
+        }
+      ]
+    },
+    {
+      "query": "steve nash",
+      "approx_searches": "1000+",
       "published_at": "2026-12-12T00:30:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/nba/articles/nash-coached-brooklyn-nets-2020-134849088.html",
@@ -77,282 +322,37 @@
       ]
     },
     {
-      "query": "duce robinson",
-      "approx_searches": "200+",
+      "query": "usyk",
+      "approx_searches": "1000+",
       "published_at": "2026-12-12T00:30:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/florida-state/article/fsu-wr-duce-robinson-wins-2026-campbell-trophy-which-honors-the-nations-top-football-scholar-athlete-294141620/",
-        "https://seminoles.com/news/2026/12/8/football-duce-robinson-wins-william-v-campbell-trophy",
-        "https://www.si.com/college/fsu/florida-state-seminoles-college-football/duce-robinson-first-fsu-football-player-william-campbell-trophy-"
+        "https://sports.yahoo.com/boxing/articles/oleksandr-usyk-open-tyson-fury-230014618.html",
+        "https://www.thetimes.com/sport/boxing/article/oleksandr-usyk-fight-tyson-fury-again-anthony-joshua-pclbc8n6v",
+        "https://www.bbc.co.uk/sport/boxing/videos/c69vw4k0x0m2o"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXZLMxi0oobACpcJthkyQ4R0uvNpsKKu_RgxumxwZApnxKpoKJTkqgeR8Piuk",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt51njslhP9P_F9ncHtVpywuy4evb0_KoQKBULjTpXET1418Z50bU3vYYyZ4c",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://247sports.com/college/florida-state/article/fsu-wr-duce-robinson-wins-2026-campbell-trophy-which-honors-the-nations-top-football-scholar-athlete-294141620/",
-          "title": "FSU WR Duce Robinson wins 2026 Campbell Trophy, which honors the nation's top football scholar-athlete",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXZLMxi0oobACpcJthkyQ4R0uvNpsKKu_RgxumxwZApnxKpoKJTkqgeR8Piuk"
-        },
-        {
-          "url": "https://seminoles.com/news/2026/12/8/football-duce-robinson-wins-william-v-campbell-trophy",
-          "title": "Duce Robinson Wins William V. Campbell Trophy",
-          "publisher": "Seminoles.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVUIKIYMyrZ7Q3pQcL1_StK2L34j4Gs4FdZzK3vJdxK8UuevNh2orgpSHZRso"
-        },
-        {
-          "url": "https://www.si.com/college/fsu/florida-state-seminoles-college-football/duce-robinson-first-fsu-football-player-william-campbell-trophy-",
-          "title": "Duce Robinson Becomes First FSU Football Player to Win William Campbell Trophy",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbLD1bDHS3DCqckw7ap-6YPBRiuegxOLhfl9wAvED20DIClFxfw33KJNLrLE8"
-        }
-      ]
-    },
-    {
-      "query": "tennessee state basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T00:30:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/tennessee-state-tigers-vs-western-illinois-leathernecks-prediction-odds-2026-12-11/",
-        "https://www.covers.com/sport/basketball/ncaab/matchup/385241/picks",
-        "https://tsutigers.com/news/2026/12/10/mens-basketball-mens-basketball-game-information-the-western-illinois-road-game"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/tennessee-state-tigers-vs-western-illinois-leathernecks-prediction-odds-2026-12-11/",
-          "title": "Tennessee State vs Western Illinois Prediction, Picks & Odds | 11 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
-        },
-        {
-          "url": "https://www.covers.com/sport/basketball/ncaab/matchup/385241/picks",
-          "title": "Tennessee State Tigers vs Western Illinois Leathernecks Picks, Prop Bets For December 11, 2026 - NCAAB Predictions",
-          "publisher": "Covers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHh3-CsiIqCQXwOc4L9WNlbakMmJBW_sEM_Az_X_8AL04vh8LYQeZmC0zr6Fg"
-        },
-        {
-          "url": "https://tsutigers.com/news/2026/12/10/mens-basketball-mens-basketball-game-information-the-western-illinois-road-game",
-          "title": "Men's Basketball Game Information: The Western Illinois Road Game",
-          "publisher": "Tennessee State University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2l8ql7o-BBog_mU4PRNNYjOdqnULy1sf2GstdAOWkZEmxsiJU_UWLm5e8jfU"
-        }
-      ]
-    },
-    {
-      "query": "montana state football",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T00:20:00Z",
-      "related_news_urls": [
-        "https://den.mercer.edu/bears-to-face-top-seeded-montana-state-in-ncaa-quarterfinals/",
-        "https://www.montanasports.com/college/montana-state-bobcats/montana-state-ready-for-versatile-mercer-offense-physical-defense-in-fcs-quarterfinals",
-        "https://sports.yahoo.com/college-football/articles/watch-mercer-vs-montana-state-215947212.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX3b2yEpDs1wV7z4HTY1VYSLUDxAoq7PRHjMlT18d-HCi8gBaGtjh17c79tTU",
-      "image_credit": "Mercer University",
-      "news": [
-        {
-          "url": "https://den.mercer.edu/bears-to-face-top-seeded-montana-state-in-ncaa-quarterfinals/",
-          "title": "Bears to face top-seeded Montana State in NCAA quarterfinals",
-          "publisher": "Mercer University",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX3b2yEpDs1wV7z4HTY1VYSLUDxAoq7PRHjMlT18d-HCi8gBaGtjh17c79tTU"
-        },
-        {
-          "url": "https://www.montanasports.com/college/montana-state-bobcats/montana-state-ready-for-versatile-mercer-offense-physical-defense-in-fcs-quarterfinals",
-          "title": "Montana State ready for versatile Mercer offense, physical defense in FCS quarterfinals",
-          "publisher": "MontanaSports.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLK2VzrPKxWJMV4JJqhTci_SBVcAl0iASf4LAsvAptg5KnPBeVuSdRG8I10t0"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/watch-mercer-vs-montana-state-215947212.html",
-          "title": "How to watch Mercer vs. Montana State for free: FCS playoffs live stream, TV channel",
+          "url": "https://sports.yahoo.com/boxing/articles/oleksandr-usyk-open-tyson-fury-230014618.html",
+          "title": "Oleksandr Usyk open to Tyson Fury trilogy after revealing only two options for next fight",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhoSry0o8CWP5XzRQrQaumm-onSKNYVDBCm0ydBUOEJUm6ZpVl4wceP6MpI30"
-        }
-      ]
-    },
-    {
-      "query": "college football awards",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T00:20:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
-        "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/",
-        "https://www.pff.com/news/college-football-award-winners"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT69YlFeWttWICl2VCSw-GldwYycRCy34TgE4YVzLHJ-1pXjs6q_zZeOR4xKrs",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
-          "title": "College football awards 2026: Complete list of winners, where to watch, TV channel, start time",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT69YlFeWttWICl2VCSw-GldwYycRCy34TgE4YVzLHJ-1pXjs6q_zZeOR4xKrs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt51njslhP9P_F9ncHtVpywuy4evb0_KoQKBULjTpXET1418Z50bU3vYYyZ4c"
         },
         {
-          "url": "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/",
-          "title": "NCAA postseason action and awards shows converge in a packed weekend on ESPN networks",
-          "publisher": "ESPN Press Room",
+          "url": "https://www.thetimes.com/sport/boxing/article/oleksandr-usyk-fight-tyson-fury-again-anthony-joshua-pclbc8n6v",
+          "title": "Oleksandr Usyk: Fight greedy Fury again? No problem — but never my friend AJ",
+          "publisher": "The Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB4w8PA08kIoPEWQI2vUYVrInIVGy7GqxIylLQnzjvNHxhiiBDdXFXfOSzOS8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_LajwsX4Je8JN7VPMMKZmCkO5RDzoexOD1i8jM4Sz1QGGqhPCdeV3S8NESE"
         },
         {
-          "url": "https://www.pff.com/news/college-football-award-winners",
-          "title": "2026 College Football Awards: PFF’s picks for the Heisman Trophy and every major award",
-          "publisher": "PFF",
+          "url": "https://www.bbc.co.uk/sport/boxing/videos/c69vw4k0x0m2o",
+          "title": "Usyk interviews media at Fury v Joshua red carpet",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxH91tayU-XRrh7nDR32Nn3vdZwooEXNxGE2RPnTv-_SFZt9O01Mg9s8eFsoA"
-        }
-      ]
-    },
-    {
-      "query": "hilary duff",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T00:20:00Z",
-      "related_news_urls": [
-        "https://shopping.yahoo.com/style/clothing/articles/convinced-hilary-duff-l-cool-033011141.html",
-        "https://www.usmagazine.com/shopping/news/hilary-duff-sweatpants-look-for-less/",
-        "https://ew.com/mandy-moore-honors-hilary-duff-entertainers-of-the-year-12352658"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdX6W3KYMFtSl4DSkglSW7NBbAWI4KoObhrgPPtY4loLbr9DpLfn8rpB_6qBs",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://shopping.yahoo.com/style/clothing/articles/convinced-hilary-duff-l-cool-033011141.html",
-          "title": "We’re Convinced Hilary Duff’s L.A. Cool-Mom Lounge Set Looks Just Like This Comfy Amazon Find",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdX6W3KYMFtSl4DSkglSW7NBbAWI4KoObhrgPPtY4loLbr9DpLfn8rpB_6qBs"
-        },
-        {
-          "url": "https://www.usmagazine.com/shopping/news/hilary-duff-sweatpants-look-for-less/",
-          "title": "Hilary Duff’s Cool-Mom Shopping Outfit Includes This Elevated Sweatpant Style — Copy it for $20",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMImhl0bI_VEVbhycCwowWTN-rxyOCW3GRCMqZYXAcdNwjQpEtRNIV4pY6fXg"
-        },
-        {
-          "url": "https://ew.com/mandy-moore-honors-hilary-duff-entertainers-of-the-year-12352658",
-          "title": "Mandy Moore celebrates ‘gold standard’ Hilary Duff for EW’s 2026 Entertainers of the Year",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzrKTxUUpGCmn2gMn3ftLMuLogIIPoeqbLcPFrmO3RdBxolVbEaX2zPoLN_yU"
-        }
-      ]
-    },
-    {
-      "query": "davey o'brien award",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T00:20:00Z",
-      "related_news_urls": [
-        "https://sports.ksl.com/ncaa/utah/devon-dampier-davey-obrien/579535",
-        "https://www.on3.com/teams/utah-utes/news/breaking-devon-dampier-wins-davey-obrien-award/",
-        "https://www.deseret.com/sports/2026/12/11/devon-dampier-wins-davey-obrien-award/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo4rF9HpuzW5q0mE7pC3zJgWDJ_axrplwQpaaHRAzl3sq_pdKDeZ3XmE8vP6o",
-      "image_credit": "KSL Sports",
-      "news": [
-        {
-          "url": "https://sports.ksl.com/ncaa/utah/devon-dampier-davey-obrien/579535",
-          "title": "Utah’s Devon Dampier wins Davey O’Brien Award as nation’s best quarterback",
-          "publisher": "KSL Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo4rF9HpuzW5q0mE7pC3zJgWDJ_axrplwQpaaHRAzl3sq_pdKDeZ3XmE8vP6o"
-        },
-        {
-          "url": "https://www.on3.com/teams/utah-utes/news/breaking-devon-dampier-wins-davey-obrien-award/",
-          "title": "BREAKING: Devon Dampier Wins Davey O'Brien Award",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5TGvzY-tmx25ZtPm6GjuP1jS5BFzOM5AMrbxJpEI7Gl0apDYa1TFnBq9HeiA"
-        },
-        {
-          "url": "https://www.deseret.com/sports/2026/12/11/devon-dampier-wins-davey-obrien-award/",
-          "title": "Devon Dampier wins Davey O’Brien Award as nation’s best quarterback",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjqaGSDuq_o8VRPhseqVDqVuUlL0t94zV7SPchS5n5FmF3r3gQZ_fgOkxG4-A"
-        }
-      ]
-    },
-    {
-      "query": "bkfc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T00:20:00Z",
-      "related_news_urls": [
-        "https://www.wagertalk.com/news/mma/bkfc-97-picks-predictions-odds-and-best-bets-december-11/",
-        "https://news.bet365.com/en-gb/article/how-to-watch-bkfc-hollywood-bryce-henry-vs-clay-collard-full-fight-card-live-stream-betting-odds-and-start-time/2026120815385614057",
-        "https://fightnews.com/bkfc-97-weights-from-hollywood-fl/202405"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSj-LRm8j5yQdefIoWDhapED1zeupnptmVaeDaISv9DcFq25zZmigik9ckqObM",
-      "image_credit": "WagerTalk",
-      "news": [
-        {
-          "url": "https://www.wagertalk.com/news/mma/bkfc-97-picks-predictions-odds-and-best-bets-december-11/",
-          "title": "BKFC 97 Picks, Predictions, Odds and Best Bets December 11",
-          "publisher": "WagerTalk",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSj-LRm8j5yQdefIoWDhapED1zeupnptmVaeDaISv9DcFq25zZmigik9ckqObM"
-        },
-        {
-          "url": "https://news.bet365.com/en-gb/article/how-to-watch-bkfc-hollywood-bryce-henry-vs-clay-collard-full-fight-card-live-stream-betting-odds-and-start-time/2026120815385614057",
-          "title": "How to watch BKFC Hollywood: Bryce Henry vs Clay Collard - Full fight card, live stream, betting odds and start time",
-          "publisher": "news.bet365.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwL-3FT0zmtWD2aPFrVEQ5q6N4sTeWvixIqM-f5yPyIsAV0bKV7IomhT6qkOY"
-        },
-        {
-          "url": "https://fightnews.com/bkfc-97-weights-from-hollywood-fl/202405",
-          "title": "Boxing News: BKFC 97 Weights From Hollywood, FL » December 11, 2026",
-          "publisher": "FightNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtwkQmkXJTdEa7IrarLd32CxcHd90U2oOebS2i9wqAITfUQ4gFEx6_GkSbsa0"
-        }
-      ]
-    },
-    {
-      "query": "sebastian stan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T00:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/batman-2-chronological-order-filming-sebastian-1236972447/",
-        "https://www.yahoo.com/entertainment/movies/articles/batman-part-ii-sebastian-stan-172937558.html",
-        "https://www.cbr.com/the-batman-2-shooting-chronological-order-sebastian-stan/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjmjdz7onAnessHEHLyZYHdJ_HwI7q9g-aL6EdBjDL-sW4bN8Gszv76PU5KcQ",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/batman-2-chronological-order-filming-sebastian-1236972447/",
-          "title": "‘The Batman 2’ Was Filmed in Chronological Order, Says Sebastian Stan: ‘It’s a Lot Harder Than I Thought’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjmjdz7onAnessHEHLyZYHdJ_HwI7q9g-aL6EdBjDL-sW4bN8Gszv76PU5KcQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/batman-part-ii-sebastian-stan-172937558.html",
-          "title": "The Batman Part II Update: Sebastian Stan Reveals What Makes Filming DC Movie So Challenging",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQIHHOymbbnsEsylgsk2QGAPI0p9IeLpSvdSZWRiEUsjDn3SvHiKSbGTWzL84"
-        },
-        {
-          "url": "https://www.cbr.com/the-batman-2-shooting-chronological-order-sebastian-stan/",
-          "title": "The Batman 2 Breaks Hollywood Norms With Rare, \"Hard to Do\" Filming Approach",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU9lTLdIWcVjKTJWMVGQYKkwx5vDs1dUmVkzs7P8HDPzsN3PELUXrGdyZ8KsM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaVrWWrdbK2TFf3_W9R9EggkHhMXiWiLiR2Fi4DUbBxNLQykRDYcsQ6Yv56hE"
         }
       ]
     }
