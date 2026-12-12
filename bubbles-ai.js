@@ -1590,21 +1590,47 @@ if(!embedded){
   const module=await import('/bubbles-cloud-browser.mjs?v=20261026-ai-collab-browser1');
   return module.mount({host:browserHome,ownerHeaders:verifiedOwnerHeaders});
  };
+ const topButton=document.getElementById('bubblesChatGPTTopAccess');
+ const approvalStatus=create('p','ba-chatgpt-approval-status');
+ approvalStatus.setAttribute('role','status');
+ topButton?.after?.(approvalStatus);
+ let approvalRevision=0;
+ function showApproval(message,connected=false){
+  quickState.textContent=message;
+  approvalStatus.textContent=message;
+  for(const control of [quickButton,topButton]){
+   if(!control)continue;
+   control.dataset.connected=String(connected);
+   control.textContent=connected?'Renew ChatGPT access · 5 days':'Allow ChatGPT to use Bubbles · 5 days';
+  }
+ }
+ function showVerifiedApproval(value){
+  if(!value?.enabled||!Number.isFinite(value.expiresAt)||value.expiresAt<=Date.now()){
+   showApproval('ChatGPT access is off. You can allow access for five days.');
+   return;
+  }
+  showApproval('ChatGPT connected until '+new Date(value.expiresAt).toLocaleString()+'.',true);
+ }
  const grantBridge=async()=>{
-  quickButton.disabled=true;quickState.textContent='Checking owner authorization and saving the five-day grant…';
+  if(quickButton.disabled)return;
+  approvalRevision++;
+  quickButton.disabled=true;
+  if(topButton)topButton.disabled=true;
+  approvalStatus.textContent=quickState.textContent='Checking your five-day approval…';
   try{
    const view=await loadBrowser();
-   const proof=await view.approveChatGPT();
-   if(!proof?.enabled||!proof?.expiresAt)throw Error('cloudflare_approval_not_verified');
-   quickButton.textContent='Renew ChatGPT access · 5 days';
-   quickButton.dataset.connected='true';
-   quickState.textContent='ChatGPT connected until '+new Date(proof.expiresAt).toLocaleString()+'.';
+   const saved=await view.approveChatGPT();
+   if(!saved?.enabled)throw Error('Cloudflare did not confirm the approval.');
+   const current=await view.checkChatGPT();
+   showVerifiedApproval(current);
   }catch(error){
-   quickState.textContent='Not approved: '+String(error?.message||error).slice(0,150);
-  }finally{quickButton.disabled=false}
+   showApproval('Could not verify ChatGPT access. '+String(error?.message||error).slice(0,150));
+  }finally{
+   quickButton.disabled=false;
+   if(topButton)topButton.disabled=false;
+  }
  };
  quickButton.addEventListener('click',()=>void grantBridge());
- const topButton=document.getElementById('bubblesChatGPTTopAccess');
  const revealVerifiedOwnerGPT=()=>{
   // An event or query flag is NOT a verified owner session. The backend
   // independently enforces owner credentials and active consent on POST.
@@ -1621,7 +1647,6 @@ if(!embedded){
  });
  if(topButton){
   topButton.addEventListener('click',()=>{
-   toggle(true);
    // The account-approval button must not pop the Android keyboard.
    input.blur();
    // The original page button uses the real authenticated grant directly.
@@ -1634,17 +1659,19 @@ if(!embedded){
  });
  // Mount once on first-party Bubbles so a previously approved bridge polls
  // even when the owner has not opened advanced browser controls.
- void loadBrowser().then(view=>view.checkChatGPT()).then(value=>{
-  if(value?.enabled&&value.expiresAt){
-   quickButton.textContent='Renew ChatGPT access · 5 days';
-   quickButton.dataset.connected='true';
-   quickState.textContent='ChatGPT connected until '+new Date(value.expiresAt).toLocaleString()+'.';
-  }else{
-   quickButton.textContent='Allow ChatGPT to use Bubbles · 5 days';
-   quickButton.dataset.connected='false';
-   quickState.textContent='ChatGPT access is off. Tap to authorize it for five days.';
+ async function refreshApproval(){
+  if(quickButton.disabled)return;
+  const revision=++approvalRevision;
+  try{
+   const view=await loadBrowser();
+   const current=await view.checkChatGPT();
+   if(revision===approvalRevision)showVerifiedApproval(current);
+  }catch{
+   if(revision===approvalRevision)showApproval('Verify your owner session to check ChatGPT access.');
   }
- }).catch(()=>{quickState.textContent='Tap to check ChatGPT access with the verified owner session.';});
+ }
+ window.addEventListener('bubbles:owner-ready',refreshApproval);
+ void refreshApproval();
 }
 document.body.append(launcher,panel);
 // One messenger with evidence-backed cognitive/activity bubbles; no extra AI session.
@@ -2429,6 +2456,16 @@ if(embedded)window.addEventListener('message',event=>{
  if(event.source!==window.parent||event.data?.type!=='quantaphi:bubbles:open'||event.data.id!==bubbleId)return;
  toggle(true);
 });
+// Text entry points open the composer without requesting microphone access.
+if(!embedded&&!nativeOverlay){
+ for(const link of document.querySelectorAll?.('a[href="#bubblesAICard"]')||[]){
+  link.addEventListener('click',event=>{
+   if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+   event.preventDefault();
+   toggle(true);
+  });
+ }
+}
 launcher.addEventListener('click',()=>{if(dragSuppressed){dragSuppressed=false;return}if(embedded){toggle(!showing);return}if(!voiceEnabled){toggle(true);void startVoice()}else toggle(!showing)});
 launchCard.addEventListener('click',()=>{toggle(true);if(!voiceEnabled)void startVoice()});
 close.addEventListener('click',()=>toggle(false));

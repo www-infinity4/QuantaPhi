@@ -230,6 +230,7 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
     if(walletIdentity){walletIdentity.hidden=true;walletIdentity.textContent='';}
     const code=String(error?.message||'');
     if(code==='verified_wallet_required'){
+     if(connectionSummary)connectionSummary.textContent='Guest chat is available. Sign in with StarQuest for saved accounts and tools.';
      setStatus('Sign in with StarQuest to connect your existing Unified Wallet to Bubbles.');
      if(recover)recover.hidden=false;
     }else if(code==='wallet_validation_unavailable'){
