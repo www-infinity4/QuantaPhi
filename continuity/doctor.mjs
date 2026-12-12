@@ -63,7 +63,7 @@ function render(panel, rows) {
 }
 
 if (typeof document !== 'undefined') {
-  const panel = document.querySelector('details.doctor');
+  const panel = document.querySelector('details.doctor:not(.vortex)');
   panel?.addEventListener('toggle', async () => {
     if (!panel.open || panel.dataset.loaded) return;
     panel.dataset.loaded = 'true';

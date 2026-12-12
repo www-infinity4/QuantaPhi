@@ -64,3 +64,25 @@ test('both Continuity views share a filterable, read-only Doctor catalog',async(
  assert.equal(matches(rows,'','',true).some(r=>r.id==='openrouter'),false);
  assert.ok(matches(rows,'ollama','',true).some(r=>r.id==='ollama'));
 });
+
+import {compareDepth} from '../continuity/vortex.mjs';
+test('Doctor depth comparison agrees with the Python example and isolates pressure',async()=>{
+ const a={core:.1,tap:.25,pressure:2.2,primary:4.4,secondary:.8,aux:.15,pump:0,error:.05};
+ const b={core:.3,tap:.45,pressure:3.9,primary:4.3,secondary:1.1,aux:.17,pump:0,error:.05};
+ const result=compareDepth(1,1,a,b);
+ assert.equal(result.result,'Gain');
+ assert.equal(result.hydraulic,9.81);
+ assert.equal(result.delta.toFixed(2),'0.18');
+ assert.equal(result.shallow.elastic.toFixed(4),'0.0011');
+ assert.equal(compareDepth(1,1,a,{...b,pressure:50}).delta,result.delta);
+ assert.equal(compareDepth(1,1,a,{...b,aux:1}).result,'Loss');
+ assert.equal(compareDepth(1,1,a,{...b,error:.13}).result,'Unresolved');
+ for(const change of [{core:.1},{tap:NaN},{primary:11},{pump:10},{error:-1}])
+  assert.throws(()=>compareDepth(1,1,a,{...b,...change}));
+ assert.ok(ASSETS.includes('vortex.mjs'));
+ for(const prefix of ['','owner/']){
+  const html=await readFile(new URL('../continuity/'+prefix+'index.html',import.meta.url),'utf8');
+  assert.ok(html.includes('class="doctor vortex"'));
+  assert.ok(html.includes((prefix?'../':'./')+'vortex.mjs'));
+ }
+});
