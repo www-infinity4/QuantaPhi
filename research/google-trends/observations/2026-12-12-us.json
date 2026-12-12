@@ -3,17 +3,262 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T17:31:16.996909Z",
+  "checked_at": "2026-12-12T18:01:31.854878Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "devils vs bruins",
+      "query": "palmeiras",
       "approx_searches": "1000+",
+      "published_at": "2026-12-12T17:40:00Z",
+      "related_news_urls": [
+        "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/12/12/zagueiro-do-mamelodi-disse-que-time-vai-dar-trabalho-contra-palmeiras-no-mundial-nao-acho-que-sejam-favoritos.ghtml",
+        "https://www.abola.pt/futebol/jogo/palmeiras-mamelodi-sundowns-12380006/liveblog",
+        "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/escalacoes-palmeiras-mamelodi-sundowns-mundial.ghtm"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuIcKkeGrnksXkHUz6Lpnd7ZqaZl0bdxhKfPZINzQKS2P646pYc_kl6hnK42w",
+      "image_credit": "O GLOBO",
+      "news": [
+        {
+          "url": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/12/12/zagueiro-do-mamelodi-disse-que-time-vai-dar-trabalho-contra-palmeiras-no-mundial-nao-acho-que-sejam-favoritos.ghtml",
+          "title": "Zagueiro do Mamelodi disse que time 'vai dar trabalho' contra Palmeiras no Mundial: 'não acho que sejam favoritos'",
+          "publisher": "O GLOBO",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuIcKkeGrnksXkHUz6Lpnd7ZqaZl0bdxhKfPZINzQKS2P646pYc_kl6hnK42w"
+        },
+        {
+          "url": "https://www.abola.pt/futebol/jogo/palmeiras-mamelodi-sundowns-12380006/liveblog",
+          "title": "Palmeiras-Mamelodi Sundowns: Abel Ferreira e Miguel Cardoso em busca da final",
+          "publisher": "A Bola",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ3Yh3x4Vn4VQGMHreEYosnrHG0ooQgLyXeZZVAsRz-RnZTfKZlZRPqWcOJL0"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/escalacoes-palmeiras-mamelodi-sundowns-mundial.ghtm",
+          "title": "Palmeiras repete time, e Mamelodi tem artilheiro no banco; veja escalações",
+          "publisher": "UOL",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTdAYh9ZJ1K6Zxm614-h4Dl0ukKHWJ0HZD7qEAyQ-u_jr05XEg6Ox2NpskAuw"
+        }
+      ]
+    },
+    {
+      "query": "morgan rogers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T17:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7855249/2026/12/11/chelsea-cole-palmer-morgan-rogers-hotel/",
+        "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident",
+        "https://www.espn.com/soccer/story/_/id/50752364/xabi-alonso-cole-palmer-manchester-city-available"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpLuFDC-GDhbM2SYQ8bTh6-U74g7mG_rd36WT5Zbj4fU_lXXSXZ35g6j8gSf4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7855249/2026/12/11/chelsea-cole-palmer-morgan-rogers-hotel/",
+          "title": "Xabi Alonso holds talks with Cole Palmer, Morgan Rogers after hotel incident - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpLuFDC-GDhbM2SYQ8bTh6-U74g7mG_rd36WT5Zbj4fU_lXXSXZ35g6j8gSf4"
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident",
+          "title": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtii2_VXbB7dKfUcDLvKaV8R07hBWy1xZhYsHgKMi2dRaqTX_vHt57lDRfE5M"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50752364/xabi-alonso-cole-palmer-manchester-city-available",
+          "title": "Xabi Alonso confirms both Morgan Rogers and Cole Palmer available for City clash",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiyCydjm9eK3TCa8ayXvOKH72RjI51HGdshS1sdyCOwJku41lA3M4byLab3Fk"
+        }
+      ]
+    },
+    {
+      "query": "cristiano ronaldo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T17:40:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en/news/record-scorer-goal-989-puts-ronaldo-top-of-the-al-nassr-v-al-shabab-derby-charts/blt8fbfbe3fe2c2612f",
+        "https://www.besoccer.com/new/how-many-goals-does-cristiano-ronaldo-need-to-reach-1000-1446059",
+        "https://reporteri.net/sports/ronaldo-messi-rivalry-nears-end/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvG3gPVwjq5demqJaVPD9DWlMVIzn_R1NBcX3KPv7Fuv2eZqYI59D_Bds7oGM",
+      "image_credit": "Goal.com",
+      "news": [
+        {
+          "url": "https://www.goal.com/en/news/record-scorer-goal-989-puts-ronaldo-top-of-the-al-nassr-v-al-shabab-derby-charts/blt8fbfbe3fe2c2612f",
+          "title": "Record scorer: goal 989 puts Ronaldo top of the Al-Nassr v Al-Shabab derby charts",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvG3gPVwjq5demqJaVPD9DWlMVIzn_R1NBcX3KPv7Fuv2eZqYI59D_Bds7oGM"
+        },
+        {
+          "url": "https://www.besoccer.com/new/how-many-goals-does-cristiano-ronaldo-need-to-reach-1000-1446059",
+          "title": "How many goals does Cristiano Ronaldo need to reach 1,000?",
+          "publisher": "BeSoccer Livescore",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxUfbF0Hm7D-Nu1f8sI8BhWbaEoTOY-DWOEQqwfq9SrFh0AGebYgmwdbJ_cR8"
+        },
+        {
+          "url": "https://reporteri.net/sports/ronaldo-messi-rivalry-nears-end/",
+          "title": "Ronaldo Eyes 1,000 Goals as Messi Weighs a Break: An Era Is Ending",
+          "publisher": "Reporteri.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvh6BHSMFrEkhl1bv-qBjUOv5-_5bPhpHRv_l2e0uTBUBCSeh1orLjyNmbL9U"
+        }
+      ]
+    },
+    {
+      "query": "emmanuel emegha",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T17:30:00Z",
+      "related_news_urls": [
+        "https://www.chelseafc.com/en/news/article/alonso-on-why-emegha-starts-and-lacroix-doesnt",
+        "https://sports.yahoo.com/soccer/articles/know-form-chelsea-star-confident-170449982.html",
+        "https://www.squawka.com/en/features/emmanuel-emega-chelsea-impact-tactical-analysis/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmytxBUydjna9EBFM9AYHSvHQ3X3ge04SJ_FBQtpZ2hA-DRrPZ3T-t-1LX5VY",
+      "image_credit": "Chelsea Football Club",
+      "news": [
+        {
+          "url": "https://www.chelseafc.com/en/news/article/alonso-on-why-emegha-starts-and-lacroix-doesnt",
+          "title": "Alonso explains why Emegha starts and Lacroix doesn’t | News | Official Site",
+          "publisher": "Chelsea Football Club",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmytxBUydjna9EBFM9AYHSvHQ3X3ge04SJ_FBQtpZ2hA-DRrPZ3T-t-1LX5VY"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/know-form-chelsea-star-confident-170449982.html",
+          "title": "'I know': In-Form Chelsea Star Confident In His Other Attributes Despite Admitting Not Being As Skilled As Estevao",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbm47Bd_T6qXQCYBU6AQax9Bus1dM_0njBdtkY0m8LDXKzuV6Ci1kPh0FtMus"
+        },
+        {
+          "url": "https://www.squawka.com/en/features/emmanuel-emega-chelsea-impact-tactical-analysis/",
+          "title": "How Emmanuel Emegha has eased the burden of Joao Pedro’s injury",
+          "publisher": "Squawka",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxOojs35SXJ-bwUQ7bJobf48FsNiVDLckdBJOlo1f_ArOcsza_FJa97leyTJo"
+        }
+      ]
+    },
+    {
+      "query": "quentin ndjantou",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T17:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7854986/2026/12/12/psg-paris-fc-stadium-20-metres-closest-derby-rivalry-football-soccer/",
+        "https://www.bbc.com/sport/football/articles/c90k62lerp8ko",
+        "https://www.lemonde.fr/en/sports/article/2026/12/12/how-arnault-owned-paris-fc-is-climbing-up-ligue-1-ranks-expectedly-fast_6801841_9.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnTdh63QVsKAIy890YCVr8Ldottms7lNI3qi6BziD-KZWJvp3M1dlm4BQ2CfA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7854986/2026/12/12/psg-paris-fc-stadium-20-metres-closest-derby-rivalry-football-soccer/",
+          "title": "PSG and Paris FC’s stadiums are just 20 metres apart – inside the closest rivalry in world football - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnTdh63QVsKAIy890YCVr8Ldottms7lNI3qi6BziD-KZWJvp3M1dlm4BQ2CfA"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/articles/c90k62lerp8ko",
+          "title": "PSG v Paris FC: Liam Rosenior, a Paris derby and the Ligue 1 title race",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC8gXDqunPdqN-pSLlu20bwsFAgY7CIQt8XgyVIe92Cpe2EafS_ksbNTzqRoA"
+        },
+        {
+          "url": "https://www.lemonde.fr/en/sports/article/2026/12/12/how-arnault-owned-paris-fc-is-climbing-up-ligue-1-ranks-expectedly-fast_6801841_9.html",
+          "title": "How Arnault-owned Paris FC is climbing up Ligue 1 ranks unexpectedly fast",
+          "publisher": "Le Monde.fr",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQww91selBAp7ilXdB8qfJgUo9sXlR3GSl0FD749sLtHSMZd89uWv_WWXHG9PQ"
+        }
+      ]
+    },
+    {
+      "query": "cortland football",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T17:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/where-watch-cortland-vs-endicott-083001945.html",
+        "https://cwibc.co.id/en/d3-football-quarterfinals-dec-12",
+        "https://www.americanfootballinternational.com/ncaa-division-iii-eight-teams-battle-for-national-semifinal-berths-as-championship-race-intensifies/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRoCedW9mSccU-9dUBSc0utj7ywmD0D0Dn6ZWz1Y1DUwj_pZXykCYYHzOYUc",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/where-watch-cortland-vs-endicott-083001945.html",
+          "title": "Where to watch Cortland vs. Endicott: Channel, time, schedule, live stream for D3 football quarterfinal",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRoCedW9mSccU-9dUBSc0utj7ywmD0D0Dn6ZWz1Y1DUwj_pZXykCYYHzOYUc"
+        },
+        {
+          "url": "https://cwibc.co.id/en/d3-football-quarterfinals-dec-12",
+          "title": "D3 Football Quarterfinals Set Four Matchups on Dec 12",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ40tpRTsIwVxT-dm-WVcIVVxq7SjwQzN0iqzPe8LTq7uqtScU1iT-wK_xYNi0"
+        },
+        {
+          "url": "https://www.americanfootballinternational.com/ncaa-division-iii-eight-teams-battle-for-national-semifinal-berths-as-championship-race-intensifies/",
+          "title": "NCAA Division III: Eight teams battle for national semifinal berths as championship race intensifies",
+          "publisher": "American Football International",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRMkVRqyvQF4vw2YrvbFQuXL4dxHaUI7Ba_BZ_aEHOl4Ea_7mXO1xXEQXKUE"
+        }
+      ]
+    },
+    {
+      "query": "texas a&m vs nebraska",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T17:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/womens-college-basketball/articles/25-nebraska-wbb-preview-texas-151534072.html",
+        "https://www.si.com/college/nebraska/basketball/how-to-watch-no-25-nebraska-women-s-basketball-vs-texas-a-m-with-preview-breakdown-tv-channel-2026",
+        "https://12thman.com/news/2026/12/10/taylor-nebraska-is-a-well-coached-talented-team"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj9vgFh95G6W0KKCm8SHchbbbHBrygQYfDVo3oeXpHLmYLKmWFa-kEZtftrkU",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/25-nebraska-wbb-preview-texas-151534072.html",
+          "title": "#25 Nebraska WBB Preview: Texas A&M",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj9vgFh95G6W0KKCm8SHchbbbHBrygQYfDVo3oeXpHLmYLKmWFa-kEZtftrkU"
+        },
+        {
+          "url": "https://www.si.com/college/nebraska/basketball/how-to-watch-no-25-nebraska-women-s-basketball-vs-texas-a-m-with-preview-breakdown-tv-channel-2026",
+          "title": "How to Watch No. 25 Nebraska Women’s Basketball vs. Texas A&M with Preview, Breakdown, TV Channel",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzFdg6c5YePDk9urWGINIwkJVg2eaiohfrpNqmw6nT9uUO4xRckpqhw1c6BjQ"
+        },
+        {
+          "url": "https://12thman.com/news/2026/12/10/taylor-nebraska-is-a-well-coached-talented-team",
+          "title": "Taylor: Nebraska is a Well-Coached, Talented Team - Texas A&M Aggies - Official Athletics Website",
+          "publisher": "Texas A&M Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxIuL8RilbIusTf8AChKSxvWy20xjVYpJjMhbNAFONovOHwibi-WGe00l57UU"
+        }
+      ]
+    },
+    {
+      "query": "devils vs bruins",
+      "approx_searches": "2000+",
       "published_at": "2026-12-12T17:10:00Z",
       "related_news_urls": [
         "https://www.espn.com/nhl/story/_/id/50753750/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-33-jersey-165000572.html",
-        "https://nesn.com/boston-bruins/news/watch-bruins-vs-devils-channel-stream-start-time-nhl-game/b1c75c3c5013a5036898e1f4"
+        "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-devils-x5113",
+        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-33-jersey-165000572.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmXQJE4xuUQ9HJo1ybU6XQE3j8MBqTYSYZkS6LrXfAegosGHGDoGPopcdmpnc",
       "image_credit": "ESPN",
@@ -26,39 +271,39 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmXQJE4xuUQ9HJo1ybU6XQE3j8MBqTYSYZkS6LrXfAegosGHGDoGPopcdmpnc"
         },
         {
+          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-devils-x5113",
+          "title": "Need to Know: Bruins vs. Devils",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk4nnr1k3QbRQvl6o6AGHzY_L7yaV-lNVdRHRaxZg3qyPg5Uw2vDpWGFyWuwY"
+        },
+        {
           "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-33-jersey-165000572.html",
           "title": "2026-27 Gamethread #33: New Jersey Devils at Boston Bruins",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuSM7cNwUaMYMe02lJqCzkGpnuAbpNUGdR5hs9kBcQhaWNJtqbzMqaz5SY5Kk"
-        },
-        {
-          "url": "https://nesn.com/boston-bruins/news/watch-bruins-vs-devils-channel-stream-start-time-nhl-game/b1c75c3c5013a5036898e1f4",
-          "title": "How to Watch Bruins vs. Devils Today: Channel, Live Stream & Start Time for NHL Game",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQekeKngve05_wx-21Dr04ehsoanrRnQWXAo72Kt8RPxiZtyAf_iGqaymcqm5w"
         }
       ]
     },
     {
       "query": "canadiens vs blue jackets",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-12T17:10:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/canadiens/news/mtl-cbj-what-you-need-to-know-dec-12-2026",
+        "https://www.nhl.com/bluejackets/video/a-matinee-with-montreal-6409619533112",
         "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
         "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggFnr-fFipzuk88pxmRAHnHhJMxF9ThPFIdPIXJneMf60WfYcJsVwHurpumY",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNo05QBblzsK_6RDvUMOHvUmYf6In4n2ypkCZ0vBcKSQhexZHjpmh01LMlD1A",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/canadiens/news/mtl-cbj-what-you-need-to-know-dec-12-2026",
-          "title": "MTL@CBJ: What you need to know | Montréal Canadiens",
+          "url": "https://www.nhl.com/bluejackets/video/a-matinee-with-montreal-6409619533112",
+          "title": "A matinee with Montreal!",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggFnr-fFipzuk88pxmRAHnHhJMxF9ThPFIdPIXJneMf60WfYcJsVwHurpumY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNo05QBblzsK_6RDvUMOHvUmYf6In4n2ypkCZ0vBcKSQhexZHjpmh01LMlD1A"
         },
         {
           "url": "https://sports.yahoo.com/general/videos/game-34-canadiens-vs-blue-163025912.html",
@@ -78,7 +323,7 @@
     },
     {
       "query": "georgia tech vs florida",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-12T17:10:00Z",
       "related_news_urls": [
         "https://www.al.com/betting/2026/12/novig-promo-code-alcom-get-a-50-bonus-to-trade-celebration-bowl-and-georgia-tech-vs-florida-cbb.html",
@@ -108,251 +353,6 @@
           "publisher": "Crossing Broad",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT11D0qgTickqedQdKPzGHk5TSxW0b7alZdMMa3sHX8KbETBr50XURDXYjPDWw"
-        }
-      ]
-    },
-    {
-      "query": "unc vs georgetown",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-12T17:00:00Z",
-      "related_news_urls": [
-        "https://www.tarheeltimes.com/article170445.aspx",
-        "https://sports.yahoo.com/mens-college-basketball/articles/unc-basketball-vs-georgetown-live-160111502.html",
-        "https://www.cbssports.com/betting/news/north-carolina-georgetown-prediction-odds-2026-college-basketball-picks-bets-saturday-december-12/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQtZHBGNtzmCt3CNV0iSRMh3FD68gAXkBfmbZGa-7I5GyK1SniIFe313ovSs",
-      "image_credit": "Tar Heel Times",
-      "news": [
-        {
-          "url": "https://www.tarheeltimes.com/article170445.aspx",
-          "title": "UNC at Georgetown Preview: Malone's First Road Test vs. Jaland Lowe and 7-0-at-Home Hoyas",
-          "publisher": "Tar Heel Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQtZHBGNtzmCt3CNV0iSRMh3FD68gAXkBfmbZGa-7I5GyK1SniIFe313ovSs"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/unc-basketball-vs-georgetown-live-160111502.html",
-          "title": "UNC Basketball vs. Georgetown live blog, analysis, info",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIiLmqrnSA9XBeues4MHadun9jYieYrqcWUkXNdY-xccmwgFUF9I6bvdb4fvU"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/north-carolina-georgetown-prediction-odds-2026-college-basketball-picks-bets-saturday-december-12/",
-          "title": "UNC vs. Georgetown prediction, odds: 2026 college basketball picks for Saturday, Dec. 12 by proven model",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjL8xt6jylZSjRufoGI4kCIbfflE-WM99nbUFuY9cTGZScAT4MhgoKFdQ97J8"
-        }
-      ]
-    },
-    {
-      "query": "ucf vs indiana",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T17:00:00Z",
-      "related_news_urls": [
-        "https://www.insidethehall.com/2026/12/12/open-thread-discuss-iu-basketballs-matchup-against-ucf/",
-        "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-welcome-big-12s-ucf/",
-        "https://www.indystar.com/story/sports/college/indiana/2026/12/12/where-to-watch-indiana-basketball-game-today-vs-ucf-start-time-roster-schedule-iu-radio/93174115007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoc4oXANOdQ1q0Ghf8FJnZLMRq0mLZydAGdmXRq1kY7A79e5SLPFOmEjxMg6w",
-      "image_credit": "Inside the Hall",
-      "news": [
-        {
-          "url": "https://www.insidethehall.com/2026/12/12/open-thread-discuss-iu-basketballs-matchup-against-ucf/",
-          "title": "Open Thread: Discuss IU basketball’s matchup against UCF",
-          "publisher": "Inside the Hall",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoc4oXANOdQ1q0Ghf8FJnZLMRq0mLZydAGdmXRq1kY7A79e5SLPFOmEjxMg6w"
-        },
-        {
-          "url": "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-welcome-big-12s-ucf/",
-          "title": "IU basketball gameday essentials: Hoosiers welcome Big 12’s UCF",
-          "publisher": "The Daily Hoosier",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDVcUN5iyLdYBabke0D3gX4zbikMnRDcmcMJTjrloY4zrnxY6zKkgfD7utBNA"
-        },
-        {
-          "url": "https://www.indystar.com/story/sports/college/indiana/2026/12/12/where-to-watch-indiana-basketball-game-today-vs-ucf-start-time-roster-schedule-iu-radio/93174115007/",
-          "title": "Where to watch Indiana basketball vs UCF today, Dec. 12: Start time, schedule",
-          "publisher": "IndyStar",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqG3bgKoKeJ2y9-PuI1--oUWaamYcb1B7ruAd_kWAk291IJMO9rZbG7QLnSaI"
-        }
-      ]
-    },
-    {
-      "query": "wisconsin vs villanova",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T17:00:00Z",
-      "related_news_urls": [
-        "https://www.jsonline.com/story/sports/college/uw/2026/12/12/watch-wisconsin-vs-villanova-basketball-today-time-tv-streaming/93175039007/",
-        "https://www.buckys5thquarter.com/wisconsin-badgers-mens-basketball/92050/wisconsin-badgers-basketball-news-greg-gard-we-have-to-be-good-defensive-team-or-no-chance-loss-purdue-boilermakers",
-        "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-basketball-vs-villanova-live-145819304.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXo8K12iHbZLr3X1MxC0z8tlWlI2Lrx3KFfDdZ7qASugfINRr6Uz969Fnxug8",
-      "image_credit": "Milwaukee Journal Sentinel",
-      "news": [
-        {
-          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/12/watch-wisconsin-vs-villanova-basketball-today-time-tv-streaming/93175039007/",
-          "title": "What channel is Wisconsin vs Villanova on today? Time, TV, streaming",
-          "publisher": "Milwaukee Journal Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXo8K12iHbZLr3X1MxC0z8tlWlI2Lrx3KFfDdZ7qASugfINRr6Uz969Fnxug8"
-        },
-        {
-          "url": "https://www.buckys5thquarter.com/wisconsin-badgers-mens-basketball/92050/wisconsin-badgers-basketball-news-greg-gard-we-have-to-be-good-defensive-team-or-no-chance-loss-purdue-boilermakers",
-          "title": "Greg Gard on 2026 Badgers: ‘We have to be a good defensive team or we have no chance’",
-          "publisher": "Bucky's 5th Quarter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-jRvwQqIS8eqAvEw2-qJnRHVm9b-svqQn1SAVfuqX2J3_VcuHoTSwIEacY34"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-basketball-vs-villanova-live-145819304.html",
-          "title": "Wisconsin basketball vs Villanova live updates, highlights, how to watch",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbNcHO6vSP3ym45kZLQqCx7qyqaeLaDKCpZgIP0SJDDWds5wYCrvyKh7ktDik"
-        }
-      ]
-    },
-    {
-      "query": "ferris state football",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T17:00:00Z",
-      "related_news_urls": [
-        "https://rockathletics.com/news/2026/12/8/football-no-4-rock-hosts-no-2-harding-saturday-in-ncaa-semis.aspx",
-        "https://hardingsports.com/news/2026/12/10/football-harding-vs-slippery-rock-game-notes.aspx",
-        "https://www.ncaa.com/news/football/article/2026-12-06/dii-football-semifinals-preview-and-prediction"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTn99jGGDk7ldHI_Tl17YH0hqjnNMs56cJtNO7kJbMDug5K3wnnAO_uxW9Flds",
-      "image_credit": "Slippery Rock University Athletics",
-      "news": [
-        {
-          "url": "https://rockathletics.com/news/2026/12/8/football-no-4-rock-hosts-no-2-harding-saturday-in-ncaa-semis.aspx",
-          "title": "No. 4 Rock hosts No. 2 Harding Saturday in NCAA semis",
-          "publisher": "Slippery Rock University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTn99jGGDk7ldHI_Tl17YH0hqjnNMs56cJtNO7kJbMDug5K3wnnAO_uxW9Flds"
-        },
-        {
-          "url": "https://hardingsports.com/news/2026/12/10/football-harding-vs-slippery-rock-game-notes.aspx",
-          "title": "Harding vs. Slippery Rock -- GAME NOTES",
-          "publisher": "Harding University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRep_zJo_3nF3zdnDWHOl5Jy7aiTwPxuzyGwLP0CgWQG_TD-Mf6jj3pCV7Lybc"
-        },
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-06/dii-football-semifinals-preview-and-prediction",
-          "title": "The DII football semifinals, preview and prediction",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCa9oRZji8Bm1QfFdFf1i71FUq2-xungLdKIRQmRnuCmi7BhJoZa0dsVfjxqM"
-        }
-      ]
-    },
-    {
-      "query": "brooks xc nationals 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T17:00:00Z",
-      "related_news_urls": [
-        "https://www.flotrack.org/articles/16573345-brooks-xc-championships-2026-live-results",
-        "https://www.milesplit.com/articles/735798/surface-bayless-yorek-the-only-freshmen-at-brooks-xc",
-        "https://www.newsbreak.com/flosports-331807745/5060947468126-golden-tickets-versus-everyone-else-these-two-region-champs-can-steal-the-show-at-brooks-xc"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0gGNKbk9b8Xp8CAH0yGCfGOYuVD6J_x0Sk3M2LvemU4HZR1Y9b9ii_KOfx2U",
-      "image_credit": "FloTrack",
-      "news": [
-        {
-          "url": "https://www.flotrack.org/articles/16573345-brooks-xc-championships-2026-live-results",
-          "title": "Brooks XC Championships 2026 Live Results, Race Updates And Highlights",
-          "publisher": "FloTrack",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0gGNKbk9b8Xp8CAH0yGCfGOYuVD6J_x0Sk3M2LvemU4HZR1Y9b9ii_KOfx2U"
-        },
-        {
-          "url": "https://www.milesplit.com/articles/735798/surface-bayless-yorek-the-only-freshmen-at-brooks-xc",
-          "title": "Surface, Bayless, Yorek: The Only Freshmen at Brooks XC",
-          "publisher": "MileSplit United States",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT229uLiI7Rl-sNujZSYHZM8lcxjHLYjcnS-HszbSBmIqrdbrFdky9VP9kVgyo"
-        },
-        {
-          "url": "https://www.newsbreak.com/flosports-331807745/5060947468126-golden-tickets-versus-everyone-else-these-two-region-champs-can-steal-the-show-at-brooks-xc",
-          "title": "Golden Tickets Versus Everyone Else, These Two Region Champs Can Steal The Show At Brooks XC",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQX2oA2oC2MNEeoLbA33JWOZmmcTMVLEWwFabFenvKyKuIpjs8nQxWEeysdpE"
-        }
-      ]
-    },
-    {
-      "query": "georgia tech basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T17:00:00Z",
-      "related_news_urls": [
-        "https://floridagators.com/news/2026/12/11/mens-basketball-florida-vs-georgia-tech-stuff-dec-12",
-        "https://sports.yahoo.com/mens-college-basketball/articles/matchup-preview-final-score-prediction-123001026.html",
-        "https://www.gainesville.com/story/sports/college/basketball/2026/12/12/what-channel-is-florida-basketball-vs-georgia-tech-on-today-time-tv-channel-streaming/93085911007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_iT8cCaN9VdY2yl49cFt45U7w8i1WzPTdzHZoFx5MNwtjldTx8LNqsfWNyDo",
-      "image_credit": "Florida Gators",
-      "news": [
-        {
-          "url": "https://floridagators.com/news/2026/12/11/mens-basketball-florida-vs-georgia-tech-stuff-dec-12",
-          "title": "No. 9 Florida vs Georgia Tech (Saturday, noon)",
-          "publisher": "Florida Gators",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_iT8cCaN9VdY2yl49cFt45U7w8i1WzPTdzHZoFx5MNwtjldTx8LNqsfWNyDo"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/matchup-preview-final-score-prediction-123001026.html",
-          "title": "Matchup Preview and Final Score Prediction for Georgia Tech vs. No. 9 Florida",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1rWCuhdJc2RST3euXsNdAXs7huPjDi3_1K2M-tBxuq-y9EQw2_QUN2R6weTk"
-        },
-        {
-          "url": "https://www.gainesville.com/story/sports/college/basketball/2026/12/12/what-channel-is-florida-basketball-vs-georgia-tech-on-today-time-tv-channel-streaming/93085911007/",
-          "title": "How to watch Florida basketball vs Georgia Tech | TV channel, streaming",
-          "publisher": "Gainesville Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHGQZiSAulGGtpmQXGVy8hlLD0V-iz130f0XwTOrG9eIzNPAFlRwdU_MCe2oI"
-        }
-      ]
-    },
-    {
-      "query": "málaga vs barcelona",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-12T16:40:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17629776/barcelona-vs-malaga-laliga-alineaciones-probabilidades",
-        "https://as.com/futbol/primera/malaga-barcelona-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-        "https://www.si.com/es-us/jugara-hoy-lamine-yamal-vs-malaga"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqptWsV6XBwiJf_Hw476Avqzrmgb4Zi4G7NSWkT5Hys0g8IbgBlMw6mjDNsvk",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17629776/barcelona-vs-malaga-laliga-alineaciones-probabilidades",
-          "title": "Barcelona: alineación y probabilidades vs Málaga",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqptWsV6XBwiJf_Hw476Avqzrmgb4Zi4G7NSWkT5Hys0g8IbgBlMw6mjDNsvk"
-        },
-        {
-          "url": "https://as.com/futbol/primera/malaga-barcelona-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-          "title": "Málaga - Barcelona hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsv4ukb_PAI_pvm-G0t8k2GbZaAE9NIrDmQK0wsGEPXyQ0qi3CyzolFZil-Xs"
-        },
-        {
-          "url": "https://www.si.com/es-us/jugara-hoy-lamine-yamal-vs-malaga",
-          "title": "¿Jugará hoy Lamine Yamal vs Málaga?",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMBWWaF6HuKorcvho6X10JAWG2Bdda8ixyZlH2SoMUtiKDysgaCp8x7nhzBjw"
         }
       ]
     }
