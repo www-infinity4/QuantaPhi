@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T00:02:06.708911Z",
+  "checked_at": "2026-12-12T00:53:06.822324Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mercer football",
+      "query": "steve nash",
       "approx_searches": "500+",
-      "published_at": "2026-12-11T23:40:00Z",
+      "published_at": "2026-12-12T00:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/nash-coached-brooklyn-nets-2020-134849088.html",
+        "https://www.nytimes.com/athletic/7848656/2026/12/11/steve-nash-dirk-nowitzki-amazon-tv-nba-cup-mavericks/",
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/nash-who-coached-the-brooklyn-nets-from-2020-to-2022/93188756007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJRb5DMB_KSAVGexXXxzhValIrImnjL_I_ucFAAqzk4mqbmXH5S7frcNLDnbQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/nash-coached-brooklyn-nets-2020-134849088.html",
+          "title": "Nash, who coached the Brooklyn Nets from 2020 to 2022, …",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJRb5DMB_KSAVGexXXxzhValIrImnjL_I_ucFAAqzk4mqbmXH5S7frcNLDnbQ"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7848656/2026/12/11/steve-nash-dirk-nowitzki-amazon-tv-nba-cup-mavericks/",
+          "title": "How Steve Nash and Dirk Nowitzki’s friendship is coming full circle on your TV",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVXf_ycN8OddVbKmPU33E5vvRCQvmNmKRnNfpbGoQo3To1FHjpW4i-2okDVRg"
+        },
+        {
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/nash-who-coached-the-brooklyn-nets-from-2020-to-2022/93188756007/",
+          "title": "Nash, who coached the Brooklyn Nets from 2020 to 2022, …",
+          "publisher": "HoopsHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDsIhFhNRhj-0BdfuAJMbbmB2B_SZ2heTBClP39i4s0g5fES9GC-3F3v-IMck"
+        }
+      ]
+    },
+    {
+      "query": "guy ritchie",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T00:30:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66149118/?ref_=ttnw_art_perm",
+        "https://www.theweek.in/news/entertainment/2026/12/08/tom-hardy-first-golden-globe-nomination-for-paramount-plus-mobland.html",
+        "https://www.aol.com/articles/mehdi-hasan-reacts-tom-hardy-072945000.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNY4NqxUflXc98Wt2gxKlf-GMSt2d6Imfj-cjFyRuCcFEC6CeSoNQg22YN6Rs",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66149118/?ref_=ttnw_art_perm",
+          "title": "Tom Hardy Gets Golden Globes Nom for New Guy Ritchie Crime Thriller",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNY4NqxUflXc98Wt2gxKlf-GMSt2d6Imfj-cjFyRuCcFEC6CeSoNQg22YN6Rs"
+        },
+        {
+          "url": "https://www.theweek.in/news/entertainment/2026/12/08/tom-hardy-first-golden-globe-nomination-for-paramount-plus-mobland.html",
+          "title": "Tom Hardy earns first Golden Globe nomination for 'MobLand', is Paramount+ show's sole nominee",
+          "publisher": "The Week",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjplOjuMY58vut9gruYFjEwXlfuC9bRX46_65jUO0lUkHpFduN6t0eWrnv3Rg"
+        },
+        {
+          "url": "https://www.aol.com/articles/mehdi-hasan-reacts-tom-hardy-072945000.html",
+          "title": "Mehdi Hasan reacts after Tom Hardy gets nominated for Golden Globes for MobLand, calls one scene the \"greatest scene of television this year\"",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP64pPi6ygPy87CJ5OIA0ERrCNaUp97w9Ai6zd9onP_jq4sPS3u3aszbyEA6M"
+        }
+      ]
+    },
+    {
+      "query": "duce robinson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T00:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/florida-state/article/fsu-wr-duce-robinson-wins-2026-campbell-trophy-which-honors-the-nations-top-football-scholar-athlete-294141620/",
+        "https://seminoles.com/news/2026/12/8/football-duce-robinson-wins-william-v-campbell-trophy",
+        "https://www.si.com/college/fsu/florida-state-seminoles-college-football/duce-robinson-first-fsu-football-player-william-campbell-trophy-"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXZLMxi0oobACpcJthkyQ4R0uvNpsKKu_RgxumxwZApnxKpoKJTkqgeR8Piuk",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/florida-state/article/fsu-wr-duce-robinson-wins-2026-campbell-trophy-which-honors-the-nations-top-football-scholar-athlete-294141620/",
+          "title": "FSU WR Duce Robinson wins 2026 Campbell Trophy, which honors the nation's top football scholar-athlete",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXZLMxi0oobACpcJthkyQ4R0uvNpsKKu_RgxumxwZApnxKpoKJTkqgeR8Piuk"
+        },
+        {
+          "url": "https://seminoles.com/news/2026/12/8/football-duce-robinson-wins-william-v-campbell-trophy",
+          "title": "Duce Robinson Wins William V. Campbell Trophy",
+          "publisher": "Seminoles.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVUIKIYMyrZ7Q3pQcL1_StK2L34j4Gs4FdZzK3vJdxK8UuevNh2orgpSHZRso"
+        },
+        {
+          "url": "https://www.si.com/college/fsu/florida-state-seminoles-college-football/duce-robinson-first-fsu-football-player-william-campbell-trophy-",
+          "title": "Duce Robinson Becomes First FSU Football Player to Win William Campbell Trophy",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbLD1bDHS3DCqckw7ap-6YPBRiuegxOLhfl9wAvED20DIClFxfw33KJNLrLE8"
+        }
+      ]
+    },
+    {
+      "query": "tennessee state basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T00:30:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/tennessee-state-tigers-vs-western-illinois-leathernecks-prediction-odds-2026-12-11/",
+        "https://www.covers.com/sport/basketball/ncaab/matchup/385241/picks",
+        "https://tsutigers.com/news/2026/12/10/mens-basketball-mens-basketball-game-information-the-western-illinois-road-game"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/tennessee-state-tigers-vs-western-illinois-leathernecks-prediction-odds-2026-12-11/",
+          "title": "Tennessee State vs Western Illinois Prediction, Picks & Odds | 11 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
+        },
+        {
+          "url": "https://www.covers.com/sport/basketball/ncaab/matchup/385241/picks",
+          "title": "Tennessee State Tigers vs Western Illinois Leathernecks Picks, Prop Bets For December 11, 2026 - NCAAB Predictions",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHh3-CsiIqCQXwOc4L9WNlbakMmJBW_sEM_Az_X_8AL04vh8LYQeZmC0zr6Fg"
+        },
+        {
+          "url": "https://tsutigers.com/news/2026/12/10/mens-basketball-mens-basketball-game-information-the-western-illinois-road-game",
+          "title": "Men's Basketball Game Information: The Western Illinois Road Game",
+          "publisher": "Tennessee State University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2l8ql7o-BBog_mU4PRNNYjOdqnULy1sf2GstdAOWkZEmxsiJU_UWLm5e8jfU"
+        }
+      ]
+    },
+    {
+      "query": "montana state football",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T00:20:00Z",
       "related_news_urls": [
         "https://den.mercer.edu/bears-to-face-top-seeded-montana-state-in-ncaa-quarterfinals/",
-        "https://sports.yahoo.com/college-football/articles/watch-mercer-vs-montana-state-215947212.html",
-        "https://www.montanasports.com/college/montana-state-bobcats/montana-state-ready-for-versatile-mercer-offense-physical-defense-in-fcs-quarterfinals"
+        "https://www.montanasports.com/college/montana-state-bobcats/montana-state-ready-for-versatile-mercer-offense-physical-defense-in-fcs-quarterfinals",
+        "https://sports.yahoo.com/college-football/articles/watch-mercer-vs-montana-state-215947212.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX3b2yEpDs1wV7z4HTY1VYSLUDxAoq7PRHjMlT18d-HCi8gBaGtjh17c79tTU",
       "image_credit": "Mercer University",
@@ -26,333 +166,193 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX3b2yEpDs1wV7z4HTY1VYSLUDxAoq7PRHjMlT18d-HCi8gBaGtjh17c79tTU"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/watch-mercer-vs-montana-state-215947212.html",
-          "title": "How to watch Mercer vs. Montana State for free: FCS playoffs live stream, TV channel",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhoSry0o8CWP5XzRQrQaumm-onSKNYVDBCm0ydBUOEJUm6ZpVl4wceP6MpI30"
-        },
-        {
           "url": "https://www.montanasports.com/college/montana-state-bobcats/montana-state-ready-for-versatile-mercer-offense-physical-defense-in-fcs-quarterfinals",
           "title": "Montana State ready for versatile Mercer offense, physical defense in FCS quarterfinals",
           "publisher": "MontanaSports.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLK2VzrPKxWJMV4JJqhTci_SBVcAl0iASf4LAsvAptg5KnPBeVuSdRG8I10t0"
-        }
-      ]
-    },
-    {
-      "query": "marshall soccer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T23:40:00Z",
-      "related_news_urls": [
-        "https://ucfknights.com/news/2026/12/09/four-tabbed-to-united-soccer-coaches-all-region-teams-from-mens-soccer",
-        "https://www.wowktv.com/goldandbluenation/mawer-pozos-named-to-united-soccer-coaches-all-america-second-team/",
-        "https://daytonflyers.com/news/2026/12/9/mens-soccer-lijewski-and-seel-earn-united-soccer-coaches-all-southeast-region-second-team-honors.aspx"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvxz3l3W6PYCC-S3SOlX24CPEAkn5FeX7fNmaBEI7WyZmhlhfOvaF8J668Qos",
-      "image_credit": "UCF Athletics",
-      "news": [
-        {
-          "url": "https://ucfknights.com/news/2026/12/09/four-tabbed-to-united-soccer-coaches-all-region-teams-from-mens-soccer",
-          "title": "Four Tabbed to United Soccer Coaches All-Region Teams from Men's Soccer",
-          "publisher": "UCF Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvxz3l3W6PYCC-S3SOlX24CPEAkn5FeX7fNmaBEI7WyZmhlhfOvaF8J668Qos"
         },
         {
-          "url": "https://www.wowktv.com/goldandbluenation/mawer-pozos-named-to-united-soccer-coaches-all-america-second-team/",
-          "title": "Mawer, Pozos named to United Soccer Coaches All-America Second Team",
-          "publisher": "WOWK 13 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcysVtiL-45sdxUqzGVMxzl41lMBrCKReXk-lnhOTiGNEwkYqnmqJXrD06z74"
-        },
-        {
-          "url": "https://daytonflyers.com/news/2026/12/9/mens-soccer-lijewski-and-seel-earn-united-soccer-coaches-all-southeast-region-second-team-honors.aspx",
-          "title": "Lijewski and Seel Earn United Soccer Coaches All- Southeast Region Second Team Honors",
-          "publisher": "University of Dayton Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDhXDW0i4XMT6wFumewlklJtGHpfPEkudjSYgZSeLab14gP9ZwilJXHd0Hzns"
-        }
-      ]
-    },
-    {
-      "query": "vanhouter vs essomba",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T23:30:00Z",
-      "related_news_urls": [
-        "https://www.skysports.com/boxing/news/13621854/da-mazion-vanhouter-us-prospect-aiming-for-heavyweight-greatness-i-m-backing-up-what-i-m-saying",
-        "https://sports.yahoo.com/video/damazion-vanhouter-reveals-what-sold-him-on-zuffa-boxing-215929991.html",
-        "https://dknetwork.draftkings.com/2026/12/11/prediction-pick-for-damazion-vanhouter-vs-michael-essomba-at-fury-aj/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp0y9Oezk8kImcpQnfLvuo9DGuvL2xVVgXkfOMDMm7ODNPVQGECQPC9i4sMag",
-      "image_credit": "Sky Sports",
-      "news": [
-        {
-          "url": "https://www.skysports.com/boxing/news/13621854/da-mazion-vanhouter-us-prospect-aiming-for-heavyweight-greatness-i-m-backing-up-what-i-m-saying",
-          "title": "Da’Mazion Vanhouter: US prospect aiming for heavyweight greatness - 'I’m backing up what I’m saying'",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp0y9Oezk8kImcpQnfLvuo9DGuvL2xVVgXkfOMDMm7ODNPVQGECQPC9i4sMag"
-        },
-        {
-          "url": "https://sports.yahoo.com/video/damazion-vanhouter-reveals-what-sold-him-on-zuffa-boxing-215929991.html",
-          "title": "Da’Mazion Vanhouter reveals what sold him on Zuffa Boxing",
+          "url": "https://sports.yahoo.com/college-football/articles/watch-mercer-vs-montana-state-215947212.html",
+          "title": "How to watch Mercer vs. Montana State for free: FCS playoffs live stream, TV channel",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxdp2xQNG5uCsyuiSOHkiADX9JtgMXEOtuFe0nI6N5wDB146FIJ0kNjwQwfK8"
-        },
-        {
-          "url": "https://dknetwork.draftkings.com/2026/12/11/prediction-pick-for-damazion-vanhouter-vs-michael-essomba-at-fury-aj/",
-          "title": "Prediction, pick for Da’Mazion Vanhouter vs. Michael Essomba at Fury-AJ",
-          "publisher": "DraftKings Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJO6cCf2HeFKqZHkBXDfnfPBoT52V-9rorEWefA0J1ByhT7GuXuo7Wcg_Rfgw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhoSry0o8CWP5XzRQrQaumm-onSKNYVDBCm0ydBUOEJUm6ZpVl4wceP6MpI30"
         }
       ]
     },
     {
-      "query": "penn state volleyball",
+      "query": "college football awards",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T00:20:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
+        "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/",
+        "https://www.pff.com/news/college-football-award-winners"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT69YlFeWttWICl2VCSw-GldwYycRCy34TgE4YVzLHJ-1pXjs6q_zZeOR4xKrs",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
+          "title": "College football awards 2026: Complete list of winners, where to watch, TV channel, start time",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT69YlFeWttWICl2VCSw-GldwYycRCy34TgE4YVzLHJ-1pXjs6q_zZeOR4xKrs"
+        },
+        {
+          "url": "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/",
+          "title": "NCAA postseason action and awards shows converge in a packed weekend on ESPN networks",
+          "publisher": "ESPN Press Room",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB4w8PA08kIoPEWQI2vUYVrInIVGy7GqxIylLQnzjvNHxhiiBDdXFXfOSzOS8"
+        },
+        {
+          "url": "https://www.pff.com/news/college-football-award-winners",
+          "title": "2026 College Football Awards: PFF’s picks for the Heisman Trophy and every major award",
+          "publisher": "PFF",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxH91tayU-XRrh7nDR32Nn3vdZwooEXNxGE2RPnTv-_SFZt9O01Mg9s8eFsoA"
+        }
+      ]
+    },
+    {
+      "query": "hilary duff",
       "approx_searches": "500+",
-      "published_at": "2026-12-11T23:30:00Z",
+      "published_at": "2026-12-12T00:20:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/nebraska/article/nebraska-volleyball-good-old-days-bob-devaney-arena-294229353/",
-        "https://journalstar.com/sports/huskers/volleyball/article_071cbddc-fcb1-56f4-88ae-6a4723c85274.html",
-        "https://www.klkntv.com/husker-volleyball-prepares-energizes-for-their-road-to-san-antonio/"
+        "https://shopping.yahoo.com/style/clothing/articles/convinced-hilary-duff-l-cool-033011141.html",
+        "https://www.usmagazine.com/shopping/news/hilary-duff-sweatpants-look-for-less/",
+        "https://ew.com/mandy-moore-honors-hilary-duff-entertainers-of-the-year-12352658"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_5gqB91Nec2MZ0rJCMjPjLjcUYmGOYBD7G53jgWTAc7Ib_oJvBTGVomipskM",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdX6W3KYMFtSl4DSkglSW7NBbAWI4KoObhrgPPtY4loLbr9DpLfn8rpB_6qBs",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://247sports.com/college/nebraska/article/nebraska-volleyball-good-old-days-bob-devaney-arena-294229353/",
-          "title": "Tom Brady, the Jonas Brothers and a reminder not to take Husker Volleyball for granted",
-          "publisher": "247Sports",
+          "url": "https://shopping.yahoo.com/style/clothing/articles/convinced-hilary-duff-l-cool-033011141.html",
+          "title": "We’re Convinced Hilary Duff’s L.A. Cool-Mom Lounge Set Looks Just Like This Comfy Amazon Find",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_5gqB91Nec2MZ0rJCMjPjLjcUYmGOYBD7G53jgWTAc7Ib_oJvBTGVomipskM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdX6W3KYMFtSl4DSkglSW7NBbAWI4KoObhrgPPtY4loLbr9DpLfn8rpB_6qBs"
         },
         {
-          "url": "https://journalstar.com/sports/huskers/volleyball/article_071cbddc-fcb1-56f4-88ae-6a4723c85274.html",
-          "title": "Just: Penn State's hype video takes aim at Nebraska — but it has to deal with Oregon first",
-          "publisher": "JournalStar.com",
+          "url": "https://www.usmagazine.com/shopping/news/hilary-duff-sweatpants-look-for-less/",
+          "title": "Hilary Duff’s Cool-Mom Shopping Outfit Includes This Elevated Sweatpant Style — Copy it for $20",
+          "publisher": "Us Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-6oS2r-glU5mRI2JhiT-29y8sUV6BXXQZvdOoRoYQ7uXXAJ0pUCbdLS1Sv5c"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMImhl0bI_VEVbhycCwowWTN-rxyOCW3GRCMqZYXAcdNwjQpEtRNIV4pY6fXg"
         },
         {
-          "url": "https://www.klkntv.com/husker-volleyball-prepares-energizes-for-their-road-to-san-antonio/",
-          "title": "Husker volleyball prepares, energizes for their road to San Antonio",
-          "publisher": "KLKN-TV",
+          "url": "https://ew.com/mandy-moore-honors-hilary-duff-entertainers-of-the-year-12352658",
+          "title": "Mandy Moore celebrates ‘gold standard’ Hilary Duff for EW’s 2026 Entertainers of the Year",
+          "publisher": "Entertainment Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWj5QS9O9QoNl_7Yx_2-hCVCbLNehM86Jit67isWlyGzJhi2J4vHp4zhSjk1I"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzrKTxUUpGCmn2gMn3ftLMuLogIIPoeqbLcPFrmO3RdBxolVbEaX2zPoLN_yU"
         }
       ]
     },
     {
-      "query": "kate middleton hairstyle transformation",
+      "query": "davey o'brien award",
       "approx_searches": "200+",
-      "published_at": "2026-12-11T23:30:00Z",
+      "published_at": "2026-12-12T00:20:00Z",
       "related_news_urls": [
-        "https://people.com/kate-middleton-debuts-haircut-ahead-christmas-service-12357283",
-        "https://www.elle.com/uk/beauty/hair/a74673720/kate-middleton-mid-length-hair-transformation-2026/",
-        "https://www.townandcountrymag.com/society/tradition/a74664530/kate-middleton-hair-december-2026-photos/"
+        "https://sports.ksl.com/ncaa/utah/devon-dampier-davey-obrien/579535",
+        "https://www.on3.com/teams/utah-utes/news/breaking-devon-dampier-wins-davey-obrien-award/",
+        "https://www.deseret.com/sports/2026/12/11/devon-dampier-wins-davey-obrien-award/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlpY0M3aAC1g4y_P40Qk4irywucr3Dp3_U86MesUXTBaYZDE67P5188KzoHCI",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo4rF9HpuzW5q0mE7pC3zJgWDJ_axrplwQpaaHRAzl3sq_pdKDeZ3XmE8vP6o",
+      "image_credit": "KSL Sports",
       "news": [
         {
-          "url": "https://people.com/kate-middleton-debuts-haircut-ahead-christmas-service-12357283",
-          "title": "Kate Middleton Debuts New Haircut Ahead of Her Christmas Carol Service",
-          "publisher": "People.com",
+          "url": "https://sports.ksl.com/ncaa/utah/devon-dampier-davey-obrien/579535",
+          "title": "Utah’s Devon Dampier wins Davey O’Brien Award as nation’s best quarterback",
+          "publisher": "KSL Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlpY0M3aAC1g4y_P40Qk4irywucr3Dp3_U86MesUXTBaYZDE67P5188KzoHCI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo4rF9HpuzW5q0mE7pC3zJgWDJ_axrplwQpaaHRAzl3sq_pdKDeZ3XmE8vP6o"
         },
         {
-          "url": "https://www.elle.com/uk/beauty/hair/a74673720/kate-middleton-mid-length-hair-transformation-2026/",
-          "title": "Kate Middleton Takes Inches Off Her Signature Hair And Debuts A Luxury Mid-Length Cut: How To Recreate It",
-          "publisher": "ELLE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC2VeF6nzMEfLM-wtASDFAvxgKm7gI4_kBLqXmXM3yUGv9Da0Ihlje1y8dGCo"
-        },
-        {
-          "url": "https://www.townandcountrymag.com/society/tradition/a74664530/kate-middleton-hair-december-2026-photos/",
-          "title": "Kate Middleton Debuts New, Shorter Hair Ahead of Her Carol Concert",
-          "publisher": "Town & Country Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmr-M2ISVxK5sQIohmM5ePnq_vGRu_jDNDnGSgaImOkbqRT14xSZKnA2QaYks"
-        }
-      ]
-    },
-    {
-      "query": "piers morgan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-11T23:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7847087/2026/12/08/fury-joshua-dana-white-eddie-hearn/",
-        "https://sports.yahoo.com/boxing/articles/shut-f-k-dana-white-220000582.html",
-        "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB68TXuFoJ32lOsFkz7asOmhUReAAkcFyfBmMIP6XzYm8JRYbK6CdI7qrCY78",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7847087/2026/12/08/fury-joshua-dana-white-eddie-hearn/",
-          "title": "Dana White, Eddie Hearn clash over Fury-Joshua: Is the fight being promoted badly? - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB68TXuFoJ32lOsFkz7asOmhUReAAkcFyfBmMIP6XzYm8JRYbK6CdI7qrCY78"
-        },
-        {
-          "url": "https://sports.yahoo.com/boxing/articles/shut-f-k-dana-white-220000582.html",
-          "title": "‘Shut the f—k up!’ Dana White storms off Piers Morgan interview after going head-to-head with rival Eddie Hearn (Video)",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdChe35FxiH-I8yTcHrq3MPJLxJ5gJaXVL1fZZBRA8IyQ8P0pUnX5MqYaa-nY"
-        },
-        {
-          "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
-          "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
-          "publisher": "Bad Left Hook",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbwAIq3gJOgn5x94aaosg3C_AXFCOUciVySZAeLv76XbY8zrnndRFrrEBLPzY"
-        }
-      ]
-    },
-    {
-      "query": "jackson cantwell",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-11T23:20:00Z",
-      "related_news_urls": [
-        "https://www.on3.com/news/miami-ot-jackson-cantwell-former-no-1-overall-recruit-plans-to-enter-ncaa-transfer-portal/",
-        "https://247sports.com/college/miami/article/source-freshman-ol-jackson-cantwell-leaving-miami-hurricanes-football-294272109/",
-        "https://www.newsbreak.com/247sports-510071/5064779126202-source-freshman-ol-jackson-cantwell-leaving-miami-program"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFoLDuL-KBfwMVS9WNqh2nkoRigHGlPGaH-qTK8CCTh9KRWixkWfISyeECvlU",
-      "image_credit": "On3",
-      "news": [
-        {
-          "url": "https://www.on3.com/news/miami-ot-jackson-cantwell-former-no-1-overall-recruit-plans-to-enter-ncaa-transfer-portal/",
-          "title": "Miami OT Jackson Cantwell, former No. 1 overall recruit, plans to enter NCAA Transfer Portal",
+          "url": "https://www.on3.com/teams/utah-utes/news/breaking-devon-dampier-wins-davey-obrien-award/",
+          "title": "BREAKING: Devon Dampier Wins Davey O'Brien Award",
           "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFoLDuL-KBfwMVS9WNqh2nkoRigHGlPGaH-qTK8CCTh9KRWixkWfISyeECvlU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5TGvzY-tmx25ZtPm6GjuP1jS5BFzOM5AMrbxJpEI7Gl0apDYa1TFnBq9HeiA"
         },
         {
-          "url": "https://247sports.com/college/miami/article/source-freshman-ol-jackson-cantwell-leaving-miami-hurricanes-football-294272109/",
-          "title": "Source: Freshman OL Jackson Cantwell leaving Miami program",
-          "publisher": "247Sports",
+          "url": "https://www.deseret.com/sports/2026/12/11/devon-dampier-wins-davey-obrien-award/",
+          "title": "Devon Dampier wins Davey O’Brien Award as nation’s best quarterback",
+          "publisher": "Deseret News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFEq3u_g3M64nYcAMkFcNpqmWNGOslJVz0ux7PMfbnE_8m5SpVEgbDYO_V7d4"
-        },
-        {
-          "url": "https://www.newsbreak.com/247sports-510071/5064779126202-source-freshman-ol-jackson-cantwell-leaving-miami-program",
-          "title": "Source: Freshman OL Jackson Cantwell leaving Miami program",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShBM9oUCqu7Y9qCpSU7iIuaV_yaxTRFWEAaNohKi-AQRnNND5aAF42wldOQOo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjqaGSDuq_o8VRPhseqVDqVuUlL0t94zV7SPchS5n5FmF3r3gQZ_fgOkxG4-A"
         }
       ]
     },
     {
-      "query": "memphis basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-11T23:20:00Z",
-      "related_news_urls": [
-        "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/09/memphis-basketball-vs-grand-canyon-preview-prediction/92883884007/",
-        "https://dailymemphian.com/article/69355/university-of-memphis-tigers-basketball-grand-canyon-preview",
-        "https://gculopes.com/news/2026/12/10/mens-basketball-grand-canyon-lopes-memphis-tigers-preview"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr8cuMPHk5IZZdIw-PxSdIhYaiE_bkHgD1c64crumdnQDJX1skv0UOhWilcxw",
-      "image_credit": "The Commercial Appeal",
-      "news": [
-        {
-          "url": "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/09/memphis-basketball-vs-grand-canyon-preview-prediction/92883884007/",
-          "title": "Will Memphis basketball find its footing vs Grand Canyon? Our prediction",
-          "publisher": "The Commercial Appeal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr8cuMPHk5IZZdIw-PxSdIhYaiE_bkHgD1c64crumdnQDJX1skv0UOhWilcxw"
-        },
-        {
-          "url": "https://dailymemphian.com/article/69355/university-of-memphis-tigers-basketball-grand-canyon-preview",
-          "title": "Memphis vs. Grand Canyon: What to know about the nonconference game",
-          "publisher": "Daily Memphian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9tIKTjWM07ksoGieV-2BP0D395dByX3LfIth-hwb_23RxpEi4VtjFTtVNyIA"
-        },
-        {
-          "url": "https://gculopes.com/news/2026/12/10/mens-basketball-grand-canyon-lopes-memphis-tigers-preview",
-          "title": "Memphis makes for moment to measure GCU progress",
-          "publisher": "Grand Canyon University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzpiNGljQcj4Piwj8cOPbtTSrEOkQvBmRuXTEd1IYU-YNiOz3myQdQnkDq7Rk"
-        }
-      ]
-    },
-    {
-      "query": "mike tyson",
+      "query": "bkfc",
       "approx_searches": "200+",
-      "published_at": "2026-12-11T23:20:00Z",
+      "published_at": "2026-12-12T00:20:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/legal/litigation/mike-tyson-defeats-lawsuit-alleging-he-ditched-deal-order-fight-jake-paul-2026-12-11/",
-        "https://www.telegraph.co.uk/news/2026/12/11/giant-talking-pigeon-lawsuit-against-mike-tyson/",
-        "https://www.aa.com.tr/en/americas/mike-tyson-wins-lawsuit-over-abandoned-2m-betting-promotion-deal/4156082"
+        "https://www.wagertalk.com/news/mma/bkfc-97-picks-predictions-odds-and-best-bets-december-11/",
+        "https://news.bet365.com/en-gb/article/how-to-watch-bkfc-hollywood-bryce-henry-vs-clay-collard-full-fight-card-live-stream-betting-odds-and-start-time/2026120815385614057",
+        "https://fightnews.com/bkfc-97-weights-from-hollywood-fl/202405"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3onkIRP2mRoZj7j7xoYECPjsr-MHi0wBFO-boiFQh98zoKPnkvF0IZMiKESQ",
-      "image_credit": "Reuters",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSj-LRm8j5yQdefIoWDhapED1zeupnptmVaeDaISv9DcFq25zZmigik9ckqObM",
+      "image_credit": "WagerTalk",
       "news": [
         {
-          "url": "https://www.reuters.com/legal/litigation/mike-tyson-defeats-lawsuit-alleging-he-ditched-deal-order-fight-jake-paul-2026-12-11/",
-          "title": "Mike Tyson defeats lawsuit alleging he ditched deal in order to fight Jake Paul",
-          "publisher": "Reuters",
+          "url": "https://www.wagertalk.com/news/mma/bkfc-97-picks-predictions-odds-and-best-bets-december-11/",
+          "title": "BKFC 97 Picks, Predictions, Odds and Best Bets December 11",
+          "publisher": "WagerTalk",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3onkIRP2mRoZj7j7xoYECPjsr-MHi0wBFO-boiFQh98zoKPnkvF0IZMiKESQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSj-LRm8j5yQdefIoWDhapED1zeupnptmVaeDaISv9DcFq25zZmigik9ckqObM"
         },
         {
-          "url": "https://www.telegraph.co.uk/news/2026/12/11/giant-talking-pigeon-lawsuit-against-mike-tyson/",
-          "title": "Mike Tyson wins £1.5m court fight over talking pigeon interview",
-          "publisher": "The Telegraph",
+          "url": "https://news.bet365.com/en-gb/article/how-to-watch-bkfc-hollywood-bryce-henry-vs-clay-collard-full-fight-card-live-stream-betting-odds-and-start-time/2026120815385614057",
+          "title": "How to watch BKFC Hollywood: Bryce Henry vs Clay Collard - Full fight card, live stream, betting odds and start time",
+          "publisher": "news.bet365.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTTXBxr_dkMaY7BprrVzm8exLNJqXXXUM6gOuSWXXeAkzQgk1-6-2nT7HkDzI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwL-3FT0zmtWD2aPFrVEQ5q6N4sTeWvixIqM-f5yPyIsAV0bKV7IomhT6qkOY"
         },
         {
-          "url": "https://www.aa.com.tr/en/americas/mike-tyson-wins-lawsuit-over-abandoned-2m-betting-promotion-deal/4156082",
-          "title": "Mike Tyson wins lawsuit over abandoned $2M betting promotion deal",
-          "publisher": "Anadolu Ajansı",
+          "url": "https://fightnews.com/bkfc-97-weights-from-hollywood-fl/202405",
+          "title": "Boxing News: BKFC 97 Weights From Hollywood, FL » December 11, 2026",
+          "publisher": "FightNews",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuOq82DH8TXQm7ILshXDJVZHewGYzBJFnMlGP_jRPdXYI_qdPfjH7d8nTiQoI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtwkQmkXJTdEa7IrarLd32CxcHd90U2oOebS2i9wqAITfUQ4gFEx6_GkSbsa0"
         }
       ]
     },
     {
-      "query": "islanders vs hurricanes",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-11T23:10:00Z",
+      "query": "sebastian stan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T00:20:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-11-2026",
-        "https://www.newsday.com/sports/columnists/andrew-gross/islanders-hurricanes-tsashc8k",
-        "https://sports.yahoo.com/nhl/articles/hurricanes-brandon-bussi-knack-tormenting-194350385.html"
+        "https://variety.com/2026/film/news/batman-2-chronological-order-filming-sebastian-1236972447/",
+        "https://www.yahoo.com/entertainment/movies/articles/batman-part-ii-sebastian-stan-172937558.html",
+        "https://www.cbr.com/the-batman-2-shooting-chronological-order-sebastian-stan/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLeghwWM6RPkA3rbf6MTfrsvMBkTapKtntR96ml5UnJpk2QC8qB5VnkXtqB6E",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjmjdz7onAnessHEHLyZYHdJ_HwI7q9g-aL6EdBjDL-sW4bN8Gszv76PU5KcQ",
+      "image_credit": "Variety",
       "news": [
         {
-          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-11-2026",
-          "title": "NHL On Tap: Canes host Isles, seek to join elite company",
-          "publisher": "NHL.com",
+          "url": "https://variety.com/2026/film/news/batman-2-chronological-order-filming-sebastian-1236972447/",
+          "title": "‘The Batman 2’ Was Filmed in Chronological Order, Says Sebastian Stan: ‘It’s a Lot Harder Than I Thought’",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLeghwWM6RPkA3rbf6MTfrsvMBkTapKtntR96ml5UnJpk2QC8qB5VnkXtqB6E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjmjdz7onAnessHEHLyZYHdJ_HwI7q9g-aL6EdBjDL-sW4bN8Gszv76PU5KcQ"
         },
         {
-          "url": "https://www.newsday.com/sports/columnists/andrew-gross/islanders-hurricanes-tsashc8k",
-          "title": "Andrew Gross: In Hurricanes, Islanders see everything they want to be",
-          "publisher": "Newsday",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/batman-part-ii-sebastian-stan-172937558.html",
+          "title": "The Batman Part II Update: Sebastian Stan Reveals What Makes Filming DC Movie So Challenging",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmeaNQokk736vEZR34UE1f2X_L7T6iS6K4hICRnxZkigoa80Ph5gyV03N5b-w"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQIHHOymbbnsEsylgsk2QGAPI0p9IeLpSvdSZWRiEUsjDn3SvHiKSbGTWzL84"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/hurricanes-brandon-bussi-knack-tormenting-194350385.html",
-          "title": "Hurricanes’ Brandon Bussi Has a Knack for Tormenting His Hometown Teams",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.cbr.com/the-batman-2-shooting-chronological-order-sebastian-stan/",
+          "title": "The Batman 2 Breaks Hollywood Norms With Rare, \"Hard to Do\" Filming Approach",
+          "publisher": "Comic Book Resources",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlGzFu--XB3dDjj174w2ujLp_KgaB2cl_s0pLHdTOXUFctMR6Ksp4V0qRF4xU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU9lTLdIWcVjKTJWMVGQYKkwx5vDs1dUmVkzs7P8HDPzsN3PELUXrGdyZ8KsM"
         }
       ]
     }
