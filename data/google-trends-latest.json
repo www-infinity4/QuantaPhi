@@ -3,17 +3,316 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T06:01:52.376743Z",
+  "checked_at": "2026-12-12T06:41:54.280932Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "melania trump",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:20:00Z",
+      "related_news_urls": [
+        "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12",
+        "https://www.thedailybeast.com/donald-and-melania-trumps-marital-tension-boils-over-on-live-tv",
+        "https://www.washingtontimes.com/news/2026/dec/11/watch-president-trump-melania-host-congressional-ball-show-white/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAIwJkt0Qvf5uc3Dcl446ac4zoa5Ul2_4ILboDc-8rgGAzWdzWrwnUAgZFglQ",
+      "image_credit": "Business Insider",
+      "news": [
+        {
+          "url": "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12",
+          "title": "Trump Calls Melania Trump a 'Difficult Woman' at White House Event",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAIwJkt0Qvf5uc3Dcl446ac4zoa5Ul2_4ILboDc-8rgGAzWdzWrwnUAgZFglQ"
+        },
+        {
+          "url": "https://www.thedailybeast.com/donald-and-melania-trumps-marital-tension-boils-over-on-live-tv",
+          "title": "Trump and Melania’s Marital Tension Boils Over on Live TV",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTmwLRTAWAVHUiZNJc_W33JlveflzxbNDvpFCuJqK5g5lSIIL9ful2qbDZpg8"
+        },
+        {
+          "url": "https://www.washingtontimes.com/news/2026/dec/11/watch-president-trump-melania-host-congressional-ball-show-white/",
+          "title": "WATCH: President Trump and Melania host Congressional Ball, preview White House ballroom",
+          "publisher": "Washington Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9ieTxf_ylfPK3T5I8xH-dps0-MekRqXuGEUOKJWbNLXTlk3lPIdeS64FEuxg"
+        }
+      ]
+    },
+    {
+      "query": "crwv",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T06:20:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/investors-smell-trouble-IJRlDyi7QiSBAA2Sfk9Q",
+        "https://finance.yahoo.com/markets/stocks/articles/coreweave-comeback-candidate-2027-130502644.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvBFjyJFNyldd6f1PIjFW_wTv20DZzeCf7efogC4tkY1qT3lCgz2xFWRiQJZ0",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
+          "title": "The CoreWeave panic is overdone. Here's why",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvBFjyJFNyldd6f1PIjFW_wTv20DZzeCf7efogC4tkY1qT3lCgz2xFWRiQJZ0"
+        },
+        {
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/investors-smell-trouble-IJRlDyi7QiSBAA2Sfk9Q",
+          "title": "Investors Smell Trouble",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL5OjCOOJ_DxUoogygATHkAw-5VUrtDxyHga_zjG2jhh4EIVnEluaAmmO1gX4"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-comeback-candidate-2027-130502644.html",
+          "title": "Is CoreWeave a Comeback Candidate for 2027?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf8N1ViXt7xqF9LLgCFJta-zhdzP2N8uVrs0VZmEDTvhvMksqEMnAPl3ffxMA"
+        }
+      ]
+    },
+    {
+      "query": "julia louis-dreyfus",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:10:00Z",
+      "related_news_urls": [
+        "https://www.women.com/2340352/quote-of-the-day-julia-louis-dreyfus-push-the-worry-down-pull-spanx-up/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpqcKxTB6p2KR8xWUlYJajxj8hRSwt-rvcHzmlS9ZodQAjxmuBVv7fwOz07C4",
+      "image_credit": "Women.com",
+      "news": [
+        {
+          "url": "https://www.women.com/2340352/quote-of-the-day-julia-louis-dreyfus-push-the-worry-down-pull-spanx-up/",
+          "title": "Quote Of The Day By Julia Louis-Dreyfus: 'I Try To Push The Worry Down And...'",
+          "publisher": "Women.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpqcKxTB6p2KR8xWUlYJajxj8hRSwt-rvcHzmlS9ZodQAjxmuBVv7fwOz07C4"
+        }
+      ]
+    },
+    {
+      "query": "ivar stenberg",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/",
+        "https://www.nhl.com/video/sjs-pit-stenberg-scores-ppg-against-sergey-murashov-6409357224112",
+        "https://www.fantasypros.com/nhl/news/625948/ivar-stenberg-finds-back-net-wednesdays-loss-to-kings.php"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ5X-CmkuLiCbzGRbWx1bEZ5XwNgQaf-PqdNJlyj_I5G4j8fZuF2xcBwSobDA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/",
+          "title": "How the Sharks’ Ivar Stenberg is playing his way into the Calder Trophy conversation",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ5X-CmkuLiCbzGRbWx1bEZ5XwNgQaf-PqdNJlyj_I5G4j8fZuF2xcBwSobDA"
+        },
+        {
+          "url": "https://www.nhl.com/video/sjs-pit-stenberg-scores-ppg-against-sergey-murashov-6409357224112",
+          "title": "Stenberg's power-play tally",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBeXOjoJq2zgMb_9yUg4K32oSiQptEBVIXH2CSmBynx-u_8WesiIkiJ9pAjyM"
+        },
+        {
+          "url": "https://www.fantasypros.com/nhl/news/625948/ivar-stenberg-finds-back-net-wednesdays-loss-to-kings.php",
+          "title": "Ivar Stenberg finds back of net in Wednesday's loss to Kings",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHlGzpvLXeEStTRbJu6v-Drh6hCV27d5WFVelTAvSSh571q4RQghxIBlA57Qc"
+        }
+      ]
+    },
+    {
+      "query": "chase hooper",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:10:00Z",
+      "related_news_urls": [
+        "https://www.ufc.com/news/chris-padilla-ready-to-steal-the-show-ufc-335",
+        "https://sports.yahoo.com/mma/articles/chris-padilla-vs-chase-hooper-142348231.html",
+        "https://twsn.net/2026/12/10/chris-padilla-will-finish-chase-hooper-at-ufc-335-breakdown-odds-and-picks"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxi19J3s2t5gotZs-TuVdJVIJjwvQh1YPtVg0iJRZP1q2BYDgUfBs5GWVcllI",
+      "image_credit": "UFC.com",
+      "news": [
+        {
+          "url": "https://www.ufc.com/news/chris-padilla-ready-to-steal-the-show-ufc-335",
+          "title": "Chris Padilla | Ready To Steal The Show",
+          "publisher": "UFC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxi19J3s2t5gotZs-TuVdJVIJjwvQh1YPtVg0iJRZP1q2BYDgUfBs5GWVcllI"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/articles/chris-padilla-vs-chase-hooper-142348231.html",
+          "title": "Chris Padilla vs. Chase Hooper prediction, odds, pick for UFC 335",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR44o7ArlnaTGh7nZo5TJ_iGcU3fD4e8hLRh6eoV5j0hEAVLroMyJ5Ay-KcG8Q"
+        },
+        {
+          "url": "https://twsn.net/2026/12/10/chris-padilla-will-finish-chase-hooper-at-ufc-335-breakdown-odds-and-picks",
+          "title": "Chris Padilla Will Finish Chase Hooper at UFC 335: Breakdown, Odds and Picks",
+          "publisher": "TWSN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOsXnfoUH1rAqTf0chbAiu_B5XtfhvdaU7gV4ue5bFWLpQfcLFaqC4XaxTUPI"
+        }
+      ]
+    },
+    {
+      "query": "cloud gaming",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:10:00Z",
+      "related_news_urls": [
+        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required",
+        "https://abcnews.com/video/138811887/",
+        "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbDA9w29OQ6-Juyku-Dan2j3Evrj_C6JrUl-J9doQ5NJhCff1r8k-_gatoHBI",
+      "image_credit": "samsung.com",
+      "news": [
+        {
+          "url": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required",
+          "title": "Grand Theft Auto VI Now Playable on Samsung Smart TVs – No Console Required",
+          "publisher": "samsung.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbDA9w29OQ6-Juyku-Dan2j3Evrj_C6JrUl-J9doQ5NJhCff1r8k-_gatoHBI"
+        },
+        {
+          "url": "https://abcnews.com/video/138811887/",
+          "title": "Video Xbox unveiling alternative way to play 'GTA VI' without a console",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQRh_W7ARteTHaNdY85QncPVFqx9aiSNCV5167te9L1zdL9R-9h6nsuZp_-rE"
+        },
+        {
+          "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+          "title": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
+          "publisher": "XBOX Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvJLazt_Gsd3aeWuXVyrWhlKRLr91217yAereMatpXKK7e8M1yddYhftApbAk"
+        }
+      ]
+    },
+    {
+      "query": "solo leveling season 3 release date",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:10:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66143148/?ref_=ttnw_art_perm",
+        "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/",
+        "https://www.limapagi.id/en/baek-miho-suho-love-interest"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkBolbZmao93wqgScM5Xy0dWcD73CGxAy8FRJ2AK0lvXKA1pMeUkx-w_s4MLs",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66143148/?ref_=ttnw_art_perm",
+          "title": "Solo Leveling: Ragnarok Unveils Earth's New Strongest Fighting Duo",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkBolbZmao93wqgScM5Xy0dWcD73CGxAy8FRJ2AK0lvXKA1pMeUkx-w_s4MLs"
+        },
+        {
+          "url": "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/",
+          "title": "Solo Leveling: Ragnarok Confirms Cha Haein's Replacement for Season 3",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYLmSD6y4kcJlAM66Ph9Btb7G6FV_nRQi3T6mYVspNb45jAWg305dxucwIkYY"
+        },
+        {
+          "url": "https://www.limapagi.id/en/baek-miho-suho-love-interest",
+          "title": "Solo Leveling Ragnarok Introduces Baek Miho as Suho's Love Interest",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlWcvcJxLxxzzvSHZwm1aiw-ToWDdlp97bwqCZTuwn_5qtrAxoiVxjwHjVmho"
+        }
+      ]
+    },
+    {
+      "query": "cam newton",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:00:00Z",
+      "related_news_urls": [
+        "https://www.clevelandbrowns.com/news/browns-vs-falcons-how-to-watch-listen-live-stream",
+        "https://www.nytimes.com/athletic/7853233/2026/12/11/kevin-stefanski-falcons-browns-week-14/",
+        "https://www.thefalcoholic.com/atlanta-falcons-odds/99228/falcons-vs-browns-predictions-week-14-picks"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPor9fN-sebJy1Tyq96uGoA-WhO9wSOZxeqC7Z3DYpwM3yir8-U66oxWOgmMw",
+      "image_credit": "Cleveland Browns",
+      "news": [
+        {
+          "url": "https://www.clevelandbrowns.com/news/browns-vs-falcons-how-to-watch-listen-live-stream",
+          "title": "Browns vs. Falcons: How to Watch, Listen & Live Stream",
+          "publisher": "Cleveland Browns",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPor9fN-sebJy1Tyq96uGoA-WhO9wSOZxeqC7Z3DYpwM3yir8-U66oxWOgmMw"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7853233/2026/12/11/kevin-stefanski-falcons-browns-week-14/",
+          "title": "A cool reception awaits Kevin Stefanski, Falcons in Cleveland. Who’ll get the last laugh? - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAzMKUMH3Qpqq3fumFrbY1ivm-gTKQbJDIwoJo1yJ-lnInamLCkHdcggU-SWk"
+        },
+        {
+          "url": "https://www.thefalcoholic.com/atlanta-falcons-odds/99228/falcons-vs-browns-predictions-week-14-picks",
+          "title": "NFL predictions: Can Andy Dalton spark Falcons over Browns?",
+          "publisher": "The Falcoholic",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8QUa45dLk3DmVpeBMh__0kodurfgMyHDYy6Bmk5t-pdeEV1E5BFzZRcw-H30"
+        }
+      ]
+    },
+    {
+      "query": "toys",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:00:00Z",
+      "related_news_urls": [
+        "https://santamariatimes.com/marine-corps-toys-for-tots-distributes-christmas-gifts-to-santa-maria-families-friday-photos/collection_299106a8-65b1-4ebe-9357-6728deedc5e4.html",
+        "https://www.crossroadstoday.com/video/holiday-toy-drive-needs-community-donations-to-reach-local-kids/video_ce193169-7a64-5cf3-b699-0712b6780a51.html",
+        "https://www.wdam.com/2026/12/12/toys-tots-continues-collecting-donations-children-laurel/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx09BpCIQpgHyNpQfl0nKmXlAjFoZcVdaQweJXFlMz0sM2bXOu8iOV5UUQLwk",
+      "image_credit": "Santa Maria Times",
+      "news": [
+        {
+          "url": "https://santamariatimes.com/marine-corps-toys-for-tots-distributes-christmas-gifts-to-santa-maria-families-friday-photos/collection_299106a8-65b1-4ebe-9357-6728deedc5e4.html",
+          "title": "Marine Corps Toys for Tots distributes Christmas gifts to Santa Maria Families Friday | Photos",
+          "publisher": "Santa Maria Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx09BpCIQpgHyNpQfl0nKmXlAjFoZcVdaQweJXFlMz0sM2bXOu8iOV5UUQLwk"
+        },
+        {
+          "url": "https://www.crossroadstoday.com/video/holiday-toy-drive-needs-community-donations-to-reach-local-kids/video_ce193169-7a64-5cf3-b699-0712b6780a51.html",
+          "title": "Holiday toy drive needs community donations to reach local kids",
+          "publisher": "crossroadstoday.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXphkBETaP8q28XBVGoq8um8VI1KIwoL7CEmrnLSdkYRbS3dt7_3WbyO3aqgc"
+        },
+        {
+          "url": "https://www.wdam.com/2026/12/12/toys-tots-continues-collecting-donations-children-laurel/",
+          "title": "Toys for Tots continues collecting donations for children in Laurel",
+          "publisher": "WDAM-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSfB-GkPiS63upbucvkrSiG-AK97_xepC7KRRaB7rqnQhtztP7us7xQhSWvb0"
+        }
+      ]
+    },
     {
       "query": "port",
       "approx_searches": "200+",
       "published_at": "2026-12-12T05:40:00Z",
       "related_news_urls": [
         "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
-        "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
-        "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/"
+        "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
+        "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxkr1IG-aTUayJsssF6te02kobZEURafK2yDYsMmxocqCO-PPueAiX9qJiDMY",
       "image_credit": "Al Jazeera",
@@ -26,317 +325,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxkr1IG-aTUayJsssF6te02kobZEURafK2yDYsMmxocqCO-PPueAiX9qJiDMY"
         },
         {
-          "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
-          "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlnKTGo_qFtXIWuEyuJrJ-o7Fh5po8R14WSQVenILnFuosQQ1xrRt0sd_ptZ0"
-        },
-        {
           "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
           "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQDVbEWwpmvPTyg5NPdIHnmUFrqq3Eft_Oh-1QfS5rjR2WK2kzRGlfdQRI9sY"
-        }
-      ]
-    },
-    {
-      "query": "izzy moreno",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T05:30:00Z",
-      "related_news_urls": [
-        "https://www.newsbreak.com/ewrestlingnews-335779906/5057285513752-izzy-moreno-bayley-superfan-putting-wrestling-career-on-the-line"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz2tPTQTVMI6I4TUc2CLjmHxKoAM5BwnWhdRoOTfz8BH50aMSRjVyuuNgDD0E",
-      "image_credit": "NewsBreak: Local News & Alerts",
-      "news": [
-        {
-          "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5057285513752-izzy-moreno-bayley-superfan-putting-wrestling-career-on-the-line",
-          "title": "Izzy Moreno (Bayley Superfan) Putting Wrestling Career On The Line",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz2tPTQTVMI6I4TUc2CLjmHxKoAM5BwnWhdRoOTfz8BH50aMSRjVyuuNgDD0E"
-        }
-      ]
-    },
-    {
-      "query": "you deserve each other",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T05:20:00Z",
-      "related_news_urls": [
-        "https://people.com/you-deserve-each-other-author-sarah-hogle-criticizes-upcoming-movie-adaptation-12368648",
-        "https://www.hollywoodreporter.com/movies/movie-features/you-deserve-each-other-author-film-not-true-adaptation-1236774980/",
-        "https://variety.com/2026/film/news/you-deserve-each-other-trailer-penn-badgley-meghann-fahy-1236969775/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoi0SQiFaZis-nR6p3rO80w5HIHeEbwFmm-DTbjLYK_-hmGgBwuUSxXQ8VCIk",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/you-deserve-each-other-author-sarah-hogle-criticizes-upcoming-movie-adaptation-12368648",
-          "title": "‘You Deserve Each Other’ Author Sarah Hogle Says Upcoming Movie ‘Is Not a True Adaptation’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoi0SQiFaZis-nR6p3rO80w5HIHeEbwFmm-DTbjLYK_-hmGgBwuUSxXQ8VCIk"
         },
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/you-deserve-each-other-author-film-not-true-adaptation-1236774980/",
-          "title": "‘You Deserve Each Other’ Author Sarah Hogle Says Prime Video Adaptation Is “Not a True Adaptation”: “Almost Everything of Mine Was Erased”",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIwMwNuZjbOUXEGk1pSI_kRy1yZ7lnuVTGsIhU51vtV-A3iDXIunMYCBkXeag"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/you-deserve-each-other-trailer-penn-badgley-meghann-fahy-1236969775/",
-          "title": "'You Deserve Each Other' Trailer: Penn Badgley, Meghann Fahy Star",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzQM3k7RB_PX_m1QyZVdDzlH1vl71vQftN8sIdky9dcP_gYcKrf0j9JwoK3Ks"
-        }
-      ]
-    },
-    {
-      "query": "guardians of the galaxy",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T05:20:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/guardians-galaxy-return-annihilators-team-powerful/",
-        "https://www.esquire.com/entertainment/movies/a74633258/marvel-nova-michael-waldron/",
-        "https://movieweb.com/nova-movie-director-michael-waldron/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5TOmrs_yJSxpooGCACwGFSVMznqt__plve_QFsNwiGBGAp7MSzxmZbof5aQI",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/guardians-galaxy-return-annihilators-team-powerful/",
-          "title": "Guardians Of The Galaxy's Most Powerful Team Officially Returns With Epic New Release",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5TOmrs_yJSxpooGCACwGFSVMznqt__plve_QFsNwiGBGAp7MSzxmZbof5aQI"
-        },
-        {
-          "url": "https://www.esquire.com/entertainment/movies/a74633258/marvel-nova-michael-waldron/",
-          "title": "Esquire Exclusive: Michael Waldron Will Launch Marvel Back into Space as the Director of Nova",
-          "publisher": "Esquire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzgUaBzhCd80BJyuWERCdHPeIJME9ENB_tr5zWXWa4hJRBac634OOGPfshSOM"
-        },
-        {
-          "url": "https://movieweb.com/nova-movie-director-michael-waldron/",
-          "title": "New 'Guardians of the Galaxy' Spin-Off Movie Confirms MCU Director Ahead of 'Avengers: Doomsday'",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4uNM2wN9vK-q7zwkMcBq0WhNyoIwG-PVos2CetA-3uoQSS4U2Qm9WsDgvxvo"
-        }
-      ]
-    },
-    {
-      "query": "timothee chalamet",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T05:00:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/",
-        "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
-        "https://www.yahoo.com/entertainment/movies/articles/timoth-e-chalamet-reunites-call-013754191.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgv0NVakSQmTmHwxZtjQClBEkfpDLxnEr84IgkYBmVZOiEibxPOwBDO8-jTk0",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/",
-          "title": "Universal In Talks For Hot Package ‘Five Decembers’ Reuniting Timothée Chalamet And Luca Guadagnino",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgv0NVakSQmTmHwxZtjQClBEkfpDLxnEr84IgkYBmVZOiEibxPOwBDO8-jTk0"
-        },
-        {
-          "url": "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
-          "title": "Timothée Chalamet and Luca Guadagnino to Reunite for Pearl Harbor Drama ‘Five Decembers’ with Universal in Talks",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHjV5xKSxsyGTqsCJzwFC804biltQ5GVPxcLw4C9QusRktzlXrk7lt5AOlnHI"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/timoth-e-chalamet-reunites-call-013754191.html",
-          "title": "Timothée Chalamet Reunites With His 'Call Me By Your Name' Director for a New Detective Movie",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvf2N9nn-S_FvmP6IXh3akg7dprweWsG9-u33bvOzC_kGvSMrgCDQ_4llPLrQ"
-        }
-      ]
-    },
-    {
-      "query": "serbia",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T05:00:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/serbia-presidential-election-candidate-radomir-saicic-students-d0065cb406580c05ec428bf7448de0ea",
-        "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991",
-        "https://www.shorelinemedia.net/ludington_daily_news/videos/serbias-presidential-favorite-radomir-saicic-says-he-wants-to-restore-stability/video_910d2e7a-0dcd-5f0b-9df2-aafc84aefb50.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrekIx8qvPX6skpgiNSPUnRR3TlwYZm_jMq6upaSzxSEYNyCIY_VoIwnCoLwk",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/serbia-presidential-election-candidate-radomir-saicic-students-d0065cb406580c05ec428bf7448de0ea",
-          "title": "Exclusive: Student presidential favorite Radomir Saicic says he wants to restore Serbia’s stability",
+          "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
+          "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
           "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrekIx8qvPX6skpgiNSPUnRR3TlwYZm_jMq6upaSzxSEYNyCIY_VoIwnCoLwk"
-        },
-        {
-          "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991",
-          "title": "Serbia: Post-Vucic presidential election campaign lacks the spark and buzz of the recent general election",
-          "publisher": "DW.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4BHHuk8F4ZSXtgkMjPHRXzLXZnOoN8CIvFDZGJJkBxaEE2IUFkJqAzhJiF84"
-        },
-        {
-          "url": "https://www.shorelinemedia.net/ludington_daily_news/videos/serbias-presidential-favorite-radomir-saicic-says-he-wants-to-restore-stability/video_910d2e7a-0dcd-5f0b-9df2-aafc84aefb50.html",
-          "title": "Serbia's presidential favorite Radomir Saicic says he wants to restore stability",
-          "publisher": "Shoreline Media Group",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSv93PBH5VXx36tQeAkgww1C9ZGS3_gPogp2V4zzRL7El_47EpahRsnwC4NLgQ"
-        }
-      ]
-    },
-    {
-      "query": "arrest",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T04:50:00Z",
-      "related_news_urls": [
-        "https://www.wfsb.com/2026/12/11/hamden-police-give-update-quinnipiac-university-hoax-threat/",
-        "https://www.nbcconnecticut.com/news/local/hamden-police-to-provide-update-on-quinnipiac-university-swatting-incident/3804724/",
-        "https://www.fox61.com/article/news/local/new-haven-county/hamden/hamden-police-make-arrest-connection-with-quinnipiac-university-lockdown/520-fc1c3908-7f70-4fd1-81f1-50f2de608a45"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs3K5z4s1Fx_J0BlOV4IxH2HIFe7GAcP2U7ww_foLmWZMD9VLLyTvdCae9hJg",
-      "image_credit": "WFSB",
-      "news": [
-        {
-          "url": "https://www.wfsb.com/2026/12/11/hamden-police-give-update-quinnipiac-university-hoax-threat/",
-          "title": "Former student arrested in connection with Quinnipiac University threat hoax",
-          "publisher": "WFSB",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs3K5z4s1Fx_J0BlOV4IxH2HIFe7GAcP2U7ww_foLmWZMD9VLLyTvdCae9hJg"
-        },
-        {
-          "url": "https://www.nbcconnecticut.com/news/local/hamden-police-to-provide-update-on-quinnipiac-university-swatting-incident/3804724/",
-          "title": "Ex-Quinnipiac student arrested, accused of distributing AI photo of armed person on campus",
-          "publisher": "NBC Connecticut",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyWawCrH56Ihf7yINyThtyk_5TyE6U3p9JTq3UA-7iaO3by3Cb3MtDSuJ4VOw"
-        },
-        {
-          "url": "https://www.fox61.com/article/news/local/new-haven-county/hamden/hamden-police-make-arrest-connection-with-quinnipiac-university-lockdown/520-fc1c3908-7f70-4fd1-81f1-50f2de608a45",
-          "title": "Hamden police make arrest in connection with Quinnipiac University lockdown",
-          "publisher": "fox61.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGu-MktD6jNQ7zYKYS3LJRv3xaE_02v2R-ujD3rk0Kto4qeXGMtl4CRQ_Tmx8"
-        }
-      ]
-    },
-    {
-      "query": "temporary protected status",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T04:50:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/10/politics/trump-urges-supreme-court-to-halt-tps-for-venezuelans",
-        "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
-        "https://thehill.com/regulation/court-battles/6273317-temporary-protected-status-venezuela-supreme-court/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMbvCWBTV1hYOIWkuYWseRrCheasOU-HcuXr1QwTxCJHj-bud_10q8FoQcWAs",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/10/politics/trump-urges-supreme-court-to-halt-tps-for-venezuelans",
-          "title": "Supreme Court allows Trump to continue blocking protections for Venezuelans",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMbvCWBTV1hYOIWkuYWseRrCheasOU-HcuXr1QwTxCJHj-bud_10q8FoQcWAs"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
-          "title": "Supreme Court temporarily halts order to reinstate deportation protections for some Venezuelan migrants",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_KdcCmgF334aOgh2qEPfhIWzPpIj20mu9F0JpnyzNDtrGZiWZAydeVTM6mq0"
-        },
-        {
-          "url": "https://thehill.com/regulation/court-battles/6273317-temporary-protected-status-venezuela-supreme-court/",
-          "title": "‘Enough is enough’: DOJ brings Venezuela TPS fight back to Supreme Court",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDSZiZKCwNBIr3aLVVnqc6CJ69Pheog26HGAKOniOI5qMNvmfKjLInMRGSjdc"
-        }
-      ]
-    },
-    {
-      "query": "howe oklahoma police resign",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T04:50:00Z",
-      "related_news_urls": [
-        "https://www.5newsonline.com/article/news/local/entire-howe-police-department-resigns-amid-backlash-over-controversial-traffic-stop-arrest/527-e7ff6d5c-f8e2-46f3-89a6-c16bc30746ae",
-        "https://www.cbs19.tv/article/news/nation-world/entire-oklahoma-police-department-resigns-controversial-traffic-stop/507-bc7aa893-b48b-47da-bc56-fc69aa09daa5",
-        "https://ktul.com/newsletter-daily/71-year-old-facing-charges-following-taser-incident-during-leflore-county-traffic-stop-12-10-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgtnyW0VbsNtHKeyNrCHxtQYnLlH0GjI3965fC-I67qET5DH3eel-Qtldhc3A",
-      "image_credit": "5newsonline.com",
-      "news": [
-        {
-          "url": "https://www.5newsonline.com/article/news/local/entire-howe-police-department-resigns-amid-backlash-over-controversial-traffic-stop-arrest/527-e7ff6d5c-f8e2-46f3-89a6-c16bc30746ae",
-          "title": "Entire Howe Police Department resigns amid backlash over controversial traffic stop",
-          "publisher": "5newsonline.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgtnyW0VbsNtHKeyNrCHxtQYnLlH0GjI3965fC-I67qET5DH3eel-Qtldhc3A"
-        },
-        {
-          "url": "https://www.cbs19.tv/article/news/nation-world/entire-oklahoma-police-department-resigns-controversial-traffic-stop/507-bc7aa893-b48b-47da-bc56-fc69aa09daa5",
-          "title": "Entire Oklahoma police department resigns amid backlash over controversial traffic stop",
-          "publisher": "cbs19.tv",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE0vhrsrloGf_vWVZ0LTHsp7l7X-iatW1iEwDL8AUMlfkcm_GyyGlJFDHCNgs"
-        },
-        {
-          "url": "https://ktul.com/newsletter-daily/71-year-old-facing-charges-following-taser-incident-during-leflore-county-traffic-stop-12-10-2026",
-          "title": "71-year-old facing charges following Taser incident during LeFlore County traffic stop",
-          "publisher": "KTUL",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsiSXxM5YgAPBJRFENoafMU0gKqW_EicJKrkec8x3dcWIYRKml71xhUxwYXMI"
-        }
-      ]
-    },
-    {
-      "query": "la granja vip",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T04:50:00Z",
-      "related_news_urls": [
-        "https://www.tvazteca.com/aztecauno/la-granja-vip/tu-decides-ya-puedes-votar-para-al-granjero-que-va-al-duelo-tendra-la-oportunidad-de-convertirse-en-el-segundo-finalista/",
-        "https://www.infobae.com/video/entretenimiento-mexico/un-cantante-de-narcocorridos-podria-ganar-la-mansion-vip-un-investigador-renuncia-a-televisa-en-quien-es-la-mascara-y-este-es-el-polemico-primer-finalista-para-la-granja-segunda-temporada/lyoxttfr/",
-        "https://www.elfinanciero.com.mx/entretenimiento/2026/12/06/quien-es-el-primer-finalista-de-la-granja-vip-2026/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpVGmSo5DpEll4zER73zgyT1fogfQjzsCi4F4NwrQ5riLNjo2lFVZT1uCD2Uo",
-      "image_credit": "TV Azteca",
-      "news": [
-        {
-          "url": "https://www.tvazteca.com/aztecauno/la-granja-vip/tu-decides-ya-puedes-votar-para-al-granjero-que-va-al-duelo-tendra-la-oportunidad-de-convertirse-en-el-segundo-finalista/",
-          "title": "La Granja VIP: Ya puedes VOTAR por el Granjero que va al Duelo; tendrá la oportunidad de convertirse en el Segundo Finalista",
-          "publisher": "TV Azteca",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpVGmSo5DpEll4zER73zgyT1fogfQjzsCi4F4NwrQ5riLNjo2lFVZT1uCD2Uo"
-        },
-        {
-          "url": "https://www.infobae.com/video/entretenimiento-mexico/un-cantante-de-narcocorridos-podria-ganar-la-mansion-vip-un-investigador-renuncia-a-televisa-en-quien-es-la-mascara-y-este-es-el-polemico-primer-finalista-para-la-granja-segunda-temporada/lyoxttfr/",
-          "title": "Un cantante de narcocorridos podría ganar La Mansión VIP, un investigador renuncia a Televisa en ¿Quién es la Máscara? y este es el polémico primer finalista para La Granja segunda",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCNuyTOqPDJApaaVjI8bn7EnKYwU3YMOiiaqtToZNIdaYE6GNxou6qNc9a77I"
-        },
-        {
-          "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/06/quien-es-el-primer-finalista-de-la-granja-vip-2026/",
-          "title": "Primer finalista en ‘La Granja VIP 2026’: ¿Qué pasó en la gala donde ingresaron 6 granjeros más?",
-          "publisher": "El Financiero",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4rkEcbyUaX2ozuxB7J02ZkUGQwKbaazJZGk1CtcPKazlOloVEua3ypqLGw-E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlnKTGo_qFtXIWuEyuJrJ-o7Fh5po8R14WSQVenILnFuosQQ1xrRt0sd_ptZ0"
         }
       ]
     }
