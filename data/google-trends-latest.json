@@ -3,153 +3,258 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T01:33:47.036255Z",
+  "checked_at": "2026-12-12T02:01:44.008269Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "sandra bullock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T01:20:00Z",
+      "query": "paul george",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T01:40:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/melissa-mccarthys-disaster-first-time-181805390.html",
-        "https://www.imdb.com/news/ni66146452/?ref_=int_nwr_2",
-        "https://demokratis.co.id/en/mccarthy-bullock-first-meeting"
+        "https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup",
+        "https://www.nba.com/news/butler-bulldogs-practice-at-celtics-facility-in-boston",
+        "https://www.nytimes.com/athletic/7852761/2026/12/11/celtics-brad-stevens-hinkle-fieldhouse-nba-cup/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr0ruY1Yq0DrdlQMy5J0ByVvihqtp_rkpYfMkvZeXpRA6DlIL80F1iBeNRHVc",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1gLw4TTlezrPWej8UnGNOD2IGTfGFnVabh29WbREPM-A17p-14T40HSWO1KM",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup",
+          "title": "Celtics' Brad Stevens happy to return to Butler for NBA Cup Final",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1gLw4TTlezrPWej8UnGNOD2IGTfGFnVabh29WbREPM-A17p-14T40HSWO1KM"
+        },
+        {
+          "url": "https://www.nba.com/news/butler-bulldogs-practice-at-celtics-facility-in-boston",
+          "title": "Butler Bulldogs swap spots with Celtics, who play at Hinkle Fieldhouse tonight",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTObEFuUGI0gw7ZZdTpgPAN1S00czZLDSNUSRpYHbBYGtaTgvUaKoNVhIJ_ZWE"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7852761/2026/12/11/celtics-brad-stevens-hinkle-fieldhouse-nba-cup/",
+          "title": "Celtics’ Brad Stevens returns to the basketball ‘church’ that helped shape him",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRh5p078Hjnv4yoRwCBDvqHbdHFo0F3-5Y00DaK65Td37cILNW9RQqJJ6cCIM"
+        }
+      ]
+    },
+    {
+      "query": "anthony joshua wife",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T01:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7849804/2026/12/09/anthony-joshua-daughter-born-met-fury-fight/",
+        "https://www.yahoo.com/lifestyle/family-relationships/article/anthony-joshua-will-face-tyson-fury-before-he-meets-his-newborn-daughter-his-choice-is-part-of-a-bigger-conversation-222519681.html",
+        "https://www.cosmopolitan.com/uk/reports/a74660677/anthony-joshua-children/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJkMGwVEz0ued2ieX_IVt58e3tdWk8B2eFbZd0HnqV4gtLaVfr1B9USaOoUcY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7849804/2026/12/09/anthony-joshua-daughter-born-met-fury-fight/",
+          "title": "Anthony Joshua says he has still not met his new daughter due to Tyson Fury fight commitments",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJkMGwVEz0ued2ieX_IVt58e3tdWk8B2eFbZd0HnqV4gtLaVfr1B9USaOoUcY"
+        },
+        {
+          "url": "https://www.yahoo.com/lifestyle/family-relationships/article/anthony-joshua-will-face-tyson-fury-before-he-meets-his-newborn-daughter-his-choice-is-part-of-a-bigger-conversation-222519681.html",
+          "title": "Anthony Joshua will face Tyson Fury before he meets his newborn daughter. His choice is part of a bigger conversation.",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz_fQ1FINKc4A1UBFlD25w_UWFpx0-OKlccYLZu2iQZSOpYM9MHwme2V8mggE"
+        },
+        {
+          "url": "https://www.cosmopolitan.com/uk/reports/a74660677/anthony-joshua-children/",
+          "title": "Who is Anthony Joshua’s baby mother Nicole Osbourne? What we know about his two children",
+          "publisher": "Cosmopolitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpwMPussh7cYlGzJ8grKPSbo_99SfovwRFadsULgOiJKkAek-w2Xajkki3Uco"
+        }
+      ]
+    },
+    {
+      "query": "john fury",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T01:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/paris-fury-meet-tyson-fury-160014218.html",
+        "https://www.nine.com.au/entertainment/celebrity/paris-fury-wows-in-10k-glittering-ensemble-for-husband-s-fight-against-anthony-joshua-20261212-p61lx3.html",
+        "https://www.newsbreak.com/daily-mail-560402/5064859008002-furys-out-in-force-tyson-s-family-arrive-to-support-boxing-icon"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCh47SiSe-mUvErlMAGSTeIkT7siNDkj_Dm7E4R6GYzzKK11ikvb6Vh23d258",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/melissa-mccarthys-disaster-first-time-181805390.html",
-          "title": "Melissa McCarthy's disaster first time meeting Sandra Bullock revealed: 'She came and crazy checked me'",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/paris-fury-meet-tyson-fury-160014218.html",
+          "title": "Who Is Paris Fury? Meet Tyson Fury’s Wife of 18 Years and the Mother of His 7 Children Before Tonight’s Anthony Joshua Fight",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr0ruY1Yq0DrdlQMy5J0ByVvihqtp_rkpYfMkvZeXpRA6DlIL80F1iBeNRHVc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCh47SiSe-mUvErlMAGSTeIkT7siNDkj_Dm7E4R6GYzzKK11ikvb6Vh23d258"
         },
         {
-          "url": "https://www.imdb.com/news/ni66146452/?ref_=int_nwr_2",
-          "title": "‘The Heat’: Why Sandra Bullock Loved Melissa McCarthy",
-          "publisher": "IMDb",
+          "url": "https://www.nine.com.au/entertainment/celebrity/paris-fury-wows-in-10k-glittering-ensemble-for-husband-s-fight-against-anthony-joshua-20261212-p61lx3.html",
+          "title": "Paris Fury wows in $10k glittering ensemble for husband’s fight against Anthony Joshua",
+          "publisher": "Nine.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrjHTUlpphEu3oTA6dgjesxZqvryB1GU_pxfm1A7WgMTrEyQAARkwNcrqEBXM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI15MHpw1BSauVIc3nf5NghLbA2tmA4QHUYGzGNwzG-PBbO-K8n_NNsnfQf7Q"
         },
         {
-          "url": "https://demokratis.co.id/en/mccarthy-bullock-first-meeting",
-          "title": "Melissa McCarthy Recalls Chaotic First Meeting With Sandra Bullock",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.newsbreak.com/daily-mail-560402/5064859008002-furys-out-in-force-tyson-s-family-arrive-to-support-boxing-icon",
+          "title": "Furys out in force! Tyson's family arrive to support boxing icon",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeMfL9JiKBSYxGlT_0hS_8y2_jMci75yzNZknR20HRpwS326T8Wv-paGlXL6s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWEezXmNX0Oxmed-grnPGYNWjwyfiHtceaRbP4Y8ljnZoCgAobtST5tLrvejk"
         }
       ]
     },
     {
-      "query": "luke kornet",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T01:20:00Z",
+      "query": "north crowley football",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T01:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/rookie-tarris-reed-jr-aims-191342319.html",
-        "https://www.si.com/nba/spurs/onsi/how-san-antonio-spurs-prepared-rookie-tarris-reed-jr-for-his-nba-cup-opportunity",
-        "https://www.talkbasket.net/233263-luke-kornet-availability-update-before-cup-final"
+        "https://sports.yahoo.com/high-school-sports/articles/north-crowley-vs-guyer-live-003028422.html",
+        "https://www.si.com/high-school/texas/north-crowley-vs-denton-guyer-how-to-watch-texas-uil-football-state-semifinal-live-01m9k7rar7gc",
+        "https://www.dallasnews.com/high-school-sports/football/article/denton-guyer-heim-north-crowley-harris-state-semis-22572954.php"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBhXJYzA0gUGR1ChsRHNO3ZCi54GMPze69cXy4WcYeHaV2ilqKvEbJQa7nObs",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhX-tmIZVq_rW2rqk7-SpBhsQEwwqH2filflGWyMiU-v7XBDLbSmH_2crmqzw",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/rookie-tarris-reed-jr-aims-191342319.html",
-          "title": "Rookie Tarris Reed Jr. aims to keep it simple in bigger role for depleted Spurs",
+          "url": "https://sports.yahoo.com/high-school-sports/articles/north-crowley-vs-guyer-live-003028422.html",
+          "title": "North Crowley vs Guyer: Live score updates from Texas high school football semifinal",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBhXJYzA0gUGR1ChsRHNO3ZCi54GMPze69cXy4WcYeHaV2ilqKvEbJQa7nObs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhX-tmIZVq_rW2rqk7-SpBhsQEwwqH2filflGWyMiU-v7XBDLbSmH_2crmqzw"
         },
         {
-          "url": "https://www.si.com/nba/spurs/onsi/how-san-antonio-spurs-prepared-rookie-tarris-reed-jr-for-his-nba-cup-opportunity",
-          "title": "'Be You': How Spurs Prepared Rookie Tarris Reed Jr. for His NBA Cup Opportunity",
+          "url": "https://www.si.com/high-school/texas/north-crowley-vs-denton-guyer-how-to-watch-texas-uil-football-state-semifinal-live-01m9k7rar7gc",
+          "title": "North Crowley vs. Denton Guyer: How to Watch Texas UIL Football State Semifinal Live",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq4_GpYY_phsGM0gtW6_q0Vczfe6f00kLosnfAMAQGBUak5Q75vlBGvbu9Pds"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4zA69Jf8lwVGsKf0KD260hQUrzKl4D7tg9H4EQerZ4JOjsROE4-J049rPJJM"
         },
         {
-          "url": "https://www.talkbasket.net/233263-luke-kornet-availability-update-before-cup-final",
-          "title": "Luke Kornet availability update before Cup final",
-          "publisher": "TalkBasket.net",
+          "url": "https://www.dallasnews.com/high-school-sports/football/article/denton-guyer-heim-north-crowley-harris-state-semis-22572954.php",
+          "title": "6AII state semifinal between Denton Guyer and North Crowley will pit coach vs. former player",
+          "publisher": "Dallas News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlDEQjdkHt9I31Z2sEI14lhmn2VNkoeCRzbYDZVbvOKkgZiVh9YstlLbSn1ps"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsCs_RvRfSp3IWXt5G1N_Z03qzzRFFjFpDf3i3gvvNp8OFHJJ6PUrVbOuzApY"
         }
       ]
     },
     {
-      "query": "aiden flora",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T01:10:00Z",
+      "query": "john malkovich",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T01:40:00Z",
       "related_news_urls": [
-        "https://www.desmoinesregister.com/story/sports/college/iowa-state/football/2026/12/10/iowa-state-aiden-flora-heisman-trophy-voting/93184099007/",
-        "https://cyclones.com/news/2026/12/10/football-flora-wins-paul-hornung-award",
-        "https://cyclonefanatic.com/2026/12/peterson-against-lsu-aiden-flora-can-make-his-case-as-a-2027-heisman-favorite/"
+        "https://www.yahoo.com/entertainment/slideshows/john-malkovich-reveals-why-oscar-114900160.html",
+        "https://people.com/glenn-close-opens-up-about-fantastic-life-in-montana-and-how-it-keeps-her-sane-12357382",
+        "https://www.realtor.com/news/celebrity-real-estate/glenn-close-john-malkovich-bozeman-montana-guesthouse/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ3deSaKRRBM2IwC5OFgEMotCSyY6StQ8pWhNx3mIDd5SblayY5JtXJ1UeJvg",
-      "image_credit": "The Des Moines Register",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwjM0kgr0Jxkql8dybGfVN9QDVcNCe1fPqQwGCd1fc_wQh2IGHwYg5zKtA_Cc",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/football/2026/12/10/iowa-state-aiden-flora-heisman-trophy-voting/93184099007/",
-          "title": "See where Iowa State's Aiden Flora finished in Heisman Trophy voting",
-          "publisher": "The Des Moines Register",
+          "url": "https://www.yahoo.com/entertainment/slideshows/john-malkovich-reveals-why-oscar-114900160.html",
+          "title": "John Malkovich Reveals Why Oscar Campaigns Matter More Than Ever",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ3deSaKRRBM2IwC5OFgEMotCSyY6StQ8pWhNx3mIDd5SblayY5JtXJ1UeJvg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwjM0kgr0Jxkql8dybGfVN9QDVcNCe1fPqQwGCd1fc_wQh2IGHwYg5zKtA_Cc"
         },
         {
-          "url": "https://cyclones.com/news/2026/12/10/football-flora-wins-paul-hornung-award",
-          "title": "Flora Wins Paul Hornung Award",
-          "publisher": "Iowa State Athletics",
+          "url": "https://people.com/glenn-close-opens-up-about-fantastic-life-in-montana-and-how-it-keeps-her-sane-12357382",
+          "title": "Glenn Close Opens Up About Her ‘Fantastic’ Life in Montana and How It Keeps Her ‘Sane’",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTveB-IDpmFNa7IqhJI2rTQQT2DfOqBfu1gD6ix3T8YteogFzFA6yaF5ZuQ18o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8GJhyHTcOyQQi58UClcwq5-qSBR1Ku989JurbKcHpuvGrO2xKH0xEqFUoErY"
         },
         {
-          "url": "https://cyclonefanatic.com/2026/12/peterson-against-lsu-aiden-flora-can-make-his-case-as-a-2027-heisman-favorite/",
-          "title": "PETERSON: Against LSU, Aiden Flora can make his case as a 2027 Heisman favorite",
-          "publisher": "Cyclone Fanatic",
+          "url": "https://www.realtor.com/news/celebrity-real-estate/glenn-close-john-malkovich-bozeman-montana-guesthouse/",
+          "title": "Glenn Close and John Malkovich Recall an Awkward Encounter in the Guesthouse of Her 'Fantastic' Montana Home",
+          "publisher": "Realtor.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpqf0lVuByD8AT-4BJ1HOWbG6lvIcySwtr4Fb9qzxzvh-lVe0WTvO2U0kcd_8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsxuP584SFy2TcTwFUsiyNYAmAvchqAXOorrCBK1JxfmuZCIQsQmOAfRsbFAs"
         }
       ]
     },
     {
-      "query": "maya jama",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T01:10:00Z",
+      "query": "anthony joshua losses",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T01:40:00Z",
       "related_news_urls": [
-        "https://www.dailymail.com/tvshowbiz/article-16359401/Maya-Jama-leather-skirt-filming-new-dating-Netflix-deal.html",
-        "https://www.the-independent.com/bulletin/culture/maya-jama-netflix-filming-quits-love-island-b3099977.html",
-        "https://www.aol.co.uk/articles/maya-jama-spotted-filming-mystery-203429000.html"
+        "https://www.espn.com/boxing/story/_/id/50730684/anthony-joshua-usyk-fury-diary-ceo",
+        "https://www.unian.info/en/sport/anthony-joshua-has-admitted-for-the-first-time-why-he-threw-5732",
+        "https://www.thesun.co.uk/sport/41318733/anthony-joshua-usyk-meltdown-tyson-fury-fight-boxing-news/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzUjeIZlneB92lE1jI_xPZBCi1zPiFQlo92nUWb02zxuQN5PBiu9pqBRGJRZ4",
-      "image_credit": "Daily Mail",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGRmr0Zaz9eNwjWvS8hXXewTKEfCagUYQELvfwv8UuuqPAWzeaaOGtyHx_t0k",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.dailymail.com/tvshowbiz/article-16359401/Maya-Jama-leather-skirt-filming-new-dating-Netflix-deal.html",
-          "title": "Maya Jama struts her stuff in a thigh-slit leather skirt",
-          "publisher": "Daily Mail",
+          "url": "https://www.espn.com/boxing/story/_/id/50730684/anthony-joshua-usyk-fury-diary-ceo",
+          "title": "Anthony Joshua: Outburst after Oleksandr Usyk loss 'wasn't right'",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzUjeIZlneB92lE1jI_xPZBCi1zPiFQlo92nUWb02zxuQN5PBiu9pqBRGJRZ4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGRmr0Zaz9eNwjWvS8hXXewTKEfCagUYQELvfwv8UuuqPAWzeaaOGtyHx_t0k"
         },
         {
-          "url": "https://www.the-independent.com/bulletin/culture/maya-jama-netflix-filming-quits-love-island-b3099977.html",
-          "title": "Maya Jama seen with film crew in London after signing Netflix deal",
-          "publisher": "The Independent",
+          "url": "https://www.unian.info/en/sport/anthony-joshua-has-admitted-for-the-first-time-why-he-threw-5732",
+          "title": "Anthony Joshua has admitted for the first time why he threw a tantrum after his loss to Usyk",
+          "publisher": "www.unian.info",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHa52DzC8YAwGYxeI3UbqD905u9FTf0MAq5iekKcJ6x-SUwfrE6Xe7H8P_Llc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRBccBIcExt8T4sqvpvMoGAnYxD2U_bQ6dY5hRhosU5iba4tesgpA9Gt3AIjc"
         },
         {
-          "url": "https://www.aol.co.uk/articles/maya-jama-spotted-filming-mystery-203429000.html",
-          "title": "Maya Jama spotted filming for mystery project after quitting Love Island",
-          "publisher": "AOL.co.uk",
+          "url": "https://www.thesun.co.uk/sport/41318733/anthony-joshua-usyk-meltdown-tyson-fury-fight-boxing-news/",
+          "title": "'Ready to tear down the whole arena' - Anthony Joshua emotionally opens up on viral meltdown after Usyk rematch",
+          "publisher": "The Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHAvc27AbDyA5F7-Uq782NpY70IN4ydMfiM60QAGSwzlG438dFT5WWqRhV7ko"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAZ3b10IKrk-X1qKFhsJtQHAWf-6Ft84nCZeVfXtgL3OTj5Bcflb-GvqMA7Bg"
         }
       ]
     },
     {
-      "query": "jordan walsh",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T01:10:00Z",
+      "query": "wladimir klitschko",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T01:40:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/07/celebrity-news/hayden-panettieres-ex-wladimir-klitschko-scores-major-win-in-6-2-million-estate-case/",
+        "https://ktla.com/news/wladimir-klitschko-guardianship-hayden-panettiere-estate/",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hayden-panettiere-ex-gets-wish-162928837.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR98ALooQSjrD07sWUOuRBU-gjh8nnw4gWoK_ElpfvhOp0OLsyRaEVaiWK6t1k",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/07/celebrity-news/hayden-panettieres-ex-wladimir-klitschko-scores-major-win-in-6-2-million-estate-case/",
+          "title": "Exclusive | Hayden Panettiere’s ex Wladimir Klitschko scores major win in $6.2 million estate case",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR98ALooQSjrD07sWUOuRBU-gjh8nnw4gWoK_ElpfvhOp0OLsyRaEVaiWK6t1k"
+        },
+        {
+          "url": "https://ktla.com/news/wladimir-klitschko-guardianship-hayden-panettiere-estate/",
+          "title": "Wladimir Klitschko granted guardianship of Hayden Panettiere’s estate",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSfhSEWIb467M3-jwC_tzvSHQfafxTggViS4c5_tSeckjZgNXv8nlBZWTmS_A"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hayden-panettiere-ex-gets-wish-162928837.html",
+          "title": "Hayden Panettiere’s Ex Gets His Wish 4 Months After Her Death — Report",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf05OaZ4h186HhmdpaeUvYuSeh3w0cxF2P5LkuWlNCsDCsm43tnzCQCryDRsE"
+        }
+      ]
+    },
+    {
+      "query": "baylor scheierman",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T01:30:00Z",
       "related_news_urls": [
         "https://www.nbcsportsboston.com/nba/boston-celtics/brad-stevens-nba-cup-hinkle-fieldhouse/818987/",
         "https://www.celticsblog.com/boston-celtics-news/152084/how-celtics-used-nba-cup-and-travel-to-rally-and-save-season",
@@ -182,177 +287,72 @@
       ]
     },
     {
-      "query": "mitchell robinson",
+      "query": "wichita state vs kansas state",
       "approx_searches": "500+",
-      "published_at": "2026-12-12T01:10:00Z",
+      "published_at": "2026-12-12T01:30:00Z",
       "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/09/sports/celtics-payton-pritchard-mitchell-robinson-nba-cup/",
-        "https://nesn.com/boston-celtics/news/celtics-mitchell-robinson-victor-wembanyama-problems/bb223903fe22e2256166954f",
-        "https://hardwoodhoudini.com/mitchell-robinsons-new-routine-unlocking-who-celtics-thought-they-signed"
+        "https://247sports.com/college/kansas-state/article/kansas-state-basketball-preview-wichita-state-pregame-score-prediction-keys-pick-294235894/",
+        "https://www.kansas.com/sports/college/wichita-state/article318498883.html",
+        "https://sports.yahoo.com/mens-college-basketball/articles/kansas-state-basketball-2027-game-010000321.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4M7OKXKNUcayAveOijr5g_CmCpi2Z0RwJr6_g6K0AGskW58Ldz-SdO6McDn8",
-      "image_credit": "The Boston Globe",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQIj6f8L0NziZrOSPaI9QmK5tKXhc52jFMFCFlojuNV_hJ7oa7YLI7eDFLRTU",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.bostonglobe.com/2026/12/09/sports/celtics-payton-pritchard-mitchell-robinson-nba-cup/",
-          "title": "Payton Pritchard, Mitchell Robinson step up to send Celtics to NBA Cup finals",
-          "publisher": "The Boston Globe",
+          "url": "https://247sports.com/college/kansas-state/article/kansas-state-basketball-preview-wichita-state-pregame-score-prediction-keys-pick-294235894/",
+          "title": "Keys & Prediction: Kansas State faces Wichita State",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4M7OKXKNUcayAveOijr5g_CmCpi2Z0RwJr6_g6K0AGskW58Ldz-SdO6McDn8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQIj6f8L0NziZrOSPaI9QmK5tKXhc52jFMFCFlojuNV_hJ7oa7YLI7eDFLRTU"
         },
         {
-          "url": "https://nesn.com/boston-celtics/news/celtics-mitchell-robinson-victor-wembanyama-problems/bb223903fe22e2256166954f",
-          "title": "Celtics' Mitchell Robinson Has Already Proven He Can Give Victor Wembanyama Problems",
-          "publisher": "NESN",
+          "url": "https://www.kansas.com/sports/college/wichita-state/article318498883.html",
+          "title": "Why Kansas State’s 3-point attack poses a unique test for Wichita State",
+          "publisher": "Wichita Eagle",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOUPUA3_A46xGJeanbnFY4zXZfvaQJGRe72CJukVTBu4X7N9YhAlN4MEp6EwI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDZfDjJmqVI84scTL3wpRTNMPFoxE3IgQHeK_AfplB722GM5q6dS3ez08QJOU"
         },
         {
-          "url": "https://hardwoodhoudini.com/mitchell-robinsons-new-routine-unlocking-who-celtics-thought-they-signed",
-          "title": "Mitchell Robinson's new routine is unlocking who the Celtics thought they signed",
-          "publisher": "Hardwood Houdini",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWCoPnr9Qzv4d_jNRknSsZrJlSQeW27_VqADU3fIywp3t7DZNOATRhcj_tbtI"
-        }
-      ]
-    },
-    {
-      "query": "indiana fever",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T01:10:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25543809-sophie-cunningham-responds-brock-bowers-dating-rumors-video-explains-photo-raiders-te",
-        "https://nypost.com/2026/12/07/sports/brock-bowers-las-vegas-restaurant-outing-sophie-cunningham/",
-        "https://www.tmz.com/2026/12/08/brock-bowers-sophie-cunningham-vegas-resort/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTbU45FdaAWROdu10vinhbfmz4JShXzWieD77ChRyeA4D0sQkBYYEsKSfl1Kw",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25543809-sophie-cunningham-responds-brock-bowers-dating-rumors-video-explains-photo-raiders-te",
-          "title": "Sophie Cunningham Responds to Brock Bowers Dating Rumors in Video, Explains Photo With Raiders TE",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTbU45FdaAWROdu10vinhbfmz4JShXzWieD77ChRyeA4D0sQkBYYEsKSfl1Kw"
-        },
-        {
-          "url": "https://nypost.com/2026/12/07/sports/brock-bowers-las-vegas-restaurant-outing-sophie-cunningham/",
-          "title": "Brock Bowers’ Las Vegas restaurant outing with Sophie Cunningham turns heads",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzBn03UBBtfMDPlpNE19CVBLnBafWrEMVyD7VDsAGg0_TbKkF-YEqGU-ChItg"
-        },
-        {
-          "url": "https://www.tmz.com/2026/12/08/brock-bowers-sophie-cunningham-vegas-resort/",
-          "title": "Brock Bowers and Sophie Cunningham Get VIP Treatment on Night Out in Las Vegas",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpmLhsbAs_Suw2FcPZvqzt3LdFvf1GN4Y8HNKDzYEfVI-O2YGfXbX00fIf0lM"
-        }
-      ]
-    },
-    {
-      "query": "derrick white",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T01:10:00Z",
-      "related_news_urls": [
-        "https://nesn.com/boston-celtics/news/derrick-white-trade-revisited-celtics-spurs-deal/47cd08b97a6dad03680bb699",
-        "https://m.dongqiudi.com/en/news/401392",
-        "https://www.basketballnews.com/news/basketballnews-nba-active-news-nba-rumor-derrick-white-leaves-boston-celtics-as-proposed-trade-candidate-amid-offensive-struggles/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0GF0h9HhbQqhIyQ_J7k6mCPscIQO2j-Cfvy4ssyrqsRlgw3_EwueVUUCEnP4",
-      "image_credit": "NESN",
-      "news": [
-        {
-          "url": "https://nesn.com/boston-celtics/news/derrick-white-trade-revisited-celtics-spurs-deal/47cd08b97a6dad03680bb699",
-          "title": "Derrick White Trade, Revisited: What Celtics Sent to Spurs and Why Deal Isn’t Done Yet",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0GF0h9HhbQqhIyQ_J7k6mCPscIQO2j-Cfvy4ssyrqsRlgw3_EwueVUUCEnP4"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/401392",
-          "title": "Derrick White trade revisited: Celtics' 2022 deal delivered 2024 title, Spurs still hold 2028 pick swap",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWWiKjKoYb7HlV5c7pwiLXZILNNF8YoNwuRnxg82kxOOTaX2yXMMSG2gB1coE"
-        },
-        {
-          "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-nba-rumor-derrick-white-leaves-boston-celtics-as-proposed-trade-candidate-amid-offensive-struggles/",
-          "title": "NBA Rumor: Derrick White Leaves Celtics as Proposed Trade Candidate Amid Offensive Struggles",
-          "publisher": "BasketballNews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRpeJeiThH4qVcMs1Mwe_igEweOYZNQzxf15max1T3TAv2EWQEBdExZZkTnks"
-        }
-      ]
-    },
-    {
-      "query": "congo",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T01:10:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/",
-        "https://www.dw.com/en/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases/a-80199445",
-        "https://abcnews.com/Health/wireStory/ebola-outbreak-congo-tops-13000-confirmed-cases-138843888"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPhfw2jsZQ104Mxw0ThzFgbNSoEK1C8L2Q5hEv1b2O-6HCrSSwpU360jiCJuA",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/",
-          "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPhfw2jsZQ104Mxw0ThzFgbNSoEK1C8L2Q5hEv1b2O-6HCrSSwpU360jiCJuA"
-        },
-        {
-          "url": "https://www.dw.com/en/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases/a-80199445",
-          "title": "DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases",
-          "publisher": "DW.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOaoZb7fIs6bCW-Qux1Fv4HgKNfeOzg_c8Yoi0Bdh6ZII7iFA53GM-v59WViU"
-        },
-        {
-          "url": "https://abcnews.com/Health/wireStory/ebola-outbreak-congo-tops-13000-confirmed-cases-138843888",
-          "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcST0q_hnvoXudX6GFfz_zhpm3FCG6xg0Ujh3ddg6IsdUDSjD63CrRdMcVBUOq0"
-        }
-      ]
-    },
-    {
-      "query": "max kellerman",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T01:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/general/articles/max-kellerman-claims-stephen-smith-154152899.html",
-        "https://www.newsbreak.com/essentially-sports-363861119/5061816746768-didn-t-want-me-to-be-there-former-espn-host-opens-up-on-stephen-a-smith-fallout-before-network-s-decision-to-remove-him-from-first-take",
-        "https://www.hitc.com/max-kellerman-recalls-using-bill-simmons-advice-on-first-take-before-fall-out-with-stephen-a-smith/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ86WLqm3noCzYVWuXOHnh5DcO_SrFsfaKw2-JW56-0tbuPe7zK7QgeV_UrYvM",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/general/articles/max-kellerman-claims-stephen-smith-154152899.html",
-          "title": "Max Kellerman Claims Stephen A. Smith Removed Him From 'First Take'",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/kansas-state-basketball-2027-game-010000321.html",
+          "title": "Kansas State Basketball: 2027 Game 11 vs Wichita State",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ86WLqm3noCzYVWuXOHnh5DcO_SrFsfaKw2-JW56-0tbuPe7zK7QgeV_UrYvM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeVaBwSzQV8jLcLF29kiNE92WtTYhstq1c1GFPfdfp5sfOcRofN2TpowLmO-Q"
+        }
+      ]
+    },
+    {
+      "query": "draftkings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T01:30:00Z",
+      "related_news_urls": [
+        "https://www.crossingbroad.com/news/sports-gambling/draftkings-promo-code-get-150-bonus-for-joshua-fury-nba-cup-finals/",
+        "https://www.si.com/betting-promo/draftkings-promo-code-bet-5-get-150-in-bonus-bets-for-vikings-vs-patriots-01m9b0256pap",
+        "https://www.foxsports.com/stories/predictions/draftkings-predictions-promo-code"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOGD3EID5WZa70x72C-X4j-7mHZZaYbRpQXalS0tkWrfH1JymYVrUzqZ1BA7A",
+      "image_credit": "Crossing Broad",
+      "news": [
+        {
+          "url": "https://www.crossingbroad.com/news/sports-gambling/draftkings-promo-code-get-150-bonus-for-joshua-fury-nba-cup-finals/",
+          "title": "DraftKings Promo Code: Get $150 Bonus for Joshua-Fury, NBA Cup Finals",
+          "publisher": "Crossing Broad",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOGD3EID5WZa70x72C-X4j-7mHZZaYbRpQXalS0tkWrfH1JymYVrUzqZ1BA7A"
         },
         {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5061816746768-didn-t-want-me-to-be-there-former-espn-host-opens-up-on-stephen-a-smith-fallout-before-network-s-decision-to-remove-him-from-first-take",
-          "title": "\"Didn't Want Me to Be There\": Former ESPN Host Opens Up on Stephen A. Smith Fallout Before Network's Decision to Remove Him From First Take",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.si.com/betting-promo/draftkings-promo-code-bet-5-get-150-in-bonus-bets-for-vikings-vs-patriots-01m9b0256pap",
+          "title": "DraftKings Promo Code: Bet $5, Get $150 in Bonus Bets for Vikings vs. Patriots",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOMzP3H25S1SFDASg1GyiyAfVlVEkLHGg6z6LyzDwN0panrt0pitNuM5HdmV0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0WniJ6gWiB7IX0PDld41eBvn6ckZzLAkkJvGNFmX6ZJ49eCh679kjnqwayLQ"
         },
         {
-          "url": "https://www.hitc.com/max-kellerman-recalls-using-bill-simmons-advice-on-first-take-before-fall-out-with-stephen-a-smith/",
-          "title": "Max Kellerman recalls using Bill Simmons’ advice on First Take before fall-out with Stephen A. Smith",
-          "publisher": "HITC",
+          "url": "https://www.foxsports.com/stories/predictions/draftkings-predictions-promo-code",
+          "title": "DraftKings Predictions Promo Code: Spend $5, Get $150 In Predictions Dollars (Paid Over 14 Days)",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXtxtl1uWOMydpdrU_qIH1m3ufhmZnWqajel280Z-Kye6HD4aHBQVWN6oJek"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXXzdbU5oNYGB9HpTZpSFwAhtftwzm1HeIUtspUxJpTOv4-nPXIs6_cM40_20"
         }
       ]
     }
