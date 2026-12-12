@@ -3,340 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T23:00:39.017277Z",
+  "checked_at": "2026-12-12T23:31:24.135167Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "tyler herro",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T22:40:00Z",
+      "query": "panthers vs red wings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T23:10:00Z",
       "related_news_urls": [
-        "https://www.detroitbadboys.com/pistons-news/51699/nobody-knows-what-the-detroit-pistons-need-to-trade-for-right-now",
-        "https://sports.yahoo.com/nba/articles/reasonable-trade-ideas-tyler-herro-165527549.html",
-        "https://behindthebuckpass.com/tyler-herros-negative-nba-perception-bucks-trade-decision-harder"
+        "https://www.nhl.com/redwings/news/preview-red-wings-finish-off-back-to-back-set-at-little-caesars-arena-on-saturday-versus-panthers",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/florida-panthers-vs-detroit-red-wings-prediction-odds-2026-12-12/",
+        "https://www.nytimes.com/athletic/7857400/2026/12/12/panthers-vs-red-wings-stream-how-to-watch-dec-12/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl0sxYceeS3IlINGIsLiSNDc5DP5GsLkJXLCD4e-B_98ghfGd9hUljIalyL8o",
-      "image_credit": "Detroit Bad Boys",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5OmlKQgik7ff7o4yHONs1qsnuiO2UQhBB9WVFxB00ZBiguCxPQHyQeea8iAA",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.detroitbadboys.com/pistons-news/51699/nobody-knows-what-the-detroit-pistons-need-to-trade-for-right-now",
-          "title": "Nobody knows what the Detroit Pistons need to trade for right now",
-          "publisher": "Detroit Bad Boys",
+          "url": "https://www.nhl.com/redwings/news/preview-red-wings-finish-off-back-to-back-set-at-little-caesars-arena-on-saturday-versus-panthers",
+          "title": "PREVIEW: Red Wings finish off back-to-back set at Little Caesars Arena on Saturday versus Panthers",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl0sxYceeS3IlINGIsLiSNDc5DP5GsLkJXLCD4e-B_98ghfGd9hUljIalyL8o"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5OmlKQgik7ff7o4yHONs1qsnuiO2UQhBB9WVFxB00ZBiguCxPQHyQeea8iAA"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/reasonable-trade-ideas-tyler-herro-165527549.html",
-          "title": "Reasonable Trade Ideas for Tyler Herro, Bucks Guard",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/florida-panthers-vs-detroit-red-wings-prediction-odds-2026-12-12/",
+          "title": "Florida Panthers vs Detroit Red Wings Prediction, Picks & Odds | 12 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD1WHMSLT53kvK5kq56HVmgtu6j9LK1qhVRYKQYd1bKPs0tvhQHb_ypgPRNP0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3Rs5CtTLfb4K9nkNSFfmUjhTTkHlJ0oKFi4KH0qevkgLlFhtrkEboLwfljVs"
         },
         {
-          "url": "https://behindthebuckpass.com/tyler-herros-negative-nba-perception-bucks-trade-decision-harder",
-          "title": "Tyler Herro's negative NBA perception makes Bucks' trade decision harder",
-          "publisher": "Behind the Buck Pass",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTKrPuNv09qP0KA6N0zn422GU9FSYKxhROp4WIhd6sMmwzWGU6OokyRzJQ4Y8"
-        }
-      ]
-    },
-    {
-      "query": "brad nessler",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T22:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/dont-think-kirby-likes-much-210045226.html",
-        "https://www.newsbreak.com/awful-announcing-1601134/5061231476258-announcer-reveals-that-kirby-smart-doesn-t-like-him",
-        "https://www.nytimes.com/athletic/7852839/2026/12/10/troy-aikman-joe-buck-espn-super-bowl-future/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThbfbeR1yQIIBhhtqWkxBx52dYYxavMa5ivsqlrBe5fMhtBCePshCFNmEthvk",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/dont-think-kirby-likes-much-210045226.html",
-          "title": "'I don't think Kirby likes me that much': Brad Nessler on his relationship with Kirby Smart",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThbfbeR1yQIIBhhtqWkxBx52dYYxavMa5ivsqlrBe5fMhtBCePshCFNmEthvk"
-        },
-        {
-          "url": "https://www.newsbreak.com/awful-announcing-1601134/5061231476258-announcer-reveals-that-kirby-smart-doesn-t-like-him",
-          "title": "Announcer reveals that Kirby Smart doesn't like him",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqzJEuQd6Hx_dQKEKUYqNFMY66P9W9qb3FVp7iGWMu1QkvvkwdGQxf1uUEPLk"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7852839/2026/12/10/troy-aikman-joe-buck-espn-super-bowl-future/",
-          "title": "Troy Aikman ‘not real certain’ about future but ‘excited about the rest of this year’ - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7857400/2026/12/12/panthers-vs-red-wings-stream-how-to-watch-dec-12/",
+          "title": "How to watch Panthers vs. Red Wings: TV channel and streaming options for December 12 - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrK_zzAmdtPF85aWW30i4PvsLCD3ZSt9y85E_BvXKCGh5d3DTA_qbQN8uFDA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFbVTdjyTMp9QR5sRKzR79jyGrIjSY0wlkmoxSbRjMCNLb_Z2xCPLRTdjNFBc"
         }
       ]
     },
     {
-      "query": "byron donalds",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T22:30:00Z",
+      "query": "mammoth vs blackhawks",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T23:10:00Z",
       "related_news_urls": [
-        "https://floridapolitics.com/archives/837094-byron-donalds-enlists-spacex-blue-origin-and-amazon-leaders-for-space-transition-panel/",
-        "https://www.news-press.com/story/news/2026/12/11/byron-donalds-southwest-florida-governor-transition-team-picks/93133764007/",
-        "https://floridapolitics.com/archives/837025-fran-haasch-chip-merlin-and-chris-sprowls-join-byron-donalds-insurance-transition-panel/"
+        "https://www.nhl.com/news/utah-mammoth-chicago-blackhawks-game-preview-december-12-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/utah-mammoth-vs-chicago-blackhawks-prediction-odds-2026-12-12/",
+        "https://sports.yahoo.com/nhl/articles/blackhawks-vs-mammoth-projected-lineup-164455481.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQcMMs3SUyxKRjFbNibwJK9vmOyKHiU8G8ZYmD6YnOVEJ_LHeGj8F2GsRlzGE",
-      "image_credit": "Florida Politics",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://floridapolitics.com/archives/837094-byron-donalds-enlists-spacex-blue-origin-and-amazon-leaders-for-space-transition-panel/",
-          "title": "Byron Donalds enlists SpaceX, Blue Origin, and Amazon leaders for space transition panel",
-          "publisher": "Florida Politics",
+          "url": "https://www.nhl.com/news/utah-mammoth-chicago-blackhawks-game-preview-december-12-2026",
+          "title": "Mammoth at Blackhawks projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQcMMs3SUyxKRjFbNibwJK9vmOyKHiU8G8ZYmD6YnOVEJ_LHeGj8F2GsRlzGE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://www.news-press.com/story/news/2026/12/11/byron-donalds-southwest-florida-governor-transition-team-picks/93133764007/",
-          "title": "Gov.-elect Byron Donalds taps SW Florida allies for his transition team",
-          "publisher": "The News-Press",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/utah-mammoth-vs-chicago-blackhawks-prediction-odds-2026-12-12/",
+          "title": "Utah Mammoth vs Chicago Blackhawks Prediction, Picks & Odds | 12 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRczRJQ170eZs_jFZ6-qH7lmnCMpREbzMSt5RZGX1QOXQutfy-Phpbdkg1R0PI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_W3k3fJQgk744M9P6wwtf2fMKf7n1Bst-hJRMWCt_1sJPObxvb4G7QyPi7aE"
         },
         {
-          "url": "https://floridapolitics.com/archives/837025-fran-haasch-chip-merlin-and-chris-sprowls-join-byron-donalds-insurance-transition-panel/",
-          "title": "Fran Haasch, Chip Merlin, and Chris Sprowls join Byron Donalds’ insurance transition panel",
-          "publisher": "Florida Politics",
+          "url": "https://sports.yahoo.com/nhl/articles/blackhawks-vs-mammoth-projected-lineup-164455481.html",
+          "title": "Blackhawks Vs Mammoth: Projected Lineup, How To Watch, & More Ahead Of Game 34",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-mNaEli-FVrshSusP0e5mLlK1IukAOy5R0MNucDizvfM7_DRTCAvU1CUzmM4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNrAN0PqztYSqj5CuD9PhGztT50l1smnhTW_5U3__JUuEtf8L0QQvpePX6vwM"
         }
       ]
     },
     {
-      "query": "ukraine",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-12T22:20:00Z",
+      "query": "golden knights vs maple leafs",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T23:10:00Z",
       "related_news_urls": [
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-11-2026/",
-        "https://www.latimes.com/world-nation/story/2026-12-12/zelensky-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set",
-        "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+        "https://www.nhl.com/news/vegas-golden-knights-toronto-maple-leafs-december-12-2026",
+        "https://www.pensionplanpuppets.com/saturdays-ftb-raising-the-stakes-leafs-vegas/",
+        "https://sports.yahoo.com/nhl/articles/golden-knights-vs-maple-leafs-174922223.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbas0Ufckv0aBmAxNKR5zeib-PfBWaifWEml7E01YRLQ-ZdTR7yWZAy5HFzPM",
-      "image_credit": "Institute for the Study of War",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-11-2026/",
-          "title": "Russian Offensive Campaign Assessment, December 11, 2026",
-          "publisher": "Institute for the Study of War",
+          "url": "https://www.nhl.com/news/vegas-golden-knights-toronto-maple-leafs-december-12-2026",
+          "title": "Golden Knights at Maple Leafs projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbas0Ufckv0aBmAxNKR5zeib-PfBWaifWEml7E01YRLQ-ZdTR7yWZAy5HFzPM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://www.latimes.com/world-nation/story/2026-12-12/zelensky-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set",
-          "title": "Zelensky renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
-          "publisher": "Los Angeles Times",
+          "url": "https://www.pensionplanpuppets.com/saturdays-ftb-raising-the-stakes-leafs-vegas/",
+          "title": "Saturday's FTB: Raising the Stakes",
+          "publisher": "PPP Leafs",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-h8v1nJVafc1Ouo4ndbwl2tac23A41MXT4QIwwUhw-tRg6ym1xWkEywtwLDA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4EVN4xiLt4OmPELgyxA6HKRgon94CjuAsS0EHEPfn5XvvGsdhuADy1Rn3zuo"
         },
         {
-          "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291",
-          "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+          "url": "https://sports.yahoo.com/nhl/articles/golden-knights-vs-maple-leafs-174922223.html",
+          "title": "Golden Knights vs Maple Leafs Prediction, Picks, NHL Odds for Saturday, December 12",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2WWlMQhoiCdvXlnRJqA1GqQsEs3rdFy4S8-ai7exZC_YBfp06AoLjb0mASJM"
+        }
+      ]
+    },
+    {
+      "query": "ducks vs sabres",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-anaheim-ducks-lineup-schneider",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-buffalo-sabres-prediction-odds-2026-12-12/",
+        "https://sports.yahoo.com/nhl/articles/buffalo-sabres-vs-anaheim-ducks-161926050.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk2UagU-oyKlBJYDyfk7AciwIDtVi6yM9zxvB_4AHbhoSbgK6UyeHr3fzglS4",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-anaheim-ducks-lineup-schneider",
+          "title": "Sabres vs. Ducks | How to watch, lineup notes, and storylines",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk2UagU-oyKlBJYDyfk7AciwIDtVi6yM9zxvB_4AHbhoSbgK6UyeHr3fzglS4"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-buffalo-sabres-prediction-odds-2026-12-12/",
+          "title": "Anaheim Ducks vs Buffalo Sabres Prediction, Picks & Odds | 12 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe7UjU7BmA1usiWZpw-dTdyso6CysWVu6kCNE4v45ZpOI_Fg9mwqu8P0BB_sQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/buffalo-sabres-vs-anaheim-ducks-161926050.html",
+          "title": "Buffalo Sabres vs. Anaheim Ducks - Lineups, Injury Updates, And Game Notes",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0D1u3I0mRIt4Iub3mDNiVEIFBOQVLkoHXyV30lAFg5Ar8ZCq5NQkpNRirviI"
+        }
+      ]
+    },
+    {
+      "query": "hornets vs wizards",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-12T23:00:00Z",
+      "related_news_urls": [
+        "https://www.bulletsforever.com/washington-wizards-preview/74728/washington-wizards-charlotte-hornets-nba-game-preview",
+        "https://sports.yahoo.com/betting/articles/hornets-vs-wizards-prediction-pick-141116479.html",
+        "https://abcnews.com/Sports/wireStory/charlotte-takes-washington-3-game-slide-138839902"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFCo4KcI1iZvrVtjkZSjyN0tOerOoVo9Oqa2F1khNm0nN1-clGkSDCMBqp2U8",
+      "image_credit": "Bullets Forever",
+      "news": [
+        {
+          "url": "https://www.bulletsforever.com/washington-wizards-preview/74728/washington-wizards-charlotte-hornets-nba-game-preview",
+          "title": "Wizards look for 3rd straight win Saturday vs. Hornets",
+          "publisher": "Bullets Forever",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFCo4KcI1iZvrVtjkZSjyN0tOerOoVo9Oqa2F1khNm0nN1-clGkSDCMBqp2U8"
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/hornets-vs-wizards-prediction-pick-141116479.html",
+          "title": "Hornets vs Wizards Prediction, Pick, NBA Odds for Saturday, December 12",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfD8cUbQoScY3A_p3k1DlEKrCREHbuHh0YGpA5z54eu7xerWe2EDEAtn2n7U8"
+        },
+        {
+          "url": "https://abcnews.com/Sports/wireStory/charlotte-takes-washington-3-game-slide-138839902",
+          "title": "Charlotte takes on Washington on 3-game slide",
           "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHGVZg7OmjJn69J3ZbZnA8W7AqTd2rd68qkWcSWvxDsWFNDxyHPnZ_TyXYSM0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnAXuNjFpZC1-r3b4tjIgOqXdrgCSTTew6u5rc3xoVkPvrQ-uxkBhne9UckDs"
         }
       ]
     },
     {
-      "query": "aden holloway",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T22:20:00Z",
-      "related_news_urls": [
-        "https://www.on3.com/teams/alabama-crimson-tide/news/nate-oats-calls-for-more-aggressive-offense-from-guard-aden-holloway/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXv_3xBH6J74f7mubWbNHrsd6mgSO0Ls_W_cygFtdV-PK1BDk8GBN4P1RNuvM",
-      "image_credit": "On3",
-      "news": [
-        {
-          "url": "https://www.on3.com/teams/alabama-crimson-tide/news/nate-oats-calls-for-more-aggressive-offense-from-guard-aden-holloway/",
-          "title": "Nate Oats calls for more aggressive offense from guard Aden Holloway",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXv_3xBH6J74f7mubWbNHrsd6mgSO0Ls_W_cygFtdV-PK1BDk8GBN4P1RNuvM"
-        }
-      ]
-    },
-    {
-      "query": "ifc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T22:20:00Z",
-      "related_news_urls": [
-        "https://nairametrics.com/2026/12/12/ifc-pushes-for-private-capital-to-close-nigerias-100-billion-msme-gap/",
-        "https://businessday.ng/world/article/four-sectors-could-create-nearly-1-million-jobs-in-nigeria-world-bank/",
-        "https://www.vanguardngr.com/2026/12/only-5-of-nigerian-msmes-have-access-to-commercial-credit-ifc-2/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFnjwqLTamhkQjUYyah4j0q21lHwDIKbe3d7ovmNP9zbokHm1-H2zKBKdrPfU",
-      "image_credit": "Nairametrics",
-      "news": [
-        {
-          "url": "https://nairametrics.com/2026/12/12/ifc-pushes-for-private-capital-to-close-nigerias-100-billion-msme-gap/",
-          "title": "IFC pushes for private capital to close Nigeria’s $100 billion MSME gap",
-          "publisher": "Nairametrics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFnjwqLTamhkQjUYyah4j0q21lHwDIKbe3d7ovmNP9zbokHm1-H2zKBKdrPfU"
-        },
-        {
-          "url": "https://businessday.ng/world/article/four-sectors-could-create-nearly-1-million-jobs-in-nigeria-world-bank/",
-          "title": "Four sectors could create nearly 1 million jobs in Nigeria – World Bank",
-          "publisher": "Business News Nigeria",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTaPHhvpPD4LPxZCaNRBMkzCZy1XNfiYV_MJLAJPjYA1pfM8K5IPyp6peuHsI"
-        },
-        {
-          "url": "https://www.vanguardngr.com/2026/12/only-5-of-nigerian-msmes-have-access-to-commercial-credit-ifc-2/",
-          "title": "Only 5% of Nigerian MSMEs have access to commercial credit — IFC",
-          "publisher": "Vanguard News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQApp-PEhq7ZFGU59TUOGN1UzGoZGv4Cf6H6z7l8ZvDV1e210E9-m_Lmse1_H8"
-        }
-      ]
-    },
-    {
-      "query": "taylor swift pregnancy rumors",
+      "query": "charlotte fc - new england",
       "approx_searches": "2000+",
-      "published_at": "2026-12-12T22:10:00Z",
+      "published_at": "2026-12-12T23:00:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/12/entertainment/travis-kelce-taylor-swift-pregnancy-rumors",
-        "https://www.foxnews.com/entertainment/taylor-swift-pregnancy-rumors-heat-past-warning-against-invasive-speculation-resurfaces",
-        "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399"
+        "https://www.bostonglobe.com/2026/12/11/sports/revolution-charlotte-mls-cup-playoffs/",
+        "https://www.mlssoccer.com/playoffs/2026/news/new-england-revolution-charlotte-fc-vie-for-mls-cup-berth",
+        "https://www.cleveland.com/tv/2026/12/you-can-watch-new-england-revolution-vs-charlotte-fc-in-the-mls-eastern-conference-final-for-free-tonight-heres-how.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BnLwkGTyacoHTI5KW4gIdUYo1lWMkGwNcUmIxHXrDQjZV_sL-8JjnAWQDr0",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvWh66DoE5Gd2hrF_JPQx_BG1PpeHniGYOdtQFfGOKVljKMzHMZSu0IH5pwuM",
+      "image_credit": "The Boston Globe",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/12/entertainment/travis-kelce-taylor-swift-pregnancy-rumors",
-          "title": "Travis Kelce fuels Taylor Swift pregnancy buzz with Instagram comment",
-          "publisher": "CNN",
+          "url": "https://www.bostonglobe.com/2026/12/11/sports/revolution-charlotte-mls-cup-playoffs/",
+          "title": "Midseason additions have played big roles for Revolution and Charlotte FC on way to Eastern Conference final",
+          "publisher": "The Boston Globe",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BnLwkGTyacoHTI5KW4gIdUYo1lWMkGwNcUmIxHXrDQjZV_sL-8JjnAWQDr0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvWh66DoE5Gd2hrF_JPQx_BG1PpeHniGYOdtQFfGOKVljKMzHMZSu0IH5pwuM"
         },
         {
-          "url": "https://www.foxnews.com/entertainment/taylor-swift-pregnancy-rumors-heat-past-warning-against-invasive-speculation-resurfaces",
-          "title": "Taylor Swift pregnancy rumors heat up as her past warning against ‘invasive’ speculation resurfaces",
-          "publisher": "Fox News",
+          "url": "https://www.mlssoccer.com/playoffs/2026/news/new-england-revolution-charlotte-fc-vie-for-mls-cup-berth",
+          "title": "New England Revolution & Charlotte FC vie for MLS Cup berth",
+          "publisher": "MLSsoccer.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKOxMbwEgFL_Lvu1zgN7K41dWmHtfNlRZiixxx5IpY4RSVU-tGC582263SSfo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQRzkl62GIifSITE5FYdvp7-V0KUtFhI7D_j13aEUg9kxMDwSjN0wO1uExJmY"
         },
         {
-          "url": "https://people.com/taylor-swift-appears-at-2026-society-of-composers-and-lyricists-holiday-dinner-in-prada-dress-12360399",
-          "title": "Taylor Swift Steps Out in $5,000 Prada Bib Dress at 2026 Society of Composers and Lyricists Holiday Dinner",
+          "url": "https://www.cleveland.com/tv/2026/12/you-can-watch-new-england-revolution-vs-charlotte-fc-in-the-mls-eastern-conference-final-for-free-tonight-heres-how.html",
+          "title": "Revolution vs. Charlotte FC: How to watch the MLS Eastern Conference Final",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzcc4anNhIvLuqWBkSCPDFdHNd6M_ubTJWhcFLtdStqyRWLV3slJNDMgNJNxM"
+        }
+      ]
+    },
+    {
+      "query": "kris crepeau stroke",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-12T22:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/music/articles/beloved-country-music-singer-songwriter-110058060.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR53BLNdJi6AkKV3putAQ-OSgUAul97Mdlm9KUqrRRkT7FZ0pivxyYiKdnb1Ms",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/beloved-country-music-singer-songwriter-110058060.html",
+          "title": "Beloved country music singer and songwriter shares scary health news: ‘I had a stroke’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR53BLNdJi6AkKV3putAQ-OSgUAul97Mdlm9KUqrRRkT7FZ0pivxyYiKdnb1Ms"
+        }
+      ]
+    },
+    {
+      "query": "miami fl vs texas",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T22:50:00Z",
+      "related_news_urls": [
+        "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318499397.html",
+        "https://247sports.com/college/texas/article/mens-basketball-live-game-thread-no-3-texas-vs-no-16-miami-294307270/",
+        "https://www.burntorangenation.com/texas-longhorns-basketball/108658/texas-longhorns-miami-hurricanes-game-time-tv"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTF-y5DIktouQkC-LkyFPhUlIKL-CHFUHjOZSTFqSb_sUk4TNP3c0unYbQ0PI",
+      "image_credit": "Miami Herald",
+      "news": [
+        {
+          "url": "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318499397.html",
+          "title": "No. 16 Miami men’s basketball gets another ‘big-time matchup’ in No. 3 Texas",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTF-y5DIktouQkC-LkyFPhUlIKL-CHFUHjOZSTFqSb_sUk4TNP3c0unYbQ0PI"
+        },
+        {
+          "url": "https://247sports.com/college/texas/article/mens-basketball-live-game-thread-no-3-texas-vs-no-16-miami-294307270/",
+          "title": "Men's Basketball Live Game Thread: No. 3 Texas vs No. 16 Miami",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWoBHdaeGpWz9Fwl3OFN9PIZ5vYTfDhJk4kiQp8sQfOFr0WPFCpIokNE_JSjw"
+        },
+        {
+          "url": "https://www.burntorangenation.com/texas-longhorns-basketball/108658/texas-longhorns-miami-hurricanes-game-time-tv",
+          "title": "No. 3 Texas meets former assistant Jai Lucas and No. 16 Miami in Houston",
+          "publisher": "Burnt Orange Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQvszEwm3OLTpwRXVWv_Voe4fqvH_RGhs-yvvhM5-nO4OWlfOSbg6HqAW2m8Q"
+        }
+      ]
+    },
+    {
+      "query": "teenage girl",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T22:50:00Z",
+      "related_news_urls": [
+        "https://people.com/amber-alert-issued-for-chloe-aviles-missing-texas-teen-12372022",
+        "https://www.cbsnews.com/texas/news/denton-county-missing-teen-12-12-2026/",
+        "https://www.nbcdfw.com/news/local/amber-alert-issued-for-a-teen-from-pilot-point/4117909/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkuKVwnaiKSJelouuWPZ2oXgsZijJRA7mhirKKOdlQk-VFG-du1VQBnCNxduE",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/amber-alert-issued-for-chloe-aviles-missing-texas-teen-12372022",
+          "title": "Amber Alert Issued for 16-Year-Old Girl Missing in Texas",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5NcBIkIp7aWxvKKg3tZ56MNcBOLPKYgm5R7uOj-sh5lyqry3eM8rvV9-eYXI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkuKVwnaiKSJelouuWPZ2oXgsZijJRA7mhirKKOdlQk-VFG-du1VQBnCNxduE"
+        },
+        {
+          "url": "https://www.cbsnews.com/texas/news/denton-county-missing-teen-12-12-2026/",
+          "title": "Search ongoing for reported missing teen in Denton County",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQobuTAGbQjGE0EjZa-OdPGK2t5kloMZlLD6OrgB3Tn7hL_1Eg3k2HDC4EjtyE"
+        },
+        {
+          "url": "https://www.nbcdfw.com/news/local/amber-alert-issued-for-a-teen-from-pilot-point/4117909/",
+          "title": "Amber Alert issued for missing teen from Pilot Point",
+          "publisher": "NBC 5 Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmMAhoTx-ehovaiMpDXhYhiNM4DMoJlo-3utAQST1lheSJkNMihgLpBrP199s"
         }
       ]
     },
     {
-      "query": "trump news",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T22:10:00Z",
+      "query": "kansas basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T22:50:00Z",
       "related_news_urls": [
-        "https://www.foxnews.com/entertainment/rosie-odonnell-ditches-ireland-moves-back-us-permanently-nearly-two-years-after-fleeing-trump",
-        "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/",
-        "https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/"
+        "https://www.cbssports.com/college-basketball/news/college-basketball-picks-schedule-predictions-kansas-uconn-kentucky-louisville-top-25-games/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/uconn-mens-basketball-vs-kansas-230050034.html",
+        "https://www.wfsb.com/2026/12/12/uconn-students-spend-night-inside-gampel-pavilion-ahead-kansas-game/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvqjFWZelqB2wwMoBKXFzdpbjAwOUwYjprSj8R4fF0k5tyuROEUuS31TIiTw0",
-      "image_credit": "Fox News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4szNhSrppKBqjyhumDiNs7qfYrRdJ0zU-aK4p2UHSIx0tmKSDzbxj-2yo1og",
+      "image_credit": "CBS Sports",
       "news": [
         {
-          "url": "https://www.foxnews.com/entertainment/rosie-odonnell-ditches-ireland-moves-back-us-permanently-nearly-two-years-after-fleeing-trump",
-          "title": "Rosie O'Donnell ditches Ireland, moves back to US permanently nearly two years after fleeing Trump",
-          "publisher": "Fox News",
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-picks-schedule-predictions-kansas-uconn-kentucky-louisville-top-25-games/",
+          "title": "College basketball picks, schedule: Predictions for Kansas vs. UConn, more top games Saturday",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvqjFWZelqB2wwMoBKXFzdpbjAwOUwYjprSj8R4fF0k5tyuROEUuS31TIiTw0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4szNhSrppKBqjyhumDiNs7qfYrRdJ0zU-aK4p2UHSIx0tmKSDzbxj-2yo1og"
         },
         {
-          "url": "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/",
-          "title": "O'Donnell sells home in Ireland and moves back to US",
-          "publisher": "RTE.ie",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEZLZtPPLynDGT7UGiO7Bfvt_oTByELDPcfzkWuWkf8oJEl5J00qJbLlXU1VI"
-        },
-        {
-          "url": "https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/",
-          "title": "Rosie O’Donnell Returns To United States After Irish Interlude: “I’m Back And I’m Staying”",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbpo6BBL_WSMG55-9zNW_JAsA-t1UAAijfZm1JaO04gzQ5GOQsJ9fFX_LvzAM"
-        }
-      ]
-    },
-    {
-      "query": "december 13 2026 astrology forecast",
-      "approx_searches": "500+",
-      "published_at": "2026-12-12T22:10:00Z",
-      "related_news_urls": [
-        "https://www.nssgclub.com/en/astro/47992/december-2026-tarot-reading",
-        "https://www.yourtango.com/zodiac/tarot-horoscope-reading-december-13-2026",
-        "https://www.mcgoo.com.au/tarot-card-of-the-day-december-12-2026-death-what-it-means-for-you/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWF9NnwJChMXU5U7OH5imaIpA5gDVbdO_HZh3a4dgf50gr92PnHAufVPPPD8o",
-      "image_credit": "nss g-club",
-      "news": [
-        {
-          "url": "https://www.nssgclub.com/en/astro/47992/december-2026-tarot-reading",
-          "title": "Your December 2026 tarot reading, predictions, and advice",
-          "publisher": "nss g-club",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWF9NnwJChMXU5U7OH5imaIpA5gDVbdO_HZh3a4dgf50gr92PnHAufVPPPD8o"
-        },
-        {
-          "url": "https://www.yourtango.com/zodiac/tarot-horoscope-reading-december-13-2026",
-          "title": "The One-Card Tarot Reading For Sunday, December 13 Has A Message For Each Zodiac Sign",
-          "publisher": "YourTango",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkCW24VwGCAflxAT31thI4WuR7LMo_hNGBlnA0Rl_glVklsEs7-MUcShfiZsc"
-        },
-        {
-          "url": "https://www.mcgoo.com.au/tarot-card-of-the-day-december-12-2026-death-what-it-means-for-you/",
-          "title": "Tarot Card of the Day (December 12, 2026): Death — What It Means for You",
-          "publisher": "www.mcgoo.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYmuyHaLlvnDAVEuhfOUamQgNZ6ZhIvNY0eEsb74slXIrKN0zf918ZzSYPM4A"
-        }
-      ]
-    },
-    {
-      "query": "kyle whittingham staff exits michigan",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-12T22:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50764105/reports-michigan-dickert-fires-whittingham-assistants",
-        "https://sports.yahoo.com/college-football/articles/jake-dickert-making-staff-changes-213745077.html",
-        "https://www.nytimes.com/athletic/7857415/2026/12/12/jake-dickert-dave-clawson-wake-forest-michigan/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWcKeD5411iOEL_vxf5NFNrgEgdLvOP-JR92WsPI2mbhVOW7wdhnhDZbwtWKE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50764105/reports-michigan-dickert-fires-whittingham-assistants",
-          "title": "Reports: Michigan's Jake Dickert fires Kyle Whittingham's assistants",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWcKeD5411iOEL_vxf5NFNrgEgdLvOP-JR92WsPI2mbhVOW7wdhnhDZbwtWKE"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/jake-dickert-making-staff-changes-213745077.html",
-          "title": "Jake Dickert making staff changes to Michigan football",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-mens-basketball-vs-kansas-230050034.html",
+          "title": "UConn men's basketball vs Kansas | Live updates",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVErJYeyUGKYCwCICgqWfho6Ya863Jf_VR3yzHpXUxED2r559mkAWsRDw1zDE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoXaFXgslSYLPb9yACKlnAS0LBdbl2A9d-iW5ob0abvLXux3Zygkby4YJBSFI"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7857415/2026/12/12/jake-dickert-dave-clawson-wake-forest-michigan/",
-          "title": "Former Wake Forest coach Dave Clawson on Jake Dickert: ‘You can’t do 2 jobs at once’",
-          "publisher": "The New York Times",
+          "url": "https://www.wfsb.com/2026/12/12/uconn-students-spend-night-inside-gampel-pavilion-ahead-kansas-game/",
+          "title": "UConn students spend night inside Gampel Pavilion ahead of Kansas game",
+          "publisher": "WFSB",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6du47aKOkPOqcaHwAHbef60uuTdsDj2ha9leHPYjaeTOsAmLviqYikNoOJ-o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJG52VE5wmIJYA5b6clBuPKBWRdtSsBJYfMyd0GI-knm8OoNYhzaRUGxMbtWk"
         }
       ]
     }
