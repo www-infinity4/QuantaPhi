@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-12T06:41:54.280932Z",
+  "checked_at": "2026-12-12T07:01:28.009605Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "al pacino",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html",
+        "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
+        "https://www.kxan.com/studio-512/kiki-layne-and-xolo-mariduena-discuss-the-true-story-and-powerful-themes-behind-killing-castro/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_MJ3NilxYPGoQWYmjwrsb4qyHSFg0bVf8LWcWzxktS8KTVvzDf7MJHVkDgiY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html",
+          "title": "‘Killing Castro’ Review: Plotting Against Fidel",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_MJ3NilxYPGoQWYmjwrsb4qyHSFg0bVf8LWcWzxktS8KTVvzDf7MJHVkDgiY"
+        },
+        {
+          "url": "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
+          "title": "‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV_-bd81Eq4n7mSDNLKzno_9_eHn-Nh9oW31heI8c2yob5n3VHPepnLDoDKbc"
+        },
+        {
+          "url": "https://www.kxan.com/studio-512/kiki-layne-and-xolo-mariduena-discuss-the-true-story-and-powerful-themes-behind-killing-castro/",
+          "title": "Kiki Layne and Xolo Maridueña Discuss the True Story and Powerful Themes Behind Killing Castro",
+          "publisher": "KXAN Austin",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToPKAdvq2rFQ6ukT0f0utjYLxP3Ii8xPbk7ONGowZauvjT6bZXZfa6FqTekpw"
+        }
+      ]
+    },
+    {
+      "query": "sara ali khan",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T06:40:00Z",
+      "related_news_urls": [
+        "https://www.ndtv.com/entertainment/saba-pataudi-backs-sara-ali-khans-advice-to-ibrahim-on-koffee-with-karan-9-save-praise-for-the-ones-who-get-it-12453130",
+        "https://www.rediff.com/movies/report/teri-chachi-thodi-hai-saras-dig-at-alia-on-koffee-with-karan/20261210.htm",
+        "https://timesofindia.indiatimes.com/relationships/smriti-irani-drops-a-5-point-rulebook-for-elder-siblings-after-sara-ali-khans-teri-chachi-thodi-hai-jibe-at-alia-bhatt-on-koffee-with-karan-9-from-the-best-bite-for-the-youngest-to-a-joey-joke-here-are-the-five-points/articleshow/136671500.cms"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1EhWnyOEVMUf0ZBU7PrNZSZZv4LpThUVl79pxla33q2ziWtSTjlIf0PJbzwU",
+      "image_credit": "NDTV",
+      "news": [
+        {
+          "url": "https://www.ndtv.com/entertainment/saba-pataudi-backs-sara-ali-khans-advice-to-ibrahim-on-koffee-with-karan-9-save-praise-for-the-ones-who-get-it-12453130",
+          "title": "Saba Pataudi Backs Sara Ali Khan's Advice To Ibrahim On Koffee With Karan 9: 'Save Praise For The Ones Who Get It'",
+          "publisher": "NDTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1EhWnyOEVMUf0ZBU7PrNZSZZv4LpThUVl79pxla33q2ziWtSTjlIf0PJbzwU"
+        },
+        {
+          "url": "https://www.rediff.com/movies/report/teri-chachi-thodi-hai-saras-dig-at-alia-on-koffee-with-karan/20261210.htm",
+          "title": "'Teri Chachi Thodi Hai': Sara's Dig At Alia On Koffee With Karan",
+          "publisher": "Rediff.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH5asfri6LQoqnQxx2QVB8yJgslEW9e0j7gvP0BKWgiCyw67cin6Riz7TBjOU"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/relationships/smriti-irani-drops-a-5-point-rulebook-for-elder-siblings-after-sara-ali-khans-teri-chachi-thodi-hai-jibe-at-alia-bhatt-on-koffee-with-karan-9-from-the-best-bite-for-the-youngest-to-a-joey-joke-here-are-the-five-points/articleshow/136671500.cms",
+          "title": "Smriti Irani drops a 5-point rulebook for elder siblings after Sara Ali Khan's 'teri chachi thodi hai' ji",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAYxVI_SuNQYWf4sxx5pJKnKpCVySIIpJ4xqycWrXMm1NeQqVrvaVigfZysUQ"
+        }
+      ]
+    },
+    {
+      "query": "meli stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T06:40:00Z",
+      "related_news_urls": [
+        "https://www.nasdaq.com/articles/friday-12-11-insider-buying-report-meli-bkv",
+        "https://www.stocktitan.net/sec-filings/BKV/form-4-bkv-corp-insider-trading-activity-35a65054a7c3.html",
+        "https://www.investing.com/news/insider-trading-news/bkv-director-charles-c-miller-iii-buys-582215-in-stock-93CH-5080780"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjE67x5TSC4rj_xYAc7SY4pgKASbDQ26d6pgANslRqcysl0vTttch1msabZQ",
+      "image_credit": "Nasdaq",
+      "news": [
+        {
+          "url": "https://www.nasdaq.com/articles/friday-12-11-insider-buying-report-meli-bkv",
+          "title": "Friday 12/11 Insider Buying Report: MELI, BKV",
+          "publisher": "Nasdaq",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjE67x5TSC4rj_xYAc7SY4pgKASbDQ26d6pgANslRqcysl0vTttch1msabZQ"
+        },
+        {
+          "url": "https://www.stocktitan.net/sec-filings/BKV/form-4-bkv-corp-insider-trading-activity-35a65054a7c3.html",
+          "title": "BKV Corp CEO Kalnin Buys 43,240 Common Shares",
+          "publisher": "StockTitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_20zFGMoCOJpuT9AaWiKrv2n9Jl2JYsm11p1gJWhuCoqqIKfNR8qBDOYFOEw"
+        },
+        {
+          "url": "https://www.investing.com/news/insider-trading-news/bkv-director-charles-c-miller-iii-buys-582215-in-stock-93CH-5080780",
+          "title": "BKV director Charles C Miller III buys $582,215 in stock",
+          "publisher": "Investing.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP1nSW27UbWVNCa2pE6a-Nc3s94PY8LyFaWf7VFdV5NgCZw3CupsIOZtDcHlc"
+        }
+      ]
+    },
+    {
+      "query": "stick season 2",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/stick-season-2-amanda-pryce-break-up-owen-wilson-interview-1237245009/",
+        "https://www.pajiba.com/tv_reviews/stick-season-2-pryce-qualifies-for-the-us-open.php",
+        "https://www.thereviewgeek.com/stick-s2e7review/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT__gpJoqe9fZRoNGBinmv5hnTfW3bz7qeIpKdGNL_iBestwc6QH1kFk55A4XI",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/stick-season-2-amanda-pryce-break-up-owen-wilson-interview-1237245009/",
+          "title": "‘Stick’ Season 2 Stars Owen Wilson And Rhea Seehorn Break Down Pryce’s “Monkey Wrench” Moment In Episode 7",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT__gpJoqe9fZRoNGBinmv5hnTfW3bz7qeIpKdGNL_iBestwc6QH1kFk55A4XI"
+        },
+        {
+          "url": "https://www.pajiba.com/tv_reviews/stick-season-2-pryce-qualifies-for-the-us-open.php",
+          "title": "The Boog Finally Shows Up on 'Stick'",
+          "publisher": "Pajiba",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkhD4YNwzX5GW1RQky3ok4RjRERxw_WIZ8Ln7f85bWK2feaO1mp3q0HVr13Is"
+        },
+        {
+          "url": "https://www.thereviewgeek.com/stick-s2e7review/",
+          "title": "Stick – Season 2 Episode 7 Recap & Review",
+          "publisher": "The Review Geek",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHy5xGug9m8YlUsnFQarTCFdXl8K64IpYs0Rusb2WybNkkFQkJCMpvYGpMIq8"
+        }
+      ]
+    },
+    {
+      "query": "gal gadot",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T06:20:00Z",
+      "related_news_urls": [
+        "https://www.cbr.com/anthony-mackie-gal-gadot-triple-9-success/",
+        "https://www.imdb.com/news/ni66107956/",
+        "https://www.imdb.com/news/ni66107355/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSl7EbK7AhNf2NgMpXQf73TJtk2NfI8mrjSBipDpYq5bwsYU1c2Osq4JLnx-A",
+      "image_credit": "Comic Book Resources",
+      "news": [
+        {
+          "url": "https://www.cbr.com/anthony-mackie-gal-gadot-triple-9-success/",
+          "title": "Anthony Mackie & Gal Gadot's $26M Action Thriller Flop Gets Streaming Redemption 10 Years Later",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSl7EbK7AhNf2NgMpXQf73TJtk2NfI8mrjSBipDpYq5bwsYU1c2Osq4JLnx-A"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66107956/",
+          "title": "Gal Gadot, David Ellison Present Skydance Co-CEO Ynon Kreiz With Simon Wiesenthal Center Award",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_AN6etBnwP9fHMkhDF5n4vUTc7zsiBjq-NMqH4zz0yQeWbdGRGUcUPcz22NA"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66107355/",
+          "title": "Skydance Co-CEO Ynon Kreiz Spotlights “Moral Responsibility” And Combating Antisemitism & Injustice In Simon Wiesenthal Gala Speech",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc5kuvxvVc5ys2kpVoqN6Z8_NR7YIZZzqUfrh-U1ZXfciNTrpf7yzeGBp1eX0"
+        }
+      ]
+    },
     {
       "query": "melania trump",
       "approx_searches": "200+",
@@ -42,6 +217,95 @@
       ]
     },
     {
+      "query": "john yannis",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T06:20:00Z",
+      "related_news_urls": [
+        "https://www.sherdog.com/news/news/If-I-lose-it-might-be-inexcusable-Malcolm-Wellmaker-on-UFC-future-ahead-of-UFC-335-203901",
+        "https://sports.yahoo.com/mma/articles/malcolm-wellmaker-reacts-short-notice-020718661.html",
+        "https://sports.betmgm.com/en/blog/ufc/335-malcolm-wellmaker-john-yannis-predictions-odds-bm05/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9hgPZQAEJ2BfQh4xRRnROMs17-yY3PAaANESu7Qf3FVzO_594QnjC3xQa7P8",
+      "image_credit": "Sherdog",
+      "news": [
+        {
+          "url": "https://www.sherdog.com/news/news/If-I-lose-it-might-be-inexcusable-Malcolm-Wellmaker-on-UFC-future-ahead-of-UFC-335-203901",
+          "title": "'If I lose, it might be inexcusable': Malcolm Wellmaker on UFC future ahead of UFC 335",
+          "publisher": "Sherdog",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9hgPZQAEJ2BfQh4xRRnROMs17-yY3PAaANESu7Qf3FVzO_594QnjC3xQa7P8"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/articles/malcolm-wellmaker-reacts-short-notice-020718661.html",
+          "title": "Malcolm Wellmaker Reacts to Short-Notice UFC 335 Fight Booking",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLhC8PILi4K-ykYY0nM2qBWpmGw1Fd5Ue9XKm4aFQH7CuHEXa7lTOnU9EbRuY"
+        },
+        {
+          "url": "https://sports.betmgm.com/en/blog/ufc/335-malcolm-wellmaker-john-yannis-predictions-odds-bm05/",
+          "title": "UFC 335: Malcolm Wellmaker vs. John Yannis Predictions & Odds",
+          "publisher": "BetMGM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjF4t2u9gFD1Vqe0poQzL15sFd0KeWuu1lpnaP_GiIfCllUvXmfE2JrehaZMc"
+        }
+      ]
+    },
+    {
+      "query": "salma hayek",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T06:20:00Z",
+      "related_news_urls": [
+        "https://faroutmagazine.co.uk/salma-hayek-frida-and-the-difference-between-being-naked-and-exploitation-in-hollywood/"
+      ],
+      "image_url": null,
+      "image_credit": "Far Out Magazine",
+      "news": [
+        {
+          "url": "https://faroutmagazine.co.uk/salma-hayek-frida-and-the-difference-between-being-naked-and-exploitation-in-hollywood/",
+          "title": "Salma Hayek, ‘Frida’ and the difference between being naked and exploitation in Hollywood",
+          "publisher": "Far Out Magazine",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "honolulu marathon 2026",
+      "approx_searches": "100+",
+      "published_at": "2026-12-12T06:20:00Z",
+      "related_news_urls": [
+        "https://www.flotrack.org/articles/16575653-molly-seidel-returns-to-the-road-at-jal-honolulu-marathon-sunday",
+        "https://www.hawaiinewsnow.com/2026/12/12/hauger-thackery-returns-defending-honolulu-marathon-champ-new-mom/",
+        "https://world-track.org/2026/12/how-to-watch-honolulu-marathon-2026-seidel-returns-defending-champions-head-field/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi2fba_wFxGdv9h5qqOJARGBVQuIVwG98h_m7tJADQtjfS9ocELSxy3U3Q6nc",
+      "image_credit": "FloTrack",
+      "news": [
+        {
+          "url": "https://www.flotrack.org/articles/16575653-molly-seidel-returns-to-the-road-at-jal-honolulu-marathon-sunday",
+          "title": "Molly Seidel Returns To The Road At JAL Honolulu Marathon This Sunday",
+          "publisher": "FloTrack",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi2fba_wFxGdv9h5qqOJARGBVQuIVwG98h_m7tJADQtjfS9ocELSxy3U3Q6nc"
+        },
+        {
+          "url": "https://www.hawaiinewsnow.com/2026/12/12/hauger-thackery-returns-defending-honolulu-marathon-champ-new-mom/",
+          "title": "Hauger-Thackery returns as defending Honolulu Marathon champ, new mom",
+          "publisher": "Hawaii News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWkcHy-HQGDWc6CFkgAI9aeoCBylanwEz935s9j1FtCz1a50acegpp5vnsjn0"
+        },
+        {
+          "url": "https://world-track.org/2026/12/how-to-watch-honolulu-marathon-2026-seidel-returns-defending-champions-head-field/",
+          "title": "How To Watch Honolulu Marathon 2026: Seidel Returns, Defending Champions Head Field",
+          "publisher": "World-Track",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8vRobiDnqSZR2yKLa-TlvzpuNST-O20lKSWiMofaPbLQQL1G1irGz11rOS4E"
+        }
+      ]
+    },
+    {
       "query": "crwv",
       "approx_searches": "100+",
       "published_at": "2026-12-12T06:20:00Z",
@@ -73,270 +337,6 @@
           "publisher": "Yahoo Finance",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf8N1ViXt7xqF9LLgCFJta-zhdzP2N8uVrs0VZmEDTvhvMksqEMnAPl3ffxMA"
-        }
-      ]
-    },
-    {
-      "query": "julia louis-dreyfus",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:10:00Z",
-      "related_news_urls": [
-        "https://www.women.com/2340352/quote-of-the-day-julia-louis-dreyfus-push-the-worry-down-pull-spanx-up/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpqcKxTB6p2KR8xWUlYJajxj8hRSwt-rvcHzmlS9ZodQAjxmuBVv7fwOz07C4",
-      "image_credit": "Women.com",
-      "news": [
-        {
-          "url": "https://www.women.com/2340352/quote-of-the-day-julia-louis-dreyfus-push-the-worry-down-pull-spanx-up/",
-          "title": "Quote Of The Day By Julia Louis-Dreyfus: 'I Try To Push The Worry Down And...'",
-          "publisher": "Women.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpqcKxTB6p2KR8xWUlYJajxj8hRSwt-rvcHzmlS9ZodQAjxmuBVv7fwOz07C4"
-        }
-      ]
-    },
-    {
-      "query": "ivar stenberg",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/",
-        "https://www.nhl.com/video/sjs-pit-stenberg-scores-ppg-against-sergey-murashov-6409357224112",
-        "https://www.fantasypros.com/nhl/news/625948/ivar-stenberg-finds-back-net-wednesdays-loss-to-kings.php"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ5X-CmkuLiCbzGRbWx1bEZ5XwNgQaf-PqdNJlyj_I5G4j8fZuF2xcBwSobDA",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/",
-          "title": "How the Sharks’ Ivar Stenberg is playing his way into the Calder Trophy conversation",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ5X-CmkuLiCbzGRbWx1bEZ5XwNgQaf-PqdNJlyj_I5G4j8fZuF2xcBwSobDA"
-        },
-        {
-          "url": "https://www.nhl.com/video/sjs-pit-stenberg-scores-ppg-against-sergey-murashov-6409357224112",
-          "title": "Stenberg's power-play tally",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBeXOjoJq2zgMb_9yUg4K32oSiQptEBVIXH2CSmBynx-u_8WesiIkiJ9pAjyM"
-        },
-        {
-          "url": "https://www.fantasypros.com/nhl/news/625948/ivar-stenberg-finds-back-net-wednesdays-loss-to-kings.php",
-          "title": "Ivar Stenberg finds back of net in Wednesday's loss to Kings",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHlGzpvLXeEStTRbJu6v-Drh6hCV27d5WFVelTAvSSh571q4RQghxIBlA57Qc"
-        }
-      ]
-    },
-    {
-      "query": "chase hooper",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:10:00Z",
-      "related_news_urls": [
-        "https://www.ufc.com/news/chris-padilla-ready-to-steal-the-show-ufc-335",
-        "https://sports.yahoo.com/mma/articles/chris-padilla-vs-chase-hooper-142348231.html",
-        "https://twsn.net/2026/12/10/chris-padilla-will-finish-chase-hooper-at-ufc-335-breakdown-odds-and-picks"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxi19J3s2t5gotZs-TuVdJVIJjwvQh1YPtVg0iJRZP1q2BYDgUfBs5GWVcllI",
-      "image_credit": "UFC.com",
-      "news": [
-        {
-          "url": "https://www.ufc.com/news/chris-padilla-ready-to-steal-the-show-ufc-335",
-          "title": "Chris Padilla | Ready To Steal The Show",
-          "publisher": "UFC.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxi19J3s2t5gotZs-TuVdJVIJjwvQh1YPtVg0iJRZP1q2BYDgUfBs5GWVcllI"
-        },
-        {
-          "url": "https://sports.yahoo.com/mma/articles/chris-padilla-vs-chase-hooper-142348231.html",
-          "title": "Chris Padilla vs. Chase Hooper prediction, odds, pick for UFC 335",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR44o7ArlnaTGh7nZo5TJ_iGcU3fD4e8hLRh6eoV5j0hEAVLroMyJ5Ay-KcG8Q"
-        },
-        {
-          "url": "https://twsn.net/2026/12/10/chris-padilla-will-finish-chase-hooper-at-ufc-335-breakdown-odds-and-picks",
-          "title": "Chris Padilla Will Finish Chase Hooper at UFC 335: Breakdown, Odds and Picks",
-          "publisher": "TWSN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOsXnfoUH1rAqTf0chbAiu_B5XtfhvdaU7gV4ue5bFWLpQfcLFaqC4XaxTUPI"
-        }
-      ]
-    },
-    {
-      "query": "cloud gaming",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:10:00Z",
-      "related_news_urls": [
-        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required",
-        "https://abcnews.com/video/138811887/",
-        "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbDA9w29OQ6-Juyku-Dan2j3Evrj_C6JrUl-J9doQ5NJhCff1r8k-_gatoHBI",
-      "image_credit": "samsung.com",
-      "news": [
-        {
-          "url": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required",
-          "title": "Grand Theft Auto VI Now Playable on Samsung Smart TVs – No Console Required",
-          "publisher": "samsung.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbDA9w29OQ6-Juyku-Dan2j3Evrj_C6JrUl-J9doQ5NJhCff1r8k-_gatoHBI"
-        },
-        {
-          "url": "https://abcnews.com/video/138811887/",
-          "title": "Video Xbox unveiling alternative way to play 'GTA VI' without a console",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQRh_W7ARteTHaNdY85QncPVFqx9aiSNCV5167te9L1zdL9R-9h6nsuZp_-rE"
-        },
-        {
-          "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
-          "title": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
-          "publisher": "XBOX Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvJLazt_Gsd3aeWuXVyrWhlKRLr91217yAereMatpXKK7e8M1yddYhftApbAk"
-        }
-      ]
-    },
-    {
-      "query": "solo leveling season 3 release date",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:10:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66143148/?ref_=ttnw_art_perm",
-        "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/",
-        "https://www.limapagi.id/en/baek-miho-suho-love-interest"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkBolbZmao93wqgScM5Xy0dWcD73CGxAy8FRJ2AK0lvXKA1pMeUkx-w_s4MLs",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66143148/?ref_=ttnw_art_perm",
-          "title": "Solo Leveling: Ragnarok Unveils Earth's New Strongest Fighting Duo",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkBolbZmao93wqgScM5Xy0dWcD73CGxAy8FRJ2AK0lvXKA1pMeUkx-w_s4MLs"
-        },
-        {
-          "url": "https://www.cbr.com/solo-leveling-ragnarok-episode-76-baek-miho-love-interest/",
-          "title": "Solo Leveling: Ragnarok Confirms Cha Haein's Replacement for Season 3",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYLmSD6y4kcJlAM66Ph9Btb7G6FV_nRQi3T6mYVspNb45jAWg305dxucwIkYY"
-        },
-        {
-          "url": "https://www.limapagi.id/en/baek-miho-suho-love-interest",
-          "title": "Solo Leveling Ragnarok Introduces Baek Miho as Suho's Love Interest",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlWcvcJxLxxzzvSHZwm1aiw-ToWDdlp97bwqCZTuwn_5qtrAxoiVxjwHjVmho"
-        }
-      ]
-    },
-    {
-      "query": "cam newton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:00:00Z",
-      "related_news_urls": [
-        "https://www.clevelandbrowns.com/news/browns-vs-falcons-how-to-watch-listen-live-stream",
-        "https://www.nytimes.com/athletic/7853233/2026/12/11/kevin-stefanski-falcons-browns-week-14/",
-        "https://www.thefalcoholic.com/atlanta-falcons-odds/99228/falcons-vs-browns-predictions-week-14-picks"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPor9fN-sebJy1Tyq96uGoA-WhO9wSOZxeqC7Z3DYpwM3yir8-U66oxWOgmMw",
-      "image_credit": "Cleveland Browns",
-      "news": [
-        {
-          "url": "https://www.clevelandbrowns.com/news/browns-vs-falcons-how-to-watch-listen-live-stream",
-          "title": "Browns vs. Falcons: How to Watch, Listen & Live Stream",
-          "publisher": "Cleveland Browns",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPor9fN-sebJy1Tyq96uGoA-WhO9wSOZxeqC7Z3DYpwM3yir8-U66oxWOgmMw"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7853233/2026/12/11/kevin-stefanski-falcons-browns-week-14/",
-          "title": "A cool reception awaits Kevin Stefanski, Falcons in Cleveland. Who’ll get the last laugh? - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAzMKUMH3Qpqq3fumFrbY1ivm-gTKQbJDIwoJo1yJ-lnInamLCkHdcggU-SWk"
-        },
-        {
-          "url": "https://www.thefalcoholic.com/atlanta-falcons-odds/99228/falcons-vs-browns-predictions-week-14-picks",
-          "title": "NFL predictions: Can Andy Dalton spark Falcons over Browns?",
-          "publisher": "The Falcoholic",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8QUa45dLk3DmVpeBMh__0kodurfgMyHDYy6Bmk5t-pdeEV1E5BFzZRcw-H30"
-        }
-      ]
-    },
-    {
-      "query": "toys",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T06:00:00Z",
-      "related_news_urls": [
-        "https://santamariatimes.com/marine-corps-toys-for-tots-distributes-christmas-gifts-to-santa-maria-families-friday-photos/collection_299106a8-65b1-4ebe-9357-6728deedc5e4.html",
-        "https://www.crossroadstoday.com/video/holiday-toy-drive-needs-community-donations-to-reach-local-kids/video_ce193169-7a64-5cf3-b699-0712b6780a51.html",
-        "https://www.wdam.com/2026/12/12/toys-tots-continues-collecting-donations-children-laurel/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx09BpCIQpgHyNpQfl0nKmXlAjFoZcVdaQweJXFlMz0sM2bXOu8iOV5UUQLwk",
-      "image_credit": "Santa Maria Times",
-      "news": [
-        {
-          "url": "https://santamariatimes.com/marine-corps-toys-for-tots-distributes-christmas-gifts-to-santa-maria-families-friday-photos/collection_299106a8-65b1-4ebe-9357-6728deedc5e4.html",
-          "title": "Marine Corps Toys for Tots distributes Christmas gifts to Santa Maria Families Friday | Photos",
-          "publisher": "Santa Maria Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx09BpCIQpgHyNpQfl0nKmXlAjFoZcVdaQweJXFlMz0sM2bXOu8iOV5UUQLwk"
-        },
-        {
-          "url": "https://www.crossroadstoday.com/video/holiday-toy-drive-needs-community-donations-to-reach-local-kids/video_ce193169-7a64-5cf3-b699-0712b6780a51.html",
-          "title": "Holiday toy drive needs community donations to reach local kids",
-          "publisher": "crossroadstoday.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXphkBETaP8q28XBVGoq8um8VI1KIwoL7CEmrnLSdkYRbS3dt7_3WbyO3aqgc"
-        },
-        {
-          "url": "https://www.wdam.com/2026/12/12/toys-tots-continues-collecting-donations-children-laurel/",
-          "title": "Toys for Tots continues collecting donations for children in Laurel",
-          "publisher": "WDAM-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSfB-GkPiS63upbucvkrSiG-AK97_xepC7KRRaB7rqnQhtztP7us7xQhSWvb0"
-        }
-      ]
-    },
-    {
-      "query": "port",
-      "approx_searches": "200+",
-      "published_at": "2026-12-12T05:40:00Z",
-      "related_news_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
-        "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
-        "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxkr1IG-aTUayJsssF6te02kobZEURafK2yDYsMmxocqCO-PPueAiX9qJiDMY",
-      "image_credit": "Al Jazeera",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
-          "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxkr1IG-aTUayJsssF6te02kobZEURafK2yDYsMmxocqCO-PPueAiX9qJiDMY"
-        },
-        {
-          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
-          "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQDVbEWwpmvPTyg5NPdIHnmUFrqq3Eft_Oh-1QfS5rjR2WK2kzRGlfdQRI9sY"
-        },
-        {
-          "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
-          "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlnKTGo_qFtXIWuEyuJrJ-o7Fh5po8R14WSQVenILnFuosQQ1xrRt0sd_ptZ0"
         }
       ]
     }
