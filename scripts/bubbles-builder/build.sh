@@ -16,7 +16,7 @@ echo 'Green | Exercise project intake, dependencies, owner boundaries and infere
 node --test test/{avatar-ai-complete-me,avatar-ai-card,avatar-esp32,bubbles-complete-me,brain-owner-work-bridge,continuity-client-model,continuity-cycle,continuity-router,nuance-discovery,bubbles-owner-inference,rogers-watson-text}.test.mjs
 echo 'Blue | Bundle the Termux brief and browser modules'
 "$tools/esbuild" scripts/bubbles-builder/brief.mjs --platform=node --format=esm --bundle --outfile="$out/brief.mjs"
-"$tools/esbuild" avatar-ai-card.mjs bubbles-complete-me.mjs --platform=browser --format=esm --bundle --outdir="$out"
+"$tools/esbuild" avatar-ai-card.mjs bubbles-complete-me.mjs --platform=browser --format=esm --out-extension:.js=.mjs --bundle --outdir="$out"
 cp avatar-ai-card.css bubbles-complete-me.css "$out/"
 echo 'Pink | Format the distribution without rewriting the checkout'
 "$tools/prettier" --no-config --no-editorconfig --write "$out"/*.mjs "$out"/*.css
