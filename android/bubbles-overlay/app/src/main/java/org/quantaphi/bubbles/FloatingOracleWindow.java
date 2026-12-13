@@ -98,7 +98,7 @@ final class FloatingOracleWindow {
             if (recordToggle != null) {
                 boolean recording = ScreenCaptureService.isRunning()
                     && BrainNotes.prefs(service).getBoolean("capture_recording", false);
-                String label = recording ? "■ Stop" : "● Rec";
+                String label = recording ? "■" : "●";
                 if (!label.contentEquals(recordToggle.getText())) recordToggle.setText(label);
                 recordToggle.setContentDescription(recording
                     ? "Stop and save the screen recording"
@@ -193,16 +193,28 @@ final class FloatingOracleWindow {
         LinearLayout page = new LinearLayout(service);
         page.setOrientation(LinearLayout.VERTICAL);
         page.setPadding(dp(6), dp(5), dp(6), dp(6));
-        page.setBackground(shape(BACKGROUND, 22, LINE));
+        page.setBackground(shape(LIGHT, 22, LINE));
 
         LinearLayout header = new LinearLayout(service);
         header.setGravity(Gravity.CENTER_VERTICAL);
         TextView title = text("Bubbles", 16, INK);
         title.setSingleLine(true);
-        title.setGravity(Gravity.CENTER);
-        title.setAutoSizeTextTypeUniformWithConfiguration(11, 16, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
+        title.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
+        title.setPadding(dp(7), 0, 0, 0);
+        title.setAutoSizeTextTypeUniformWithConfiguration(11, 21, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
         title.setTypeface(null, Typeface.BOLD);
         header.addView(title, new LinearLayout.LayoutParams(0, -2, 1));
+        Button menu = button("☰", false);
+        menu.setContentDescription("Chats, sign-in and options");
+        menu.setBackgroundColor(Color.TRANSPARENT);
+        menu.setElevation(0);
+        menu.setTextSize(18);
+        menu.setOnClickListener(v -> {
+            if (websiteReady && trustedChat(website)) {
+                website.evaluateJavascript("window.QuantaBubbles?.toggleNativeMenu?.()", null);
+            }
+        });
+        header.addView(menu, new LinearLayout.LayoutParams(dp(46), dp(48)));
         liveBack = button("Live", false);
         liveBack.setMinHeight(dp(44));
         liveBack.setContentDescription("Open GPT-Live owner setup");
@@ -222,7 +234,12 @@ final class FloatingOracleWindow {
         header.addView(liveBack);
         // This native button directly invokes Android's recording path.
         // No model instruction, synthetic screen tap or hidden Options menu.
-        recordToggle = button("● Rec", false);
+        recordToggle = button("●", false);
+        recordToggle.setTextSize(21);
+        recordToggle.setMinWidth(dp(46));
+        recordToggle.setTextColor(Color.rgb(204, 31, 47));
+        recordToggle.setBackgroundColor(Color.TRANSPARENT);
+        recordToggle.setElevation(0);
         recordToggle.setMinHeight(dp(44));
         recordToggle.setContentDescription("Start screen recording; requires Android screen sharing approval");
         recordToggle.setOnClickListener(v -> {
@@ -255,8 +272,11 @@ final class FloatingOracleWindow {
             }
         });
         header.addView(recordToggle);
-        Button close = button("✕ Hide", false);
-        close.setMinWidth(dp(72));
+        Button close = button("✕", false);
+        close.setBackgroundColor(Color.TRANSPARENT);
+        close.setElevation(0);
+        close.setTextSize(18);
+        close.setMinWidth(dp(46));
         close.setMinHeight(dp(48));
         close.setContentDescription("Hide Bubbles chat and keep voice listening");
         close.setOnClickListener(v -> hide());
@@ -594,7 +614,10 @@ final class FloatingOracleWindow {
             + " && typeof window.QuantaBubbles.sendNativeSpeech==='function'"
             + " && typeof window.QuantaBubbles.sendNativeText==='function')", result -> {
                 if (generation != loadGeneration || !trustedChat(view)) return;
-                if ("true".equals(result)) showWebsite(true);
+                if ("true".equals(result)) {
+                    view.evaluateJavascript("window.QuantaBubbles?.useNativeMenu?.()", null);
+                    showWebsite(true);
+                }
                 else if (attempt < 20) ui.postDelayed(() -> pollBridgeReady(view, generation, attempt + 1), 250);
                 else {
                     showWebsite(false);

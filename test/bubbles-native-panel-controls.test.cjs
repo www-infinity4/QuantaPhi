@@ -24,8 +24,8 @@ test('hideaway only collapses native panel and never stops microphone service or
    /stopSelf\(|stopRecognition\(|stopService\(/);
 });
 test('a large top-right X Hide remains outside the website and restores on wake',()=>{
- assert.match(panel,/Button close = button\("✕ Hide", false\)/);
- assert.match(panel,/close\.setMinWidth\(dp\(72\)\)/);
+ assert.match(panel,/Button close = button\("✕", false\)/);
+ assert.match(panel,/close\.setMinWidth\(dp\(46\)\)/);
  assert.match(panel,/close\.setMinHeight\(dp\(48\)\)/);
  assert.match(panel,/close\.setOnClickListener\(v -> hide\(\)\)/);
  assert.match(panel,/if \(root != null\) \{[\s\S]*?root\.setVisibility\(View\.VISIBLE\)/);
@@ -44,7 +44,7 @@ test('visible Start or resume control can restart a previously muted foreground 
 });
 
 test('native Record button is visible and requests one real Android approval',()=>{
- assert.ok(panel.includes('recordToggle = button("● Rec", false);'));
+ assert.ok(panel.includes('recordToggle = button("●", false);'));
  assert.ok(panel.includes('header.addView(recordToggle);'));
  assert.ok(panel.includes('.putExtra("voice_capture", "screen_video")'));
  assert.ok(panel.includes('service.startActivity(intent);'));
