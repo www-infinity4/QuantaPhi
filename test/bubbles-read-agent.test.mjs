@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {runReadAgent,validateReadStep,needsReadAgent,planReadSteps} from '../workers/bubbles-tools/read-agent.mjs';
+import {makePlannerQueue,runReadAgent,validateReadStep,needsReadAgent,planReadSteps} from '../workers/bubbles-tools/read-agent.mjs';
 import worker from '../workers/bubbles-tools/worker.mjs';
 const call=(name,args)=>({function:{name,arguments:JSON.stringify(args)}});
 const planned=(...calls)=>({tool_calls:calls});
@@ -111,4 +111,28 @@ test('empty planning outcomes distinguish failure types without invoking tools',
   assert.equal(result,null);
   assert.deepEqual(reasons,[expected]);
  }
+});
+
+test('planner reserves one token per half second, backs off and never waits past budget',async()=>{
+ let clock=1000;
+ const waits=[];
+ const admit=makePlannerQueue({now:()=>clock,sleep:async ms=>{waits.push(ms);clock+=ms},random:()=>0.5});
+ await admit(0,5000);
+ await admit(0,5000);
+ await admit(1,5000);
+ await admit(2,5000);
+ assert.deepEqual(waits,[500,625,1125]);
+ await assert.rejects(admit(0,500),/read_agent_timeout/);
+ await admit(0,501);
+ assert.equal(waits.at(-1),500);
+});
+test('simultaneous planner requests have bounded reservations and drop late wakeups',async()=>{
+ const waits=[];
+ const admit=makePlannerQueue({now:()=>0,sleep:async ms=>{waits.push(ms)}});
+ await Promise.all(Array.from({length:7},()=>admit(0,5000)));
+ await assert.rejects(admit(0,5000),/read_agent_timeout/);
+ assert.deepEqual(waits,[500,1000,1500,2000,2500,3000]);
+ let clock=0;
+ const late=makePlannerQueue({now:()=>clock,sleep:async()=>{clock=6000}});
+ await assert.rejects(late(1,5000),/read_agent_timeout/);
 });
