@@ -49,3 +49,6 @@ Evidence: version-specific parity test failed against the stale 58 assertion aft
 Next single executable action: run exact-head PR CI and inspect the signed APK update receipt and Android emulator results; fix failures on this same branch, then use a guarded merge only when GitHub permits it and required evidence passes.
 
 Physical Moto G Pure microphone/speaker quality, Start/Stop/save, provider sign-in and authenticated cross-device history remain separate acceptance checks. This ticket stays open. Infinity Platinum hold #525 concerns a different package and is untouched.
+
+### 2026-12-13 · #1231 · readiness greeting
+🟡 Shared web and Android chat response, estimated 70% for this slice. One session spent, one acceptance session remaining. Codex on fix/owner-pair-intent from b5996624, no coordinator lease claimed. Current greetings bypass historical task inference and check ticket read access only. 32 focused tests passed including simulated voice, expired and offline paths. Local Chromium executable absent, browser test pending CI. Next verify the browser test and the actual Android spoken response after Pages deployment. No native package change or physical acceptance claimed.
