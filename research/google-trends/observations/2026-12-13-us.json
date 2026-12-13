@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-13T00:01:52.721540Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "serena williams",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T23:40:00Z",
+      "related_news_urls": [
+        "https://people.com/serena-williams-alexis-ohanian-sued-by-daughters-swim-teacher-over-alleged-dog-attack-12370134",
+        "https://www.instagram.com/p/Dg3GtQnBxRc/",
+        "https://www.eonline.com/news/1438794/serena-williams-alexis-ohanian-sued-by-swim-teacher-for-alleged-dog-attack"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRyOnfFNMv_FWBD7mq4Op62YC_-EU7Dnri5x-NuyL5FqCmbVcJrZCA56uODjU",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/serena-williams-alexis-ohanian-sued-by-daughters-swim-teacher-over-alleged-dog-attack-12370134",
+          "title": "Serena Williams and Alexis Ohanian Sued by Daughter’s Swim Teacher Over Alleged Violent Dog Attack",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRyOnfFNMv_FWBD7mq4Op62YC_-EU7Dnri5x-NuyL5FqCmbVcJrZCA56uODjU"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg3GtQnBxRc/",
+          "title": "It looks like a lawsuit has been filed against #SerenaWilliams and her husband #AlexisOhanian after their daughter’s swim instructor alleged she was attacked by one of their dogs. ",
+          "publisher": "Instagram",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBxJ_4LILi1tD-QlAUlfBuiYFxOmZebHvJokj0aZ56bLXzA8gtrLQa_TB2bvw"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438794/serena-williams-alexis-ohanian-sued-by-swim-teacher-for-alleged-dog-attack",
+          "title": "Serena Williams, Alexis Ohanian Sued by Daughter’s Swim Teacher Over Alleged Dog Attack",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRfFeUOFxXRSQyCIxRONSXzh4T8jNlEs1RgoivvwHjqcxnyqMFFpSXs-Dg7XM"
+        }
+      ]
+    },
+    {
+      "query": "depaul basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T23:40:00Z",
+      "related_news_urls": [
+        "https://stuonslu.substack.com/p/after-week-for-self-growth-slu-will",
+        "https://www.thetelegraph.com/sports/article/slu-billikens-depaul-basketball-betting-odds-22577058.php",
+        "https://depaulbluedemons.com/news/2026/12/11/mens-basketball-depaul-opens-road-swing-at-saint-louis-saturday"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE__xhph8EU7Xrhr-TcUmiDH2axfMXDEBKm83FBiDqTIigrxYaF-3o4W-RtW0",
+      "image_credit": "Stu on SLU | Substack",
+      "news": [
+        {
+          "url": "https://stuonslu.substack.com/p/after-week-for-self-growth-slu-will",
+          "title": "After week for self growth, SLU will put its work to the test against vastly improved DePaul",
+          "publisher": "Stu on SLU | Substack",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE__xhph8EU7Xrhr-TcUmiDH2axfMXDEBKm83FBiDqTIigrxYaF-3o4W-RtW0"
+        },
+        {
+          "url": "https://www.thetelegraph.com/sports/article/slu-billikens-depaul-basketball-betting-odds-22577058.php",
+          "title": "Find out the St. Louis vs. DePaul basketball betting odds",
+          "publisher": "Alton Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr9yEi1uw6ubWMVO0ajHR1wctiAzK8yMuq-GOkXm31eNFegwYk18Hh8UUj9tg"
+        },
+        {
+          "url": "https://depaulbluedemons.com/news/2026/12/11/mens-basketball-depaul-opens-road-swing-at-saint-louis-saturday",
+          "title": "DePaul Opens Road Swing at Saint Louis Saturday",
+          "publisher": "DePaul University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLWmGaAzs5aPSBInMfNIe5BSQ24nM6onginv0PqvdZ4UrjiOJBQbMpUZHpoMw"
+        }
+      ]
+    },
+    {
+      "query": "bad day cameron diaz",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/11/movies/bad-day-review-cameron-diaz.html",
+        "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993/",
+        "https://www.imdb.com/news/ni66151022/?ref_=int_nwr_1"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNrW98j8YKJbNigvEr0lLo_9hdgiEZjzlUX5eyM6TFyGouFVJZsa5c24huYNA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/11/movies/bad-day-review-cameron-diaz.html",
+          "title": "‘Bad Day’ Review: It All Begins With a Blender Mishap",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNrW98j8YKJbNigvEr0lLo_9hdgiEZjzlUX5eyM6TFyGouFVJZsa5c24huYNA"
+        },
+        {
+          "url": "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993/",
+          "title": "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHz175nNQvpeWHBpRvPPRyAJaBdtGDN5dcegPIyfc3ZgBKG5d2ghw2P_MZk8c"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66151022/?ref_=int_nwr_1",
+          "title": "‘Bad Day’ Movie Ending Explained & Summary: Who Messed Up The Arrest Report?",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuPH79W6wrL3N73Op4QoyGlQPrGcKR6ybudd5ZdecaTphpjxAb8L7_QuuRrGQ"
+        }
+      ]
+    },
+    {
+      "query": "magic vs 76ers",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-12T23:30:00Z",
+      "related_news_urls": [
+        "https://sixers.com/news/sixers-vs-magic-specter-edition-game-preview-injury-report-and-how-to-watch-12-12-2026",
+        "https://www.si.com/betting/magic-vs-76ers-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
+        "https://www.delawareonline.com/story/sports/nba/76ers/2026/12/12/what-channel-are-sixers-on-tonight-what-time-are-sixers-tonight-will-lebron-play-tonight-magic/93206905007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqVxPbiRgP3Pr2GWPc3xyN9PlYhdPJukHu4DnOpUQUtYUp_0_ZsaPk3k0LDt0",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://sixers.com/news/sixers-vs-magic-specter-edition-game-preview-injury-report-and-how-to-watch-12-12-2026",
+          "title": "76ers Host Magic in Specter Edition Game | Dec. 12",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqVxPbiRgP3Pr2GWPc3xyN9PlYhdPJukHu4DnOpUQUtYUp_0_ZsaPk3k0LDt0"
+        },
+        {
+          "url": "https://www.si.com/betting/magic-vs-76ers-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
+          "title": "Magic vs. 76ers Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUmB50-viqD-3RYEHq741XD8I9OcLDy4gd4yYL88FVj8CMNJcbGqiq1peZLf0"
+        },
+        {
+          "url": "https://www.delawareonline.com/story/sports/nba/76ers/2026/12/12/what-channel-are-sixers-on-tonight-what-time-are-sixers-tonight-will-lebron-play-tonight-magic/93206905007/",
+          "title": "What channel are Sixers on tonight? What time is the Sixers game on tonight?",
+          "publisher": "Delawareonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3QFopd81iTs8jlvUZC8Uv1dKbmR6eLZl9onSpiSCd8QbohivmW7NmOgm3OJs"
+        }
+      ]
+    },
+    {
+      "query": "tarleton state football",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-12T23:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/watch-south-dakota-vs-tarleton-234000126.html",
+        "https://www.si.com/college/fcs/uac/2026-fcs-football-playoffs-quarterfinal-preview-prediction-south-dakota-tarleton-state",
+        "https://robinhood.com/us/en/prediction-markets/fx/events/us-dollar-to-japanese-yen-exchange-rate-december-15-2026-dec-15-2026/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQne0F7zQH29LFpxU3caV8JpUz-6bNS2vm2g55bPYHWOAhF1K1YwkrVmGfyqwY",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/watch-south-dakota-vs-tarleton-234000126.html",
+          "title": "How to watch South Dakota vs. Tarleton State for free: FCS playoffs live stream, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQne0F7zQH29LFpxU3caV8JpUz-6bNS2vm2g55bPYHWOAhF1K1YwkrVmGfyqwY"
+        },
+        {
+          "url": "https://www.si.com/college/fcs/uac/2026-fcs-football-playoffs-quarterfinal-preview-prediction-south-dakota-tarleton-state",
+          "title": "2026 FCS Playoffs Quarterfinal Preview & Prediction: South Dakota at Tarleton State",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV1yGDMCBA_9jLL2_s-SykVHcaVdw-6yt10_yiflz1wLlZMfpwdVB4BMLDwQA"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/fx/events/us-dollar-to-japanese-yen-exchange-rate-december-15-2026-dec-15-2026/",
+          "title": "US Dollar to Japanese Yen Exchange Rate December 15 2026",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0JfZ8jW7njfGGdKzALfJ-um0xwg0wXqqaRqhGPKD-SrflgGqeWBZ1je5Y5Zs"
+        }
+      ]
+    },
+    {
+      "query": "marcus spears",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-12T23:30:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/sports/college/volleyball/2026/12/11/marcus-spears-daughter-cari-spears-texas-volleyball-ncaa-tournament/93202295007/",
+        "https://sports.yahoo.com/college-sports/articles/full-words-week-fans-roast-160104234.html",
+        "https://huskercorner.com/nebraska-volleyball-marcus-spears-texas-sweet-16-trash-talk"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRnJE9Cr9GniYg__e7e8PqQBFceVp3Y9tLD0ys74Iy-js9SHayC2UR4cZs0No",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/sports/college/volleyball/2026/12/11/marcus-spears-daughter-cari-spears-texas-volleyball-ncaa-tournament/93202295007/",
+          "title": "From the NFL to the WNBA to Texas volleyball: Meet the Spears family",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRnJE9Cr9GniYg__e7e8PqQBFceVp3Y9tLD0ys74Iy-js9SHayC2UR4cZs0No"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-sports/articles/full-words-week-fans-roast-160104234.html",
+          "title": "“Full of Words All Week” – Fans Roast Former NFL Star Marcus Spears Over ‘Burning the Bridges’ Remark After Nebraska Beats Texas",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvr7KW3OX2blnLNb7ZFcmgkZi15FHNwsNJiELP4CD8v1goCVekijoWrhkAl40"
+        },
+        {
+          "url": "https://huskercorner.com/nebraska-volleyball-marcus-spears-texas-sweet-16-trash-talk",
+          "title": "ESPN's Marcus Spears just gave Nebraska volleyball another reason to send Texas packing",
+          "publisher": "Husker Corner",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZwFSg0KRTIrV0qBlRp9eyfA_NJ7vMaqXXY8ADXPhy8XVoaUIgEHDFw_FVrVQ"
+        }
+      ]
+    },
+    {
+      "query": "logging truck",
+      "approx_searches": "200+",
+      "published_at": "2026-12-12T23:30:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/nightmare-scenario-fully-loaded-log-truck-drops-log-crushes-car-injuring-five-amid-heavy-rain",
+        "https://www.kptv.com/2026/12/10/5-people-pulled-car-crushed-by-truckload-logs-castle-rock/",
+        "https://www.kgw.com/article/news/local/4-children-adult-escape-unharmed-logs-crush-car-castle-rock/283-b05e2d39-da97-4240-a167-f3849cb0a53b"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs_tR2HdF6IC7p9YNipf3WN7s2APZg7kzbimvM6Oo8Gl1oPegzKnA1tNRs79g",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/nightmare-scenario-fully-loaded-log-truck-drops-log-crushes-car-injuring-five-amid-heavy-rain",
+          "title": "Logging truck loses load in Washington, crushing car with woman and 4 children inside",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs_tR2HdF6IC7p9YNipf3WN7s2APZg7kzbimvM6Oo8Gl1oPegzKnA1tNRs79g"
+        },
+        {
+          "url": "https://www.kptv.com/2026/12/10/5-people-pulled-car-crushed-by-truckload-logs-castle-rock/",
+          "title": "Woman, 4 kids pulled from car crushed by truckload of logs in Castle Rock",
+          "publisher": "KPTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGmGLvvBQwo3ZyXXHzKJwV2_nU9_vrVgRnN2AYYd1VbFwuVYcEXw0enDQDlkQ"
+        },
+        {
+          "url": "https://www.kgw.com/article/news/local/4-children-adult-escape-unharmed-logs-crush-car-castle-rock/283-b05e2d39-da97-4240-a167-f3849cb0a53b",
+          "title": "4 children and adult escape alive after logs crush car in Castle Rock",
+          "publisher": "KGW",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpJpvv5PKY8jJAQZONJc8mE-IlxzN8aocwUA1lilHWtfdCcO1lK_mVCOj9XzM"
+        }
+      ]
+    },
+    {
+      "query": "marcus spears jr",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T23:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/standard-standard-no-matter-opponent-141153565.html",
+        "https://www.on3.com/teams/texas-longhorns/news/sean-miller-striving-for-more-from-his-longhorns/",
+        "https://www.limapagi.id/en/marcus-spears-supports-texas-son"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjnvEDrq9XSSR4gQGqHcIbwJvs4qivhO8Lg2Obv0XWaIb1O8is2Mki5snNcJo",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/standard-standard-no-matter-opponent-141153565.html",
+          "title": "“Standard is the Standard No Matter the Opponent”: Marcus Spears Reacts to Son Marcus Spears Jr’s Criticism About Texas’ Win Over Jackson State",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjnvEDrq9XSSR4gQGqHcIbwJvs4qivhO8Lg2Obv0XWaIb1O8is2Mki5snNcJo"
+        },
+        {
+          "url": "https://www.on3.com/teams/texas-longhorns/news/sean-miller-striving-for-more-from-his-longhorns/",
+          "title": "Sean Miller Striving For More From His Longhorns",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5P7UPnEKaqD_za4TdPpquszI9tybw-2_zh0O8r54K6CqwS1M4BGk0Tu9X98g"
+        },
+        {
+          "url": "https://www.limapagi.id/en/marcus-spears-supports-texas-son",
+          "title": "Marcus Spears Supports Son After Texas Basketball Criticism",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEmBl2hrFEfwrusLSge4TgrFM7_UtimCqgE8m9HNFg0O1lHw0lwkVwl6I6xt8"
+        }
+      ]
+    },
+    {
+      "query": "ncaa basketball rankings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T23:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
+        "https://www.nytimes.com/athletic/7851315/2026/12/10/mens-college-basketball-top-25-illinois-houston-kansas/",
+        "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-louisville-tumbles-after-las-vegas-title-while-houston-holds-no-1-again-180717990.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wNB6HFb-oDh2uBOsKxZbz9bnMxubmLxWsZhMWfZDxJE3NY6LoZ5y313hlu0",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
+          "title": "Ranking the AP top 12 by their likelihood to win the national championship",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wNB6HFb-oDh2uBOsKxZbz9bnMxubmLxWsZhMWfZDxJE3NY6LoZ5y313hlu0"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7851315/2026/12/10/mens-college-basketball-top-25-illinois-houston-kansas/",
+          "title": "Men’s College Basketball Power Rankings: Illinois vs. Houston is a real debate for No. 1",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIPmcwgt7k3c6vVGY8ZOQFCTyqm7UtPPfQ0MuZCOSErBWjKDOgCgpiejYJT0M"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-louisville-tumbles-after-las-vegas-title-while-houston-holds-no-1-again-180717990.html",
+          "title": "Men's basketball AP poll: Louisville tumbles after Las Vegas title while Houston holds No. 1 again",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo_PFpfE6UddodG77rpMP2R-11L1lGBQGmDAcw2_bpykE8GbLtTTg40vlTemY"
+        }
+      ]
+    },
+    {
+      "query": "havana syndrome",
+      "approx_searches": "500+",
+      "published_at": "2026-12-12T23:20:00Z",
+      "related_news_urls": [
+        "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+        "https://www.bbc.com/news/articles/cm2d92n3ny2lo",
+        "https://www.politico.com/news/2026/12/09/nih-bhattacharya-havana-syndrome-cia-intelligence-01203176"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZKO-1sGH1cGDX2eEuC3AVwO2ankQ264AstWqwoonuw2hkpfLcVr1TKSDpsV4",
+      "image_credit": "Ars Technica",
+      "news": [
+        {
+          "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+          "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZKO-1sGH1cGDX2eEuC3AVwO2ankQ264AstWqwoonuw2hkpfLcVr1TKSDpsV4"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm2d92n3ny2lo",
+          "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLZ1GXvjJkeeEY02W4bUacF6zfvH-KBfZ57lCcwrJ0FzbYEsqIDeHjKj18nM8"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/09/nih-bhattacharya-havana-syndrome-cia-intelligence-01203176",
+          "title": "NIH director says Havana syndrome study was manipulated, apologizes to victims",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU0OdQzI6YF3zZFhSVc8Sk4RBm_uv-KyDcNPDws95EXpXKBoJAGRm8OUOP-3g"
+        }
+      ]
+    }
+  ]
+}
