@@ -183,3 +183,8 @@ html.bubbles-native-overlay .ba-native-orb {
 @media(max-height:310px) {
   html.bubbles-native-overlay .ba-native-welcome > span:last-child {display:none}
 }
+/* The WebView must have one vertical scroll surface, including saved chats. */
+html.bubbles-native-overlay .ba-panel .ba-native-menus .ba-folder-list {
+  max-height:none;overflow:visible;
+}
+html.bubbles-native-overlay .ba-native-menus details:not([open]) > :not(summary) {display:none!important}
