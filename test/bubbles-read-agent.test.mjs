@@ -87,3 +87,19 @@ test('runtime inventory reports actual bindings without relying on model guesses
  const d=await res.json();assert.equal(d.receipt.tool,'runtime.capabilities');
  assert.equal(d.capabilities.inferenceConnected,true);assert.equal(d.capabilities.shell,false);assert.equal(d.capabilities.ownerExecutionVerified,false);
 });
+
+test('empty planning outcomes distinguish failure types without invoking tools',async()=>{
+ const cases=[
+  [async()=>{throw Object.assign(Error('private detail'),{status:429})},'planner_rate_limited'],
+  [async()=>{throw Object.assign(Error('private detail'),{status:403})},'planner_denied'],
+  [async()=>{throw Error('invalid_schema_read_plan')},'invalid_read_plan'],
+  [async()=>{throw Error('private detail')},'planner_unavailable'],
+  [async()=>({tool_calls:[]}), 'empty_read_plan']
+ ];
+ for(const [plan,expected] of cases){
+  const reasons=[];
+  const result=await runReadAgent({question:'Read news and weather',plan,onEmpty:r=>reasons.push(r),invoke:async()=>assert.fail('no valid step')});
+  assert.equal(result,null);
+  assert.deepEqual(reasons,[expected]);
+ }
+});
