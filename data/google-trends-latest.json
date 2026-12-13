@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T01:34:28.015450Z",
+  "checked_at": "2026-12-13T02:01:37.017146Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "uconn basketball",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-13T01:20:00Z",
+      "query": "st. louis vs vancouver",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T01:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/womens-college-basketball/recap/_/gameId/401911745",
-        "https://www.foxsports.com/stories/womens-college-basketball/how-watch-tennessee-vs-uconn-womens-basketball-tv-channel-live-stream-time-dec-12-2026",
-        "https://247sports.com/college/tennessee/article/quick-take-lady-vols-huskies-294306518/"
+        "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-st-louis-city-clash-for-western-conference-crown",
+        "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-set-to-face-vancouver-whitecaps-fc-in-mls-western-conference-final-at-bc-place",
+        "https://www.usatoday.com/story/sports/soccer/mls/2026/12/12/st-louis-city-mls-playoffs-vancouver-whitecaps/93206875007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCgOSfuBtw8HA3kqOZ2n3Aqo168aeOPCXvLQ_jx3pDgQLHpMiC7a-sKZ9kcks",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM-9b-3Xqw7Z1WMUHNf_k5t442Bwm8hbMLZNE7E0i7jJNuhhbm-MZl43sUY7Q",
+      "image_credit": "MLSsoccer.com",
+      "news": [
+        {
+          "url": "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-st-louis-city-clash-for-western-conference-crown",
+          "title": "Vancouver Whitecaps & St. Louis CITY clash for Western Conference crown",
+          "publisher": "MLSsoccer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM-9b-3Xqw7Z1WMUHNf_k5t442Bwm8hbMLZNE7E0i7jJNuhhbm-MZl43sUY7Q"
+        },
+        {
+          "url": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-set-to-face-vancouver-whitecaps-fc-in-mls-western-conference-final-at-bc-place",
+          "title": "Match Preview | St. Louis CITY SC Set to Face Vancouver Whitecaps FC in MLS Western Conference Final at BC Place",
+          "publisher": "St. Louis CITY SC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ69XSCHNAghMgX4ogvVMrgTd2kUkoOoEJD7z55CjBO0M4_h9-mr-nTPnuiORw"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/soccer/mls/2026/12/12/st-louis-city-mls-playoffs-vancouver-whitecaps/93206875007/",
+          "title": "'Bought-in' St. Louis City takes identity road as USOC, MLS Cup double hunt continues",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuXVYh1CRKmm8KqWs1RV_cULPZCAXUcUBdvAWUl_BEOxSw9OuNU7wq3rDm-ZA"
+        }
+      ]
+    },
+    {
+      "query": "knicks schedule",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T01:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/recap/_/gameId/401937107",
+        "https://www.nba.com/watch/video/game-recap-knicks-114-hornets-103-dec-10",
+        "https://www.charlotteobserver.com/sports/charlotte-hornets/article318315546.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDl9V5PeqMfQTjAARWpYMV9zi9bUAWW9-kDXj6XOYr3hSr32KKFp7oj2Zvg4M",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401911745",
-          "title": "UConn 86-78 Tennessee (Dec 12, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401937107",
+          "title": "Knicks 114-103 Hornets (Dec 10, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCgOSfuBtw8HA3kqOZ2n3Aqo168aeOPCXvLQ_jx3pDgQLHpMiC7a-sKZ9kcks"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDl9V5PeqMfQTjAARWpYMV9zi9bUAWW9-kDXj6XOYr3hSr32KKFp7oj2Zvg4M"
         },
         {
-          "url": "https://www.foxsports.com/stories/womens-college-basketball/how-watch-tennessee-vs-uconn-womens-basketball-tv-channel-live-stream-time-dec-12-2026",
-          "title": "How to Watch Tennessee vs. UConn Women's Basketball: TV Channel, Live Stream, Time",
-          "publisher": "FOX Sports",
+          "url": "https://www.nba.com/watch/video/game-recap-knicks-114-hornets-103-dec-10",
+          "title": "Game Recap: Knicks 114, Hornets 103 (Dec. 10)",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-CUFNvVZWOWbdc2pvPdoO0dY9TLz6xSqs9M9vCqoJz5_iuGFqsbzNHDayjcY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbPKbXCPeroZUYlWPMvJ6FMuY1aDV_BaL2OMetyNdy2xojMGHVrZG3A1aR0G4"
         },
         {
-          "url": "https://247sports.com/college/tennessee/article/quick-take-lady-vols-huskies-294306518/",
-          "title": "QUICK TAKE: Lady Vols come up short at UConn",
+          "url": "https://www.charlotteobserver.com/sports/charlotte-hornets/article318315546.html",
+          "title": "Charlotte Hornets fans are once again sick and tired of being sick and tired",
+          "publisher": "Charlotte Observer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT06fTy0lkzVP9NoA0eR4vo6ZeEil-sYK1R3HiwmK_hs3XBgonLk-VDhJk_2JA"
+        }
+      ]
+    },
+    {
+      "query": "smu volleyball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T01:40:00Z",
+      "related_news_urls": [
+        "https://www.courier-journal.com/story/sports/college/louisville/2026/12/12/louisville-volleyball-smu-ncaa-tournament-rematch-elite-eight/93195532007/",
+        "https://www.dallasnews.com/sports/smu-mustangs/article/smu-volleyball-ncaa-tournament-arizona-state-22573006.php",
+        "https://247sports.com/college/louisville/article/louisville-smu-meet-for-third-time-with-final-four-berth-on-the-line-294267785/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSED08qXkRPxTve-OimumfI9V-Jhw7PKJJbXDpAnzSpGQkFdokf3pIizWS8Us0",
+      "image_credit": "The Courier-Journal",
+      "news": [
+        {
+          "url": "https://www.courier-journal.com/story/sports/college/louisville/2026/12/12/louisville-volleyball-smu-ncaa-tournament-rematch-elite-eight/93195532007/",
+          "title": "Louisville volleyball set for rubber match vs. SMU in NCAA Elite Eight",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSED08qXkRPxTve-OimumfI9V-Jhw7PKJJbXDpAnzSpGQkFdokf3pIizWS8Us0"
+        },
+        {
+          "url": "https://www.dallasnews.com/sports/smu-mustangs/article/smu-volleyball-ncaa-tournament-arizona-state-22573006.php",
+          "title": "No. 2 SMU volleyball uses 'grit' to survive another five-set match, advance to Elite Eight",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4rWamKPtgV5IqgL_0oq7Hj0USw_Oqv8YRaqUQ16k_aKpg7RADW0rcrJR03nM"
+        },
+        {
+          "url": "https://247sports.com/college/louisville/article/louisville-smu-meet-for-third-time-with-final-four-berth-on-the-line-294267785/",
+          "title": "Louisville, SMU meet for third time with Final Four berth on the line",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPcifmRiOe6BO9r4GXz2QPbP5Jt2qM7hxBrQ8a5wgAU1g_Ts8GXnGNs3LJJ9s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRexJ_JvRfDu5MUhZIsXKFz7pk38t7XXY0IuNbN0R1wM4FO62QtDxVb3OA1OY"
         }
       ]
     },
     {
-      "query": "jim caviezel",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T01:20:00Z",
+      "query": "arabella stanton",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T01:40:00Z",
       "related_news_urls": [
-        "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
-        "https://www.thegospelcoalition.org/article/zero-ad-christian-movie-review/",
-        "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/"
+        "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
+        "https://people.com/new-hermione-arabella-stanton-emma-watson-hasnt-reached-out-yet-exclusive-12361238",
+        "https://www.yahoo.com/entertainment/celebrity/articles/emma-watsons-telling-silence-over-160918270.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZDnK1cGN5XxlojrHzxz_1WuknHPan_QW5YUoeljgPBENIzF7lOtmOcQKaPbc",
-      "image_credit": "Deadline",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV_juSd3DZDw-6Bh9Hlfe8-bQEyZ39uo1kIKbuA8KQfW-qEOoMa3Fvvg_Hsvs",
+      "image_credit": "Variety",
       "news": [
         {
-          "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
-          "title": "‘Zero A.D.: The Birth Of Christ’ Near $15M Opening Raises Angel Studios’ To First No. 1 Opening Weekend – Update",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZDnK1cGN5XxlojrHzxz_1WuknHPan_QW5YUoeljgPBENIzF7lOtmOcQKaPbc"
-        },
-        {
-          "url": "https://www.thegospelcoalition.org/article/zero-ad-christian-movie-review/",
-          "title": "‘Zero A.D.’: Finally, a Good Nativity Movie",
-          "publisher": "The Gospel Coalition",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnTLottf4OHyJZICYTgs59r7Mw0bViUK9GTYtLjX2-SJxR5jMdOXu9J2FKrOk"
-        },
-        {
-          "url": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
-          "title": "Box Office: Zero A.D. Overtakes Hunger Games: Sunrise on the Reaping",
+          "url": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
+          "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
           "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB-ghccB-2bNsNwtpJfsSN45Kp4FjVBTcr1f3EYnxtX4U4XpoTIhLAc5WslbU"
-        }
-      ]
-    },
-    {
-      "query": "liga mx femenil",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T01:20:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17621071/liga-femenil-final-horarios-fechas-apertura-2026",
-        "https://www.chivasfemenil.mx/es/noticias/41948/Quieres-conocer-la-noticia-en-las-convocadas-de-Chivas-Femenil-que-la-Nacin-Rojiblanca-estaba-esperando-Da-CLICK-AQU-",
-        "https://www.mediotiempo.com/futbol/liga-mx-femenil/rayadas-vs-chivas-a-que-hora-y-donde-ver-en-vivo-semifinal-vuelta-liga-mx-femenil-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3TNXviQrRfcJqvPyJT6N6yUpJ-wk7EubQ2p4sx5JjxMmTUDiYjgpGSK6Z2Vk",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17621071/liga-femenil-final-horarios-fechas-apertura-2026",
-          "title": "Liga Femenil: Así se ve la final del Apertura 2026",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3TNXviQrRfcJqvPyJT6N6yUpJ-wk7EubQ2p4sx5JjxMmTUDiYjgpGSK6Z2Vk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV_juSd3DZDw-6Bh9Hlfe8-bQEyZ39uo1kIKbuA8KQfW-qEOoMa3Fvvg_Hsvs"
         },
         {
-          "url": "https://www.chivasfemenil.mx/es/noticias/41948/Quieres-conocer-la-noticia-en-las-convocadas-de-Chivas-Femenil-que-la-Nacin-Rojiblanca-estaba-esperando-Da-CLICK-AQU-",
-          "title": "¿Quieres conocer la noticia en las convocadas de Chivas Femenil que la Nación Rojiblanca estaba esperando? Da CLICK AQUÍ",
-          "publisher": "Chivas Femenil",
+          "url": "https://people.com/new-hermione-arabella-stanton-emma-watson-hasnt-reached-out-yet-exclusive-12361238",
+          "title": "‘Harry Potter’s New Hermione Arabella Stanton Says Emma Watson Hasn’t Reached Out to Her Yet: ‘I Hope I’ll Meet Her’ (Exclusive)",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAlakaITuMiVmtxv3TjgaKC9G8AfNBUTDFgFs-HhNiog882FgYL0Xmp7fQSYY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrOv2aoKCd6QVHWumj2JOsHRCwYuzzuRZF6QgrBU6AAs5rVtLzks8IMfbx4WE"
         },
         {
-          "url": "https://www.mediotiempo.com/futbol/liga-mx-femenil/rayadas-vs-chivas-a-que-hora-y-donde-ver-en-vivo-semifinal-vuelta-liga-mx-femenil-2026",
-          "title": "Rayadas vs. Chivas EN VIVO. Semifinal VUELTA Liga MX Femenil 2026 HOY",
-          "publisher": "Mediotiempo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNpIw8updz4GW9hQKFB7yD3lQ9SQE2wnKh46uqzXJ_wLaTPfr_74obehkMS0c"
-        }
-      ]
-    },
-    {
-      "query": "sandra bullock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T01:20:00Z",
-      "related_news_urls": [
-        "https://shopping.yahoo.com/style/accessories/articles/forget-structured-purses-sandra-bullock-033004891.html",
-        "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
-        "https://djmag.com/news/listen-michael-caines-cult-2007-chill-out-compilation-cained"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNHsB-KIib7oQ4AxyFt1dVef1eT62X1TXSp3QUph1TtogKoZwp5LFAoiA39AM",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://shopping.yahoo.com/style/accessories/articles/forget-structured-purses-sandra-bullock-033004891.html",
-          "title": "Forget Structured Purses! Sandra Bullock’s Slouchy Tote Looks Infinitely Cooler",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/emma-watsons-telling-silence-over-160918270.html",
+          "title": "Emma Watson's telling silence over the new Harry Potter reboot exposed by new Hermione Granger actress",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNHsB-KIib7oQ4AxyFt1dVef1eT62X1TXSp3QUph1TtogKoZwp5LFAoiA39AM"
-        },
-        {
-          "url": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
-          "title": "‘It’s just the best Christmas film’: fans pay tribute to Michael Caine at screening of Muppets classic",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCJwZp-Ucp_REB0DY8H6SBI9aGUUAP2o9qREcEa_GWOmpQ_k1xkILLteIHmfw"
-        },
-        {
-          "url": "https://djmag.com/news/listen-michael-caines-cult-2007-chill-out-compilation-cained",
-          "title": "Listen to Michael Caine’s cult 2007 chill-out compilation, ‘Cained’",
-          "publisher": "DJ Mag",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfzuxC_cpjN4HyzYguO3xSp-rUV59htgHeD9uO2vxpMCxFzfQaMB-8HUctHto"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjv-bsfmWZ_s-na0J9z601LNRpHHsvIY952BY_QBFTdzWFXXIDn5QgB8UxFWY"
         }
       ]
     },
     {
-      "query": "blake baker",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T01:20:00Z",
+      "query": "seth rogen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T01:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50762202/louisiana-tech-qb-blake-baker-entering-transfer-portal",
-        "https://www.on3.com/news/louisiana-tech-qb-blake-baker-plans-to-enter-ncaa-transfer-portal/",
-        "https://www.kens5.com/video/sports/locked-on/lo-national/the-portal/clutch-how-blake-bakers-decision-making-underlines-his-value-to-elite-college-football-programs/535-ffd6cd0e-50b2-4bf8-a65e-0a0bc86f3afd"
+        "https://www.vanityfair.com/story/seth-rogen-the-invite-little-gold-men",
+        "https://www.avclub.com/seth-rogen-olivia-wilde-the-invite-opposite-meanings-ending",
+        "https://www.yahoo.com/entertainment/videos/seth-rogen-rewatches-superbad-knocked-170000072.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLMiYglm13p0fJNHa8-v8M6xUFwmwBgn1zQpWXFxWhFl5lQbHDPxV9QABbQv8",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-fkom5zYvkRSN1Nj7wsggbrFoKjm3XiiI-mBrCRsIzqUZ9ekwbxIFEMq7jAA",
+      "image_credit": "Vanity Fair",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50762202/louisiana-tech-qb-blake-baker-entering-transfer-portal",
-          "title": "Louisiana Tech QB Blake Baker entering portal after coach leaves for New Mexico",
-          "publisher": "ESPN",
+          "url": "https://www.vanityfair.com/story/seth-rogen-the-invite-little-gold-men",
+          "title": "Seth Rogen Thinks Comedy Is Harder Than Drama",
+          "publisher": "Vanity Fair",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLMiYglm13p0fJNHa8-v8M6xUFwmwBgn1zQpWXFxWhFl5lQbHDPxV9QABbQv8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-fkom5zYvkRSN1Nj7wsggbrFoKjm3XiiI-mBrCRsIzqUZ9ekwbxIFEMq7jAA"
         },
         {
-          "url": "https://www.on3.com/news/louisiana-tech-qb-blake-baker-plans-to-enter-ncaa-transfer-portal/",
-          "title": "Louisiana Tech QB Blake Baker plans to enter NCAA transfer portal",
-          "publisher": "On3",
+          "url": "https://www.avclub.com/seth-rogen-olivia-wilde-the-invite-opposite-meanings-ending",
+          "title": "Seth Rogen says he and Olivia Wilde fundamentally disagree on what The Invite's ending means",
+          "publisher": "A.V. Club",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEm4AD4ZBxgD_9HDOnWW1fOTR8XsdJD1mvj0tbRoxjvkBcBSDGjz9XUPnGA64"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDLmTJDnn59FAbWZYmfDSWKot6BmQhGQA20emMDUzUj3qYfhTVnNMNGFdDgiY"
         },
         {
-          "url": "https://www.kens5.com/video/sports/locked-on/lo-national/the-portal/clutch-how-blake-bakers-decision-making-underlines-his-value-to-elite-college-football-programs/535-ffd6cd0e-50b2-4bf8-a65e-0a0bc86f3afd",
-          "title": "CLUTCH: How Blake Baker’s Decision-Making UNDERLINES His Value to Elite College Football Programs",
-          "publisher": "kens5.com",
+          "url": "https://www.yahoo.com/entertainment/videos/seth-rogen-rewatches-superbad-knocked-170000072.html",
+          "title": "Seth Rogen Rewatches Superbad, Knocked Up, Freaks and Geeks & More",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFPiscG7EUAtIFYS_80Gd-_yHiCAjAGMumk-Y7rkjKpXWYfS5qVWRq4tHFAFE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbJMgXKyG4rSd0ktk_lp-ZM-ZQWMJRXnMfSxlQ4_PhtMH6faP1GBcMszN1fqE"
         }
       ]
     },
     {
-      "query": "timberwolves vs suns",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-13T01:10:00Z",
+      "query": "braylon mullins",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T01:40:00Z",
       "related_news_urls": [
-        "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-phoenix-suns-36418355",
-        "https://www.canishoopus.com/timberwolves-game-previews/72968/game-preview-26-wolves-at-suns-game-thread",
-        "https://www.si.com/betting/timberwolves-vs-suns-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026"
+        "https://www.courant.com/2026/12/12/uconn-mens-basketball-star-braylon-mullins-working-on-elevating-his-game-in-more-ways-than-one/",
+        "https://www.ctinsider.com/sports/uconn-mens-basketball/article/uconn-mens-basketball-braylon-mullins-22569057.php",
+        "https://www.cbssports.com/college-basketball/news/college-basketball-picks-schedule-predictions-kansas-uconn-kentucky-louisville-top-25-games/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXO6ttGWCnn9zOYb1B6oqMrEuSDRuh1NH6CwoZd-x8nT_E8qF-_ajBQIw40TM",
-      "image_credit": "FanDuel Sportsbook",
-      "news": [
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-phoenix-suns-36418355",
-          "title": "Minnesota Timberwolves @ Phoenix Suns Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXO6ttGWCnn9zOYb1B6oqMrEuSDRuh1NH6CwoZd-x8nT_E8qF-_ajBQIw40TM"
-        },
-        {
-          "url": "https://www.canishoopus.com/timberwolves-game-previews/72968/game-preview-26-wolves-at-suns-game-thread",
-          "title": "Game Preview #26: Wolves at Suns Game Thread",
-          "publisher": "Canis Hoopus",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMq6MuYQ5hks2e4E3qtzez9PEXGNpu9aM5duJzgDjKLmd78KV1E4qph8Ls8KM"
-        },
-        {
-          "url": "https://www.si.com/betting/timberwolves-vs-suns-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
-          "title": "Timberwolves vs. Suns Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST0EUbCK2Ac8oJtSdy0gjGhGOTjlN_SvKx9SKXQ8hDldgRhkqiSrQfOkP-NyI"
-        }
-      ]
-    },
-    {
-      "query": "capitals vs avalanche",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-13T01:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/avalanche/news/game-preview-12-12-26",
-        "https://sports.yahoo.com/nhl/articles/open-thread-washington-capitals-colorado-010000853.html",
-        "https://russianmachineneverbreaks.com/2026/12/12/capitals-morning-skate-chychrun-joins-road-trip-hutson-makar-avalanche-mackinnon/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwTPOfUji5S0RBg8JgWSuTpn4vCJfslUgdJXUpaR_Y-Y7ruFAPl6x2OjHRtaQ",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/avalanche/news/game-preview-12-12-26",
-          "title": "Clash with the Capitals",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwTPOfUji5S0RBg8JgWSuTpn4vCJfslUgdJXUpaR_Y-Y7ruFAPl6x2OjHRtaQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/open-thread-washington-capitals-colorado-010000853.html",
-          "title": "Open Thread: Washington Capitals at Colorado Avalanche (7:00 P.M. MST)",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzXoh9Gdk7ZnY3PE8Y4S3b26-ywJ2Eq75TkLsIRJlC-5e2dgMNU_JrnhDlkzQ"
-        },
-        {
-          "url": "https://russianmachineneverbreaks.com/2026/12/12/capitals-morning-skate-chychrun-joins-road-trip-hutson-makar-avalanche-mackinnon/",
-          "title": "Capitals morning skate: Chychrun joins road trip, Carbery compares Hutson to Makar, and Avalanche remain without MacKinnon",
-          "publisher": "RMNB",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE9aziL5MLUyi2uxE3nk89SoE_6cJXLlIcDiVXAF3bZZiMofLAdYf_qvOM9a4"
-        }
-      ]
-    },
-    {
-      "query": "chip ganassi racing",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T01:10:00Z",
-      "related_news_urls": [
-        "https://heavy.com/sports/nascar/chip-ganassi-racing-garage-sale/",
-        "https://www.indycar.com/news/2026/12/12-10-detullio-feature"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKX8MRMHKoZOw3gPHIAidPClXSkxWjDh2BHhPGm2Jw7Wh6nLO94MooF6C09Xk",
-      "image_credit": "Heavy.com",
-      "news": [
-        {
-          "url": "https://heavy.com/sports/nascar/chip-ganassi-racing-garage-sale/",
-          "title": "Former NASCAR Team Puts Years of Racing History Up for Sale",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKX8MRMHKoZOw3gPHIAidPClXSkxWjDh2BHhPGm2Jw7Wh6nLO94MooF6C09Xk"
-        },
-        {
-          "url": "https://www.indycar.com/news/2026/12/12-10-detullio-feature",
-          "title": "Alessandro de Tullio Brings Winning Experience to CGR",
-          "publisher": "INDYCAR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2qXg0doSkM_wGR6tE9N6Ss_f2pvF0VoXeI-zeqtskdlRKULCZEArDN515T3A"
-        }
-      ]
-    },
-    {
-      "query": "steve spurrier",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T01:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators",
-        "https://sports.yahoo.com/college-football/articles/tim-tebow-returns-heisman-trophy-225400248.html",
-        "https://hailfloridahail.com/florida-heisman-history-a-look-back-at-all-3-gator-winners-from-steve-spurrier-to-tim-tebow-01m9knya2848"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9he85kOgHFi4SS5U5GMoSvQHWz5uymbQhcqDzJEN0PIf_J6eh0-7cjAWyFTo",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators",
-          "title": "One of one: Steve Spurrier 60 years after winning Florida's first Heisman",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9he85kOgHFi4SS5U5GMoSvQHWz5uymbQhcqDzJEN0PIf_J6eh0-7cjAWyFTo"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/tim-tebow-returns-heisman-trophy-225400248.html",
-          "title": "Tim Tebow Returns To The Heisman Trophy Spotlight Saturday Night: How To Watch",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3sCbMI7Q1TMJBpAv-zkiDGK8rMX50gikvdwWU4elLb1ArLUGp9LhQTppet4M"
-        },
-        {
-          "url": "https://hailfloridahail.com/florida-heisman-history-a-look-back-at-all-3-gator-winners-from-steve-spurrier-to-tim-tebow-01m9knya2848",
-          "title": "Florida Heisman history: A look back at all 3 Gator winners, from Steve Spurrier to Tim Tebow",
-          "publisher": "Hail Florida Hail",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6VQocQoo7u5A1EYphcbo4BDgTkd3Gk-zQJJNUTSVSbaVQzSFAbKVt3PP2mdc"
-        }
-      ]
-    },
-    {
-      "query": "kansas vs uconn",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-13T01:00:00Z",
-      "related_news_urls": [
-        "https://www.courant.com/2026/12/12/uconn-mens-basketball-takes-on-kansas-in-rare-blueblood-showdown-in-storrs-how-to-watch/",
-        "https://www.cbssports.com/betting/news/kansas-uconn-odds-picks-betting-preview-start-time-saturday-college-basketball-matchup/",
-        "https://www.wfsb.com/2026/12/12/uconn-students-spend-night-inside-gampel-pavilion-ahead-kansas-game/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb4EAGMi_gU_nnH_mVIfUk5t8dnxr-gRvD6VFHf8FULxTRPFewlrbFO_2Pn8s",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzr4TDsNpm_x1zoRqSvtRdv7JicCzbcvudb7uO-KAlrZZwYfQXjaEp2WxQo0Q",
       "image_credit": "Hartford Courant",
       "news": [
         {
-          "url": "https://www.courant.com/2026/12/12/uconn-mens-basketball-takes-on-kansas-in-rare-blueblood-showdown-in-storrs-how-to-watch/",
-          "title": "UConn men’s basketball takes on Kansas in rare blueblood showdown in Storrs: How to watch",
+          "url": "https://www.courant.com/2026/12/12/uconn-mens-basketball-star-braylon-mullins-working-on-elevating-his-game-in-more-ways-than-one/",
+          "title": "UConn men's basketball star Braylon Mullins working on elevating his game in more ways than one",
           "publisher": "Hartford Courant",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb4EAGMi_gU_nnH_mVIfUk5t8dnxr-gRvD6VFHf8FULxTRPFewlrbFO_2Pn8s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzr4TDsNpm_x1zoRqSvtRdv7JicCzbcvudb7uO-KAlrZZwYfQXjaEp2WxQo0Q"
         },
         {
-          "url": "https://www.cbssports.com/betting/news/kansas-uconn-odds-picks-betting-preview-start-time-saturday-college-basketball-matchup/",
-          "title": "Kansas vs. UConn odds, picks: Betting preview, start time for Saturday college basketball matchup",
+          "url": "https://www.ctinsider.com/sports/uconn-mens-basketball/article/uconn-mens-basketball-braylon-mullins-22569057.php",
+          "title": "UConn's Braylon Mullins looks to get back on track vs. Mississippi Valley State",
+          "publisher": "CT Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToxgIJc9Yau0s-suBeASiMcvAIa0ci7JyG1yfnNAHA4yvk8BPr-kl0m72Zr64"
+        },
+        {
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-picks-schedule-predictions-kansas-uconn-kentucky-louisville-top-25-games/",
+          "title": "College basketball picks, schedule: Predictions for Kansas vs. UConn, more top games Saturday",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4MGMsaTlDI87jap4uVrK3oyackN1IMFs0BlyD7Qc27U4DymnK7TTZoufP1DA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4szNhSrppKBqjyhumDiNs7qfYrRdJ0zU-aK4p2UHSIx0tmKSDzbxj-2yo1og"
+        }
+      ]
+    },
+    {
+      "query": "nuggets vs jazz",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T01:30:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-extend-winning-streak-against-nuggets",
+        "https://sports.yahoo.com/nba/articles/utah-jazz-vs-denver-nuggets-232543675.html",
+        "https://www.si.com/betting/nuggets-vs-jazz-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZtf6RPZsLPp2M-U1FOC8Kg3z7kyxL28142ML1TYtdv1c-1aWv5QeU8RYwfT4",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-extend-winning-streak-against-nuggets",
+          "title": "Preview: Utah Jazz Look to Extend Winning Streak Against Nuggets",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZtf6RPZsLPp2M-U1FOC8Kg3z7kyxL28142ML1TYtdv1c-1aWv5QeU8RYwfT4"
         },
         {
-          "url": "https://www.wfsb.com/2026/12/12/uconn-students-spend-night-inside-gampel-pavilion-ahead-kansas-game/",
-          "title": "UConn students spend night inside Gampel Pavilion ahead of Kansas game",
-          "publisher": "WFSB",
+          "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-denver-nuggets-232543675.html",
+          "title": "Utah Jazz vs Denver Nuggets: Preview, start time, how to watch, injury report",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJG52VE5wmIJYA5b6clBuPKBWRdtSsBJYfMyd0GI-knm8OoNYhzaRUGxMbtWk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRozyfoiCksjRW8qCsLDmRaMXDG-tI_5c4CKKN3PNlIdGFqot6opBJ1Yf6sinA"
+        },
+        {
+          "url": "https://www.si.com/betting/nuggets-vs-jazz-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
+          "title": "Nuggets vs. Jazz Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIz1JzLZBlLVYDCuOxwLSJIawKhCl65sFRwiTZEQzS71SOIaj5wg5nW-TpGMc"
+        }
+      ]
+    },
+    {
+      "query": "jumanji open world",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T01:30:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/12/photos/jumanji-open-world-takes-paris-dwayne-johnson-jack-black-kevin-hart-and-more-hit-the-red-carpet/",
+        "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
+        "https://ew.com/jack-black-dwayne-johnson-greet-emotional-family-at-jumanji-screening-12367591"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7W__fT5RcVSYCTOLrjxEkcXR1Zz-5khUVWfqRxS-ar1HNRffmPoLrUHrCspQ",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/12/photos/jumanji-open-world-takes-paris-dwayne-johnson-jack-black-kevin-hart-and-more-hit-the-red-carpet/",
+          "title": "‘Jumanji: Open World’ takes Paris! Dwayne Johnson, Jack Black, Kevin Hart and more hit the red carpet",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7W__fT5RcVSYCTOLrjxEkcXR1Zz-5khUVWfqRxS-ar1HNRffmPoLrUHrCspQ"
+        },
+        {
+          "url": "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
+          "title": "Dwayne Johnson pays touching tribute to late Robin Williams before final Jumanji movie",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX6SUXekGJcDjcQI1N2Mlm3KgBYrljpTbw90G6bqzwyhyOhqon6lESU2Emt0E"
+        },
+        {
+          "url": "https://ew.com/jack-black-dwayne-johnson-greet-emotional-family-at-jumanji-screening-12367591",
+          "title": "Jack Black and Dwayne Johnson hug emotional mother and son at Jumanji screening: ‘He loves you’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdL_NNkWppv10BYAMcq7TiYnHzd92glkmWLqrXCgABqO7GifTFTK9WPewXonM"
+        }
+      ]
+    },
+    {
+      "query": "tiger",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T01:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
+        "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/",
+        "https://www.cnn.com/2026/12/11/asia/india-tiger-zoo-search-internet-meme-intl-hnk"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKVxKowoLgAJtTtJhwd3lMZBEhMLrYSr7gJPIwpqfTizWv6Unq1vQzzJE7Deg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
+          "title": "Marksmen, Elephants, A.I. Fakes: The Hunt for an Escaped Tiger Transfixes India",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKVxKowoLgAJtTtJhwd3lMZBEhMLrYSr7gJPIwpqfTizWv6Unq1vQzzJE7Deg"
+        },
+        {
+          "url": "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/",
+          "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDhFTkf3Dy72SQfADxl9Y23_2nNeqk_4GZJiYtaFFTUGAPrYJIc-iKZVnfwPE"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/11/asia/india-tiger-zoo-search-internet-meme-intl-hnk",
+          "title": "Escaped killer tiger becomes India’s latest internet sensation",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmX_iwj4DF1XNTzLIIbIGAaOhMzEWWXFDzfl_SVn96C5wLQ_67dUjk_0Bu5Vg"
+        }
+      ]
+    },
+    {
+      "query": "nate sheppard",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T01:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/nate-sheppard-deserved-heisman-trophy-162335811.html",
+        "https://247sports.com/article/10-blue-devils-earn-acc-all-conference-honors-293882457/",
+        "https://dukewire.usatoday.com/picture-gallery/sports/college/duke/football/2026/12/09/photos-duke-rb-nate-sheppard-record-breaking-season/93166004007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu2AnsL5DyeBVsQO5HcEOxQXNXI2WglLvdJXIKxOnPPQtC8IbJhSkNvm49694",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/nate-sheppard-deserved-heisman-trophy-162335811.html",
+          "title": "Nate Sheppard deserved a Heisman Trophy invite, but the voters blew it",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu2AnsL5DyeBVsQO5HcEOxQXNXI2WglLvdJXIKxOnPPQtC8IbJhSkNvm49694"
+        },
+        {
+          "url": "https://247sports.com/article/10-blue-devils-earn-acc-all-conference-honors-293882457/",
+          "title": "10 Blue Devils earn ACC All-Conference Honors",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReWI1_4ow1v2zwW8JPaDT-XFjWiyxJ7DMG0zww8zT2EQ-3a8YcrxH6jzDZ8z4"
+        },
+        {
+          "url": "https://dukewire.usatoday.com/picture-gallery/sports/college/duke/football/2026/12/09/photos-duke-rb-nate-sheppard-record-breaking-season/93166004007/",
+          "title": "PHOTOS: Duke RB Nate Sheppard's record-breaking season",
+          "publisher": "Duke Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwik-bPsruT-fOdsjfjbQYYM4cK4Erbbcx6Bfir2JJlewYsJXN_Qrd-QXay50"
         }
       ]
     }
