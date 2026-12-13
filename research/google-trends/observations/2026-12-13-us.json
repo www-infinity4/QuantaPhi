@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T14:31:13.858407Z",
+  "checked_at": "2026-12-13T15:01:29.799062Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "putin goals for nato",
+      "query": "mainz vs freiburg",
       "approx_searches": "200+",
+      "published_at": "2026-12-13T14:40:00Z",
+      "related_news_urls": [
+        "https://www.kicker.de/mainz-gegen-freiburg-2026-bundesliga-5226920/ticker",
+        "https://www.regiotrends.de/de/sport/index.news.573381.html",
+        "https://sportbild.bild.de/fussball/1-bundesliga/mainz-freiburg-im-live-ticker-matanovic-koepft-platziert-in-die-rechte-ecke-1-1-6b1ea67dd86eb1fbaaa190a9"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwWqfrYL-QmoFl7yHFOSxQqpRBjvLABxxB1A1GuuKyW-peoRJetTLUzrro_D0",
+      "image_credit": "Kicker",
+      "news": [
+        {
+          "url": "https://www.kicker.de/mainz-gegen-freiburg-2026-bundesliga-5226920/ticker",
+          "title": "Liveticker | 1. FSV Mainz 05 - SC Freiburg : | 13. Spieltag | Bundesliga 2026/27",
+          "publisher": "Kicker",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwWqfrYL-QmoFl7yHFOSxQqpRBjvLABxxB1A1GuuKyW-peoRJetTLUzrro_D0"
+        },
+        {
+          "url": "https://www.regiotrends.de/de/sport/index.news.573381.html",
+          "title": "Fußball-Bundesliga: FSV Mainz 05 - Sport-Club Freiburg ++ Alles zum Spiel HIER!",
+          "publisher": "RegioTrends.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjSyb0EPLiEpUODXFRZRY8WS5iXa-H_7oxNoix1DCEMnSXaM7JBV9ALYYZeC0"
+        },
+        {
+          "url": "https://sportbild.bild.de/fussball/1-bundesliga/mainz-freiburg-im-live-ticker-matanovic-koepft-platziert-in-die-rechte-ecke-1-1-6b1ea67dd86eb1fbaaa190a9",
+          "title": "Mainz – Freiburg im Live-Ticker: Matanović köpft platziert in die rechte Ecke – 1:1!",
+          "publisher": "Sport Bild",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXNinA74s-9ORL3ltyS54HOH8IqNBIaFh-cmAWN3e6GG0GsXOB0W6vv-j7WoA"
+        }
+      ]
+    },
+    {
+      "query": "rahm emanuel",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T14:40:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
+        "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
+        "https://www.foxnews.com/video/6409528024112"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlg0ax9JOWWPq7GfSVbtODeM4hssg8q6lkUkT-9xGAJK1n0RQ3P_-XHyJTaHU",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
+          "title": "Rahm Emanuel, exploring 2028 bid, announces book on presidential friendship",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlg0ax9JOWWPq7GfSVbtODeM4hssg8q6lkUkT-9xGAJK1n0RQ3P_-XHyJTaHU"
+        },
+        {
+          "url": "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
+          "title": "Emanuel announces book amid 2028 White House speculation",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrKeku1n01ZODdsSESpKZRdR-No-dKnJje7oQOz5w3-9ryX-EqU3qzSrjF3xo"
+        },
+        {
+          "url": "https://www.foxnews.com/video/6409528024112",
+          "title": "Rahm Emanuel hints at potential 2028 presidential run",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnlxUxk1goIQ3Jzm3rGFwi5gB7x1Uz0YLE4ti-_RPfTFSEYdiwnaW_-rVKIHc"
+        }
+      ]
+    },
+    {
+      "query": "deportivo - athletic",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T14:30:00Z",
+      "related_news_urls": [
+        "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html",
+        "https://es-us.noticias.yahoo.com/deportes/depor-athletic-aubameyang-williams-lideran-142500151.html",
+        "https://rtvc.es/rc-deportivo-la-coruna-vs-athletic-club-bilbao-j16-laliga-ea-sports-26-27/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7vfLOb-9OGhizUJaaVAsoVuUOwCfpEQG5GBbEyjiczW1YewyNKy2R22c_NHo",
+      "image_credit": "Mundo Deportivo",
+      "news": [
+        {
+          "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html",
+          "title": "Con los pies en el suelo",
+          "publisher": "Mundo Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7vfLOb-9OGhizUJaaVAsoVuUOwCfpEQG5GBbEyjiczW1YewyNKy2R22c_NHo"
+        },
+        {
+          "url": "https://es-us.noticias.yahoo.com/deportes/depor-athletic-aubameyang-williams-lideran-142500151.html",
+          "title": "🚨 Depor-Athletic. Aubameyang y los Williams lideran los onces en Riazor",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr0xtCrOPZdLy8iRHdbbN07bcLsNGb3OtmTIs0wElykWi8dOUf0aAxzifJ0Pk"
+        },
+        {
+          "url": "https://rtvc.es/rc-deportivo-la-coruna-vs-athletic-club-bilbao-j16-laliga-ea-sports-26-27/",
+          "title": "RC Deportivo vs Athletic Club Bilbao: horario, alineaciones y minuto a minuto | J16 LaLiga EA Sports",
+          "publisher": "Radio Televisión Canaria",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrbhFBCnlyBF2yUAdXis-SftnNODQTImaduDEz4WtmIGCf_dcVYDZXsj04DUw"
+        }
+      ]
+    },
+    {
+      "query": "maggie gyllenhaal",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T14:30:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658/",
+        "https://coolhunting.com/culture/flesh-impact-genesis-maggie-gyllenhaal-and-marilyn-at-100/",
+        "https://www.imdb.com/news/ni66151272/?ref_=tt_nwr_1"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdZjYBXRCJRUAQh5crek1SEenL3x8t42gqZWPmGS19FIGuKaSi3k0vXlZD8Yc",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658/",
+          "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdZjYBXRCJRUAQh5crek1SEenL3x8t42gqZWPmGS19FIGuKaSi3k0vXlZD8Yc"
+        },
+        {
+          "url": "https://coolhunting.com/culture/flesh-impact-genesis-maggie-gyllenhaal-and-marilyn-at-100/",
+          "title": "“Flesh Impact”: Genesis, Maggie Gyllenhaal and Marilyn at 100",
+          "publisher": "Cool Hunting",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6y6GVjzkzkG7e2Sr8nvMgmMqqTBF92lxcnvaA0nbuCoeB2Ok00OFx0aH0d_0"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66151272/?ref_=tt_nwr_1",
+          "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXwwk0iVuoktNpgGPXT_yhzZlxOuBp7HQDXm_CMrqWM0FZ14ymg4LjGEquFaw"
+        }
+      ]
+    },
+    {
+      "query": "mikie sherrill",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T14:30:00Z",
+      "related_news_urls": [
+        "https://www.reutersconnect.com/item/governor-mikie-sherrill-gets-ready-to-introduce-shirley-emehelu-as-new-jerseys-new-lieutenant-governor-monday-nov-9-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjU5MjM",
+        "https://lufkindailynews.com/news_reuters/national/governor-mikie-sherrill-gets-ready-to-introduce-shirley-emehelu-as-new-jersey-s-new-lieutenant/image_84274184-b66c-5733-aa1f-61f23443a068.html",
+        "https://www.nj.com/opinion/2026/12/gov-sherrill-the-new-congress-needs-to-deliver-nj-can-show-them-how.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9VwsV5c3q1H_krTo6dUg0Qhn2RcnK1O-Wp9d1VsyuS0hkjIUT8wS5S6dcKnI",
+      "image_credit": "Reuters Connect",
+      "news": [
+        {
+          "url": "https://www.reutersconnect.com/item/governor-mikie-sherrill-gets-ready-to-introduce-shirley-emehelu-as-new-jerseys-new-lieutenant-governor-monday-nov-9-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjU5MjM",
+          "title": "Licensable picture: Governor Mikie Sherrill gets ready to introduce Shirley Emehelu as New Jersey’s new Lieutenant Governor, Monday, Nov. 9, 2026",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9VwsV5c3q1H_krTo6dUg0Qhn2RcnK1O-Wp9d1VsyuS0hkjIUT8wS5S6dcKnI"
+        },
+        {
+          "url": "https://lufkindailynews.com/news_reuters/national/governor-mikie-sherrill-gets-ready-to-introduce-shirley-emehelu-as-new-jersey-s-new-lieutenant/image_84274184-b66c-5733-aa1f-61f23443a068.html",
+          "title": "Governor Mikie Sherrill gets ready to introduce Shirley Emehelu as New Jersey’s new Lieutenant Governor, Monday, Nov. 9, 2026, in Trenton.",
+          "publisher": "The Lufkin Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9zYeEGOS-wY6cHqT5Rm-TMy2mRP4L8Wp6-AfWyk0gaNiPxINBXy8oYxSKH2g"
+        },
+        {
+          "url": "https://www.nj.com/opinion/2026/12/gov-sherrill-the-new-congress-needs-to-deliver-nj-can-show-them-how.html",
+          "title": "Gov. Sherrill: The new Congress needs to deliver. N.J. can show them how.",
+          "publisher": "NJ.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScz5GbbT7G2py9h2AEA0TNElCZa3M0MXx-pXtUJeUkjc682ESnM-7XOcXJnS8"
+        }
+      ]
+    },
+    {
+      "query": "new york jets",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T14:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/broncos-look-improve-3-3-140323673.html",
+        "https://sports.yahoo.com/nfl/articles/4-bold-predictions-broncos-game-140138815.html",
+        "https://www.cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tr9-YyjrLXJRoYXZ2e1i89Nqpe-OfNpyTviIsTpgZxN2uEAghmpTXhJMzH4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/broncos-look-improve-3-3-140323673.html",
+          "title": "Broncos Look To Improve On 3-3 Road Record Against Jets",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tr9-YyjrLXJRoYXZ2e1i89Nqpe-OfNpyTviIsTpgZxN2uEAghmpTXhJMzH4"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/4-bold-predictions-broncos-game-140138815.html",
+          "title": "4 bold predictions for Broncos’ game vs. Jets",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShm4on3ran9iiL2mtCYBRq5YER1U-zVyzeagb0iWDCL6IurH2bxxrBcTIlr1k"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/",
+          "title": "Broncos vs. Jets odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWWteGoFk9ZFQl_t2LUWb0BYq7Blj8VyjPQiJMNbiJoVLtV0Wr2fMKWB1Z7dk"
+        }
+      ]
+    },
+    {
+      "query": "usmnt",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T14:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50761157/steve-cherundolo-usmnt-permanent-coach-jamaica",
+        "https://www.usatoday.com/story/sports/soccer/usmnt/2026/12/13/usmnt-jamaica-lineup-starting-xi-december-2026/93206343007/",
+        "https://ussoccer.com/stories/2026/12/usmnt/coach-steve-cherundolo-december-camp-preview"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLH3ASdMs59APgvgY6l1Cg5083GQjCuFA6coWSGCfMVNF8mqvOOKd1f-2S8II",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50761157/steve-cherundolo-usmnt-permanent-coach-jamaica",
+          "title": "Steve Cherundolo reveals ongoing talks but defers decision on USMNT future",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLH3ASdMs59APgvgY6l1Cg5083GQjCuFA6coWSGCfMVNF8mqvOOKd1f-2S8II"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/soccer/usmnt/2026/12/13/usmnt-jamaica-lineup-starting-xi-december-2026/93206343007/",
+          "title": "USMNT projected lineup vs. Jamaica: Will Cavan Sullivan, Julian Hall start?",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYm6gDsDMxN8WUXyUHGKoDmOcL0Zk0Wb6hBi68up1g-eCz1LpGYHWkh9buDAg"
+        },
+        {
+          "url": "https://ussoccer.com/stories/2026/12/usmnt/coach-steve-cherundolo-december-camp-preview",
+          "title": "USMNT’s Objectives Clear In Final Camp of 2026 Campaign",
+          "publisher": "US Soccer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVyU4GKzIyeNL3BgW2VTeQsnM9Aj96DSA7fDCuYhq9Z3PIZwQNOs9yJ4D_NgY"
+        }
+      ]
+    },
+    {
+      "query": "putin goals for nato",
+      "approx_searches": "500+",
       "published_at": "2026-12-13T14:10:00Z",
       "related_news_urls": [
         "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf",
@@ -46,19 +291,26 @@
       "approx_searches": "200+",
       "published_at": "2026-12-13T14:10:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/news/us/articles/day-dec-13-u-troops-080007635.html",
-        "https://sofrep.com/news/we-got-him-operation-red-dawn-23-years-later/",
-        "https://www.baltimoresun.com/2026/12/13/today-in-history-december-13-2026/"
+        "https://www.upi.com/Top_News/2026/12/13/thisday-dec13/6681797138624/",
+        "https://www.smdailyjournal.com/lifestyle/this-day-in-history/article_e2c6288a-0ff9-4d9f-8314-c8291eea74c4.html",
+        "https://sofrep.com/news/we-got-him-operation-red-dawn-23-years-later/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxnLB93DfUtFkP8w90cRCWk5p37tVqoe_RN2cHoCBAyJRmMkZISDK7GWmgQ-Y",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAQz9ZdIloYw7CZta7LwqLpPECxnBZ7YbF6auQ-wISo_1aAbBgVMu3F5FLHMc",
+      "image_credit": "upi",
       "news": [
         {
-          "url": "https://www.yahoo.com/news/us/articles/day-dec-13-u-troops-080007635.html",
-          "title": "On This Day, Dec. 13: U.S. troops capture Saddam Hussein",
-          "publisher": "Yahoo",
+          "url": "https://www.upi.com/Top_News/2026/12/13/thisday-dec13/6681797138624/",
+          "title": "On This Day: U.S. troops capture Saddam Hussein",
+          "publisher": "upi",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxnLB93DfUtFkP8w90cRCWk5p37tVqoe_RN2cHoCBAyJRmMkZISDK7GWmgQ-Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAQz9ZdIloYw7CZta7LwqLpPECxnBZ7YbF6auQ-wISo_1aAbBgVMu3F5FLHMc"
+        },
+        {
+          "url": "https://www.smdailyjournal.com/lifestyle/this-day-in-history/article_e2c6288a-0ff9-4d9f-8314-c8291eea74c4.html",
+          "title": "This Day in History",
+          "publisher": "San Mateo Daily Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3SSEimIQDlrvJADwM56RUZuq3frFh7X0vjCh0McEVGiIMn2H6jmb26UVWmCk"
         },
         {
           "url": "https://sofrep.com/news/we-got-him-operation-red-dawn-23-years-later/",
@@ -66,13 +318,6 @@
           "publisher": "SOFREP",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsyA4qmlwOjTF8aIogBC9_609tiKecCWFh66pDcSf_YEvUgkEF-zM50TNLOW0"
-        },
-        {
-          "url": "https://www.baltimoresun.com/2026/12/13/today-in-history-december-13-2026/",
-          "title": "Today in History: December 13, 2026",
-          "publisher": "Baltimore Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4qZY32JaGAgybUAh2WU92cSAOSDnHhcgLDv_PAoVV_awuz4-qwZdE2eW9UeI"
         }
       ]
     },
@@ -108,251 +353,6 @@
           "publisher": "Yahoo Lifestyle Canada",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIPOAbIULC0C1eUpPZIUSshzYrfbg-6Y0G7S7umCURdgpPhdWbPAQVWxeyw6g"
-        }
-      ]
-    },
-    {
-      "query": "groningen vs feyenoord",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T14:00:00Z",
-      "related_news_urls": [
-        "https://www.vi.nl/nieuws/hadj-moussa-en-zechiel-terug-bij-feyenoord-smal-maakt-comeback-in-de-basis",
-        "https://www.rtvnoord.nl/sport/1459136/willumsson-verdubbelt-de-score-in-euroborg-2-0",
-        "https://www.fr-fans.nl/nieuws/80366/van-bronckhorst-verklaart-afwezigheid-reiss-nelson"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEx0-RXrBGtHpy3DPWklfCCkpJnQoRxX_hTSPH7YKUYLNHRk6BELSfeTQJU1w",
-      "image_credit": "Voetbal International",
-      "news": [
-        {
-          "url": "https://www.vi.nl/nieuws/hadj-moussa-en-zechiel-terug-bij-feyenoord-smal-maakt-comeback-in-de-basis",
-          "title": "Hadj Moussa en Zechiël terug bij Feyenoord, Smal maakt comeback in de basis",
-          "publisher": "Voetbal International",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEx0-RXrBGtHpy3DPWklfCCkpJnQoRxX_hTSPH7YKUYLNHRk6BELSfeTQJU1w"
-        },
-        {
-          "url": "https://www.rtvnoord.nl/sport/1459136/willumsson-verdubbelt-de-score-in-euroborg-2-0",
-          "title": "Willumsson verdubbelt de score in Euroborg: 2-0",
-          "publisher": "RTV Noord",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzAoQpw8qH_YnJZkMQhP5eUZmgpxO7-Qw6v47Acx9w43mH62Yg5vM6g6sSdSc"
-        },
-        {
-          "url": "https://www.fr-fans.nl/nieuws/80366/van-bronckhorst-verklaart-afwezigheid-reiss-nelson",
-          "title": "Van Bronckhorst verklaart afwezigheid Reiss Nelson",
-          "publisher": "FR-Fans.nl",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV6ynKxxu9eyrTntM6KVnYQlBaTF-JrenKJ3U7hZdl2EOL-2f2GH8k4c2CFMs"
-        }
-      ]
-    },
-    {
-      "query": "people magazine",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T14:00:00Z",
-      "related_news_urls": [
-        "https://people.com/brian-thompson-wife-recalls-watching-teenage-sons-collapse-and-sob-uncontrollably-after-his-death-12372125",
-        "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/",
-        "https://www.cnn.com/2026/12/12/us/mangione-federal-prosecutors-request-life-sentence-hnk"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYxRP7enXmbDXkaewI-5Gm0GNgNRlePAuWO7hdxMuf2QM02oTDCkwuwaMnSEs",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/brian-thompson-wife-recalls-watching-teenage-sons-collapse-and-sob-uncontrollably-after-his-death-12372125",
-          "title": "Brian Thompson’s Wife Recalls Watching Teen Sons ‘Sob Uncontrollably’ After His Death",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYxRP7enXmbDXkaewI-5Gm0GNgNRlePAuWO7hdxMuf2QM02oTDCkwuwaMnSEs"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/",
-          "title": "Federal prosecutors seek life sentence for Luigi Mangione, liken UnitedHealthcare CEO murder to terrorism",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0wVpE6I40URH7sphOXDwGO4E7e9liARh4jky84suTi4omod62JrpwKQXOz9s"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/12/us/mangione-federal-prosecutors-request-life-sentence-hnk",
-          "title": "Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMUULL9fZEtJkB6R6eKPxQzbgq4lcPiWVtlQgXkG59xqMvyrS7b69q91Q4jRs"
-        }
-      ]
-    },
-    {
-      "query": "giants vs seahawks",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T14:00:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/prediction/news/giants-vs-seahawks-odds-week-14-nfl-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
-        "https://www.nytimes.com/athletic/7858901/2026/12/13/giants-vs-seahawks-stream-how-to-watch-dec-13/",
-        "https://www.seattletimes.com/sports/seahawks/j-j-mccarthy-learned-first-big-lesson-from-sam-darnold-with-vikings-report-says/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF6h8g1_9OlOfDsKVm2kwXjmj1Xc1MZ7t-DLuC0rLZ3NCgRS0LMUcNgVqM430",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/prediction/news/giants-vs-seahawks-odds-week-14-nfl-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
-          "title": "Giants vs. Seahawks odds, Week 14 NFL picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF6h8g1_9OlOfDsKVm2kwXjmj1Xc1MZ7t-DLuC0rLZ3NCgRS0LMUcNgVqM430"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7858901/2026/12/13/giants-vs-seahawks-stream-how-to-watch-dec-13/",
-          "title": "How to watch Giants vs. Seahawks: TV channel and streaming options for December 13",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDQmP8gqxc5msTG1uBbNxsls2p0Ikhuv-gxQ-InWmesPXgIa6UgEPdexNsQI"
-        },
-        {
-          "url": "https://www.seattletimes.com/sports/seahawks/j-j-mccarthy-learned-first-big-lesson-from-sam-darnold-with-vikings-report-says/",
-          "title": "Why Sunday’s Seahawks-Giants game is being called the Karaoke Bowl",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOeQRvIa6bxe16IEPrW0uapz5w7uTzm1ZbKEkO6ZSzznBAoAl2bu6VU84HdJM"
-        }
-      ]
-    },
-    {
-      "query": "farrah fawcett",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T13:50:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66152185/?ref_=nwc_art_perm",
-        "https://www.limapagi.id/en/farrah-fawcett-guardian-guest-role",
-        "https://www.tvline.com/2331685/farrah-fawcett-guest-star-the-mentalist-simon-baker-series-the-guardian/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK2d67VR6x_kPGxdER31KrdLgUH8zSh9YJcUkr_HAsMzzwCmnkdymqCFqAcA8",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66152185/?ref_=nwc_art_perm",
-          "title": "Farrah Fawcett Guest-Starred In A Legal Drama With The Mentalist's Simon Baker",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK2d67VR6x_kPGxdER31KrdLgUH8zSh9YJcUkr_HAsMzzwCmnkdymqCFqAcA8"
-        },
-        {
-          "url": "https://www.limapagi.id/en/farrah-fawcett-guardian-guest-role",
-          "title": "Farrah Fawcett Guest Stars in The Guardian Legal Drama",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyVJDiFw_aZVpE6_RbKuQgxoK4nQ7zoWLq385JxuQXJbZByw-4Bqdzrz5KIKE"
-        },
-        {
-          "url": "https://www.tvline.com/2331685/farrah-fawcett-guest-star-the-mentalist-simon-baker-series-the-guardian/",
-          "title": "Farrah Fawcett Guest-Starred In A Legal Drama With The Mentalist's Simon Baker",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiJ19SHo5k9J3srb9viDM6LbT-Ns2am1bMCXrm6baBEPd_hNJAi0WLLbpcAi0"
-        }
-      ]
-    },
-    {
-      "query": "nfl week 14",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T13:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-        "https://www.cbssports.com/betting/news/nfl-odds-betting-lines-spread-picks-game-predictions-week-14-2026/",
-        "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4nTwoEfzWCT9Cc3z45-Ak8v7_HqHoLephxRtzlR1yoBTRprVEnzj50nY-TA",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-          "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4nTwoEfzWCT9Cc3z45-Ak8v7_HqHoLephxRtzlR1yoBTRprVEnzj50nY-TA"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-betting-lines-spread-picks-game-predictions-week-14-2026/",
-          "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV-l1DkEcM-Bs1dzXdG0HRNU8LLgJOFZFfpVxA_2h9QzOnGwFpwdh8xRIKe9c"
-        },
-        {
-          "url": "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
-          "title": "NFL Week 14 bold predictions: Breece Hall-led Jets upset Broncos; Browns climb to first in AFC North",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1YCSWfOvj0OQTpU8yUvAr9udzH_zjlwVS0bC2Y8N2J-1tFtqTw4S1wC5sspg"
-        }
-      ]
-    },
-    {
-      "query": "kimbal musk",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T13:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html",
-        "https://www.benzinga.com/watch/kimbal-musk-sold-his-last-375-000-apple-stock-keep-tesla-alive-63980283",
-        "https://www.benzinga.com/news/26/12/63939632/elon-musks-brother-cashed-out-his-last-375000-in-apple-stock-for-tesla-while-the-bank-threatened-to-take-both-houses"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbr1i7oayLK6E16GIiR39tZn29exYIAfYTxtlBsmoLQWj-FgM8pBom6FtQF8",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html",
-          "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbr1i7oayLK6E16GIiR39tZn29exYIAfYTxtlBsmoLQWj-FgM8pBom6FtQF8"
-        },
-        {
-          "url": "https://www.benzinga.com/watch/kimbal-musk-sold-his-last-375-000-apple-stock-keep-tesla-alive-63980283",
-          "title": "Kimbal Musk Sold His Last $375,000 In Apple Stock To Keep Tesla Alive",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3erAF4CAz5WBkTzErrjzgnnJrzIvFMKXVL0EFC1J_Y7B85_RCZIR1Dmn2dJE"
-        },
-        {
-          "url": "https://www.benzinga.com/news/26/12/63939632/elon-musks-brother-cashed-out-his-last-375000-in-apple-stock-for-tesla-while-the-bank-threatened-to-take-both-houses",
-          "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Ta",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEnZWULmd3gCqQHGO6_xcGMymn60OWn9W0TlQMQhd92vDVTX3tq9Fii0wwzck"
-        }
-      ]
-    },
-    {
-      "query": "browns depth chart",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T13:50:00Z",
-      "related_news_urls": [
-        "https://www.clevelandbrowns.com/news/browns-elevate-lb-krys-barnes-and-rb-hassan-haskins",
-        "https://www.dawgsbynature.com/cleveland-browns-news/140607/browns-falcons-roster-moves-daniel-jones-andy-dalton",
-        "https://www.thefantasyfootballers.com/news/652806/hassan-haskins-called-up-by-cleveland/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzjnOOVJS38XKHB7OyREJh363Ex74MRURUgL0zDxriFG0TDFt7giAPc7i9Tfo",
-      "image_credit": "Cleveland Browns",
-      "news": [
-        {
-          "url": "https://www.clevelandbrowns.com/news/browns-elevate-lb-krys-barnes-and-rb-hassan-haskins",
-          "title": "Browns elevate LB Krys Barnes and RB Hassan Haskins",
-          "publisher": "Cleveland Browns",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzjnOOVJS38XKHB7OyREJh363Ex74MRURUgL0zDxriFG0TDFt7giAPc7i9Tfo"
-        },
-        {
-          "url": "https://www.dawgsbynature.com/cleveland-browns-news/140607/browns-falcons-roster-moves-daniel-jones-andy-dalton",
-          "title": "Browns elevate 2 on roster, Falcons make QB move for Week 14 matchup",
-          "publisher": "Dawgs By Nature",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScT_WgU14yGC5ENKpDNTjEQUXgb0pLGOqtFE4zqz53I4k-4rwLdV-dS0bp06w"
-        },
-        {
-          "url": "https://www.thefantasyfootballers.com/news/652806/hassan-haskins-called-up-by-cleveland/",
-          "title": "Hassan Haskins Called up by Cleveland",
-          "publisher": "Fantasy Footballers Podcast",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGtd5snRavWIYa266wbneXlE20_HPyL6UU-PYRN58Cc0ZaaLn2mLoGWG1-dsc"
         }
       ]
     }
