@@ -54,3 +54,38 @@ test('Omni verified-owner reply continuity overrides fabricated pairing-code req
  assert.match(site,/const answer=normalizeOwnerAssistantReply\(rawAnswer,request,ownerReady&&Boolean\(ownerHeaders\?\.Authorization\)\)/);
  assert.ok(site.indexOf('if(workEvidence){')<site.indexOf('const rawAnswer=extract(json)'), 'authoritative work receipts return first');
 });
+
+test('current readiness greeting takes precedence over old APK history and model selection',async()=>{
+ const vm=require('node:vm');
+ const helpers=site.slice(site.indexOf('function readinessGreeting'),site.indexOf('async function sendMessage'));
+ const start=site.indexOf(' if(!pendingImage&&!pendingImages.length&&readinessGreeting');
+ const end=site.indexOf(' if(/^complete me ai',start);
+ assert.ok(start>0&&end>start&&end<site.indexOf("if(!embedded&&modelChoice.value==='claude')"));
+ for(const mode of ['native','web','expired','offline','embedded']){
+  const calls=[], shown=[];
+  const context=vm.createContext({
+   messages:[{role:'user',text:'link my APK'}],pendingImages:[],pendingImage:null,
+   activeThread:'a',embedded:mode==='embedded',nativeOverlay:mode==='native',
+   nativeSpeechPending:mode==='native',nativeSpeechReply:'',config:{voice:false},
+   clearSentComposer(){},persistChat(){},display(text,who){if(who==='ai')shown.push(text)},
+   verifiedOwnerHeaders:async()=>{if(mode==='expired')throw Error('expired');return {Authorization:'fixture'}},
+   BRAIN:'https://fixture.invalid',bubblesFetch:async url=>{
+    calls.push(url);if(mode==='offline')throw Error('failed');
+    return {ok:true,json:async()=>({ok:true,tickets:[{title:'private'}]})};
+   }
+  });
+  vm.runInContext(helpers,context);
+  assert.equal(context.readinessGreeting('Are you ready to go and deploy?'),false);
+  assert.equal(context.readinessGreeting('link my APK'),false);
+  for(const phrase of ['Bubbles, are you ready to go?','bubbles are you ready to go?','Are you ready?']){
+   context.spoken=phrase;
+   await vm.runInContext('(async()=>{'+site.slice(start,end)+'})()',context);
+  }
+  assert.equal(shown.length,3);
+  assert.equal(calls.length,['embedded','expired'].includes(mode)?0:3);
+  assert.ok(calls.every(url=>url.endsWith('/work/tickets/list')));
+  assert.equal(shown[0].includes('I can read'),['web','native'].includes(mode));
+  assert.doesNotMatch(shown.join(' '),/APK|private|pairing/i);
+  if(mode==='native')assert.equal(context.nativeSpeechReply,shown[0]);
+ }
+});
