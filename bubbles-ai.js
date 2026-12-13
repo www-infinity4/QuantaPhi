@@ -1520,6 +1520,13 @@ if(nativeOverlay){
  panel.insertBefore(chatScroll,header);
  chatScroll.append(ownerMode,linkBubbles,createOwnerCode,ownerCodeHelp,linkStatus,recorderStatus,recorderStop,pairingCard,conversation,tools);
  if(chatGate)chatScroll.insertBefore(chatGate,ownerMode);
+ const nativeLogin=create('a','ba-link','Sign in with StarQuest on this phone');
+ nativeLogin.href='/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html';
+ nativeLogin.id='nativeStarQuestSignIn';
+ nativeLogin.style.cssText='display:block;padding:12px;font-weight:700;text-align:center';
+ chatScroll.insertBefore(nativeLogin,ownerMode);
+ window.addEventListener('bubbles:owner-ready',()=>{nativeLogin.hidden=true});
+ window.addEventListener('bubbles:owner-lost',()=>{nativeLogin.hidden=false});
  // Keep options accessible above long transcripts, within the same scroll surface.
  chatScroll.insertBefore(tools,conversation);
  composer.prepend(status);
