@@ -42,7 +42,7 @@ suite bubbles test/bubbles-complete-me.test.mjs test/brain-owner-work-bridge.tes
 echo 'P2 | Search discovery'
 probe robots 'https://quantaphi.org/robots.txt'
 probe sitemap 'https://quantaphi.org/sitemap.xml'
-node scripts/bubbles-builder/brief.mjs 'Restore QuantaPhi traffic: first diagnose creator feed 503 and Infinity Phi routing regression; then verify Bubbles signed Brain runner and wallet continuity with existing owner boundaries and source tests.' > "$out/bubbles-brief.txt"
+node scripts/bubbles-builder/brief.mjs 'Fix creator feed 503; verify Infinity Phi traffic and Bubbles Brain runner (ticket 2274).' > "$out/bubbles-brief.txt"
 cat "$out/bubbles-brief.txt"
 printf '\nReview the brief in signed-in Bubbles, select the existing repair issue and review the ordered jobs before starting.\n'
 printf 'HTTP success alone is not a rendered-page, signed runner, or deployment verification.\n'
