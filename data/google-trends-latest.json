@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T06:01:41.833274Z",
+  "checked_at": "2026-12-13T06:42:21.355538Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "james krause",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T06:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
+        "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
+        "https://apnews.com/article/ufc-bets-krause-54468b344edffbc0d269e7207191ad08"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcmHO-WMPE9oLE3s-KMoeS8AyHrBuD7wkgzjSoO7UIf8_W9U-5TgaM6slK4mk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
+          "title": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcmHO-WMPE9oLE3s-KMoeS8AyHrBuD7wkgzjSoO7UIf8_W9U-5TgaM6slK4mk"
+        },
+        {
+          "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
+          "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIiW5UEs8rR44-5x3BaNDCOSRuEtYbD44Rpw6jCfVy6iVahRaGiNlJbS1YUYQ"
+        },
+        {
+          "url": "https://apnews.com/article/ufc-bets-krause-54468b344edffbc0d269e7207191ad08",
+          "title": "Suspended UFC coach and 2 fighters charged in scheme to help sports bettors",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsAWE5GdBB5umDX9N2fY8KbEiDo8GbF83RIX6JGo8FGeQNl-w09WHWKLQxaRE"
+        }
+      ]
+    },
+    {
+      "query": "ryan garcia",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T06:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
+        "https://sports.yahoo.com/boxing/article/anthony-joshua-says-mike-tyson-inspired-the-much-maligned-game-plan-he-used-to-beat-tyson-fury-214833200.html",
+        "https://www.nytimes.com/athletic/7856893/2026/12/12/retire-or-fight-again-what-comes-next-for-anthony-joshua-and-tyson-fury/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7fx3mfmOY1jH5yHYxVhA64DMskrrs8mh_fxErZd9OThMJ6QHC7vlVHKH3SEo",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
+          "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7fx3mfmOY1jH5yHYxVhA64DMskrrs8mh_fxErZd9OThMJ6QHC7vlVHKH3SEo"
+        },
+        {
+          "url": "https://sports.yahoo.com/boxing/article/anthony-joshua-says-mike-tyson-inspired-the-much-maligned-game-plan-he-used-to-beat-tyson-fury-214833200.html",
+          "title": "Anthony Joshua says Mike Tyson inspired the much-maligned game plan he used to beat Tyson Fury",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUlpZHNkvbIpz4y4JYk-8jLzmf10ZEqHvx_OfS0pOeJYNGBMWpppqLRKTrCzM"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7856893/2026/12/12/retire-or-fight-again-what-comes-next-for-anthony-joshua-and-tyson-fury/",
+          "title": "Retire or fight again? What comes next for Anthony Joshua and Tyson Fury - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4bDj1n14w1zrxzuG73iQppvrUnFaGLgK0M9Ixst5lLAPr_a4JuGGW2FaFFjY"
+        }
+      ]
+    },
+    {
+      "query": "reyner baker ucsb",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T05:50:00Z",
+      "related_news_urls": [
+        "https://www.noozhawk.com/ucsb-student-who-died-on-campus-idd-as-18-year-old/",
+        "https://www.newspress.com/2026/12/11/students-pay-respects-and-criticize-ucsbs-response-to-student-death/",
+        "https://www.independent.com/posts/ucsb-student-dies-on-campus"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRps3RlRvxQwvxKwPLYicbrOovvE0SiH2M4S-FXviF8VepVeCQJOeYUCg4sZrk",
+      "image_credit": "Noozhawk",
+      "news": [
+        {
+          "url": "https://www.noozhawk.com/ucsb-student-who-died-on-campus-idd-as-18-year-old/",
+          "title": "UCSB Student Who Died On Campus ID’d as 18-Year-Old",
+          "publisher": "Noozhawk",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRps3RlRvxQwvxKwPLYicbrOovvE0SiH2M4S-FXviF8VepVeCQJOeYUCg4sZrk"
+        },
+        {
+          "url": "https://www.newspress.com/2026/12/11/students-pay-respects-and-criticize-ucsbs-response-to-student-death/",
+          "title": "Students pay respects and criticize UCSB’s response to student death",
+          "publisher": "Santa Barbara News-Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIMQsk2UAw-gGTU6zKwcfY9Uio7IsNCxzCI0_gFlvLZzonLe2EQfWdwHhxn-M"
+        },
+        {
+          "url": "https://www.independent.com/posts/ucsb-student-dies-on-campus",
+          "title": "UCSB Student Dies on Campus",
+          "publisher": "Santa Barbara Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWtkj2jrDATo90zEymoXUQYCjdQcvkf67dKCG4dpysfDBpQ5jCXYEinSiGL3g"
+        }
+      ]
+    },
+    {
+      "query": "thor",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T05:50:00Z",
+      "related_news_urls": [
+        "https://gameinformer.com/the-game-awards-2026/2026/12/10/doctor-doom-will-finally-be-playable-in-marvel-rivals-in-january",
+        "https://www.yahoo.com/entertainment/movies/articles/doom-president-robert-downey-jr-173622540.html",
+        "https://opencritic.com/news/41380/marvel-gives-thor-an-unexpected-new-look-ahead-of-avengers-doomsday"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXqQIajEPGOlBKE4_Zyx_k9GIBoI1t462wHaPGdpw2gj1V1XRdhHba45yc02s",
+      "image_credit": "Game Informer",
+      "news": [
+        {
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/doctor-doom-will-finally-be-playable-in-marvel-rivals-in-january",
+          "title": "Doctor Doom Will Finally Be Playable In Marvel Rivals In January",
+          "publisher": "Game Informer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXqQIajEPGOlBKE4_Zyx_k9GIBoI1t462wHaPGdpw2gj1V1XRdhHba45yc02s"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/doom-president-robert-downey-jr-173622540.html",
+          "title": "‘Doom for President’: Robert Downey Jr.’s New Doctor Doom Reveal Has Marvel Fans Going Wild",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMeYOun3gN04jDHdp0c-4snZIqWcj1qVNdbbcY2It5jTBJDqyJC_nInwNpp2U"
+        },
+        {
+          "url": "https://opencritic.com/news/41380/marvel-gives-thor-an-unexpected-new-look-ahead-of-avengers-doomsday",
+          "title": "Marvel Gives Thor An Unexpected New Look Ahead Of Avengers: Doomsday",
+          "publisher": "OpenCritic",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwNPcBW2gqhYanpO3sCwdjNz7u0qTKGmE-mNAgzgs5Ei3wKGuXuraP3GoYyxY"
+        }
+      ]
+    },
+    {
+      "query": "mick jagger snl",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T05:40:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/",
+        "https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/",
+        "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiMnw5dHaHIfyS5IOBRVMsgCLisTdwVS-YDGMxOL_NcBBPWujdh_90bGGLio",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/",
+          "title": "Mick Jagger Joins Robert De Niro on ‘SNL’ for Virgin Mary Sketch",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiMnw5dHaHIfyS5IOBRVMsgCLisTdwVS-YDGMxOL_NcBBPWujdh_90bGGLio"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/",
+          "title": "Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpB-DNzAV0dcCJ5PpGljgCW_plNwpT5ZJrcTgYpW2VSyAy2zJbWN0uIt_xroc"
+        },
+        {
+          "url": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
+          "title": "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt5VerEcAqz1yU68TdtJks59HlRxs6GpGJxUbS0z8yWOS-ZqqdmQZu1tq9eKE"
+        }
+      ]
+    },
     {
       "query": "kenan thompson",
       "approx_searches": "200+",
@@ -77,94 +252,52 @@
       ]
     },
     {
-      "query": "kingston flemings",
+      "query": "bill cosby",
       "approx_searches": "500+",
       "published_at": "2026-12-13T05:20:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/fantasy/basketball/news/hawks-kingston-flemings-limited-offensive-impact-in-loss/",
-        "https://soaringdownsouth.com/hawks-flemings-struggles-rotation-spot",
-        "https://knup.com/sports/nba/player-news/performance/kingston-flemings-performance-12-8-2026-723180/"
+        "https://www.yahoo.com/entertainment/celebrity/articles/nbc100-tactfully-crops-bill-cosby-171132913.html",
+        "https://cwibc.co.id/en/nbc-cosby-anniversary-tribute-photo",
+        "https://www.nacionale.com/en/articles/was-bill-cosby-cropped-out-of-nbc100-cosby-show-tribute-photo-why"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/hawks-kingston-flemings-limited-offensive-impact-in-loss/",
-          "title": "Hawks' Kingston Flemings: Limited offensive impact in loss",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo"
-        },
-        {
-          "url": "https://soaringdownsouth.com/hawks-flemings-struggles-rotation-spot",
-          "title": "Hawks shouldn't let Kingston Flemings' struggles impact his rotation spot",
-          "publisher": "Soaring Down South",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_5X7Rz8IBzDpsC6-FngUBT8SebUhqPglBCCIKmo5okVcHmMtkYBCSVUir868"
-        },
-        {
-          "url": "https://knup.com/sports/nba/player-news/performance/kingston-flemings-performance-12-8-2026-723180/",
-          "title": "Kingston Flemings Posts 5 Points Against Celtics on Tuesday",
-          "publisher": "knup.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
-        }
-      ]
-    },
-    {
-      "query": "bill cosby",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T05:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/bill-cosby-gets-cut-nbc-184140919.html",
-        "https://parade.com/news/controversial-nbc100-tribute-to-the-cosby-show-has-fans-divided-tasteless",
-        "https://thejasminebrand.com/2026/12/11/nbc-crops-bill-cosby-out-of-cast-photo-while-honoring-the-cosby-show-during-100th-anniversary-special/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWQfXp_viy9WcX12DREKgwgvoS3ADdsuV7t_c4obHvQITnKVYUSy-rsjN7qJE",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfIrITJbznA9zNrJDia2RSo6uf7f8A35IVzyIHgfEw-70t52PxaGkn5Di0Ft0",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/bill-cosby-gets-cut-nbc-184140919.html",
-          "title": "Bill Cosby Gets Cut From NBC’s ‘The Cosby Show’ Tribute Photo — Report",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/nbc100-tactfully-crops-bill-cosby-171132913.html",
+          "title": "NBC100 tactfully crops out Bill Cosby while still honoring “The Cosby Show”",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWQfXp_viy9WcX12DREKgwgvoS3ADdsuV7t_c4obHvQITnKVYUSy-rsjN7qJE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfIrITJbznA9zNrJDia2RSo6uf7f8A35IVzyIHgfEw-70t52PxaGkn5Di0Ft0"
         },
         {
-          "url": "https://parade.com/news/controversial-nbc100-tribute-to-the-cosby-show-has-fans-divided-tasteless",
-          "title": "Controversial NBC100 Tribute to ‘The Cosby Show’ Has Fans Divided: ‘Tasteless’",
-          "publisher": "Parade Magazine",
+          "url": "https://cwibc.co.id/en/nbc-cosby-anniversary-tribute-photo",
+          "title": "NBC Omits Bill Cosby From 100th Anniversary Tribute Photo",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaBTbbZK_G5cnQya1pU-twMw4satAjvL1LJZdTvfqzLIfaksUA1hVTu3fRXOA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqD3nE2e8CHD-9Vds_E_fLoSC4Z-tXGQa5lYEsb76NT_WPp-JBSXkQkcpX0tw"
         },
         {
-          "url": "https://thejasminebrand.com/2026/12/11/nbc-crops-bill-cosby-out-of-cast-photo-while-honoring-the-cosby-show-during-100th-anniversary-special/",
-          "title": "NBC Crops Bill Cosby Out Of Cast Photo While Honoring ‘The Cosby Show’ During 100th Anniversary Special",
-          "publisher": "theJasmineBRAND",
+          "url": "https://www.nacionale.com/en/articles/was-bill-cosby-cropped-out-of-nbc100-cosby-show-tribute-photo-why",
+          "title": "Was Bill Cosby cropped out of NBC100? Yes: The Cosby Show was honored without him, and NBC hasn't said why",
+          "publisher": "Nacionale",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZC_bBD6BXN_jfJFseQetI87Cp7gT-NbYLtGW0KADv12fKXXzCD-4OvzZ9H7s"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeWTgJK59tSWQk63nOwuRCtxybJhCLTv1bTfuyt9zmtcq2qDnC4_TMl2ZPEpc"
         }
       ]
     },
     {
       "query": "hawaii basketball",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-13T05:10:00Z",
       "related_news_urls": [
-        "https://www.westhawaiitoday.com/2026/12/12/sports/everyone-on-boards-for-rainbow-warriors/",
         "https://hawaiiathletics.com/news/2026/12/11/mens-basketball-continues-homestand-with-saturday-contest.aspx",
-        "https://www.sportsgambler.com/betting-tips/basketball/southeastern-louisiana-lions-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-12/"
+        "https://www.sportsgambler.com/betting-tips/basketball/southeastern-louisiana-lions-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-12/",
+        "https://www.bleachernation.com/how-to-watch/2026/12/12/how-to-watch-hawaii-rainbow-warriors-vs-se-louisiana-lions-live-stream-or-on-tv/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9298_XdedT7_OjXJEfYHnFIzg_eirb-5hkpPd3IohnhryOWAbVkfZ0wXJHsM",
-      "image_credit": "West Hawaii Today",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlA_PX1dXIyTwQmMv1FLe0g93rigBJzi6QHpQj_CyG3k2mQXFB8ofbu73sUU0",
+      "image_credit": "Hawaii athletics",
       "news": [
-        {
-          "url": "https://www.westhawaiitoday.com/2026/12/12/sports/everyone-on-boards-for-rainbow-warriors/",
-          "title": "Everyone on boards for Rainbow Warriors",
-          "publisher": "West Hawaii Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9298_XdedT7_OjXJEfYHnFIzg_eirb-5hkpPd3IohnhryOWAbVkfZ0wXJHsM"
-        },
         {
           "url": "https://hawaiiathletics.com/news/2026/12/11/mens-basketball-continues-homestand-with-saturday-contest.aspx",
           "title": "Men's Basketball Continues Homestand With Saturday Contest",
@@ -178,181 +311,48 @@
           "publisher": "Sportsgambler",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
+        },
+        {
+          "url": "https://www.bleachernation.com/how-to-watch/2026/12/12/how-to-watch-hawaii-rainbow-warriors-vs-se-louisiana-lions-live-stream-or-on-tv/",
+          "title": "How to Watch Hawaii Rainbow Warriors vs. SE Louisiana Lions: Live Stream or on TV",
+          "publisher": "Bleacher Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoaHPK_vbPA7r_2ckYtTflSSJqU0z60HS2GMTjrTK73klpw8tGlRGNZeYbwOs"
         }
       ]
     },
     {
-      "query": "bears game tomorrow",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-13T05:10:00Z",
-      "related_news_urls": [
-        "https://www.chicagobears.com/news/game-preview-bears-dolphins-2026-week-14",
-        "https://sports.yahoo.com/nfl/articles/bears-dolphins-game-faces-weather-044612465.html",
-        "https://chicago.suntimes.com/bears/2026/12/11/made-in-miami-how-getting-hired-then-fired-by-the-dolphins-changed-everything-for-bears-coach-ben-johnson"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqX2BS7f5m-aXI5mbtVuJkhG0PBF4d8aU8TWyo_HL5YjZs_9s5rjmNhVQEiw0",
-      "image_credit": "Chicago Bears",
-      "news": [
-        {
-          "url": "https://www.chicagobears.com/news/game-preview-bears-dolphins-2026-week-14",
-          "title": "Game Preview: Bears at Dolphins | 2026 Week 14",
-          "publisher": "Chicago Bears",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqX2BS7f5m-aXI5mbtVuJkhG0PBF4d8aU8TWyo_HL5YjZs_9s5rjmNhVQEiw0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/bears-dolphins-game-faces-weather-044612465.html",
-          "title": "Bears-Dolphins Game Faces Weather Threat: Latest Forecast, What to Expect",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDIun0g5-5--TGo_z_bWBloj41MvgZ0DczTCUhQOUbXy-2ua6srV6vnkghxfU"
-        },
-        {
-          "url": "https://chicago.suntimes.com/bears/2026/12/11/made-in-miami-how-getting-hired-then-fired-by-the-dolphins-changed-everything-for-bears-coach-ben-johnson",
-          "title": "Made in Miami: How getting hired, then fired, by the Dolphins changed everything for Bears coach Ben Johnson",
-          "publisher": "Chicago Sun-Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ59cPPM5bx3_hmhITc3qSqDj9apDmRR4bR-onb5E0cEwIdWBDlKvfIYLV_VJk"
-        }
-      ]
-    },
-    {
-      "query": "adam driver",
-      "approx_searches": "1000+",
+      "query": "whitecaps",
+      "approx_searches": "50000+",
       "published_at": "2026-12-13T05:00:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
-        "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
-        "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/"
+        "https://www.espn.com/soccer/story/_/id/50766182/vancouver-whitecaps-st-louis-city-mls-western-conference-final",
+        "https://www.mlssoccer.com/news/mls-cup-2026-is-set-vancouver-whitecaps-fc-vs-new-england-revolution",
+        "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-set-to-face-vancouver-whitecaps-fc-in-mls-western-conference-final-at-bc-place"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKxUWcXdesZ7fwURs7kdUbRScbmtkyIKbpKAISMi_cXyZjbhmkIEuiPKemKAo",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
-          "title": "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKxUWcXdesZ7fwURs7kdUbRScbmtkyIKbpKAISMi_cXyZjbhmkIEuiPKemKAo"
-        },
-        {
-          "url": "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
-          "title": "‘Paper Tiger’: Read The Screenplay By James Gray That Unravels The American Dream",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE4ph7fePKsPFXcAtXE6Z522HukiVljHcvxVCP9uGlvjrm-OCzFxdKidRM0PU"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/",
-          "title": "James Gray Made a Classical Film in ‘Paper Tiger.’ In 2026, That Feels Radical",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEYO4RVZtpF-r7SeI4jI_K8eHJmXVTK-N4JXcYcnRzrm_TFaM7G6qehHVBvLI"
-        }
-      ]
-    },
-    {
-      "query": "nfl tomorrow",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T05:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-        "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
-        "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4nTwoEfzWCT9Cc3z45-Ak8v7_HqHoLephxRtzlR1yoBTRprVEnzj50nY-TA",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUovrPoiQoTpwGziZASdD6KT5z0HQov16GyxZX2ZKlrrbHhnmT7N27ao93cg",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-          "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "url": "https://www.espn.com/soccer/story/_/id/50766182/vancouver-whitecaps-st-louis-city-mls-western-conference-final",
+          "title": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4nTwoEfzWCT9Cc3z45-Ak8v7_HqHoLephxRtzlR1yoBTRprVEnzj50nY-TA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUovrPoiQoTpwGziZASdD6KT5z0HQov16GyxZX2ZKlrrbHhnmT7N27ao93cg"
         },
         {
-          "url": "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
-          "title": "NFL Week 14 bold predictions: Breece Hall-led Jets upset Broncos; Browns climb to first in AFC North",
-          "publisher": "NFL.com",
+          "url": "https://www.mlssoccer.com/news/mls-cup-2026-is-set-vancouver-whitecaps-fc-vs-new-england-revolution",
+          "title": "MLS Cup 2026 is set! Vancouver Whitecaps FC vs. New England Revolution",
+          "publisher": "MLSsoccer.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1YCSWfOvj0OQTpU8yUvAr9udzH_zjlwVS0bC2Y8N2J-1tFtqTw4S1wC5sspg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWmEY59xugCPg0YL6HM0dzzLsQDFZApHBCxzBWNzoU-LLapd8EHO-K6u2O0A"
         },
         {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/",
-          "title": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
-          "publisher": "CBS Sports",
+          "url": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-set-to-face-vancouver-whitecaps-fc-in-mls-western-conference-final-at-bc-place",
+          "title": "Match Preview | St. Louis CITY SC Set to Face Vancouver Whitecaps FC in MLS Western Conference Final at BC Place",
+          "publisher": "St. Louis CITY SC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYjCJCl6q8pqJyh0YVCIcRUKd_Y_lRKUo_NeWFpTWpkCmXU6GF0UPph-x5KvY"
-        }
-      ]
-    },
-    {
-      "query": "brazil",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T05:00:00Z",
-      "related_news_urls": [
-        "https://www.economist.com/the-americas/2026/12/10/brazil-promises-new-cuts-investors-want-a-lot-more",
-        "https://apnews.com/article/brazil-economy-markets-d9a2a06bfcf34df5585f93ddc763c89b",
-        "https://www.bloomberg.com/news/articles/2026-12-10/brazil-streaming-tax-netflix-amazon-hbo-face-levies-in-law-passed-by-senate"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF4lEKfK0lXDjDr6C0vBCNB2IR-ZH20UhyazyLIPeEI13_3fG9plL9dpf6Dxo",
-      "image_credit": "The Economist",
-      "news": [
-        {
-          "url": "https://www.economist.com/the-americas/2026/12/10/brazil-promises-new-cuts-investors-want-a-lot-more",
-          "title": "Brazil promises new cuts. Investors want a lot more",
-          "publisher": "The Economist",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF4lEKfK0lXDjDr6C0vBCNB2IR-ZH20UhyazyLIPeEI13_3fG9plL9dpf6Dxo"
-        },
-        {
-          "url": "https://apnews.com/article/brazil-economy-markets-d9a2a06bfcf34df5585f93ddc763c89b",
-          "title": "Brazil’s Congress approves another fiscal package by Lula to curb spending",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsVuLvxNFcrA4ZY_T3AoJSay-roLPWg--K695gIjIw-Plyy2V7I0cDR9KPtUM"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/brazil-streaming-tax-netflix-amazon-hbo-face-levies-in-law-passed-by-senate",
-          "title": "Brazil Would Tax Netflix, Amazon Under Law Passed by Senate",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYimz2fkec_KhSxvRLrtjowW-vCOVH9Y6l4Z7O7BOx392cJQJwaaH4Of43kDU"
-        }
-      ]
-    },
-    {
-      "query": "murray state basketball",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-13T04:50:00Z",
-      "related_news_urls": [
-        "https://www.bettingnews.com/articles/ncaab/santa-clara-vs-murray-state-prediction-expert-picks-2026-12-12/",
-        "https://www.record-eagle.com/ap/sports/santa-clara-broncos-and-the-murray-state-racers-square-off-in-henderson-nevada/article_7b52b330-30d5-5825-917e-179f167d0ac0.html",
-        "https://www.foxsports.com/articles/cbk/santa-clara-faces-murray-state"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg-H1Og4-uO8HSp76Ozp5IxFcuOcVA7t8Wy6NHhmeQIxViQUavBPcELdQPrxY",
-      "image_credit": "Betting News",
-      "news": [
-        {
-          "url": "https://www.bettingnews.com/articles/ncaab/santa-clara-vs-murray-state-prediction-expert-picks-2026-12-12/",
-          "title": "Will Roman & the Racers Domon-ate the Broncos? Santa Clara vs. Murray State Prediction & Expert Picks",
-          "publisher": "Betting News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg-H1Og4-uO8HSp76Ozp5IxFcuOcVA7t8Wy6NHhmeQIxViQUavBPcELdQPrxY"
-        },
-        {
-          "url": "https://www.record-eagle.com/ap/sports/santa-clara-broncos-and-the-murray-state-racers-square-off-in-henderson-nevada/article_7b52b330-30d5-5825-917e-179f167d0ac0.html",
-          "title": "Santa Clara Broncos and the Murray State Racers square off in Henderson, Nevada",
-          "publisher": "Traverse City Record-Eagle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9sFwjMoqOaaJxY3Nk_WM5jE1VzgchI4bFI8GL84-o7WMmAky_TjUvycUSzkE"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/cbk/santa-clara-faces-murray-state",
-          "title": "Santa Clara faces Murray State",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ69XSCHNAghMgX4ogvVMrgTd2kUkoOoEJD7z55CjBO0M4_h9-mr-nTPnuiORw"
         }
       ]
     }
