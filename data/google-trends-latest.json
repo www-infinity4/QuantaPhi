@@ -3,52 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T16:01:34.754929Z",
+  "checked_at": "2026-12-13T16:32:11.409593Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "coventry vs aston villa",
+      "query": "dan crenshaw",
       "approx_searches": "1000+",
+      "published_at": "2026-12-13T16:00:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/opinion/free-expression/free-ex-q-a-dan-crenshaw-7c485dbc",
+        "https://www.theatlantic.com/newsletters/2026/12/trumps-bet-jensen-huang-souring/689763/",
+        "https://www.wsj.com/politics/national-security/capitol-hill-now-has-trump-administration-in-its-sights-over-nvidia-97833ac0"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUowOmqahYMo4HdFrXl2eN1twoWxcAL5VdO84FDIQPnjOS_mLd-0lFxK1Aju4",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/opinion/free-expression/free-ex-q-a-dan-crenshaw-7c485dbc",
+          "title": "Opinion | Free Ex Q&A: Dan Crenshaw",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUowOmqahYMo4HdFrXl2eN1twoWxcAL5VdO84FDIQPnjOS_mLd-0lFxK1Aju4"
+        },
+        {
+          "url": "https://www.theatlantic.com/newsletters/2026/12/trumps-bet-jensen-huang-souring/689763/",
+          "title": "Trump’s Bet on Huang Is Souring Before Our Eyes",
+          "publisher": "The Atlantic",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL3ib91v2DBafJXZgdG4EjXbzGrZEtW0KwJpZPtqg1CKvoYeoCIFEZLxn0fGc"
+        },
+        {
+          "url": "https://www.wsj.com/politics/national-security/capitol-hill-now-has-trump-administration-in-its-sights-over-nvidia-97833ac0",
+          "title": "Capitol Hill Now Has Trump Administration in Its Sights Over Nvidia",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeBBnFEvQQ-hyVTVBO4_62DQmd5ig2tqyh3eQOpQMOcjQda4r3mNbS598tUIc"
+        }
+      ]
+    },
+    {
+      "query": "sophie cunningham",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T16:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/wnba/articles/sophie-cunningham-decision-play-abroad-120300489.html",
+        "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/12/sophie-cunningham-is-getting-ready-to-put-the-indiana-fever-behind-her-and-enjoy-new-chapter-in-her-basketball-career.html",
+        "https://lindyssports.com/nba/sophie-cunningham-fever-draft-pick-trade-free-agency"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpJrws91iaYXylfc3yuRMIpj3E0OxzyLnQjCSnFGcEyXHMzmg0C0Qxj6CTpSo",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-decision-play-abroad-120300489.html",
+          "title": "Sophie Cunningham on Decision to Play Abroad: ‘Boils Down to the Money’",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpJrws91iaYXylfc3yuRMIpj3E0OxzyLnQjCSnFGcEyXHMzmg0C0Qxj6CTpSo"
+        },
+        {
+          "url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/12/sophie-cunningham-is-getting-ready-to-put-the-indiana-fever-behind-her-and-enjoy-new-chapter-in-her-basketball-career.html",
+          "title": "Sophie Cunningham is getting ready to put the Indiana Fever behind her and enjoy a new chapter in her basketball career",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_BKbYgFb9E22txOtvL2hAkSQB0-SzRLBAdgMhQLcXUNb9uGHOqXSpsrZXbUY"
+        },
+        {
+          "url": "https://lindyssports.com/nba/sophie-cunningham-fever-draft-pick-trade-free-agency",
+          "title": "Sophie Cunningham enters free agency after costly trade",
+          "publisher": "Lyndy's Sports Annuals",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Z4xy5fJ5dbjfKpX1w7iYQZjL9izwrZ-vdV733vD_M5E9ukPMbUnU-hZxroI"
+        }
+      ]
+    },
+    {
+      "query": "premier league table",
+      "approx_searches": "100000+",
+      "published_at": "2026-12-13T16:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50763322/enzo-maresca-erling-haaland-chelsea",
+        "https://www.nytimes.com/athletic/7857711/2026/12/13/var-delays-man-city-chelsea-column/",
+        "https://www.theguardian.com/football/2026/dec/12/manchester-city-enzo-maresca-happy-lengthy-var-delays-if-decisions-correct-chelsea"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4PF9_doe-8gWA6PVmVGhU8E1QfJjAzBDkwKCYucSUT4yzlpxvT5Isz9bjKus",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50763322/enzo-maresca-erling-haaland-chelsea",
+          "title": "Enzo Maresca backs Erling Haaland despite costly misses in Chelsea draw",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4PF9_doe-8gWA6PVmVGhU8E1QfJjAzBDkwKCYucSUT4yzlpxvT5Isz9bjKus"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7857711/2026/12/13/var-delays-man-city-chelsea-column/",
+          "title": "VAR sucked the life out of Man City vs Chelsea. It undermines what people love about the sport - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC08DA_OOr4WS0U7PYrvPv3nHuGQmCEWWiD6QnSqd0DQMkBlOChNfj-fiqubE"
+        },
+        {
+          "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-enzo-maresca-happy-lengthy-var-delays-if-decisions-correct-chelsea",
+          "title": "Manchester City’s Enzo Maresca will accept long VAR delays if decisions are correct",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMhw7CmgenIG6CxSx7p3h-j6OWOiJd9Q90tzPHH4HNjD-_LceG5EiN93eCTPo"
+        }
+      ]
+    },
+    {
+      "query": "ndaa",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T16:00:00Z",
+      "related_news_urls": [
+        "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+        "https://finance.yahoo.com/markets/article/match-acts-inclusion-in-defense-bill-disquiets-foreign-governments-worried-about-us-oversteps-200543729.html",
+        "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKQMUq1U9pgk3hxurSS-CUVZow9esg4AShkFRoxiH6xX7AWkczufINifcvgxA",
+      "image_credit": "WIRED",
+      "news": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+          "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+          "publisher": "WIRED",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKQMUq1U9pgk3hxurSS-CUVZow9esg4AShkFRoxiH6xX7AWkczufINifcvgxA"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/match-acts-inclusion-in-defense-bill-disquiets-foreign-governments-worried-about-us-oversteps-200543729.html",
+          "title": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe3D-bd5PgFFw4Cb-SvYhFJWeoYJ46uWgyHwIic1ie_HXxgTTvYm7LNrdiAdw"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+          "title": "Bipartisan AI safeguards jammed by Congress",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt9jcuA-CWfBMMZ5pLjML9Qc_uwVXqngfILnrp7MNKipZO0FMaMBsa2VS_hro"
+        }
+      ]
+    },
+    {
+      "query": "texans vs commanders",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T16:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/watch-texans-vs-commanders-game-160000175.html",
+        "https://www.commanders.com/news/three-keys-commanders-vs-texans-2026",
+        "https://www.houstontexans.com/news/texans-vs-commanders-by-the-numbers-who-takes-the-series-lead-in-washington"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjV8s8Jzr7Otpg-BdLi3mZtDqp-8DCS9VG9-UrHz6FGUcqWThAGaoGXrGBNwQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/watch-texans-vs-commanders-game-160000175.html",
+          "title": "How to watch the Texans vs. Commanders game without cable",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjV8s8Jzr7Otpg-BdLi3mZtDqp-8DCS9VG9-UrHz6FGUcqWThAGaoGXrGBNwQ"
+        },
+        {
+          "url": "https://www.commanders.com/news/three-keys-commanders-vs-texans-2026",
+          "title": "3 keys to Commanders vs. Texans",
+          "publisher": "Washington Commanders",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfrrEwtWdpVGlMkjvmQwVPlER_kIERqRgTx5KuRrvUq_rJiyvpwRZXkhYKspU"
+        },
+        {
+          "url": "https://www.houstontexans.com/news/texans-vs-commanders-by-the-numbers-who-takes-the-series-lead-in-washington",
+          "title": "Texans vs. Commanders By the Numbers: Who Takes the Series Lead in Washington?",
+          "publisher": "Houston Texans",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEFzyVaDeCvP_FQsBydEGxwgmeGEhqflnm_R5tC_ZVwfK8LudvB0i_IGvHxf0"
+        }
+      ]
+    },
+    {
+      "query": "hoffenheim vs bayern",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-13T15:50:00Z",
+      "related_news_urls": [
+        "https://www.bild.de/sport/fussball/kompany-aendert-startaufstellung-der-bayern-auf-3-positionen-6b1eb7bc474072c725050f99",
+        "https://www.kicker.de/bayern-wohl-ohne-olise-michael-hat-mit-vielen-vielen-schmerzen-gespielt-1280308/artikel",
+        "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/die-tsg-startelf-gegen-muenchen"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt6Snk25QyOxyKlQPgAo07htKPUujMZOqSM095-tDL4QgYstGtSPWORI97_jg",
+      "image_credit": "BILD",
+      "news": [
+        {
+          "url": "https://www.bild.de/sport/fussball/kompany-aendert-startaufstellung-der-bayern-auf-3-positionen-6b1eb7bc474072c725050f99",
+          "title": "Kompany ändert Startaufstellung der Bayern auf 3 Positionen",
+          "publisher": "BILD",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt6Snk25QyOxyKlQPgAo07htKPUujMZOqSM095-tDL4QgYstGtSPWORI97_jg"
+        },
+        {
+          "url": "https://www.kicker.de/bayern-wohl-ohne-olise-michael-hat-mit-vielen-vielen-schmerzen-gespielt-1280308/artikel",
+          "title": "Bayern wohl ohne Olise: \"Michael hat mit vielen, vielen Schmerzen gespielt\"",
+          "publisher": "Kicker",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqUGy5aqhwBfoGBtdJLN9SbsIWBdxtlY4Uz5rQ_7VlJOOtPbeqNRdiFv0VXoY"
+        },
+        {
+          "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/die-tsg-startelf-gegen-muenchen",
+          "title": "Die TSG-Startelf gegen München",
+          "publisher": "TSG Hoffenheim",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqL2EobMBVuSzUXVWibQESTn_ua8LQtXCGIDnyfnZeWxrlWfd3ow_u5F1TKoE"
+        }
+      ]
+    },
+    {
+      "query": "spain u-17 vs italy u-17",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T15:50:00Z",
+      "related_news_urls": [
+        "https://www.olympics.com/en/news/fifa-u17-world-cup-2026-final-spain-vs-italy-watch-live-streaming-tv-india",
+        "https://football360.com.au/fifa-world-cup-final-italy-spain-okon-engstler/",
+        "https://www.reutersconnect.com/item/fifa-u-17-world-cup-final-spain-v-italy/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxOTIzTEM"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpGiM6rwFtBLRoo5cgUxzneAiLMraqxtrVh12p4leUkHPhyQBF2me-9usk8Ss",
+      "image_credit": "Olympics",
+      "news": [
+        {
+          "url": "https://www.olympics.com/en/news/fifa-u17-world-cup-2026-final-spain-vs-italy-watch-live-streaming-tv-india",
+          "title": "Spain vs Italy football, FIFA U-17 World Cup 2026 final: Know where to watch ESP vs ITA live streaming and telecast in India",
+          "publisher": "Olympics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpGiM6rwFtBLRoo5cgUxzneAiLMraqxtrVh12p4leUkHPhyQBF2me-9usk8Ss"
+        },
+        {
+          "url": "https://football360.com.au/fifa-world-cup-final-italy-spain-okon-engstler/",
+          "title": "Sydney born midfielder, son of Socceroos icon makes Under-17 World Cup final with Italy",
+          "publisher": "football360.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqMSc8JP02aCzJR3cJoxha7LQwHGRFCXX3-3gGDqbJIwH3QXQ3vuGLTkk6jDU"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/fifa-u-17-world-cup-final-spain-v-italy/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxOTIzTEM",
+          "title": "Licensable picture: FIFA U-17 World Cup - Final - Spain v Italy",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG4hFR0ClaWBYU732mJ2l21qKpfOgmaFEkwZ5tG-l2nWCDGK5DjvqnsNWiws0"
+        }
+      ]
+    },
+    {
+      "query": "rennes vs monaco",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T15:50:00Z",
+      "related_news_urls": [
+        "https://www.whoscored.com/news/ZbVjDdXrWE-rkSACjhzRsQ/show/cng112-20261213-rennes-vs-monaco-confirmed-lineup-1797175655",
+        "https://onefootball.com/en/news/sfrc-asm-a-third-win-in-a-row-43943437",
+        "https://www.tufutbolero.com/en/news/rennes-monaco-sunday-in-ligue-1-rennes-arrive-with-four-cc08d1"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7AeVgRG6D7XeuMz6DVXebXJr1lgST92iE3sNJ5IMdjjW6CM-dW-jLDvr8g88",
+      "image_credit": "WhoScored.com",
+      "news": [
+        {
+          "url": "https://www.whoscored.com/news/ZbVjDdXrWE-rkSACjhzRsQ/show/cng112-20261213-rennes-vs-monaco-confirmed-lineup-1797175655",
+          "title": "Rennes vs Monaco Confirmed Lineups",
+          "publisher": "WhoScored.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7AeVgRG6D7XeuMz6DVXebXJr1lgST92iE3sNJ5IMdjjW6CM-dW-jLDvr8g88"
+        },
+        {
+          "url": "https://onefootball.com/en/news/sfrc-asm-a-third-win-in-a-row-43943437",
+          "title": "SFRC-ASM: a third win in a row?",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0HGZVGuZ-mYQzBJRqHp5JcXPTX62exbAb_tHgc0spi_AvvqV_cKxfIGAnBxA"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/rennes-monaco-sunday-in-ligue-1-rennes-arrive-with-four-cc08d1",
+          "title": "Rennes-Monaco, Sunday in Ligue 1: Rennes arrive with four absentees",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIAMlbEOcW9dS-cCr_e4QPEbB49UBkT_NEwL94FQ7oLHUPyEbn5i2FTIch1Xo"
+        }
+      ]
+    },
+    {
+      "query": "coventry vs aston villa",
+      "approx_searches": "5000+",
       "published_at": "2026-12-13T15:40:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
         "https://www.bbc.com/sport/football/live/cm3eg275z7gkt",
-        "https://footballwhispers.com/blog/jack-rudoni-to-score-or-assist-vs-aston-villa-why-he-is-worth-keeping-tabs-on/"
+        "https://www.skysports.com/football/live-blog/13610613/coventry-vs-aston-villa-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-stream-and-watch",
+        "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgk7SDuZd6NpN_BoloWu4vzFf6wcCGKMvPnvAI9C5ypBr6ZieBiW9-kuVokYI",
-      "image_credit": "The Guardian",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJA3u60fG2CPSgCSOOw8h-qKM_hVw8OmiHOcX7mIYhnXANl2EAzRbIy6GgOtc",
+      "image_credit": "BBC",
       "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm3eg275z7gkt",
+          "title": "Coventry City vs Aston Villa: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJA3u60fG2CPSgCSOOw8h-qKM_hVw8OmiHOcX7mIYhnXANl2EAzRbIy6GgOtc"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610613/coventry-vs-aston-villa-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-stream-and-watch",
+          "title": "Coventry vs Aston Villa LIVE! Premier League score updates, news, prediction, line-ups and how to stream and watch",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1q33KSAgiziGVrBoG3CRhG5GpADG5LQ96o8tHf4zyC7RK5Y22RG4fDdOu7SA"
+        },
         {
           "url": "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
           "title": "Coventry v Aston Villa: Premier League – live",
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgk7SDuZd6NpN_BoloWu4vzFf6wcCGKMvPnvAI9C5ypBr6ZieBiW9-kuVokYI"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/cm3eg275z7gkt",
-          "title": "Coventry City vs Aston Villa: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQA1oZ0Vx0yvuiiI_8A2aGEtpOJBGZzjKjhyA3pqy46laGwHOUnDlWhS9sImw"
-        },
-        {
-          "url": "https://footballwhispers.com/blog/jack-rudoni-to-score-or-assist-vs-aston-villa-why-he-is-worth-keeping-tabs-on/",
-          "title": "Jack Rudoni to score or assist vs Aston Villa: Why 11/8 (2.37) is worth keeping tabs on",
-          "publisher": "Football Whispers",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmmy34T-f2ksV-6_80SPQXtvC-AvOGGPl8XDvR9McYd2IdQbjmblKo4J6rLbg"
         }
       ]
     },
     {
       "query": "thom tillis",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-13T15:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
-        "https://www.ms.now/deadline-white-house/watch/trump-admin-exposed-again-for-ignoring-critical-warnings-from-top-military-leaders-2523738179778",
-        "https://www.tasnimnews.ir/en/news/2026/12/12/3770629/centcom-chief-s-letter-exposes-us-war-ambitions-iranian-spokesman"
+        "https://www.tasnimnews.ir/en/news/2026/12/12/3770629/centcom-chief-s-letter-exposes-us-war-ambitions-iranian-spokesman",
+        "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAtB7ABlvXH7pvLamMtgkhz3LKvyFy0PBoHPcal3n5DsQ0It7S2z6ODY4f5eY",
       "image_credit": "The New York Times",
@@ -61,298 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAtB7ABlvXH7pvLamMtgkhz3LKvyFy0PBoHPcal3n5DsQ0It7S2z6ODY4f5eY"
         },
         {
-          "url": "https://www.ms.now/deadline-white-house/watch/trump-admin-exposed-again-for-ignoring-critical-warnings-from-top-military-leaders-2523738179778",
-          "title": "Trump admin exposed AGAIN for ignoring CRITICAL warnings from top military leaders",
-          "publisher": "MS NOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4mKwNSetidVMsCN__cuilPd3dbqfAmcXX2J1lKUXilrZeiyrsk2RrvSyr-1k"
-        },
-        {
           "url": "https://www.tasnimnews.ir/en/news/2026/12/12/3770629/centcom-chief-s-letter-exposes-us-war-ambitions-iranian-spokesman",
           "title": "CENTCOM Chief’s Letter Exposes US War Ambitions: Iranian Spokesman",
           "publisher": "Tasnim",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5YaJI5oCLHRfqCSZCnOPnaUmQ2p_qqpvkExAvvuB-MtY4q1L6574qlBn7vrQ"
-        }
-      ]
-    },
-    {
-      "query": "liga inglesa",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T15:40:00Z",
-      "related_news_urls": [
-        "https://www.oddschecker.com/es/pronosticos/futbol/2026/diciembre/cng301-pronostico-hull-vs-tottenham-14-12-26",
-        "https://www.sportytrader.com/es/pronosticos/hull-city-tottenham-393486/",
-        "https://as.com/apuestas/pronosticos/hull-city-vs-tottenham-hotspur-pronostico-14-12-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxfEK2kRrLg4LC8kbUEA_m0tDDOFIBHX8qy9RNvj-nllJCos5Y4Z1K04P60AI",
-      "image_credit": "Oddschecker",
-      "news": [
-        {
-          "url": "https://www.oddschecker.com/es/pronosticos/futbol/2026/diciembre/cng301-pronostico-hull-vs-tottenham-14-12-26",
-          "title": "Hull vs Tottenham: Pronósticos de Apuestas, Cuotas y Alineaciones 14/12/2026",
-          "publisher": "Oddschecker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxfEK2kRrLg4LC8kbUEA_m0tDDOFIBHX8qy9RNvj-nllJCos5Y4Z1K04P60AI"
         },
         {
-          "url": "https://www.sportytrader.com/es/pronosticos/hull-city-tottenham-393486/",
-          "title": "Pronóstico Hull City Tottenham - Premier League 14/12/26",
-          "publisher": "SportyTrader",
+          "url": "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy",
+          "title": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT68eGGgjVSFn3GApIQ3RcLWhV4oyaizlTVtLZyhXChkYhFy-khRWlqPVzOhjM"
-        },
-        {
-          "url": "https://as.com/apuestas/pronosticos/hull-city-vs-tottenham-hotspur-pronostico-14-12-2026/",
-          "title": "Hull City AFC - Tottenham Hotspur | Pronóstico y cuotas 14.12.2026",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6f02MTn0DMqTMPGjlZ7PvEleu2i5noTkhvpCH-Z53zYirPi34_2tUvqnfXec"
-        }
-      ]
-    },
-    {
-      "query": "bruno guimarães",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T15:40:00Z",
-      "related_news_urls": [
-        "https://www.independent.co.uk/sport/football/bruno-guimaraes-arsenal-bournemouth-goal-celebration-b3101851.html",
-        "https://www.mirror.co.uk/sport/football/news/arsenal-bruno-guimaraes-bournemouth-fans-37973502",
-        "https://www.nytimes.com/athletic/7847371/2026/12/08/myles-lewis-skelly-mikel-arteta-midfield/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPox2D1ZGg9JlXtRTEDE2Y7rxsgtUCFXr1VLCjBNHfdUPLYrFsEN66UEua9OM",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.independent.co.uk/sport/football/bruno-guimaraes-arsenal-bournemouth-goal-celebration-b3101851.html",
-          "title": "Bruno Guimaraes in four-word response to critics after Arsenal goal vs Bournemouth",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPox2D1ZGg9JlXtRTEDE2Y7rxsgtUCFXr1VLCjBNHfdUPLYrFsEN66UEua9OM"
-        },
-        {
-          "url": "https://www.mirror.co.uk/sport/football/news/arsenal-bruno-guimaraes-bournemouth-fans-37973502",
-          "title": "Bruno Guimaraes sends pointed four-word message to Arsenal fans after Bournemouth goal",
-          "publisher": "Mirror",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1L9K1PyEEmSpUo_3BYBaTHaU5ITo8e-Q_9Ix0XsrABuj5MANoUg18pKLDTS8"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7847371/2026/12/08/myles-lewis-skelly-mikel-arteta-midfield/",
-          "title": "Mikel Arteta ‘not being tough’ on Myles Lewis-Skelly, wants to see more for midfield recall",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5_8h4eAEXCHZCCn01tbwM1I8D6ba_YQ1qS2YX-P5QBkfugz1gVkBnvd15pio"
-        }
-      ]
-    },
-    {
-      "query": "fenerbahçe vs trabzonspor",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T15:30:00Z",
-      "related_news_urls": [
-        "https://www.sozcu.com.tr/dev-maca-saaatler-kala-fenerbahcede-sok-iki-futbolcu-kadroda-yok-p389228",
-        "https://www.hurriyet.com.tr/sporarena/live-fenerbahce-trabzonspor-maci-ne-zaman-saat-kacta-hangi-kanalda-ilk-11ler-43412424",
-        "https://m.dongqiudi.com/tr/news/413746"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0F_f1-i8Vv8f7b2-T_Olhy9YZfY5RfZUybKS9kltHjHHO60reKxjxwXNoE1o",
-      "image_credit": "Sözcü Gazetesi",
-      "news": [
-        {
-          "url": "https://www.sozcu.com.tr/dev-maca-saaatler-kala-fenerbahcede-sok-iki-futbolcu-kadroda-yok-p389228",
-          "title": "Dev maça saatler kala Fenerbahçe'de şok: İki futbolcu kadroda yok",
-          "publisher": "Sözcü Gazetesi",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0F_f1-i8Vv8f7b2-T_Olhy9YZfY5RfZUybKS9kltHjHHO60reKxjxwXNoE1o"
-        },
-        {
-          "url": "https://www.hurriyet.com.tr/sporarena/live-fenerbahce-trabzonspor-maci-ne-zaman-saat-kacta-hangi-kanalda-ilk-11ler-43412424",
-          "title": "Fenerbahçe Trabzonspor maçı ne zaman saat kaçta hangi kanalda? İlk 11'ler",
-          "publisher": "Hürriyet",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqwQOXWoLxdxb7ArYoatjCU-D8pDaIp0TWs4zmcFpYRBkIhkxKC8PM-UA9fUU"
-        },
-        {
-          "url": "https://m.dongqiudi.com/tr/news/413746",
-          "title": "Fenerbahçe-Trabzonspor derbisinde muhtemel 11'ler: Kadıköy'de zirve sınavı",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLOaXBEbF02ZHEJZMuahxVPA4CCPfvs7U1EoR6z-cfhFgqlglTijJgUeUaV-o"
-        }
-      ]
-    },
-    {
-      "query": "john cena",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T15:30:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25544714-john-cena-reflects-1-year-anniversary-wwe-retirement-and-hypes-historic-john-cena-classic",
-        "https://adigitalboom.com/news/wwe-john-cena-classic-netflix-time-india-uae-saudi-egypt/",
-        "https://khelnow.com/wwe/otd-2025-john-cena-wrestled-his-final-wwe-match-202612"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbp2O0P0N-M05MMo1T3b2uz3QOXZb_FxIwOV1IFQwOffFnOwnzrq-tUmesQyk",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25544714-john-cena-reflects-1-year-anniversary-wwe-retirement-and-hypes-historic-john-cena-classic",
-          "title": "John Cena Reflects on 1-Year Anniversary of WWE Retirement and Hypes Historic 'John Cena Classic'",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbp2O0P0N-M05MMo1T3b2uz3QOXZb_FxIwOV1IFQwOffFnOwnzrq-tUmesQyk"
-        },
-        {
-          "url": "https://adigitalboom.com/news/wwe-john-cena-classic-netflix-time-india-uae-saudi-egypt/",
-          "title": "John Cena Classic on Netflix: Start Time in India, the UAE, Saudi Arabia and Egypt, and Full Card",
-          "publisher": "Digital Boom",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLobgmnRw96pb62RwtJNrgqk_GOfkNzQmOFnis1U6rk_G8-PLSCg3ttyEs_b4"
-        },
-        {
-          "url": "https://khelnow.com/wwe/otd-2025-john-cena-wrestled-his-final-wwe-match-202612",
-          "title": "On this day in 2025 - John Cena wrestled his final WWE match, concluding year-long farewell tour in Washington",
-          "publisher": "Khel Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_8tQEkZ_0rqgUNW-clMbPAkE1vYwplqKgQ3CjQ1tZN2xHmaEq7sjx4UTK_jk"
-        }
-      ]
-    },
-    {
-      "query": "bill belichick",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T15:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/article/is-a-bill-belichick-nfl-return-possible-the-reasons-why-it-could-happen--and-why-it-still-feels-unlikely-213556989.html",
-        "https://www.foxnews.com/outkick-sports/bill-belichick-open-nfl-return-three-teams-may-show-interest-coaching-jobs-open",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/schefter-belichick-will-draw-significant-interest"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWvcBc9n0Rz_vfW5xdH0rE1kO0j2-w2D_2HQStSnEK9QacMwVNSUEq9R3QZuI",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/article/is-a-bill-belichick-nfl-return-possible-the-reasons-why-it-could-happen--and-why-it-still-feels-unlikely-213556989.html",
-          "title": "Is a Bill Belichick NFL return possible? The reasons why it could happen — and why it still feels unlikely",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWvcBc9n0Rz_vfW5xdH0rE1kO0j2-w2D_2HQStSnEK9QacMwVNSUEq9R3QZuI"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/bill-belichick-open-nfl-return-three-teams-may-show-interest-coaching-jobs-open",
-          "title": "Bill Belichick is open to an NFL return and three NFL teams may show interest if their coaching jobs open up | OutKick",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZcUBzyvRGIuIDc9WOAHF9tp8MFqlq-VW9BWnWRSwQ2JEOeAuZCnAWyY7gaiQ"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/schefter-belichick-will-draw-significant-interest",
-          "title": "Schefter: Belichick will draw significant interest",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTb5c72RkJCj6AkyfqU6y-Gi1sngG0_7at_0nL1w2kGIKYo9o8ywqXMk9nreA"
-        }
-      ]
-    },
-    {
-      "query": "snl skits",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T15:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/arts/television/best-comedy-2026.html",
-        "https://www.yahoo.com/entertainment/celebrity/articles/tech-billionaire-slams-snl-star-205105854.html",
-        "https://variety.com/2026/tv/news/dario-amodei-reacts-snl-impression-1236972424/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIPhmm4A6yWGb5zP-nZy4S0FyRJDqQZYaNFIZRP1gbYUMTTNxRPkVn_LnoJo8",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/arts/television/best-comedy-2026.html",
-          "title": "Best Comedy of 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIPhmm4A6yWGb5zP-nZy4S0FyRJDqQZYaNFIZRP1gbYUMTTNxRPkVn_LnoJo8"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/tech-billionaire-slams-snl-star-205105854.html",
-          "title": "Tech Billionaire Slams ‘SNL’ Star’s Spot-On Impression of Him",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7VSRzt691MjI-jk0Ni51spaWgnZM3h3tRj-9xmCjiRTCxrwT7tSQHADIHT_w"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/dario-amodei-reacts-snl-impression-1236972424/",
-          "title": "Anthropic CEO Dario Amodei Doesn’t Like ‘SNL’ Impression but Says Tech Billionaires ‘Have Thin Skin’ Regarding Media Portrayal: ‘You Need to Be a Grown-Up About It’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeKUG0CD5Mwis_XdhmEfuUAJo7uLZ65TiL4HyahjuowX4B6rQfOUyzqr8uGGU"
-        }
-      ]
-    },
-    {
-      "query": "sean mcdermott",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T15:30:00Z",
-      "related_news_urls": [
-        "https://www.si.com/nfl/bills/onsi/injuries-bills-player-health-availability-noticeably-better-now-than-sean-mcdermott-era-week-14",
-        "https://lindyssports.com/nfl/buffalo-bills/ex-bills-hc-sean-mcdermott-has-a-strong-message-for-his-former-team",
-        "https://sports.yahoo.com/nfl/articles/sean-mcdermott-makes-painful-admission-161545101.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyHRHgMEgzfpn8LcXuxQDkzVs1SejPmjnDWmG6CAVgOOKRY0WhBuSpNohf6no",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/nfl/bills/onsi/injuries-bills-player-health-availability-noticeably-better-now-than-sean-mcdermott-era-week-14",
-          "title": "Bills' Player Health, Availability Noticeably Better Now Than Sean McDermott Era",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyHRHgMEgzfpn8LcXuxQDkzVs1SejPmjnDWmG6CAVgOOKRY0WhBuSpNohf6no"
-        },
-        {
-          "url": "https://lindyssports.com/nfl/buffalo-bills/ex-bills-hc-sean-mcdermott-has-a-strong-message-for-his-former-team",
-          "title": "Ex-Bills HC Sean McDermott has a strong message for his former team",
-          "publisher": "Lyndy's Sports Annuals",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGHGF6jXpZGl-k2uFROYz2lA0yxWRIxMseguhEvOjYlO903lTsZhdRYMWRNTU"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/sean-mcdermott-makes-painful-admission-161545101.html",
-          "title": "Sean McDermott Makes Painful Admission Bills Fans Won’t Want to Hear",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKRP6oEYXijG8hibsW9UNYdR6KZ1zgLW4TaTxHGcySDxkvZrV_f_lROK8Qvjc"
-        }
-      ]
-    },
-    {
-      "query": "jordan firstman",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T15:30:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
-        "https://www.modernghana.com/videonews/cnn/1/771065",
-        "https://www.imdb.com/news/ni66152626/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4RpsePh_JkHrySDFqHM9DzMtWADyMAr0OnvqqYEaVbGXqmPc1TTrkmcWNhqM",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
-          "title": "Jordan Firstman, Guitarricadelafuente on Coming Out as Gay and 'Club Kid'",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4RpsePh_JkHrySDFqHM9DzMtWADyMAr0OnvqqYEaVbGXqmPc1TTrkmcWNhqM"
-        },
-        {
-          "url": "https://www.modernghana.com/videonews/cnn/1/771065",
-          "title": "Jordan Firstman & Guitarricadelafuente on Oscar buzz | Variety & CNN Actors on Actors",
-          "publisher": "Modern Ghana",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHJEHqBGkcFzqg4VSnktuYoSPsAV93BQB1nmj7ql-cNvfWSEWwzVrutCJv0Yw"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66152626/?ref_=nwc_art_perm",
-          "title": "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeBxPVkF-vw71Z61j-6umq8tCvmQt8tA9EjXMZLhWZ4KOb1oN6puz4a1fr1fA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlNzheUgSl75FbIWgdsjkE_7EDqoXmT0gQVX7dAvO9akEgoaGhY6lgbbL3Aw4"
         }
       ]
     }
