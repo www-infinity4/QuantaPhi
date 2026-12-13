@@ -162,6 +162,8 @@ final class FloatingOracleWindow {
         b.setText(value);
         b.setAllCaps(false);
         b.setTextSize(13);
+        b.setMinWidth(0);
+        b.setMinimumWidth(0);
         b.setMinHeight(0);
         b.setMinimumHeight(0);
         b.setPadding(dp(9), dp(8), dp(9), dp(8));
@@ -190,13 +192,15 @@ final class FloatingOracleWindow {
         }
         LinearLayout page = new LinearLayout(service);
         page.setOrientation(LinearLayout.VERTICAL);
-        page.setPadding(dp(16), dp(14), dp(16), dp(14));
+        page.setPadding(dp(6), dp(5), dp(6), dp(6));
         page.setBackground(shape(BACKGROUND, 22, LINE));
 
         LinearLayout header = new LinearLayout(service);
         header.setGravity(Gravity.CENTER_VERTICAL);
-        TextView title = text("Bubbles", 21, INK);
+        TextView title = text("Bubbles", 16, INK);
         title.setSingleLine(true);
+        title.setGravity(Gravity.CENTER);
+        title.setAutoSizeTextTypeUniformWithConfiguration(11, 16, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
         title.setTypeface(null, Typeface.BOLD);
         header.addView(title, new LinearLayout.LayoutParams(0, -2, 1));
         liveBack = button("Live", false);
@@ -279,34 +283,9 @@ final class FloatingOracleWindow {
         // a second local chat when loading, offline, or owner sync is unavailable.
         createWebsite(page);
 
-        // The APK needs one direct history control even before cloud owner
-        // pairing. The website remains the only source of conversation UI.
-        Button history = button("Chats / History", false);
-        history.setMinHeight(dp(44));
-        history.setContentDescription("Open saved Bubbles chat history");
-        history.setOnClickListener(v -> {
-            if (trustedChat(website) && websiteReady) {
-                website.evaluateJavascript("Boolean(window.QuantaBubbles && window.QuantaBubbles.openHistory())", null);
-            } else if (status != null) {
-                status.setText("Bubbles history will open after the website chat reconnects.");
-            }
-        });
-        LinearLayout.LayoutParams historySize = new LinearLayout.LayoutParams(-2, dp(44));
-        historySize.gravity = Gravity.CENTER_HORIZONTAL;
-        page.addView(history, historySize);
-
-        // A simple bottom X hides this chat without closing the one native
-        // microphone service or removing the partly docked floating orb.
-        Button bottomClose = button("✕", false);
-        bottomClose.setMinHeight(dp(48));
-        bottomClose.setContentDescription("Hide Bubbles panel; keep floating orb and voice listening");
-        bottomClose.setOnClickListener(v -> hide());
-        LinearLayout.LayoutParams bottomCloseSize = new LinearLayout.LayoutParams(dp(64), dp(48));
-        bottomCloseSize.gravity = Gravity.CENTER_HORIZONTAL;
-        page.addView(bottomClose, bottomCloseSize);
-
+        // The shared Chats menu opens history. Hide stays in the header.
         int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(24), dp(550));
-        int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .74f), dp(680));
+        int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .86f), dp(780));
         WindowManager.LayoutParams params = new WindowManager.LayoutParams(
                 width, height, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
                 WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN

@@ -16,7 +16,7 @@ test('spoken create RecordB the repo resolves to an explicit repository creation
 test('Bubbles mounts RecordB controls inside Android chat using existing capture command queue',()=>{
  assert.match(source,/if\(nativeOverlay&&!embedded\)/);
  assert.match(source,/import\('\/recordb-card\.mjs\?v=20261020-recordb1'\)/);
- assert.match(source,/mountRecordBCard\(\{document,container:chatScroll,before:conversation,native:true/);
+ assert.match(source,/mountRecordBCard\(\{document,container:tools,before:nativeProviderRow,native:true/);
  assert.match(source,/nativeCaptureRequests\.push\(command\)/);
  assert.match(source,/recordBController\?\.update\(capture\)/);
  assert.match(source,/drainNativeCaptureRequest:/);

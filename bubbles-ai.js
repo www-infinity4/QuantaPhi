@@ -1524,12 +1524,25 @@ if(nativeOverlay){
  nativeLogin.href='/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html';
  nativeLogin.id='nativeStarQuestSignIn';
  nativeLogin.style.cssText='display:block;padding:12px;font-weight:700;text-align:center';
- chatScroll.insertBefore(nativeLogin,ownerMode);
+ // Keep account details and permissions reachable without covering messages.
+ const accountBox=create('div','ba-native-account');
+ accountBox.append(nativeLogin,ownerMode,chatConnectionSummary,chatGate,recorderStatus,recorderStop);
+ tools.insertBefore(accountBox,summary.nextSibling);
+ input.placeholder='Message Bubbles…';
+ photoLabel.textContent='+';
+ photoLabel.setAttribute('aria-hidden','true');
+ input.rows=1;
  window.addEventListener('bubbles:owner-ready',()=>{nativeLogin.hidden=true});
  window.addEventListener('bubbles:owner-lost',()=>{nativeLogin.hidden=false});
  // Keep options accessible above long transcripts, within the same scroll surface.
  chatScroll.insertBefore(tools,conversation);
  composer.prepend(status);
+ // Reserve feedback space only for actionable feedback, never idle greetings.
+ const updateFeedback=()=>{
+  status.hidden=/^(?:$|Fresh chat ready|Microphone off|Bubbles website assistant · native microphone)/i.test(status.textContent.trim());
+ };
+ new MutationObserver(updateFeedback).observe(status,{childList:true,subtree:true,characterData:true});
+ updateFeedback();
  header.hidden=true;
  memoryHint.hidden=true;
  summary.textContent='Options';
@@ -1560,7 +1573,7 @@ if(embedded){
 let recordBController=null,recordBLatestCapture=null;
 if(nativeOverlay&&!embedded){
  void import('/recordb-card.mjs?v=20261020-recordb1').then(({mountRecordBCard})=>{
-  recordBController=mountRecordBCard({document,container:chatScroll,before:conversation,native:true,
+  recordBController=mountRecordBCard({document,container:tools,before:nativeProviderRow,native:true,
    enqueue:command=>{
     if(nativeCaptureRequests.length>=24)return false;
     nativeCaptureRequests.push(command);
@@ -2031,6 +2044,16 @@ chatsActions.append(newConversation,reloadConversations);
 chatsPanel.append(chatsSummary,chatsActions,chatsMessage,chatsList);
 // Embedded specialists now have their own scroll owner and a visible Chats section.
 chatScroll.insertBefore(chatsPanel,conversation);
+if(nativeOverlay){
+ const menus=create('div','ba-native-menus');
+ chatScroll.insertBefore(menus,conversation);
+ menus.append(chatsPanel,tools);
+ for(const [current,other] of [[chatsPanel,tools],[tools,chatsPanel]]){
+  current.addEventListener('toggle',()=>{
+   if(current.open){other.open=false;current.scrollIntoView({block:'start'});}
+  });
+ }
+}
 function renderConversationFolders(){
  chatsList.replaceChildren();
  for(const item of [...threadIndex].sort((a,b)=>(b.updated||0)-(a.updated||0)).slice(0,100)){

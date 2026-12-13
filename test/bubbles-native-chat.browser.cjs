@@ -7,9 +7,9 @@ const {chromium}=require('playwright');
 test('Android chat: reachable conversation and compact composer, visible pairing results and ordinary links',async()=>{
  const server=http.createServer((req,res)=>{
   const pathname=new URL(req.url,'http://localhost').pathname;
-  const allowed=['/robot-brain-owner.js','/bubbles.html','/bubbles-ai.js','/bubbles-ai.css','/bubbles-native-chat.css','/oracle-octaves.css','/bubbles-introduction.css'];
+  const allowed=['/bubbles-unified.css','/bubbles-product.css','/recordb-card.mjs','/robot-brain-owner.js','/bubbles.html','/bubbles-ai.js','/bubbles-ai.css','/bubbles-native-chat.css','/oracle-octaves.css','/bubbles-introduction.css'];
   if(!allowed.includes(pathname)){res.writeHead(404);return res.end();}
-  res.setHeader('Content-Type',pathname.endsWith('.js')?'text/javascript':pathname.endsWith('.css')?'text/css':'text/html');
+  res.setHeader('Content-Type',pathname.endsWith('js')?'text/javascript':pathname.endsWith('.css')?'text/css':'text/html');
   res.end(fs.readFileSync('.'+pathname));
  });
  await new Promise(r=>server.listen(0,'127.0.0.1',r));
@@ -37,7 +37,13 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   await page.goto(`http://127.0.0.1:${server.address().port}/bubbles.html?nativeOverlay=1`);
   await page.waitForFunction(()=>window.QuantaBubbles?.isNativeOverlay);
   const login=page.locator('#nativeStarQuestSignIn');
+  const options=page.locator('.ba-tools > summary');
+  assert.equal(await login.isVisible(),false);
+  assert.equal(await page.locator('#chatBubblesConnectionSummary').isVisible(),false);
+  await options.click();
   assert.equal(await login.isVisible(),true);
+  await options.click();
+  await page.waitForFunction(()=>!document.querySelector('.ba-tools').open);
   assert.equal(await login.getAttribute('href'),'/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html');
   const field=page.getByRole('textbox',{name:'Message Bubbles',exact:true});
   const send=page.getByRole('button',{name:'Send',exact:true});
@@ -50,7 +56,14 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   assert.equal(ink,'rgb(23, 33, 43)');
   const boxHeight=await field.evaluate(e=>e.getBoundingClientRect().height);
   assert.ok(boxHeight<=80);
-  let m=await metrics();assert.ok(m.scrollables.includes('ba-thread')&&m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));assert.ok(m.height>100&&m.overflow,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport);
+  let m=await metrics();assert.ok(m.scrollables.includes('ba-thread')&&m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));assert.ok(m.height>320,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport);
+  const sendBox=await send.boundingBox(),fieldBox=await field.boundingBox();
+  assert.ok(Math.abs(sendBox.y-fieldBox.y)<4);
+  assert.ok(sendBox.x>=fieldBox.x+fieldBox.width-1);
+  // Long transcripts must scroll even when a fresh start ignores local history.
+  await page.locator('.ba-messages').evaluate(e=>{
+    for(let i=0;i<24;i++){const p=document.createElement('p');p.textContent='Conversation line '+i;e.append(p);}
+  });
   await page.locator('.ba-thread').evaluate(e=>e.scrollTop=0);
   await page.locator('.ba-thread').hover();await page.mouse.wheel(0,600);
   await page.waitForFunction(()=>document.querySelector('.ba-thread').scrollTop>0);
@@ -73,7 +86,7 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   assert.equal(aiCalls,1);
   await page.setViewportSize({width:320,height:300});
   await page.waitForFunction(()=>document.querySelector('.ba-composer').getBoundingClientRect().bottom<=visualViewport.height+1);
-  m=await metrics();assert.ok(m.height>0);assert.ok(m.composerBottom<=m.viewport+1,JSON.stringify(m));
+  m=await metrics();assert.ok(m.height>=165,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport+1,JSON.stringify(m));
   await page.getByText('Options',{exact:true}).click();
   m=await metrics();assert.ok(m.height>=64);assert.ok(m.scrollables.includes('ba-thread'));
   assert.ok(m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));

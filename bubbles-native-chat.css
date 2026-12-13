@@ -118,3 +118,41 @@ html.bubbles-native-overlay .ba-panel .ba-composer {padding:6px}
 html.bubbles-native-overlay .ba-panel .ba-composer textarea {min-height:48px;height:64px;max-height:80px}
 
 body .ba-panel .ba-composer textarea {padding:6px 8px;line-height:1.35}
+
+/* On Android the transcript and the composer share the entire WebView. */
+html.bubbles-native-overlay body .ba-panel .ba-thread {padding:4px 8px 8px}
+html.bubbles-native-overlay .ba-panel .ba-native-menus {
+  display:flex;flex-wrap:wrap;gap:6px;flex:none;margin:0 0 4px;
+}
+html.bubbles-native-overlay .ba-panel .ba-native-menus > details {
+  margin:0;flex:1 1 40%;padding:0;min-width:0;border:0;background:transparent;
+}
+html.bubbles-native-overlay .ba-panel .ba-native-menus > details[open] {
+  flex-basis:100%;order:1;padding:0 4px 8px;
+}
+html.bubbles-native-overlay .ba-panel .ba-native-menus > details > summary {
+  display:flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;
+  font-size:15px;line-height:1.25;border:0;border-radius:12px;color:#532986;background:#f6f1fa;
+}
+html.bubbles-native-overlay .ba-panel .ba-native-menus > details[open] > summary {background:#eadff7}
+html.bubbles-native-overlay body .ba-panel > .ba-composer {
+  grid-template-columns:48px minmax(0,1fr) 62px;align-items:center;gap:5px;
+  padding:6px 7px max(6px,env(safe-area-inset-bottom));border:0;border-top:1px solid #ded7e6;
+  border-radius:0;background:white;
+}
+html.bubbles-native-overlay body .ba-panel > .ba-composer > .ba-actions {display:contents}
+html.bubbles-native-overlay body .ba-panel > .ba-composer > textarea {
+  grid-row:3;grid-column:2;height:48px;min-height:48px;min-width:0;width:100%;padding:11px 8px;
+  font-size:16px;line-height:22px;resize:none;box-sizing:border-box;
+}
+html.bubbles-native-overlay .ba-panel > .ba-composer .ba-actions .ba-photo-upload {
+  grid-row:3;grid-column:1;border-radius:50%;width:48px;height:48px;padding:0;box-sizing:border-box;
+}
+html.bubbles-native-overlay .ba-panel > .ba-composer .ba-photo-upload .ba-photo-label {font-size:25px;line-height:1}
+html.bubbles-native-overlay .ba-panel > .ba-composer .ba-actions .ba-send {
+  grid-row:3;grid-column:3;min-height:48px;font-size:15px;padding:0 4px;
+}
+html.bubbles-native-overlay body .ba-panel > .ba-composer > .ba-status {
+  grid-column:1/-1;grid-row:1;max-height:none;overflow:visible;margin:0;font-size:13px;
+}
+html.bubbles-native-overlay body .ba-panel > .ba-composer > .ba-photo-preview {grid-column:1/-1;grid-row:2}
