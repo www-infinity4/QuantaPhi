@@ -650,6 +650,48 @@ export function priorTemperatures(q,input){
  return 'From the previous report, '+a+' was '+x+'°F and '+b+' was '+y+'°F. '+(delta===0?'They were tied.':warmer+' was warmer by '+Number(delta.toFixed(2))+'°F.')+' No new observation was made.';
 }
 
+// Primary-source reading list for the Organic Computation skill. URLs are
+// selected by the service, never by a prompt, search snippet or redirect.
+const organicReadingList=[
+ {title:'DARPA · O-Circuit',url:'https://www.darpa.mil/research/programs/o-circuit',
+  accepts:line=>/O-Circuit/i.test(line)&&/\b(?:aims|seeks)\b/i.test(line)&&/biological processing units/i.test(line)&&/energy/i.test(line),
+  describe:line=>/learn and compute/i.test(line)?'DARPA describes low-power learning and computation in biological units as a research goal. The program description alone does not establish a working device.':'DARPA describes a research goal for energy-efficient biological processing. Its description does not verify a completed device.'},
+ {title:'Caltech · Molecular handwriting',url:'https://www.caltech.edu/about/news/test-tube-artificial-neural-network-recognizes-molecular-handwriting-82679',
+  accepts:line=>/Caltech/i.test(line)&&/neural network/i.test(line)&&/\bDNA\b/i.test(line)&&/identifying handwritten numbers/i.test(line),
+  describe:()=> 'Caltech reports a DNA neural network that recognized patterns representing handwritten numbers. That demonstration concerns a specific classification task.'}
+];
+async function readReference(ref,fetcher){
+ const res=await fetcher(ref.url,{redirect:'error',signal:AbortSignal.timeout(6500),headers:{Accept:'text/html'}});
+ if(!res.ok||!/^text\/html\b/i.test(res.headers.get('content-type')||'')||!res.body)return null;
+ const reader=res.body.getReader(),decoder=new TextDecoder();
+ let html='',size=0;
+ try{
+  for(;;){
+   const {value,done}=await reader.read();
+   if(done)break;
+   size+=value.byteLength;if(size>1200000)return null;
+   html+=decoder.decode(value,{stream:true});
+  }
+ }finally{await reader.cancel().catch(()=>{});}
+ const visible=(html+decoder.decode()).replace(/<!--[\s\S]*?-->|<(script|style|template|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ');
+ for(const part of visible.matchAll(/<p\b[^>]*>([\s\S]{1,5000}?)<\/p>/gi)){
+  const line=part[1].replace(/<[^>]{1,600}>/g,' ').replace(/&nbsp;|\s+/g,' ').trim();
+  if(ref.accepts(line))return {title:ref.title,url:ref.url,finding:ref.describe(line),excerpt:line.split(/\s+/).slice(0,18).join(' '),readScope:'Publisher HTML paragraph',checkedAt:new Date().toISOString()};
+ }
+ return null;
+}
+export async function organicReferences(question,fetcher=fetch){
+ if(!/\b(?:organic computation|o[- ]circuit|organoid computing)\b/i.test(question)||
+    !/\b(?:molecular|dna|biomolecular)\b/i.test(question)||
+    !/\b(?:compare|research|explain|contrast|evidence)\b/i.test(question)||
+    /\b(?:protocol|instructions|procedure|synthesi[sz]e|build|latest|today|202\d|how to)\b|https?:/i.test(question))return null;
+ const sources=await Promise.all(organicReadingList.map(ref=>readReference(ref,fetcher).catch(()=>null)));
+ if(sources.some(s=>!s))return null;
+ const output=sources.map(s=>s.finding+'\nSource wording: “'+s.excerpt+'…”\n'+s.url).join('\n\n')+
+  '\n\nThe molecular result does not demonstrate the wider program goal. A software simulation can test a mathematical rule on digital inputs. Its accuracy alone cannot establish physical learning or energy use in a biological system.';
+ return {sources,output};
+}
+
 async function execute(request,env,body){
  const question=clean(body.request);if(!question)return response(request,{ok:false,error:'request_required'},400);
  const contextual=contextualReadPlan(question,request.headers.get('Origin')||'',body.repository);
@@ -765,6 +807,9 @@ async function execute(request,env,body){
   return response(request,{...result,ok:true,receipt:{...receipt,status:result.ok?'complete':result.partial?'partial':result.needsLocation?'needs_input':'failed',provider:result.provider||'Open-Meteo',observedAt:result.observedAt||null}});
  }
  if(tool==='web.search'){
+  const references=await organicReferences(question);
+  if(references)return response(request,{ok:true,...references,answerStatus:'complete',
+   receipt:{...receipt,tool:'web.read_sources',provider:'publisher-html',status:'complete',sourceReadVerified:true,repositoryActionsVerified:false}});
   const result=await webSearch(question,env);
   const sources=result.results.map(x=>({title:x.title,url:x.url,excerpt:x.snippet,provider:x.engine,readScope:'Search result excerpt; full article not fetched'}));
   const output=sources.length?'Live results from '+result.provider+': '+sources.slice(0,5).map((x,i)=>(i+1)+'. '+x.title+' — '+x.excerpt).join('\n'):'Search sources are unavailable. No results were invented. You can still open Google Search using the supplied button.';
@@ -1031,7 +1076,7 @@ const assistantWorker = {async fetch(request,env){
   // The commit reader already produced a verified answer with a source URL.
   // An optional model pass can drop the receipt or turn a good read into a 429.
   if(data.receipt?.tool==='github.read_commit'&&data.receipt.sourceReadVerified===true)return result;
-  if(data.receipt?.tool==='public_x.read')return result;
+  if(data.receipt?.tool==='public_x.read'||data.receipt?.tool==='web.read_sources')return result;
   if(data.model||data.receipt?.tool==='bubbles.capabilities'||data.receipt?.tool==='runtime.capabilities'||data.receipt?.tool==='agent.read_sequence'||data.receipt?.tool==='github.create_repository'||data.receipt?.tool==='github.read_repository'||data.receipt?.tool==='mcp.catalog'||data.receipt?.tool==='alias.safety_explanation'||data.receipt?.tool?.startsWith('resonance.')||data.receipt?.tool==='organic.memory_benchmark'||data.receipt?.tool==='weather.comparison'||data.receipt?.tool==='weather.current'||(data.receipt?.tool==='web.search'&&(!data.sources?.length||!env.AI)))return result;
   const summarize=()=>gptReply(request,env,clean(body.input,32000)||clean(body.request),data.receipt,data,clean(body.request));
   // Dated news already has a complete source-backed answer. Preserve it if
