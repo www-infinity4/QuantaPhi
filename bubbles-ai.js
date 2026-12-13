@@ -2058,12 +2058,18 @@ function setNativeMenu(open){
  if(!headerMenu)return;
  headerMenu.hidden=!open;
  if(open)chatScroll.scrollTop=0;
- else{chatsPanel.open=false;tools.open=false;}
+ else{for(const section of headerMenu.querySelectorAll('details[open]'))section.open=false;}
 }
 if(nativeOverlay){
  const menus=create('div','ba-native-menus');
  chatScroll.insertBefore(menus,conversation);
- menus.append(chatsPanel,tools);
+ // A shared mount point keeps both asynchronous activity modules out of
+ // the composer and message log, regardless of their arrival order.
+ const activity=create('details','ba-native-activity');
+ const activityTitle=create('summary','','Activity & execution receipts');
+ activityTitle.setAttribute('aria-label','Expand execution receipts');
+ activity.append(activityTitle,create('div','ba-native-log'));
+ menus.append(chatsPanel,tools,activity);
  const welcome=create('section','ba-native-welcome');
  welcome.append(create('span','ba-native-orb'),create('strong','','What are we working on?'),create('span','','Your conversation belongs here.'));
  chatScroll.append(welcome);
@@ -2074,9 +2080,13 @@ if(nativeOverlay){
  input.addEventListener('input',updateWelcome);
  input.addEventListener('focus',()=>setNativeMenu(false));
  updateWelcome();
- for(const [current,other] of [[chatsPanel,tools],[tools,chatsPanel]]){
+ for(const current of [chatsPanel,tools,activity]){
   current.addEventListener('toggle',()=>{
-   if(current.open){setNativeMenu(true);other.open=false;current.scrollIntoView({block:'start'});}
+   if(current.open){
+    setNativeMenu(true);
+    for(const other of menus.children)if(other!==current)other.open=false;
+    current.scrollIntoView({block:'start'});
+   }
   });
  }
 }

@@ -84,7 +84,8 @@ export function mountBubbleIterations({launcher,panel,status,chatScroll,conversa
  if(typeof document==='undefined'||!launcher||!panel||!status||!chatScroll||!conversation)return false;
  if(panel.querySelector('.ba-iteration-bubbles'))return true;
  const create=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text)el.textContent=text;return el};
- const box=create('details','ba-iteration-bubbles');box.setAttribute('aria-label','Bubbles iteration activity');
+ const nativeActivity=panel.querySelector('.ba-native-activity');
+ const box=nativeActivity||create('details','ba-iteration-bubbles');box.setAttribute('aria-label','Bubbles iteration activity');
  const summary=create('summary','ba-iteration-summary','Activity & execution receipts');
  summary.setAttribute('aria-label','Expand execution receipts');
  const title=create('div','ba-iteration-heading');
@@ -107,7 +108,13 @@ export function mountBubbleIterations({launcher,panel,status,chatScroll,conversa
  const bitRecent=create('div','ba-bits-recent');
  bitPanel.append(bitHeading,bitCount,bitNote,bitRecent);
  // Keep activity in the thread's scroll budget, never in the height-limited composer.
- box.append(summary,title,buttons,details,bitPanel);chatScroll.insertBefore(box,conversation.nextSibling);
+ if(nativeActivity){
+  box.classList.add('ba-iteration-bubbles');
+  box.append(title,buttons,details,bitPanel);
+ }else{
+  box.append(summary,title,buttons,details,bitPanel);
+  chatScroll.insertBefore(box,conversation.nextSibling);
+ }
  function render(){
   for(const role of BUBBLE_ROLES){
    const button=nodes.get(role.id),item=state[role.id];

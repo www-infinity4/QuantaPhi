@@ -188,3 +188,14 @@ html.bubbles-native-overlay .ba-panel .ba-native-menus .ba-folder-list {
   max-height:none;overflow:visible;
 }
 html.bubbles-native-overlay .ba-native-menus details:not([open]) > :not(summary) {display:none!important}
+
+/* Legacy feed modules may still insert their small label after the status. */
+html.bubbles-native-overlay .ba-panel .ba-composer > .ba-current-iteration {
+  grid-column:1/-1;min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;
+}
+html.bubbles-native-overlay .ba-panel .ba-native-menus > .ba-native-activity {
+  flex-basis:100%;box-sizing:border-box;min-width:0;
+}
+html.bubbles-native-overlay .ba-native-log .ba-current-iteration {
+  box-sizing:border-box;display:block;width:100%;padding:8px;overflow-wrap:break-word;
+}

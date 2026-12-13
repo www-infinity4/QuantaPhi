@@ -159,14 +159,19 @@ export function mountLiveView(doc=typeof document!=='undefined'?document:null){
  const small=doc.createElement('small');
  small.className='ba-current-iteration';
  small.setAttribute('role','status');small.setAttribute('aria-live','polite');
- status.after(small);
+ const nativeLog=panel.querySelector('.ba-native-log');
+ if(nativeLog)nativeLog.append(small);
+ else status.after(small);
  let current=null;
  const jobViews=new Map();
  const begin=()=>{
   current=null;
   small.textContent='Bubbles · checking the request; no GitHub result confirmed yet.';
  };
- const reset=()=>{current=null;jobViews.clear();small.textContent='';};
+ const reset=()=>{
+  current=null;jobViews.clear();small.textContent='';
+  if(nativeLog)nativeLog.replaceChildren(small);
+ };
  const show=(state,ticketId='')=>{
   let view=ticketId?jobViews.get(ticketId):current;
   if(!view){
@@ -179,7 +184,8 @@ export function mountLiveView(doc=typeof document!=='undefined'?document:null){
    const record=doc.createElement('ol');record.className='ba-live-bit-record';
    const footer=doc.createElement('small');footer.className='ba-chat-iteration-footer';
    wrapper.append(heading,record,footer);
-   conversation.append(wrapper);
+   if(nativeLog)nativeLog.append(wrapper);
+   else conversation.append(wrapper);
    view={wrapper,record,footer};
    if(ticketId)jobViews.set(ticketId,view);
    else current=view;
