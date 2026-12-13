@@ -138,3 +138,45 @@ test('simultaneous planner requests have bounded reservations and drop late wake
  const late=makePlannerQueue({now:()=>clock,sleep:async()=>{clock=6000}});
  await assert.rejects(late(1,5000),/read_agent_timeout/);
 });
+
+test('explicit read combinations stay grounded and ambiguous requests keep the planner',async()=>{
+ const {directReads,priorTemperatures}=await import('../workers/bubbles-tools/worker.mjs');
+ assert.deepEqual(directReads('Get weather in Omaha, Nebraska and the latest US headlines.'),{kind:'mixed',location:'Omaha, Nebraska'});
+ assert.equal(directReads('Inspect example/tools, list the root and read the README').repository,'example/tools');
+ assert.equal(directReads('Weather in Dallas, Texas and Tulsa, Oklahoma today?').kind,'towns');
+ for(const q of ['News and weather','Weather in Paris and London and news','Read example/tools and edit the README','Weather in Paris, Texas and news then deploy'])assert.equal(directReads(q),null);
+ assert.equal(priorTemperatures('Which of those is warmer?','No prior report'),'');
+});
+test('live reader fixtures support follow-up comparison, current news, page scope and private action boundaries without inference',async()=>{
+ const original=globalThis.fetch;
+ let count=0;
+ const ask=async(request,input)=>{
+  const res=await worker.fetch(new Request('https://bubbles-tools.test/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},body:JSON.stringify({request,input,mcp:true})}),{AI:{run:async()=>{count++;throw Error('unexpected model')}}});
+  return res.json();
+ };
+ globalThis.fetch=async url=>{
+  const u=new URL(url);
+  if(u.hostname.startsWith('geocoding-')){
+   const first=u.searchParams.get('name').startsWith('Ames');
+   return Response.json({results:[{name:first?'Ames':'Dubuque',admin1:'Iowa',country:'United States',latitude:first?42:43,longitude:-93}]});
+  }
+  if(u.hostname==='api.open-meteo.com')return Response.json({current:{temperature_2m:u.searchParams.get('latitude')==='42'?-4:11,time:'2026-12-13T08:30',weather_code:0},timezone:'America/Chicago'});
+  if(u.hostname==='quantaphi.org')return new Response('<html><head><title>Demo</title><meta name="description" content="Explore the public gallery."></head><body><h2>Prints</h2><p>Browse a selection of works in the gallery.</p></body></html>',{headers:{'Content-Type':'text/html'}});
+  if(u.hostname==='news.google.com')return new Response('<rss><channel><item><title>Observed headline</title><link>https://news.google.com/example</link><pubDate>'+new Date().toUTCString()+'</pubDate><source>Observed publisher</source></item></channel></rss>');
+  throw Error('unexpected fetch');
+ };
+ try{
+  const d=await ask('What is the weather in Ames, Iowa and Dubuque, Iowa today? Explain the conditions using tools.');
+  assert.equal(d.receipt.tool,'weather.current');assert.equal(d.receipt.status,'complete',d.output);
+  const follow=await ask('Which of those towns is warmer?', 'Earlier Bubbles answer (tool complete, answer unverified): '+d.output.replace(/\n/g,' '));
+  assert.match(follow.output,/Dubuque.*warmer by 15/);
+  const mix=await ask('Show the weather in Ames, Iowa and US news.');
+  assert.equal(mix.receipt.status,'complete',mix.output);
+  assert.deepEqual(mix.receipt.steps.map(s=>s.tool),['weather.current','news.headlines']);
+  const card=await ask('Can you tap a button in my private page?');
+  assert.equal(card.receipt.executed,false);
+  const page=await ask('Inspect https://quantaphi.org/bubbles.html and explain what this page offers.');
+  assert.match(page.output,/Prints/);assert.match(page.output,/did not inspect a screenshot/);
+  assert.equal(count,0);
+ }finally{globalThis.fetch=original;}
+});
