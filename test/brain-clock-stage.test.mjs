@@ -59,3 +59,24 @@ test('staging admits only the owner-approved additive Bubble Bits flag, keeping 
  assert.throws(()=>compare(before,{WORK_DB:before.WORK_DB,BUBBLE_BITS_ENABLED:flag}),/candidate_binding/);
  assert.throws(()=>compare({...before,BUBBLE_BITS_ENABLED:flag},{...before,BUBBLE_BITS_ENABLED:{...flag,text:'0'}}),/candidate_binding/);
 });
+
+test('runtime evidence distinguishes deployed and staged metadata without exporting binding values',()=>{
+ const code=script.slice(script.indexOf('function runtimeEvidence('),script.indexOf('function compareBindings('));
+ const check=new Function(code+';return runtimeEvidence')();
+ const active={id:'live',resources:{script_runtime:{migration_tag:'v1',compatibility_date:'2026-10-10',compatibility_flags:['global_fetch_strictly_public']},
+  script:{named_handlers:[{name:'BrainClock',handlers:['class']}]},
+  bindings:[{name:'CLOCK',namespace_id:'private-clock'},{name:'WORK_DB',database_id:'private-db'}]}};
+ const candidate=structuredClone(active);candidate.id='staged';
+ candidate.resources.script_runtime.compatibility_flags.push('fetch_redirect_error');
+ assert.deepEqual(check(active,candidate).blockers,[]);
+ delete candidate.resources.script_runtime.migration_tag;
+ const evidence=check(active,candidate);
+ assert.deepEqual(evidence.blockers,['candidate_migration_unreported']);
+ assert.equal(evidence.releaseAuthorized,false);
+ assert.doesNotMatch(JSON.stringify(evidence),/private-/);
+ candidate.resources.script_runtime.migration_tag='v2';
+ candidate.resources.script_runtime.compatibility_flags.push('extra');
+ candidate.resources.script.named_handlers=[];
+ candidate.resources.bindings[0].namespace_id='other';
+ assert.deepEqual(check(active,candidate).blockers,['migration_tag_changed','candidate_runtime_flags_changed','clock_class_drift','CLOCK_identity_unverified']);
+});
