@@ -1518,13 +1518,14 @@ if(nativeOverlay){
  // One scrolling surface owns messages, pairing output and expanded options.
  // The composer and its visible feedback remain reachable at every scroll position.
  panel.insertBefore(chatScroll,header);
- chatScroll.append(ownerMode,linkBubbles,createOwnerCode,ownerCodeHelp,linkStatus,recorderStatus,recorderStop,pairingCard,conversation,tools);
- if(chatGate)chatScroll.insertBefore(chatGate,ownerMode);
+ chatScroll.append(tools,recorderStatus,recorderStop,pairingCard,conversation);
+ tools.append(ownerMode);
+ if(chatGate)tools.append(chatConnectionSummary,chatGate);
  const nativeLogin=create('a','ba-link','Sign in with StarQuest on this phone');
  nativeLogin.href='/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html';
  nativeLogin.id='nativeStarQuestSignIn';
  nativeLogin.style.cssText='display:block;padding:12px;font-weight:700;text-align:center';
- chatScroll.insertBefore(nativeLogin,ownerMode);
+ tools.insertBefore(nativeLogin,ownerMode);
  window.addEventListener('bubbles:owner-ready',()=>{nativeLogin.hidden=true});
  window.addEventListener('bubbles:owner-lost',()=>{nativeLogin.hidden=false});
  // Keep options accessible above long transcripts, within the same scroll surface.
@@ -1532,7 +1533,8 @@ if(nativeOverlay){
  composer.prepend(status);
  header.hidden=true;
  memoryHint.hidden=true;
- summary.textContent='Options';
+ summary.textContent='Menu';
+ tools.open=false;
  workText.hidden=true;
  for(const label of tools.querySelectorAll(':scope > label'))label.hidden=true;
  // One visualViewport handler is attached below by fitChatViewport().
@@ -1560,7 +1562,7 @@ if(embedded){
 let recordBController=null,recordBLatestCapture=null;
 if(nativeOverlay&&!embedded){
  void import('/recordb-card.mjs?v=20261020-recordb1').then(({mountRecordBCard})=>{
-  recordBController=mountRecordBCard({document,container:chatScroll,before:conversation,native:true,
+  recordBController=mountRecordBCard({document,container:tools,native:true,
    enqueue:command=>{
     if(nativeCaptureRequests.length>=24)return false;
     nativeCaptureRequests.push(command);
@@ -1771,6 +1773,15 @@ body .ba-panel :is(button,summary):focus-visible{outline:3px solid #005fcc!impor
  body .ba-panel .ba-composer textarea:not(.ba-connector-code-output textarea){height:52px;min-height:44px;max-height:72px}
  body .ba-panel .ba-header{min-height:48px;padding:4px 10px}
 }
+`;
+chatFitStyle.textContent+=`
+/* Android chat-first: keep a compact closed menu and a stable composer. */
+html.bubbles-native-overlay .ba-panel .ba-tools:not([open]){padding:0!important;margin:4px 8px!important;border:0!important;background:transparent!important}
+html.bubbles-native-overlay .ba-panel .ba-tools:not([open])>summary{min-height:36px!important;padding:5px 12px!important;width:max-content;max-width:100%;font-size:14px!important;border-radius:10px!important}
+html.bubbles-native-overlay .ba-panel .ba-composer>.ba-status:empty{display:none!important}
+html.bubbles-native-overlay .ba-panel .ba-composer>.ba-status{margin:0!important;padding:0!important;font-size:12px!important;line-height:1.25!important}
+html.bubbles-native-overlay .ba-panel .ba-composer{flex:0 1 auto!important;gap:4px!important}
+html.bubbles-native-overlay .ba-panel .ba-thread{flex:1 1 0!important;min-height:0!important}
 `;
 document.head.append(chatFitStyle);
 function fitChatViewport(){
@@ -2030,7 +2041,8 @@ const chatsMessage=create('p','ba-muted','Previous conversations are preserved.'
 chatsActions.append(newConversation,reloadConversations);
 chatsPanel.append(chatsSummary,chatsActions,chatsMessage,chatsList);
 // Embedded specialists now have their own scroll owner and a visible Chats section.
-chatScroll.insertBefore(chatsPanel,conversation);
+if(nativeOverlay)tools.append(chatsPanel);
+else chatScroll.insertBefore(chatsPanel,conversation);
 function renderConversationFolders(){
  chatsList.replaceChildren();
  for(const item of [...threadIndex].sort((a,b)=>(b.updated||0)-(a.updated||0)).slice(0,100)){
@@ -2200,7 +2212,7 @@ function startConversation({automatic=false}={}){
  input.value=''; // Prevent a previous chat's unfinished composer text from appearing as a new turn.
  if(!automatic&&ownerReady)void conversationApi('sessions-create',activeThread,{title:'New conversation'}).catch(()=>{});
  renderConversationFolders();chatsPanel.open=false;
- status.textContent='Fresh chat ready. Earlier conversations are available in Chats / History.';
+ status.textContent=nativeOverlay?'':'Fresh chat ready. Earlier conversations are available in Chats / History.';
  if(!nativeOverlay)input.focus();
  return true;
 }
@@ -4974,6 +4986,7 @@ window.QuantaBubbles={
  openHistory:()=>{
   if(!nativeOverlay)return false;
   toggle(true);
+  tools.open=true;
   chatsPanel.open=true;
   renderConversationFolders();
   void refreshConversationFolders();
