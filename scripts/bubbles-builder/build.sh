@@ -15,9 +15,30 @@ done
 echo 'Green | Exercise project intake, dependencies, owner boundaries and inference'
 node --test test/{avatar-ai-complete-me,avatar-ai-card,avatar-esp32,bubbles-complete-me,brain-owner-work-bridge,continuity-client-model,continuity-cycle,continuity-router,nuance-discovery,bubbles-owner-inference,rogers-watson-text}.test.mjs
 echo 'Blue | Bundle the Termux brief and browser modules'
-"$tools/esbuild" scripts/bubbles-builder/brief.mjs --platform=node --format=esm --out-extension:.js=.mjs --bundle --outdir="$out"
-test -s "$out/brief.mjs"
-"$tools/esbuild" avatar-ai-card.mjs bubbles-complete-me.mjs --platform=browser --format=esm --out-extension:.js=.mjs --bundle --outdir="$out"
+# Use typed options instead of CLI arguments; this also verifies output names.
+node --input-type=commonjs - "$tools" "$out" <<'JS'
+const path = require('node:path');
+const fs = require('node:fs');
+const tools = path.resolve(process.argv[2]);
+const out = path.resolve(process.argv[3]);
+const esbuild = require(path.resolve(tools, '..', 'esbuild'));
+async function main() {
+  await esbuild.build({
+    entryPoints: ['scripts/bubbles-builder/brief.mjs'],
+    bundle: true, platform: 'node', format: 'esm',
+    outfile: path.join(out, 'brief.mjs'),
+  });
+  await esbuild.build({
+    entryPoints: ['avatar-ai-card.mjs', 'bubbles-complete-me.mjs'],
+    bundle: true, platform: 'browser', format: 'esm',
+    outExtension: { '.js': '.mjs' }, outdir: out,
+  });
+  for (const name of ['brief.mjs', 'avatar-ai-card.mjs', 'bubbles-complete-me.mjs']) {
+    if (!fs.statSync(path.join(out, name)).size) throw Error('Empty artifact: ' + name);
+  }
+}
+main().catch(error => { console.error(error.message); process.exitCode = 1; });
+JS
 cp avatar-ai-card.css bubbles-complete-me.css "$out/"
 echo 'Pink | Format the distribution without rewriting the checkout'
 "$tools/prettier" --no-config --no-editorconfig --write "$out"/*.mjs "$out"/*.css
