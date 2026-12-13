@@ -3,297 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T18:01:32.209028Z",
+  "checked_at": "2026-12-13T18:35:06.699107Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "deportivo de la coruna vs athletic bilbao",
+      "query": "dylan sampson",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T17:40:00Z",
+      "published_at": "2026-12-13T18:20:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c9rkgpj2zl34t",
-        "https://www.espn.com/video/clip/_/id/50769866/bil-nsongo-slots-goal-deportivo-la-coruna",
-        "https://www.marca.com/en/soccer/laliga-ea-sports/deportivo-athletic/2026/12/13/01_0101_20261213_180_174-live.html"
+        "https://sports.yahoo.com/fantasy/articles/dylan-sampson-gets-bigger-browns-143400509.html",
+        "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-dylan-sampson-pat-bryant-woody-marks-week-14-2026/",
+        "https://www.fantasysp.com/start/nfl/881873/dylan-sampson-or-jayden-daniels"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c9rkgpj2zl34t",
-          "title": "Deportivo de A Coruña vs Athletic Club: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50769866/bil-nsongo-slots-goal-deportivo-la-coruna",
-          "title": "Bil Nsongo slots in the goal for Deportivo La Coruña",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxApby-0Hz4VwebL5yp9fXHrjzc1wRt9Y8zoIYpa33iJ38MP24I-ZN8iJe4Dw"
-        },
-        {
-          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/deportivo-athletic/2026/12/13/01_0101_20261213_180_174-live.html",
-          "title": "Deportivo - Athletic LIVE. LALIGA EA Sports latest updates",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
-        }
-      ]
-    },
-    {
-      "query": "kentucky volleyball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:40:00Z",
-      "related_news_urls": [
-        "https://www.kentucky.com/sports/article318516628.html",
-        "https://www.usatoday.com/story/sports/college/volleyball/2026/12/13/ncaa-volleyball-kentucky-wisconsin-channel-score-results-highlights--live/93198157007/",
-        "https://www.on3.com/teams/kentucky-wildcats/news/no-1-kentucky-vb-battles-wisconsin-for-regional-final/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHMNxltrt-R6Jw6ymNzmJlOxOevyBur2F6fASON6usXTUklefETHCE5qwvbRI",
-      "image_credit": "Lexington Herald Leader",
-      "news": [
-        {
-          "url": "https://www.kentucky.com/sports/article318516628.html",
-          "title": "Where to watch, how to follow Kentucky-Wisconsin volleyball in the NCAA Tournament",
-          "publisher": "Lexington Herald Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHMNxltrt-R6Jw6ymNzmJlOxOevyBur2F6fASON6usXTUklefETHCE5qwvbRI"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/college/volleyball/2026/12/13/ncaa-volleyball-kentucky-wisconsin-channel-score-results-highlights--live/93198157007/",
-          "title": "Kentucky volleyball vs. Wisconsin live updates: NCAA Tournament score highlights",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKkYDwkaWdAYAev2vIwM0eSmLsIhZZHvW2cDvru63CAG8duRLTKC9XZyeDt6c"
-        },
-        {
-          "url": "https://www.on3.com/teams/kentucky-wildcats/news/no-1-kentucky-vb-battles-wisconsin-for-regional-final/",
-          "title": "No. 1 Kentucky VB battles Wisconsin for regional final",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZP3Wn-C0fG34SbMrIoq5HXekkuI2D87KVh6pGkdkjGwENRSIVpVnpl6Ab1ws"
-        }
-      ]
-    },
-    {
-      "query": "randy moss",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:40:00Z",
-      "related_news_urls": [
-        "https://www.bengals.com/news/quick-hits-long-time-bengals-follower-randy-moss-joe-burrrow-jamarr-chase-checks-on-his-guys-former-chief-samaje-perine-s-take-on-sunday-injury-update",
-        "https://bvmsports.com/2026/12/11/randy-moss-praises-bengals-stars-perine-previews-chiefs-game/",
-        "https://www.espn.com/nfl/recap/_/gameId/401873106"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV7-VNUxA70QC-vavEERhlt3p3HAmQj3SpiWKNOQIcbKGGrduOyh910kwDxPg",
-      "image_credit": "Cincinnati Bengals",
-      "news": [
-        {
-          "url": "https://www.bengals.com/news/quick-hits-long-time-bengals-follower-randy-moss-joe-burrrow-jamarr-chase-checks-on-his-guys-former-chief-samaje-perine-s-take-on-sunday-injury-update",
-          "title": "Quick Hits | Long-Time Bengals Follower Randy Moss Checks On His Guys; Former Chief Samaje Perine's Take On Sunday; Injury Update",
-          "publisher": "Cincinnati Bengals",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV7-VNUxA70QC-vavEERhlt3p3HAmQj3SpiWKNOQIcbKGGrduOyh910kwDxPg"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/11/randy-moss-praises-bengals-stars-perine-previews-chiefs-game/",
-          "title": "Randy Moss Praises Bengals Stars; Perine Previews Chiefs Game",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNPoAqrNHY1mWNjb2OjVrr5v9eXWQP8A47RJtn1RVO_yCEiTDeP5yfRYzGuI4"
-        },
-        {
-          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
-          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5987WbNBgdUvir8Ma88LoY6JDqB4iyMork2H3zoAhKD09-_iCbOetFILo1P4"
-        }
-      ]
-    },
-    {
-      "query": "terremoto",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-13T17:30:00Z",
-      "related_news_urls": [
-        "https://www.telemundo52.com/noticias/local/terremoto-cabazon-condado-de-riverside/2927208/",
-        "https://www.lanacion.com.ar/estados-unidos/temblor-en-eeuu-ultimos-reportes-de-sismos-hoy-sabado-12-de-diciembre-nid12122026/",
-        "https://www.elcolombiano.com/colombia/navidad-damnificados-terremoto-colombia-entre-escombros-HC44758593"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTASJnMtCdy0J0tzlxnD2Qpbk6cHZHkSdUnkbEjNOD-dTlfWxga4aOM_STb0U0",
-      "image_credit": "Telemundo 52",
-      "news": [
-        {
-          "url": "https://www.telemundo52.com/noticias/local/terremoto-cabazon-condado-de-riverside/2927208/",
-          "title": "Un terremoto preliminar de magnitud 3.4 sacude cerca de Cabazon",
-          "publisher": "Telemundo 52",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTASJnMtCdy0J0tzlxnD2Qpbk6cHZHkSdUnkbEjNOD-dTlfWxga4aOM_STb0U0"
-        },
-        {
-          "url": "https://www.lanacion.com.ar/estados-unidos/temblor-en-eeuu-ultimos-reportes-de-sismos-hoy-sabado-12-de-diciembre-nid12122026/",
-          "title": "Temblor en EEUU: últimos reportes de sismos hoy sábado 12 de diciembre",
-          "publisher": "La Nación",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3zcc-Y0zTlooPhWr7b_jP_n8lcRluTqIcokZLB0sheaAgpxZSeSguskaVIO0"
-        },
-        {
-          "url": "https://www.elcolombiano.com/colombia/navidad-damnificados-terremoto-colombia-entre-escombros-HC44758593",
-          "title": "“Esta Navidad se ve muy triste”: así viven diciembre los damnificados del terremoto | El Colombiano",
-          "publisher": "El Colombiano",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmadTEVx49cW5JXe6TLKY6vDsBrGb-NuTSelTBTv74-phXX2x29jykLQGu06A"
-        }
-      ]
-    },
-    {
-      "query": "bo bassett",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T17:30:00Z",
-      "related_news_urls": [
-        "https://www.flowrestling.org/articles/16617576-virginia-tech-wrestling-faces-arizona-state-in-ndi-semifinals",
-        "https://hokiesports.com/news/2026/12/12/no-5-hokies-dominant-on-way-to-national-duals-invitational-semifinals",
-        "https://www.newsbreak.com/flosports-331807745/5066495118788-virginia-tech-beats-oklahoma-34-3-advances-to-national-duals-semifinals"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrFpWIWGo-dtvwewcCjW28WWRRDEl4V6h9bQAjLleOv3kpPYbqc8V5Ssq8J8M",
-      "image_credit": "FloWrestling",
-      "news": [
-        {
-          "url": "https://www.flowrestling.org/articles/16617576-virginia-tech-wrestling-faces-arizona-state-in-ndi-semifinals",
-          "title": "Virginia Tech Wrestling Faces Arizona State In NDI Semifinals",
-          "publisher": "FloWrestling",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrFpWIWGo-dtvwewcCjW28WWRRDEl4V6h9bQAjLleOv3kpPYbqc8V5Ssq8J8M"
-        },
-        {
-          "url": "https://hokiesports.com/news/2026/12/12/no-5-hokies-dominant-on-way-to-national-duals-invitational-semifinals",
-          "title": "No. 5 Hokies dominant on way to National Duals Invitational semifinals",
-          "publisher": "Virginia Tech Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfbVuSrXEQBh93s-Q9qvt9B3bW_4dxlC-gqrXAhVnwHxaUpyzIJc-Q7wzT-AQ"
-        },
-        {
-          "url": "https://www.newsbreak.com/flosports-331807745/5066495118788-virginia-tech-beats-oklahoma-34-3-advances-to-national-duals-semifinals",
-          "title": "Virginia Tech Beats Oklahoma 34-3, Advances To National Duals Semifinals",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSifXMr4gEPyGaQzr7hAvbWTPliEUl3RnLg2ektxApHMnIx_6dYtkFhUeSizHg"
-        }
-      ]
-    },
-    {
-      "query": "mt st mary's vs maryland",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/womens-college-basketball/articles/no-16-maryland-women-basketball-113000031.html",
-        "https://mountathletics.com/news/2026/12/12/womens-basketball-mountaineers-face-off-with-terrapins-in-final-non-conference-tilt.aspx",
-        "https://morganstatebears.com/news/2026/12/10/womens-basketball-morgan-suffers-first-home-loss-falls-to-the-mount-74-67.aspx"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfg5piPQ92zsxWmklCo5Eg04qnYDWxd8RSYPiw2Rbd6zRyZ7SxQptdDE592oI",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ2ziiwNFDDYgzYMACa-k2ANl_7KW0hsANUPGxTnH0L_MGuSk5Apklyc40ck4",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-16-maryland-women-basketball-113000031.html",
-          "title": "No. 16 Maryland women’s basketball vs. Mount St. Mary’s preview",
+          "url": "https://sports.yahoo.com/fantasy/articles/dylan-sampson-gets-bigger-browns-143400509.html",
+          "title": "Dylan Sampson Gets Bigger Browns Role vs. Falcons With Quinshon Judkins Ruled Out",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfg5piPQ92zsxWmklCo5Eg04qnYDWxd8RSYPiw2Rbd6zRyZ7SxQptdDE592oI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ2ziiwNFDDYgzYMACa-k2ANl_7KW0hsANUPGxTnH0L_MGuSk5Apklyc40ck4"
         },
         {
-          "url": "https://mountathletics.com/news/2026/12/12/womens-basketball-mountaineers-face-off-with-terrapins-in-final-non-conference-tilt.aspx",
-          "title": "Mountaineers Face Off with Terrapins in Final Non-Conference Tilt",
-          "publisher": "Mount St. Mary's Athletics",
+          "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-dylan-sampson-pat-bryant-woody-marks-week-14-2026/",
+          "title": "Fantasy Football Start/Sit: Dylan Sampson, Pat Bryant, Woody Marks",
+          "publisher": "FantasyPros",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYdgN2YQX4kgzQKVaPVvvrvX4qXnT4B3qA59JH6D18fESNM4b7kRhaXjXaqWw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnV2Excx1Xbd_MAJdJeC276YSZYNyIn8qJd9t0LNv0T2Q7Z6-wkop_Xvq4KpU"
         },
         {
-          "url": "https://morganstatebears.com/news/2026/12/10/womens-basketball-morgan-suffers-first-home-loss-falls-to-the-mount-74-67.aspx",
-          "title": "Morgan Suffers First Home Loss; Falls To The Mount, 74-67",
-          "publisher": "Morgan State University Athletics",
+          "url": "https://www.fantasysp.com/start/nfl/881873/dylan-sampson-or-jayden-daniels",
+          "title": "Dylan Sampson or Jayden Daniels",
+          "publisher": "FantasySP",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5mryys8gc83nP3_cf-8aX4nnGZF_PfKVrKJnK8eWbGWK42hfBlEPKTSsO4jw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe7XsP8ZNbxK__FE1Gq545_SgL9tp4S3FnhYPxrlbPMJgAqaQY5MQlOqnJfJI"
         }
       ]
     },
     {
-      "query": "taylor swift",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-13T17:20:00Z",
-      "related_news_urls": [
-        "https://www.wkyc.com/article/entertainment/music/rock-hall/taylor-swift-cleveland-rock-and-roll-hall-of-fame-birthday-celebration/95-9ff0db2e-63b9-4846-8430-0f1fb0c4040d",
-        "https://fox8.com/news/rock-hall-hosts-taylor-swift-scavenger-hunt-in-honor-of-singers-birthday-weekend/",
-        "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnCuSaQRiaGXhA6cqM_OpRYaeYCOfM13FwPJ5ahj5gACY2RqRoq0z-18WZcpM",
-      "image_credit": "WKYC",
-      "news": [
-        {
-          "url": "https://www.wkyc.com/article/entertainment/music/rock-hall/taylor-swift-cleveland-rock-and-roll-hall-of-fame-birthday-celebration/95-9ff0db2e-63b9-4846-8430-0f1fb0c4040d",
-          "title": "Taylor Swift birthday celebration happening this weekend at Cleveland's Rock & Roll Hall of Fame",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnCuSaQRiaGXhA6cqM_OpRYaeYCOfM13FwPJ5ahj5gACY2RqRoq0z-18WZcpM"
-        },
-        {
-          "url": "https://fox8.com/news/rock-hall-hosts-taylor-swift-scavenger-hunt-in-honor-of-singers-birthday-weekend/",
-          "title": "Rock Hall hosts Taylor Swift Scavenger Hunt in honor of singer’s birthday weekend",
-          "publisher": "FOX 8 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw75Nu1vFlukr9nWnumP9qKmXevZbkcyE4LvLVpqMPuzZ3ChgEatcg93vWYGg"
-        },
-        {
-          "url": "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/",
-          "title": "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3EUoEMCeOyQRP_MheJnLQskRc9pp9Y2zW1Y1k6z1wQ_tsowx9ZNoBBpz9C3Y"
-        }
-      ]
-    },
-    {
-      "query": "wcu vs virginia",
+      "query": "atlanta falcons vs cleveland browns match player stats",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T17:20:00Z",
+      "published_at": "2026-12-13T18:20:00Z",
       "related_news_urls": [
-        "https://virginiasports.com/news/2026/12/12/no-11-virginia-hosts-western-carolina-on-dec-13-at-noon",
-        "https://247sports.com/college/virginia/article/game-preview-uva-cavaliers-mens-basketball-hosting-the-wcu-catamounts-sunday-1213-294255939/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/no-11-virginia-vs-western-113000359.html"
+        "https://www.clevelandbrowns.com/news/browns-defense-plans-to-limit-bijan-robinson-and-falcons-rushing-attack",
+        "https://sports.yahoo.com/nfl/articles/bijan-robinson-leads-falcons-cleveland-135215739.html",
+        "https://bvmsports.com/2026/12/11/browns-lb-quincy-williams-on-what-he-sees-in-falcons-rb-bijan-robinson-sports4cle-12-11-26/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYAcaboTY_rQf_y1PlDjQvBnKF8J6LTpzzCO2VfjSEfbbRpduGB89HEXs4nHg",
-      "image_credit": "Virginia Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPAZFoI8iipsMZZDn2rxj4yBeWtw35RoXFEQVR36qcV26L3TWbwU9NXeehkZ4",
+      "image_credit": "Cleveland Browns",
       "news": [
         {
-          "url": "https://virginiasports.com/news/2026/12/12/no-11-virginia-hosts-western-carolina-on-dec-13-at-noon",
-          "title": "No. 11 Virginia Hosts Western Carolina in Sunday Matinee",
-          "publisher": "Virginia Sports",
+          "url": "https://www.clevelandbrowns.com/news/browns-defense-plans-to-limit-bijan-robinson-and-falcons-rushing-attack",
+          "title": "Browns’ defense plans to limit Bijan Robinson and Falcons’ rushing attack",
+          "publisher": "Cleveland Browns",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYAcaboTY_rQf_y1PlDjQvBnKF8J6LTpzzCO2VfjSEfbbRpduGB89HEXs4nHg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPAZFoI8iipsMZZDn2rxj4yBeWtw35RoXFEQVR36qcV26L3TWbwU9NXeehkZ4"
         },
         {
-          "url": "https://247sports.com/college/virginia/article/game-preview-uva-cavaliers-mens-basketball-hosting-the-wcu-catamounts-sunday-1213-294255939/",
-          "title": "Virginia Basketball Game Preview: Western Carolina University",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDOn15PrEgaLfY8-Buz-axyy77nQhCRpLE6ZxXahrVs4dj_moX_BaccS2Bl3U"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-11-virginia-vs-western-113000359.html",
-          "title": "No. 11 Virginia vs Western Carolina: Game Preview and Final Score Prediction",
+          "url": "https://sports.yahoo.com/nfl/articles/bijan-robinson-leads-falcons-cleveland-135215739.html",
+          "title": "Bijan Robinson Leads Falcons Into Cleveland After 18-Yard Rushing Game Against Lions",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO5_8dqy7GsjeDugHdhP2gX81lMz3C5L8GsTctZxVy9AKit5bsXsKfPHqfHzE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1Ojs55xDD9eqZiEWGnMln3j1bCmo5CpjQxlpc8Kv1526FhT5_RJwlEuIoawU"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/11/browns-lb-quincy-williams-on-what-he-sees-in-falcons-rb-bijan-robinson-sports4cle-12-11-26/",
+          "title": "Browns LB Quincy Williams on What He Sees in Falcons RB Bijan Robinson - Sports4CLE, 12/11/26",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH2iPIrZ4wH1TBFSdRB3zvu7lhQTT7wxueS8vz-DR4PbtAQHHpB4aH8sgofdY"
         }
       ]
     },
     {
-      "query": "panthers game today",
+      "query": "geno smith",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T18:20:00Z",
+      "related_news_urls": [
+        "https://jetsxfactor.com/2026/12/12/ny-jets-geno-smith-extension-would-cost/",
+        "https://sports.yahoo.com/general/videos/geno-smith-could-asked-lose-014709011.html",
+        "https://thejetpress.com/jets-can-avoid-quarterback-disaster-following-raiders-example-01m9dqr2bbns"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8l7Q6yfBHyX5gQJYSmGerrSFfsWuiWKnl17qSzy47mD758loQqCHOFNJRMIE",
+      "image_credit": "Jets X-Factor",
+      "news": [
+        {
+          "url": "https://jetsxfactor.com/2026/12/12/ny-jets-geno-smith-extension-would-cost/",
+          "title": "How much would Geno Smith’s extension cost the NY Jets?",
+          "publisher": "Jets X-Factor",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8l7Q6yfBHyX5gQJYSmGerrSFfsWuiWKnl17qSzy47mD758loQqCHOFNJRMIE"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/geno-smith-could-asked-lose-014709011.html",
+          "title": "Geno Smith Could Be Asked To Lose His Job",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ9sgY15WP5ll29eJjfip1oMMjKT3SOyw69W6MdQ5eFH2XqHvGB3oPaLJ0FU0"
+        },
+        {
+          "url": "https://thejetpress.com/jets-can-avoid-quarterback-disaster-following-raiders-example-01m9dqr2bbns",
+          "title": "Jets can avoid a quarterback disaster by following the Raiders' example",
+          "publisher": "The Jet Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHC6lhR3LznelJ-Wik9wTwrkjU6Ai06y9W4VSvHaYdXJB80inQEhtLmvt1Rcw"
+        }
+      ]
+    },
+    {
+      "query": "palace vs man utd",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-13T18:10:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/football/live-blog/13610618/crystal-palace-vs-manchester-united-live-premier-league-match-updates-news-and-score",
+        "https://www.si.com/soccer/matheus-cunha-is-not-playing-man-utd-vs-crystal-palace-12-13-26",
+        "https://www.manutd.com/en/news/confirmed-united-team-to-face-palace-13-dec-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR98cjAVVt9U8g4T9NGDlQcP8q4epASPBx_GoAd4cIuGf9Hx9ptX1EplH5w5MY",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610618/crystal-palace-vs-manchester-united-live-premier-league-match-updates-news-and-score",
+          "title": "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR98cjAVVt9U8g4T9NGDlQcP8q4epASPBx_GoAd4cIuGf9Hx9ptX1EplH5w5MY"
+        },
+        {
+          "url": "https://www.si.com/soccer/matheus-cunha-is-not-playing-man-utd-vs-crystal-palace-12-13-26",
+          "title": "Why Matheus Cunha Is Not Playing for Man Utd vs. Crystal Palace",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk1XzPn7PdlC3iGRhvV_u5RVsak2_2xW8-gIUOIibTkLRFN4OwigE0ZNxBmyQ"
+        },
+        {
+          "url": "https://www.manutd.com/en/news/confirmed-united-team-to-face-palace-13-dec-2026",
+          "title": "Man Utd team to face Crystal Palace",
+          "publisher": "Manchester United Website",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2bzRF5dBQ8bSlW4KPkQtNybz3izllWTzdk6GUS1owrZiWL2JiKmENvXiM4X0"
+        }
+      ]
+    },
+    {
+      "query": "wisconsin volleyball",
       "approx_searches": "2000+",
-      "published_at": "2026-12-13T17:20:00Z",
+      "published_at": "2026-12-13T18:10:00Z",
+      "related_news_urls": [
+        "https://www.jsonline.com/story/sports/college/uw/2026/12/12/wisconsin-badgers-volleyball-vs-kentucky-ncaa-tournament-rematch-champion/93197737007/",
+        "https://uwbadgers.com/news/2026/12/12/volleyball-no-7-badgers-take-on-ncaa-regional-finals-for-ninth-straight-season",
+        "https://ukathletics.com/news/2026/12/11/1-kentucky-vs-2-wisconsin-set-for-1-p-m-et-sunday-on-abc/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6lpS44yyUyJBlmF3QfR3SNQ5SHGOhkybOXOYTJxkl0onEhYOUxoFCbKD10Zs",
+      "image_credit": "Milwaukee Journal Sentinel",
+      "news": [
+        {
+          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/12/wisconsin-badgers-volleyball-vs-kentucky-ncaa-tournament-rematch-champion/93197737007/",
+          "title": "Wisconsin volleyball approaches NCAA tournament Elite Eight in unique spot",
+          "publisher": "Milwaukee Journal Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6lpS44yyUyJBlmF3QfR3SNQ5SHGOhkybOXOYTJxkl0onEhYOUxoFCbKD10Zs"
+        },
+        {
+          "url": "https://uwbadgers.com/news/2026/12/12/volleyball-no-7-badgers-take-on-ncaa-regional-finals-for-ninth-straight-season",
+          "title": "No. 7 Badgers take on NCAA Regional Finals for ninth-straight season",
+          "publisher": "Wisconsin Badgers",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvVb7S38hYUqrujPHS2NMefcW0HCbrN18ixwpMtviOdk5p_OSrUBGPCphjP8U"
+        },
+        {
+          "url": "https://ukathletics.com/news/2026/12/11/1-kentucky-vs-2-wisconsin-set-for-1-p-m-et-sunday-on-abc/",
+          "title": "(1) Kentucky vs. (2) Wisconsin Set for 1 p.m. ET Sunday on ABC",
+          "publisher": "UKAthletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCVYgqqiM7fPdik4BL_n8tPJ7f4QcODVy9wu87aIajT4R9stTXErizSVfQ5r4"
+        }
+      ]
+    },
+    {
+      "query": "tommy tremble",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T18:10:00Z",
       "related_news_urls": [
         "https://www.panthers.com/news/week-14-inactives-vs-new-orleans-no-darren-waller-this-week-panther-saints-nfc-south",
         "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/waller-knee-is-inactive-for-week-14-vs-saints",
-        "https://sports.yahoo.com/nfl/articles/panthers-week-14-inactives-2-164151435.html"
+        "https://sports.yahoo.com/nfl/articles/carolina-panthers-release-inactives-week-174841252.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjiY0YxWwZa2EmgC3Cn6NdNZQazK4dK6YoXTeKQGOpaCbMvTsWTZyvqVwBbEA",
       "image_credit": "Carolina Panthers",
@@ -313,22 +208,153 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-WjEz6jezrqZ_4Q3f1mrlqVUF0iYlJIQVEId7vSGSBSsy6ysGaJT_XPQVBuQ"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/panthers-week-14-inactives-2-164151435.html",
-          "title": "Panthers Week 14 inactives: 2 starters out vs. Saints",
+          "url": "https://sports.yahoo.com/nfl/articles/carolina-panthers-release-inactives-week-174841252.html",
+          "title": "Carolina Panthers Release Inactives for Week 14",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmR8NUdK-q6qiI3U1TCIemSi9KgvRXUzBeqf3-FI2tgYncneuya9ZDg4YBw74"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQipTfHQWZGuwNt096aZniwMJEMcAqqvwuZiH1z9PjflERU8dvcJwtEdtvRMEo"
         }
       ]
     },
     {
-      "query": "jason williams volleyball",
+      "query": "malik willis",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T18:10:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/nfl/news/dolphins-name-kyle-mccord-starter-vs-bears-malik-willis/",
+        "https://chicago.suntimes.com/bears/2026/12/12/dolphins-to-start-backup-qb-kyle-mccord-wont-have-former-bears-cb-tyrique-stevenson-on-roster-for-sunday",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-12/dolphins-keep-willis-on-ir-mccord-to-start-sunday"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmUassp-TfZQwOklV4nVtzwUlyq8BuNxcAyn5PAzaRBfcStikIcSns3yQKy-Y",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/nfl/news/dolphins-name-kyle-mccord-starter-vs-bears-malik-willis/",
+          "title": "Dolphins vs. Bears: Miami names starting QB against Chicago as Malik Willis eyes his return from IR",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmUassp-TfZQwOklV4nVtzwUlyq8BuNxcAyn5PAzaRBfcStikIcSns3yQKy-Y"
+        },
+        {
+          "url": "https://chicago.suntimes.com/bears/2026/12/12/dolphins-to-start-backup-qb-kyle-mccord-wont-have-former-bears-cb-tyrique-stevenson-on-roster-for-sunday",
+          "title": "Dolphins to start backup QB Kyle McCord, won't have former Bears CB Tyrique Stevenson on roster for Sunday",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzwGWTXvMOw00r7cib_syAf4p4_-ViRpEFyX_fxCfNCBYrTwRUPiQ2ouoZ2Sk"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-12/dolphins-keep-willis-on-ir-mccord-to-start-sunday",
+          "title": "Dolphins keep Willis on IR, McCord to start Sunday",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQedfIJ1eDl2bubn6zkx2J6zkKKQGWx5JG_jKD4WV9Hk7JG8aa7t-aW3e3rDDg"
+        }
+      ]
+    },
+    {
+      "query": "andy dalton",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T18:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/nfl-experts-pick-browns-over-144200259.html",
+        "https://www.clevelandbrowns.com/news/how-will-the-browns-disrupt-qb-andy-dalton-burning-questions",
+        "https://247sports.com/nfl/cleveland-browns/article/andy-dalton-dominated-browns-throughout-career-this-matchup-different-294262682/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSziBgJLQQoaU9X77ggcSGv1lFI2kaMC3m7pIrZFnY2zmp7H-ZkKTK4j8mcGW8",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-experts-pick-browns-over-144200259.html",
+          "title": "NFL Experts Pick Browns Over Falcons in Week 14 With Andy Dalton Starting for Atlanta",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSziBgJLQQoaU9X77ggcSGv1lFI2kaMC3m7pIrZFnY2zmp7H-ZkKTK4j8mcGW8"
+        },
+        {
+          "url": "https://www.clevelandbrowns.com/news/how-will-the-browns-disrupt-qb-andy-dalton-burning-questions",
+          "title": "How will the Browns disrupt QB Andy Dalton? | Burning Questions",
+          "publisher": "Cleveland Browns",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTECTV5v2I3YcHjfJavFXam2jpObwd9cE5xGqrG-frFbm-tQ12AgDB8-GFl758"
+        },
+        {
+          "url": "https://247sports.com/nfl/cleveland-browns/article/andy-dalton-dominated-browns-throughout-career-this-matchup-different-294262682/",
+          "title": "Andy Dalton Has Dominated Browns Throughout His Career, but This Matchup Is Different",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfHymyYzwMWeZRafJ3iDsWuixLMhFapbYZOQqiAVMWvTdLbLxBlf2yNDmi-H4"
+        }
+      ]
+    },
+    {
+      "query": "blake miller",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T18:10:00Z",
+      "related_news_urls": [
+        "https://www.prideofdetroit.com/detroit-lions-injuries/184955/detroit-lions-injury-update-blake-miller-tennessee-titans",
+        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/13/lions-ot-blake-miller-goes-to-locker-room-with-injury/93218445007/",
+        "https://sports.yahoo.com/nfl/articles/blake-miller-injury-lions-rt-181457461.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0XGfB3Y4GkqX7aRUEfAAs8-SwmhbmwLKUo-Ls7NlrC9YtbFoAelU6cZuylYQ",
+      "image_credit": "Pride Of Detroit",
+      "news": [
+        {
+          "url": "https://www.prideofdetroit.com/detroit-lions-injuries/184955/detroit-lions-injury-update-blake-miller-tennessee-titans",
+          "title": "Lions RT Blake Miller leaves game with knee injury vs. Titans",
+          "publisher": "Pride Of Detroit",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0XGfB3Y4GkqX7aRUEfAAs8-SwmhbmwLKUo-Ls7NlrC9YtbFoAelU6cZuylYQ"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/13/lions-ot-blake-miller-goes-to-locker-room-with-injury/93218445007/",
+          "title": "Lions OT Blake Miller goes to locker room with injury",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiPn2V1IbN7SeVUvmX0h36DANEJqUIh9xomRYSScHNE0FQ5qAMEnn_0145yDU"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/blake-miller-injury-lions-rt-181457461.html",
+          "title": "Blake Miller injury update: Lions RT questionable (knee) vs Titans",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiwbfOXOud17j_T2HXoDL9GMRaR8wHMmB8LsHFo5kaiZd1m_8V4UFqvpgwyXQ"
+        }
+      ]
+    },
+    {
+      "query": "lsu vs houston",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T17:20:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
+      "published_at": "2026-12-13T18:10:00Z",
+      "related_news_urls": [
+        "https://lsusports.net/news/2026/12/12/lsu-basketball-travels-to-houston-for-sunday-battle-of-unbeaten-mens-teams",
+        "https://www.nola.com/sports/lsu/lsu-basketball-houston-preview-will-wade-kelvin-sampson/article_e55b1dac-66bc-4b09-b7d0-b93c6d9871c7.html",
+        "https://sports.yahoo.com/mens-college-basketball/articles/game-preview-lsu-tigers-vs-140040393.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAG1Nd7mBtmRM9-ZYB15Cvdz4lE4oKja32_s8Du9Ltt8xUoC8RybGbZm2oS8k",
+      "image_credit": "LSUsports.net",
+      "news": [
+        {
+          "url": "https://lsusports.net/news/2026/12/12/lsu-basketball-travels-to-houston-for-sunday-battle-of-unbeaten-mens-teams",
+          "title": "LSU Basketball Travels To Houston For Sunday Battle of Unbeaten Men's Teams",
+          "publisher": "LSUsports.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAG1Nd7mBtmRM9-ZYB15Cvdz4lE4oKja32_s8Du9Ltt8xUoC8RybGbZm2oS8k"
+        },
+        {
+          "url": "https://www.nola.com/sports/lsu/lsu-basketball-houston-preview-will-wade-kelvin-sampson/article_e55b1dac-66bc-4b09-b7d0-b93c6d9871c7.html",
+          "title": "Why Will Wade used boxing and football analogies before No. 14 LSU basketball faces No. 1 Houston",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvTU1E3WTET6qzgnkeQjkdeiLVDikGXD8-uB8ql7UWcxCNKnsMJ-iaHec2cyE"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-preview-lsu-tigers-vs-140040393.html",
+          "title": "Game Preview: LSU Tigers vs. Houston Cougars - 12/12/26",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvTJi-uKUidNHwExLLGikMdfPtzwipQ2mdsMWZPOehY2TbeJYR9m75mgx8EVY"
+        }
+      ]
     }
   ]
 }
