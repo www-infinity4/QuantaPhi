@@ -180,3 +180,19 @@ test('live reader fixtures support follow-up comparison, current news, page scop
   assert.equal(count,0);
  }finally{globalThis.fetch=original;}
 });
+
+test('organic reading list requires two live publisher paragraphs and rejects redirects, missing evidence and scripts',async()=>{
+ const {organicReferences}=await import('../workers/bubbles-tools/worker.mjs');
+ const question='Compare organoid computing with DNA neural networks using evidence';
+ const fetcher=async(url,options)=>{
+  assert.equal(options.redirect,'error');
+  return new Response(url.includes('darpa.mil')?'<p>O-Circuit aims to develop biological processing units that learn and compute with minimal energy.</p>':'<p>Caltech developed a DNA neural network for identifying handwritten numbers.</p>',{headers:{'Content-Type':'text/html'}});
+ };
+ const data=await organicReferences(question,fetcher);
+ assert.equal(new Set(data.sources.map(s=>new URL(s.url).hostname)).size,2);
+ assert.match(data.output,/classification/);
+ for(const bad of [()=>Response.redirect('https://example.org'),()=>new Response('unavailable',{status:503}),()=>new Response('<script><p>Caltech DNA neural network for identifying handwritten numbers.</p></script>',{headers:{'Content-Type':'text/html'}})]){
+  assert.equal(await organicReferences(question,(url,opts)=>url.includes('darpa.mil')?fetcher(url,opts):bad()),null);
+ }
+ assert.equal(await organicReferences('Research a different topic',()=>assert.fail()),null);
+});
