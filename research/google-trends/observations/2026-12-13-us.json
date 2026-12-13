@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T13:31:08.402094Z",
+  "checked_at": "2026-12-13T14:01:32.574509Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "brighton vs everton",
+      "query": "gurnoor brar",
       "approx_searches": "200+",
-      "published_at": "2026-12-13T13:10:00Z",
+      "published_at": "2026-12-13T13:40:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cr1ew2d6j3lwt",
-        "https://www.evertonfc.com/news/2026/december/11/everton-team-news-revealed-for-brighton-trip/",
-        "https://www.cbssports.com/soccer/news/brighton-seek-defensive-reset-vs-everton-to-halt-slide/"
+        "https://sports.yahoo.com/cricket/articles/ind-vs-sl-1st-odi-070300622.html",
+        "https://english.hindusthansamachar.in/Encyc/2026/12/12/Sports-Cricket-Brar-Gill-Open-.php",
+        "https://telanganatoday.com/india-pacer-gurnoor-brar-highlights-bowling-strategy-to-contain-high-scoring-games"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs9JfIAXzomNwX0jhSnI0G4NN60kxyiIZ1BvDqsoz77tFUzYz1k5-XNV_q9h4",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU8LbMgZaMWQFz02tVNDvUK9IcXTEuHK6eI-N0uYUU_drYjn3aOGO7uY4Ec1U",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cr1ew2d6j3lwt",
-          "title": "Brighton & Hove Albion vs Everton: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs9JfIAXzomNwX0jhSnI0G4NN60kxyiIZ1BvDqsoz77tFUzYz1k5-XNV_q9h4"
-        },
-        {
-          "url": "https://www.evertonfc.com/news/2026/december/11/everton-team-news-revealed-for-brighton-trip/",
-          "title": "Everton Team News Revealed For Brighton Trip",
-          "publisher": "Everton FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6MLewGgcaoFCxHQjzCa7DoNDSg4o4idexorBhBHZTAVFRMdeJkhnfLt9ixag"
-        },
-        {
-          "url": "https://www.cbssports.com/soccer/news/brighton-seek-defensive-reset-vs-everton-to-halt-slide/",
-          "title": "Brighton seek defensive reset vs. Everton to halt slide",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ6f9jAXZX7L6Nsy19FGjqk5zJGHx1b1imWAkcP9lFLsfilaRKEMBP7l52QvA"
-        }
-      ]
-    },
-    {
-      "query": "sunderland vs nottm forest",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T13:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/crgj3p18ydgvt",
-        "https://www.safc.com/news/2026/december/11/le-bris--update-on-brobbey-ahead-of-forest-clash/",
-        "https://www.cbssports.com/soccer/news/forest-looks-to-extend-unbeaten-run-at-sunderland/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-WM3gxRdbW-ambxZ0GIC2JnFuqLSuCRhNgkA5rODwFnn2wWY39zdsZnq2p3s",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/crgj3p18ydgvt",
-          "title": "Sunderland vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-WM3gxRdbW-ambxZ0GIC2JnFuqLSuCRhNgkA5rODwFnn2wWY39zdsZnq2p3s"
-        },
-        {
-          "url": "https://www.safc.com/news/2026/december/11/le-bris--update-on-brobbey-ahead-of-forest-clash/",
-          "title": "Le Bris' update on Brobbey ahead of Forest clash",
-          "publisher": "Sunderland AFC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmJkBZUFl2JRWP_zGURHct-h81VlMhTGQIGg_yebArRfE33GfFJqsyMcl_ZrM"
-        },
-        {
-          "url": "https://www.cbssports.com/soccer/news/forest-looks-to-extend-unbeaten-run-at-sunderland/",
-          "title": "Forest looks to extend unbeaten run at Sunderland",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ6f9jAXZX7L6Nsy19FGjqk5zJGHx1b1imWAkcP9lFLsfilaRKEMBP7l52QvA"
-        }
-      ]
-    },
-    {
-      "query": "bodybuilding",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T13:10:00Z",
-      "related_news_urls": [
-        "https://www.newsnationnow.com/us-news/sports/plastic-muscle-allegations-bodybuilding/",
-        "https://www.nytimes.com/athletic/7850489/2026/12/10/bodybuilding-plastic-muscles-allegations/",
-        "https://www.newser.com/story/401436/bodybuilding-has-a-bizarre-plastic-scandal.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsbAWzY293p7MLNNvPG6yP8QyeRqRB7RoE5L-iescGebrpE4k9zwkkcsRTKTg",
-      "image_credit": "NewsNation",
-      "news": [
-        {
-          "url": "https://www.newsnationnow.com/us-news/sports/plastic-muscle-allegations-bodybuilding/",
-          "title": "Elite bodybuilder pushes back at ‘plastic muscle’ allegations",
-          "publisher": "NewsNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsbAWzY293p7MLNNvPG6yP8QyeRqRB7RoE5L-iescGebrpE4k9zwkkcsRTKTg"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7850489/2026/12/10/bodybuilding-plastic-muscles-allegations/",
-          "title": "Injectable plastic muscles? The allegation at the center of a bodybuilding debate - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmdR1eFHDgKKbmF2a4NyaDt0X9rfpMFvHHqI67wbeISDm6HgwJKsOaxIhHJw0"
-        },
-        {
-          "url": "https://www.newser.com/story/401436/bodybuilding-has-a-bizarre-plastic-scandal.html",
-          "title": "Bodybuilding Has a Bizarre Plastic Scandal",
-          "publisher": "Newser",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa8_u1IDmg9gJYxLrkFSL1psl1Mx-01x3vr8YtZ5aCZv8HABTK890I3EPszQQ"
-        }
-      ]
-    },
-    {
-      "query": "shakir",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T13:10:00Z",
-      "related_news_urls": [
-        "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/10/buffalo-bills-free-agent-wide-receivers-jauan-jennings-tyreek-hill-brandin-cooks/93159162007/",
-        "https://www.si.com/nfl/bills/onsi/free-agency-bills-lose-two-potential-wr-additions-two-external-options-remain-brandin-cooks-jauan-jennings",
-        "https://sports.yahoo.com/nfl/articles/bills-could-consider-signing-ex-211154431.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw23aUaCTO4VOoUlwgAONvFDb_NbQmfoXqGdUg38yGifKAt79RSlvFj6ntI7s",
-      "image_credit": "Democrat and Chronicle",
-      "news": [
-        {
-          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/10/buffalo-bills-free-agent-wide-receivers-jauan-jennings-tyreek-hill-brandin-cooks/93159162007/",
-          "title": "Do Bills need more help at WR? Here are 6 veterans they could still sign",
-          "publisher": "Democrat and Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw23aUaCTO4VOoUlwgAONvFDb_NbQmfoXqGdUg38yGifKAt79RSlvFj6ntI7s"
-        },
-        {
-          "url": "https://www.si.com/nfl/bills/onsi/free-agency-bills-lose-two-potential-wr-additions-two-external-options-remain-brandin-cooks-jauan-jennings",
-          "title": "Bills Lose Two Potential WR Additions, Two External Options Remain",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2YR-jyKB9k21pWG9urU1-Da7LjpuL1SjD1dA69IF4T035ot9apjSvAZLRtfw"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/bills-could-consider-signing-ex-211154431.html",
-          "title": "Bills Could Consider Signing Ex-Chiefs, Eagles WR",
+          "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-1st-odi-070300622.html",
+          "title": "IND vs SL 1st ODI | Gurnoor Brar will get more chances to prove his worth: Shubman Gill",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsYY2oBDs2T8s3s0t5o7e1sP19iEksG009MSIzoqoUzKEpIEanWffyywGkQt4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU8LbMgZaMWQFz02tVNDvUK9IcXTEuHK6eI-N0uYUU_drYjn3aOGO7uY4Ec1U"
+        },
+        {
+          "url": "https://english.hindusthansamachar.in/Encyc/2026/12/12/Sports-Cricket-Brar-Gill-Open-.php",
+          "title": "Shubman Gill Gives Bowlers Full Support, Makes Tactical Discussions Easy: Gurnoor Brar",
+          "publisher": "Hindusthan Samachar English",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsw1EJlTGSliC7NG-K68mbOwI4KoY3xRKkzOQMzgu8yF0QsPqI7eZHOfi1LHI"
+        },
+        {
+          "url": "https://telanganatoday.com/india-pacer-gurnoor-brar-highlights-bowling-strategy-to-contain-high-scoring-games",
+          "title": "India pacer Gurnoor Brar highlights bowling strategy to contain high-scoring games",
+          "publisher": "Telangana Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSErBONOF89iz2pXBH03q4b9V5DW4ezLu1VqjiFE2YCp4bRQvy6ob__ZAwDxZg"
         }
       ]
     },
     {
-      "query": "nick saban",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T13:10:00Z",
+      "query": "prison",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T13:40:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7857562/2026/12/12/nick-saban-jake-dickert-transfer-portal-college-calendar/",
-        "https://www.al.com/alabamafootball/2026/12/goodman-nick-saban-has-a-plan-to-save-cfb-and-reform-the-lives-of-teachers.html",
-        "https://www.wral.com/sports/duke-football-manny-diaz-bowl-game-coaching-calendar-jake-dickert-wake-forest-december-2026/"
+        "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+        "https://www.wsbtv.com/news/local/atlanta/federal-prison-deaths-often-involve-inadequate-medical-care-gao-report-finds/ZS3C2RW5YJBFXOLQT4QAKRSAIY/",
+        "https://www.instagram.com/p/DgvE00HoAwa/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH5YO89_ywv-05mmenMnEMPb5ncNkyfQY2pOoYEcPFCVYRDhRu1QSrk1CPMdY",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScLIO57FIXMwlmaahkIeuCB5s5O42Nj4Hwrp2HfgzSLe2cIc-hflUSDQSogWk",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+          "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScLIO57FIXMwlmaahkIeuCB5s5O42Nj4Hwrp2HfgzSLe2cIc-hflUSDQSogWk"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/atlanta/federal-prison-deaths-often-involve-inadequate-medical-care-gao-report-finds/ZS3C2RW5YJBFXOLQT4QAKRSAIY/",
+          "title": "Federal prison deaths often involve inadequate medical care, GAO report finds",
+          "publisher": "WSB-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT75EX8vcFRRzUNMRYlRSWn0-D0X1c99Wb-yozneu-sHD9o7anI4O6jgFCHTrU"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgvE00HoAwa/",
+          "title": "The Brief A federal watchdog investigation led by Sen. Jon Ossoff found deficient health care in nearly half of federal prison natural deaths. The Government Accountability Office ",
+          "publisher": "Instagram",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG8DpwNgrFw8wtcWyMUgs-NWZfiqXalFnjStT6S6tBR0u2zKGdmRLz2jbHbrE"
+        }
+      ]
+    },
+    {
+      "query": "chantal danielle death reason",
+      "approx_searches": "100+",
+      "published_at": "2026-12-13T13:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/adult-star-chantal-danielle-dies-175719795.html",
+        "https://www.tmz.com/2026/12/13/chantal-danielle-dead/",
+        "https://nypost.com/2026/12/12/us-news/porn-star-chantal-danielle-dead-at-31/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6BRRMdwh2wl28nJVKYOIaKYF74mYDcSUfLmUUiY6ZIstgS-XWwNEUVXpoA50",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/adult-star-chantal-danielle-dies-175719795.html",
+          "title": "Adult Star Chantal Danielle Dies At 31 As Boyfriend Shares Heartbreaking Tribute",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6BRRMdwh2wl28nJVKYOIaKYF74mYDcSUfLmUUiY6ZIstgS-XWwNEUVXpoA50"
+        },
+        {
+          "url": "https://www.tmz.com/2026/12/13/chantal-danielle-dead/",
+          "title": "Porn Star Chantal Danielle Dead at 31: Report",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPFsEY4J6PgbLmyAPhcjtb7zTXKOXIqn_C3cYjkO8bVbMSoWhMfjc-4Xayg6M"
+        },
+        {
+          "url": "https://nypost.com/2026/12/12/us-news/porn-star-chantal-danielle-dead-at-31/",
+          "title": "Porn star Chantal Danielle dead at 31: report",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTz3E8pckw7XWXQ5pbznrZTT3iIEKNi_NbZz9XnWNQNZljruVcmCi0op7MKWR8"
+        }
+      ]
+    },
+    {
+      "query": "geminids",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T13:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html",
+        "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
+        "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgHG56gFxhc8T0Qi7uqxHvpfjfa6OWBnPJrnZyBAvUCfWRZQj_hILh4WjvimE",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7857562/2026/12/12/nick-saban-jake-dickert-transfer-portal-college-calendar/",
-          "title": "Nick Saban says ‘academics has to be changed’ to address college football calendar",
+          "url": "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html",
+          "title": "The Geminids Will Peak Tonight. Here’s How to See Them.",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH5YO89_ywv-05mmenMnEMPb5ncNkyfQY2pOoYEcPFCVYRDhRu1QSrk1CPMdY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgHG56gFxhc8T0Qi7uqxHvpfjfa6OWBnPJrnZyBAvUCfWRZQj_hILh4WjvimE"
         },
         {
-          "url": "https://www.al.com/alabamafootball/2026/12/goodman-nick-saban-has-a-plan-to-save-cfb-and-reform-the-lives-of-teachers.html",
-          "title": "Goodman: Nick Saban has a plan to save CFB ... and ‘reform’ the lives of teachers",
-          "publisher": "AL.com",
+          "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
+          "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
+          "publisher": "Space",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7SEHHYaymFfxBI08OZwgAXYIjvUuyp5GHTAiJuuzw8n99JuhiSuQFVj0CsBw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXQc9V_tk5R1h-8j7M3egW8qQOSkh_mdHvUn0GW87P0XNZnxis9b-7r0_CPy4"
         },
         {
-          "url": "https://www.wral.com/sports/duke-football-manny-diaz-bowl-game-coaching-calendar-jake-dickert-wake-forest-december-2026/",
-          "title": "Duke’s Diaz says in-season coaching moves show transfer portal is ‘more important than playoff’",
-          "publisher": "WRAL",
+          "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/",
+          "title": "This Week's Sky at a Glance, December 11 – 20",
+          "publisher": "Sky & Telescope",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIrTOWHlGufMApXff5eFgzF1ydmFlzUPGasSfkgf5pa5x9ZAXwBebPkIfqptM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsv7sG-_QKD81ug4sX7vshI8f1S6cNC6eI3qRYWzyD_Z3AlS_zZk3zOg-3-uo"
         }
       ]
     },
     {
-      "query": "atlético madrid – valence",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T13:00:00Z",
+      "query": "browns vs falcons",
+      "approx_searches": "100+",
+      "published_at": "2026-12-13T13:40:00Z",
       "related_news_urls": [
-        "https://m.dongqiudi.com/fr/article/100088709",
-        "https://www.footmercato.net/a2019917083098306723-antoine-griezmann-est-de-retour-a-madrid",
-        "https://fr.news.yahoo.com/sport/pay%C3%A9-prix-sacrifice-simeone-annonce-130830708.html"
+        "https://www.cleveland.com/browns/2026/12/about-shedeur-sanders-kevin-stefanski-e-man-terry-plutos-pregame-browns-notes.html",
+        "https://www.atlantafalcons.com/news/falcons-news-now-top-headlines-for-falcons-vs-browns",
+        "https://sports.yahoo.com/nfl/articles/falcons-browns-weather-report-shows-133509492.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbIxB16bewJNdHrvO7k7KNrl0GjbHbisJDc0CmpXfxxgBaqxNNxuXh-m3d4w0",
-      "image_credit": "懂球帝",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtZ8ddhaJ4hOYRWtXoPLCzlLszcrimxmJGT-eZvJnkiKWr3u9Wq5zWk-fOLjY",
+      "image_credit": "Cleveland.com",
       "news": [
         {
-          "url": "https://m.dongqiudi.com/fr/article/100088709",
-          "title": "L'Atlético veut mettre fin à sa série de trois matchs sans victoire contre Valence",
-          "publisher": "懂球帝",
+          "url": "https://www.cleveland.com/browns/2026/12/about-shedeur-sanders-kevin-stefanski-e-man-terry-plutos-pregame-browns-notes.html",
+          "title": "About Shedeur Sanders, Kevin Stefanski & E-Man – Terry Pluto's Pregame Browns notes",
+          "publisher": "Cleveland.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbIxB16bewJNdHrvO7k7KNrl0GjbHbisJDc0CmpXfxxgBaqxNNxuXh-m3d4w0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtZ8ddhaJ4hOYRWtXoPLCzlLszcrimxmJGT-eZvJnkiKWr3u9Wq5zWk-fOLjY"
         },
         {
-          "url": "https://www.footmercato.net/a2019917083098306723-antoine-griezmann-est-de-retour-a-madrid",
-          "title": "Antoine Griezmann est de retour à Madrid",
-          "publisher": "Foot Mercato",
+          "url": "https://www.atlantafalcons.com/news/falcons-news-now-top-headlines-for-falcons-vs-browns",
+          "title": "Falcons News Now: Top headlines for Falcons vs. Browns",
+          "publisher": "Atlanta Falcons",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRswTnOMBw6uwrDF4069hTgWh1ayYNvywktlmsgKiybwOJ4-Ct2gGUQ6V282ks"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3JauWxLd3mjlgajWFFy1xITlge0gLJ_1g59PqIVTgHNZHr27XVzCT6WsxViE"
         },
         {
-          "url": "https://fr.news.yahoo.com/sport/pay%C3%A9-prix-sacrifice-simeone-annonce-130830708.html",
-          "title": "Il a payé le prix de son sacrifice : Simeone annonce l'absence de Julián Alvarez face à Valence",
-          "publisher": "Yahoo Actualités",
+          "url": "https://sports.yahoo.com/nfl/articles/falcons-browns-weather-report-shows-133509492.html",
+          "title": "Falcons-Browns weather report shows rain and strong winds for Week 14 game",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdll59F47aWxmK1y-Dh4tzdGxXRcJIdTgsZkv2WutzkOx6rf_AHeY5fDx8f2A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc3cFs6jtgHxyS95ZaznjOSaHOKNfc14HXfFvU-6mGi7Lux6-VUCorpo7oZp8"
         }
       ]
     },
     {
-      "query": "sione vaki",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T12:50:00Z",
+      "query": "arnold schwarzenegger",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T13:30:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/fantasy/football/news/week-14-2026-fantasy-football-sleepers/",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-10/gibbs-excited-for-vakis-potential-week-14-start",
-        "https://www.freep.com/story/sports/nfl/lions/2026/12/12/detroit-lions-sione-vaki-tennessee-titans/93206025007/"
+        "https://demokratis.co.id/en/schwarzenegger-family-christmas-tradition",
+        "https://people.com/katherine-schwarzenegger-rewears-mom-maria-shrivers-dress-27-years-later-to-nbc-100-photos-12371823",
+        "https://www.yahoo.com/entertainment/celebrity/articles/katherine-schwarzenegger-36-looks-exactly-165101373.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa0kNAfmSA4dZj9HVd_kZTCfDMuRd-w_CwiPQXwqiYc6pJ9mq3S466kZ0U7pY",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4-WbvDPGj22h_vVYVW89tjVc7GW6aEoO1sWVReLObe1h4s2OnRtp6JUrDB_k",
+      "image_credit": "Demokratis.co.id",
       "news": [
         {
-          "url": "https://www.cbssports.com/fantasy/football/news/week-14-2026-fantasy-football-sleepers/",
-          "title": "Week 14 Fantasy football sleepers: Sione Vaki and Dylan Sampson could turn injury woes into playoff berths",
-          "publisher": "CBS Sports",
+          "url": "https://demokratis.co.id/en/schwarzenegger-family-christmas-tradition",
+          "title": "Arnold Schwarzenegger Maintains Christmas Tradition With Maria Shriver",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa0kNAfmSA4dZj9HVd_kZTCfDMuRd-w_CwiPQXwqiYc6pJ9mq3S466kZ0U7pY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4-WbvDPGj22h_vVYVW89tjVc7GW6aEoO1sWVReLObe1h4s2OnRtp6JUrDB_k"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-10/gibbs-excited-for-vakis-potential-week-14-start",
-          "title": "Gibbs ‘excited’ for Vaki’s potential Week 14 start",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPztomLzLOLs7n6tw6smqBvkO9Wr8H7Qja3Uy04do_KhpU7XBojSzKjkz1aYw"
-        },
-        {
-          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/12/detroit-lions-sione-vaki-tennessee-titans/93206025007/",
-          "title": "How Detroit Lions RB Sione Vaki went from 'lost' to a top backup",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkJo9a0pcUFBGqv88fu4zjXQ8nWsm29Qike4U1v666jkQOxqwJq-8lofrbgQ0"
-        }
-      ]
-    },
-    {
-      "query": "arlene silver",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T12:50:00Z",
-      "related_news_urls": [
-        "https://people.com/dick-van-dyke-life-in-photos-12364171",
-        "https://pagesix.com/2026/12/13/celebrity-news/dick-van-dyke-celebrates-101st-birthday-wife-arlene-silver-leads-tributes/",
-        "https://www.mentalfloss.com/history/dick-van-dyke-101-what-world-looked-like-born"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyeVA_ilN5hnkJ6z7t4ANlKyJaa9ctCZZShBRjzCsYzxBfWEaIQHYJdzt1WSM",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/dick-van-dyke-life-in-photos-12364171",
-          "title": "Dick Van Dyke Is 101! See His Incredible Life in Photos as the Comedy Legend Celebrates His Birthday Today",
+          "url": "https://people.com/katherine-schwarzenegger-rewears-mom-maria-shrivers-dress-27-years-later-to-nbc-100-photos-12371823",
+          "title": "Katherine Schwarzenegger Rewears Mom Maria Shriver’s Dress 27 Years Later to ‘NBC100’",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyeVA_ilN5hnkJ6z7t4ANlKyJaa9ctCZZShBRjzCsYzxBfWEaIQHYJdzt1WSM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA0MAHFZJJfWrgCvsS30srTHJFFiP5_4uey0MvQNFXLIoEcsWB_yZ7RTSrKRQ"
         },
         {
-          "url": "https://pagesix.com/2026/12/13/celebrity-news/dick-van-dyke-celebrates-101st-birthday-wife-arlene-silver-leads-tributes/",
-          "title": "Dick Van Dyke beams in heartwarming snap shared by wife Arlene Silver on his 101st birthday",
-          "publisher": "Page Six",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/katherine-schwarzenegger-36-looks-exactly-165101373.html",
+          "title": "Katherine Schwarzenegger, 36, looks 'exactly' like mom Maria Shriver, 71, in new photo",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkL14VNM0cf-rOgtP0Mv0TN-6_uWJgMo0TcpiK-Kl_gizGxmqP7Z8xaiUlJls"
-        },
-        {
-          "url": "https://www.mentalfloss.com/history/dick-van-dyke-101-what-world-looked-like-born",
-          "title": "Dick Van Dyke Is Turning 101—Here's What the World Looked Like When He Was Born",
-          "publisher": "Mental Floss",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR18pEa2ef24uKsm75hiQksq2PdfYeIRuA9c0XiP32D0nW3HaZc2w7jBORYED0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe887N-a6ZAZcvofn3TZXdpPDBTfphNVkH1rX9czTEO5h5z6Tb7GnYhrCFOpY"
         }
       ]
     },
     {
-      "query": "crystal palace vs man city",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T12:50:00Z",
+      "query": "inter vs torino",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T13:30:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cqvg2p7d1v51t",
-        "https://www.manutd.com/en/news/united-women-starting-xi-brighton-wsl-13-december-2026",
-        "https://www.mancity.com/news/womens/andree-jeglertz-injury-update-crystal-palace-63932593"
+        "https://www.goal.com/en/news/inter-vs-torino-live-commentary-goals-highlights-and-match-details/blt390f4758765e6abc",
+        "https://robinhood.com/us/en/prediction-markets/soccer/events/6342956c-09ce-4caa-a43c-71211e46854d/",
+        "https://www.tufutbolero.com/en/news/duvan-zapata-faces-inter-at-san-siro-two-years-after-his-8e7966"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnBaVidtmVPqiLCjg8TlG8vLMD2frZ0l9FKDPOxZJgOousuJBtXPULab778VY",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQARcv9_hBAa0WMtCWOEC_AMd8313FcEx4icr_Ujr7mHZhI0Ypy4kr6vD1kGYw",
+      "image_credit": "Goal.com",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cqvg2p7d1v51t",
-          "title": "WSL: Hemp out for Man City at Crystal Palace, Europe-chasing Man Utd face Brighton",
-          "publisher": "BBC",
+          "url": "https://www.goal.com/en/news/inter-vs-torino-live-commentary-goals-highlights-and-match-details/blt390f4758765e6abc",
+          "title": "Inter vs Torino LIVE: commentary, goals, highlights and match details",
+          "publisher": "Goal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnBaVidtmVPqiLCjg8TlG8vLMD2frZ0l9FKDPOxZJgOousuJBtXPULab778VY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQARcv9_hBAa0WMtCWOEC_AMd8313FcEx4icr_Ujr7mHZhI0Ypy4kr6vD1kGYw"
         },
         {
-          "url": "https://www.manutd.com/en/news/united-women-starting-xi-brighton-wsl-13-december-2026",
-          "title": "Eva names United XI to face Brighton",
-          "publisher": "Manchester United Website",
+          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/6342956c-09ce-4caa-a43c-71211e46854d/",
+          "title": "December 13, 2026: FC Internazionale Milano vs Torino FC Soccer Prediction Market",
+          "publisher": "Robinhood",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNaVLwUmUV16kGeKNn5Ssb5hkqMB-VBO1S81pNTwxFtdophvLQvbrfJXW0ovs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnSVMuJMSoXXpxy4Sd4FkNRdsYMOS2QH6C9PU84H3kYd1QOPsz-hOnGYe4IbE"
         },
         {
-          "url": "https://www.mancity.com/news/womens/andree-jeglertz-injury-update-crystal-palace-63932593",
-          "title": "Jeglertz provides Hemp update ahead of Palace clash",
-          "publisher": "Manchester City FC",
+          "url": "https://www.tufutbolero.com/en/news/duvan-zapata-faces-inter-at-san-siro-two-years-after-his-8e7966",
+          "title": "Duvan Zapata faces Inter at San Siro two years after his injury",
+          "publisher": "Tu Futbolero",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRo4zOcbUVwu8K3pj-o-J_-75-6Xu7UyWHKy1gRJKepTjsERaTYXHsFb8uWzU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnzEN9v8fuGFcPqx5pget10uIB-yUqFwfCUrxgJWK-WMnwb5ZnZlSqt0zFeWY"
         }
       ]
     },
     {
-      "query": "bmw dallas marathon",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T12:50:00Z",
+      "query": "atletico madrid",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T13:30:00Z",
       "related_news_urls": [
-        "https://www.cbsnews.com/texas/news/bmw-dallas-marathon-2026-full-half-ultra-races-sunday-dec-13-downtown-traffic-road-closures/",
-        "https://www.dallasnews.com/news/weather/article/dallas-weather-expect-dallas-marathon-race-22568778.php",
-        "https://www.wfaa.com/article/entertainment/events/bmw-dallas-marathon-2026-road-closures-traffic-map-race-10k-roads-shutdown-runenrs/287-cc1463aa-bc89-4407-beb5-8b954d73bd35"
+        "https://www.marca.com/en/soccer/laliga-ea-sports/atletico-valencia/2026/12/13/01_0101_20261213_175_191-live.html",
+        "https://www.nytimes.com/athletic/7858248/2026/12/13/valencia-vs-atletico-madrid-stream-how-to-watch-la-liga-dec-13/",
+        "https://www.reutersconnect.com/item/atletico-de-madrid-v-valencia-cf-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEZDUlNWUQ"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-sUIkskLUxOrNNXMXToGUajQeQpSNFlQzhoftTPwAwnZAi1anzv_kC_-ZBlg",
-      "image_credit": "CBS News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI",
+      "image_credit": "MARCA",
       "news": [
         {
-          "url": "https://www.cbsnews.com/texas/news/bmw-dallas-marathon-2026-full-half-ultra-races-sunday-dec-13-downtown-traffic-road-closures/",
-          "title": "Watch live: BMW Dallas Marathon 2026 Full, Half and Ultra races underway on Sunday",
-          "publisher": "CBS News",
+          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/atletico-valencia/2026/12/13/01_0101_20261213_175_191-live.html",
+          "title": "Atletico - Valencia LIVE. LALIGA EA Sports latest updates",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-sUIkskLUxOrNNXMXToGUajQeQpSNFlQzhoftTPwAwnZAi1anzv_kC_-ZBlg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
         },
         {
-          "url": "https://www.dallasnews.com/news/weather/article/dallas-weather-expect-dallas-marathon-race-22568778.php",
-          "title": "Warm, breezy weather on tap Saturday in D-FW before cold front drops temps into 40s",
-          "publisher": "Dallas News",
+          "url": "https://www.nytimes.com/athletic/7858248/2026/12/13/valencia-vs-atletico-madrid-stream-how-to-watch-la-liga-dec-13/",
+          "title": "How to watch Valencia vs. Atletico Madrid in the U.S.: TV channel and streaming options for December 13",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-cAE5i331NmlaB5IIc-CpaOErrkJcBM6r9Eu6JTEBDeq8RqaXDpbgxN7QMbU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwuo9GuvkoCAydoiDiSbHKChwqaedBgQApl5KfHxFMyQ_Z_XyJGaTyfDLt38Q"
         },
         {
-          "url": "https://www.wfaa.com/article/entertainment/events/bmw-dallas-marathon-2026-road-closures-traffic-map-race-10k-roads-shutdown-runenrs/287-cc1463aa-bc89-4407-beb5-8b954d73bd35",
-          "title": "BMW Dallas Marathon road closures: What drivers need to know this weekend",
-          "publisher": "WFAA",
+          "url": "https://www.reutersconnect.com/item/atletico-de-madrid-v-valencia-cf-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEZDUlNWUQ",
+          "title": "Licensable picture: Atletico de Madrid v Valencia CF - LaLiga EA Sports 2026/27",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQafDL9v8HYwqbn31T2l8BVpubUnJaw1_qzqHby22gp_UdlbFRZm5rk6fUGluQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsi5UWWhcZuJD7IEgmrDg1Zbt949ahelGJx_XeyOVPxwKBq0brm50xNWJa6xU"
+        }
+      ]
+    },
+    {
+      "query": "inter - torino",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T13:30:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/Calcio/Serie-A/Inter/13-12-2026/inter-torino-live-risultato-e-gol-in-diretta-serie-a.shtml",
+        "https://m.dongqiudi.com/it/article/100088725",
+        "https://www.toronews.net/rassegna-stampa/tuttosport-abate-scuote-i-suoi-perri-impara-dal-maestro-julio-cesar/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGIFhHw1tNNzBdzkn30kEOeEThLmH4wzayU9PIp77xuIw6ff4KUzVO8ojq5EY",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/13-12-2026/inter-torino-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "title": "LIVE Inter-Torino alle 15, le ufficiali: Chivu lancia Stankovic in mediana, Abate sceglie Bragança",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGIFhHw1tNNzBdzkn30kEOeEThLmH4wzayU9PIp77xuIw6ff4KUzVO8ojq5EY"
+        },
+        {
+          "url": "https://m.dongqiudi.com/it/article/100088725",
+          "title": "Chivu convoca tre giovani dell'U23: l'Inter in emergenza contro il Torino",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStSCfk8N-qxNzUxc1lGgxZWHUhar27V-xrD4rf4rEQ5Mk4_amX3fuYgW2UzPc"
+        },
+        {
+          "url": "https://www.toronews.net/rassegna-stampa/tuttosport-abate-scuote-i-suoi-perri-impara-dal-maestro-julio-cesar/",
+          "title": "Tuttosport: \"Abate scuote i suoi. Perri impara dal maestro Julio Cesar\"",
+          "publisher": "Toro News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSzOrulVKBIeFKEJz5WTbord9gAd7ID6J0sG6O4oE6_29tR7QIXLROik9O_gI"
+        }
+      ]
+    },
+    {
+      "query": "rosalia",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T13:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/13/briefing/rosalia.html",
+        "https://www.the-independent.com/arts-entertainment/music/news/new-york-times-npr-tiny-desk-b3101649.html",
+        "https://www.hollywoodreporter.com/business/digital/the-new-york-times-debuts-filmed-concert-series-in-its-newsroom-starting-with-rosalia-1236773191/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlQ8F_gZ-w1k5WOpkUhp6OsCvBXUYwpxSYMvo8JThuClb19uerWvArCMl4-f0",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/13/briefing/rosalia.html",
+          "title": "Art in Unexpected Places",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlQ8F_gZ-w1k5WOpkUhp6OsCvBXUYwpxSYMvo8JThuClb19uerWvArCMl4-f0"
+        },
+        {
+          "url": "https://www.the-independent.com/arts-entertainment/music/news/new-york-times-npr-tiny-desk-b3101649.html",
+          "title": "NPR staffers and alumni are fuming at the New York Times over ‘shameless knockoff’ of their popular series",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4cLJo5bpM_uNYCyRGPtsHnjuPs6axILJBaQZzRYSk6UsIkYDodz_ViMo7jY"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/business/digital/the-new-york-times-debuts-filmed-concert-series-in-its-newsroom-starting-with-rosalia-1236773191/",
+          "title": "The New York Times Debuts Concert Series Filmed in Its Newsroom, Starting With Rosalía",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz6O2VGL6wVDP6sgZEn5xmT4VXv5i0KUNaTHwr0zXBDIMvqxsj8DOUbwifxSA"
         }
       ]
     }
