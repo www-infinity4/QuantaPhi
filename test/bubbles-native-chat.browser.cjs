@@ -7,9 +7,9 @@ const {chromium}=require('playwright');
 test('Android chat: reachable conversation and compact composer, visible pairing results and ordinary links',async()=>{
  const server=http.createServer((req,res)=>{
   const pathname=new URL(req.url,'http://localhost').pathname;
-  const allowed=['/robot-brain-owner.js','/bubbles.html','/bubbles-ai.js','/bubbles-ai.css','/bubbles-native-chat.css','/oracle-octaves.css','/bubbles-introduction.css'];
+  const allowed=['/bubbles-unified.css','/bubbles-product.css','/recordb-card.mjs','/robot-brain-owner.js','/bubbles.html','/bubbles-ai.js','/bubbles-ai.css','/bubbles-native-chat.css','/oracle-octaves.css','/bubbles-introduction.css'];
   if(!allowed.includes(pathname)){res.writeHead(404);return res.end();}
-  res.setHeader('Content-Type',pathname.endsWith('.js')?'text/javascript':pathname.endsWith('.css')?'text/css':'text/html');
+  res.setHeader('Content-Type',pathname.endsWith('js')?'text/javascript':pathname.endsWith('.css')?'text/css':'text/html');
   res.end(fs.readFileSync('.'+pathname));
  });
  await new Promise(r=>server.listen(0,'127.0.0.1',r));
@@ -36,8 +36,21 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   });
   await page.goto(`http://127.0.0.1:${server.address().port}/bubbles.html?nativeOverlay=1`);
   await page.waitForFunction(()=>window.QuantaBubbles?.isNativeOverlay);
+  await page.evaluate(()=>window.QuantaBubbles.useNativeMenu());
+  const menu=()=>page.evaluate(()=>window.QuantaBubbles.toggleNativeMenu());
   const login=page.locator('#nativeStarQuestSignIn');
-  assert.equal(await login.isVisible(),true);
+  const options=page.locator('.ba-tools > summary');
+  assert.equal(await login.isVisible(),false);
+  assert.equal(await page.locator('#chatBubblesConnectionSummary').isVisible(),false);
+  await menu();
+  await options.click();
+  await login.waitFor({state:'visible',timeout:4000}).catch(async error=>{
+   throw Error(JSON.stringify(await login.evaluate(e=>[e.hidden,e.closest('details')?.open,e.parentElement.className,e.getBoundingClientRect()]))+error);
+  });
+  await page.locator('.ba-tools .ba-recordb-card').waitFor({state:'visible',timeout:4000});
+  await options.click();
+  await page.waitForFunction(()=>!document.querySelector('.ba-tools').open);
+  await menu();
   assert.equal(await login.getAttribute('href'),'/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html');
   const field=page.getByRole('textbox',{name:'Message Bubbles',exact:true});
   const send=page.getByRole('button',{name:'Send',exact:true});
@@ -46,11 +59,21 @@ test('Android chat: reachable conversation and compact composer, visible pairing
    const scrollables=[...document.querySelectorAll('.ba-panel *')].filter(e=>!['TEXTAREA','INPUT','SELECT'].includes(e.tagName)&&e.getClientRects().length&&e.clientHeight>0&&getComputedStyle(e).display!=='none'&&['auto','scroll'].includes(getComputedStyle(e).overflowY)&&e.scrollHeight>e.clientHeight+1);
    return {scrollables:scrollables.map(e=>e.className),height:thread.clientHeight,overflow:thread.scrollHeight>thread.clientHeight,composerBottom:composer.getBoundingClientRect().bottom,viewport:visualViewport.height};
   });
-  const ink=await page.locator('.ba-message').first().evaluate(e=>getComputedStyle(e).color);
-  assert.equal(ink,'rgb(23, 33, 43)');
+  assert.equal(await page.locator('.ba-native-menus').isVisible(),false);
+  assert.equal(await page.locator('.ba-recordb-card').isVisible(),false);
+  if(!await page.locator('.ba-line').count())assert.equal(await page.locator('.ba-native-welcome').isVisible(),true);
   const boxHeight=await field.evaluate(e=>e.getBoundingClientRect().height);
   assert.ok(boxHeight<=80);
-  let m=await metrics();assert.ok(m.scrollables.includes('ba-thread')&&m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));assert.ok(m.height>100&&m.overflow,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport);
+  let m=await metrics();assert.ok(m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));assert.ok(m.height>320,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport);
+  const sendBox=await send.boundingBox(),fieldBox=await field.boundingBox();
+  assert.ok(sendBox.y>=fieldBox.y+fieldBox.height-1);
+  assert.ok(sendBox.x>fieldBox.x);
+  // Long transcripts must scroll even when a fresh start ignores local history.
+  await page.locator('.ba-messages').evaluate(e=>{
+    for(let i=0;i<24;i++){const p=document.createElement('p');p.textContent='Conversation line '+i;e.append(p);}
+  });
+  m=await metrics();
+  assert.ok(m.overflow&&m.scrollables.includes('ba-thread'),JSON.stringify(m));
   await page.locator('.ba-thread').evaluate(e=>e.scrollTop=0);
   await page.locator('.ba-thread').hover();await page.mouse.wheel(0,600);
   await page.waitForFunction(()=>document.querySelector('.ba-thread').scrollTop>0);
@@ -73,7 +96,12 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   assert.equal(aiCalls,1);
   await page.setViewportSize({width:320,height:300});
   await page.waitForFunction(()=>document.querySelector('.ba-composer').getBoundingClientRect().bottom<=visualViewport.height+1);
-  m=await metrics();assert.ok(m.height>0);assert.ok(m.composerBottom<=m.viewport+1,JSON.stringify(m));
+  m=await metrics();assert.ok(m.height>=165,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport+1,JSON.stringify(m));
+  assert.equal(await page.locator('.ba-native-welcome').isVisible(),false);
+  assert.equal(await page.locator('.ba-message').last().isVisible(),true);
+  const ink=await page.locator('.ba-assistant').last().evaluate(e=>getComputedStyle(e).color);
+  assert.equal(ink,'rgb(23, 33, 43)');
+  await menu();
   await page.getByText('Options',{exact:true}).click();
   m=await metrics();assert.ok(m.height>=64);assert.ok(m.scrollables.includes('ba-thread'));
   assert.ok(m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));

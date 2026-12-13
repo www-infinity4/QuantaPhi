@@ -1524,12 +1524,32 @@ if(nativeOverlay){
  nativeLogin.href='/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html';
  nativeLogin.id='nativeStarQuestSignIn';
  nativeLogin.style.cssText='display:block;padding:12px;font-weight:700;text-align:center';
- chatScroll.insertBefore(nativeLogin,ownerMode);
+ // Keep account details and permissions reachable without covering messages.
+ const accountBox=create('div','ba-native-account');
+ accountBox.append(nativeLogin,ownerMode,chatConnectionSummary,chatGate,recorderStatus,recorderStop);
+ tools.insertBefore(accountBox,summary.nextSibling);
+ input.placeholder='Message Bubbles…';
+ send.textContent='↑';send.setAttribute('aria-label','Send');
+ photoLabel.textContent='';
+ const picture=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ picture.setAttribute('viewBox','0 0 24 24');picture.setAttribute('width','22');picture.setAttribute('height','22');
+ const outline=document.createElementNS(picture.namespaceURI,'path');
+ outline.setAttribute('d','M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2ZM3 17l6-6 5 5 3-3 4 4M16 7a1 1 0 1 0 .01 0');
+ outline.setAttribute('fill','none');outline.setAttribute('stroke','currentColor');outline.setAttribute('stroke-width','2');
+ picture.append(outline);photoLabel.append(picture);
+ photoLabel.setAttribute('aria-hidden','true');
+ input.rows=1;
  window.addEventListener('bubbles:owner-ready',()=>{nativeLogin.hidden=true});
  window.addEventListener('bubbles:owner-lost',()=>{nativeLogin.hidden=false});
  // Keep options accessible above long transcripts, within the same scroll surface.
  chatScroll.insertBefore(tools,conversation);
  composer.prepend(status);
+ // Reserve feedback space only for actionable feedback, never idle greetings.
+ const updateFeedback=()=>{
+  status.hidden=/^(?:$|Fresh chat ready|Microphone off|Bubbles website assistant · native microphone)/i.test(status.textContent.trim());
+ };
+ new MutationObserver(updateFeedback).observe(status,{childList:true,subtree:true,characterData:true});
+ updateFeedback();
  header.hidden=true;
  memoryHint.hidden=true;
  summary.textContent='Options';
@@ -1560,7 +1580,7 @@ if(embedded){
 let recordBController=null,recordBLatestCapture=null;
 if(nativeOverlay&&!embedded){
  void import('/recordb-card.mjs?v=20261020-recordb1').then(({mountRecordBCard})=>{
-  recordBController=mountRecordBCard({document,container:chatScroll,before:conversation,native:true,
+  recordBController=mountRecordBCard({document,container:tools,before:nativeProviderRow,native:true,
    enqueue:command=>{
     if(nativeCaptureRequests.length>=24)return false;
     nativeCaptureRequests.push(command);
@@ -1965,7 +1985,9 @@ async function copyBubblesMessage(value,messageNode,button){
  }
  return copied;
 }
+let headerMenu=null;
 function display(text,who,greeting=false){
+ if(nativeOverlay&&who==='you')setNativeMenu(false);
  const line=create('div','ba-line '+(who==='you'?'ba-line-you':'ba-line-ai'));
  const bubble=create('p','ba-message '+(who==='you'?'ba-you':'ba-assistant'),text);
  // Render only explicit HTTP(S) URLs as links; all other content stays text.
@@ -2031,6 +2053,33 @@ chatsActions.append(newConversation,reloadConversations);
 chatsPanel.append(chatsSummary,chatsActions,chatsMessage,chatsList);
 // Embedded specialists now have their own scroll owner and a visible Chats section.
 chatScroll.insertBefore(chatsPanel,conversation);
+
+function setNativeMenu(open){
+ if(!headerMenu)return;
+ headerMenu.hidden=!open;
+ if(open)chatScroll.scrollTop=0;
+ else{chatsPanel.open=false;tools.open=false;}
+}
+if(nativeOverlay){
+ const menus=create('div','ba-native-menus');
+ chatScroll.insertBefore(menus,conversation);
+ menus.append(chatsPanel,tools);
+ const welcome=create('section','ba-native-welcome');
+ welcome.append(create('span','ba-native-orb'),create('strong','','What are we working on?'),create('span','','Your conversation belongs here.'));
+ chatScroll.append(welcome);
+ welcome.setAttribute('aria-label','New conversation');
+ const updateWelcome=()=>{welcome.hidden=Boolean(conversation.childElementCount||input.value||!pairingCard.hidden);};
+ new MutationObserver(updateWelcome).observe(conversation,{childList:true});
+ new MutationObserver(updateWelcome).observe(pairingCard,{attributes:true,attributeFilter:['hidden']});
+ input.addEventListener('input',updateWelcome);
+ input.addEventListener('focus',()=>setNativeMenu(false));
+ updateWelcome();
+ for(const [current,other] of [[chatsPanel,tools],[tools,chatsPanel]]){
+  current.addEventListener('toggle',()=>{
+   if(current.open){setNativeMenu(true);other.open=false;current.scrollIntoView({block:'start'});}
+  });
+ }
+}
 function renderConversationFolders(){
  chatsList.replaceChildren();
  for(const item of [...threadIndex].sort((a,b)=>(b.updated||0)-(a.updated||0)).slice(0,100)){
@@ -2433,7 +2482,7 @@ function toggle(open){
  if(embedded)window.parent.postMessage({type:'quantaphi:bubbles:size',open:showing},'*');
  if(showing){
   if(chatGate)void checkPanelGate();
-  if(!greeted&&!messages.length){display('Hello! I am '+config.alias+'. '+(embedded?'Use my name before speaking, or type below.':'Speak naturally or type below.')+' Say stop listening to mute.','ai',true);greeted=true}
+  if(!nativeOverlay&&!greeted&&!messages.length){display('Hello! I am '+config.alias+'. '+(embedded?'Use my name before speaking, or type below.':'Speak naturally or type below.')+' Say stop listening to mute.','ai',true);greeted=true}
   if(!nativeOverlay && window.innerWidth>600)input.focus();
  }
  else{ /* Closing the panel does not disconnect the voice session. */ }
@@ -4458,6 +4507,8 @@ const viewerContent=create('div','ba-tools-viewer-content');
 // repository targets and Brain tools now belong to this single button viewer.
 for(const child of [...tools.children]){
  if(child===summary||child===ownerSecurityLink)continue;
+ // Keep the sign-in entry and the asynchronous RecordB insertion point in Options.
+ if(nativeOverlay&&(child===nativeProviderRow||child.classList.contains('ba-native-account')))continue;
  viewerContent.append(child);
 }
 toolsViewer.append(viewerHeader,viewerContent);
@@ -4971,10 +5022,16 @@ window.QuantaBubbles={
  takeNativePhoneCommand:()=>nativeOverlay&&phoneModuleReady?phoneModuleReady.takeCommand():'',
  completeNativePhoneCommand:receipt=>{if(nativeOverlay&&phoneModule)void phoneModule.then(m=>m.complete(receipt));},
  open:()=>toggle(true),close:()=>toggle(false),
+ useNativeMenu:()=>{
+  if(!nativeOverlay||headerMenu)return;
+  headerMenu=chatScroll.querySelector('.ba-native-menus');
+  if(!tools.open&&!chatsPanel.open)setNativeMenu(false);
+ },
+ toggleNativeMenu:()=>{if(headerMenu)setNativeMenu(headerMenu.hidden);},
  openHistory:()=>{
   if(!nativeOverlay)return false;
   toggle(true);
-  chatsPanel.open=true;
+  setNativeMenu(true);chatsPanel.open=true;
   renderConversationFolders();
   void refreshConversationFolders();
   chatsPanel.scrollIntoView({block:'start',behavior:'smooth'});
