@@ -3,350 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T04:01:41.784000Z",
+  "checked_at": "2026-12-13T04:35:57.319899Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "bam adebayo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T03:40:00Z",
+      "query": "josh hokit",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T04:20:00Z",
       "related_news_urls": [
-        "https://nypost.com/2026/12/11/sports/the-knicks-glaring-frontcourt-issue-has-one-obvious-solution/",
-        "https://demokratis.co.id/en/knicks-defensive-adjustments-adebayo",
-        "https://sports.yahoo.com/nba/articles/knicks-giannis-antetokounmpo-news-karl-020047710.html"
+        "https://sports.yahoo.com/boxing/articles/hokit-offers-save-boxing-heavyweight-210000231.html",
+        "https://mmasucka.com/news/josh-hokit-takes-cheeky-shot-boxing-heavyweights-fury-vs-joshua/",
+        "https://www.mmamania.com/latest-news/491854/controversial-ufc-star-josh-hokit-reacts-to-fury-vs-joshua-dud-offers-to-save-boxings-heavyweight-division"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIUHo3VZQ86WcwDtWE5S8rAYNPiXctWIcOi5PMGrwoDm2t35Qcdb5arA2APks",
-      "image_credit": "New York Post",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnpy3sisUsJQRtAFfMUDWNw5gyageJdG29CFHxC1rZPZvC9jgQpd949OUKjCk",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://nypost.com/2026/12/11/sports/the-knicks-glaring-frontcourt-issue-has-one-obvious-solution/",
-          "title": "The Knicks’ glaring frontcourt issue has one obvious solution",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIUHo3VZQ86WcwDtWE5S8rAYNPiXctWIcOi5PMGrwoDm2t35Qcdb5arA2APks"
-        },
-        {
-          "url": "https://demokratis.co.id/en/knicks-defensive-adjustments-adebayo",
-          "title": "Knicks Prepare Defensive Adjustments for Bam Adebayo in Miami",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4gRd3f6E2IW8URnE9_J04wjxPCdoZf31R3LcS9euGcMO1LBljAdTLczA-g08"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/knicks-giannis-antetokounmpo-news-karl-020047710.html",
-          "title": "Knicks Get Giannis Antetokounmpo News After Karl-Anthony Towns Makes NBA History",
+          "url": "https://sports.yahoo.com/boxing/articles/hokit-offers-save-boxing-heavyweight-210000231.html",
+          "title": "Hokit Offers To ‘Save The Boxing Heavyweight Division’",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8CLwzmRtJxgG5Iggp9yvgHaUYR5UpphoW5484xxb8y1vBC8ZZk52QDvdVu3U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnpy3sisUsJQRtAFfMUDWNw5gyageJdG29CFHxC1rZPZvC9jgQpd949OUKjCk"
+        },
+        {
+          "url": "https://mmasucka.com/news/josh-hokit-takes-cheeky-shot-boxing-heavyweights-fury-vs-joshua/",
+          "title": "Josh Hokit Takes Cheeky Shot at Boxing Heavyweights Following Tyson Fury vs. Anthony Joshua",
+          "publisher": "MMA Sucka",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrv0vcG1Icq1kTzUXiyhwhtaksZ33JIjf0oEFW0GZ3l2iG8HE5SgVz9kh70pg"
+        },
+        {
+          "url": "https://www.mmamania.com/latest-news/491854/controversial-ufc-star-josh-hokit-reacts-to-fury-vs-joshua-dud-offers-to-save-boxings-heavyweight-division",
+          "title": "UFC’s Josh Hokit Offers To ‘Save The Boxing Heavyweight Division’ After Fury Vs. Joshua",
+          "publisher": "MMA Mania",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsrER_gtXcqoNrj12AQlqzp8UxamJjMeMqrweLAHD8TankI2UXrL-ZptNw7ZY"
         }
       ]
     },
     {
-      "query": "oj simpson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T03:40:00Z",
-      "related_news_urls": [
-        "https://www.theroot.com/15-black-true-crime-documentaries-you-need-to-watch-2000139414",
-        "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-        "https://www.the-independent.com/bulletin/news/esptein-files-justice-department-trump-b3100129.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAmEuDcjyB_nXP-q8nP3umVygPYMJodMXGS4GeQUYpxlRIpzbyhvUHSM5H81U",
-      "image_credit": "The Root",
-      "news": [
-        {
-          "url": "https://www.theroot.com/15-black-true-crime-documentaries-you-need-to-watch-2000139414",
-          "title": "15 Black True Crime Documentaries You Need to Watch",
-          "publisher": "The Root",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAmEuDcjyB_nXP-q8nP3umVygPYMJodMXGS4GeQUYpxlRIpzbyhvUHSM5H81U"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-          "title": "These Documents Are Missing From the Epstein Files",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwnE0XPsXMIbE-0TkzgXXZRoi1GQrG2ECDN3P_J2v-EOwTs5QwHYd8pJc0J0U"
-        },
-        {
-          "url": "https://www.the-independent.com/bulletin/news/esptein-files-justice-department-trump-b3100129.html",
-          "title": "DOJ withheld Epstein files involving Trump, Bill Barr, and Steve Bannon, report says",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrxq4CI6lukcvJ3z8Wf0P3oLPVEiTdQMVLwUCU_utNIEiCrJtL6LzCI5_uG8w"
-        }
-      ]
-    },
-    {
-      "query": "knicks",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-13T03:30:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/news/5-things-to-watch-knicks-heat-dec-12-2026",
-        "https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-miami-heat-36418359",
-        "https://www.espn.com/video/clip/_/id/50765392/the-knicks-take-heat-kaseya-center"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFgj9aoDzB3gxhWWM399PeTnIcAdZBWIAVIMNumK9NocF33HlZ_q1rMHG__Fc",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/news/5-things-to-watch-knicks-heat-dec-12-2026",
-          "title": "5 things to watch as Heat host Knicks on ABC",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFgj9aoDzB3gxhWWM399PeTnIcAdZBWIAVIMNumK9NocF33HlZ_q1rMHG__Fc"
-        },
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-miami-heat-36418359",
-          "title": "New York Knicks @ Miami Heat Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXO6ttGWCnn9zOYb1B6oqMrEuSDRuh1NH6CwoZd-x8nT_E8qF-_ajBQIw40TM"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50765392/the-knicks-take-heat-kaseya-center",
-          "title": "The Knicks take on the Heat at Kaseya Center.",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVqvPesTiCqef0bFpw1C8hgzqs0ZScOGkcbU5QyDnXU5oaZ7WWWFMRjkQn82A"
-        }
-      ]
-    },
-    {
-      "query": "lebron james",
+      "query": "robert de niro",
       "approx_searches": "2000+",
-      "published_at": "2026-12-13T03:30:00Z",
+      "published_at": "2026-12-13T04:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50749194/sixers-match-season-low-loss-short-handed-pistons",
-        "https://www.cbssports.com/nba/gametracker/recap/NBA_20261210_DET@PHI/",
-        "https://sports.yahoo.com/nba/article/pistons-star-cade-cunningham-reportedly-expected-to-miss-2-more-weeks-before-knee-injury-is-reevaluated-220230930.html"
+        "https://www.ksdk.com/article/news/entertainment-news/st-louis-area-native-slayyyter-to-perform-on-saturday-night-live/63-5be78e2a-ed11-4b67-8763-21873ff24ff3",
+        "https://pagesix.com/2026/12/12/entertainment/where-to-watch-robert-de-niro-host-saturday-night-live-for-free/",
+        "https://people.com/is-snl-new-tonight-dec-12-what-to-know-eighth-episode-season-52-robert-de-niro-slayyyter-12364387"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5ggHDVe-Sll3JB9Vp6BMo9tsFsM38UEzAFSLEe_KFbNeTPNP_6tnhFpGMhs4",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQev21LJWyPG_Thepmq3TAvx6PZjRUDi8HxKj131Ysxj0cRgSVQEsSxXwr0D9k",
+      "image_credit": "KSDK",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50749194/sixers-match-season-low-loss-short-handed-pistons",
-          "title": "Sixers match season low in loss to short-handed Pistons",
-          "publisher": "ESPN",
+          "url": "https://www.ksdk.com/article/news/entertainment-news/st-louis-area-native-slayyyter-to-perform-on-saturday-night-live/63-5be78e2a-ed11-4b67-8763-21873ff24ff3",
+          "title": "St. Louis-area native Slayyyter to perform on 'Saturday Night Live'",
+          "publisher": "KSDK",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5ggHDVe-Sll3JB9Vp6BMo9tsFsM38UEzAFSLEe_KFbNeTPNP_6tnhFpGMhs4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQev21LJWyPG_Thepmq3TAvx6PZjRUDi8HxKj131Ysxj0cRgSVQEsSxXwr0D9k"
         },
         {
-          "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261210_DET@PHI/",
-          "title": "Detroit Pistons vs. Philadelphia 76ers Live Score and Stats - December 10, 2026 Gametracker",
-          "publisher": "CBS Sports",
+          "url": "https://pagesix.com/2026/12/12/entertainment/where-to-watch-robert-de-niro-host-saturday-night-live-for-free/",
+          "title": "Robert De Niro hosts ‘SNL’ this week—Here’s how to watch for free",
+          "publisher": "Page Six",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn3gWDpSf4_etakwMhcOr2iO6p2N_LyOVmWpmHhWknfDONJX2mmHkMFJl9Cv0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3ca5okDyMampzSO_cS_LqCTm-paHLZrdPAFYO_ilW-VnF8y9rVW-26ZAgQBA"
         },
         {
-          "url": "https://sports.yahoo.com/nba/article/pistons-star-cade-cunningham-reportedly-expected-to-miss-2-more-weeks-before-knee-injury-is-reevaluated-220230930.html",
-          "title": "Pistons star Cade Cunningham reportedly expected to miss 2 more weeks before knee injury is reevaluated",
-          "publisher": "Yahoo Sports",
+          "url": "https://people.com/is-snl-new-tonight-dec-12-what-to-know-eighth-episode-season-52-robert-de-niro-slayyyter-12364387",
+          "title": "Is ‘SNL’ New Tonight, Dec. 12? What to Know About the Eighth Episode of Season 52",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMB9ewsVPi2FB_VyYBdw4txPvOHV2aMg70jQKpnw4uXmT2RibHFWbeDHyseOE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrJrvg4n7tA_U8_9BCStgPH8EFkAmGwAF9umr0CIVqGbJolAgwSTMnLTzCimk"
         }
       ]
     },
     {
-      "query": "flyweight ufc",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-13T03:30:00Z",
+      "query": "mamdani",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T04:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/general/videos/ufc-335-roque-conceicao-post-000859700.html",
-        "https://cwibc.co.id/en/moreira-defeats-rojas-ufc-335",
-        "https://www.ufc.com/video/162557"
+        "https://www.jta.org/2026/12/10/ideas/leener-why-i-skipped-mamdani-hanukkah-party",
+        "https://www.yahoo.com/news/politics/articles/mayor-zohran-mamdani-slammed-blaming-171106851.html",
+        "https://www.timesofisrael.com/a-candle-counting-kerfuffle-lights-up-mamdanis-hanukkah-party/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS41aXx1kk7rRHeKsspN9OO7HvmDZX9XDwtj3P6SBr--zeRtjaHl4qGMGzx2TA",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTySJRk99TlNJljBi8tvh0erliiNmmL6uAVzP_VxRarrbjQmkOXXtWcabeDt8g",
+      "image_credit": "Jewish Telegraphic Agency",
+      "news": [
+        {
+          "url": "https://www.jta.org/2026/12/10/ideas/leener-why-i-skipped-mamdani-hanukkah-party",
+          "title": "My son told me to accept Mamdani’s Hanukkah invite. Here’s why I didn’t.",
+          "publisher": "Jewish Telegraphic Agency",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTySJRk99TlNJljBi8tvh0erliiNmmL6uAVzP_VxRarrbjQmkOXXtWcabeDt8g"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/mayor-zohran-mamdani-slammed-blaming-171106851.html",
+          "title": "Mayor Zohran Mamdani Slammed After Blaming His Speechwriter for Hanukkah Gaffe: ‘Embarrassing’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO0ARi9k1Var5t7fnnWN1LNn88MNksM9cK6F-g0ft9VzlUI4x5W9IhnzUtlqM"
+        },
+        {
+          "url": "https://www.timesofisrael.com/a-candle-counting-kerfuffle-lights-up-mamdanis-hanukkah-party/",
+          "title": "A candle-counting kerfuffle lights up Mamdani’s Hanukkah party",
+          "publisher": "The Times of Israel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpNz73rwkCKy0Uueix7DGpNfphWvGDOhol4zH1IRjMWN3z1kUFkW-yvVmMGu8"
+        }
+      ]
+    },
+    {
+      "query": "usu basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T04:20:00Z",
+      "related_news_urls": [
+        "https://www.deseret.com/sports/2026/12/11/byu-basketball-response-after-utah-state-loss-cal-state-fullerton-matchup-provo/",
+        "https://sports.ksl.com/ncaa/utah-state/nation-on-notice/579495",
+        "https://www.sltrib.com/sports/utah-state-sports/2026/12/10/former-byu-guard-dallin-hall-leads/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAisrgQJ6egs9T4sPjtSJGJ6O39PVCwvlwzXAbwnW2rE85TXNdToqbC2YoUf0",
+      "image_credit": "Deseret News",
+      "news": [
+        {
+          "url": "https://www.deseret.com/sports/2026/12/11/byu-basketball-response-after-utah-state-loss-cal-state-fullerton-matchup-provo/",
+          "title": "How will BYU respond to its deflating loss to Utah State?",
+          "publisher": "Deseret News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAisrgQJ6egs9T4sPjtSJGJ6O39PVCwvlwzXAbwnW2rE85TXNdToqbC2YoUf0"
+        },
+        {
+          "url": "https://sports.ksl.com/ncaa/utah-state/nation-on-notice/579495",
+          "title": "Utah State’s win over BYU shows how dangerous Aggies can be",
+          "publisher": "KSL Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLykP6G-gGlqVMWvzSuHCLr0nGCqO5oxDZ651ctC6BE6RhP7q4PgTCplP1tRQ"
+        },
+        {
+          "url": "https://www.sltrib.com/sports/utah-state-sports/2026/12/10/former-byu-guard-dallin-hall-leads/",
+          "title": "Dallin Hall was booed in his return to Provo. Then he helped Utah State beat BYU.",
+          "publisher": "The Salt Lake Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHoit-JcwvdBtjDnUMcXMus9oiOIxWLy-hwyByDvxf-ciKrdvLkZPEvuKYpBA"
+        }
+      ]
+    },
+    {
+      "query": "lauri markkanen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T04:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/big-surprise-jazz-lakers-injury-062953839.html",
+        "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
+        "https://www.fantasypros.com/nba/news/625185/jaren-jackson-jr-knee-returns-to-practice.php"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReQUdRq41sZW_G6Gn83m-e7Qb4wEZpGOsi16MKquG6hYFE7A7kTsYQ9XcNHZ4",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/general/videos/ufc-335-roque-conceicao-post-000859700.html",
-          "title": "UFC 335: Roque Conceicao post-fight interview",
+          "url": "https://sports.yahoo.com/nba/articles/big-surprise-jazz-lakers-injury-062953839.html",
+          "title": "Big surprise on the Jazz and Lakers injury reports",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS41aXx1kk7rRHeKsspN9OO7HvmDZX9XDwtj3P6SBr--zeRtjaHl4qGMGzx2TA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReQUdRq41sZW_G6Gn83m-e7Qb4wEZpGOsi16MKquG6hYFE7A7kTsYQ9XcNHZ4"
         },
         {
-          "url": "https://cwibc.co.id/en/moreira-defeats-rojas-ufc-335",
-          "title": "Moreira Defeats Rojas by Unanimous Decision at UFC 335",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
+          "title": "Injury Notes: JJJ, Markkanen, Knueppel, Mobley, Sixers, Mavs",
+          "publisher": "Hoops Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV08mK667hyDfq4vC9u2gaN2H9rRjFCUGFkoE2ZoNXAQFM-5ppaRLWCXMwNp8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBGpc56CPLwdLwpS6fUDVmi9PzevnkycW0jljRS9fKVQwhsjYQ74z2rcsmk8k"
         },
         {
-          "url": "https://www.ufc.com/video/162557",
-          "title": "Roque Conceicao Post-Fight Interview | UFC 335",
-          "publisher": "UFC.com",
+          "url": "https://www.fantasypros.com/nba/news/625185/jaren-jackson-jr-knee-returns-to-practice.php",
+          "title": "Jaren Jackson Jr. (knee) returns to practice",
+          "publisher": "FantasyPros",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIiN_wMK1qPIJYMcfMD1Nf-dElAsb3imdP3oD3YE0cQw4eoeUiUvjW8Qu9CcY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_vPz_TXmJ6_Atjxy_aO__a2XNl6GRXS2ZMvrwnVAu5J9b5teEtlNH0ZkQHEg"
         }
       ]
     },
     {
-      "query": "andrew garfield",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-13T03:30:00Z",
+      "query": "killing castro",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T04:10:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66151788/?ref_=nmnw_art_perm",
-        "https://digg.com/entertainment/7827at6d",
-        "https://screenrant.com/avengers-doomsday-miles-morales-spider-man-theory-kevin-feige-response/"
+        "https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html",
+        "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
+        "https://www.fox6now.com/video/fmc-b0q9ceyta2m1m7rg"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTh1_aOrjfp-HRx4juAENCZ0hvwnS2GysBs6b0-xKrkP4CFTT3GElGjrPgbRKk",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66151788/?ref_=nmnw_art_perm",
-          "title": "Spider-Man: No Way Home Star Andrew Garfield Reveals Whether He's In Avengers: Doomsday",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTh1_aOrjfp-HRx4juAENCZ0hvwnS2GysBs6b0-xKrkP4CFTT3GElGjrPgbRKk"
-        },
-        {
-          "url": "https://digg.com/entertainment/7827at6d",
-          "title": "People: Robert De Niro hosts SNL Dec. 12, with Slayyyter on music duty",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXtYLBBPYnB9krfvxnA_ds1GA7XH61KxR4w-HoRV9LOUzAUmtX_2dIl651H0w"
-        },
-        {
-          "url": "https://screenrant.com/avengers-doomsday-miles-morales-spider-man-theory-kevin-feige-response/",
-          "title": "Avengers: Doomsday’s Biggest Spider-Man Mystery Gets An Response From Kevin Feige",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ40w8rTlNm6W30fLkOng-yO9fWvUktJpdjR-k5yQ9HnLuZ0LEmgQ1bs3X8H4w"
-        }
-      ]
-    },
-    {
-      "query": "st john bosco football",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T03:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/high-school-sports/articles/high-school-football-fridays-cif-070149324.html",
-        "https://www.sfchronicle.com/sports/high-school/article/de-la-salle-set-face-st-john-bosco-state-bowl-22570015.php",
-        "https://www.mercurynews.com/2026/12/11/california-high-school-football-state-championships-fridays-scores/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpL0js6xpXX8UYfQui7TKs1NDLSCXz4YBsfpThYb1xdh3zLsXGmmwZmOUI4QA",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/high-school-sports/articles/high-school-football-fridays-cif-070149324.html",
-          "title": "High school football: Friday's CIF state championship scores",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpL0js6xpXX8UYfQui7TKs1NDLSCXz4YBsfpThYb1xdh3zLsXGmmwZmOUI4QA"
-        },
-        {
-          "url": "https://www.sfchronicle.com/sports/high-school/article/de-la-salle-set-face-st-john-bosco-state-bowl-22570015.php",
-          "title": "De La Salle set to battle St. John Bosco once more for state bowl title",
-          "publisher": "San Francisco Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiW4D3wY_oHIuPKmNAO7ZPZmSjRm6MTai3wN4bH5KVyD3sJOMLCbewR8tE3Pw"
-        },
-        {
-          "url": "https://www.mercurynews.com/2026/12/11/california-high-school-football-state-championships-fridays-scores/",
-          "title": "California high school football state championships: Friday’s scores, Saturday’s schedule",
-          "publisher": "The Mercury News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpdjhSYyGMC_exhNzj5-JCKPj_kyfTDskH0xSHJAsRIqBumZsNZOJ5bGEOVIg"
-        }
-      ]
-    },
-    {
-      "query": "sam altman",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T03:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-        "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-        "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTICE5lR_ukkEppqux-b5o1XTaMb9GCt2mzfErhwBrp0oxXmnKnXihQ6SKRuy4",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_MJ3NilxYPGoQWYmjwrsb4qyHSFg0bVf8LWcWzxktS8KTVvzDf7MJHVkDgiY",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-          "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+          "url": "https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html",
+          "title": "‘Killing Castro’ Review: Plotting Against Fidel",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTICE5lR_ukkEppqux-b5o1XTaMb9GCt2mzfErhwBrp0oxXmnKnXihQ6SKRuy4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_MJ3NilxYPGoQWYmjwrsb4qyHSFg0bVf8LWcWzxktS8KTVvzDf7MJHVkDgiY"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-          "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-          "publisher": "CNBC",
+          "url": "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
+          "title": "‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGZqunyOZ6eVKdBFQiaJ0-Y4PLmVTDkh0dKuoCLPiCvScoWZWdjFASlFe5NaA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV_-bd81Eq4n7mSDNLKzno_9_eHn-Nh9oW31heI8c2yob5n3VHPepnLDoDKbc"
         },
         {
-          "url": "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/",
-          "title": "Harry and Meghan among millions whose passport data apparently hacked",
-          "publisher": "CBS News",
+          "url": "https://www.fox6now.com/video/fmc-b0q9ceyta2m1m7rg",
+          "title": "'Killing Castro'; Gino at the Movies",
+          "publisher": "FOX6 News Milwaukee",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWQfFeazWN3p0TdR8J-tm9rO8ivglmSigSNCGbyhcfkEeoLEXON4alKhGLnak"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSro7zxHA6IfcfE779wqqSV2VaGZAaxh_K8fBC_UT6TAhty3IjLXdLLt93OS3c"
         }
       ]
     },
     {
-      "query": "donovan mitchell",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T03:20:00Z",
+      "query": "jalen johnson",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T04:10:00Z",
       "related_news_urls": [
-        "https://bleacherreport.com/articles/25544005-new-cavs-trade-rumors-core-players-available-talks-ahead-2027-nba-deadline",
-        "https://sports.yahoo.com/nba/articles/brian-windhorst-shares-why-almost-075753250.html",
-        "https://basketnews.com/news-261131-report-reveals-what-the-cavs-believe-is-the-main-problem-in-their-team.html"
+        "https://sports.yahoo.com/nba/articles/76ers-dominick-barlow-exits-magic-032901081.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/jalen-johnson-ankle-will-not-return-saturday",
+        "https://www.inquirer.com/sixers/sixers-dominick-barlow-injury-magic-knee-back-20261212.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyZH9ao7tyUZHcQg-J8CSCGUXQ9htuToBADFQe_jhcMxGghWzVbiwPUUNw7f8",
-      "image_credit": "Bleacher Report",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzEJ0AMV-1h-7S-TJzys2ETRDXN_7eH-9sJSHgUmSmH4LLUsTS0N3UzduFK8",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://bleacherreport.com/articles/25544005-new-cavs-trade-rumors-core-players-available-talks-ahead-2027-nba-deadline",
-          "title": "New Cavs Trade Rumors on 'Core Players' Available in Talks Ahead of 2027 NBA Deadline",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyZH9ao7tyUZHcQg-J8CSCGUXQ9htuToBADFQe_jhcMxGghWzVbiwPUUNw7f8"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/brian-windhorst-shares-why-almost-075753250.html",
-          "title": "Brian Windhorst shares why it is almost impossible for the Cavaliers to trade Jarrett Allen: \"You'd have to get a big back\"",
+          "url": "https://sports.yahoo.com/nba/articles/76ers-dominick-barlow-exits-magic-032901081.html",
+          "title": "76ers’ Dominick Barlow exits Magic clash with leg injury",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDUyWAP_IGTsPxAW2FJmxnhC7piwPbVnBOxKU24UhFFloJ8JbQ0yKVX8GQyfI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzEJ0AMV-1h-7S-TJzys2ETRDXN_7eH-9sJSHgUmSmH4LLUsTS0N3UzduFK8"
         },
         {
-          "url": "https://basketnews.com/news-261131-report-reveals-what-the-cavs-believe-is-the-main-problem-in-their-team.html",
-          "title": "Report reveals what the Cavs believe is the main problem in their team",
-          "publisher": "BasketNews.com",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/jalen-johnson-ankle-will-not-return-saturday",
+          "title": "Jalen Johnson (ankle) will not return Saturday",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToyequJLu-c1KJyCn1l842UCrxOWe3mOfemC0_QGOYdfvErGWt1cg9L-4gHmc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJrH4dR9UwQlzeJ97E3NM6Fw3X40M_W-4MzPQuNydWAQ521-DYrVhz6yoYSEM"
+        },
+        {
+          "url": "https://www.inquirer.com/sixers/sixers-dominick-barlow-injury-magic-knee-back-20261212.html",
+          "title": "Dominick Barlow leaves Sixers’ game against the Orlando Magic with an apparent knee injury",
+          "publisher": "Inquirer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXbAd2I4kW5q6ZOurHDJhRB_h-vSYCN0ldMeGuz8eCMDwzEFAWhFmTsrgzM70"
         }
       ]
     },
     {
-      "query": "bobby portis",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T03:20:00Z",
+      "query": "jalen johnson injury",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T04:10:00Z",
       "related_news_urls": [
-        "https://www.couriernews.com/sports/pacers-heat-basketball/image_e0c310d2-7287-5253-97f7-6663a8411859.html",
-        "https://www.corsicanadailysun.com/sports/national_sports/heat-basketball/image_6cd1a5e4-e1f1-55c3-bb18-6ff7a6235cbb.html"
+        "https://basketnews.com/news-261152-what-happened-to-jalen-johnson-hawks-star-suffers-injury-exit-vs-blazers.html",
+        "https://m.dongqiudi.com/en/news/382716",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-08/jalen-johnson-ankle-briefly-exits-vs-boston"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTB73Qp0xjof7-WhL7wVmvbOWqrX1qU66izNnZapx7MSbVkiGm_lKHjGWjfcvo",
-      "image_credit": "Idaho Press",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUEjvdx6LOIlbzC7-lCtJsPwtKP9nveox3sxsCQYQMp8zU5fcWE5K0sJQUWb0",
+      "image_credit": "BasketNews.com",
       "news": [
         {
-          "url": "https://www.couriernews.com/sports/pacers-heat-basketball/image_e0c310d2-7287-5253-97f7-6663a8411859.html",
-          "title": "Pacers Heat Basketball",
-          "publisher": "couriernews.com",
+          "url": "https://basketnews.com/news-261152-what-happened-to-jalen-johnson-hawks-star-suffers-injury-exit-vs-blazers.html",
+          "title": "What happened to Jalen Johnson? Hawks star suffers injury exit vs. Blazers",
+          "publisher": "BasketNews.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiXnCO4Jjz1o8bYcNrY8eVmgilogvMBaMp7t7mIhFyiqUwS0c8UHkMrrczWpg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUEjvdx6LOIlbzC7-lCtJsPwtKP9nveox3sxsCQYQMp8zU5fcWE5K0sJQUWb0"
         },
         {
-          "url": "https://www.corsicanadailysun.com/sports/national_sports/heat-basketball/image_6cd1a5e4-e1f1-55c3-bb18-6ff7a6235cbb.html",
-          "title": "Heat Basketball",
-          "publisher": "Corsicana Daily Sun",
+          "url": "https://m.dongqiudi.com/en/news/382716",
+          "title": "Jalen Johnson Scores 14 as Hawks Fall to Celtics in NBA Cup Semifinal",
+          "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvLjaaoto_Fi6sfbpMaJ3l1KQ1GvXMNBhCS57Te4yGuN57fD5B_7f9pc7nMT8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfw6wDq-Kg_zY13AbyzvBx7j31TlUXT1Ysl0WfWD7AxJ2Q9VqvMqHuSYWvhL4"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-08/jalen-johnson-ankle-briefly-exits-vs-boston",
+          "title": "Jalen Johnson (ankle) briefly exits vs. Boston",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJrH4dR9UwQlzeJ97E3NM6Fw3X40M_W-4MzPQuNydWAQ521-DYrVhz6yoYSEM"
         }
       ]
+    },
+    {
+      "query": "jermall charlo",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T04:10:00Z",
+      "related_news_urls": [
+        "https://boxingnewsonline.net/news/canelo-set-to-face-two-weight-champion/",
+        "https://www.boxingnews24.com/2026/12/turki-alalshikh-digging-into-mothballs-for-canelo-vs-jermall-charlo/",
+        "https://peradaban.id/en/alalshikh-2027-boxing-plans"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWd38_BvDIp44g8vvYk0A3zaFsPIIRH-xTPKQwJ5PJV_fAWO6SC09cFMKCUNk",
+      "image_credit": "Boxing News Online",
+      "news": [
+        {
+          "url": "https://boxingnewsonline.net/news/canelo-set-to-face-two-weight-champion/",
+          "title": "Canelo Alvarez set to face unbeaten two weight world champion in next fight",
+          "publisher": "Boxing News Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWd38_BvDIp44g8vvYk0A3zaFsPIIRH-xTPKQwJ5PJV_fAWO6SC09cFMKCUNk"
+        },
+        {
+          "url": "https://www.boxingnews24.com/2026/12/turki-alalshikh-digging-into-mothballs-for-canelo-vs-jermall-charlo/",
+          "title": "Turki Alalshikh Digging Into Mothballs For Canelo Alvarez Vs. Jermall Charlo",
+          "publisher": "Boxing News 24",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhAe6ecgN7u49HOezyz5t5r7UJmOQihVhqbb27B4bQduk-IcZH6KeMVRPDYUg"
+        },
+        {
+          "url": "https://peradaban.id/en/alalshikh-2027-boxing-plans",
+          "title": "Alalshikh Targets Japan and Mexico for Major 2027 Boxing Bouts",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRP5q-ct1o94oCa30NqR_zGjlEwSC2AxWnouRFdWk4_EpNkMtg874BD19yUxTo"
+        }
+      ]
+    },
+    {
+      "query": "ciryl gane",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T04:00:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
     }
   ]
 }
