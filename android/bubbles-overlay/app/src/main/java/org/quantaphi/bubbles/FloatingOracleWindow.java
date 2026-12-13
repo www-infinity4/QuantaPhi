@@ -190,12 +190,12 @@ final class FloatingOracleWindow {
         }
         LinearLayout page = new LinearLayout(service);
         page.setOrientation(LinearLayout.VERTICAL);
-        page.setPadding(dp(16), dp(14), dp(16), dp(14));
+        page.setPadding(dp(8), dp(8), dp(8), dp(8));
         page.setBackground(shape(BACKGROUND, 22, LINE));
 
         LinearLayout header = new LinearLayout(service);
         header.setGravity(Gravity.CENTER_VERTICAL);
-        TextView title = text("Bubbles", 21, INK);
+        TextView title = text("Bubbles", 16, INK);
         title.setSingleLine(true);
         title.setTypeface(null, Typeface.BOLD);
         header.addView(title, new LinearLayout.LayoutParams(0, -2, 1));
@@ -215,7 +215,10 @@ final class FloatingOracleWindow {
         });
         // Keep a single visible Live button in the chat header. Do not gate it
         // behind Options/Less; microphone consent remains in the live page.
-        header.addView(liveBack);
+        liveBack.setMinWidth(0);
+        liveBack.setMinimumWidth(0);
+        liveBack.setPadding(dp(3), 0, dp(3), 0);
+        header.addView(liveBack, new LinearLayout.LayoutParams(dp(48), dp(44)));
         // This native button directly invokes Android's recording path.
         // No model instruction, synthetic screen tap or hidden Options menu.
         recordToggle = button("● Rec", false);
@@ -250,13 +253,18 @@ final class FloatingOracleWindow {
                 if (status != null) status.setText("Android could not open screen recording approval.");
             }
         });
-        header.addView(recordToggle);
-        Button close = button("✕ Hide", false);
-        close.setMinWidth(dp(72));
+        recordToggle.setMinWidth(0);
+        recordToggle.setMinimumWidth(0);
+        recordToggle.setPadding(dp(3), 0, dp(3), 0);
+        header.addView(recordToggle, new LinearLayout.LayoutParams(dp(62), dp(44)));
+        Button close = button("✕", false);
+        close.setMinWidth(0);
+        close.setMinimumWidth(0);
+        close.setPadding(0, 0, 0, 0);
         close.setMinHeight(dp(48));
         close.setContentDescription("Hide Bubbles chat and keep voice listening");
         close.setOnClickListener(v -> hide());
-        header.addView(close);
+        header.addView(close, new LinearLayout.LayoutParams(dp(44), dp(48)));
         page.addView(header);
 
         status = text("● Listening", 13, Color.rgb(51, 112, 85));
@@ -281,7 +289,7 @@ final class FloatingOracleWindow {
 
         // The APK needs one direct history control even before cloud owner
         // pairing. The website remains the only source of conversation UI.
-        Button history = button("Chats / History", false);
+        Button history = button("☰", false);
         history.setMinHeight(dp(44));
         history.setContentDescription("Open saved Bubbles chat history");
         history.setOnClickListener(v -> {
@@ -291,22 +299,15 @@ final class FloatingOracleWindow {
                 status.setText("Bubbles history will open after the website chat reconnects.");
             }
         });
-        LinearLayout.LayoutParams historySize = new LinearLayout.LayoutParams(-2, dp(44));
-        historySize.gravity = Gravity.CENTER_HORIZONTAL;
-        page.addView(history, historySize);
+        history.setMinWidth(0);
+        history.setMinimumWidth(0);
+        history.setPadding(0, 0, 0, 0);
+        header.addView(history, 1, new LinearLayout.LayoutParams(dp(44), dp(44)));
 
-        // A simple bottom X hides this chat without closing the one native
-        // microphone service or removing the partly docked floating orb.
-        Button bottomClose = button("✕", false);
-        bottomClose.setMinHeight(dp(48));
-        bottomClose.setContentDescription("Hide Bubbles panel; keep floating orb and voice listening");
-        bottomClose.setOnClickListener(v -> hide());
-        LinearLayout.LayoutParams bottomCloseSize = new LinearLayout.LayoutParams(dp(64), dp(48));
-        bottomCloseSize.gravity = Gravity.CENTER_HORIZONTAL;
-        page.addView(bottomClose, bottomCloseSize);
+        // A single header close control leaves the composer and transcript unobstructed.
 
-        int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(24), dp(550));
-        int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .74f), dp(680));
+        int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(12), dp(550));
+        int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .84f), dp(760));
         WindowManager.LayoutParams params = new WindowManager.LayoutParams(
                 width, height, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
                 WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN
