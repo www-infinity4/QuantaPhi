@@ -986,13 +986,14 @@ const assistantWorker = {async fetch(request,env){
    receipt:{status:'failed',reason:'ai_capacity_unavailable',provider:'cloudflare-workers-ai'}},429);
   if(isAiRateLimitError(error)){
    const retryAfterSeconds=providerRetrySeconds(error?.retryAfter);
+   const budgetLimited=error?.code==='application_budget_limited';
    return response(request,{
     ok:false,error:'ai_rate_limited',
-    output:'The model provider is temporarily limiting requests. Bubbles stopped after the limit response'+
+    output:(budgetLimited?'Bubbles reached its configured application inference budget.':'The model provider is temporarily limiting requests.')+' Bubbles stopped after the limit response'+
      (retryAfterSeconds!==undefined?'; retry in '+retryAfterSeconds+' seconds.':'.')+
      ' Your owner sign-in is unchanged.',
     ...(retryAfterSeconds!==undefined?{retryAfterSeconds}:{}),
-    receipt:{status:'failed',reason:'provider_rate_limited',provider:'cloudflare-workers-ai'}
+    receipt:{status:'failed',reason:budgetLimited?'application_budget_limited':'provider_rate_limited',provider:'cloudflare-workers-ai'}
    },429,retryAfterSeconds!==undefined?{'Retry-After':String(retryAfterSeconds)}:{});
   }
   if(error?.code==='owner_inference_unavailable')

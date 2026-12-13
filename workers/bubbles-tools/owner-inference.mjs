@@ -34,6 +34,8 @@ function publicInference(env){
   if(reply.status===429){
    const error=Error('public_text_rate_limited');
    error.status=429;
+   if(reply.reason==='application_budget_limited')error.code='application_budget_limited';
+   if(typeof reply.retryAfter==='string'&&reply.retryAfter.length<=80)error.retryAfter=reply.retryAfter;
    throw error;
   }
   if(reply.status!==200||!reply.result)throw Error('public_text_unavailable');
