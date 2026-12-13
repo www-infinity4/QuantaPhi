@@ -99,6 +99,8 @@ test('runtime inventory reports actual bindings without relying on model guesses
 
 test('empty planning outcomes distinguish failure types without invoking tools',async()=>{
  const cases=[
+  [async()=>{throw Object.assign(Error('private detail'),{status:429,code:'application_budget_limited'})},'planner_application_budget'],
+  [async()=>{throw Object.assign(Error('private detail'),{status:429,code:4006})},'planner_daily_allocation'],
   [async()=>{throw Object.assign(Error('private detail'),{status:429})},'planner_rate_limited'],
   [async()=>{throw Object.assign(Error('private detail'),{status:403})},'planner_denied'],
   [async()=>{throw Error('invalid_schema_read_plan')},'invalid_read_plan'],
