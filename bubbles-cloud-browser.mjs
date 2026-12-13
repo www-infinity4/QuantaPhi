@@ -342,6 +342,17 @@ export function mount({host,ownerHeaders,reveal=false}){
    consumerState('ready',data.queue==='empty'?'Bubbles is ready for approved ChatGPT requests.':'Bubbles received an approved ChatGPT request.');
    if(data.view){show(data.view)}
    if(data.status==='needs_bubbles_reply'&&data.jobId){
+    // The normal eight-second poll is locked during a reply and its receipt.
+    // Report busy without claiming another job or refreshing either grant.
+    let sending=false;
+    const pulse=setInterval(async()=>{
+     if(sending)return;
+     sending=true;
+     try{await bridgeCall('heartbeat',{state:'busy'});}
+     catch{ /* A missed observation never authorizes work. */ }
+     finally{sending=false;}
+    },8000);
+    try{
     let reply;
     try{
      reply=await new Promise(resolve=>{
@@ -355,6 +366,7 @@ export function mount({host,ownerHeaders,reveal=false}){
     await bridgeCall('complete',{id:data.jobId,reply});
     bridgeStatus.textContent=reply.ok?'Bubbles replied to ChatGPT. Receipt stored in Cloudflare.':
      'Bubbles could not answer ChatGPT: '+String(reply.error||'unknown').slice(0,80);
+    }finally{clearInterval(pulse);}
    }else if(data.jobId){
     bridgeStatus.textContent=data.result?.ok?
      'ChatGPT browser request completed. Verified result saved in Cloudflare.':
