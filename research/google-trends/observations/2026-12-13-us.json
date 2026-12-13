@@ -3,293 +3,312 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T02:36:56.098768Z",
+  "checked_at": "2026-12-13T03:01:32.913994Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "espn nba",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-13T02:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
-        "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
-        "https://fox59.com/indiana-news/finding-the-best-seat-at-hinkle-fieldhouse-for-nba-cup/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBITeh9FXVaGbjWVMrDf_1eFwlSPHt3nIWlqVg0lVHHBnGeXO1dX7Cma37Z7I",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
-          "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBITeh9FXVaGbjWVMrDf_1eFwlSPHt3nIWlqVg0lVHHBnGeXO1dX7Cma37Z7I"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
-          "title": "NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN3pkLmWuy4SEsyWMDCMf6Cqv3AhVHyWx9KnAwZt-cCsqLbU4JOjOGNFG5vls"
-        },
-        {
-          "url": "https://fox59.com/indiana-news/finding-the-best-seat-at-hinkle-fieldhouse-for-nba-cup/",
-          "title": "Finding the best seat at Hinkle Fieldhouse for NBA Cup",
-          "publisher": "Fox 59",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOpE2MMmZIzxT9p9lPMWCyHWIX3wbKWyJNs2zk0EC_DWWlNVeOGanhOkvLD6k"
-        }
-      ]
-    },
-    {
-      "query": "suriname",
+      "query": "blueface",
       "approx_searches": "2000+",
-      "published_at": "2026-12-13T02:10:00Z",
+      "published_at": "2026-12-13T02:40:00Z",
       "related_news_urls": [
-        "https://www.surinametimes.com/artikel/meer-dan-300-surinaamse-bedrijven-betrokken-bij-granmorgu",
-        "https://www.surinametimes.com/artikel/kans-op-nog-meer-olievondsten-in-lucratief-blok-58",
-        "https://sun.sr/nieuws/lokaal/themabijeenkomst-over-zwangerschapsafbreking-in-suriname?id=46507"
+        "https://www.yahoo.com/entertainment/celebrity/articles/bluefaces-arrest-allegedly-connected-ableist-163625833.html",
+        "https://beverlypress.com/2026/12/rapper-arrested-in-beverly-hills-after-alleged-assault-at-hotel/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-calls-blueface-good-213716855.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP8-9Zfe95ZZtS_8PbIXm1vaAcg517qeDBFZIVaZ6wfoHqoyDrgvO7EmBEZWQ",
-      "image_credit": "Times of Suriname",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSYmTwDP1eq8dTVC_B9mKkb7_8BBinjx3oDsitTMA6C9LvlhcwQjq4naFkiYQ",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.surinametimes.com/artikel/meer-dan-300-surinaamse-bedrijven-betrokken-bij-granmorgu",
-          "title": "Meer dan 300 Surinaamse bedrijven betrokken bij GranMorgu",
-          "publisher": "Times of Suriname",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/bluefaces-arrest-allegedly-connected-ableist-163625833.html",
+          "title": "Blueface's Arrest Allegedly Connected to Ableist Remark About His Son",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP8-9Zfe95ZZtS_8PbIXm1vaAcg517qeDBFZIVaZ6wfoHqoyDrgvO7EmBEZWQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSYmTwDP1eq8dTVC_B9mKkb7_8BBinjx3oDsitTMA6C9LvlhcwQjq4naFkiYQ"
         },
         {
-          "url": "https://www.surinametimes.com/artikel/kans-op-nog-meer-olievondsten-in-lucratief-blok-58",
-          "title": "Kans op nog meer olievondsten in lucratief Blok 58",
-          "publisher": "Times of Suriname",
+          "url": "https://beverlypress.com/2026/12/rapper-arrested-in-beverly-hills-after-alleged-assault-at-hotel/",
+          "title": "Rapper arrested in Beverly Hills after alleged assault at hotel",
+          "publisher": "Beverly Press & Park Labrea News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWjOfloJDpydnfDGEg1dPsPOnMwsfsLyGIKTzjgODAuzudv85eu2wrUtT6dv8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkMdzX7XlKsQcNq4p3F0B4Y8SwIERuZwMeDHW60Tm8S9lHpXd5Xp4cqseK6EM"
         },
         {
-          "url": "https://sun.sr/nieuws/lokaal/themabijeenkomst-over-zwangerschapsafbreking-in-suriname?id=46507",
-          "title": "Themabijeenkomst over zwangerschapsafbreking in Suriname",
-          "publisher": "Sun News Suriname",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-calls-blueface-good-213716855.html",
+          "title": "Nick Cannon Calls Blueface a 'Good Human Being'",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ggkfT3yawIGp21-uNZZIRd976Kagwl6dTBjSxWx43UT7O7moFh-lkk11jEQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNAWDZhCtvee_VMLi-j-q2DQPUG9SgpDW2VxJ1-I29-8ExBHNVCr13v6-1L_4"
         }
       ]
     },
     {
-      "query": "predators vs kraken",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T02:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nhl/articles/nashville-predators-seattle-kraken-game-210002213.html",
-        "https://www.cbssports.com/nhl/news/shane-wright-matthew-wood-square-off-as-predators-visit-kraken/",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-seattle-kraken-prediction-odds-2026-12-12/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl1ow0Nt1qKZGHHDt5NklLlRGazjlf7s_3Ow76ekOwxup8Pnpdw1J1fuoox6I",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/nashville-predators-seattle-kraken-game-210002213.html",
-          "title": "Nashville Predators at Seattle Kraken: Game Central, How To Watch, Injury Updates",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl1ow0Nt1qKZGHHDt5NklLlRGazjlf7s_3Ow76ekOwxup8Pnpdw1J1fuoox6I"
-        },
-        {
-          "url": "https://www.cbssports.com/nhl/news/shane-wright-matthew-wood-square-off-as-predators-visit-kraken/",
-          "title": "Shane Wright, Matthew Wood square off as Predators visit Kraken",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwhDRgCHSnWE6qnbO8pFZaLoFE_m4de6luhe5N1pT4bgV70ZryMRZOQVvmAvI"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-seattle-kraken-prediction-odds-2026-12-12/",
-          "title": "Nashville Predators vs Seattle Kraken Prediction, Picks & Odds | 12 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF9CohVz3WZ1eDnyahzOT5jUgYlJeeVqv_d93QDYx-LgvgvCh63w8-5qEGdiU"
-        }
-      ]
-    },
-    {
-      "query": "anthony davis",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T02:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
-        "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/",
-        "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-anthony-davis-headlines-a-flood-of-trade-rumors"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
-          "title": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
-        },
-        {
-          "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/",
-          "title": "NBA rumors: Latest on Anthony Davis, Zion Williamson, Evan Mobley, more as trade talks heat up",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlVh7raHkSWYFlpJH2HP_oM-N8JEBPfJrexcyLKLCQPPOosjPccTnYCZKxg7U"
-        },
-        {
-          "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-anthony-davis-headlines-a-flood-of-trade-rumors",
-          "title": "NBA trade rumors 2026-27: Anthony Davis headlines a flood of trade rumors",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTdpQwwvpWOHEmMkouQiIhOjj4hsNRmiN71RBQNEvh0ZHfYBSl-uPwtqFT-aw"
-        }
-      ]
-    },
-    {
-      "query": "canucks vs kings",
+      "query": "carlos prates",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T02:10:00Z",
+      "published_at": "2026-12-13T02:40:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/vancouver-canucks-los-angeles-kings-game-preview-december-12-2026",
-        "https://lakingsinsider.com/2026/12/12/12-12-preview-no-morning-skate-today-byfield-gustafsson-availability-unknown-second-period-shifts-back-to-back/",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/vancouver-canucks-vs-los-angeles-kings-prediction-odds-2026-12-12/"
+        "https://mmasucka.com/news/carlos-prates-maps-out-three-fight-plan-to-beat-michael-morales-become-champion/",
+        "https://www.bjpenn.com/mma-news/ufc/diego-lopes-mulls-over-potential-bmf-fights-against-carlos-prates-and-michael-morales-i-need-to-check-the-weight-class/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA9ugwpwaWWD2PWRIHb-3sv-a527Ly0vBFgh4eJvi5TcnLyzRecOOZKG_f6ao",
+      "image_credit": "MMA Sucka",
       "news": [
         {
-          "url": "https://www.nhl.com/news/vancouver-canucks-los-angeles-kings-game-preview-december-12-2026",
-          "title": "Canucks at Kings projected lineups",
-          "publisher": "NHL.com",
+          "url": "https://mmasucka.com/news/carlos-prates-maps-out-three-fight-plan-to-beat-michael-morales-become-champion/",
+          "title": "Carlos Prates Maps Out Three-Fight Plan After UFC 336",
+          "publisher": "MMA Sucka",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA9ugwpwaWWD2PWRIHb-3sv-a527Ly0vBFgh4eJvi5TcnLyzRecOOZKG_f6ao"
         },
         {
-          "url": "https://lakingsinsider.com/2026/12/12/12-12-preview-no-morning-skate-today-byfield-gustafsson-availability-unknown-second-period-shifts-back-to-back/",
-          "title": "12/12 Preview - No Morning Skate Today + Byfield/Gustafsson Availability Unknown, Second Period Shifts, Back-to-Back",
-          "publisher": "LA Kings Insider",
+          "url": "https://www.bjpenn.com/mma-news/ufc/diego-lopes-mulls-over-potential-bmf-fights-against-carlos-prates-and-michael-morales-i-need-to-check-the-weight-class/",
+          "title": "Diego Lopes mulls over potential BMF fights against Carlos Prates and Michael Morales: \"I need to check the weight class",
+          "publisher": "BJPenn.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z39QmJbB8FsWgZpSqf29vxnb8v-drJ6X_MhnRvUk2qXBzTangS_TgccTQDw"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/vancouver-canucks-vs-los-angeles-kings-prediction-odds-2026-12-12/",
-          "title": "Vancouver Canucks vs Los Angeles Kings Prediction, Picks & Odds | 12 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrl0Hdaeyld-rE4aAuYf4eTf0LdH3BtTsNBmtt3Hn1LMylCWn3OMDQYfZcPro"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSe4e0JsSR-jO6pGaCHo8CbSlfUGUjteYSD25Azx3Q8lAu5ycC81w3Id-K5DCU"
         }
       ]
     },
     {
-      "query": "joe pyfer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T02:10:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/sports/2026/12/rocket-arena-set-to-host-ufc-fight-night.html",
-        "https://www.ufc.com/news/rising-middleweight-clash-between-6-joe-pyfer-and-13-bo-nickal-headlines-ufc-return-cleveland",
-        "https://www.mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9eUFP2G2k6VWOTfSLrLKwZWHvHJ_zeF-ekqTRss0y4GwYcndtMaUihE0rjFs",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/sports/2026/12/rocket-arena-set-to-host-ufc-fight-night.html",
-          "title": "Rocket Arena set to host UFC Fight Night",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9eUFP2G2k6VWOTfSLrLKwZWHvHJ_zeF-ekqTRss0y4GwYcndtMaUihE0rjFs"
-        },
-        {
-          "url": "https://www.ufc.com/news/rising-middleweight-clash-between-6-joe-pyfer-and-13-bo-nickal-headlines-ufc-return-cleveland",
-          "title": "Rising Middleweight Clash Between (#6) Joe Pyfer And (#13) Bo Nickal Headlines UFC Return To Cleveland",
-          "publisher": "UFC.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWpb5-PVJaG0-f4fVS9BPjjvnW7F1MU-oLOp0pVU3iVbtaESKB8gMI-Qa07eM"
-        },
-        {
-          "url": "https://www.mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
-          "title": "Former bantamweight champion’s retirement bout announced for UFC Cleveland",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBszweKfwVqWRD-M7zHCJNsDKGgiwggHhp17lXgFL1gs2SfXktI8ue8-K_LxQ"
-        }
-      ]
-    },
-    {
-      "query": "robert eggers",
+      "query": "matt damon",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T02:10:00Z",
+      "published_at": "2026-12-13T02:40:00Z",
       "related_news_urls": [
-        "https://variety.com/2026/film/news/werwulf-first-reactions-robert-eggers-horror-movie-1236969622/",
-        "https://www.hollywoodreporter.com/movies/movie-news/werwulf-first-reactions-robert-eggers-aaron-taylor-johnson-1236774602/",
-        "https://www.wmagazine.com/fashion/lily-rose-depp-custom-black-chanel-werwulf-premiere"
+        "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
+        "https://www.instyle.com/ben-affleck-surprising-response-matt-damon-odyssey-major-career-news-12364897",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emily-blunt-jokes-matt-damon-091253420.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjwMMaE2w7KRyMnhwWW4EWaVaQhO3qmiA-NoD692kItOEEhWa9hn6ITkYMjcw",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk",
       "image_credit": "Variety",
       "news": [
         {
-          "url": "https://variety.com/2026/film/news/werwulf-first-reactions-robert-eggers-horror-movie-1236969622/",
-          "title": "‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson",
+          "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
+          "title": "Matt Damon, Emily Blunt on The Odyssey, Nolan and 'Devil Wears Prada 3'",
           "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjwMMaE2w7KRyMnhwWW4EWaVaQhO3qmiA-NoD692kItOEEhWa9hn6ITkYMjcw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk"
         },
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-first-reactions-robert-eggers-aaron-taylor-johnson-1236774602/",
-          "title": "Robert Eggers’ ‘Werwulf’: First Reactions",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.instyle.com/ben-affleck-surprising-response-matt-damon-odyssey-major-career-news-12364897",
+          "title": "Ben Affleck Reveals Matt Damon’s Surprising Response to Oydssey Casting",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3pDAMmKJlciW4xOy07Ts6hM0H94nI5qextrptdS0WUhMFFmoZRKfax9oNgPU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLiJZt68-ZEgRLtf6XApD3N_KHlqwfniJRIVnHOkGztE3HdFCnmu2NMKcEwVU"
         },
         {
-          "url": "https://www.wmagazine.com/fashion/lily-rose-depp-custom-black-chanel-werwulf-premiere",
-          "title": "Lily-Rose Depp's Tattered Dress Is Chanel for Goths",
-          "publisher": "W Magazine",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emily-blunt-jokes-matt-damon-091253420.html",
+          "title": "Emily Blunt Jokes That Matt Damon’s Nemesis Jimmy Kimmel Has ‘Terrible Herpes’",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmSXZRg53Q5iMFy7uEt-X_N9U1PuttcLfFsnyOazNIbsO5hAyXq8-tyfn1Fuo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4I_U4BVV5UxLZZZ1juMyzRAeW2n8xY7vP-jIQJ_xCIF3Dqg8kD5OowrgUhg4"
         }
       ]
     },
     {
-      "query": "hawks vs trail blazers",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-13T02:00:00Z",
+      "query": "islam makhachev",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T02:40:00Z",
       "related_news_urls": [
-        "https://www.blazersedge.com/gameday-coverage/119635/portland-trail-blazers-atlanta-hawks-nba-preview-injuries-tv-start-time-damian-lillard-cj-mccollum",
-        "https://www.si.com/betting/hawks-vs-trail-blazers-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
-        "https://sportsbook.fanduel.com/basketball/nba/atlanta-hawks-@-portland-trail-blazers-36418356"
+        "https://sports.yahoo.com/mma/articles/arman-tsarukyan-thought-ufc-going-224756258.html",
+        "https://www.cbssports.com/ufc/news/arman-tsarukyan-ufc-career-was-over-islam-makhachev-late-withdrawal/",
+        "https://www.mmamania.com/latest-news/491767/arman-tsarukyan-shows-joe-rogan-footage-of-life-changing-back-surgery-i-wake-up-and-dont-feel-pain"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIDaQwBLioKqM4yb3rpuzA1mL6RgACHLHP915uljHX0909fl2g_-xvO2MovNI",
-      "image_credit": "Blazer's Edge",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmXJ8k6awVtcsKTnFDYakL49MwJkRzU27DNzAKHBeLv2MkLFE1Ca4V54vkNks",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.blazersedge.com/gameday-coverage/119635/portland-trail-blazers-atlanta-hawks-nba-preview-injuries-tv-start-time-damian-lillard-cj-mccollum",
-          "title": "Blazers vs. Hawks Preview",
-          "publisher": "Blazer's Edge",
+          "url": "https://sports.yahoo.com/mma/articles/arman-tsarukyan-thought-ufc-going-224756258.html",
+          "title": "Arman Tsarukyan Thought UFC Was Going to Cut Him",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIDaQwBLioKqM4yb3rpuzA1mL6RgACHLHP915uljHX0909fl2g_-xvO2MovNI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmXJ8k6awVtcsKTnFDYakL49MwJkRzU27DNzAKHBeLv2MkLFE1Ca4V54vkNks"
         },
         {
-          "url": "https://www.si.com/betting/hawks-vs-trail-blazers-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
-          "title": "Hawks vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.cbssports.com/ufc/news/arman-tsarukyan-ufc-career-was-over-islam-makhachev-late-withdrawal/",
+          "title": "Arman Tsarukyan thought his UFC career was over after late withdrawal against Islam Makhachev",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEMUw2RB3_Cyll1PGF_V_Fz70O2uo8GYu9XcbdRUjeXmpwSjDPGtC7fX5_BAc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSW7Ng3qYGFU1oUuPsZwpbz4PknZ1p6MJAiZmzaMnV4M_ApceBtF2FjumvNgjI"
         },
         {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/atlanta-hawks-@-portland-trail-blazers-36418356",
-          "title": "Atlanta Hawks @ Portland Trail Blazers Odds",
-          "publisher": "FanDuel Sportsbook",
+          "url": "https://www.mmamania.com/latest-news/491767/arman-tsarukyan-shows-joe-rogan-footage-of-life-changing-back-surgery-i-wake-up-and-dont-feel-pain",
+          "title": "Arman Undergoes Life-Changing Back Surgery",
+          "publisher": "MMA Mania",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXO6ttGWCnn9zOYb1B6oqMrEuSDRuh1NH6CwoZd-x8nT_E8qF-_ajBQIw40TM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsHvB7MN7mVkA5QmQBbhJSa_k4a1q1Qqq6JKQP1lXkAgXtvqlrarVpIo77NXk"
         }
       ]
     },
     {
-      "query": "knicks game",
+      "query": "colorado basketball",
       "approx_searches": "2000+",
-      "published_at": "2026-12-13T02:00:00Z",
+      "published_at": "2026-12-13T02:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/odds/_/gameId/401878742",
+        "https://www.espn.com/college-football/game/_/gameId/401934112/youngstown-st-s-dakota-st"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxp-kUGsKA-9AbODovxjJuhIxQzpxKdc_edaWgd7NK30_ntrtDBQnRCa3mJo8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/odds/_/gameId/401878742",
+          "title": "Man City 3-3 Chelsea (Dec 12, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxp-kUGsKA-9AbODovxjJuhIxQzpxKdc_edaWgd7NK30_ntrtDBQnRCa3mJo8"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401934112/youngstown-st-s-dakota-st",
+          "title": "South Dakota State 33-23 Youngstown State (Dec 12, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDpnLnwwc5_9ZtQujacOIxrOMJ5ClKYg79FQ2xE7UPOe-jgRbmzeLjb0BZGtY"
+        }
+      ]
+    },
+    {
+      "query": "ryan conwell",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T02:40:00Z",
+      "related_news_urls": [
+        "https://www.si.com/nba/heat/onsi/where-would-ryan-conwell-go-in-a-2026-nba-redraft-01m9kwa7fkhf",
+        "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
+        "https://sports.yahoo.com/nba/breaking-news/article/cavaliers-suffer-50-point-blowout-vs-heat-as-coach-kenny-atkinsons-seat-becomes-even-hotter-025139983.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5GKDoygfxVHHxSBXxGGWFRb5cdkEA7OMoLtd5w5zKOUfgxYHUx3eSpyl2UAY",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/nba/heat/onsi/where-would-ryan-conwell-go-in-a-2026-nba-redraft-01m9kwa7fkhf",
+          "title": "Where Would Ryan Conwell Go in a 2026 NBA Redraft?",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5GKDoygfxVHHxSBXxGGWFRb5cdkEA7OMoLtd5w5zKOUfgxYHUx3eSpyl2UAY"
+        },
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
+          "title": "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1QV24J1A4PVa0t9rjZpBPlBCSjsBb1L2SgL0__VANowCYdx5Mv9_lA0yR6Nk"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/cavaliers-suffer-50-point-blowout-vs-heat-as-coach-kenny-atkinsons-seat-becomes-even-hotter-025139983.html",
+          "title": "Cavaliers suffer 50-point blowout vs. Heat as coach Kenny Atkinson's seat becomes even hotter",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSST2MxrX9h5AW-fYysrfGQW2SnJNREqbdxMBXIIDQR9tHr1srDh-HH_H6c_u8"
+        }
+      ]
+    },
+    {
+      "query": "light heavyweight ufc",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T02:30:00Z",
+      "related_news_urls": [
+        "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
+        "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/11/chael-sonnen-ufc-335s-alex-pereira-showing-cracks-in-the-armor/93164103007/",
+        "https://www.mmafighting.com/ufc/524987/glorys-antonio-plazibat-likes-alex-pereiras-chances-against-sergei-pavlovich-eyes-boxing-match-with-rico-verhoeven"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQse8iShqKXORVy4MpULCz-xOOuPlU0lZKSJcZ7MObyN-J6oAZvQryfVml7xsU",
+      "image_credit": "UFC.com",
+      "news": [
+        {
+          "url": "https://www.ufc.com/news/alex-pereira-bigger-faster-strong-ufc-335",
+          "title": "Alex Pereira | Bigger, Faster, Stronger",
+          "publisher": "UFC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQse8iShqKXORVy4MpULCz-xOOuPlU0lZKSJcZ7MObyN-J6oAZvQryfVml7xsU"
+        },
+        {
+          "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/11/chael-sonnen-ufc-335s-alex-pereira-showing-cracks-in-the-armor/93164103007/",
+          "title": "Chael Sonnen concerned by Alex Pereira's 'cracks in the armor' before UFC 335",
+          "publisher": "MMA Junkie",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFKsBzAf3g97DP_YG7pSKRAEbPoCrSJ804DP9zqFVAEPU6jhMn0Mz5gytCB1c"
+        },
+        {
+          "url": "https://www.mmafighting.com/ufc/524987/glorys-antonio-plazibat-likes-alex-pereiras-chances-against-sergei-pavlovich-eyes-boxing-match-with-rico-verhoeven",
+          "title": "GLORY’s Antonio Plazibat likes Alex Pereira’s chances against Sergei Pavlovich, eyes boxing match with Rico Verhoeven",
+          "publisher": "MMA Fighting",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC_-OonpvOnpRaHTKnRdQAX6aPBM-YkMYsowcHBtk2q-UsGrhN56qJtYlS9Bo"
+        }
+      ]
+    },
+    {
+      "query": "anthony edwards",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T02:30:00Z",
+      "related_news_urls": [
+        "https://www.peachtreehoops.com/atlanta-hawks-trade-rumors/74114/rumor-roundup-atlanta-hawks-have-their-eye-on-native-atlanta-superstar-anthony-edwards-anthony-davis-karl-anthony-towns",
+        "https://soaringdownsouth.com/edwards-dream-proves-right-mindset-improvement",
+        "https://sportstalkatl.com/nba-insider-dubs-anthony-edwards-the-hawks-dream-trade-target/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR40omXVCq6e3mzx0wNyn7WvXP5WymOMWiyGHs5ppBGN5ebiH-_LybGqCVr_qM",
+      "image_credit": "Peachtree Hoops",
+      "news": [
+        {
+          "url": "https://www.peachtreehoops.com/atlanta-hawks-trade-rumors/74114/rumor-roundup-atlanta-hawks-have-their-eye-on-native-atlanta-superstar-anthony-edwards-anthony-davis-karl-anthony-towns",
+          "title": "Rumor Roundup: Do Hawks have their eye on native Atlanta superstar?",
+          "publisher": "Peachtree Hoops",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR40omXVCq6e3mzx0wNyn7WvXP5WymOMWiyGHs5ppBGN5ebiH-_LybGqCVr_qM"
+        },
+        {
+          "url": "https://soaringdownsouth.com/edwards-dream-proves-right-mindset-improvement",
+          "title": "Anthony Edwards pipe dream proves Hawks have right mindset for improvement",
+          "publisher": "Soaring Down South",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbnAbIljh1DE1eE2JXJdoOvJ7BZg8qFXOWV0-mHKiQQp1ksLYBXZwS0FJZFUs"
+        },
+        {
+          "url": "https://sportstalkatl.com/nba-insider-dubs-anthony-edwards-the-hawks-dream-trade-target/",
+          "title": "NBA insider dubs Anthony Edwards the Hawks dream trade target",
+          "publisher": "SportsTalk ATL",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrT8dxyM6HEU9hsjXxX6UyHTubFgL1x7nm4m90dhFM3vZ8SL13zvGU3WdEWrA"
+        }
+      ]
+    },
+    {
+      "query": "bronny james",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T02:30:00Z",
+      "related_news_urls": [
+        "https://www.silverscreenandroll.com/lakers-news/129947/lakers-news-jj-redick-bronny-james-g-league",
+        "https://bvmsports.com/2026/12/09/jj-redicks-year-3-expectations-for-bronny-james-with-lakers/",
+        "https://lakeshowlife.com/los-angeles-lakers-prove-bronny-james-buried-depth-chart-after-luka-doncic-misses-game"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0pf9E7NTB4o_R4XR1fuTO3nxn8DK2h7rlXbfE2un-vtRdQz1tVi4gOdUAGwM",
+      "image_credit": "Silver Screen and Roll",
+      "news": [
+        {
+          "url": "https://www.silverscreenandroll.com/lakers-news/129947/lakers-news-jj-redick-bronny-james-g-league",
+          "title": "JJ Redick explained what he’s looking for from Bronny James after G League assignment",
+          "publisher": "Silver Screen and Roll",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0pf9E7NTB4o_R4XR1fuTO3nxn8DK2h7rlXbfE2un-vtRdQz1tVi4gOdUAGwM"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/09/jj-redicks-year-3-expectations-for-bronny-james-with-lakers/",
+          "title": "JJ Redick’s Year 3 Expectations for Bronny James With Lakers",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF-aUBZOnoR_kkm0SOKz1ViVPRQrlzTP3khDgHRPtsDEYOdh6zupC9uaQpyZY"
+        },
+        {
+          "url": "https://lakeshowlife.com/los-angeles-lakers-prove-bronny-james-buried-depth-chart-after-luka-doncic-misses-game",
+          "title": "Lakers prove Bronny James is buried on the depth chart after Luka Doncic misses game",
+          "publisher": "Lake Show Life",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV3hI1sQXz7PJ5Sgsz9H_P62bd12-sO46UlH--_wDLVshVISAbMFfG5zWu6KY"
+        }
+      ]
+    },
+    {
+      "query": "ny knicks",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T02:20:00Z",
       "related_news_urls": [
         "https://www.nba.com/news/5-things-to-watch-knicks-heat-dec-12-2026",
         "https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-miami-heat-36418359",
@@ -318,41 +337,6 @@
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVqvPesTiCqef0bFpw1C8hgzqs0ZScOGkcbU5QyDnXU5oaZ7WWWFMRjkQn82A"
-        }
-      ]
-    },
-    {
-      "query": "karl anthony towns",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T02:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50746147/met-gala-2027-magic-johnson-co-chair",
-        "https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html",
-        "https://www.vogue.com/article/2027-met-gala-dress-code-inspired-runway-looks"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPCdoriYdd4CMUNor0bmITK9s2V_MXyTEmIpoc45Thc62r1cxur3F6MFv4nuo",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50746147/met-gala-2027-magic-johnson-co-chair",
-          "title": "Magic Johnson named 2027 Met Gala co-chair, thanks Karl-Anthony Towns",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPCdoriYdd4CMUNor0bmITK9s2V_MXyTEmIpoc45Thc62r1cxur3F6MFv4nuo"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html",
-          "title": "Met Gala Announces Its Dress Code and Co-Chairs",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw8V07y9-ppynARYk36VF7FpSHT-AEhFVFwpHLDGZxp2y4R8U8ekdGj2tWZUI"
-        },
-        {
-          "url": "https://www.vogue.com/article/2027-met-gala-dress-code-inspired-runway-looks",
-          "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary”",
-          "publisher": "Vogue",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKxvDFSm4u7-CB6GkN5yYhG86ye7KdDjMYTaY8QoaR97TTV_ZjLkanYPX16EQ"
         }
       ]
     }
