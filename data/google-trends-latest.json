@@ -3,358 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T17:31:09.216100Z",
+  "checked_at": "2026-12-13T18:01:32.209028Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "bruins vs hurricanes",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T17:10:00Z",
+      "query": "deportivo de la coruna vs athletic bilbao",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T17:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nhl/articles/bruins-vs-hurricanes-prediction-picks-153229208.html",
-        "https://www.nhl.com/hurricanes/news/projected-lineup-december-13-vs-boston",
-        "https://www.stanleycupofchowder.com/gameday-open-threads/59999/public-skate-bruins-vs-hurricanes"
+        "https://www.bbc.com/sport/football/live/c9rkgpj2zl34t",
+        "https://www.espn.com/video/clip/_/id/50769866/bil-nsongo-slots-goal-deportivo-la-coruna",
+        "https://www.marca.com/en/soccer/laliga-ea-sports/deportivo-athletic/2026/12/13/01_0101_20261213_180_174-live.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAN5y-ZI48cqdCh7mJzc9g0jWN_IC23ku2mK9QNn3B-8xvan7mPyirCvBmNfg",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c9rkgpj2zl34t",
+          "title": "Deportivo de A Coruña vs Athletic Club: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50769866/bil-nsongo-slots-goal-deportivo-la-coruna",
+          "title": "Bil Nsongo slots in the goal for Deportivo La Coruña",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxApby-0Hz4VwebL5yp9fXHrjzc1wRt9Y8zoIYpa33iJ38MP24I-ZN8iJe4Dw"
+        },
+        {
+          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/deportivo-athletic/2026/12/13/01_0101_20261213_180_174-live.html",
+          "title": "Deportivo - Athletic LIVE. LALIGA EA Sports latest updates",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
+        }
+      ]
+    },
+    {
+      "query": "kentucky volleyball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T17:40:00Z",
+      "related_news_urls": [
+        "https://www.kentucky.com/sports/article318516628.html",
+        "https://www.usatoday.com/story/sports/college/volleyball/2026/12/13/ncaa-volleyball-kentucky-wisconsin-channel-score-results-highlights--live/93198157007/",
+        "https://www.on3.com/teams/kentucky-wildcats/news/no-1-kentucky-vb-battles-wisconsin-for-regional-final/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHMNxltrt-R6Jw6ymNzmJlOxOevyBur2F6fASON6usXTUklefETHCE5qwvbRI",
+      "image_credit": "Lexington Herald Leader",
+      "news": [
+        {
+          "url": "https://www.kentucky.com/sports/article318516628.html",
+          "title": "Where to watch, how to follow Kentucky-Wisconsin volleyball in the NCAA Tournament",
+          "publisher": "Lexington Herald Leader",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHMNxltrt-R6Jw6ymNzmJlOxOevyBur2F6fASON6usXTUklefETHCE5qwvbRI"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/college/volleyball/2026/12/13/ncaa-volleyball-kentucky-wisconsin-channel-score-results-highlights--live/93198157007/",
+          "title": "Kentucky volleyball vs. Wisconsin live updates: NCAA Tournament score highlights",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKkYDwkaWdAYAev2vIwM0eSmLsIhZZHvW2cDvru63CAG8duRLTKC9XZyeDt6c"
+        },
+        {
+          "url": "https://www.on3.com/teams/kentucky-wildcats/news/no-1-kentucky-vb-battles-wisconsin-for-regional-final/",
+          "title": "No. 1 Kentucky VB battles Wisconsin for regional final",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZP3Wn-C0fG34SbMrIoq5HXekkuI2D87KVh6pGkdkjGwENRSIVpVnpl6Ab1ws"
+        }
+      ]
+    },
+    {
+      "query": "randy moss",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T17:40:00Z",
+      "related_news_urls": [
+        "https://www.bengals.com/news/quick-hits-long-time-bengals-follower-randy-moss-joe-burrrow-jamarr-chase-checks-on-his-guys-former-chief-samaje-perine-s-take-on-sunday-injury-update",
+        "https://bvmsports.com/2026/12/11/randy-moss-praises-bengals-stars-perine-previews-chiefs-game/",
+        "https://www.espn.com/nfl/recap/_/gameId/401873106"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV7-VNUxA70QC-vavEERhlt3p3HAmQj3SpiWKNOQIcbKGGrduOyh910kwDxPg",
+      "image_credit": "Cincinnati Bengals",
+      "news": [
+        {
+          "url": "https://www.bengals.com/news/quick-hits-long-time-bengals-follower-randy-moss-joe-burrrow-jamarr-chase-checks-on-his-guys-former-chief-samaje-perine-s-take-on-sunday-injury-update",
+          "title": "Quick Hits | Long-Time Bengals Follower Randy Moss Checks On His Guys; Former Chief Samaje Perine's Take On Sunday; Injury Update",
+          "publisher": "Cincinnati Bengals",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV7-VNUxA70QC-vavEERhlt3p3HAmQj3SpiWKNOQIcbKGGrduOyh910kwDxPg"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/11/randy-moss-praises-bengals-stars-perine-previews-chiefs-game/",
+          "title": "Randy Moss Praises Bengals Stars; Perine Previews Chiefs Game",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNPoAqrNHY1mWNjb2OjVrr5v9eXWQP8A47RJtn1RVO_yCEiTDeP5yfRYzGuI4"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5987WbNBgdUvir8Ma88LoY6JDqB4iyMork2H3zoAhKD09-_iCbOetFILo1P4"
+        }
+      ]
+    },
+    {
+      "query": "terremoto",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-13T17:30:00Z",
+      "related_news_urls": [
+        "https://www.telemundo52.com/noticias/local/terremoto-cabazon-condado-de-riverside/2927208/",
+        "https://www.lanacion.com.ar/estados-unidos/temblor-en-eeuu-ultimos-reportes-de-sismos-hoy-sabado-12-de-diciembre-nid12122026/",
+        "https://www.elcolombiano.com/colombia/navidad-damnificados-terremoto-colombia-entre-escombros-HC44758593"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTASJnMtCdy0J0tzlxnD2Qpbk6cHZHkSdUnkbEjNOD-dTlfWxga4aOM_STb0U0",
+      "image_credit": "Telemundo 52",
+      "news": [
+        {
+          "url": "https://www.telemundo52.com/noticias/local/terremoto-cabazon-condado-de-riverside/2927208/",
+          "title": "Un terremoto preliminar de magnitud 3.4 sacude cerca de Cabazon",
+          "publisher": "Telemundo 52",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTASJnMtCdy0J0tzlxnD2Qpbk6cHZHkSdUnkbEjNOD-dTlfWxga4aOM_STb0U0"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/estados-unidos/temblor-en-eeuu-ultimos-reportes-de-sismos-hoy-sabado-12-de-diciembre-nid12122026/",
+          "title": "Temblor en EEUU: últimos reportes de sismos hoy sábado 12 de diciembre",
+          "publisher": "La Nación",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3zcc-Y0zTlooPhWr7b_jP_n8lcRluTqIcokZLB0sheaAgpxZSeSguskaVIO0"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/navidad-damnificados-terremoto-colombia-entre-escombros-HC44758593",
+          "title": "“Esta Navidad se ve muy triste”: así viven diciembre los damnificados del terremoto | El Colombiano",
+          "publisher": "El Colombiano",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmadTEVx49cW5JXe6TLKY6vDsBrGb-NuTSelTBTv74-phXX2x29jykLQGu06A"
+        }
+      ]
+    },
+    {
+      "query": "bo bassett",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T17:30:00Z",
+      "related_news_urls": [
+        "https://www.flowrestling.org/articles/16617576-virginia-tech-wrestling-faces-arizona-state-in-ndi-semifinals",
+        "https://hokiesports.com/news/2026/12/12/no-5-hokies-dominant-on-way-to-national-duals-invitational-semifinals",
+        "https://www.newsbreak.com/flosports-331807745/5066495118788-virginia-tech-beats-oklahoma-34-3-advances-to-national-duals-semifinals"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrFpWIWGo-dtvwewcCjW28WWRRDEl4V6h9bQAjLleOv3kpPYbqc8V5Ssq8J8M",
+      "image_credit": "FloWrestling",
+      "news": [
+        {
+          "url": "https://www.flowrestling.org/articles/16617576-virginia-tech-wrestling-faces-arizona-state-in-ndi-semifinals",
+          "title": "Virginia Tech Wrestling Faces Arizona State In NDI Semifinals",
+          "publisher": "FloWrestling",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrFpWIWGo-dtvwewcCjW28WWRRDEl4V6h9bQAjLleOv3kpPYbqc8V5Ssq8J8M"
+        },
+        {
+          "url": "https://hokiesports.com/news/2026/12/12/no-5-hokies-dominant-on-way-to-national-duals-invitational-semifinals",
+          "title": "No. 5 Hokies dominant on way to National Duals Invitational semifinals",
+          "publisher": "Virginia Tech Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfbVuSrXEQBh93s-Q9qvt9B3bW_4dxlC-gqrXAhVnwHxaUpyzIJc-Q7wzT-AQ"
+        },
+        {
+          "url": "https://www.newsbreak.com/flosports-331807745/5066495118788-virginia-tech-beats-oklahoma-34-3-advances-to-national-duals-semifinals",
+          "title": "Virginia Tech Beats Oklahoma 34-3, Advances To National Duals Semifinals",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSifXMr4gEPyGaQzr7hAvbWTPliEUl3RnLg2ektxApHMnIx_6dYtkFhUeSizHg"
+        }
+      ]
+    },
+    {
+      "query": "mt st mary's vs maryland",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T17:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/womens-college-basketball/articles/no-16-maryland-women-basketball-113000031.html",
+        "https://mountathletics.com/news/2026/12/12/womens-basketball-mountaineers-face-off-with-terrapins-in-final-non-conference-tilt.aspx",
+        "https://morganstatebears.com/news/2026/12/10/womens-basketball-morgan-suffers-first-home-loss-falls-to-the-mount-74-67.aspx"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfg5piPQ92zsxWmklCo5Eg04qnYDWxd8RSYPiw2Rbd6zRyZ7SxQptdDE592oI",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nhl/articles/bruins-vs-hurricanes-prediction-picks-153229208.html",
-          "title": "Bruins vs Hurricanes Prediction, Picks, NHL Odds for Sunday, December 13",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-16-maryland-women-basketball-113000031.html",
+          "title": "No. 16 Maryland women’s basketball vs. Mount St. Mary’s preview",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAN5y-ZI48cqdCh7mJzc9g0jWN_IC23ku2mK9QNn3B-8xvan7mPyirCvBmNfg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfg5piPQ92zsxWmklCo5Eg04qnYDWxd8RSYPiw2Rbd6zRyZ7SxQptdDE592oI"
         },
         {
-          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-december-13-vs-boston",
-          "title": "Projected Lineup: December 13 vs. Boston",
-          "publisher": "NHL.com",
+          "url": "https://mountathletics.com/news/2026/12/12/womens-basketball-mountaineers-face-off-with-terrapins-in-final-non-conference-tilt.aspx",
+          "title": "Mountaineers Face Off with Terrapins in Final Non-Conference Tilt",
+          "publisher": "Mount St. Mary's Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWM6dmcmE1hHElUJtaqkYrH-L0boP6ZuoEAwFQ5U53EOqyAkscjYknAzHQdQY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYdgN2YQX4kgzQKVaPVvvrvX4qXnT4B3qA59JH6D18fESNM4b7kRhaXjXaqWw"
         },
         {
-          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/59999/public-skate-bruins-vs-hurricanes",
-          "title": "Public Skate: Bruins vs. Hurricanes",
-          "publisher": "Stanley Cup of Chowder",
+          "url": "https://morganstatebears.com/news/2026/12/10/womens-basketball-morgan-suffers-first-home-loss-falls-to-the-mount-74-67.aspx",
+          "title": "Morgan Suffers First Home Loss; Falls To The Mount, 74-67",
+          "publisher": "Morgan State University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPspQPscG-Vf80T2YO1O0RauSiDIEbvjJfWuOjOcgg6RC1zO3iY02z5RN4sGw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5mryys8gc83nP3_cf-8aX4nnGZF_PfKVrKJnK8eWbGWK42hfBlEPKTSsO4jw"
         }
       ]
     },
     {
-      "query": "julian edelman",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:10:00Z",
+      "query": "taylor swift",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-13T17:20:00Z",
       "related_news_urls": [
-        "https://dawindycity.com/julian-edelman-believes-the-bears-could-eventually-become-the-nfl-s-biggest-villain",
-        "https://www.billboard.com/music/music-news/taylor-swift-travis-kelce-duet-wedding-1236394121/",
-        "https://sports.yahoo.com/nfl/articles/patriots-legend-julian-edelman-terrell-105000893.html"
+        "https://www.wkyc.com/article/entertainment/music/rock-hall/taylor-swift-cleveland-rock-and-roll-hall-of-fame-birthday-celebration/95-9ff0db2e-63b9-4846-8430-0f1fb0c4040d",
+        "https://fox8.com/news/rock-hall-hosts-taylor-swift-scavenger-hunt-in-honor-of-singers-birthday-weekend/",
+        "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwaYSxVK3ImQEBm7fScMtPT1ZxnTF0kS2hNg_YmPJQ6nLirXKzcMZMSv0WN7w",
-      "image_credit": "Da Windy City",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnCuSaQRiaGXhA6cqM_OpRYaeYCOfM13FwPJ5ahj5gACY2RqRoq0z-18WZcpM",
+      "image_credit": "WKYC",
       "news": [
         {
-          "url": "https://dawindycity.com/julian-edelman-believes-the-bears-could-eventually-become-the-nfl-s-biggest-villain",
-          "title": "Julian Edelman believes the Bears could eventually become the NFL's biggest villain",
-          "publisher": "Da Windy City",
+          "url": "https://www.wkyc.com/article/entertainment/music/rock-hall/taylor-swift-cleveland-rock-and-roll-hall-of-fame-birthday-celebration/95-9ff0db2e-63b9-4846-8430-0f1fb0c4040d",
+          "title": "Taylor Swift birthday celebration happening this weekend at Cleveland's Rock & Roll Hall of Fame",
+          "publisher": "WKYC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwaYSxVK3ImQEBm7fScMtPT1ZxnTF0kS2hNg_YmPJQ6nLirXKzcMZMSv0WN7w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnCuSaQRiaGXhA6cqM_OpRYaeYCOfM13FwPJ5ahj5gACY2RqRoq0z-18WZcpM"
         },
         {
-          "url": "https://www.billboard.com/music/music-news/taylor-swift-travis-kelce-duet-wedding-1236394121/",
-          "title": "Taylor Swift & Travis Kelce Sang a Duet at Their Wedding, According to This Guest: ‘I Was So Impressed’",
+          "url": "https://fox8.com/news/rock-hall-hosts-taylor-swift-scavenger-hunt-in-honor-of-singers-birthday-weekend/",
+          "title": "Rock Hall hosts Taylor Swift Scavenger Hunt in honor of singer’s birthday weekend",
+          "publisher": "FOX 8 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw75Nu1vFlukr9nWnumP9qKmXevZbkcyE4LvLVpqMPuzZ3ChgEatcg93vWYGg"
+        },
+        {
+          "url": "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/",
+          "title": "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
           "publisher": "Billboard",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc-9sHKT7k0T1nyT7_z2MHagIgU3S4_3v-P4kb6IsOS_zeCbMDBg2U0aELixI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3EUoEMCeOyQRP_MheJnLQskRc9pp9Y2zW1Y1k6z1wQ_tsowx9ZNoBBpz9C3Y"
+        }
+      ]
+    },
+    {
+      "query": "wcu vs virginia",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T17:20:00Z",
+      "related_news_urls": [
+        "https://virginiasports.com/news/2026/12/12/no-11-virginia-hosts-western-carolina-on-dec-13-at-noon",
+        "https://247sports.com/college/virginia/article/game-preview-uva-cavaliers-mens-basketball-hosting-the-wcu-catamounts-sunday-1213-294255939/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/no-11-virginia-vs-western-113000359.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYAcaboTY_rQf_y1PlDjQvBnKF8J6LTpzzCO2VfjSEfbbRpduGB89HEXs4nHg",
+      "image_credit": "Virginia Sports",
+      "news": [
+        {
+          "url": "https://virginiasports.com/news/2026/12/12/no-11-virginia-hosts-western-carolina-on-dec-13-at-noon",
+          "title": "No. 11 Virginia Hosts Western Carolina in Sunday Matinee",
+          "publisher": "Virginia Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYAcaboTY_rQf_y1PlDjQvBnKF8J6LTpzzCO2VfjSEfbbRpduGB89HEXs4nHg"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/patriots-legend-julian-edelman-terrell-105000893.html",
-          "title": "Patriots Legend Julian Edelman & Terrell Owens Show Off Their Deformed Fingers After Rough NFL Careers",
+          "url": "https://247sports.com/college/virginia/article/game-preview-uva-cavaliers-mens-basketball-hosting-the-wcu-catamounts-sunday-1213-294255939/",
+          "title": "Virginia Basketball Game Preview: Western Carolina University",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDOn15PrEgaLfY8-Buz-axyy77nQhCRpLE6ZxXahrVs4dj_moX_BaccS2Bl3U"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-11-virginia-vs-western-113000359.html",
+          "title": "No. 11 Virginia vs Western Carolina: Game Preview and Final Score Prediction",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4722s7J3AcTnHlsPIwgNcJ2kHSFwqeGvq9vz2u-_nvBWMOHReIHfGMg4hLiA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO5_8dqy7GsjeDugHdhP2gX81lMz3C5L8GsTctZxVy9AKit5bsXsKfPHqfHzE"
         }
       ]
     },
     {
-      "query": "who killed jonbenet",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-13T17:10:00Z",
+      "query": "panthers game today",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T17:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/article/the-mysterious-death-and-enduring-fascination-of-jonbenet-ramsey-215421006.html",
-        "https://people.com/shows-movies-documentaries-about-jonbenet-ramsey-murder-12357770",
-        "https://www.nytimes.com/2026/12/10/arts/television/melissa-mccarthy-clive-owen-jonbenet-ramsey-netflix.html"
+        "https://www.panthers.com/news/week-14-inactives-vs-new-orleans-no-darren-waller-this-week-panther-saints-nfc-south",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/waller-knee-is-inactive-for-week-14-vs-saints",
+        "https://sports.yahoo.com/nfl/articles/panthers-week-14-inactives-2-164151435.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrnABRro-idWq9bj2YY27RDVFffBwlH15fj1RDUhOyXT0ffmrfb8vOkQan5Tg",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjiY0YxWwZa2EmgC3Cn6NdNZQazK4dK6YoXTeKQGOpaCbMvTsWTZyvqVwBbEA",
+      "image_credit": "Carolina Panthers",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/article/the-mysterious-death-and-enduring-fascination-of-jonbenet-ramsey-215421006.html",
-          "title": "The mysterious death and enduring fascination of JonBenét Ramsey",
-          "publisher": "Yahoo",
+          "url": "https://www.panthers.com/news/week-14-inactives-vs-new-orleans-no-darren-waller-this-week-panther-saints-nfc-south",
+          "title": "Week 14 Inactives vs. New Orleans: No Darren Waller this week",
+          "publisher": "Carolina Panthers",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrnABRro-idWq9bj2YY27RDVFffBwlH15fj1RDUhOyXT0ffmrfb8vOkQan5Tg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjiY0YxWwZa2EmgC3Cn6NdNZQazK4dK6YoXTeKQGOpaCbMvTsWTZyvqVwBbEA"
         },
         {
-          "url": "https://people.com/shows-movies-documentaries-about-jonbenet-ramsey-murder-12357770",
-          "title": "8 Shows, Movies and Documentaries That Explore the Mystery of JonBenét Ramsey’s Murder",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaX_1BzvYRpqaCjG3P_dClCb5otw_Xi_pf9i6yBHT7xgDp1zSZGBiL2zLEGN8"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/10/arts/television/melissa-mccarthy-clive-owen-jonbenet-ramsey-netflix.html",
-          "title": "Melissa McCarthy and Clive Owen on Becoming JonBenét Ramsey’s Parents",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXCAV3msQPZUtnBrGC9_MOwErTJRvyrLO8I2Urumxt11rBgAEfV06ACXfinXY"
-        }
-      ]
-    },
-    {
-      "query": "buccaneers vs ravens",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-13T17:00:00Z",
-      "related_news_urls": [
-        "https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026",
-        "https://sports.yahoo.com/nfl/articles/batlimore-ravens-vs-tampa-bay-170625794.html",
-        "https://www.pcmag.com/news/how-to-watch-tampa-bay-buccaneers-vs-baltimore-ravens-game-for-free"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBqWKq7jKQ_a5J3UWYwm9SWkzqtpzCTWxEmhzx4eDWwtDjWRNdZ-eoQ8plX3s",
-      "image_credit": "Baltimore Ravens",
-      "news": [
-        {
-          "url": "https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026",
-          "title": "Everything You Need to Know: Ravens vs. Buccaneers",
-          "publisher": "Baltimore Ravens",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBqWKq7jKQ_a5J3UWYwm9SWkzqtpzCTWxEmhzx4eDWwtDjWRNdZ-eoQ8plX3s"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/batlimore-ravens-vs-tampa-bay-170625794.html",
-          "title": "Batlimore Ravens vs. Tampa Bay Buccaneers game discussion, chat",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo-adPEtyYg4Vb41b4dj-9Dp63u7kluEALQbdC8Tp580Ftd9fqJsa0vqTXeaM"
-        },
-        {
-          "url": "https://www.pcmag.com/news/how-to-watch-tampa-bay-buccaneers-vs-baltimore-ravens-game-for-free",
-          "title": "How to Watch the Tampa Bay Buccaneers vs. Baltimore Ravens NFL Game for Free",
-          "publisher": "PCMag",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd1tYJdcRHgywOig6wgkHmBcEArjKvZW2FpKg4qK40BBOPBI2-Z2tsfQ7-A7E"
-        }
-      ]
-    },
-    {
-      "query": "penn state wrestling",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:00:00Z",
-      "related_news_urls": [
-        "https://gopsusports.com/news/2026/12/12/match-day-penn-state-wrest-vs-west-virginia",
-        "https://www.centredaily.com/sports/college/penn-state-university/psu-wrestling/article318516371.html",
-        "https://wvusports.com/news/2026/12/12/wrestling-no-25-west-virginia-faces-no-1-penn-state-in-ranked-dual"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRASA4PaQfR5ompnuCm8B4mG79Ed1scKBK-FeE2Iok5_OlMv6ySUtAgeQUqcZU",
-      "image_credit": "gopsusports.com",
-      "news": [
-        {
-          "url": "https://gopsusports.com/news/2026/12/12/match-day-penn-state-wrest-vs-west-virginia",
-          "title": "MATCH DAY: Penn State WREST vs. West Virginia",
-          "publisher": "gopsusports.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRASA4PaQfR5ompnuCm8B4mG79Ed1scKBK-FeE2Iok5_OlMv6ySUtAgeQUqcZU"
-        },
-        {
-          "url": "https://www.centredaily.com/sports/college/penn-state-university/psu-wrestling/article318516371.html",
-          "title": "Who will Penn State send out against West Virginia’s top wrestler? Kasak or Pierce?",
-          "publisher": "Centre Daily Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwmkRkCXoukh2dzyY7L1vkZac_6iaZdmGK8K2PmsdT-dJptk6TzgfF1ZdAWoI"
-        },
-        {
-          "url": "https://wvusports.com/news/2026/12/12/wrestling-no-25-west-virginia-faces-no-1-penn-state-in-ranked-dual",
-          "title": "No. 25 West Virginia Faces No. 1 Penn State in Ranked Dual",
-          "publisher": "West Virginia University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoYNT1mvUDLKcZSqrdlNzar8tFLtwzocbslt3tGTBAh29xcMdpXleuYfA2GTs"
-        }
-      ]
-    },
-    {
-      "query": "games today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:00:00Z",
-      "related_news_urls": [
-        "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-chiefs-bengals-bills-packers-more-dec-12",
-        "https://sports.yahoo.com/nfl/articles/chicago-bears-vs-miami-dolphins-170000429.html",
-        "https://www.cbssports.com/prediction/news/bears-vs-dolphins-odds-week-14-nfl-predictions-use-polymarket-promo-code-cbssports-25-bonus/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfdqbPf7Gp4Kt7ADkQIgF_1CIL0K4NX_x3q5nf9zveKxI30FULrjHI5uU2cQs",
-      "image_credit": "FOX Sports",
-      "news": [
-        {
-          "url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-chiefs-bengals-bills-packers-more-dec-12",
-          "title": "How To Bet Today's Best Games: Chiefs-Bengals, Bills-Packers, More — Dec. 12",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfdqbPf7Gp4Kt7ADkQIgF_1CIL0K4NX_x3q5nf9zveKxI30FULrjHI5uU2cQs"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-vs-miami-dolphins-170000429.html",
-          "title": "Chicago Bears Vs. Miami Dolphins: Game Information & Live Chat",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcuDcuB9USXUoYFvGka1LOjSbr_BoHIyq53edV4_lo3hOq8fP-xYsLj1NPzN8"
-        },
-        {
-          "url": "https://www.cbssports.com/prediction/news/bears-vs-dolphins-odds-week-14-nfl-predictions-use-polymarket-promo-code-cbssports-25-bonus/",
-          "title": "Bears vs. Dolphins odds, Week 14 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNe9f7OsE3bgSiQEP10kn0HkXhV9CaOTPjQvEuiE70xRzAN8zi3g5HHwug6XA"
-        }
-      ]
-    },
-    {
-      "query": "kahlil benson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kahlil-benson-a-healthy-scratch-for-chiefs-after-starting-first-12-games",
-        "https://www.arrowheadpride.com/kansas-city-chiefs-news/218994/chiefs-have-good-problem-right-tackle-bengals-matchup",
-        "https://sports.yahoo.com/nfl/articles/chiefs-andy-reid-join-bill-154046204.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5NKwJJ4MEciMkRqf32JgKyH5h8BKXPFgr9I7hSxskmdV_evr8rrK5BJR3spg",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kahlil-benson-a-healthy-scratch-for-chiefs-after-starting-first-12-games",
-          "title": "Kahlil Benson a healthy scratch for Chiefs after starting first 12 games",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/waller-knee-is-inactive-for-week-14-vs-saints",
+          "title": "Waller (knee) is inactive for Week 14 vs Saints",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5NKwJJ4MEciMkRqf32JgKyH5h8BKXPFgr9I7hSxskmdV_evr8rrK5BJR3spg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-WjEz6jezrqZ_4Q3f1mrlqVUF0iYlJIQVEId7vSGSBSsy6ysGaJT_XPQVBuQ"
         },
         {
-          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-news/218994/chiefs-have-good-problem-right-tackle-bengals-matchup",
-          "title": "Chiefs have a ‘good problem’ at right tackle ahead of Bengals matchup",
-          "publisher": "Arrowhead Pride",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQASjdyi_5SQh6N9dQ_OP6nkgUejp4OStrry4kVSasp34s9oHPsElm3wac55Eo"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/chiefs-andy-reid-join-bill-154046204.html",
-          "title": "How Chiefs' Andy Reid can join Bill Belichick, Don Shula in rare NFL history with a Week 14 win",
+          "url": "https://sports.yahoo.com/nfl/articles/panthers-week-14-inactives-2-164151435.html",
+          "title": "Panthers Week 14 inactives: 2 starters out vs. Saints",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQC0F_zD0ax8LG3XWWDg1huWhN-0HX5Tt7BSdtqEehjCmiVKWZoQv5LHI_p5_A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmR8NUdK-q6qiI3U1TCIemSi9KgvRXUzBeqf3-FI2tgYncneuya9ZDg4YBw74"
         }
       ]
     },
     {
-      "query": "fantasy pros",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:00:00Z",
-      "related_news_urls": [
-        "https://nesn.com/boston-celtics/news/why-payton-pritchard-isnt-playing-today-celtics-nets/71d8d608a946b0ac8534664b",
-        "https://sports.yahoo.com/nba/articles/celtics-just-got-more-bad-145506147.html",
-        "https://www.celticsblog.com/boston-celtics-game-previews/152222/boston-celtics-16-8-at-brooklyn-nets-8-15-game-25-12-13-26"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaH36Q5uKDB8sFJQFkf3G3FLYzu06e-OedUdyQUAHalUKT1OxONJP1d1JcFwc",
-      "image_credit": "NESN",
-      "news": [
-        {
-          "url": "https://nesn.com/boston-celtics/news/why-payton-pritchard-isnt-playing-today-celtics-nets/71d8d608a946b0ac8534664b",
-          "title": "Why Payton Pritchard Isn't Playing Today in Celtics vs. Nets",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaH36Q5uKDB8sFJQFkf3G3FLYzu06e-OedUdyQUAHalUKT1OxONJP1d1JcFwc"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/celtics-just-got-more-bad-145506147.html",
-          "title": "Celtics just got more bad injury report news vs. Nets",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm4LvDds9YWKaEdkW2woeigro980ZV1WggUzB9lbtYcSnYM6jAnHFb0xBKCp4"
-        },
-        {
-          "url": "https://www.celticsblog.com/boston-celtics-game-previews/152222/boston-celtics-16-8-at-brooklyn-nets-8-15-game-25-12-13-26",
-          "title": "Boston Celtics (16-8) at Brooklyn Nets (8-15) Game #25 12/13/26",
-          "publisher": "CelticsBlog",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_g-zvd8yJIGh4GraIz7JjCoycVPjHtYk74j4l8mal8rHXvpEBmngGOGmXHCo"
-        }
-      ]
-    },
-    {
-      "query": "amon ra st brown stats",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T17:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-can-be-the-first-player-ever-with-90-catches-in-his-first-six-seasons",
-        "https://sports.yahoo.com/video/will-amon-ra-st-brown-be-the-top-fantasy-receiver-in-week-14-215736580.html",
-        "https://www.rotoballer.com/player-news/amon-ra-st-brown-carries-high-end-upside-in-week-14/2019547"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMcaZi4URBd9fRESKZN3AAO8Ejl2eW64cISRlkwu550pyaMelsUy-8ioIQNpw",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-can-be-the-first-player-ever-with-90-catches-in-his-first-six-seasons",
-          "title": "Amon-Ra St. Brown can be the first player ever with 90 catches in his first six seasons",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMcaZi4URBd9fRESKZN3AAO8Ejl2eW64cISRlkwu550pyaMelsUy-8ioIQNpw"
-        },
-        {
-          "url": "https://sports.yahoo.com/video/will-amon-ra-st-brown-be-the-top-fantasy-receiver-in-week-14-215736580.html",
-          "title": "Will Amon-Ra St. Brown be the top fantasy receiver in Week 14?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHX8akgzEE5Xc_5TNkfGOse8IdQEgdyhqzKUMdoSY38cIPqG1hJXf21pmYiVU"
-        },
-        {
-          "url": "https://www.rotoballer.com/player-news/amon-ra-st-brown-carries-high-end-upside-in-week-14/2019547",
-          "title": "Amon-Ra St. Brown Week 14 Outlook for Fantasy Football (2026)",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3DW-SnQ5GxhJlLhjRf9BuPQLlhs4YuKG8lLa-vX3a_931G45izsO197KX4S8"
-        }
-      ]
-    },
-    {
-      "query": "parma - fiorentina",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T16:50:00Z",
-      "related_news_urls": [
-        "https://www.rainews.it/maratona/2026/12/calcio-serie-a-giornata-15-udinese-frosinone-cagliari-venezia-lecce-sassuolo-como-bologna-risultati-cronaca-aggiornamenti-diretta-highlights-sintesi-video-8106f25b-30e3-48eb-a784-15261838f224.html",
-        "https://www.parmacalcio1913.com/en/main-news/le-parole-di-alberto-gilardino-alla-vigilia-di-parma-fiorentina/",
-        "https://sport.sky.it/calcio/serie-a/2026/12/13/parma-fiorentina-dove-vedere-tv-streaming"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXGiANwXBWS5BAtvNaE_3ypbllRZB-F4nFGPLRkLZiEejtbvVUwR1f_6xhvx4",
-      "image_credit": "RaiNews",
-      "news": [
-        {
-          "url": "https://www.rainews.it/maratona/2026/12/calcio-serie-a-giornata-15-udinese-frosinone-cagliari-venezia-lecce-sassuolo-como-bologna-risultati-cronaca-aggiornamenti-diretta-highlights-sintesi-video-8106f25b-30e3-48eb-a784-15261838f224.html",
-          "title": "Serie A. La Fiorentina cerca gloria (e punti) a Parma",
-          "publisher": "RaiNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXGiANwXBWS5BAtvNaE_3ypbllRZB-F4nFGPLRkLZiEejtbvVUwR1f_6xhvx4"
-        },
-        {
-          "url": "https://www.parmacalcio1913.com/en/main-news/le-parole-di-alberto-gilardino-alla-vigilia-di-parma-fiorentina/",
-          "title": "LE PAROLE DI ALBERTO GILARDINO ALLA VIGILIA DI PARMA-FIORENTINA",
-          "publisher": "www.parmacalcio1913.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP8n8PM72bOlpm96nZhgctLBgVK0OaMafSkzNH3ZiFVsHNoKZdjteuLO7LKhA"
-        },
-        {
-          "url": "https://sport.sky.it/calcio/serie-a/2026/12/13/parma-fiorentina-dove-vedere-tv-streaming",
-          "title": "Parma-Fiorentina, dove vedere la partita in tv: gli orari",
-          "publisher": "Sky Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1BOg-7N3sDMN3nLrVqJ_j7gmzyVjU5A_-v8JMfZLcGtU8VoanJr4gexSQKTo"
-        }
-      ]
+      "query": "jason williams volleyball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T17:20:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
     }
   ]
 }
