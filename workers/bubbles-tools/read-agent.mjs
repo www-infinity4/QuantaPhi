@@ -117,7 +117,8 @@ export async function runReadAgent({question,input='',plan,invoke,now=Date.now,m
   ],tools:readAgentTools.map(t=>({type:'function',function:{name:t.name,description:t.description,parameters:t.inputSchema}})),tool_choice:'auto',max_tokens:600,reasoning_effort:'low'}),Math.min(15000,remaining()));}
   catch(error){
    const status=Number(error?.status??error?.statusCode);
-   stopReason=error?.message==='invalid_schema_read_plan'?'invalid_read_plan':error?.message==='read_agent_timeout'?'planner_timeout':status===429?'planner_rate_limited':status===401||status===403?'planner_denied':'planner_unavailable';
+   stopReason=error?.message==='invalid_schema_read_plan'?'invalid_read_plan':error?.message==='read_agent_timeout'?'planner_timeout':status===429?
+    (error?.code==='application_budget_limited'?'planner_application_budget':Number(error?.code)===4006?'planner_daily_allocation':'planner_rate_limited'):status===401||status===403?'planner_denied':'planner_unavailable';
    break;
   }
   const calls=envelope(result);
