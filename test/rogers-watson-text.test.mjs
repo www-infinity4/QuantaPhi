@@ -35,3 +35,19 @@ test('public chat RPC uses the capped reader with its original message roles and
   assert.equal(calls,2);
  }finally{globalThis.fetch=original;}
 });
+
+test('public broker preserves only the budget reason and retry header',async()=>{
+ const original=globalThis.fetch;
+ let calls=0;
+ globalThis.fetch=async()=>{
+  calls++;
+  return Response.json({ok:false,error:'budget_unavailable',private:'must not propagate'},
+   {status:429,headers:{'Retry-After':'37'}});
+ };
+ try{
+  const reply=await new BubblesText(watson).infer('@cf/openai/gpt-oss-20b',
+   {messages:[{role:'user',content:'Hello'}],max_tokens:650});
+  assert.deepEqual(reply,{status:429,reason:'application_budget_limited',retryAfter:'37'});
+  assert.equal(calls,1);
+ }finally{globalThis.fetch=original;}
+});
