@@ -68,3 +68,27 @@ test('bridge abort is a recoverable message check failure, not raw signal text',
  assert.ok(src.includes("consumerState('retrying','Bubbles message check timed out"));
  assert.ok(src.includes('No message was confirmed'));
 });
+
+test('three busy heartbeats while a reply is pending, no duplicate claim, cleanup after completion',async()=>{
+ const ui=fs.readFileSync('bubbles-cloud-browser.mjs','utf8');
+ const poll=ui.slice(ui.indexOf('async function pollChatGPT()'),ui.indexOf('// The session and owner token remain'));
+ let pulse,respond,cleared=false;
+ const calls=[];
+ const bridge=async(op,data)=>{
+  calls.push(op);
+  if(op==='heartbeat')assert.deepEqual(data,{state:'busy'});
+  return op==='process'?{jobId:'test',status:'needs_bubbles_reply',message:'test'}:{ok:true};
+ };
+ const win={dispatchEvent(e){if(e.type==='bubbles:chatgpt-ready')e.detail.respond(true);else respond=e.detail.respond}};
+ const Event=class{constructor(type,{detail}){Object.assign(this,{type,detail})}};
+ const run=new Function('bridgeCall','window','consumerState','CustomEvent','bridgeStatus','setInterval','clearInterval',
+  'let chatgptApproved=true,bridgePolling=false,state=null;'+poll+';return pollChatGPT;')(
+   bridge,win,()=>{},Event,{},(fn,ms)=>{assert.equal(ms,8000);pulse=fn;return 42},id=>{cleared=id===42});
+ const pending=run();
+ await new Promise(r=>setImmediate(r));
+ for(let i=0;i<3;i++){await run();await pulse();}
+ respond({ok:true});
+ await pending;
+ assert.deepEqual(calls,['process','heartbeat','heartbeat','heartbeat','complete']);
+ assert.equal(cleared,true);
+});
