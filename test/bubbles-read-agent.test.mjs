@@ -74,13 +74,22 @@ test('finished factual readers retain their exact output without a second model 
   assert.doesNotMatch(data.output,/news\.headlines \(complete\)/);
  }finally{globalThis.fetch=original;}
 });
-test('only the dedicated validated JSON Mode object becomes a read plan',async()=>{
+test('dedicated GPT-OSS planner accepts only a bounded validated read plan',async()=>{
  const options={messages:[{role:'user',content:'Read news and weather'}]};
- const model={run:async(name,input)=>{assert.match(name,/llama-3\.3/);assert.equal(input.response_format.type,'json_schema');return {response:{calls:[{name:'news_headlines',arguments:{}}]}};}};
+ const model={run:async(name,input)=>{assert.equal(name,'@cf/openai/gpt-oss-20b');assert.equal(input.messages.length,2);assert.equal(input.tools,undefined);return {response:JSON.stringify({calls:[{name:'news_headlines',arguments:{}}]})};}};
  assert.equal((await planReadSteps(model,options)).tool_calls[0].name,'news_headlines');
- for(const response of ['{"calls":[{"name":"news_headlines","arguments":{}}]}',{calls:[{name:'run_shell',arguments:{}}]},{calls:[],owner:true}]){
-  await assert.rejects(()=>planReadSteps({run:async()=>({response})},options));
+ for(const response of ['text {"calls":[]}', '{"calls":[]} trailing', {calls:[{name:'run_shell',arguments:{}}]},{calls:[],owner:true},' '.repeat(12001)]){
+  await assert.rejects(()=>planReadSteps({run:async()=>({response})},options),/invalid_schema_read_plan/);
  }
+ await assert.rejects(()=>planReadSteps({run:async()=>({response:'{"calls":[]}',tool_calls:[{name:'run_shell'}]})},options),/invalid_schema_read_plan/);
+});
+test('compound reads use the existing public text broker instead of native inference',async()=>{
+ let calls=0;
+ const res=await worker.fetch(new Request('https://bubbles-tools.test/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},body:JSON.stringify({request:'Read news and weather',mcp:true})}),{AI:{run:async()=>assert.fail('native model bypass')},PUBLIC_TEXT:{infer:async(model,options)=>{calls++;assert.equal(model,'@cf/openai/gpt-oss-20b');assert.equal(options.tools,undefined);return {status:429};}}});
+ const d=await res.json();
+ assert.equal(calls,1);
+ assert.equal(d.receipt.status,'failed');
+ assert.equal(d.receipt.stopReason,'planner_rate_limited');
 });
 test('runtime inventory reports actual bindings without relying on model guesses',async()=>{
  const res=await worker.fetch(new Request('https://bubbles-tools.test/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},body:JSON.stringify({request:'What server runtime and tools are you actually using right now?',mcp:true})}),{AI:{run:()=>assert.fail('inventory is not a model guess')}});
