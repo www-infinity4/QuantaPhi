@@ -129,3 +129,16 @@ test('APK scope uses the actual merge parent when the event records an older bas
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('server-only read planner and signed bridge validate but cannot publish an APK', () => {
+  const paths = ['workers/bubbles-tools/worker.mjs', 'workers/bubbles-tools/read-agent.mjs',
+    'workers/bubbles-cloud-browser/server-assist.mjs', 'test/bubbles-read-agent.test.mjs',
+    '.github/scripts/verify-bubbles-apk-update.mjs', 'test/bubbles-apk-update.test.mjs'];
+  assert.equal(apkVerificationMode(paths), 'build-only');
+  assert.equal(verifyBuild(inspect(67), inspect(67), '0.67.0').status, 'build_only');
+  assert.throws(() => verifyUpdate(inspect(67), inspect(67), '0.67.0'), /versionCode/);
+  for (const extra of ['android/bubbles-overlay/app/build.gradle', 'bubbles-native-chat.css',
+    'workers/bubbles-cloud-browser/unknown.mjs']) {
+    assert.equal(apkVerificationMode([...paths, extra]), 'release');
+  }
+});

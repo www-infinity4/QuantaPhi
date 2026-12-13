@@ -646,7 +646,9 @@ async function execute(request,env,body){
  const aliasExplanation=explainUnverifiedAlias(question);
  if(aliasExplanation)return response(request,{ok:true,output:aliasExplanation,receipt:{...receipt,tool:'alias.safety_explanation',status:'complete',executed:false,repositoryActionsVerified:false}});
  if(body.mcp===true&&env.AI&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&needsReadAgent(question)){
+  let emptyReason='planner_unavailable';
   const evidence=await runReadAgent({question,input:clean(body.input,6000),
+   onEmpty:reason=>{emptyReason=reason;},
    plan:options=>planReadSteps(env.AI,options),
    invoke:async step=>{
     const sub={...receipt,id:crypto.randomUUID()};
@@ -663,7 +665,7 @@ async function execute(request,env,body){
    return finishSearchReply(found,()=>gptReply(request,env,clean(body.input,32000)||question,
     {...receipt,...evidence.receipt},evidence,question),15000,question);
   }
-  return response(request,{ok:true,output:'I could not verify all the steps needed for this request. No completed multi-step task is claimed.',answerStatus:'partial',receipt:{...receipt,tool:'agent.read_sequence',status:'failed',steps:[],repositoryActionsVerified:false}});
+  return response(request,{ok:true,output:'I could not verify all the steps needed for this request. No completed multi-step task is claimed.',answerStatus:'partial',receipt:{...receipt,tool:'agent.read_sequence',status:'failed',steps:[],stopReason:emptyReason,repositoryActionsVerified:false}});
  }
  if(/^(?:show|list|check|what are)\b/i.test(question)&&/\bmcp\b/i.test(question)&&/\btools?\b/i.test(question))return response(request,{ok:true,output:'MCP tools available through Bubbles: '+mcpTools.map(t=>t.name).join(', ')+'. These are read-only. Robot Brain owner jobs and GitHub edits still require their separately verified authorization.',receipt:{...receipt,tool:'mcp.catalog',status:'complete',repositoryActionsVerified:false}});
  if(tool==='github.read_commit')return readGithubCommit(request,body,receipt);

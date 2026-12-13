@@ -22,6 +22,10 @@ export function parseApk(badging, signature, sha256) {
 const nonApkPaths = new Set([
   // Remote service and its work log. Neither is packaged in the Android app.
   'workers/bubbles-tools/worker.mjs',
+  // Server-side planning and signed transport, not Android package inputs.
+  'workers/bubbles-tools/read-agent.mjs',
+  'workers/bubbles-cloud-browser/server-assist.mjs',
+  'test/bubbles-read-agent.test.mjs',
   'work/unfinished/TICKET-1907-OWNER-ITERATIONS.md',
   'workers/bubbles-tools/wrangler.toml',
   'workers/bubbles-tools/owner-inference.mjs',
