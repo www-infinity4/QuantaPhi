@@ -3,19 +3,194 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T15:01:29.799062Z",
+  "checked_at": "2026-12-13T15:31:32.988138Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "tyler adams",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T15:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/americans-abroad-tyler-adams-chris-184220773.html",
+        "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
+        "https://www.skysports.com/football/live-blog/13610608/arsenal-vs-bournemouth-live-premier-league-score-updates-news-prediction-line-ups"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPBb2wnhY6fvWQMtiDNsYgpB-GAptt8gFx_rh-t9DYIkjJxinbJEPy4RIY3cw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/americans-abroad-tyler-adams-chris-184220773.html",
+          "title": "Americans Abroad: Tyler Adams and Chris Richards face massive Premier League matches as Christian Pulisic leads AC Milan into clash with Napoli",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPBb2wnhY6fvWQMtiDNsYgpB-GAptt8gFx_rh-t9DYIkjJxinbJEPy4RIY3cw"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
+          "title": "Arsenal vs Bournemouth: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiYK75ZQRiT5CdP32JmwRW1WTVrvNxFAOAxUhgBgEs1E24dAH_7jorelU32A8"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610608/arsenal-vs-bournemouth-live-premier-league-score-updates-news-prediction-line-ups",
+          "title": "Arsenal vs Bournemouth LIVE! Premier League score updates, news, prediction, line-ups",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqMMlDQ-lwuq6mYYZOZMGu2nH7Ac4oLuH_TXqbTUeXSD1zfDT_JH_TRPevSI4"
+        }
+      ]
+    },
+    {
+      "query": "what time do the eagles play today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T15:00:00Z",
+      "related_news_urls": [
+        "https://www.philadelphiaeagles.com/news/game-preview-colts-vs-eagles-six-storylines-to-follow-2026-nfl-week-14-joe-milton-devonta-smith-saquon-barkley-jonathan-taylor",
+        "https://sports.yahoo.com/nfl/articles/eagles-vs-colts-live-updates-143327437.html",
+        "https://www.cbssports.com/betting/news/colts-vs-eagles-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk9FnvrspZWaqgKVn-tkYnrNbLaC5jaPHqGLz_JkENb7i3TQSJwee98KjyIJ4",
+      "image_credit": "Philadelphia Eagles",
+      "news": [
+        {
+          "url": "https://www.philadelphiaeagles.com/news/game-preview-colts-vs-eagles-six-storylines-to-follow-2026-nfl-week-14-joe-milton-devonta-smith-saquon-barkley-jonathan-taylor",
+          "title": "Game Preview vs. Colts: Six storylines to follow",
+          "publisher": "Philadelphia Eagles",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk9FnvrspZWaqgKVn-tkYnrNbLaC5jaPHqGLz_JkENb7i3TQSJwee98KjyIJ4"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-colts-live-updates-143327437.html",
+          "title": "Eagles vs Colts live updates, time, TV channel for NFL Week 14 game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCnqQrNmcaDHf67eEAeXihf6PjQSFZ0Z523hQyIc2QoU-bVgViK8ejKoqViOE"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/colts-vs-eagles-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/",
+          "title": "Colts vs. Eagles odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScFskB4AtUcWfgYx8al0fS4WJnklfc0ICEHGk8EnA5XVwQdLVrPlgkEEyxspc"
+        }
+      ]
+    },
+    {
+      "query": "kusal mendis",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T14:50:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/story/ipl-2027-auction-kusal-mendis-re-enters-auction-after-signing-three-year-psl-deal-with-peshawar-zalmi-1566176",
+        "https://www.indiatoday.in/sports/cricket/story/kusal-mendis-withdraws-ipl-2027-auction-peshawar-zalmi-psl-contract-3060151-2026-12-13",
+        "https://www.geosuper.tv/latest/62012-peshawar-zalmi-retain-kusal-mendis-as-direct-signing-for-psl-12"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzJi8a6DjwZpGKZi66XsZPUBIS5uEFHy1u5bfPlpafAlkYkF77rb_U0hR5n_w",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/story/ipl-2027-auction-kusal-mendis-re-enters-auction-after-signing-three-year-psl-deal-with-peshawar-zalmi-1566176",
+          "title": "Kusal Mendis re-enters IPL 2027 auction despite three-year PSL deal with Zalmi",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzJi8a6DjwZpGKZi66XsZPUBIS5uEFHy1u5bfPlpafAlkYkF77rb_U0hR5n_w"
+        },
+        {
+          "url": "https://www.indiatoday.in/sports/cricket/story/kusal-mendis-withdraws-ipl-2027-auction-peshawar-zalmi-psl-contract-3060151-2026-12-13",
+          "title": "Sri Lanka captain pulls out of IPL auction after record PSL contract",
+          "publisher": "India Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOC0XV-NmG4hYTu7yL8cS7mDM8dVk9NwE-CI0ysFg-BETdT3MXIQ4izxuKAKk"
+        },
+        {
+          "url": "https://www.geosuper.tv/latest/62012-peshawar-zalmi-retain-kusal-mendis-as-direct-signing-for-psl-12",
+          "title": "Peshawar Zalmi retain Kusal Mendis as direct signing for PSL 12",
+          "publisher": "Geo Super",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqjv5BwBesFCtmZ04Skxr9Jx1y6SEogtgUunWxJNH9-KQ0pO59qQaE7CErszk"
+        }
+      ]
+    },
+    {
+      "query": "kyle monangai",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T14:40:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/football/news/bears-salvon-ahmed-looks-headed-for-larger-role-in-week-14/",
+        "https://www.si.com/nfl/bears/onsi/bears-fantasy-football-start-or-sit-week-14-monangai-ahmed-williams-burden-odunze",
+        "https://www.thefantasyfootballers.com/news/652865/kyle-monangai-trending-toward-sunday-start/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLllQBcrOF1AuNQfy4a5zF3OV3kUuiW31JNm-Xv8Zwdj91uSFLIW0jIfu_ig",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/bears-salvon-ahmed-looks-headed-for-larger-role-in-week-14/",
+          "title": "Bears' Salvon Ahmed: Looks headed for larger role in Week 14",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLllQBcrOF1AuNQfy4a5zF3OV3kUuiW31JNm-Xv8Zwdj91uSFLIW0jIfu_ig"
+        },
+        {
+          "url": "https://www.si.com/nfl/bears/onsi/bears-fantasy-football-start-or-sit-week-14-monangai-ahmed-williams-burden-odunze",
+          "title": "Fantasy Football Start or Sit Week 14: Monangai, Ahmed, Williams, Burden, Odunze",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjovOnzc5oNHJiGOgTLYx-NnBrq0V8BSQ8X3iguk1oHveNaVlQEXDSQSZzQ5A"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/652865/kyle-monangai-trending-toward-sunday-start/",
+          "title": "Kyle Monangai Trending toward Sunday start",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSshJKGuvJseeeMsmKzBXxKeBV6-FlNAwkHlE2NfaydS4x3ZIn_TuGvkdQrqyU"
+        }
+      ]
+    },
+    {
+      "query": "james hill",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T14:40:00Z",
+      "related_news_urls": [
+        "https://talksport.com/football/4765189/gabriel-william-saliba-arsenal-bournemouth/",
+        "https://www.dailymail.com/sport/football/article-16363561/Arsenal-vs-Bournemouth-Premier-League-Gunners-look-bounce-six-match-winless-streak-plus-updates-Brighton-vs-Everton-Sunderland-vs-Nottingham-Forest.html",
+        "https://www.caughtoffside.com/2026/12/13/arsenal-pundit-calls-out-defender-bournemouth-equaliser/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr_uLxOL4Aq4u5NbDfsEcclRlSsZ6tr13yf2Q5b_mUbxSE97SIG6X30xeGUEU",
+      "image_credit": "talkSPORT",
+      "news": [
+        {
+          "url": "https://talksport.com/football/4765189/gabriel-william-saliba-arsenal-bournemouth/",
+          "title": "Gabriel’s telling message to William Saliba after ‘rank bad’ defending from Arsenal star",
+          "publisher": "talkSPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr_uLxOL4Aq4u5NbDfsEcclRlSsZ6tr13yf2Q5b_mUbxSE97SIG6X30xeGUEU"
+        },
+        {
+          "url": "https://www.dailymail.com/sport/football/article-16363561/Arsenal-vs-Bournemouth-Premier-League-Gunners-look-bounce-six-match-winless-streak-plus-updates-Brighton-vs-Everton-Sunderland-vs-Nottingham-Forest.html",
+          "title": "Arsenal vs Bournemouth - Premier League LIVE",
+          "publisher": "Daily Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBgswF2qI4SsyMNyUQabbmQJAdlITQqxPXw5YVM5W0vzA95CABKgdTWAYUEpY"
+        },
+        {
+          "url": "https://www.caughtoffside.com/2026/12/13/arsenal-pundit-calls-out-defender-bournemouth-equaliser/",
+          "title": "‘Just fell asleep’: Arsenal pundit calls out defender after Bournemouth equaliser",
+          "publisher": "CaughtOffside",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmCaLq4b3zzEYq2RQVmTxRshw9lgrhraJL_1DehlwnhaeIKQxldInz1skzOTE"
+        }
+      ]
+    },
     {
       "query": "mainz vs freiburg",
       "approx_searches": "200+",
       "published_at": "2026-12-13T14:40:00Z",
       "related_news_urls": [
         "https://www.kicker.de/mainz-gegen-freiburg-2026-bundesliga-5226920/ticker",
-        "https://www.regiotrends.de/de/sport/index.news.573381.html",
-        "https://sportbild.bild.de/fussball/1-bundesliga/mainz-freiburg-im-live-ticker-matanovic-koepft-platziert-in-die-rechte-ecke-1-1-6b1ea67dd86eb1fbaaa190a9"
+        "https://www.zeit.de/news/2026-12/11/nach-operation-kohr-vor-rueckkehr-in-mainzer-kader",
+        "https://www.regiotrends.de/de/sport/index.news.573381.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwWqfrYL-QmoFl7yHFOSxQqpRBjvLABxxB1A1GuuKyW-peoRJetTLUzrro_D0",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBtBdlSjGUvcv-Vz0-dQ21H2JzpRSwordA41hNfcFcnpODTzNwOL24gUawISM",
       "image_credit": "Kicker",
       "news": [
         {
@@ -23,7 +198,14 @@
           "title": "Liveticker | 1. FSV Mainz 05 - SC Freiburg : | 13. Spieltag | Bundesliga 2026/27",
           "publisher": "Kicker",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwWqfrYL-QmoFl7yHFOSxQqpRBjvLABxxB1A1GuuKyW-peoRJetTLUzrro_D0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBtBdlSjGUvcv-Vz0-dQ21H2JzpRSwordA41hNfcFcnpODTzNwOL24gUawISM"
+        },
+        {
+          "url": "https://www.zeit.de/news/2026-12/11/nach-operation-kohr-vor-rueckkehr-in-mainzer-kader",
+          "title": "Bundesliga: Nach Operation: Kohr vor Rückkehr in Mainzer Kader",
+          "publisher": "DIE ZEIT",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlEaaP2CNQZ8qOGXvDew3GsouJia2YTTbhc5qkCqdVGj3P9zgD4_XJyQZAs-w"
         },
         {
           "url": "https://www.regiotrends.de/de/sport/index.news.573381.html",
@@ -31,13 +213,6 @@
           "publisher": "RegioTrends.de",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjSyb0EPLiEpUODXFRZRY8WS5iXa-H_7oxNoix1DCEMnSXaM7JBV9ALYYZeC0"
-        },
-        {
-          "url": "https://sportbild.bild.de/fussball/1-bundesliga/mainz-freiburg-im-live-ticker-matanovic-koepft-platziert-in-die-rechte-ecke-1-1-6b1ea67dd86eb1fbaaa190a9",
-          "title": "Mainz – Freiburg im Live-Ticker: Matanović köpft platziert in die rechte Ecke – 1:1!",
-          "publisher": "Sport Bild",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXNinA74s-9ORL3ltyS54HOH8IqNBIaFh-cmAWN3e6GG0GsXOB0W6vv-j7WoA"
         }
       ]
     },
@@ -46,44 +221,44 @@
       "approx_searches": "200+",
       "published_at": "2026-12-13T14:40:00Z",
       "related_news_urls": [
-        "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
-        "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
-        "https://www.foxnews.com/video/6409528024112"
+        "https://www.nbcnews.com/meet-the-press/video/rahm-emanuel-says-he-s-in-good-company-at-bottom-of-polls-as-he-weighs-2028-bid-full-interview-275190853739",
+        "https://www.nbcnews.com/meet-the-press/video/rahm-emanuel-alexandria-ocasio-cortez-will-of-course-get-his-support-if-she-wins-senate-primary-275189829871",
+        "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlg0ax9JOWWPq7GfSVbtODeM4hssg8q6lkUkT-9xGAJK1n0RQ3P_-XHyJTaHU",
-      "image_credit": "The Washington Post",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD2LN2AqE9VUdeOR2veqa01x2Z3VO2V5Cz3sMgN0zhPonZLDxGZMy1xVLN14w",
+      "image_credit": "NBC News",
       "news": [
+        {
+          "url": "https://www.nbcnews.com/meet-the-press/video/rahm-emanuel-says-he-s-in-good-company-at-bottom-of-polls-as-he-weighs-2028-bid-full-interview-275190853739",
+          "title": "Rahm Emanuel says he’s in ‘good company’ at bottom of polls as he weighs 2028 bid: Full interview",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD2LN2AqE9VUdeOR2veqa01x2Z3VO2V5Cz3sMgN0zhPonZLDxGZMy1xVLN14w"
+        },
+        {
+          "url": "https://www.nbcnews.com/meet-the-press/video/rahm-emanuel-alexandria-ocasio-cortez-will-of-course-get-his-support-if-she-wins-senate-primary-275189829871",
+          "title": "Rahm Emanuel: Alexandria Ocasio-Cortez will ‘of course’ get his support, if she wins senate primary",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi919ZYHzbNX_UqTnmh-h8EQC60-GW_nqhjTMJocIAn0ehASwptqX3ckHgB5U"
+        },
         {
           "url": "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
           "title": "Rahm Emanuel, exploring 2028 bid, announces book on presidential friendship",
           "publisher": "The Washington Post",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlg0ax9JOWWPq7GfSVbtODeM4hssg8q6lkUkT-9xGAJK1n0RQ3P_-XHyJTaHU"
-        },
-        {
-          "url": "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
-          "title": "Emanuel announces book amid 2028 White House speculation",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrKeku1n01ZODdsSESpKZRdR-No-dKnJje7oQOz5w3-9ryX-EqU3qzSrjF3xo"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409528024112",
-          "title": "Rahm Emanuel hints at potential 2028 presidential run",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnlxUxk1goIQ3Jzm3rGFwi5gB7x1Uz0YLE4ti-_RPfTFSEYdiwnaW_-rVKIHc"
         }
       ]
     },
     {
       "query": "deportivo - athletic",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-13T14:30:00Z",
       "related_news_urls": [
         "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html",
-        "https://es-us.noticias.yahoo.com/deportes/depor-athletic-aubameyang-williams-lideran-142500151.html",
-        "https://rtvc.es/rc-deportivo-la-coruna-vs-athletic-club-bilbao-j16-laliga-ea-sports-26-27/"
+        "https://as.com/futbol/primera/alineacion-posible-del-deportivo-ante-el-athletic-en-laliga-ea-sports-f202612-n/",
+        "https://www.laopinioncoruna.es/deportivo/2026/12/13/deportivismo-falta-cita-previa-deportivo-137443888.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7vfLOb-9OGhizUJaaVAsoVuUOwCfpEQG5GBbEyjiczW1YewyNKy2R22c_NHo",
       "image_credit": "Mundo Deportivo",
@@ -96,18 +271,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7vfLOb-9OGhizUJaaVAsoVuUOwCfpEQG5GBbEyjiczW1YewyNKy2R22c_NHo"
         },
         {
-          "url": "https://es-us.noticias.yahoo.com/deportes/depor-athletic-aubameyang-williams-lideran-142500151.html",
-          "title": "🚨 Depor-Athletic. Aubameyang y los Williams lideran los onces en Riazor",
-          "publisher": "Yahoo",
+          "url": "https://as.com/futbol/primera/alineacion-posible-del-deportivo-ante-el-athletic-en-laliga-ea-sports-f202612-n/",
+          "title": "Alineación posible del Deportivo ante el Athletic en LaLiga EA Sports",
+          "publisher": "Diario AS",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr0xtCrOPZdLy8iRHdbbN07bcLsNGb3OtmTIs0wElykWi8dOUf0aAxzifJ0Pk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9Qu_W38kg5rPTnRX0jjmenG4x78a0cldTEgK7SlDsvedHYRjBRtseMaj51ec"
         },
         {
-          "url": "https://rtvc.es/rc-deportivo-la-coruna-vs-athletic-club-bilbao-j16-laliga-ea-sports-26-27/",
-          "title": "RC Deportivo vs Athletic Club Bilbao: horario, alineaciones y minuto a minuto | J16 LaLiga EA Sports",
-          "publisher": "Radio Televisión Canaria",
+          "url": "https://www.laopinioncoruna.es/deportivo/2026/12/13/deportivismo-falta-cita-previa-deportivo-137443888.html",
+          "title": "El deportivismo no falta a su cita en la previa del Deportivo-Athletic",
+          "publisher": "La Opinión A Coruña",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrbhFBCnlyBF2yUAdXis-SftnNODQTImaduDEz4WtmIGCf_dcVYDZXsj04DUw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjrlmFKpknR4GAEMkd_8eLq9Qmi2AW1LsBqlsyU_105Y2tl4Htwq-Kuvd_4ZM"
         }
       ]
     },
@@ -178,181 +353,6 @@
           "publisher": "NJ.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScz5GbbT7G2py9h2AEA0TNElCZa3M0MXx-pXtUJeUkjc682ESnM-7XOcXJnS8"
-        }
-      ]
-    },
-    {
-      "query": "new york jets",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T14:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/broncos-look-improve-3-3-140323673.html",
-        "https://sports.yahoo.com/nfl/articles/4-bold-predictions-broncos-game-140138815.html",
-        "https://www.cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tr9-YyjrLXJRoYXZ2e1i89Nqpe-OfNpyTviIsTpgZxN2uEAghmpTXhJMzH4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/broncos-look-improve-3-3-140323673.html",
-          "title": "Broncos Look To Improve On 3-3 Road Record Against Jets",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tr9-YyjrLXJRoYXZ2e1i89Nqpe-OfNpyTviIsTpgZxN2uEAghmpTXhJMzH4"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/4-bold-predictions-broncos-game-140138815.html",
-          "title": "4 bold predictions for Broncos’ game vs. Jets",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShm4on3ran9iiL2mtCYBRq5YER1U-zVyzeagb0iWDCL6IurH2bxxrBcTIlr1k"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/",
-          "title": "Broncos vs. Jets odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWWteGoFk9ZFQl_t2LUWb0BYq7Blj8VyjPQiJMNbiJoVLtV0Wr2fMKWB1Z7dk"
-        }
-      ]
-    },
-    {
-      "query": "usmnt",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T14:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50761157/steve-cherundolo-usmnt-permanent-coach-jamaica",
-        "https://www.usatoday.com/story/sports/soccer/usmnt/2026/12/13/usmnt-jamaica-lineup-starting-xi-december-2026/93206343007/",
-        "https://ussoccer.com/stories/2026/12/usmnt/coach-steve-cherundolo-december-camp-preview"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLH3ASdMs59APgvgY6l1Cg5083GQjCuFA6coWSGCfMVNF8mqvOOKd1f-2S8II",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50761157/steve-cherundolo-usmnt-permanent-coach-jamaica",
-          "title": "Steve Cherundolo reveals ongoing talks but defers decision on USMNT future",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLH3ASdMs59APgvgY6l1Cg5083GQjCuFA6coWSGCfMVNF8mqvOOKd1f-2S8II"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/soccer/usmnt/2026/12/13/usmnt-jamaica-lineup-starting-xi-december-2026/93206343007/",
-          "title": "USMNT projected lineup vs. Jamaica: Will Cavan Sullivan, Julian Hall start?",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYm6gDsDMxN8WUXyUHGKoDmOcL0Zk0Wb6hBi68up1g-eCz1LpGYHWkh9buDAg"
-        },
-        {
-          "url": "https://ussoccer.com/stories/2026/12/usmnt/coach-steve-cherundolo-december-camp-preview",
-          "title": "USMNT’s Objectives Clear In Final Camp of 2026 Campaign",
-          "publisher": "US Soccer",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVyU4GKzIyeNL3BgW2VTeQsnM9Aj96DSA7fDCuYhq9Z3PIZwQNOs9yJ4D_NgY"
-        }
-      ]
-    },
-    {
-      "query": "putin goals for nato",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T14:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf",
-        "https://www.theaustralian.com.au/world/russias-ukraine-invasion-europe-is-on-brink-of-war-and-nobody-wants-to-admit-it/news-story/04ee819bbaedf9b1b3ca706820dddc73",
-        "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdAWaMFGHPq95uDeaATu0_7t_WKXTIzmVhUb5o1NqeWHWm79394fZ4ZvSKoKY",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf",
-          "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdAWaMFGHPq95uDeaATu0_7t_WKXTIzmVhUb5o1NqeWHWm79394fZ4ZvSKoKY"
-        },
-        {
-          "url": "https://www.theaustralian.com.au/world/russias-ukraine-invasion-europe-is-on-brink-of-war-and-nobody-wants-to-admit-it/news-story/04ee819bbaedf9b1b3ca706820dddc73",
-          "title": "Russia’s Ukraine invasion: Europe is on the brink of war and nobody wants to admit it",
-          "publisher": "The Australian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYfhs-G3h2cIE8JOglrPb6Be__WyqpcpgGw3AH9uTOxhUVSVK1OgUAsoSWqyE"
-        },
-        {
-          "url": "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/",
-          "title": "Russia’s Coming War on Europe",
-          "publisher": "The Atlantic",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYd2AZgaIGmigCrC8vRNeLEs6x2yXjDxbqNiHnF4k7OKtzWBU5eV4Zrc1PqCo"
-        }
-      ]
-    },
-    {
-      "query": "saddam hussein",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T14:10:00Z",
-      "related_news_urls": [
-        "https://www.upi.com/Top_News/2026/12/13/thisday-dec13/6681797138624/",
-        "https://www.smdailyjournal.com/lifestyle/this-day-in-history/article_e2c6288a-0ff9-4d9f-8314-c8291eea74c4.html",
-        "https://sofrep.com/news/we-got-him-operation-red-dawn-23-years-later/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAQz9ZdIloYw7CZta7LwqLpPECxnBZ7YbF6auQ-wISo_1aAbBgVMu3F5FLHMc",
-      "image_credit": "upi",
-      "news": [
-        {
-          "url": "https://www.upi.com/Top_News/2026/12/13/thisday-dec13/6681797138624/",
-          "title": "On This Day: U.S. troops capture Saddam Hussein",
-          "publisher": "upi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAQz9ZdIloYw7CZta7LwqLpPECxnBZ7YbF6auQ-wISo_1aAbBgVMu3F5FLHMc"
-        },
-        {
-          "url": "https://www.smdailyjournal.com/lifestyle/this-day-in-history/article_e2c6288a-0ff9-4d9f-8314-c8291eea74c4.html",
-          "title": "This Day in History",
-          "publisher": "San Mateo Daily Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3SSEimIQDlrvJADwM56RUZuq3frFh7X0vjCh0McEVGiIMn2H6jmb26UVWmCk"
-        },
-        {
-          "url": "https://sofrep.com/news/we-got-him-operation-red-dawn-23-years-later/",
-          "title": "\"We Got Him\": Operation Red Dawn, 23 Years Later",
-          "publisher": "SOFREP",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsyA4qmlwOjTF8aIogBC9_609tiKecCWFh66pDcSf_YEvUgkEF-zM50TNLOW0"
-        }
-      ]
-    },
-    {
-      "query": "jessica lange",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T14:00:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/",
-        "https://people.com/jessica-lange-says-she-was-called-a-dumb-blonde-after-her-movie-debut-12364718",
-        "https://ca.style.yahoo.com/she-over-her-hollywood-veterans-231912487.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-KVTl6KqC9SG7fOkPOXPEel9wtTkcIOChVwDpGvbzRyiDqzK1j-RTmo3rtVM",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/",
-          "title": "Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-KVTl6KqC9SG7fOkPOXPEel9wtTkcIOChVwDpGvbzRyiDqzK1j-RTmo3rtVM"
-        },
-        {
-          "url": "https://people.com/jessica-lange-says-she-was-called-a-dumb-blonde-after-her-movie-debut-12364718",
-          "title": "Jessica Lange Says She Felt ‘Dismissed as a No-Talent Dumb Blonde’ After She Made Movie Debut in ‘70s King Kong",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX-MSoN5yzDM2KJhol3OWXQ-Yh7vkRqewSEr28yyDzsUGgBTSSa8NiMjN1I0E"
-        },
-        {
-          "url": "https://ca.style.yahoo.com/she-over-her-hollywood-veterans-231912487.html",
-          "title": "\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail",
-          "publisher": "Yahoo Lifestyle Canada",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIPOAbIULC0C1eUpPZIUSshzYrfbg-6Y0G7S7umCURdgpPhdWbPAQVWxeyw6g"
         }
       ]
     }
