@@ -130,7 +130,16 @@ async function watsonInference(env,model,options,send=fetch){
     method:"POST",headers:{Authorization:"Bearer "+env.WATSON_READER_KEY,"Content-Type":"application/json"},
     body:JSON.stringify({model,options}),redirect:"error",signal:AbortSignal.timeout(90000)
   });
-  if(!r.ok){const e=Error("watson_reader_http_"+r.status);e.status=r.status;throw e;}
+  if(!r.ok){
+    const e=Error("watson_reader_http_"+r.status);e.status=r.status;
+    if(r.status===429){
+      const retry=r.headers.get("Retry-After");
+      if(typeof retry==="string"&&retry.length<=80)e.retryAfter=retry;
+      // Only an allowlisted broker error is propagated, never its raw payload.
+      try{const body=await r.json();if(body?.error==="budget_unavailable")e.reason="application_budget_limited";}catch{}
+    }
+    throw e;
+  }
   const j=await r.json();
   if(j.ok!==true||j.provider!=="watson"||j.model!==model||!j.result)throw Error("watson_reader_invalid_result");
   return j.result;
@@ -148,7 +157,10 @@ export class BubblesText extends WorkerEntrypoint {
       return {status:200, result};
     } catch (error) {
       // RPC does not preserve custom Error properties across Worker boundaries.
-      return {status:error.status === 429 ? 429 : 502};
+      if(error.status!==429)return {status:502};
+      return {status:429,
+        ...(error.reason==="application_budget_limited"?{reason:error.reason}:{}),
+        ...(typeof error.retryAfter==="string"?{retryAfter:error.retryAfter}:{})};
     }
   }
 }
