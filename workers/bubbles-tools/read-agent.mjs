@@ -1,6 +1,7 @@
 // Bounded server-side read/observe loop. Model output selects registered readers only;
 // it cannot supply credentials, grant owner access, write files or run code.
 import {mcpTools,validateCall} from './mcp.mjs';
+import {compileSemanticReadPlan} from './semantic-read-plan.mjs';
 const object=(properties,required)=>({type:'object',properties,required,additionalProperties:false});
 const string={type:'string'};
 export const readAgentTools=Object.freeze([
@@ -51,12 +52,9 @@ export function validateReadStep(name,args,question,observations=[]){
  if(!schema||!args||typeof args!=='object'||Array.isArray(args)||Object.keys(args).some(k=>!Object.hasOwn(schema.properties,k)))throw Error('invalid_read_step');
  if(mcpTools.some(t=>t.name===name)){
   const step=validateCall(name,args);
-  if(name==='web_search'&&!step.query)throw Error('empty_query');
-  if(name==='weather_current'){
-   // A model must not invent a location from a retrieved page or search result.
-   const city=step.location.split(',')[0].trim().toLowerCase();
-   const words=question.toLowerCase().split(/[^a-z0-9]+/);
-   if(!city||!city.split(/[^a-z0-9]+/).filter(Boolean).every(w=>words.includes(w)))throw Error('ungrounded_location');
+  if(['web_search','weather_current','resonance_calculate'].includes(name)){
+   const plan=compileSemanticReadPlan(question,{tool_calls:[{function:{name,arguments:args}}]});
+   if(plan.status!=='ready')throw Error('ungrounded_read_step');
   }
   return step;
  }
@@ -85,7 +83,7 @@ const bounded=(work,ms)=>{
  return Promise.race([work,new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('read_agent_timeout')),ms)})]).finally(()=>clearTimeout(timer));
 };
 export async function runReadAgent({question,input='',plan,invoke,now=Date.now,maxSteps=4,deadlineMs=60000}){
- const started=now(),observations=[],seen=new Set();let stopReason='round_limit';
+ const started=now(),observations=[],seen=new Set();let stopReason='round_limit',invalidStep=false;
  const remaining=()=>deadlineMs-(now()-started);
  for(let round=0;round<3&&observations.length<maxSteps;round++){
   if(remaining()<=0){stopReason='deadline';break;}
@@ -101,7 +99,7 @@ export async function runReadAgent({question,input='',plan,invoke,now=Date.now,m
   for(const call of calls.slice(0,maxSteps-observations.length)){
    let step;
    try{const raw=call?.function?.arguments??call?.arguments;step=validateReadStep(call?.function?.name||call?.name,typeof raw==='string'?JSON.parse(raw):raw,question,observations);}
-   catch{stopReason='invalid_step';continue;}
+   catch{stopReason='invalid_step';invalidStep=true;continue;}
    const key=JSON.stringify(step);if(seen.has(key)){stopReason='duplicate_step';continue;}
    if(remaining()<=0){stopReason='deadline';break;}
    seen.add(key);progressed=true;
@@ -119,7 +117,7 @@ export async function runReadAgent({question,input='',plan,invoke,now=Date.now,m
    if(typeof s.url==='string'&&s.url.startsWith('https://')&&!sources.some(x=>x.url===s.url))sources.push(s);
   return {tool:String(data?.receipt?.tool||step.name),status:String(data?.receipt?.status||'failed'),output:trim(data?.output,6500),arguments:step};
  });
- const complete=steps.every(s=>s.status==='complete')&&stopReason==='model_finished';
+ const complete=!invalidStep&&steps.every(s=>s.status==='complete')&&stopReason==='model_finished';
  return {ok:true,output:steps.map(s=>s.output).join('\n\n'),sources:sources.slice(0,12),steps,
   answerStatus:complete?'complete':'partial',receipt:{tool:'agent.read_sequence',status:complete?'complete':'partial',steps:steps.map(({tool,status})=>({tool,status})),stopReason,repositoryActionsVerified:false,executed:true}};
 }
