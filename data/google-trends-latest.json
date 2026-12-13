@@ -3,16 +3,86 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T06:42:21.355538Z",
+  "checked_at": "2026-12-13T07:01:41.702026Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "avengers endgame",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-13T06:40:00Z",
+      "related_news_urls": [
+        "https://comicbook.com/movies/news/kevin-feige-explains-the-actual-reason-disney-released-endgame-encore-he-has-a-point/",
+        "https://www.yahoo.com/entertainment/movies/articles/why-avengers-doomsday-fans-think-223651162.html",
+        "https://www.mcgoo.com.au/marvel-does-know-they-messed-up-here-was-wolverine-edited-out-of-endgame/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1T8MAberAxG_CsXkHsO1UvXyzR4PxSoVvMHgqncsdpOVnB8ww8JE1TwnIvec",
+      "image_credit": "ComicBook.com",
+      "news": [
+        {
+          "url": "https://comicbook.com/movies/news/kevin-feige-explains-the-actual-reason-disney-released-endgame-encore-he-has-a-point/",
+          "title": "Kevin Feige Explains the Actual Reason Disney Released Endgame: Encore & He Has a Point",
+          "publisher": "ComicBook.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1T8MAberAxG_CsXkHsO1UvXyzR4PxSoVvMHgqncsdpOVnB8ww8JE1TwnIvec"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/why-avengers-doomsday-fans-think-223651162.html",
+          "title": "Why Avengers: Doomsday Fans Think Deadpool & Wolverine’s Casting Is Happening Tomorrow",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg2gyggG9ZJfPp0l8RjbRaz46AngaDy9_BemWCc2VfbXwswGw9mrRgvEDn2UE"
+        },
+        {
+          "url": "https://www.mcgoo.com.au/marvel-does-know-they-messed-up-here-was-wolverine-edited-out-of-endgame/",
+          "title": "‘Marvel Does Know They Messed Up Here’: Was Wolverine Edited Out of Endgame?",
+          "publisher": "www.mcgoo.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuRt7ttuQMcTX-TWU5KTWg5BsnwEzfu1TNLNJhaz8Ow2powz8IcqtevWUnZaQ"
+        }
+      ]
+    },
+    {
+      "query": "honolulu marathon",
+      "approx_searches": "100+",
+      "published_at": "2026-12-13T06:40:00Z",
+      "related_news_urls": [
+        "https://www.hawaiinewsnow.com/2026/12/11/honolulu-marathon-weekend-brings-road-closures-modified-route-traffic-delays/",
+        "https://www.honolulumagazine.com/weekend-guide-dec-10-16-2026/",
+        "https://www.letsrun.com/news/2026/12/2026-honolulu-marathon-and-kalakaua-merrie-mile-tracking-results-and-live-stream/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqwnN42RvaLHguZTqac2b5GRGhu4ixmw1bhF5hAdobtMWccx3vHH3mdbVkGCs",
+      "image_credit": "Hawaii News Now",
+      "news": [
+        {
+          "url": "https://www.hawaiinewsnow.com/2026/12/11/honolulu-marathon-weekend-brings-road-closures-modified-route-traffic-delays/",
+          "title": "Honolulu Marathon weekend brings road closures, modified route and traffic delays",
+          "publisher": "Hawaii News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqwnN42RvaLHguZTqac2b5GRGhu4ixmw1bhF5hAdobtMWccx3vHH3mdbVkGCs"
+        },
+        {
+          "url": "https://www.honolulumagazine.com/weekend-guide-dec-10-16-2026/",
+          "title": "Your Guide to the Perfect Weekend in Honolulu: Dec. 10–16, 2026",
+          "publisher": "HONOLULU Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9OSXylh0bQeQfV6veMfRBhAYRko7zvmiwbSlslf93bW3BL7n3IPbMzQuIOTQ"
+        },
+        {
+          "url": "https://www.letsrun.com/news/2026/12/2026-honolulu-marathon-and-kalakaua-merrie-mile-tracking-results-and-live-stream/",
+          "title": "2026 Honolulu Marathon and Kalakaua Merrie Mile Tracking, Results and Live Stream",
+          "publisher": "LetsRun.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRotVcXcbDYjlo2GrTAio1QjsaPjICSwe3-diS6CemmCVRQHyZGqIAf2oVlLc4"
+        }
+      ]
+    },
     {
       "query": "james krause",
       "approx_searches": "500+",
       "published_at": "2026-12-13T06:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
-        "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
+        "https://sports.yahoo.com/general/videos/dana-white-reacts-ex-ufc-062204746.html",
         "https://apnews.com/article/ufc-bets-krause-54468b344edffbc0d269e7207191ad08"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcmHO-WMPE9oLE3s-KMoeS8AyHrBuD7wkgzjSoO7UIf8_W9U-5TgaM6slK4mk",
@@ -26,11 +96,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcmHO-WMPE9oLE3s-KMoeS8AyHrBuD7wkgzjSoO7UIf8_W9U-5TgaM6slK4mk"
         },
         {
-          "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f",
-          "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
-          "publisher": "WSJ",
+          "url": "https://sports.yahoo.com/general/videos/dana-white-reacts-ex-ufc-062204746.html",
+          "title": "Dana White reacts to ex-UFC fighters facing charges for fixed fights",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIiW5UEs8rR44-5x3BaNDCOSRuEtYbD44Rpw6jCfVy6iVahRaGiNlJbS1YUYQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtczIs3jNihnE2HEdpaOfCxdT78oybXSPiKGkjYxAT048uNqu7WrTpNxQdROg"
         },
         {
           "url": "https://apnews.com/article/ufc-bets-krause-54468b344edffbc0d269e7207191ad08",
@@ -116,33 +186,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-13T05:50:00Z",
       "related_news_urls": [
-        "https://gameinformer.com/the-game-awards-2026/2026/12/10/doctor-doom-will-finally-be-playable-in-marvel-rivals-in-january",
-        "https://www.yahoo.com/entertainment/movies/articles/doom-president-robert-downey-jr-173622540.html",
-        "https://opencritic.com/news/41380/marvel-gives-thor-an-unexpected-new-look-ahead-of-avengers-doomsday"
+        "https://screenrant.com/chris-hemsworth-thor-mcu-recast-avengers-doomsday-scarlet-witch-fight/",
+        "https://demokratis.co.id/en/thor-odinforce-avengers-doomsday",
+        "https://bleedingcool.com/collectibles/thunder-strikes-with-iron-studios-new-avengers-doomsday-thor-statue-2/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXqQIajEPGOlBKE4_Zyx_k9GIBoI1t462wHaPGdpw2gj1V1XRdhHba45yc02s",
-      "image_credit": "Game Informer",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDmv4AYl8dhByStyodDaRh7wcmu0kh7zT5QLYtjYaEeeQMAvpij8dRYy9qIxc",
+      "image_credit": "ScreenRant",
       "news": [
         {
-          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/doctor-doom-will-finally-be-playable-in-marvel-rivals-in-january",
-          "title": "Doctor Doom Will Finally Be Playable In Marvel Rivals In January",
-          "publisher": "Game Informer",
+          "url": "https://screenrant.com/chris-hemsworth-thor-mcu-recast-avengers-doomsday-scarlet-witch-fight/",
+          "title": "Marvel Studios Officially Recast Chris Hemsworth’s Thor & It Set Up A First For Avengers: Doomsday",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXqQIajEPGOlBKE4_Zyx_k9GIBoI1t462wHaPGdpw2gj1V1XRdhHba45yc02s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDmv4AYl8dhByStyodDaRh7wcmu0kh7zT5QLYtjYaEeeQMAvpij8dRYy9qIxc"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/doom-president-robert-downey-jr-173622540.html",
-          "title": "‘Doom for President’: Robert Downey Jr.’s New Doctor Doom Reveal Has Marvel Fans Going Wild",
-          "publisher": "Yahoo",
+          "url": "https://demokratis.co.id/en/thor-odinforce-avengers-doomsday",
+          "title": "Thor Gains the Odinforce in Avengers Doomsday Trailer",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMeYOun3gN04jDHdp0c-4snZIqWcj1qVNdbbcY2It5jTBJDqyJC_nInwNpp2U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS2gZ6nWnhTfO2fFqh_UFkHJFl3a7wRNWkYvrrAzJEy8H_s9NV6eE9BiMAQxg"
         },
         {
-          "url": "https://opencritic.com/news/41380/marvel-gives-thor-an-unexpected-new-look-ahead-of-avengers-doomsday",
-          "title": "Marvel Gives Thor An Unexpected New Look Ahead Of Avengers: Doomsday",
-          "publisher": "OpenCritic",
+          "url": "https://bleedingcool.com/collectibles/thunder-strikes-with-iron-studios-new-avengers-doomsday-thor-statue-2/",
+          "title": "Thunder Strikes with Iron Studios New Avengers: Doomsday Thor Statue",
+          "publisher": "Bleeding Cool News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwNPcBW2gqhYanpO3sCwdjNz7u0qTKGmE-mNAgzgs5Ei3wKGuXuraP3GoYyxY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQLvtQvrVKMGki3Qg4nMPSKxAZgqzMWEH5GD08L5CkaouB987hpXrld5knIwo"
         }
       ]
     },
@@ -151,13 +221,20 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-13T05:40:00Z",
       "related_news_urls": [
+        "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
         "https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/",
-        "https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/",
-        "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/"
+        "https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiMnw5dHaHIfyS5IOBRVMsgCLisTdwVS-YDGMxOL_NcBBPWujdh_90bGGLio",
-      "image_credit": "The Hollywood Reporter",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt5VerEcAqz1yU68TdtJks59HlRxs6GpGJxUbS0z8yWOS-ZqqdmQZu1tq9eKE",
+      "image_credit": "Deadline",
       "news": [
+        {
+          "url": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
+          "title": "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt5VerEcAqz1yU68TdtJks59HlRxs6GpGJxUbS0z8yWOS-ZqqdmQZu1tq9eKE"
+        },
         {
           "url": "https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/",
           "title": "Mick Jagger Joins Robert De Niro on ‘SNL’ for Virgin Mary Sketch",
@@ -171,13 +248,41 @@
           "publisher": "Variety",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpB-DNzAV0dcCJ5PpGljgCW_plNwpT5ZJrcTgYpW2VSyAy2zJbWN0uIt_xroc"
+        }
+      ]
+    },
+    {
+      "query": "flood watch",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-13T05:30:00Z",
+      "related_news_urls": [
+        "https://www.wesh.com/article/severe-weather-tornadoes-flooding-central-florida-sunday-monday-1797071768/74683410",
+        "https://www.fox35orlando.com/weather/orlando-weekend-forecast-hourly-break-down-severe-weather-starting-sunday",
+        "https://mynews13.com/fl/orlando/news/2026/12/11/heavy-rain-and-severe-threat-return-late-this-weekend"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6uXEBfWgEF3oxTITsA3Znfi_ai2PSGab68a55CtPvwrB4lPB82Rg-XWbspQ0",
+      "image_credit": "WESH",
+      "news": [
+        {
+          "url": "https://www.wesh.com/article/severe-weather-tornadoes-flooding-central-florida-sunday-monday-1797071768/74683410",
+          "title": "﻿﻿El Niño-driven storms bring threat of tornadoes, flooding to Central Florida Sunday into Monday",
+          "publisher": "WESH",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6uXEBfWgEF3oxTITsA3Znfi_ai2PSGab68a55CtPvwrB4lPB82Rg-XWbspQ0"
         },
         {
-          "url": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
-          "title": "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
-          "publisher": "Deadline",
+          "url": "https://www.fox35orlando.com/weather/orlando-weekend-forecast-hourly-break-down-severe-weather-starting-sunday",
+          "title": "Orlando Weekend Forecast: Hourly break down of severe weather starting Sunday",
+          "publisher": "FOX 35 Orlando",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt5VerEcAqz1yU68TdtJks59HlRxs6GpGJxUbS0z8yWOS-ZqqdmQZu1tq9eKE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyKR9ha6RKI-f9Vqo7h4dRUMfM7o0ZNRFkLAGsBA0y2ipGzt9IlFfCyZE-zCo"
+        },
+        {
+          "url": "https://mynews13.com/fl/orlando/news/2026/12/11/heavy-rain-and-severe-threat-return-late-this-weekend",
+          "title": "Heavy rain and severe threat return late this weekend",
+          "publisher": "Spectrum News 13",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlL-9fjZ1-evNtQwpHzS-PretcYSu-l7WlplbwD5QHqe6RhZZOZmEEbtMoCVY"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbJMgXKyG4rSd0ktk_lp-ZM-ZQWMJRXnMfSxlQ4_PhtMH6faP1GBcMszN1fqE"
-        }
-      ]
-    },
-    {
-      "query": "bill cosby",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T05:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/nbc100-tactfully-crops-bill-cosby-171132913.html",
-        "https://cwibc.co.id/en/nbc-cosby-anniversary-tribute-photo",
-        "https://www.nacionale.com/en/articles/was-bill-cosby-cropped-out-of-nbc100-cosby-show-tribute-photo-why"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfIrITJbznA9zNrJDia2RSo6uf7f8A35IVzyIHgfEw-70t52PxaGkn5Di0Ft0",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/nbc100-tactfully-crops-bill-cosby-171132913.html",
-          "title": "NBC100 tactfully crops out Bill Cosby while still honoring “The Cosby Show”",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfIrITJbznA9zNrJDia2RSo6uf7f8A35IVzyIHgfEw-70t52PxaGkn5Di0Ft0"
-        },
-        {
-          "url": "https://cwibc.co.id/en/nbc-cosby-anniversary-tribute-photo",
-          "title": "NBC Omits Bill Cosby From 100th Anniversary Tribute Photo",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqD3nE2e8CHD-9Vds_E_fLoSC4Z-tXGQa5lYEsb76NT_WPp-JBSXkQkcpX0tw"
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/was-bill-cosby-cropped-out-of-nbc100-cosby-show-tribute-photo-why",
-          "title": "Was Bill Cosby cropped out of NBC100? Yes: The Cosby Show was honored without him, and NBC hasn't said why",
-          "publisher": "Nacionale",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeWTgJK59tSWQk63nOwuRCtxybJhCLTv1bTfuyt9zmtcq2qDnC4_TMl2ZPEpc"
-        }
-      ]
-    },
-    {
-      "query": "hawaii basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T05:10:00Z",
-      "related_news_urls": [
-        "https://hawaiiathletics.com/news/2026/12/11/mens-basketball-continues-homestand-with-saturday-contest.aspx",
-        "https://www.sportsgambler.com/betting-tips/basketball/southeastern-louisiana-lions-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-12/",
-        "https://www.bleachernation.com/how-to-watch/2026/12/12/how-to-watch-hawaii-rainbow-warriors-vs-se-louisiana-lions-live-stream-or-on-tv/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlA_PX1dXIyTwQmMv1FLe0g93rigBJzi6QHpQj_CyG3k2mQXFB8ofbu73sUU0",
-      "image_credit": "Hawaii athletics",
-      "news": [
-        {
-          "url": "https://hawaiiathletics.com/news/2026/12/11/mens-basketball-continues-homestand-with-saturday-contest.aspx",
-          "title": "Men's Basketball Continues Homestand With Saturday Contest",
-          "publisher": "Hawaii athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlA_PX1dXIyTwQmMv1FLe0g93rigBJzi6QHpQj_CyG3k2mQXFB8ofbu73sUU0"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/southeastern-louisiana-lions-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-12/",
-          "title": "Southeastern Louisiana vs Hawaii Prediction, Picks & Odds | 12 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
-        },
-        {
-          "url": "https://www.bleachernation.com/how-to-watch/2026/12/12/how-to-watch-hawaii-rainbow-warriors-vs-se-louisiana-lions-live-stream-or-on-tv/",
-          "title": "How to Watch Hawaii Rainbow Warriors vs. SE Louisiana Lions: Live Stream or on TV",
-          "publisher": "Bleacher Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoaHPK_vbPA7r_2ckYtTflSSJqU0z60HS2GMTjrTK73klpw8tGlRGNZeYbwOs"
-        }
-      ]
-    },
-    {
-      "query": "whitecaps",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-13T05:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50766182/vancouver-whitecaps-st-louis-city-mls-western-conference-final",
-        "https://www.mlssoccer.com/news/mls-cup-2026-is-set-vancouver-whitecaps-fc-vs-new-england-revolution",
-        "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-set-to-face-vancouver-whitecaps-fc-in-mls-western-conference-final-at-bc-place"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUovrPoiQoTpwGziZASdD6KT5z0HQov16GyxZX2ZKlrrbHhnmT7N27ao93cg",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50766182/vancouver-whitecaps-st-louis-city-mls-western-conference-final",
-          "title": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUovrPoiQoTpwGziZASdD6KT5z0HQov16GyxZX2ZKlrrbHhnmT7N27ao93cg"
-        },
-        {
-          "url": "https://www.mlssoccer.com/news/mls-cup-2026-is-set-vancouver-whitecaps-fc-vs-new-england-revolution",
-          "title": "MLS Cup 2026 is set! Vancouver Whitecaps FC vs. New England Revolution",
-          "publisher": "MLSsoccer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWmEY59xugCPg0YL6HM0dzzLsQDFZApHBCxzBWNzoU-LLapd8EHO-K6u2O0A"
-        },
-        {
-          "url": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-set-to-face-vancouver-whitecaps-fc-in-mls-western-conference-final-at-bc-place",
-          "title": "Match Preview | St. Louis CITY SC Set to Face Vancouver Whitecaps FC in MLS Western Conference Final at BC Place",
-          "publisher": "St. Louis CITY SC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ69XSCHNAghMgX4ogvVMrgTd2kUkoOoEJD7z55CjBO0M4_h9-mr-nTPnuiORw"
         }
       ]
     }
