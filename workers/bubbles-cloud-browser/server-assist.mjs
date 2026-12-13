@@ -181,7 +181,7 @@ export async function executeServerAssist({id,db,store,fetcher=fetch,now=Date.no
     result={ok:outcome==='complete',outcome,output:output.slice(0,8000),answerStatus,analysisVerified:data.analysisVerified===true,
      receipt:{tool:String(data.receipt.tool||'conversation').slice(0,100),status:receiptStatus,
       sourceReadVerified:data.receipt.sourceReadVerified===true,repositoryActionsVerified:false,
-      ...(data.receipt.tool==='agent.read_sequence'?{steps:signedReadStepReceipts(data.receipt)}:{})},
+      ...(data.receipt.tool==='agent.read_sequence'?{steps:signedReadStepReceipts(data.receipt),...(['invalid_read_plan','planner_timeout','planner_rate_limited','planner_denied','planner_unavailable','empty_read_plan','invalid_step','duplicate_step','deadline','round_limit','step_limit','model_finished'].includes(data.receipt.stopReason)?{stopReason:data.receipt.stopReason}:{})}:{})},
      ...(verifiedGithubSource?{sourceUrl:verifiedGithubSource}:{}),sources:toolSources.slice(0,8),
      scope:'public_bubbles_conversation',ownerToolsVerified:false,phoneVerified:false};
     state='complete';
