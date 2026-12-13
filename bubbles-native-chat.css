@@ -150,7 +150,7 @@ html.bubbles-native-overlay .ba-panel > .ba-composer .ba-actions .ba-photo-uploa
 }
 html.bubbles-native-overlay .ba-panel > .ba-composer .ba-photo-upload .ba-photo-label {font-size:25px;line-height:1}
 html.bubbles-native-overlay .ba-panel > .ba-composer .ba-actions .ba-send {
-  grid-row:3;grid-column:3;min-height:46px;height:46px;width:46px;font-size:24px;padding:0;
+  grid-row:3;grid-column:3;min-height:46px;height:46px;width:46px;font-size:24px!important;padding:0!important;
   border-radius:50%;background:#6934a1;color:white;line-height:1;
 }
 html.bubbles-native-overlay body .ba-panel > .ba-composer > .ba-status {

@@ -4507,6 +4507,8 @@ const viewerContent=create('div','ba-tools-viewer-content');
 // repository targets and Brain tools now belong to this single button viewer.
 for(const child of [...tools.children]){
  if(child===summary||child===ownerSecurityLink)continue;
+ // Keep the sign-in entry and the asynchronous RecordB insertion point in Options.
+ if(nativeOverlay&&(child===nativeProviderRow||child.classList.contains('ba-native-account')))continue;
  viewerContent.append(child);
 }
 toolsViewer.append(viewerHeader,viewerContent);

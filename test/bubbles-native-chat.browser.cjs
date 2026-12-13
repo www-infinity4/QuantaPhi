@@ -47,6 +47,7 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   await login.waitFor({state:'visible',timeout:4000}).catch(async error=>{
    throw Error(JSON.stringify(await login.evaluate(e=>[e.hidden,e.closest('details')?.open,e.parentElement.className,e.getBoundingClientRect()]))+error);
   });
+  await page.locator('.ba-tools .ba-recordb-card').waitFor({state:'visible',timeout:4000});
   await options.click();
   await page.waitForFunction(()=>!document.querySelector('.ba-tools').open);
   await menu();
@@ -59,9 +60,11 @@ test('Android chat: reachable conversation and compact composer, visible pairing
    return {scrollables:scrollables.map(e=>e.className),height:thread.clientHeight,overflow:thread.scrollHeight>thread.clientHeight,composerBottom:composer.getBoundingClientRect().bottom,viewport:visualViewport.height};
   });
   assert.equal(await page.locator('.ba-native-menus').isVisible(),false);
+  assert.equal(await page.locator('.ba-recordb-card').isVisible(),false);
+  if(!await page.locator('.ba-line').count())assert.equal(await page.locator('.ba-native-welcome').isVisible(),true);
   const boxHeight=await field.evaluate(e=>e.getBoundingClientRect().height);
   assert.ok(boxHeight<=80);
-  let m=await metrics();assert.ok(m.scrollables.includes('ba-thread')&&m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));assert.ok(m.height>320,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport);
+  let m=await metrics();assert.ok(m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));assert.ok(m.height>320,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport);
   const sendBox=await send.boundingBox(),fieldBox=await field.boundingBox();
   assert.ok(sendBox.y>=fieldBox.y+fieldBox.height-1);
   assert.ok(sendBox.x>fieldBox.x);
@@ -69,6 +72,8 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   await page.locator('.ba-messages').evaluate(e=>{
     for(let i=0;i<24;i++){const p=document.createElement('p');p.textContent='Conversation line '+i;e.append(p);}
   });
+  m=await metrics();
+  assert.ok(m.overflow&&m.scrollables.includes('ba-thread'),JSON.stringify(m));
   await page.locator('.ba-thread').evaluate(e=>e.scrollTop=0);
   await page.locator('.ba-thread').hover();await page.mouse.wheel(0,600);
   await page.waitForFunction(()=>document.querySelector('.ba-thread').scrollTop>0);
