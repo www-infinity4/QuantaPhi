@@ -2,9 +2,25 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-13T04:06:18.156724Z",
+  "checked_at": "2026-12-13T04:38:00.859989Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
+    {
+      "id": "8Mm-N8o3z_c",
+      "title": "Killing Castro",
+      "video_id": "8Mm-N8o3z_c",
+      "video_title": "Killing Castro Trailer #1 (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-11-19T18:39:00Z",
+      "source_url": "https://www.youtube.com/watch?v=8Mm-N8o3z_c",
+      "poster": "https://i.ytimg.com/vi/8Mm-N8o3z_c/hqdefault.jpg",
+      "google_trending": true,
+      "trend_query": "killing castro",
+      "trend_checked_at": "2026-12-13T04:35:57.319899Z",
+      "trend_published_at": "2026-12-13T04:10:00Z",
+      "approx_searches": "2000+"
+    },
     {
       "id": "7kyKxP1G46I",
       "title": "You Deserve Each Other",
@@ -52,22 +68,6 @@
       "trend_checked_at": "2026-12-11T13:33:39.326570Z",
       "trend_published_at": "2026-12-11T12:40:00Z",
       "approx_searches": "500+"
-    },
-    {
-      "id": "8Mm-N8o3z_c",
-      "title": "Killing Castro",
-      "video_id": "8Mm-N8o3z_c",
-      "video_title": "Killing Castro Trailer #1 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-19T18:39:00Z",
-      "source_url": "https://www.youtube.com/watch?v=8Mm-N8o3z_c",
-      "poster": "https://i.ytimg.com/vi/8Mm-N8o3z_c/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "killing castro",
-      "trend_checked_at": "2026-12-09T13:33:38.885955Z",
-      "trend_published_at": "2026-12-09T13:10:00Z",
-      "approx_searches": "200+"
     },
     {
       "id": "dszTk9fUmYA",
