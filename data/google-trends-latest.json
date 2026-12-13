@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T22:01:22.532510Z",
+  "checked_at": "2026-12-13T22:31:25.359893Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "nfl standings tampa bay",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-13T21:40:00Z",
+      "query": "blue jackets vs rangers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T22:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/buccaneers-win-nfc-south-division-193322659.html",
-        "https://www.tampabay.com/viewpoints/2026/12/08/tampa-bay-bucs-mnf-panthers-jalon-daniels-mike-evans/",
-        "https://www.joebucsfan.com/2026/12/destiny-is-in-the-bucs-hands/"
+        "https://www.nhl.com/news/columbus-blue-jackets-new-york-rangers-game-preview-december-13-2026",
+        "https://sports.yahoo.com/nhl/articles/columbus-blue-jackets-lines-defensive-203649541.html",
+        "https://www.si.com/nhl/rangers/onsi/news/how-to-watch-ny-rangers-vs-columbus-blue-jackets-start-time-television-preview"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzXnk7Zli0uDL_VC3rgGHlqAc8q6NK0rdrBsFSF14zQqKsj7VSCaRYB0SK3M8",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/buccaneers-win-nfc-south-division-193322659.html",
-          "title": "What Buccaneers Need To Do To Win NFC South Division Over Panthers",
+          "url": "https://www.nhl.com/news/columbus-blue-jackets-new-york-rangers-game-preview-december-13-2026",
+          "title": "Blue Jackets at Rangers projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/columbus-blue-jackets-lines-defensive-203649541.html",
+          "title": "Columbus Blue Jackets Lines, Defensive Pairings, & Scratches For Tonight's Game vs. New York Rangers",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzXnk7Zli0uDL_VC3rgGHlqAc8q6NK0rdrBsFSF14zQqKsj7VSCaRYB0SK3M8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxRACV_oNRpmDGdTwJWUrL_l9kqlt5JzqaXU5uBpYZFweTVYD_vWDCxyiT6Bk"
         },
         {
-          "url": "https://www.tampabay.com/viewpoints/2026/12/08/tampa-bay-bucs-mnf-panthers-jalon-daniels-mike-evans/",
-          "title": "5 moments that could come back to haunt the Bucs",
-          "publisher": "Tampa Bay Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-cPr74fFNoGRAejwcAl8NC1eUCyy5L8zuXNrUGf8zZuCgk-_8VrWUaFCj6NQ"
-        },
-        {
-          "url": "https://www.joebucsfan.com/2026/12/destiny-is-in-the-bucs-hands/",
-          "title": "Destiny Is In The Bucs’ Hands",
-          "publisher": "JoeBucsFan.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGHfLRxy-TGiW6cGtrMaqowW4cuWCZ27FCsbQUF-WAgjmy3lq0r84zgsjzTpQ"
-        }
-      ]
-    },
-    {
-      "query": "seahawks game today",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-13T21:40:00Z",
-      "related_news_urls": [
-        "https://www.seahawks.com/news/seahawks-vs-giants-week-14-inactives",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-is-active-for-the-seahawks",
-        "https://www.seattletimes.com/sports/seahawks/seahawks-abe-lucas-out-vs-giants-quenton-nelson-expected-to-play/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTRNJEBWZaAhb7n-e2fco1daUfOWIlCJegG2GTHRZX0qANGrXlKrQvK0lnhwE",
-      "image_credit": "Seahawks.com",
-      "news": [
-        {
-          "url": "https://www.seahawks.com/news/seahawks-vs-giants-week-14-inactives",
-          "title": "Seahawks vs. Giants Week 14 Inactives",
-          "publisher": "Seahawks.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTRNJEBWZaAhb7n-e2fco1daUfOWIlCJegG2GTHRZX0qANGrXlKrQvK0lnhwE"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-is-active-for-the-seahawks",
-          "title": "Quenton Nelson is active for the Seahawks",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbL4sNLJryAmZTDEn2Li4qBMYiWnDU5NmhgfQ2T7m1H2hILkdLk7TliOUXPOw"
-        },
-        {
-          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-abe-lucas-out-vs-giants-quenton-nelson-expected-to-play/",
-          "title": "Seahawks provide injury updates for pair of key linemen",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjJwV7Rf08jv-mYWsQLA1TzGJeLlwrhH2X5ghdmbSaNOKtTGsjzlsKdoFfqm8"
-        }
-      ]
-    },
-    {
-      "query": "fred warner",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T21:40:00Z",
-      "related_news_urls": [
-        "https://www.si.com/nfl/49ers/onsi/49ers-raheem-morris-compares-fred-warner-hall-of-famer",
-        "https://sports.yahoo.com/nfl/articles/raheem-morris-compared-fred-warner-150000548.html",
-        "https://www.nfl.com/videos/osa-odighizuwa-s-sixth-sack-of-2026-season-results-in-9-yard-loss-for-stafford"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGNLbfAoosKEORP6XsyfLAWjyCXlphDaB4a0xi6N2gBmLdphKYOWFqIZRmOL0",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/nfl/49ers/onsi/49ers-raheem-morris-compares-fred-warner-hall-of-famer",
-          "title": "49ers DC Raheem Morris Compares Fred Warner to This Hall of Famer",
+          "url": "https://www.si.com/nhl/rangers/onsi/news/how-to-watch-ny-rangers-vs-columbus-blue-jackets-start-time-television-preview",
+          "title": "How to Watch NY Rangers vs. Columbus Blue Jackets: Start Time, Television, Preview",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGNLbfAoosKEORP6XsyfLAWjyCXlphDaB4a0xi6N2gBmLdphKYOWFqIZRmOL0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/raheem-morris-compared-fred-warner-150000548.html",
-          "title": "Raheem Morris Compared Fred Warner to Hall of Fame Buccaneers Linebacker",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKcjkETIRg9FdxSl6TzMr8ewmkY_2elib7vtlWhBdi4bKHH-v6XuCJ6yp3LWo"
-        },
-        {
-          "url": "https://www.nfl.com/videos/osa-odighizuwa-s-sixth-sack-of-2026-season-results-in-9-yard-loss-for-stafford",
-          "title": "Osa Odighizuwa's sixth sack of 2026 season results in 9-yard loss for Stafford",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQih7BydJrJX3QlG_lBtAxf6XMpjqmuy8fjzSYhJZvnhyas5HuhSNkK1gmw9T8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDIMB-g7_X9974f7Oo0a4MNCqp94uj7RJxYsPfIQPDIVSf3XRI2p7dGhFR704"
         }
       ]
     },
     {
-      "query": "omarion hampton",
+      "query": "mccaffrey",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T21:40:00Z",
+      "published_at": "2026-12-13T22:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/video/can-omarion-hampton-hit-in-fantasy-with-a-new-play-caller-234356359.html",
-        "https://roundtable.io/sports/nfl/chargers/opinion/run-game-will-be-crucial-in-chargers-week-14-battle-against-raiders",
-        "https://www.espn.com/video/clip/_/id/50708060/why-michael-florio-mixed-emotions-omarion-hampton-week-13"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-wr-luke-mccaffrey-on-injured-reserve",
+        "https://www.hogshaven.com/washington-commanders-roster/461339/commanders-roster-moves-luke-mccaffrey-injured-reserve-jaden-bradley-byron-cowart-houston-texans",
+        "https://sports.yahoo.com/nfl/articles/washington-commanders-place-one-ir-155037785.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyTWrdZu3Bu3RcmNDpUqHRaWgYD1GZ7616TjRzT1Pt37lLUYB7DXUGZkAdGes",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDvGlISFBVq0VdEx91E-bTn5xfV9A0VgoGK-KoGwGwSCvl0hNI29JC_e5zsE",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/video/can-omarion-hampton-hit-in-fantasy-with-a-new-play-caller-234356359.html",
-          "title": "Can Omarion Hampton hit in fantasy with a new play caller?",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-wr-luke-mccaffrey-on-injured-reserve",
+          "title": "Commanders put WR Luke McCaffrey on injured reserve",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDvGlISFBVq0VdEx91E-bTn5xfV9A0VgoGK-KoGwGwSCvl0hNI29JC_e5zsE"
+        },
+        {
+          "url": "https://www.hogshaven.com/washington-commanders-roster/461339/commanders-roster-moves-luke-mccaffrey-injured-reserve-jaden-bradley-byron-cowart-houston-texans",
+          "title": "Commanders roster moves: Luke McCaffrey to IR, two elevated vs. Texans",
+          "publisher": "Hogs Haven",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW8k3niTUtVI-wCkeDHWCyoeUgxsy1SL33TTkkHKcE3JTkD-MDLbJ66jT7XvE"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/washington-commanders-place-one-ir-155037785.html",
+          "title": "Washington Commanders Place One on IR, Elevate Two vs. Houston",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyTWrdZu3Bu3RcmNDpUqHRaWgYD1GZ7616TjRzT1Pt37lLUYB7DXUGZkAdGes"
-        },
-        {
-          "url": "https://roundtable.io/sports/nfl/chargers/opinion/run-game-will-be-crucial-in-chargers-week-14-battle-against-raiders",
-          "title": "Run Game Will Be Crucial in Chargers Week 14 Battle Against Raiders",
-          "publisher": "roundtable.io",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfJWuFG6tLARuTvHLMnFobkwk9rPo17sgxmKtJUSQDD_q2mZFm0ijKuQBppLk"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50708060/why-michael-florio-mixed-emotions-omarion-hampton-week-13",
-          "title": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR860Cc28N_fIw4dpmKR87OBmp6Xy5xa86i_gI3tVpaRWClzr3iRIN9L2keXnk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiLt1SsLhdKZafIufLD11MnVMhIGvLE4yn54G4bMgc-H1Zg190vf8M3sIruDM"
         }
       ]
     },
     {
-      "query": "deven thompkins",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T21:40:00Z",
+      "query": "kittle",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T22:10:00Z",
       "related_news_urls": [
-        "https://www.silverandblackpride.com/las-vegas-raiders-news/148712/raiders-news-raiders-elevate-dt-brandon-cleveland-and-wr-deven-thompkins",
-        "https://www.cbssports.com/fantasy/football/news/raiders-deven-thompkins-elevation-for-week-14/",
-        "https://heavy.com/sports/nfl/las-vegas-raiders/roster-deven-thompkins-brandon-cleveland/"
+        "https://www.instyle.com/george-kittle-wife-claire-12337564",
+        "https://people.com/george-kittle-wife-claire-admits-she-friend-zoned-him-for-months-before-marriage-exclusive-12357396",
+        "https://www.yahoo.com/entertainment/celebrity/articles/george-kittle-wife-claire-reveals-213019042.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf-r6kseprbY43Yko-L3HhY2AKNVhQRlV14gz0hMyaoxj4xhnYvc-Z3Ydt_uI",
-      "image_credit": "Silver And Black Pride",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6FtMGb24OX-NYv3k_4VCQte0oCD7vGmsu9zw7guzM82zTo99IoB-BDZuz90",
+      "image_credit": "InStyle",
       "news": [
         {
-          "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148712/raiders-news-raiders-elevate-dt-brandon-cleveland-and-wr-deven-thompkins",
-          "title": "Raiders News: Raiders elevate DT Brandon Cleveland and WR Deven Thompkins",
-          "publisher": "Silver And Black Pride",
+          "url": "https://www.instyle.com/george-kittle-wife-claire-12337564",
+          "title": "Meet 49ers Star George Kittle’s Wife, Claire Kittle—His College Sweetheart",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf-r6kseprbY43Yko-L3HhY2AKNVhQRlV14gz0hMyaoxj4xhnYvc-Z3Ydt_uI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6FtMGb24OX-NYv3k_4VCQte0oCD7vGmsu9zw7guzM82zTo99IoB-BDZuz90"
         },
         {
-          "url": "https://www.cbssports.com/fantasy/football/news/raiders-deven-thompkins-elevation-for-week-14/",
-          "title": "Raiders' Deven Thompkins: Elevation for Week 14",
+          "url": "https://people.com/george-kittle-wife-claire-admits-she-friend-zoned-him-for-months-before-marriage-exclusive-12357396",
+          "title": "George Kittle’s Wife Claire Admits She ‘Friend-Zoned’ the 49ers Star for ‘6 Months’ Before Their Marriage (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTspYuv4hLrS1AF4S_mA9s7kBhc_5c1TYcOFFezSiKvBeZpbuajlhdCwZb35YE"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/george-kittle-wife-claire-reveals-213019042.html",
+          "title": "George Kittle’s Wife Claire Reveals She Friend-Zoned the NFL Star for Six Months Before They Started Dating",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIuV3dFJZbuKk81qHbzzejJEE-oOpfPLQ_pxyZnpDS_Rf0x8GAVK4-zCV8XX0"
+        }
+      ]
+    },
+    {
+      "query": "49er game today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T22:10:00Z",
+      "related_news_urls": [
+        "https://www.49ers.com/news/49ers-make-a-series-of-moves-ahead-of-larvssf",
+        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/jalen-stroman-nfl-debut-rams-week-14/1988011/",
+        "https://www.cbssports.com/fantasy/football/news/49ers-brandin-cooks-healthy-scratch-sunday/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRToqXJY-NgFxEt5guV_pB0odKQEe6opGh6tUuBALYmRc5ZN8hacAvKBYhQreU",
+      "image_credit": "49ers.com",
+      "news": [
+        {
+          "url": "https://www.49ers.com/news/49ers-make-a-series-of-moves-ahead-of-larvssf",
+          "title": "49ers Make a Series of Moves Ahead of #LARvsSF",
+          "publisher": "49ers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRToqXJY-NgFxEt5guV_pB0odKQEe6opGh6tUuBALYmRc5ZN8hacAvKBYhQreU"
+        },
+        {
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/jalen-stroman-nfl-debut-rams-week-14/1988011/",
+          "title": "49ers undrafted rookie safety Jalen Stroman set to make NFL debut vs. Rams",
+          "publisher": "NBC Sports Bay Area & California",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmwfZI2eI7x-e8TNnU2nuLKxnvfo3qPY5jha7TVg-zMUVW3YoadgRUxalz-gk"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/49ers-brandin-cooks-healthy-scratch-sunday/",
+          "title": "49ers' Brandin Cooks: Healthy scratch Sunday",
           "publisher": "CBS Sports",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLllQBcrOF1AuNQfy4a5zF3OV3kUuiW31JNm-Xv8Zwdj91uSFLIW0jIfu_ig"
-        },
-        {
-          "url": "https://heavy.com/sports/nfl/las-vegas-raiders/roster-deven-thompkins-brandon-cleveland/",
-          "title": "Raiders Announce 2 Roster Moves Involving WR & DT",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBjEPxPdvhT8MTP1wObJSfe6HU8JNchkx3XmIrb3Ep16OuS2xslylqBHe5WaM"
         }
       ]
     },
     {
-      "query": "afc east",
+      "query": "chris shula",
       "approx_searches": "200+",
-      "published_at": "2026-12-13T21:40:00Z",
+      "published_at": "2026-12-13T22:10:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-        "https://www.buffalobills.com/news/week-14-afc-playoff-picture-2026-who-bills-fans-should-root-for",
-        "https://www.wgrz.com/article/sports/nfl/bills/buffalo-bills-clinch-playoff-spot-scenarios/71-e5b8bac9-67e9-4517-abfc-d2d2ad81c2dd"
+        "https://sports.yahoo.com/nfl/articles/chris-shula-chance-improve-head-150817896.html",
+        "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/13/rams-chris-shula-49ers-head-coach-stock/93205807007/",
+        "https://jetsxfactor.com/2026/12/13/ny-jets-nfl-top-defenses-teach/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbcOwHiBy7ul4V9Q_hFfqV6zEzh38FwlImSjV-TUAvVG16-bG2woEloZjkufM",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuvf5LoGlwjILv70iWA4zuEgQOWtmlPrsGfTwixwBtoQGiZ3TPtJ7_VLvVovA",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-          "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbcOwHiBy7ul4V9Q_hFfqV6zEzh38FwlImSjV-TUAvVG16-bG2woEloZjkufM"
-        },
-        {
-          "url": "https://www.buffalobills.com/news/week-14-afc-playoff-picture-2026-who-bills-fans-should-root-for",
-          "title": "Week 14 AFC Playoff Picture 2026 & who Bills fans should root for",
-          "publisher": "Buffalo Bills",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYhMCMl2r_Me7n2bd-BZo2vvQmQQk_mBKBaVmH332lIExrzYzGt7KuGGEOyz8"
-        },
-        {
-          "url": "https://www.wgrz.com/article/sports/nfl/bills/buffalo-bills-clinch-playoff-spot-scenarios/71-e5b8bac9-67e9-4517-abfc-d2d2ad81c2dd",
-          "title": "3 things must happen for the Buffalo Bills to clinch a playoff spot Sunday",
-          "publisher": "WGRZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoiRilgQxWpe7q96pA1FvDEm4XNk5nEIy8r4DC5KXAijrBxNmqDW51_CQAVvw"
-        }
-      ]
-    },
-    {
-      "query": "where is the super bowl this year",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T21:40:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/bobby-burrack-recent-history-suggests-two-teams-might-super-bowl-contenders-season",
-        "https://sports.yahoo.com/nfl/articles/vikings-verdict-week-14-cousinss-155017687.html",
-        "https://www.dailynorseman.com/minnesota-vikings-podcasts/102859/the-new-kirk-cousins-more-swagger-more-risk"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQINyr9AfluE-s2wN0h33KY15OpqszP3R_hjF0IpMQhrw-TvdXCi_xl-55KBPI",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/bobby-burrack-recent-history-suggests-two-teams-might-super-bowl-contenders-season",
-          "title": "Recent history suggests only two teams might be Super Bowl contenders this season | Bobby Burack",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQINyr9AfluE-s2wN0h33KY15OpqszP3R_hjF0IpMQhrw-TvdXCi_xl-55KBPI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/vikings-verdict-week-14-cousinss-155017687.html",
-          "title": "Vikings Verdict Week 14: Cousins's Fatal Flaw, Potential Playoff Seeding & More Overreactions",
+          "url": "https://sports.yahoo.com/nfl/articles/chris-shula-chance-improve-head-150817896.html",
+          "title": "Chris Shula has chance to improve his head-coaching stock vs. 49ers",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhYF88cH-Mpx72NjiJvDaSqdhivO4uCg48Jv5vOnZRlukh_oXNdXWWmc8lHNM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuvf5LoGlwjILv70iWA4zuEgQOWtmlPrsGfTwixwBtoQGiZ3TPtJ7_VLvVovA"
         },
         {
-          "url": "https://www.dailynorseman.com/minnesota-vikings-podcasts/102859/the-new-kirk-cousins-more-swagger-more-risk",
-          "title": "The New Kirk Cousins: More Swagger, More Risk",
-          "publisher": "Daily Norseman",
+          "url": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/13/rams-chris-shula-49ers-head-coach-stock/93205807007/",
+          "title": "Chris Shula has chance to improve his head-coaching stock vs. 49ers",
+          "publisher": "Rams Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUp34Nla5C5HmRmoOJNAou-7SCy9_44kayukTRc9ha5C0u_eWzXvVv9VJ8Bak"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKFfxPhoXT5hzJ4v9089ezmp3N5lzYOKzW-jATXezDc1DxVOlOPvJGn9suvWo"
+        },
+        {
+          "url": "https://jetsxfactor.com/2026/12/13/ny-jets-nfl-top-defenses-teach/",
+          "title": "What NFL’s top defenses could teach the NY Jets",
+          "publisher": "Jets X-Factor",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGAYRhPoZP_r7XUOfLUzz1Hec2aHPuNvT30BEJgALHXLvV-cH5lwwQUQ2kNM4"
         }
       ]
     },
     {
-      "query": "panthers nfl standings",
+      "query": "rockets vs bulls",
       "approx_searches": "5000+",
-      "published_at": "2026-12-13T21:30:00Z",
+      "published_at": "2026-12-13T22:00:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
-        "https://www.espn.co.uk/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
-        "https://heavy.com/sports/nfl/atlanta-falcons/falcons-fans-future-super-bowl-chances/"
+        "https://sports.yahoo.com/betting/articles/bulls-vs-rockets-preview-watch-204657186.html",
+        "https://www.sportsgambler.com/betting-tips/basketball/houston-rockets-vs-chicago-bulls-prediction-odds-6019906/",
+        "https://www.si.com/nba/rockets/onsi/rockets-look-to-extend-nba-s-longest-win-streak-with-durant-on-heater-preview-starters-injuries-how-to-watch-01m9rj8f90wy"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa2s7kBi4vG_F7ZZgNee7ilwMguW15H9GUZx_DLZEEiEc4RQfikaCQiJ5KQ1Y",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyYj-1w2Gv85Uyn4QGNAyZjH1QDGngzJF5X2HZA36lyV7dmJgUAmNwBYlKelE",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
-          "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
-          "publisher": "ESPN",
+          "url": "https://sports.yahoo.com/betting/articles/bulls-vs-rockets-preview-watch-204657186.html",
+          "title": "Bulls vs. Rockets Preview: How to Watch, Injury Report & Odds",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa2s7kBi4vG_F7ZZgNee7ilwMguW15H9GUZx_DLZEEiEc4RQfikaCQiJ5KQ1Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyYj-1w2Gv85Uyn4QGNAyZjH1QDGngzJF5X2HZA36lyV7dmJgUAmNwBYlKelE"
         },
         {
-          "url": "https://www.espn.co.uk/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
-          "title": "How fans handle Super Bowl losses",
-          "publisher": "ESPN",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/houston-rockets-vs-chicago-bulls-prediction-odds-6019906/",
+          "title": "Houston Rockets vs Chicago Bulls Prediction, Picks & Odds | NBA Sunday",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX4gGwvere42nD6lOvFhmnWQc27iaMqyjyKOmFaWyL1fu9caq6dL44IlkwL0c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlQqJvQNU64pzICcm-I9vy3N8DKuEDexddaG5JgMBS04hLM3OqDBVnM_bd-RA"
         },
         {
-          "url": "https://heavy.com/sports/nfl/atlanta-falcons/falcons-fans-future-super-bowl-chances/",
-          "title": "Falcons Fans Get Brutally Honest About Future Super Bowl Chances",
-          "publisher": "Heavy.com",
+          "url": "https://www.si.com/nba/rockets/onsi/rockets-look-to-extend-nba-s-longest-win-streak-with-durant-on-heater-preview-starters-injuries-how-to-watch-01m9rj8f90wy",
+          "title": "Rockets look to extend NBA's longest win streak with Durant on heater: Preview, Starters, Injuries, How to Watch",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT772n8xuIGG8K_2P0zlI4o1YHisAw-nEJsJf1FSTEzyu38WJUGtLufwf3XtGE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQG2v9GsmUMJ57F1-Nmf7Fy_dtXFBXZtGG24Y7FmkuE0dnFAawcqjA-qEzECw0"
         }
       ]
     },
     {
-      "query": "alianza lima - universitario",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-13T21:30:00Z",
+      "query": "ut arlington vs arkansas",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T22:00:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/peru/nota/_/id/17634170/mediocampo-en-alianza-lima-y-universitario-quienes-juegan-y-como-llegan",
-        "https://trome.com/opinion/el-bombardero/pisa-pelota-manana-es-la-gran-final-y-mucho-cuidado-con-cualquier-situacion-violenta-dentro-y-fuera-del-campo-noticia/",
-        "https://www.facebook.com/Exitosanoticias/posts/final-de-vuelta-en-matute-estos-son-los-once-confirmados-de-universitario-y-alia/1650447957118256/"
+        "https://247sports.com/college/arkansas/article/arkansas-basketball-ut-arlington-mavericks-game-preview-notebook--294269871/",
+        "https://www.wholehogsports.com/news/2026/dec/12/arkansas-basketball-vs-ut-arlington-how-to-watch-betting-line-what-to-know/",
+        "https://arkansasrazorbacks.com/news/2026/12/11/mbb-preview-arkansas-vs-ut-arlington"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjcUKbKC8czgaGWGQSDc6eVMT8JJd46xrvzcaZvD32yaNpdRy0NDYs_JQTA_w",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxa4Wkv2xx4e1oebKwRaIw0zQzcdYZCgBtpU-PG1dCe-Yup4EOfMj4GGh9jz8",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/peru/nota/_/id/17634170/mediocampo-en-alianza-lima-y-universitario-quienes-juegan-y-como-llegan",
-          "title": "La balanza del mediocampo en Alianza Lima y Universitario: quiénes juegan y cómo llegan",
-          "publisher": "ESPN Deportes",
+          "url": "https://247sports.com/college/arkansas/article/arkansas-basketball-ut-arlington-mavericks-game-preview-notebook--294269871/",
+          "title": "Calipari's former assistant leads UT Arlington into clash with Hogs",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjcUKbKC8czgaGWGQSDc6eVMT8JJd46xrvzcaZvD32yaNpdRy0NDYs_JQTA_w"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxa4Wkv2xx4e1oebKwRaIw0zQzcdYZCgBtpU-PG1dCe-Yup4EOfMj4GGh9jz8"
         },
         {
-          "url": "https://trome.com/opinion/el-bombardero/pisa-pelota-manana-es-la-gran-final-y-mucho-cuidado-con-cualquier-situacion-violenta-dentro-y-fuera-del-campo-noticia/",
-          "title": "Mañana es la gran final de la Liga1 y mucho cuidado con cualquier situación violenta dentro y fuera del campo",
-          "publisher": "Trome.com",
+          "url": "https://www.wholehogsports.com/news/2026/dec/12/arkansas-basketball-vs-ut-arlington-how-to-watch-betting-line-what-to-know/",
+          "title": "Arkansas basketball vs. UT-Arlington: How to watch, betting line, what to know",
+          "publisher": "Whole Hog Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREBNaLyTD3YPySw75SDAHBRL64pl3US8rjh5WCrEVDodPsontAlCReRTef1-A"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLgCOBHM21pHfM7JQ8a9GpH0L-qJH3edAgS_YTTssuRx5B1DE_pCqtPb_l0BA"
         },
         {
-          "url": "https://www.facebook.com/Exitosanoticias/posts/final-de-vuelta-en-matute-estos-son-los-once-confirmados-de-universitario-y-alia/1650447957118256/",
-          "title": "🔴🔵 Final de vuelta en Matute: estos son los once confirmados de Universitario y Alianza Lima ⬇",
-          "publisher": "Facebook",
+          "url": "https://arkansasrazorbacks.com/news/2026/12/11/mbb-preview-arkansas-vs-ut-arlington",
+          "title": "MBB Preview: Arkansas vs UT Arlington",
+          "publisher": "Arkansas Razorbacks",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdKsnUa4kozv_0pJSBvBqeFbUmacgMYSXuMivcOa5qqFAaNbyasKe0SOzuv0Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGdR3DxQRvk3MOLiCrV3uWczO5VFkEvVwEK4eP-NeJSs9vLqu3QdRLRjr3LBo"
         }
       ]
     },
     {
-      "query": "afc north",
+      "query": "blake corum",
       "approx_searches": "2000+",
-      "published_at": "2026-12-13T21:30:00Z",
+      "published_at": "2026-12-13T21:50:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
-        "https://www.nfl.com/videos/examining-afc-and-nfc-playoff-pictures-after-tnf-in-week-14-nfl-gameday-final",
-        "https://triblive.com/sports/cup-of-joe-starkey-steelers-have-a-chance-to-stake-their-claim-in-badly-flawed-afc/"
+        "https://www.nfl.com/videos/can-t-miss-play-corum-s-47-yard-burst-places-rams-inside-49ers-territory-in-first-quarter",
+        "https://www.foxsports.com/stories/nfl/blake-corum-rams-running-back",
+        "https://sports.yahoo.com/video/how-will-blake-corum-fare-for-fantasy-in-his-biggest-test-yet-232654808.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1YCSWfOvj0OQTpU8yUvAr9udzH_zjlwVS0bC2Y8N2J-1tFtqTw4S1wC5sspg",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqUB3TQqyw_wSE2L4Z0_sQoXEATtK6v2VR4l3_awCrJ8SEMFYzg5zY4E2Uu94",
       "image_credit": "NFL.com",
       "news": [
         {
-          "url": "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
-          "title": "NFL Week 14 bold predictions: Breece Hall-led Jets upset Broncos; Browns climb to first in AFC North",
+          "url": "https://www.nfl.com/videos/can-t-miss-play-corum-s-47-yard-burst-places-rams-inside-49ers-territory-in-first-quarter",
+          "title": "Can't-Miss Play: Corum's 47-yard burst places Rams inside 49ers' territory in first quarter",
           "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1YCSWfOvj0OQTpU8yUvAr9udzH_zjlwVS0bC2Y8N2J-1tFtqTw4S1wC5sspg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqUB3TQqyw_wSE2L4Z0_sQoXEATtK6v2VR4l3_awCrJ8SEMFYzg5zY4E2Uu94"
         },
         {
-          "url": "https://www.nfl.com/videos/examining-afc-and-nfc-playoff-pictures-after-tnf-in-week-14-nfl-gameday-final",
-          "title": "Examining AFC and NFC playoff pictures after 'TNF' in Week 14 | 'NFL GameDay Final'",
-          "publisher": "NFL.com",
+          "url": "https://www.foxsports.com/stories/nfl/blake-corum-rams-running-back",
+          "title": "From Grasshopper To Bell Cow: How Rams' Blake Corum Has Emerged As A Top RB This Season",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaIRUTvDrM0wNBwMAgGAW-429PuKkR3mm28rPfILf8dozvgS_zzf2nrMGhbDs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRbKzhRAgcapVVWB9hTwEOuhTplvsDI2lrdwy80ZCCghlkmMAXnQfCS22LMGs"
         },
         {
-          "url": "https://triblive.com/sports/cup-of-joe-starkey-steelers-have-a-chance-to-stake-their-claim-in-badly-flawed-afc/",
-          "title": "Cup of Joe (Starkey): Steelers have a chance to stake their claim in badly flawed AFC",
-          "publisher": "TribLIVE.com",
+          "url": "https://sports.yahoo.com/video/how-will-blake-corum-fare-for-fantasy-in-his-biggest-test-yet-232654808.html",
+          "title": "How will Blake Corum fare for fantasy in his biggest test yet?",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZV_ihgRyBMvMAHsoJJ3aaHq_qM87NH07a9yHw_MFcAIiAveslHNAUkHaTR_U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQITNc3ZOrRNouMNxFTINjpG-KrGErNfMw14TvFYhHf5qTjxH-HHYbF6D8fpZY"
+        }
+      ]
+    },
+    {
+      "query": "kylian mbappé",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T21:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/real-madrid-star-mbapp-breaks-212200106.html",
+        "https://www.goal.com/en/news/mbappe-dethrones-messi-with-a-historic-record-unmatched-in-the-21st-century/bltdd4a85d8001bc143",
+        "https://karlobag.eu/en/sports/kylian-mbappe-surpasses-lionel-messi-s-champions-league-scoring-record-with-78-g-ifdgw/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQUnvhW17xy7kgjPMrmHnHGwBnGhxWNuo2c8u6CoVHiYePgptWXG_cJ0HlxDQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/real-madrid-star-mbapp-breaks-212200106.html",
+          "title": "Real Madrid star Mbappé breaks another Lionel Messi goalscoring record",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQUnvhW17xy7kgjPMrmHnHGwBnGhxWNuo2c8u6CoVHiYePgptWXG_cJ0HlxDQ"
+        },
+        {
+          "url": "https://www.goal.com/en/news/mbappe-dethrones-messi-with-a-historic-record-unmatched-in-the-21st-century/bltdd4a85d8001bc143",
+          "title": "Mbappe dethrones Messi with a historic record unmatched in the 21st century",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZEVXT8WNyDVKHJsL959m9t8UzYSI7wWcrCrqFDmBw2XPHUt_m1lTGRQJod8g"
+        },
+        {
+          "url": "https://karlobag.eu/en/sports/kylian-mbappe-surpasses-lionel-messi-s-champions-league-scoring-record-with-78-g-ifdgw/",
+          "title": "Kylian Mbappé breaks Messi's Champions League record",
+          "publisher": "KarloBag.eu",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR382YdUpeYC9tVrFx9nzf9rbSs0CH-a9tvso4PHILimyKzK7t1VjpOVjf16d4"
+        }
+      ]
+    },
+    {
+      "query": "active shooter bloomington",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T21:50:00Z",
+      "related_news_urls": [
+        "https://www.wishtv.com/news/crime-watch-8/active-shooting-at-college-mall-in-bloomington-iu-police-say/",
+        "https://www.idsnews.com/article/2026/12/active-shooter-reported-college-mall-bloomington-indiana"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4BhQREWXEkjxDs3cL24TbYLGol1McXS_5IVLWbgPgC45vwPj1qR0bVxZhR-4",
+      "image_credit": "WISH-TV",
+      "news": [
+        {
+          "url": "https://www.wishtv.com/news/crime-watch-8/active-shooting-at-college-mall-in-bloomington-iu-police-say/",
+          "title": "Active shooting at College Mall in Bloomington, IU police say",
+          "publisher": "WISH-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4BhQREWXEkjxDs3cL24TbYLGol1McXS_5IVLWbgPgC45vwPj1qR0bVxZhR-4"
+        },
+        {
+          "url": "https://www.idsnews.com/article/2026/12/active-shooter-reported-college-mall-bloomington-indiana",
+          "title": "BREAKING: Active shooter reported at College Mall",
+          "publisher": "Indiana Daily Student",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvHvfaJUDiYnHMs2E4bECkwe04ejUTv1pygFRxgLSVMmpTtvMTrkX8C4ISAiw"
         }
       ]
     }
