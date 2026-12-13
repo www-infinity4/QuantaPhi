@@ -1,7 +1,7 @@
 /* A portable, owner-neutral suggestion card inside the existing Oracle Quick Card.
  * Explicit copy / drag-and-drop handoff only; no ChatGPT account scraping.
  */
-import {buildAvatarPrompt} from './avatar-ai-core.mjs';
+import {buildAvatarPrompt, buildCompleteMeBrief} from './avatar-ai-core.mjs';
 import {mountAvatarEsp32Input} from './avatar-esp32-card.mjs';
 const make=(tag,klass,text)=>{const element=document.createElement(tag);if(klass)element.className=klass;if(text!==undefined)element.textContent=text;return element};
 
@@ -31,9 +31,9 @@ export function mountAvatarAiCard(parent){
  drag.appendChild(make('span','avatar-ai-drag-hint','Drag on desktop · select or copy on mobile'));
  const status=box.appendChild(make('p','avatar-ai-status','Prompt ready. Nothing has been sent.'));
  status.setAttribute('role','status');status.setAttribute('aria-live','polite');
- const refresh=()=>{prompt.value=buildAvatarPrompt(focus.value);};
- focus.addEventListener('input',refresh);refresh();
- mountAvatarEsp32Input(box,focus,refresh);
+ const refresh=()=>{prompt.value=buildAvatarPrompt(focus.value);updateBrief();};
+ focus.addEventListener('input',refresh);
+
  drag.addEventListener('dragstart',event=>{
   if(!event.dataTransfer)return;
   const value=buildAvatarPrompt(focus.value);
@@ -57,6 +57,41 @@ export function mountAvatarAiCard(parent){
  });
  const open=controls.appendChild(make('a','avatar-ai-open','Open ChatGPT'));
  open.href='https://chatgpt.com/';open.target='_blank';open.rel='noopener noreferrer';
+ const handoff = box.appendChild(make('details', 'avatar-project'));
+ handoff.appendChild(make('summary', '', 'Continue with Complete Me AI'));
+ handoff.appendChild(make('p', '', 'Copy just your project focus. Paste it into Bubbles and review the project before starting it.'));
+ const brief = handoff.appendChild(make('textarea', 'avatar-project-brief'));
+ brief.readOnly = true;
+ brief.rows = 3;
+ brief.placeholder = 'Enter your focus above to prepare a project.';
+ brief.setAttribute('aria-label', 'Complete Me project brief');
+ const actions = handoff.appendChild(make('div', 'avatar-project-actions'));
+ const copyBrief = actions.appendChild(make('button', '', 'Copy project brief'));
+ copyBrief.type = 'button';
+ const bubbles = actions.appendChild(make('a', '', 'Open Bubbles'));
+ bubbles.href = '/bubbles.html';
+ const receipt = handoff.appendChild(make('p', '', ''));
+ receipt.setAttribute('role', 'status');
+ function updateBrief() {
+   brief.value = buildCompleteMeBrief(focus.value);
+   copyBrief.disabled = !brief.value;
+   receipt.textContent = '';
+ }
+ copyBrief.addEventListener('click', async () => {
+   const value = brief.value;
+   if (!value) return;
+   try {
+     await navigator.clipboard.writeText(value);
+     if (brief.value === value) receipt.textContent = 'Copied. Paste the brief in Bubbles when ready.';
+   } catch {
+     if (brief.value !== value) return;
+     brief.focus();
+     brief.select();
+     receipt.textContent = 'Use Copy on the selected project brief.';
+   }
+ });
+ refresh();
+ mountAvatarEsp32Input(box,focus,refresh);
  box.appendChild(make('p','avatar-ai-note','This public card never reads your ChatGPT history, stores your prompt, logs in for you, or runs background agents. ChatGPT can only use context available to your signed-in account and permitted tools.'));
  return box;
 }

@@ -5,7 +5,7 @@ state: source_staged
 dot: "🟡"
 progress_percent: 44
 progress_basis: "44% estimate applies only to initial Nuance source-card phase; overall five-thread Avatar AI pilot and production acceptance remain incomplete. Public prompt and owner-scoped audit source integrated pending CI, independent review and live checks."
-sessions_spent: 5
+sessions_spent: 6
 sessions_remaining_estimate: unknown
 agent: GPT
 lease_id: null
@@ -95,3 +95,10 @@ Check the PR's exact-head CI, especially `test/avatar-ai-card.test.mjs`, `test/s
 **Limitations and release holds:** A StarQuest pseudonym proves a member credential in these tests, not a unique human. Text may self-identify even if member IDs are omitted; explicit consent must disclose this before a real rollout. Removing opt-in stops **future advisory queries** but cannot recall already copied text; before launching, the service needs deletion/retention and contributor controls independently reviewed. A model calling Gemini requires an actual authorized provider integration and permissible request limits, not speculation about access to Google's private data. No live beta, D1 schema migration, Gemini call, user memory scan, production deployment, independent full security audit or Android acceptance is claimed.
 
 **Next:** exact-head PR #2118 CI and source review; only source-only merge if permitted, preserve disabled production beta until privacy acceptance and actual provider access are verified. Then build the real signed cross-tool job handoff and opt-in contributor onboarding without changing existing wallet/D1 authorizations.
+
+
+## 2026-12-13 · Bubbles builder and Avatar project brief
+
+🟡 Source tested. One additional source session, remaining effort unknown. Branch feat/omni-bubbles-build-1927-1923 from 7f2b330deefe7617e452a17aa0b36fa87c4faf6d. No signed lease claimed. Related issues #1923 and #1927.
+
+Avatar can prepare a short Complete Me command from the explicit project focus. The owner still chooses whether to paste it in Bubbles and start the project. No owner API calls or account state were added to the public card. A read-only build packages the browser modules and Termux brief generator. The new parser regression failed before implementation. All 81 focused Node tests passed locally after the change. Overall acceptance remains unknown. Next verify the PR build, mobile check and protected merge. Production deployment, signed two-job execution and physical Android acceptance require separate receipts.
