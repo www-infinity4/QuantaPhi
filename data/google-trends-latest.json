@@ -3,21 +3,168 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T05:32:49.776132Z",
+  "checked_at": "2026-12-13T06:01:41.833274Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "kenan thompson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T05:30:00Z",
+      "related_news_urls": [
+        "https://www.vibe.com/culture/fashion/kenan-thompson-new-york-or-nowhere-snl-collection-1235206396/",
+        "https://stupiddope.com/2026/12/kenan-thompson-brings-snl-back-to-new-york-or-nowhere/",
+        "https://www.amny.com/lifestyle/style/new-york-or-nowhere-collaborates-saturday-night-live/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmVbKjGSKGOREgkDm2wOEm7vYhiLq-2289ZieSHs-BwlX2vZqmQ0q6z5Y7SCY",
+      "image_credit": "VIBE.com",
+      "news": [
+        {
+          "url": "https://www.vibe.com/culture/fashion/kenan-thompson-new-york-or-nowhere-snl-collection-1235206396/",
+          "title": "Kenan Thompson Fronts New York or Nowhere’s Latest ‘SNL’ Collection",
+          "publisher": "VIBE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmVbKjGSKGOREgkDm2wOEm7vYhiLq-2289ZieSHs-BwlX2vZqmQ0q6z5Y7SCY"
+        },
+        {
+          "url": "https://stupiddope.com/2026/12/kenan-thompson-brings-snl-back-to-new-york-or-nowhere/",
+          "title": "Kenan Thompson Brings SNL Back to New York or Nowhere",
+          "publisher": "stupidDOPE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV7_dd9VWtnKs440wYI1ItdCo-GMGdz3QZdQeYdWx5WRQ-ccc5tTlY2NpB4lg"
+        },
+        {
+          "url": "https://www.amny.com/lifestyle/style/new-york-or-nowhere-collaborates-saturday-night-live/",
+          "title": "New York or Nowhere collaborates with ‘Saturday Night Live’ in latest collection",
+          "publisher": "amNewYork",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoUFY34NSO8zaRoHE7zdLBOAVGPSw6-KTrW1kIE7gJlDlOLyDQFurdB89ALXg"
+        }
+      ]
+    },
+    {
+      "query": "olivia wilde",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T05:30:00Z",
+      "related_news_urls": [
+        "https://www.vanityfair.com/story/seth-rogen-the-invite-little-gold-men",
+        "https://www.avclub.com/seth-rogen-olivia-wilde-the-invite-opposite-meanings-ending",
+        "https://www.yahoo.com/entertainment/videos/seth-rogen-rewatches-superbad-knocked-170000072.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-fkom5zYvkRSN1Nj7wsggbrFoKjm3XiiI-mBrCRsIzqUZ9ekwbxIFEMq7jAA",
+      "image_credit": "Vanity Fair",
+      "news": [
+        {
+          "url": "https://www.vanityfair.com/story/seth-rogen-the-invite-little-gold-men",
+          "title": "Seth Rogen Thinks Comedy Is Harder Than Drama",
+          "publisher": "Vanity Fair",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-fkom5zYvkRSN1Nj7wsggbrFoKjm3XiiI-mBrCRsIzqUZ9ekwbxIFEMq7jAA"
+        },
+        {
+          "url": "https://www.avclub.com/seth-rogen-olivia-wilde-the-invite-opposite-meanings-ending",
+          "title": "Seth Rogen says he and Olivia Wilde fundamentally disagree on what The Invite's ending means",
+          "publisher": "A.V. Club",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDLmTJDnn59FAbWZYmfDSWKot6BmQhGQA20emMDUzUj3qYfhTVnNMNGFdDgiY"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/videos/seth-rogen-rewatches-superbad-knocked-170000072.html",
+          "title": "Seth Rogen Rewatches Superbad, Knocked Up, Freaks and Geeks & More",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbJMgXKyG4rSd0ktk_lp-ZM-ZQWMJRXnMfSxlQ4_PhtMH6faP1GBcMszN1fqE"
+        }
+      ]
+    },
+    {
+      "query": "kingston flemings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T05:20:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/basketball/news/hawks-kingston-flemings-limited-offensive-impact-in-loss/",
+        "https://soaringdownsouth.com/hawks-flemings-struggles-rotation-spot",
+        "https://knup.com/sports/nba/player-news/performance/kingston-flemings-performance-12-8-2026-723180/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/hawks-kingston-flemings-limited-offensive-impact-in-loss/",
+          "title": "Hawks' Kingston Flemings: Limited offensive impact in loss",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo"
+        },
+        {
+          "url": "https://soaringdownsouth.com/hawks-flemings-struggles-rotation-spot",
+          "title": "Hawks shouldn't let Kingston Flemings' struggles impact his rotation spot",
+          "publisher": "Soaring Down South",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_5X7Rz8IBzDpsC6-FngUBT8SebUhqPglBCCIKmo5okVcHmMtkYBCSVUir868"
+        },
+        {
+          "url": "https://knup.com/sports/nba/player-news/performance/kingston-flemings-performance-12-8-2026-723180/",
+          "title": "Kingston Flemings Posts 5 Points Against Celtics on Tuesday",
+          "publisher": "knup.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
+        }
+      ]
+    },
+    {
+      "query": "bill cosby",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T05:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/bill-cosby-gets-cut-nbc-184140919.html",
+        "https://parade.com/news/controversial-nbc100-tribute-to-the-cosby-show-has-fans-divided-tasteless",
+        "https://thejasminebrand.com/2026/12/11/nbc-crops-bill-cosby-out-of-cast-photo-while-honoring-the-cosby-show-during-100th-anniversary-special/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWQfXp_viy9WcX12DREKgwgvoS3ADdsuV7t_c4obHvQITnKVYUSy-rsjN7qJE",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/bill-cosby-gets-cut-nbc-184140919.html",
+          "title": "Bill Cosby Gets Cut From NBC’s ‘The Cosby Show’ Tribute Photo — Report",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWQfXp_viy9WcX12DREKgwgvoS3ADdsuV7t_c4obHvQITnKVYUSy-rsjN7qJE"
+        },
+        {
+          "url": "https://parade.com/news/controversial-nbc100-tribute-to-the-cosby-show-has-fans-divided-tasteless",
+          "title": "Controversial NBC100 Tribute to ‘The Cosby Show’ Has Fans Divided: ‘Tasteless’",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaBTbbZK_G5cnQya1pU-twMw4satAjvL1LJZdTvfqzLIfaksUA1hVTu3fRXOA"
+        },
+        {
+          "url": "https://thejasminebrand.com/2026/12/11/nbc-crops-bill-cosby-out-of-cast-photo-while-honoring-the-cosby-show-during-100th-anniversary-special/",
+          "title": "NBC Crops Bill Cosby Out Of Cast Photo While Honoring ‘The Cosby Show’ During 100th Anniversary Special",
+          "publisher": "theJasmineBRAND",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZC_bBD6BXN_jfJFseQetI87Cp7gT-NbYLtGW0KADv12fKXXzCD-4OvzZ9H7s"
+        }
+      ]
+    },
     {
       "query": "hawaii basketball",
       "approx_searches": "500+",
       "published_at": "2026-12-13T05:10:00Z",
       "related_news_urls": [
+        "https://www.westhawaiitoday.com/2026/12/12/sports/everyone-on-boards-for-rainbow-warriors/",
         "https://hawaiiathletics.com/news/2026/12/11/mens-basketball-continues-homestand-with-saturday-contest.aspx",
-        "https://www.sportsgambler.com/betting-tips/basketball/southeastern-louisiana-lions-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-12/",
-        "https://athlonsports.com/college-basketball/southeastern-louisiana-lions-at-hawaii-rainbow-warriors-ncaab-prediction-picks-odds-dec13-2026"
+        "https://www.sportsgambler.com/betting-tips/basketball/southeastern-louisiana-lions-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-12/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlA_PX1dXIyTwQmMv1FLe0g93rigBJzi6QHpQj_CyG3k2mQXFB8ofbu73sUU0",
-      "image_credit": "Hawaii athletics",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9298_XdedT7_OjXJEfYHnFIzg_eirb-5hkpPd3IohnhryOWAbVkfZ0wXJHsM",
+      "image_credit": "West Hawaii Today",
       "news": [
+        {
+          "url": "https://www.westhawaiitoday.com/2026/12/12/sports/everyone-on-boards-for-rainbow-warriors/",
+          "title": "Everyone on boards for Rainbow Warriors",
+          "publisher": "West Hawaii Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9298_XdedT7_OjXJEfYHnFIzg_eirb-5hkpPd3IohnhryOWAbVkfZ0wXJHsM"
+        },
         {
           "url": "https://hawaiiathletics.com/news/2026/12/11/mens-basketball-continues-homestand-with-saturday-contest.aspx",
           "title": "Men's Basketball Continues Homestand With Saturday Contest",
@@ -31,13 +178,41 @@
           "publisher": "Sportsgambler",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
+        }
+      ]
+    },
+    {
+      "query": "bears game tomorrow",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T05:10:00Z",
+      "related_news_urls": [
+        "https://www.chicagobears.com/news/game-preview-bears-dolphins-2026-week-14",
+        "https://sports.yahoo.com/nfl/articles/bears-dolphins-game-faces-weather-044612465.html",
+        "https://chicago.suntimes.com/bears/2026/12/11/made-in-miami-how-getting-hired-then-fired-by-the-dolphins-changed-everything-for-bears-coach-ben-johnson"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqX2BS7f5m-aXI5mbtVuJkhG0PBF4d8aU8TWyo_HL5YjZs_9s5rjmNhVQEiw0",
+      "image_credit": "Chicago Bears",
+      "news": [
+        {
+          "url": "https://www.chicagobears.com/news/game-preview-bears-dolphins-2026-week-14",
+          "title": "Game Preview: Bears at Dolphins | 2026 Week 14",
+          "publisher": "Chicago Bears",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqX2BS7f5m-aXI5mbtVuJkhG0PBF4d8aU8TWyo_HL5YjZs_9s5rjmNhVQEiw0"
         },
         {
-          "url": "https://athlonsports.com/college-basketball/southeastern-louisiana-lions-at-hawaii-rainbow-warriors-ncaab-prediction-picks-odds-dec13-2026",
-          "title": "Hawai'i vs. Southeastern Louisiana Preview: Two Teams Headed in Opposite Directions of Late",
-          "publisher": "Athlon Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-dolphins-game-faces-weather-044612465.html",
+          "title": "Bears-Dolphins Game Faces Weather Threat: Latest Forecast, What to Expect",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2RJhCTT7paxuLiBjGDXVfmLJaUJ_VMSRp-2q-aFFnw9vdrgzsbiYfagDx4OE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDIun0g5-5--TGo_z_bWBloj41MvgZ0DczTCUhQOUbXy-2ua6srV6vnkghxfU"
+        },
+        {
+          "url": "https://chicago.suntimes.com/bears/2026/12/11/made-in-miami-how-getting-hired-then-fired-by-the-dolphins-changed-everything-for-bears-coach-ben-johnson",
+          "title": "Made in Miami: How getting hired, then fired, by the Dolphins changed everything for Bears coach Ben Johnson",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ59cPPM5bx3_hmhITc3qSqDj9apDmRR4bR-onb5E0cEwIdWBDlKvfIYLV_VJk"
         }
       ]
     },
@@ -77,72 +252,37 @@
       ]
     },
     {
-      "query": "santa clara basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T05:00:00Z",
-      "related_news_urls": [
-        "https://www.bettingnews.com/articles/ncaab/santa-clara-vs-murray-state-prediction-expert-picks-2026-12-12/",
-        "https://www.record-eagle.com/ap/sports/santa-clara-broncos-and-the-murray-state-racers-square-off-in-henderson-nevada/article_7b52b330-30d5-5825-917e-179f167d0ac0.html",
-        "https://www.accuscore.com/game/cmxjkw7z0sebwmx01ep0ctxht"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg-H1Og4-uO8HSp76Ozp5IxFcuOcVA7t8Wy6NHhmeQIxViQUavBPcELdQPrxY",
-      "image_credit": "Betting News",
-      "news": [
-        {
-          "url": "https://www.bettingnews.com/articles/ncaab/santa-clara-vs-murray-state-prediction-expert-picks-2026-12-12/",
-          "title": "Will Roman & the Racers Domon-ate the Broncos? Santa Clara vs. Murray State Prediction & Expert Picks",
-          "publisher": "Betting News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg-H1Og4-uO8HSp76Ozp5IxFcuOcVA7t8Wy6NHhmeQIxViQUavBPcELdQPrxY"
-        },
-        {
-          "url": "https://www.record-eagle.com/ap/sports/santa-clara-broncos-and-the-murray-state-racers-square-off-in-henderson-nevada/article_7b52b330-30d5-5825-917e-179f167d0ac0.html",
-          "title": "Santa Clara Broncos and the Murray State Racers square off in Henderson, Nevada",
-          "publisher": "Traverse City Record-Eagle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9sFwjMoqOaaJxY3Nk_WM5jE1VzgchI4bFI8GL84-o7WMmAky_TjUvycUSzkE"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmxjkw7z0sebwmx01ep0ctxht",
-          "title": "Santa Clara vs Murray State Prediction (Dec 12): Murray State 59% — Odds & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIt2Yc3He1nG3BP0EhBSF8zHs4VmxeDnWG8LZQ8iQuv_gmpHNTLSbjX5TqLfU"
-        }
-      ]
-    },
-    {
-      "query": "mikey day",
+      "query": "nfl tomorrow",
       "approx_searches": "200+",
       "published_at": "2026-12-13T05:00:00Z",
       "related_news_urls": [
-        "https://www.galvnews.com/news_reuters/nation/dress-pants-mikey-day-and-legos-marcello-hern-ndez-seen-during-the-dec-5-weekend/image_4f0757c4-08eb-5934-8334-5fc1ca7bf0d6.html",
-        "https://www.today.com/popculture/tv/christmas-gifts-legos-dress-pants-snl-weekend-update-rcna613070",
-        "https://lufkindailynews.com/news_reuters/national/dress-pants-mikey-day-and-legos-marcello-hern-ndez-seen-during-the-dec-5-weekend/image_7ce96790-0cea-5b38-a14d-585e1afb8982.html"
+        "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+        "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
+        "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS689T3xqoo4BDgucrHFtVLvg6OTUVGAgXbtNe4p-fCFoTZ05T7IGV13gWrGBg",
-      "image_credit": "The Daily News | Texas' Oldest Newspaper",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4nTwoEfzWCT9Cc3z45-Ak8v7_HqHoLephxRtzlR1yoBTRprVEnzj50nY-TA",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.galvnews.com/news_reuters/nation/dress-pants-mikey-day-and-legos-marcello-hern-ndez-seen-during-the-dec-5-weekend/image_4f0757c4-08eb-5934-8334-5fc1ca7bf0d6.html",
-          "title": "Dress Pants (Mikey Day) and LEGOs (Marcello Hernández) seen during the Dec. 5 \"Weekend Update\" broadcast alongside co-anchors Colin Jost and Michael Che.",
-          "publisher": "The Daily News | Texas' Oldest Newspaper",
+          "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+          "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS689T3xqoo4BDgucrHFtVLvg6OTUVGAgXbtNe4p-fCFoTZ05T7IGV13gWrGBg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4nTwoEfzWCT9Cc3z45-Ak8v7_HqHoLephxRtzlR1yoBTRprVEnzj50nY-TA"
         },
         {
-          "url": "https://www.today.com/popculture/tv/christmas-gifts-legos-dress-pants-snl-weekend-update-rcna613070",
-          "title": "Christmas Gifts Legos and Dress Pants Duke It Out in Wild ‘SNL’ Weekend Update Segment",
-          "publisher": "TODAY.com",
+          "url": "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
+          "title": "NFL Week 14 bold predictions: Breece Hall-led Jets upset Broncos; Browns climb to first in AFC North",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpju11MZ-BFk2UvaGDe7KP5ZjiPrqWC4UMNBUwS3db9646UjuFSKdA5INJ6iE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1YCSWfOvj0OQTpU8yUvAr9udzH_zjlwVS0bC2Y8N2J-1tFtqTw4S1wC5sspg"
         },
         {
-          "url": "https://lufkindailynews.com/news_reuters/national/dress-pants-mikey-day-and-legos-marcello-hern-ndez-seen-during-the-dec-5-weekend/image_7ce96790-0cea-5b38-a14d-585e1afb8982.html",
-          "title": "Dress Pants (Mikey Day) and LEGOs (Marcello Hernández) seen during the Dec. 5 \"Weekend Update\" broadcast alongside co-anchors Colin Jost and Michael Che.",
-          "publisher": "The Lufkin Daily News",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/",
+          "title": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWcZkwTfaZmQwrHCgpmlZLB5eXAtKS9FyzqXtBBEZEaa9qhHRNAKwvKPzp8E8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYjCJCl6q8pqJyh0YVCIcRUKd_Y_lRKUo_NeWFpTWpkCmXU6GF0UPph-x5KvY"
         }
       ]
     },
@@ -182,83 +322,13 @@
       ]
     },
     {
-      "query": "nfl tomorrow",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T05:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-        "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
-        "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4nTwoEfzWCT9Cc3z45-Ak8v7_HqHoLephxRtzlR1yoBTRprVEnzj50nY-TA",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-          "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4nTwoEfzWCT9Cc3z45-Ak8v7_HqHoLephxRtzlR1yoBTRprVEnzj50nY-TA"
-        },
-        {
-          "url": "https://www.nfl.com/news/nfl-week-14-bold-predictions-breece-hall-led-jets-upset-broncos-browns-climb-to-first-in-afc-north",
-          "title": "NFL Week 14 bold predictions: Breece Hall-led Jets upset Broncos; Browns climb to first in AFC North",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1YCSWfOvj0OQTpU8yUvAr9udzH_zjlwVS0bC2Y8N2J-1tFtqTw4S1wC5sspg"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/",
-          "title": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYjCJCl6q8pqJyh0YVCIcRUKd_Y_lRKUo_NeWFpTWpkCmXU6GF0UPph-x5KvY"
-        }
-      ]
-    },
-    {
-      "query": "sebastian",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T04:50:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/sebastian-stan-name-chris-americanize-moving-us-1236973132/",
-        "https://www.yahoo.com/entertainment/videos/romanian-born-teenager-became-one-133200986.html",
-        "https://people.com/sebastian-stan-explains-why-he-wanted-to-be-called-chris-as-a-kid-12367686"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcewxon3C2sM_FhMO2G4kJkfMq942eGP4hulhk6akl9j64dF69TBpyS9-e3UQ",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/sebastian-stan-name-chris-americanize-moving-us-1236973132/",
-          "title": "Sebastian Stan Wanted to Be Called ‘Chris’ and ‘Americanize’ Himself ‘As Much as Possible’ After Moving to the U.S. as a Child: My Name ‘Felt Weird and Different’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcewxon3C2sM_FhMO2G4kJkfMq942eGP4hulhk6akl9j64dF69TBpyS9-e3UQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/videos/romanian-born-teenager-became-one-133200986.html",
-          "title": "How a Romanian-Born Teenager Became One of Hollywood’s Most Recognizable Stars",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTuArDtGCopLVABM9LZsI9FiGZAeWl0i2Qu4u1ZoVN6b-QRfFQUKfO55xPkeY"
-        },
-        {
-          "url": "https://people.com/sebastian-stan-explains-why-he-wanted-to-be-called-chris-as-a-kid-12367686",
-          "title": "Sebastian Stan Wanted to Change His Name to Chris to ‘Americanize’ Himself ‘as Much as Possible’ When He Moved to U.S. at Age 12",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuX6wZueKNaojRU6GG2sFePPzh28zdrG7TvnvyAwol583s8Qb2T0ig9zaUKrU"
-        }
-      ]
-    },
-    {
       "query": "murray state basketball",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-13T04:50:00Z",
       "related_news_urls": [
         "https://www.bettingnews.com/articles/ncaab/santa-clara-vs-murray-state-prediction-expert-picks-2026-12-12/",
         "https://www.record-eagle.com/ap/sports/santa-clara-broncos-and-the-murray-state-racers-square-off-in-henderson-nevada/article_7b52b330-30d5-5825-917e-179f167d0ac0.html",
-        "https://www.accuscore.com/game/cmxjkw7z0sebwmx01ep0ctxht"
+        "https://www.foxsports.com/articles/cbk/santa-clara-faces-murray-state"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg-H1Og4-uO8HSp76Ozp5IxFcuOcVA7t8Wy6NHhmeQIxViQUavBPcELdQPrxY",
       "image_credit": "Betting News",
@@ -278,81 +348,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9sFwjMoqOaaJxY3Nk_WM5jE1VzgchI4bFI8GL84-o7WMmAky_TjUvycUSzkE"
         },
         {
-          "url": "https://www.accuscore.com/game/cmxjkw7z0sebwmx01ep0ctxht",
-          "title": "Santa Clara vs Murray State Prediction (Dec 12): Murray State 59% — Odds & Live Score",
-          "publisher": "AccuScore",
+          "url": "https://www.foxsports.com/articles/cbk/santa-clara-faces-murray-state",
+          "title": "Santa Clara faces Murray State",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIt2Yc3He1nG3BP0EhBSF8zHs4VmxeDnWG8LZQ8iQuv_gmpHNTLSbjX5TqLfU"
-        }
-      ]
-    },
-    {
-      "query": "utah state basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-13T04:50:00Z",
-      "related_news_urls": [
-        "https://www.deseret.com/sports/2026/12/11/byu-basketball-response-after-utah-state-loss-cal-state-fullerton-matchup-provo/",
-        "https://sports.ksl.com/ncaa/utah-state/nation-on-notice/579495",
-        "https://www.sltrib.com/sports/utah-state-sports/2026/12/10/former-byu-guard-dallin-hall-leads/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAisrgQJ6egs9T4sPjtSJGJ6O39PVCwvlwzXAbwnW2rE85TXNdToqbC2YoUf0",
-      "image_credit": "Deseret News",
-      "news": [
-        {
-          "url": "https://www.deseret.com/sports/2026/12/11/byu-basketball-response-after-utah-state-loss-cal-state-fullerton-matchup-provo/",
-          "title": "How will BYU respond to its deflating loss to Utah State?",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAisrgQJ6egs9T4sPjtSJGJ6O39PVCwvlwzXAbwnW2rE85TXNdToqbC2YoUf0"
-        },
-        {
-          "url": "https://sports.ksl.com/ncaa/utah-state/nation-on-notice/579495",
-          "title": "Utah State’s win over BYU shows how dangerous Aggies can be",
-          "publisher": "KSL Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLykP6G-gGlqVMWvzSuHCLr0nGCqO5oxDZ651ctC6BE6RhP7q4PgTCplP1tRQ"
-        },
-        {
-          "url": "https://www.sltrib.com/sports/utah-state-sports/2026/12/10/former-byu-guard-dallin-hall-leads/",
-          "title": "Dallin Hall was booed in his return to Provo. Then he helped Utah State beat BYU.",
-          "publisher": "The Salt Lake Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHoit-JcwvdBtjDnUMcXMus9oiOIxWLy-hwyByDvxf-ciKrdvLkZPEvuKYpBA"
-        }
-      ]
-    },
-    {
-      "query": "snl cast",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T04:40:00Z",
-      "related_news_urls": [
-        "https://www.buzzfeed.com/kristenharris1/saturday-night-live-cast-members-trivia-quiz",
-        "https://variety.com/lists/best-nbc-shows-of-all-time/",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/08/nbc-100th-anniversary-best-tv-characters/93017489007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRf4TpA2rD6ETr7azziWV1m-pcqxvWRLq1zP38GpQ_AS7Cn6zAJmFI-Di06gM",
-      "image_credit": "BuzzFeed",
-      "news": [
-        {
-          "url": "https://www.buzzfeed.com/kristenharris1/saturday-night-live-cast-members-trivia-quiz",
-          "title": "Only People Over The Age Of 43 Will Be Able To Recognize All 27 Of These Iconic \"Saturday Night Live\" Cast Members",
-          "publisher": "BuzzFeed",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRf4TpA2rD6ETr7azziWV1m-pcqxvWRLq1zP38GpQ_AS7Cn6zAJmFI-Di06gM"
-        },
-        {
-          "url": "https://variety.com/lists/best-nbc-shows-of-all-time/",
-          "title": "NBC’s 30 Best TV Shows of All Time",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIm-GWLLCAbOjRSjj2g_pTkBkWyowcGmmCJdXiHLnTI6_ynyqwFz1Kn_h7CrA"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/08/nbc-100th-anniversary-best-tv-characters/93017489007/",
-          "title": "The 25 best and most influential NBC characters of all time",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFbQsZRo9t9gdHb4u1Y9JBVIUVWSRjZmh4qQ2xH2Y-m5YOi5qBziSFmKeEvEA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
         }
       ]
     }
