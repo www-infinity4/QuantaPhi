@@ -3,98 +3,196 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T10:31:25.556856Z",
+  "checked_at": "2026-12-13T11:01:40.814629Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "bulls vs knicks",
+      "query": "weather philadelphia",
       "approx_searches": "100+",
-      "published_at": "2026-12-13T10:10:00Z",
+      "published_at": "2026-12-13T10:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/game/_/gameId/401910080/knicks-bucks",
-        "https://www.espn.com/nba/game/_/gameId/401910075/jazz-warriors",
-        "https://www.espn.com/nba/game/_/gameId/401910084/timberwolves-clippers"
+        "https://www.cbsnews.com/philadelphia/news/rain-storms-philadelphia-weather-forecast-december-12-2026/",
+        "https://www.wgal.com/article/enjoy-the-mild-weekend-before-a-wet-windy-monday/74683338",
+        "https://www.wtae.com/article/scattered-showers-and-flurries-around-western-pa/74673709"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGssS0Ifqla02kagmRwELuW42VAQ5-z1jqdOtDcB4abmKkSzxyS9uEH_4tlTs",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEnDOaPLCwdjqTgFaRx-538YsvAtA7JvqUfDcxxCbJv8_1t0QG2pQU02S3Pug",
+      "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://www.espn.com/nba/game/_/gameId/401910080/knicks-bucks",
-          "title": "Bucks 114-103 Knicks (Dec 2, 2026) Final Score",
-          "publisher": "ESPN",
+          "url": "https://www.cbsnews.com/philadelphia/news/rain-storms-philadelphia-weather-forecast-december-12-2026/",
+          "title": "Mild weekend in Philadelphia gives way to NEXT Weather Alert for heavy rain, strong winds Monday",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGssS0Ifqla02kagmRwELuW42VAQ5-z1jqdOtDcB4abmKkSzxyS9uEH_4tlTs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEnDOaPLCwdjqTgFaRx-538YsvAtA7JvqUfDcxxCbJv8_1t0QG2pQU02S3Pug"
         },
         {
-          "url": "https://www.espn.com/nba/game/_/gameId/401910075/jazz-warriors",
-          "title": "Jazz 114-110 Warriors (Dec 1, 2026) Final Score",
-          "publisher": "ESPN",
+          "url": "https://www.wgal.com/article/enjoy-the-mild-weekend-before-a-wet-windy-monday/74683338",
+          "title": "Enjoy the mild weekend before a wet & windy Monday",
+          "publisher": "WGAL",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFnDXADT5ONs0HJ2T1RMUBzypAIaHC-Q2Wk25vv6CTWvhd1JR7ZB-O0tKdm5Q"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQojyXBqiGH4-Py-f87I_S8vkojhMlgCLD8epSafJ1TYv9WJbKswaEjex2WVgA"
         },
         {
-          "url": "https://www.espn.com/nba/game/_/gameId/401910084/timberwolves-clippers",
-          "title": "Timberwolves 124-122 Clippers (Dec 2, 2026) Final Score",
-          "publisher": "ESPN",
+          "url": "https://www.wtae.com/article/scattered-showers-and-flurries-around-western-pa/74673709",
+          "title": "Western PA: Dry Saturday with an Impact Day Monday",
+          "publisher": "WTAE",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3JsG2QpKwgvwQy4Be3aOUWA-1UErpt1oXPC01cNIpXehfctfKhBUdEtlrCGA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSydJYWA-9IBXf1ohaOOnfFnbZQ773mdy5TwRuH705Prm34MvlzTnk1qiMGKlQ"
         }
       ]
     },
     {
-      "query": "bennett stirtz",
+      "query": "rui hachimura",
       "approx_searches": "100+",
-      "published_at": "2026-12-13T10:10:00Z",
+      "published_at": "2026-12-13T10:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/recap/_/gameId/401937113",
-        "https://www.nba.com/watch/video/game-recap-thunder-123-suns-104-dec-10",
-        "https://www.brightsideofthesun.com/phoenx-suns-player-of-the-game/115508/thunder-loss-rebounding-deficiencies-jordan-ott-rotations-jordan-goodwin-roster-size"
+        "https://sports.yahoo.com/nba/articles/timberwolves-failed-rui-hachimura-pursuit-010002843.html",
+        "https://www.cbssports.com/fantasy/basketball/news/clippers-rui-hachimura-records-double-double-in-loss/",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/rui-hachimura-posts-16-points-11-rebounds-vs-hou"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXuWY1Ikz-W-FMwGTAlyMLoAVfGd_s_5-J16JWlfmg8HpEYiDmnmGUorAvndM",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTykH1HoTpphIFnQjQzpF6_A3CJA3U1aehqei5NMHP2cUmd--AI6ZDTppf6U94",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401937113",
-          "title": "Thunder 123-104 Suns (Dec 10, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://sports.yahoo.com/nba/articles/timberwolves-failed-rui-hachimura-pursuit-010002843.html",
+          "title": "Timberwolves' Failed Rui Hachimura Pursuit Has Turned Into a Blessing",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXuWY1Ikz-W-FMwGTAlyMLoAVfGd_s_5-J16JWlfmg8HpEYiDmnmGUorAvndM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTykH1HoTpphIFnQjQzpF6_A3CJA3U1aehqei5NMHP2cUmd--AI6ZDTppf6U94"
         },
         {
-          "url": "https://www.nba.com/watch/video/game-recap-thunder-123-suns-104-dec-10",
-          "title": "Game Recap: Thunder 123, Suns 104 (Dec. 10)",
-          "publisher": "NBA.com",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/clippers-rui-hachimura-records-double-double-in-loss/",
+          "title": "Clippers' Rui Hachimura: Records double-double in loss",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnq5_25awoZhCuW_q9ncH8Fpiqq15XHdGDB9GFRFbjg9oVwe7rTMf6ujrgDSI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhF-zrmo09Y9viDnNnBOOUBJnsfXqMEF56GEAsL0EQG8h9YXZZPMSQtQKIzhw"
         },
         {
-          "url": "https://www.brightsideofthesun.com/phoenx-suns-player-of-the-game/115508/thunder-loss-rebounding-deficiencies-jordan-ott-rotations-jordan-goodwin-roster-size",
-          "title": "Ho hum, another night of watching the Suns get bullied on the boards",
-          "publisher": "Bright Side Of The Sun",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/rui-hachimura-posts-16-points-11-rebounds-vs-hou",
+          "title": "Rui Hachimura posts 16 points, 11 rebounds vs. HOU",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQusk-Y3oNhQZBDE59fqF286NjYeb2K4BCe862AJuvJBGOuJN8U6bAOIfGVtvE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiVXSCRn02heHUsfxY8J0xMIEnORQ7KVa_3fsuOkDZGRqnBL4LfOD0fyBAGDw"
         }
       ]
     },
     {
-      "query": "forecast",
+      "query": "jen affleck",
       "approx_searches": "100+",
-      "published_at": "2026-12-13T10:10:00Z",
+      "published_at": "2026-12-13T10:40:00Z",
       "related_news_urls": [
-        "https://www.foxweather.com/weather-news/first-white-christmas-forecast-models-snow-2026",
+        "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-welcome-boyfriend-john-150040858.html",
+        "https://people.com/mormon-wives-jen-affleck-welcomes-baby-no-4-exclusive-12114483",
+        "https://www.eonline.com/news/1438676/jen-afflecks-ex-zac-affleck-reacts-to-baby-girls-birth-amid-divorce"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcgCz8uiP41y4TBix8hplcCNC0SpKny9sgXOn8NPGSskjNGeTdoZM6lzOjVFc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-welcome-boyfriend-john-150040858.html",
+          "title": "Jennifer Garner Would ‘Welcome’ Boyfriend John Miller to Spend Holidays With Her and Ex Ben Affleck",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcgCz8uiP41y4TBix8hplcCNC0SpKny9sgXOn8NPGSskjNGeTdoZM6lzOjVFc"
+        },
+        {
+          "url": "https://people.com/mormon-wives-jen-affleck-welcomes-baby-no-4-exclusive-12114483",
+          "title": "Mormon Wives’ Jen Affleck Welcomes Baby No. 4 amid Divorce from Ex Zac (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyFR9Hu1v_4gR9mJave7IcqKpeCRFW-WW8GSIlKJX3PiA7dewwnQdVJEopJl8"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438676/jen-afflecks-ex-zac-affleck-reacts-to-baby-girls-birth-amid-divorce",
+          "title": "Jen Affleck's Ex Zac Affleck Shares Message to Baby Girl on Life Being \"Different\" Amid Divorce",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk70b3O_Tbn80BvH_FuKA7j9ulVwifiVqNa85Er8K7JtS-KO2Wjs8Imxip9ww"
+        }
+      ]
+    },
+    {
+      "query": "costco stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-13T10:40:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/costcos-30-dividend-paid-now-155500495.html",
+        "https://247wallst.com/investing/2026/12/10/costco-says-its-30-special-dividend-to-workers-401ks-cut-its-taxes-by-153-million-a-61-year-old-with-220-costco-shares-in-her-401k-got-6600/",
+        "https://www.thestreet.com/investing/stocks/jim-cramer-gives-costco-investors-blunt-advice-after-30-payout"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_PbPykQIrNNlo5EqVFgekBk6-qZbxOU81B2ZcmsdVIFaZvDGLsz3kFd6FNVQ",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/costcos-30-dividend-paid-now-155500495.html",
+          "title": "Costco's $30 Dividend Is Paid—Now Investors May Get a Better Entry Point",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_PbPykQIrNNlo5EqVFgekBk6-qZbxOU81B2ZcmsdVIFaZvDGLsz3kFd6FNVQ"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/10/costco-says-its-30-special-dividend-to-workers-401ks-cut-its-taxes-by-153-million-a-61-year-old-with-220-costco-shares-in-her-401k-got-6600/",
+          "title": "Costco Says Its $30 Special Dividend to Workers' 401(k)s Cut Its Taxes by $153 Million. A 61-Year-Old With 220 Costco Shares in Her 401(k) Got $6,600",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx4vOOHKpNUGgw2PLXLHIx1qtWscw4l-Cp-kYyi3m9iqC04WAbqFBQ_3m45ys"
+        },
+        {
+          "url": "https://www.thestreet.com/investing/stocks/jim-cramer-gives-costco-investors-blunt-advice-after-30-payout",
+          "title": "Jim Cramer gives Costco investors blunt advice after $30 payout",
+          "publisher": "TheStreet",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGLq4XIYV_D-Cp6lSsVmbCoR-f6xg2QAiMlZlYBhHzvYOXrzWvvwcbr3Sj_zo"
+        }
+      ]
+    },
+    {
+      "query": "virat kohli",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T10:30:00Z",
+      "related_news_urls": [
+        "https://www.bcci.tv/videos/s-sound-on-king-kohli-gets-going-crowd-erupts-hecy2p",
+        "https://sports.yahoo.com/cricket/articles/virat-kohli-record-vizag-indian-023553478.html",
+        "https://www.rediff.com/cricket/report/india-sl-odis-unstoppable-ro-ko-rohit-kohli-most-explosive-moments-against-sri-lanka-in-odis/20261212.htm"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEI7ut-c9mAj5923LMGnrw5w3A3TXrIN-Hp0J4oBkvJGf5mt2gjz7xmCQfSGU",
+      "image_credit": "BCCI",
+      "news": [
+        {
+          "url": "https://www.bcci.tv/videos/s-sound-on-king-kohli-gets-going-crowd-erupts-hecy2p",
+          "title": "SOUND ON! King Kohli gets going, crowd erupts",
+          "publisher": "BCCI",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEI7ut-c9mAj5923LMGnrw5w3A3TXrIN-Hp0J4oBkvJGf5mt2gjz7xmCQfSGU"
+        },
+        {
+          "url": "https://sports.yahoo.com/cricket/articles/virat-kohli-record-vizag-indian-023553478.html",
+          "title": "Virat Kohli record in Vizag: How has the Indian batter perform in Visakhapatnam across formats and IPL?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpFqXY1APUwcPKDkx1seha4O6EOPrLVX09AwL5iQfGhwRYvmwtimQR6frcRbk"
+        },
+        {
+          "url": "https://www.rediff.com/cricket/report/india-sl-odis-unstoppable-ro-ko-rohit-kohli-most-explosive-moments-against-sri-lanka-in-odis/20261212.htm",
+          "title": "Unstoppable Ro-Ko! Rohit-Kohli's Most Explosive Moments Against Sri Lanka In ODIs",
+          "publisher": "Rediff.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzgnnRVONG-y4d35RX5vUmVPC8MSF0w11HzjIwV3UebYJEcs5mVAEsjAnJC1c"
+        }
+      ]
+    },
+    {
+      "query": "baltimore weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-13T10:30:00Z",
+      "related_news_urls": [
         "https://weather.com/2026/12/12/holiday/christmas/white-christmas-forecast-el-nino-2026",
-        "https://www.baltimoresun.com/2026/12/11/maryland-winter-weather-forecast-december-el-nino-update/"
+        "https://www.baltimoresun.com/2026/12/11/maryland-winter-weather-forecast-december-el-nino-update/",
+        "https://www.newsweek.com/el-nino-2026-forecast-weather-effect-white-christmas-snow-12794893"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeMuOhffFdk_wYXP968nq8jE9k03MX8PnMI_KX2E2qxJd6je5be3Kwra8JU4E",
-      "image_credit": "FOX Weather",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3R7PdGoXFvHgyR_jD0FcjN_o2NuRpKq-69RRVE_YzcKJNl4pL-rljjzdt_Ik",
+      "image_credit": "The Weather Channel",
       "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/first-white-christmas-forecast-models-snow-2026",
-          "title": "First White Christmas forecast models show which regions around the country have the best shot at snow",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeMuOhffFdk_wYXP968nq8jE9k03MX8PnMI_KX2E2qxJd6je5be3Kwra8JU4E"
-        },
         {
           "url": "https://weather.com/2026/12/12/holiday/christmas/white-christmas-forecast-el-nino-2026",
           "title": "White Christmas forecast could hinge on a holiday week storm",
@@ -108,251 +206,153 @@
           "publisher": "Baltimore Sun",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToyR3flhhAB2r37MoQN2Og4nkY5RdAYfuNAdMyz65ba5gb6i4UBAF3Qf-wxVU"
+        },
+        {
+          "url": "https://www.newsweek.com/el-nino-2026-forecast-weather-effect-white-christmas-snow-12794893",
+          "title": "Super El Niño Christmas Forecast: New Maps Show Best Snow Chances in US",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVls-8EVoga3ZcrSW8lsM65_dKBkpGdwGuSZisKK1I27UB0Seb93PjCxduc"
         }
       ]
     },
     {
-      "query": "schd",
+      "query": "hailey bieber",
       "approx_searches": "100+",
-      "published_at": "2026-12-13T10:10:00Z",
+      "published_at": "2026-12-13T10:30:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/schd-just-extended-dividend-streak-135502970.html",
-        "https://www.fool.com/investing/2026/12/12/should-you-forget-schd-and-buy-this-dividend-growth-etf-instead/",
-        "https://seekingalpha.com/article/4977210-schd-nowhere-to-hide-in-a-brutal-market"
+        "https://www.vogue.com/article/hailey-bieber-and-kendall-jenner-season-for-statement-sleeves-2026-12-13",
+        "https://www.instyle.com/hailey-bieber-holiday-dress-faux-fur-sleeves-12372333",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/hailey-bieber-stuns-vintage-1998-030607786.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDqK_bc-y5Ej1id6D7YulnbB0HXIN74MaPkS4J1fYdLd46REiyjZJyO-6spkY",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDUNz8wAY5xjPxSdiPvhn5XCCxT7uRcVK5MoLdf1AArbyCbuorNVoXWH-GoUI",
+      "image_credit": "Vogue",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/schd-just-extended-dividend-streak-135502970.html",
-          "title": "SCHD Just Extended Its Dividend Streak to 15 Years -- Barely. Here's How Much Income $10,000 Could Pay in 2027 (and What I'm Watching).",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.vogue.com/article/hailey-bieber-and-kendall-jenner-season-for-statement-sleeves-2026-12-13",
+          "title": "Hailey Bieber and Kendall Jenner Agree: ’Tis the Season for Statement Sleeves",
+          "publisher": "Vogue",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDqK_bc-y5Ej1id6D7YulnbB0HXIN74MaPkS4J1fYdLd46REiyjZJyO-6spkY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDUNz8wAY5xjPxSdiPvhn5XCCxT7uRcVK5MoLdf1AArbyCbuorNVoXWH-GoUI"
         },
         {
-          "url": "https://www.fool.com/investing/2026/12/12/should-you-forget-schd-and-buy-this-dividend-growth-etf-instead/",
-          "title": "Should You Forget SCHD and Buy This Dividend Growth ETF Instead?",
-          "publisher": "The Motley Fool",
+          "url": "https://www.instyle.com/hailey-bieber-holiday-dress-faux-fur-sleeves-12372333",
+          "title": "Hailey Bieber Stuns in Fuzzy Winter Dress and Massive Diamond Earrings at Rhode Holiday Party",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9P8SzbyXovWJQBwUdRoT8M_r0FDj238E13I4qgn1W3P8OAprbq0ydU6iaMfw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsVap0q5m9BSRwA8P9eODcLGsWbmEjHWeKRAoBPmrX1MR1ZIJyvInZXOV-gP8"
         },
         {
-          "url": "https://seekingalpha.com/article/4977210-schd-nowhere-to-hide-in-a-brutal-market",
-          "title": "SCHD: Nowhere To Hide In A Brutal Market (NYSEARCA:SCHD)",
-          "publisher": "Seeking Alpha",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/hailey-bieber-stuns-vintage-1998-030607786.html",
+          "title": "Hailey Bieber Stuns in Vintage 1998 Valentino Gown with Festive Faux-Fur Sleeves",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgztYZAtZhca9rDjoJ7s86QQ_-zXNbAbvdQXDtfKVD6mWtNMbYsnd1pt30uPY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzC-6oZ6uTF_3J16D_VBvEr__xifAlyEnA28k5sZrr7mPi-aqcTXEHtFVIDA4"
         }
       ]
     },
     {
-      "query": "milwaukee mosque shooter",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-13T10:00:00Z",
-      "related_news_urls": [
-        "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger",
-        "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
-        "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9whLLyC9xh_1fnHHB5S6PeGJpEpfBUpVCqSUJAxdJui3Yh831lQPjHM3MQ4o",
-      "image_credit": "Al Jazeera",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger",
-          "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9whLLyC9xh_1fnHHB5S6PeGJpEpfBUpVCqSUJAxdJui3Yh831lQPjHM3MQ4o"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
-          "title": "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNkPscJjbYJ_hG5u2auS3dmoUJZXQUU3KZ6Ku8F8LtQC5n7BHOtTPqiQZNU2I"
-        },
-        {
-          "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
-          "title": "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEemr2PQWgtSKmws905Nz0-uVGCRPiIfoIY5xIWI-CLj5_Gd8dg6QI2e52GpY"
-        }
-      ]
-    },
-    {
-      "query": "arby's",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T10:00:00Z",
-      "related_news_urls": [
-        "https://www.tastingtable.com/2339906/culvers-vs-arbys-best-reuben/",
-        "https://www.foodrepublic.com/2330431/fast-food-sandwich-heartier-mcdonalds-filet-o-fish-arbys-customers/",
-        "https://www.mashed.com/2333662/burger-chains-sell-high-quality-fish-sandwiches/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9E2G8hrTXFJ_gNKma6iJ54mVfprVQkAbldF3C9U_cck42UVHME_52XqOOBhU",
-      "image_credit": "Tasting Table",
-      "news": [
-        {
-          "url": "https://www.tastingtable.com/2339906/culvers-vs-arbys-best-reuben/",
-          "title": "Culver's Vs Arby's: Which Chain Makes The Better Reuben?",
-          "publisher": "Tasting Table",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9E2G8hrTXFJ_gNKma6iJ54mVfprVQkAbldF3C9U_cck42UVHME_52XqOOBhU"
-        },
-        {
-          "url": "https://www.foodrepublic.com/2330431/fast-food-sandwich-heartier-mcdonalds-filet-o-fish-arbys-customers/",
-          "title": "The Fast Food Fish Sandwich That's Heartier Than A McDonald's Filet-O-Fish, According To Customers",
-          "publisher": "www.foodrepublic.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXHvmISM4eAKiD0S1onLGE_xL7ABiq7BPd96dUuULow6nM6MQ18LOt3p5o-jI"
-        },
-        {
-          "url": "https://www.mashed.com/2333662/burger-chains-sell-high-quality-fish-sandwiches/",
-          "title": "5 Burger Chains That Sell High-Quality Fish Sandwiches",
-          "publisher": "Mashed",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToTkqkJGPyoJI8FrC-jDV1JrESDf3PrYLMTDAazWDV2CZyobTfaykdXqasr7Y"
-        }
-      ]
-    },
-    {
-      "query": "devin vassell",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T10:00:00Z",
-      "related_news_urls": [
-        "https://www.expressnews.com/sports/spurs/article/spurs-devin-vassell-embraces-role-swiss-army-22570758.php",
-        "https://www.limapagi.id/en/vassell-shooting-slumps-nba-cup-final",
-        "https://www.fantasypros.com/nba/news/625269/devin-vassell-turns-excellent-all-around-effort-tuesday-night.php"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbAssL1fvv9x6wpx8fcKI1ShOhH2xSWp_GB6mlUMhd9TK5RQe2e7HBWuWegAI",
-      "image_credit": "San Antonio Express-News",
-      "news": [
-        {
-          "url": "https://www.expressnews.com/sports/spurs/article/spurs-devin-vassell-embraces-role-swiss-army-22570758.php",
-          "title": "Spurs' Devin Vassell embraces role as 'Swiss army knife' of starting lineup",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbAssL1fvv9x6wpx8fcKI1ShOhH2xSWp_GB6mlUMhd9TK5RQe2e7HBWuWegAI"
-        },
-        {
-          "url": "https://www.limapagi.id/en/vassell-shooting-slumps-nba-cup-final",
-          "title": "Vassell Addresses Shooting Slumps Ahead of NBA Cup Final",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8PzaQNNNziMuL3Z7FMYQRouQ4OEXsiwXcUTF5uIn8XSOzRb0DgMX1gbw3EgI"
-        },
-        {
-          "url": "https://www.fantasypros.com/nba/news/625269/devin-vassell-turns-excellent-all-around-effort-tuesday-night.php",
-          "title": "Devin Vassell turns in excellent all-around effort Tuesday night",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjiCYJpK0jq-CncH_cf8aL_jY4L48qSEVM8zTz_wpCowNEPusFEbGldBsEcE0"
-        }
-      ]
-    },
-    {
-      "query": "technology news",
+      "query": "spurs vs",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T09:50:00Z",
+      "published_at": "2026-12-13T10:30:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/",
-        "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-        "https://www.the74million.org/article/as-ais-mathocalypse-bears-down-young-math-whizzes-eye-a-changed-future/"
+        "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+        "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
+        "https://www.celticsblog.com/boston-celtics-news/152138/baylor-scheierman-points-to-hinkle-fieldhouse-after-cup-breakout-it-was-good-to-me"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjLxjRas5yvclZ7hopvot-1LT7NPdpBNKGA0cIjnnVFLLpNPG2BP3hHdUbRtM",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/",
-          "title": "AI upends mathematics as machines tackle problems once reserved for humans",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjLxjRas5yvclZ7hopvot-1LT7NPdpBNKGA0cIjnnVFLLpNPG2BP3hHdUbRtM"
-        },
-        {
-          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-          "title": "The AI Avalanche Continues to Sweep Over Math",
-          "publisher": "Quanta Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRh1QIb6H5H2PYDpxsTOieFAB-5bBzkNtmJplzOSsYSMTKP0_1X7NW5mkNS78"
-        },
-        {
-          "url": "https://www.the74million.org/article/as-ais-mathocalypse-bears-down-young-math-whizzes-eye-a-changed-future/",
-          "title": "As AI’s ‘Mathocalypse’ Bears Down, Young Math Whizzes Eye a Changed Future",
-          "publisher": "The 74 Million",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNKS_ak4ynQQegvNU86R4bC98AgOPEWKhMqDsFUph3ebh_V2xNdozHJM6E6ZI"
-        }
-      ]
-    },
-    {
-      "query": "jason sudeikis",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T09:50:00Z",
-      "related_news_urls": [
-        "https://adigitalboom.com/culture/ted-lasso-cast/",
-        "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
-        "https://cwibc.co.id/en/ted-lasso-season-four-cast"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFvYpnBhE2mNo000S58IJNu6zC8fZ2I22y3bYV45b1LGr5Ts1FDCkI2DCuOLE",
-      "image_credit": "Digital Boom",
-      "news": [
-        {
-          "url": "https://adigitalboom.com/culture/ted-lasso-cast/",
-          "title": "Ted Lasso Cast: Who Plays Who in Season 4",
-          "publisher": "Digital Boom",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFvYpnBhE2mNo000S58IJNu6zC8fZ2I22y3bYV45b1LGr5Ts1FDCkI2DCuOLE"
-        },
-        {
-          "url": "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
-          "title": "'Ted Lasso' Season 4 Star Hannah Waddingham Reacts To Golden Globe Nom",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpt6T7eBU4RMKVdxa5keAFB8y0dty3MN6zC6DpKwGRos2vh8TkmtVk4MEk6P0"
-        },
-        {
-          "url": "https://cwibc.co.id/en/ted-lasso-season-four-cast",
-          "title": "Ted Lasso Returns for Season 4 as Apple Confirms Season 5",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQNRPU-pyoNRdYFFZXbUgEadMxLwSpcUjB6kr9qZ2q-OifecJSg7wLDNXz0PE"
-        }
-      ]
-    },
-    {
-      "query": "ronaldo",
-      "approx_searches": "100+",
-      "published_at": "2026-12-13T09:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50761712/harry-kane-jose-mourinho-messi-ronaldo",
-        "https://www.telegraph.co.uk/football/2026/12/12/harry-kane-interview-jose-mourinho-helped-me-win-the-ballon/",
-        "https://www.the-independent.com/sport/football/harry-kane-sports-personality-award-2026-beckham-b3100611.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_ACA0qm83MuL2m5ePIMS9KtBPHb9_jZigNxoST7IZLiJd_hB3HHS-xVw0O1s",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBITeh9FXVaGbjWVMrDf_1eFwlSPHt3nIWlqVg0lVHHBnGeXO1dX7Cma37Z7I",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50761712/harry-kane-jose-mourinho-messi-ronaldo",
-          "title": "Harry Kane: I hit Lionel Messi and Cristiano Ronaldo's level thanks to José Mourinho",
+          "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+          "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_ACA0qm83MuL2m5ePIMS9KtBPHb9_jZigNxoST7IZLiJd_hB3HHS-xVw0O1s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBITeh9FXVaGbjWVMrDf_1eFwlSPHt3nIWlqVg0lVHHBnGeXO1dX7Cma37Z7I"
         },
         {
-          "url": "https://www.telegraph.co.uk/football/2026/12/12/harry-kane-interview-jose-mourinho-helped-me-win-the-ballon/",
-          "title": "Harry Kane interview: Jose Mourinho helped me win the Ballon d’Or",
-          "publisher": "The Telegraph",
+          "url": "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
+          "title": "NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD6txT_JNtw9-hP36Miczj8rpb-rY4-onRd9qYA6YljK-I-OwoKpomnkKxjwQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN3pkLmWuy4SEsyWMDCMf6Cqv3AhVHyWx9KnAwZt-cCsqLbU4JOjOGNFG5vls"
         },
         {
-          "url": "https://www.the-independent.com/sport/football/harry-kane-sports-personality-award-2026-beckham-b3100611.html",
-          "title": "Harry Kane interview: ‘To follow in the footsteps of David Beckham and win SPOTY would be an honour’",
-          "publisher": "The Independent",
+          "url": "https://www.celticsblog.com/boston-celtics-news/152138/baylor-scheierman-points-to-hinkle-fieldhouse-after-cup-breakout-it-was-good-to-me",
+          "title": "Baylor Scheierman points to Hinkle Fieldhouse after Cup breakout: ‘It was good to me’",
+          "publisher": "CelticsBlog",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP9GcQpOeDjDXlXmrIwlf8KFNZ-ylDtN5MpojqG79YMuizYDGI0aNJGZjzADw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ2bhpESKIWy1HmDifAIE3Jrp7KrA2jPPJAhV5MgPY_jB1otoPBqytOpM4Dyc"
+        }
+      ]
+    },
+    {
+      "query": "taxes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T10:30:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/opinion/zohran-mamdani-new-york-taxes-kathy-hochul-2a215bd3",
+        "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
+        "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7xaFjcw61DL11YQ2q3MWbMnrPV0uSJL1GKbJSFJg5NPSaxI4QkpsuOOXGRu4",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/opinion/zohran-mamdani-new-york-taxes-kathy-hochul-2a215bd3",
+          "title": "Opinion | What Mamdani Thinks You Owe Him",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7xaFjcw61DL11YQ2q3MWbMnrPV0uSJL1GKbJSFJg5NPSaxI4QkpsuOOXGRu4"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
+          "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhU-e9IYm0A7DgRxTHQQzw7DtjHMm1mIcILJADSOLyFh0Jwqn7yUhsgWTj9M4"
+        },
+        {
+          "url": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
+          "title": "The millionaires v Zohran Mamdani",
+          "publisher": "The Economist",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDT4ODsG-J5KFTdV98uFVIBGbih0teOkccS82pmiWvQs8JC8GwtKrDx5z3xXY"
+        }
+      ]
+    },
+    {
+      "query": "stock market today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T10:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html",
+        "https://www.barrons.com/articles/stock-market-tech-ai-quantum-risks-488c70cb",
+        "https://seekingalpha.com/article/4975186-s-and-p500-a-warning-from-the-nasdaq-and-why-a-fed-flush-could-be-a-buy"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrtazq9Zw_TrcFRVuPfAxcShFTyQ4t_IGHaZiZcZr5iZJfoo_l6LPYRcNXQjI",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html",
+          "title": "The stock market is losing its most important asset. Investors should be worried.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrtazq9Zw_TrcFRVuPfAxcShFTyQ4t_IGHaZiZcZr5iZJfoo_l6LPYRcNXQjI"
+        },
+        {
+          "url": "https://www.barrons.com/articles/stock-market-tech-ai-quantum-risks-488c70cb",
+          "title": "The Market Is Crumbling. A New Class of Risks Is Changing Everything.",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsdeMDlKWbf2nNiFO8CDBc-zDk7lilmBGMCruH49YmtRfe2tBd2w9vOmwORfs"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4975186-s-and-p500-a-warning-from-the-nasdaq-and-why-a-fed-flush-could-be-a-buy",
+          "title": "S&P 500: A Warning From The Nasdaq, And Why A Fed Flush Could Be A Buy (Technical Analysis)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKvUnoLtV9o2Xt0cPC171jONh_gGZX3x8PiFQb3v3Q-4f3YyNj2YxxhVUhhvE"
         }
       ]
     }
