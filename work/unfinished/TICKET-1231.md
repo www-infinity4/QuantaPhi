@@ -58,3 +58,6 @@ Physical Moto G Pure microphone/speaker quality, Start/Stop/save, provider sign-
 
 ### 2026-12-13 · #1231 · readable floating chat
 🟡 Codex on fix/chat-first from 4850fe5c, preview 0.67. One session spent, one physical acceptance session remaining. Estimated 70% for this slice. Moved connections and RecordB into Options, combined the menus and composer controls and removed duplicate footer buttons. No coordinator lease claimed. Next verify the narrow Chromium transcript, emulator launches and upgrade, then inspect a physical phone with its keyboard open.
+
+### 2026-12-13 · #1231 · Android activity layout
+🟡 Codex on fix/phone-feedback from bfa1941. One session spent, one phone acceptance session remaining. Estimated 75% for this slice. The native menu contains a shared receipts section for the live status and activity modules. Browser regression now loads both modules and checks the pending request text. Next verify the signed Android build and check a short message on the phone. No coordinator lease claimed.
