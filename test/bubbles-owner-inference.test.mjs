@@ -214,3 +214,26 @@ test('verified commit details survive a public model outage without spending an 
  assert.match(data.output,/reader\.js/);
  assert.equal(attempts,0);
 });
+
+test('public application budget is distinct from provider throttle; cooldown survives',async()=>{
+ const worker=(await import('../workers/bubbles-tools/worker.mjs')).default;
+ for(const scenario of [
+  {reply:{status:429,reason:'application_budget_limited',retryAfter:'37'},reason:'application_budget_limited',retry:'37'},
+  {reply:{status:429,retryAfter:'17'},reason:'provider_rate_limited',retry:'17'},
+  {reply:{status:429,reason:'unrecognized',retryAfter:'invalid'},reason:'provider_rate_limited',retry:null}
+ ]){
+  let calls=0;
+  const env={AI:{run:async()=>{throw Error('unexpected native fallback')}},PUBLIC_TEXT:{async infer(){calls++;return scenario.reply}}};
+  const response=await worker.fetch(new Request('https://tools/v1/assist',{
+   method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+   body:JSON.stringify({request:'What is 37 plus 15?'})
+  }),env);
+  const body=await response.json();
+  assert.equal(response.status,429);
+  assert.equal(body.error,'ai_rate_limited');
+  assert.equal(body.receipt.reason,scenario.reason);
+  assert.equal(response.headers.get('Retry-After'),scenario.retry);
+  assert.equal(body.retryAfterSeconds,scenario.retry===null?undefined:Number(scenario.retry));
+  assert.equal(calls,1);
+ }
+});
