@@ -70,6 +70,20 @@ public final class MainActivity extends Activity {
         copy.setTextSize(16);
         copy.setPadding(0, 25, 0, 25);
         layout.addView(copy);
+        // Store a navigation preference only. Chrome verifies its own current account.
+        android.widget.CheckBox browserStart = new android.widget.CheckBox(this);
+        browserStart.setText("Open my Chrome Bubbles session when I launch the app");
+        browserStart.setTextColor(Color.rgb(71,44,107));
+        browserStart.setChecked(getPreferences(MODE_PRIVATE).getBoolean("browser_start", false));
+        browserStart.setOnCheckedChangeListener((button, enabled) -> {
+            getPreferences(MODE_PRIVATE).edit().putBoolean("browser_start", enabled).apply();
+            if (enabled) openBrowserSession();
+        });
+        layout.addView(browserStart);
+        TextView sessions = new TextView(this);
+        sessions.setText("Chrome uses your website account. For floating chat, choose Sign in with StarQuest in the overlay once. Return here with Back to change this setting.");
+        sessions.setTextColor(Color.rgb(71,44,107));
+        layout.addView(sessions);
         // First-run setup never grants Android permissions by itself.
         Button recommended = new Button(this);
         recommended.setText("Recommended setup");
@@ -624,6 +638,17 @@ public final class MainActivity extends Activity {
         ScrollView scroll=new ScrollView(this);
         scroll.setBackgroundColor(Color.rgb(251, 247, 238));
         scroll.addView(layout);setContentView(scroll);
+        Intent launch = getIntent();
+        if (savedInstanceState == null && browserStart.isChecked() && launch != null
+                && Intent.ACTION_MAIN.equals(launch.getAction())
+                && launch.hasCategory(Intent.CATEGORY_LAUNCHER) && launch.getData() == null
+                && !launch.hasExtra("voice_capture") && !launch.hasExtra("open_chat")
+                && !launch.hasExtra("open_chatgpt_signin")) openBrowserSession();
+    }
+
+    private void openBrowserSession() {
+        state.setText(AppControlBridge.openChromeSite(this,
+            "https://quantaphi.org/bubbles-chrome.html", "your Bubbles session in Chrome"));
     }
 
     // Style the entire native fallback in the same visual language as Oracle Octaves.

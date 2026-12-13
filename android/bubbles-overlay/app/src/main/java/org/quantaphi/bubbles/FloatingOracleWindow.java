@@ -204,6 +204,10 @@ final class FloatingOracleWindow {
         liveBack.setContentDescription("Open GPT-Live owner setup");
         liveBack.setOnClickListener(v -> {
             if (website == null) return;
+            if ("/wallet-recovery.html".equals(Uri.parse(String.valueOf(website.getUrl())).getPath())) {
+                website.loadUrl(SITE_URL);
+                return;
+            }
             if (livePage) {
                 stopLiveCall();
                 website.loadUrl(SITE_URL);
@@ -448,6 +452,7 @@ final class FloatingOracleWindow {
                 @Override public void onPageFinished(WebView view, String url) {
                     Uri location = Uri.parse(url);
                     if (trustedLive(view)) {
+                        protectLogin(false);
                         livePage = true;
                         websiteReady = false;
                         view.setVisibility(View.VISIBLE);
@@ -457,11 +462,36 @@ final class FloatingOracleWindow {
                         liveBack.setContentDescription("End live call and return to Bubbles chat");
                         return;
                     }
+                    if (view != website || root == null || !url.equals(view.getUrl())) return;
+                    // The login form can render, but cannot receive speech, history or native commands.
+                    if ("https".equals(location.getScheme()) && SITE_HOST.equals(location.getHost())
+                            && location.getPort() == -1 && location.getUserInfo() == null
+                            && "/wallet-recovery.html".equals(location.getEncodedPath())
+                            && "starquest".equals(location.getQueryParameter("signin"))
+                            && "/bubbles.html".equals(location.getQueryParameter("returnTo"))) {
+                        websiteReady = false;
+                        if (!protectLogin(true)) return;
+                        view.setVisibility(View.VISIBLE);
+                        status.setVisibility(View.GONE);
+                        retryButton.setVisibility(View.GONE);
+                        liveBack.setText("Chat");
+                        liveBack.setContentDescription("Return to Bubbles chat");
+                        return;
+                    }
                     if (!"https".equals(location.getScheme()) || !SITE_HOST.equals(location.getHost())
                             || !"/bubbles.html".equals(location.getPath())) {
                         showWebsite(false);
                         return;
                     }
+                    // The recovery form returns to the standard chat path. Restore the
+                    // overlay before polling its bridge. Never forward URL parameters.
+                    if (view == website && url.equals(view.getUrl()) && location.getPort() == -1
+                            && location.getUserInfo() == null && location.getQuery() == null
+                            && location.getFragment() == null) {
+                        view.loadUrl(SITE_URL);
+                        return;
+                    }
+                    protectLogin(false);
                     // Persist only the site's own Set-Cookie updates; do not clear
                     // the authenticated WebView profile when collapsing or reopening.
                     android.webkit.CookieManager.getInstance().flush();
@@ -616,6 +646,17 @@ final class FloatingOracleWindow {
         if (root == null || status == null) return;
         status.setText("Voice unavailable · " + explanation);
         status.setVisibility(View.VISIBLE);
+    }
+
+    private boolean protectLogin(boolean enabled) {
+        if (root == null || !(root.getLayoutParams() instanceof WindowManager.LayoutParams)) return false;
+        WindowManager.LayoutParams layout = (WindowManager.LayoutParams) root.getLayoutParams();
+        int mask = WindowManager.LayoutParams.FLAG_SECURE;
+        int old = layout.flags;
+        if (enabled) layout.flags |= mask; else layout.flags &= ~mask;
+        if (old == layout.flags) return true;
+        try { manager.updateViewLayout(root, layout); return true; }
+        catch (RuntimeException unavailable) { layout.flags = old; return false; }
     }
 
     private void showWebsite(boolean ready) {

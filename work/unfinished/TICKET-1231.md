@@ -52,3 +52,6 @@ Physical Moto G Pure microphone/speaker quality, Start/Stop/save, provider sign-
 
 ### 2026-12-13 · #1231 · readiness greeting
 🟡 Shared web and Android chat response, estimated 70% for this slice. One session spent, one acceptance session remaining. Codex on fix/owner-pair-intent from b5996624, no coordinator lease claimed. Current greetings bypass historical task inference and check ticket read access only. 32 focused tests passed including simulated voice, expired and offline paths. Local Chromium executable absent, browser test pending CI. Next verify the browser test and the actual Android spoken response after Pages deployment. No native package change or physical acceptance claimed.
+
+### 2026-12-13 · #1231 · Android session continuity
+🟡 Codex, fix/phone-session from 368e0dd7. One session spent, one device acceptance session remaining. Estimated 70% of this slice. Preview 0.66 adds opt-in Chrome launch using the website session and allows the existing StarQuest sign-in form to render in the floating profile before reopening the native bridge. Browser and WebView have independent grants. No credentials in GitHub. No coordinator lease claimed. Next verify the Android upgrade, followed by a signed-in reopen on a phone. CI and real-device receipts pending.

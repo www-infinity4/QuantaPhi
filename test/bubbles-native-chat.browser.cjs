@@ -36,6 +36,9 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   });
   await page.goto(`http://127.0.0.1:${server.address().port}/bubbles.html?nativeOverlay=1`);
   await page.waitForFunction(()=>window.QuantaBubbles?.isNativeOverlay);
+  const login=page.locator('#nativeStarQuestSignIn');
+  assert.equal(await login.isVisible(),true);
+  assert.equal(await login.getAttribute('href'),'/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html');
   const field=page.getByRole('textbox',{name:'Message Bubbles',exact:true});
   const send=page.getByRole('button',{name:'Send',exact:true});
   const metrics=()=>page.evaluate(()=>{

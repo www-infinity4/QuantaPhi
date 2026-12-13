@@ -34,3 +34,10 @@ test('browser alone does not claim to know physical device',()=>{
  assert.ok(recovery.includes('Other accounts are NOT silently merged'));
  assert.ok(recovery.includes('different verified wallet identity'));
 });
+
+test('StarQuest sign-in is visible without granting the form the Android chat bridge',()=>{
+ const form=window.slice(window.indexOf('// The login form can render'),window.indexOf('// Persist only the site'));
+ for(const part of ['SITE_HOST.equals(location.getHost())','location.getPort() == -1','"/wallet-recovery.html".equals(location.getEncodedPath())','"starquest".equals(location.getQueryParameter("signin"))','websiteReady = false','protectLogin(true)','view.setVisibility(View.VISIBLE)','view.loadUrl(SITE_URL)'])assert.ok(form.includes(part),part);
+ assert.doesNotMatch(form,/evaluateJavascript|pollBridgeReady|synchronize\(|showWebsite\(true\)/);
+ assert.match(window,/WindowManager.LayoutParams.FLAG_SECURE/);
+});
