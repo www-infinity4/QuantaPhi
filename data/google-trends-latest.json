@@ -3,226 +3,183 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T11:33:49.112119Z",
+  "checked_at": "2026-12-14T12:01:44.663910Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "tiger escaped",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T11:20:00Z",
-      "related_news_urls": [
-        "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-        "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
-        "https://www.washingtonpost.com/world/2026/12/13/elephants-help-capture-escaped-tiger-india/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3-37EX4HavsJ61wmgMGJWYF3AeAdvU5bnfqKIKIVrSFQvTtKswK8RtH8G-3s",
-      "image_credit": "NPR",
-      "news": [
-        {
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3-37EX4HavsJ61wmgMGJWYF3AeAdvU5bnfqKIKIVrSFQvTtKswK8RtH8G-3s"
-        },
-        {
-          "url": "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
-          "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnKO9IcD97qgB2RD3qPJRUB3rNN0RnhTRqcxokcx6GmXDQHgu1k_Mdv40dTNA"
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/13/elephants-help-capture-escaped-tiger-india/",
-          "title": "Elephants help capture escaped tiger in India",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmoUcFReXP-nFR2BpM4R1vqwGz7JH5Dhu0j14eovHqEhcWnVGCll6g7gYYX-M"
-        }
-      ]
-    },
-    {
-      "query": "météo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T11:20:00Z",
-      "related_news_urls": [
-        "https://www.leprogres.fr/environnement/2026/12/14/meteo-des-temperatures-plus-douces-sur-l-ensemble-du-departement-et-de-la-pluie-en-fin-de-semaine",
-        "https://www.lyoncapitale.fr/actualite/meteo-douceur-exceptionnelle-puis-retour-de-la-pluie-une-semaine-contrastee-attend-lyon",
-        "https://www.lefigaro.fr/meteo/de-la-douceur-et-des-brouillards-sur-une-grande-partie-de-la-france-decouvrez-la-meteo-du-lundi-14-decembre-20261214"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjzHGR_BTYeJ_bA4VYoGnbnszkXQ5ZGukwQE3HPULSb4AFdQ2XLqPhnlpRaZ4",
-      "image_credit": "Le Progrès",
-      "news": [
-        {
-          "url": "https://www.leprogres.fr/environnement/2026/12/14/meteo-des-temperatures-plus-douces-sur-l-ensemble-du-departement-et-de-la-pluie-en-fin-de-semaine",
-          "title": "Rhône. Météo : des températures plus douces sur l’ensemble du département et de la pluie en fin de semaine",
-          "publisher": "Le Progrès",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjzHGR_BTYeJ_bA4VYoGnbnszkXQ5ZGukwQE3HPULSb4AFdQ2XLqPhnlpRaZ4"
-        },
-        {
-          "url": "https://www.lyoncapitale.fr/actualite/meteo-douceur-exceptionnelle-puis-retour-de-la-pluie-une-semaine-contrastee-attend-lyon",
-          "title": "Météo : douceur et pluie, une semaine contrastée à Lyon",
-          "publisher": "Lyon Capitale",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLUUTsoIEkP2bzfgaL1V0mSAMebXYBnGxNyCZxD1p5S6LJ-YyOV572XyQiV-s"
-        },
-        {
-          "url": "https://www.lefigaro.fr/meteo/de-la-douceur-et-des-brouillards-sur-une-grande-partie-de-la-france-decouvrez-la-meteo-du-lundi-14-decembre-20261214",
-          "title": "De la douceur et des brouillards sur une grande partie de la France : découvrez la météo du lundi 14 décembre",
-          "publisher": "Le Figaro",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHE1aFzOIFGX5pyu1ubspYEfbWxgd_dUsv8KDKVHbmM25nabb5IaxGpR4Ax9o"
-        }
-      ]
-    },
-    {
-      "query": "national weather service",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T11:20:00Z",
-      "related_news_urls": [
-        "https://www.fox10tv.com/2026/12/13/national-weather-service-reports-highest-wind-gusts-mobile-sunday/",
-        "https://www.wkrg.com/weather/weather-stories/understanding-a-wake-low-the-damage-it-causes/",
-        "https://www.fox10tv.com/2026/12/12/heavy-rain-strong-winds-coastal-hazards-this-weekend-coldest-air-season-arrives-next-week/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ1KUc0D6miQPD6oKDgP4AJCWVgZ9NZKrXSe7GSTgTswj1Un-GcZnu5yTieLM",
-      "image_credit": "FOX10 News",
-      "news": [
-        {
-          "url": "https://www.fox10tv.com/2026/12/13/national-weather-service-reports-highest-wind-gusts-mobile-sunday/",
-          "title": "National Weather Service reports highest wind gusts for Mobile Sunday",
-          "publisher": "FOX10 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ1KUc0D6miQPD6oKDgP4AJCWVgZ9NZKrXSe7GSTgTswj1Un-GcZnu5yTieLM"
-        },
-        {
-          "url": "https://www.wkrg.com/weather/weather-stories/understanding-a-wake-low-the-damage-it-causes/",
-          "title": "Understanding a “Wake Low” & the damage it causes",
-          "publisher": "WKRG",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6tK_E1eSDh8B9Ix99m14hO8DBmg4PyhRGRy9W6yLjdEAU4DKUPa2R1jsTedM"
-        },
-        {
-          "url": "https://www.fox10tv.com/2026/12/12/heavy-rain-strong-winds-coastal-hazards-this-weekend-coldest-air-season-arrives-next-week/",
-          "title": "Heavy Rain, Strong Winds, and Dangerous Beach Conditions Today; Arctic Cold Arrives This Week",
-          "publisher": "FOX10 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmMyXQNkm7EgG57WC8vaxZgPkN8IiW2dp1E-gY9CJ7PRAjoCXXm5D3m8iQo_c"
-        }
-      ]
-    },
-    {
-      "query": "storm warning",
+      "query": "sandy hook",
       "approx_searches": "100+",
-      "published_at": "2026-12-14T11:20:00Z",
+      "published_at": "2026-12-14T11:40:00Z",
       "related_news_urls": [
-        "https://www.cleveland.com/news/2026/12/winter-storm-could-dump-2-feet-of-snow-this-weekend-heres-where-travel-is-at-risk.html",
-        "https://www.alaskasnewssource.com/2026/12/12/winter-storm-bring-heavy-snow-southcentral-this-weekend/",
-        "https://www.mensjournal.com/news/nws-issues-new-winter-storm-warnings-as-20-inches-of-snow-hit-through-monday"
+        "https://www.wtnh.com/news/sandy-hook/remembering-the-victims-of-the-sandy-hook-shooting-14-years-later/",
+        "https://www.wcvb.com/article/monday-marks-14-years-since-sandy-hook-elementary-school-shooting-in-newtown-connecticut/74693120",
+        "https://www.nbcconnecticut.com/news/local/gov-lamont-directs-flags-to-half-staff-in-honor-of-sandy-hook/3805185/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKk7d5c3P6O0soTko7l3vEN-u5IqEEpYisyX3dFmOVCvM4v818EhgoAxuDqPo",
-      "image_credit": "Cleveland.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrVJSht0nbAHdLP_18jzVAPwWCaJ40i8lWGXzkIJLNiA98Dtj-6yUM8qflEsA",
+      "image_credit": "WTNH.com",
       "news": [
         {
-          "url": "https://www.cleveland.com/news/2026/12/winter-storm-could-dump-2-feet-of-snow-this-weekend-heres-where-travel-is-at-risk.html",
-          "title": "Winter storm could dump 2 feet of snow this weekend. Here’s where travel is at risk",
-          "publisher": "Cleveland.com",
+          "url": "https://www.wtnh.com/news/sandy-hook/remembering-the-victims-of-the-sandy-hook-shooting-14-years-later/",
+          "title": "Remembering the victims of the Sandy Hook shooting, 14 years later",
+          "publisher": "WTNH.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKk7d5c3P6O0soTko7l3vEN-u5IqEEpYisyX3dFmOVCvM4v818EhgoAxuDqPo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrVJSht0nbAHdLP_18jzVAPwWCaJ40i8lWGXzkIJLNiA98Dtj-6yUM8qflEsA"
         },
         {
-          "url": "https://www.alaskasnewssource.com/2026/12/12/winter-storm-bring-heavy-snow-southcentral-this-weekend/",
-          "title": "Winter storm to bring heavy snow to Southcentral this weekend",
-          "publisher": "Alaska's News Source",
+          "url": "https://www.wcvb.com/article/monday-marks-14-years-since-sandy-hook-elementary-school-shooting-in-newtown-connecticut/74693120",
+          "title": "Today marks 14 years since Sandy Hook Elementary School shooting",
+          "publisher": "WCVB",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjKo_qRTUGTaM5k3TnVfOzZVCVwEr3kpTt5Ypff7WIrviPgGgcJwIjmvW2W0w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ6Y6si2TA19LDAya9QJUO27u4xLK3tWaROksl8QDWPbKCsO01pAOy17X9ojY"
         },
         {
-          "url": "https://www.mensjournal.com/news/nws-issues-new-winter-storm-warnings-as-20-inches-of-snow-hit-through-monday",
-          "title": "NWS Issues New Winter Storm Warnings as 20 Inches of Snow Hit Through Monday",
-          "publisher": "Men's Journal",
+          "url": "https://www.nbcconnecticut.com/news/local/gov-lamont-directs-flags-to-half-staff-in-honor-of-sandy-hook/3805185/",
+          "title": "Gov. Lamont directs flags to half-staff 14 years after Sandy Hook shooting",
+          "publisher": "NBC Connecticut",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuZMUdZWHkINmrzDXqYqRs8Fi3h1GJGfAUyUcuowlv1M70eF5McQZZXGKF_DI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS02i4xhQbULHmWACUMGCC112h_wFJBN54lWJagGEA9dIirgKVLWjTlf9RLrHM"
         }
       ]
     },
     {
-      "query": "local news",
+      "query": "kmov weather",
       "approx_searches": "100+",
-      "published_at": "2026-12-14T11:20:00Z",
+      "published_at": "2026-12-14T11:40:00Z",
       "related_news_urls": [
-        "https://thevillagereporter.com/who-made-local-news-december-9-2026-edition/",
-        "https://www.keenesentinel.com/news/local/hinsdale-school-district-central-office-budget-hb-564-ayotte-tax-cap-nh-2026/article_89d8fff5-161e-415a-b10d-3c6ee0f6a4c6.html",
-        "https://www.local3news.com/local-news/multiple-agencies-respond-to-structure-fire-in-van-buren-county/article_cd29e769-4bf0-45e5-863e-92cf2508d8c0.html"
+        "https://weather.com/2026/12/11/forecast/national/midwest-first-snow-of-season-indiana-michigan",
+        "https://www.komu.com/weather/forecast-warm-and-sunny-for-friday-tracking-possible-snow-chances-late-this-weekend/article_a6e95a39-a71d-48ef-b1c6-d5835e5f930a.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTInPQ1dOFkwHVwG8N-_07cjskcVZYpoIbbupvxlEogJ3H9GSpfaCuhKv5e1Q",
-      "image_credit": "The Village Reporter",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn6vtC2oSVevZXqERaOe2spuvidsemnV1sKIMxBBs3FNAGRK9cqF6XL6Da-KE",
+      "image_credit": "The Weather Channel",
       "news": [
         {
-          "url": "https://thevillagereporter.com/who-made-local-news-december-9-2026-edition/",
-          "title": "Who Made Local News: December 9, 2026",
-          "publisher": "The Village Reporter",
+          "url": "https://weather.com/2026/12/11/forecast/national/midwest-first-snow-of-season-indiana-michigan",
+          "title": "Midwest snow Sunday night into Monday, first flakes of season for some",
+          "publisher": "The Weather Channel",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTInPQ1dOFkwHVwG8N-_07cjskcVZYpoIbbupvxlEogJ3H9GSpfaCuhKv5e1Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn6vtC2oSVevZXqERaOe2spuvidsemnV1sKIMxBBs3FNAGRK9cqF6XL6Da-KE"
         },
         {
-          "url": "https://www.keenesentinel.com/news/local/hinsdale-school-district-central-office-budget-hb-564-ayotte-tax-cap-nh-2026/article_89d8fff5-161e-415a-b10d-3c6ee0f6a4c6.html",
-          "title": "Hinsdale School District unveils $789k central office budget amid new rules",
-          "publisher": "The Keene Sentinel",
+          "url": "https://www.komu.com/weather/forecast-warm-and-sunny-for-friday-tracking-possible-snow-chances-late-this-weekend/article_a6e95a39-a71d-48ef-b1c6-d5835e5f930a.html",
+          "title": "Forecast: Multiple chances for precipitation this weekend",
+          "publisher": "KOMU 8",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAw-aZLMjQGVU5VLsbA5dspMW7bx_guztESsmfv3sjH0gwLIyWmBxg6dGfAXw"
-        },
-        {
-          "url": "https://www.local3news.com/local-news/multiple-agencies-respond-to-structure-fire-in-van-buren-county/article_cd29e769-4bf0-45e5-863e-92cf2508d8c0.html",
-          "title": "Multiple agencies respond to structure fire in Van Buren County",
-          "publisher": "Local 3 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHUHz_Hv9z1hXX79fOjNQH3RsPUT56yfhaVWJ1RfyHUU243BJHk2vMv9QKLN4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt7Fxsir7kOraqlZq1NTsp6ykewxuRutiBxjF6e6VPPRJdNLTr0lvL2ATRwiI"
         }
       ]
     },
     {
-      "query": "clima de hoy",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T11:10:00Z",
+      "query": "wwe raw",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T11:40:00Z",
       "related_news_urls": [
-        "https://www.telemundo51.com/video/el-tiempo/el-tiempo-pronostico/pronostico-del-tiempo-en-miami-y-el-sur-de-florida-96/2859965/",
-        "https://www.identidadcorrentina.com.ar/noticia/48948_miami-vivi-un-domingo-de-lluvia-humedad-y-cielo-cubierto.htm",
-        "https://tn.com.ar/estados-unidos/clima/2026/12/13/como-estara-el-clima-en-miami-este-domingo-13-de-diciembre/"
+        "https://www.wwe.com/shows/raw/2026-12-14",
+        "https://sports.yahoo.com/wrestling/articles/wwe-raw-results-highlights-stephanie-091500570.html",
+        "https://sports.ndtv.com/us/wwe/bayley-sends-a-bold-message-ahead-of-huge-wwe-raw-match-12461325"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiMKx4SxE0PcoIcgREX1Epo-U8T1MbxnRqJFPE1ZInFQD0AfuDKbgXJMzY5ac",
-      "image_credit": "Telemundo Miami (51)",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLAQdGLJpPxNsaNaGy9HSV2Nl4QyfNWXL4XK216lZGELRX1haQ1NgyZg1BKbE",
+      "image_credit": "WWE",
       "news": [
         {
-          "url": "https://www.telemundo51.com/video/el-tiempo/el-tiempo-pronostico/pronostico-del-tiempo-en-miami-y-el-sur-de-florida-96/2859965/",
-          "title": "Pronóstico del tiempo en Miami y el sur de Florida",
-          "publisher": "Telemundo Miami (51)",
+          "url": "https://www.wwe.com/shows/raw/2026-12-14",
+          "title": "Wrestlepalooza fallout and a No. 1 Contender's Match | Raw starts at 6 am ET / 3 am PT",
+          "publisher": "WWE",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiMKx4SxE0PcoIcgREX1Epo-U8T1MbxnRqJFPE1ZInFQD0AfuDKbgXJMzY5ac"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLAQdGLJpPxNsaNaGy9HSV2Nl4QyfNWXL4XK216lZGELRX1haQ1NgyZg1BKbE"
         },
         {
-          "url": "https://www.identidadcorrentina.com.ar/noticia/48948_miami-vivi-un-domingo-de-lluvia-humedad-y-cielo-cubierto.htm",
-          "title": "Miami vivió un domingo de lluvia, humedad y cielo cubierto",
-          "publisher": "Identidad Correntina",
+          "url": "https://sports.yahoo.com/wrestling/articles/wwe-raw-results-highlights-stephanie-091500570.html",
+          "title": "WWE Raw Results & Highlights: Stephanie Vaquer vs. Bayley (12/14/26)",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDliJpLNpXRGulT0jIO4BJ-WXp7bb4PymWl-lJMhFsjj0LmUyOXeu6nDui1g"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2BvHT4OucWBwWxOnEa0RViunQgXNUGyp_-mdPPUKJ6sTAV_ztLkERc-XtVjg"
         },
         {
-          "url": "https://tn.com.ar/estados-unidos/clima/2026/12/13/como-estara-el-clima-en-miami-este-domingo-13-de-diciembre/",
-          "title": "Clima en Miami: nubes y lluvia persistente para este domingo 13 de diciembre",
-          "publisher": "TN",
+          "url": "https://sports.ndtv.com/us/wwe/bayley-sends-a-bold-message-ahead-of-huge-wwe-raw-match-12461325",
+          "title": "Bayley Sends A Bold Message Ahead Of Huge WWE RAW Match",
+          "publisher": "NDTV Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV6wN7nmSq0evsVtlYngVQC3Y-4KflGpVcFSX0Hza-_yj25a4UJEb62GY5biQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4eBCSj_n8DPIfU18XtwoyjYy5jCtZRPSHAcvqiIdamIbFcsfvPenE04yuGto"
         }
       ]
     },
     {
-      "query": "tornado watch",
-      "approx_searches": "100000+",
-      "published_at": "2026-12-14T11:00:00Z",
+      "query": "dc weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T11:40:00Z",
+      "related_news_urls": [
+        "https://www.wusa9.com/article/weather/forecast/dc-forecast-a-nice-finish-to-the-weekend-rainy-day-ahead-monday/65-6072127c-9697-47d7-ace2-41352504724b",
+        "https://www.fox5dc.com/video/fmc-zgl4ehytulyjl45g",
+        "https://www.capitalweather.com/live/?live_target=strong-storm-to-bring-soaking-rain-gusty-winds-and-coastal-flooding-to-dc-area/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg_BWXowi4d0qFX8zf4YWcRwr5VIXMukeviCu-nbIif6iiABcmRFsBuMfqhT8",
+      "image_credit": "WUSA9",
+      "news": [
+        {
+          "url": "https://www.wusa9.com/article/weather/forecast/dc-forecast-a-nice-finish-to-the-weekend-rainy-day-ahead-monday/65-6072127c-9697-47d7-ace2-41352504724b",
+          "title": "DC Forecast | Showers move in Sunday night, Rainy Monday",
+          "publisher": "WUSA9",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg_BWXowi4d0qFX8zf4YWcRwr5VIXMukeviCu-nbIif6iiABcmRFsBuMfqhT8"
+        },
+        {
+          "url": "https://www.fox5dc.com/video/fmc-zgl4ehytulyjl45g",
+          "title": "DC weather: Rain likely Monday with highs near 60 degrees",
+          "publisher": "FOX 5 DC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSakj-Qxf6BxEMRu0glkJaI62bM1JFRnq9lRMg-vKSzu27CZBen-oPQ5n9pj08"
+        },
+        {
+          "url": "https://www.capitalweather.com/live/?live_target=strong-storm-to-bring-soaking-rain-gusty-winds-and-coastal-flooding-to-dc-area/",
+          "title": "Capital Weather Live",
+          "publisher": "Capital Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYOY0pme3wknl_rAe2vY3UQtpSvGMCTq6kbTk2a5rb1BsJSjMoCyngQenbGxY"
+        }
+      ]
+    },
+    {
+      "query": "dave keuning wife",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T11:40:00Z",
+      "related_news_urls": [
+        "https://abc7.com/post/burglars-break-brentwood-home-woman-baby-are-inside-bel-air-residence-targeted/20152628/",
+        "https://www.cbsnews.com/losangeles/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/",
+        "https://www.latimes.com/california/story/2026-12-12/robbers-target-brentwood-home-of-killers-dave-keuning"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXDYGjgbT-9hO0xPct_8AU9thnYdSI96sCFI3-bkFEPOmHn_Tzhr0iX347Uh0",
+      "image_credit": "ABC7 Los Angeles",
+      "news": [
+        {
+          "url": "https://abc7.com/post/burglars-break-brentwood-home-woman-baby-are-inside-bel-air-residence-targeted/20152628/",
+          "title": "The Killers' Dave Keuning's wife jumps out 2nd floor window with baby during Brentwood home burglary",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXDYGjgbT-9hO0xPct_8AU9thnYdSI96sCFI3-bkFEPOmHn_Tzhr0iX347Uh0"
+        },
+        {
+          "url": "https://www.cbsnews.com/losangeles/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/",
+          "title": "L.A. home of The Killers guitarist hit by burglars while wife, baby were inside: \"I jumped out of a window with her to escape\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3C5SjO_SLPreYXjzaDqEC7mawIkHFGZUw_6v2rfy4yYOpAbPJi3YXDi2Mqrg"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-12/robbers-target-brentwood-home-of-killers-dave-keuning",
+          "title": "Wife of The Killers’ Dave Keuning leaps from window with baby during Brentwood break-in",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4cG-Ij7FZbPMIArgnnF8UhIa5GcqPGwVnFGWB55kaI43LlVyodWFEEaOngYA"
+        }
+      ]
+    },
+    {
+      "query": "weather",
+      "approx_searches": "200000+",
+      "published_at": "2026-12-14T11:30:00Z",
       "related_news_urls": [
         "https://www.wesh.com/article/severe-weather-monday-florida-flood-tornado-possible/74690374",
-        "https://www.clickorlando.com/video/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/",
+        "https://www.clickorlando.com/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/",
         "https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaA5YwwYTM70m2wFRQtcq-Sv_Q9lzgVpzYEMY9xC1wBfDHZrAFSl--HGXHtIs",
@@ -236,11 +193,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaA5YwwYTM70m2wFRQtcq-Sv_Q9lzgVpzYEMY9xC1wBfDHZrAFSl--HGXHtIs"
         },
         {
-          "url": "https://www.clickorlando.com/video/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/",
-          "title": "Heavy rain and strong storms increasing flooding threat: Here’s the latest timeline",
+          "url": "https://www.clickorlando.com/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/",
+          "title": "Tornado Watch Issued: Heavy rain and strong storms expected. Here’s the latest timeline",
           "publisher": "WKMG",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPoE9TLVS3u5xcdtoy1G-D7iLWmuXYC_hytkEHcqNDUEcosr5sB_f7IJD14wU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlBpp36VHd8AjJFeyi60-M2aZEaqas2Sg_S56Q6OjyJUEKD-zDy4SseAKinBM"
         },
         {
           "url": "https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html",
@@ -252,107 +209,142 @@
       ]
     },
     {
-      "query": "suriname",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T11:00:00Z",
+      "query": "clima",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-14T11:30:00Z",
       "related_news_urls": [
-        "https://www.surinametimes.com/artikel/ongeveer-de-helft-surinaams-wegennet-moet-worden-aangepakt",
-        "https://sun.sr/nieuws/lokaal/president-simons-uitgenodigd-voor-inauguratie-braziliaanse-president?id=46463",
-        "https://www.srherald.com/suriname/2026/12/08/president-simons-uitgenodigd-voor-inauguratie-van-lula-in-brazilie/"
+        "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-rochester-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-14-de-diciembre-nid14122026/",
+        "https://tn.com.ar/estados-unidos/clima/2026/12/14/como-estara-el-clima-en-new-york-este-lunes-14-de-diciembre/",
+        "https://eldiariony.com/2026/12/14/pronostico-del-tiempo-en-nueva-york-para-este-lunes-14-de-diciembre/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBv7WmtFIBZgeAhi5D6-nboYTQf9vlykNmBnMf_wO5uY_ok3qF6xXGvMios9w",
-      "image_credit": "Times of Suriname",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA",
+      "image_credit": "La Nación",
       "news": [
         {
-          "url": "https://www.surinametimes.com/artikel/ongeveer-de-helft-surinaams-wegennet-moet-worden-aangepakt",
-          "title": "Ongeveer de helft Surinaams wegennet moet worden aangepakt",
-          "publisher": "Times of Suriname",
+          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-rochester-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-14-de-diciembre-nid14122026/",
+          "title": "Clima en Rochester, New York hoy: cuál es el pronóstico del tiempo para hoy 14 de diciembre",
+          "publisher": "La Nación",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBv7WmtFIBZgeAhi5D6-nboYTQf9vlykNmBnMf_wO5uY_ok3qF6xXGvMios9w"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
         },
         {
-          "url": "https://sun.sr/nieuws/lokaal/president-simons-uitgenodigd-voor-inauguratie-braziliaanse-president?id=46463",
-          "title": "President Simons uitgenodigd voor inauguratie Braziliaanse president",
-          "publisher": "Sun News Suriname",
+          "url": "https://tn.com.ar/estados-unidos/clima/2026/12/14/como-estara-el-clima-en-new-york-este-lunes-14-de-diciembre/",
+          "title": "¿Cómo estará el clima en New York este lunes 14 de diciembre?",
+          "publisher": "TN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWX8sY7L-pNP0fD0HkwPQbZaJVLxT-r0ezJUzrXL5TcrG6_Q4fjiQIIgyrook"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsCD6xkYiFMjBxA7FKAen44V5VapdhdSiWuHcVggJI3W0uOPY1NxE-0K2v45g"
         },
         {
-          "url": "https://www.srherald.com/suriname/2026/12/08/president-simons-uitgenodigd-voor-inauguratie-van-lula-in-brazilie/",
-          "title": "President Simons uitgenodigd voor inauguratie van Lula in Brazilië",
-          "publisher": "Suriname Herald",
+          "url": "https://eldiariony.com/2026/12/14/pronostico-del-tiempo-en-nueva-york-para-este-lunes-14-de-diciembre/",
+          "title": "Pronóstico del tiempo en Nueva York para este lunes 14 de diciembre",
+          "publisher": "El Diario NY",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0pLa1yRl71o2Wo5-Phoa6ZbeolnpmFeXvbnwYk56I8-itlIniAN-CM0vl5WE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPc_qt30EcahowFmgJlPfX3Sxa8AL8ynhCjp9FzjrmM8WrOdxGMlzs-1FRfVg"
         }
       ]
     },
     {
-      "query": "bruce w i l l i s",
+      "query": "weather channel",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T11:30:00Z",
+      "related_news_urls": [
+        "https://weather.com/2026/12/14/holiday/christmas/white-christmas-forecast-el-nino-2026",
+        "https://www.delawareonline.com/story/weather/2026/12/13/delaware-christmas-weather-forecast-and-chances-of-snow/93179043007/",
+        "https://www.wbur.org/news/2026/12/11/boston-white-christmas-winter-el-nino"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2emcilaA_mjSiDz-uvEmQiUEJm_kOzW4gPeH72NTRpQg4E8gI52ZyLsf-6dM",
+      "image_credit": "The Weather Channel",
+      "news": [
+        {
+          "url": "https://weather.com/2026/12/14/holiday/christmas/white-christmas-forecast-el-nino-2026",
+          "title": "White Christmas forecast could hinge on a holiday week storm",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2emcilaA_mjSiDz-uvEmQiUEJm_kOzW4gPeH72NTRpQg4E8gI52ZyLsf-6dM"
+        },
+        {
+          "url": "https://www.delawareonline.com/story/weather/2026/12/13/delaware-christmas-weather-forecast-and-chances-of-snow/93179043007/",
+          "title": "Will Delaware have a white Christmas? There's a chance",
+          "publisher": "Delawareonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn9IXzHIIcl7pWQz0CHxTC4BtuVVxT3qQa-JkdkPJRilnbOzhfZYc8721R608"
+        },
+        {
+          "url": "https://www.wbur.org/news/2026/12/11/boston-white-christmas-winter-el-nino",
+          "title": "Dreaming of a white Christmas in Boston? El Niño is playing Scrooge this year",
+          "publisher": "WBUR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX0_wMd5X4e8uLEJv5qOqRYRoRkYWnuJtCwtvRUs6wVY-grsnhVQ2vOkh7SHY"
+        }
+      ]
+    },
+    {
+      "query": "погода",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T11:30:00Z",
+      "related_news_urls": [
+        "https://ura.news/news/1053152683",
+        "https://pchela.news/news/detail/54382",
+        "https://pogoda.mail.ru/news/73461932/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzlonVbl2gs1qgZsiuXQxVw9L1sGvl2OuA1KWPQgrZXXzm6hSxY4Vk1wsNSy0",
+      "image_credit": "URA.RU",
+      "news": [
+        {
+          "url": "https://ura.news/news/1053152683",
+          "title": "Сильные морозы ударят в Челябинске уже сегодня",
+          "publisher": "URA.RU",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzlonVbl2gs1qgZsiuXQxVw9L1sGvl2OuA1KWPQgrZXXzm6hSxY4Vk1wsNSy0"
+        },
+        {
+          "url": "https://pchela.news/news/detail/54382",
+          "title": "Морозы до −30 градусов и туманы накроют Челябинскую область",
+          "publisher": "Pchela.News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgn_VejRtrIsyEXFgJs4oQ0nND4gWG3MmYhzJITUhqGenB2OuOYu5CWFU2HnI"
+        },
+        {
+          "url": "https://pogoda.mail.ru/news/73461932/",
+          "title": "Антициклон подарит южноуральцам морозную и спокойную погоду 14 декабря",
+          "publisher": "Погода Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVifg81JY1Yfs8Ezev26TsjbB99dgCC0dyZtwRq6sORZYnI_JdLKWaiAxk7ZM"
+        }
+      ]
+    },
+    {
+      "query": "simone biles",
       "approx_searches": "100+",
-      "published_at": "2026-12-14T11:00:00Z",
+      "published_at": "2026-12-14T11:30:00Z",
       "related_news_urls": [
-        "https://pagesix.com/2026/12/05/celebrity-news/bruce-willis-barely-able-to-communicate-as-family-rally-around-him-for-christmas/",
-        "https://demokratis.co.id/en/emma-heming-willis-dementia-holidays",
-        "https://cwibc.co.id/en/tallulah-willis-dementia-privacy"
+        "https://www.purewow.com/news/simone-biles-nbc100",
+        "https://www.sportsbusinessjournal.com/Articles/2026/12/11/olympics-highlighted-during-nbc100-show-with-la28-getting-promotion/",
+        "https://www.the-sun.com/sport/17435027/simone-biles-michael-phelps-red-carpet-olympic-games/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaS3u6h21rerE9nanALJUkoPXwBFY5rZbRCbh9U3zbnICnqBhPi47copkG42A",
-      "image_credit": "Page Six",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKLm2EbAKaKTQnttdOWVYhWuFngJpV_SbPre_etbW-B764ccpaeW4xqmbtLmk",
+      "image_credit": "PureWow",
       "news": [
         {
-          "url": "https://pagesix.com/2026/12/05/celebrity-news/bruce-willis-barely-able-to-communicate-as-family-rally-around-him-for-christmas/",
-          "title": "Exclusive | Bruce Willis’ 'barely able to communicate' as family rally around him for Christmas",
-          "publisher": "Page Six",
+          "url": "https://www.purewow.com/news/simone-biles-nbc100",
+          "title": "Simone Biles Sparkles in a Slinky Sheer Halter Maxi Dress",
+          "publisher": "PureWow",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaS3u6h21rerE9nanALJUkoPXwBFY5rZbRCbh9U3zbnICnqBhPi47copkG42A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKLm2EbAKaKTQnttdOWVYhWuFngJpV_SbPre_etbW-B764ccpaeW4xqmbtLmk"
         },
         {
-          "url": "https://demokratis.co.id/en/emma-heming-willis-dementia-holidays",
-          "title": "Emma Heming Willis Shares Holiday Guidance for Dementia Families",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/11/olympics-highlighted-during-nbc100-show-with-la28-getting-promotion/",
+          "title": "Olympics highlighted during NBC100 show, with LA28 getting promotion",
+          "publisher": "Sports Business Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpu-HRu244t6eDA9isMgrBtJyFz97qqAMe7Nun0D6zTlQ_iXVwvine47cBkcA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsS2gN_ETS_lQ9S2E1pXQzP9_UFvle2bh0rhNOsdqdOYf5EFVlUq18isnU0wc"
         },
         {
-          "url": "https://cwibc.co.id/en/tallulah-willis-dementia-privacy",
-          "title": "Tallulah Willis Challenges Anonymous Claims About Bruce Willis",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.the-sun.com/sport/17435027/simone-biles-michael-phelps-red-carpet-olympic-games/",
+          "title": "Simone Biles wows on red carpet in daring outfit as she joins Michael Phelps",
+          "publisher": "The Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcmbbmOwagiEh11f_ZRE9BRdoUz9aGxtowY98q_W2wRL_y4sszdPhyBkjp7qE"
-        }
-      ]
-    },
-    {
-      "query": "modot",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T10:50:00Z",
-      "related_news_urls": [
-        "https://www.komu.com/news/columbia/new-i-70-flyover-ramp-set-to-open-before-christmas-among-other-lane-openings-and/article_488e3a88-bde6-4e43-8261-0289cd79c73e.html",
-        "https://krcgtv.com/news/local/modot-officials-celebrate-milestones-as-work-continues-to-improve-interstate-70",
-        "https://abc17news.com/news/transportation/2026/12/12/columbia-boone-county-road-closures-starting-monday/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRarPEA3OfrVC33UJn5ivwa-rEAk5g-swTdzHpoUSLXT9rifmCEk9YauW2XSoo",
-      "image_credit": "KOMU 8",
-      "news": [
-        {
-          "url": "https://www.komu.com/news/columbia/new-i-70-flyover-ramp-set-to-open-before-christmas-among-other-lane-openings-and/article_488e3a88-bde6-4e43-8261-0289cd79c73e.html",
-          "title": "New I-70 flyover ramp set to open before Christmas, among other lane openings and closures",
-          "publisher": "KOMU 8",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRarPEA3OfrVC33UJn5ivwa-rEAk5g-swTdzHpoUSLXT9rifmCEk9YauW2XSoo"
-        },
-        {
-          "url": "https://krcgtv.com/news/local/modot-officials-celebrate-milestones-as-work-continues-to-improve-interstate-70",
-          "title": "MoDOT officials celebrate milestones as work continues to improve Interstate 70",
-          "publisher": "KRCG",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9-OJW7vI2pUAlL5xLfvWP0vShf6omqbdIB6G60B3qX2z1az1wXV1yuXhGR1M"
-        },
-        {
-          "url": "https://abc17news.com/news/transportation/2026/12/12/columbia-boone-county-road-closures-starting-monday/",
-          "title": "Columbia, Boone County road closures starting Monday",
-          "publisher": "ABC17NEWS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjKYkHZd0T6Bug55pa5PIXn1hjKFBSTQmy3mhWwCsYRoMaKfdvDFIwKDUw5d0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5yEwZSRn6GKqKlXqah8aTcwDV0Z6isGFbAuD0TM49ZGi3Q5UfUNxJKhjm6HU"
         }
       ]
     }
