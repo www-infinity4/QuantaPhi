@@ -3,7 +3,7 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T07:43:35.268496Z",
+  "checked_at": "2026-12-14T08:01:37.665854Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
@@ -12,8 +12,8 @@
       "published_at": "2026-12-14T07:10:00Z",
       "related_news_urls": [
         "https://www.eonline.com/news/1438802/angelina-jolie-brad-pitts-daughter-shiloh-stars-in-theater-production",
-        "https://www.instyle.com/angelina-jolie-brad-pitt-daughter-shiloh-stars-in-dance-show-12373897",
-        "https://www.yahoo.com/entertainment/celebrity/articles/angelina-jolies-daughter-shiloh-follows-004946085.html"
+        "https://www.yahoo.com/entertainment/celebrity/articles/angelina-jolies-daughter-shiloh-follows-004946085.html",
+        "https://www.instyle.com/angelina-jolie-brad-pitt-daughter-shiloh-stars-in-dance-show-12373897"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOZeSA8aCH-LHJ-AVKYZmzqpQiM-5aD1MagbYv8QMisCB0y5aJ3a6_ndozAQ",
       "image_credit": "E! News",
@@ -26,18 +26,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOZeSA8aCH-LHJ-AVKYZmzqpQiM-5aD1MagbYv8QMisCB0y5aJ3a6_ndozAQ"
         },
         {
-          "url": "https://www.instyle.com/angelina-jolie-brad-pitt-daughter-shiloh-stars-in-dance-show-12373897",
-          "title": "Angelina Jolie and Brad Pitt’s Daughter Shiloh, 20, Looks Just Like Her Mom While Making Career Move",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5XdVIgn7SSYIQfIwBJR3FiWoeniXIE-252mnZYQ7MVb_rhQiLBkTYQEgcyN0"
-        },
-        {
           "url": "https://www.yahoo.com/entertainment/celebrity/articles/angelina-jolies-daughter-shiloh-follows-004946085.html",
           "title": "Angelina Jolie's daughter Shiloh follows in her footsteps with major career move",
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp6e9WGnLhi2RimLirSN19FjdYdS-y6dvTzP5Ln6vtKoYD4oik7_dLuEIk_pM"
+        },
+        {
+          "url": "https://www.instyle.com/angelina-jolie-brad-pitt-daughter-shiloh-stars-in-dance-show-12373897",
+          "title": "Angelina Jolie and Brad Pitt’s Daughter Shiloh, 20, Looks Just Like Her Mom While Making Career Move",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5XdVIgn7SSYIQfIwBJR3FiWoeniXIE-252mnZYQ7MVb_rhQiLBkTYQEgcyN0"
         }
       ]
     },
@@ -217,83 +217,13 @@
       ]
     },
     {
-      "query": "tarkov maintenance",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T06:30:00Z",
-      "related_news_urls": [
-        "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
-        "https://gamenewsplus.net/news/escape-from-tarkov-extends-server-maintenance-and-promises-compensation-40823/",
-        "https://www.nacionale.com/en/articles/will-tarkov-outage-delay-season-2-untar-control-start-date"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I",
-      "image_credit": "Insider Gaming",
-      "news": [
-        {
-          "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
-          "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
-          "publisher": "Insider Gaming",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I"
-        },
-        {
-          "url": "https://gamenewsplus.net/news/escape-from-tarkov-extends-server-maintenance-and-promises-compensation-40823/",
-          "title": "Escape from Tarkov Extends Server Maintenance and Promises Compensation",
-          "publisher": "Game News Plus",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN7vhQvu-pd7_xCafXJXLZcbSWdtuSKwGGd-dlUithMovhi_lD3Gxmb31ZbtE"
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/will-tarkov-outage-delay-season-2-untar-control-start-date",
-          "title": "Will the Tarkov outage delay Season 2? UNTAR Control still has no start date",
-          "publisher": "Nacionale",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxenUBahqsRC5YoXGsMd_HpG_81_H6cYqfT9i-zSHg0c_2z9yvb_51rZL0k2g"
-        }
-      ]
-    },
-    {
-      "query": "avengers endgame",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T06:10:00Z",
-      "related_news_urls": [
-        "https://mashable.com/climate-change/how-to-watch-avengers-endgame-encore",
-        "https://digg.com/entertainment/mxk6lebn",
-        "https://comicbook.com/movies/news/kevin-feige-explains-the-actual-reason-disney-released-endgame-encore-he-has-a-point/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3hfzw0SRGBMXCsps73gHElOSv5YBkzXOgWjXK8JZWf0BOaieUNJstlOoXquQ",
-      "image_credit": "Mashable",
-      "news": [
-        {
-          "url": "https://mashable.com/climate-change/how-to-watch-avengers-endgame-encore",
-          "title": "When is 'Avengers: Endgame Encore' streaming? Here’s how to watch and get ready for 'Doomsday.'",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3hfzw0SRGBMXCsps73gHElOSv5YBkzXOgWjXK8JZWf0BOaieUNJstlOoXquQ"
-        },
-        {
-          "url": "https://digg.com/entertainment/mxk6lebn",
-          "title": "Kevin Feige says Endgame Encore was a big-screen memory jog",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2XCF0CNcgiq7e64YJXI8w7stXPYrEKJxSByEmmEa-woyWsJ2wVFqsJ8q4JBU"
-        },
-        {
-          "url": "https://comicbook.com/movies/news/kevin-feige-explains-the-actual-reason-disney-released-endgame-encore-he-has-a-point/",
-          "title": "Kevin Feige Explains the Actual Reason Disney Released Endgame: Encore & He Has a Point",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1T8MAberAxG_CsXkHsO1UvXyzR4PxSoVvMHgqncsdpOVnB8ww8JE1TwnIvec"
-        }
-      ]
-    },
-    {
       "query": "xqc",
       "approx_searches": "200+",
       "published_at": "2026-12-14T05:50:00Z",
       "related_news_urls": [
         "https://x.com/i/trending/2131792954289422681",
         "https://x.com/i/trending/2131539476250013769",
-        "https://fourweekmba.com/ai-perplexity-ran-100b-astra-tokens-in-a-day-1-2m-a-second/"
+        "https://sports.ndtv.com/us/us-streamers/qc-deletes-his-upcoming-unreal-engine-5-snowboarding-game-and-fires-his-ai-agents-calling-it-basically-a-virus-12460892"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE",
       "image_credit": "X",
@@ -313,11 +243,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAOBEY4lrTASQja9fVVfCzfkdqHgx-8H3cWxTrXAh23bdhUZv95Ff1ZIwYD7Y"
         },
         {
-          "url": "https://fourweekmba.com/ai-perplexity-ran-100b-astra-tokens-in-a-day-1-2m-a-second/",
-          "title": "Perplexity Ran 100B Astra Tokens in a Day, 1.2M a Second",
-          "publisher": "FourWeekMBA",
+          "url": "https://sports.ndtv.com/us/us-streamers/qc-deletes-his-upcoming-unreal-engine-5-snowboarding-game-and-fires-his-ai-agents-calling-it-basically-a-virus-12460892",
+          "title": "Qc Deletes His Upcoming Unreal Engine 5 Snowboarding Game And Fires His AI Agents, Calling It 'Basically A Virus'",
+          "publisher": "NDTV Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqBEIwJgRgQBI-3Pchks8mdZ9hkhg4TTWE4FzjJGxUDX6cDi0-7NIumlJUxkY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKKqd8H7BJJqeSIhwlfYH1hCCW0GclrsFRyDntphNdXkMBUDSIav88oI2Y8UM"
         }
       ]
     },
@@ -353,6 +283,76 @@
           "publisher": "Decrypt",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkYsjhrF1zsRXUtEUWZczl7QdHtLiW3Mr3Qf72PJPfkRk3XCLamFYORXXgPsg"
+        }
+      ]
+    },
+    {
+      "query": "cruz azul campeonatos",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T05:40:00Z",
+      "related_news_urls": [
+        "https://www.si.com/mx/liga-mx/cuantas-estrellas-tiene-cruz-azul-tras-conquistar-el-bicampeonato",
+        "https://www.mediotiempo.com/futbol/liga-mx/tabla-historica-titulos-liga-mx-equipos-con-mas-campeonatos",
+        "https://www.tvazteca.com/aztecadeportes/final-chivas-vs-cruz-azul-asi-se-prepara-el-angel-de-la-independencia-para-los-festejos/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpBzotXeCiH5WvypiWAPBi7nimq4vlcm1epzIGG-KT6-YLzymU180eVUhhaO8",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/mx/liga-mx/cuantas-estrellas-tiene-cruz-azul-tras-conquistar-el-bicampeonato",
+          "title": "¿Cuántas estrellas tiene Cruz Azul tras conquistar el bicampeonato?",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpBzotXeCiH5WvypiWAPBi7nimq4vlcm1epzIGG-KT6-YLzymU180eVUhhaO8"
+        },
+        {
+          "url": "https://www.mediotiempo.com/futbol/liga-mx/tabla-historica-titulos-liga-mx-equipos-con-mas-campeonatos",
+          "title": "Así quedó la lista de campeones del futbol mexicano tras el titulo de Cruz Azul en el Apertura 2026",
+          "publisher": "Mediotiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnRM21EWO41GJI8ZUujvHlgaFYdY3RY2sw3BCdLioJQsxpkc1pu78IMKgdzwg"
+        },
+        {
+          "url": "https://www.tvazteca.com/aztecadeportes/final-chivas-vs-cruz-azul-asi-se-prepara-el-angel-de-la-independencia-para-los-festejos/",
+          "title": "Final Chivas vs Cruz Azul: El Ángel de la Independencia se prepara para los festejos",
+          "publisher": "TV Azteca",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrA_x9XoqQkqLWCOgVAtWHOYHUJwDnBYuh25GIFsVjP8sT8cDuZuXLJ0Scu0"
+        }
+      ]
+    },
+    {
+      "query": "jakobi meyers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T05:20:00Z",
+      "related_news_urls": [
+        "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-josh-downs-vs-jakobi-meyers",
+        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kaytron-allen-rashee-rice",
+        "https://peradaban.id/en/josh-downs-jakobi-meyers-week-14"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD8n2QZUxrFJXWM-C5X2egYWIypb65At3nHPWpRJatse3i5EPsroaucK5ffDQ",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-josh-downs-vs-jakobi-meyers",
+          "title": "Fantasy Football Week 14 Start ‘Em, Sit ‘Em: Josh Downs vs. Jakobi Meyers",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD8n2QZUxrFJXWM-C5X2egYWIypb65At3nHPWpRJatse3i5EPsroaucK5ffDQ"
+        },
+        {
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kaytron-allen-rashee-rice",
+          "title": "Kaytron Allen or Rashee Rice: Who Should I Start in Week 14? Fantasy Football",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXZ1satMZ550SsK6m5ejgjQwA8euUDA7FX4KEXBN0LiYaDTYpXrsG7wPUwXio"
+        },
+        {
+          "url": "https://peradaban.id/en/josh-downs-jakobi-meyers-week-14",
+          "title": "Chiefs Receiver Josh Downs Edges Jakobi Meyers in Week 14",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpCmxCojgQdU93wSu3PoH9JElC3XTWGPHTsFQU_k515bKJ8YGme56XLX6xiDI"
         }
       ]
     }
