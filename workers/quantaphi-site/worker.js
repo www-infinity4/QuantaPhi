@@ -87,6 +87,9 @@ const OMNI_SUBROUTES=['build','overview','images','video','audio','structured','
 const INFINITY_SUBROUTES=['wallet','profile','history','business','research','phi'];
 const routeFor = incoming => {
  let path = incoming.pathname;
+ // Next Link can add its base path a second time to an already rooted URL.
+ if (/^\/infinity-phi\/infinity-phi(?:\/|$)/.test(path))
+  return {redirect:path.replace(/^\/infinity-phi\/infinity-phi(?:\/|$)/,'/infinity-phi/')+incoming.search};
  if (path.startsWith('/StarQuest/mlb-watch/')) return {redirect: '/starquest/' + path.slice('/StarQuest/mlb-watch/'.length) + incoming.search};
  if (path.startsWith('/starquest/mlb-watch/')) return {redirect: '/starquest/' + path.slice('/starquest/mlb-watch/'.length) + incoming.search};
  const first=path.split('/').filter(Boolean)[0]||'';
@@ -549,6 +552,21 @@ export default {
   if (!upstream) {
    try { upstream = await getUpstream(origin, request, headers, upstreamTimeoutMs); raw = false; } catch {}
   }
+  // Retain public compiled Pages output locally for transient origin outages.
+  const phiPage=route.repo==='C13b0' && ['/index.html','/phi/build/index.html','/studio/build/index.html'].includes(route.sourcePath);
+  const phiAsset=route.repo==='C13b0' && /^\/_next\/static\/[\w./-]+\.(js|css)$/.test(route.sourcePath);
+  const backupKey=(phiPage||phiAsset)&&request.method==='GET'&&!incoming.search
+   ? CANONICAL_ORIGIN+'/__phi_saved/v1'+route.sourcePath : null;
+  if(backupKey && (!upstream || upstream.status>=500 || upstream.status===404)){
+   try{
+    const backup=await globalThis.caches?.default?.match(backupKey);
+    if(backup){
+     if(upstream?.body)await upstream.body.cancel().catch(()=>{});
+     upstream=backup;
+     raw=false;
+    }
+   }catch{}
+  }
   if (!isPublicHomepage && (!upstream || (upstream.status >= 300 && upstream.status < 400) || upstream.status >= 500 || upstream.status === 404) && readRequest) {
    if (upstream?.body) await upstream.body.cancel();
    const source = new URL('https://raw.githubusercontent.com/www-infinity4/' + route.repo + '/' + sourceRef + route.sourcePath);
@@ -602,7 +620,22 @@ export default {
    let bodyText=await upstream.text();
    // Home page is read from a pinned older commit; remove its APK link during the hold.
    if(route.repo==='QuantaPhi'&&route.sourcePath==='/index.html')bodyText=bodyText.replace(/<a href="\/downloads\/site\.apk" data-apk-download="site">[\s\S]*?<\/a>/,'<strong role="status" data-platinum-security-hold style="color:#a51c30">Infinity Platinum APK withdrawn pending security review — do not install the preview.</strong>');
-   const rewritten = rewriteSuiteText(bodyText);
+   const validPhi=phiPage ? infinityHtml && bodyText.includes('/_next/static/') && bodyText.includes('</html>')
+    : phiAsset && (extension==='css'? /^text\/css/i : /javascript/i).test(contentType) && bodyText.trim().length>0;
+   if(backupKey && validPhi && !raw && upstream.status===200 && !out.has('x-phi-backup') && !out.has('set-cookie') && ctx?.waitUntil && globalThis.caches?.default){
+    const copy=new Response(bodyText,{headers:{'content-type':contentType,'cache-control':'public, max-age=86400','x-phi-backup':'saved'}});
+    ctx.waitUntil(globalThis.caches.default.put(backupKey,copy).catch(()=>{}));
+   }
+   let rewritten = rewriteSuiteText(bodyText);
+   if(infinityHtml && phiPage && route.sourcePath!=='/index.html'){
+    const root=CANONICAL_ORIGIN+'/infinity-phi/';
+    const canonical=root+route.sourcePath.slice(1,-10);
+    // Update both head tags and serialized Next metadata.
+    rewritten=rewritten.replace(/(rel="canonical" href="|property="og:url" content=")https:\/\/quantaphi\.org\/infinity-phi\/(?=")/g,'$1'+canonical);
+    for(const prefix of ['canonical\\",\\"href\\":\\"','og:url\\",\\"content\\":\\"']){
+     rewritten=rewritten.split(prefix+root+'\\"').join(prefix+canonical+'\\"');
+    }
+   }
    const tracked = /text\/html/i.test(contentType) && upstream.status === 200
     ? instrumentPublicGa4(rewritten, request, out) : {html:rewritten, status:null};
    if (tracked.status) out.set('x-quantaphi-ga4', tracked.status);
