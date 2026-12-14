@@ -3,12 +3,47 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T20:31:49.820858Z",
+  "checked_at": "2026-12-14T21:01:28.134522Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "beyoncé",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T20:30:00Z",
+      "related_news_urls": [
+        "https://www.billboard.com/music/pop/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
+        "https://www.usatoday.com/story/entertainment/music/2026/12/14/slayyyter-beyonce-comparisons-snl-crank/93231565007/",
+        "https://www.byrdie.com/slayyyter-snl-hair-breakdown-12377865"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHj6DOCEJP6W32yyoFDgWTODxJoxcBD0PNXst-t-ump_fwOSp0xuFaCcVyDmw",
+      "image_credit": "Billboard",
+      "news": [
+        {
+          "url": "https://www.billboard.com/music/pop/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
+          "title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHj6DOCEJP6W32yyoFDgWTODxJoxcBD0PNXst-t-ump_fwOSp0xuFaCcVyDmw"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/14/slayyyter-beyonce-comparisons-snl-crank/93231565007/",
+          "title": "Slayyyter sparks debate over Beyoncé comparisons",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD7mkeFBLqHxX5XbZh11OpKrHR4xxtWJUOGAUgOVXuhi-OrzcJzvIVMmhRoQw"
+        },
+        {
+          "url": "https://www.byrdie.com/slayyyter-snl-hair-breakdown-12377865",
+          "title": "Per Usual, Slayyyter’s ‘SNL’ Curls Told “A Larger Story” About Her ‘Worst Girl in America’ Era",
+          "publisher": "Byrdie",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWtvCeWxK7jgZ2fNuElHr2_3ySjtOYcWy8FP-kSFRg6KxTc2_h6xcWXS2wAYs"
+        }
+      ]
+    },
+    {
       "query": "kate middleton christmas appearance compliment",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-14T20:10:00Z",
       "related_news_urls": [
         "https://people.com/kate-middleton-reacts-told-looking-beautiful-christmas-service-12378399",
@@ -42,30 +77,65 @@
       ]
     },
     {
-      "query": "juventus",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T19:50:00Z",
+      "query": "payroll",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T20:10:00Z",
       "related_news_urls": [
-        "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
-        "https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/live-juve-monza-risultato-e-gol-in-diretta-serie-a.shtml",
-        "https://www.tuttosport.com/foto/calcio/serie-a/juventus/2026/12/14-153233529/formazioni_ufficiali_juve-monza_le_scelte_di_spalletti_e_juric"
+        "https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/",
+        "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+        "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmQU0f3O-BTbo_w5Ppkyza56D6B3kmYC6i7mfUD6YmaT0doomYY6X6s6plpss",
-      "image_credit": "la Repubblica",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQkG8OqVwe1IHj2piKNlgAq3Ec8SDR2pkelS466evmxVpBUq2tdSyQ5Mo8ts",
+      "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
-          "title": "Juventus - Monza (0-0) Serie A 2026",
-          "publisher": "la Repubblica",
+          "url": "https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/",
+          "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmQU0f3O-BTbo_w5Ppkyza56D6B3kmYC6i7mfUD6YmaT0doomYY6X6s6plpss"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQkG8OqVwe1IHj2piKNlgAq3Ec8SDR2pkelS466evmxVpBUq2tdSyQ5Mo8ts"
         },
+        {
+          "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+          "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+          "publisher": "SecurityWeek",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPtY2WxHdCXvPnGon6rdFQp2j_35dBuBcn_oHFgsBEsNtfO7KxgUbyHf_52go"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
+          "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtfees22ttN03h6VULnEZ5OfpP-NWJLnIu0c3Uwk1BUWu68quodgF9MAa12ZU"
+        }
+      ]
+    },
+    {
+      "query": "juventus",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T19:50:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/live-juve-monza-risultato-e-gol-in-diretta-serie-a.shtml",
+        "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
+        "https://www.tuttosport.com/foto/calcio/serie-a/juventus/2026/12/14-153233529/formazioni_ufficiali_juve-monza_le_scelte_di_spalletti_e_juric"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSmiQAeNWBLB0e9r6bdrM-XpIHAFsGXX2Z7_o8ijNtAOyZWyWS5PV0krac0m0",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
         {
           "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/live-juve-monza-risultato-e-gol-in-diretta-serie-a.shtml",
           "title": "LIVE Juve-Monza, le ufficiali: Spalletti con Woltemade, Juric si affida a Varela",
           "publisher": "La Gazzetta dello Sport",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSmiQAeNWBLB0e9r6bdrM-XpIHAFsGXX2Z7_o8ijNtAOyZWyWS5PV0krac0m0"
+        },
+        {
+          "url": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
+          "title": "Juventus - Monza (0-0) Serie A 2026",
+          "publisher": "la Repubblica",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQafk-APz5AH4Pl0UqkDs7gSvpS5UOOsz-mMzB7uF9qGdW3W1s2IWVijiu15vo"
         },
         {
           "url": "https://www.tuttosport.com/foto/calcio/serie-a/juventus/2026/12/14-153233529/formazioni_ufficiali_juve-monza_le_scelte_di_spalletti_e_juric",
@@ -78,11 +148,11 @@
     },
     {
       "query": "benfica - braga",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T19:50:00Z",
       "related_news_urls": [
         "https://www.abola.pt/futebol/jogo/benfica-sc-braga-11216373/liveblog",
-        "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-benfica-sp-braga-na-cm-radio",
+        "https://observador.pt/liveblogs/benfica-sp-braga-aguias-procuram-setima-vitoria-seguida-na-liga-para-se-aproximarem-do-lider-fc-porto/",
         "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6RD4c9VXhN7XpvOmxTRDoDWhzyjBARu3uxBJ5lG3i4D3lXfJuBBXUcGPhg",
@@ -96,11 +166,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6RD4c9VXhN7XpvOmxTRDoDWhzyjBARu3uxBJ5lG3i4D3lXfJuBBXUcGPhg"
         },
         {
-          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-benfica-sp-braga-na-cm-radio",
-          "title": "Ouça o relato do Benfica-Sp. Braga na CM Rádio",
-          "publisher": "Record",
+          "url": "https://observador.pt/liveblogs/benfica-sp-braga-aguias-procuram-setima-vitoria-seguida-na-liga-para-se-aproximarem-do-lider-fc-porto/",
+          "title": "Em direto/ Benfica-Sp. Braga. Bernardo tira o primeiro golo a Prestianni (0-0, 20')",
+          "publisher": "Observador",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGW_7gSPNkzZ1uYZ-f308PRvUJwd3Sp5CEI6ITbTfK-KXEfBQUFtW6gGWIPBQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrnobYC3gFMt0qz3eCsYs33CLZFFvfcuZIq9Bv9GxyiirSYtWI2uukVw7pWGQ"
         },
         {
           "url": "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908",
@@ -112,48 +182,48 @@
       ]
     },
     {
-      "query": "juventus fc",
-      "approx_searches": "500+",
+      "query": "chatgpt skydive",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T19:50:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/spalletti-pleasure-see-kenan-yildiz-194100392.html",
-        "https://www.yardbarker.com/soccer/articles/yildiz_back_in_juventus_squad_but_seven_miss_monza_clash/s1_17344_44711151",
-        "https://sports.yahoo.com/soccer/articles/juventus-coach-luciano-spalletti-handed-175600846.html"
+        "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed",
+        "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkUxTfBgElqb5ZHv2q7ixRJcr07SxYLNlIwJr1afhr2fHtG9t_aO4gNUmdwaI",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmNTVKCifgRF9tbNTeQv11Lgij1IH3U5bvADurbzQab6_dzj01-Og3NvCIL-I",
+      "image_credit": "Bloomberg",
       "news": [
         {
-          "url": "https://sports.yahoo.com/soccer/articles/spalletti-pleasure-see-kenan-yildiz-194100392.html",
-          "title": "Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed",
+          "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
+          "publisher": "Bloomberg",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkUxTfBgElqb5ZHv2q7ixRJcr07SxYLNlIwJr1afhr2fHtG9t_aO4gNUmdwaI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmNTVKCifgRF9tbNTeQv11Lgij1IH3U5bvADurbzQab6_dzj01-Og3NvCIL-I"
         },
         {
-          "url": "https://www.yardbarker.com/soccer/articles/yildiz_back_in_juventus_squad_but_seven_miss_monza_clash/s1_17344_44711151",
-          "title": "Yildiz back in Juventus squad, but seven miss Monza clash",
-          "publisher": "Yardbarker",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQKbn6_VZBW1pO0MZFxF-Wtsd5KNBgn-AkXRJ9m5plpGf0qmYLyd-AtCQ3qww"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQemFoLXUzaKFiaOLrscrI1jx7BQCE-cTcHKJpg2gI9-ErTYAihrD85Npr-584"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/juventus-coach-luciano-spalletti-handed-175600846.html",
-          "title": "Juventus coach Luciano Spalletti handed major boost as Kenan Yildiz set to take part in Monza fixture",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "publisher": "The Verge",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQM9alXsBw8LXGXw_VeL2W9WqE6BwTgVyGMHGQ4zX9HtcG6a5b4mk0cTrhMaKA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaME_BI__DgSUfeVGzYhodM1LqskqONZKtou9usBUOtTU6nuO9YPJ5bD10T18"
         }
       ]
     },
     {
       "query": "benfica vs braga",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-14T19:40:00Z",
       "related_news_urls": [
         "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
         "https://www.tufutbolero.com/en/news/vangelis-pavlidis-aims-to-break-benfica-s-braga-jinx-3f4deb",
-        "https://m.dongqiudi.com/en/news/406290"
+        "https://portugoal.net/club-news/6375-benfica-v-braga-preview-eagles-look-to-keep-up-with-porto"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA",
       "image_credit": "Sports Mole",
@@ -173,17 +243,17 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj3wA30YIfh50oZaKo0LL_PK_GYla3-VSIiSfqi3FeF8qg7kJvKtVmE3UeWdQ"
         },
         {
-          "url": "https://m.dongqiudi.com/en/news/406290",
-          "title": "Carvalhal: Braga can win at Benfica if every detail is at maximum level",
-          "publisher": "懂球帝",
+          "url": "https://portugoal.net/club-news/6375-benfica-v-braga-preview-eagles-look-to-keep-up-with-porto",
+          "title": "Benfica v Braga preview: Eagles look to keep up with Porto",
+          "publisher": "portugoal.net",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6RnTBzpTwUX7OMkfuBwDuVZzz0Ldg1fgIrS7VmbViG5kyALvhLg9gBP9Vsf4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGfEOcAk8Wz-OVrwZE3Dg0Y2Ui_utDnfFySPOARRDV-dbeHCMIoHIz_H-CH7k"
         }
       ]
     },
     {
       "query": "ryan williams",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T19:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50782146/alabama-ryan-coleman-williams-declares-2027-nfl-draft",
@@ -218,7 +288,7 @@
     },
     {
       "query": "gta 6 ps5 discount",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T19:30:00Z",
       "related_news_urls": [
         "https://mashable.com/tech/dec-14-gta-6-ps5-deal",
@@ -253,12 +323,12 @@
     },
     {
       "query": "blake miller",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T19:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-        "https://www.nytimes.com/athletic/7863680/2026/12/14/lions-blake-miller-offensive-line-injuries-sewell/",
-        "https://www.prideofdetroit.com/detroit-lions-news/185222/detroit-lions-injury-update-bad-news-blake-miller-ot-depth"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-right-tackle-blake-miller-out-about-six-weeks",
+        "https://www.freep.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-update-detroit-lions-out/93233981007/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84",
       "image_credit": "ESPN",
@@ -271,88 +341,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7863680/2026/12/14/lions-blake-miller-offensive-line-injuries-sewell/",
-          "title": "With Blake Miller’s knee injury, Lions will be without both starting offensive tackles",
-          "publisher": "The New York Times",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-right-tackle-blake-miller-out-about-six-weeks",
+          "title": "Lions right tackle Blake Miller out about six weeks",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPAw9LjgAHFyIDd2aUZKee8yxtqM5IZbOmQCZxLQrYKhqgr25bbFX8Og-ONeo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShUbqmRJO4jmVX_Tj96D9S5MPpabukP-aZ9kIhPKcoWQ3ThwLOD4KKl_1r0J8"
         },
         {
-          "url": "https://www.prideofdetroit.com/detroit-lions-news/185222/detroit-lions-injury-update-bad-news-blake-miller-ot-depth",
-          "title": "Lions injury update: Bad news on Blake Miller, OT depth",
-          "publisher": "Pride Of Detroit",
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-update-detroit-lions-out/93233981007/",
+          "title": "Blake Miller injury update: Detroit Lions OT out for six weeks",
+          "publisher": "Detroit Free Press",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW7IJBtO9JdpmTtDOWgkbhwtYfwzcxZMa2_r3FtmY_DH3hnpq2rSZ_dJybo64"
-        }
-      ]
-    },
-    {
-      "query": "rcd espanyol - celta de vigo",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T19:20:00Z",
-      "related_news_urls": [
-        "https://www.marca.com/futbol/laliga-ea-sports/espanyol-celta/2026/12/14/01_0101_20261214_177_176-directo.html",
-        "https://www.atlantico.net/celtismo/claudio-giraldez-lesiones-no-deben-servirnos-excusa_1_20261214-4530168.html",
-        "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261214/1004263061/dos-novedades-convocatoria-eder-sarabia-enfrentarse-celta.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHDK7c6ghK-J0V5aT49tqH0_0tOM6DVnO2v0-4OA5CIftVVbYM7_lajOSrQTg",
-      "image_credit": "MARCA",
-      "news": [
-        {
-          "url": "https://www.marca.com/futbol/laliga-ea-sports/espanyol-celta/2026/12/14/01_0101_20261214_177_176-directo.html",
-          "title": "Espanyol - Celta en directo | Última hora de LALIGA EA Sports en vivo hoy",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHDK7c6ghK-J0V5aT49tqH0_0tOM6DVnO2v0-4OA5CIftVVbYM7_lajOSrQTg"
-        },
-        {
-          "url": "https://www.atlantico.net/celtismo/claudio-giraldez-lesiones-no-deben-servirnos-excusa_1_20261214-4530168.html",
-          "title": "Claudio Giráldez: “Las lesiones no deben servirnos de excusa”",
-          "publisher": "Atlántico",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPld3qMbncxZDswQ98nH_okc1Dwj_hN8IXBH1bKKw4CCZZcofIRYr0GrbhYik"
-        },
-        {
-          "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261214/1004263061/dos-novedades-convocatoria-eder-sarabia-enfrentarse-celta.html",
-          "title": "Dos novedades en la convocatoria de Eder Sarabia para enfrentarse al Celta",
-          "publisher": "Mundo Deportivo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShnOZzQfI-ctH_u2T4DIOvS58IctrWRSx7ZqZWZX3uoBeV9fhpc5BvwrQ4Lpo"
-        }
-      ]
-    },
-    {
-      "query": "espanyol vs celta",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T19:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
-        "https://www.tufutbolero.com/en/news/urko-and-hinojo-return-to-espanyol-s-squad-to-face-celta-c085b1",
-        "https://m.dongqiudi.com/en/news/421012"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
-          "title": "Espanyol vs Celta Vigo: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/urko-and-hinojo-return-to-espanyol-s-squad-to-face-celta-c085b1",
-          "title": "Urko and Hinojo return to Espanyol's squad to face Celta",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjLl_RNd_F7tBm5HYscSo64zkKPdzqjQuGe-k8WcCJqRElqrxU9cA6_DSXAKM"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/421012",
-          "title": "Espanyol can move seven points clear of relegation zone with win over Celta",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_Em0_eQji6v7jAvzDWSJubxsTRLoHLV3L5VUGWs5PrAPTFAgQdo1-f_mMACs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8llG4KJzsaeXr6lhNPRhgKsOvvscnaiz088InJjGIyIJNVaxmnyFmlVxPPVw"
         }
       ]
     }
