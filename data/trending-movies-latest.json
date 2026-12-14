@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-14T17:04:33.298374Z",
+  "checked_at": "2026-12-14T17:33:29.934028Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "xzusELQ8lJU",
+      "title": "The Lord of the Rings: The Hunt for Gollum",
+      "video_id": "xzusELQ8lJU",
+      "video_title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-14T17:00:32Z",
+      "source_url": "https://www.youtube.com/watch?v=xzusELQ8lJU",
+      "poster": "https://i.ytimg.com/vi/xzusELQ8lJU/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "IsdgGl1dTyY",
