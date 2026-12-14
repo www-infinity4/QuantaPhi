@@ -3,41 +3,181 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T08:37:42.656168Z",
+  "checked_at": "2026-12-14T09:01:38.929617Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "לירית בלבן",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T08:20:00Z",
+      "query": "perez hilton",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T08:40:00Z",
       "related_news_urls": [
-        "https://www.ynet.co.il/entertainment/article/hkkta9hl7g",
-        "https://www.haaretz.co.il/gallery/theater/2026-12-14/ty-article/000001a2-6e95-d7a0-a3ae-6efd82010000",
-        "https://www.srugim.co.il/101018773-%D7%9C%D7%99%D7%98%D7%9C-%D7%A9%D7%95%D7%95%D7%A8%D7%A5-%D7%A0%D7%A4%D7%A8%D7%93%D7%AA-%D7%91%D7%9B%D7%90%D7%91-%D7%99%D7%A9-%D7%9C%D7%99-%D7%97%D7%95%D7%A8-%D7%91%D7%9C%D7%91"
+        "https://www.kxan.com/news/texas/judge-grants-temporary-injunction-against-tiktok-over-age-ratings-appeal-pauses-order/",
+        "https://www.mlex.com/mlex/articles/2566260/tiktok-ordered-to-halt-age-labeling-in-texas-lawsuit-over-online-safety",
+        "https://wtaw.com/attorney-general-ken-paxton-secures-landmark-legal-victory-requiring-tiktok-to-implement-new-age-ratings-to-protect-children-from-harmful-content/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtS13wy_kDoZjCkX4l0I0Tlu1kJ2YzzTMxd16r38gKUS250mJyKKLpTRqOIk0",
-      "image_credit": "YNET",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7VIozP942gvUMzNbpiBfTBfOzFeeVxaLYQgx-7SLHxr0aqmUHntP2FhKCgI",
+      "image_credit": "KXAN Austin",
       "news": [
         {
-          "url": "https://www.ynet.co.il/entertainment/article/hkkta9hl7g",
-          "title": "השחקנית לירית בלבן, כוכבת \"הבורר\" ו\"חברות\", הלכה לעולמה בגיל 55",
-          "publisher": "YNET",
+          "url": "https://www.kxan.com/news/texas/judge-grants-temporary-injunction-against-tiktok-over-age-ratings-appeal-pauses-order/",
+          "title": "Judge grants temporary injunction against TikTok over age ratings; appeal pauses order",
+          "publisher": "KXAN Austin",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtS13wy_kDoZjCkX4l0I0Tlu1kJ2YzzTMxd16r38gKUS250mJyKKLpTRqOIk0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7VIozP942gvUMzNbpiBfTBfOzFeeVxaLYQgx-7SLHxr0aqmUHntP2FhKCgI"
         },
         {
-          "url": "https://www.haaretz.co.il/gallery/theater/2026-12-14/ty-article/000001a2-6e95-d7a0-a3ae-6efd82010000",
-          "title": "השחקנית והקומיקאית לירית בלבן מתה בגיל 55",
-          "publisher": "הארץ",
+          "url": "https://www.mlex.com/mlex/articles/2566260/tiktok-ordered-to-halt-age-labeling-in-texas-lawsuit-over-online-safety",
+          "title": "TikTok ordered to halt age labeling in Texas lawsuit over online safety",
+          "publisher": "MLex",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXiHwpK8gs1hkH_7I0BoQ_mSkgb45H0nd4u-jwYThdwzR8GH2znVRN7cAbjJA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQriqI8GS9uzoT-1Oxzl80ZVFsao7MniW5uy1W5GvItTs2CGF3q8ZW7-p5I2dE"
         },
         {
-          "url": "https://www.srugim.co.il/101018773-%D7%9C%D7%99%D7%98%D7%9C-%D7%A9%D7%95%D7%95%D7%A8%D7%A5-%D7%A0%D7%A4%D7%A8%D7%93%D7%AA-%D7%91%D7%9B%D7%90%D7%91-%D7%99%D7%A9-%D7%9C%D7%99-%D7%97%D7%95%D7%A8-%D7%91%D7%9C%D7%91",
-          "title": "ליטל שוורץ נפרדת בכאב: \"יש לי חור בלב בצורה שלך\"",
-          "publisher": "סרוגים",
+          "url": "https://wtaw.com/attorney-general-ken-paxton-secures-landmark-legal-victory-requiring-tiktok-to-implement-new-age-ratings-to-protect-children-from-harmful-content/",
+          "title": "Attorney General Ken Paxton Secures Landmark Legal Victory Requiring TikTok to Implement New Age Ratings to Protect Children from Harmful Content",
+          "publisher": "WTAW",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM0x0UoViKbGbXCwGz8o7Rcv8c1cHX5PJ3-1Tr96zWTfzZ9NPyV6ALiZRrzqc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY4RCjGx-DSceslsPyuQDRLa6KnsjtXeCd0VLGMLHifcuIYDYyNqGS0wgzX8I"
+        }
+      ]
+    },
+    {
+      "query": "nissan skyline",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T08:30:00Z",
+      "related_news_urls": [
+        "https://www.caranddriver.com/photos/a74687379/2027-nissan-skyline-revealed-exterior-gallery/",
+        "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround",
+        "https://www.thedrive.com/news/new-nissan-skyline-has-a-manual-rwd-and-r34-vibes-its-coming-to-america-as-an-infiniti"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJVYkmxAki0GcuVR-NvAr4ETsgSLriNOTXAEToFiA2z1LBuG46k0iltR311Gk",
+      "image_credit": "Car and Driver",
+      "news": [
+        {
+          "url": "https://www.caranddriver.com/photos/a74687379/2027-nissan-skyline-revealed-exterior-gallery/",
+          "title": "See Exterior Photos of the New 2027 Nissan Skyline",
+          "publisher": "Car and Driver",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJVYkmxAki0GcuVR-NvAr4ETsgSLriNOTXAEToFiA2z1LBuG46k0iltR311Gk"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround",
+          "title": "Nissan Debuts Revamped Skyline as Automaker Seeks Turnaround",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnUys90wnICKVQYHZalQ-GqpgqfEB0K9eVQaCF8XCIYz-Jdu9VZU7ilwRkffA"
+        },
+        {
+          "url": "https://www.thedrive.com/news/new-nissan-skyline-has-a-manual-rwd-and-r34-vibes-its-coming-to-america-as-an-infiniti",
+          "title": "The New Nissan Skyline Is Here: Manual, RWD, and R34 Vibes Mashed With Old-School Soul",
+          "publisher": "The Drive",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUQz552lr8irJnMmI2NROqFmHP3WmD-wmPh4p9PzWdyyNCtqh89fQzy0Ch9eY"
+        }
+      ]
+    },
+    {
+      "query": "seattle airport",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T08:30:00Z",
+      "related_news_urls": [
+        "https://newsroom.loc.gov/news/advisory--possible-federal-government-shutdown/s/40a3763c-919b-49f8-93f2-5bf13db38fd2",
+        "https://www.cnn.com/2026/12/09/us/video/air-travel-government-shutdown-southwest-airlines",
+        "https://weather.com/2026/12/09/news/government-shutdown-impact-forecasts-holiday-travel"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWwnTd_p-NBbY6LQ0KObTjDstatJkmXaHJaGa9GOmYekUQXQzUWbTgPjETHSU",
+      "image_credit": "Library of Congress (.gov)",
+      "news": [
+        {
+          "url": "https://newsroom.loc.gov/news/advisory--possible-federal-government-shutdown/s/40a3763c-919b-49f8-93f2-5bf13db38fd2",
+          "title": "Advisory: Possible Federal Government Shutdown",
+          "publisher": "Library of Congress (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWwnTd_p-NBbY6LQ0KObTjDstatJkmXaHJaGa9GOmYekUQXQzUWbTgPjETHSU"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/09/us/video/air-travel-government-shutdown-southwest-airlines",
+          "title": "‘Critical’ to avoid government shutdown ahead of holiday travel rush, says Southwest Airlines CEO",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVAfzZgiCfr3XQJo5oA0-oBqyneZ7hK-VslCCvB30EXSwsPma7ve7scXe0DtI"
+        },
+        {
+          "url": "https://weather.com/2026/12/09/news/government-shutdown-impact-forecasts-holiday-travel",
+          "title": "Government shutdowns: The impact for forecasts, flights",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Zm9trrELqZ-pdUonyRCxr-bJ_R2WLlfZQli4AzVIH2A9Qw79Vxz_xuCv_wM"
+        }
+      ]
+    },
+    {
+      "query": "lauren sánchez bezos",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T08:30:00Z",
+      "related_news_urls": [
+        "https://fortune.com/2026/12/08/jeff-bezos-and-lauren-sanchez-bezos-are-giving-about-100-million-to-fight-family-homelessness/",
+        "https://www.sandiegouniontribune.com/2026/12/07/jeff-bezos-and-wife-donate-2-5-million-to-san-diego-county-homeless-nonprofit/",
+        "https://spectrumnews1.com/wi/milwaukee/news/2026/12/11/the-cathedral-center-jeff-bezos-homeless-shelter-milwaukee-homelessness"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwrr0OvTxaxE6-HqLGkqQPQpe_KOc-luOtGCw2Y3lmylPvIY4bCfME8sOGXEI",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/2026/12/08/jeff-bezos-and-lauren-sanchez-bezos-are-giving-about-100-million-to-fight-family-homelessness/",
+          "title": "Jeff Bezos and Lauren Sánchez Bezos donate more than $100 million to fight family homelessness",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwrr0OvTxaxE6-HqLGkqQPQpe_KOc-luOtGCw2Y3lmylPvIY4bCfME8sOGXEI"
+        },
+        {
+          "url": "https://www.sandiegouniontribune.com/2026/12/07/jeff-bezos-and-wife-donate-2-5-million-to-san-diego-county-homeless-nonprofit/",
+          "title": "Jeff Bezos and wife donate $2.5 million to San Diego County homeless nonprofit",
+          "publisher": "San Diego Union-Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXe_eyJNe8E7mOGZU5-abs2gRd8WvbmpJf3mWW3VTPJ8eWd52y6smiQwhu0Fg"
+        },
+        {
+          "url": "https://spectrumnews1.com/wi/milwaukee/news/2026/12/11/the-cathedral-center-jeff-bezos-homeless-shelter-milwaukee-homelessness",
+          "title": "Jeff Bezos' Day 1 Families Fund awards $1.25 million to Milwaukee homeless shelter",
+          "publisher": "Spectrum News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq1xaTFthZwWg9BB5K4qb1Op6psy_n5dWqF0GkfpqGea3qjHm6dwVjadY2lUA"
+        }
+      ]
+    },
+    {
+      "query": "jaylen clark",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T08:30:00Z",
+      "related_news_urls": [
+        "https://www.si.com/nba/timberwolves/onsi/jaylen-clark-looming-return-stirs-larger-timberwolves-question-01m9esznmmww",
+        "https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-questionable-for-monday-543451",
+        "https://www.fantasypros.com/nba/news/625997/jaylen-clark-hamstring-questionable-saturday.php"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgpXRsqSUxXWeHOC0Nx40duQzsYHIXiLiOdr52s3LnSaKkNxPLeon65PwrcSo",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/nba/timberwolves/onsi/jaylen-clark-looming-return-stirs-larger-timberwolves-question-01m9esznmmww",
+          "title": "Jaylen Clark’s Looming Return Stirs a Larger Timberwolves Question",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgpXRsqSUxXWeHOC0Nx40duQzsYHIXiLiOdr52s3LnSaKkNxPLeon65PwrcSo"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-questionable-for-monday-543451",
+          "title": "Terrence Shannon Injury: Questionable for Monday",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV_XY6PHpqtsKThAe_aJtBeLmQ5hToNRxMMFhSYcZ2fIlpu43xAy6l7p-5fX0"
+        },
+        {
+          "url": "https://www.fantasypros.com/nba/news/625997/jaylen-clark-hamstring-questionable-saturday.php",
+          "title": "Jaylen Clark (hamstring) questionable Saturday",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPfg3Y4_TGlvp23yv0YPhavrgKoFW14TwPRhe4ie6CkP6Y_mnFrPs7NpcAbF8"
         }
       ]
     },
@@ -77,128 +217,23 @@
       ]
     },
     {
-      "query": "golf course near me",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T08:20:00Z",
-      "related_news_urls": [
-        "https://www.wusa9.com/article/news/legal/judge-blocks-plan-close-east-potomac-park-golf-course-renovation/65-8d7b9d06-0f81-41ac-ad84-f3ecf71152cc",
-        "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
-        "https://www.cnn.com/2026/12/08/politics/trump-baaja-east-potomac-park"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPmlO5cj603VR6pLaYiPfhEY-iR_zV4Hs8an_M1KCTGGrjO4q2MV346HcHryU",
-      "image_credit": "WUSA9",
-      "news": [
-        {
-          "url": "https://www.wusa9.com/article/news/legal/judge-blocks-plan-close-east-potomac-park-golf-course-renovation/65-8d7b9d06-0f81-41ac-ad84-f3ecf71152cc",
-          "title": "Judge blocks plan to close East Potomac Park for golf course renovation",
-          "publisher": "WUSA9",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPmlO5cj603VR6pLaYiPfhEY-iR_zV4Hs8an_M1KCTGGrjO4q2MV346HcHryU"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
-          "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7H1nqpLq2l1R_WKvi3VgKwwaPAQ0EQxO1f7MSXDAp6d6xG5nG3GVcHNoSLc"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/08/politics/trump-baaja-east-potomac-park",
-          "title": "Trump’s Justice Department has a new argument that could be used to fight lawsuits against his pet projects",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSetwPBUK9TjNgM-OeLe_PEUUvxPh-AVjafCcjzCoAN8txe-BbiyK1wUpbNhnw"
-        }
-      ]
-    },
-    {
-      "query": "asts",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T08:20:00Z",
-      "related_news_urls": [
-        "https://www.barchart.com/story/news/9230729/its-time-for-investors-to-reevaluate-ast-spacemobile-stock-with-1-billion-in-revenue-on-the-table",
-        "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stock-sees-231620687.html",
-        "https://247wallst.com/investing/2026/12/09/ast-spacemobile-has-13-bluebirds-in-orbit-while-spacexs-orbital-scale-rewrites-the-math/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsE3iSkzVunBGHPYUnPkspVZ0waZ8HXD8dML2Rvh4Uf58hAn9daOXPv21bll8",
-      "image_credit": "Barchart.com",
-      "news": [
-        {
-          "url": "https://www.barchart.com/story/news/9230729/its-time-for-investors-to-reevaluate-ast-spacemobile-stock-with-1-billion-in-revenue-on-the-table",
-          "title": "It’s Time for Investors to Reevaluate AST SpaceMobile Stock With $1 Billion in Revenue on the Table",
-          "publisher": "Barchart.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsE3iSkzVunBGHPYUnPkspVZ0waZ8HXD8dML2Rvh4Uf58hAn9daOXPv21bll8"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stock-sees-231620687.html",
-          "title": "AST SpaceMobile (ASTS) Stock Sees Fair Value Cut As Analysts Weigh Delays And Competition",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaI-5Fw70yJR7E0pTBonlLpSV_Z-XrfRBKjgRT4WGEi3cSyW7syEazt1v77W8"
-        },
-        {
-          "url": "https://247wallst.com/investing/2026/12/09/ast-spacemobile-has-13-bluebirds-in-orbit-while-spacexs-orbital-scale-rewrites-the-math/",
-          "title": "AST SpaceMobile Has 13 BlueBirds in Orbit, While SpaceX’s Orbital Scale Rewrites the Math",
-          "publisher": "24/7 Wall St.",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcoBZfXSP6EbR5Pht_X5R25opDdCV_ZPLacwG0JwArcFIWwpqKJPo3ED6WK44"
-        }
-      ]
-    },
-    {
-      "query": "road",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T08:20:00Z",
-      "related_news_urls": [
-        "https://www.fox9.com/news/state-patrol-123-crashes-111-vehicles-off-road-after-first-snow",
-        "https://www.mprnews.org/story/2026/12/13/twin-cities-see-first-measurable-snowfall-blustery-winds-and-cold-to-follow",
-        "https://weather.com/2026/12/13/news/weather/video/first-snow-in-minnesota-creates-icy-roads"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw30ywNTkgoCpQ8djQw3UWOHjMldPpTtAhGVvNACVkk7NiOuQYjcplg0MlVbw",
-      "image_credit": "FOX 9 Minneapolis-St. Paul",
-      "news": [
-        {
-          "url": "https://www.fox9.com/news/state-patrol-123-crashes-111-vehicles-off-road-after-first-snow",
-          "title": "State Patrol: 123 crashes, 111 vehicles off the road after first snow",
-          "publisher": "FOX 9 Minneapolis-St. Paul",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw30ywNTkgoCpQ8djQw3UWOHjMldPpTtAhGVvNACVkk7NiOuQYjcplg0MlVbw"
-        },
-        {
-          "url": "https://www.mprnews.org/story/2026/12/13/twin-cities-see-first-measurable-snowfall-blustery-winds-and-cold-to-follow",
-          "title": "Minnesota weather: Twin Cities see first measurable snowfall; blustery winds and cold to follow",
-          "publisher": "MPR News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTe77bjj-1WaKMDJOmnUyaj3CNCidjEjfDd23EAN1NWE4Bgveu6cLHdfm6HGAg"
-        },
-        {
-          "url": "https://weather.com/2026/12/13/news/weather/video/first-snow-in-minnesota-creates-icy-roads",
-          "title": "Record-late first snow causes icy roads in Minnesota",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdamSGC4p-4pWb11dgMTpQZ69SmA9-Y0-nxrSNToeCzsGGuj7I5NN4xlKgBcg"
-        }
-      ]
-    },
-    {
       "query": "malik nabers injury",
       "approx_searches": "200+",
       "published_at": "2026-12-14T08:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/malik-nabers-catches-7-passes-040459661.html",
+        "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-reveals-finger-040825218.html",
         "https://www.bigblueview.com/new-york-giants-news/183816/ny-giants-wr-malik-nabers-played-vs-seahawks-with-7-stitches-in-his-finger",
         "https://www.nbcsports.com/fantasy/football/player-news/2026-12-11/malik-nabers-heel-not-practicing-on-friday"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYWuiOnZEqn65spj7f_t1WCjLwISo6nL96y6uWfpe2lpX4fRaD86Eyys0UKew",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeTxCSgBPQKM-arkPs731VK1Ea-2AeMzfdVbvj-xwlQIWvkYOsnfJQYN5wekA",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/malik-nabers-catches-7-passes-040459661.html",
-          "title": "Malik Nabers Catches 7 Passes Despite Stitches in Giants' 38-10 Loss",
+          "url": "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-reveals-finger-040825218.html",
+          "title": "Giants' Malik Nabers Reveals Finger Injury He Battled in Seattle",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYWuiOnZEqn65spj7f_t1WCjLwISo6nL96y6uWfpe2lpX4fRaD86Eyys0UKew"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeTxCSgBPQKM-arkPs731VK1Ea-2AeMzfdVbvj-xwlQIWvkYOsnfJQYN5wekA"
         },
         {
           "url": "https://www.bigblueview.com/new-york-giants-news/183816/ny-giants-wr-malik-nabers-played-vs-seahawks-with-7-stitches-in-his-finger",
@@ -217,142 +252,107 @@
       ]
     },
     {
-      "query": "python",
+      "query": "road",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T08:20:00Z",
+      "related_news_urls": [
+        "https://www.fox9.com/news/state-patrol-123-crashes-111-vehicles-off-road-after-first-snow",
+        "https://www.koamnewsnow.com/news/top-stories/alert-day-wintry-weather-wrapping-up-this-morning-slick-spots-a-concern/article_1bc2bc3e-6b51-48fc-bdc3-d5b9e5b66323.html",
+        "https://www.kare11.com/article/weather/first-batch-of-minnesota-snow-brings-100-crashes-mn-winter/89-c74bb7b4-db7d-4235-8ed4-c0cdfa4f3d7d"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw30ywNTkgoCpQ8djQw3UWOHjMldPpTtAhGVvNACVkk7NiOuQYjcplg0MlVbw",
+      "image_credit": "FOX 9 Minneapolis-St. Paul",
+      "news": [
+        {
+          "url": "https://www.fox9.com/news/state-patrol-123-crashes-111-vehicles-off-road-after-first-snow",
+          "title": "State Patrol: 123 crashes, 111 vehicles off the road after first snow",
+          "publisher": "FOX 9 Minneapolis-St. Paul",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw30ywNTkgoCpQ8djQw3UWOHjMldPpTtAhGVvNACVkk7NiOuQYjcplg0MlVbw"
+        },
+        {
+          "url": "https://www.koamnewsnow.com/news/top-stories/alert-day-wintry-weather-wrapping-up-this-morning-slick-spots-a-concern/article_1bc2bc3e-6b51-48fc-bdc3-d5b9e5b66323.html",
+          "title": "ALERT DAY: Wintry weather wrapping up this morning, slick spots a concern",
+          "publisher": "KOAM News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC-uh2TnTUvAM60a0KUHp7194LfpHNh5BxG6svpWBEOx4HQ69N9N6656RvMIU"
+        },
+        {
+          "url": "https://www.kare11.com/article/weather/first-batch-of-minnesota-snow-brings-100-crashes-mn-winter/89-c74bb7b4-db7d-4235-8ed4-c0cdfa4f3d7d",
+          "title": "First batch of Minnesota snow brings 100+ crashes",
+          "publisher": "kare11.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdCaqN16W6qA-DPpHEY510V9M28UFiHOFxbzD9CQPSYUuCJHnH_AzqW1DGkDw"
+        }
+      ]
+    },
+    {
+      "query": "לירית בלבן",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T08:20:00Z",
+      "related_news_urls": [
+        "https://www.ynet.co.il/entertainment/article/hkkta9hl7g",
+        "https://www.haaretz.co.il/gallery/theater/2026-12-14/ty-article/000001a2-6e95-d7a0-a3ae-6efd82010000",
+        "https://www.srugim.co.il/101018775-%D7%90%D7%95%D7%A8%D7%90%D7%9C-%D7%A6%D7%91%D7%A8%D7%99-%D7%A0%D7%A4%D7%A8%D7%93-%D7%9C%D7%90-%D7%90%D7%99%D7%96%D7%94-%D7%A2%D7%A6%D7%91"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROWwcGoi5fGUD15Sh71mKfSTgNmBzK23TaFoNCkJ8ZSvWydj_JoeeGIKxFNbQ",
+      "image_credit": "YNET",
+      "news": [
+        {
+          "url": "https://www.ynet.co.il/entertainment/article/hkkta9hl7g",
+          "title": "השחקנית לירית בלבן, כוכבת \"הבורר\" ו\"חברות\", הלכה לעולמה בגיל 55",
+          "publisher": "YNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROWwcGoi5fGUD15Sh71mKfSTgNmBzK23TaFoNCkJ8ZSvWydj_JoeeGIKxFNbQ"
+        },
+        {
+          "url": "https://www.haaretz.co.il/gallery/theater/2026-12-14/ty-article/000001a2-6e95-d7a0-a3ae-6efd82010000",
+          "title": "השחקנית והקומיקאית לירית בלבן מתה בגיל 55",
+          "publisher": "הארץ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXiHwpK8gs1hkH_7I0BoQ_mSkgb45H0nd4u-jwYThdwzR8GH2znVRN7cAbjJA"
+        },
+        {
+          "url": "https://www.srugim.co.il/101018775-%D7%90%D7%95%D7%A8%D7%90%D7%9C-%D7%A6%D7%91%D7%A8%D7%99-%D7%A0%D7%A4%D7%A8%D7%93-%D7%9C%D7%90-%D7%90%D7%99%D7%96%D7%94-%D7%A2%D7%A6%D7%91",
+          "title": "אוראל צברי נפרד: \"לא, איזה עצב\"",
+          "publisher": "סרוגים",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAPuPx_pFDCsgmzSVl7UB8bRCWlaEaBscdvA6CfTi82zthpO8bLdXygxTOjrs"
+        }
+      ]
+    },
+    {
+      "query": "golf course near me",
       "approx_searches": "500+",
-      "published_at": "2026-12-14T08:10:00Z",
+      "published_at": "2026-12-14T08:20:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/culture/2026/dec/13/michael-palin-laments-feud-between-monty-python-co-stars-eric-idle-john-cleese",
-        "https://www.bbc.com/news/articles/cj752gxznryxo",
-        "https://www.telegraph.co.uk/news/2026/12/13/truce-between-monty-python-stars-may-be-impossible/"
+        "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+        "https://www.wusa9.com/article/news/legal/judge-blocks-plan-close-east-potomac-park-golf-course-renovation/65-8d7b9d06-0f81-41ac-ad84-f3ecf71152cc",
+        "https://www.nbcwashington.com/news/national-international/judge-blocks-trump-dc-golf-course-redo/4195725/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4yXPP5-Y5H6ZBTBNxlBPl4eQl8cB0YKWD8Bw_hApLdz3woWu9u9DQ8UYUpFo",
-      "image_credit": "The Guardian",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7H1nqpLq2l1R_WKvi3VgKwwaPAQ0EQxO1f7MSXDAp6d6xG5nG3GVcHNoSLc",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.theguardian.com/culture/2026/dec/13/michael-palin-laments-feud-between-monty-python-co-stars-eric-idle-john-cleese",
-          "title": "‘Lost our sense of humour’: Michael Palin laments feud between Monty Python co-stars",
-          "publisher": "The Guardian",
+          "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+          "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4yXPP5-Y5H6ZBTBNxlBPl4eQl8cB0YKWD8Bw_hApLdz3woWu9u9DQ8UYUpFo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7H1nqpLq2l1R_WKvi3VgKwwaPAQ0EQxO1f7MSXDAp6d6xG5nG3GVcHNoSLc"
         },
         {
-          "url": "https://www.bbc.com/news/articles/cj752gxznryxo",
-          "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
-          "publisher": "BBC",
+          "url": "https://www.wusa9.com/article/news/legal/judge-blocks-plan-close-east-potomac-park-golf-course-renovation/65-8d7b9d06-0f81-41ac-ad84-f3ecf71152cc",
+          "title": "Judge blocks plan to close East Potomac Park for golf course renovation",
+          "publisher": "WUSA9",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdcMTb4N3tjhwnwb_iVp0NDeiXy56Y_0ipV8EeDaSwvR5gEuhEeXLXr1NhhE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPmlO5cj603VR6pLaYiPfhEY-iR_zV4Hs8an_M1KCTGGrjO4q2MV346HcHryU"
         },
         {
-          "url": "https://www.telegraph.co.uk/news/2026/12/13/truce-between-monty-python-stars-may-be-impossible/",
-          "title": "Monty Python’s feuding stars may never make peace, says Palin",
-          "publisher": "The Telegraph",
+          "url": "https://www.nbcwashington.com/news/national-international/judge-blocks-trump-dc-golf-course-redo/4195725/",
+          "title": "Judge blocks Trump's D.C. golf course redo in latest setback for the president's Washington revamp",
+          "publisher": "NBC4 Washington",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShnpyeEBZvWGhkEkPTsciAsKq-NlfenPupLTGN85pDx3rkarwqMFCbIWd4eBo"
-        }
-      ]
-    },
-    {
-      "query": "kilauea",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T08:10:00Z",
-      "related_news_urls": [
-        "https://www.bigislandvideonews.com/2026/12/13/kilauea-volcano-update-for-sunday-december-12/",
-        "https://www.usgs.gov/observatories/hvo/news/volcano-watch-kilauea-building-a-shield-its-summit-has-happened",
-        "https://www.reutersconnect.com/item/us-lava-overflows-at-kilauea-signal-next-fountaining-is-near/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTU0NjI"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn2AnBuLPTLKiJ0vgFBcyDg51mhjrxPrsjAw7ucfr-UkuEO3_gOrS9q4Qf1Hc",
-      "image_credit": "Big Island Video News",
-      "news": [
-        {
-          "url": "https://www.bigislandvideonews.com/2026/12/13/kilauea-volcano-update-for-sunday-december-12/",
-          "title": "Kīlauea Volcano Update for Sunday, December 13",
-          "publisher": "Big Island Video News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn2AnBuLPTLKiJ0vgFBcyDg51mhjrxPrsjAw7ucfr-UkuEO3_gOrS9q4Qf1Hc"
-        },
-        {
-          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-kilauea-building-a-shield-its-summit-has-happened",
-          "title": "Volcano Watch — Kīlauea is building a shield at its summit: has that happened before?",
-          "publisher": "USGS (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjZYfcepgtBlAZMtyVWpzavK30RM3kKFQiNaRHbQ1seksmsvh1ynubTgDbzWM"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/us-lava-overflows-at-kilauea-signal-next-fountaining-is-near/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTU0NjI",
-          "title": "Licensable video: US: Lava Overflows at Kilauea Signal Next Fountaining Is Near",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgZB4X55RxmJsX_qVVWW5ciF6NBQlXufwAfx260jGpA9DWqew5EYzliC3ydto"
-        }
-      ]
-    },
-    {
-      "query": "niecy nash",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T08:10:00Z",
-      "related_news_urls": [
-        "https://theshaderoom.com/niecy-nash-daughter-dia-dash-fans-gush-over-matching-glam-photo-the-shade-room/",
-        "https://www.complex.com/pop-culture/a/jadegomez510/niecy-nash-betts-mother-shooting-last-meals",
-        "https://www.theroot.com/niecy-nash-details-terrifying-domestic-violence-inciden-2000139430"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZNCMkrQzLIwIGw9OilGg81qd8JRDlN6AuiVqZk-v6UCcfxuboGbaIBZTuQSY",
-      "image_credit": "The Shade Room",
-      "news": [
-        {
-          "url": "https://theshaderoom.com/niecy-nash-daughter-dia-dash-fans-gush-over-matching-glam-photo-the-shade-room/",
-          "title": "Both Pressure! Niecy Nash & Her Daughter Dia Nash Have Fans Droppin' Heart Eyes Over Their Matching Glam Moment (PHOTO)",
-          "publisher": "The Shade Room",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZNCMkrQzLIwIGw9OilGg81qd8JRDlN6AuiVqZk-v6UCcfxuboGbaIBZTuQSY"
-        },
-        {
-          "url": "https://www.complex.com/pop-culture/a/jadegomez510/niecy-nash-betts-mother-shooting-last-meals",
-          "title": "Niecy Nash-Betts Recalls Her Mother Being Shot in Front of Her as a Teenager",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfFlhroH94m8sU4trpxyZk5Ej6HcoArwKlgfUd92hE0wx0AghF9C-IqtG-dmo"
-        },
-        {
-          "url": "https://www.theroot.com/niecy-nash-details-terrifying-domestic-violence-inciden-2000139430",
-          "title": "Niecy Nash Details Terrifying Domestic Violence Incident With Her Mom When She Was 15",
-          "publisher": "The Root",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1CkYSOB54N7CGYQMNFGfjfqVTag11ATgsqtxYTKJbD2kZY6dByB9fY64vCLU"
-        }
-      ]
-    },
-    {
-      "query": "qcom stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T08:10:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html",
-        "https://www.quantisnow.com/desk/marcus-bell/marcus-amon-keeps-selling-the-same-phone-and-the-truck-2026-12-11",
-        "https://www.tradingview.com/news/tradingview:931a84f72ff74:0-weekly-recap-amazon-partnership-through-2029-and-15b-fy2029-revenue-forecast/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXX0ZVQJyFsRjV642nH2NyWAOO6kyQ6mujBa5WTrVR25kLBoz2DElSKN9aWx0",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html",
-          "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXX0ZVQJyFsRjV642nH2NyWAOO6kyQ6mujBa5WTrVR25kLBoz2DElSKN9aWx0"
-        },
-        {
-          "url": "https://www.quantisnow.com/desk/marcus-bell/marcus-amon-keeps-selling-the-same-phone-and-the-truck-2026-12-11",
-          "title": "Amon Keeps Selling the Same Phone, and the Truck Business Keeps Quietly Bailing Him Out",
-          "publisher": "Quantisnow",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0vSp5FMrDqCKORql8lFWqsMBHEZg3-BrJFhneGUCB-1jzeMRhh3RM0pr28V4"
-        },
-        {
-          "url": "https://www.tradingview.com/news/tradingview:931a84f72ff74:0-weekly-recap-amazon-partnership-through-2029-and-15b-fy2029-revenue-forecast/",
-          "title": "Weekly Recap: Amazon partnership through 2029 and $15B FY2029 revenue forecast",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDfNL94O7_V_xd5oThSc0f_bmC__KHsCyCjKkm3ZyYnUF_MQkHrhbYIEefmj8"
         }
       ]
     }
