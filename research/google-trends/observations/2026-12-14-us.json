@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T07:19:48.370256Z",
+  "checked_at": "2026-12-14T07:43:35.268496Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "angelina jolie",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T07:10:00Z",
+      "related_news_urls": [
+        "https://www.eonline.com/news/1438802/angelina-jolie-brad-pitts-daughter-shiloh-stars-in-theater-production",
+        "https://www.instyle.com/angelina-jolie-brad-pitt-daughter-shiloh-stars-in-dance-show-12373897",
+        "https://www.yahoo.com/entertainment/celebrity/articles/angelina-jolies-daughter-shiloh-follows-004946085.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOZeSA8aCH-LHJ-AVKYZmzqpQiM-5aD1MagbYv8QMisCB0y5aJ3a6_ndozAQ",
+      "image_credit": "E! News",
+      "news": [
+        {
+          "url": "https://www.eonline.com/news/1438802/angelina-jolie-brad-pitts-daughter-shiloh-stars-in-theater-production",
+          "title": "Angelina Jolie, Brad Pitt’s Daughter Shiloh Is Following in Parents’ Footsteps With New Career Move",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOZeSA8aCH-LHJ-AVKYZmzqpQiM-5aD1MagbYv8QMisCB0y5aJ3a6_ndozAQ"
+        },
+        {
+          "url": "https://www.instyle.com/angelina-jolie-brad-pitt-daughter-shiloh-stars-in-dance-show-12373897",
+          "title": "Angelina Jolie and Brad Pitt’s Daughter Shiloh, 20, Looks Just Like Her Mom While Making Career Move",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5XdVIgn7SSYIQfIwBJR3FiWoeniXIE-252mnZYQ7MVb_rhQiLBkTYQEgcyN0"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/angelina-jolies-daughter-shiloh-follows-004946085.html",
+          "title": "Angelina Jolie's daughter Shiloh follows in her footsteps with major career move",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp6e9WGnLhi2RimLirSN19FjdYdS-y6dvTzP5Ln6vtKoYD4oik7_dLuEIk_pM"
+        }
+      ]
+    },
     {
       "query": "mariah carey",
       "approx_searches": "500+",
@@ -65,7 +100,7 @@
           "title": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
           "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlqc6YlgPuf2cFEW0lNMag8TWiDX8VITG6nOT53d5pguHS2wZhTfLUMiOxr50"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRy8xeQlrAq_tIThlHT5UwhGrUz6HxBjP2UC6R9KJ35w0O5no7AqFPwJl471mw"
         },
         {
           "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
@@ -108,6 +143,41 @@
           "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl0rZkHJ99gO54Yms1OmvEvd9hzZmMLTbQG2YYyXZXciyYBAE8F0BEJiPnjlI"
+        }
+      ]
+    },
+    {
+      "query": "ricardo fastlicht",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T06:50:00Z",
+      "related_news_urls": [
+        "https://www.milenio.com/espectaculos/famosos/quien-es-ricardo-fastlicht-ganador-quien-es-la-mascara-2026",
+        "https://www.reporteindigo.com/viral/quien-es-ricardo-fastlicht-edad-esposa-hijos-programas-novelas-dr.-kaboom-ganador-quien-es-la-mascara-2026-20261213-0077.html",
+        "https://www.univision.com/shows/quien-es-la-mascara/conoce-donde-votar-por-el-ganador-de-la-octava-temporada"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIISgZAzSgjaG_OZAQ58qc5Qy3idqvrPUrdup_arC5gRd_zVmuM_0cZYY1L6E",
+      "image_credit": "MILENIO",
+      "news": [
+        {
+          "url": "https://www.milenio.com/espectaculos/famosos/quien-es-ricardo-fastlicht-ganador-quien-es-la-mascara-2026",
+          "title": "¿Quién es Ricardo Fastlicht? Perfil del actor detrás de Dr. Kaboom, ganador de ¿Quién es la Máscara? 2026",
+          "publisher": "MILENIO",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIISgZAzSgjaG_OZAQ58qc5Qy3idqvrPUrdup_arC5gRd_zVmuM_0cZYY1L6E"
+        },
+        {
+          "url": "https://www.reporteindigo.com/viral/quien-es-ricardo-fastlicht-edad-esposa-hijos-programas-novelas-dr.-kaboom-ganador-quien-es-la-mascara-2026-20261213-0077.html",
+          "title": "¿Quién es Ricardo Fastlicht? Vida y trayectoria del actor detrás de Dr. Kaboom, ganador de Quién es la Máscara 2026",
+          "publisher": "Reporte Indigo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS-gw-puGzZKhDDCwvTXhN6jmyMsN7LrrGrahkgFjciOrhc-l4eIRA-JgJ8DU"
+        },
+        {
+          "url": "https://www.univision.com/shows/quien-es-la-mascara/conoce-donde-votar-por-el-ganador-de-la-octava-temporada",
+          "title": "¡Tú eliges! Conoce dónde votar por el ganador de ¿Quién es la Máscara? 2026",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVvColorpz1Y_sOBE_z7H2_oYWa7yvGWBkxgVcehDoxA5eaz20cJm9uqXOGQs"
         }
       ]
     },
@@ -186,33 +256,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-14T06:10:00Z",
       "related_news_urls": [
-        "https://www.ndtv.com/entertainment/avengers-doomsday-becomes-hollywoods-biggest-opener-in-india-with-rs-197-crore-advance-sales-12458893",
-        "https://www.hindustantimes.com/entertainment/hollywood/marvel-boss-kevin-feige-says-its-aspirational-for-them-to-make-a-film-like-rrr-recalls-conversation-with-ss-rajamouli-about-filming-in-india-101797161666249.html",
-        "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-advance-booking-robert-downey-jr-film-crosses-rs-200-cr-in-india-three-days-before-release-11004656/"
+        "https://mashable.com/climate-change/how-to-watch-avengers-endgame-encore",
+        "https://digg.com/entertainment/mxk6lebn",
+        "https://comicbook.com/movies/news/kevin-feige-explains-the-actual-reason-disney-released-endgame-encore-he-has-a-point/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQxP6Prv3nvXbV7VOeHQCVkuJCWevo9dZqCSmEGEI-oYqrzAjdkTpkPzEf4f4",
-      "image_credit": "NDTV",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3hfzw0SRGBMXCsps73gHElOSv5YBkzXOgWjXK8JZWf0BOaieUNJstlOoXquQ",
+      "image_credit": "Mashable",
       "news": [
         {
-          "url": "https://www.ndtv.com/entertainment/avengers-doomsday-becomes-hollywoods-biggest-opener-in-india-with-rs-197-crore-advance-sales-12458893",
-          "title": "Avengers: Doomsday Becomes Hollywood's Biggest Opener In India With Rs 197 Crore Advance Sales",
-          "publisher": "NDTV",
+          "url": "https://mashable.com/climate-change/how-to-watch-avengers-endgame-encore",
+          "title": "When is 'Avengers: Endgame Encore' streaming? Here’s how to watch and get ready for 'Doomsday.'",
+          "publisher": "Mashable",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQxP6Prv3nvXbV7VOeHQCVkuJCWevo9dZqCSmEGEI-oYqrzAjdkTpkPzEf4f4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3hfzw0SRGBMXCsps73gHElOSv5YBkzXOgWjXK8JZWf0BOaieUNJstlOoXquQ"
         },
         {
-          "url": "https://www.hindustantimes.com/entertainment/hollywood/marvel-boss-kevin-feige-says-its-aspirational-for-them-to-make-a-film-like-rrr-recalls-conversation-with-ss-rajamouli-about-filming-in-india-101797161666249.html",
-          "title": "Marvel boss Kevin Feige says it's aspirational for them to make a film like RRR, recalls conversation with SS Rajamouli about filming in India | Hollywood",
-          "publisher": "Hindustan Times",
+          "url": "https://digg.com/entertainment/mxk6lebn",
+          "title": "Kevin Feige says Endgame Encore was a big-screen memory jog",
+          "publisher": "Digg",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQtzTJ1Kh_UmRX5DYLSYlFQQ0QTy7m3THWvXlOmOUPOiE_3EDQPWOKGixMesg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2XCF0CNcgiq7e64YJXI8w7stXPYrEKJxSByEmmEa-woyWsJ2wVFqsJ8q4JBU"
         },
         {
-          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-advance-booking-robert-downey-jr-film-crosses-rs-200-cr-in-india-three-days-before-release-11004656/",
-          "title": "Avengers Doomsday advance booking: Robert Downey Jr film crosses Rs 200 cr in India three days before release",
-          "publisher": "The Indian Express",
+          "url": "https://comicbook.com/movies/news/kevin-feige-explains-the-actual-reason-disney-released-endgame-encore-he-has-a-point/",
+          "title": "Kevin Feige Explains the Actual Reason Disney Released Endgame: Encore & He Has a Point",
+          "publisher": "ComicBook.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiJ_1PRmBPMAOK2PmezryLib-23-HzD68KyRUtGYKEfBiU4XelWaXPrjZGWZs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1T8MAberAxG_CsXkHsO1UvXyzR4PxSoVvMHgqncsdpOVnB8ww8JE1TwnIvec"
         }
       ]
     },
@@ -222,8 +292,8 @@
       "published_at": "2026-12-14T05:50:00Z",
       "related_news_urls": [
         "https://x.com/i/trending/2131792954289422681",
-        "https://fourweekmba.com/ai-perplexity-ran-100b-astra-tokens-in-a-day-1-2m-a-second/",
-        "https://fourweekmba.com/ai-shumer-ran-300b-astra-tokens-in-3-days-xqc-swarms-claude/"
+        "https://x.com/i/trending/2131539476250013769",
+        "https://fourweekmba.com/ai-perplexity-ran-100b-astra-tokens-in-a-day-1-2m-a-second/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE",
       "image_credit": "X",
@@ -236,18 +306,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE"
         },
         {
+          "url": "https://x.com/i/trending/2131539476250013769",
+          "title": "xQc Builds Roblox Game with AI Agent Swarms and Zero Code",
+          "publisher": "X",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAOBEY4lrTASQja9fVVfCzfkdqHgx-8H3cWxTrXAh23bdhUZv95Ff1ZIwYD7Y"
+        },
+        {
           "url": "https://fourweekmba.com/ai-perplexity-ran-100b-astra-tokens-in-a-day-1-2m-a-second/",
           "title": "Perplexity Ran 100B Astra Tokens in a Day, 1.2M a Second",
           "publisher": "FourWeekMBA",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqBEIwJgRgQBI-3Pchks8mdZ9hkhg4TTWE4FzjJGxUDX6cDi0-7NIumlJUxkY"
-        },
-        {
-          "url": "https://fourweekmba.com/ai-shumer-ran-300b-astra-tokens-in-3-days-xqc-swarms-claude/",
-          "title": "Shumer Ran 300B Astra Tokens in 3 Days; xQc Swarms Claude",
-          "publisher": "FourWeekMBA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-n5Gg1fQwMdBpGI2B2qr6OtoArYqdpBHTWO_A0yOeF0QXA8ubI1f_urL95NI"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "Decrypt",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkYsjhrF1zsRXUtEUWZczl7QdHtLiW3Mr3Qf72PJPfkRk3XCLamFYORXXgPsg"
-        }
-      ]
-    },
-    {
-      "query": "internet outage",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T05:40:00Z",
-      "related_news_urls": [
-        "https://www.zdnet.com/home-and-office/tp-link-tl-mr100-outtoor-46-wifi-router-review/",
-        "https://www.limapagi.id/en/tp-link-outdoor-4g-router",
-        "https://cedarnews.net/newstasks/1277280/internet-outage-outdoor-router-could-save-your/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMBXq_CFNK134YjCfRn_JvniG_1-_SD5boBKiJroSPQKy_XFAlD2jFaIw_Y0",
-      "image_credit": "ZDNET",
-      "news": [
-        {
-          "url": "https://www.zdnet.com/home-and-office/tp-link-tl-mr100-outtoor-46-wifi-router-review/",
-          "title": "This outdoor router could save your small business from its next internet outage",
-          "publisher": "ZDNET",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMBXq_CFNK134YjCfRn_JvniG_1-_SD5boBKiJroSPQKy_XFAlD2jFaIw_Y0"
-        },
-        {
-          "url": "https://www.limapagi.id/en/tp-link-outdoor-4g-router",
-          "title": "TP-Link Launches Outdoor 4G Router for Business Connectivity",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2GFSkq2R1li_fmmAdeTe7thg141cPeUgqhxP-HdDyRZk557Bdx2FupB87RK8"
-        },
-        {
-          "url": "https://cedarnews.net/newstasks/1277280/internet-outage-outdoor-router-could-save-your/",
-          "title": "This outdoor router could save your small business from its next internet outage",
-          "publisher": "cedarnews.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYEqEvo3mFp_7lBvBXz5-9raNlfgHabM36ftHHxRppJOCoGtY86uNKNS4DGdE"
-        }
-      ]
-    },
-    {
-      "query": "new orleans pelicans vs sacramento kings",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-14T05:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
-        "https://www.cbsnews.com/sacramento/news/porter-scores-28-points-in-his-debut-as-pelicans-down-kings-122-110-to-end-3-game-skid/",
-        "https://www.nba.com/watch/video/game-recap-pelicans-122-kings-110-dec-13?plsrc=nba&collection=2026-27-game-recaps"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTGtarmMMY5LGco4-U5urhyvHV7qceDi_Tyige-UZ3GICRT-LkeUS-HEXUI-k",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
-          "title": "Porter leads Pelicans with 28 points in winning debut",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTGtarmMMY5LGco4-U5urhyvHV7qceDi_Tyige-UZ3GICRT-LkeUS-HEXUI-k"
-        },
-        {
-          "url": "https://www.cbsnews.com/sacramento/news/porter-scores-28-points-in-his-debut-as-pelicans-down-kings-122-110-to-end-3-game-skid/",
-          "title": "Porter scores 28 points in his debut as Pelicans down Kings 122-110 to end 3-game skid",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBMXppOr-FksvdZFq6x6guIgIkOJ5caROL7TbiYR7RRMTc7FI7TT-GmMzbiM8"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/game-recap-pelicans-122-kings-110-dec-13?plsrc=nba&collection=2026-27-game-recaps",
-          "title": "Game Recap: Pelicans 122, Kings 110 (Dec. 13)",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR65rFOGzmXa5yVgCNPLPsia-LNaQYeYXlS_BvjeQxxfEuqqIJhOz7rLA_buJs"
         }
       ]
     }
