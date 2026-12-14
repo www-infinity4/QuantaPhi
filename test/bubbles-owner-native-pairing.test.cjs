@@ -58,14 +58,14 @@ test('Omni verified-owner reply continuity overrides fabricated pairing-code req
 test('current readiness greeting takes precedence over old APK history and model selection',async()=>{
  const vm=require('node:vm');
  const helpers=site.slice(site.indexOf('function readinessGreeting'),site.indexOf('async function sendMessage'));
- const start=site.indexOf(' if(!pendingImage&&!pendingImages.length&&readinessGreeting');
+ const start=site.indexOf(' if(!pendingImage&&!pendingImages.length&&(readinessGreeting');
  const end=site.indexOf(' if(/^complete me ai',start);
  assert.ok(start>0&&end>start&&end<site.indexOf("if(!embedded&&modelChoice.value==='claude')"));
  for(const mode of ['native','web','expired','offline','embedded']){
   const calls=[], shown=[];
   const context=vm.createContext({
    messages:[{role:'user',text:'link my APK'}],pendingImages:[],pendingImage:null,
-   activeThread:'a',embedded:mode==='embedded',nativeOverlay:mode==='native',
+   activeThread:'a',status:{},embedded:mode==='embedded',nativeOverlay:mode==='native',
    nativeSpeechPending:mode==='native',nativeSpeechReply:'',config:{voice:false},
    clearSentComposer(){},persistChat(){},display(text,who){if(who==='ai')shown.push(text)},
    verifiedOwnerHeaders:async()=>{if(mode==='expired')throw Error('expired');return {Authorization:'fixture'}},
@@ -81,7 +81,15 @@ test('current readiness greeting takes precedence over old APK history and model
    context.spoken=phrase;
    await vm.runInContext('(async()=>{'+site.slice(start,end)+'})()',context);
   }
-  assert.equal(shown.length,3);
+  for(const phrase of ['hi','Hello, Bubbles!','Bubbles, hey','Good evening']){
+   context.spoken=phrase;
+   await vm.runInContext('(async()=>{'+site.slice(start,end)+'})()',context);
+   assert.equal(shown.at(-1),'Hi! What are we working on?');
+  }
+  for(const phrase of ['hello, fix my site','hey Bubbles check owner access','hi there, deploy','hi https://example.org']){
+   assert.equal(context.simpleGreeting(phrase),false);
+  }
+  assert.equal(shown.length,7);
   assert.equal(calls.length,['embedded','expired'].includes(mode)?0:3);
   assert.ok(calls.every(url=>url.endsWith('/work/tickets/list')));
   assert.equal(shown[0].includes('I can read'),['web','native'].includes(mode));
