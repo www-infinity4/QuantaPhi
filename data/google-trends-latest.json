@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T12:40:51.242235Z",
+  "checked_at": "2026-12-14T13:01:45.920083Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "youlin chen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T12:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/14/china/us-scientist-youlin-chen-detained-china-trump-xi-intl-hnk",
+        "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+        "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgtTTTGzD5klydzcByXlw8kZUMvn6GLVcHHLp9vkdjgd0e0CR0YcLa2d5sSa4",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/14/china/us-scientist-youlin-chen-detained-china-trump-xi-intl-hnk",
+          "title": "An American scientist went to China for his mom’s birthday and never came back. His wife is counting on Trump to free him",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgtTTTGzD5klydzcByXlw8kZUMvn6GLVcHHLp9vkdjgd0e0CR0YcLa2d5sSa4"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+          "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTi5GzwUPHTar_2d8u48bW-rIX3p3DZdNHfpiMc1wBTGwvrMBrVxsPqp-X9ncY"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+          "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKU1nugHsdswjzNprXraBVqDRuGcpkdwNH9cLpZJ_juLSKFM4XLCbIhNvnK-8"
+        }
+      ]
+    },
+    {
+      "query": "lisa cook",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T12:30:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+        "https://www.economist.com/the-world-in-brief/2026/12/14/0a637990-1c9d-4eb4-8822-ac1d95c61a93",
+        "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb3Muq8yIwkYTFznHdKLWKAQMeOV9PzAeN1XNT0micHrIKvIAjBgEYTyOuHtw",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+          "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb3Muq8yIwkYTFznHdKLWKAQMeOV9PzAeN1XNT0micHrIKvIAjBgEYTyOuHtw"
+        },
+        {
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/14/0a637990-1c9d-4eb4-8822-ac1d95c61a93",
+          "title": "The president v the Fed",
+          "publisher": "The Economist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh4XMjGVJrxQ4SUj-k_7Tpa1YBFMgIm6LS91CHhEfF7BiswHjufmc31RYaE4M"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+          "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS21I7wToWy7hsU9qklGRIuxBFcbYqH3Z15yXEBbDbB34js77J3wunGZ1LlpQU"
+        }
+      ]
+    },
+    {
+      "query": "christmas eve federal holiday",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T12:30:00Z",
+      "related_news_urls": [
+        "https://federalnewsnetwork.com/workforce/2026/12/most-feds-to-get-4-day-weekend-over-christmas/",
+        "https://www.govexec.com/workforce/2026/12/feds-get-christmas-eve/417750/",
+        "https://www.yahoo.com/news/politics/articles/trump-plays-santa-gives-federal-000030752.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJGQTezjyCrPTGja-2GYkdqngq9lrjad4Wm8KQW95q1f4SpWab0six9CE4H_o",
+      "image_credit": "Federal News Network",
+      "news": [
+        {
+          "url": "https://federalnewsnetwork.com/workforce/2026/12/most-feds-to-get-4-day-weekend-over-christmas/",
+          "title": "Most feds to get 4-day weekend over Christmas",
+          "publisher": "Federal News Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJGQTezjyCrPTGja-2GYkdqngq9lrjad4Wm8KQW95q1f4SpWab0six9CE4H_o"
+        },
+        {
+          "url": "https://www.govexec.com/workforce/2026/12/feds-get-christmas-eve/417750/",
+          "title": "Feds to get Christmas Eve off",
+          "publisher": "Government Executive",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_nHW0F05iKy-dD6ALbPJQbWj2EAaL8BmuXoTzHCpU0M0P34tIWo300b6z4wQ"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/trump-plays-santa-gives-federal-000030752.html",
+          "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSniWiIcjcJdB_2pQYcBXfcI0SFdJ0kd7cnbyEAQ-98xt_4_fOIAVAICuOb8M"
+        }
+      ]
+    },
+    {
+      "query": "john cena classic",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T12:20:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25544714-john-cena-reflects-1-year-anniversary-wwe-retirement-and-hypes-historic-john-cena-classic",
+        "https://www.forbes.com/sites/blakeoestriecher/2026/12/14/wwe-john-cena-classic-2026-preview-and-predictions/",
+        "https://411mania.com/wrestling/lineup-john-cena-classic-12-14-26/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbp2O0P0N-M05MMo1T3b2uz3QOXZb_FxIwOV1IFQwOffFnOwnzrq-tUmesQyk",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25544714-john-cena-reflects-1-year-anniversary-wwe-retirement-and-hypes-historic-john-cena-classic",
+          "title": "John Cena Reflects on 1-Year Anniversary of WWE Retirement and Hypes Historic 'John Cena Classic'",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbp2O0P0N-M05MMo1T3b2uz3QOXZb_FxIwOV1IFQwOffFnOwnzrq-tUmesQyk"
+        },
+        {
+          "url": "https://www.forbes.com/sites/blakeoestriecher/2026/12/14/wwe-john-cena-classic-2026-preview-and-predictions/",
+          "title": "WWE John Cena Classic 2026 Preview And Predictions",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyKyHByaL959E2zcSXWSxHf-zuTTsxqoXk4bNQ63sCyfsam4bOAwNy9l3qjG8"
+        },
+        {
+          "url": "https://411mania.com/wrestling/lineup-john-cena-classic-12-14-26/",
+          "title": "Lineup For Tonight’s John Cena Classic: Cody Rhodes vs. Zilla Fatu, More",
+          "publisher": "411MANIA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4g9c9MCF0twAoyY_oLxuELlJqCJbdzX11PIb2DkIUY3T61fiJhZdbybM_380"
+        }
+      ]
+    },
     {
       "query": "minnesota golden gophers football",
       "approx_searches": "100+",
@@ -38,76 +178,6 @@
           "publisher": "Pioneer Press",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQvTnPahRtkE5Be-GKhARcliSd3j-CfTHe1r7hOzh7G9j4QFg6csrZlAHRB_s"
-        }
-      ]
-    },
-    {
-      "query": "measles symptoms",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T12:20:00Z",
-      "related_news_urls": [
-        "https://www.dhakatribune.com/bangladesh/health/427530/measles-outbreak-death-toll-reaches-1-456-as-four",
-        "https://www.businesstimes-bd.com/national/13154",
-        "https://www.bssnews.net/news/456698"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9iH6xVhYIeliOr3EIsdrl9CN-z0auZtOFnqKyQd50uDyraRJsCgvCYi7emA4",
-      "image_credit": "Dhaka Tribune",
-      "news": [
-        {
-          "url": "https://www.dhakatribune.com/bangladesh/health/427530/measles-outbreak-death-toll-reaches-1-456-as-four",
-          "title": "Measles outbreak: Death toll reaches 1,456 as four die in 24 hours",
-          "publisher": "Dhaka Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9iH6xVhYIeliOr3EIsdrl9CN-z0auZtOFnqKyQd50uDyraRJsCgvCYi7emA4"
-        },
-        {
-          "url": "https://www.businesstimes-bd.com/national/13154",
-          "title": "Five More Measles Deaths Reported in Bangladesh, Total Toll Hits 1,452",
-          "publisher": "https://www.businesstimes-bd.com/",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRciswnwJI-4iEgG5wp21nx_u2o6-xf2CRO09gBquxqrfK5tiUvOcOdOs2zq0Y"
-        },
-        {
-          "url": "https://www.bssnews.net/news/456698",
-          "title": "Four more children die with measles symptoms",
-          "publisher": "Bangladesh Sangbad Sangstha (BSS)",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqMAXD0clAPjPMQGMk8YbpXOFpLbEBe8k3AxhtY2pWx1fGJ0rsH9_WM1H-wZY"
-        }
-      ]
-    },
-    {
-      "query": "john cena classic",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T12:20:00Z",
-      "related_news_urls": [
-        "https://www.si.com/fannation/wrestling/features/charlotte-flair-confident-in-her-own-style-ahead-of-wwe-john-cena-classic-exclusive",
-        "https://sports.yahoo.com/wrestling/articles/charlotte-flair-talks-john-cena-120218779.html",
-        "https://www.cagesideseats.com/wwe/491785/charlotte-flair-treating-john-cena-classic-like-wrestlemania"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1nI-q4sLvMFciM80HHz2NmI8D02L6u_5nZ7GmLEfr9hq3wJksquMXFM1W-T4",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/fannation/wrestling/features/charlotte-flair-confident-in-her-own-style-ahead-of-wwe-john-cena-classic-exclusive",
-          "title": "Charlotte Flair Confident in Her Own Style Ahead of WWE's John Cena Classic [Exclusive]",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1nI-q4sLvMFciM80HHz2NmI8D02L6u_5nZ7GmLEfr9hq3wJksquMXFM1W-T4"
-        },
-        {
-          "url": "https://sports.yahoo.com/wrestling/articles/charlotte-flair-talks-john-cena-120218779.html",
-          "title": "Charlotte Flair talks John Cena Classic, favorite NFL team",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaTXynd9XmRVZmuOTEjG8omwG7A77f2OfhzuTKfAgGKL_3RSL4NlKNVb-yxzc"
-        },
-        {
-          "url": "https://www.cagesideseats.com/wwe/491785/charlotte-flair-treating-john-cena-classic-like-wrestlemania",
-          "title": "Charlotte Flair treating John Cena Classic like WrestleMania",
-          "publisher": "Cageside Seats",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAhznBB3SFL3QpswSoc-YikneQP2QD3ZPvHLjfIDUBjj0sEmzgvvBfOW4V7LI"
         }
       ]
     },
@@ -147,65 +217,30 @@
       ]
     },
     {
-      "query": "thời tiết",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T12:20:00Z",
-      "related_news_urls": [
-        "https://vnexpress.net/mien-bac-co-the-don-dot-ret-nhat-tu-dau-mua-vao-tuan-toi-5155606.html",
-        "https://eva.vn/tin-tuc/ha-noi-co-the-sap-ret-dam-do-khong-khi-lanh-tang-cuong-se-giam-bao-nhieu-do-c73a692206.html",
-        "https://www.vietnamplus.vn/vung-nui-cao-dong-bac-bo-troi-ret-dam-khu-vuc-ha-noi-co-luc-co-mua-post1154557.vnp"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWhubl1WgOwWqSXqDE3b9NMyc2LSvTiBQt63spNn7xJBet2RWC6iAZ3rp5r8w",
-      "image_credit": "VnExpress",
-      "news": [
-        {
-          "url": "https://vnexpress.net/mien-bac-co-the-don-dot-ret-nhat-tu-dau-mua-vao-tuan-toi-5155606.html",
-          "title": "Miền Bắc có thể đón đợt rét nhất từ đầu mùa vào tuần tới",
-          "publisher": "VnExpress",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWhubl1WgOwWqSXqDE3b9NMyc2LSvTiBQt63spNn7xJBet2RWC6iAZ3rp5r8w"
-        },
-        {
-          "url": "https://eva.vn/tin-tuc/ha-noi-co-the-sap-ret-dam-do-khong-khi-lanh-tang-cuong-se-giam-bao-nhieu-do-c73a692206.html",
-          "title": "Hà Nội có thể sắp rét đậm do không khí lạnh tăng cường, sẽ giảm bao nhiêu độ?",
-          "publisher": "Eva.vn",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlt8E4gM2VzwYgzzZEeOV2vBpICbMoTb4vl650jaJEhU1KehTpBPQEaP0NvE8"
-        },
-        {
-          "url": "https://www.vietnamplus.vn/vung-nui-cao-dong-bac-bo-troi-ret-dam-khu-vuc-ha-noi-co-luc-co-mua-post1154557.vnp",
-          "title": "Vùng núi cao Đông Bắc Bộ trời rét đậm, khu vực Hà Nội có lúc có mưa",
-          "publisher": "Vietnam+ (VietnamPlus)",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb_ylOhNNFF2neMRjWAXkSvQUWljsd0YnqN3pj_TutmNPIHiH3lktmCULS59E"
-        }
-      ]
-    },
-    {
       "query": "taylor swift 37th birthday wish",
       "approx_searches": "20000+",
       "published_at": "2026-12-14T12:10:00Z",
       "related_news_urls": [
-        "https://people.com/taylor-swift-shares-childhood-photo-of-herself-as-she-celebrates-her-37th-birthday-12377428",
         "https://www.wkyc.com/article/entertainment/music/rock-hall/taylor-swift-cleveland-rock-and-roll-hall-of-fame-birthday-celebration/95-9ff0db2e-63b9-4846-8430-0f1fb0c4040d",
+        "https://people.com/taylor-swift-steps-out-in-ice-blue-minidress-for-37th-birthday-celebrates-in-nyc-12377449",
         "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-baby-blue-birthday-081037060.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzVZ4mOS0o8yNdOGGe_mSdeRI34fCC6EqRIxkOA53TPQLtUtlHRv_Wv2Tna00",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnCuSaQRiaGXhA6cqM_OpRYaeYCOfM13FwPJ5ahj5gACY2RqRoq0z-18WZcpM",
+      "image_credit": "WKYC",
       "news": [
-        {
-          "url": "https://people.com/taylor-swift-shares-childhood-photo-of-herself-as-she-celebrates-her-37th-birthday-12377428",
-          "title": "Taylor Swift Reveals Her Biggest Birthday Wish as She Turns 37",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzVZ4mOS0o8yNdOGGe_mSdeRI34fCC6EqRIxkOA53TPQLtUtlHRv_Wv2Tna00"
-        },
         {
           "url": "https://www.wkyc.com/article/entertainment/music/rock-hall/taylor-swift-cleveland-rock-and-roll-hall-of-fame-birthday-celebration/95-9ff0db2e-63b9-4846-8430-0f1fb0c4040d",
           "title": "Taylor Swift birthday celebration happening this weekend at Cleveland's Rock & Roll Hall of Fame",
           "publisher": "WKYC",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnCuSaQRiaGXhA6cqM_OpRYaeYCOfM13FwPJ5ahj5gACY2RqRoq0z-18WZcpM"
+        },
+        {
+          "url": "https://people.com/taylor-swift-steps-out-in-ice-blue-minidress-for-37th-birthday-celebrates-in-nyc-12377449",
+          "title": "Taylor Swift Steps Out in Ice-Blue Minidress to Celebrate Her 37th Birthday with Karlie Kloss, Lena Dunham and More",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdvQZR9TeIVHgsXXn5sHxMa-k3oQITPLn16oK3eLHNbAgPskYzv7VKk2zym8Q"
         },
         {
           "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-baby-blue-birthday-081037060.html",
@@ -248,41 +283,6 @@
           "publisher": "WSOC TV",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo_R0AFu71QP0lpp0knhNbsdInZySAc0qY2dY-3VNEqsz0WFcMk4ujGwonfJc"
-        }
-      ]
-    },
-    {
-      "query": "ivanka trump",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T12:10:00Z",
-      "related_news_urls": [
-        "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
-        "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
-        "https://www.bloomberg.com/news/articles/2026-12-14/trump-floats-ivanka-trump-as-possible-un-ambassador-nominee"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfjTWGkZFqqt3Jyu2zqEPxkGlvOeoINsgeWJPPuLGM6EnNv-qomW_1qKNECas",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
-          "title": "Ivanka Trump ‘not considering’ UN ambassador role after president’s suggestion",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfjTWGkZFqqt3Jyu2zqEPxkGlvOeoINsgeWJPPuLGM6EnNv-qomW_1qKNECas"
-        },
-        {
-          "url": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
-          "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDm-77nv_lSWpeWxakVpIU5GY1t9mzlRiktiIGsTxQvhKvno6HsC4f9fw0bc"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-floats-ivanka-trump-as-possible-un-ambassador-nominee",
-          "title": "Trump Floats Ivanka Trump as Possible UN Ambassador Nominee",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPrwlBTtUU7GOjW5GiPX74Firen3GocSbSzEQ7bbb7ULORSPP9QGqXCmmNvF4"
         }
       ]
     },
