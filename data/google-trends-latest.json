@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T09:37:26.117965Z",
+  "checked_at": "2026-12-14T10:01:23.361126Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "fred vasseur",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T09:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/formula1/articles/c6lywezvrrn8o",
+        "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+        "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw_eN_Qc102cZb1giHc6DnTgbBUZz6Yt_UzW7HkjCv6Oihc9pyvqRmPn6QXmY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/formula1/articles/c6lywezvrrn8o",
+          "title": "Vasseur resigns as Ferrari team boss",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw_eN_Qc102cZb1giHc6DnTgbBUZz6Yt_UzW7HkjCv6Oihc9pyvqRmPn6QXmY"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+          "title": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrReUy27N9CkRdcy680pK-Jc91mD9mUC0taEbH_fndo7mk7OVC7lzoubcSBC0"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+          "title": "Ferrari team principal Fred Vasseur resigns after four years in role",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyvPta24zvvLtG_wMywOKdo-ZK-URk5okTd1jUvn2YfRgNNdJQvUY0wYVWP74"
+        }
+      ]
+    },
+    {
+      "query": "los angeles parking",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T09:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/politics/articles/la-group-wants-kill-free-150000607.html",
+        "https://nypost.com/2026/12/11/us-news/los-angeles-proposes-ban-on-disposable-dine-in-tableware-2/",
+        "https://www.nbclosangeles.com/news/local/campbell-hall-seeks-dismissal-of-late-teens-parents-negligence-suit/3982429/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdPIg4aifx4GNX9ET1Xn2YBqNa6sIRYjTPmSxvY_vzl9fFqqHNBDFM1pSxhAs",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/la-group-wants-kill-free-150000607.html",
+          "title": "LA group wants to kill free street parking and jack up meter fees",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdPIg4aifx4GNX9ET1Xn2YBqNa6sIRYjTPmSxvY_vzl9fFqqHNBDFM1pSxhAs"
+        },
+        {
+          "url": "https://nypost.com/2026/12/11/us-news/los-angeles-proposes-ban-on-disposable-dine-in-tableware-2/",
+          "title": "LA group wants to kill free street parking and jack up meter fees",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6EpKgcVnvKf4exepQc3gfFtjYGT9U-wVMmDhjzT3E97qxbAltdXRRXrmKHO0"
+        },
+        {
+          "url": "https://www.nbclosangeles.com/news/local/campbell-hall-seeks-dismissal-of-late-teens-parents-negligence-suit/3982429/",
+          "title": "Campbell Hall seeks dismissal of late teen's parents negligence suit",
+          "publisher": "NBC Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSClfcATRL_ScR5qtLVuShBjUw20QczDnMNWZS-MSDZbXS99I0vqWmOpZm77zw"
+        }
+      ]
+    },
+    {
+      "query": "seattle weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T09:30:00Z",
+      "related_news_urls": [
+        "https://www.seattletimes.com/seattle-news/weather/seattle-weather-atmospheric-river-churns-through-pacific-northwest/",
+        "https://www.accuweather.com/en/weather-forecasts/4-big-storms-lined-up-to-soak-northwest-while-california-stays-dry-for-now/1972876",
+        "https://www.king5.com/article/weather/severe-weather/winter-storm-warning-cascades-heavy-snow-falls/281-f10db511-fc8a-49e0-9714-b8f5b2446c99"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3zUobX-oFmi685VKNcbzKAJEzHjR38j-kKXNCAzec4JDWXTvUprgRkzOkku4",
+      "image_credit": "The Seattle Times",
+      "news": [
+        {
+          "url": "https://www.seattletimes.com/seattle-news/weather/seattle-weather-atmospheric-river-churns-through-pacific-northwest/",
+          "title": "Atmospheric river drenching the PNW this week with heavy rain",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3zUobX-oFmi685VKNcbzKAJEzHjR38j-kKXNCAzec4JDWXTvUprgRkzOkku4"
+        },
+        {
+          "url": "https://www.accuweather.com/en/weather-forecasts/4-big-storms-lined-up-to-soak-northwest-while-california-stays-dry-for-now/1972876",
+          "title": "4 big storms lined up to soak Northwest while California stays dry ... for now",
+          "publisher": "AccuWeather",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsalkoISKllTzvqph6Dgn1i0no5ARO9kQgjs4EGRnG8uszanyPjG2GkDHQ04w"
+        },
+        {
+          "url": "https://www.king5.com/article/weather/severe-weather/winter-storm-warning-cascades-heavy-snow-falls/281-f10db511-fc8a-49e0-9714-b8f5b2446c99",
+          "title": "Heavy snow blankets Cascades over weekend",
+          "publisher": "king5.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKbHNK6JVNiUbzmpcIwNC1Xr4Hg_vOVI079UHfArcyLekra14up2SXPXAw4JY"
+        }
+      ]
+    },
+    {
+      "query": "covid symptoms",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T09:30:00Z",
+      "related_news_urls": [
+        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+        "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk",
+      "image_credit": "NewYork-Presbyterian",
+      "news": [
+        {
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "publisher": "NewYork-Presbyterian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
+        },
+        {
+          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
+          "publisher": "Your Local Epidemiologist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc"
+        },
+        {
+          "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/",
+          "title": "Covid ‘super-evolvers’ are the main source of major variants – but we could stop them",
+          "publisher": "New Scientist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7KWVstnkilqWI_K6d6f63XuNZgRWDzKBDYsiL-BNuRdoi4P8-pIKhbtNieZU"
+        }
+      ]
+    },
+    {
+      "query": "florida state seminoles football",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T09:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/florida-state/article/florida-state-hiring-holmon-wiggins-as-wide-receivers-coach-294362872/",
+        "https://sports.yahoo.com/college-football/articles/seminoles-expected-hire-holmon-wiggins-080722802.html",
+        "https://www.on3.com/sites/aggie-yell/news/florida-state-targeting-former-texas-am-aggies-offensive-coordinator-holmon-wiggins-for-wide-receivers-coach-opening-report/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaeIVM7eKLzjSzCJrre2bEQon0EAMQ9ibIaGr3Jt-0eBQxFzR-kB6Yg3d5Q5c",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/florida-state/article/florida-state-hiring-holmon-wiggins-as-wide-receivers-coach-294362872/",
+          "title": "Florida State expected to hire Holmon Wiggins as wide receivers coach",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaeIVM7eKLzjSzCJrre2bEQon0EAMQ9ibIaGr3Jt-0eBQxFzR-kB6Yg3d5Q5c"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/seminoles-expected-hire-holmon-wiggins-080722802.html",
+          "title": "Seminoles Expected to Hire Holmon Wiggins as WR Coach",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4tdnOTC7ly4yf4fZLbdDNsFARV7yYY-_-rNUk0S3RDTieUQ37sAJKyT2A1X4"
+        },
+        {
+          "url": "https://www.on3.com/sites/aggie-yell/news/florida-state-targeting-former-texas-am-aggies-offensive-coordinator-holmon-wiggins-for-wide-receivers-coach-opening-report/",
+          "title": "Florida State targeting demoted Texas A&M OC Holmon Wiggins as wide receivers coach: Report",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6MEKsXWdbyH4BCMENKhWEocshbcmNZIynNRoP9mWut_kz6sRNfcCD2-y-jMA"
+        }
+      ]
+    },
+    {
+      "query": "jason sudeikis",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T09:20:00Z",
+      "related_news_urls": [
+        "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
+        "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
+        "https://twaslnews1.twaslnews.com/9446503/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYJOVRXUa76NnMzK7ng8FavTBapvAR91CKMAcAdUaPhBgyNkEKvBaxIXHO5Lo",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
+          "title": "The Star of Apple TV’s Biggest Series Officially Teases Season 5 Return",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYJOVRXUa76NnMzK7ng8FavTBapvAR91CKMAcAdUaPhBgyNkEKvBaxIXHO5Lo"
+        },
+        {
+          "url": "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
+          "title": "'Ted Lasso' Season 4 Star Hannah Waddingham Reacts To Golden Globe Nom",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpt6T7eBU4RMKVdxa5keAFB8y0dty3MN6zC6DpKwGRos2vh8TkmtVk4MEk6P0"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9446503/",
+          "title": "Jason Sudeikis: Hannah Waddingham gets first lead actress Golden Globes nod",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReLp61PYdqtZKo5plAVSeJr5Zk6qU1Nc7RY9WXC43akxiIHQy1RNKwLjagpg4"
+        }
+      ]
+    },
     {
       "query": "nbis",
       "approx_searches": "200+",
@@ -42,48 +252,13 @@
       ]
     },
     {
-      "query": "jason sudeikis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T09:20:00Z",
-      "related_news_urls": [
-        "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
-        "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
-        "https://twaslnews1.twaslnews.com/9446503/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYJOVRXUa76NnMzK7ng8FavTBapvAR91CKMAcAdUaPhBgyNkEKvBaxIXHO5Lo",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
-          "title": "The Star of Apple TV’s Biggest Series Officially Teases Season 5 Return",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYJOVRXUa76NnMzK7ng8FavTBapvAR91CKMAcAdUaPhBgyNkEKvBaxIXHO5Lo"
-        },
-        {
-          "url": "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
-          "title": "'Ted Lasso' Season 4 Star Hannah Waddingham Reacts To Golden Globe Nom",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpt6T7eBU4RMKVdxa5keAFB8y0dty3MN6zC6DpKwGRos2vh8TkmtVk4MEk6P0"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/9446503/",
-          "title": "Jason Sudeikis: Hannah Waddingham gets first lead actress Golden Globes nod",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReLp61PYdqtZKo5plAVSeJr5Zk6qU1Nc7RY9WXC43akxiIHQy1RNKwLjagpg4"
-        }
-      ]
-    },
-    {
       "query": "lbj",
       "approx_searches": "200+",
       "published_at": "2026-12-14T09:20:00Z",
       "related_news_urls": [
         "https://www.union-bulletin.com/explore/local_history/bygone-walla-walla-lyndon-b-johnson-dedicates-ice-harbor-dam/collection_12ead56a-2b57-49c7-8632-be1ef33ac8d0.html",
         "https://www.lmtonline.com/sports/article/lbj-embraces-high-volume-3-point-attack-22577881.php",
-        "https://www.lmtonline.com/sports/article/photos-lbj-takes-cotulla-80-65-home-22577882.php"
+        "https://www.limapagi.id/en/lbj-cotulla-three-point-victory"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKKZnaWIiUVNBI53Qfhvh-rAWLgqZ20M_6kZ4JP8179AC7haZdS5SjEzbkkFo",
       "image_credit": "Union-Bulletin",
@@ -103,46 +278,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCTqvUX-UNLZrmK_JVX_8zdXLPbEg7ZW0fxrvGN_hV2jxZFyYbf4noLeCdT-A"
         },
         {
-          "url": "https://www.lmtonline.com/sports/article/photos-lbj-takes-cotulla-80-65-home-22577882.php",
-          "title": "PHOTOS: LBJ takes down Cotulla 80-65 at home",
-          "publisher": "Laredo Morning Times",
+          "url": "https://www.limapagi.id/en/lbj-cotulla-three-point-victory",
+          "title": "LBJ Beats Cotulla 80-65 With 20 Three-Pointers",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQKgsN0dyYHBFAPGCmuKPgcb9-_XKhDXnD6AiK-rdvehQ0dv4BL9ba69XD-KU"
-        }
-      ]
-    },
-    {
-      "query": "florida state seminoles football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T09:20:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/florida-state/article/florida-state-hiring-holmon-wiggins-as-wide-receivers-coach-294362872/",
-        "https://sports.yahoo.com/college-football/articles/seminoles-expected-hire-holmon-wiggins-080722802.html",
-        "https://www.on3.com/sites/aggie-yell/news/florida-state-targeting-former-texas-am-aggies-offensive-coordinator-holmon-wiggins-for-wide-receivers-coach-opening-report/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaeIVM7eKLzjSzCJrre2bEQon0EAMQ9ibIaGr3Jt-0eBQxFzR-kB6Yg3d5Q5c",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/florida-state/article/florida-state-hiring-holmon-wiggins-as-wide-receivers-coach-294362872/",
-          "title": "Florida State expected to hire Holmon Wiggins as wide receivers coach",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaeIVM7eKLzjSzCJrre2bEQon0EAMQ9ibIaGr3Jt-0eBQxFzR-kB6Yg3d5Q5c"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/seminoles-expected-hire-holmon-wiggins-080722802.html",
-          "title": "Seminoles Expected to Hire Holmon Wiggins as WR Coach",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4tdnOTC7ly4yf4fZLbdDNsFARV7yYY-_-rNUk0S3RDTieUQ37sAJKyT2A1X4"
-        },
-        {
-          "url": "https://www.on3.com/sites/aggie-yell/news/florida-state-targeting-former-texas-am-aggies-offensive-coordinator-holmon-wiggins-for-wide-receivers-coach-opening-report/",
-          "title": "Florida State targeting demoted Texas A&M OC Holmon Wiggins as wide receivers coach: Report",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6MEKsXWdbyH4BCMENKhWEocshbcmNZIynNRoP9mWut_kz6sRNfcCD2-y-jMA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGGTe-cpsu8kp2G6Yrck1eLGguivHFFeALooOtNdJC6Y842J1Tire8WW7PY0w"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "NBC10 Philadelphia",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlHEk4C-3DQC96H8FXYAMX-EpivJ2YxtX0g3XxBtH4I-9zcWZL8fYxB9JT4ZI"
-        }
-      ]
-    },
-    {
-      "query": "new york traffic",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T09:00:00Z",
-      "related_news_urls": [
-        "https://nyc.streetsblog.org/2026/12/11/super-slow-stop-super-speeder-law-wont-be-enforced-until-2028-mamdani-says",
-        "https://hellgatenyc.com/speaker-menin-rein-in-super-speeders/",
-        "https://nypost.com/2026/12/08/us-news/nyc-driver-racks-up-1159-speeding-tickets-accumulated-over-71000-in-fines-officials/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPc1qOGm7RGVCJ7yEL2tMcQJKClTZXXpSmraR0NavtvTKsjSCKfRMPMwLtYOU",
-      "image_credit": "Streetsblog New York City",
-      "news": [
-        {
-          "url": "https://nyc.streetsblog.org/2026/12/11/super-slow-stop-super-speeder-law-wont-be-enforced-until-2028-mamdani-says",
-          "title": "SUPER SLOW: ‘Stop Super Speeder’ Law Won’t Be Enforced Until 2028, Mamdani Says",
-          "publisher": "Streetsblog New York City",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPc1qOGm7RGVCJ7yEL2tMcQJKClTZXXpSmraR0NavtvTKsjSCKfRMPMwLtYOU"
-        },
-        {
-          "url": "https://hellgatenyc.com/speaker-menin-rein-in-super-speeders/",
-          "title": "Speaker Menin Gets Behind Effort to Rein in 'Super Speeders'",
-          "publisher": "Hell Gate",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3SNEz7ucEkc8cXdGCKCyxAjFrVzH63Ev40EiCSWHzrFnVQoKkSE7bVQIY60A"
-        },
-        {
-          "url": "https://nypost.com/2026/12/08/us-news/nyc-driver-racks-up-1159-speeding-tickets-accumulated-over-71000-in-fines-officials/",
-          "title": "NYC driver racks up 1,159 speeding tickets — accumulated over $71,000 in fines bankrolled by his parents: officials",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMm2K4JX_fHhUaYngXI0Y3D6S6hicTnSMqUpGLalW4Q8-Z43mXU0AkqA7bro0"
-        }
-      ]
-    },
-    {
-      "query": "new york news",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T09:00:00Z",
-      "related_news_urls": [
-        "https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/",
-        "https://www.cityandstateny.com/policy/2026/12/war-revenues-nyc-council-says-theres-more-money-next-budget/417717/",
-        "https://therealdeal.com/new-york/2026/12/12/cre-helped-boost-city-councils-tax-revenue-forecast/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR5ZWpdjEw-_VeAYirkY4ryoqJuMIBb4Fm25GcPPdar4eAprStwptJgcNkN18",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/",
-          "title": "New York City's $7.5 billion windfall rides on AI as Anthropic's IPO brought in $60 million in a day",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR5ZWpdjEw-_VeAYirkY4ryoqJuMIBb4Fm25GcPPdar4eAprStwptJgcNkN18"
-        },
-        {
-          "url": "https://www.cityandstateny.com/policy/2026/12/war-revenues-nyc-council-says-theres-more-money-next-budget/417717/",
-          "title": "War of the revenues: NYC Council says there’s more money for the next budget",
-          "publisher": "City & State New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-qCBJnlHRUu78uRgUtL9IBD3sQrpyC0x7xZjwdy0bp4vgW0vVC_rxA0VXTn0"
-        },
-        {
-          "url": "https://therealdeal.com/new-york/2026/12/12/cre-helped-boost-city-councils-tax-revenue-forecast/",
-          "title": "NY Dirt: Commercial real estate helped boost Council’s revenue forecast",
-          "publisher": "The Real Deal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgw2C4_mqGASCDg3frY9D383nYAHIzr7TA1lmyd0W0mxRy2qPGtLpcy2rdydM"
-        }
-      ]
-    },
-    {
-      "query": "los angeles airport",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T08:50:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/opinion/story/2026-12-10/lax-people-mover-nithya-raman-airport-authority",
-        "https://www.npr.org/share/audio/media/nx-s1-6061861:nx-s1-10039681",
-        "https://www.dailyrepublic.com/opinion/editorial-perhaps-california-should-give-up-on-rail-projects/article_f59032c6-2d3f-4a50-8a90-c0a494b952d2.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTotZBAySF2KzMnb5HAWEv-0x5L9MRHyCNgXC3YKksNJ2WISrNnGxn-9Hsjhjs",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/opinion/story/2026-12-10/lax-people-mover-nithya-raman-airport-authority",
-          "title": "Contributor: The debacle of LAX's people mover shows the airport needs new leadership",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTotZBAySF2KzMnb5HAWEv-0x5L9MRHyCNgXC3YKksNJ2WISrNnGxn-9Hsjhjs"
-        },
-        {
-          "url": "https://www.npr.org/share/audio/media/nx-s1-6061861:nx-s1-10039681",
-          "title": "Why is it taking so long to build a 2-mile train at LAX?",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6wDSd3SaHDLtk_B3ftQuLmTKp80MU_XbQduK7LpxI9lWfnHKT5KQ8pa8ze2w"
-        },
-        {
-          "url": "https://www.dailyrepublic.com/opinion/editorial-perhaps-california-should-give-up-on-rail-projects/article_f59032c6-2d3f-4a50-8a90-c0a494b952d2.html",
-          "title": "Editorial: Perhaps California should give up on rail projects",
-          "publisher": "Daily Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe9-XJbpq-yubpOM8e_WIQ7iEMIcdLd64y5n3ysAIA0tzCJK8C34TtRdUiB-I"
-        }
-      ]
-    },
-    {
-      "query": "denver airport",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T08:50:00Z",
-      "related_news_urls": [
-        "https://www.denvergazette.com/2026/12/12/uniteds-fantasy-flight-gives-colorado-families-a-day-of-magic/",
-        "https://people.com/special-united-flight-brings-kids-living-with-serious-illness-to-the-north-pole-12360969",
-        "https://www.denver7.com/news/local-news/united-airlines-brings-group-of-colorado-kids-with-trip-to-north-pole"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTD9wy1lbFXhRVJ-O7UlE7SqQxYNgVFamehmdSdbVtz-d-rTvSsIY10WtyoLXY",
-      "image_credit": "Denver Gazette",
-      "news": [
-        {
-          "url": "https://www.denvergazette.com/2026/12/12/uniteds-fantasy-flight-gives-colorado-families-a-day-of-magic/",
-          "title": "United’s Fantasy Flight gives Colorado families a day of magic",
-          "publisher": "Denver Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTD9wy1lbFXhRVJ-O7UlE7SqQxYNgVFamehmdSdbVtz-d-rTvSsIY10WtyoLXY"
-        },
-        {
-          "url": "https://people.com/special-united-flight-brings-kids-living-with-serious-illness-to-the-north-pole-12360969",
-          "title": "A Special Flight Brings Kids Living with Serious Illness to the ‘North Pole’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP0IrN1P-46_SuAnT3dFZCAPBdZYmM4FUWMLlRosiRK0_RrQve3_N3X4aID3E"
-        },
-        {
-          "url": "https://www.denver7.com/news/local-news/united-airlines-brings-group-of-colorado-kids-with-trip-to-north-pole",
-          "title": "United Airlines brings group of Colorado kids with trip to North Pole",
-          "publisher": "Denver7",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-2-boDfCuVkGbfKapxMpLsH09E3Y52XsrDE71S0r8VZw7ywN8ynpAk_TrOW8"
         }
       ]
     }
