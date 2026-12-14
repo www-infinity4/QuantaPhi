@@ -80,3 +80,26 @@ test('runtime evidence distinguishes deployed and staged metadata without export
  candidate.resources.bindings[0].namespace_id='other';
  assert.deepEqual(check(active,candidate).blockers,['migration_tag_changed','candidate_runtime_flags_changed','clock_class_drift','CLOCK_identity_unverified']);
 });
+
+test('zero-traffic config omits only the already applied v1 creation for the pinned singleton',async()=>{
+ const {createHash}=await import('node:crypto');
+ const hash=s=>createHash('sha256').update(s).digest('hex');
+ const body=script.slice(script.indexOf('function bindings('),script.indexOf("\nif(mode==='before')"));
+ const make=new Function('REQUIRED',body+';return versionConfig')({CLOCK:'durable_object_namespace',WORK_DB:'d1'});
+ const active={id:'ab70a0cb-e9d1-4871-b179-450a39ace452',versionId:'63c87dd9-626d-45b4-a620-45afd836bde0'};
+ const current={id:active.versionId,resources:{script_runtime:{migration_tag:'v1',compatibility_date:'2026-10-10',compatibility_flags:['global_fetch_strictly_public']},
+ script:{named_handlers:[{name:'BrainClock',handlers:['class']}]},bindings:[
+ {name:'CLOCK',class_name:'BrainClock',type:'durable_object_namespace',namespace_id:'8382b0eec646486191f23cb0caf0ed8b'},
+ {name:'WORK_DB',type:'d1',database_id:'4aa6a463-02c6-48c3-854f-a87c0ca5f41c'},...Array.from({length:13},(_,i)=>({name:'fixture'+i}))]}};
+ const latest=structuredClone(current);
+ latest.id='34e9c0f1-c172-4954-8d46-a3b6ce7c88a9';
+ delete latest.resources.script_runtime.migration_tag;
+ latest.resources.script_runtime.compatibility_flags.push('fetch_redirect_error');
+ const out=make(config,active,current,latest,hash);
+ assert.equal(out,config.replace('[[migrations]]\ntag = "v1"\nnew_sqlite_classes = ["BrainClock"]\n',''));
+ assert.throws(()=>make(config+'\n[[migrations]]',active,current,latest,hash));
+ assert.throws(()=>make(config,{...active,id:'different'},current,latest,hash));
+ latest.resources.bindings[0].namespace_id='different';
+ assert.throws(()=>make(config,active,current,latest,hash));
+ assert.match(workflow,/versions upload[^]+?--config workers\/infinity-brain-clock\/wrangler.stage.toml/);
+});

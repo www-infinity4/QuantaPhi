@@ -91,7 +91,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           npx --yes wrangler@4 versions upload \
-            --config workers/infinity-brain-clock/wrangler.toml \
+            --config workers/infinity-brain-clock/wrangler.stage.toml \
             --message "Verified deferred recovery and owner priority, commit $GITHUB_SHA"
       - name: Prove staged version has the same bindings and live traffic is unchanged
         if: ${{ steps.stage_gate.outputs.stage_ready == 'true' }}

@@ -2,6 +2,7 @@
 // This script NEVER uploads, deploys or changes a Worker or any secret.
 // It compares binding identities in memory, and records only safe metadata.
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 const mode=process.argv[2];
 const worker='infinity-brain-clock';
 const account=process.env.CLOUDFLARE_ACCOUNT_ID;
@@ -78,6 +79,25 @@ function runtimeEvidence(live,candidate){
   activeMigration:active?.migration_tag??null,candidateMigration:staged?.migration_tag??null,
   blockers,releaseAuthorized:false};
 }
+// The script-level tag can describe an undeployed upload. Only omit the
+// already-applied creation step for this exact, verified singleton baseline.
+function versionConfig(config,active,current,latest,hash){
+ const migration='[[migrations]]\ntag = "v1"\nnew_sqlite_classes = ["BrainClock"]\n';
+ if(latest.resources?.script_runtime?.migration_tag==='v1')return config;
+ const bound=current.resources.bindings;
+ if(active.id!=='ab70a0cb-e9d1-4871-b179-450a39ace452'||
+    active.versionId!=='63c87dd9-626d-45b4-a620-45afd836bde0'||current.id!==active.versionId||
+    current.resources.script_runtime?.migration_tag!=='v1'||
+    latest.id!=='34e9c0f1-c172-4954-8d46-a3b6ce7c88a9'||
+    hash(config)!=='0f75b0ea9f34764fc57f5c3b666d828fac246716d2367c320993e0c476431be6'||
+    !config.includes(migration)||bound.length!==15||
+    !bound.some(b=>b.name==='CLOCK'&&b.class_name==='BrainClock'&&b.namespace_id==='8382b0eec646486191f23cb0caf0ed8b')||
+    !bound.some(b=>b.name==='WORK_DB'&&b.database_id==='4aa6a463-02c6-48c3-854f-a87c0ca5f41c')||
+    runtimeEvidence(current,latest).blockers.join(',')!=='candidate_migration_unreported'||
+    compareBindings(bindings(current),bindings(latest)).length)
+  throw Error('cannot_prove_prior_v1_application');
+ return config.replace(migration,'');
+}
 function compareBindings(a,b){
  const names=Object.keys(a);
  const added=Object.keys(b).filter(name=>!Object.hasOwn(a,name));
@@ -112,6 +132,10 @@ if(mode==='before'){
  writeFileSync(receiptPath,JSON.stringify({...sourceReceipt(),preflight},null,2)+'\n');
  console.log('Brain runtime preflight '+JSON.stringify(preflight));
  if(preflight.blockers.includes('active_migration_unverified'))throw Error('active_migration_unverified');
+ const directory='workers/infinity-brain-clock/';
+ const original=readFileSync(directory+'wrangler.toml','utf8');
+ const uploadConfig=versionConfig(original,active,current,staged,s=>createHash('sha256').update(s).digest('hex'));
+ writeFileSync(directory+'wrangler.stage.toml',uploadConfig,{flag:'wx',mode:0o600});
  // Keep this temporary file on the short-lived GitHub runner only.
  writeFileSync(statePath,JSON.stringify({active,latest,bindings:bound,at:Date.now()}),{mode:0o600});
  console.log('Cloudflare baseline saved: single active production version; all required binding types present.');
