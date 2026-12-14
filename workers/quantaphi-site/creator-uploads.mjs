@@ -62,14 +62,14 @@ async function savedUploads(channelId,key,status,error){
   if(saved){
    const data=await saved.json();
    if(data.channelId===channelId&&data.videos?.length)
-    return response({...data,stale:true,source:'Saved YouTube uploads'});
+    return response({...data,stale:true,source:'YouTube public uploads RSS',delivery:'saved'});
   }
  }catch{}
  if(channelId!==snapshotChannel)return response({ok:false,error},status);
  const videos=snapshotRows.map(([videoId,title,publishedAt])=>({
   videoId,channelId,title,publishedAt,origin:'snapshot',sourceUrl:'https://www.youtube.com/watch?v='+videoId
  }));
- return response({ok:true,complete:false,stale:true,channelId,source:'Saved YouTube uploads',
+ return response({ok:true,complete:false,stale:true,channelId,source:'YouTube public uploads RSS',delivery:'saved',
   checkedAt:'2026-12-14T11:41:00Z',videos});
 }
 export async function creatorUploadsApi(request,fetcher=fetch){
