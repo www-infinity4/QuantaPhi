@@ -10,7 +10,7 @@ function setup(fetcher){
 }
 test('current query gets its own bounded request while background synchronization is busy',async()=>{
  const scope=setup(async(url,options,timeout)=>{
-  assert.equal(timeout,6500);assert.equal(options.headers.Authorization,'Bearer fixture');
+  assert.equal(timeout,3000);assert.equal(options.headers.Authorization,'Bearer fixture');
   const body=JSON.parse(options.body);assert.equal(body.query,'recording');assert.equal(body.sessionId,'thread-a');
   assert.equal(body.messages.length,1);assert.equal(body.messages[0].role,'user');assert.equal(body.messages[0].text,'recording');assert.equal(body.messages[0].id,body.submittedMessageId);assert.match(body.walletToken,/^sq_/);
   return Response.json({ok:true,related:[{text:'recording memory'}],userInstructions:[],capabilities:[]});
@@ -41,6 +41,14 @@ test('owner or thread changes discard an in-flight private response',async()=>{
 test('missing owner verification cannot make a private request',async()=>{
  const scope=setup(async()=>{throw Error('must not call')});scope.ownerReady=false;
  assert.equal((await scope.currentOwnerContext('query')).state,'unavailable');
+});
+test('older-work recall allows a longer bounded fetch window',async()=>{
+ const scope=setup(async(url,options,timeout)=>{
+  assert.equal(timeout,6500);assert.equal(JSON.parse(options.body).query,'continue the previous repair');
+  return Response.json({ok:true,related:[{text:'prior repair state'}],userInstructions:[],capabilities:[]});
+ });
+ const result=await scope.currentOwnerContext('continue the previous repair');
+ assert.equal(result.state,'retrieved');assert.equal(result.related[0].text,'prior repair state');
 });
 test('History disabled never writes a submitted message or creates an earning context',async()=>{
  const scope=setup(async(url,options)=>{const body=JSON.parse(options.body);assert.deepEqual(body.messages,[]);assert.equal(body.bitContext,false);assert.equal(body.walletToken,undefined);return Response.json({ok:true,related:[]})});
