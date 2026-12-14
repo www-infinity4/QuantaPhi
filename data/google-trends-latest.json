@@ -3,297 +3,289 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T10:01:23.361126Z",
+  "checked_at": "2026-12-14T10:33:28.851103Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "fred vasseur",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T09:30:00Z",
+      "query": "ben affleck jennifer garner samuel",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T10:20:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/formula1/articles/c6lywezvrrn8o",
-        "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-        "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down"
+        "https://www.instyle.com/ben-affleck-jennifer-garner-reunite-holiday-party-son-samuel-12376026",
+        "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-welcome-boyfriend-john-150040858.html",
+        "https://www.limapagi.id/en/affleck-garner-family-holiday-traditions"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw_eN_Qc102cZb1giHc6DnTgbBUZz6Yt_UzW7HkjCv6Oihc9pyvqRmPn6QXmY",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuPvB_jYTP9b65IcPEE4g-GDchJHneSubB4QdlBnxZG5prg7SNrS4Pqr--5sQ",
+      "image_credit": "InStyle",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/formula1/articles/c6lywezvrrn8o",
-          "title": "Vasseur resigns as Ferrari team boss",
-          "publisher": "BBC",
+          "url": "https://www.instyle.com/ben-affleck-jennifer-garner-reunite-holiday-party-son-samuel-12376026",
+          "title": "Exes Ben Affleck and Jennifer Garner Reunite for Holiday Party With 14-Year-Old Son Samuel",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw_eN_Qc102cZb1giHc6DnTgbBUZz6Yt_UzW7HkjCv6Oihc9pyvqRmPn6QXmY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuPvB_jYTP9b65IcPEE4g-GDchJHneSubB4QdlBnxZG5prg7SNrS4Pqr--5sQ"
         },
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
-          "title": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrReUy27N9CkRdcy680pK-Jc91mD9mUC0taEbH_fndo7mk7OVC7lzoubcSBC0"
-        },
-        {
-          "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
-          "title": "Ferrari team principal Fred Vasseur resigns after four years in role",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyvPta24zvvLtG_wMywOKdo-ZK-URk5okTd1jUvn2YfRgNNdJQvUY0wYVWP74"
-        }
-      ]
-    },
-    {
-      "query": "los angeles parking",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T09:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/politics/articles/la-group-wants-kill-free-150000607.html",
-        "https://nypost.com/2026/12/11/us-news/los-angeles-proposes-ban-on-disposable-dine-in-tableware-2/",
-        "https://www.nbclosangeles.com/news/local/campbell-hall-seeks-dismissal-of-late-teens-parents-negligence-suit/3982429/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdPIg4aifx4GNX9ET1Xn2YBqNa6sIRYjTPmSxvY_vzl9fFqqHNBDFM1pSxhAs",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/la-group-wants-kill-free-150000607.html",
-          "title": "LA group wants to kill free street parking and jack up meter fees",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-welcome-boyfriend-john-150040858.html",
+          "title": "Jennifer Garner Would ‘Welcome’ Boyfriend John Miller to Spend Holidays With Her and Ex Ben Affleck",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdPIg4aifx4GNX9ET1Xn2YBqNa6sIRYjTPmSxvY_vzl9fFqqHNBDFM1pSxhAs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcgCz8uiP41y4TBix8hplcCNC0SpKny9sgXOn8NPGSskjNGeTdoZM6lzOjVFc"
         },
         {
-          "url": "https://nypost.com/2026/12/11/us-news/los-angeles-proposes-ban-on-disposable-dine-in-tableware-2/",
-          "title": "LA group wants to kill free street parking and jack up meter fees",
-          "publisher": "New York Post",
+          "url": "https://www.limapagi.id/en/affleck-garner-family-holiday-traditions",
+          "title": "Affleck and Garner Maintain Family Traditions With Their Children",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6EpKgcVnvKf4exepQc3gfFtjYGT9U-wVMmDhjzT3E97qxbAltdXRRXrmKHO0"
-        },
-        {
-          "url": "https://www.nbclosangeles.com/news/local/campbell-hall-seeks-dismissal-of-late-teens-parents-negligence-suit/3982429/",
-          "title": "Campbell Hall seeks dismissal of late teen's parents negligence suit",
-          "publisher": "NBC Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSClfcATRL_ScR5qtLVuShBjUw20QczDnMNWZS-MSDZbXS99I0vqWmOpZm77zw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzcGAZxqT1z6cW9oDR9fNg7Vf7Xw91eUiYYBUYVfshqb1ACzHozWoZ16yNKQs"
         }
       ]
     },
     {
-      "query": "seattle weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T09:30:00Z",
-      "related_news_urls": [
-        "https://www.seattletimes.com/seattle-news/weather/seattle-weather-atmospheric-river-churns-through-pacific-northwest/",
-        "https://www.accuweather.com/en/weather-forecasts/4-big-storms-lined-up-to-soak-northwest-while-california-stays-dry-for-now/1972876",
-        "https://www.king5.com/article/weather/severe-weather/winter-storm-warning-cascades-heavy-snow-falls/281-f10db511-fc8a-49e0-9714-b8f5b2446c99"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3zUobX-oFmi685VKNcbzKAJEzHjR38j-kKXNCAzec4JDWXTvUprgRkzOkku4",
-      "image_credit": "The Seattle Times",
-      "news": [
-        {
-          "url": "https://www.seattletimes.com/seattle-news/weather/seattle-weather-atmospheric-river-churns-through-pacific-northwest/",
-          "title": "Atmospheric river drenching the PNW this week with heavy rain",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3zUobX-oFmi685VKNcbzKAJEzHjR38j-kKXNCAzec4JDWXTvUprgRkzOkku4"
-        },
-        {
-          "url": "https://www.accuweather.com/en/weather-forecasts/4-big-storms-lined-up-to-soak-northwest-while-california-stays-dry-for-now/1972876",
-          "title": "4 big storms lined up to soak Northwest while California stays dry ... for now",
-          "publisher": "AccuWeather",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsalkoISKllTzvqph6Dgn1i0no5ARO9kQgjs4EGRnG8uszanyPjG2GkDHQ04w"
-        },
-        {
-          "url": "https://www.king5.com/article/weather/severe-weather/winter-storm-warning-cascades-heavy-snow-falls/281-f10db511-fc8a-49e0-9714-b8f5b2446c99",
-          "title": "Heavy snow blankets Cascades over weekend",
-          "publisher": "king5.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKbHNK6JVNiUbzmpcIwNC1Xr4Hg_vOVI079UHfArcyLekra14up2SXPXAw4JY"
-        }
-      ]
-    },
-    {
-      "query": "covid symptoms",
+      "query": "weather radar",
       "approx_searches": "500+",
-      "published_at": "2026-12-14T09:30:00Z",
+      "published_at": "2026-12-14T10:20:00Z",
       "related_news_urls": [
-        "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-        "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
-        "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/"
+        "https://www.weatherbug.com/maps/fosston-mn-56542?layerId=radarextended",
+        "https://hayspost.com/posts/1299e3bd-6a1a-4ee2-a2ad-d6be1ce1845f"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk",
-      "image_credit": "NewYork-Presbyterian",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO3YnIiecxLLPhqVy-jOPXa2XKW0B9YNqGDWFaQv2kQVGclsFLiPItS-C0KHQ",
+      "image_credit": "WeatherBug",
       "news": [
         {
-          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
-          "publisher": "NewYork-Presbyterian",
+          "url": "https://www.weatherbug.com/maps/fosston-mn-56542?layerId=radarextended",
+          "title": "Fosston, MN Extended Weather Radar Map",
+          "publisher": "WeatherBug",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO3YnIiecxLLPhqVy-jOPXa2XKW0B9YNqGDWFaQv2kQVGclsFLiPItS-C0KHQ"
         },
         {
-          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
-          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
-          "publisher": "Your Local Epidemiologist",
+          "url": "https://hayspost.com/posts/1299e3bd-6a1a-4ee2-a2ad-d6be1ce1845f",
+          "title": "Nonprofit moves forward with Hays radar project",
+          "publisher": "Hays Post",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc"
-        },
-        {
-          "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/",
-          "title": "Covid ‘super-evolvers’ are the main source of major variants – but we could stop them",
-          "publisher": "New Scientist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7KWVstnkilqWI_K6d6f63XuNZgRWDzKBDYsiL-BNuRdoi4P8-pIKhbtNieZU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtzueGh-PGjZGGUKk827zwdpfOmrdD8htWSVzG7mGLYKyLWR9bvIzDKJfT5n0"
         }
       ]
     },
     {
-      "query": "florida state seminoles football",
+      "query": "weather near me",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T10:10:00Z",
+      "related_news_urls": [
+        "https://www.khou.com/article/weather/weather-impact/golf-ball-sized-hail-reported-as-severe-storms-move-through-southeast-texas-houston-katy/285-ef559b8a-3d84-4feb-aa3c-efa5c2c8d456",
+        "https://www.fox26houston.com/weather/houston-weather-sunday-storm-alert-ahead-late-night-cold-front",
+        "https://spacecityweather.com/thunderstorms-possible-this-weekend-in-houston-also-a-sneak-peak-at-christmas/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg",
+      "image_credit": "KHOU",
+      "news": [
+        {
+          "url": "https://www.khou.com/article/weather/weather-impact/golf-ball-sized-hail-reported-as-severe-storms-move-through-southeast-texas-houston-katy/285-ef559b8a-3d84-4feb-aa3c-efa5c2c8d456",
+          "title": "Golf ball-sized hail reported as severe storms move through Southeast Texas",
+          "publisher": "KHOU",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg"
+        },
+        {
+          "url": "https://www.fox26houston.com/weather/houston-weather-sunday-storm-alert-ahead-late-night-cold-front",
+          "title": "Houston weather: Sunday Storm Alert ahead of late-night cold front",
+          "publisher": "FOX 26 Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWmIUZxS7uKJE45B0Bcyo6yUPUz8bv2QP8cZvAKUUygUBR50LlYAt8YGiMzg4"
+        },
+        {
+          "url": "https://spacecityweather.com/thunderstorms-possible-this-weekend-in-houston-also-a-sneak-peak-at-christmas/",
+          "title": "Thunderstorms possible this weekend in Houston; also a sneak peak at Christmas",
+          "publisher": "Space City Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQrkcqfc46EOE6TZYa8FAu8KFSoz6NTOsQvkknbwldqb0vNdN-sPuCHybyQ8E"
+        }
+      ]
+    },
+    {
+      "query": "pa lottery",
       "approx_searches": "500+",
-      "published_at": "2026-12-14T09:20:00Z",
+      "published_at": "2026-12-14T10:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/florida-state/article/florida-state-hiring-holmon-wiggins-as-wide-receivers-coach-294362872/",
-        "https://sports.yahoo.com/college-football/articles/seminoles-expected-hire-holmon-wiggins-080722802.html",
-        "https://www.on3.com/sites/aggie-yell/news/florida-state-targeting-former-texas-am-aggies-offensive-coordinator-holmon-wiggins-for-wide-receivers-coach-opening-report/"
+        "https://www.pennlive.com/lottery/2026/12/winning-pa-lottery-numbers-for-dec-11-2026.html",
+        "https://bsinews.id/en/pennsylvania-draw-results-december-12",
+        "https://peradaban.id/en/pennsylvania-lottery-releases-december-12-winning-numbers"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaeIVM7eKLzjSzCJrre2bEQon0EAMQ9ibIaGr3Jt-0eBQxFzR-kB6Yg3d5Q5c",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbzVb2GPUP1peKhA54r-3e1hgBDzllAtwubc8dVGkhu7pj3xkB3Woy4AsRDAA",
+      "image_credit": "PennLive.com",
       "news": [
         {
-          "url": "https://247sports.com/college/florida-state/article/florida-state-hiring-holmon-wiggins-as-wide-receivers-coach-294362872/",
-          "title": "Florida State expected to hire Holmon Wiggins as wide receivers coach",
-          "publisher": "247Sports",
+          "url": "https://www.pennlive.com/lottery/2026/12/winning-pa-lottery-numbers-for-dec-11-2026.html",
+          "title": "Winning Pa. Lottery numbers for Dec. 11, 2026",
+          "publisher": "PennLive.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaeIVM7eKLzjSzCJrre2bEQon0EAMQ9ibIaGr3Jt-0eBQxFzR-kB6Yg3d5Q5c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbzVb2GPUP1peKhA54r-3e1hgBDzllAtwubc8dVGkhu7pj3xkB3Woy4AsRDAA"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/seminoles-expected-hire-holmon-wiggins-080722802.html",
-          "title": "Seminoles Expected to Hire Holmon Wiggins as WR Coach",
-          "publisher": "Yahoo Sports",
+          "url": "https://bsinews.id/en/pennsylvania-draw-results-december-12",
+          "title": "Pennsylvania Lottery Publishes December 12 Draw Results",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4tdnOTC7ly4yf4fZLbdDNsFARV7yYY-_-rNUk0S3RDTieUQ37sAJKyT2A1X4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSePIQuk3wzk8COzjsccVbmo2yNOxhUGjTH08UJ8cZWGIK53pO5s2_OtsukwHg"
         },
         {
-          "url": "https://www.on3.com/sites/aggie-yell/news/florida-state-targeting-former-texas-am-aggies-offensive-coordinator-holmon-wiggins-for-wide-receivers-coach-opening-report/",
-          "title": "Florida State targeting demoted Texas A&M OC Holmon Wiggins as wide receivers coach: Report",
-          "publisher": "On3",
+          "url": "https://peradaban.id/en/pennsylvania-lottery-releases-december-12-winning-numbers",
+          "title": "Pennsylvania Lottery Releases December 12 Winning Numbers",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6MEKsXWdbyH4BCMENKhWEocshbcmNZIynNRoP9mWut_kz6sRNfcCD2-y-jMA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSePIQuk3wzk8COzjsccVbmo2yNOxhUGjTH08UJ8cZWGIK53pO5s2_OtsukwHg"
         }
       ]
     },
     {
-      "query": "jason sudeikis",
+      "query": "tiempo de hoy",
       "approx_searches": "100+",
-      "published_at": "2026-12-14T09:20:00Z",
+      "published_at": "2026-12-14T10:10:00Z",
       "related_news_urls": [
-        "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
-        "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
-        "https://twaslnews1.twaslnews.com/9446503/"
+        "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-14-de-diciembre-nid14122026/",
+        "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-la-semana-del-14-de-diciembre-nid13122026/",
+        "https://laopinion.com/2026/12/13/austin-el-tiempo-para-hoy-domingo-13-de-diciembre/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYJOVRXUa76NnMzK7ng8FavTBapvAR91CKMAcAdUaPhBgyNkEKvBaxIXHO5Lo",
-      "image_credit": "Collider",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA",
+      "image_credit": "La Nación",
       "news": [
         {
-          "url": "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
-          "title": "The Star of Apple TV’s Biggest Series Officially Teases Season 5 Return",
-          "publisher": "Collider",
+          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-14-de-diciembre-nid14122026/",
+          "title": "Clima en Syracuse, New York hoy: cuál es el pronóstico del tiempo para hoy 14 de diciembre",
+          "publisher": "La Nación",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYJOVRXUa76NnMzK7ng8FavTBapvAR91CKMAcAdUaPhBgyNkEKvBaxIXHO5Lo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
         },
         {
-          "url": "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
-          "title": "'Ted Lasso' Season 4 Star Hannah Waddingham Reacts To Golden Globe Nom",
-          "publisher": "Deadline",
+          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-la-semana-del-14-de-diciembre-nid13122026/",
+          "title": "Clima en Syracuse, New York hoy: cuál es el pronóstico del tiempo para la semana del 14 de diciembre al 14 de diciembre",
+          "publisher": "La Nación",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpt6T7eBU4RMKVdxa5keAFB8y0dty3MN6zC6DpKwGRos2vh8TkmtVk4MEk6P0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
         },
         {
-          "url": "https://twaslnews1.twaslnews.com/9446503/",
-          "title": "Jason Sudeikis: Hannah Waddingham gets first lead actress Golden Globes nod",
-          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://laopinion.com/2026/12/13/austin-el-tiempo-para-hoy-domingo-13-de-diciembre/",
+          "title": "Austin: el tiempo para hoy domingo 13 de diciembre",
+          "publisher": "La Opinión",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReLp61PYdqtZKo5plAVSeJr5Zk6qU1Nc7RY9WXC43akxiIHQy1RNKwLjagpg4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnFg9ww9p5pXZfpen8D7CSdYaL2RU0He_azg-QC7XKTa_PgBargKxdFO6DbRY"
         }
       ]
     },
     {
-      "query": "nbis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T09:20:00Z",
+      "query": "walmart stock",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T10:10:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-draws-investigation-140533522.html",
-        "https://seekingalpha.com/article/4976593-nebius-expect-more-delays-and-downgrades-in-2027",
-        "https://www.benzinga.com/markets/equities/26/12/64104161/nebius-stock-flashes-a-death-cross-as-neocloud-risks-mount-and-michael-burrys-short-thesis-plays-out"
+        "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html",
+        "https://www.nasdaq.com/articles/heres-why-doordash-inc-dash-strong-growth-stock",
+        "https://simplywall.st/stocks/us/consumer-retailing/nasdaq-wmt/walmart/news/walmart-wmt-stock-looks-reasonable-on-fresh-automation-expan"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQGt-ej45zHK1HceP5DeffAIzYsN84KzwwbmkIQaoiFn-VBreQbBlE_zZVocU",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKYrzdhWh0MCoFWd8MXj33gI7ASZqzn0muGnS0qkLEysnLWLFI3HrVuh5x-8g",
       "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-draws-investigation-140533522.html",
-          "title": "Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html",
+          "title": "Walmart (WMT) Just Gave Investors Something To Think About",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQGt-ej45zHK1HceP5DeffAIzYsN84KzwwbmkIQaoiFn-VBreQbBlE_zZVocU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKYrzdhWh0MCoFWd8MXj33gI7ASZqzn0muGnS0qkLEysnLWLFI3HrVuh5x-8g"
         },
         {
-          "url": "https://seekingalpha.com/article/4976593-nebius-expect-more-delays-and-downgrades-in-2027",
-          "title": "Nebius: Expect More Delays And Downgrades In 2027 (NASDAQ:NBIS)",
-          "publisher": "Seeking Alpha",
+          "url": "https://www.nasdaq.com/articles/heres-why-doordash-inc-dash-strong-growth-stock",
+          "title": "Here's Why DoorDash, Inc. (DASH) is a Strong Growth Stock",
+          "publisher": "Nasdaq",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuCIElWb5I4_9TaXCB1LBO4f0FMGWab5my3i7GIfaVdFKBJk2DX-PFxGtPIi4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjE67x5TSC4rj_xYAc7SY4pgKASbDQ26d6pgANslRqcysl0vTttch1msabZQ"
         },
         {
-          "url": "https://www.benzinga.com/markets/equities/26/12/64104161/nebius-stock-flashes-a-death-cross-as-neocloud-risks-mount-and-michael-burrys-short-thesis-plays-out",
-          "title": "Nebius Stock Flashes a Death Cross as Neocloud Risks Mount and Michael Burry’s Short Thesis Plays Out",
-          "publisher": "Benzinga",
+          "url": "https://simplywall.st/stocks/us/consumer-retailing/nasdaq-wmt/walmart/news/walmart-wmt-stock-looks-reasonable-on-fresh-automation-expan",
+          "title": "Walmart (WMT) Stock Looks Reasonable On Fresh Automation Expansion News",
+          "publisher": "Simply Wall St",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGBWXVhQsIOI6cf4tDntwq8Ctfs1Mqwo6NoQtt-WQrKDYqLZJHaoSpw8Kh2Kk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY00m6bbKiDq7ujUoFRnvqbUPkxxfb3ATjzsfe2SORHhD7iru2medZ9Ro2wfs"
         }
       ]
     },
     {
-      "query": "lbj",
+      "query": "charlotte weather",
       "approx_searches": "200+",
-      "published_at": "2026-12-14T09:20:00Z",
+      "published_at": "2026-12-14T10:10:00Z",
       "related_news_urls": [
-        "https://www.union-bulletin.com/explore/local_history/bygone-walla-walla-lyndon-b-johnson-dedicates-ice-harbor-dam/collection_12ead56a-2b57-49c7-8632-be1ef33ac8d0.html",
-        "https://www.lmtonline.com/sports/article/lbj-embraces-high-volume-3-point-attack-22577881.php",
-        "https://www.limapagi.id/en/lbj-cotulla-three-point-victory"
+        "https://www.wbtv.com/2026/12/11/ef-1-tornado-touched-down-tega-cay-amid-severe-storms-officials-say/",
+        "https://myfox8.com/news/north-carolina/two-confirmed-tornadoes-leave-trail-of-damage-through-carolinas/",
+        "https://www.accuweather.com/en/severe-weather/tornado-sweeps-charlotte-area-as-storm-snaps-trees-cuts-power-in-north-carolina/1973034"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKKZnaWIiUVNBI53Qfhvh-rAWLgqZ20M_6kZ4JP8179AC7haZdS5SjEzbkkFo",
-      "image_credit": "Union-Bulletin",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdmNDpsX23ksVYfTlC3aYhyxG0S37uaAsmM18-miEBLKCQmxj2hLmUkBeUJmE",
+      "image_credit": "WBTV",
       "news": [
         {
-          "url": "https://www.union-bulletin.com/explore/local_history/bygone-walla-walla-lyndon-b-johnson-dedicates-ice-harbor-dam/collection_12ead56a-2b57-49c7-8632-be1ef33ac8d0.html",
-          "title": "Bygone Walla Walla: Lyndon B. Johnson dedicates Ice Harbor Dam",
-          "publisher": "Union-Bulletin",
+          "url": "https://www.wbtv.com/2026/12/11/ef-1-tornado-touched-down-tega-cay-amid-severe-storms-officials-say/",
+          "title": "EF-1 tornado touched down in York County amid severe storms, officials say",
+          "publisher": "WBTV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKKZnaWIiUVNBI53Qfhvh-rAWLgqZ20M_6kZ4JP8179AC7haZdS5SjEzbkkFo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdmNDpsX23ksVYfTlC3aYhyxG0S37uaAsmM18-miEBLKCQmxj2hLmUkBeUJmE"
         },
         {
-          "url": "https://www.lmtonline.com/sports/article/lbj-embraces-high-volume-3-point-attack-22577881.php",
-          "title": "LBJ embraces high-volume 3-point attack",
-          "publisher": "Laredo Morning Times",
+          "url": "https://myfox8.com/news/north-carolina/two-confirmed-tornadoes-leave-trail-of-damage-through-carolinas/",
+          "title": "Two confirmed tornadoes leave trail of damage through Carolinas",
+          "publisher": "FOX8 WGHP",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCTqvUX-UNLZrmK_JVX_8zdXLPbEg7ZW0fxrvGN_hV2jxZFyYbf4noLeCdT-A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSX3VkBLi4K44Ng0GDq1KRnWqAgALx1tQaCviTZIBH9ZV8BtfKshWZ7fDdu7nU"
         },
         {
-          "url": "https://www.limapagi.id/en/lbj-cotulla-three-point-victory",
-          "title": "LBJ Beats Cotulla 80-65 With 20 Three-Pointers",
-          "publisher": "Limapagi",
+          "url": "https://www.accuweather.com/en/severe-weather/tornado-sweeps-charlotte-area-as-storm-snaps-trees-cuts-power-in-north-carolina/1973034",
+          "title": "Tornado sweeps Charlotte area as storm snaps trees, cuts power in North Carolina",
+          "publisher": "AccuWeather",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGGTe-cpsu8kp2G6Yrck1eLGguivHFFeALooOtNdJC6Y842J1Tire8WW7PY0w"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcdIkNIOV6O9Q5Pu3Jx87DttW13UvaP2RoSSlCn_vEXerd278Wc4ZA8ToIEDc"
         }
       ]
     },
     {
-      "query": "st louis weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T09:10:00Z",
+      "query": "israel protests netanyahu",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T10:00:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/middle-east/netanyahu-says-weve-only-just-begun-after-protest-ends-violence-2026-12-13/",
+        "https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot",
+        "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWx27MaSPLeC48Ihv1eMmSmBhvhG-m0vwWsycHfJJreYbbmR_XiiAbfcGMoKI",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/netanyahu-says-weve-only-just-begun-after-protest-ends-violence-2026-12-13/",
+          "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWx27MaSPLeC48Ihv1eMmSmBhvhG-m0vwWsycHfJJreYbbmR_XiiAbfcGMoKI"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot",
+          "title": "Trump to meet Israel's Prime Minister Gadi Eisenkot",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+          "title": "A Chance for a U.S.-Israel Reset",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeOASbqX5XdF1lYA1BBen52zCLSEwWf6ewisyT0zlJZ2nfJSPhsxqQoOfZdoI"
+        }
+      ]
+    },
+    {
+      "query": "ky3 weather",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T10:00:00Z",
       "related_news_urls": [
         "https://fox2now.com/news/missouri/snowfall-forecast-holds-steady-monday-travel-could-be-tricky/",
-        "https://www.ksdk.com/article/weather/weather-impact/st-louis-begins-pretreating-roads-activates-code-blue-monday-snow/63-565b8a8d-aed0-4926-b0de-efcad4491bf9",
-        "https://www.firstalert4.com/2026/12/14/modot-ask-drivers-use-caution-driving-during-mondays-snowfall/"
+        "https://www.stltoday.com/news/local/weather/article_8b89c136-018e-4fac-aa0b-ec4b7598d407.html",
+        "https://www.ksdk.com/article/weather/weather-impact/st-louis-begins-pretreating-roads-activates-code-blue-monday-snow/63-565b8a8d-aed0-4926-b0de-efcad4491bf9"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ewwb-VRRwygrWLk_4tlJiMZJN8F9u5lKmlIQGPfhknnWwaCvlqPFgJnqhzA",
       "image_credit": "FOX 2",
@@ -306,53 +298,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ewwb-VRRwygrWLk_4tlJiMZJN8F9u5lKmlIQGPfhknnWwaCvlqPFgJnqhzA"
         },
         {
+          "url": "https://www.stltoday.com/news/local/weather/article_8b89c136-018e-4fac-aa0b-ec4b7598d407.html",
+          "title": "How much snow will fall during the Monday morning commute in St. Louis?",
+          "publisher": "STLtoday.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV40woIpPrjhpsTjhbMsS4sJFTZI3xU3BDZuXfdjLGuvjcfgw4KIK5UQyTexI"
+        },
+        {
           "url": "https://www.ksdk.com/article/weather/weather-impact/st-louis-begins-pretreating-roads-activates-code-blue-monday-snow/63-565b8a8d-aed0-4926-b0de-efcad4491bf9",
           "title": "St. Louis begins pretreating roads, activates Code Blue ahead of Monday snow",
           "publisher": "KSDK",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAi55nXnEkZ_EURMQupz9jvE4cOjVDxkwgUKi3g0AYr0W4TcykGz03hy7ggSo"
-        },
-        {
-          "url": "https://www.firstalert4.com/2026/12/14/modot-ask-drivers-use-caution-driving-during-mondays-snowfall/",
-          "title": "MODOT asks drivers to use caution while driving during Monday’s snowfall",
-          "publisher": "KMOV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqsKgi97urE9xJQ1eoNB451xmzgaL5urY2fCHXaTkdbRQvRG1kb6fGvvDzwQ4"
         }
       ]
     },
     {
-      "query": "new york weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T09:00:00Z",
+      "query": "new york public transport",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T10:00:00Z",
       "related_news_urls": [
-        "https://abc7ny.com/live-updates/heavy-rain-strong-wind-gusts-could-slam-nyc-area-monday-updates/20158006/",
-        "https://www.nbcnewyork.com/weather/another-monday-mess-brace-for-up-to-2-inches-of-rain-55-mph-gusts/6584441/",
-        "https://www.nbcphiladelphia.com/news/local/heavy-rain-localized-flooding-monday/4512050/"
+        "https://www.nytimes.com/2026/12/10/nyregion/subway-service-conductors-nyc.html",
+        "https://gothamist.com/news/we-hardly-knew-z-mta-announces-big-changes-to-j-train-service",
+        "https://abc7ny.com/story/nyc-subway-changes-mta-remove-conductors-trains/20144125/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxOF12K1LmEKNkdTWz4d2BMikUdfdKShgPxUSyb41gkOz8t9-fdfMgT7jnFi8",
-      "image_credit": "ABC7 New York",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBFahOH0thu-Hhnpge8CvG1bCenP7yFiEkSlELzzynwI7HWHDcP648RvxUID0",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://abc7ny.com/live-updates/heavy-rain-strong-wind-gusts-could-slam-nyc-area-monday-updates/20158006/",
-          "title": "Heavy rain, 40 mph wind gusts could slam NYC area Monday | Live updates",
+          "url": "https://www.nytimes.com/2026/12/10/nyregion/subway-service-conductors-nyc.html",
+          "title": "M.T.A. to Add Trips, Some Without a Conductor, in Rare Service Changes",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBFahOH0thu-Hhnpge8CvG1bCenP7yFiEkSlELzzynwI7HWHDcP648RvxUID0"
+        },
+        {
+          "url": "https://gothamist.com/news/we-hardly-knew-z-mta-announces-big-changes-to-j-train-service",
+          "title": "We hardly knew Z: MTA announces big changes to J train service",
+          "publisher": "Gothamist",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg8_Oo0oitna787_cFw_eFGZJ4SBhlwWnHkUW-aJuYsYgRb9e6xGvaFhxL6io"
+        },
+        {
+          "url": "https://abc7ny.com/story/nyc-subway-changes-mta-remove-conductors-trains/20144125/",
+          "title": "MTA to remove conductors from some subway trains; boost service on several lines",
           "publisher": "ABC7 New York",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxOF12K1LmEKNkdTWz4d2BMikUdfdKShgPxUSyb41gkOz8t9-fdfMgT7jnFi8"
-        },
-        {
-          "url": "https://www.nbcnewyork.com/weather/another-monday-mess-brace-for-up-to-2-inches-of-rain-55-mph-gusts/6584441/",
-          "title": "Another Monday mess: Brace for up to 2 inches of rain, 55 mph gusts",
-          "publisher": "NBC New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjXxUrF-82eG5uluadV-e9CAauEwd4VDO9hKCgNLcsS8_uTR7Q6VnTNCEMX5c"
-        },
-        {
-          "url": "https://www.nbcphiladelphia.com/news/local/heavy-rain-localized-flooding-monday/4512050/",
-          "title": "Heavy rain, localized flooding Monday",
-          "publisher": "NBC10 Philadelphia",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlHEk4C-3DQC96H8FXYAMX-EpivJ2YxtX0g3XxBtH4I-9zcWZL8fYxB9JT4ZI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5G2olY1RZTWU1xdqLqmVnbJZYlZhc5685GXLbSaMOxGJlAy0txcHXovlvKu4"
         }
       ]
     }
