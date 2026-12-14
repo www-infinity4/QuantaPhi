@@ -1546,7 +1546,7 @@ if(nativeOverlay){
  composer.prepend(status);
  // Reserve feedback space only for actionable feedback, never idle greetings.
  const updateFeedback=()=>{
-  status.hidden=/^(?:$|Fresh chat ready|Microphone off|Bubbles website assistant · native microphone)/i.test(status.textContent.trim());
+  status.hidden=/^(?:$|Reply ready\.$|Bubbles · response received$|Fresh chat ready|Microphone off|Bubbles website assistant · native microphone)/i.test(status.textContent.trim());
  };
  new MutationObserver(updateFeedback).observe(status,{childList:true,subtree:true,characterData:true});
  updateFeedback();
@@ -2696,6 +2696,9 @@ window.addEventListener('bubbles:ai-consult',event=>{
 function readinessGreeting(text){
  return /^(?:(?:hey|hi|hello)[ ,!]+)?(?:bubbles[ ,:!]+)?(?:are you ready|you ready)(?: to go)?(?:[, ]+bubbles)?[.!?]*$/i.test(text.trim().replace(/\s+/g,' '));
 }
+function simpleGreeting(text){
+ return /^(?:(?:hi|hello|hey|good (?:morning|afternoon|evening))(?:[ ,!]+bubbles)?|bubbles[ ,!]+(?:hi|hello|hey))[.!?]*$/i.test(text.trim().replace(/\s+/g,' '));
+}
 async function readinessReply(){
  if(embedded)return 'I’m ready to chat here. Owner tools are unavailable in this embedded view.';
  try{
@@ -2725,13 +2728,14 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  let failedTurn=false;
  try{
  if(spoken&&await consumeOwnerCodeFromChat(spoken,fromVoice))return;
- if(!pendingImage&&!pendingImages.length&&readinessGreeting(spoken)){
+ if(!pendingImage&&!pendingImages.length&&(readinessGreeting(spoken)||simpleGreeting(spoken))){
   clearSentComposer();
+  if(nativeOverlay)status.textContent='';
   const thread=activeThread;
-  const reply=await readinessReply();
+  const reply=simpleGreeting(spoken)?'Hi! What are we working on?':await readinessReply();
   if(thread!==activeThread){nativeSpeechPending=false;return;}
   display(spoken,'you');display(reply,'ai');
-  messages.push({role:'user',text:spoken},{role:'assistant',text:reply});persistChat();
+  messages.push({role:'user',text:spoken},{role:'assistant',text:reply});messages=messages.slice(-400);persistChat();
   if(nativeOverlay&&nativeSpeechPending)nativeSpeechReply=reply;
   else if(config.voice&&!nativeOverlay)speakText(reply);
   nativeSpeechPending=false;return;
@@ -3923,7 +3927,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   failedTurn=true;
   const message=workEvidence||(cardoneResearch?cardoneSourceFallback(request):'I could not complete the response: '+String(error?.message||error).slice(0,150));
   display(message,'ai');messages.push({role:'assistant',text:message,failed:true});messages=messages.slice(-400);persistChat();
-  status.textContent=message;
+  status.textContent=nativeOverlay?'':message;
   if(nativeOverlay&&nativeSpeechPending){nativeSpeechReply=message;nativeSpeechPending=false}
   else if(fromVoice&&config.voice&&!nativeOverlay)speakText(message);
  }
@@ -3942,7 +3946,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   const message='Bubbles could not finish the chat turn. The requested action has not been confirmed. Check verified tool receipts before retrying.';
   try{
    display(message,'ai');messages.push({role:'assistant',text:message,failed:true});messages=messages.slice(-400);persistChat();
-   status.textContent=message;
+   status.textContent=nativeOverlay?'':message;
    if(nativeOverlay&&nativeSpeechPending){nativeSpeechReply=message;nativeSpeechPending=false;}
    else if(fromVoice&&config.voice&&!nativeOverlay)speakText(message);
   }catch{ /* Always release the send lock even when a view or storage fails. */ }

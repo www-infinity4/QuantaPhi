@@ -28,7 +28,9 @@ test('Android chat: reachable conversation and compact composer, visible pairing
     if(code==='f'.repeat(64))return route.fulfill({status:503,json:{ok:false}});
     return route.fulfill({json:{ok:true,token:'rd_'+'b'.repeat(64)}});
    }
-   if(url.includes('/v1/assist')){aiCalls++;return route.fulfill({json:{ok:true,output:'Received your link.'}});}
+   if(url.includes('/v1/assist')){aiCalls++;
+    if(aiCalls===2)return route.fulfill({status:429,json:{ok:false,error:'ai_rate_limited',output:'Model temporarily limited. Try again later.'}});
+    return route.fulfill({json:{ok:true,output:'Received your link.'}});}
    return route.fulfill({json:{ok:true,messages:[],capabilities:[],active:'android'}});
   });
   await page.addInitScript(()=>{
@@ -114,6 +116,15 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   assert.equal(await activityLine.isVisible(),false);
   assert.equal(await page.locator('.ba-iteration-bubbles').isVisible(),false);
   await page.setViewportSize({width:320,height:300});
+  await field.fill('Explain why the sky is blue.');await send.click();
+  await page.locator('.ba-message').filter({hasText:'Model temporarily limited'}).waitFor({timeout:5000});
+  assert.equal(await page.locator('.ba-status').isVisible(),false);
+  await field.fill('hi');await send.click();
+  const greeting=page.locator('.ba-assistant').last();
+  await page.waitForFunction(()=>Array.from(document.querySelectorAll('.ba-assistant')).at(-1)?.textContent==='Hi! What are we working on?',null,{timeout:4000});
+  assert.equal(aiCalls,2);
+  await page.waitForFunction(()=>document.querySelector('.ba-assistant:last-of-type')&&Array.from(document.querySelectorAll('.ba-assistant')).at(-1).getBoundingClientRect().bottom<=document.querySelector('.ba-composer').getBoundingClientRect().top+1,null,{timeout:4000});
+  assert.ok((await greeting.boundingBox()).y>=0);
   await page.waitForFunction(()=>document.querySelector('.ba-composer').getBoundingClientRect().bottom<=visualViewport.height+1);
   m=await metrics();assert.ok(m.height>=165,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport+1,JSON.stringify(m));
   assert.equal(await page.locator('.ba-native-welcome').isVisible(),false);
