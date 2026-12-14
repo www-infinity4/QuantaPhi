@@ -3,69 +3,244 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T21:31:28.552442Z",
+  "checked_at": "2026-12-14T22:01:28.318808Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "james comey statute of limitations",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T21:10:00Z",
+      "query": "sabres",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T21:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m",
-        "https://www.si.com/fannation/boxing/jake-paul-places-1-million-bet-on-tyson-fury-vs-anthony-joshua-winner",
-        "https://www.ottumwacourier.com/news/national_news/judge-rules-that-17-year-old-charged-in-brooklyn-subway-killing-should-be-tried-in/article_a1cda73c-d9c1-517e-b70c-16d5317f3f06.html"
+        "https://www.nhl.com/news/buffalo-sabres-ottawa-senators-game-preview-december-14-2026",
+        "https://buffalonews.com/sports/professional/nhl/sabres/article_0c1b7e6d-44c0-49a5-b15a-ae6a65aab1f8.html",
+        "https://sports.yahoo.com/betting/articles/sabres-vs-senators-prediction-pick-141507577.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtMaotPlA-cy8Yx4qivvRHmADOzx_IBgHOuNZmj6BCWA1wPezXLr5UsVbMfFw",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/buffalo-sabres-ottawa-senators-game-preview-december-14-2026",
+          "title": "Sabres at Senators projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://buffalonews.com/sports/professional/nhl/sabres/article_0c1b7e6d-44c0-49a5-b15a-ae6a65aab1f8.html",
+          "title": "Sabres notebook: First-place Ottawa has been rolling in Atlantic Division",
+          "publisher": "Buffalo News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9QYGHo0CGgbFG-pErheTU1e_tCoAhzvClgEWmoMuaybVjfEqnqKZxxgANnL8"
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/sabres-vs-senators-prediction-pick-141507577.html",
+          "title": "Sabres vs Senators Prediction, Pick, NHL Odds for Monday, December 14",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9MALnTxgHL5q0HhxE2sBWjEA6Lzm958Sa1sTuVHs6_Ls5GcSXfY3omxsGI9k"
+        }
+      ]
+    },
+    {
+      "query": "best movies 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T21:40:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+        "https://www.theringer.com/2026/12/10/movies/best-movies-2026-top-10-you-can-see-everything-cameron-winter",
+        "https://www.npr.org/2026/12/11/nx-s1-6070531/justin-chang-best-movies-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEEzCR3MKMNK-6tEtir7aszVbGM6jnt5Qj-l3Hd6j9E5L4gUli0hSdm_XYRpM",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+          "title": "The 50 best films of 2026 in the UK: 50-5",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEEzCR3MKMNK-6tEtir7aszVbGM6jnt5Qj-l3Hd6j9E5L4gUli0hSdm_XYRpM"
+        },
+        {
+          "url": "https://www.theringer.com/2026/12/10/movies/best-movies-2026-top-10-you-can-see-everything-cameron-winter",
+          "title": "The Best Movies of 2026",
+          "publisher": "The Ringer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm_aRPsStKhLvblPcGL82MS-e1YcnR8bd1BpBx9_MR3toKND8T_IWnMyv1IHA"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6070531/justin-chang-best-movies-2026",
+          "title": "In a disappointing year for Hollywood, international films are the best of 2026",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKs0gOaz8wXw0ZRDKuv507TA_nMfnZlyjhQs_dqjxVxAc2g97nTyvlL-K72JI"
+        }
+      ]
+    },
+    {
+      "query": "will hammond",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T21:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50783138/texas-tech-qb-hammond-enter-transfer-portal-agent-says",
+        "https://redraiderswire.usatoday.com/story/sports/college/red-raiders/football/2026/12/14/texas-tech-football-transfer-portal-will-hammond-enter/93236187007/",
+        "https://theeagle.com/sports/college/article_76d95203-bbb2-553f-aaf5-5c9a5e969896.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVvm0opdatuyaoWh0ehKbFolf0NFyu6f-TI3bEPWNd13k_3I5wDmWvq_slT5M",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m",
-          "title": "Fury vs. Joshua: Jake Paul bets $1 million on AJ -- and wins!",
+          "url": "https://www.espn.com/college-football/story/_/id/50783138/texas-tech-qb-hammond-enter-transfer-portal-agent-says",
+          "title": "Texas Tech QB Hammond to enter transfer portal, agent says",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtMaotPlA-cy8Yx4qivvRHmADOzx_IBgHOuNZmj6BCWA1wPezXLr5UsVbMfFw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVvm0opdatuyaoWh0ehKbFolf0NFyu6f-TI3bEPWNd13k_3I5wDmWvq_slT5M"
         },
         {
-          "url": "https://www.si.com/fannation/boxing/jake-paul-places-1-million-bet-on-tyson-fury-vs-anthony-joshua-winner",
-          "title": "Jake Paul Places $1 Million Bet on Tyson Fury vs Anthony Joshua Winner",
-          "publisher": "Sports Illustrated",
+          "url": "https://redraiderswire.usatoday.com/story/sports/college/red-raiders/football/2026/12/14/texas-tech-football-transfer-portal-will-hammond-enter/93236187007/",
+          "title": "Texas Tech quarterback to enter transfer portal",
+          "publisher": "Red Raiders Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3cWN2eekjD7Ihc3-kkVx8XQa0MsirRftlApOqB53Yr9XGWt__-idFNBdnpo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlfUvt5k7-07RwIcRj33CjRAf0yqUuhhU2d8RDyE_zekCXNx2Pftidzp8u9S4"
         },
         {
-          "url": "https://www.ottumwacourier.com/news/national_news/judge-rules-that-17-year-old-charged-in-brooklyn-subway-killing-should-be-tried-in/article_a1cda73c-d9c1-517e-b70c-16d5317f3f06.html",
-          "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
-          "publisher": "Ottumwa Courier",
+          "url": "https://theeagle.com/sports/college/article_76d95203-bbb2-553f-aaf5-5c9a5e969896.html",
+          "title": "Texas Tech quarterback to enter transfer portal",
+          "publisher": "Bryan College Station Eagle",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmmXpBTF8VOcGQPRMnW43mN5JguE9gFKXHKZnwNwx6z-fd5-IQPhA1e_smesM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcfPa6VyrkF49ofQ-5BgS840x6ab3WR2h1TOyeTGN0Wh0rsN6_iBlClASVmIE"
+        }
+      ]
+    },
+    {
+      "query": "airbnb",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T21:30:00Z",
+      "related_news_urls": [
+        "https://www.telegraph.co.uk/news/2026/12/14/council-orders-hobbit-themed-airbnb-close-pollution-risk/",
+        "https://www.yahoo.com/news/articles/hobbit-themed-airbnb-may-close-192210673.html",
+        "https://www.thesun.co.uk/money/41389665/hobbit-airbnb-faces-demolition-eco-loo-row/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTstMZ3eRu9vRp8lsJsCj_3uHO_Jj1_sWqIWSyuVK7_cjjHB0XyFI46vT8RQuc",
+      "image_credit": "The Telegraph",
+      "news": [
+        {
+          "url": "https://www.telegraph.co.uk/news/2026/12/14/council-orders-hobbit-themed-airbnb-close-pollution-risk/",
+          "title": "Hobbit-themed Airbnb ordered to close over eco lavatory",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTstMZ3eRu9vRp8lsJsCj_3uHO_Jj1_sWqIWSyuVK7_cjjHB0XyFI46vT8RQuc"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/hobbit-themed-airbnb-may-close-192210673.html",
+          "title": "Hobbit-themed Airbnb may close over fears eco-toilet could pollute river",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyGkIMleWeXWYvdgGLkrRhcT0tXbYXia7h6Tuh9yfCLGrqBu0IvMD9ujwbN48"
+        },
+        {
+          "url": "https://www.thesun.co.uk/money/41389665/hobbit-airbnb-faces-demolition-eco-loo-row/",
+          "title": "The Hobbit-themed £120-a-night Airbnb faces being demolished in planning row over eco-loo 'polluting the Shire'",
+          "publisher": "The Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYljmoJV5PFQAL8mvYr7wpvgKp6Y84n2Hz-qKPAGPbWQLpS9O3E0wcDKCHq4U"
+        }
+      ]
+    },
+    {
+      "query": "doge mass layoffs halt settlement",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T21:20:00Z",
+      "related_news_urls": [
+        "https://thehill.com/regulation/court-battles/6279652-trump-federal-worker-reduction-force-settlement/",
+        "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
+        "https://www.washingtonsun.com/legal/trump-agrees-cancel-layoffs"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwMgDmaa41w3V2fmgjibxWDFE1CXknFITcTCO_YBk8VFUjX0LDPWLZ0XQ6Ey0",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/regulation/court-battles/6279652-trump-federal-worker-reduction-force-settlement/",
+          "title": "Trump administration settles after federal workers challenged mass layoffs",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwMgDmaa41w3V2fmgjibxWDFE1CXknFITcTCO_YBk8VFUjX0LDPWLZ0XQ6Ey0"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
+          "title": "Trump administration and federal worker unions reach settlement over DOGE cuts",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLcb3LhcQfgcH4OIqETqz4Rnd8FBS4xq9IS-1N9zRtRp3_21ykhOVHgsTodNY"
+        },
+        {
+          "url": "https://www.washingtonsun.com/legal/trump-agrees-cancel-layoffs",
+          "title": "Trump Administration Agrees to Cancel Its Plans for Mass Layoffs at Agencies",
+          "publisher": "NOTUS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLaV8EyOjV6ChazyLw3qQPB-Umc6wSPDPuhErqiKt-2YbjUCAx3PnzKVXgyAU"
+        }
+      ]
+    },
+    {
+      "query": "arsh dhanota leave eagles",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T21:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
+        "https://www.inquirer.com/eagles/arsh-dhanota-team-doctor-leave-absence-jalen-hurts-20261214.html",
+        "https://sports.yahoo.com/nfl/article/eagles-team-doctor-reportedly-goes-on-leave-in-wake-of-investigation-into-jalen-hurts-blood-clots-205812838.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRi6eHqEkao89yHsGKx6qHvkjtS-KYAZM79c3gtrOvnp-Q8B05kwHskA9CKhg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
+          "title": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRi6eHqEkao89yHsGKx6qHvkjtS-KYAZM79c3gtrOvnp-Q8B05kwHskA9CKhg"
+        },
+        {
+          "url": "https://www.inquirer.com/eagles/arsh-dhanota-team-doctor-leave-absence-jalen-hurts-20261214.html",
+          "title": "Eagles chief medical officer Arsh Dhanota has taken leave from the team amid the Jalen Hurts blood clot matter",
+          "publisher": "Inquirer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgKDIA7eab5MhvWTuY15JkRTbGmgiNQn801L3JZ8jj8du5wlBEb1Zihd7YSHY"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/article/eagles-team-doctor-reportedly-goes-on-leave-in-wake-of-investigation-into-jalen-hurts-blood-clots-205812838.html",
+          "title": "Eagles team doctor reportedly goes on leave in wake of investigation into Jalen Hurts' blood clots",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAix3XF8TCWXYbvYi9b8rmNOWG79eDHewVbneUgdM37hKRoL_kSR7DhwHvOOI"
         }
       ]
     },
     {
       "query": "james comey",
-      "approx_searches": "200+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-14T21:10:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-        "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+        "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+        "https://www.cnn.com/2026/12/14/politics/judge-throws-out-doj-charge-against-james-comey",
         "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvWZ5SeTvqXTBF00VEqYHxlwRCZTD0khJma7Em5ZvdndutCbc_8wa5BsUUM-g",
-      "image_credit": "CNBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5YqATTgPuu4cmGRPlm4Ny6KQbIwLEq8FrNZyUFZqf3vrgR8pnvPNzqfYr8nM",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-          "title": "Judge dismisses criminal leak case against James Comey",
-          "publisher": "CNBC",
+          "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+          "title": "Judge Deals Blow to Justice Dept. Effort to Indict Comey Over Classified Leaks",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvWZ5SeTvqXTBF00VEqYHxlwRCZTD0khJma7Em5ZvdndutCbc_8wa5BsUUM-g"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5YqATTgPuu4cmGRPlm4Ny6KQbIwLEq8FrNZyUFZqf3vrgR8pnvPNzqfYr8nM"
         },
         {
-          "url": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
-          "title": "Federal charges accusing James Comey of leaking to media are dismissed",
-          "publisher": "The Washington Post",
+          "url": "https://www.cnn.com/2026/12/14/politics/judge-throws-out-doj-charge-against-james-comey",
+          "title": "Judge throws out charges accusing former FBI director James Comey of leaking sensitive information",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGrerhr1F_docjDfg2kSpFgJIVkkJo3gkyZsk9Cxm5Uzlop7_wgo0GuCDt62c"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPLv0lU_FM5snT30cLS-604LWK5a9iSjSoPeickAe528tGxJRzjD59j7XcjbY"
         },
         {
           "url": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601",
@@ -77,59 +252,87 @@
       ]
     },
     {
-      "query": "oracle earnings",
-      "approx_searches": "10000+",
+      "query": "college basketball top 25",
+      "approx_searches": "5000+",
       "published_at": "2026-12-14T21:00:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-        "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
-        "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423"
+        "https://www.espn.com/mens-college-basketball/story/_/id/50773580/ap-mens-top-25-poll-reaction-week-6",
+        "https://www.forbes.com/sites/timcasey/2026/12/14/brad-underwood-has-illinois-no-1-for-first-time-since-2005/",
+        "https://www.nytimes.com/athletic/7862908/2026/12/14/ap-top-25-college-basketball-rankings-illinois-texas-lsu/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMABJMSZuG8qYCo_8a2xZBsbuKUXPk14pD5NWPID6QTrjLW6z7MWAdMsfSVi4",
-      "image_credit": "CNBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREZ61OzeI5BSgeJUtrI8o99UzO0Uskmo_mCdeAfCaX-PkuyKBbW8TScvNznto",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-          "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
-          "publisher": "CNBC",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50773580/ap-mens-top-25-poll-reaction-week-6",
+          "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 6",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMABJMSZuG8qYCo_8a2xZBsbuKUXPk14pD5NWPID6QTrjLW6z7MWAdMsfSVi4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREZ61OzeI5BSgeJUtrI8o99UzO0Uskmo_mCdeAfCaX-PkuyKBbW8TScvNznto"
         },
         {
-          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
-          "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
-          "publisher": "Oracle - Investor Relations",
+          "url": "https://www.forbes.com/sites/timcasey/2026/12/14/brad-underwood-has-illinois-no-1-for-first-time-since-2005/",
+          "title": "Brad Underwood Has Illinois No. 1 For First Time Since 2005",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8XwnbLKbgt6B427x1WFoXxbZC5dZWnLFt27E3xqg7Ek6fQAk1TLYqw1cDhf8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnKcbZB4z0Ot9ZKwWyqG9KQGJ9huu1SKbswSJtvjuXmcarU_QzfC-m2ttIzTQ"
         },
         {
-          "url": "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423",
-          "title": "Oracle Earnings: What to Watch in Q2 as AI Spending Pressures Cash Flow and Stock Price",
-          "publisher": "Barron's",
+          "url": "https://www.nytimes.com/athletic/7862908/2026/12/14/ap-top-25-college-basketball-rankings-illinois-texas-lsu/",
+          "title": "AP Top 25: Illinois No. 1 for first time since ’05, LSU up to No. 5 in college basketball rankings",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPmngpnVqMij18XaK1J2cENxZI6JslrbRfudAekmClefUKcPCNerUnZJIds-c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRujrgl-KBqDgitwLZPihUjJ7hVEHr2Ir49LYoi-1nk2guBjKAoa1tIxZ7Nqqk"
+        }
+      ]
+    },
+    {
+      "query": "jamie ohara",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T20:50:00Z",
+      "related_news_urls": [
+        "https://www.telegraph.co.uk/football/2026/12/14/hull-players-troll-former-spurs-midfielder-mask-celebration/",
+        "https://www.goal.com/en-us/news/a-red-card-escaped-how-hull-city-star-matt-crooks-avoided-dismissal-after-bizarre-jamie-o-hara-mask-celebration-against-tottenham/blt29bcfe2ce6c1b30f",
+        "https://talksport.com/football/4767585/hull-matt-crooks-tottenham-jamie-ohara-mask/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-em_vhUPMl7VpRe4uWrcFkcqffXF5MEfeL7sODI9H4EDfrYFEGA6O64c_dTw",
+      "image_credit": "The Telegraph",
+      "news": [
+        {
+          "url": "https://www.telegraph.co.uk/football/2026/12/14/hull-players-troll-former-spurs-midfielder-mask-celebration/",
+          "title": "Hull City players troll former Spurs midfielder with mask celebration",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-em_vhUPMl7VpRe4uWrcFkcqffXF5MEfeL7sODI9H4EDfrYFEGA6O64c_dTw"
+        },
+        {
+          "url": "https://www.goal.com/en-us/news/a-red-card-escaped-how-hull-city-star-matt-crooks-avoided-dismissal-after-bizarre-jamie-o-hara-mask-celebration-against-tottenham/blt29bcfe2ce6c1b30f",
+          "title": "A red card escaped! How Hull City star Matt Crooks avoided dismissal after bizarre Jamie O'Hara mask celebration against Tottenham",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm6Jw4NKv_R95oFeg4uHE03CtwKtMm7EmgwCtLqG-I6xuyX9aPRPOUDEZa_VU"
+        },
+        {
+          "url": "https://talksport.com/football/4767585/hull-matt-crooks-tottenham-jamie-ohara-mask/",
+          "title": "Hull stars booked for brutal trolling of Jamie O'Hara with mask celebrations after goals against Tottenham",
+          "publisher": "talkSPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSs0OdTk3kVnoTTGwFn88Ae-gnPN2flQgAlaRlG6SuRX8APXblrqd6cjkY9TVI"
         }
       ]
     },
     {
       "query": "is tuten playing today",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T20:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
         "https://www.jaguars.com/news/o-zone-biggie-at-the-bank-x4469",
+        "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
         "https://www.wtae.com/article/steelers-jaguars-parker-washington/74696005"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSALNuutOyO0fGuoziCED_t29OOmn1ZWW5C9qubcqCxybRpSNOcqVZhaVUkQtw",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZgksfQFGLFDCtTJHUYZztFWsDHQBcEP6Ip2IbGi1b9Rz_rknI136nNfLcglQ",
+      "image_credit": "Jacksonville Jaguars",
       "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-          "title": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSALNuutOyO0fGuoziCED_t29OOmn1ZWW5C9qubcqCxybRpSNOcqVZhaVUkQtw"
-        },
         {
           "url": "https://www.jaguars.com/news/o-zone-biggie-at-the-bank-x4469",
           "title": "O-Zone: Biggie at the 'Bank",
@@ -138,221 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZgksfQFGLFDCtTJHUYZztFWsDHQBcEP6Ip2IbGi1b9Rz_rknI136nNfLcglQ"
         },
         {
+          "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+          "title": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSALNuutOyO0fGuoziCED_t29OOmn1ZWW5C9qubcqCxybRpSNOcqVZhaVUkQtw"
+        },
+        {
           "url": "https://www.wtae.com/article/steelers-jaguars-parker-washington/74696005",
           "title": "Jaguars' leading receiver ruled out vs. Steelers on Monday Night Football",
           "publisher": "WTAE",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfY_pIQ3SX1oHYz5lU_4FL1PKPkO4K2rGhKxFe15UMZRagqRd3S2k178_xNb4"
-        }
-      ]
-    },
-    {
-      "query": "beyoncé",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T20:30:00Z",
-      "related_news_urls": [
-        "https://www.billboard.com/music/pop/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
-        "https://www.usatoday.com/story/entertainment/music/2026/12/14/slayyyter-beyonce-comparisons-snl-crank/93231565007/",
-        "https://www.byrdie.com/slayyyter-snl-hair-breakdown-12377865"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHj6DOCEJP6W32yyoFDgWTODxJoxcBD0PNXst-t-ump_fwOSp0xuFaCcVyDmw",
-      "image_credit": "Billboard",
-      "news": [
-        {
-          "url": "https://www.billboard.com/music/pop/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
-          "title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHj6DOCEJP6W32yyoFDgWTODxJoxcBD0PNXst-t-ump_fwOSp0xuFaCcVyDmw"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/14/slayyyter-beyonce-comparisons-snl-crank/93231565007/",
-          "title": "Slayyyter sparks debate over Beyoncé comparisons",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD7mkeFBLqHxX5XbZh11OpKrHR4xxtWJUOGAUgOVXuhi-OrzcJzvIVMmhRoQw"
-        },
-        {
-          "url": "https://www.byrdie.com/slayyyter-snl-hair-breakdown-12377865",
-          "title": "Per Usual, Slayyyter’s ‘SNL’ Curls Told “A Larger Story” About Her ‘Worst Girl in America’ Era",
-          "publisher": "Byrdie",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWtvCeWxK7jgZ2fNuElHr2_3ySjtOYcWy8FP-kSFRg6KxTc2_h6xcWXS2wAYs"
-        }
-      ]
-    },
-    {
-      "query": "pga tour q-school success story",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T20:30:00Z",
-      "related_news_urls": [
-        "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club",
-        "https://www.golfchannel.com/pga-tour/news/a-closer-look-at-the-five-pga-tour-q-school-grads-for-2027",
-        "https://www.golfdigest.com/story/five-pga-tour-cards-pressure-packed-sunday-beauty-brutality-q-school"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2VFfzaiVMTsufjspe1K1ayx_-MqXi_RBmOGoLBuPTP0JF6p9-GkFWoQlpZas",
-      "image_credit": "PGA Tour",
-      "news": [
-        {
-          "url": "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club",
-          "title": "Meet the five: See who earned 2027 Tour cards at PGA Tour Q-School presented by Korn Ferry",
-          "publisher": "PGA Tour",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2VFfzaiVMTsufjspe1K1ayx_-MqXi_RBmOGoLBuPTP0JF6p9-GkFWoQlpZas"
-        },
-        {
-          "url": "https://www.golfchannel.com/pga-tour/news/a-closer-look-at-the-five-pga-tour-q-school-grads-for-2027",
-          "title": "A closer look at the five PGA Tour Q-School grads for 2027",
-          "publisher": "Golf Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR24XEwYL27Uttr6PaSh9ecrXMmfVKWciaO1P6GzOu_s4MsHzXCSEPizjHShaY"
-        },
-        {
-          "url": "https://www.golfdigest.com/story/five-pga-tour-cards-pressure-packed-sunday-beauty-brutality-q-school",
-          "title": "Five PGA Tour cards, one pressure-packed Sunday: The beauty and brutality of Q School",
-          "publisher": "Golf Digest",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9lnxYdjtL_O0ZHAwars5NzKGGereBPwDSNsoRi3zY3m1Wz0Jv5Ec7KLU4nyo"
-        }
-      ]
-    },
-    {
-      "query": "kate middleton christmas appearance compliment",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T20:10:00Z",
-      "related_news_urls": [
-        "https://people.com/kate-middleton-reacts-told-looking-beautiful-christmas-service-12378399",
-        "https://minutemirror.com.pk/princess-kate-wins-hearts-with-warm-response-to-singers-compliment-674098/",
-        "https://www.geo.tv/latest/695061-beautiful-princess-kate-reacts-to-surprise-compliment"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3m9VPjw7ZVQ3pwn4m5knp2cq2BUl7zf_45jrZ_E1dlXu6xit8dzPp5emS1uA",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/kate-middleton-reacts-told-looking-beautiful-christmas-service-12378399",
-          "title": "Watch Kate Middleton’s Response When Told She’s ‘Looking Beautiful’ at Christmas Service",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3m9VPjw7ZVQ3pwn4m5knp2cq2BUl7zf_45jrZ_E1dlXu6xit8dzPp5emS1uA"
-        },
-        {
-          "url": "https://minutemirror.com.pk/princess-kate-wins-hearts-with-warm-response-to-singers-compliment-674098/",
-          "title": "Princess Kate wins hearts with warm response to singer’s compliment",
-          "publisher": "Minute Mirror",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUuYGC0S_nGdcbtyGY5jzEtCTXdDudQjRrQyYP66Bb6QdOsn5nFTTcJtJsA0c"
-        },
-        {
-          "url": "https://www.geo.tv/latest/695061-beautiful-princess-kate-reacts-to-surprise-compliment",
-          "title": "'Beautiful' Princess Kate reacts to surprise compliment",
-          "publisher": "Geo News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7pzY4KNNU6GaZg-7mIuIH6WFWDzdChN7gGRrBfN3_HgcH0BzS3kW28f-MFSI"
-        }
-      ]
-    },
-    {
-      "query": "payroll",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T20:10:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/",
-        "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-        "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQkG8OqVwe1IHj2piKNlgAq3Ec8SDR2pkelS466evmxVpBUq2tdSyQ5Mo8ts",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/",
-          "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQkG8OqVwe1IHj2piKNlgAq3Ec8SDR2pkelS466evmxVpBUq2tdSyQ5Mo8ts"
-        },
-        {
-          "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-          "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-          "publisher": "SecurityWeek",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPtY2WxHdCXvPnGon6rdFQp2j_35dBuBcn_oHFgsBEsNtfO7KxgUbyHf_52go"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
-          "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtfees22ttN03h6VULnEZ5OfpP-NWJLnIu0c3Uwk1BUWu68quodgF9MAa12ZU"
-        }
-      ]
-    },
-    {
-      "query": "juventus",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T19:50:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/live-juve-monza-risultato-e-gol-in-diretta-serie-a.shtml",
-        "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
-        "https://www.tuttosport.com/foto/calcio/serie-a/juventus/2026/12/14-153233529/formazioni_ufficiali_juve-monza_le_scelte_di_spalletti_e_juric"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSmiQAeNWBLB0e9r6bdrM-XpIHAFsGXX2Z7_o8ijNtAOyZWyWS5PV0krac0m0",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/live-juve-monza-risultato-e-gol-in-diretta-serie-a.shtml",
-          "title": "LIVE Juve-Monza, le ufficiali: Spalletti con Woltemade, Juric si affida a Varela",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSmiQAeNWBLB0e9r6bdrM-XpIHAFsGXX2Z7_o8ijNtAOyZWyWS5PV0krac0m0"
-        },
-        {
-          "url": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
-          "title": "Juventus - Monza (0-0) Serie A 2026",
-          "publisher": "la Repubblica",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQafk-APz5AH4Pl0UqkDs7gSvpS5UOOsz-mMzB7uF9qGdW3W1s2IWVijiu15vo"
-        },
-        {
-          "url": "https://www.tuttosport.com/foto/calcio/serie-a/juventus/2026/12/14-153233529/formazioni_ufficiali_juve-monza_le_scelte_di_spalletti_e_juric",
-          "title": "Formazioni ufficiali Juve-Monza: le scelte di Spalletti e Juric",
-          "publisher": "Tuttosport",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcL4jh_7X1xdFdJL7b7-SD4fbaYPPqTn92iWUQhrnuuwxtqQsLnc_h6Z3mtgc"
-        }
-      ]
-    },
-    {
-      "query": "benfica - braga",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T19:50:00Z",
-      "related_news_urls": [
-        "https://www.abola.pt/futebol/jogo/benfica-sc-braga-11216373/liveblog",
-        "https://www.slbenfica.pt/pt-pt/agora/media-list/videos/2026/12/14/futebol-sl-benfica-sc-braga-golo-schjelderup-23-minutos-14-jornada-liga-betclic",
-        "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYgQmqb2LlUgtRs86ViwaGAkYln2h7UZpJ1Un1Kn5Z1Hx3N5xWbhXVqOCzRd8",
-      "image_credit": "A Bola",
-      "news": [
-        {
-          "url": "https://www.abola.pt/futebol/jogo/benfica-sc-braga-11216373/liveblog",
-          "title": "Benfica-SC Braga: noite de jogo grande no Estádio da Luz",
-          "publisher": "A Bola",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYgQmqb2LlUgtRs86ViwaGAkYln2h7UZpJ1Un1Kn5Z1Hx3N5xWbhXVqOCzRd8"
-        },
-        {
-          "url": "https://www.slbenfica.pt/pt-pt/agora/media-list/videos/2026/12/14/futebol-sl-benfica-sc-braga-golo-schjelderup-23-minutos-14-jornada-liga-betclic",
-          "title": "SL Benfica-SC Braga: 23' golo de Schjelderup (1-0)",
-          "publisher": "Site Oficial do Sport Lisboa e Benfica",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRuZ9AWoAWxhgv5nD7C_eclAd5xCjZZTJ_esONo4EsN7dKWsLmzsSWmUlWM18"
-        },
-        {
-          "url": "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908",
-          "title": "Marco Silva critica arbitragem antes do duelo com o SC Braga: “Erro claro”",
-          "publisher": "SIC Notícias",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr9WzYehYz4qsd1pBnirRJLHjGF8VM4Qj92849GRm0xeOzolfmBiBsEwGfz_Q"
         }
       ]
     }
