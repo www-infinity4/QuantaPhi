@@ -3,27 +3,167 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T20:01:27.931440Z",
+  "checked_at": "2026-12-14T20:31:49.820858Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "benfica vs braga",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T19:40:00Z",
+      "query": "kate middleton christmas appearance compliment",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T20:10:00Z",
       "related_news_urls": [
-        "https://www.vavel.com/en-us/soccer/2026/12/14/1283593-benfica-vs-braga-live-score-primeira-liga.html",
-        "https://www.tufutbolero.com/en/news/vangelis-pavlidis-aims-to-break-benfica-s-braga-jinx-3f4deb",
-        "https://www.football.com/gh/news/174236"
+        "https://people.com/kate-middleton-reacts-told-looking-beautiful-christmas-service-12378399",
+        "https://minutemirror.com.pk/princess-kate-wins-hearts-with-warm-response-to-singers-compliment-674098/",
+        "https://www.geo.tv/latest/695061-beautiful-princess-kate-reacts-to-surprise-compliment"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROMUbtC--u2mxetV5Z-LPTcACp9VpJyNx4p_eQoOqU7CUwLcFv3DfiREvTNGE",
-      "image_credit": "VAVEL.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3m9VPjw7ZVQ3pwn4m5knp2cq2BUl7zf_45jrZ_E1dlXu6xit8dzPp5emS1uA",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.vavel.com/en-us/soccer/2026/12/14/1283593-benfica-vs-braga-live-score-primeira-liga.html",
-          "title": "Benfica vs Braga LIVE, Latest Score, Goals and Primeira Liga Updates",
-          "publisher": "VAVEL.com",
+          "url": "https://people.com/kate-middleton-reacts-told-looking-beautiful-christmas-service-12378399",
+          "title": "Watch Kate Middleton’s Response When Told She’s ‘Looking Beautiful’ at Christmas Service",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROMUbtC--u2mxetV5Z-LPTcACp9VpJyNx4p_eQoOqU7CUwLcFv3DfiREvTNGE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3m9VPjw7ZVQ3pwn4m5knp2cq2BUl7zf_45jrZ_E1dlXu6xit8dzPp5emS1uA"
+        },
+        {
+          "url": "https://minutemirror.com.pk/princess-kate-wins-hearts-with-warm-response-to-singers-compliment-674098/",
+          "title": "Princess Kate wins hearts with warm response to singer’s compliment",
+          "publisher": "Minute Mirror",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUuYGC0S_nGdcbtyGY5jzEtCTXdDudQjRrQyYP66Bb6QdOsn5nFTTcJtJsA0c"
+        },
+        {
+          "url": "https://www.geo.tv/latest/695061-beautiful-princess-kate-reacts-to-surprise-compliment",
+          "title": "'Beautiful' Princess Kate reacts to surprise compliment",
+          "publisher": "Geo News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7pzY4KNNU6GaZg-7mIuIH6WFWDzdChN7gGRrBfN3_HgcH0BzS3kW28f-MFSI"
+        }
+      ]
+    },
+    {
+      "query": "juventus",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T19:50:00Z",
+      "related_news_urls": [
+        "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
+        "https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/live-juve-monza-risultato-e-gol-in-diretta-serie-a.shtml",
+        "https://www.tuttosport.com/foto/calcio/serie-a/juventus/2026/12/14-153233529/formazioni_ufficiali_juve-monza_le_scelte_di_spalletti_e_juric"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmQU0f3O-BTbo_w5Ppkyza56D6B3kmYC6i7mfUD6YmaT0doomYY6X6s6plpss",
+      "image_credit": "la Repubblica",
+      "news": [
+        {
+          "url": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
+          "title": "Juventus - Monza (0-0) Serie A 2026",
+          "publisher": "la Repubblica",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmQU0f3O-BTbo_w5Ppkyza56D6B3kmYC6i7mfUD6YmaT0doomYY6X6s6plpss"
+        },
+        {
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/live-juve-monza-risultato-e-gol-in-diretta-serie-a.shtml",
+          "title": "LIVE Juve-Monza, le ufficiali: Spalletti con Woltemade, Juric si affida a Varela",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSmiQAeNWBLB0e9r6bdrM-XpIHAFsGXX2Z7_o8ijNtAOyZWyWS5PV0krac0m0"
+        },
+        {
+          "url": "https://www.tuttosport.com/foto/calcio/serie-a/juventus/2026/12/14-153233529/formazioni_ufficiali_juve-monza_le_scelte_di_spalletti_e_juric",
+          "title": "Formazioni ufficiali Juve-Monza: le scelte di Spalletti e Juric",
+          "publisher": "Tuttosport",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcL4jh_7X1xdFdJL7b7-SD4fbaYPPqTn92iWUQhrnuuwxtqQsLnc_h6Z3mtgc"
+        }
+      ]
+    },
+    {
+      "query": "benfica - braga",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T19:50:00Z",
+      "related_news_urls": [
+        "https://www.abola.pt/futebol/jogo/benfica-sc-braga-11216373/liveblog",
+        "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-benfica-sp-braga-na-cm-radio",
+        "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6RD4c9VXhN7XpvOmxTRDoDWhzyjBARu3uxBJ5lG3i4D3lXfJuBBXUcGPhg",
+      "image_credit": "A Bola",
+      "news": [
+        {
+          "url": "https://www.abola.pt/futebol/jogo/benfica-sc-braga-11216373/liveblog",
+          "title": "Benfica-SC Braga: noite de jogo grande no Estádio da Luz",
+          "publisher": "A Bola",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6RD4c9VXhN7XpvOmxTRDoDWhzyjBARu3uxBJ5lG3i4D3lXfJuBBXUcGPhg"
+        },
+        {
+          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-benfica-sp-braga-na-cm-radio",
+          "title": "Ouça o relato do Benfica-Sp. Braga na CM Rádio",
+          "publisher": "Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGW_7gSPNkzZ1uYZ-f308PRvUJwd3Sp5CEI6ITbTfK-KXEfBQUFtW6gGWIPBQ"
+        },
+        {
+          "url": "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908",
+          "title": "Marco Silva critica arbitragem antes do duelo com o SC Braga: “Erro claro”",
+          "publisher": "SIC Notícias",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr9WzYehYz4qsd1pBnirRJLHjGF8VM4Qj92849GRm0xeOzolfmBiBsEwGfz_Q"
+        }
+      ]
+    },
+    {
+      "query": "juventus fc",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T19:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/spalletti-pleasure-see-kenan-yildiz-194100392.html",
+        "https://www.yardbarker.com/soccer/articles/yildiz_back_in_juventus_squad_but_seven_miss_monza_clash/s1_17344_44711151",
+        "https://sports.yahoo.com/soccer/articles/juventus-coach-luciano-spalletti-handed-175600846.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkUxTfBgElqb5ZHv2q7ixRJcr07SxYLNlIwJr1afhr2fHtG9t_aO4gNUmdwaI",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/spalletti-pleasure-see-kenan-yildiz-194100392.html",
+          "title": "Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkUxTfBgElqb5ZHv2q7ixRJcr07SxYLNlIwJr1afhr2fHtG9t_aO4gNUmdwaI"
+        },
+        {
+          "url": "https://www.yardbarker.com/soccer/articles/yildiz_back_in_juventus_squad_but_seven_miss_monza_clash/s1_17344_44711151",
+          "title": "Yildiz back in Juventus squad, but seven miss Monza clash",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQKbn6_VZBW1pO0MZFxF-Wtsd5KNBgn-AkXRJ9m5plpGf0qmYLyd-AtCQ3qww"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/juventus-coach-luciano-spalletti-handed-175600846.html",
+          "title": "Juventus coach Luciano Spalletti handed major boost as Kenan Yildiz set to take part in Monza fixture",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQM9alXsBw8LXGXw_VeL2W9WqE6BwTgVyGMHGQ4zX9HtcG6a5b4mk0cTrhMaKA"
+        }
+      ]
+    },
+    {
+      "query": "benfica vs braga",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T19:40:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
+        "https://www.tufutbolero.com/en/news/vangelis-pavlidis-aims-to-break-benfica-s-braga-jinx-3f4deb",
+        "https://m.dongqiudi.com/en/news/406290"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
+          "title": "Preview: Benfica vs Braga - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA"
         },
         {
           "url": "https://www.tufutbolero.com/en/news/vangelis-pavlidis-aims-to-break-benfica-s-braga-jinx-3f4deb",
@@ -33,11 +173,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj3wA30YIfh50oZaKo0LL_PK_GYla3-VSIiSfqi3FeF8qg7kJvKtVmE3UeWdQ"
         },
         {
-          "url": "https://www.football.com/gh/news/174236",
-          "title": "Benfica vs Braga Preview, Prediction and Betting Tips",
-          "publisher": "Football.com",
+          "url": "https://m.dongqiudi.com/en/news/406290",
+          "title": "Carvalhal: Braga can win at Benfica if every detail is at maximum level",
+          "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk6IPbipAEZaD-TuZaWg_mp24Wfda95HWhlqOY9Em1TDiRBFP0bTXaOE0IRDo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6RnTBzpTwUX7OMkfuBwDuVZzz0Ldg1fgIrS7VmbViG5kyALvhLg9gBP9Vsf4"
         }
       ]
     },
@@ -47,8 +187,8 @@
       "published_at": "2026-12-14T19:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50782146/alabama-ryan-coleman-williams-declares-2027-nfl-draft",
-        "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/14/ryan-coleman-williams-2027-nfl-draft-alabama-wide-receiver/93233845007/",
-        "https://www.al.com/alabamafootball/2026/12/alabama-captain-will-play-in-gasparilla-bowl-vs-cincinnati-report.html"
+        "https://www.al.com/alabamafootball/2026/12/alabama-captain-will-play-in-gasparilla-bowl-vs-cincinnati-report.html",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ryan-coleman-williams-officially-declares-for-2027-nfl-draft"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz8HQ4Hnl80tQL84nQlDQ29D23lCxcVvLnIx8kRqHV0fZaNlqC6zBVwLFvc0Q",
       "image_credit": "ESPN",
@@ -61,18 +201,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz8HQ4Hnl80tQL84nQlDQ29D23lCxcVvLnIx8kRqHV0fZaNlqC6zBVwLFvc0Q"
         },
         {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/14/ryan-coleman-williams-2027-nfl-draft-alabama-wide-receiver/93233845007/",
-          "title": "Alabama WR Ryan Coleman-Williams declares for 2027 NFL Draft after 3 seasons",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOPmfm9NQ2NZRIBp_nltGn8guiNaqV1TPUNSxLw0GLt5xCJX_ZZIg_IUHDYAw"
-        },
-        {
           "url": "https://www.al.com/alabamafootball/2026/12/alabama-captain-will-play-in-gasparilla-bowl-vs-cincinnati-report.html",
           "title": "Alabama captain will play in Gasparilla Bowl vs. Cincinnati: Report",
           "publisher": "AL.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQQFPmK-_0X6tckdUfzFWAMsqIpS4-dzgfJa8LqxV_vFOMOVMHO1Na3fuPwBc"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ryan-coleman-williams-officially-declares-for-2027-nfl-draft",
+          "title": "Ryan Coleman-Williams officially declares for 2027 NFL Draft",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1M5Jd65U9KuDckqge7aL5YF2vdQCpabkRaSXO1MuBppvl1luwJXlwqZlXpYY"
         }
       ]
     },
@@ -113,12 +253,12 @@
     },
     {
       "query": "blake miller",
-      "approx_searches": "2000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-14T19:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-        "https://www.freep.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-update-detroit-lions-out/93233981007/",
-        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-lions-ot-to-miss-several-weeks-with-ailing-knee/93233215007/"
+        "https://www.nytimes.com/athletic/7863680/2026/12/14/lions-blake-miller-offensive-line-injuries-sewell/",
+        "https://www.prideofdetroit.com/detroit-lions-news/185222/detroit-lions-injury-update-bad-news-blake-miller-ot-depth"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84",
       "image_credit": "ESPN",
@@ -131,18 +271,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84"
         },
         {
-          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-update-detroit-lions-out/93233981007/",
-          "title": "Blake Miller injury update: Detroit Lions OT out for six weeks",
-          "publisher": "Detroit Free Press",
+          "url": "https://www.nytimes.com/athletic/7863680/2026/12/14/lions-blake-miller-offensive-line-injuries-sewell/",
+          "title": "With Blake Miller’s knee injury, Lions will be without both starting offensive tackles",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8llG4KJzsaeXr6lhNPRhgKsOvvscnaiz088InJjGIyIJNVaxmnyFmlVxPPVw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPAw9LjgAHFyIDd2aUZKee8yxtqM5IZbOmQCZxLQrYKhqgr25bbFX8Og-ONeo"
         },
         {
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-lions-ot-to-miss-several-weeks-with-ailing-knee/93233215007/",
-          "title": "Blake Miller injury: Lions OT to miss several weeks with ailing knee",
-          "publisher": "The Detroit News",
+          "url": "https://www.prideofdetroit.com/detroit-lions-news/185222/detroit-lions-injury-update-bad-news-blake-miller-ot-depth",
+          "title": "Lions injury update: Bad news on Blake Miller, OT depth",
+          "publisher": "Pride Of Detroit",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwJ0Mrqj2WqDVwg3E4YrgvncOzCATW9TNUu4ko9amJRuyU5kzF9aQUdwhCf5U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW7IJBtO9JdpmTtDOWgkbhwtYfwzcxZMa2_r3FtmY_DH3hnpq2rSZ_dJybo64"
         }
       ]
     },
@@ -152,8 +292,8 @@
       "published_at": "2026-12-14T19:20:00Z",
       "related_news_urls": [
         "https://www.marca.com/futbol/laliga-ea-sports/espanyol-celta/2026/12/14/01_0101_20261214_177_176-directo.html",
-        "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261214/1004263061/dos-novedades-convocatoria-eder-sarabia-enfrentarse-celta.html",
-        "https://as.com/futbol/primera/espanyol-celta-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/"
+        "https://www.atlantico.net/celtismo/claudio-giraldez-lesiones-no-deben-servirnos-excusa_1_20261214-4530168.html",
+        "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261214/1004263061/dos-novedades-convocatoria-eder-sarabia-enfrentarse-celta.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHDK7c6ghK-J0V5aT49tqH0_0tOM6DVnO2v0-4OA5CIftVVbYM7_lajOSrQTg",
       "image_credit": "MARCA",
@@ -166,24 +306,24 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHDK7c6ghK-J0V5aT49tqH0_0tOM6DVnO2v0-4OA5CIftVVbYM7_lajOSrQTg"
         },
         {
+          "url": "https://www.atlantico.net/celtismo/claudio-giraldez-lesiones-no-deben-servirnos-excusa_1_20261214-4530168.html",
+          "title": "Claudio Giráldez: “Las lesiones no deben servirnos de excusa”",
+          "publisher": "Atlántico",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPld3qMbncxZDswQ98nH_okc1Dwj_hN8IXBH1bKKw4CCZZcofIRYr0GrbhYik"
+        },
+        {
           "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261214/1004263061/dos-novedades-convocatoria-eder-sarabia-enfrentarse-celta.html",
           "title": "Dos novedades en la convocatoria de Eder Sarabia para enfrentarse al Celta",
           "publisher": "Mundo Deportivo",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShnOZzQfI-ctH_u2T4DIOvS58IctrWRSx7ZqZWZX3uoBeV9fhpc5BvwrQ4Lpo"
-        },
-        {
-          "url": "https://as.com/futbol/primera/espanyol-celta-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-          "title": "Espanyol - Celta, en directo: LaLiga EA Sports hoy en vivo",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6GK_sd0xOaZnBCTT7HCflh4F5l0U-4N8wly5b9cgIEdqzE9K0f-aobhvlYwA"
         }
       ]
     },
     {
       "query": "espanyol vs celta",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-14T19:20:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
@@ -213,146 +353,6 @@
           "publisher": "懂球帝",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_Em0_eQji6v7jAvzDWSJubxsTRLoHLV3L5VUGWs5PrAPTFAgQdo1-f_mMACs"
-        }
-      ]
-    },
-    {
-      "query": "bud dupree",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T19:20:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25545238-bud-dupree-reportedly-released-chargers-after-win-top-nfl-landing-spots-star-edge",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-to-waive-bud-dupree",
-        "https://heavy.com/sports/nfl/pittsburgh-steelers/former-steelers-pick-released-afc-team-report/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTmr_I9F6znRbgunDGUqJbxCHjtj1cIHO6SAn3d8nHAyedZUQWypib1GWTmAc",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25545238-bud-dupree-reportedly-released-chargers-after-win-top-nfl-landing-spots-star-edge",
-          "title": "Bud Dupree Reportedly Released by Chargers After Win, Top NFL Landing Spots for Star Edge",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTmr_I9F6znRbgunDGUqJbxCHjtj1cIHO6SAn3d8nHAyedZUQWypib1GWTmAc"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-to-waive-bud-dupree",
-          "title": "Chargers to waive Bud Dupree",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGAkMxDxMsFvLjSnp8ckcLgG-enWeMg_TG-VZui7BC2aa7tK-EVM5jE4clGGI"
-        },
-        {
-          "url": "https://heavy.com/sports/nfl/pittsburgh-steelers/former-steelers-pick-released-afc-team-report/",
-          "title": "Former Steelers First-Round Pick Released by Struggling AFC Team: Report",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSIzK_AB2e-CJ-p1RceByVlQsKrilmQeu3i4QVElUmy5Qm6zyrUqmfeiHSm3c"
-        }
-      ]
-    },
-    {
-      "query": "skydive",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T19:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/articles/plane-makes-dramatic-emergency-landing-185811024.html",
-        "https://www.wpbf.com/article/florida-cessna-emergency-landing-sebastian-golf-course/74684379",
-        "https://www.wptv.com/news/treasure-coast/region-indian-river-county/aircraft-makes-emergency-landing-on-sebastian-municipal-golf-course-spd"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqauaNVj6owBmHL1bvyJLYrFVPBiS9uwu6TXB4uGCP1y-CkFOglbskVztdaMQ",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/articles/plane-makes-dramatic-emergency-landing-185811024.html",
-          "title": "Plane Makes Dramatic Emergency Landing on Florida Golf Course",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqauaNVj6owBmHL1bvyJLYrFVPBiS9uwu6TXB4uGCP1y-CkFOglbskVztdaMQ"
-        },
-        {
-          "url": "https://www.wpbf.com/article/florida-cessna-emergency-landing-sebastian-golf-course/74684379",
-          "title": "Skydive Sebastian's Cessna makes emergency landing on golf course",
-          "publisher": "WPBF",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlua6HtgZySMWEYILR9vP0AEmlNdyTJ22vNPGOIKKyEDQNbZizO8zNXzGYMqw"
-        },
-        {
-          "url": "https://www.wptv.com/news/treasure-coast/region-indian-river-county/aircraft-makes-emergency-landing-on-sebastian-municipal-golf-course-spd",
-          "title": "Aircraft makes emergency landing on Sebastian Municipal Golf Course: SPD",
-          "publisher": "WPTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0NUl5a9OJjMohge482HYcHmA654xNS6QQYgcTcI8A9KJZxIAKhKkpIcya0Bo"
-        }
-      ]
-    },
-    {
-      "query": "hull vs spurs",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T19:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet",
-        "https://www.tottenhamhotspur.com/news/1271126/confirmed-line-ups-hull-vs-spurs-premier-league-december-2026",
-        "https://www.skysports.com/football/live-blog/13623676/hull-city-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ibkH3yP7Nptd7zVvH3rJentg25tFt5yMOSdZNCZDpj2WlidXTiPyMlDK6nk",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet",
-          "title": "Hull City vs Tottenham Hotspur: Premier League team news, live text, stats and report",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ibkH3yP7Nptd7zVvH3rJentg25tFt5yMOSdZNCZDpj2WlidXTiPyMlDK6nk"
-        },
-        {
-          "url": "https://www.tottenhamhotspur.com/news/1271126/confirmed-line-ups-hull-vs-spurs-premier-league-december-2026",
-          "title": "Confirmed line-ups | Hull vs Spurs",
-          "publisher": "Tottenham Hotspur",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpche1FTmio_ify2YbvB5BYjEVrxG8XJ-G8GIuEYBp6RvHUMkezQhuFyw3qlU"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13623676/hull-city-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-          "title": "Hull City vs Tottenham LIVE! Premier League match updates, news, score and how to watch and stream",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBp1c_TVdErlL5s6bJilEVH_-nR94sn2ggOYrpsFm2h3SS7Ecu8XytAvEdO_M"
-        }
-      ]
-    },
-    {
-      "query": "sparta prague",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T19:10:00Z",
-      "related_news_urls": [
-        "https://sportsbook.fanduel.com/soccer/czech-1-liga/teplice-v-sparta-prague-36413528",
-        "https://m.dongqiudi.com/en/live/sparta-prague-vs-teplice/50000414-50000420",
-        "https://bsinews.id/en/sparta-prague-teplice-league-standings"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmoNqDF8139oVSYVAtyMWVV-YiKuRo2xWL83avnwkbNOHWPPRT8OoRymoA--M",
-      "image_credit": "FanDuel Sportsbook",
-      "news": [
-        {
-          "url": "https://sportsbook.fanduel.com/soccer/czech-1-liga/teplice-v-sparta-prague-36413528",
-          "title": "Teplice v Sparta Prague Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmoNqDF8139oVSYVAtyMWVV-YiKuRo2xWL83avnwkbNOHWPPRT8OoRymoA--M"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/live/sparta-prague-vs-teplice/50000414-50000420",
-          "title": "Teplice vs Sparta Prague Live Stream – Kick-off Time, Line-ups & Live Score (Czech First League) | All Football",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
-        },
-        {
-          "url": "https://bsinews.id/en/sparta-prague-teplice-league-standings",
-          "title": "Sparta Prague and Teplice Share 28 Points in Czech League",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIjY2VEwxbHVwubF0OZaOR_ibxWm7i9Dfyo3p1yuwxk8UHxz2fmwB08nuxam8"
         }
       ]
     }
