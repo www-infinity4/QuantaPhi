@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T00:57:21.605317Z",
+  "checked_at": "2026-12-14T01:16:00.181375Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "nbc",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T01:00:00Z",
+      "related_news_urls": [
+        "https://timesofsandiego.com/business/2026/12/13/marketink-alex-zapata-named-news-director-for-nbc-7-and-telemundo-20/",
+        "https://rbr.com/zapata-shuffles-south-to-san-diego-for-nbcu-nd-role/",
+        "https://www.mediamoves.com/2026/12/alex-zapata-named-news-director-at-nbc-and-telemundo-san-diego-duopoly.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRluE2XXN2i2NDzR6dotkjy-Ib-RaFCN7JAiY15j1uAH_q0JoeGTIajJw1rt9E",
+      "image_credit": "Times of San Diego",
+      "news": [
+        {
+          "url": "https://timesofsandiego.com/business/2026/12/13/marketink-alex-zapata-named-news-director-for-nbc-7-and-telemundo-20/",
+          "title": "MarketInk: Alex Zapata named news director for NBC 7 and Telemundo 20",
+          "publisher": "Times of San Diego",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRluE2XXN2i2NDzR6dotkjy-Ib-RaFCN7JAiY15j1uAH_q0JoeGTIajJw1rt9E"
+        },
+        {
+          "url": "https://rbr.com/zapata-shuffles-south-to-san-diego-for-nbcu-nd-role/",
+          "title": "Zapata Shuffles South To San Diego For NBCU ND Role",
+          "publisher": "Radio & Television Business Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpRMCOZNW28bQaZvkdKU6_DRUJ8UQERO15ktNJd4i9MqzHjaZXdNorwqLJkws"
+        },
+        {
+          "url": "https://www.mediamoves.com/2026/12/alex-zapata-named-news-director-at-nbc-and-telemundo-san-diego-duopoly.html",
+          "title": "Alex Zapata named news director at NBC and Telemundo San Diego duopoly",
+          "publisher": "Media Moves",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoOfGCywniFec2QAdlTYr1mhQcodUmsbNjibaaxRzw5CiRn04ClMPMsGzwj2A"
+        }
+      ]
+    },
+    {
+      "query": "drew carey",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T01:00:00Z",
+      "related_news_urls": [
+        "https://www.paramountpressexpress.com/cbs-entertainment/shows/the-price-is-right-20-seasons-of-drew-carey/video/?watch=hsx4jjs221",
+        "https://www.imdb.com/news/ni66152627/?ref_=nwc_art_perm",
+        "https://www.aol.com/articles/drew-carey-relationship-140057000.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcrchqh68wI7x1TjefDDll749KrlOAwUeiDBL7MmeqkcqWY4xuJVkTmEGGoN8",
+      "image_credit": "Paramount Press Express",
+      "news": [
+        {
+          "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/the-price-is-right-20-seasons-of-drew-carey/video/?watch=hsx4jjs221",
+          "title": "CBS Entertainment | The Price Is Right: 20 Seasons of Drew Carey | Primetime Special",
+          "publisher": "Paramount Press Express",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcrchqh68wI7x1TjefDDll749KrlOAwUeiDBL7MmeqkcqWY4xuJVkTmEGGoN8"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66152627/?ref_=nwc_art_perm",
+          "title": "Drew Carey’s Relationship History: All About ‘The Price Is Right’ Host’s Love Life",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7atrEbvb7PeB4cGeu7oCRX1tMdQLiFGmM0FanBWHiYt6MWzEsCysy5HMlWuk"
+        },
+        {
+          "url": "https://www.aol.com/articles/drew-carey-relationship-140057000.html",
+          "title": "Is Drew Carey In a Relationship?",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa__qmTVp-WrpCmgMem8bLEiw60RfV4nzToCGK9CS_jVhxhvBxSok_M6FmxpE"
+        }
+      ]
+    },
+    {
+      "query": "microsoft outage",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T00:40:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-14/india-s-indigo-cancels-flights-amid-microsoft-services-outage",
+        "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+        "https://tickernews.co/microsoft-works-to-restore-azure-storage-after-global-outage/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0wpmrI3MBoThQxEt9ZdpzypoKQ8Ck_cjuyUiHmCT-zxsTKuAb9oZj6j-yQow",
+      "image_credit": "Bloomberg.com",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-indigo-cancels-flights-amid-microsoft-services-outage",
+          "title": "India’s IndiGo Cancels Flights Amid Microsoft Services Outage",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0wpmrI3MBoThQxEt9ZdpzypoKQ8Ck_cjuyUiHmCT-zxsTKuAb9oZj6j-yQow"
+        },
+        {
+          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+          "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+          "publisher": "The Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR2yn-ywBA9hvZ_swPcL5HvWijyt-8sFIEpk8xvZTdDfS0ytitiTNa6x7eQsY"
+        },
+        {
+          "url": "https://tickernews.co/microsoft-works-to-restore-azure-storage-after-global-outage/",
+          "title": "Microsoft works to restore Azure Storage after global outage",
+          "publisher": "Ticker News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAktJkLwWtepsS8JphR-VKmRlxMjtnHt8vDs_UDgU_LR8ZVLalF5uf08w_aWQ"
+        }
+      ]
+    },
+    {
+      "query": "tarkov servers",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T00:40:00Z",
+      "related_news_urls": [
+        "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
+        "https://news.jkn.co.kr/editions/english/post/1163346",
+        "https://gamenewsplus.net/news/escape-from-tarkov-extends-server-maintenance-and-promises-compensation-40823/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I",
+      "image_credit": "Insider Gaming",
+      "news": [
+        {
+          "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
+          "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
+          "publisher": "Insider Gaming",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I"
+        },
+        {
+          "url": "https://news.jkn.co.kr/editions/english/post/1163346",
+          "title": "Is Escape from Tarkov Down? Users Report Problems, According to Downdetector",
+          "publisher": "재경일보",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQznMYD_krt_3WK3RXkfX9zHEAfuiNFx15Ob9msqtrn-l1dIal3jeQjlbeL1RM"
+        },
+        {
+          "url": "https://gamenewsplus.net/news/escape-from-tarkov-extends-server-maintenance-and-promises-compensation-40823/",
+          "title": "Escape from Tarkov Extends Server Maintenance and Promises Compensation",
+          "publisher": "Game News Plus",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN7vhQvu-pd7_xCafXJXLZcbSWdtuSKwGGd-dlUithMovhi_lD3Gxmb31ZbtE"
+        }
+      ]
+    },
     {
       "query": "dj moore",
       "approx_searches": "500+",
@@ -42,37 +182,37 @@
       ]
     },
     {
-      "query": "tarkov servers",
-      "approx_searches": "200+",
+      "query": "ecuador president",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T00:40:00Z",
       "related_news_urls": [
-        "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
-        "https://news.jkn.co.kr/editions/english/post/1163346",
-        "https://gamenewsplus.net/news/escape-from-tarkov-extends-server-maintenance-and-promises-compensation-40823/"
+        "https://www.cbsnews.com/news/ecuador-drug-trade-us-pipeline-noboa-trump-administration-60-minutes/",
+        "https://www.cbsnews.com/news/ecuador-new-frontier-of-trump-administrations-war-on-cocaine-60-minutes-transcript/",
+        "https://www.bloomberg.com/news/articles/2026-12-07/ecuador-finds-drugs-in-containers-owned-by-president-s-family-company"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I",
-      "image_credit": "Insider Gaming",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvqsT5SFGbatvHpcO0SZar32JiaCYEp6f3gCvl-G-JPKSHotPQc_-b3TFdYzs",
+      "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
-          "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
-          "publisher": "Insider Gaming",
+          "url": "https://www.cbsnews.com/news/ecuador-drug-trade-us-pipeline-noboa-trump-administration-60-minutes/",
+          "title": "Ecuador's president says half of U.S.-Ecuador cocaine trade could be stopped with control of 1 port city",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvqsT5SFGbatvHpcO0SZar32JiaCYEp6f3gCvl-G-JPKSHotPQc_-b3TFdYzs"
         },
         {
-          "url": "https://news.jkn.co.kr/editions/english/post/1163346",
-          "title": "Is Escape from Tarkov Down? Users Report Problems, According to Downdetector",
-          "publisher": "재경일보",
+          "url": "https://www.cbsnews.com/news/ecuador-new-frontier-of-trump-administrations-war-on-cocaine-60-minutes-transcript/",
+          "title": "60 Minutes Transcript: Ecuador is \"the new frontier\" of the Trump administration's war on cocaine",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQznMYD_krt_3WK3RXkfX9zHEAfuiNFx15Ob9msqtrn-l1dIal3jeQjlbeL1RM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUVTXpE-HwGOTbIKKHmXGYM7aN3wYkuO0oSEFYNZUVSfo2MmFweMpOCdtDfHo"
         },
         {
-          "url": "https://gamenewsplus.net/news/escape-from-tarkov-extends-server-maintenance-and-promises-compensation-40823/",
-          "title": "Escape from Tarkov Extends Server Maintenance and Promises Compensation",
-          "publisher": "Game News Plus",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/ecuador-finds-drugs-in-containers-owned-by-president-s-family-company",
+          "title": "Ecuador Busts Drug Traffickers Using Noboa Family’s Containers",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN7vhQvu-pd7_xCafXJXLZcbSWdtuSKwGGd-dlUithMovhi_lD3Gxmb31ZbtE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ-wEsHiSlkgXTAd9W4JEWB_iApFHUIQtrO5DrOqZ5wKwpUyNHhZo_2PbtSfo"
         }
       ]
     },
@@ -112,30 +252,65 @@
       ]
     },
     {
+      "query": "raiders nfl standings",
+      "approx_searches": "200000+",
+      "published_at": "2026-12-14T00:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+        "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
+        "https://www.nytimes.com/athletic/7858020/2026/12/13/nfl-takeaways-week-14-results-scores/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-TUcdJ41nQicungpSLSPn1UFvBXImrrQg2MHg6S-EdrIGzrXzxjsKxQoDTl8",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+          "title": "2026 NFL season, Week 14: What We Learned from Sunday's games",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-TUcdJ41nQicungpSLSPn1UFvBXImrrQg2MHg6S-EdrIGzrXzxjsKxQoDTl8"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
+          "title": "Judging overreactions to NFL Week 14: Mahomes-Burrow rematch, Anthony Richardson",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmdZjtbuSssMQBs40vdiPN8tLqCvW9NI8U5jLpEUD4nTRmijhNNWWpkRd4eho"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7858020/2026/12/13/nfl-takeaways-week-14-results-scores/",
+          "title": "NFL experts’ Week 14 takeaways: Are Bills still the AFC’s best? Bengals make their case - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0F3VMGJDvmENLpHDnd8f5SzaZptqwR5wtAhXkkHTB0VSnmIRQFKuIkO0z8Og"
+        }
+      ]
+    },
+    {
       "query": "packers schedule",
       "approx_searches": "2000+",
       "published_at": "2026-12-14T00:30:00Z",
       "related_news_urls": [
-        "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
         "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-packers-c-sean-rhyan-is-active-for-tonights-game-vs-bills",
+        "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
         "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/11/packers-center-sean-rhyan-injury-report-week-14-bills-depth-chart/93196575007/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfiLl7cOmJrV5a3Ifp-bj5MTCHxxNT8RABvQrsqLwJlzuIRR48s_M1Pr9PFnM",
-      "image_credit": "Green Bay Packers – packers.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTw_YUdOyvrnp-u_iv8PLHV1ZS5BN9wilEncnA6ECozu4_dMyyy_q3yaS7daw",
+      "image_credit": "NBC Sports",
       "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-packers-c-sean-rhyan-is-active-for-tonights-game-vs-bills",
+          "title": "Sunday Night Football: Packers C Sean Rhyan is active for tonight’s game vs. Bills",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTw_YUdOyvrnp-u_iv8PLHV1ZS5BN9wilEncnA6ECozu4_dMyyy_q3yaS7daw"
+        },
         {
           "url": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
           "title": "C Sean Rhyan active for Green Bay | Packers-Bills inactives",
           "publisher": "Green Bay Packers – packers.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfiLl7cOmJrV5a3Ifp-bj5MTCHxxNT8RABvQrsqLwJlzuIRR48s_M1Pr9PFnM"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-packers-c-sean-rhyan-is-active-for-tonights-game-vs-bills",
-          "title": "Sunday Night Football: Packers C Sean Rhyan is active for tonight’s game vs. Bills",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwFVfYOaoR-s3f0DojVDzMVRb-2LjkT9WOl5NSZO7hGefTyAsOX4T2ZRsqMHk"
         },
         {
           "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/11/packers-center-sean-rhyan-injury-report-week-14-bills-depth-chart/93196575007/",
@@ -152,8 +327,8 @@
       "published_at": "2026-12-14T00:30:00Z",
       "related_news_urls": [
         "https://www.nbcsports.com/fantasy/football/player-news/2026-12-11/christian-watson-matthew-golden-will-play-week-14",
-        "https://www.fantasypros.com/nfl/news/625905/christian-watson-rib-good-to-go-sunday.php",
-        "https://www.si.com/betting/christian-watson-injury-update-betting-impact-for-bills-vs-packers-in-nfl-week-14-2026"
+        "https://www.newsbreak.com/athlon-sports-1600280/5060384571743-the-numbers-behind-buffalo-s-plan-to-press-green-bay-s-receivers",
+        "https://www.fantasypros.com/nfl/news/625905/christian-watson-rib-good-to-go-sunday.php"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeBWxr8zZOERfGv9gLugy8sEIoSctNf8q5A8vdgWnDVc6BOLiDm2HMx6gwU4E",
       "image_credit": "NBC Sports",
@@ -166,193 +341,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeBWxr8zZOERfGv9gLugy8sEIoSctNf8q5A8vdgWnDVc6BOLiDm2HMx6gwU4E"
         },
         {
+          "url": "https://www.newsbreak.com/athlon-sports-1600280/5060384571743-the-numbers-behind-buffalo-s-plan-to-press-green-bay-s-receivers",
+          "title": "The Numbers Behind Buffalo's Plan to Press Green Bay's Receivers",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaYljPCs3Jw5x1LdQyg0Gs_l7y3EoVwf4ZcbRuoE7mjv-u8WL9aSCaQUTmYuw"
+        },
+        {
           "url": "https://www.fantasypros.com/nfl/news/625905/christian-watson-rib-good-to-go-sunday.php",
           "title": "Christian Watson (rib) good to go for Sunday",
           "publisher": "FantasyPros",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz8GufcZS0euiYn_DRf1q5UwDTRtUjHCsjeYR-UOl2iT64IOcO50N6fJ3mbL8"
-        },
-        {
-          "url": "https://www.si.com/betting/christian-watson-injury-update-betting-impact-for-bills-vs-packers-in-nfl-week-14-2026",
-          "title": "Is Christian Watson Playing Tonight? (Injury Update, Betting Impact for Bills vs. Packers in NFL Week 14)",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBxeU98lWLFKy7YVV8XIWjVf06_-V3w33QupFvQvga6Q9ySim0ClMKPRxNZCI"
-        }
-      ]
-    },
-    {
-      "query": "taylor sheridan",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T00:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/13/arts/television/samuel-l-jackson-frisco-king-interview.html",
-        "https://movieweb.com/frisco-king-landman-crossover/",
-        "https://www.yahoo.com/entertainment/tv/articles/taylor-sheridan-samuel-l-jackson-153000311.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRAZlk5JIsHKtXV3JeyLdg15-gx4gJbeueSCwPp-n_jiVnnEXUhFDfhAb69NM",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/13/arts/television/samuel-l-jackson-frisco-king-interview.html",
-          "title": "Samuel L. Jackson Brings Some Swagger to the Taylor Sheridan Universe",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRAZlk5JIsHKtXV3JeyLdg15-gx4gJbeueSCwPp-n_jiVnnEXUhFDfhAb69NM"
-        },
-        {
-          "url": "https://movieweb.com/frisco-king-landman-crossover/",
-          "title": "Taylor Sheridan's 'Frisco King' Cast Offers Update on a 'Landman' Crossover",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyd4iM5fH5R69EhV8mSm-q4m1ZtzzNYYOJTQgo0F2LlBRhRlv_cOKU9QSOVw0"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/taylor-sheridan-samuel-l-jackson-153000311.html",
-          "title": "Taylor Sheridan & Samuel L. Jackson’s New Series & More Paramount+ Releases This Week",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn7LZDLQwSs2ndUutWgYJ5R2FxmpNqNTpqv33ykc9Xhcz6fi9DRCb53CjRKFc"
-        }
-      ]
-    },
-    {
-      "query": "duke women's soccer",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T00:20:00Z",
-      "related_news_urls": [
-        "https://goduke.com/news/2026/12/12/womens-soccer-one-final-step-duke-faces-vanderbilt-in-ncaa-championship-sunday",
-        "https://www.wkrn.com/sports/vandy-athletics/vanderbilt-womens-soccer-set-to-face-duke-in-college-cup-final/",
-        "https://www.ncaa.com/news/soccer-women/article/2026-12-07/what-know-about-2026-womens-college-cup-semifinalists"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4HSauGK1M1HXNTcwPtLcENjPmLxglwrkj5nhyO8bFyH3MeQJyFToSRXVRwqo",
-      "image_credit": "GoDuke.com",
-      "news": [
-        {
-          "url": "https://goduke.com/news/2026/12/12/womens-soccer-one-final-step-duke-faces-vanderbilt-in-ncaa-championship-sunday",
-          "title": "One Final Step, Duke Faces Vanderbilt in NCAA Championship Sunday - Duke University",
-          "publisher": "GoDuke.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4HSauGK1M1HXNTcwPtLcENjPmLxglwrkj5nhyO8bFyH3MeQJyFToSRXVRwqo"
-        },
-        {
-          "url": "https://www.wkrn.com/sports/vandy-athletics/vanderbilt-womens-soccer-set-to-face-duke-in-college-cup-final/",
-          "title": "Vanderbilt women’s soccer set to face Duke in College Cup final",
-          "publisher": "WKRN News 2",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsNPdHwAvZKL0IlgsZTGKr8cr_Do6XkmWfDgUFTOr3zfMNeQxP393gnJova58"
-        },
-        {
-          "url": "https://www.ncaa.com/news/soccer-women/article/2026-12-07/what-know-about-2026-womens-college-cup-semifinalists",
-          "title": "What to know about the 2026 Women's College Cup semifinalists",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIKjm_ddrLvbK-pCILCu0yPQAcXXMzCVvVzWoyY35nTeIx3sFBV2TTUhvM8C4"
-        }
-      ]
-    },
-    {
-      "query": "john ramsey now",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-14T00:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/10/arts/television/melissa-mccarthy-clive-owen-jonbenet-ramsey-netflix.html",
-        "https://people.com/what-happened-to-the-real-life-detectives-seen-in-netflix-s-the-murder-of-jonbenet-ramsey-12368227",
-        "https://www.instyle.com/jonbenet-ramsey-family-where-are-they-now-12365010"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXCAV3msQPZUtnBrGC9_MOwErTJRvyrLO8I2Urumxt11rBgAEfV06ACXfinXY",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/10/arts/television/melissa-mccarthy-clive-owen-jonbenet-ramsey-netflix.html",
-          "title": "Melissa McCarthy and Clive Owen on Becoming JonBenét Ramsey’s Parents",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXCAV3msQPZUtnBrGC9_MOwErTJRvyrLO8I2Urumxt11rBgAEfV06ACXfinXY"
-        },
-        {
-          "url": "https://people.com/what-happened-to-the-real-life-detectives-seen-in-netflix-s-the-murder-of-jonbenet-ramsey-12368227",
-          "title": "What Happened to the Real-Life Detectives Seen in Netflix’s ‘The Murder of JonBenét Ramsey’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRupdw6IthkuKVF6iyK9fWoqJdaN0d-OYkFPHQanE9LfSjGFEyn2bLU020GIxo"
-        },
-        {
-          "url": "https://www.instyle.com/jonbenet-ramsey-family-where-are-they-now-12365010",
-          "title": "Where Are John, Patsy, and Burke Ramsey Now? Inside Their Lives After the 1996 Murder of JonBenét Ramsey",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6x7s82id3QY_xwcrqTwyAXTbCcHE9nQOblaxHWCgIzg7w6B3Z0_CNv65lVos"
-        }
-      ]
-    },
-    {
-      "query": "matthew stafford",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T00:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
-        "https://www.nfl.com/news/rams-qb-matthew-stafford-ucl-sprain-right-elbow-may-need-surgery",
-        "https://www.cbssports.com/nfl/news/rams-matthew-stafford-serious-elbow-injury-offseason-surgery/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF8IGjGX-Sjg-9DDIi7RrNArKE9AFwZ7eqxu4upw4jX2338HdlpsOFsXKGtlw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
-          "title": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF8IGjGX-Sjg-9DDIi7RrNArKE9AFwZ7eqxu4upw4jX2338HdlpsOFsXKGtlw"
-        },
-        {
-          "url": "https://www.nfl.com/news/rams-qb-matthew-stafford-ucl-sprain-right-elbow-may-need-surgery",
-          "title": "NFL Network: Matthew Stafford playing through UCL sprain in right elbow, may need surgery",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKeRBVtpF3oQkLUifhPa25UuvQ0Us7YPg0qlN4gbwwWgOrfATx_j1eONETEyU"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/rams-matthew-stafford-serious-elbow-injury-offseason-surgery/",
-          "title": "Rams' Matthew Stafford playing through serious elbow injury that could require offseason surgery, per report",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-IzcHiiOpwkr7S_gLXY6Vwh3MQdOCSW0aFtYgeNt7jy75jhmCO-c1N4yp9gI"
-        }
-      ]
-    },
-    {
-      "query": "49ers record",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T00:20:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/how-mike-evans-keenan-allen-the-uncoverable-uncs-are-still-thriving-for-the-49ers",
-        "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/12/49ers-nfl-record-tds-players-over-30/93207662007/",
-        "https://ninernoise.com/49ers-aging-wine-veterans-power-11-1-start-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaLaRnBcMZZQRJ3rh77ii1cTicxDJp4gvGI7ZvRQk8Ppb5I7F1vuu47434ibE",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/how-mike-evans-keenan-allen-the-uncoverable-uncs-are-still-thriving-for-the-49ers",
-          "title": "How Mike Evans, Keenan Allen -- the uncoverable 'Uncs' -- are still thriving for the 49ers",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaLaRnBcMZZQRJ3rh77ii1cTicxDJp4gvGI7ZvRQk8Ppb5I7F1vuu47434ibE"
-        },
-        {
-          "url": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/12/49ers-nfl-record-tds-players-over-30/93207662007/",
-          "title": "49ers on track to set unbreakable record in 2026",
-          "publisher": "Niners Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe-OzHplvbI5y42b0iDaVSnleJcR4r37oFZlFSsSIZ5o0YjmblfpYq8U7EEsM"
-        },
-        {
-          "url": "https://ninernoise.com/49ers-aging-wine-veterans-power-11-1-start-2026",
-          "title": "49ers aging like wine as veterans power 11-1 start in 2026",
-          "publisher": "Niner Noise",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_hblv2Er0HmBD4SrC90C0ntmhC3MMdFkehIauoMl1RFTngAMUO39J84pb0jU"
         }
       ]
     }
