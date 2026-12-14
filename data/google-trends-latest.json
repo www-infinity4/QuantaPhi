@@ -3,12 +3,327 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T23:00:50.217715Z",
+  "checked_at": "2026-12-14T23:31:20.295649Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "nicolás maduro",
+      "query": "kick",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T23:10:00Z",
+      "related_news_urls": [
+        "https://www.ibtimes.co.uk/mikhail-popovich-kick-channel-thailand-livestream-incident-1838688",
+        "https://en.haberler.com/terrifying-footage-live-on-air-he-smashed-a-bottle-2357597/",
+        "https://www.fashiontimes.co.uk/bigboy-sugar-glass-bottle-livestream-thailand-1769751"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1vw3TnXH1ifxdb1vh-uACSKVcOnC3a3IMG3-Vu4j9HB2CUnrtTwNxIwc2_Js",
+      "image_credit": "International Business Times UK",
+      "news": [
+        {
+          "url": "https://www.ibtimes.co.uk/mikhail-popovich-kick-channel-thailand-livestream-incident-1838688",
+          "title": "Mikhail Popovich's BigBoy Kick Channel Reportedly Goes Offline After Viral Bottle Incident Involving Woman in Thailand",
+          "publisher": "International Business Times UK",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1vw3TnXH1ifxdb1vh-uACSKVcOnC3a3IMG3-Vu4j9HB2CUnrtTwNxIwc2_Js"
+        },
+        {
+          "url": "https://en.haberler.com/terrifying-footage-live-on-air-he-smashed-a-bottle-2357597/",
+          "title": "Terrifying footage live on air! He smashed a bottle over the woman's head.",
+          "publisher": "Haberler.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKdKL2GoZOva8ZM4xbWyBSJP8vk3MQVbL_-420vazeIUSx3kRExHKSrsUqzy8"
+        },
+        {
+          "url": "https://www.fashiontimes.co.uk/bigboy-sugar-glass-bottle-livestream-thailand-1769751",
+          "title": "Russian Streamer Says Whiskey Bottle Was 'Just Sugar Glass' After Woman Is Hit and Bleeds on Livestream",
+          "publisher": "Fashion Times UK",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxgbPsQitfb6N7SN393Bjp8-9BWqMJxmCDAGNHT9ELpeTu_P81iMg7Pdea8lo"
+        }
+      ]
+    },
+    {
+      "query": "76ers vs magic",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T23:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50773253/sourcesmagic-wagner-7-10-days-due-ankle-sprain",
+        "https://orlandomagic.com/news/franz-wagner-injury-update-left-ankle-sprain-20261213",
+        "https://www.nytimes.com/athletic/7858212/2026/12/13/76ers-magic-nba-scores-lebron-maxey/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCZIfQ6nLdVRalJ5fKoThZrM4dCvgmMktBywRj4jUaPfQroqOQSTCgQYg3iQo",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50773253/sourcesmagic-wagner-7-10-days-due-ankle-sprain",
+          "title": "Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCZIfQ6nLdVRalJ5fKoThZrM4dCvgmMktBywRj4jUaPfQroqOQSTCgQYg3iQo"
+        },
+        {
+          "url": "https://orlandomagic.com/news/franz-wagner-injury-update-left-ankle-sprain-20261213",
+          "title": "Franz Wagner Injury Update | Orlando Magic",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRooA6k3ae17zpWpk9qeIscD696ZDp2TSR5NTpePUXniu3_kX0IlkeNVBQW5-0"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7858212/2026/12/13/76ers-magic-nba-scores-lebron-maxey/",
+          "title": "‘It was hard to watch’: Ugly loss to Magic leaves 76ers searching for answers",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnbH8h5v9AEPiDrqDD4kUrt4NcWfBrZtrYVTN5LtAI2LjTvyYCNvZ8yiTbnes"
+        }
+      ]
+    },
+    {
+      "query": "raptors vs hornets",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T23:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/game/_/gameId/401937104/hornets-raptors",
+        "https://sports.yahoo.com/nba/articles/toronto-raptors-lengthy-injury-report-221444503.html",
+        "https://www.si.com/nba/hornets/onsi/charlotte-hornets-vs-toronto-raptors-full-game-preview-score-prediction-01m9txxnytzj"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfwW8Zw-s0rqckQeKj2lV2v7qHVsXwmbYhvtxeyVtPGh-5m_ATjSTqsaJm3og",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401937104/hornets-raptors",
+          "title": "Raptors 117-111 Hornets (Dec 7, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfwW8Zw-s0rqckQeKj2lV2v7qHVsXwmbYhvtxeyVtPGh-5m_ATjSTqsaJm3og"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/toronto-raptors-lengthy-injury-report-221444503.html",
+          "title": "Toronto Raptors Lengthy Injury Report Ahead of Charlotte Hornets Matchup",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kCS3sGM7DH0fBfu8u1fT8pacrKmx2ioXAhF8LA4ruiwhjMhmuyUohwxpZ1I"
+        },
+        {
+          "url": "https://www.si.com/nba/hornets/onsi/charlotte-hornets-vs-toronto-raptors-full-game-preview-score-prediction-01m9txxnytzj",
+          "title": "Charlotte Hornets vs. Toronto Raptors Full Game Preview, Score Prediction",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlW1Rnoo85D2BcVU3r7ubVoaZFOc3VdY77R2hQvdFa5nmUcDxdw_L9BNAVEnU"
+        }
+      ]
+    },
+    {
+      "query": "nets vs pistons",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T23:00:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/sports/nba/pistons/2026/12/14/jalen-duren-injury-updates-brooklyn-nets/93233653007/",
+        "https://sports.yahoo.com/nba/articles/pistons-finally-positive-sign-jalen-220036108.html",
+        "https://www.si.com/nba/pistons/onsi/pistons-vs-nets-injury-report-jalen-duren-upgraded-to-doubtful-4-others-out-01m91f82nn13"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3H912af9VhE9aVYP7r5jeL3kGINSgr2ARchZUClGwAMlLk9Lcgq0VrMX9Wa8",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/14/jalen-duren-injury-updates-brooklyn-nets/93233653007/",
+          "title": "Jalen Duren upgraded to 'doubtful' ahead of Detroit Pistons game",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3H912af9VhE9aVYP7r5jeL3kGINSgr2ARchZUClGwAMlLk9Lcgq0VrMX9Wa8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/pistons-finally-positive-sign-jalen-220036108.html",
+          "title": "The Pistons Finally Get a Positive Sign on Jalen Duren",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBckqquzKsSsPBHrCLM_aiVeKrfObrGjkrD-2yurrQkMc86KpjFpSTF8-nLMs"
+        },
+        {
+          "url": "https://www.si.com/nba/pistons/onsi/pistons-vs-nets-injury-report-jalen-duren-upgraded-to-doubtful-4-others-out-01m91f82nn13",
+          "title": "Pistons vs. Nets Injury Report: Jalen Duren Upgraded to Doubtful, 4 Others Out",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-bMI2BYsz7b8-eObI4Y0cJjWwpTVC5AAIw49DGv7v0GA0xLE3ilP3A6FHCMw"
+        }
+      ]
+    },
+    {
+      "query": "jacksonville jaguars",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-14T23:00:00Z",
+      "related_news_urls": [
+        "https://www.elpasotimes.com/story/sports/football/nfl/2026/12/14/whos-playing-on-monday-night-football-tonight-steelers-vs-jaguars/93235571007/",
+        "https://www.usatoday.com/story/sports/nfl/2026/12/14/steelers-jaguars-weather-updates-lightning-monday-night-football/93236938007/",
+        "https://www.democratandchronicle.com/story/sports/football/nfl/2026/12/14/nfl-games-today-monday-night-football-december-14-2026-schedule/93226500007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgR7MyeSCGJbEmKGTC7m9n73JwHuiR_MQ-pDQlO6GD56n-HGlvKYNuNeY-WhI",
+      "image_credit": "El Paso Times",
+      "news": [
+        {
+          "url": "https://www.elpasotimes.com/story/sports/football/nfl/2026/12/14/whos-playing-on-monday-night-football-tonight-steelers-vs-jaguars/93235571007/",
+          "title": "Who's playing on Monday Night Football tonight? Steelers vs Jaguars",
+          "publisher": "El Paso Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgR7MyeSCGJbEmKGTC7m9n73JwHuiR_MQ-pDQlO6GD56n-HGlvKYNuNeY-WhI"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/2026/12/14/steelers-jaguars-weather-updates-lightning-monday-night-football/93236938007/",
+          "title": "Steelers vs. Jaguars weather updates as lightning could disrupt Monday Night Football",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjkiU54FJbrrkRp0A13GPk9HQVK_UU-5K7SwHL7jsiLgh_eTOyzsa1BPtQ7hU"
+        },
+        {
+          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/2026/12/14/nfl-games-today-monday-night-football-december-14-2026-schedule/93226500007/",
+          "title": "Is there Monday Night Football tonight? What to know about NFL schedule",
+          "publisher": "Democrat and Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvGuEQf5IKKRuyEnDdihY0pMek2kXPprFy1jFERfBcydatYAZdxu0XMvMg0Y8"
+        }
+      ]
+    },
+    {
+      "query": "panthers vs flyers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T23:00:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/flyers/news/rav4-things-flyers-vs-panthers-x5772",
+        "https://www.litterboxcats.com/florida-panthers-at-philadelphia-flyers-gameday-34-2026-27-nhl-season/",
+        "https://sports.yahoo.com/nhl/articles/flyers-vs-panthers-game-preview-212039814.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoWh92kUKnpTYVrsOz4asurjwKiT6kSBFoINey5v-O4OUuvd-nzg6s5yqmjlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/flyers/news/rav4-things-flyers-vs-panthers-x5772",
+          "title": "RAV4 Things: Flyers vs. Panthers",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoWh92kUKnpTYVrsOz4asurjwKiT6kSBFoINey5v-O4OUuvd-nzg6s5yqmjlc"
+        },
+        {
+          "url": "https://www.litterboxcats.com/florida-panthers-at-philadelphia-flyers-gameday-34-2026-27-nhl-season/",
+          "title": "Gameday 34: Florida Panthers at Philadelphia Flyers",
+          "publisher": "Litter Box Cats",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWjuGk87AM5os-OaaZQncZT_UihKBzPpPrvzhzD4n3T9f30hGZFV8a2J25MLs"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/flyers-vs-panthers-game-preview-212039814.html",
+          "title": "Flyers vs. Panthers Game Preview: New Goalie Dresses, More Lineup Changes",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFvvDCfrykMGCMd6j0Wfy0Qz-WQj_JoePHepDMlOamGgQ04DKiqUOVx1aD9eo"
+        }
+      ]
+    },
+    {
+      "query": "chipotle grill coating change",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T23:00:00Z",
+      "related_news_urls": [
+        "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+        "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+        "https://finance.yahoo.com/markets/article/chipotle-removing-non-stick-grills-after-backlash-says-our-guests-trust-matters-most-213645811.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpNe545B_tiOHe97hmAa66PA6qKYdTdY31BD_Ssj4ZEmWVTC4XP8xgPkoL59c",
+      "image_credit": "Chipotle",
+      "news": [
+        {
+          "url": "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+          "title": "Dual-Sided Plancha Grill FAQ",
+          "publisher": "Chipotle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpNe545B_tiOHe97hmAa66PA6qKYdTdY31BD_Ssj4ZEmWVTC4XP8xgPkoL59c"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+          "title": "Chipotle to remove nonstick cooking surface after online backlash",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsDtOx8PE5rDbU7P24Q5aFgnOUsZCbEfPoPrdj-AJp_2BpIqgd8XIbpgHaHTM"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/chipotle-removing-non-stick-grills-after-backlash-says-our-guests-trust-matters-most-213645811.html",
+          "title": "Chipotle removing non-stick grills after backlash, says 'our guests' trust matters most'",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRofCenn5Uhud2RJ5wkBVidpMvXqevc3gCRvS2yIInxbynrJh6lQXR-KYoXcY"
+        }
+      ]
+    },
+    {
+      "query": "janelle brown",
       "approx_searches": "500+",
+      "published_at": "2026-12-14T22:50:00Z",
+      "related_news_urls": [
+        "https://www.usmagazine.com/entertainment/news/sister-wives-janelle-recalls-thoughts-after-garrison-died/",
+        "https://people.com/sister-wives-janelle-brown-reveals-first-thoughts-after-learning-of-son-death-12378255",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/sister-wives-star-janelle-brown-064248874.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYqvnF8gTUYaUUE7dvlEfLo2mO7a07eXMg5DogIBqD28zQ_MZVvJM2uiunSCM",
+      "image_credit": "Us Weekly",
+      "news": [
+        {
+          "url": "https://www.usmagazine.com/entertainment/news/sister-wives-janelle-recalls-thoughts-after-garrison-died/",
+          "title": "Sister Wives’ Janelle Brown Recalls ‘1st Thoughts’ After Son Garrison’s Death: ‘He Was Struggling’",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYqvnF8gTUYaUUE7dvlEfLo2mO7a07eXMg5DogIBqD28zQ_MZVvJM2uiunSCM"
+        },
+        {
+          "url": "https://people.com/sister-wives-janelle-brown-reveals-first-thoughts-after-learning-of-son-death-12378255",
+          "title": "‘Sister Wives’’ Janelle Brown Reveals Her Devastating ‘First Thoughts’ After Learning of Son Garrison’s Death at Age 25",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9NvlSqsezIB6Ils8GZC1of0FM65EAmfXahcf3Eml7O--PqYa8e0KjOMdZ_6I"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/sister-wives-star-janelle-brown-064248874.html",
+          "title": "‘Sister Wives’ Star Janelle Brown Admits Son Garrison Was ‘Really Struggling’ Before His Death",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOjEttchYYg7EhLGuplJRD-EmTzU9o6gossrmuWwdMtZZ8Fj_0QpLlNW9FW7s"
+        }
+      ]
+    },
+    {
+      "query": "oscar shortlist forecasts 2027",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T22:50:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/",
+        "https://www.goldderby.com/lists/biggest-storylines-burning-questions-oscar-shortlists-the-odyssey-you-can-see-everything/",
+        "https://www.thewrap.com/industry-news/awards/oscar-music-races-complete-lists/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtH4h-KO7yZuVt7lfIqVb_Wl1y8Yjk1WUiEnr88CYCE3iG3-aAyioYambOytA",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/",
+          "title": "Oscars Shortlist Predictions: ‘The Odyssey’ and ‘La Bola Negra’ Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtH4h-KO7yZuVt7lfIqVb_Wl1y8Yjk1WUiEnr88CYCE3iG3-aAyioYambOytA"
+        },
+        {
+          "url": "https://www.goldderby.com/lists/biggest-storylines-burning-questions-oscar-shortlists-the-odyssey-you-can-see-everything/",
+          "title": "6 biggest storylines ahead of Oscar shortlists",
+          "publisher": "Gold Derby",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGpuIjGJ43jEafVVMqYyX0LyBxBKnw6tbv5uof4NOyf06YYDWlZFm4X1n-LNA"
+        },
+        {
+          "url": "https://www.thewrap.com/industry-news/awards/oscar-music-races-complete-lists/",
+          "title": "Taylor Swift, Lady Gaga and John Williams Qualify in Oscar Music Races: See the Complete List",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjHnc4hlJHK7sP4hB9Xg9-1g7UkrqgPAIUdaKzzJHcgIWzQPIby1edYGcMpZY"
+        }
+      ]
+    },
+    {
+      "query": "nicolás maduro",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T22:40:00Z",
       "related_news_urls": [
         "https://www.univision.com/local/miami-wltv/juicio-contra-militar-revela-detalles-de-la-operacion-para-capturar-a-nicolas-maduro",
@@ -38,321 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFAS9H_ZoHX-pQ5zwJBi_LkN4rvjGPkum8Fwd56L6kmxG3C1SlVZilOdmOx4A"
-        }
-      ]
-    },
-    {
-      "query": "cate blanchett",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T22:40:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/cate-blanchett-penelope-cruz-fernanda-torres-the-maids-1236949766/",
-        "https://www.yahoo.com/entertainment/movies/articles/pen-lope-cruz-teases-todd-174001907.html",
-        "https://theplaylist.net/penelope-cruz-todd-haynes-upcoming-film-the-maids-20261214/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1YBezScgREnDuukINHxLI5rSxH87njiCb2YprCeJoIJxazqAJZcimFhMPe1Q",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/cate-blanchett-penelope-cruz-fernanda-torres-the-maids-1236949766/",
-          "title": "Cate Blanchett, Penélope Cruz, Fernanda Torres to Star in 'The Maids'",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1YBezScgREnDuukINHxLI5rSxH87njiCb2YprCeJoIJxazqAJZcimFhMPe1Q"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/pen-lope-cruz-teases-todd-174001907.html",
-          "title": "Penélope Cruz Teases New Todd Haynes Movie as Director’s Cate Blanchett Plans Resurface",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiRl9vTK0_LJFD2KBv4ZvAfd5JN2oRZq2HutG5PFJgvX7nHEN2iGqlkT5YnXA"
-        },
-        {
-          "url": "https://theplaylist.net/penelope-cruz-todd-haynes-upcoming-film-the-maids-20261214/",
-          "title": "Penélope Cruz Reveals She’s Working With Todd Haynes On An Upcoming Project",
-          "publisher": "The Playlist",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQono8lJsGvOLU9vFMLVc_qB6NF19g0HYa-n47gsWW6XyFQRZGi5jX_6uhWM0"
-        }
-      ]
-    },
-    {
-      "query": "ree drummond",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T22:30:00Z",
-      "related_news_urls": [
-        "https://people.com/pioneer-woman-ree-drummonds-granddaughter-sofia-celebrates-milestone-12378798",
-        "https://www.yahoo.com/entertainment/celebrity/articles/watch-ree-drummonds-granddaughter-sofias-113831259.html",
-        "https://www.thepioneerwoman.com/products/a74696608/ree-drummond-qvc-cardigan-sale-december-2026/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfU6iS-7hpof8D5yLtZ8hJTIGjvgp0hGdOKByHafw4qSrwiZJFdz_ONIxNFxI",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/pioneer-woman-ree-drummonds-granddaughter-sofia-celebrates-milestone-12378798",
-          "title": "Ree Drummond Reacts to Granddaughter Sofia Celebrating Milestone Ahead of 2nd Birthday: ‘Crying My Eyes Out’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfU6iS-7hpof8D5yLtZ8hJTIGjvgp0hGdOKByHafw4qSrwiZJFdz_ONIxNFxI"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/watch-ree-drummonds-granddaughter-sofias-113831259.html",
-          "title": "Watch Ree Drummond's Granddaughter Sofia's Adorable Reaction to Her First Princess Dress",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhTm4hmuW7DWt97bUfAwgRmKKeVSV37-IDKr4llobhY3nniMmnqKa5bbzBUgs"
-        },
-        {
-          "url": "https://www.thepioneerwoman.com/products/a74696608/ree-drummond-qvc-cardigan-sale-december-2026/",
-          "title": "Ree Drummond’s ‘Perfect’ Winter Cardigan Is Nearly 70% Off Right Now",
-          "publisher": "The Pioneer Woman",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuEvS-KG9qILAB-ilae-cp53wSB7flRUmRUXqFCdyM6eh-FKgjRvXlVRFX_-g"
-        }
-      ]
-    },
-    {
-      "query": "jacoby windmon",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T22:30:00Z",
-      "related_news_urls": [
-        "https://www.steelers.com/news/steelers-make-roster-move-ahead-of-jaguars-game",
-        "https://sports.yahoo.com/nfl/articles/steelers-elevate-lb-jacoby-windmon-221339469.html",
-        "https://www.tigernet.com/clemson-football/news/clemson-pro-kj-henry-re-signs-with-nfl-team-50334"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY",
-      "image_credit": "Steelers.com",
-      "news": [
-        {
-          "url": "https://www.steelers.com/news/steelers-make-roster-move-ahead-of-jaguars-game",
-          "title": "Steelers make roster move ahead of Jaguars game",
-          "publisher": "Steelers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/steelers-elevate-lb-jacoby-windmon-221339469.html",
-          "title": "Steelers elevate LB Jacoby Windmon for Monday night vs. Jaguars",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPRUADveeSymZ0uZn8yQXwv6dKZHYqcwRLTkx53McuYIP1ENtIUVNGqnmwZH8"
-        },
-        {
-          "url": "https://www.tigernet.com/clemson-football/news/clemson-pro-kj-henry-re-signs-with-nfl-team-50334",
-          "title": "Clemson pro re-signs with NFL team",
-          "publisher": "TigerNet",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpnPo5yjeAOEYKhCsj8x5Kdj5Of-g4eu5DWlLAdHGJhbzRNBjvlcRRMDecTE8"
-        }
-      ]
-    },
-    {
-      "query": "josh cameron",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T22:30:00Z",
-      "related_news_urls": [
-        "https://dknetwork.draftkings.com/2026/12/14/josh-cameron-receiving-yards-pick-for-jaguars-vs-steelers/",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/cameron-posts-disappointing-2-15-line-vs-bears",
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-josh-cameron-isiah-pacheco"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpLzeVvH1eBcFdvjW8VwM1KXCZjpUJb13JSRWYWDdMhxfJ7IUpWrQYhBy9lqI",
-      "image_credit": "DraftKings Network",
-      "news": [
-        {
-          "url": "https://dknetwork.draftkings.com/2026/12/14/josh-cameron-receiving-yards-pick-for-jaguars-vs-steelers/",
-          "title": "Josh Cameron Receiving Yards Pick for Jaguars vs. Steelers",
-          "publisher": "DraftKings Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpLzeVvH1eBcFdvjW8VwM1KXCZjpUJb13JSRWYWDdMhxfJ7IUpWrQYhBy9lqI"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/cameron-posts-disappointing-2-15-line-vs-bears",
-          "title": "Cameron posts disappointing 2/15 line vs. Bears",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjpeU60fjuIxqOZzPqUESo-cufToCDWQjhEal5Pb_5GUa1bHMfXge4fzARSow"
-        },
-        {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-josh-cameron-isiah-pacheco",
-          "title": "Isiah Pacheco or Josh Cameron: Who Should I Start in Week 14? Fantasy Football",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXZ1satMZ550SsK6m5ejgjQwA8euUDA7FX4KEXBN0LiYaDTYpXrsG7wPUwXio"
-        }
-      ]
-    },
-    {
-      "query": "tesla news",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T22:30:00Z",
-      "related_news_urls": [
-        "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
-        "https://cbs12.com/news/local/elon-musk-blasts-fake-news-after-pickup-truck-strikes-tesla-cybercab-miami-nbc6-media-coverage-consumer-reports-customer-satisfaction-autonomous-vehicles-florida-news-december-13-2026",
-        "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-crash/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSilPP6riSC7vWn1MmquS2sIwP7ZyI_rx-obBJmkH2c4Xm_DS4o7n2Iq6IfgtA",
-      "image_credit": "NBC 6 South Florida",
-      "news": [
-        {
-          "url": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
-          "title": "Pickup truck makes improper turn, collides with Cybercab in Miami, police say",
-          "publisher": "NBC 6 South Florida",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSilPP6riSC7vWn1MmquS2sIwP7ZyI_rx-obBJmkH2c4Xm_DS4o7n2Iq6IfgtA"
-        },
-        {
-          "url": "https://cbs12.com/news/local/elon-musk-blasts-fake-news-after-pickup-truck-strikes-tesla-cybercab-miami-nbc6-media-coverage-consumer-reports-customer-satisfaction-autonomous-vehicles-florida-news-december-13-2026",
-          "title": "'More fake news': Elon Musk rips Miami Cybercab crash coverage, defends Tesla",
-          "publisher": "WPEC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF3VcSwtxVtjAgjYhGKE9JouGCcUDR728K3aYQj8hYi3eK2vaFG43hkFfBhSw"
-        },
-        {
-          "url": "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-crash/",
-          "title": "Cybercab and pickup truck collide in downtown Miami; no injuries reported",
-          "publisher": "WSVN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQi2jFVB5f2NdagrkuHlO8-gEPmPvtir9KwDZIwGWDUJfe7H1xTf_taEp_SMs"
-        }
-      ]
-    },
-    {
-      "query": "el nino winter snow states",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-14T22:20:00Z",
-      "related_news_urls": [
-        "https://weather.com/2026/12/14/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
-        "https://www.yahoo.com/news/weather-news/article/severe-winter-weather-takes-aim-at-210-million-people-across-25-states-bringing-heavy-rain-and-possibly-tornadoes-to-florida-and-snow-to-the-midwest-162852992.html",
-        "https://www.nytimes.com/2026/12/11/weather/east-coast-storm-rain-snow-forecast.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD3noCBrFJrmrg7vm-nC8JsQ-bv_8V0gMa3xlo-DEsOwHp1EIDU0SuXUyuU-U",
-      "image_credit": "The Weather Channel",
-      "news": [
-        {
-          "url": "https://weather.com/2026/12/14/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
-          "title": "December storm to soak most of East Monday",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD3noCBrFJrmrg7vm-nC8JsQ-bv_8V0gMa3xlo-DEsOwHp1EIDU0SuXUyuU-U"
-        },
-        {
-          "url": "https://www.yahoo.com/news/weather-news/article/severe-winter-weather-takes-aim-at-210-million-people-across-25-states-bringing-heavy-rain-and-possibly-tornadoes-to-florida-and-snow-to-the-midwest-162852992.html",
-          "title": "Severe winter weather takes aim at 210 million people across 25 states, bringing heavy rain and possibly tornadoes to Florida and snow to the Midwest",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrEY2wtmH4d4wm4K9slhQoYbf0GTkaUzzWmgD4FATOpaRqyfHZhYxfacYVVE"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/11/weather/east-coast-storm-rain-snow-forecast.html",
-          "title": "A Storm Shaped by El Niño Will Make a Mess of the East Coast Next Week",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIpz7VuLxv5muC3dUpgEUqd8b2OhxsTUTJpOIFiYvnm7kXew6Zw1TRHx-kO1g"
-        }
-      ]
-    },
-    {
-      "query": "blake baker",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T22:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/lane-kiffins-personal-lifestyle-creating-113500523.html",
-        "https://247sports.com/college/lsu/longformarticle/lsu-tigers-football-nagys-notes-three-things-i-know-i-think-about-lane-kiffin-coaching-search-blake-baker-294370972/",
-        "https://www.star-telegram.com/sports/article318553748.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHv_UWgFhssSWFaKf2N5_OdfsrtDpN43KJCnk71HwWKi_YCfVKGb_8BbXlB7M",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/lane-kiffins-personal-lifestyle-creating-113500523.html",
-          "title": "Lane Kiffin's Personal Lifestyle Creating Problems for His LSU Coaching Staff, Says Insider",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHv_UWgFhssSWFaKf2N5_OdfsrtDpN43KJCnk71HwWKi_YCfVKGb_8BbXlB7M"
-        },
-        {
-          "url": "https://247sports.com/college/lsu/longformarticle/lsu-tigers-football-nagys-notes-three-things-i-know-i-think-about-lane-kiffin-coaching-search-blake-baker-294370972/",
-          "title": "Nagy's Notes: Three things I know, three things I think about Lane Kiffin's LSU coaching search",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmCFoXr6zDB2Wn83D4r2HVDo8mkcXnh58y_ABIATqWZNFigBvAK_dOyOyUfW4"
-        },
-        {
-          "url": "https://www.star-telegram.com/sports/article318553748.html",
-          "title": "Lane Kiffin makes change on LSU football staff, fires Joe Houston | Reports",
-          "publisher": "Fort Worth Star-Telegram",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXRaJyULs40Arn3PA0zXLQla7aXfz5RoktW6Qy_74tYNY8qFZOTnb5IH7CC5o"
-        }
-      ]
-    },
-    {
-      "query": "sauce gardner",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T22:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-sauce-gardner-out-for-season-with-neck-injury",
-        "https://www.indystar.com/story/sports/nfl/colts/2026/12/13/sauce-gardner-injury-update-colts-corner-leaves-game-vs-eagles-what-we-know/93219330007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzIG4L7P4n_sVE7omgJQEAecFtRY5bIE_4ayr91QkIfxj-rUqgdWhCZO0J2kQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season",
-          "title": "Sources: Colts CB Sauce Gardner's neck injury to end his season",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzIG4L7P4n_sVE7omgJQEAecFtRY5bIE_4ayr91QkIfxj-rUqgdWhCZO0J2kQ"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-sauce-gardner-out-for-season-with-neck-injury",
-          "title": "Report: Sauce Gardner out for season with neck injury",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI9WGm0hp0rW-m2KMDSXXDagMj_gtsmLgymdPUtl2-_o38wJBZcIfgWnPDtR0"
-        },
-        {
-          "url": "https://www.indystar.com/story/sports/nfl/colts/2026/12/13/sauce-gardner-injury-update-colts-corner-leaves-game-vs-eagles-what-we-know/93219330007/",
-          "title": "Colts CB Sauce Gardner leaves game after recovering fumble; what we know",
-          "publisher": "IndyStar",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5-Mg_b2qLuGkz_ZCB2kGHCfMsEkblfAingpJpJ-l6Zur3fBiFYQhQoES97Xs"
-        }
-      ]
-    },
-    {
-      "query": "cboe volatility index",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T22:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/stock-market-entering-historically-bullish-102002458.html",
-        "https://www.reuters.com/business/oppenheimer-sees-sp-500-index-hitting-8550-by-end-2027-2026-12-14/",
-        "https://www.businessinsider.com/stock-market-negative-returns-inflation-rate-hikes-2026-12"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfOOasnFZQGfAfH5cEnhWAk24pkjhVGs5NVvwQjo9ixmDOvXCJSUHdXIywApc",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-entering-historically-bullish-102002458.html",
-          "title": "The Stock Market Is Entering a Historically Bullish Year: What 70 Years of Data Say Will Happen in 2027",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfOOasnFZQGfAfH5cEnhWAk24pkjhVGs5NVvwQjo9ixmDOvXCJSUHdXIywApc"
-        },
-        {
-          "url": "https://www.reuters.com/business/oppenheimer-sees-sp-500-index-hitting-8550-by-end-2027-2026-12-14/",
-          "title": "HSBC, Oppenheimer expect 20% gain for S&P 500 by end of 2027 on earnings optimism",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfsxaMdmcNPXefNOsRUz29sH_eil-5m45fBqkCAZXgIKzVoe4WX_SokVMj3LQ"
-        },
-        {
-          "url": "https://www.businessinsider.com/stock-market-negative-returns-inflation-rate-hikes-2026-12",
-          "title": "A rare Wall Street bear predicts negative stock returns in 2027. Here's his advice on how to invest.",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGV9YLUqIx3y5sSWxhzjwXNFnmV61DOFYRexsimBvMlYj5VObmUJpV-au4oSc"
         }
       ]
     }
