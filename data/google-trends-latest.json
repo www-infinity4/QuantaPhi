@@ -3,12 +3,47 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T15:33:59.001332Z",
+  "checked_at": "2026-12-14T16:01:44.603691Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "tampa international airport",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T15:30:00Z",
+      "related_news_urls": [
+        "https://www.fox13news.com/video/fmc-bt393pypb1o2paav",
+        "https://www.disneyfoodblog.com/2026/12/14/over-300-flights-currently-delayed-at-orlando-international-airport/",
+        "https://avi-go.com/news/articles/067d1814d88a55579b149eb6f311d279"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHSm_PHTZUFmSJNaYiQIwhv_ObrRT8rxo0BOhgpS03SAphJVjFGlddENHgJPw",
+      "image_credit": "FOX 13 Tampa Bay",
+      "news": [
+        {
+          "url": "https://www.fox13news.com/video/fmc-bt393pypb1o2paav",
+          "title": "Severe weather impacts on travel",
+          "publisher": "FOX 13 Tampa Bay",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHSm_PHTZUFmSJNaYiQIwhv_ObrRT8rxo0BOhgpS03SAphJVjFGlddENHgJPw"
+        },
+        {
+          "url": "https://www.disneyfoodblog.com/2026/12/14/over-300-flights-currently-delayed-at-orlando-international-airport/",
+          "title": "OVER 300 Flights Currently Delayed at Orlando International Airport",
+          "publisher": "Disney Food Blog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRLCR3wUc0i1BhqgchbGDqPWk_5ypFlpb27TcqyybG2KyfO23O_eqp7tkIvRg"
+        },
+        {
+          "url": "https://avi-go.com/news/articles/067d1814d88a55579b149eb6f311d279",
+          "title": "Thunderstorm Ground Stops Hit Miami and Fort Lauderdale, Spreading Delays Across Florida",
+          "publisher": "Avi-Go",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCezdbttvuDd-LXyuCIYlVQeFvc23AoKTC0IynwalsChoQUz1kYxG_ehkJGv0"
+        }
+      ]
+    },
+    {
       "query": "medicaid work requirements",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T15:20:00Z",
       "related_news_urls": [
         "https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/",
@@ -46,19 +81,19 @@
       "approx_searches": "200+",
       "published_at": "2026-12-14T15:10:00Z",
       "related_news_urls": [
-        "https://www.si.com/college/westvirginia/football/butch-jones-set-to-rejoin-rich-rodriguez-at-west-virginia",
+        "https://247sports.com/college/west-virginia/article/breaking-butch-jones-returning-to-wvu--294375218/",
         "https://www.on3.com/news/butch-jones-to-join-west-virginia-football-staff/",
-        "https://atozsports.com/nashville/volunteers/tennessee-vols-coach-butch-jones-college-football-fired-arkansas-state/"
+        "https://www.rockytopinsider.com/2026/12/14/butch-jones-reportedly-joining-power-four-coaching-staff-upcoming-tennessee-football-opponent/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAnGKV_UQOqyBOCBnv8_G3y6lU_5-Fd6aV-sui3MO7Ug4FW1lpzuzAz0qVc70",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj9BOPCpEBxEgm1WlMCpnJpezLygr95HH-sN2pHQeCJhLhXAdso-0zqejzWeE",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.si.com/college/westvirginia/football/butch-jones-set-to-rejoin-rich-rodriguez-at-west-virginia",
-          "title": "Butch Jones Set to Rejoin Rich Rodriguez at West Virginia",
-          "publisher": "Sports Illustrated",
+          "url": "https://247sports.com/college/west-virginia/article/breaking-butch-jones-returning-to-wvu--294375218/",
+          "title": "BREAKING: Butch Jones returning to WVU",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAnGKV_UQOqyBOCBnv8_G3y6lU_5-Fd6aV-sui3MO7Ug4FW1lpzuzAz0qVc70"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj9BOPCpEBxEgm1WlMCpnJpezLygr95HH-sN2pHQeCJhLhXAdso-0zqejzWeE"
         },
         {
           "url": "https://www.on3.com/news/butch-jones-to-join-west-virginia-football-staff/",
@@ -68,11 +103,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5FluRpbtkUm7R8plDfgkN182tIVa9C0b6Fh5_cEpCHzg0Zo6W60yo89TPAQI"
         },
         {
-          "url": "https://atozsports.com/nashville/volunteers/tennessee-vols-coach-butch-jones-college-football-fired-arkansas-state/",
-          "title": "Former Tennessee head coach Butch Jones has a new home in college football after getting fired by Arkansas State earlier this season",
-          "publisher": "A to Z Sports",
+          "url": "https://www.rockytopinsider.com/2026/12/14/butch-jones-reportedly-joining-power-four-coaching-staff-upcoming-tennessee-football-opponent/",
+          "title": "Butch Jones Reportedly Joining Power Four Coaching Staff, Upcoming Tennessee Football Opponent",
+          "publisher": "Rocky Top Insider",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR78w5sfLV8b_U2iN6tED5HRUc0kBETkFMejIzuODeALNJG3UvZOG0d4B67aNA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRY_gE8Xyrs7CVZauwM4hM-MjVSs-hY0Q0RFPTU-SRemrwnfKzDHuBw7PSlkuk"
         }
       ]
     },
@@ -107,7 +142,7 @@
           "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
           "publisher": "Bloomberg",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPyV7d-FHOhV0GJOEYliaw70w8eM53a0NaE7kYpyBt4CzRTp4BoulkCa893c4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFoFDsvFQH7ZykJnjGG41dlrr986sfx2xkrXSVP40ffLjvC6T0oknU59ESoOM"
         }
       ]
     },
@@ -117,8 +152,8 @@
       "published_at": "2026-12-14T15:00:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out",
-        "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-        "https://www.extremetech.com/gaming/gta-6-and-ram-scarcity-have-sony-doing-something-unprecedented"
+        "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-14",
+        "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKosPLx82VOpTm6-91NcmNTTEQHc9SlIyTYCdMut4PMq-1zMPqNipSOc-Hsg",
       "image_credit": "The Guardian",
@@ -131,18 +166,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKosPLx82VOpTm6-91NcmNTTEQHc9SlIyTYCdMut4PMq-1zMPqNipSOc-Hsg"
         },
         {
+          "url": "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-14",
+          "title": "PS5 and PS5 Pro stock updates live — latest news and info on the final restocks before Christmas",
+          "publisher": "TechRadar",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUY8r_UvdZJWMaJItcni3qoYAjeHGeVBuo5ACrk74mXWEPUFmgM3TbxsBdgD4"
+        },
+        {
           "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
           "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
           "publisher": "The Verge",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDFy-x-gVh8dHzN2R8rfKOAy8rkowg07mC6FhdvvkcTT_HN_B5JwbOOe6fqec"
-        },
-        {
-          "url": "https://www.extremetech.com/gaming/gta-6-and-ram-scarcity-have-sony-doing-something-unprecedented",
-          "title": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
-          "publisher": "ExtremeTech",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG0sfcYNZ0gjo7sgIU_c1Pa__UPDm47BbGDtRbIyVjhWBsznEQIdjsRb4xsVU"
         }
       ]
     },
@@ -187,8 +222,8 @@
       "published_at": "2026-12-14T15:00:00Z",
       "related_news_urls": [
         "https://www.reuters.com/business/aerospace-defense/ge-aerospace-revise-engine-seal-design-boeing-777x-air-current-reports-2026-12-14/",
-        "https://finance.yahoo.com/video/boeing-stock-sinks-as-the-777xs-latest-setback-puts-2027-deliveries-at-risk-151313243.html",
-        "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a"
+        "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a",
+        "https://www.investors.com/news/boeing-777x-engine-durability-issue-ge-aerospace-fix-delay-ba-ge-stock-dow-jones/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh81YTgpW06UxWerXhNIqQsmPdx1QQEqiT7Yr35Q6GFFzgn9QPEmOPJGANv80",
       "image_credit": "Reuters",
@@ -201,18 +236,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh81YTgpW06UxWerXhNIqQsmPdx1QQEqiT7Yr35Q6GFFzgn9QPEmOPJGANv80"
         },
         {
-          "url": "https://finance.yahoo.com/video/boeing-stock-sinks-as-the-777xs-latest-setback-puts-2027-deliveries-at-risk-151313243.html",
-          "title": "Boeing stock sinks as the 777X's latest setback puts 2027 deliveries at risk",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5egqaXVn5y_u5ox32_WW27LO8gqDaAMXn9w6nVnkcYp2Xkw5Jcp_UujEL4c8"
-        },
-        {
           "url": "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a",
           "title": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing",
           "publisher": "WSJ",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVfCtA-FTi9MKXAWBha-pU9pXkBm2QSip2HhZwZQie7p9wo-AJidQ-p67es38"
+        },
+        {
+          "url": "https://www.investors.com/news/boeing-777x-engine-durability-issue-ge-aerospace-fix-delay-ba-ge-stock-dow-jones/",
+          "title": "Boeing 777X Program Faces New Delays From GE Aerospace, Shares Fall",
+          "publisher": "Investor's Business Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2vmshTruxq5LAcHwGe8sBh-NK4LxyrEt5dz4EwA1lrivc4EJ9PDQQVfXTeLs"
         }
       ]
     },
@@ -221,138 +256,103 @@
       "approx_searches": "200+",
       "published_at": "2026-12-14T14:50:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/servicenow-50-six-month-drawdown-121530639.html",
-        "https://www.benzinga.com/trading-ideas/movers/26/12/64086505/servicenow-stock-hits-new-low-as-software-sell-off-deepens-whats-going-on",
-        "https://finance.biggo.com/news/52868181-27d1-413c-9cf6-b7879958df84"
+        "https://finance.yahoo.com/markets/stocks/articles/just-happened-now-stock-140914695.html",
+        "https://www.tikr.com/blog/servicenow-sinks-11-in-a-week-to-a-new-52-week-low-after-adobes-guide-is-the-selling-overdone",
+        "https://247wallst.com/investing/2026/12/11/servicenow-dropped-nearly-40-over-3-months-this-analyst-predicts-130-gains-following-post-earnings-adjustments/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_EMjaJG0UbKDxiB0jSZrH2cza32sl4bRuZsEKeZ399uHvYrP7wTAY6wALXAY",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ99_I7C1m4w3fEC5QvubPUFQdsw_K7eoEZRaghbAG6XImOIKB_WQciC_IjP2s",
       "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-50-six-month-drawdown-121530639.html",
-          "title": "ServiceNow’s 50% Six Month Drawdown: This Bank Says 145% Gains Materialize Over The Next 12 Months",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-now-stock-140914695.html",
+          "title": "What Just Happened To NOW Stock?",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_EMjaJG0UbKDxiB0jSZrH2cza32sl4bRuZsEKeZ399uHvYrP7wTAY6wALXAY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ99_I7C1m4w3fEC5QvubPUFQdsw_K7eoEZRaghbAG6XImOIKB_WQciC_IjP2s"
         },
         {
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64086505/servicenow-stock-hits-new-low-as-software-sell-off-deepens-whats-going-on",
-          "title": "ServiceNow Stock Hits New Low as Software Sell-Off Deepens: What's Going On?",
-          "publisher": "Benzinga",
+          "url": "https://www.tikr.com/blog/servicenow-sinks-11-in-a-week-to-a-new-52-week-low-after-adobes-guide-is-the-selling-overdone",
+          "title": "ServiceNow Sinks 11% in a Week to a New 52-Week Low After Adobe’s Guide. Is the Selling Overdone?",
+          "publisher": "TIKR.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnkxK68vrHZfJUyyWTkkUchtp2GY-UN_RzhCAAIx-vAPN7sDVZpopSAHS6GBU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSL6Y3oeb8kon7E-eu-tVxwRCDszjs0xuwK_IRCwxhNRcgXEPF5tued11E1LpQ"
         },
         {
-          "url": "https://finance.biggo.com/news/52868181-27d1-413c-9cf6-b7879958df84",
-          "title": "ServiceNow's 50% Selloff Looks Overdone as AI Agents Need Its Governance Layer",
-          "publisher": "BigGo Finance",
+          "url": "https://247wallst.com/investing/2026/12/11/servicenow-dropped-nearly-40-over-3-months-this-analyst-predicts-130-gains-following-post-earnings-adjustments/",
+          "title": "ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments",
+          "publisher": "24/7 Wall St.",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsOkIOn6fRITVqEJpZiABI48bGMN6ClMy8Uk3-pwy6TRSUQlO1Byo6Uul-s64"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7LbwiZalHTdZDNdFuZ-vH5grEsPQd92kRyUSF6_Fe4kke7-LY1GHkFnLwr8I"
         }
       ]
     },
     {
       "query": "monica crowley",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T14:40:00Z",
       "related_news_urls": [
-        "https://x.com/MarioNawfal/status/2132422849306714285/video/1",
-        "https://x.com/MarioNawfal/status/2132494571280195974/video/1",
-        "https://x.com/MarioNawfal/status/2132493313118810314/video/1"
+        "https://x.com/MarioNawfal/status/2132476955639595424/video/1",
+        "https://x.com/MarioNawfal/status/2132502624368726447/video/1",
+        "https://x.com/MarioNawfal/status/2132502121442693341/video/1"
       ],
-      "image_url": null,
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U",
       "image_credit": "X",
       "news": [
         {
-          "url": "https://x.com/MarioNawfal/status/2132422849306714285/video/1",
-          "title": "🇮🇹 An Italian firefighter climbed a ladder nearly 90 feet above Rome to place fresh flowers on the statue of the Virgin Mary near the Spanish Steps. Rome's firefighters do this eve",
+          "url": "https://x.com/MarioNawfal/status/2132476955639595424/video/1",
+          "title": "xQc performed a combat roll in front of his webcam, then asked Codex to recreate it for his knight. A few minutes later, his character was pulling off the exact same move. AMAZING!",
           "publisher": "X",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U"
         },
         {
-          "url": "https://x.com/MarioNawfal/status/2132494571280195974/video/1",
-          "title": "🇨🇦🇨🇳 HE TRIED TO SILENCE A PROTESTER... BUT HE WASN'T IN CHINA!! A Chinese man snatched a sign from another Chinese man who was criticizing a Chinese media outlet. But this happene",
+          "url": "https://x.com/MarioNawfal/status/2132502624368726447/video/1",
+          "title": "🚨🇦🇷🇺🇸 @JMilei has arrived at Trump National Doral Miami, as world leaders gather in Florida for one of the year's biggest diplomatic events. Trump is expected to arrive shortly, se",
           "publisher": "X",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQiTm0MkS2mQXxqhT3ip7EBIbwUF-fEGa4f-2imprpv4ofn6Wve-O49XCrLcI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0_9tbeaOWFORrOt6JPTcPH6MfshVa1z_GW0aF23uzsAgIGtKYAOnz7olgh_0"
         },
         {
-          "url": "https://x.com/MarioNawfal/status/2132493313118810314/video/1",
-          "title": "🇿🇦 Imagine having no sidewalks in your neighborhood because you’re afraid that a demon will come and bang your wife. 👹 Welcome to South Africa. Where Tokoloshe don’t mess around, a",
+          "url": "https://x.com/MarioNawfal/status/2132502121442693341/video/1",
+          "title": "🚨🇷🇺 ALL EYES ON MOSCOW: RUSSIAN FM SERGEY LAVROV JUST WALKED INTO THE G20 SUMMIT IN MIAMI U.S. Chief of Protocol Monica Crowley welcomed Russia's top diplomat as world leaders gath",
           "publisher": "X",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrygHPqlZzTV4bjDKx1bgkwkrjpxNGrIFaNjvzGJcw0xWP4PgDDo1qhUflpkY"
         }
       ]
     },
     {
       "query": "australia",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-14T14:40:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html",
-        "https://www.theguardian.com/australia-news/2026/dec/15/cyber-attacks-australian-businesses-stockpiling-food-withdrawing-cash",
-        "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+        "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+        "https://www.foxnews.com/video/6409689779112",
+        "https://www.bbc.com/news/articles/c3dx1e4l99yno"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFQ6OqqfKoWyh9T3BYOOuqXlnCdjDBz4slo9A5kFeOISoueMz_mTEmvvhSbJ4",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_zQpiB4VFODoXbHCN4yNFx_Q7SMeYw1bTW4tlOaFTRbhJ9LpETouhHXQ0zMg",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html",
-          "title": "Australia Cyberassault Escalates With Origin Hack and More Leaks",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFQ6OqqfKoWyh9T3BYOOuqXlnCdjDBz4slo9A5kFeOISoueMz_mTEmvvhSbJ4"
-        },
-        {
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/cyber-attacks-australian-businesses-stockpiling-food-withdrawing-cash",
-          "title": "Cyber-attacks are disrupting Australian businesses. Should you be stockpiling food and withdrawing cash?",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4T7XxzYG8qVizjcsZ0m8Aq2vjYEJsITdwOCLQbBO1_c_Uydq9IB5atDfdS0k"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-          "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+          "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDe-iW1P37FJeMtaGMvKqecFHqJlsqTpUvZ0xhNthPbssLeUsdT2Hz7SGGPzw"
-        }
-      ]
-    },
-    {
-      "query": "sophia bush",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T14:30:00Z",
-      "related_news_urls": [
-        "https://www.islingtongazette.co.uk/things-to-do/national/26813545.sophia-bush-shares-photo-hospital-crutches-moon-boot/",
-        "https://www.thewestonmercury.co.uk/things-to-do/national/26813545.sophia-bush-shares-photo-hospital-crutches-moon-boot/",
-        "https://www.rhyljournal.co.uk/leisure/national/26813545.sophia-bush-shares-photo-hospital-crutches-moon-boot/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfELHafpJ5SuN77PAZMieaFqlR-dTcjttzkNErNhWaBDuqFbFnxgi-vTkVHis",
-      "image_credit": "Islington Gazette",
-      "news": [
-        {
-          "url": "https://www.islingtongazette.co.uk/things-to-do/national/26813545.sophia-bush-shares-photo-hospital-crutches-moon-boot/",
-          "title": "Sophia Bush shares photo in hospital with crutches and moon boot",
-          "publisher": "Islington Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfELHafpJ5SuN77PAZMieaFqlR-dTcjttzkNErNhWaBDuqFbFnxgi-vTkVHis"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_zQpiB4VFODoXbHCN4yNFx_Q7SMeYw1bTW4tlOaFTRbhJ9LpETouhHXQ0zMg"
         },
         {
-          "url": "https://www.thewestonmercury.co.uk/things-to-do/national/26813545.sophia-bush-shares-photo-hospital-crutches-moon-boot/",
-          "title": "Sophia Bush shares photo in hospital with crutches and moon boot",
-          "publisher": "Weston Mercury",
+          "url": "https://www.foxnews.com/video/6409689779112",
+          "title": "Australians honor victims on first anniversary of Bondi Beach attack",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfuMmrBTJukGqDcmmKjwe1_OOIA7Gs-q-etUsk5QDR3zK620zdqqSHEMoxLdg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDOUcNqjgKCzIFCNp7yMItdAsb3bss0GavrKObug91p_lf94MQBtNOND4APvI"
         },
         {
-          "url": "https://www.rhyljournal.co.uk/leisure/national/26813545.sophia-bush-shares-photo-hospital-crutches-moon-boot/",
-          "title": "Sophia Bush shares photo in hospital with crutches and moon boot",
-          "publisher": "Rhyl Journal",
+          "url": "https://www.bbc.com/news/articles/c3dx1e4l99yno",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKaVzUKOTLK71vX8lVfqkHsPtJvTT125qBEd1IX2CcvWV74mlEjv7SpLRpBbQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9ATy1JE3ZPWJuKjRq2EJZ9rgdLHAS47iQarjYEFtTm02fyadUfYyrb-sUmj0"
         }
       ]
     }
