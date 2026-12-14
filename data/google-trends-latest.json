@@ -3,227 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-13T23:31:17.373348Z",
+  "checked_at": "2026-12-14T00:01:54.633179Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cooper kupp",
+      "query": "josh jacobs",
       "approx_searches": "1000+",
-      "published_at": "2026-12-13T23:10:00Z",
+      "published_at": "2026-12-13T23:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/watch-cooper-kupps-touchdown-puts-225901624.html",
-        "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/13/seahawks-vs-giants-cooper-kupp-scores-5th-touchdown-of-2026/93222620007/",
-        "https://www.espn.com/espn/betting/story/_/id/50672064/nfl-week-14-odds-bills-packers-betting-preview-props"
+        "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/13/josh-jacobs-update-is-packers-rb-playing-tonight-against-the-bills/93216534007/",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-11/josh-jacobs-finger-ankle-questionable-vs-bills",
+        "https://sports.yahoo.com/nfl/articles/bills-defense-gets-bad-news-141833431.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD63K-vmZmERF_YR5z8bg6GeS9OxTkUrL92hgMsZ4Thu_tigD1YJung49G598",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREGVfOW-bC4I5qpugZIvjWNRfELYyMM_7clmpunjBMPQgQXp53V3AmuS-fim8",
+      "image_credit": "Packers Wire",
+      "news": [
+        {
+          "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/13/josh-jacobs-update-is-packers-rb-playing-tonight-against-the-bills/93216534007/",
+          "title": "Is Josh Jacobs playing tonight against the Bills?",
+          "publisher": "Packers Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREGVfOW-bC4I5qpugZIvjWNRfELYyMM_7clmpunjBMPQgQXp53V3AmuS-fim8"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-11/josh-jacobs-finger-ankle-questionable-vs-bills",
+          "title": "Josh Jacobs (finger/ankle) questionable vs. Bills",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsV_DHTRXc6_wrR60S5CQsmnhL5R7Q-v5MP306fqfEbh4Mt1mxgFHnFOY89HY"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/bills-defense-gets-bad-news-141833431.html",
+          "title": "Bills’ Defense Gets Bad News Before Packers Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDcT5jtG4NrfEPr7LDf9wHd8_hTD9ICYBT-dCwol-w9MRyQ5cbLcoV5A_ZXRs"
+        }
+      ]
+    },
+    {
+      "query": "rob reiner",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/news/us-news/rob-reiner-michele-jake-nanon-williams-rcna608458",
+        "https://www.wsj.com/us-news/rob-reiner-murder-case-nick-michele-trust-inheritance-f9236828",
+        "https://www.usatoday.com/story/entertainment/movies/2026/12/13/rob-reiner-michele-singer-reiner-death-anniversary/93164210007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHtPQUQR6AGj20sLj7IIHboG34nAUeRrASLg6EwD_3ISoqfSQahFLgspcjLoI",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/news/us-news/rob-reiner-michele-jake-nanon-williams-rcna608458",
+          "title": "A year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free a man in a Texas prison",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHtPQUQR6AGj20sLj7IIHboG34nAUeRrASLg6EwD_3ISoqfSQahFLgspcjLoI"
+        },
+        {
+          "url": "https://www.wsj.com/us-news/rob-reiner-murder-case-nick-michele-trust-inheritance-f9236828",
+          "title": "A Hollywood Murder, a Trust Fund and the Bitter Battle Over Defending Nick Reiner",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr4LjzAxxzhmnhh01FgLLxYD1Ix2xtgMDKGLXgh_3mrJGlgLnNqJRuVokZTFg"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/13/rob-reiner-michele-singer-reiner-death-anniversary/93164210007/",
+          "title": "A year after Rob Reiner, wife Michele were killed, grief and questions remain",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi9f5gF8rXdN0NrLhwZezrxsMhwb6yYnbDfPzfqNYiNSmoInRAWfRQWg4Rx5s"
+        }
+      ]
+    },
+    {
+      "query": "super bowl 2026",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T23:40:00Z",
+      "related_news_urls": [
+        "https://www.si.com/college/usc/football/super-bowl-winner-eric-weddle-raves-one-incoming-usc-trojans-recruit-paisios-polamalu",
+        "https://www.pennlive.com/entertainment/2026/12/nfl-gives-country-music-star-major-super-bowl-role-heres-the-latest.html",
+        "https://www.cnn.com/2026/12/08/entertainment/mariah-carey-super-bowl-national-anthem-hnk"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1dgaBNl-O0s295V0gBuhWoy0F4GwsMza-oTW7yHko2r_1QiFx9XLVRPB82Ps",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/college/usc/football/super-bowl-winner-eric-weddle-raves-one-incoming-usc-trojans-recruit-paisios-polamalu",
+          "title": "Super Bowl Winner Eric Weddle Raves About One Incoming USC Trojans Recruit",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1dgaBNl-O0s295V0gBuhWoy0F4GwsMza-oTW7yHko2r_1QiFx9XLVRPB82Ps"
+        },
+        {
+          "url": "https://www.pennlive.com/entertainment/2026/12/nfl-gives-country-music-star-major-super-bowl-role-heres-the-latest.html",
+          "title": "NFL gives country music star major Super Bowl role. Here’s the latest",
+          "publisher": "PennLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5bxHMYdR9RIZw_VoCBCrLfn8mssRNRlUbFNPq8naSE6ry2FvsDHQSsg_u9q4"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/08/entertainment/mariah-carey-super-bowl-national-anthem-hnk",
+          "title": "‘It’s time!’ Mariah Carey is returning to the Super Bowl stage after 25 years",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsg3coZEEtnoJjBv_aN0Grzu5otynvbcRShl1DxQ-2Rzy8bfehC0xhWrwPfQw"
+        }
+      ]
+    },
+    {
+      "query": "jackson smith njigba",
+      "approx_searches": "200+",
+      "published_at": "2026-12-13T23:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/ex-49ers-receiver-says-jaxon-175055846.html",
+        "https://www.seahawks.com/news/seahawks-announce-jaxon-smith-njigba-as-2026-walter-payton-nfl-man-of-the-year-club-winner-presented-by-nationwide",
+        "https://www.nfl.com/honors/man-of-the-year/nominees/2026/seahawks"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEJ-DoHjqLPQVQ3NGHCnPg-orE71jjaauwihvDrMbzuHHlE0eMPKA41RCOiVg",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/watch-cooper-kupps-touchdown-puts-225901624.html",
-          "title": "WATCH: Cooper Kupp's touchdown puts Seahawks up big before half",
+          "url": "https://sports.yahoo.com/nfl/articles/ex-49ers-receiver-says-jaxon-175055846.html",
+          "title": "Ex-49ers receiver says Jaxon Smith-Njigba is best in the NFL",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD63K-vmZmERF_YR5z8bg6GeS9OxTkUrL92hgMsZ4Thu_tigD1YJung49G598"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEJ-DoHjqLPQVQ3NGHCnPg-orE71jjaauwihvDrMbzuHHlE0eMPKA41RCOiVg"
         },
         {
-          "url": "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/13/seahawks-vs-giants-cooper-kupp-scores-5th-touchdown-of-2026/93222620007/",
-          "title": "WATCH: Cooper Kupp's touchdown puts Seahawks up big before half",
+          "url": "https://www.seahawks.com/news/seahawks-announce-jaxon-smith-njigba-as-2026-walter-payton-nfl-man-of-the-year-club-winner-presented-by-nationwide",
+          "title": "Seahawks Announce Jaxon Smith-Njigba as 2026 Walter Payton NFL Man of the Year Club Winner Presented by Nationwide",
+          "publisher": "Seahawks.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmRSjem_geXIB-Y1R-F6Dt4LjQDsV7GIoKhHOM6SHDAUcdZH1MbaVJucFC9Ss"
+        },
+        {
+          "url": "https://www.nfl.com/honors/man-of-the-year/nominees/2026/seahawks",
+          "title": "Seattle Seahawks",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYi_A30KnmKauo8wJBg9RBf1_DPzOTbjVLB_KHyhmiUCPoBtBP2en3dt6HQow"
+        }
+      ]
+    },
+    {
+      "query": "jsn",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T23:30:00Z",
+      "related_news_urls": [
+        "https://www.foxsports.com/watch/fmc-3larra4uwa32n8hp",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigbas-second-td-puts-seahawks-up-31-10",
+        "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/13/seahawks-vs-giants-wr-jaxon-smith-njigba-scores-td-after-quiet-half/93223100007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqLHn9pmJRsU77fasXPgz_E36BrQ8Ci0_xWQFJDq2v4wVyZeG8KyPiKIbgkwg",
+      "image_credit": "FOX Sports",
+      "news": [
+        {
+          "url": "https://www.foxsports.com/watch/fmc-3larra4uwa32n8hp",
+          "title": "Sam Darnold connects with Jaxon Smith-Njigba for 11-yard TD, extending Seahawks' lead over Giants | NFL Highlights",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqLHn9pmJRsU77fasXPgz_E36BrQ8Ci0_xWQFJDq2v4wVyZeG8KyPiKIbgkwg"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigbas-second-td-puts-seahawks-up-31-10",
+          "title": "Jaxon Smith-Njigba’s second TD puts Seahawks up 31-10",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR5MtvPAFcxyUXtehqbAOPCd2x6pTWtivxHHzyOBZYe5QXEkPMb9CNEjj6lyk"
+        },
+        {
+          "url": "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/13/seahawks-vs-giants-wr-jaxon-smith-njigba-scores-td-after-quiet-half/93223100007/",
+          "title": "WATCH: JSN torches Giants on corner route for Seahawks TD",
           "publisher": "Seahawks Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyAZYdNiI0kEQVBzPorEHt7gNV8WReL5WGVFPpsE52n7WzuzD54MuRmyVNQmA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWfaiaG5XdO5YDOKv3tVdGpd2jY5H7r4sgwl5w0STp-xcrrZPCI8bz0ZCxZSk"
+        }
+      ]
+    },
+    {
+      "query": "jaxon smith njigba",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-13T23:30:00Z",
+      "related_news_urls": [
+        "https://www.seahawks.com/news/seahawks-announce-jaxon-smith-njigba-as-2026-walter-payton-nfl-man-of-the-year-club-winner-presented-by-nationwide",
+        "https://www.nfl.com/honors/man-of-the-year/nominees/2026/seahawks",
+        "https://www.fieldgulls.com/seattle-seahawks-news/181931/nfl-names-jaxon-smith-njigba-seahawks-2026-walter-payton-man-of-the-year-award-winner"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmRSjem_geXIB-Y1R-F6Dt4LjQDsV7GIoKhHOM6SHDAUcdZH1MbaVJucFC9Ss",
+      "image_credit": "Seahawks.com",
+      "news": [
+        {
+          "url": "https://www.seahawks.com/news/seahawks-announce-jaxon-smith-njigba-as-2026-walter-payton-nfl-man-of-the-year-club-winner-presented-by-nationwide",
+          "title": "Seahawks Announce Jaxon Smith-Njigba as 2026 Walter Payton NFL Man of the Year Club Winner Presented by Nationwide",
+          "publisher": "Seahawks.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmRSjem_geXIB-Y1R-F6Dt4LjQDsV7GIoKhHOM6SHDAUcdZH1MbaVJucFC9Ss"
         },
         {
-          "url": "https://www.espn.com/espn/betting/story/_/id/50672064/nfl-week-14-odds-bills-packers-betting-preview-props",
-          "title": "Bills-Packers betting preview: Tips, analysis and our top prop plays",
+          "url": "https://www.nfl.com/honors/man-of-the-year/nominees/2026/seahawks",
+          "title": "Seattle Seahawks",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYi_A30KnmKauo8wJBg9RBf1_DPzOTbjVLB_KHyhmiUCPoBtBP2en3dt6HQow"
+        },
+        {
+          "url": "https://www.fieldgulls.com/seattle-seahawks-news/181931/nfl-names-jaxon-smith-njigba-seahawks-2026-walter-payton-man-of-the-year-award-winner",
+          "title": "NFL names Jaxon Smith-Njigba as Seahawks’ 2026 Walter Payton Man of the Year award winner",
+          "publisher": "Field Gulls",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKaYxYezJg9SgizG2i798qjHBYgy4SZIhDJdNZM_t5Kr1whzaG5mAc72KDvkY"
+        }
+      ]
+    },
+    {
+      "query": "nc state vs unc",
+      "approx_searches": "500+",
+      "published_at": "2026-12-13T23:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401918963",
+        "https://gopack.com/news/2026/12/12/mens-basketball-pack-jumps-on-uncg-early-cruises-to-80-49-win",
+        "https://247sports.com/college/north-carolina-state/article/nc-state-vs-uncg-takeaways-2026-pack-smothers-spartans-in-2026-heritage-game-294281194/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJcHDlUo3tSI3loPJuKxT-QTc7SLqNsyvexReA_6Vw-esGTDFezNNxwGkBD3U",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401918963",
+          "title": "NC State 80-49 UNC Greensboro (Dec 11, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlXtwuaPAHlP04G0nO53aGCdZOPfwlX4OOckGqMZ8H4wTYHuXA9C5pYIn3mgc"
-        }
-      ]
-    },
-    {
-      "query": "jon weeks",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-13T23:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/breaking-news/article/caleb-williams-derrick-henry-among-2026-club-winners-of-the-walter-payton-man-of-the-year-award-174549094.html",
-        "https://www.dallascowboys.com/news/tyler-smith-named-cowboys-2026-walter-payton-man-of-the-year-club-winner",
-        "https://www.atlantafalcons.com/news/matthew-bergeron-club-winner-2026-walter-payton-man-of-the-year"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2_VdkASzYyOidbTTiUIDh3UYTsCXKawnCTyn-9ke-WLxi3ZDwGChztGkIZlU",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/caleb-williams-derrick-henry-among-2026-club-winners-of-the-walter-payton-man-of-the-year-award-174549094.html",
-          "title": "Caleb Williams, Derrick Henry among 2026 club winners of the Walter Payton Man of the Year Award",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2_VdkASzYyOidbTTiUIDh3UYTsCXKawnCTyn-9ke-WLxi3ZDwGChztGkIZlU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJcHDlUo3tSI3loPJuKxT-QTc7SLqNsyvexReA_6Vw-esGTDFezNNxwGkBD3U"
         },
         {
-          "url": "https://www.dallascowboys.com/news/tyler-smith-named-cowboys-2026-walter-payton-man-of-the-year-club-winner",
-          "title": "Tyler Smith named Cowboys' 2026 Walter Payton Man of the Year club winner",
-          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+          "url": "https://gopack.com/news/2026/12/12/mens-basketball-pack-jumps-on-uncg-early-cruises-to-80-49-win",
+          "title": "Pack Jumps on UNCG Early; Cruises to 80-49 Win",
+          "publisher": "NC State University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCvzmHZI8p0CWGgz2SbdPd7yyMsoFZyDflqslc7vMYnUluv5rPLKKXqtEYsI8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ZQaJ0NIN3kexjhTb8HJHBL2Afpa1E31nY8YQUF0bjAyVf2O3-m88fwXKfxU"
         },
         {
-          "url": "https://www.atlantafalcons.com/news/matthew-bergeron-club-winner-2026-walter-payton-man-of-the-year",
-          "title": "Matthew Bergeron named Club Winner for 2026 Walter Payton Man of the Year",
-          "publisher": "Atlanta Falcons",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvU76fdIO8XMpDnlDNVc9o9n8fNvTBmAglmrH-Soj2un63d8sYN4PipndgyyE"
-        }
-      ]
-    },
-    {
-      "query": "nc central vs iowa state",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T23:10:00Z",
-      "related_news_urls": [
-        "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/13/iowa-state-basketball-north-carolina-central-tv-channel-stream-watch/93211327007/",
-        "https://www.sportsgambler.com/betting-tips/basketball/north-carolina-central-eagles-vs-iowa-state-cyclones-prediction-odds-2026-12-13/",
-        "https://247sports.com/college/iowa-state/article/iowa-state-basketball-gameday-central-vs-north-carolina-central-294345687/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSkmpeIp6x-XGaCVgrtJgqg-g2JWUBKrvpapu66d5HFEGYbyJyHnSjHPPOb5M",
-      "image_credit": "The Des Moines Register",
-      "news": [
-        {
-          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/13/iowa-state-basketball-north-carolina-central-tv-channel-stream-watch/93211327007/",
-          "title": "How to watch Iowa State basketball vs NC Central on Sunday",
-          "publisher": "The Des Moines Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSkmpeIp6x-XGaCVgrtJgqg-g2JWUBKrvpapu66d5HFEGYbyJyHnSjHPPOb5M"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/north-carolina-central-eagles-vs-iowa-state-cyclones-prediction-odds-2026-12-13/",
-          "title": "North Carolina Central vs Iowa State Prediction, Picks & Odds | 13 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE7zgGpeEvbjyL19xf1tpCD4HY7vUVo0gnd-YNLCDd_a3bA0pNbJXb8wwjOJs"
-        },
-        {
-          "url": "https://247sports.com/college/iowa-state/article/iowa-state-basketball-gameday-central-vs-north-carolina-central-294345687/",
-          "title": "GameDay Central: Iowa State looking to stay undefeated at home vs. North Carolina Central",
+          "url": "https://247sports.com/college/north-carolina-state/article/nc-state-vs-uncg-takeaways-2026-pack-smothers-spartans-in-2026-heritage-game-294281194/",
+          "title": "NC State vs. UNCG Takeaways 2026: Pack smothers Spartans in 2026 Heritage Game",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHzPPhRuUXAJ8tP1xuCZrUcSM3QVNYvJ5Vfe3bHr8qXKe7P37u2dRs4-lAKXc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU5xE5Q0XsJ2KUWGBZjJY-Gn-FP6upyWyj-BeIuhpGjR2eUAlV6rgNZv5kYwQ"
         }
       ]
     },
     {
-      "query": "ducks vs maple leafs",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T23:10:00Z",
+      "query": "santa fe - bucaramanga",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-13T23:20:00Z",
       "related_news_urls": [
-        "https://www.sportsnet.ca/nhl/article/quick-shifts-time-for-maple-leafs-to-give-ben-danford-a-shot/",
-        "https://sports.yahoo.com/general/videos/were-ready-let-him-roll-220740803.html",
-        "https://www.nytimes.com/athletic/7859692/2026/12/13/maple-leafs-ben-danford-nhl-debut/"
+        "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17637973/santa-fe-vs-bucaramanga-alineaciones-final-ida-liga-betplay",
+        "https://www.fubo.tv/welcome/matches/EP016205795866",
+        "https://www.eltiempo.com/deportes/futbol-colombiano/rodallega-repetto-peirano-y-chino-sambueza-sorprendieron-a-los-hinchas-con-su-reunion-antes-de-la-final-santa-fe-vs-bucaramanga-3609020"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsECbwu-ldFMmjyz1yqc20hmrxb3zSYxi159m82frLSqDo4-bO2GX8Dct1c9c",
-      "image_credit": "Sportsnet.ca",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTizUVheYz8LggZiemR9Vm7CL2Zdh_aSisOSEJWTiPFdYQ6SKMTFVsbsRdaM9k",
+      "image_credit": "ESPN Deportes",
       "news": [
         {
-          "url": "https://www.sportsnet.ca/nhl/article/quick-shifts-time-for-maple-leafs-to-give-ben-danford-a-shot/",
-          "title": "Quick Shifts: Time for Maple Leafs to give Ben Danford a shot",
-          "publisher": "Sportsnet.ca",
+          "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17637973/santa-fe-vs-bucaramanga-alineaciones-final-ida-liga-betplay",
+          "title": "Santa Fe vs Bucaramanga: alineaciones confirmadas, final ida de Liga BetPlay",
+          "publisher": "ESPN Deportes",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsECbwu-ldFMmjyz1yqc20hmrxb3zSYxi159m82frLSqDo4-bO2GX8Dct1c9c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTizUVheYz8LggZiemR9Vm7CL2Zdh_aSisOSEJWTiPFdYQ6SKMTFVsbsRdaM9k"
         },
         {
-          "url": "https://sports.yahoo.com/general/videos/were-ready-let-him-roll-220740803.html",
-          "title": "'We're Ready To Let Him Roll': Why Now Was The Right Time For The Maple Leafs To See What Ben Danford Can Do At The NHL Level",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.fubo.tv/welcome/matches/EP016205795866",
+          "title": "Watch Independiente Santa Fe vs Atlético Bucaramanga",
+          "publisher": "Fubo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf-qiZuIQ7J8DU-2l0lTR5IDb98ldI5wJ73j3SwKPxkYx5fnFonTF_yowptfA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUUEwJikGy1K5_NasAFewQ8yxJ2vaaFwiQ0EHu7PfPskIHPlzlYxD1kX6qU94"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7859692/2026/12/13/maple-leafs-ben-danford-nhl-debut/",
-          "title": "Maple Leafs first-round pick Ben Danford to make NHL debut",
-          "publisher": "The New York Times",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/rodallega-repetto-peirano-y-chino-sambueza-sorprendieron-a-los-hinchas-con-su-reunion-antes-de-la-final-santa-fe-vs-bucaramanga-3609020",
+          "title": "Rodallega, Repetto, Peirano y ‘Chino’ Sambueza sorprendieron a los hinchas con su reunión antes de la final Santa Fe vs. Bucaramanga",
+          "publisher": "El Tiempo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNq7FOmIhLibmsWiEA8WjTMOGL5cVQCkR59O8K6Tn8G47y7pjpSNqZroT15Vk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeHpgOzJlv4ipZ7_4NSFQG6TJYyYDPlQIAh3grAwwkrFK-XfgEiKtd3dQQLcI"
         }
       ]
     },
     {
-      "query": "outkick",
+      "query": "clippers - spurs",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T23:10:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/data-shows-wnba-finals-drew-8-percent-homes-watched-caitlin-clark-games-regular-season",
-        "https://tippahnews.com/national-news/samba-tv-8-of-u-s-tv-homes-that-watched-only-caitlin-clark-in-2026-regular-season-tuned-in-to-wnba-finals/",
-        "https://www.foxnews.com/outkick-sports/stephen-a-smith-first-take-no-longer-most-watched-shows-espn"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVWVxTgra6sXYYKP_XmeigEAh3HB3UWPREieiuRLFxWrndVGhTRKwKiyyBEvo",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/data-shows-wnba-finals-drew-8-percent-homes-watched-caitlin-clark-games-regular-season",
-          "title": "Data shows the WNBA Finals drew just 8% of homes that watched only Caitlin Clark games in the regular season",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVWVxTgra6sXYYKP_XmeigEAh3HB3UWPREieiuRLFxWrndVGhTRKwKiyyBEvo"
-        },
-        {
-          "url": "https://tippahnews.com/national-news/samba-tv-8-of-u-s-tv-homes-that-watched-only-caitlin-clark-in-2026-regular-season-tuned-in-to-wnba-finals/",
-          "title": "Samba TV: 8% of U.S. TV homes that watched only Caitlin Clark in 2026 regular season tuned in to WNBA Finals",
-          "publisher": "Tippah News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShEaU5wKDQujNgqKzU6q1YtSGVMYR6WBWjQxKW-X7C1HqUVhlonkB0FCKXcg4"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/stephen-a-smith-first-take-no-longer-most-watched-shows-espn",
-          "title": "Stephen A Smith's 'First Take' is no longer among the most watched shows at ESPN | Bobby Burack",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNuSVWzhaZIKeza4ivCAxIe1kDbfOBNFEHPEtJAomV9qxDCjC3GaihywU59To"
-        }
-      ]
-    },
-    {
-      "query": "adamari lópez",
-      "approx_searches": "500+",
-      "published_at": "2026-12-13T23:10:00Z",
-      "related_news_urls": [
-        "https://www.univision.com/famosos/adamari-lopez-toni-costa-bailan-juntos-tv-hija",
-        "https://www.nacion.com/viva/toni-costa-y-adamari-lopez-volveran-a-bailar/JG77CCFLDFFWRCSNYY3RUMSOJA/story/",
-        "https://www.lateja.cr/farandula/video-toni-costa-y-adamari-lopez-sorprendieron-con/FTNTY7EJG5EUPBL3VS762W6QVU/story/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHOXIascSnxh3pXjVMEE6KJ20GZThGDTU0R8YpJs6Za-Q0Dp9DHz7Qu0VOvfk",
-      "image_credit": "Univision",
-      "news": [
-        {
-          "url": "https://www.univision.com/famosos/adamari-lopez-toni-costa-bailan-juntos-tv-hija",
-          "title": "¡Adamari López y su ex Toni Costa bailan de nuevo juntos en TV!: así fue el momento junto a su hija",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHOXIascSnxh3pXjVMEE6KJ20GZThGDTU0R8YpJs6Za-Q0Dp9DHz7Qu0VOvfk"
-        },
-        {
-          "url": "https://www.nacion.com/viva/toni-costa-y-adamari-lopez-volveran-a-bailar/JG77CCFLDFFWRCSNYY3RUMSOJA/story/",
-          "title": "Toni Costa y Adamari López volverán a bailar juntos con su hija Alaïa: conozca cuándo y el motivo",
-          "publisher": "La Nación Costa Rica",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwQwHRWIwk93QvIULkKgzdAmPLvYDJ5s5jL1EmTIPUf3YBK1vbuMfTmYyVSfw"
-        },
-        {
-          "url": "https://www.lateja.cr/farandula/video-toni-costa-y-adamari-lopez-sorprendieron-con/FTNTY7EJG5EUPBL3VS762W6QVU/story/",
-          "title": "(Video) Toni Costa y Adamari López sorprendieron con un intenso baile en pareja en una noche muy especial",
-          "publisher": "La Teja",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3Viz_cv5IZ5_YxI2B5i53F8gM8-I0oBhSLOhwQDLqRX1hMlJRncDRqq9JfCs"
-        }
-      ]
-    },
-    {
-      "query": "clippers vs spurs",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-13T23:00:00Z",
+      "published_at": "2026-12-13T23:20:00Z",
       "related_news_urls": [
         "https://www.poundingtherock.com/spurs-game-previews/111894/game-preview-san-antonio-spurs-vs-los-angeles-clippers",
-        "https://www.thescore.com/nba/event/2462993?source=ticker_home",
-        "https://sports.yahoo.com/betting/articles/clippers-vs-spurs-prediction-pick-144811659.html"
+        "https://abcnews.com/Sports/wireStory/san-antonio-plays-los-angeles-aims-6th-straight-138867746",
+        "https://sportssd.iheart.com/content/2026-12-13-clippers-vs-spurs-time-tv-stream-dec-13/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTd0IPAzrJKkhyWgC929GzBGzikEFBNzLvx_OX-44eJu7jcfnrp2aM_6ncxJs",
       "image_credit": "Pounding The Rock",
@@ -236,123 +306,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTd0IPAzrJKkhyWgC929GzBGzikEFBNzLvx_OX-44eJu7jcfnrp2aM_6ncxJs"
         },
         {
-          "url": "https://www.thescore.com/nba/event/2462993?source=ticker_home",
-          "title": "Los Angeles Clippers vs San Antonio Spurs | December 14, 2026 | NBA Matchup",
-          "publisher": "theScore",
+          "url": "https://abcnews.com/Sports/wireStory/san-antonio-plays-los-angeles-aims-6th-straight-138867746",
+          "title": "San Antonio plays Los Angeles, aims for 6th straight home win",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdotgPwgq-Cokv3Ko7uhFyYccjQsOByyRYe1sX9vl2rEt2Q6TKYaLFCcY9W4E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnAXuNjFpZC1-r3b4tjIgOqXdrgCSTTew6u5rc3xoVkPvrQ-uxkBhne9UckDs"
         },
         {
-          "url": "https://sports.yahoo.com/betting/articles/clippers-vs-spurs-prediction-pick-144811659.html",
-          "title": "Clippers vs Spurs Prediction, Pick, NBA Odds for Sunday, December 13",
-          "publisher": "Yahoo Sports",
+          "url": "https://sportssd.iheart.com/content/2026-12-13-clippers-vs-spurs-time-tv-stream-dec-13/",
+          "title": "Clippers vs. Spurs Time, TV & Stream – Dec. 13",
+          "publisher": "San Diego Sports 760",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3FM_Q24-4pjCKW_GSML0dx3gtjzEP7b1lkLVi707TybZDQgcEGRlEKzr98Ac"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA84egIOW099U_HXo8kpPk91WrFV6nDf2koSiXfzZps-fiLy_GQ_YLJ24h6K0"
         }
       ]
     },
     {
-      "query": "kaelon black",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-13T23:00:00Z",
-      "related_news_urls": [
-        "https://www.sfchronicle.com/sports/49ers/article/49ers-christian-mccaffrey-not-it-sees-value-22576342.php",
-        "https://www.mercurynews.com/2026/12/10/mccaffreys-irritated-energy-offset-by-fresher-production-for-49ers/",
-        "https://sports.yahoo.com/general/videos/cmc-chases-jerry-rice-history-141725012.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjaLF0vTAMQvyIIaXXy4qCPIfpNi8zMNpae0TgHi_lBakJ72miKpxcg7ZwgiM",
-      "image_credit": "San Francisco Chronicle",
-      "news": [
-        {
-          "url": "https://www.sfchronicle.com/sports/49ers/article/49ers-christian-mccaffrey-not-it-sees-value-22576342.php",
-          "title": "49ers’ Christian McCaffrey may not like it, but he sees the value of doing less",
-          "publisher": "San Francisco Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjaLF0vTAMQvyIIaXXy4qCPIfpNi8zMNpae0TgHi_lBakJ72miKpxcg7ZwgiM"
-        },
-        {
-          "url": "https://www.mercurynews.com/2026/12/10/mccaffreys-irritated-energy-offset-by-fresher-production-for-49ers/",
-          "title": "McCaffrey’s ‘irritated energy’ offset by fresher production for 49ers",
-          "publisher": "The Mercury News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoDMfsqxkblU7GIkseDq3xOs5cOxJG7CliQARLdmqXtPJHel7VDRnIN68KfqY"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/cmc-chases-jerry-rice-history-141725012.html",
-          "title": "CMC Chases Jerry Rice History as Rams Arrive at Levi's",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJcDY4kn11mjKbB2G6RandVSD8lKmSA_FcErHRhnCmOYXheWkyG4LOhK_OSNo"
-        }
-      ]
-    },
-    {
-      "query": "drew brees",
+      "query": "tutu atwell",
       "approx_searches": "500+",
-      "published_at": "2026-12-13T23:00:00Z",
+      "published_at": "2026-12-13T23:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/dolphins-eye-rookie-qb-drew-160500544.html",
-        "https://www.miamiherald.com/sports/spt-columns-blogs/omar-kelly/article318460932.html",
-        "https://www.si.com/nfl/dolphins/onsi/examining-the-draft-prospects-with-the-highest-fomo-factor-for-the-dolphins-01m9kabgcvy0"
+        "https://wsvn.com/sports/nfl-star-tutu-atwell-jr-s-nonprofit-hosts-christmas-toy-drive-for-south-florida-children/",
+        "https://athlonsports.com/nfl/trending/tutu-atwell-foundation-christmas-toy-drive-325-children",
+        "https://www.cbssports.com/fantasy/football/news/rams-tutu-atwell-logs-full-practice-thursday/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC6-dQKkdyWb3JaDTeLO_PhWkI0Ta6PD8fyq9JDGU_ZJpSesGXx-gL9hfQ8Ds",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKyDt4iOexUfT3iisXgGFzfeyNB9B_iDiprj_yfl_sT2GLuayZwuUUOEVy3TY",
+      "image_credit": "WSVN",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/dolphins-eye-rookie-qb-drew-160500544.html",
-          "title": "Dolphins Eye Rookie QB Drew Brees Comparison In 2027 Draft",
-          "publisher": "Yahoo Sports",
+          "url": "https://wsvn.com/sports/nfl-star-tutu-atwell-jr-s-nonprofit-hosts-christmas-toy-drive-for-south-florida-children/",
+          "title": "NFL star Tutu Atwell Jr.’s nonprofit hosts Christmas toy drive for South Florida children",
+          "publisher": "WSVN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC6-dQKkdyWb3JaDTeLO_PhWkI0Ta6PD8fyq9JDGU_ZJpSesGXx-gL9hfQ8Ds"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKyDt4iOexUfT3iisXgGFzfeyNB9B_iDiprj_yfl_sT2GLuayZwuUUOEVy3TY"
         },
         {
-          "url": "https://www.miamiherald.com/sports/spt-columns-blogs/omar-kelly/article318460932.html",
-          "title": "Kelly: Dolphins still has quarterback riddle to solve | Opinion",
-          "publisher": "Miami Herald",
+          "url": "https://athlonsports.com/nfl/trending/tutu-atwell-foundation-christmas-toy-drive-325-children",
+          "title": "Tutu Atwell started his Liberty City youth foundation in 2021; 5 years later, it gave 325 Miami children new Christmas toys",
+          "publisher": "Athlon Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRejsYEp_4S1ijaXtIVpbpjhHu6fxMyN5DCVS9LE4el8JIKvb8giXhujvoZknc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxyVgSHBv_mgYsnC5v88FFNP0jTAe_fZSTnJirVduUlns6ywsDcgfjcQ5T19s"
         },
         {
-          "url": "https://www.si.com/nfl/dolphins/onsi/examining-the-draft-prospects-with-the-highest-fomo-factor-for-the-dolphins-01m9kabgcvy0",
-          "title": "Examining the Draft Prospects with the Highest FOMO Factor for the Dolphins",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.cbssports.com/fantasy/football/news/rams-tutu-atwell-logs-full-practice-thursday/",
+          "title": "Rams' Tutu Atwell: Logs full practice Thursday",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo6VvASW6HcrkzAafu495kMSHouFkxxdCx4mGC7WEWb25lg1AsgHsyJ73PMn4"
-        }
-      ]
-    },
-    {
-      "query": "2027 nfl mock draft",
-      "approx_searches": "200+",
-      "published_at": "2026-12-13T23:00:00Z",
-      "related_news_urls": [
-        "https://www.thefalcoholic.com/atlanta-falcons-draft/99313/falcons-mock-draft-2027-targeting-top-needs",
-        "https://bleacherreport.com/articles/25543143-which-nfl-teams-are-most-desperate-no-1-draft-pick",
-        "https://sports.yahoo.com/nfl/articles/espn-analyst-wont-surprised-falcons-113121188.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOQAXo0lkpwPnRJUcFblhcZzHBo0NsTMGQGkgxmvvhqaSZy-B5t9CqFqIATso",
-      "image_credit": "The Falcoholic",
-      "news": [
-        {
-          "url": "https://www.thefalcoholic.com/atlanta-falcons-draft/99313/falcons-mock-draft-2027-targeting-top-needs",
-          "title": "Falcons mock draft 2027: Targeting top needs",
-          "publisher": "The Falcoholic",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOQAXo0lkpwPnRJUcFblhcZzHBo0NsTMGQGkgxmvvhqaSZy-B5t9CqFqIATso"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25543143-which-nfl-teams-are-most-desperate-no-1-draft-pick",
-          "title": "Which NFL Teams Are Most Desperate for the No. 1 Draft Pick?",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1fngoKWxFChzbVwSTT4vRJ4Pfa0MGeZBPxef3HLfYWOqFDnzcDNRHrrlUNIg"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/espn-analyst-wont-surprised-falcons-113121188.html",
-          "title": "ESPN analyst wont be surprised if Falcons draft a QB",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRboieHBdT-yZuOJF9Ydo3I15JbZX2FyXiWk78nArJq4AwiSdnkmxDNlnfkN5M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLllQBcrOF1AuNQfy4a5zF3OV3kUuiW31JNm-Xv8Zwdj91uSFLIW0jIfu_ig"
         }
       ]
     }
