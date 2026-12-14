@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T21:01:28.134522Z",
+  "checked_at": "2026-12-14T21:31:28.552442Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "james comey statute of limitations",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T21:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m",
+        "https://www.si.com/fannation/boxing/jake-paul-places-1-million-bet-on-tyson-fury-vs-anthony-joshua-winner",
+        "https://www.ottumwacourier.com/news/national_news/judge-rules-that-17-year-old-charged-in-brooklyn-subway-killing-should-be-tried-in/article_a1cda73c-d9c1-517e-b70c-16d5317f3f06.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtMaotPlA-cy8Yx4qivvRHmADOzx_IBgHOuNZmj6BCWA1wPezXLr5UsVbMfFw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m",
+          "title": "Fury vs. Joshua: Jake Paul bets $1 million on AJ -- and wins!",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtMaotPlA-cy8Yx4qivvRHmADOzx_IBgHOuNZmj6BCWA1wPezXLr5UsVbMfFw"
+        },
+        {
+          "url": "https://www.si.com/fannation/boxing/jake-paul-places-1-million-bet-on-tyson-fury-vs-anthony-joshua-winner",
+          "title": "Jake Paul Places $1 Million Bet on Tyson Fury vs Anthony Joshua Winner",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3cWN2eekjD7Ihc3-kkVx8XQa0MsirRftlApOqB53Yr9XGWt__-idFNBdnpo"
+        },
+        {
+          "url": "https://www.ottumwacourier.com/news/national_news/judge-rules-that-17-year-old-charged-in-brooklyn-subway-killing-should-be-tried-in/article_a1cda73c-d9c1-517e-b70c-16d5317f3f06.html",
+          "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
+          "publisher": "Ottumwa Courier",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmmXpBTF8VOcGQPRMnW43mN5JguE9gFKXHKZnwNwx6z-fd5-IQPhA1e_smesM"
+        }
+      ]
+    },
+    {
+      "query": "james comey",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T21:10:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+        "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+        "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvWZ5SeTvqXTBF00VEqYHxlwRCZTD0khJma7Em5ZvdndutCbc_8wa5BsUUM-g",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+          "title": "Judge dismisses criminal leak case against James Comey",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvWZ5SeTvqXTBF00VEqYHxlwRCZTD0khJma7Em5ZvdndutCbc_8wa5BsUUM-g"
+        },
+        {
+          "url": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+          "title": "Federal charges accusing James Comey of leaking to media are dismissed",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGrerhr1F_docjDfg2kSpFgJIVkkJo3gkyZsk9Cxm5Uzlop7_wgo0GuCDt62c"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601",
+          "title": "Judge tosses another Trump administration effort to charge James Comey",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT155rXe-rtfkhmpn-Xz3mdFj01c7op7iXyQLkZNaz2Y-2EgdVDMWJsWo-cdE"
+        }
+      ]
+    },
+    {
+      "query": "oracle earnings",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-14T21:00:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+        "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMABJMSZuG8qYCo_8a2xZBsbuKUXPk14pD5NWPID6QTrjLW6z7MWAdMsfSVi4",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMABJMSZuG8qYCo_8a2xZBsbuKUXPk14pD5NWPID6QTrjLW6z7MWAdMsfSVi4"
+        },
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+          "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+          "publisher": "Oracle - Investor Relations",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8XwnbLKbgt6B427x1WFoXxbZC5dZWnLFt27E3xqg7Ek6fQAk1TLYqw1cDhf8"
+        },
+        {
+          "url": "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423",
+          "title": "Oracle Earnings: What to Watch in Q2 as AI Spending Pressures Cash Flow and Stock Price",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPmngpnVqMij18XaK1J2cENxZI6JslrbRfudAekmClefUKcPCNerUnZJIds-c"
+        }
+      ]
+    },
+    {
+      "query": "is tuten playing today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T20:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+        "https://www.jaguars.com/news/o-zone-biggie-at-the-bank-x4469",
+        "https://www.wtae.com/article/steelers-jaguars-parker-washington/74696005"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSALNuutOyO0fGuoziCED_t29OOmn1ZWW5C9qubcqCxybRpSNOcqVZhaVUkQtw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+          "title": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSALNuutOyO0fGuoziCED_t29OOmn1ZWW5C9qubcqCxybRpSNOcqVZhaVUkQtw"
+        },
+        {
+          "url": "https://www.jaguars.com/news/o-zone-biggie-at-the-bank-x4469",
+          "title": "O-Zone: Biggie at the 'Bank",
+          "publisher": "Jacksonville Jaguars",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZgksfQFGLFDCtTJHUYZztFWsDHQBcEP6Ip2IbGi1b9Rz_rknI136nNfLcglQ"
+        },
+        {
+          "url": "https://www.wtae.com/article/steelers-jaguars-parker-washington/74696005",
+          "title": "Jaguars' leading receiver ruled out vs. Steelers on Monday Night Football",
+          "publisher": "WTAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfY_pIQ3SX1oHYz5lU_4FL1PKPkO4K2rGhKxFe15UMZRagqRd3S2k178_xNb4"
+        }
+      ]
+    },
     {
       "query": "beyoncé",
       "approx_searches": "500+",
@@ -42,8 +182,43 @@
       ]
     },
     {
-      "query": "kate middleton christmas appearance compliment",
+      "query": "pga tour q-school success story",
       "approx_searches": "500+",
+      "published_at": "2026-12-14T20:30:00Z",
+      "related_news_urls": [
+        "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club",
+        "https://www.golfchannel.com/pga-tour/news/a-closer-look-at-the-five-pga-tour-q-school-grads-for-2027",
+        "https://www.golfdigest.com/story/five-pga-tour-cards-pressure-packed-sunday-beauty-brutality-q-school"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2VFfzaiVMTsufjspe1K1ayx_-MqXi_RBmOGoLBuPTP0JF6p9-GkFWoQlpZas",
+      "image_credit": "PGA Tour",
+      "news": [
+        {
+          "url": "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club",
+          "title": "Meet the five: See who earned 2027 Tour cards at PGA Tour Q-School presented by Korn Ferry",
+          "publisher": "PGA Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2VFfzaiVMTsufjspe1K1ayx_-MqXi_RBmOGoLBuPTP0JF6p9-GkFWoQlpZas"
+        },
+        {
+          "url": "https://www.golfchannel.com/pga-tour/news/a-closer-look-at-the-five-pga-tour-q-school-grads-for-2027",
+          "title": "A closer look at the five PGA Tour Q-School grads for 2027",
+          "publisher": "Golf Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR24XEwYL27Uttr6PaSh9ecrXMmfVKWciaO1P6GzOu_s4MsHzXCSEPizjHShaY"
+        },
+        {
+          "url": "https://www.golfdigest.com/story/five-pga-tour-cards-pressure-packed-sunday-beauty-brutality-q-school",
+          "title": "Five PGA Tour cards, one pressure-packed Sunday: The beauty and brutality of Q School",
+          "publisher": "Golf Digest",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9lnxYdjtL_O0ZHAwars5NzKGGereBPwDSNsoRi3zY3m1Wz0Jv5Ec7KLU4nyo"
+        }
+      ]
+    },
+    {
+      "query": "kate middleton christmas appearance compliment",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T20:10:00Z",
       "related_news_urls": [
         "https://people.com/kate-middleton-reacts-told-looking-beautiful-christmas-service-12378399",
@@ -148,14 +323,14 @@
     },
     {
       "query": "benfica - braga",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-14T19:50:00Z",
       "related_news_urls": [
         "https://www.abola.pt/futebol/jogo/benfica-sc-braga-11216373/liveblog",
-        "https://observador.pt/liveblogs/benfica-sp-braga-aguias-procuram-setima-vitoria-seguida-na-liga-para-se-aproximarem-do-lider-fc-porto/",
+        "https://www.slbenfica.pt/pt-pt/agora/media-list/videos/2026/12/14/futebol-sl-benfica-sc-braga-golo-schjelderup-23-minutos-14-jornada-liga-betclic",
         "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6RD4c9VXhN7XpvOmxTRDoDWhzyjBARu3uxBJ5lG3i4D3lXfJuBBXUcGPhg",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYgQmqb2LlUgtRs86ViwaGAkYln2h7UZpJ1Un1Kn5Z1Hx3N5xWbhXVqOCzRd8",
       "image_credit": "A Bola",
       "news": [
         {
@@ -163,14 +338,14 @@
           "title": "Benfica-SC Braga: noite de jogo grande no Estádio da Luz",
           "publisher": "A Bola",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6RD4c9VXhN7XpvOmxTRDoDWhzyjBARu3uxBJ5lG3i4D3lXfJuBBXUcGPhg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYgQmqb2LlUgtRs86ViwaGAkYln2h7UZpJ1Un1Kn5Z1Hx3N5xWbhXVqOCzRd8"
         },
         {
-          "url": "https://observador.pt/liveblogs/benfica-sp-braga-aguias-procuram-setima-vitoria-seguida-na-liga-para-se-aproximarem-do-lider-fc-porto/",
-          "title": "Em direto/ Benfica-Sp. Braga. Bernardo tira o primeiro golo a Prestianni (0-0, 20')",
-          "publisher": "Observador",
+          "url": "https://www.slbenfica.pt/pt-pt/agora/media-list/videos/2026/12/14/futebol-sl-benfica-sc-braga-golo-schjelderup-23-minutos-14-jornada-liga-betclic",
+          "title": "SL Benfica-SC Braga: 23' golo de Schjelderup (1-0)",
+          "publisher": "Site Oficial do Sport Lisboa e Benfica",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrnobYC3gFMt0qz3eCsYs33CLZFFvfcuZIq9Bv9GxyiirSYtWI2uukVw7pWGQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRuZ9AWoAWxhgv5nD7C_eclAd5xCjZZTJ_esONo4EsN7dKWsLmzsSWmUlWM18"
         },
         {
           "url": "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908",
@@ -178,181 +353,6 @@
           "publisher": "SIC Notícias",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr9WzYehYz4qsd1pBnirRJLHjGF8VM4Qj92849GRm0xeOzolfmBiBsEwGfz_Q"
-        }
-      ]
-    },
-    {
-      "query": "chatgpt skydive",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T19:50:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed",
-        "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmNTVKCifgRF9tbNTeQv11Lgij1IH3U5bvADurbzQab6_dzj01-Og3NvCIL-I",
-      "image_credit": "Bloomberg",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed",
-          "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmNTVKCifgRF9tbNTeQv11Lgij1IH3U5bvADurbzQab6_dzj01-Og3NvCIL-I"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQemFoLXUzaKFiaOLrscrI1jx7BQCE-cTcHKJpg2gI9-ErTYAihrD85Npr-584"
-        },
-        {
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaME_BI__DgSUfeVGzYhodM1LqskqONZKtou9usBUOtTU6nuO9YPJ5bD10T18"
-        }
-      ]
-    },
-    {
-      "query": "benfica vs braga",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T19:40:00Z",
-      "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
-        "https://www.tufutbolero.com/en/news/vangelis-pavlidis-aims-to-break-benfica-s-braga-jinx-3f4deb",
-        "https://portugoal.net/club-news/6375-benfica-v-braga-preview-eagles-look-to-keep-up-with-porto"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA",
-      "image_credit": "Sports Mole",
-      "news": [
-        {
-          "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
-          "title": "Preview: Benfica vs Braga - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/vangelis-pavlidis-aims-to-break-benfica-s-braga-jinx-3f4deb",
-          "title": "Vangelis Pavlidis aims to break Benfica's Braga jinx",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj3wA30YIfh50oZaKo0LL_PK_GYla3-VSIiSfqi3FeF8qg7kJvKtVmE3UeWdQ"
-        },
-        {
-          "url": "https://portugoal.net/club-news/6375-benfica-v-braga-preview-eagles-look-to-keep-up-with-porto",
-          "title": "Benfica v Braga preview: Eagles look to keep up with Porto",
-          "publisher": "portugoal.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGfEOcAk8Wz-OVrwZE3Dg0Y2Ui_utDnfFySPOARRDV-dbeHCMIoHIz_H-CH7k"
-        }
-      ]
-    },
-    {
-      "query": "ryan williams",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T19:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50782146/alabama-ryan-coleman-williams-declares-2027-nfl-draft",
-        "https://www.al.com/alabamafootball/2026/12/alabama-captain-will-play-in-gasparilla-bowl-vs-cincinnati-report.html",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ryan-coleman-williams-officially-declares-for-2027-nfl-draft"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz8HQ4Hnl80tQL84nQlDQ29D23lCxcVvLnIx8kRqHV0fZaNlqC6zBVwLFvc0Q",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50782146/alabama-ryan-coleman-williams-declares-2027-nfl-draft",
-          "title": "Alabama star WR Ryan Coleman-Williams to forgo eligibility, enter 2027 NFL draft",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz8HQ4Hnl80tQL84nQlDQ29D23lCxcVvLnIx8kRqHV0fZaNlqC6zBVwLFvc0Q"
-        },
-        {
-          "url": "https://www.al.com/alabamafootball/2026/12/alabama-captain-will-play-in-gasparilla-bowl-vs-cincinnati-report.html",
-          "title": "Alabama captain will play in Gasparilla Bowl vs. Cincinnati: Report",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQQFPmK-_0X6tckdUfzFWAMsqIpS4-dzgfJa8LqxV_vFOMOVMHO1Na3fuPwBc"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ryan-coleman-williams-officially-declares-for-2027-nfl-draft",
-          "title": "Ryan Coleman-Williams officially declares for 2027 NFL Draft",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1M5Jd65U9KuDckqge7aL5YF2vdQCpabkRaSXO1MuBppvl1luwJXlwqZlXpYY"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 ps5 discount",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T19:30:00Z",
-      "related_news_urls": [
-        "https://mashable.com/tech/dec-14-gta-6-ps5-deal",
-        "https://www.cnet.com/deals/gta6-ps5-deal/",
-        "https://www.ign.com/articles/best-deals-for-december-14-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmnmPzGYF4oGQj5lIfF7I3cW9xhSqN7mvFR5YCluNdZFL9fExtaMpwAeCxC18",
-      "image_credit": "Mashable",
-      "news": [
-        {
-          "url": "https://mashable.com/tech/dec-14-gta-6-ps5-deal",
-          "title": "'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmnmPzGYF4oGQj5lIfF7I3cW9xhSqN7mvFR5YCluNdZFL9fExtaMpwAeCxC18"
-        },
-        {
-          "url": "https://www.cnet.com/deals/gta6-ps5-deal/",
-          "title": "GTA 6 Just Got Its First Discount on PS5, Making This the Perfect Time to See What All the Fuss Is About",
-          "publisher": "CNET",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd0ko1hLA83KS5VX3oYsdXjPCb44b7sjfsCqlHnOYeOtmJYn4cLywJp1Oay-c"
-        },
-        {
-          "url": "https://www.ign.com/articles/best-deals-for-december-14-2026",
-          "title": "Today’s Best Deals: $10 Off GTA 6 for PS5, Samsung Switch 2 Memory Card, and Silent Hill: Townfall",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPS12DZw6ZdpIlwpbWxXeTqwc9NRFNxCOxAc5mUbURgdc7gs4atKiQXio8QJo"
-        }
-      ]
-    },
-    {
-      "query": "blake miller",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T19:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-right-tackle-blake-miller-out-about-six-weeks",
-        "https://www.freep.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-update-detroit-lions-out/93233981007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-          "title": "Lions right tackle Miller to miss six weeks with knee injury",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-right-tackle-blake-miller-out-about-six-weeks",
-          "title": "Lions right tackle Blake Miller out about six weeks",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShUbqmRJO4jmVX_Tj96D9S5MPpabukP-aZ9kIhPKcoWQ3ThwLOD4KKl_1r0J8"
-        },
-        {
-          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-update-detroit-lions-out/93233981007/",
-          "title": "Blake Miller injury update: Detroit Lions OT out for six weeks",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8llG4KJzsaeXr6lhNPRhgKsOvvscnaiz088InJjGIyIJNVaxmnyFmlVxPPVw"
         }
       ]
     }
