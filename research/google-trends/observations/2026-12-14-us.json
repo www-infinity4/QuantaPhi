@@ -3,21 +3,203 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T19:01:23.480024Z",
+  "checked_at": "2026-12-14T19:31:23.634364Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "hull vs spurs",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T19:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet",
+        "https://www.skysports.com/football/live-blog/13623676/hull-city-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+        "https://www.tottenhamhotspur.com/news/1270999/hull-vs-spurs-how-to-watch-team-news-kit-colours-key-information"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ibkH3yP7Nptd7zVvH3rJentg25tFt5yMOSdZNCZDpj2WlidXTiPyMlDK6nk",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet",
+          "title": "Hull City vs Tottenham Hotspur: Premier League team news, live text, stats and report",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ibkH3yP7Nptd7zVvH3rJentg25tFt5yMOSdZNCZDpj2WlidXTiPyMlDK6nk"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13623676/hull-city-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+          "title": "Hull City vs Tottenham LIVE! Premier League match updates, news, score and how to watch and stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBp1c_TVdErlL5s6bJilEVH_-nR94sn2ggOYrpsFm2h3SS7Ecu8XytAvEdO_M"
+        },
+        {
+          "url": "https://www.tottenhamhotspur.com/news/1270999/hull-vs-spurs-how-to-watch-team-news-kit-colours-key-information",
+          "title": "Hull vs Spurs | How to watch, team news, kit colours, key information",
+          "publisher": "Tottenham Hotspur",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDkus8j7XQb4Rl-eL9Sz2ERCNZ4kCi_RlFiq8wUSmchNBgShnX8JBzh35xtwM"
+        }
+      ]
+    },
+    {
+      "query": "juventus vs monza",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T19:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cm93r2p273yrt",
+        "https://www.goal.com/en/news/juventus-vs-monza-live-confirmed-line-ups-yildiz-on-bench-varela-and-alajbegovic-start/bltec0f313194cff03b",
+        "https://www.juvefc.com/spalletti-silent-before-monza-as-woltemade-leads-rotated-juventus-with-kolo-muani-banned/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm93r2p273yrt",
+          "title": "Juventus vs Monza: Italian Serie A stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.goal.com/en/news/juventus-vs-monza-live-confirmed-line-ups-yildiz-on-bench-varela-and-alajbegovic-start/bltec0f313194cff03b",
+          "title": "Juventus vs Monza LIVE, confirmed line-ups: Yildiz on bench, Varela and Alajbegovic start",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnEeuxHTfXlmnxOZHU9pojzzAunGSsnlQIHD0ViyeCSvMsjmXZP_jrkZxebI8"
+        },
+        {
+          "url": "https://www.juvefc.com/spalletti-silent-before-monza-as-woltemade-leads-rotated-juventus-with-kolo-muani-banned/",
+          "title": "Spalletti silent before Monza as Woltemade leads rotated Juventus with Kolo Muani banned -",
+          "publisher": "Juvefc.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmayIp72lO6dSKDOqBa8qCg-k2a1Y3Wcl2g7yZJYQn55zwGZddFD7anjo4SJQ"
+        }
+      ]
+    },
+    {
+      "query": "openai livestream",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T19:00:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
+        "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+        "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjNMnCgcmL8QQ7burHXoGR2tQb5_X-NniJ2fVMQQCCihGlHJ6bOUfP9gcMzGA",
+      "image_credit": "Bloomberg",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
+          "title": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjNMnCgcmL8QQ7burHXoGR2tQb5_X-NniJ2fVMQQCCihGlHJ6bOUfP9gcMzGA"
+        },
+        {
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "title": "GPT-6.3 Astra in GitHub Copilot - GitHub Changelog",
+          "publisher": "The GitHub Blog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm9MtR42hH2uefAldOIhmhpAKB8vYSepd4URvDOPXTkmmJWZajTUVmQ0EroRI"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html",
+          "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFf_peVOABJkYCwZjgYsNMujA_CMhY19f0CIDREmFIa4hxXoRaHVRPn_DWWMQ"
+        }
+      ]
+    },
+    {
+      "query": "stephanie white",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T18:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/wnba/story/_/id/50782194/fever-fire-coach-stephanie-white-pivot-franchise",
+        "https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach",
+        "https://www.nytimes.com/athletic/7860616/2026/12/14/coach-stephanie-white-departs-indiana-fever/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBy0pXQ3FzVQkiYmlqILuS2vYvqBzTuY52C3cyEPtKoEeVVUmZA7HabvqlwCA",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/wnba/story/_/id/50782194/fever-fire-coach-stephanie-white-pivot-franchise",
+          "title": "Fever fire coach Stephanie White in pivot for franchise",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBy0pXQ3FzVQkiYmlqILuS2vYvqBzTuY52C3cyEPtKoEeVVUmZA7HabvqlwCA"
+        },
+        {
+          "url": "https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach",
+          "title": "Indiana Fever announce Stephanie White will not return as head coach",
+          "publisher": "Indiana Fever",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStmGeXMWAOmEeaivAgKzdI6l8H9ATF9Poj5eX-ugFAcHzCe-xWCiASSwjA8Ko"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7860616/2026/12/14/coach-stephanie-white-departs-indiana-fever/",
+          "title": "Coach Stephanie White departs Indiana Fever - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu89gS9xxBijfiOuNEhFLAPnmorRdBCyhTqZomlo2VhL8WaDRXP2Q_cEkNFLY"
+        }
+      ]
+    },
+    {
+      "query": "warren buffett headquarters staff inheritance",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T18:50:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/business/business-news/warren-buffett-will-berkshire-hathaway-becky-quick-rcna614527",
+        "https://www.forbes.com/sites/kirkogunrinde/2026/12/09/nebraska-county-to-lose-out-on-950-million-in-potential-buffett-inheritance-tax-says-report/",
+        "https://www.bloomberg.com/news/articles/2026-12-14/buffett-leaves-assistant-3-million-cfo-2-million-ap-reports"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZaNBDshXVe7y71nCPAq9i7YdPjJ-uLl0cU02HRva2EnAjFPhVDoIYrqo2KQ",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-will-berkshire-hathaway-becky-quick-rcna614527",
+          "title": "Warren Buffett set aside money for all the longtime employees at his HQ",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZaNBDshXVe7y71nCPAq9i7YdPjJ-uLl0cU02HRva2EnAjFPhVDoIYrqo2KQ"
+        },
+        {
+          "url": "https://www.forbes.com/sites/kirkogunrinde/2026/12/09/nebraska-county-to-lose-out-on-950-million-in-potential-buffett-inheritance-tax-says-report/",
+          "title": "Why This Tax Group Says Nebraska County Lost Out On $950 Million In Taxes Because Of Buffett’s Generosity",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr_Mqmlq4VPoC0RG5PZaOpGC1SIjM2kP-Pnrz_056nRYSBHlN3gSorOUSsIF4"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/buffett-leaves-assistant-3-million-cfo-2-million-ap-reports",
+          "title": "Buffett Leaves Assistant $3 Million, CFO $2 Million, AP Reports",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2kBbtorMW1brTdmjsjZGIS4x87lKgf1u81gsiYhh0qmO7PWH9kK9VcvNu11o"
+        }
+      ]
+    },
+    {
       "query": "hunger games prequel dropped theaters",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-14T18:40:00Z",
       "related_news_urls": [
+        "https://www.gq.com/story/hunger-games-sunrise-on-the-reaping-menswear-costumes",
         "https://www.boxofficepro.com/weekend-preview-hunger-games-angling-for-fourth-straight-win/",
-        "https://www.valpotorch.com/arts_and_entertainment/article_0d259342-d850-464c-8cf6-50fb8095697a.html",
-        "https://www.dukechronicle.com/article/261213-sunrise-on-the-reaping-mcgrath-20261214"
+        "https://collider.com/the-hunger-games-sunrise-on-the-reaping-box-office-theater-loss/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrXtHCDyYGF3w6a_jobky489McpxQ34GfvAYE5Ypz72wj4Ykr1hDXKM2Quo38",
-      "image_credit": "Boxoffice Pro",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbEQj-_n8u4VMcUzM40DQxQaXsLCDqBhSY2sjDWB3VY3QaAlz8VmoSTkc-B54",
+      "image_credit": "GQ",
       "news": [
+        {
+          "url": "https://www.gq.com/story/hunger-games-sunrise-on-the-reaping-menswear-costumes",
+          "title": "The Only Feel-Good Thing in 'The Hunger Games: Sunrise on the Reaping' Is the Workwear",
+          "publisher": "GQ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbEQj-_n8u4VMcUzM40DQxQaXsLCDqBhSY2sjDWB3VY3QaAlz8VmoSTkc-B54"
+        },
         {
           "url": "https://www.boxofficepro.com/weekend-preview-hunger-games-angling-for-fourth-straight-win/",
           "title": "Weekend Preview: HUNGER GAMES Angling for Fourth Straight Win",
@@ -26,18 +208,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrXtHCDyYGF3w6a_jobky489McpxQ34GfvAYE5Ypz72wj4Ykr1hDXKM2Quo38"
         },
         {
-          "url": "https://www.valpotorch.com/arts_and_entertainment/article_0d259342-d850-464c-8cf6-50fb8095697a.html",
-          "title": "Book was better, movie still builds entertaining narrative",
-          "publisher": "The Torch",
+          "url": "https://collider.com/the-hunger-games-sunrise-on-the-reaping-box-office-theater-loss/",
+          "title": "‘The Hunger Games’ Latest Prequel Officially Removed From Over 400 Theaters",
+          "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsEy7fzgeoYjqzhLKDrLacv80kJv2Jkn9QNyPgUQnTRkr-JKo0Dkxq-2Xscuc"
-        },
-        {
-          "url": "https://www.dukechronicle.com/article/261213-sunrise-on-the-reaping-mcgrath-20261214",
-          "title": "Review: ‘Sunrise on the Reaping’ is not a perfect adaption, but captures the cost of resistance",
-          "publisher": "The Duke Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRzH9P5giW-nvxZdKaj77TfPx1dq22GM4wmMQbsU2virMHnZSo_6aJ0xr1AUA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzwko4N-8d-GI_1Rn0hoqrhAeoUCtofZEZV9nIN8Iz8p2Hi17COd9WcIYzEqg"
         }
       ]
     },
@@ -47,8 +222,8 @@
       "published_at": "2026-12-14T18:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
-        "https://247sports.com/college/south-carolina/longformarticle/on-all-things-december-14-294370992/",
-        "https://bleacherreport.com/articles/25545227-lanorris-sellers-reportedly-signs-south-carolina-nil-contract-after-transfer-portal-nfl-draft-buzz"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina",
+        "https://247sports.com/college/south-carolina/longformarticle/on-all-things-december-14-294370992/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM",
       "image_credit": "ESPN",
@@ -61,18 +236,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM"
         },
         {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina",
+          "title": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDGWqD-18SCEaTMDaooo689_LJOWcita1UsJvrAy8gW6gLJ48mvuCV7SdA9aE"
+        },
+        {
           "url": "https://247sports.com/college/south-carolina/longformarticle/on-all-things-december-14-294370992/",
           "title": "On all things ... December 14",
           "publisher": "247Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo3VgLj-uj0xlj-wuMvg3NBik93jWqtli8I6LPedBKAP-f-49kMuTo7Ah7azk"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25545227-lanorris-sellers-reportedly-signs-south-carolina-nil-contract-after-transfer-portal-nfl-draft-buzz",
-          "title": "LaNorris Sellers Reportedly Signs South Carolina NIL Contract After Transfer Portal, NFL Draft Buzz",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRcfh4wnkwizXDRcFW4hOImd1EDALZLo5gpw5MFaTEbvhyplIKfSNBvat2Zgs"
         }
       ]
     },
@@ -81,19 +256,19 @@
       "approx_searches": "5000+",
       "published_at": "2026-12-14T18:20:00Z",
       "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore",
+        "https://www.espn.com/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore",
         "https://bleacherreport.com/articles/25545226-patriots-reportedly-release-christian-barmore-mutual-decision-top-nfl-landing-spots-dt",
-        "https://sports.yahoo.com/nfl/articles/patriots-releasing-defensive-tackle-christian-183812573.html"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzhXLe2thIk-n222pNcrKmOyY4SNfVgHzJHy9ysVkgq9J6xDCoktGZxwbrTzA",
-      "image_credit": "NBC Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLGLZEs0NIBRcuEk17j0GiIT9vGXL7hi_Ky4iYTZRS0gnUhttwUyMh4SYBsQM",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore",
-          "title": "Patriots to waive DL Christian Barmore",
-          "publisher": "NBC Sports",
+          "url": "https://www.espn.com/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore",
+          "title": "Sources: Patriots, DT Christian Barmore reach mutual decision on his release",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzhXLe2thIk-n222pNcrKmOyY4SNfVgHzJHy9ysVkgq9J6xDCoktGZxwbrTzA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLGLZEs0NIBRcuEk17j0GiIT9vGXL7hi_Ky4iYTZRS0gnUhttwUyMh4SYBsQM"
         },
         {
           "url": "https://bleacherreport.com/articles/25545226-patriots-reportedly-release-christian-barmore-mutual-decision-top-nfl-landing-spots-dt",
@@ -103,11 +278,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSobh3jcO9eiUm3QWWrs73rFcECG9hz22qik-ogLC0S8umJgZVbjJm-W-1UQDQ"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/patriots-releasing-defensive-tackle-christian-183812573.html",
-          "title": "Patriots releasing defensive tackle Christian Barmore",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore",
+          "title": "Patriots to waive DL Christian Barmore",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmjiiiXn6h8ePtLIN71KaoM-nV2isLcSCUyP7bkv1QoIVt61PX_Qx2mstL46E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzhXLe2thIk-n222pNcrKmOyY4SNfVgHzJHy9ysVkgq9J6xDCoktGZxwbrTzA"
         }
       ]
     },
@@ -148,7 +323,7 @@
     },
     {
       "query": "sabres vs senators",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-14T18:10:00Z",
       "related_news_urls": [
         "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-ottawa-senators-lines-preview",
@@ -178,181 +353,6 @@
           "publisher": "Buffalo News",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9QYGHo0CGgbFG-pErheTU1e_tCoAhzvClgEWmoMuaybVjfEqnqKZxxgANnL8"
-        }
-      ]
-    },
-    {
-      "query": "ap top 25 basketball",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T18:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50781954/illinois-jumps-no-2-houston-ap-top-25-shakeup",
-        "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-illinois-jumps-up-to-no-1-after-houstons-rough-loss-to-lsu-180406075.html",
-        "https://fightingillini.com/news/2026/12/14/mens-basketball-illini-ranked-no-1-in-ap-poll"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XIapcbrAbujxwGbotGL0b4-PvwpX6T3Mu_3V7g4oSPd9QNxpbhc1fI0sYmw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50781954/illinois-jumps-no-2-houston-ap-top-25-shakeup",
-          "title": "Illinois grabs No. 1 in AP Top 25 for 1st time since '04-05",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XIapcbrAbujxwGbotGL0b4-PvwpX6T3Mu_3V7g4oSPd9QNxpbhc1fI0sYmw"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-illinois-jumps-up-to-no-1-after-houstons-rough-loss-to-lsu-180406075.html",
-          "title": "Men's basketball AP poll: Illinois jumps up to No. 1 after Houston's rough loss to LSU",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4OmhIZ2i9Bvjkajz-tWtXfOOuxZm7TDKB_C89pNaSqAdMWlsEoKx7W71fcDg"
-        },
-        {
-          "url": "https://fightingillini.com/news/2026/12/14/mens-basketball-illini-ranked-no-1-in-ap-poll",
-          "title": "Illini Ranked No. 1 in AP Poll - University of Illinois Athletics",
-          "publisher": "University of Illinois Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ7yaynnDQyaZOyA_AYQ9cknE8wVtwPJEgDdDTBAiTyUvLr88qs_UfX3O11NM"
-        }
-      ]
-    },
-    {
-      "query": "ap poll basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T18:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/womens-college-basketball/story/_/id/50781607/notre-dame-no-5-women-ap-hoops-poll-sc-no-1",
-        "https://www.nytimes.com/athletic/7862146/2026/12/14/womens-college-basketball-top-25-maryland/",
-        "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-power-rankings-uconn-kentucky/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn30CNVnU3e5EdWJwk0FdopSf1-7y4CZ1L-hBzqbUhAvHFxWa9Fa5giURB5co",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50781607/notre-dame-no-5-women-ap-hoops-poll-sc-no-1",
-          "title": "Notre Dame up to No. 5 in AP Top 25 women's hoops poll; top 4 remain unchanged",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn30CNVnU3e5EdWJwk0FdopSf1-7y4CZ1L-hBzqbUhAvHFxWa9Fa5giURB5co"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7862146/2026/12/14/womens-college-basketball-top-25-maryland/",
-          "title": "Women’s college basketball top 25: Is Maryland able to work into the Big Ten’s top tier?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkMmCbMWgJw9Und2w0ybLcC-_d48bwb78-FvksAp9URG3fXq61iVKO2USHSJc"
-        },
-        {
-          "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-power-rankings-uconn-kentucky/",
-          "title": "Women's college basketball Power Rankings: UConn off to worst start in 35 years; perfect Kentucky keeps rising",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdtLDRFBcZ_MboH8tFePZ-4DXfSw4PeQc_GHIWOG4KbC_cx13Hw-1QvayeP1Y"
-        }
-      ]
-    },
-    {
-      "query": "josh holloway tracker season 4",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T18:10:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/tracker-season-4-josh-holloway-character-luke-kelso/",
-        "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html",
-        "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCesa6lCheXmNMYl97RjvBvB4EuRO8TRxRkjsOpspuTx2L3HoqlCaCh4wxAHg",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/tracker-season-4-josh-holloway-character-luke-kelso/",
-          "title": "Tracker Confirms Jensen Ackles' Replacement in Season 4",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCesa6lCheXmNMYl97RjvBvB4EuRO8TRxRkjsOpspuTx2L3HoqlCaCh4wxAHg"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html",
-          "title": "I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaNy_43aJbvDmI2XZOEhLHpEC4hheBHvoTUOPnbSHqc1P6hdj5VhOPqTQoJ4s"
-        },
-        {
-          "url": "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/",
-          "title": "'Tracker' Boss Reveals What to Expect When Jensen Ackles Returns Next in Season 4 (Exclusive)",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEKGLK2KDf5xBSdIiDaw-AhVnvEpdg_fCkQ9TJHl57PKjJEHCdmbqG5AA2jU"
-        }
-      ]
-    },
-    {
-      "query": "oracle stock",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T18:10:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-        "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423",
-        "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMABJMSZuG8qYCo_8a2xZBsbuKUXPk14pD5NWPID6QTrjLW6z7MWAdMsfSVi4",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-          "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMABJMSZuG8qYCo_8a2xZBsbuKUXPk14pD5NWPID6QTrjLW6z7MWAdMsfSVi4"
-        },
-        {
-          "url": "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423",
-          "title": "Oracle Earnings: What to Watch in Q2 as AI Spending Pressures Cash Flow and Stock Price",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPmngpnVqMij18XaK1J2cENxZI6JslrbRfudAekmClefUKcPCNerUnZJIds-c"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
-          "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPyV7d-FHOhV0GJOEYliaw70w8eM53a0NaE7kYpyBt4CzRTp4BoulkCa893c4"
-        }
-      ]
-    },
-    {
-      "query": "flowing fists release date",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T18:10:00Z",
-      "related_news_urls": [
-        "https://www.polygon.com/pokemon-center-flowing-fists-drop-today-etb-booster-tcg-preorder/",
-        "https://www.josephwriteranderson.com/blog/flowing-fists-preorders-drop-on-pokemon-center",
-        "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists-chase-cards"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO984p_hd-y0K7obSyyZ8NgZkZz3K3WeiBnHyIJbW7SNWkS7eMVi-4HNDz_i0",
-      "image_credit": "Polygon.com",
-      "news": [
-        {
-          "url": "https://www.polygon.com/pokemon-center-flowing-fists-drop-today-etb-booster-tcg-preorder/",
-          "title": "Pokémon Center officially begins pre-orders for hyped Lucario TCG set",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO984p_hd-y0K7obSyyZ8NgZkZz3K3WeiBnHyIJbW7SNWkS7eMVi-4HNDz_i0"
-        },
-        {
-          "url": "https://www.josephwriteranderson.com/blog/flowing-fists-preorders-drop-on-pokemon-center",
-          "title": "Flowing Fists Preorders Drop on Pokemon Center",
-          "publisher": "Joseph Writer Anderson",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTapk6edw1U1SOFRgFhHiBUwCgTlPlckQ8y2Qe-KB13O2zuyIF_cfh0nWCckZw"
-        },
-        {
-          "url": "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists-chase-cards",
-          "title": "The 8 biggest chase cards in Pokémon Flowing Fists",
-          "publisher": "www.wargamer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv06JZdat4vII92XVTFvgmvv4IYNEMSUnt16H0CmhRgzhghTRoC_RNF0jph_c"
         }
       ]
     }
