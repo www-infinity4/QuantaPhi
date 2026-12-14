@@ -694,6 +694,26 @@ export async function organicReferences(question,fetcher=fetch){
 
 async function execute(request,env,body){
  const question=clean(body.request);if(!question)return response(request,{ok:false,error:'request_required'},400);
+ // Explicit decision requests never enter the tool planner or chat synthesis.
+ const clef=typeof body.request==='string'&&/^(?:clef\s*2\s*:|\/clef2?\b)\s*/i.exec(body.request.trim());
+ if(clef){
+  const input=body.request.trim().slice(clef[0].length);
+  const split=input.indexOf('|');
+  const instructions=input.slice(0,Math.max(0,split)).trim();
+  const state=input.slice(split+1).trim();
+  if(!instructions||!state||instructions.length>500||state.length>8000)
+   return response(request,{ok:false,error:'clef_input',output:'Use Clef 2: yes/no question | evidence. Limit the question to 500 characters and evidence to 8000.'},400);
+  if(!request.headers.get('Authorization'))
+   return response(request,{ok:false,error:'owner_required',output:'Sign in as owner to use Clef 2.'},401);
+  const model='@cf/cloudflare/clef-2';
+  const result=await env.AI.run(model,{model:'clef-2',state,questions:{decision:{type:'noul',instructions}}});
+  const probability=result?.answers?.decision?.noul;
+  if(!Number.isFinite(probability)||probability<0||probability>1)
+   return response(request,{ok:false,error:'invalid_clef_result',output:'Clef 2 returned no usable probability.'},502);
+  const label=probability>0.5?'Likely yes':probability<0.5?'Likely no':'Even odds';
+  return response(request,{ok:true,model,output:'Clef 2 · '+label+'. Estimated probability of yes is '+(probability*100).toFixed(1)+'%.',
+   receipt:{id:crypto.randomUUID(),tool:'clef.decision',status:'complete',model,probability,createdAt:new Date().toISOString()}});
+ }
  const contextual=contextualReadPlan(question,request.headers.get('Origin')||'',body.repository);
  if(contextual)body={...body,repository:contextual.repository,...(contextual.path&&!body.path?{path:contextual.path}:{})};
  const direct=body.mcp===true&&!body.tool?directReads(question):null;

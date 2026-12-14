@@ -108,3 +108,5 @@ next_action: "One specific executable action"
 ```
 
 Keep the ticket body human-readable below the metadata with acceptance criteria, completed/remaining checklist, actual session receipts and reviewer/deployment gates.
+
+[Bubbles Clef 2 • #2289](TICKET-2289.md) 🟡 60% • session 1, ~1 remaining • verify PR checks and signed acceptance.
