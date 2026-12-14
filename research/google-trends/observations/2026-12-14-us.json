@@ -3,17 +3,141 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T16:33:56.367549Z",
+  "checked_at": "2026-12-14T17:01:36.550489Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mtg news",
+      "query": "atalanta vs genoa",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T16:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cwvg2m5m66l9t",
+        "https://footballwhispers.com/blog/atalanta-vs-genoa-prediction-14-12-2026/",
+        "https://m.dongqiudi.com/en/news/416659"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cwvg2m5m66l9t",
+          "title": "Atalanta vs Genoa: Italian Serie A stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://footballwhispers.com/blog/atalanta-vs-genoa-prediction-14-12-2026/",
+          "title": "Atalanta vs Genoa prediction, preview & betting tips – 14/12/2026",
+          "publisher": "Football Whispers",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp9RaUhvzdaiwyUrdywL2aP_YXNPJjhR6KHYiUzUkuWrE5dEhiTuaayh4oIlI"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/416659",
+          "title": "Atalanta train for Genoa with Raspadori and Hien still on individual work",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPtsWo3fLhinyZu851W0N0oa9JyLmsAvXtXy09BSKl2kYxEaLcfkTzKyjbcu4"
+        }
+      ]
+    },
+    {
+      "query": "gaziantep vs beşiktaş",
       "approx_searches": "500+",
+      "published_at": "2026-12-14T16:30:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en-us/news/gaziantep-fk-vs-besiktas-live-today-tv-channel-and-live-stream-details/bltb27b5ba01c6d86b6"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf49Sj0tWo18TwZpcMvucvHllrmVuMo8ZF9ygx7rGtvT0BcQ2JQ1HuJz19ry0",
+      "image_credit": "Goal.com",
+      "news": [
+        {
+          "url": "https://www.goal.com/en-us/news/gaziantep-fk-vs-besiktas-live-today-tv-channel-and-live-stream-details/bltb27b5ba01c6d86b6",
+          "title": "Gaziantep FK vs Beşiktaş live today: TV channel and live stream details",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf49Sj0tWo18TwZpcMvucvHllrmVuMo8ZF9ygx7rGtvT0BcQ2JQ1HuJz19ry0"
+        }
+      ]
+    },
+    {
+      "query": "weather chicago",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T16:30:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/post/chicago-weather-forecast-parts-area-could-see-1st-snow-season-monday/20160773/",
+        "https://www.fox32chicago.com/weather/chicago-snow-timeline-first-flakes-arrive-soon",
+        "https://wgntv.com/weather/chicago-weather-monday-12142026/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL5AXQXO3RbP4F0jQf9YOgDqy7BgWlnL0B0wqaZVE5Iw2O4OU2unNjSTPX9xc",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/post/chicago-weather-forecast-parts-area-could-see-1st-snow-season-monday/20160773/",
+          "title": "Chicago weather forecast: Parts of area could see 1st snow of season Monday",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL5AXQXO3RbP4F0jQf9YOgDqy7BgWlnL0B0wqaZVE5Iw2O4OU2unNjSTPX9xc"
+        },
+        {
+          "url": "https://www.fox32chicago.com/weather/chicago-snow-timeline-first-flakes-arrive-soon",
+          "title": "Chicago-area snow timeline: First flakes to arrive soon",
+          "publisher": "FOX 32 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfiim8q5yq-inq96whrAXI5l-dr96BkjQW7dc8aOM81FZayowhGcWtQ87pEBM"
+        },
+        {
+          "url": "https://wgntv.com/weather/chicago-weather-monday-12142026/",
+          "title": "Monday forecast: Finally, the first real chance this season for accumulating snowfall around Chicagoland",
+          "publisher": "WGN-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbNoPGOjW3JwkQP356FQXJLLtub2n6mYW3YbDmJ1Syb169jLnJzdEVy722GC8"
+        }
+      ]
+    },
+    {
+      "query": "olivia ponton",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T16:30:00Z",
+      "related_news_urls": [
+        "https://people.com/olivia-ponton-cheers-for-bengals-alongside-joe-burrow-family-12377983",
+        "https://www.mensjournal.com/news/joe-burrow-rumored-girlfriend-model-olivia-ponton-sports-illustrated-swimsuit",
+        "https://timesofindia.indiatimes.com/sports/nfl/news/ive-gone-through-my-own-share-of-roller-coasters-in-life-joe-burrows-rumored-girlfriend-olivia-ponton-on-the-emotional-toll-of-the-things-she-has-faced/articleshow/136728116.cms"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGxpEqbJLC3CSe_K1Hoty12bh9f0ithZBcqr0AO3xB6wOrheS0D_k1qfRQVBY",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/olivia-ponton-cheers-for-bengals-alongside-joe-burrow-family-12377983",
+          "title": "Olivia Ponton Continues to Fuel Joe Burrow Dating Rumors as She Attends Bengals Game with His Family",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGxpEqbJLC3CSe_K1Hoty12bh9f0ithZBcqr0AO3xB6wOrheS0D_k1qfRQVBY"
+        },
+        {
+          "url": "https://www.mensjournal.com/news/joe-burrow-rumored-girlfriend-model-olivia-ponton-sports-illustrated-swimsuit",
+          "title": "Joe Burrow Rumored Girlfriend: Model Shows Throwback Sports Illustrated Swimsuit Photo",
+          "publisher": "Men's Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvijUGr0IEzdsFwbr1N7v8Q0mNuV1_UMUyMKXR_oyTkDdNlg8tRdXEIzkqWm4"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/sports/nfl/news/ive-gone-through-my-own-share-of-roller-coasters-in-life-joe-burrows-rumored-girlfriend-olivia-ponton-on-the-emotional-toll-of-the-things-she-has-faced/articleshow/136728116.cms",
+          "title": "'I've gone through my own share of roller coasters in life': Joe Burrow's rumored girlfriend Olivia Ponto",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVTcQ2FcciyyJmCRuJTusYTOz2yTzWBljp-WSJLAp3k297Dzu1XAxcXxNAId4"
+        }
+      ]
+    },
+    {
+      "query": "mtg news",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T16:00:00Z",
       "related_news_urls": [
         "https://magic.wizards.com/en/news/making-magic/state-of-design-2026-part-2",
-        "https://www.wargamer.com/magic-the-gathering/lessons-from-2026-mark-rosewater",
-        "https://www.vice.com/en/article/magic-the-gathering-head-designer-shares-2026-biggest-highlights-and-lessons-learned/"
+        "https://www.vice.com/en/article/magic-the-gathering-head-designer-shares-2026-biggest-highlights-and-lessons-learned/",
+        "https://mtgrocks.com/mtg-2026-state-of-design-reveals-the-flaws-of-small-sets/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTODx5qxZFTQtt_biEJAziiXYmNbm82xX61GX7asRMIGZmTOM5sP458SmAmeo",
       "image_credit": "Magic: The Gathering",
@@ -26,53 +150,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTODx5qxZFTQtt_biEJAziiXYmNbm82xX61GX7asRMIGZmTOM5sP458SmAmeo"
         },
         {
-          "url": "https://www.wargamer.com/magic-the-gathering/lessons-from-2026-mark-rosewater",
-          "title": "MTG head designer lists 2026's biggest mistakes (and wins)",
-          "publisher": "Wargamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsusDFYdluJt0ZjHewfu3LNWeHekF8FEpQN7ccvCvit6gFyAx0tYkj_IIQSUg"
-        },
-        {
           "url": "https://www.vice.com/en/article/magic-the-gathering-head-designer-shares-2026-biggest-highlights-and-lessons-learned/",
           "title": "Magic: The Gathering Head Designer Shares 2026 Biggest Highlights (And Lessons Learned)",
           "publisher": "VICE",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4KhCJjoLIlDrl2ti4K13wJlEaSiYGAH5sTZ2ZwJJKUUGGiDwZeithnIw-SIc"
-        }
-      ]
-    },
-    {
-      "query": "mtg commander announcement",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T16:00:00Z",
-      "related_news_urls": [
-        "https://magic.wizards.com/en/news/mtg-arena/premier-play-2027",
-        "https://www.polygon.com/magic-arena-pro-tour-qualifiers-best-of-one-pay-to-win/",
-        "https://www.vice.com/en/article/magic-the-gathering-confirms-2027-arena-limited-championship-qualifier-schedule/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzGfkNQrF2cHigZb3UFbsB1wb7IUJ9d-Gpm_voaWUlZuYBuGmEwdakt87cw1o",
-      "image_credit": "Magic: The Gathering",
-      "news": [
-        {
-          "url": "https://magic.wizards.com/en/news/mtg-arena/premier-play-2027",
-          "title": "Premier Play in 2027: Introducing Arena Pro Tour Qualifiers and More",
-          "publisher": "Magic: The Gathering",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzGfkNQrF2cHigZb3UFbsB1wb7IUJ9d-Gpm_voaWUlZuYBuGmEwdakt87cw1o"
         },
         {
-          "url": "https://www.polygon.com/magic-arena-pro-tour-qualifiers-best-of-one-pay-to-win/",
-          "title": "Magic Fans Complain About the Game's Biggest Tournament Becoming 'Pay to Win'",
-          "publisher": "Polygon.com",
+          "url": "https://mtgrocks.com/mtg-2026-state-of-design-reveals-the-flaws-of-small-sets/",
+          "title": "MTG 2026 State of Design Reveals The Flaws of Small Sets",
+          "publisher": "MTG Rocks",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ9Np5K4PNUZdiaN4vVbEhZFnplpLlpr7K2yr4uhaC2TDO5DZvVhFWxXW93iI"
-        },
-        {
-          "url": "https://www.vice.com/en/article/magic-the-gathering-confirms-2027-arena-limited-championship-qualifier-schedule/",
-          "title": "Magic: The Gathering Confirms 2027 Arena Limited Championship Qualifier Schedule",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0otuweLrBr5nhNayB91hjS5UVJ2z3nSltsxhuza_QtnN6b6fmDStqyzwf8tA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpjtR2TcWC9N3qAnoINR4roHTB4GsCd6i261JDa6DrSiVz5UKrfbZrpRWHVi8"
         }
       ]
     },
@@ -112,48 +201,13 @@
       ]
     },
     {
-      "query": "supreme court",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-14T15:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
-        "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
-        "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9-s11EvrF8J7J_o5aTXKS8jAk2tzqKQMYlMycUyCyQkderYMUFYrRbqdFvRw",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
-          "title": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9-s11EvrF8J7J_o5aTXKS8jAk2tzqKQMYlMycUyCyQkderYMUFYrRbqdFvRw"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
-          "title": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMbvCWBTV1hYOIWkuYWseRrCheasOU-HcuXr1QwTxCJHj-bud_10q8FoQcWAs"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509",
-          "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2JxiNgh_lj_s9aU15SJLz2-6JKcyY2JyuYVRK1C-_NF2w9y1tCMwz-0XVKnA"
-        }
-      ]
-    },
-    {
       "query": "kenny smith",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-14T15:50:00Z",
       "related_news_urls": [
         "https://www.latimes.com/sports/highschool/story/2026-12-12/dinos-trigonis-youth-basketball-organizer-coach-has-died",
-        "https://www.magzter.com/stories/newspaper/Los-Angeles-Times/TRIGONIS-WHO-HELPED-INTRODUCE-LEBRON-TO-THE-SOUTHLAND-DIES",
-        "https://www.mcgoo.com.au/dinos-trigonis-obituary-basketball-coach-and-pangos-founder-dies-aged-59/"
+        "https://sports.yahoo.com/high-school-sports/articles/death-grassroots-basketball-pioneer-dinos-163331217.html",
+        "https://www.si.com/high-school/california/dinos-trigonis-who-brought-high-school-lebron-james-to-los-angeles-has-died-01m9p0kztqb9"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVMe5h3-IWok_y4i3x5oFKhS_-0hGZxm27S9ryT2OOW3t5vCblL2VwL7V7vyA",
       "image_credit": "Los Angeles Times",
@@ -166,53 +220,88 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVMe5h3-IWok_y4i3x5oFKhS_-0hGZxm27S9ryT2OOW3t5vCblL2VwL7V7vyA"
         },
         {
-          "url": "https://www.magzter.com/stories/newspaper/Los-Angeles-Times/TRIGONIS-WHO-HELPED-INTRODUCE-LEBRON-TO-THE-SOUTHLAND-DIES",
-          "title": "Trigonis, who helped introduce LeBron to the Southland, dies | Los Angeles Times - newspaper",
-          "publisher": "Magzter",
+          "url": "https://sports.yahoo.com/high-school-sports/articles/death-grassroots-basketball-pioneer-dinos-163331217.html",
+          "title": "Death of grassroots basketball pioneer Dinos Trigonis hits hard",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSu3GvV8F3uEQA2mQColoNZrhUjXGFGlLImzBni8ktJorTFW18k36k2T4RNW4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqqJlCojRU_P6jWtC8_1PDYermU7rThxFR9gqKPVQz7yrbS6-4euLFzIVyEak"
         },
         {
-          "url": "https://www.mcgoo.com.au/dinos-trigonis-obituary-basketball-coach-and-pangos-founder-dies-aged-59/",
-          "title": "Dinos Trigonis Obituary: Basketball Coach and Pangos Founder Dies Aged 59",
-          "publisher": "www.mcgoo.com.au",
+          "url": "https://www.si.com/high-school/california/dinos-trigonis-who-brought-high-school-lebron-james-to-los-angeles-has-died-01m9p0kztqb9",
+          "title": "Dinos Trigonis, Who Brought High School LeBron James To Los Angeles, Has Died",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXEUrj2X8WNIpsQpunoo36xnxzWmDKRbT7f9HLLzCyIsTW1VzeVuYVypXxgk8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFb0i3AcHhM2O4j4_ckHx5H9IV6L5UPncgh1IWe6OyO55Xx94cimddvRdvhXA"
+        }
+      ]
+    },
+    {
+      "query": "ten commandments",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-14T15:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+        "https://www.wsj.com/us-news/law/supreme-court-dodges-dispute-over-ten-commandments-in-public-schools-1b556b01",
+        "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9-s11EvrF8J7J_o5aTXKS8jAk2tzqKQMYlMycUyCyQkderYMUFYrRbqdFvRw",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+          "title": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9-s11EvrF8J7J_o5aTXKS8jAk2tzqKQMYlMycUyCyQkderYMUFYrRbqdFvRw"
+        },
+        {
+          "url": "https://www.wsj.com/us-news/law/supreme-court-dodges-dispute-over-ten-commandments-in-public-schools-1b556b01",
+          "title": "Supreme Court Dodges Dispute Over Ten Commandments in Public Schools",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyk66fXMb8ddtNEnTjsxXu4Q2UE8dIECfu7QmfeR3yfNxslw9cQ55BTGoDrpM"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+          "title": "Supreme Court turns away cases over Texas, Louisiana laws requiring Ten Commandments in public schools",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmgHNkkhXQTtAUK79jRkzscO9tqdEcG3o23OBGurnIf760Haa7iDNYU6lcBYA"
         }
       ]
     },
     {
       "query": "tampa international airport",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-14T15:30:00Z",
       "related_news_urls": [
-        "https://www.fox13news.com/video/fmc-bt393pypb1o2paav",
-        "https://www.disneyfoodblog.com/2026/12/14/over-300-flights-currently-delayed-at-orlando-international-airport/",
-        "https://avi-go.com/news/articles/067d1814d88a55579b149eb6f311d279"
+        "https://baynews9.com/fl/tampa/traffic/2026/12/14/tampa-bay-area-airport-delays-due-to-severe-weather-dec-14-2026",
+        "https://www.fox13news.com/news/tampa-international-airport-flight-delays-severe-weather",
+        "https://www.yahoo.com/news/videos/severe-weather-impacts-travel-130038200.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHSm_PHTZUFmSJNaYiQIwhv_ObrRT8rxo0BOhgpS03SAphJVjFGlddENHgJPw",
-      "image_credit": "FOX 13 Tampa Bay",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcNC48HUOGYIgEJz8y60mVVTk1rs2nNWPsJdIaR3GBpRsMOiB01CZSJCcEqs0",
+      "image_credit": "Bay News 9",
       "news": [
         {
-          "url": "https://www.fox13news.com/video/fmc-bt393pypb1o2paav",
-          "title": "Severe weather impacts on travel",
+          "url": "https://baynews9.com/fl/tampa/traffic/2026/12/14/tampa-bay-area-airport-delays-due-to-severe-weather-dec-14-2026",
+          "title": "Latest airport delays and cancellations due to severe weather",
+          "publisher": "Bay News 9",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcNC48HUOGYIgEJz8y60mVVTk1rs2nNWPsJdIaR3GBpRsMOiB01CZSJCcEqs0"
+        },
+        {
+          "url": "https://www.fox13news.com/news/tampa-international-airport-flight-delays-severe-weather",
+          "title": "Tampa International Airport sees flight delays as severe weather approaches",
           "publisher": "FOX 13 Tampa Bay",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHSm_PHTZUFmSJNaYiQIwhv_ObrRT8rxo0BOhgpS03SAphJVjFGlddENHgJPw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlOh3GOo7PVKNX9c3IMpUPsmvc5CwARxqZiIgfVa0xDsQD4xAqedB2E2sR1s"
         },
         {
-          "url": "https://www.disneyfoodblog.com/2026/12/14/over-300-flights-currently-delayed-at-orlando-international-airport/",
-          "title": "OVER 300 Flights Currently Delayed at Orlando International Airport",
-          "publisher": "Disney Food Blog",
+          "url": "https://www.yahoo.com/news/videos/severe-weather-impacts-travel-130038200.html",
+          "title": "Severe weather impacts on travel",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRLCR3wUc0i1BhqgchbGDqPWk_5ypFlpb27TcqyybG2KyfO23O_eqp7tkIvRg"
-        },
-        {
-          "url": "https://avi-go.com/news/articles/067d1814d88a55579b149eb6f311d279",
-          "title": "Thunderstorm Ground Stops Hit Miami and Fort Lauderdale, Spreading Delays Across Florida",
-          "publisher": "Avi-Go",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCezdbttvuDd-LXyuCIYlVQeFvc23AoKTC0IynwalsChoQUz1kYxG_ehkJGv0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrwKTQumq2AxIXdq2pwqnInRrkyrC5KjWpLJif2TRN_oNrxKWBcI7bwMpgSNs"
         }
       ]
     },
@@ -248,111 +337,6 @@
           "publisher": "Tampa Bay Times",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOnP-CERCNmk7XiYsD3tzmWpU5xBloxsbjjlEqb8gsCRUDqxPnXu5nuqWOvAM"
-        }
-      ]
-    },
-    {
-      "query": "new nissan skyline 2027",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-14T15:10:00Z",
-      "related_news_urls": [
-        "https://www.caranddriver.com/photos/a74687379/2027-nissan-skyline-revealed-exterior-gallery/",
-        "https://www.autonews.com/nissan/infiniti/an-infiniti-returns-to-sedans-with-sporty-manual-qx50s-1214/",
-        "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJVYkmxAki0GcuVR-NvAr4ETsgSLriNOTXAEToFiA2z1LBuG46k0iltR311Gk",
-      "image_credit": "Car and Driver",
-      "news": [
-        {
-          "url": "https://www.caranddriver.com/photos/a74687379/2027-nissan-skyline-revealed-exterior-gallery/",
-          "title": "See Exterior Photos of the New 2027 Nissan Skyline",
-          "publisher": "Car and Driver",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJVYkmxAki0GcuVR-NvAr4ETsgSLriNOTXAEToFiA2z1LBuG46k0iltR311Gk"
-        },
-        {
-          "url": "https://www.autonews.com/nissan/infiniti/an-infiniti-returns-to-sedans-with-sporty-manual-qx50s-1214/",
-          "title": "Infiniti revives performance focus with Q50S stick-shift option, limited Skyline Edition in 2027",
-          "publisher": "Automotive News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStXHxHEQJAg7QTksEWlDC7LcTE8fW3RPF9pZZQaM86Qxr6LHGEWovbVUw127c"
-        },
-        {
-          "url": "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline",
-          "title": "The GT spirit lives on: Nissan unveils the new Skyline",
-          "publisher": "日産自動車ニュースルーム",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZmy4k3wl3R--hCUTwxi_-Bg81-XcPqab4-LbUXeBWNk3PrNW9PwhJTJhbHM4"
-        }
-      ]
-    },
-    {
-      "query": "butch jones",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T15:10:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/west-virginia/article/breaking-butch-jones-returning-to-wvu--294375218/",
-        "https://sports.yahoo.com/college-football/articles/butch-jones-former-tennessee-football-155339309.html",
-        "https://www.footballscoop.com/2026/12/14/sources-rich-rodriguez-bringing-butch-jones-back-to-west-virginia"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj9BOPCpEBxEgm1WlMCpnJpezLygr95HH-sN2pHQeCJhLhXAdso-0zqejzWeE",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/west-virginia/article/breaking-butch-jones-returning-to-wvu--294375218/",
-          "title": "BREAKING: Butch Jones returning to WVU",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj9BOPCpEBxEgm1WlMCpnJpezLygr95HH-sN2pHQeCJhLhXAdso-0zqejzWeE"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/butch-jones-former-tennessee-football-155339309.html",
-          "title": "Butch Jones, former Tennessee football coach, joining staff at West Virginia",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZUQ031Db8MMnzWvBD9NBbuZ7Ukp0ypuxGp-IBIoFmrLtjQzS-pDC2Zi_Ln9Y"
-        },
-        {
-          "url": "https://www.footballscoop.com/2026/12/14/sources-rich-rodriguez-bringing-butch-jones-back-to-west-virginia",
-          "title": "Sources: Rich Rodriguez bringing Butch Jones back to West Virginia",
-          "publisher": "FootballScoop.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ7cusXj5Uhy1fCnN7GCIWpdz9HsGWbEuCBXPNNsJ8G60yOOGYchYNln-x8yI"
-        }
-      ]
-    },
-    {
-      "query": "orcl",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T15:10:00Z",
-      "related_news_urls": [
-        "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423",
-        "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
-        "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPmngpnVqMij18XaK1J2cENxZI6JslrbRfudAekmClefUKcPCNerUnZJIds-c",
-      "image_credit": "Barron's",
-      "news": [
-        {
-          "url": "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423",
-          "title": "Oracle Earnings: What to Watch in Q2 as AI Spending Pressures Cash Flow and Stock Price",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPmngpnVqMij18XaK1J2cENxZI6JslrbRfudAekmClefUKcPCNerUnZJIds-c"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
-          "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPyV7d-FHOhV0GJOEYliaw70w8eM53a0NaE7kYpyBt4CzRTp4BoulkCa893c4"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-          "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSf0z7pT-azQEqNgKSVuS8Ny_6FAaCTXJti4s5e1uBXu5pIsFXUEXXfO_cKc6s"
         }
       ]
     }
