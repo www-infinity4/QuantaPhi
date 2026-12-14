@@ -3,76 +3,111 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T18:36:40.685417Z",
+  "checked_at": "2026-12-14T19:01:23.480024Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "christian barmore",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T18:20:00Z",
+      "query": "hunger games prequel dropped theaters",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T18:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/recap/_/gameId/401873109",
-        "https://sports.yahoo.com/nfl/articles/mike-vrabel-snaps-boston-radio-143628135.html",
-        "https://www.patriots.com/news/after-further-review-what-trends-are-forming-for-the-tommy-devito-led-patriots-offense"
+        "https://www.boxofficepro.com/weekend-preview-hunger-games-angling-for-fourth-straight-win/",
+        "https://www.valpotorch.com/arts_and_entertainment/article_0d259342-d850-464c-8cf6-50fb8095697a.html",
+        "https://www.dukechronicle.com/article/261213-sunrise-on-the-reaping-mcgrath-20261214"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Qt8f_WofkbX3Z0bTzD6ou1eLWlwG761WPRmlztV8M0TaY-i4hDjrch5BLAM",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrXtHCDyYGF3w6a_jobky489McpxQ34GfvAYE5Ypz72wj4Ykr1hDXKM2Quo38",
+      "image_credit": "Boxoffice Pro",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
-          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://www.boxofficepro.com/weekend-preview-hunger-games-angling-for-fourth-straight-win/",
+          "title": "Weekend Preview: HUNGER GAMES Angling for Fourth Straight Win",
+          "publisher": "Boxoffice Pro",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Qt8f_WofkbX3Z0bTzD6ou1eLWlwG761WPRmlztV8M0TaY-i4hDjrch5BLAM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrXtHCDyYGF3w6a_jobky489McpxQ34GfvAYE5Ypz72wj4Ykr1hDXKM2Quo38"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/mike-vrabel-snaps-boston-radio-143628135.html",
-          "title": "Mike Vrabel snaps at Boston radio host for suggesting he was frustrated",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.valpotorch.com/arts_and_entertainment/article_0d259342-d850-464c-8cf6-50fb8095697a.html",
+          "title": "Book was better, movie still builds entertaining narrative",
+          "publisher": "The Torch",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl90PgjX3gwbORHd4cCi4U6umJ0CumcRXbVjQy2KGu2rssuQ1lhXfok_8PvF8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsEy7fzgeoYjqzhLKDrLacv80kJv2Jkn9QNyPgUQnTRkr-JKo0Dkxq-2Xscuc"
         },
         {
-          "url": "https://www.patriots.com/news/after-further-review-what-trends-are-forming-for-the-tommy-devito-led-patriots-offense",
-          "title": "After Further Review: what trends are forming for the Tommy DeVito-led Patriots offense?",
-          "publisher": "New England Patriots",
+          "url": "https://www.dukechronicle.com/article/261213-sunrise-on-the-reaping-mcgrath-20261214",
+          "title": "Review: ‘Sunrise on the Reaping’ is not a perfect adaption, but captures the cost of resistance",
+          "publisher": "The Duke Chronicle",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuF2zcOczLEpSlamjwLWiy6XlGxsJaKFuQwYz_PywoU3-HTpHmEF6ObgbFCaM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRzH9P5giW-nvxZdKaj77TfPx1dq22GM4wmMQbsU2virMHnZSo_6aJ0xr1AUA"
         }
       ]
     },
     {
-      "query": "ncaa men's basketball rankings",
+      "query": "lanorris sellers",
       "approx_searches": "2000+",
-      "published_at": "2026-12-14T18:20:00Z",
+      "published_at": "2026-12-14T18:30:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/college-basketball/news/coaches-top-25-poll-illinois-claims-top-spot-lsu-surges/",
-        "https://247sports.com/college/illinois/article/illinois-fighting-illini-basketball-ranked-number-one-294379470/",
-        "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances"
+        "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
+        "https://247sports.com/college/south-carolina/longformarticle/on-all-things-december-14-294370992/",
+        "https://bleacherreport.com/articles/25545227-lanorris-sellers-reportedly-signs-south-carolina-nil-contract-after-transfer-portal-nfl-draft-buzz"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8VkbeJy3APfHb_3YBA2mfPJU6NoDPJsLgvpnw2uvBNW7_8JGfungOLj2hcE8",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.cbssports.com/college-basketball/news/coaches-top-25-poll-illinois-claims-top-spot-lsu-surges/",
-          "title": "Coaches Top 25 poll: Illinois claims top spot, LSU surges after beating previous No. 1 Houston",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8VkbeJy3APfHb_3YBA2mfPJU6NoDPJsLgvpnw2uvBNW7_8JGfungOLj2hcE8"
-        },
-        {
-          "url": "https://247sports.com/college/illinois/article/illinois-fighting-illini-basketball-ranked-number-one-294379470/",
-          "title": "Illini ranked No. 1 in AP Top 25 for first time in 22 seasons",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSciOx4XTfPwm8MvQMQwUmz4KeZnbW7KuM6863m43Woz44nCUAobva8b4DPkPI"
-        },
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
-          "title": "Ranking the AP top 12 by their likelihood to win the national championship",
+          "url": "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
+          "title": "Sources -- QB Sellers to return to South Carolina for fifth year",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wNB6HFb-oDh2uBOsKxZbz9bnMxubmLxWsZhMWfZDxJE3NY6LoZ5y313hlu0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM"
+        },
+        {
+          "url": "https://247sports.com/college/south-carolina/longformarticle/on-all-things-december-14-294370992/",
+          "title": "On all things ... December 14",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo3VgLj-uj0xlj-wuMvg3NBik93jWqtli8I6LPedBKAP-f-49kMuTo7Ah7azk"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25545227-lanorris-sellers-reportedly-signs-south-carolina-nil-contract-after-transfer-portal-nfl-draft-buzz",
+          "title": "LaNorris Sellers Reportedly Signs South Carolina NIL Contract After Transfer Portal, NFL Draft Buzz",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRcfh4wnkwizXDRcFW4hOImd1EDALZLo5gpw5MFaTEbvhyplIKfSNBvat2Zgs"
+        }
+      ]
+    },
+    {
+      "query": "christian barmore",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T18:20:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore",
+        "https://bleacherreport.com/articles/25545226-patriots-reportedly-release-christian-barmore-mutual-decision-top-nfl-landing-spots-dt",
+        "https://sports.yahoo.com/nfl/articles/patriots-releasing-defensive-tackle-christian-183812573.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzhXLe2thIk-n222pNcrKmOyY4SNfVgHzJHy9ysVkgq9J6xDCoktGZxwbrTzA",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore",
+          "title": "Patriots to waive DL Christian Barmore",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzhXLe2thIk-n222pNcrKmOyY4SNfVgHzJHy9ysVkgq9J6xDCoktGZxwbrTzA"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25545226-patriots-reportedly-release-christian-barmore-mutual-decision-top-nfl-landing-spots-dt",
+          "title": "Patriots Reportedly Release Christian Barmore in 'Mutual Decision,' Top NFL Landing Spots for DT",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSobh3jcO9eiUm3QWWrs73rFcECG9hz22qik-ogLC0S8umJgZVbjJm-W-1UQDQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-releasing-defensive-tackle-christian-183812573.html",
+          "title": "Patriots releasing defensive tackle Christian Barmore",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmjiiiXn6h8ePtLIN71KaoM-nV2isLcSCUyP7bkv1QoIVt61PX_Qx2mstL46E"
         }
       ]
     },
@@ -113,42 +148,77 @@
     },
     {
       "query": "sabres vs senators",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-14T18:10:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-14-2026",
-        "https://sports.yahoo.com/nhl/articles/buffalo-sabres-vs-ottawa-senators-175430614.html",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/buffalo-sabres-vs-ottawa-senators-prediction-odds-2026-12-14/"
+        "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-ottawa-senators-lines-preview",
+        "https://sports.yahoo.com/betting/articles/sabres-vs-senators-prediction-pick-141507577.html",
+        "https://buffalonews.com/sports/professional/nhl/sabres/article_0c1b7e6d-44c0-49a5-b15a-ae6a65aab1f8.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrY-Upbpm-a8lTa76156LFY9w6VvG-QnPrlpYtjuQhUmw3H21YxDcEYIJLKTQ",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB1AF6I3UI1JppJyKjSvldVYZ6BlZWaM_uFvLLBD8TjUewW2ABeM_5csYgobc",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-14-2026",
-          "title": "NHL On Tap: Stutzle, Senators prep for Global Series with Sabres matinee",
+          "url": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-ottawa-senators-lines-preview",
+          "title": "Sabres at Senators | How to watch, lineup notes, and storylines | Buffalo Sabres",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrY-Upbpm-a8lTa76156LFY9w6VvG-QnPrlpYtjuQhUmw3H21YxDcEYIJLKTQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB1AF6I3UI1JppJyKjSvldVYZ6BlZWaM_uFvLLBD8TjUewW2ABeM_5csYgobc"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/buffalo-sabres-vs-ottawa-senators-175430614.html",
-          "title": "Buffalo Sabres vs. Ottawa Senators - Lineups, Injury Updates, And Game Notes",
+          "url": "https://sports.yahoo.com/betting/articles/sabres-vs-senators-prediction-pick-141507577.html",
+          "title": "Sabres vs Senators Prediction, Pick, NHL Odds for Monday, December 14",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8qQ9SIk2HPEWFbslujUCbHDgTn7xm7iRVPZ0M0bbgv2SVVCwUhWl3YE3ci2Q"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9MALnTxgHL5q0HhxE2sBWjEA6Lzm958Sa1sTuVHs6_Ls5GcSXfY3omxsGI9k"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/buffalo-sabres-vs-ottawa-senators-prediction-odds-2026-12-14/",
-          "title": "Buffalo Sabres vs Ottawa Senators Prediction, Picks & Odds | 14 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://buffalonews.com/sports/professional/nhl/sabres/article_0c1b7e6d-44c0-49a5-b15a-ae6a65aab1f8.html",
+          "title": "Sabres notebook: First-place Ottawa has been rolling in Atlantic Division",
+          "publisher": "Buffalo News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSL1rRx95plrYwDavpAqVjkei-FYr7e_HbAwf7u7C0ZHy3BA1ap3hNyZRgb_6U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9QYGHo0CGgbFG-pErheTU1e_tCoAhzvClgEWmoMuaybVjfEqnqKZxxgANnL8"
+        }
+      ]
+    },
+    {
+      "query": "ap top 25 basketball",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T18:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/story/_/id/50781954/illinois-jumps-no-2-houston-ap-top-25-shakeup",
+        "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-illinois-jumps-up-to-no-1-after-houstons-rough-loss-to-lsu-180406075.html",
+        "https://fightingillini.com/news/2026/12/14/mens-basketball-illini-ranked-no-1-in-ap-poll"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XIapcbrAbujxwGbotGL0b4-PvwpX6T3Mu_3V7g4oSPd9QNxpbhc1fI0sYmw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50781954/illinois-jumps-no-2-houston-ap-top-25-shakeup",
+          "title": "Illinois grabs No. 1 in AP Top 25 for 1st time since '04-05",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XIapcbrAbujxwGbotGL0b4-PvwpX6T3Mu_3V7g4oSPd9QNxpbhc1fI0sYmw"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-illinois-jumps-up-to-no-1-after-houstons-rough-loss-to-lsu-180406075.html",
+          "title": "Men's basketball AP poll: Illinois jumps up to No. 1 after Houston's rough loss to LSU",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4OmhIZ2i9Bvjkajz-tWtXfOOuxZm7TDKB_C89pNaSqAdMWlsEoKx7W71fcDg"
+        },
+        {
+          "url": "https://fightingillini.com/news/2026/12/14/mens-basketball-illini-ranked-no-1-in-ap-poll",
+          "title": "Illini Ranked No. 1 in AP Poll - University of Illinois Athletics",
+          "publisher": "University of Illinois Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ7yaynnDQyaZOyA_AYQ9cknE8wVtwPJEgDdDTBAiTyUvLr88qs_UfX3O11NM"
         }
       ]
     },
     {
       "query": "ap poll basketball",
-      "approx_searches": "2000+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T18:10:00Z",
       "related_news_urls": [
         "https://www.espn.com/womens-college-basketball/story/_/id/50781607/notre-dame-no-5-women-ap-hoops-poll-sc-no-1",
@@ -178,6 +248,41 @@
           "publisher": "CBS Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdtLDRFBcZ_MboH8tFePZ-4DXfSw4PeQc_GHIWOG4KbC_cx13Hw-1QvayeP1Y"
+        }
+      ]
+    },
+    {
+      "query": "josh holloway tracker season 4",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T18:10:00Z",
+      "related_news_urls": [
+        "https://www.cbr.com/tracker-season-4-josh-holloway-character-luke-kelso/",
+        "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html",
+        "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCesa6lCheXmNMYl97RjvBvB4EuRO8TRxRkjsOpspuTx2L3HoqlCaCh4wxAHg",
+      "image_credit": "Comic Book Resources",
+      "news": [
+        {
+          "url": "https://www.cbr.com/tracker-season-4-josh-holloway-character-luke-kelso/",
+          "title": "Tracker Confirms Jensen Ackles' Replacement in Season 4",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCesa6lCheXmNMYl97RjvBvB4EuRO8TRxRkjsOpspuTx2L3HoqlCaCh4wxAHg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html",
+          "title": "I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaNy_43aJbvDmI2XZOEhLHpEC4hheBHvoTUOPnbSHqc1P6hdj5VhOPqTQoJ4s"
+        },
+        {
+          "url": "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/",
+          "title": "'Tracker' Boss Reveals What to Expect When Jensen Ackles Returns Next in Season 4 (Exclusive)",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEKGLK2KDf5xBSdIiDaw-AhVnvEpdg_fCkQ9TJHl57PKjJEHCdmbqG5AA2jU"
         }
       ]
     },
@@ -217,59 +322,17 @@
       ]
     },
     {
-      "query": "josh holloway tracker season 4",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T18:10:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/tracker-season-4-josh-holloway-character-luke-kelso/",
-        "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html",
-        "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCesa6lCheXmNMYl97RjvBvB4EuRO8TRxRkjsOpspuTx2L3HoqlCaCh4wxAHg",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/tracker-season-4-josh-holloway-character-luke-kelso/",
-          "title": "Tracker Confirms Jensen Ackles' Replacement in Season 4",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCesa6lCheXmNMYl97RjvBvB4EuRO8TRxRkjsOpspuTx2L3HoqlCaCh4wxAHg"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/ve-waiting-tracker-address-russell-193004434.html",
-          "title": "I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaNy_43aJbvDmI2XZOEhLHpEC4hheBHvoTUOPnbSHqc1P6hdj5VhOPqTQoJ4s"
-        },
-        {
-          "url": "https://www.tvinsider.com/1307358/tracker-jensen-ackles-season-4-return-russell-colter-secret/",
-          "title": "'Tracker' Boss Reveals What to Expect When Jensen Ackles Returns Next in Season 4 (Exclusive)",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEKGLK2KDf5xBSdIiDaw-AhVnvEpdg_fCkQ9TJHl57PKjJEHCdmbqG5AA2jU"
-        }
-      ]
-    },
-    {
       "query": "flowing fists release date",
       "approx_searches": "200+",
       "published_at": "2026-12-14T18:10:00Z",
       "related_news_urls": [
-        "https://mashable.com/life/dec-11-pokemon-tcg-flowing-fists-elite-trainer-box-preorder-deal-walmart",
         "https://www.polygon.com/pokemon-center-flowing-fists-drop-today-etb-booster-tcg-preorder/",
-        "https://www.josephwriteranderson.com/blog/flowing-fists-preorders-drop-on-pokemon-center"
+        "https://www.josephwriteranderson.com/blog/flowing-fists-preorders-drop-on-pokemon-center",
+        "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists-chase-cards"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXdZce9geEzz_xlCBRmPjdeFtAsIpzI0vg7kIZQlBlHbSDIJ1ODhk86WyJo6c",
-      "image_credit": "Mashable",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO984p_hd-y0K7obSyyZ8NgZkZz3K3WeiBnHyIJbW7SNWkS7eMVi-4HNDz_i0",
+      "image_credit": "Polygon.com",
       "news": [
-        {
-          "url": "https://mashable.com/life/dec-11-pokemon-tcg-flowing-fists-elite-trainer-box-preorder-deal-walmart",
-          "title": "Best Pokémon TCG deal: Flowing Fists Elite Trainer Box is already down to a record-low price at Walmart",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXdZce9geEzz_xlCBRmPjdeFtAsIpzI0vg7kIZQlBlHbSDIJ1ODhk86WyJo6c"
-        },
         {
           "url": "https://www.polygon.com/pokemon-center-flowing-fists-drop-today-etb-booster-tcg-preorder/",
           "title": "Pokémon Center officially begins pre-orders for hyped Lucario TCG set",
@@ -283,76 +346,13 @@
           "publisher": "Joseph Writer Anderson",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTapk6edw1U1SOFRgFhHiBUwCgTlPlckQ8y2Qe-KB13O2zuyIF_cfh0nWCckZw"
-        }
-      ]
-    },
-    {
-      "query": "gemini agent",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-14T18:00:00Z",
-      "related_news_urls": [
-        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-        "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-        "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1W6w7-8QKVFdJaHjFxzJx41AUmCk5EXNvQbMPM-1jB9Dr0pHyKs5UehM-Ia4",
-      "image_credit": "blog.google",
-      "news": [
-        {
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-          "title": "Meet the new Gemini agent, built to stay steps ahead",
-          "publisher": "blog.google",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1W6w7-8QKVFdJaHjFxzJx41AUmCk5EXNvQbMPM-1jB9Dr0pHyKs5UehM-Ia4"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-          "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-          "publisher": "CNBC",
+          "url": "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists-chase-cards",
+          "title": "The 8 biggest chase cards in Pokémon Flowing Fists",
+          "publisher": "www.wargamer.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4tHlm-WLm3U-ttmOBaphu9GFwI_UD3lxryj7OIa3eOcgCfqMsyF0adMLyBX4"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-          "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOVaexxjYV13xOBy_PZ6FzRvGQMxSJ4_cGNOcLC4Rs4kWCN5YBb1MqI-Lbt0w"
-        }
-      ]
-    },
-    {
-      "query": "trump administration green card proposal",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T17:50:00Z",
-      "related_news_urls": [
-        "https://www.newsweek.com/green-card-processing-faces-major-changes-under-trump-proposal-12823014",
-        "https://www.boundless.com/blog/dhs-proposes-premium-processing-timeframe-changes",
-        "https://immigration-analytics.com/2026/12/14/premium-processing-proposed-rule-eb-1a/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTy-5Uq7NOKOHYphKO6gxGZW0N3kQ0Opevi0e-LAh2fWhwvTr16QcahPYdSS8A",
-      "image_credit": "Newsweek",
-      "news": [
-        {
-          "url": "https://www.newsweek.com/green-card-processing-faces-major-changes-under-trump-proposal-12823014",
-          "title": "Green Card Processing Faces Major Changes Under Trump Proposal",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTy-5Uq7NOKOHYphKO6gxGZW0N3kQ0Opevi0e-LAh2fWhwvTr16QcahPYdSS8A"
-        },
-        {
-          "url": "https://www.boundless.com/blog/dhs-proposes-premium-processing-timeframe-changes",
-          "title": "USCIS Premium Processing Proposed Rule: What Would Change",
-          "publisher": "Boundless Immigration",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTarl8-aUqZEPdfv9eQano-1Cl58T6s2JKV_COxVlW6dg6JLvHrLZnev_6EyI"
-        },
-        {
-          "url": "https://immigration-analytics.com/2026/12/14/premium-processing-proposed-rule-eb-1a/",
-          "title": "Premium Processing Proposal Doubles EB-1A Clock to 30 Business Days",
-          "publisher": "immigration-analytics.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnEzbl8-C1b5FaE5-tYwYlBIt1E7rDIrGQI1WXiluvm_e2Lf6r1iNFjxeVSl0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv06JZdat4vII92XVTFvgmvv4IYNEMSUnt16H0CmhRgzhghTRoC_RNF0jph_c"
         }
       ]
     }
