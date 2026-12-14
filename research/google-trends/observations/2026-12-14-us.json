@@ -3,17 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T19:31:23.634364Z",
+  "checked_at": "2026-12-14T20:01:27.931440Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "hull vs spurs",
+      "query": "benfica vs braga",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T19:40:00Z",
+      "related_news_urls": [
+        "https://www.vavel.com/en-us/soccer/2026/12/14/1283593-benfica-vs-braga-live-score-primeira-liga.html",
+        "https://www.tufutbolero.com/en/news/vangelis-pavlidis-aims-to-break-benfica-s-braga-jinx-3f4deb",
+        "https://www.football.com/gh/news/174236"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROMUbtC--u2mxetV5Z-LPTcACp9VpJyNx4p_eQoOqU7CUwLcFv3DfiREvTNGE",
+      "image_credit": "VAVEL.com",
+      "news": [
+        {
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/14/1283593-benfica-vs-braga-live-score-primeira-liga.html",
+          "title": "Benfica vs Braga LIVE, Latest Score, Goals and Primeira Liga Updates",
+          "publisher": "VAVEL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROMUbtC--u2mxetV5Z-LPTcACp9VpJyNx4p_eQoOqU7CUwLcFv3DfiREvTNGE"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/vangelis-pavlidis-aims-to-break-benfica-s-braga-jinx-3f4deb",
+          "title": "Vangelis Pavlidis aims to break Benfica's Braga jinx",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj3wA30YIfh50oZaKo0LL_PK_GYla3-VSIiSfqi3FeF8qg7kJvKtVmE3UeWdQ"
+        },
+        {
+          "url": "https://www.football.com/gh/news/174236",
+          "title": "Benfica vs Braga Preview, Prediction and Betting Tips",
+          "publisher": "Football.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk6IPbipAEZaD-TuZaWg_mp24Wfda95HWhlqOY9Em1TDiRBFP0bTXaOE0IRDo"
+        }
+      ]
+    },
+    {
+      "query": "ryan williams",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T19:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50782146/alabama-ryan-coleman-williams-declares-2027-nfl-draft",
+        "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/14/ryan-coleman-williams-2027-nfl-draft-alabama-wide-receiver/93233845007/",
+        "https://www.al.com/alabamafootball/2026/12/alabama-captain-will-play-in-gasparilla-bowl-vs-cincinnati-report.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz8HQ4Hnl80tQL84nQlDQ29D23lCxcVvLnIx8kRqHV0fZaNlqC6zBVwLFvc0Q",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50782146/alabama-ryan-coleman-williams-declares-2027-nfl-draft",
+          "title": "Alabama star WR Ryan Coleman-Williams to forgo eligibility, enter 2027 NFL draft",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz8HQ4Hnl80tQL84nQlDQ29D23lCxcVvLnIx8kRqHV0fZaNlqC6zBVwLFvc0Q"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/14/ryan-coleman-williams-2027-nfl-draft-alabama-wide-receiver/93233845007/",
+          "title": "Alabama WR Ryan Coleman-Williams declares for 2027 NFL Draft after 3 seasons",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOPmfm9NQ2NZRIBp_nltGn8guiNaqV1TPUNSxLw0GLt5xCJX_ZZIg_IUHDYAw"
+        },
+        {
+          "url": "https://www.al.com/alabamafootball/2026/12/alabama-captain-will-play-in-gasparilla-bowl-vs-cincinnati-report.html",
+          "title": "Alabama captain will play in Gasparilla Bowl vs. Cincinnati: Report",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQQFPmK-_0X6tckdUfzFWAMsqIpS4-dzgfJa8LqxV_vFOMOVMHO1Na3fuPwBc"
+        }
+      ]
+    },
+    {
+      "query": "gta 6 ps5 discount",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T19:30:00Z",
+      "related_news_urls": [
+        "https://mashable.com/tech/dec-14-gta-6-ps5-deal",
+        "https://www.cnet.com/deals/gta6-ps5-deal/",
+        "https://www.ign.com/articles/best-deals-for-december-14-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmnmPzGYF4oGQj5lIfF7I3cW9xhSqN7mvFR5YCluNdZFL9fExtaMpwAeCxC18",
+      "image_credit": "Mashable",
+      "news": [
+        {
+          "url": "https://mashable.com/tech/dec-14-gta-6-ps5-deal",
+          "title": "'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmnmPzGYF4oGQj5lIfF7I3cW9xhSqN7mvFR5YCluNdZFL9fExtaMpwAeCxC18"
+        },
+        {
+          "url": "https://www.cnet.com/deals/gta6-ps5-deal/",
+          "title": "GTA 6 Just Got Its First Discount on PS5, Making This the Perfect Time to See What All the Fuss Is About",
+          "publisher": "CNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd0ko1hLA83KS5VX3oYsdXjPCb44b7sjfsCqlHnOYeOtmJYn4cLywJp1Oay-c"
+        },
+        {
+          "url": "https://www.ign.com/articles/best-deals-for-december-14-2026",
+          "title": "Today’s Best Deals: $10 Off GTA 6 for PS5, Samsung Switch 2 Memory Card, and Silent Hill: Townfall",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPS12DZw6ZdpIlwpbWxXeTqwc9NRFNxCOxAc5mUbURgdc7gs4atKiQXio8QJo"
+        }
+      ]
+    },
+    {
+      "query": "blake miller",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T19:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
+        "https://www.freep.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-update-detroit-lions-out/93233981007/",
+        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-lions-ot-to-miss-several-weeks-with-ailing-knee/93233215007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
+          "title": "Lions right tackle Miller to miss six weeks with knee injury",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84"
+        },
+        {
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-update-detroit-lions-out/93233981007/",
+          "title": "Blake Miller injury update: Detroit Lions OT out for six weeks",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8llG4KJzsaeXr6lhNPRhgKsOvvscnaiz088InJjGIyIJNVaxmnyFmlVxPPVw"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/14/blake-miller-injury-lions-ot-to-miss-several-weeks-with-ailing-knee/93233215007/",
+          "title": "Blake Miller injury: Lions OT to miss several weeks with ailing knee",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwJ0Mrqj2WqDVwg3E4YrgvncOzCATW9TNUu4ko9amJRuyU5kzF9aQUdwhCf5U"
+        }
+      ]
+    },
+    {
+      "query": "rcd espanyol - celta de vigo",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T19:20:00Z",
+      "related_news_urls": [
+        "https://www.marca.com/futbol/laliga-ea-sports/espanyol-celta/2026/12/14/01_0101_20261214_177_176-directo.html",
+        "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261214/1004263061/dos-novedades-convocatoria-eder-sarabia-enfrentarse-celta.html",
+        "https://as.com/futbol/primera/espanyol-celta-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHDK7c6ghK-J0V5aT49tqH0_0tOM6DVnO2v0-4OA5CIftVVbYM7_lajOSrQTg",
+      "image_credit": "MARCA",
+      "news": [
+        {
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/espanyol-celta/2026/12/14/01_0101_20261214_177_176-directo.html",
+          "title": "Espanyol - Celta en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHDK7c6ghK-J0V5aT49tqH0_0tOM6DVnO2v0-4OA5CIftVVbYM7_lajOSrQTg"
+        },
+        {
+          "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261214/1004263061/dos-novedades-convocatoria-eder-sarabia-enfrentarse-celta.html",
+          "title": "Dos novedades en la convocatoria de Eder Sarabia para enfrentarse al Celta",
+          "publisher": "Mundo Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShnOZzQfI-ctH_u2T4DIOvS58IctrWRSx7ZqZWZX3uoBeV9fhpc5BvwrQ4Lpo"
+        },
+        {
+          "url": "https://as.com/futbol/primera/espanyol-celta-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+          "title": "Espanyol - Celta, en directo: LaLiga EA Sports hoy en vivo",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6GK_sd0xOaZnBCTT7HCflh4F5l0U-4N8wly5b9cgIEdqzE9K0f-aobhvlYwA"
+        }
+      ]
+    },
+    {
+      "query": "espanyol vs celta",
       "approx_searches": "1000+",
+      "published_at": "2026-12-14T19:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
+        "https://www.tufutbolero.com/en/news/urko-and-hinojo-return-to-espanyol-s-squad-to-face-celta-c085b1",
+        "https://m.dongqiudi.com/en/news/421012"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
+          "title": "Espanyol vs Celta Vigo: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/urko-and-hinojo-return-to-espanyol-s-squad-to-face-celta-c085b1",
+          "title": "Urko and Hinojo return to Espanyol's squad to face Celta",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjLl_RNd_F7tBm5HYscSo64zkKPdzqjQuGe-k8WcCJqRElqrxU9cA6_DSXAKM"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/421012",
+          "title": "Espanyol can move seven points clear of relegation zone with win over Celta",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_Em0_eQji6v7jAvzDWSJubxsTRLoHLV3L5VUGWs5PrAPTFAgQdo1-f_mMACs"
+        }
+      ]
+    },
+    {
+      "query": "bud dupree",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T19:20:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25545238-bud-dupree-reportedly-released-chargers-after-win-top-nfl-landing-spots-star-edge",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-to-waive-bud-dupree",
+        "https://heavy.com/sports/nfl/pittsburgh-steelers/former-steelers-pick-released-afc-team-report/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTmr_I9F6znRbgunDGUqJbxCHjtj1cIHO6SAn3d8nHAyedZUQWypib1GWTmAc",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25545238-bud-dupree-reportedly-released-chargers-after-win-top-nfl-landing-spots-star-edge",
+          "title": "Bud Dupree Reportedly Released by Chargers After Win, Top NFL Landing Spots for Star Edge",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTmr_I9F6znRbgunDGUqJbxCHjtj1cIHO6SAn3d8nHAyedZUQWypib1GWTmAc"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-to-waive-bud-dupree",
+          "title": "Chargers to waive Bud Dupree",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGAkMxDxMsFvLjSnp8ckcLgG-enWeMg_TG-VZui7BC2aa7tK-EVM5jE4clGGI"
+        },
+        {
+          "url": "https://heavy.com/sports/nfl/pittsburgh-steelers/former-steelers-pick-released-afc-team-report/",
+          "title": "Former Steelers First-Round Pick Released by Struggling AFC Team: Report",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSIzK_AB2e-CJ-p1RceByVlQsKrilmQeu3i4QVElUmy5Qm6zyrUqmfeiHSm3c"
+        }
+      ]
+    },
+    {
+      "query": "skydive",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T19:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/articles/plane-makes-dramatic-emergency-landing-185811024.html",
+        "https://www.wpbf.com/article/florida-cessna-emergency-landing-sebastian-golf-course/74684379",
+        "https://www.wptv.com/news/treasure-coast/region-indian-river-county/aircraft-makes-emergency-landing-on-sebastian-municipal-golf-course-spd"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqauaNVj6owBmHL1bvyJLYrFVPBiS9uwu6TXB4uGCP1y-CkFOglbskVztdaMQ",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/articles/plane-makes-dramatic-emergency-landing-185811024.html",
+          "title": "Plane Makes Dramatic Emergency Landing on Florida Golf Course",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqauaNVj6owBmHL1bvyJLYrFVPBiS9uwu6TXB4uGCP1y-CkFOglbskVztdaMQ"
+        },
+        {
+          "url": "https://www.wpbf.com/article/florida-cessna-emergency-landing-sebastian-golf-course/74684379",
+          "title": "Skydive Sebastian's Cessna makes emergency landing on golf course",
+          "publisher": "WPBF",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlua6HtgZySMWEYILR9vP0AEmlNdyTJ22vNPGOIKKyEDQNbZizO8zNXzGYMqw"
+        },
+        {
+          "url": "https://www.wptv.com/news/treasure-coast/region-indian-river-county/aircraft-makes-emergency-landing-on-sebastian-municipal-golf-course-spd",
+          "title": "Aircraft makes emergency landing on Sebastian Municipal Golf Course: SPD",
+          "publisher": "WPTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0NUl5a9OJjMohge482HYcHmA654xNS6QQYgcTcI8A9KJZxIAKhKkpIcya0Bo"
+        }
+      ]
+    },
+    {
+      "query": "hull vs spurs",
+      "approx_searches": "5000+",
       "published_at": "2026-12-14T19:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet",
-        "https://www.skysports.com/football/live-blog/13623676/hull-city-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-        "https://www.tottenhamhotspur.com/news/1270999/hull-vs-spurs-how-to-watch-team-news-kit-colours-key-information"
+        "https://www.tottenhamhotspur.com/news/1271126/confirmed-line-ups-hull-vs-spurs-premier-league-december-2026",
+        "https://www.skysports.com/football/live-blog/13623676/hull-city-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ibkH3yP7Nptd7zVvH3rJentg25tFt5yMOSdZNCZDpj2WlidXTiPyMlDK6nk",
       "image_credit": "BBC",
@@ -26,333 +306,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ibkH3yP7Nptd7zVvH3rJentg25tFt5yMOSdZNCZDpj2WlidXTiPyMlDK6nk"
         },
         {
+          "url": "https://www.tottenhamhotspur.com/news/1271126/confirmed-line-ups-hull-vs-spurs-premier-league-december-2026",
+          "title": "Confirmed line-ups | Hull vs Spurs",
+          "publisher": "Tottenham Hotspur",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpche1FTmio_ify2YbvB5BYjEVrxG8XJ-G8GIuEYBp6RvHUMkezQhuFyw3qlU"
+        },
+        {
           "url": "https://www.skysports.com/football/live-blog/13623676/hull-city-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
           "title": "Hull City vs Tottenham LIVE! Premier League match updates, news, score and how to watch and stream",
           "publisher": "Sky Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBp1c_TVdErlL5s6bJilEVH_-nR94sn2ggOYrpsFm2h3SS7Ecu8XytAvEdO_M"
-        },
-        {
-          "url": "https://www.tottenhamhotspur.com/news/1270999/hull-vs-spurs-how-to-watch-team-news-kit-colours-key-information",
-          "title": "Hull vs Spurs | How to watch, team news, kit colours, key information",
-          "publisher": "Tottenham Hotspur",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDkus8j7XQb4Rl-eL9Sz2ERCNZ4kCi_RlFiq8wUSmchNBgShnX8JBzh35xtwM"
         }
       ]
     },
     {
-      "query": "juventus vs monza",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T19:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm93r2p273yrt",
-        "https://www.goal.com/en/news/juventus-vs-monza-live-confirmed-line-ups-yildiz-on-bench-varela-and-alajbegovic-start/bltec0f313194cff03b",
-        "https://www.juvefc.com/spalletti-silent-before-monza-as-woltemade-leads-rotated-juventus-with-kolo-muani-banned/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cm93r2p273yrt",
-          "title": "Juventus vs Monza: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://www.goal.com/en/news/juventus-vs-monza-live-confirmed-line-ups-yildiz-on-bench-varela-and-alajbegovic-start/bltec0f313194cff03b",
-          "title": "Juventus vs Monza LIVE, confirmed line-ups: Yildiz on bench, Varela and Alajbegovic start",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnEeuxHTfXlmnxOZHU9pojzzAunGSsnlQIHD0ViyeCSvMsjmXZP_jrkZxebI8"
-        },
-        {
-          "url": "https://www.juvefc.com/spalletti-silent-before-monza-as-woltemade-leads-rotated-juventus-with-kolo-muani-banned/",
-          "title": "Spalletti silent before Monza as Woltemade leads rotated Juventus with Kolo Muani banned -",
-          "publisher": "Juvefc.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmayIp72lO6dSKDOqBa8qCg-k2a1Y3Wcl2g7yZJYQn55zwGZddFD7anjo4SJQ"
-        }
-      ]
-    },
-    {
-      "query": "openai livestream",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T19:00:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
-        "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-        "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjNMnCgcmL8QQ7burHXoGR2tQb5_X-NniJ2fVMQQCCihGlHJ6bOUfP9gcMzGA",
-      "image_credit": "Bloomberg",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
-          "title": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjNMnCgcmL8QQ7burHXoGR2tQb5_X-NniJ2fVMQQCCihGlHJ6bOUfP9gcMzGA"
-        },
-        {
-          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-          "title": "GPT-6.3 Astra in GitHub Copilot - GitHub Changelog",
-          "publisher": "The GitHub Blog",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm9MtR42hH2uefAldOIhmhpAKB8vYSepd4URvDOPXTkmmJWZajTUVmQ0EroRI"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html",
-          "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFf_peVOABJkYCwZjgYsNMujA_CMhY19f0CIDREmFIa4hxXoRaHVRPn_DWWMQ"
-        }
-      ]
-    },
-    {
-      "query": "stephanie white",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T18:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/wnba/story/_/id/50782194/fever-fire-coach-stephanie-white-pivot-franchise",
-        "https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach",
-        "https://www.nytimes.com/athletic/7860616/2026/12/14/coach-stephanie-white-departs-indiana-fever/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBy0pXQ3FzVQkiYmlqILuS2vYvqBzTuY52C3cyEPtKoEeVVUmZA7HabvqlwCA",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/wnba/story/_/id/50782194/fever-fire-coach-stephanie-white-pivot-franchise",
-          "title": "Fever fire coach Stephanie White in pivot for franchise",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBy0pXQ3FzVQkiYmlqILuS2vYvqBzTuY52C3cyEPtKoEeVVUmZA7HabvqlwCA"
-        },
-        {
-          "url": "https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach",
-          "title": "Indiana Fever announce Stephanie White will not return as head coach",
-          "publisher": "Indiana Fever",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStmGeXMWAOmEeaivAgKzdI6l8H9ATF9Poj5eX-ugFAcHzCe-xWCiASSwjA8Ko"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7860616/2026/12/14/coach-stephanie-white-departs-indiana-fever/",
-          "title": "Coach Stephanie White departs Indiana Fever - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu89gS9xxBijfiOuNEhFLAPnmorRdBCyhTqZomlo2VhL8WaDRXP2Q_cEkNFLY"
-        }
-      ]
-    },
-    {
-      "query": "warren buffett headquarters staff inheritance",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T18:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/business/business-news/warren-buffett-will-berkshire-hathaway-becky-quick-rcna614527",
-        "https://www.forbes.com/sites/kirkogunrinde/2026/12/09/nebraska-county-to-lose-out-on-950-million-in-potential-buffett-inheritance-tax-says-report/",
-        "https://www.bloomberg.com/news/articles/2026-12-14/buffett-leaves-assistant-3-million-cfo-2-million-ap-reports"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZaNBDshXVe7y71nCPAq9i7YdPjJ-uLl0cU02HRva2EnAjFPhVDoIYrqo2KQ",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-will-berkshire-hathaway-becky-quick-rcna614527",
-          "title": "Warren Buffett set aside money for all the longtime employees at his HQ",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZaNBDshXVe7y71nCPAq9i7YdPjJ-uLl0cU02HRva2EnAjFPhVDoIYrqo2KQ"
-        },
-        {
-          "url": "https://www.forbes.com/sites/kirkogunrinde/2026/12/09/nebraska-county-to-lose-out-on-950-million-in-potential-buffett-inheritance-tax-says-report/",
-          "title": "Why This Tax Group Says Nebraska County Lost Out On $950 Million In Taxes Because Of Buffett’s Generosity",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr_Mqmlq4VPoC0RG5PZaOpGC1SIjM2kP-Pnrz_056nRYSBHlN3gSorOUSsIF4"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/buffett-leaves-assistant-3-million-cfo-2-million-ap-reports",
-          "title": "Buffett Leaves Assistant $3 Million, CFO $2 Million, AP Reports",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2kBbtorMW1brTdmjsjZGIS4x87lKgf1u81gsiYhh0qmO7PWH9kK9VcvNu11o"
-        }
-      ]
-    },
-    {
-      "query": "hunger games prequel dropped theaters",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T18:40:00Z",
-      "related_news_urls": [
-        "https://www.gq.com/story/hunger-games-sunrise-on-the-reaping-menswear-costumes",
-        "https://www.boxofficepro.com/weekend-preview-hunger-games-angling-for-fourth-straight-win/",
-        "https://collider.com/the-hunger-games-sunrise-on-the-reaping-box-office-theater-loss/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbEQj-_n8u4VMcUzM40DQxQaXsLCDqBhSY2sjDWB3VY3QaAlz8VmoSTkc-B54",
-      "image_credit": "GQ",
-      "news": [
-        {
-          "url": "https://www.gq.com/story/hunger-games-sunrise-on-the-reaping-menswear-costumes",
-          "title": "The Only Feel-Good Thing in 'The Hunger Games: Sunrise on the Reaping' Is the Workwear",
-          "publisher": "GQ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbEQj-_n8u4VMcUzM40DQxQaXsLCDqBhSY2sjDWB3VY3QaAlz8VmoSTkc-B54"
-        },
-        {
-          "url": "https://www.boxofficepro.com/weekend-preview-hunger-games-angling-for-fourth-straight-win/",
-          "title": "Weekend Preview: HUNGER GAMES Angling for Fourth Straight Win",
-          "publisher": "Boxoffice Pro",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrXtHCDyYGF3w6a_jobky489McpxQ34GfvAYE5Ypz72wj4Ykr1hDXKM2Quo38"
-        },
-        {
-          "url": "https://collider.com/the-hunger-games-sunrise-on-the-reaping-box-office-theater-loss/",
-          "title": "‘The Hunger Games’ Latest Prequel Officially Removed From Over 400 Theaters",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzwko4N-8d-GI_1Rn0hoqrhAeoUCtofZEZV9nIN8Iz8p2Hi17COd9WcIYzEqg"
-        }
-      ]
-    },
-    {
-      "query": "lanorris sellers",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T18:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina",
-        "https://247sports.com/college/south-carolina/longformarticle/on-all-things-december-14-294370992/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
-          "title": "Sources -- QB Sellers to return to South Carolina for fifth year",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina",
-          "title": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDGWqD-18SCEaTMDaooo689_LJOWcita1UsJvrAy8gW6gLJ48mvuCV7SdA9aE"
-        },
-        {
-          "url": "https://247sports.com/college/south-carolina/longformarticle/on-all-things-december-14-294370992/",
-          "title": "On all things ... December 14",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo3VgLj-uj0xlj-wuMvg3NBik93jWqtli8I6LPedBKAP-f-49kMuTo7Ah7azk"
-        }
-      ]
-    },
-    {
-      "query": "christian barmore",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T18:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore",
-        "https://bleacherreport.com/articles/25545226-patriots-reportedly-release-christian-barmore-mutual-decision-top-nfl-landing-spots-dt",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLGLZEs0NIBRcuEk17j0GiIT9vGXL7hi_Ky4iYTZRS0gnUhttwUyMh4SYBsQM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore",
-          "title": "Sources: Patriots, DT Christian Barmore reach mutual decision on his release",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLGLZEs0NIBRcuEk17j0GiIT9vGXL7hi_Ky4iYTZRS0gnUhttwUyMh4SYBsQM"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25545226-patriots-reportedly-release-christian-barmore-mutual-decision-top-nfl-landing-spots-dt",
-          "title": "Patriots Reportedly Release Christian Barmore in 'Mutual Decision,' Top NFL Landing Spots for DT",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSobh3jcO9eiUm3QWWrs73rFcECG9hz22qik-ogLC0S8umJgZVbjJm-W-1UQDQ"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore",
-          "title": "Patriots to waive DL Christian Barmore",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzhXLe2thIk-n222pNcrKmOyY4SNfVgHzJHy9ysVkgq9J6xDCoktGZxwbrTzA"
-        }
-      ]
-    },
-    {
-      "query": "pippa middleton",
+      "query": "sparta prague",
       "approx_searches": "200+",
-      "published_at": "2026-12-14T18:20:00Z",
+      "published_at": "2026-12-14T19:10:00Z",
       "related_news_urls": [
-        "https://www.instyle.com/pippa-middleton-diamond-earrings-kate-middleton-royal-wedding-12373595",
-        "https://people.com/pippa-middleton-son-arthur-makes-first-royal-appearance-kate-middleton-christmas-service-12378130",
-        "https://www.yahoo.com/entertainment/celebrity/royals/articles/kate-middleton-wants-no-bad-095433005.html"
+        "https://sportsbook.fanduel.com/soccer/czech-1-liga/teplice-v-sparta-prague-36413528",
+        "https://m.dongqiudi.com/en/live/sparta-prague-vs-teplice/50000414-50000420",
+        "https://bsinews.id/en/sparta-prague-teplice-league-standings"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH4zCtbQx4-lVRXlaKvrSMA8g_2b1tJRpG0aFeZWHYb5D6j3oBTGP-OTBEMu8",
-      "image_credit": "InStyle",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmoNqDF8139oVSYVAtyMWVV-YiKuRo2xWL83avnwkbNOHWPPRT8OoRymoA--M",
+      "image_credit": "FanDuel Sportsbook",
       "news": [
         {
-          "url": "https://www.instyle.com/pippa-middleton-diamond-earrings-kate-middleton-royal-wedding-12373595",
-          "title": "Pippa Middleton’s Earrings Have Sweet Connection to Kate’s Royal Wedding",
-          "publisher": "InStyle",
+          "url": "https://sportsbook.fanduel.com/soccer/czech-1-liga/teplice-v-sparta-prague-36413528",
+          "title": "Teplice v Sparta Prague Odds",
+          "publisher": "FanDuel Sportsbook",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH4zCtbQx4-lVRXlaKvrSMA8g_2b1tJRpG0aFeZWHYb5D6j3oBTGP-OTBEMu8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmoNqDF8139oVSYVAtyMWVV-YiKuRo2xWL83avnwkbNOHWPPRT8OoRymoA--M"
         },
         {
-          "url": "https://people.com/pippa-middleton-son-arthur-makes-first-royal-appearance-kate-middleton-christmas-service-12378130",
-          "title": "Pippa Middleton’s Son Arthur Makes His First Royal Appearance at Aunt Kate Middleton’s Christmas Service",
-          "publisher": "People.com",
+          "url": "https://m.dongqiudi.com/en/live/sparta-prague-vs-teplice/50000414-50000420",
+          "title": "Teplice vs Sparta Prague Live Stream – Kick-off Time, Line-ups & Live Score (Czech First League) | All Football",
+          "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTbyyLdLlndpI1QHL6en25weKp99vrW3Ji7k8QrhvMMIxitY60z9qc2OZ_Lck"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/kate-middleton-wants-no-bad-095433005.html",
-          "title": "Kate Middleton Wants No ‘Bad Blood’ Before Becoming Queen — Source",
-          "publisher": "Yahoo",
+          "url": "https://bsinews.id/en/sparta-prague-teplice-league-standings",
+          "title": "Sparta Prague and Teplice Share 28 Points in Czech League",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBz5iz1izIIkATGq_pGUzagXgdEK3NT_6uFJfNq3JoUX_X21FnVsjLhImoxq0"
-        }
-      ]
-    },
-    {
-      "query": "sabres vs senators",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T18:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-ottawa-senators-lines-preview",
-        "https://sports.yahoo.com/betting/articles/sabres-vs-senators-prediction-pick-141507577.html",
-        "https://buffalonews.com/sports/professional/nhl/sabres/article_0c1b7e6d-44c0-49a5-b15a-ae6a65aab1f8.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB1AF6I3UI1JppJyKjSvldVYZ6BlZWaM_uFvLLBD8TjUewW2ABeM_5csYgobc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-ottawa-senators-lines-preview",
-          "title": "Sabres at Senators | How to watch, lineup notes, and storylines | Buffalo Sabres",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB1AF6I3UI1JppJyKjSvldVYZ6BlZWaM_uFvLLBD8TjUewW2ABeM_5csYgobc"
-        },
-        {
-          "url": "https://sports.yahoo.com/betting/articles/sabres-vs-senators-prediction-pick-141507577.html",
-          "title": "Sabres vs Senators Prediction, Pick, NHL Odds for Monday, December 14",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9MALnTxgHL5q0HhxE2sBWjEA6Lzm958Sa1sTuVHs6_Ls5GcSXfY3omxsGI9k"
-        },
-        {
-          "url": "https://buffalonews.com/sports/professional/nhl/sabres/article_0c1b7e6d-44c0-49a5-b15a-ae6a65aab1f8.html",
-          "title": "Sabres notebook: First-place Ottawa has been rolling in Atlantic Division",
-          "publisher": "Buffalo News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9QYGHo0CGgbFG-pErheTU1e_tCoAhzvClgEWmoMuaybVjfEqnqKZxxgANnL8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIjY2VEwxbHVwubF0OZaOR_ibxWm7i9Dfyo3p1yuwxk8UHxz2fmwB08nuxam8"
         }
       ]
     }
