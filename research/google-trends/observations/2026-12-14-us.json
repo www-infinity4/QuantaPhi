@@ -3,52 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T03:39:59.965637Z",
+  "checked_at": "2026-12-14T04:01:37.272674Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "bills schedule",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T03:20:00Z",
+      "query": "santiago sandoval",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T03:40:00Z",
       "related_news_urls": [
-        "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
-        "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
-        "https://www.audacy.com/wgr550/sports/bills/capaccio-bills-at-packers-sal-s-keys-notes-and-stats"
+        "https://www.chivasdecorazon.com.mx/es/noticias/41953/Estas-son-las-sorpresas-en-la-convocatoria-de-Chivas-rumbo-a-la-121",
+        "https://www.tudn.com/futbol/liga-mx/chivas-vs-cruz-azul-guadalajara-recuperaria-a-bryan-gonzalez-para-la-final-de-vuelta-del-apertura-2026",
+        "https://www.telemundo.com/deportes/liga-mx/se-encienden-las-alarmas-chivas-tendra-cuatro-bajas-para-la-final-de-v-rcna614237"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCnyv-mdLhk86LG0ZV6eFdyw8wrWtgKIVLPAiuhqSwxjhW0V5VoJQd-hjgDzY",
-      "image_credit": "Buffalo Bills",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLVkD-2kkv-aAOsxpw_ImjxnVnmR3EGzGpaHveGYOA1j3cMDA_xvfraRVObHo",
+      "image_credit": "Chivas",
       "news": [
         {
-          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
-          "title": "Buffalo Bills inactives at Packers | SNF Week 14",
-          "publisher": "Buffalo Bills",
+          "url": "https://www.chivasdecorazon.com.mx/es/noticias/41953/Estas-son-las-sorpresas-en-la-convocatoria-de-Chivas-rumbo-a-la-121",
+          "title": "¡Estas son las sorpresas en la convocatoria de Chivas rumbo a la 12+1!",
+          "publisher": "Chivas",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCnyv-mdLhk86LG0ZV6eFdyw8wrWtgKIVLPAiuhqSwxjhW0V5VoJQd-hjgDzY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLVkD-2kkv-aAOsxpw_ImjxnVnmR3EGzGpaHveGYOA1j3cMDA_xvfraRVObHo"
         },
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
-          "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
-          "publisher": "ESPN",
+          "url": "https://www.tudn.com/futbol/liga-mx/chivas-vs-cruz-azul-guadalajara-recuperaria-a-bryan-gonzalez-para-la-final-de-vuelta-del-apertura-2026",
+          "title": "Chivas podría recuperar a un jugador clave para la Final",
+          "publisher": "TUDN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk-wKoYjF3xg0TuLivF7nEskTPme92WvB4UCF1kiKNacvAn26FiW8s7y9CZds"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRB3dGKqDr31hDLmF9ugQy-5QNw-ojL1nLCi0UZjgAQoMqpy5b07jBbzvuMh-w"
         },
         {
-          "url": "https://www.audacy.com/wgr550/sports/bills/capaccio-bills-at-packers-sal-s-keys-notes-and-stats",
-          "title": "Capaccio: Bills at Packers: Sal's keys, notes and stats",
-          "publisher": "Audacy",
+          "url": "https://www.telemundo.com/deportes/liga-mx/se-encienden-las-alarmas-chivas-tendra-cuatro-bajas-para-la-final-de-v-rcna614237",
+          "title": "¡Se encienden las alarmas! Chivas tendrá cuatro bajas para la final de vuelta de la Liga MX",
+          "publisher": "Telemundo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmfUw-2YEi6KeMRs3_xm_DnrAPhwSjL_a1VD74twCi9IDsxcqWdpO6vjQtgOo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQipoiCXldfBDD5RzEBNSk0NTsUf9A48H9k2EQfXaX6_9LVfYmOyiq-mzn857A"
         }
       ]
     },
     {
-      "query": "la mansion vip 2",
+      "query": "jennifer garner",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T03:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-welcome-boyfriend-john-150040858.html",
+        "https://cwibc.co.id/en/garner-miller-holiday-family",
+        "https://bsinews.id/en/garner-miller-family-christmas"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcgCz8uiP41y4TBix8hplcCNC0SpKny9sgXOn8NPGSskjNGeTdoZM6lzOjVFc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-welcome-boyfriend-john-150040858.html",
+          "title": "Jennifer Garner Would ‘Welcome’ Boyfriend John Miller to Spend Holidays With Her and Ex Ben Affleck",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcgCz8uiP41y4TBix8hplcCNC0SpKny9sgXOn8NPGSskjNGeTdoZM6lzOjVFc"
+        },
+        {
+          "url": "https://cwibc.co.id/en/garner-miller-holiday-family",
+          "title": "Jennifer Garner Welcomes John Miller to Join Family Holidays",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyGVCVWVXO98Phhvb53h061DDYSaglASvaPz_6mnbS5VgN44tDb221NNrwA8I"
+        },
+        {
+          "url": "https://bsinews.id/en/garner-miller-family-christmas",
+          "title": "Jennifer Garner Welcomes John Miller to Join Family Christmas",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyGVCVWVXO98Phhvb53h061DDYSaglASvaPz_6mnbS5VgN44tDb221NNrwA8I"
+        }
+      ]
+    },
+    {
+      "query": "scarlett johansson",
       "approx_searches": "2000+",
-      "published_at": "2026-12-14T03:20:00Z",
+      "published_at": "2026-12-14T03:40:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
+        "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
+        "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE4ph7fePKsPFXcAtXE6Z522HukiVljHcvxVCP9uGlvjrm-OCzFxdKidRM0PU",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
+          "title": "‘Paper Tiger’: Read The Screenplay By James Gray That Unravels The American Dream",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE4ph7fePKsPFXcAtXE6Z522HukiVljHcvxVCP9uGlvjrm-OCzFxdKidRM0PU"
+        },
+        {
+          "url": "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
+          "title": "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKxUWcXdesZ7fwURs7kdUbRScbmtkyIKbpKAISMi_cXyZjbhmkIEuiPKemKAo"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/",
+          "title": "James Gray Made a Classical Film in ‘Paper Tiger.’ In 2026, That Feels Radical",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEYO4RVZtpF-r7SeI4jI_K8eHJmXVTK-N4JXcYcnRzrm_TFaM7G6qehHVBvLI"
+        }
+      ]
+    },
+    {
+      "query": "trump g20 summit",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T03:40:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/news/world/2026/12/13/donald-trump-g20-summit-miami/93190467007/",
+        "https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/",
+        "https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAUEHx6p6A5kVi20OyM5idNKJ5GumoKeMtcSeoAL92xg4ebfHQpgQyt9xiF18",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/news/world/2026/12/13/donald-trump-g20-summit-miami/93190467007/",
+          "title": "His power waning, Trump summons world leaders to his golf resort for G20",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAUEHx6p6A5kVi20OyM5idNKJ5GumoKeMtcSeoAL92xg4ebfHQpgQyt9xiF18"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/",
+          "title": "To influence diplomacy in the Trump era, nothing beats a trip to Florida",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSyUny10oizTQY8yrKdOE-ukyKjAqWPb_taIoCJBF7JUIqZyhytMLcPuEJ6Sc"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance",
+          "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Is Fading",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBLDMuW4xhL5_ekkxq3hqFfdlA1mlyjvbTjdnkQqetZbVFFR55ueNUgCJEf5E"
+        }
+      ]
+    },
+    {
+      "query": "la mansion vip",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-14T03:30:00Z",
       "related_news_urls": [
         "https://www.infobae.com/mexico/2026/12/13/tabla-de-la-mansion-vip-hoy-13-de-diciembre-quien-se-perfila-para-ganar-la-gran-final/",
         "https://www.milenio.com/espectaculos/television/final-mansion-vip-2-en-vivo-hoy-13-diciembre-en-directo",
-        "https://www.debate.com.mx/tendencias/la-mansion-vip-como-votar-por-tu-participante-favorito-y-apoyarlo-para-que-gane-paso-a-paso-20261212-0187.html"
+        "https://www.facebook.com/MilenioDiario/photos/c%C3%B3mo-votar-en-la-final-de-la-mansi%C3%B3n-vip-2-te-explicamos-c%C3%B3mo-elegir-al-ganador/1719451236879007/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRa84tUOxZBBGQIlTR_PDjqAE3-QESezyCw29D7SpEEmYHkfDH1b6pY35jZ4A",
       "image_credit": "Infobae",
@@ -68,46 +173,143 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsi2-iROT9_QuD6mOrLHgLeINcPVP9s5j2dHcleoU584NA2jaCbharHxIi4aM"
         },
         {
-          "url": "https://www.debate.com.mx/tendencias/la-mansion-vip-como-votar-por-tu-participante-favorito-y-apoyarlo-para-que-gane-paso-a-paso-20261212-0187.html",
-          "title": "La Mansión VIP: cómo votar por tu participante favorito y apoyarlo para que gane, paso a paso",
-          "publisher": "Debate",
+          "url": "https://www.facebook.com/MilenioDiario/photos/c%C3%B3mo-votar-en-la-final-de-la-mansi%C3%B3n-vip-2-te-explicamos-c%C3%B3mo-elegir-al-ganador/1719451236879007/",
+          "title": "¿Cómo votar en la final de ‘La Mansión VIP 2’? Te explicamos cómo elegir al ganador hoy 13 de diciembre https://mile.io/4BzBAmg",
+          "publisher": "Facebook",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKxtHqXKxhE9MAg6StOfXKhNgs9CxO-_8I0QIdDmPo4HiK28-Tgsyh0c-meLY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl6p4c5drs9DZXzI2WeMQj66J3c5D5EWTJ4lOr-xaDDS2BOKfUZ3RF3cLVAjs"
         }
       ]
     },
     {
-      "query": "playstation free single player game",
+      "query": "school closings",
       "approx_searches": "500+",
-      "published_at": "2026-12-14T03:20:00Z",
+      "published_at": "2026-12-14T03:30:00Z",
       "related_news_urls": [
-        "https://screenrant.com/playstation-free-single-player-game-no-ps-plus/",
-        "https://psxextreme.com/news/indie-narrative-back-then-free-forever/",
-        "https://www.ign.com/videos/back-then-official-accolades-trailer"
+        "https://www.4029tv.com/article/school-closings-and-delays-announced-ahead-of-possible-winter-weather/74689538",
+        "https://www.arkansasonline.com/news/2026/dec/12/winter-weather-advisory-issued-for-nine-arkansas/",
+        "https://www.fox16.com/weather/weather-forecasts/arkansas-storm-team-forecast-cold-rain-sunday-night-slight-snow-chances-monday-2/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8qetdX9yGp0ZxefInfnRLg45jY3FY85JpWmlQBwjV51z3ypEnWns67VSYMlg",
-      "image_credit": "ScreenRant",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDMlhWBzG9BWdZI7z_y-C_4QcBGYc72Jvc-08o7ajtcFungs1Xdbly3a2QAM",
+      "image_credit": "khbs",
       "news": [
         {
-          "url": "https://screenrant.com/playstation-free-single-player-game-no-ps-plus/",
-          "title": "PlayStation Officially Makes Single-Player Game 100% Free Without PS Plus",
-          "publisher": "ScreenRant",
+          "url": "https://www.4029tv.com/article/school-closings-and-delays-announced-ahead-of-possible-winter-weather/74689538",
+          "title": "School closings and delays announced ahead of possible winter weather",
+          "publisher": "khbs",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8qetdX9yGp0ZxefInfnRLg45jY3FY85JpWmlQBwjV51z3ypEnWns67VSYMlg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDMlhWBzG9BWdZI7z_y-C_4QcBGYc72Jvc-08o7ajtcFungs1Xdbly3a2QAM"
         },
         {
-          "url": "https://psxextreme.com/news/indie-narrative-back-then-free-forever/",
-          "title": "Indie Narrative Back Then Is Now Free Forever",
-          "publisher": "PSX Extreme",
+          "url": "https://www.arkansasonline.com/news/2026/dec/12/winter-weather-advisory-issued-for-nine-arkansas/",
+          "title": "Winter weather advisory issued for nine Arkansas counties",
+          "publisher": "The Arkansas Democrat-Gazette",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREEgL2hkaVtaFXwuNT2_V1YLTI6BGKIq83KyRhg8vHH4zgFWmg1oasQRik2No"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUFt3QH-fFs4xyRSZNAtLBULjLYdCQ0tjUaSO9Q4FbZFWBGcxLL7nkzXjMFHM"
         },
         {
-          "url": "https://www.ign.com/videos/back-then-official-accolades-trailer",
-          "title": "Back Then - Official Accolades Trailer",
-          "publisher": "IGN",
+          "url": "https://www.fox16.com/weather/weather-forecasts/arkansas-storm-team-forecast-cold-rain-sunday-night-slight-snow-chances-monday-2/",
+          "title": "Arkansas Storm Team Forecast: Cold rain Sunday night, slight snow chances Monday",
+          "publisher": "FOX16.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx-nvQt1fNqQ0KnhRkBiLc2J_Rra2J32YN2J7Z3YXqHrfcgOlq32ja32OfAuY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQde7WtjB53wrG7MObUPINkhNojZeqcAdOieXQdr-z5bbfaU2rNrw2mYUeJsNI"
+        }
+      ]
+    },
+    {
+      "query": "josé castillo",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T03:20:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17614581/cruz-azul-chivas-final-jose-castillo-real-madrid",
+        "https://www.tudn.com/futbol/liga-mx/gol-anota-para-guadalajara-jose-castillo-video",
+        "https://www.debate.com.mx/deportes/chivas-empata-el-global-contra-cruz-azul-final-de-vuelta-del-apertura-2026-de-la-liga-mx-20261213-0146.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQt8axCYbpbWnsTtcY7sWY3aGYFfrG-DSFcd0RpoANlJPmHsdcrCuqzFk2xXp0",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17614581/cruz-azul-chivas-final-jose-castillo-real-madrid",
+          "title": "José Castillo prefirió a Chivas que enfrentar al Real Madrid",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQt8axCYbpbWnsTtcY7sWY3aGYFfrG-DSFcd0RpoANlJPmHsdcrCuqzFk2xXp0"
+        },
+        {
+          "url": "https://www.tudn.com/futbol/liga-mx/gol-anota-para-guadalajara-jose-castillo-video",
+          "title": "¡GOL! anota para Guadalajara. José Castillo",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDw0Izgv3wWCmnaUyBeiFmbt_OS6hrSKpJDA7y6YgsjMb-n-8qTyUNf25fV94"
+        },
+        {
+          "url": "https://www.debate.com.mx/deportes/chivas-empata-el-global-contra-cruz-azul-final-de-vuelta-del-apertura-2026-de-la-liga-mx-20261213-0146.html",
+          "title": "Chivas empata el global contra Cruz Azul: final de vuelta del Apertura 2026 de la Liga MX",
+          "publisher": "Debate",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0AvaoiacArmOzRQSIzGTPhjt9g5fI5lnaf87Cua9NhhxOP4H-pINk74XYvBg"
+        }
+      ]
+    },
+    {
+      "query": "bills schedule",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T03:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+        "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
+        "https://www.audacy.com/wgr550/sports/bills/capaccio-bills-at-packers-sal-s-keys-notes-and-stats"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk-wKoYjF3xg0TuLivF7nEskTPme92WvB4UCF1kiKNacvAn26FiW8s7y9CZds",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+          "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk-wKoYjF3xg0TuLivF7nEskTPme92WvB4UCF1kiKNacvAn26FiW8s7y9CZds"
+        },
+        {
+          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
+          "title": "Buffalo Bills inactives at Packers | SNF Week 14",
+          "publisher": "Buffalo Bills",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCnyv-mdLhk86LG0ZV6eFdyw8wrWtgKIVLPAiuhqSwxjhW0V5VoJQd-hjgDzY"
+        },
+        {
+          "url": "https://www.audacy.com/wgr550/sports/bills/capaccio-bills-at-packers-sal-s-keys-notes-and-stats",
+          "title": "Capaccio: Bills at Packers: Sal's keys, notes and stats",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmfUw-2YEi6KeMRs3_xm_DnrAPhwSjL_a1VD74twCi9IDsxcqWdpO6vjQtgOo"
+        }
+      ]
+    },
+    {
+      "query": "appendix",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T03:20:00Z",
+      "related_news_urls": [
+        "https://people.com/8-year-old-girl-ruptured-appendix-reveals-extremely-rare-pancreatic-tumor-exclusive-12367622",
+        "https://tickernews.co/tech-youtuber-marques-brownlee-undergoes-emergency-appendectomy/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPgJEP4Pd9GB6FyNmHH87jwFwpZX9WLg2HghEvj68VxcCNKEQZtjZFHziilUY",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/8-year-old-girl-ruptured-appendix-reveals-extremely-rare-pancreatic-tumor-exclusive-12367622",
+          "title": "8-Year-Old Girl’s Ruptured Appendix Reveals Extremely Rare Pancreatic Tumor (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPgJEP4Pd9GB6FyNmHH87jwFwpZX9WLg2HghEvj68VxcCNKEQZtjZFHziilUY"
+        },
+        {
+          "url": "https://tickernews.co/tech-youtuber-marques-brownlee-undergoes-emergency-appendectomy/",
+          "title": "Marques Brownlee has emergency appendix surgery",
+          "publisher": "Ticker News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsnSIPFzX3XLkR8X73-f0ieDlejSX5mBhUvIC9ozfwU5hoiMi07qLtYf7jdWk"
         }
       ]
     },
@@ -118,7 +320,7 @@
       "related_news_urls": [
         "https://sports.yahoo.com/nfl/articles/dj-moore-injury-latest-news-025107138.html",
         "https://www.si.com/nfl/bills/onsi/bills-injury-update-dj-moore-connor-mcgovern-sidelined-vs-packers",
-        "https://www.wkbw.com/sports/buffalo-bills/center-connor-mcgovern-questionable-to-return-vs-packers-with-rib-injury"
+        "https://www.buffalorumblings.com/buffalo-bills-injuries/147581/bills-injuries-2026-in-game-updates-vs-packers"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-75tixP83Ej6hpLAx4yRPIRWyd2hbb1OOMNz_PyilWibjwFC6b0Ag3_8yp04",
       "image_credit": "Yahoo Sports",
@@ -138,213 +340,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTNEgu2Vx0GCMzfjFgjg95lkOFGWM8Qs7oCv8PwBO4H5Q1ZdEj57THwPPdhqY"
         },
         {
-          "url": "https://www.wkbw.com/sports/buffalo-bills/center-connor-mcgovern-questionable-to-return-vs-packers-with-rib-injury",
-          "title": "Center Connor McGovern questionable to return vs. Packers with rib injury",
-          "publisher": "WKBW",
+          "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147581/bills-injuries-2026-in-game-updates-vs-packers",
+          "title": "Packers lose both a tight end and a corner back in the first quarter of SNF",
+          "publisher": "Buffalo Rumblings",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu_6Vpdkccl3DUa9BUXRGlS-IDs91BIZt6MPZZnGnY38UE0ihW8Eq1iA7Z9aA"
-        }
-      ]
-    },
-    {
-      "query": "kings vs pelicans",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T03:10:00Z",
-      "related_news_urls": [
-        "https://kingsherald.com/articles/kings-vs-pelicans-preview-going-for-back-to-back-beams/",
-        "https://sports.yahoo.com/nba/articles/kings-look-build-momentum-against-215048174.html",
-        "https://www.thescore.com/nba/event/2462994?source=ticker_home"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSByeCI86KgMFsCUjj-7UW9Jatku1L-KpgMdVfDPKe2WZJDyMQetgwjE7Z_lYA",
-      "image_credit": "The Kings Herald",
-      "news": [
-        {
-          "url": "https://kingsherald.com/articles/kings-vs-pelicans-preview-going-for-back-to-back-beams/",
-          "title": "Kings vs. Pelicans Preview: Going for back to back beams",
-          "publisher": "The Kings Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSByeCI86KgMFsCUjj-7UW9Jatku1L-KpgMdVfDPKe2WZJDyMQetgwjE7Z_lYA"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/kings-look-build-momentum-against-215048174.html",
-          "title": "Kings Look to Build Momentum Against Pelicans",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGRmPA5KqtdX_bZ0nv3G7tAx3wPgY8_6DzUbP3YpkO5IeVm744bDOIr6DzLlo"
-        },
-        {
-          "url": "https://www.thescore.com/nba/event/2462994?source=ticker_home",
-          "title": "New Orleans Pelicans vs Sacramento Kings | December 14, 2026 | NBA Matchup",
-          "publisher": "theScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTzfJGWni43-G9tBggYU6l5Pw2myMwZg-l70pBfBqX79txHqS-woicbG5ptCc"
-        }
-      ]
-    },
-    {
-      "query": "70 year old woman tased in oklahoma",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T03:00:00Z",
-      "related_news_urls": [
-        "https://www.5newsonline.com/article/news/local/entire-howe-police-department-resigns-amid-backlash-over-controversial-traffic-stop-arrest/527-e7ff6d5c-f8e2-46f3-89a6-c16bc30746ae",
-        "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
-        "https://www.nwahomepage.com/news/oklahoma-news/agencies-investigating-after-incident-during-oklahoma-traffic-stop/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgtnyW0VbsNtHKeyNrCHxtQYnLlH0GjI3965fC-I67qET5DH3eel-Qtldhc3A",
-      "image_credit": "5newsonline.com",
-      "news": [
-        {
-          "url": "https://www.5newsonline.com/article/news/local/entire-howe-police-department-resigns-amid-backlash-over-controversial-traffic-stop-arrest/527-e7ff6d5c-f8e2-46f3-89a6-c16bc30746ae",
-          "title": "Entire Howe Police Department resigns amid backlash over controversial traffic stop",
-          "publisher": "5newsonline.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgtnyW0VbsNtHKeyNrCHxtQYnLlH0GjI3965fC-I67qET5DH3eel-Qtldhc3A"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
-          "title": "Oklahoma police chief and all officers resign after elderly woman was pepper-sprayed and repeatedly shocked with Taser during arrest",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFriDOSNJDwsA4wx_bVgIUf_ldht4hrpDPsn4LWvB4gxqjotYOFTLVyXHIZvw"
-        },
-        {
-          "url": "https://www.nwahomepage.com/news/oklahoma-news/agencies-investigating-after-incident-during-oklahoma-traffic-stop/",
-          "title": "FBI, Tribal authorities contacted after Howe traffic stop incident; town law enforcement officers resign",
-          "publisher": "KNWA FOX24",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8rEXf5QqzDmBHx0UXOzjlxQwm5eJ00l_61r7rzsW0DhkY-pjnUh2zWoyTomg"
-        }
-      ]
-    },
-    {
-      "query": "bills head coach",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T03:00:00Z",
-      "related_news_urls": [
-        "https://www.buffalobills.com/video/joe-brady-talks-the-opportunity-the-team-has-going-into-lambeau-field",
-        "https://sports.yahoo.com/nfl/articles/joe-brady-faces-defining-challenge-180328471.html",
-        "https://www.audacy.com/wgr550/video/is-joe-brady-s-offense-becoming-to-predictable-wgr-middays-xc3n3ai"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSc7TDOXRPWh8sg6q1TRaPEf7-CVCZ8TgWbWvAduHczrHDBOFFQaI8dpnH6ls",
-      "image_credit": "Buffalo Bills",
-      "news": [
-        {
-          "url": "https://www.buffalobills.com/video/joe-brady-talks-the-opportunity-the-team-has-going-into-lambeau-field",
-          "title": "Joe Brady Talks The Opportunity The Team Has Going Into Lambeau Field",
-          "publisher": "Buffalo Bills",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSc7TDOXRPWh8sg6q1TRaPEf7-CVCZ8TgWbWvAduHczrHDBOFFQaI8dpnH6ls"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/joe-brady-faces-defining-challenge-180328471.html",
-          "title": "Joe Brady faces defining challenge in first season as Bills head coach",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ1_OhJ_pIEKTMIFqq9Uyz7f7JCNTmdNWD6W1Fx2xMK9uW2Qnbwuq68bNPPTg"
-        },
-        {
-          "url": "https://www.audacy.com/wgr550/video/is-joe-brady-s-offense-becoming-to-predictable-wgr-middays-xc3n3ai",
-          "title": "Is Joe Brady's Offense Becoming To Predictable?|WGR Middays",
-          "publisher": "Audacy",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE6Qw7q1819ZyfvsSf8_2YCxsQhb1zMPAj2UoBUss59853Dvz1Rz6cdvn7CjI"
-        }
-      ]
-    },
-    {
-      "query": "tyler bass",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T03:00:00Z",
-      "related_news_urls": [
-        "https://www.syracuse.com/buffalo-bills/2026/11/that-was-for-grandpa-tyler-bass-game-winning-kick-meant-everything-to-one-buffalo-bills-family.html",
-        "https://heavy.com/sports/nfl/buffalo-bills/how-bills-tyler-bass-can-make-250000-sunday-night-football/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC62BHkH1snd6aIcMmZ0-Sx6OuyRZkeoYxftZZRc5uvOhsBY52dADGncNWL-M",
-      "image_credit": "Syracuse.com",
-      "news": [
-        {
-          "url": "https://www.syracuse.com/buffalo-bills/2026/11/that-was-for-grandpa-tyler-bass-game-winning-kick-meant-everything-to-one-buffalo-bills-family.html",
-          "title": "‘That was for grandpa’: Tyler Bass’ game-winning kick meant everything to one Buffalo Bills family",
-          "publisher": "Syracuse.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC62BHkH1snd6aIcMmZ0-Sx6OuyRZkeoYxftZZRc5uvOhsBY52dADGncNWL-M"
-        },
-        {
-          "url": "https://heavy.com/sports/nfl/buffalo-bills/how-bills-tyler-bass-can-make-250000-sunday-night-football/",
-          "title": "How Bills’ Tyler Bass Can Make $250,000 on Sunday Night Football",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStY7Dw8b0FrGoqkSpxtgUo8CtcT1NuDil0pzPwUJ-RoTdQVNEhA1k_jDQRqnM"
-        }
-      ]
-    },
-    {
-      "query": "pelicans",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T02:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
-        "https://sports.yahoo.com/nba/articles/lakers-hit-tough-luka-doncic-021723251.html",
-        "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
-          "title": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/lakers-hit-tough-luka-doncic-021723251.html",
-          "title": "Lakers hit with tough Luka Doncic injury status for Pelicans game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYSv1ybQCoTo1ymL_PA3wV_ZGrW7ceVTLrrG7xpT72vp7SntvNRxE1jnalAIw"
-        },
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
-          "title": "Injury Notes: Doncic, Reaves, Harper, Ball, Murray, Konan Niederhauser",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCF_LyIVKYEpZrjVgQcWFX8b62zRYwDNoeS1mlxBI9IMTXKlr5VoGjIkAfY90"
-        }
-      ]
-    },
-    {
-      "query": "gilded age season 4 episode 8",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T02:50:00Z",
-      "related_news_urls": [
-        "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-7-hbo.html",
-        "https://www.imdb.com/news/ni66148995/?ref_=nwc_art_perm",
-        "https://miscelana.com/2026/12/12/the-gilded-age-will-peggy-help-marian-keep-her-baby/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh_4wboMzWSXXV-sAyL6edROtE8J1RE1bSzF_T9vsT246XuiziZpamE_dTvqo",
-      "image_credit": "Vulture",
-      "news": [
-        {
-          "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-7-hbo.html",
-          "title": "‘The Gilded Age’ Episode 7 Recap: ‘Vive la Révolution!’",
-          "publisher": "Vulture",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh_4wboMzWSXXV-sAyL6edROtE8J1RE1bSzF_T9vsT246XuiziZpamE_dTvqo"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66148995/?ref_=nwc_art_perm",
-          "title": "‘The Gilded Age’ Season 4, Episode 7 Photos & Plot Revealed By HBO Ahead of Sunday’s Airing",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTchuEN6-vzS-9PMYoKT_0-WQ-mlwtIWhq7nE0gCGZYAz0TIhShdXV1wuuJAeo"
-        },
-        {
-          "url": "https://miscelana.com/2026/12/12/the-gilded-age-will-peggy-help-marian-keep-her-baby/",
-          "title": "The Gilded Age: Will Peggy Help Marian Keep Her Baby?",
-          "publisher": "MiscelAna",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsq6AUe5IQroWVwk1yg45x6Pd-RZdXaVbwj-JKBONIehhXAXypQ-ZzzoJjmsk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPeaZXcV4oCR7v-Bsyg_aA2Dbgd68Nsw7Vap5GwTuypz_Fvtp1MsqJR28KyKI"
         }
       ]
     }
