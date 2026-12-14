@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T15:01:42.923251Z",
+  "checked_at": "2026-12-14T15:33:59.001332Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "medicaid work requirements",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T15:20:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/",
+        "https://signalcleveland.org/ohio-to-delay-enforcement-of-medicaid-work-rules/",
+        "https://www.tampabay.com/viewpoints/2026/12/14/florida-medicaid-expansion-work-requirements-new-york/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF2TPDaFKzXrqQhTre17tE0vDSrts9kwQ2hMqLXZixEx9tgEhLqieRLaXMSSs",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/",
+          "title": "Medicaid is already fraying under Trump's work rules: \"This is ridiculous and it's wrong\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF2TPDaFKzXrqQhTre17tE0vDSrts9kwQ2hMqLXZixEx9tgEhLqieRLaXMSSs"
+        },
+        {
+          "url": "https://signalcleveland.org/ohio-to-delay-enforcement-of-medicaid-work-rules/",
+          "title": "Ohio to delay enforcement of Medicaid work requirements for six months",
+          "publisher": "Signal Cleveland",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXN9GWBTwnCRJSWb28KILggBZRewawIDywT0sJQ41DhsPzTs2dgEXkAlSTDOo"
+        },
+        {
+          "url": "https://www.tampabay.com/viewpoints/2026/12/14/florida-medicaid-expansion-work-requirements-new-york/",
+          "title": "Florida vs. NY: Medicaid coverage in an era of work requirements | Column",
+          "publisher": "Tampa Bay Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOnP-CERCNmk7XiYsD3tzmWpU5xBloxsbjjlEqb8gsCRUDqxPnXu5nuqWOvAM"
+        }
+      ]
+    },
+    {
+      "query": "butch jones",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T15:10:00Z",
+      "related_news_urls": [
+        "https://www.si.com/college/westvirginia/football/butch-jones-set-to-rejoin-rich-rodriguez-at-west-virginia",
+        "https://www.on3.com/news/butch-jones-to-join-west-virginia-football-staff/",
+        "https://atozsports.com/nashville/volunteers/tennessee-vols-coach-butch-jones-college-football-fired-arkansas-state/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAnGKV_UQOqyBOCBnv8_G3y6lU_5-Fd6aV-sui3MO7Ug4FW1lpzuzAz0qVc70",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/college/westvirginia/football/butch-jones-set-to-rejoin-rich-rodriguez-at-west-virginia",
+          "title": "Butch Jones Set to Rejoin Rich Rodriguez at West Virginia",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAnGKV_UQOqyBOCBnv8_G3y6lU_5-Fd6aV-sui3MO7Ug4FW1lpzuzAz0qVc70"
+        },
+        {
+          "url": "https://www.on3.com/news/butch-jones-to-join-west-virginia-football-staff/",
+          "title": "Butch Jones expected to join West Virginia football staff",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5FluRpbtkUm7R8plDfgkN182tIVa9C0b6Fh5_cEpCHzg0Zo6W60yo89TPAQI"
+        },
+        {
+          "url": "https://atozsports.com/nashville/volunteers/tennessee-vols-coach-butch-jones-college-football-fired-arkansas-state/",
+          "title": "Former Tennessee head coach Butch Jones has a new home in college football after getting fired by Arkansas State earlier this season",
+          "publisher": "A to Z Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR78w5sfLV8b_U2iN6tED5HRUc0kBETkFMejIzuODeALNJG3UvZOG0d4B67aNA"
+        }
+      ]
+    },
+    {
+      "query": "orcl",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T15:10:00Z",
+      "related_news_urls": [
+        "https://seekingalpha.com/news/4682134-5-stocks-to-watch-on-monday-bmy-jnj-nvda-aapl-and-orcl",
+        "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423",
+        "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIdDyxEisVapH2H0m0CU_Y7WXcCRdmAKPKzbWNoZNRT-zkBD0fURSP17RVZ3M",
+      "image_credit": "Seeking Alpha",
+      "news": [
+        {
+          "url": "https://seekingalpha.com/news/4682134-5-stocks-to-watch-on-monday-bmy-jnj-nvda-aapl-and-orcl",
+          "title": "5 stocks to watch on Monday: BMY, JNJ, NVDA, AAPL, and ORCL (SP500:)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIdDyxEisVapH2H0m0CU_Y7WXcCRdmAKPKzbWNoZNRT-zkBD0fURSP17RVZ3M"
+        },
+        {
+          "url": "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423",
+          "title": "Oracle Earnings: What to Watch in Q2 as AI Spending Pressures Cash Flow and Stock Price",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPmngpnVqMij18XaK1J2cENxZI6JslrbRfudAekmClefUKcPCNerUnZJIds-c"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
+          "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPyV7d-FHOhV0GJOEYliaw70w8eM53a0NaE7kYpyBt4CzRTp4BoulkCa893c4"
+        }
+      ]
+    },
+    {
+      "query": "ps5 pro",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T15:00:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out",
+        "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+        "https://www.extremetech.com/gaming/gta-6-and-ram-scarcity-have-sony-doing-something-unprecedented"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKosPLx82VOpTm6-91NcmNTTEQHc9SlIyTYCdMut4PMq-1zMPqNipSOc-Hsg",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out",
+          "title": "​How to save Christmas when all the games consoles are sold out",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKosPLx82VOpTm6-91NcmNTTEQHc9SlIyTYCdMut4PMq-1zMPqNipSOc-Hsg"
+        },
+        {
+          "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+          "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDFy-x-gVh8dHzN2R8rfKOAy8rkowg07mC6FhdvvkcTT_HN_B5JwbOOe6fqec"
+        },
+        {
+          "url": "https://www.extremetech.com/gaming/gta-6-and-ram-scarcity-have-sony-doing-something-unprecedented",
+          "title": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
+          "publisher": "ExtremeTech",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG0sfcYNZ0gjo7sgIU_c1Pa__UPDm47BbGDtRbIyVjhWBsznEQIdjsRb4xsVU"
+        }
+      ]
+    },
+    {
+      "query": "netflix stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T15:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+        "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
+        "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaFFWvk_4B246rp7l7gEdUhxvC9kYsd4FADk7i7KVOtD1b1TY3gBwPkKzH1qo",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+          "title": "Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaFFWvk_4B246rp7l7gEdUhxvC9kYsd4FADk7i7KVOtD1b1TY3gBwPkKzH1qo"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
+          "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRorPltSCgn6wdAI0GuwZZq8e1fBGiYk4NZDywh1GQmZxvPqSJagI6TSEe0l_w"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox",
+          "title": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYclY56QkORnHzOsXBlltGXvoY40DHIuplDCN-VScUw72E2f2q6_mhoaVNwzg"
+        }
+      ]
+    },
+    {
+      "query": "boeing stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T15:00:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/aerospace-defense/ge-aerospace-revise-engine-seal-design-boeing-777x-air-current-reports-2026-12-14/",
+        "https://finance.yahoo.com/video/boeing-stock-sinks-as-the-777xs-latest-setback-puts-2027-deliveries-at-risk-151313243.html",
+        "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh81YTgpW06UxWerXhNIqQsmPdx1QQEqiT7Yr35Q6GFFzgn9QPEmOPJGANv80",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/aerospace-defense/ge-aerospace-revise-engine-seal-design-boeing-777x-air-current-reports-2026-12-14/",
+          "title": "GE Aerospace to revise approach to fix engine issue for Boeing 777X",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh81YTgpW06UxWerXhNIqQsmPdx1QQEqiT7Yr35Q6GFFzgn9QPEmOPJGANv80"
+        },
+        {
+          "url": "https://finance.yahoo.com/video/boeing-stock-sinks-as-the-777xs-latest-setback-puts-2027-deliveries-at-risk-151313243.html",
+          "title": "Boeing stock sinks as the 777X's latest setback puts 2027 deliveries at risk",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5egqaXVn5y_u5ox32_WW27LO8gqDaAMXn9w6nVnkcYp2Xkw5Jcp_UujEL4c8"
+        },
+        {
+          "url": "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a",
+          "title": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVfCtA-FTi9MKXAWBha-pU9pXkBm2QSip2HhZwZQie7p9wo-AJidQ-p67es38"
+        }
+      ]
+    },
+    {
+      "query": "now stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T14:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/servicenow-50-six-month-drawdown-121530639.html",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64086505/servicenow-stock-hits-new-low-as-software-sell-off-deepens-whats-going-on",
+        "https://finance.biggo.com/news/52868181-27d1-413c-9cf6-b7879958df84"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_EMjaJG0UbKDxiB0jSZrH2cza32sl4bRuZsEKeZ399uHvYrP7wTAY6wALXAY",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-50-six-month-drawdown-121530639.html",
+          "title": "ServiceNow’s 50% Six Month Drawdown: This Bank Says 145% Gains Materialize Over The Next 12 Months",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_EMjaJG0UbKDxiB0jSZrH2cza32sl4bRuZsEKeZ399uHvYrP7wTAY6wALXAY"
+        },
+        {
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64086505/servicenow-stock-hits-new-low-as-software-sell-off-deepens-whats-going-on",
+          "title": "ServiceNow Stock Hits New Low as Software Sell-Off Deepens: What's Going On?",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnkxK68vrHZfJUyyWTkkUchtp2GY-UN_RzhCAAIx-vAPN7sDVZpopSAHS6GBU"
+        },
+        {
+          "url": "https://finance.biggo.com/news/52868181-27d1-413c-9cf6-b7879958df84",
+          "title": "ServiceNow's 50% Selloff Looks Overdone as AI Agents Need Its Governance Layer",
+          "publisher": "BigGo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsOkIOn6fRITVqEJpZiABI48bGMN6ClMy8Uk3-pwy6TRSUQlO1Byo6Uul-s64"
+        }
+      ]
+    },
+    {
+      "query": "monica crowley",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T14:40:00Z",
+      "related_news_urls": [
+        "https://x.com/MarioNawfal/status/2132422849306714285/video/1",
+        "https://x.com/MarioNawfal/status/2132494571280195974/video/1",
+        "https://x.com/MarioNawfal/status/2132493313118810314/video/1"
+      ],
+      "image_url": null,
+      "image_credit": "X",
+      "news": [
+        {
+          "url": "https://x.com/MarioNawfal/status/2132422849306714285/video/1",
+          "title": "🇮🇹 An Italian firefighter climbed a ladder nearly 90 feet above Rome to place fresh flowers on the statue of the Virgin Mary near the Spanish Steps. Rome's firefighters do this eve",
+          "publisher": "X",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://x.com/MarioNawfal/status/2132494571280195974/video/1",
+          "title": "🇨🇦🇨🇳 HE TRIED TO SILENCE A PROTESTER... BUT HE WASN'T IN CHINA!! A Chinese man snatched a sign from another Chinese man who was criticizing a Chinese media outlet. But this happene",
+          "publisher": "X",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQiTm0MkS2mQXxqhT3ip7EBIbwUF-fEGa4f-2imprpv4ofn6Wve-O49XCrLcI"
+        },
+        {
+          "url": "https://x.com/MarioNawfal/status/2132493313118810314/video/1",
+          "title": "🇿🇦 Imagine having no sidewalks in your neighborhood because you’re afraid that a demon will come and bang your wife. 👹 Welcome to South Africa. Where Tokoloshe don’t mess around, a",
+          "publisher": "X",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "australia",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T14:40:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html",
+        "https://www.theguardian.com/australia-news/2026/dec/15/cyber-attacks-australian-businesses-stockpiling-food-withdrawing-cash",
+        "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFQ6OqqfKoWyh9T3BYOOuqXlnCdjDBz4slo9A5kFeOISoueMz_mTEmvvhSbJ4",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html",
+          "title": "Australia Cyberassault Escalates With Origin Hack and More Leaks",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFQ6OqqfKoWyh9T3BYOOuqXlnCdjDBz4slo9A5kFeOISoueMz_mTEmvvhSbJ4"
+        },
+        {
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/cyber-attacks-australian-businesses-stockpiling-food-withdrawing-cash",
+          "title": "Cyber-attacks are disrupting Australian businesses. Should you be stockpiling food and withdrawing cash?",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4T7XxzYG8qVizjcsZ0m8Aq2vjYEJsITdwOCLQbBO1_c_Uydq9IB5atDfdS0k"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+          "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDe-iW1P37FJeMtaGMvKqecFHqJlsqTpUvZ0xhNthPbssLeUsdT2Hz7SGGPzw"
+        }
+      ]
+    },
     {
       "query": "sophia bush",
       "approx_searches": "500+",
@@ -38,305 +353,6 @@
           "publisher": "Rhyl Journal",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKaVzUKOTLK71vX8lVfqkHsPtJvTT125qBEd1IX2CcvWV74mlEjv7SpLRpBbQ"
-        }
-      ]
-    },
-    {
-      "query": "jamey johnson cancelled tour dates",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T14:20:00Z",
-      "related_news_urls": [
-        "https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-rest-of-2026-dates-and-prayers-are-pouring-in-heres-why.html",
-        "https://www.tennessean.com/story/entertainment/music/2026/12/10/jamey-johnson-cancels-tour-family-emergency/93175120007/",
-        "https://m.economictimes.com/entertainment/hollywood/jamey-johnsons-2026-tour-dates-cancelled-what-happened-to-his-travelling-truebadour-shows-are-upcoming-concerts-still-happening/articleshow/136631520.cms"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRerri7Nyv3LnOUd2SoKTbxsVOkfXSRMfEXzwu_IgYfFcUMjOvWsF9TPHCRWsc",
-      "image_credit": "PennLive.com",
-      "news": [
-        {
-          "url": "https://www.pennlive.com/entertainment/2026/12/country-music-star-cancels-rest-of-2026-dates-and-prayers-are-pouring-in-heres-why.html",
-          "title": "Country music star cancels rest of 2026 dates and prayers are pouring in. Here’s why",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRerri7Nyv3LnOUd2SoKTbxsVOkfXSRMfEXzwu_IgYfFcUMjOvWsF9TPHCRWsc"
-        },
-        {
-          "url": "https://www.tennessean.com/story/entertainment/music/2026/12/10/jamey-johnson-cancels-tour-family-emergency/93175120007/",
-          "title": "Jamey Johnson cancels final tour dates due to 'family emergency'",
-          "publisher": "The Tennessean",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSTUi4lMaB90_KnPRlsO_CyMVGxMbuKCpPfTLmFHCUNd8A3MiUMZHTMm-n9w8"
-        },
-        {
-          "url": "https://m.economictimes.com/entertainment/hollywood/jamey-johnsons-2026-tour-dates-cancelled-what-happened-to-his-travelling-truebadour-shows-are-upcoming-concerts-still-happening/articleshow/136631520.cms",
-          "title": "Jamey Johnson's 2026 tour dates cancelled? What happened to his Travelling Truebadour shows? Are upcoming",
-          "publisher": "The Economic Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAcuyjjXQxhBp0PzZae0Kvo58pLOqCbSntJQqjM8yVHOm45SHWT56bIBa-krI"
-        }
-      ]
-    },
-    {
-      "query": "regina king",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T14:20:00Z",
-      "related_news_urls": [
-        "https://www.instagram.com/p/Dg3pnKUGCNS/",
-        "https://www.essence.com/entertainment/the-children-of-blood-and-bone-lagos/",
-        "https://wwd.com/footwear-news/shoe-trends/regina-king-gianvito-rossi-sandals-children-blood-bone-1239489361/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYCptQ97HNsU1qNRTyoyw9ZSnC-d4SINOyIWOQXgG8uxrcFSlIdjW8qr9SpA4",
-      "image_credit": "Instagram",
-      "news": [
-        {
-          "url": "https://www.instagram.com/p/Dg3pnKUGCNS/",
-          "title": "#SWIPE : Roomies y’all know we love fashion and we had to highlight Eni @enigivensunday for breaking necks at the first African World Premiere of a Hollywood movie in Lagos, Nigeri",
-          "publisher": "Instagram",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYCptQ97HNsU1qNRTyoyw9ZSnC-d4SINOyIWOQXgG8uxrcFSlIdjW8qr9SpA4"
-        },
-        {
-          "url": "https://www.essence.com/entertainment/the-children-of-blood-and-bone-lagos/",
-          "title": "The ‘Children Of Blood And Bone’ Cast Takes Over Detty December In Lagos",
-          "publisher": "Essence",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW0WFyzN5buL2VATwshpCDZv0sw7_z4LnCvANnA5lfjIdBe_w93jQV33rNguI"
-        },
-        {
-          "url": "https://wwd.com/footwear-news/shoe-trends/regina-king-gianvito-rossi-sandals-children-blood-bone-1239489361/",
-          "title": "Regina King Glistens in Gold Gianvito Rossi Sandals for ‘Children of Blood and Bone’ Nigeria Premiere",
-          "publisher": "WWD",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhfNleMVESKFY_owCqfrWN52DVEq_KQ5rBUHofJwO-zvuAcIDnJSOiJaPJGBM"
-        }
-      ]
-    },
-    {
-      "query": "ba stock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T14:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/down-35-high-boeing-recover-152002315.html",
-        "https://www.investing.com/news/company-news/boeing-stock-hits-52week-low-at-15381-usd-93CH-5085529",
-        "https://seekingalpha.com/article/4975700-boeing-not-as-cheap-as-the-10-billion-target-suggests"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT-V_lq_4krP4xF_yhHtNnZdZrikVFYNaONTJ-9IG-JX0DYyL976JmZJfCwvc",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/down-35-high-boeing-recover-152002315.html",
-          "title": "Down 35% From Its High, What Would It Take for Boeing to Recover?",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT-V_lq_4krP4xF_yhHtNnZdZrikVFYNaONTJ-9IG-JX0DYyL976JmZJfCwvc"
-        },
-        {
-          "url": "https://www.investing.com/news/company-news/boeing-stock-hits-52week-low-at-15381-usd-93CH-5085529",
-          "title": "Boeing stock hits 52-week low at 153.81 USD",
-          "publisher": "Investing.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUKUdPpOBA9x3tKm2SC_uDC2UnNXj2-ovFBirnVEBNSVZiTlLGEmwCnbog-9M"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4975700-boeing-not-as-cheap-as-the-10-billion-target-suggests",
-          "title": "Boeing: Not As Cheap As The $10 Billion Target Suggests (NYSE:BA)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyBgjnojwiw26oiTfIHU__MkBc9X99_t_n4UKjYLgllxQcia8rFXSMIp1NAUM"
-        }
-      ]
-    },
-    {
-      "query": "sls stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T14:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/healthcare/articles/sellas-life-sciences-announces-positive-133500395.html",
-        "https://www.tradingview.com/news/stocktwits:8b59b9ff7094b:0-sellas-second-leukemia-bet-and-pfizer-s-2027-outlook-lead-this-week-s-biotech-watchlist-as-2-fda-deadlines-loom/",
-        "https://seekingalpha.com/news/4682132-sellas-rises-6-percent-as-leukemia-drug-more-than-doubles-response-rate-in-high-risk-patients"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTynLVRu3RAOLxNSL_d1RrTdR3Ev3WvEz3y0ULhMlwJTCdw6E1t9qRIeDNDF64",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/healthcare/articles/sellas-life-sciences-announces-positive-133500395.html",
-          "title": "SELLAS Life Sciences Announces Positive Preliminary Phase 2 Data Showing SLS009 In Combination with Azacitidine/Venetoclax More Than Doubled Response Rate in Newly Diagnosed TP53-M",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTynLVRu3RAOLxNSL_d1RrTdR3Ev3WvEz3y0ULhMlwJTCdw6E1t9qRIeDNDF64"
-        },
-        {
-          "url": "https://www.tradingview.com/news/stocktwits:8b59b9ff7094b:0-sellas-second-leukemia-bet-and-pfizer-s-2027-outlook-lead-this-week-s-biotech-watchlist-as-2-fda-deadlines-loom/",
-          "title": "Sellas’ Second Leukemia Bet And Pfizer’s 2027 Outlook Lead This Week’s Biotech Watchlist As 2 FDA Deadlines Loom",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSK1tZSxGN5bXEcIEHkhlx2fVHptCfOo4C88tkSQpWLX7MmzoDQYVXViXrcqOA"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4682132-sellas-rises-6-percent-as-leukemia-drug-more-than-doubles-response-rate-in-high-risk-patients",
-          "title": "Sellas rises 6% as leukemia drug more than doubles response rate in high-risk patients (SLS)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkyRVcVTcm4as2QNxZPta-MSvxUqkrIBfdesOU4FnZAiiu4elkOhH6Imn5zts"
-        }
-      ]
-    },
-    {
-      "query": "philippe laffont",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T14:10:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/technology/ai/articles/billionaire-philippe-laffont-sells-alphabet-095001331.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROrZnQuR8c-wiB5yS-UFJZjVx3Z5I-oQYll8PDsMLvcy-eTCvtz6d7Fuph0xc",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-philippe-laffont-sells-alphabet-095001331.html",
-          "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROrZnQuR8c-wiB5yS-UFJZjVx3Z5I-oQYll8PDsMLvcy-eTCvtz6d7Fuph0xc"
-        }
-      ]
-    },
-    {
-      "query": "xbox gta 6 achievement bans",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T14:00:00Z",
-      "related_news_urls": [
-        "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update",
-        "https://www.vice.com/en/article/xbox-responds-grand-theft-auto-6-suspensions-achievement/",
-        "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVxJVJinNnaTpMPetF2lCOSwgcIXJ_9-tX321j1DNPdMfDJfwfr4vYvt_giG4",
-      "image_credit": "Windows Central",
-      "news": [
-        {
-          "url": "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update",
-          "title": "Xbox is banning users for dumb reasons again — this time a GTA 6 achievement",
-          "publisher": "Windows Central",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVxJVJinNnaTpMPetF2lCOSwgcIXJ_9-tX321j1DNPdMfDJfwfr4vYvt_giG4"
-        },
-        {
-          "url": "https://www.vice.com/en/article/xbox-responds-grand-theft-auto-6-suspensions-achievement/",
-          "title": "Xbox Responds to Grand Theft Auto 6 Suspensions Over Achievement",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzckpy9jWpwBZvlvFcPk9IcbcSznj8421qv69jIElElsXhODmqZ6vGlz7TABc"
-        },
-        {
-          "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
-          "title": "Unlocking a Profanity-Riddled GTA 6 Achievement Was All It Took to Get an Automatic Ban From Xbox's AI Moderation Tools",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi4Bm5J3tRE1bS80WRHc31sm-eQja0k7_OmNaj6LrcddL00TA-G9dxdizuQ64"
-        }
-      ]
-    },
-    {
-      "query": "ufc 336 fight card",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T13:40:00Z",
-      "related_news_urls": [
-        "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced",
-        "https://www.cbssports.com/watch/ufc/video/on-the-road-with-chael-sonnen-ufc-336-preview-hq-ufc",
-        "https://www.hitc.com/actually-horrendous-fans-unimpressed-by-ufc-336-main-card-reveal-despite-top-two-title-fights/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc1_5Urlj5UsUSErDQq-uoS9Bxa7wICfyf-tW85wgVJ55A9AECcPP3b4eeTYE",
-      "image_credit": "MMA Fighting",
-      "news": [
-        {
-          "url": "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced",
-          "title": "UFC 336 main card announced",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc1_5Urlj5UsUSErDQq-uoS9Bxa7wICfyf-tW85wgVJ55A9AECcPP3b4eeTYE"
-        },
-        {
-          "url": "https://www.cbssports.com/watch/ufc/video/on-the-road-with-chael-sonnen-ufc-336-preview-hq-ufc",
-          "title": "On The Road With Chael Sonnen: UFC 336 Preview | HQ UFC",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFbGGMex5a60JEMz3JlXN2SRlTFzyeKilub9ScdUpW42UiJieiFUJIeDy4Gbk"
-        },
-        {
-          "url": "https://www.hitc.com/actually-horrendous-fans-unimpressed-by-ufc-336-main-card-reveal-despite-top-two-title-fights/",
-          "title": "'Actually horrendous' - Fans unimpressed by UFC 336 main card reveal despite top two title fights",
-          "publisher": "HITC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK_MNqKhhLcv8mlx8fm0JvkmKAuMsfWE2kFFbOUk3b-5DFIazfaPjhfKJ2ajM"
-        }
-      ]
-    },
-    {
-      "query": "arabella stanton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T13:40:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
-        "https://people.com/new-hermione-arabella-stanton-emma-watson-hasnt-reached-out-yet-exclusive-12361238",
-        "https://www.imdb.com/news/ni66148091/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV_juSd3DZDw-6Bh9Hlfe8-bQEyZ39uo1kIKbuA8KQfW-qEOoMa3Fvvg_Hsvs",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
-          "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV_juSd3DZDw-6Bh9Hlfe8-bQEyZ39uo1kIKbuA8KQfW-qEOoMa3Fvvg_Hsvs"
-        },
-        {
-          "url": "https://people.com/new-hermione-arabella-stanton-emma-watson-hasnt-reached-out-yet-exclusive-12361238",
-          "title": "‘Harry Potter’s New Hermione Arabella Stanton Says Emma Watson Hasn’t Reached Out to Her Yet: ‘I Hope I’ll Meet Her’ (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrOv2aoKCd6QVHWumj2JOsHRCwYuzzuRZF6QgrBU6AAs5rVtLzks8IMfbx4WE"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66148091/?ref_=nwc_art_perm",
-          "title": "‘Harry Potter’ TV Series Star Arabella Stanton Says Emma Watson Hasn’t Reached Out Yet",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJHku06cfdKqTC7kB8BL3YSe2r8OGr6jruUCDt0zddmSzsHr9ukOT5_4tD05U"
-        }
-      ]
-    },
-    {
-      "query": "politics",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T13:30:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight",
-        "https://www.cbsnews.com/colorado/video/denver-to-host-2032-democratic-national-convention/",
-        "https://www.bostonglobe.com/2026/12/13/metro/democratic-national-convention-philadelphia-2028/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp9aIEnwXN4VdDaEQK70lMePpaqiK2UFEc9ZRJ-AaOgtFmWJJn4HwiFqMWvWI",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight",
-          "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp9aIEnwXN4VdDaEQK70lMePpaqiK2UFEc9ZRJ-AaOgtFmWJJn4HwiFqMWvWI"
-        },
-        {
-          "url": "https://www.cbsnews.com/colorado/video/denver-to-host-2032-democratic-national-convention/",
-          "title": "Denver to host 2032 Democratic National Convention",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqB8wMEaWxHsihwg39inYKaWN55VXTuK1OoLno1AFG0sR46wW-EBIqMiJvS-8"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/13/metro/democratic-national-convention-philadelphia-2028/",
-          "title": "Democrats pass over Boston, pick Philadelphia for 2028 national convention",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSfKmU63puOl4DCwzlD9zz7SN2a9buHg7ohKUvAsbtfA5OGdzEal1cEsUQFbk"
         }
       ]
     }
