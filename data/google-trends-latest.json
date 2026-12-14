@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T17:31:20.285972Z",
+  "checked_at": "2026-12-14T18:01:41.894030Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "mayor of kingstown",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T17:30:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66147156/?ref_=nm_nwr_1",
+        "https://www.thereviewgeek.com/theriot-s1e5review/",
+        "https://www.koimoi.com/television/the-riot-ending-explained-why-does-reagan-reject-the-governments-deal-what-happens-to-the-prisoners/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-p0grQcDZzoUSlckNNq6A1r0_go8PHPQB_Um44Y3Vx1QcpRcWvG3Ck_Qe0hw",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66147156/?ref_=nm_nwr_1",
+          "title": "The Riot Review: Borys Szyc Commands a Gripping Polish Drama",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-p0grQcDZzoUSlckNNq6A1r0_go8PHPQB_Um44Y3Vx1QcpRcWvG3Ck_Qe0hw"
+        },
+        {
+          "url": "https://www.thereviewgeek.com/theriot-s1e5review/",
+          "title": "The Riot — Season 1 Episode 5 “Prepared” Recap & Review",
+          "publisher": "The Review Geek",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSry4sD8DAgQn6BfruHucb6xD8Icair2L2XbL6f-7O62B3TAc1V8jPjFkWEVpI"
+        },
+        {
+          "url": "https://www.koimoi.com/television/the-riot-ending-explained-why-does-reagan-reject-the-governments-deal-what-happens-to-the-prisoners/",
+          "title": "The Riot Ending Explained: Why Does Reagan Reject The Government’s Deal & What Happens To The Prisoners?",
+          "publisher": "Koimoi",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAd1I9p8lECfRy-VbG5XEKw1kDNDfksR_nmEeMKwRm7n9DUC8IgNODZC0u2sU"
+        }
+      ]
+    },
+    {
+      "query": "besiktas",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T17:30:00Z",
+      "related_news_urls": [
+        "https://m.dongqiudi.com/tr/news/421870",
+        "https://spor.haber7.com/besiktas/haber/3684866-italiano-bir-eskigi-daha-acikladi-hasta-oldugu-icin-yok",
+        "https://medya.press/super-ligde-pazartesi-heyecani/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0dN2nULlPEYx_ChwsOdRKA8Gln-HpGxDk6IbUUpybntYHuKPh9WWB0BpGoY",
+      "image_credit": "懂球帝",
+      "news": [
+        {
+          "url": "https://m.dongqiudi.com/tr/news/421870",
+          "title": "Beşiktaş, Gaziantep FK deplasmanında: Emirhan Topçu, Amir Murillo ve Salih Özcan kart sınırında",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0dN2nULlPEYx_ChwsOdRKA8Gln-HpGxDk6IbUUpybntYHuKPh9WWB0BpGoY"
+        },
+        {
+          "url": "https://spor.haber7.com/besiktas/haber/3684866-italiano-bir-eskigi-daha-acikladi-hasta-oldugu-icin-yok",
+          "title": "Italiano bir eskiği daha açıkladı: Hasta olduğu için yok!",
+          "publisher": "Haber7",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREDESDsUVJ6OOLYNhVnNO8yDXjjnsK63UcUna-2wHW6rXUCn-suPx6g-StFG4"
+        },
+        {
+          "url": "https://medya.press/super-ligde-pazartesi-heyecani/",
+          "title": "Süper Lig’de pazartesi heyecanı.",
+          "publisher": "Medya Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDuoP0fUMtHVD3WlaQmqLAt-Zl4iv74nJEjPNuKQMzeez_fzqisnXxX8ALGbY"
+        }
+      ]
+    },
+    {
+      "query": "presumed innocent",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T17:30:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/presumed-innocent-apple-tv-december-2026/",
+        "https://collider.com/presumed-innocent-season-2-apple-tv-release-date-february-2027/",
+        "https://tbreak.com/presumed-innocent-season-2-release-date/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDxF4TUozoBvG1H-x5Mqpkv5NhVByIAJO6j2Sbr0T3iPC_OTrODldpHQ6Ljbc",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/presumed-innocent-apple-tv-december-2026/",
+          "title": "Jake Gyllenhaal's 8-Part Thriller Officially Climbs Streaming Chart Ahead of New Season",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDxF4TUozoBvG1H-x5Mqpkv5NhVByIAJO6j2Sbr0T3iPC_OTrODldpHQ6Ljbc"
+        },
+        {
+          "url": "https://collider.com/presumed-innocent-season-2-apple-tv-release-date-february-2027/",
+          "title": "'The Lincoln Lawyer' Creator's Hit Apple TV Legal Thriller Returns in 2027",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST5ryr5XvvHEDxfckJ4yWVOo4EldVlhwZDLzNTszIM9fhPVFMz3ahFhnPMt1I"
+        },
+        {
+          "url": "https://tbreak.com/presumed-innocent-season-2-release-date/",
+          "title": "Presumed Innocent Season 2 Premieres 19 February With Brosnahan and Rhys",
+          "publisher": "Tbreak UAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcF1uRe0iy5dq43ok6rT8RNr34PcWszA5EECWMe0ItGCYCveV6F33X18XsqiY"
+        }
+      ]
+    },
+    {
+      "query": "teslarati",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T17:20:00Z",
+      "related_news_urls": [
+        "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
+        "https://finance.yahoo.com/markets/stocks/articles/musk-calls-tesla-christmas-release-142716375.html",
+        "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLqjF3c82yo2l0Fs9tdHKfBnJk4iS5jLXNY98zBoaY_b79e0fksMRe4tlJaZw",
+      "image_credit": "Teslarati",
+      "news": [
+        {
+          "url": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
+          "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
+          "publisher": "Teslarati",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLqjF3c82yo2l0Fs9tdHKfBnJk4iS5jLXNY98zBoaY_b79e0fksMRe4tlJaZw"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-calls-tesla-christmas-release-142716375.html",
+          "title": "Musk Calls Tesla’s Christmas Release “a Lot of Fun.” Owners Who Paid $15,000 for FSD Might Disagree",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVUDCMNbuvMSjve77zmZP4XqND-qwfOhT_QELBX4ZoAhJ-iU0Nxu6NcgJ4Sxw"
+        },
+        {
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+          "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+          "publisher": "Electrek",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZjvszFKCFqK8QX6wulMRpO7k9myLbo0mQicf7xfN8HMVt6tUCVx03KuyaTXk"
+        }
+      ]
+    },
+    {
+      "query": "the hunt for gollum",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T17:10:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/lord-of-the-rings-hunt-for-gollum-trailer-1237249576/",
+        "https://variety.com/2026/film/news/lord-of-the-rings-hunt-for-gollum-trailer-jamie-dornan-aragorn-1236735912/",
+        "https://www.yahoo.com/entertainment/movies/article/teaser-for-the-lord-of-the-rings-prequel-the-hunt-for-gollum-gives-1st-look-at-newcomers-kate-winslet-anya-taylor-joy-and-leo-woodall-172343083.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhVkD4RQbt5aobX_ZDjSLgoyXSc64yaJJ3U4WeWcHi2IwhjOgASxrb7biWYJ8",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/lord-of-the-rings-hunt-for-gollum-trailer-1237249576/",
+          "title": "‘The Lord Of The Rings: Hunt For Gollum’ Trailer: Kate Winslet, Anya Taylor-Joy & More Are On A Quest",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhVkD4RQbt5aobX_ZDjSLgoyXSc64yaJJ3U4WeWcHi2IwhjOgASxrb7biWYJ8"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/lord-of-the-rings-hunt-for-gollum-trailer-jamie-dornan-aragorn-1236735912/",
+          "title": "‘Lord of the Rings: Hunt for Gollum’ Trailer: Jamie Dornan Is Aragorn, Ian McKellen Back as Gandalf in First Look at Prequel",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNoYtf8K9K5Htjds1vTKxqjaxFDcVJZ4jI_XUCeN5gN2w6u3quPlty13yb1bA"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/article/teaser-for-the-lord-of-the-rings-prequel-the-hunt-for-gollum-gives-1st-look-at-newcomers-kate-winslet-anya-taylor-joy-and-leo-woodall-172343083.html",
+          "title": "Teaser for 'The Lord of the Rings' prequel 'The Hunt for Gollum' gives 1st look at newcomers Kate Winslet, Anya Taylor-Joy and Leo Woodall",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzLAm-0HP5w3DekYihQ_JpmH_ZOYd4tdRROSFeT_M1Aoh--wrMutHfkUk5jo0"
+        }
+      ]
+    },
     {
       "query": "usc trojans men's basketball vs texas tech red raiders men's basketball",
       "approx_searches": "5000+",
@@ -46,26 +221,26 @@
       "approx_searches": "20000+",
       "published_at": "2026-12-14T17:00:00Z",
       "related_news_urls": [
-        "https://people.com/jonbenet-ramsey-father-claims-infamous-ransom-note-could-not-have-been-written-by-wife-patsy-exclusive-12368764",
-        "https://www.tvinsider.com/1326069/jonbenet-ramsey-father-john-wife-patsy-ransom-note/",
+        "https://people.com/jonbenet-ramsey-family-slams-netflix-series-12378354",
+        "https://www.today.com/popculture/tv/jonbenet-ramsey-netflix-show-father-brother-reaction-rcna613738",
         "https://www.latimes.com/entertainment-arts/story/2026-12-14/jonbenet-ramsey-netflix"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWzuZlplci0e_3hJ-Z8J9g7hc9UmPvSaSgbmdojnJjolZctdf3ZuoDpWZRelE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmG2GkD925-VLIjdiFwJfEA_fCFu0Jc0qvYUd3GFmDvSqB2AT9FJKmrBZrLzM",
       "image_credit": "People.com",
       "news": [
         {
-          "url": "https://people.com/jonbenet-ramsey-father-claims-infamous-ransom-note-could-not-have-been-written-by-wife-patsy-exclusive-12368764",
-          "title": "JonBenét Ramsey’s Father Claims Ransom Note Could Not Have Been Written by His Wife Patsy (Exclusive)",
+          "url": "https://people.com/jonbenet-ramsey-family-slams-netflix-series-12378354",
+          "title": "Why JonBenét Ramsey’s Father and Brother Are Slamming Netflix’s New Series About Her Murder",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWzuZlplci0e_3hJ-Z8J9g7hc9UmPvSaSgbmdojnJjolZctdf3ZuoDpWZRelE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmG2GkD925-VLIjdiFwJfEA_fCFu0Jc0qvYUd3GFmDvSqB2AT9FJKmrBZrLzM"
         },
         {
-          "url": "https://www.tvinsider.com/1326069/jonbenet-ramsey-father-john-wife-patsy-ransom-note/",
-          "title": "JonBenét Ramsey’s Father Insists Wife Patsy Couldn’t Have Written Infamous Ransom Note",
-          "publisher": "TV Insider",
+          "url": "https://www.today.com/popculture/tv/jonbenet-ramsey-netflix-show-father-brother-reaction-rcna613738",
+          "title": "JonBenét Ramsey’s Brother and Father React to Netflix Series in Statements to TODAY",
+          "publisher": "TODAY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSv1oltrSbHwo74mAHaXS47YVF4yKDjohtHDOCZnqSKuWMKAz3hZbu43inN0G0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjXdpywFVD8UtuNYXxjNR3GXN0ApDPMTKWn2PFuQbINaJ47pctvwDq-cKELAw"
         },
         {
           "url": "https://www.latimes.com/entertainment-arts/story/2026-12-14/jonbenet-ramsey-netflix",
@@ -78,22 +253,22 @@
     },
     {
       "query": "atalanta - genoa",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-14T16:50:00Z",
       "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/14-12-2026/atalanta-genoa-live-risultato-e-gol-in-diretta-serie-a.shtml",
+        "https://www.gazzetta.it/calcio/fantanews/14-12-2026/atalanta-genoa-le-formazioni-ufficiali-tutti-i-titolari.shtml",
         "https://www.corrieredellosport.it/video/on-air/2026/12/14-153303494/serie_a_le_probabili_formazioni_di_oggi",
-        "https://bergamo.corriere.it/notizie/sport/atalanta/26_dicembre_14/atalanta-genoa-in-campo-alle-18-30-kessie-convocato-raspadori-no-in-campo-serviranno-tanti-krstovic-450cb7e1-48cd-4872-961e-f3b68027fxlk.shtml"
+        "https://en.atalanta.it/news/atalanta-v-genoa-the-line-ups-2026-27-serie-a-enilive-md15"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIcH6dqVIMWFc4N5D_UodW309YkKCgRSXyrTaswjELNxjz9i8n8UbSp4MCtXE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtN4cDiRngm65yGZM_shpzrfE7NXYQpCUQnlBHCzUszaRGFgGXBnfZRSEDyC8",
       "image_credit": "La Gazzetta dello Sport",
       "news": [
         {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/14-12-2026/atalanta-genoa-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "title": "LIVE Atalanta-Genoa alle 18.30, le ufficiali: Sarri con Kessie, De Rossi punta su Osmajic",
+          "url": "https://www.gazzetta.it/calcio/fantanews/14-12-2026/atalanta-genoa-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+          "title": "Atalanta-Genoa, le formazioni ufficiali: Sarri si affida a De Ketelaere, De Rossi risponde con Messias",
           "publisher": "La Gazzetta dello Sport",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIcH6dqVIMWFc4N5D_UodW309YkKCgRSXyrTaswjELNxjz9i8n8UbSp4MCtXE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtN4cDiRngm65yGZM_shpzrfE7NXYQpCUQnlBHCzUszaRGFgGXBnfZRSEDyC8"
         },
         {
           "url": "https://www.corrieredellosport.it/video/on-air/2026/12/14-153303494/serie_a_le_probabili_formazioni_di_oggi",
@@ -103,11 +278,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEs1WirOESP0phPrSnZByeYtdPVA1A9Wf-l7PBN2caXgqx-X-kqs4Xzhn8xXc"
         },
         {
-          "url": "https://bergamo.corriere.it/notizie/sport/atalanta/26_dicembre_14/atalanta-genoa-in-campo-alle-18-30-kessie-convocato-raspadori-no-in-campo-serviranno-tanti-krstovic-450cb7e1-48cd-4872-961e-f3b68027fxlk.shtml",
-          "title": "Atalanta-Genoa in campo alle 18.30: Kessie convocato, Raspadori no. Serviranno tanti Krstovic",
-          "publisher": "Corriere Bergamo",
+          "url": "https://en.atalanta.it/news/atalanta-v-genoa-the-line-ups-2026-27-serie-a-enilive-md15",
+          "title": "Atalanta v Genoa: the line-ups | 2026/27 Serie A Enilive MD15",
+          "publisher": "Atalanta",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1aRDndJeNCTLajWONT2j5T6TtYIhZoIzILndp9KyX9QNIytfIVF8Y1Elt88Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5D19CrxmAYQSOUqXtGfAn1xCliG3TdGjhLd9wFM0ycYPJyW4U7HOZkxLm58I"
         }
       ]
     },
@@ -117,7 +292,7 @@
       "published_at": "2026-12-14T16:50:00Z",
       "related_news_urls": [
         "https://www.usatoday.com/story/money/2026/12/14/snoopy-beanie-burger-king-giveaway/93227360007/",
-        "https://mashable.com/life/burger-king-free-snoopy-beanie-giveaway-how-to-claim",
+        "https://www.fastcompany.com/91657837/burger-king-is-giving-away-100000-of-its-sold-out-snoopy-beanies-today-heres-how-to-get-one",
         "https://www.azcentral.com/story/entertainment/dining/2026/12/14/burger-king-snoopy-beanies-arizona/93230150007/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqSwUjdXejp3yMr8eNnlMv8L2BmCBsna6AcaatDtE0ZOpWSIhFuHvkQO4RF20",
@@ -131,11 +306,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqSwUjdXejp3yMr8eNnlMv8L2BmCBsna6AcaatDtE0ZOpWSIhFuHvkQO4RF20"
         },
         {
-          "url": "https://mashable.com/life/burger-king-free-snoopy-beanie-giveaway-how-to-claim",
-          "title": "Burger King is giving away 100,000 Snoopy beanies for free: How to claim today",
-          "publisher": "Mashable",
+          "url": "https://www.fastcompany.com/91657837/burger-king-is-giving-away-100000-of-its-sold-out-snoopy-beanies-today-heres-how-to-get-one",
+          "title": "Burger King is giving away 100,000 of its sold-out Snoopy beanies today. Here’s how to get one",
+          "publisher": "Fast Company",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqkDpJ2UOIMJTtLVg92D0QaU289zRFxF5UuRshBuYP1iGjq8WrnfLuA6VaL8Q"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKNwXk_WRgaDV33C7vlgIumPr8-__zhi_lCP4NOF6I10t6ehCyMJq0FCnIxTU"
         },
         {
           "url": "https://www.azcentral.com/story/entertainment/dining/2026/12/14/burger-king-snoopy-beanies-arizona/93230150007/",
@@ -148,12 +323,12 @@
     },
     {
       "query": "atalanta vs genoa",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-14T16:40:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cwvg2m5m66l9t",
-        "https://www.tufutbolero.com/en/news/kessie-back-for-genoa-clash-raspadori-hien-carnesecchi-out-174433",
-        "https://jen.jiji.com/partners/adnkronos/20261215KRONOS-202612121819888246_eng/"
+        "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-genoa-prediction-team-news-lineups_611064.html",
+        "https://footballwhispers.com/blog/atalanta-vs-genoa-prediction-14-12-2026/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
       "image_credit": "BBC",
@@ -166,177 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
         },
         {
-          "url": "https://www.tufutbolero.com/en/news/kessie-back-for-genoa-clash-raspadori-hien-carnesecchi-out-174433",
-          "title": "Kessie back for Genoa clash; Raspadori, Hien, Carnesecchi out",
-          "publisher": "Tu Futbolero",
+          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-genoa-prediction-team-news-lineups_611064.html",
+          "title": "Preview: Atalanta BC vs Genoa - prediction, team news, lineups",
+          "publisher": "Sports Mole",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGG2Qozpo6jOJ8TAjW3HGH9GkzB6NBBXJM9rBToJHqZs03mKufie7zcxykVl4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_jfDCq2QXA6Zw2MTDWD6dAvCeImQoNO5v7tlXhUIMkehY-bH0rc--vMCHssw"
         },
         {
-          "url": "https://jen.jiji.com/partners/adnkronos/20261215KRONOS-202612121819888246_eng/",
-          "title": "Serie A, Atalanta vs. Genoa Today: Sarri Takes on De Rossi – Live Coverage",
-          "publisher": "jiji press",
+          "url": "https://footballwhispers.com/blog/atalanta-vs-genoa-prediction-14-12-2026/",
+          "title": "Atalanta vs Genoa prediction, preview & betting tips – 14/12/2026",
+          "publisher": "Football Whispers",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8riMs0J2y-mMnTau2A1uDqQ9_h3BwMRC84Ze2Wqz575x_9JLJ5udR234JPNU"
-        }
-      ]
-    },
-    {
-      "query": "rocket league",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T16:40:00Z",
-      "related_news_urls": [
-        "https://wccftech.com/rocket-league-unreal-engine-6-season-26-rumor-samleakss/",
-        "https://news.instant-gaming.com/en/articles/23564-rocket-league-s-season-25-could-be-the-last-before-the-jump-to-unreal-engine-6",
-        "https://www.gamingbible.com/news/rocket-league-unreal-engine-6-upgrade-504991-20261214"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUk7OLQF1A05SKIJes6k5V8amqPlM3wLvgwiRVdDE5fwZRfEpGhyP_V2LBK2Q",
-      "image_credit": "Wccftech",
-      "news": [
-        {
-          "url": "https://wccftech.com/rocket-league-unreal-engine-6-season-26-rumor-samleakss/",
-          "title": "Rocket League Will Reportedly Move From Unreal Engine 3 to Unreal Engine 6 With Season 26, According to the Dataminer SamLeakss",
-          "publisher": "Wccftech",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUk7OLQF1A05SKIJes6k5V8amqPlM3wLvgwiRVdDE5fwZRfEpGhyP_V2LBK2Q"
-        },
-        {
-          "url": "https://news.instant-gaming.com/en/articles/23564-rocket-league-s-season-25-could-be-the-last-before-the-jump-to-unreal-engine-6",
-          "title": "Rocket League's Season 25 could be the last before the jump to Unreal Engine 6",
-          "publisher": "Instant Gaming News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fT1ZC3C5-JINGa3ZLRRconYhASmbsz1sLhW_teajS70HtebM83CvQQRi3VY"
-        },
-        {
-          "url": "https://www.gamingbible.com/news/rocket-league-unreal-engine-6-upgrade-504991-20261214",
-          "title": "Rocket League's next season will basically be a remake of the original game",
-          "publisher": "GAMINGbible",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQb7sQbcpS0Nn5mIaFtx0KW2bEkgnlA9e_Ly4SWprB8CI0I4IYx_ynsP2pzPGI"
-        }
-      ]
-    },
-    {
-      "query": "gaziantep vs beşiktaş",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T16:30:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en-us/news/gaziantep-fk-vs-besiktas-live-today-tv-channel-and-live-stream-details/bltb27b5ba01c6d86b6"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf49Sj0tWo18TwZpcMvucvHllrmVuMo8ZF9ygx7rGtvT0BcQ2JQ1HuJz19ry0",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en-us/news/gaziantep-fk-vs-besiktas-live-today-tv-channel-and-live-stream-details/bltb27b5ba01c6d86b6",
-          "title": "Gaziantep FK vs Beşiktaş live today: TV channel and live stream details",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf49Sj0tWo18TwZpcMvucvHllrmVuMo8ZF9ygx7rGtvT0BcQ2JQ1HuJz19ry0"
-        }
-      ]
-    },
-    {
-      "query": "olivia ponton",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T16:30:00Z",
-      "related_news_urls": [
-        "https://people.com/olivia-ponton-cheers-for-bengals-alongside-joe-burrow-family-12377983",
-        "https://www.mensjournal.com/news/joe-burrow-rumored-girlfriend-model-olivia-ponton-sports-illustrated-swimsuit",
-        "https://timesofindia.indiatimes.com/sports/nfl/news/ive-gone-through-my-own-share-of-roller-coasters-in-life-joe-burrows-rumored-girlfriend-olivia-ponton-on-the-emotional-toll-of-the-things-she-has-faced/articleshow/136728116.cms"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGxpEqbJLC3CSe_K1Hoty12bh9f0ithZBcqr0AO3xB6wOrheS0D_k1qfRQVBY",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/olivia-ponton-cheers-for-bengals-alongside-joe-burrow-family-12377983",
-          "title": "Olivia Ponton Continues to Fuel Joe Burrow Dating Rumors as She Attends Bengals Game with His Family",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGxpEqbJLC3CSe_K1Hoty12bh9f0ithZBcqr0AO3xB6wOrheS0D_k1qfRQVBY"
-        },
-        {
-          "url": "https://www.mensjournal.com/news/joe-burrow-rumored-girlfriend-model-olivia-ponton-sports-illustrated-swimsuit",
-          "title": "Joe Burrow Rumored Girlfriend: Model Shows Throwback Sports Illustrated Swimsuit Photo",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvijUGr0IEzdsFwbr1N7v8Q0mNuV1_UMUyMKXR_oyTkDdNlg8tRdXEIzkqWm4"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/sports/nfl/news/ive-gone-through-my-own-share-of-roller-coasters-in-life-joe-burrows-rumored-girlfriend-olivia-ponton-on-the-emotional-toll-of-the-things-she-has-faced/articleshow/136728116.cms",
-          "title": "'I've gone through my own share of roller coasters in life': Joe Burrow's rumored girlfriend Olivia Ponto",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVTcQ2FcciyyJmCRuJTusYTOz2yTzWBljp-WSJLAp3k297Dzu1XAxcXxNAId4"
-        }
-      ]
-    },
-    {
-      "query": "weather chicago",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T16:30:00Z",
-      "related_news_urls": [
-        "https://abc7chicago.com/post/chicago-weather-forecast-parts-area-could-see-1st-snow-season-monday/20160773/",
-        "https://wgntv.com/weather/chicago-weather-monday-12142026/",
-        "https://www.fox32chicago.com/weather/chicago-snow-timeline-first-flakes-arrive-soon"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL5AXQXO3RbP4F0jQf9YOgDqy7BgWlnL0B0wqaZVE5Iw2O4OU2unNjSTPX9xc",
-      "image_credit": "ABC7 Chicago",
-      "news": [
-        {
-          "url": "https://abc7chicago.com/post/chicago-weather-forecast-parts-area-could-see-1st-snow-season-monday/20160773/",
-          "title": "Chicago weather forecast: Parts of area could see 1st snow of season Monday",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL5AXQXO3RbP4F0jQf9YOgDqy7BgWlnL0B0wqaZVE5Iw2O4OU2unNjSTPX9xc"
-        },
-        {
-          "url": "https://wgntv.com/weather/chicago-weather-monday-12142026/",
-          "title": "Monday forecast: Finally, the first real chance this season for accumulating snowfall around Chicagoland",
-          "publisher": "WGN-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbNoPGOjW3JwkQP356FQXJLLtub2n6mYW3YbDmJ1Syb169jLnJzdEVy722GC8"
-        },
-        {
-          "url": "https://www.fox32chicago.com/weather/chicago-snow-timeline-first-flakes-arrive-soon",
-          "title": "Chicago-area snow timeline: First flakes to arrive soon",
-          "publisher": "FOX 32 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfiim8q5yq-inq96whrAXI5l-dr96BkjQW7dc8aOM81FZayowhGcWtQ87pEBM"
-        }
-      ]
-    },
-    {
-      "query": "sacred heart basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T16:00:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/betting/news/queens-sacred-heart-prediction-odds-2026-college-basketball-picks-monday-december-14/",
-        "https://www.accuscore.com/game/cmxm72w0ler8apb010r6dmucn",
-        "https://www.foxsports.com/articles/cbk/mann-queens-royals-to-face-the-sacred-heart-pioneers"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1CM_JcmhI1-3nOvrPVa2MPe2pMZhGWVYzMbRuxdCk2_vW47KCLf8SU-LmMOw",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/betting/news/queens-sacred-heart-prediction-odds-2026-college-basketball-picks-monday-december-14/",
-          "title": "Queens vs. Sacred Heart prediction, odds: 2026 college basketball picks for Monday, Dec. 14 by proven model",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1CM_JcmhI1-3nOvrPVa2MPe2pMZhGWVYzMbRuxdCk2_vW47KCLf8SU-LmMOw"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmxm72w0ler8apb010r6dmucn",
-          "title": "Queens University vs Sacred Heart Prediction (Dec 14): Queens University 65% — Odds, TV Channel & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKqp41VRT6gO5co9VxtKbaSuogqQdZ3Eas7Lh-oPt3ex4cWnUCZQt0Q2EaRRc"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/cbk/mann-queens-royals-to-face-the-sacred-heart-pioneers",
-          "title": "Mann, Queens Royals to face the Sacred Heart Pioneers",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp9RaUhvzdaiwyUrdywL2aP_YXNPJjhR6KHYiUzUkuWrE5dEhiTuaayh4oIlI"
         }
       ]
     }
