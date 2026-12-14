@@ -69,7 +69,7 @@ export async function selectOwnerInference(request,env,send=fetch){
   }
  }catch{return blockedInference(env);}
  const adapter={async run(model,options){
-  if(!MODELS.has(model))return env.AI.run(model,options);
+  if(!MODELS.has(model)&&model!=='@cf/cloudflare/clef-2')return env.AI.run(model,options);
   const response=await send(`https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/ai/run/${model}`,{method:'POST',headers:{Authorization:'Bearer '+env.WATSON_OWNER_AI_TOKEN,'Content-Type':'application/json'},body:JSON.stringify(options),signal:AbortSignal.timeout(90000),redirect:'error'});
   let data;try{data=await response.json()}catch{
    if(response.status!==429)throw Error('watson_ai_invalid_response');
