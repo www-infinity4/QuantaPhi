@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T03:01:51.256312Z",
+  "checked_at": "2026-12-14T03:39:59.965637Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jj watt",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T02:40:00Z",
+      "query": "bills schedule",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T03:20:00Z",
       "related_news_urls": [
-        "https://www.post-gazette.com/sports/steelers/alex-highsmith-roughing-the-passer-2MNH2MMQJFFD3BEOIG5PEPIUTA/",
-        "https://www.steelers.com/news/asked-and-answered-dec-8-x0093",
-        "https://awfulannouncing.com/nfl/jj-watt-terry-mcaulay-beef-roughing-the-passer-rules.html"
+        "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
+        "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+        "https://www.audacy.com/wgr550/sports/bills/capaccio-bills-at-packers-sal-s-keys-notes-and-stats"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTes65RDfIKBBXfQbAk3HDWNQHX6nN7VGdB4uXUAogfyGKJImqaZeGEFMbSrQk",
-      "image_credit": "Pittsburgh Post-Gazette",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCnyv-mdLhk86LG0ZV6eFdyw8wrWtgKIVLPAiuhqSwxjhW0V5VoJQd-hjgDzY",
+      "image_credit": "Buffalo Bills",
       "news": [
         {
-          "url": "https://www.post-gazette.com/sports/steelers/alex-highsmith-roughing-the-passer-2MNH2MMQJFFD3BEOIG5PEPIUTA/",
-          "title": "Alex Highsmith and the Steelers are still miffed about those roughing the passer calls in the Texans game",
-          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
+          "title": "Buffalo Bills inactives at Packers | SNF Week 14",
+          "publisher": "Buffalo Bills",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTes65RDfIKBBXfQbAk3HDWNQHX6nN7VGdB4uXUAogfyGKJImqaZeGEFMbSrQk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCnyv-mdLhk86LG0ZV6eFdyw8wrWtgKIVLPAiuhqSwxjhW0V5VoJQd-hjgDzY"
         },
         {
-          "url": "https://www.steelers.com/news/asked-and-answered-dec-8-x0093",
-          "title": "Asked and Answered: Dec. 8",
-          "publisher": "Steelers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTygL5BztsXU6YMnT1F8-zwPzT6VT6oW92eUMbnr1GriFlWG4A8BiBZDvhAjHE"
-        },
-        {
-          "url": "https://awfulannouncing.com/nfl/jj-watt-terry-mcaulay-beef-roughing-the-passer-rules.html",
-          "title": "J.J. Watt, Terry McAulay beef over roughing the passer rules",
-          "publisher": "Awful Announcing",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW7rr81tt1iSQpkSxioYpJ2aUUz83T2f7_MASMSYyhNVSFj1FVf-uaq4bAnNM"
-        }
-      ]
-    },
-    {
-      "query": "spurs game tonight",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T02:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
-        "https://sports.yahoo.com/nba/article/tobias-harris-expected-to-make-spurs-debut-sunday-vs-clippers-230508982.html",
-        "https://www.hoopsrumors.com/2026/12/spurs-tobias-harris-expected-to-make-season-debut-sunday.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8TzIXHr0BfkzmHlLsDd67YjdY5VJPJwEK6l6f6AJxvK_QaWjH3oSowjENKPc",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
-          "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+          "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+          "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8TzIXHr0BfkzmHlLsDd67YjdY5VJPJwEK6l6f6AJxvK_QaWjH3oSowjENKPc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk-wKoYjF3xg0TuLivF7nEskTPme92WvB4UCF1kiKNacvAn26FiW8s7y9CZds"
         },
         {
-          "url": "https://sports.yahoo.com/nba/article/tobias-harris-expected-to-make-spurs-debut-sunday-vs-clippers-230508982.html",
-          "title": "Tobias Harris expected to make Spurs debut Sunday vs. Clippers",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.audacy.com/wgr550/sports/bills/capaccio-bills-at-packers-sal-s-keys-notes-and-stats",
+          "title": "Capaccio: Bills at Packers: Sal's keys, notes and stats",
+          "publisher": "Audacy",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb-UTh8WKiULKv3q6wckUqTugcr5UQdMKnJZJtV_tXUtSvx_NAGH3vxnFwJJw"
-        },
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/spurs-tobias-harris-expected-to-make-season-debut-sunday.html",
-          "title": "Spurs’ Tobias Harris Expected To Make Season Debut Sunday",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFf794fc5QzN3J6uXhsvOU4dK-hays9OfrApPgjwjh4-nyCu2khWICRRnL2qk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmfUw-2YEi6KeMRs3_xm_DnrAPhwSjL_a1VD74twCi9IDsxcqWdpO6vjQtgOo"
         }
       ]
     },
     {
-      "query": "carter bryant",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T02:40:00Z",
+      "query": "la mansion vip 2",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T03:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/article/victor-wembanyamas-transformation-is-complete--and-hes-out-dunking-prime-shaq-144613268.html",
-        "https://www.nba.com/watch/video/victor-wembanyama-2026-27-season-mix-so-far-2",
-        "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-carter-bryant-reveals-why-victor-wembanyama-the-best-player-the-world"
+        "https://www.infobae.com/mexico/2026/12/13/tabla-de-la-mansion-vip-hoy-13-de-diciembre-quien-se-perfila-para-ganar-la-gran-final/",
+        "https://www.milenio.com/espectaculos/television/final-mansion-vip-2-en-vivo-hoy-13-diciembre-en-directo",
+        "https://www.debate.com.mx/tendencias/la-mansion-vip-como-votar-por-tu-participante-favorito-y-apoyarlo-para-que-gane-paso-a-paso-20261212-0187.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90s9QGwDBz8CkDQr3AWt8KUpsyjAXWepvoclEb31FaAKftrBPQB9WCvQbTb8",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRa84tUOxZBBGQIlTR_PDjqAE3-QESezyCw29D7SpEEmYHkfDH1b6pY35jZ4A",
+      "image_credit": "Infobae",
+      "news": [
+        {
+          "url": "https://www.infobae.com/mexico/2026/12/13/tabla-de-la-mansion-vip-hoy-13-de-diciembre-quien-se-perfila-para-ganar-la-gran-final/",
+          "title": "Tabla de La Mansión VIP hoy 13 de diciembre: quién se perfila para ganar la gran final",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRa84tUOxZBBGQIlTR_PDjqAE3-QESezyCw29D7SpEEmYHkfDH1b6pY35jZ4A"
+        },
+        {
+          "url": "https://www.milenio.com/espectaculos/television/final-mansion-vip-2-en-vivo-hoy-13-diciembre-en-directo",
+          "title": "Final de La Mansión VIP 2 EN VIVO. Ve aquí última TRANSMISIÓN hoy 13 de diciembre EN DIRECTO",
+          "publisher": "MILENIO",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsi2-iROT9_QuD6mOrLHgLeINcPVP9s5j2dHcleoU584NA2jaCbharHxIi4aM"
+        },
+        {
+          "url": "https://www.debate.com.mx/tendencias/la-mansion-vip-como-votar-por-tu-participante-favorito-y-apoyarlo-para-que-gane-paso-a-paso-20261212-0187.html",
+          "title": "La Mansión VIP: cómo votar por tu participante favorito y apoyarlo para que gane, paso a paso",
+          "publisher": "Debate",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKxtHqXKxhE9MAg6StOfXKhNgs9CxO-_8I0QIdDmPo4HiK28-Tgsyh0c-meLY"
+        }
+      ]
+    },
+    {
+      "query": "playstation free single player game",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T03:20:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/playstation-free-single-player-game-no-ps-plus/",
+        "https://psxextreme.com/news/indie-narrative-back-then-free-forever/",
+        "https://www.ign.com/videos/back-then-official-accolades-trailer"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8qetdX9yGp0ZxefInfnRLg45jY3FY85JpWmlQBwjV51z3ypEnWns67VSYMlg",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/playstation-free-single-player-game-no-ps-plus/",
+          "title": "PlayStation Officially Makes Single-Player Game 100% Free Without PS Plus",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8qetdX9yGp0ZxefInfnRLg45jY3FY85JpWmlQBwjV51z3ypEnWns67VSYMlg"
+        },
+        {
+          "url": "https://psxextreme.com/news/indie-narrative-back-then-free-forever/",
+          "title": "Indie Narrative Back Then Is Now Free Forever",
+          "publisher": "PSX Extreme",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREEgL2hkaVtaFXwuNT2_V1YLTI6BGKIq83KyRhg8vHH4zgFWmg1oasQRik2No"
+        },
+        {
+          "url": "https://www.ign.com/videos/back-then-official-accolades-trailer",
+          "title": "Back Then - Official Accolades Trailer",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx-nvQt1fNqQ0KnhRkBiLc2J_Rra2J32YN2J7Z3YXqHrfcgOlq32ja32OfAuY"
+        }
+      ]
+    },
+    {
+      "query": "connor mcgovern",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T03:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/dj-moore-injury-latest-news-025107138.html",
+        "https://www.si.com/nfl/bills/onsi/bills-injury-update-dj-moore-connor-mcgovern-sidelined-vs-packers",
+        "https://www.wkbw.com/sports/buffalo-bills/center-connor-mcgovern-questionable-to-return-vs-packers-with-rib-injury"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-75tixP83Ej6hpLAx4yRPIRWyd2hbb1OOMNz_PyilWibjwFC6b0Ag3_8yp04",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/article/victor-wembanyamas-transformation-is-complete--and-hes-out-dunking-prime-shaq-144613268.html",
-          "title": "Victor Wembanyama's transformation is complete — and he's out-dunking prime Shaq",
+          "url": "https://sports.yahoo.com/nfl/articles/dj-moore-injury-latest-news-025107138.html",
+          "title": "DJ Moore injury update: Latest news on Bills WR’s status in Week 14 game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90s9QGwDBz8CkDQr3AWt8KUpsyjAXWepvoclEb31FaAKftrBPQB9WCvQbTb8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-75tixP83Ej6hpLAx4yRPIRWyd2hbb1OOMNz_PyilWibjwFC6b0Ag3_8yp04"
         },
         {
-          "url": "https://www.nba.com/watch/video/victor-wembanyama-2026-27-season-mix-so-far-2",
-          "title": "Victor Wembanyama 2026-27 Season Mix So Far",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThH6DG0d2WZ9a_nM8XLDOH3rM6sMz7NPbkgKTy1xgFz1kdmEWQJQWzIGs5Jdc"
-        },
-        {
-          "url": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-carter-bryant-reveals-why-victor-wembanyama-the-best-player-the-world",
-          "title": "Spurs’ Carter Bryant reveals why Victor Wembanyama is ‘the best player in the world’",
-          "publisher": "ClutchPoints",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrDok9TrWOFrqOim4zgMwijL9dZE7dG6g4-TZ5SwSfRhb7o7Lrez9JTmZhm8M"
-        }
-      ]
-    },
-    {
-      "query": "nicolas ibañez",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T02:40:00Z",
-      "related_news_urls": [
-        "https://mexico.as.com/futbol/futbol-mexicano/siete-finales-en-diez-torneos-nicolas-ibanez-el-talisman-del-futbol-mexicano-f202612-n/",
-        "https://vamoscruzazul.bolavip.com/noticias/nicolas-ibanez-podria-ingresar-ante-chivas-a-exclusiva-lista-de-campeones-de-liga-mx-hay-un-ex-cruz-azul-aFwwF7Z79Y0z",
-        "https://www.clarosports.com/futbol/liga-mx/nicolas-ibanez-escala-entre-los-goleadores-historicos-de-la-liguilla-y-amplia-su-ventaja-sobre-henry-martin/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQyDErA4d61v_vvHn5HHLXeN1GxRlVDmFhPlPItz57S6WtGZzS7VItSNhvyzg",
-      "image_credit": "AS México",
-      "news": [
-        {
-          "url": "https://mexico.as.com/futbol/futbol-mexicano/siete-finales-en-diez-torneos-nicolas-ibanez-el-talisman-del-futbol-mexicano-f202612-n/",
-          "title": "Siete finales en diez torneos: Nicolás Ibáñez, el talismán del fútbol mexicano",
-          "publisher": "AS México",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQyDErA4d61v_vvHn5HHLXeN1GxRlVDmFhPlPItz57S6WtGZzS7VItSNhvyzg"
-        },
-        {
-          "url": "https://vamoscruzazul.bolavip.com/noticias/nicolas-ibanez-podria-ingresar-ante-chivas-a-exclusiva-lista-de-campeones-de-liga-mx-hay-un-ex-cruz-azul-aFwwF7Z79Y0z",
-          "title": "Nicolás Ibáñez, a un paso de igualar con Cruz Azul una hazaña que muy pocos consiguieron en la Liga MX",
-          "publisher": "Vamos Azul",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiorHG_ZinTsPIQRGWnn_MxuB7GwXioTx9rTx5P1j5Rx_2Mk0pYR3QifWIOfo"
-        },
-        {
-          "url": "https://www.clarosports.com/futbol/liga-mx/nicolas-ibanez-escala-entre-los-goleadores-historicos-de-la-liguilla-y-amplia-su-ventaja-sobre-henry-martin/",
-          "title": "Nicolás Ibáñez escala entre los goleadores históricos de la Liguilla y amplía su ventaja sobre Henry Martín",
-          "publisher": "Claro Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcdqwydc7KGL4k2XDC0V1QFgMVybdE9AkbXgNVeRz9KBeJDOpwGNKrFO4PDRU"
-        }
-      ]
-    },
-    {
-      "query": "roberto alvarado",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T02:40:00Z",
-      "related_news_urls": [
-        "https://www.marca.com/mx/futbol/liga-mx/2026/12/14/dayana-gomez-esposa-piojo-alvarado-asi-familia-jugador-chivas.html",
-        "https://www.marca.com/mx/futbol/liga-mx/2026/12/14/figura-chivas-piojo-alvarado-familia-vendian-frituras-pagar-gastos-mama-llevaba-diario-salamanca-celaya-entrenar.html",
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17630838/chivas-vs-cruz-azul-en-vivo-final-vuelta-apertura-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_-CLNFasXThRThyIHlCIDkdusGWthDBtOOCVuFL_f665pltNJLvFscpfLd5w",
-      "image_credit": "MARCA",
-      "news": [
-        {
-          "url": "https://www.marca.com/mx/futbol/liga-mx/2026/12/14/dayana-gomez-esposa-piojo-alvarado-asi-familia-jugador-chivas.html",
-          "title": "¿Quién es Dayana Gómez, esposa del Piojo Alvarado? Así es la familia del jugador de Chivas",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_-CLNFasXThRThyIHlCIDkdusGWthDBtOOCVuFL_f665pltNJLvFscpfLd5w"
-        },
-        {
-          "url": "https://www.marca.com/mx/futbol/liga-mx/2026/12/14/figura-chivas-piojo-alvarado-familia-vendian-frituras-pagar-gastos-mama-llevaba-diario-salamanca-celaya-entrenar.html",
-          "title": "Antes de ser en figura de Chivas, Piojo Alvarado y su familia vendían frituras para pagar sus gastos; su mamá lo llevaba diario de Salamanca a Celaya a entrenar",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXWe58q6ZIGi5_pel3JMtTXC7k3hx7arIhviUrP9f6B99FzwYy5-OJMKwQDIQ"
-        },
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17630838/chivas-vs-cruz-azul-en-vivo-final-vuelta-apertura-2026",
-          "title": "EN VIVO: Chivas vs Cruz Azul, Final Vuelta Apertura 2026",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ki4ikmLGFj_XvO7TiioqHxPTqNkyFO-qoRoN0SMkSPPGtTk0ey8VlVPhhoA"
-        }
-      ]
-    },
-    {
-      "query": "spurs score",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T02:30:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/game/sas-vs-bos-0062600001",
-        "https://www.celticsblog.com/boston-celtics-news/152138/baylor-scheierman-points-to-hinkle-fieldhouse-after-cup-breakout-it-was-good-to-me",
-        "https://www.bostonglobe.com/2026/12/11/sports/nba-cup-celtics-spurs-game-score/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnU-cDcY2uCOK2DnPmw_Ls88o3xiUco236FbHbm-1MJFQH1GaM8bCYHDUwf8I",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/game/sas-vs-bos-0062600001",
-          "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnU-cDcY2uCOK2DnPmw_Ls88o3xiUco236FbHbm-1MJFQH1GaM8bCYHDUwf8I"
-        },
-        {
-          "url": "https://www.celticsblog.com/boston-celtics-news/152138/baylor-scheierman-points-to-hinkle-fieldhouse-after-cup-breakout-it-was-good-to-me",
-          "title": "Baylor Scheierman points to Hinkle Fieldhouse after Cup breakout: ‘It was good to me’",
-          "publisher": "CelticsBlog",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ2bhpESKIWy1HmDifAIE3Jrp7KrA2jPPJAhV5MgPY_jB1otoPBqytOpM4Dyc"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/11/sports/nba-cup-celtics-spurs-game-score/",
-          "title": "Celtics take Spurs to school, hang on to win NBA Cup championship",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7TUq3Z-RG2nXXgqyuipSKmywr1tpxiM72lBIUhxjvJG7uiqBDVT9qUYUImck"
-        }
-      ]
-    },
-    {
-      "query": "diego campillo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T02:30:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17632631/cruz-azul-aficion-emotiva-despedida-la-noria-final-chivas",
-        "https://www.tudn.com/futbol/liga-mx/willer-ditta-deja-una-conmovedora-carta-a-su-padre-desde-cielo-me-enviaras-fuerza",
-        "https://www.telemundo.com/deportes/futbol-estelar-liga-mx/banderazo-en-la-noria-rumbo-al-bicampeonato-de-cruz-azul-rcna614181"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5loyL8QDKHqO7v-0z7gskI9FSPzUZXbjh8TeHI4NWsQcLlnkpsoheQqZkyjE",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17632631/cruz-azul-aficion-emotiva-despedida-la-noria-final-chivas",
-          "title": "Cruz Azul: afición da emotiva despedida de La Noria",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5loyL8QDKHqO7v-0z7gskI9FSPzUZXbjh8TeHI4NWsQcLlnkpsoheQqZkyjE"
-        },
-        {
-          "url": "https://www.tudn.com/futbol/liga-mx/willer-ditta-deja-una-conmovedora-carta-a-su-padre-desde-cielo-me-enviaras-fuerza",
-          "title": "Ditta deja emotiva carta a su padre: \"Desde el cielo me enviarás tu fuerza\"",
-          "publisher": "TUDN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-BTXmBnCJQYSkhpflDwVcv2pYu2exhqCpcIgKCiMMUYVi02wIjX7zrkYj2UY"
-        },
-        {
-          "url": "https://www.telemundo.com/deportes/futbol-estelar-liga-mx/banderazo-en-la-noria-rumbo-al-bicampeonato-de-cruz-azul-rcna614181",
-          "title": "Banderazo en la Noria rumbo al bicampeonato de Cruz Azul",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZlig1tnmv9y0GxFruuKhUNmTfaeZ22t13uxt4-ChRTIRx1qRDRg1kTjO7ZFI"
-        }
-      ]
-    },
-    {
-      "query": "hilary duff",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T02:30:00Z",
-      "related_news_urls": [
-        "https://www.newsbreak.com/total-pro-sports-313944020/5067478297518-hilary-duff-s-no-pants-look-at-jingle-ball-divides-the-internet-videos",
-        "https://cwibc.co.id/en/hilary-duff-jingle-ball-makeup",
-        "https://www.latimes.com/live-well/beauty/story/2026-12-11/hilary-duff-z100-jingle-ball-makeup-skin"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53wF9bUWupid9o63JIMJJuIdU-3s4F9GEYdWy4ScO0ba4GqljkyziEI1yPEQ",
-      "image_credit": "NewsBreak: Local News & Alerts",
-      "news": [
-        {
-          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5067478297518-hilary-duff-s-no-pants-look-at-jingle-ball-divides-the-internet-videos",
-          "title": "Hilary Duff’s ‘No Pants’ Look At Jingle Ball Divides The Internet [VIDEOS]",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53wF9bUWupid9o63JIMJJuIdU-3s4F9GEYdWy4ScO0ba4GqljkyziEI1yPEQ"
-        },
-        {
-          "url": "https://cwibc.co.id/en/hilary-duff-jingle-ball-makeup",
-          "title": "Hilary Duff Makeup Artist Reveals Her Jingle Ball Beauty Look",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7o-LfMcjsLk0VXjqAHSy7-U9wu_fGhbeQDvZoZvZa9k0k5ELDw8SRF0EqSHE"
-        },
-        {
-          "url": "https://www.latimes.com/live-well/beauty/story/2026-12-11/hilary-duff-z100-jingle-ball-makeup-skin",
-          "title": "EXCLUSIVE: Hilary Duff’s Makeup Artist Reveals Every Step Behind Her Z100 Jingle Ball Look",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5cxc8hildX66oC3X0OD5TP-gpVv0Mp_ZHQvISSDZM877rPEN0n0tu5q0B1Ww"
-        }
-      ]
-    },
-    {
-      "query": "luis romo",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-14T02:20:00Z",
-      "related_news_urls": [
-        "https://www.si.com/es-us/por-que-luis-romo-fue-sustituido-en-el-chivas-vs-cruz-azul",
-        "https://www.mediotiempo.com/futbol/liga-mx/luis-romo-lesionado-final-chivas-vs-cruz-azul-salio-cambio",
-        "https://www.sportingnews.com/us-es/futbol/news/lesion-luis-romo-chivas-final-apertura-vs-cruz-azul/1f2c457270096d6a0234bb24"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfw8zOiHOubRbXZ5AChfOTjFjNAtNHnIxklj3EsK5u9pTc3uY2yajy8hJAQyI",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/es-us/por-que-luis-romo-fue-sustituido-en-el-chivas-vs-cruz-azul",
-          "title": "¿Por qué Luis Romo fue sustituido en el Chivas vs Cruz Azul?",
+          "url": "https://www.si.com/nfl/bills/onsi/bills-injury-update-dj-moore-connor-mcgovern-sidelined-vs-packers",
+          "title": "Bills Injury Update: DJ Moore, Connor McGovern Sidelined vs. Packers",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfw8zOiHOubRbXZ5AChfOTjFjNAtNHnIxklj3EsK5u9pTc3uY2yajy8hJAQyI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTNEgu2Vx0GCMzfjFgjg95lkOFGWM8Qs7oCv8PwBO4H5Q1ZdEj57THwPPdhqY"
         },
         {
-          "url": "https://www.mediotiempo.com/futbol/liga-mx/luis-romo-lesionado-final-chivas-vs-cruz-azul-salio-cambio",
-          "title": "¡Pierden al capitán! Luis Romo sale lesionado lesionado de la Final Chivas vs. Cruz Azul",
-          "publisher": "Mediotiempo",
+          "url": "https://www.wkbw.com/sports/buffalo-bills/center-connor-mcgovern-questionable-to-return-vs-packers-with-rib-injury",
+          "title": "Center Connor McGovern questionable to return vs. Packers with rib injury",
+          "publisher": "WKBW",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQPNj1oJTmG1tPgAP4dXWhs9wQC_7ir-R2LPDIBZcVvhnyXD_70Za-mXE3Hlc"
-        },
-        {
-          "url": "https://www.sportingnews.com/us-es/futbol/news/lesion-luis-romo-chivas-final-apertura-vs-cruz-azul/1f2c457270096d6a0234bb24",
-          "title": "La lesión de Luis Romo: Qué le pasó al capitán de Chivas en la final vs. Cruz Azul del Apertura 2026",
-          "publisher": "Sporting News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4EcnPLuwJp42hCMNw4YnolPcO5TQYqRQPN3TWJQ_uFtaZaXL28vg_Rv4bhNU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu_6Vpdkccl3DUa9BUXRGlS-IDs91BIZt6MPZZnGnY38UE0ihW8Eq1iA7Z9aA"
         }
       ]
     },
     {
-      "query": "avery johnson",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T02:20:00Z",
+      "query": "kings vs pelicans",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T03:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-avery-johnson-294365451/",
-        "https://sports.yahoo.com/college-football/articles/kansas-state-qb-avery-johnson-022037236.html",
-        "https://www.kansas.com/sports/college/big-12/kansas-state/article318495076.html"
+        "https://kingsherald.com/articles/kings-vs-pelicans-preview-going-for-back-to-back-beams/",
+        "https://sports.yahoo.com/nba/articles/kings-look-build-momentum-against-215048174.html",
+        "https://www.thescore.com/nba/event/2462994?source=ticker_home"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ0xs02pP-1_QEEQdwWIHNI-C9od91Q-qVOP6VyZd2b7JNyh4wnlr44Z-TnS4",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSByeCI86KgMFsCUjj-7UW9Jatku1L-KpgMdVfDPKe2WZJDyMQetgwjE7Z_lYA",
+      "image_credit": "The Kings Herald",
       "news": [
         {
-          "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-avery-johnson-294365451/",
-          "title": "BREAKING: Kansas State QB Avery Johnson to enter transfer portal",
-          "publisher": "247Sports",
+          "url": "https://kingsherald.com/articles/kings-vs-pelicans-preview-going-for-back-to-back-beams/",
+          "title": "Kings vs. Pelicans Preview: Going for back to back beams",
+          "publisher": "The Kings Herald",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ0xs02pP-1_QEEQdwWIHNI-C9od91Q-qVOP6VyZd2b7JNyh4wnlr44Z-TnS4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSByeCI86KgMFsCUjj-7UW9Jatku1L-KpgMdVfDPKe2WZJDyMQetgwjE7Z_lYA"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/kansas-state-qb-avery-johnson-022037236.html",
-          "title": "Kansas State QB Avery Johnson plans to enter NCAA Transfer Portal",
+          "url": "https://sports.yahoo.com/nba/articles/kings-look-build-momentum-against-215048174.html",
+          "title": "Kings Look to Build Momentum Against Pelicans",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH7Ak6w91p8NMTIUu4rBAfrwhwNwNKQucMU378W0Wfv33m3MHCmQ2WzYbRsoE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGRmPA5KqtdX_bZ0nv3G7tAx3wPgY8_6DzUbP3YpkO5IeVm744bDOIr6DzLlo"
         },
         {
-          "url": "https://www.kansas.com/sports/college/big-12/kansas-state/article318495076.html",
-          "title": "K-State Q&A: On Avery Johnson, Gene Taylor, football transfers and roster money",
-          "publisher": "Wichita Eagle",
+          "url": "https://www.thescore.com/nba/event/2462994?source=ticker_home",
+          "title": "New Orleans Pelicans vs Sacramento Kings | December 14, 2026 | NBA Matchup",
+          "publisher": "theScore",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSXpoEPdX_NOPPYrOYKoFMZqprllC-MHspjOUo0rJE_T_EULF-W_uNsk8cxXU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTzfJGWni43-G9tBggYU6l5Pw2myMwZg-l70pBfBqX79txHqS-woicbG5ptCc"
+        }
+      ]
+    },
+    {
+      "query": "70 year old woman tased in oklahoma",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T03:00:00Z",
+      "related_news_urls": [
+        "https://www.5newsonline.com/article/news/local/entire-howe-police-department-resigns-amid-backlash-over-controversial-traffic-stop-arrest/527-e7ff6d5c-f8e2-46f3-89a6-c16bc30746ae",
+        "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
+        "https://www.nwahomepage.com/news/oklahoma-news/agencies-investigating-after-incident-during-oklahoma-traffic-stop/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgtnyW0VbsNtHKeyNrCHxtQYnLlH0GjI3965fC-I67qET5DH3eel-Qtldhc3A",
+      "image_credit": "5newsonline.com",
+      "news": [
+        {
+          "url": "https://www.5newsonline.com/article/news/local/entire-howe-police-department-resigns-amid-backlash-over-controversial-traffic-stop-arrest/527-e7ff6d5c-f8e2-46f3-89a6-c16bc30746ae",
+          "title": "Entire Howe Police Department resigns amid backlash over controversial traffic stop",
+          "publisher": "5newsonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgtnyW0VbsNtHKeyNrCHxtQYnLlH0GjI3965fC-I67qET5DH3eel-Qtldhc3A"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
+          "title": "Oklahoma police chief and all officers resign after elderly woman was pepper-sprayed and repeatedly shocked with Taser during arrest",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFriDOSNJDwsA4wx_bVgIUf_ldht4hrpDPsn4LWvB4gxqjotYOFTLVyXHIZvw"
+        },
+        {
+          "url": "https://www.nwahomepage.com/news/oklahoma-news/agencies-investigating-after-incident-during-oklahoma-traffic-stop/",
+          "title": "FBI, Tribal authorities contacted after Howe traffic stop incident; town law enforcement officers resign",
+          "publisher": "KNWA FOX24",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8rEXf5QqzDmBHx0UXOzjlxQwm5eJ00l_61r7rzsW0DhkY-pjnUh2zWoyTomg"
+        }
+      ]
+    },
+    {
+      "query": "bills head coach",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T03:00:00Z",
+      "related_news_urls": [
+        "https://www.buffalobills.com/video/joe-brady-talks-the-opportunity-the-team-has-going-into-lambeau-field",
+        "https://sports.yahoo.com/nfl/articles/joe-brady-faces-defining-challenge-180328471.html",
+        "https://www.audacy.com/wgr550/video/is-joe-brady-s-offense-becoming-to-predictable-wgr-middays-xc3n3ai"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSc7TDOXRPWh8sg6q1TRaPEf7-CVCZ8TgWbWvAduHczrHDBOFFQaI8dpnH6ls",
+      "image_credit": "Buffalo Bills",
+      "news": [
+        {
+          "url": "https://www.buffalobills.com/video/joe-brady-talks-the-opportunity-the-team-has-going-into-lambeau-field",
+          "title": "Joe Brady Talks The Opportunity The Team Has Going Into Lambeau Field",
+          "publisher": "Buffalo Bills",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSc7TDOXRPWh8sg6q1TRaPEf7-CVCZ8TgWbWvAduHczrHDBOFFQaI8dpnH6ls"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/joe-brady-faces-defining-challenge-180328471.html",
+          "title": "Joe Brady faces defining challenge in first season as Bills head coach",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ1_OhJ_pIEKTMIFqq9Uyz7f7JCNTmdNWD6W1Fx2xMK9uW2Qnbwuq68bNPPTg"
+        },
+        {
+          "url": "https://www.audacy.com/wgr550/video/is-joe-brady-s-offense-becoming-to-predictable-wgr-middays-xc3n3ai",
+          "title": "Is Joe Brady's Offense Becoming To Predictable?|WGR Middays",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE6Qw7q1819ZyfvsSf8_2YCxsQhb1zMPAj2UoBUss59853Dvz1Rz6cdvn7CjI"
+        }
+      ]
+    },
+    {
+      "query": "tyler bass",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T03:00:00Z",
+      "related_news_urls": [
+        "https://www.syracuse.com/buffalo-bills/2026/11/that-was-for-grandpa-tyler-bass-game-winning-kick-meant-everything-to-one-buffalo-bills-family.html",
+        "https://heavy.com/sports/nfl/buffalo-bills/how-bills-tyler-bass-can-make-250000-sunday-night-football/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC62BHkH1snd6aIcMmZ0-Sx6OuyRZkeoYxftZZRc5uvOhsBY52dADGncNWL-M",
+      "image_credit": "Syracuse.com",
+      "news": [
+        {
+          "url": "https://www.syracuse.com/buffalo-bills/2026/11/that-was-for-grandpa-tyler-bass-game-winning-kick-meant-everything-to-one-buffalo-bills-family.html",
+          "title": "‘That was for grandpa’: Tyler Bass’ game-winning kick meant everything to one Buffalo Bills family",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC62BHkH1snd6aIcMmZ0-Sx6OuyRZkeoYxftZZRc5uvOhsBY52dADGncNWL-M"
+        },
+        {
+          "url": "https://heavy.com/sports/nfl/buffalo-bills/how-bills-tyler-bass-can-make-250000-sunday-night-football/",
+          "title": "How Bills’ Tyler Bass Can Make $250,000 on Sunday Night Football",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStY7Dw8b0FrGoqkSpxtgUo8CtcT1NuDil0pzPwUJ-RoTdQVNEhA1k_jDQRqnM"
+        }
+      ]
+    },
+    {
+      "query": "pelicans",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T02:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
+        "https://sports.yahoo.com/nba/articles/lakers-hit-tough-luka-doncic-021723251.html",
+        "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
+          "title": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/lakers-hit-tough-luka-doncic-021723251.html",
+          "title": "Lakers hit with tough Luka Doncic injury status for Pelicans game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYSv1ybQCoTo1ymL_PA3wV_ZGrW7ceVTLrrG7xpT72vp7SntvNRxE1jnalAIw"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
+          "title": "Injury Notes: Doncic, Reaves, Harper, Ball, Murray, Konan Niederhauser",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCF_LyIVKYEpZrjVgQcWFX8b62zRYwDNoeS1mlxBI9IMTXKlr5VoGjIkAfY90"
+        }
+      ]
+    },
+    {
+      "query": "gilded age season 4 episode 8",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-14T02:50:00Z",
+      "related_news_urls": [
+        "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-7-hbo.html",
+        "https://www.imdb.com/news/ni66148995/?ref_=nwc_art_perm",
+        "https://miscelana.com/2026/12/12/the-gilded-age-will-peggy-help-marian-keep-her-baby/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh_4wboMzWSXXV-sAyL6edROtE8J1RE1bSzF_T9vsT246XuiziZpamE_dTvqo",
+      "image_credit": "Vulture",
+      "news": [
+        {
+          "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-7-hbo.html",
+          "title": "‘The Gilded Age’ Episode 7 Recap: ‘Vive la Révolution!’",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh_4wboMzWSXXV-sAyL6edROtE8J1RE1bSzF_T9vsT246XuiziZpamE_dTvqo"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66148995/?ref_=nwc_art_perm",
+          "title": "‘The Gilded Age’ Season 4, Episode 7 Photos & Plot Revealed By HBO Ahead of Sunday’s Airing",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTchuEN6-vzS-9PMYoKT_0-WQ-mlwtIWhq7nE0gCGZYAz0TIhShdXV1wuuJAeo"
+        },
+        {
+          "url": "https://miscelana.com/2026/12/12/the-gilded-age-will-peggy-help-marian-keep-her-baby/",
+          "title": "The Gilded Age: Will Peggy Help Marian Keep Her Baby?",
+          "publisher": "MiscelAna",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsq6AUe5IQroWVwk1yg45x6Pd-RZdXaVbwj-JKBONIehhXAXypQ-ZzzoJjmsk"
         }
       ]
     }
