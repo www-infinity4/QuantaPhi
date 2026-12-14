@@ -3,17 +3,71 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T05:37:13.119941Z",
+  "checked_at": "2026-12-14T06:01:54.759851Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "kick",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T05:40:00Z",
+      "related_news_urls": [
+        "https://www.rocketleague.com/news/2026-rlcs-club-kick-off-primer-on-site-guide",
+        "https://www.insideworldfootball.com/2026/12/09/rocket-league-returns-to-london-with-man-city-and-wolves-chasing-300k-prize/",
+        "https://decrypt.co/predict/rocket-league-pwr-vs-geekay-esports-bo5-rlcs-club-championship-kick-off-playoffs--pwy9c"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo0seYZnLIgeXny56kCtL3g1cy60b0PXAAm2DxyZz7C0D-iDg55mjvJN57LUQ",
+      "image_credit": "Rocket League ®",
+      "news": [
+        {
+          "url": "https://www.rocketleague.com/news/2026-rlcs-club-kick-off-primer-on-site-guide",
+          "title": "2026 RLCS Club Kick-Off Primer + On-Site Guide",
+          "publisher": "Rocket League ®",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo0seYZnLIgeXny56kCtL3g1cy60b0PXAAm2DxyZz7C0D-iDg55mjvJN57LUQ"
+        },
+        {
+          "url": "https://www.insideworldfootball.com/2026/12/09/rocket-league-returns-to-london-with-man-city-and-wolves-chasing-300k-prize/",
+          "title": "Rocket League returns to London with Man City and Wolves chasing $300k prize",
+          "publisher": "Inside World Football",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLMLkCWcMo28naozOpYC2lvHK4bCLtbrQoP4v8dO1n-b-q_8MU37zEp1dJQf0"
+        },
+        {
+          "url": "https://decrypt.co/predict/rocket-league-pwr-vs-geekay-esports-bo5-rlcs-club-championship-kick-off-playoffs--pwy9c",
+          "title": "Rocket League: PWR vs Geekay Esports (BO5) - RLCS Club Championship Kick-Off Playoffs",
+          "publisher": "Decrypt",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkYsjhrF1zsRXUtEUWZczl7QdHtLiW3Mr3Qf72PJPfkRk3XCLamFYORXXgPsg"
+        }
+      ]
+    },
+    {
+      "query": "internet outage",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T05:40:00Z",
+      "related_news_urls": [
+        "https://www.zdnet.com/home-and-office/tp-link-tl-mr100-outtoor-46-wifi-router-review/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMBXq_CFNK134YjCfRn_JvniG_1-_SD5boBKiJroSPQKy_XFAlD2jFaIw_Y0",
+      "image_credit": "ZDNET",
+      "news": [
+        {
+          "url": "https://www.zdnet.com/home-and-office/tp-link-tl-mr100-outtoor-46-wifi-router-review/",
+          "title": "This outdoor router could save your small business from its next internet outage",
+          "publisher": "ZDNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMBXq_CFNK134YjCfRn_JvniG_1-_SD5boBKiJroSPQKy_XFAlD2jFaIw_Y0"
+        }
+      ]
+    },
     {
       "query": "jakobi meyers",
       "approx_searches": "200+",
       "published_at": "2026-12-14T05:20:00Z",
       "related_news_urls": [
         "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-josh-downs-vs-jakobi-meyers",
-        "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-josh-downs-rashee-rice-kc-concepcion-jr-week-14-2026/",
-        "https://www.fantasysp.com/start/nfl/881831/josh-downs-or-joe-milton"
+        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kaytron-allen-rashee-rice",
+        "https://demokratis.co.id/en/downs-meyers-week-14-fantasy"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD8n2QZUxrFJXWM-C5X2egYWIypb65At3nHPWpRJatse3i5EPsroaucK5ffDQ",
       "image_credit": "Sports Illustrated",
@@ -26,18 +80,88 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD8n2QZUxrFJXWM-C5X2egYWIypb65At3nHPWpRJatse3i5EPsroaucK5ffDQ"
         },
         {
-          "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-josh-downs-rashee-rice-kc-concepcion-jr-week-14-2026/",
-          "title": "Fantasy Football Start/Sit: Josh Downs, Rashee Rice, KC Concepcion Jr.",
-          "publisher": "FantasyPros",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kaytron-allen-rashee-rice",
+          "title": "Kaytron Allen or Rashee Rice: Who Should I Start in Week 14? Fantasy Football",
+          "publisher": "RotoBaller",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkNnjZLuS8DySWNOUrZWYMPZd3VWFobe4-T1rK5KW1vQYK0EptyE3PjIVDftY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXZ1satMZ550SsK6m5ejgjQwA8euUDA7FX4KEXBN0LiYaDTYpXrsG7wPUwXio"
         },
         {
-          "url": "https://www.fantasysp.com/start/nfl/881831/josh-downs-or-joe-milton",
-          "title": "Josh Downs or Joe Milton",
-          "publisher": "FantasySP",
+          "url": "https://demokratis.co.id/en/downs-meyers-week-14-fantasy",
+          "title": "Josh Downs Gains Edge Over Jakobi Meyers for Week 14",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi3kEB_kl1G1Zk0pLItB3TZKRQNH9TS-JqzaPs1gpqT0Q4B4GBEsTh1JZ2hSU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpCmxCojgQdU93wSu3PoH9JElC3XTWGPHTsFQU_k515bKJ8YGme56XLX6xiDI"
+        }
+      ]
+    },
+    {
+      "query": "new orleans pelicans vs sacramento kings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-14T05:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/veteran-g-lavine-cleared-kings-235016779.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/sac-starts-acuff-lavine-black-hunter-sabonis",
+        "https://www.rotoballer.com/player-news/zach-lavine-returns-to-the-starting-lineup-sunday/2020684"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCvXQLy1Z3Mc7BZiFhQfGZ-rQhThPeTcC8wm8XOjRIVTeqCAkpKB5IdytEsrU",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/veteran-g-lavine-cleared-kings-235016779.html",
+          "title": "Veteran G LaVine Cleared for Kings-Pelicans Matchup",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCvXQLy1Z3Mc7BZiFhQfGZ-rQhThPeTcC8wm8XOjRIVTeqCAkpKB5IdytEsrU"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/sac-starts-acuff-lavine-black-hunter-sabonis",
+          "title": "SAC starts Acuff, LaVine, Black, Hunter, Sabonis",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR-F7-6Gxi7ptvY8d8P4Dlbgq56Tso1su6ZgMUZ6J800B-K5HU0-Au4in3eig"
+        },
+        {
+          "url": "https://www.rotoballer.com/player-news/zach-lavine-returns-to-the-starting-lineup-sunday/2020684",
+          "title": "Zach LaVine Returns to the Starting Lineup Sunday - NBA News | Fantasy Basketball",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7uv9K6eCGxpL1j2jh90Zux3kLqj2p20jP96f1Mdh85syLifkN8qGvslf-lKI"
+        }
+      ]
+    },
+    {
+      "query": "trump news",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T05:10:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral",
+        "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+        "https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8_pl2sXCl_EvrnlDPrvUdm6SaXbPMUq_KRcM3caln5bG3VH-8uQz3gR7vsDs",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral",
+          "title": "Trump prepares to play G20 host as multiple shadows loom over the summit",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8_pl2sXCl_EvrnlDPrvUdm6SaXbPMUq_KRcM3caln5bG3VH-8uQz3gR7vsDs"
+        },
+        {
+          "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+          "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReJFftx3b1zl6W1Nt76p2MjxJKO7sR5EfjwMWXHmu9QFeSZXg3HRVAio5w8uw"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/",
+          "title": "To influence diplomacy in the Trump era, nothing beats a trip to Florida",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSyUny10oizTQY8yrKdOE-ukyKjAqWPb_taIoCJBF7JUIqZyhytMLcPuEJ6Sc"
         }
       ]
     },
@@ -81,26 +205,19 @@
       "approx_searches": "200+",
       "published_at": "2026-12-14T05:10:00Z",
       "related_news_urls": [
-        "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107",
-        "https://timesofindia.indiatimes.com/india/breaking-news-live-updates-december-14/liveblog/136708196.cms",
-        "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html"
+        "https://ktla.com/news/nationworld/facebook-and-instagram-down-as-meta-hit-by-outages/",
+        "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
+        "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoW_qM35N6oOwBRhcsz3ZXKkvE0gmVIimD3jqzKgRYYAfcNvm3MZT7hE_MegE",
-      "image_credit": "PerthNow",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGrbgqqAdXVM6Mc0jaVeLNzvFma7RGEtcmaKjGG4g_zlVEAYp2EZd2R4zajm4",
+      "image_credit": "KTLA",
       "news": [
         {
-          "url": "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107",
-          "title": "Meta outage as Facebook, Instagram go down amid cyberattacks",
-          "publisher": "PerthNow",
+          "url": "https://ktla.com/news/nationworld/facebook-and-instagram-down-as-meta-hit-by-outages/",
+          "title": "Facebook and Instagram down as Meta hit by outages",
+          "publisher": "KTLA",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoW_qM35N6oOwBRhcsz3ZXKkvE0gmVIimD3jqzKgRYYAfcNvm3MZT7hE_MegE"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/india/breaking-news-live-updates-december-14/liveblog/136708196.cms",
-          "title": "Breaking News Live Updates, December 14: WA, Insta & FB down: Users report disruption across Meta platforms",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5wfrxoYS5Q_9cUWiKmD4JVtL1a7AqIKKCHRjaM575wpsvZ3iyz3jkzPPi4Uo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGrbgqqAdXVM6Mc0jaVeLNzvFma7RGEtcmaKjGG4g_zlVEAYp2EZd2R4zajm4"
         },
         {
           "url": "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
@@ -108,111 +225,48 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO2N7gaC8DIMZAvtsyg5ic8zP_SPJWfERlm8Hy7AJoCpuMiVdAcAJjsKtd36c"
-        }
-      ]
-    },
-    {
-      "query": "whatsapp business",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T05:10:00Z",
-      "related_news_urls": [
-        "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
-        "https://finance.yahoo.com/technology/ai/articles/ai-agent-instinct-rolls-own-074120503.html",
-        "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBkJM4N9U-hBY99dP-jWrJbz3999ikTOtMn73Q8FI0yD3eNtfZ20wqeotY1oA",
-      "image_credit": "MediaPost",
-      "news": [
-        {
-          "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
-          "title": "Meta To Ban Third-Party AI Agents From WhatsApp Business API 12/14/2026",
-          "publisher": "MediaPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBkJM4N9U-hBY99dP-jWrJbz3999ikTOtMn73Q8FI0yD3eNtfZ20wqeotY1oA"
         },
         {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-agent-instinct-rolls-own-074120503.html",
-          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107",
+          "title": "Meta outage as Facebook, Instagram go down amid cyberattacks",
+          "publisher": "PerthNow",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRqtpjXl6v3jXS7gfKdcOkNe1XmiZN5qPD8R45fL2NzveFz-VpQ3zWe3B9tY8"
-        },
-        {
-          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-          "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
-          "publisher": "Engadget",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvCEF6thNYBWw3GMgY1Wl10Pt99xjH7m06VBmQoSD1wZbb_DgQSQdMeHcu-vM"
-        }
-      ]
-    },
-    {
-      "query": "muse outage",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T05:00:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/10/the-fourth-party-the-people-ai-agents-remember-without-asking/",
-        "https://www.dimsumdaily.hk/meta-platforms-facebook-awhatsapp-and-personal-ai-agent-muse-suffer-outage/",
-        "https://lvb.com/meta-muse-personal-ai-agents-data-control-businesses/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQl5xWmh8rUJpLXg4k-ZNc6gMT2jbOJDcEYPwiF9oeIgiUVHT5bi5WbOgDcu_8",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/10/the-fourth-party-the-people-ai-agents-remember-without-asking/",
-          "title": "The Fourth Party: The People AI Agents Remember Without Asking",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQl5xWmh8rUJpLXg4k-ZNc6gMT2jbOJDcEYPwiF9oeIgiUVHT5bi5WbOgDcu_8"
-        },
-        {
-          "url": "https://www.dimsumdaily.hk/meta-platforms-facebook-awhatsapp-and-personal-ai-agent-muse-suffer-outage/",
-          "title": "Meta platforms Facebook, WhatsApp, and personal AI agent Muse suffer outage",
-          "publisher": "Dimsum Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT9Qpx65JgveymzHIXHpWAUOsKQaAw904pLwHH4aQ1Tq_sVHLvkKukQuFnXlg"
-        },
-        {
-          "url": "https://lvb.com/meta-muse-personal-ai-agents-data-control-businesses/",
-          "title": "Meta Muse and personal AI Agents raise data control concerns for businesses",
-          "publisher": "Lehigh Valley Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNWvYMAOqRtsATl0yzcQ-ekOAbUnL7YhmuVi3kBreOerp5sbBxUd_F8bsijkk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoW_qM35N6oOwBRhcsz3ZXKkvE0gmVIimD3jqzKgRYYAfcNvm3MZT7hE_MegE"
         }
       ]
     },
     {
       "query": "nfl standings packers",
-      "approx_searches": "20000+",
+      "approx_searches": "50000+",
       "published_at": "2026-12-14T04:50:00Z",
       "related_news_urls": [
-        "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/90924/packers-playoff-picture-nfc-wild-card-standings-week-14",
-        "https://sports.yahoo.com/nfl/articles/seahawks-jump-packers-final-wild-044912563.html",
-        "https://www.cbssports.com/watch/nfl/video/what-does-this-loss-mean-for-the-packers"
+        "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
+        "https://sports.yahoo.com/nfl/articles/tucker-kraft-avoided-significant-injury-052721131.html",
+        "https://www.packersnews.com/story/sports/nfl/packers/2026/12/13/packers-rookie-brandon-cisse-exits-game-on-first-play-with-leg-injury/93216987007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZr1AwqWPwGJ7l0VhiRwe12GqSWjaajr8hui6s8I7dl3DPTN6mE5f9PsUmyHg",
-      "image_credit": "Acme Packing Company",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPl20uV2MDyMo3GuCsdOOCYg7rPGVjE13OQDazuAhY3Q6TjK2vZ2ZQ7xQ2KOY",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/90924/packers-playoff-picture-nfc-wild-card-standings-week-14",
-          "title": "Where are the Packers in the NFC Wild Card race after Sunday?",
-          "publisher": "Acme Packing Company",
+          "url": "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
+          "title": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZr1AwqWPwGJ7l0VhiRwe12GqSWjaajr8hui6s8I7dl3DPTN6mE5f9PsUmyHg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPl20uV2MDyMo3GuCsdOOCYg7rPGVjE13OQDazuAhY3Q6TjK2vZ2ZQ7xQ2KOY"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-jump-packers-final-wild-044912563.html",
-          "title": "Seahawks jump Packers for final Wild Card spot thanks to the Bills",
+          "url": "https://sports.yahoo.com/nfl/articles/tucker-kraft-avoided-significant-injury-052721131.html",
+          "title": "Tucker Kraft avoided significant injury but Packers TE could miss rest of season",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR3sJdPkEAiWjPrj7FjC183nJEUkpLeSh4ZJdsvtLSwQlnzywokcD8Mx1RS1I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe6GIv5TIsu3yB1oseNAJbGT6cltu4UfQ49GKvakuCYhyXuzdzDmWjGc2jXFc"
         },
         {
-          "url": "https://www.cbssports.com/watch/nfl/video/what-does-this-loss-mean-for-the-packers",
-          "title": "What Does This Loss Mean For The Packers?",
-          "publisher": "CBS Sports",
+          "url": "https://www.packersnews.com/story/sports/nfl/packers/2026/12/13/packers-rookie-brandon-cisse-exits-game-on-first-play-with-leg-injury/93216987007/",
+          "title": "Packers rookie cornerback Brandon Cisse exits game on first play with leg injury",
+          "publisher": "PackersNews.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG65scRRQWguotjLfwAxWHqGKkBmmITsEl4m74__Mble89XGqUV2PouUBPwc8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJFpYLxVl3rpAIGnvl8ZyUEVq-1Z3_oAnl57HVvwwXde_6Xtl8SIAWcFJLI-k"
         }
       ]
     },
@@ -252,41 +306,6 @@
       ]
     },
     {
-      "query": "deportes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T04:50:00Z",
-      "related_news_urls": [
-        "https://www.si.com/mx/internacional/violencia-y-heridos-antes-de-la-final-entre-alianza-lima-y-universitario-deportes-en-peru",
-        "https://rpp.pe/lima/actualidad/los-olivos-sujeto-disparo-contra-presuntos-barristas-en-violento-enfrentamiento-antes-del-alianza-lima-vs-universitario-noticia-1722614",
-        "https://elperuano.pe/noticia/310934-policia-intensifica-operaciones-para-capturar-a-responsables-de-ataque-armado-en-los-olivos"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmS9CnLtfvXR7yS0Z3GvbmlyWwCFrIMbkU6KKH7AaE699EmXG_2V7nAPPWxVw",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/mx/internacional/violencia-y-heridos-antes-de-la-final-entre-alianza-lima-y-universitario-deportes-en-peru",
-          "title": "Violencia y heridos antes de la final entre Alianza Lima y Universitario Deportes en Perú",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmS9CnLtfvXR7yS0Z3GvbmlyWwCFrIMbkU6KKH7AaE699EmXG_2V7nAPPWxVw"
-        },
-        {
-          "url": "https://rpp.pe/lima/actualidad/los-olivos-sujeto-disparo-contra-presuntos-barristas-en-violento-enfrentamiento-antes-del-alianza-lima-vs-universitario-noticia-1722614",
-          "title": "Los Olivos: sujeto disparó contra presuntos barristas en violento enfrentamiento antes del Alianza Lima vs. Universitario",
-          "publisher": "RPP Noticias",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdoAitIeqZVMrG-RFmdBKJnDokXn8T-QlpXPJPTnO6HZ6ne9yoSCd-zjjwC-s"
-        },
-        {
-          "url": "https://elperuano.pe/noticia/310934-policia-intensifica-operaciones-para-capturar-a-responsables-de-ataque-armado-en-los-olivos",
-          "title": "Policía intensifica operaciones para capturar a responsables de ataque armado en Los Olivos",
-          "publisher": "El Peruano",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMDai87QkmvyWzAOmSajuGGjeNnsgEps0DHSVr3R2lEJF7e9Qk3zl7gRZOKlw"
-        }
-      ]
-    },
-    {
       "query": "la granja vip",
       "approx_searches": "200+",
       "published_at": "2026-12-14T04:50:00Z",
@@ -318,41 +337,6 @@
           "publisher": "Facebook",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAV1SNUT-_ni_zN4G0fZJJV5aJbuljIe60rGOUaYG3FkjSMbSILbvR6mNGV74"
-        }
-      ]
-    },
-    {
-      "query": "mvp race nfl",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T04:50:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/sports/nfl/2026/12/09/nfl-mvp-odds-power-rankings-week-14-purdy-burrow-williams/93136883007/",
-        "https://www.nfl.com/videos/joe-burrow-holds-steady-on-kevin-patra-s-mvp-leaderboard",
-        "https://www.cbssports.com/watch/nfl/video/why-this-is-joe-burrows-last-shot-at-mvp"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBgQZpCZA6FvYJZO_q_RHkiyGbzUIX12OtvkxsaDuXZ3YD9qa_UU7f12ONXyQ",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/2026/12/09/nfl-mvp-odds-power-rankings-week-14-purdy-burrow-williams/93136883007/",
-          "title": "NFL MVP power rankings: Caleb Williams keeps climbing as 2026 race intensifies",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBgQZpCZA6FvYJZO_q_RHkiyGbzUIX12OtvkxsaDuXZ3YD9qa_UU7f12ONXyQ"
-        },
-        {
-          "url": "https://www.nfl.com/videos/joe-burrow-holds-steady-on-kevin-patra-s-mvp-leaderboard",
-          "title": "Joe Burrow Holds Steady on Kevin Patra’s MVP Leaderboard",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTR_hf_lQtwJPSLsc5sOtFc4JRmjIvbEmObvIlOWscykEAi8q3ZcCTFGOwV4M"
-        },
-        {
-          "url": "https://www.cbssports.com/watch/nfl/video/why-this-is-joe-burrows-last-shot-at-mvp",
-          "title": "Why This Is Joe Burrow's Last Shot at MVP",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrpbM03A9PTga1ByVeLenH_NvpYfo3_Bm-t_H7WNa8mvwhANJg50r9r2dLibM"
         }
       ]
     }
