@@ -3,9 +3,141 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T06:01:54.759851Z",
+  "checked_at": "2026-12-14T06:57:13.805189Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "tarkov maintenance",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-14T06:30:00Z",
+      "related_news_urls": [
+        "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
+        "https://gamenewsplus.net/news/escape-from-tarkov-extends-server-maintenance-and-promises-compensation-40823/",
+        "https://www.nacionale.com/en/articles/will-tarkov-outage-delay-season-2-untar-control-start-date"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I",
+      "image_credit": "Insider Gaming",
+      "news": [
+        {
+          "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
+          "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
+          "publisher": "Insider Gaming",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I"
+        },
+        {
+          "url": "https://gamenewsplus.net/news/escape-from-tarkov-extends-server-maintenance-and-promises-compensation-40823/",
+          "title": "Escape from Tarkov Extends Server Maintenance and Promises Compensation",
+          "publisher": "Game News Plus",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN7vhQvu-pd7_xCafXJXLZcbSWdtuSKwGGd-dlUithMovhi_lD3Gxmb31ZbtE"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/will-tarkov-outage-delay-season-2-untar-control-start-date",
+          "title": "Will the Tarkov outage delay Season 2? UNTAR Control still has no start date",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxenUBahqsRC5YoXGsMd_HpG_81_H6cYqfT9i-zSHg0c_2z9yvb_51rZL0k2g"
+        }
+      ]
+    },
+    {
+      "query": "avengers endgame",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T06:10:00Z",
+      "related_news_urls": [
+        "https://mashable.com/climate-change/how-to-watch-avengers-endgame-encore",
+        "https://digg.com/entertainment/mxk6lebn",
+        "https://comicbook.com/movies/news/kevin-feige-explains-the-actual-reason-disney-released-endgame-encore-he-has-a-point/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3hfzw0SRGBMXCsps73gHElOSv5YBkzXOgWjXK8JZWf0BOaieUNJstlOoXquQ",
+      "image_credit": "Mashable",
+      "news": [
+        {
+          "url": "https://mashable.com/climate-change/how-to-watch-avengers-endgame-encore",
+          "title": "When is 'Avengers: Endgame Encore' streaming? Here’s how to watch and get ready for 'Doomsday.'",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3hfzw0SRGBMXCsps73gHElOSv5YBkzXOgWjXK8JZWf0BOaieUNJstlOoXquQ"
+        },
+        {
+          "url": "https://digg.com/entertainment/mxk6lebn",
+          "title": "Kevin Feige says Endgame Encore was a big-screen memory jog",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2XCF0CNcgiq7e64YJXI8w7stXPYrEKJxSByEmmEa-woyWsJ2wVFqsJ8q4JBU"
+        },
+        {
+          "url": "https://comicbook.com/movies/news/kevin-feige-explains-the-actual-reason-disney-released-endgame-encore-he-has-a-point/",
+          "title": "Kevin Feige Explains the Actual Reason Disney Released Endgame: Encore & He Has a Point",
+          "publisher": "ComicBook.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1T8MAberAxG_CsXkHsO1UvXyzR4PxSoVvMHgqncsdpOVnB8ww8JE1TwnIvec"
+        }
+      ]
+    },
+    {
+      "query": "xqc",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T05:50:00Z",
+      "related_news_urls": [
+        "https://x.com/i/trending/2131792954289422681",
+        "https://fourweekmba.com/ai-perplexity-ran-100b-astra-tokens-in-a-day-1-2m-a-second/",
+        "https://fourweekmba.com/ai-shumer-ran-300b-astra-tokens-in-3-days-xqc-swarms-claude/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE",
+      "image_credit": "X",
+      "news": [
+        {
+          "url": "https://x.com/i/trending/2131792954289422681",
+          "title": "xQc Builds Game Solely with AI Swarms on Stream",
+          "publisher": "X",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-perplexity-ran-100b-astra-tokens-in-a-day-1-2m-a-second/",
+          "title": "Perplexity Ran 100B Astra Tokens in a Day, 1.2M a Second",
+          "publisher": "FourWeekMBA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqBEIwJgRgQBI-3Pchks8mdZ9hkhg4TTWE4FzjJGxUDX6cDi0-7NIumlJUxkY"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-shumer-ran-300b-astra-tokens-in-3-days-xqc-swarms-claude/",
+          "title": "Shumer Ran 300B Astra Tokens in 3 Days; xQc Swarms Claude",
+          "publisher": "FourWeekMBA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-n5Gg1fQwMdBpGI2B2qr6OtoArYqdpBHTWO_A0yOeF0QXA8ubI1f_urL95NI"
+        }
+      ]
+    },
+    {
+      "query": "internet outage",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T05:40:00Z",
+      "related_news_urls": [
+        "https://www.zdnet.com/home-and-office/tp-link-tl-mr100-outtoor-46-wifi-router-review/",
+        "https://www.limapagi.id/en/tp-link-outdoor-4g-router"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMBXq_CFNK134YjCfRn_JvniG_1-_SD5boBKiJroSPQKy_XFAlD2jFaIw_Y0",
+      "image_credit": "ZDNET",
+      "news": [
+        {
+          "url": "https://www.zdnet.com/home-and-office/tp-link-tl-mr100-outtoor-46-wifi-router-review/",
+          "title": "This outdoor router could save your small business from its next internet outage",
+          "publisher": "ZDNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMBXq_CFNK134YjCfRn_JvniG_1-_SD5boBKiJroSPQKy_XFAlD2jFaIw_Y0"
+        },
+        {
+          "url": "https://www.limapagi.id/en/tp-link-outdoor-4g-router",
+          "title": "TP-Link Launches Outdoor 4G Router for Business Connectivity",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2GFSkq2R1li_fmmAdeTe7thg141cPeUgqhxP-HdDyRZk557Bdx2FupB87RK8"
+        }
+      ]
+    },
     {
       "query": "kick",
       "approx_searches": "1000+",
@@ -42,119 +174,65 @@
       ]
     },
     {
-      "query": "internet outage",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T05:40:00Z",
-      "related_news_urls": [
-        "https://www.zdnet.com/home-and-office/tp-link-tl-mr100-outtoor-46-wifi-router-review/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMBXq_CFNK134YjCfRn_JvniG_1-_SD5boBKiJroSPQKy_XFAlD2jFaIw_Y0",
-      "image_credit": "ZDNET",
-      "news": [
-        {
-          "url": "https://www.zdnet.com/home-and-office/tp-link-tl-mr100-outtoor-46-wifi-router-review/",
-          "title": "This outdoor router could save your small business from its next internet outage",
-          "publisher": "ZDNET",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMBXq_CFNK134YjCfRn_JvniG_1-_SD5boBKiJroSPQKy_XFAlD2jFaIw_Y0"
-        }
-      ]
-    },
-    {
-      "query": "jakobi meyers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T05:20:00Z",
-      "related_news_urls": [
-        "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-josh-downs-vs-jakobi-meyers",
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kaytron-allen-rashee-rice",
-        "https://demokratis.co.id/en/downs-meyers-week-14-fantasy"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD8n2QZUxrFJXWM-C5X2egYWIypb65At3nHPWpRJatse3i5EPsroaucK5ffDQ",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-josh-downs-vs-jakobi-meyers",
-          "title": "Fantasy Football Week 14 Start ‘Em, Sit ‘Em: Josh Downs vs. Jakobi Meyers",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD8n2QZUxrFJXWM-C5X2egYWIypb65At3nHPWpRJatse3i5EPsroaucK5ffDQ"
-        },
-        {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kaytron-allen-rashee-rice",
-          "title": "Kaytron Allen or Rashee Rice: Who Should I Start in Week 14? Fantasy Football",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXZ1satMZ550SsK6m5ejgjQwA8euUDA7FX4KEXBN0LiYaDTYpXrsG7wPUwXio"
-        },
-        {
-          "url": "https://demokratis.co.id/en/downs-meyers-week-14-fantasy",
-          "title": "Josh Downs Gains Edge Over Jakobi Meyers for Week 14",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpCmxCojgQdU93wSu3PoH9JElC3XTWGPHTsFQU_k515bKJ8YGme56XLX6xiDI"
-        }
-      ]
-    },
-    {
       "query": "new orleans pelicans vs sacramento kings",
-      "approx_searches": "1000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-14T05:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/veteran-g-lavine-cleared-kings-235016779.html",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/sac-starts-acuff-lavine-black-hunter-sabonis",
-        "https://www.rotoballer.com/player-news/zach-lavine-returns-to-the-starting-lineup-sunday/2020684"
+        "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
+        "https://www.cbsnews.com/sacramento/news/porter-scores-28-points-in-his-debut-as-pelicans-down-kings-122-110-to-end-3-game-skid/",
+        "https://www.nba.com/watch/video/game-recap-pelicans-122-kings-110-dec-13?plsrc=nba&collection=2026-27-game-recaps"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCvXQLy1Z3Mc7BZiFhQfGZ-rQhThPeTcC8wm8XOjRIVTeqCAkpKB5IdytEsrU",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTGtarmMMY5LGco4-U5urhyvHV7qceDi_Tyige-UZ3GICRT-LkeUS-HEXUI-k",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/veteran-g-lavine-cleared-kings-235016779.html",
-          "title": "Veteran G LaVine Cleared for Kings-Pelicans Matchup",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
+          "title": "Porter leads Pelicans with 28 points in winning debut",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCvXQLy1Z3Mc7BZiFhQfGZ-rQhThPeTcC8wm8XOjRIVTeqCAkpKB5IdytEsrU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTGtarmMMY5LGco4-U5urhyvHV7qceDi_Tyige-UZ3GICRT-LkeUS-HEXUI-k"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/sac-starts-acuff-lavine-black-hunter-sabonis",
-          "title": "SAC starts Acuff, LaVine, Black, Hunter, Sabonis",
-          "publisher": "NBC Sports",
+          "url": "https://www.cbsnews.com/sacramento/news/porter-scores-28-points-in-his-debut-as-pelicans-down-kings-122-110-to-end-3-game-skid/",
+          "title": "Porter scores 28 points in his debut as Pelicans down Kings 122-110 to end 3-game skid",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR-F7-6Gxi7ptvY8d8P4Dlbgq56Tso1su6ZgMUZ6J800B-K5HU0-Au4in3eig"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBMXppOr-FksvdZFq6x6guIgIkOJ5caROL7TbiYR7RRMTc7FI7TT-GmMzbiM8"
         },
         {
-          "url": "https://www.rotoballer.com/player-news/zach-lavine-returns-to-the-starting-lineup-sunday/2020684",
-          "title": "Zach LaVine Returns to the Starting Lineup Sunday - NBA News | Fantasy Basketball",
-          "publisher": "RotoBaller",
+          "url": "https://www.nba.com/watch/video/game-recap-pelicans-122-kings-110-dec-13?plsrc=nba&collection=2026-27-game-recaps",
+          "title": "Game Recap: Pelicans 122, Kings 110 (Dec. 13)",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7uv9K6eCGxpL1j2jh90Zux3kLqj2p20jP96f1Mdh85syLifkN8qGvslf-lKI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR65rFOGzmXa5yVgCNPLPsia-LNaQYeYXlS_BvjeQxxfEuqqIJhOz7rLA_buJs"
         }
       ]
     },
     {
       "query": "trump news",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-14T05:10:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral",
-        "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+        "https://www.theguardian.com/world/2026/dec/13/g20-summit-miami-florida-trump",
+        "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
         "https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8_pl2sXCl_EvrnlDPrvUdm6SaXbPMUq_KRcM3caln5bG3VH-8uQz3gR7vsDs",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDb_uM91QLCQNznqX_k6D5e0gwzfl_m-ZjqpO8mkEq1yObx4Nb9d5PjxY5YgM",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral",
-          "title": "Trump prepares to play G20 host as multiple shadows loom over the summit",
-          "publisher": "CNN",
+          "url": "https://www.theguardian.com/world/2026/dec/13/g20-summit-miami-florida-trump",
+          "title": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8_pl2sXCl_EvrnlDPrvUdm6SaXbPMUq_KRcM3caln5bG3VH-8uQz3gR7vsDs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDb_uM91QLCQNznqX_k6D5e0gwzfl_m-ZjqpO8mkEq1yObx4Nb9d5PjxY5YgM"
         },
         {
-          "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
-          "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
-          "publisher": "AP News",
+          "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+          "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+          "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReJFftx3b1zl6W1Nt76p2MjxJKO7sR5EfjwMWXHmu9QFeSZXg3HRVAio5w8uw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGe_aFllOaXsZA0zWSTDyzJYDYv6d6b1aRjgbkX2O9-r50BkZYuKkL-wrX9so"
         },
         {
           "url": "https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/",
@@ -171,7 +249,7 @@
       "published_at": "2026-12-14T05:10:00Z",
       "related_news_urls": [
         "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17632631/cruz-azul-aficion-emotiva-despedida-la-noria-final-chivas",
-        "https://www.tudn.com/futbol/liga-mx/willer-ditta-deja-una-conmovedora-carta-a-su-padre-desde-cielo-me-enviaras-fuerza",
+        "https://www.si.com/mx/liga-mx/willer-ditta-conmueve-en-la-final-de-la-liga-mx-con-homenaje-a-su-padre",
         "https://www.telemundo.com/deportes/futbol-estelar-liga-mx/banderazo-en-la-noria-rumbo-al-bicampeonato-de-cruz-azul-rcna614181"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5loyL8QDKHqO7v-0z7gskI9FSPzUZXbjh8TeHI4NWsQcLlnkpsoheQqZkyjE",
@@ -185,11 +263,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5loyL8QDKHqO7v-0z7gskI9FSPzUZXbjh8TeHI4NWsQcLlnkpsoheQqZkyjE"
         },
         {
-          "url": "https://www.tudn.com/futbol/liga-mx/willer-ditta-deja-una-conmovedora-carta-a-su-padre-desde-cielo-me-enviaras-fuerza",
-          "title": "Ditta deja emotiva carta a su padre: \"Desde el cielo me enviarás tu fuerza\"",
-          "publisher": "TUDN",
+          "url": "https://www.si.com/mx/liga-mx/willer-ditta-conmueve-en-la-final-de-la-liga-mx-con-homenaje-a-su-padre",
+          "title": "Willer Ditta conmueve en la final de la Liga MX con homenaje a su padre",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-BTXmBnCJQYSkhpflDwVcv2pYu2exhqCpcIgKCiMMUYVi02wIjX7zrkYj2UY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTfN-UwZ8ljbMh7n32J3_1TaR1qT88tyfIEwOsV_0rbpAvmy_uAcUM1aS_-Kg"
         },
         {
           "url": "https://www.telemundo.com/deportes/futbol-estelar-liga-mx/banderazo-en-la-noria-rumbo-al-bicampeonato-de-cruz-azul-rcna614181",
@@ -202,141 +280,71 @@
     },
     {
       "query": "instagram crash",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-14T05:10:00Z",
       "related_news_urls": [
-        "https://ktla.com/news/nationworld/facebook-and-instagram-down-as-meta-hit-by-outages/",
-        "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
-        "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107"
+        "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+        "https://www.bbc.com/news/live/crq8lekel478t",
+        "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGrbgqqAdXVM6Mc0jaVeLNzvFma7RGEtcmaKjGG4g_zlVEAYp2EZd2R4zajm4",
-      "image_credit": "KTLA",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZq5qKXgjrkd5f45gazdIqolwZbobwQpDuNm0SOidMKocMdAyAmJDYi0s755I",
+      "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://ktla.com/news/nationworld/facebook-and-instagram-down-as-meta-hit-by-outages/",
-          "title": "Facebook and Instagram down as Meta hit by outages",
-          "publisher": "KTLA",
+          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+          "title": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGrbgqqAdXVM6Mc0jaVeLNzvFma7RGEtcmaKjGG4g_zlVEAYp2EZd2R4zajm4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZq5qKXgjrkd5f45gazdIqolwZbobwQpDuNm0SOidMKocMdAyAmJDYi0s755I"
         },
         {
-          "url": "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
-          "title": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows",
-          "publisher": "Yahoo",
+          "url": "https://www.bbc.com/news/live/crq8lekel478t",
+          "title": "Meta says some users 'having trouble' accessing platforms including Instagram, Facebook and WhatsApp",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO2N7gaC8DIMZAvtsyg5ic8zP_SPJWfERlm8Hy7AJoCpuMiVdAcAJjsKtd36c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjePgmzSo7Yla2AU4Rh5NTJ4avXNtaPnTuQrlW0jFiMePqun7X8vh73udcGxM"
         },
         {
-          "url": "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107",
-          "title": "Meta outage as Facebook, Instagram go down amid cyberattacks",
-          "publisher": "PerthNow",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoW_qM35N6oOwBRhcsz3ZXKkvE0gmVIimD3jqzKgRYYAfcNvm3MZT7hE_MegE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzR0YACn4qRECLJ6oH67wZSQiUzBn8YoBAlzEqxOwjq0sQLAiBt6F0O5emVww"
         }
       ]
     },
     {
-      "query": "nfl standings packers",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-14T04:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
-        "https://sports.yahoo.com/nfl/articles/tucker-kraft-avoided-significant-injury-052721131.html",
-        "https://www.packersnews.com/story/sports/nfl/packers/2026/12/13/packers-rookie-brandon-cisse-exits-game-on-first-play-with-leg-injury/93216987007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPl20uV2MDyMo3GuCsdOOCYg7rPGVjE13OQDazuAhY3Q6TjK2vZ2ZQ7xQ2KOY",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
-          "title": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPl20uV2MDyMo3GuCsdOOCYg7rPGVjE13OQDazuAhY3Q6TjK2vZ2ZQ7xQ2KOY"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/tucker-kraft-avoided-significant-injury-052721131.html",
-          "title": "Tucker Kraft avoided significant injury but Packers TE could miss rest of season",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe6GIv5TIsu3yB1oseNAJbGT6cltu4UfQ49GKvakuCYhyXuzdzDmWjGc2jXFc"
-        },
-        {
-          "url": "https://www.packersnews.com/story/sports/nfl/packers/2026/12/13/packers-rookie-brandon-cisse-exits-game-on-first-play-with-leg-injury/93216987007/",
-          "title": "Packers rookie cornerback Brandon Cisse exits game on first play with leg injury",
-          "publisher": "PackersNews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJFpYLxVl3rpAIGnvl8ZyUEVq-1Z3_oAnl57HVvwwXde_6Xtl8SIAWcFJLI-k"
-        }
-      ]
-    },
-    {
-      "query": "bills nfl standings",
-      "approx_searches": "200000+",
-      "published_at": "2026-12-14T04:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
-        "https://www.nytimes.com/athletic/7858020/2026/12/13/nfl-takeaways-week-14-results-scores/",
-        "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFr9W3hI8YU8K9wkRmAJ85rUC_GArZWfSOgSXrjnRlrTJeEj64w_Ojvla7Qps",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
-          "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFr9W3hI8YU8K9wkRmAJ85rUC_GArZWfSOgSXrjnRlrTJeEj64w_Ojvla7Qps"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7858020/2026/12/13/nfl-takeaways-week-14-results-scores/",
-          "title": "NFL experts’ Week 14 takeaways: Can anyone beat the 49ers? Are the Bills still AFC’s best? - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3HzofwmXK3uN2bFbZm05b81rDWyf_9tDJAogY24sSKjX4QIUFHtzEUNS9Dkw"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
-          "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVjdRW7KXoC6ATIrinCUk6KZlB8yxbt8WGEq9w76lZ_bTslftlQZkAZtN_Gis"
-        }
-      ]
-    },
-    {
-      "query": "la granja vip",
+      "query": "jordan carrillo",
       "approx_searches": "200+",
-      "published_at": "2026-12-14T04:50:00Z",
+      "published_at": "2026-12-14T05:00:00Z",
       "related_news_urls": [
-        "https://www.tvazteca.com/aztecauno/la-granja-vip/link-para-votar-en-la-granja-vip-hoy-sabado-12-de-diciembre-y-salvar-a-tu-granjero-favorito-de-ser-el-ultimo-eliminado/",
-        "https://acustiknoticias.com/2026/12/la-granja-vip-luis-roberto-es-eliminado-e-ivonne-montero-queda-nominada-en-la-asamblea/",
-        "https://www.facebook.com/MilenioDiario/posts/semifinal-de-la-granja-vip-2-a-qu%C3%A9-hora-verla-hoy-13-de-diciembre/1719658626858268/"
+        "https://www.tudn.com/futbol/liga-mx/jordan-carrillo-busca-revancha-vs-cruz-azul-ha-perdido-dos-finales-ante-ellos",
+        "https://www.tvazteca.com/aztecadeportes/liga-mx/cruz-azul-podria-arruinarle-otra-final-el-jugador-que-sufriria-su-tercera-derrota-consecutiva-por-el-titulo/",
+        "https://www.marca.com/mx/futbol/liga-mx/2026/12/09/chivas-enfrenta-maldicion-inesperada-rumbo-gran-final-apertura-2026-cruz-azul.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoNN9NiVW3nDFij7r1t86PAUdiklKrJJ1JJNHamgN6DiqCdlilMSR__y4-Vuo",
-      "image_credit": "TV Azteca",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF-irplodeD2h3zWt2LqM4e_abbmE8s5fddOthOIFdeF-chdYe65xu1j5ULXY",
+      "image_credit": "TUDN",
       "news": [
         {
-          "url": "https://www.tvazteca.com/aztecauno/la-granja-vip/link-para-votar-en-la-granja-vip-hoy-sabado-12-de-diciembre-y-salvar-a-tu-granjero-favorito-de-ser-el-ultimo-eliminado/",
-          "title": "¿Cómo votar en La Granja VIP? Link para apoyar a tu granjero hoy sábado 12 de diciembre antes de la eliminación",
+          "url": "https://www.tudn.com/futbol/liga-mx/jordan-carrillo-busca-revancha-vs-cruz-azul-ha-perdido-dos-finales-ante-ellos",
+          "title": "¿Revancha o mal augurio? Jordan Carrillo vs. Cruz Azul",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF-irplodeD2h3zWt2LqM4e_abbmE8s5fddOthOIFdeF-chdYe65xu1j5ULXY"
+        },
+        {
+          "url": "https://www.tvazteca.com/aztecadeportes/liga-mx/cruz-azul-podria-arruinarle-otra-final-el-jugador-que-sufriria-su-tercera-derrota-consecutiva-por-el-titulo/",
+          "title": "¡Cruz Azul podría arruinarle otra final! El jugador que sufriría su tercera derrota consecutiva por el título",
           "publisher": "TV Azteca",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoNN9NiVW3nDFij7r1t86PAUdiklKrJJ1JJNHamgN6DiqCdlilMSR__y4-Vuo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA73uEnQOGsOLtsSwjWptJThEQta-upxze7AYKuGVDUnw8w4zKxaTJrlfujaU"
         },
         {
-          "url": "https://acustiknoticias.com/2026/12/la-granja-vip-luis-roberto-es-eliminado-e-ivonne-montero-queda-nominada-en-la-asamblea/",
-          "title": "La Granja VIP: Luis Roberto es eliminado e Ivonne Montero queda nominada en La Asamblea",
-          "publisher": "Acustik Noticias",
+          "url": "https://www.marca.com/mx/futbol/liga-mx/2026/12/09/chivas-enfrenta-maldicion-inesperada-rumbo-gran-final-apertura-2026-cruz-azul.html",
+          "title": "Chivas enfrenta una maldición inesperada rumbo a la Gran Final del Apertura 2026 contra Cruz Azul",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9zpsJgayNWVPXFH5AzQ8s0V5ADTD8wUaypiMXkoUM62eDieKydmPyKHV74o4"
-        },
-        {
-          "url": "https://www.facebook.com/MilenioDiario/posts/semifinal-de-la-granja-vip-2-a-qu%C3%A9-hora-verla-hoy-13-de-diciembre/1719658626858268/",
-          "title": "Semifinal de La Granja VIP 2: ¿a qué hora verla hoy 13 de diciembre? https://mile.io/4D1rEn2",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAV1SNUT-_ni_zN4G0fZJJV5aJbuljIe60rGOUaYG3FkjSMbSILbvR6mNGV74"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQO-ZC4h1-NltR4gCZ3YxyKKsZpb3NB7LT_0Faiqvxnqbj7bTUuxM5WmnOnXJw"
         }
       ]
     }
