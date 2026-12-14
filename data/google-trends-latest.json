@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-14T11:01:23.928623Z",
+  "checked_at": "2026-12-14T11:33:49.112119Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cruise",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T10:40:00Z",
+      "query": "tiger escaped",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T11:20:00Z",
       "related_news_urls": [
-        "https://hoodline.com/2026/12/full-time-rv-family-says-16-day-hawaii-cruise-turned-into-illness-and-rough-seas/",
-        "https://www.boredpanda.com/mom-joanna-mcvey-princess-cruises-hawaii-cabin-banging-noise-video/",
-        "https://journalarta.com/en/2026/12/14/joanna-mcvey-long-awaited-hawaii-cruise-sleepless/"
+        "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+        "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
+        "https://www.washingtonpost.com/world/2026/12/13/elephants-help-capture-escaped-tiger-india/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLU-rmMdD3NUhkhLPK6I4xTeZcDifak3qtCviysqhrggD_2P9MZy8V0aLAQEQ",
-      "image_credit": "Hoodline",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3-37EX4HavsJ61wmgMGJWYF3AeAdvU5bnfqKIKIVrSFQvTtKswK8RtH8G-3s",
+      "image_credit": "NPR",
       "news": [
         {
-          "url": "https://hoodline.com/2026/12/full-time-rv-family-says-16-day-hawaii-cruise-turned-into-illness-and-rough-seas/",
-          "title": "Family's LA-to-Hawaii Cruise Turns Rocky, Says Traveler",
-          "publisher": "Hoodline",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "publisher": "NPR",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLU-rmMdD3NUhkhLPK6I4xTeZcDifak3qtCviysqhrggD_2P9MZy8V0aLAQEQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3-37EX4HavsJ61wmgMGJWYF3AeAdvU5bnfqKIKIVrSFQvTtKswK8RtH8G-3s"
         },
         {
-          "url": "https://www.boredpanda.com/mom-joanna-mcvey-princess-cruises-hawaii-cabin-banging-noise-video/",
-          "title": "Woman Shares Video Of Her Cabin After Highly-Anticipated Cruise Turns Into A Nightmare",
-          "publisher": "Bored Panda",
+          "url": "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
+          "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBJZABTEadZZQbKQGnd0xJc4CTKTXHZo-YqFJqRfqDX6TELPJp_j4C-aBJCHI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnKO9IcD97qgB2RD3qPJRUB3rNN0RnhTRqcxokcx6GmXDQHgu1k_Mdv40dTNA"
         },
         {
-          "url": "https://journalarta.com/en/2026/12/14/joanna-mcvey-long-awaited-hawaii-cruise-sleepless/",
-          "title": "Joanna McVey Says Long-Awaited Hawaii Cruise Left Family Sleepless",
-          "publisher": "JournalArta",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW6miJ44FpShgxI8UDPZzF2NR8bJgOlxoXA32FJzQo1EzOdcJClP9fA_uHYMc"
-        }
-      ]
-    },
-    {
-      "query": "noaa",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T10:40:00Z",
-      "related_news_urls": [
-        "https://orangeslices.ai/intellizant-awarded-noaa-ncep-web-monitoring-contract/",
-        "https://www.usatoday.com/story/news/weather/2026/12/13/el-nino-peaking-winter-weather-forecast/93174005007/",
-        "https://www.washingtonpost.com/weather/2026/12/12/where-el-nios-peak-intensity-will-mean-trouble-us/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN7m88gOxP5YF35WnM_LstrV-cvq84baqHiBkjyKzuY4lok0Wf3gKTPuu0UUY",
-      "image_credit": "OrangeSlices AI",
-      "news": [
-        {
-          "url": "https://orangeslices.ai/intellizant-awarded-noaa-ncep-web-monitoring-contract/",
-          "title": "Intellizant awarded NOAA NCEP Web Monitoring contract",
-          "publisher": "OrangeSlices AI",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN7m88gOxP5YF35WnM_LstrV-cvq84baqHiBkjyKzuY4lok0Wf3gKTPuu0UUY"
-        },
-        {
-          "url": "https://www.usatoday.com/story/news/weather/2026/12/13/el-nino-peaking-winter-weather-forecast/93174005007/",
-          "title": "A monstrous El Niño is peaking soon and steering winter's forecast",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3J21-1wj41fzTCeIP-VHmwAU0KFNw9D6l8nMZhuMDMtMAZ6BoJzpQLP4jUBk"
-        },
-        {
-          "url": "https://www.washingtonpost.com/weather/2026/12/12/where-el-nios-peak-intensity-will-mean-trouble-us/",
-          "title": "Waters are warming, storms are forming: Where El Niño’s peak will have the most impact",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/elephants-help-capture-escaped-tiger-india/",
+          "title": "Elephants help capture escaped tiger in India",
           "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREB2LD9OLZIoQre1FWAZADIBaUEJxK55k7oVhtml8lqIIci3l1pkAb4ChGs3c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmoUcFReXP-nFR2BpM4R1vqwGz7JH5Dhu0j14eovHqEhcWnVGCll6g7gYYX-M"
         }
       ]
     },
     {
-      "query": "amc stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T10:40:00Z",
+      "query": "météo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-14T11:20:00Z",
       "related_news_urls": [
-        "https://simplywall.st/stocks/us/media/nyse-amc/amc-entertainment-holdings/news/amc-entertainment-holdings-amc-could-be-18-below-fair-value",
-        "https://pluang.com/en/news-feed/saham-amc-melonjak-pemulihan-bisnis-bioskop",
-        "https://kalkine.ca/news/consumer/lasting-recovery-or-short-lived-bounce-what-drove-the-1900-week-at-amc-entertainment-holdings-nyseamc"
+        "https://www.leprogres.fr/environnement/2026/12/14/meteo-des-temperatures-plus-douces-sur-l-ensemble-du-departement-et-de-la-pluie-en-fin-de-semaine",
+        "https://www.lyoncapitale.fr/actualite/meteo-douceur-exceptionnelle-puis-retour-de-la-pluie-une-semaine-contrastee-attend-lyon",
+        "https://www.lefigaro.fr/meteo/de-la-douceur-et-des-brouillards-sur-une-grande-partie-de-la-france-decouvrez-la-meteo-du-lundi-14-decembre-20261214"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwsWkEhPjG5YkTRQKRE0gp0_eIqo83SlIMleGFpf5yysZ7mwwKKZFK-BfZ-WA",
-      "image_credit": "Simply Wall St",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjzHGR_BTYeJ_bA4VYoGnbnszkXQ5ZGukwQE3HPULSb4AFdQ2XLqPhnlpRaZ4",
+      "image_credit": "Le Progrès",
       "news": [
         {
-          "url": "https://simplywall.st/stocks/us/media/nyse-amc/amc-entertainment-holdings/news/amc-entertainment-holdings-amc-could-be-18-below-fair-value",
-          "title": "AMC Entertainment Holdings (AMC) Could Be 18% Below Fair Value On Profitability Gains",
-          "publisher": "Simply Wall St",
+          "url": "https://www.leprogres.fr/environnement/2026/12/14/meteo-des-temperatures-plus-douces-sur-l-ensemble-du-departement-et-de-la-pluie-en-fin-de-semaine",
+          "title": "Rhône. Météo : des températures plus douces sur l’ensemble du département et de la pluie en fin de semaine",
+          "publisher": "Le Progrès",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwsWkEhPjG5YkTRQKRE0gp0_eIqo83SlIMleGFpf5yysZ7mwwKKZFK-BfZ-WA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjzHGR_BTYeJ_bA4VYoGnbnszkXQ5ZGukwQE3HPULSb4AFdQ2XLqPhnlpRaZ4"
         },
         {
-          "url": "https://pluang.com/en/news-feed/saham-amc-melonjak-pemulihan-bisnis-bioskop",
-          "title": "AMC's revenue rose 22% through the first nine m...",
-          "publisher": "Pluang",
+          "url": "https://www.lyoncapitale.fr/actualite/meteo-douceur-exceptionnelle-puis-retour-de-la-pluie-une-semaine-contrastee-attend-lyon",
+          "title": "Météo : douceur et pluie, une semaine contrastée à Lyon",
+          "publisher": "Lyon Capitale",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7S51I8BAEXGOCeUU_spAKTxpY7dlOmYoIf9Spmp_a4kJQmpwCWVLdCAS-xBk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLUUTsoIEkP2bzfgaL1V0mSAMebXYBnGxNyCZxD1p5S6LJ-YyOV572XyQiV-s"
         },
         {
-          "url": "https://kalkine.ca/news/consumer/lasting-recovery-or-short-lived-bounce-what-drove-the-1900-week-at-amc-entertainment-holdings-nyseamc",
-          "title": "Lasting Recovery or Short-Lived Bounce: What Drove the 19.00% Week at AMC Entertainment Holdings (NYSE:AMC)?",
-          "publisher": "kalkine.ca",
+          "url": "https://www.lefigaro.fr/meteo/de-la-douceur-et-des-brouillards-sur-une-grande-partie-de-la-france-decouvrez-la-meteo-du-lundi-14-decembre-20261214",
+          "title": "De la douceur et des brouillards sur une grande partie de la France : découvrez la météo du lundi 14 décembre",
+          "publisher": "Le Figaro",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHpV3MH5GPAGVdDw-J70q8mO4dOrLtS_uBn45XS9fWiHH0vb2vOCIKuSvMOCM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHE1aFzOIFGX5pyu1ubspYEfbWxgd_dUsv8KDKVHbmM25nabb5IaxGpR4Ax9o"
         }
       ]
     },
     {
-      "query": "dog helps find 86 year old",
-      "approx_searches": "100+",
-      "published_at": "2026-12-14T10:30:00Z",
+      "query": "national weather service",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T11:20:00Z",
       "related_news_urls": [
-        "https://a-z-animals.com/articles/a-florida-deputy-searching-for-a-missing-86-year-old-woman-gets-some-unexpected-help-from-a-100-pound-dog/",
-        "https://people.com/86-year-old-ran-into-trouble-sailing-with-one-eyed-dog-floated-2-months-before-seeking-help-12361353"
+        "https://www.fox10tv.com/2026/12/13/national-weather-service-reports-highest-wind-gusts-mobile-sunday/",
+        "https://www.wkrg.com/weather/weather-stories/understanding-a-wake-low-the-damage-it-causes/",
+        "https://www.fox10tv.com/2026/12/12/heavy-rain-strong-winds-coastal-hazards-this-weekend-coldest-air-season-arrives-next-week/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX-SyZSeHlsbnHtGcgOfSeHwPuSgwJs62O86YFrxlcpjXp7PYFloWvcQiGPjU",
-      "image_credit": "A-Z Animals",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ1KUc0D6miQPD6oKDgP4AJCWVgZ9NZKrXSe7GSTgTswj1Un-GcZnu5yTieLM",
+      "image_credit": "FOX10 News",
       "news": [
         {
-          "url": "https://a-z-animals.com/articles/a-florida-deputy-searching-for-a-missing-86-year-old-woman-gets-some-unexpected-help-from-a-100-pound-dog/",
-          "title": "A Florida deputy searching for a missing 86-year-old woman gets some unexpected help from a 100-pound dog",
-          "publisher": "A-Z Animals",
+          "url": "https://www.fox10tv.com/2026/12/13/national-weather-service-reports-highest-wind-gusts-mobile-sunday/",
+          "title": "National Weather Service reports highest wind gusts for Mobile Sunday",
+          "publisher": "FOX10 News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX-SyZSeHlsbnHtGcgOfSeHwPuSgwJs62O86YFrxlcpjXp7PYFloWvcQiGPjU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ1KUc0D6miQPD6oKDgP4AJCWVgZ9NZKrXSe7GSTgTswj1Un-GcZnu5yTieLM"
         },
         {
-          "url": "https://people.com/86-year-old-ran-into-trouble-sailing-with-one-eyed-dog-floated-2-months-before-seeking-help-12361353",
-          "title": "86-Year-Old Ran into Trouble While Sailing Across Pacific with One-Eyed Dog. He Floated for 2 Months Before Seeking Help",
-          "publisher": "People.com",
+          "url": "https://www.wkrg.com/weather/weather-stories/understanding-a-wake-low-the-damage-it-causes/",
+          "title": "Understanding a “Wake Low” & the damage it causes",
+          "publisher": "WKRG",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDstJJOnvNOPF3BzOErDEg_UNVXuHb1dddnphv2T0nOFiRTq4HtvVQulOxOAk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6tK_E1eSDh8B9Ix99m14hO8DBmg4PyhRGRy9W6yLjdEAU4DKUPa2R1jsTedM"
+        },
+        {
+          "url": "https://www.fox10tv.com/2026/12/12/heavy-rain-strong-winds-coastal-hazards-this-weekend-coldest-air-season-arrives-next-week/",
+          "title": "Heavy Rain, Strong Winds, and Dangerous Beach Conditions Today; Arctic Cold Arrives This Week",
+          "publisher": "FOX10 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmMyXQNkm7EgG57WC8vaxZgPkN8IiW2dp1E-gY9CJ7PRAjoCXXm5D3m8iQo_c"
         }
       ]
     },
     {
-      "query": "vacation",
+      "query": "storm warning",
       "approx_searches": "100+",
-      "published_at": "2026-12-14T10:30:00Z",
+      "published_at": "2026-12-14T11:20:00Z",
       "related_news_urls": [
-        "https://travel.yahoo.com/guides/articles/12-things-never-pay-full-194009960.html",
-        "https://www.travelweekly.com/Travel-News/Hotel-News/advisor-site-vacation-rentals-all-budgets",
-        "https://www.cleveland.com/advice/2026/12/best-of-asking-eric-brother-stopped-speaking-to-us-after-mom-didnt-invite-mystery-girlfriend-on-a-trip.html"
+        "https://www.cleveland.com/news/2026/12/winter-storm-could-dump-2-feet-of-snow-this-weekend-heres-where-travel-is-at-risk.html",
+        "https://www.alaskasnewssource.com/2026/12/12/winter-storm-bring-heavy-snow-southcentral-this-weekend/",
+        "https://www.mensjournal.com/news/nws-issues-new-winter-storm-warnings-as-20-inches-of-snow-hit-through-monday"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXcdSxtEF5dDJswehJ3qk-tXJHZKCjC2UiKcrqaKXqIFtWUolwqOufN4oBHl0",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKk7d5c3P6O0soTko7l3vEN-u5IqEEpYisyX3dFmOVCvM4v818EhgoAxuDqPo",
+      "image_credit": "Cleveland.com",
       "news": [
         {
-          "url": "https://travel.yahoo.com/guides/articles/12-things-never-pay-full-194009960.html",
-          "title": "12 Things You Should Never Pay Full Price for on Vacation",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXcdSxtEF5dDJswehJ3qk-tXJHZKCjC2UiKcrqaKXqIFtWUolwqOufN4oBHl0"
-        },
-        {
-          "url": "https://www.travelweekly.com/Travel-News/Hotel-News/advisor-site-vacation-rentals-all-budgets",
-          "title": "New advisor-only site offers vacation rentals for all budgets",
-          "publisher": "Travel Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWSk-dqIw2Dcm1dEcv_vw11xf8578AwmFIvJAE1-RJfie8EPecD0-XmZEL4_g"
-        },
-        {
-          "url": "https://www.cleveland.com/advice/2026/12/best-of-asking-eric-brother-stopped-speaking-to-us-after-mom-didnt-invite-mystery-girlfriend-on-a-trip.html",
-          "title": "Best of Asking Eric: Brother stopped speaking to us after mom didn’t invite mystery girlfriend on a trip",
+          "url": "https://www.cleveland.com/news/2026/12/winter-storm-could-dump-2-feet-of-snow-this-weekend-heres-where-travel-is-at-risk.html",
+          "title": "Winter storm could dump 2 feet of snow this weekend. Here’s where travel is at risk",
           "publisher": "Cleveland.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7kXlGFzeggT0x2ckfuEDbqBox0ofYd0_KksFgqAYOCA4ucOrPHv0-Q_28VXU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKk7d5c3P6O0soTko7l3vEN-u5IqEEpYisyX3dFmOVCvM4v818EhgoAxuDqPo"
+        },
+        {
+          "url": "https://www.alaskasnewssource.com/2026/12/12/winter-storm-bring-heavy-snow-southcentral-this-weekend/",
+          "title": "Winter storm to bring heavy snow to Southcentral this weekend",
+          "publisher": "Alaska's News Source",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjKo_qRTUGTaM5k3TnVfOzZVCVwEr3kpTt5Ypff7WIrviPgGgcJwIjmvW2W0w"
+        },
+        {
+          "url": "https://www.mensjournal.com/news/nws-issues-new-winter-storm-warnings-as-20-inches-of-snow-hit-through-monday",
+          "title": "NWS Issues New Winter Storm Warnings as 20 Inches of Snow Hit Through Monday",
+          "publisher": "Men's Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuZMUdZWHkINmrzDXqYqRs8Fi3h1GJGfAUyUcuowlv1M70eF5McQZZXGKF_DI"
         }
       ]
     },
     {
-      "query": "miles teller",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T10:30:00Z",
+      "query": "local news",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T11:20:00Z",
       "related_news_urls": [
-        "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
-        "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
-        "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/"
+        "https://thevillagereporter.com/who-made-local-news-december-9-2026-edition/",
+        "https://www.keenesentinel.com/news/local/hinsdale-school-district-central-office-budget-hb-564-ayotte-tax-cap-nh-2026/article_89d8fff5-161e-415a-b10d-3c6ee0f6a4c6.html",
+        "https://www.local3news.com/local-news/multiple-agencies-respond-to-structure-fire-in-van-buren-county/article_cd29e769-4bf0-45e5-863e-92cf2508d8c0.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE4ph7fePKsPFXcAtXE6Z522HukiVljHcvxVCP9uGlvjrm-OCzFxdKidRM0PU",
-      "image_credit": "Deadline",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTInPQ1dOFkwHVwG8N-_07cjskcVZYpoIbbupvxlEogJ3H9GSpfaCuhKv5e1Q",
+      "image_credit": "The Village Reporter",
       "news": [
         {
-          "url": "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
-          "title": "‘Paper Tiger’: Read The Screenplay By James Gray That Unravels The American Dream",
-          "publisher": "Deadline",
+          "url": "https://thevillagereporter.com/who-made-local-news-december-9-2026-edition/",
+          "title": "Who Made Local News: December 9, 2026",
+          "publisher": "The Village Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE4ph7fePKsPFXcAtXE6Z522HukiVljHcvxVCP9uGlvjrm-OCzFxdKidRM0PU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTInPQ1dOFkwHVwG8N-_07cjskcVZYpoIbbupvxlEogJ3H9GSpfaCuhKv5e1Q"
         },
         {
-          "url": "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
-          "title": "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
-          "publisher": "The Guardian",
+          "url": "https://www.keenesentinel.com/news/local/hinsdale-school-district-central-office-budget-hb-564-ayotte-tax-cap-nh-2026/article_89d8fff5-161e-415a-b10d-3c6ee0f6a4c6.html",
+          "title": "Hinsdale School District unveils $789k central office budget amid new rules",
+          "publisher": "The Keene Sentinel",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKxUWcXdesZ7fwURs7kdUbRScbmtkyIKbpKAISMi_cXyZjbhmkIEuiPKemKAo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAw-aZLMjQGVU5VLsbA5dspMW7bx_guztESsmfv3sjH0gwLIyWmBxg6dGfAXw"
         },
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/",
-          "title": "James Gray Made a Classical Film in ‘Paper Tiger.’ In 2026, That Feels Radical",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.local3news.com/local-news/multiple-agencies-respond-to-structure-fire-in-van-buren-county/article_cd29e769-4bf0-45e5-863e-92cf2508d8c0.html",
+          "title": "Multiple agencies respond to structure fire in Van Buren County",
+          "publisher": "Local 3 News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEYO4RVZtpF-r7SeI4jI_K8eHJmXVTK-N4JXcYcnRzrm_TFaM7G6qehHVBvLI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHUHz_Hv9z1hXX79fOjNQH3RsPUT56yfhaVWJ1RfyHUU243BJHk2vMv9QKLN4"
         }
       ]
     },
     {
-      "query": "nasa artemis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T10:30:00Z",
-      "related_news_urls": [
-        "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
-        "https://spacenews.com/nasa-and-northrop-to-develop-sls-kick-stage/",
-        "https://www.newsweek.com/nasa-reveals-new-plan-to-help-astronauts-return-to-the-moon-12820409"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXpIb5j4TRf2Eg6EWoh0Vu8G-fG3mu-Ih9Xm6NuOX2j4ehUMP8XBMz_BZS2ZA",
-      "image_credit": "NASA (.gov)",
-      "news": [
-        {
-          "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
-          "title": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
-          "publisher": "NASA (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXpIb5j4TRf2Eg6EWoh0Vu8G-fG3mu-Ih9Xm6NuOX2j4ehUMP8XBMz_BZS2ZA"
-        },
-        {
-          "url": "https://spacenews.com/nasa-and-northrop-to-develop-sls-kick-stage/",
-          "title": "NASA and Northrop to develop SLS kick stage",
-          "publisher": "SpaceNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsoZz0iOYIcjG0zM7tAftNTza8B02vJcEWGILlQDKMGshXzKLtYGgxo9_JRo8"
-        },
-        {
-          "url": "https://www.newsweek.com/nasa-reveals-new-plan-to-help-astronauts-return-to-the-moon-12820409",
-          "title": "NASA Reveals New Plan To Help Astronauts Return to the Moon",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKM4GfWAYBkVClCky46ec7oi7eh25CM2nrhf8lRa_Q-Pn68EafK8hhelFt-9M"
-        }
-      ]
-    },
-    {
-      "query": "ben affleck jennifer garner samuel",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T10:20:00Z",
-      "related_news_urls": [
-        "https://www.instyle.com/ben-affleck-jennifer-garner-reunite-holiday-party-son-samuel-12376026",
-        "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-welcome-boyfriend-john-150040858.html",
-        "https://www.limapagi.id/en/affleck-garner-family-holiday-traditions"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuPvB_jYTP9b65IcPEE4g-GDchJHneSubB4QdlBnxZG5prg7SNrS4Pqr--5sQ",
-      "image_credit": "InStyle",
-      "news": [
-        {
-          "url": "https://www.instyle.com/ben-affleck-jennifer-garner-reunite-holiday-party-son-samuel-12376026",
-          "title": "Exes Ben Affleck and Jennifer Garner Reunite for Holiday Party With 14-Year-Old Son Samuel",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuPvB_jYTP9b65IcPEE4g-GDchJHneSubB4QdlBnxZG5prg7SNrS4Pqr--5sQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-welcome-boyfriend-john-150040858.html",
-          "title": "Jennifer Garner Would ‘Welcome’ Boyfriend John Miller to Spend Holidays With Her and Ex Ben Affleck",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcgCz8uiP41y4TBix8hplcCNC0SpKny9sgXOn8NPGSskjNGeTdoZM6lzOjVFc"
-        },
-        {
-          "url": "https://www.limapagi.id/en/affleck-garner-family-holiday-traditions",
-          "title": "Affleck and Garner Maintain Family Traditions With Their Children",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzcGAZxqT1z6cW9oDR9fNg7Vf7Xw91eUiYYBUYVfshqb1ACzHozWoZ16yNKQs"
-        }
-      ]
-    },
-    {
-      "query": "weather radar",
+      "query": "clima de hoy",
       "approx_searches": "500+",
-      "published_at": "2026-12-14T10:20:00Z",
+      "published_at": "2026-12-14T11:10:00Z",
       "related_news_urls": [
-        "https://www.limapagi.id/en/hays-weather-radar-project",
-        "https://hayspost.com/posts/1299e3bd-6a1a-4ee2-a2ad-d6be1ce1845f",
-        "https://cwibc.co.id/en/hays-local-weather-radar-project"
+        "https://www.telemundo51.com/video/el-tiempo/el-tiempo-pronostico/pronostico-del-tiempo-en-miami-y-el-sur-de-florida-96/2859965/",
+        "https://www.identidadcorrentina.com.ar/noticia/48948_miami-vivi-un-domingo-de-lluvia-humedad-y-cielo-cubierto.htm",
+        "https://tn.com.ar/estados-unidos/clima/2026/12/13/como-estara-el-clima-en-miami-este-domingo-13-de-diciembre/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZTl-Zdy6QYmTnLOG9-SkwLY52MN_kFeXeMnfAtNsk0mBnN3tIHRwimWD5MgE",
-      "image_credit": "Limapagi",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiMKx4SxE0PcoIcgREX1Epo-U8T1MbxnRqJFPE1ZInFQD0AfuDKbgXJMzY5ac",
+      "image_credit": "Telemundo Miami (51)",
       "news": [
         {
-          "url": "https://www.limapagi.id/en/hays-weather-radar-project",
-          "title": "Hays Nonprofit Advances Local Weather Radar Project",
-          "publisher": "Limapagi",
+          "url": "https://www.telemundo51.com/video/el-tiempo/el-tiempo-pronostico/pronostico-del-tiempo-en-miami-y-el-sur-de-florida-96/2859965/",
+          "title": "Pronóstico del tiempo en Miami y el sur de Florida",
+          "publisher": "Telemundo Miami (51)",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZTl-Zdy6QYmTnLOG9-SkwLY52MN_kFeXeMnfAtNsk0mBnN3tIHRwimWD5MgE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiMKx4SxE0PcoIcgREX1Epo-U8T1MbxnRqJFPE1ZInFQD0AfuDKbgXJMzY5ac"
         },
         {
-          "url": "https://hayspost.com/posts/1299e3bd-6a1a-4ee2-a2ad-d6be1ce1845f",
-          "title": "Nonprofit moves forward with Hays radar project",
-          "publisher": "Hays Post",
+          "url": "https://www.identidadcorrentina.com.ar/noticia/48948_miami-vivi-un-domingo-de-lluvia-humedad-y-cielo-cubierto.htm",
+          "title": "Miami vivió un domingo de lluvia, humedad y cielo cubierto",
+          "publisher": "Identidad Correntina",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtzueGh-PGjZGGUKk827zwdpfOmrdD8htWSVzG7mGLYKyLWR9bvIzDKJfT5n0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDliJpLNpXRGulT0jIO4BJ-WXp7bb4PymWl-lJMhFsjj0LmUyOXeu6nDui1g"
         },
         {
-          "url": "https://cwibc.co.id/en/hays-local-weather-radar-project",
-          "title": "Hays Nonprofit Advances Local Weather Radar Project",
+          "url": "https://tn.com.ar/estados-unidos/clima/2026/12/13/como-estara-el-clima-en-miami-este-domingo-13-de-diciembre/",
+          "title": "Clima en Miami: nubes y lluvia persistente para este domingo 13 de diciembre",
+          "publisher": "TN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV6wN7nmSq0evsVtlYngVQC3Y-4KflGpVcFSX0Hza-_yj25a4UJEb62GY5biQ"
+        }
+      ]
+    },
+    {
+      "query": "tornado watch",
+      "approx_searches": "100000+",
+      "published_at": "2026-12-14T11:00:00Z",
+      "related_news_urls": [
+        "https://www.wesh.com/article/severe-weather-monday-florida-flood-tornado-possible/74690374",
+        "https://www.clickorlando.com/video/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/",
+        "https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaA5YwwYTM70m2wFRQtcq-Sv_Q9lzgVpzYEMY9xC1wBfDHZrAFSl--HGXHtIs",
+      "image_credit": "WESH",
+      "news": [
+        {
+          "url": "https://www.wesh.com/article/severe-weather-monday-florida-flood-tornado-possible/74690374",
+          "title": "Tracking severe weather threats across Central Florida Monday | Heavy rain, tornadoes possible",
+          "publisher": "WESH",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaA5YwwYTM70m2wFRQtcq-Sv_Q9lzgVpzYEMY9xC1wBfDHZrAFSl--HGXHtIs"
+        },
+        {
+          "url": "https://www.clickorlando.com/video/weather/2026/12/14/heavy-rain-and-strong-storms-increasing-flooding-threat-heres-the-latest-timeline/",
+          "title": "Heavy rain and strong storms increasing flooding threat: Here’s the latest timeline",
+          "publisher": "WKMG",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPoE9TLVS3u5xcdtoy1G-D7iLWmuXYC_hytkEHcqNDUEcosr5sB_f7IJD14wU"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html",
+          "title": "Florida Faces High Flooding Risk as Powerful Storm Moves In",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCrRcpwzAqsEzumZYptZ5A07-HBfKCUhUiNKeOARThcHucw37JYPNT7Rf1PmE"
+        }
+      ]
+    },
+    {
+      "query": "suriname",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T11:00:00Z",
+      "related_news_urls": [
+        "https://www.surinametimes.com/artikel/ongeveer-de-helft-surinaams-wegennet-moet-worden-aangepakt",
+        "https://sun.sr/nieuws/lokaal/president-simons-uitgenodigd-voor-inauguratie-braziliaanse-president?id=46463",
+        "https://www.srherald.com/suriname/2026/12/08/president-simons-uitgenodigd-voor-inauguratie-van-lula-in-brazilie/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBv7WmtFIBZgeAhi5D6-nboYTQf9vlykNmBnMf_wO5uY_ok3qF6xXGvMios9w",
+      "image_credit": "Times of Suriname",
+      "news": [
+        {
+          "url": "https://www.surinametimes.com/artikel/ongeveer-de-helft-surinaams-wegennet-moet-worden-aangepakt",
+          "title": "Ongeveer de helft Surinaams wegennet moet worden aangepakt",
+          "publisher": "Times of Suriname",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBv7WmtFIBZgeAhi5D6-nboYTQf9vlykNmBnMf_wO5uY_ok3qF6xXGvMios9w"
+        },
+        {
+          "url": "https://sun.sr/nieuws/lokaal/president-simons-uitgenodigd-voor-inauguratie-braziliaanse-president?id=46463",
+          "title": "President Simons uitgenodigd voor inauguratie Braziliaanse president",
+          "publisher": "Sun News Suriname",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWX8sY7L-pNP0fD0HkwPQbZaJVLxT-r0ezJUzrXL5TcrG6_Q4fjiQIIgyrook"
+        },
+        {
+          "url": "https://www.srherald.com/suriname/2026/12/08/president-simons-uitgenodigd-voor-inauguratie-van-lula-in-brazilie/",
+          "title": "President Simons uitgenodigd voor inauguratie van Lula in Brazilië",
+          "publisher": "Suriname Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0pLa1yRl71o2Wo5-Phoa6ZbeolnpmFeXvbnwYk56I8-itlIniAN-CM0vl5WE"
+        }
+      ]
+    },
+    {
+      "query": "bruce w i l l i s",
+      "approx_searches": "100+",
+      "published_at": "2026-12-14T11:00:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/05/celebrity-news/bruce-willis-barely-able-to-communicate-as-family-rally-around-him-for-christmas/",
+        "https://demokratis.co.id/en/emma-heming-willis-dementia-holidays",
+        "https://cwibc.co.id/en/tallulah-willis-dementia-privacy"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaS3u6h21rerE9nanALJUkoPXwBFY5rZbRCbh9U3zbnICnqBhPi47copkG42A",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/05/celebrity-news/bruce-willis-barely-able-to-communicate-as-family-rally-around-him-for-christmas/",
+          "title": "Exclusive | Bruce Willis’ 'barely able to communicate' as family rally around him for Christmas",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaS3u6h21rerE9nanALJUkoPXwBFY5rZbRCbh9U3zbnICnqBhPi47copkG42A"
+        },
+        {
+          "url": "https://demokratis.co.id/en/emma-heming-willis-dementia-holidays",
+          "title": "Emma Heming Willis Shares Holiday Guidance for Dementia Families",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpu-HRu244t6eDA9isMgrBtJyFz97qqAMe7Nun0D6zTlQ_iXVwvine47cBkcA"
+        },
+        {
+          "url": "https://cwibc.co.id/en/tallulah-willis-dementia-privacy",
+          "title": "Tallulah Willis Challenges Anonymous Claims About Bruce Willis",
           "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaggisvbw1B90TnQYLjt8wkYOxypBniUJ06iYqeWu0U3yKbv1gSM5qPf8skMk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcmbbmOwagiEh11f_ZRE9BRdoUz9aGxtowY98q_W2wRL_y4sszdPhyBkjp7qE"
         }
       ]
     },
     {
-      "query": "weather near me",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T10:10:00Z",
+      "query": "modot",
+      "approx_searches": "200+",
+      "published_at": "2026-12-14T10:50:00Z",
       "related_news_urls": [
-        "https://www.khou.com/article/weather/weather-impact/golf-ball-sized-hail-reported-as-severe-storms-move-through-southeast-texas-houston-katy/285-ef559b8a-3d84-4feb-aa3c-efa5c2c8d456",
-        "https://www.fox26houston.com/weather/houston-weather-sunday-storm-alert-ahead-late-night-cold-front",
-        "https://spacecityweather.com/thunderstorms-possible-this-weekend-in-houston-also-a-sneak-peak-at-christmas/"
+        "https://www.komu.com/news/columbia/new-i-70-flyover-ramp-set-to-open-before-christmas-among-other-lane-openings-and/article_488e3a88-bde6-4e43-8261-0289cd79c73e.html",
+        "https://krcgtv.com/news/local/modot-officials-celebrate-milestones-as-work-continues-to-improve-interstate-70",
+        "https://abc17news.com/news/transportation/2026/12/12/columbia-boone-county-road-closures-starting-monday/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg",
-      "image_credit": "KHOU",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRarPEA3OfrVC33UJn5ivwa-rEAk5g-swTdzHpoUSLXT9rifmCEk9YauW2XSoo",
+      "image_credit": "KOMU 8",
       "news": [
         {
-          "url": "https://www.khou.com/article/weather/weather-impact/golf-ball-sized-hail-reported-as-severe-storms-move-through-southeast-texas-houston-katy/285-ef559b8a-3d84-4feb-aa3c-efa5c2c8d456",
-          "title": "Golf ball-sized hail reported as severe storms move through Southeast Texas",
-          "publisher": "KHOU",
+          "url": "https://www.komu.com/news/columbia/new-i-70-flyover-ramp-set-to-open-before-christmas-among-other-lane-openings-and/article_488e3a88-bde6-4e43-8261-0289cd79c73e.html",
+          "title": "New I-70 flyover ramp set to open before Christmas, among other lane openings and closures",
+          "publisher": "KOMU 8",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRarPEA3OfrVC33UJn5ivwa-rEAk5g-swTdzHpoUSLXT9rifmCEk9YauW2XSoo"
         },
         {
-          "url": "https://www.fox26houston.com/weather/houston-weather-sunday-storm-alert-ahead-late-night-cold-front",
-          "title": "Houston weather: Sunday Storm Alert ahead of late-night cold front",
-          "publisher": "FOX 26 Houston",
+          "url": "https://krcgtv.com/news/local/modot-officials-celebrate-milestones-as-work-continues-to-improve-interstate-70",
+          "title": "MoDOT officials celebrate milestones as work continues to improve Interstate 70",
+          "publisher": "KRCG",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWmIUZxS7uKJE45B0Bcyo6yUPUz8bv2QP8cZvAKUUygUBR50LlYAt8YGiMzg4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9-OJW7vI2pUAlL5xLfvWP0vShf6omqbdIB6G60B3qX2z1az1wXV1yuXhGR1M"
         },
         {
-          "url": "https://spacecityweather.com/thunderstorms-possible-this-weekend-in-houston-also-a-sneak-peak-at-christmas/",
-          "title": "Thunderstorms possible this weekend in Houston; also a sneak peak at Christmas",
-          "publisher": "Space City Weather",
+          "url": "https://abc17news.com/news/transportation/2026/12/12/columbia-boone-county-road-closures-starting-monday/",
+          "title": "Columbia, Boone County road closures starting Monday",
+          "publisher": "ABC17NEWS",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQrkcqfc46EOE6TZYa8FAu8KFSoz6NTOsQvkknbwldqb0vNdN-sPuCHybyQ8E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjKYkHZd0T6Bug55pa5PIXn1hjKFBSTQmy3mhWwCsYRoMaKfdvDFIwKDUw5d0"
         }
       ]
     }
