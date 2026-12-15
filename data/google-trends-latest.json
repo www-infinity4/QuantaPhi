@@ -3,41 +3,111 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T16:01:33.161201Z",
+  "checked_at": "2026-12-15T16:35:50.355701Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "south carolina gamecocks football",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-15T15:40:00Z",
+      "query": "ncis cbs mark harmon news",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T16:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
-        "https://247sports.com/college/south-carolina/longformarticle/south-carolina-gamecocks-football-shane-beamer-media-availability-december-15-2026-294415340/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina"
+        "https://collider.com/mark-harmon-ncis-future-addressed-cbs-boss/",
+        "https://www.imdb.com/news/ni66148820/?ref_=nmnw_art_perm",
+        "https://www.cbr.com/ncis-origins-season-3-ending-after-10-episodes-cbs/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwirPQNiDnHPL4MENoDegqc0ury-sxpTK2h8IKe0uoK8FDxL944v81vnurGuE",
+      "image_credit": "Collider",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
-          "title": "Sources -- QB Sellers to return to South Carolina for fifth year",
-          "publisher": "ESPN",
+          "url": "https://collider.com/mark-harmon-ncis-future-addressed-cbs-boss/",
+          "title": "Mark Harmon’s NCIS Future Officially Addressed by CBS Boss",
+          "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwirPQNiDnHPL4MENoDegqc0ury-sxpTK2h8IKe0uoK8FDxL944v81vnurGuE"
         },
         {
-          "url": "https://247sports.com/college/south-carolina/longformarticle/south-carolina-gamecocks-football-shane-beamer-media-availability-december-15-2026-294415340/",
-          "title": "Everything Shane Beamer said on Sellers return, Kendal Briles and more",
-          "publisher": "247Sports",
+          "url": "https://www.imdb.com/news/ni66148820/?ref_=nmnw_art_perm",
+          "title": "Mark Harmon’s NCIS: Origins Season 4 Future After Gibbs Return Gets Official CBS Update",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiZAgn7aWDiSgnZrtnL5PoWLGAQLj42T7AT-C1ph137mRYn58-f7EMjx7ffyA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6w0Dr7N5hzQ_IEevB1NHV_98d7V5drrO9nlEQd-lyP82NYc08ox6XwZ0XHqA"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina",
-          "title": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
-          "publisher": "NBC Sports",
+          "url": "https://www.cbr.com/ncis-origins-season-3-ending-after-10-episodes-cbs/",
+          "title": "CBS Is Cutting Mark Harmon's NCIS Comeback Short After Just 10 Episodes",
+          "publisher": "Comic Book Resources",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDGWqD-18SCEaTMDaooo689_LJOWcita1UsJvrAy8gW6gLJ48mvuCV7SdA9aE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5roNbaiHVRvtYXP7NwJ-hq4k0RVQO-o2SwqEozoyOu5Nt-dpJM-WBFHyJJww"
+        }
+      ]
+    },
+    {
+      "query": "curt cignetti comments on sec",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T16:10:00Z",
+      "related_news_urls": [
+        "https://www.dawgnation.com/football/around-the-dawghouse/curt-cignetti-takes-another-shot-sec-he-does-take-note-georgia/G3FW2BERXJC7PCUOKYE3UZ57HQ/",
+        "https://www.on3.com/news/curt-cignetti-calls-out-cfp-strength-of-schedule-usc-would-be-second-best-team-in-sec/",
+        "https://www.sportsbusinessjournal.com/Articles/2026/12/13/georgia-indiana-presidents-eager-for-a-potential-peach-bowl-matchup/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR17qe8OFxvg1OEUp3tzXoDfGQwOelzQJ8zvfBT3z6P8n9dYaPEKYzWMH6_l_g",
+      "image_credit": "DawgNation",
+      "news": [
+        {
+          "url": "https://www.dawgnation.com/football/around-the-dawghouse/curt-cignetti-takes-another-shot-sec-he-does-take-note-georgia/G3FW2BERXJC7PCUOKYE3UZ57HQ/",
+          "title": "Curt Cignetti takes another shot at the SEC, but he does take note of Georgia",
+          "publisher": "DawgNation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR17qe8OFxvg1OEUp3tzXoDfGQwOelzQJ8zvfBT3z6P8n9dYaPEKYzWMH6_l_g"
+        },
+        {
+          "url": "https://www.on3.com/news/curt-cignetti-calls-out-cfp-strength-of-schedule-usc-would-be-second-best-team-in-sec/",
+          "title": "Curt Cignetti calls out CFP strength of schedule: USC would be second best team in SEC",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ66x0wz3vceXFzgXAV2HVdJksax5H9esnJtnWXSUlLGHeZaohZ8DoDYiBFmV4"
+        },
+        {
+          "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/13/georgia-indiana-presidents-eager-for-a-potential-peach-bowl-matchup/",
+          "title": "Georgia, Indiana presidents eager for a potential Peach Bowl matchup",
+          "publisher": "Sports Business Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1YYbBqYAzn7qF0kJyHw4b9UuW2OE5LG7iDuzv4CjQJEYQ-JFLk2jZfnHOj-I"
+        }
+      ]
+    },
+    {
+      "query": "sherrod brown",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T15:40:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/sherrod-brown-senate-ohio-democrat-swearing-cee68a4b5540231a0a638b25836010cf",
+        "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
+        "https://www.c-span.org/program/public-affairs-event/sen-sherrod-brown-ceremonial-swearing-in/688982"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiHLNEbn3MuKD_m58ifR_5ZSX2pjZBwX9n3QVKqgF9vvSrUK_uNzOGX2FFar8",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/sherrod-brown-senate-ohio-democrat-swearing-cee68a4b5540231a0a638b25836010cf",
+          "title": "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiHLNEbn3MuKD_m58ifR_5ZSX2pjZBwX9n3QVKqgF9vvSrUK_uNzOGX2FFar8"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
+          "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV2-hUwGwk1glc8ja3SGMlHdyLYRAqTPCskf2Owd9VVDD96sV3Zy48eljGmhE"
+        },
+        {
+          "url": "https://www.c-span.org/program/public-affairs-event/sen-sherrod-brown-ceremonial-swearing-in/688982",
+          "title": "Sen. Sherrod Brown Ceremonial Swearing-In",
+          "publisher": "C-SPAN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpR4wDkc3PFo3kjj4RDdEVPiDw93FlBktriUxhPEVA3ePb8xjBD2CG_Oj-jD0"
         }
       ]
     },
@@ -77,8 +147,78 @@
       ]
     },
     {
+      "query": "south carolina gamecocks football",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-15T15:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
+        "https://247sports.com/college/south-carolina/longformarticle/south-carolina-gamecocks-football-shane-beamer-media-availability-december-15-2026-294415340/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
+          "title": "Sources -- QB Sellers to return to South Carolina for fifth year",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5_gZrZWVrZY0OsNzFojUmR0FX4-SwIKXtWDBiVRfl_LzVCuowVdrtB5PjFM"
+        },
+        {
+          "url": "https://247sports.com/college/south-carolina/longformarticle/south-carolina-gamecocks-football-shane-beamer-media-availability-december-15-2026-294415340/",
+          "title": "Everything Shane Beamer said on Sellers return, Kendal Briles and more",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiZAgn7aWDiSgnZrtnL5PoWLGAQLj42T7AT-C1ph137mRYn58-f7EMjx7ffyA"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina",
+          "title": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDGWqD-18SCEaTMDaooo689_LJOWcita1UsJvrAy8gW6gLJ48mvuCV7SdA9aE"
+        }
+      ]
+    },
+    {
+      "query": "bob woodward",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T15:40:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/11/tv/video/secrets-bob-woodward-amanpour",
+        "https://theconversation.com/american-investigative-journalist-bob-woodward-unveils-his-secret-sources-in-new-book-298296",
+        "https://www.abc.net.au/news/2026-12-15/why-trump-is-the-us-president-that-scares-bob-woodward-the-most/107503838"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv84_91xuVOKJRHJUEiZRBkio9QPJO1-YJLzLZKLjKuDnJSF9NGaMioQuzG8c",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/11/tv/video/secrets-bob-woodward-amanpour",
+          "title": "‘Secrets’: Bob Woodward reveals the identity of the sources behind his biggest stories",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv84_91xuVOKJRHJUEiZRBkio9QPJO1-YJLzLZKLjKuDnJSF9NGaMioQuzG8c"
+        },
+        {
+          "url": "https://theconversation.com/american-investigative-journalist-bob-woodward-unveils-his-secret-sources-in-new-book-298296",
+          "title": "American investigative journalist Bob Woodward unveils his secret sources in new book",
+          "publisher": "The Conversation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCsDLNlUsmTemSqTvnFcImZ3BDYnnlSNulAeKoTRqAoEH9p2xlLlGvEVOYTs"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2026-12-15/why-trump-is-the-us-president-that-scares-bob-woodward-the-most/107503838",
+          "title": "VIDEO: Why Trump is the US president that scares Bob Woodward the most",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQySTaPT7ii-EOrT61tjkoQ87s7NMUUr6L5dSfjEkrXbcy5hPP6XYlFzn7q6GY"
+        }
+      ]
+    },
+    {
       "query": "superdrag",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-15T15:20:00Z",
       "related_news_urls": [
         "https://stereogum.com/2540742/superdrag-split-with-founding-drummer-don-coffey-jr/news",
@@ -117,8 +257,8 @@
       "published_at": "2026-12-15T15:20:00Z",
       "related_news_urls": [
         "https://cnnespanol.cnn.com/2026/12/15/eeuu/dos-aviones-chocaron-en-la-pista-del-aeropuerto-jfk-segun-informaron-las-autoridades",
-        "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/choque-entre-dos-aviones-en-el-aeropuerto-jfk-deja-tres-personas-heridas-tmvo13254780",
-        "https://www.univision.com/noticias/estados-unidos/dos-aviones-chocan-sus-colas-contra-el-suelo-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-personas-heridas"
+        "https://www.univision.com/noticias/estados-unidos/dos-aviones-chocan-sus-colas-contra-el-suelo-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-personas-heridas",
+        "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/choque-entre-dos-aviones-en-el-aeropuerto-jfk-deja-tres-personas-heridas-tmvo13254780"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLHjA4nWu1YetbuirOV4otJLCuB3RzW00pyfnTmCWEdjptFs9uV-DJbWc3J4U",
       "image_credit": "CNN en Español",
@@ -131,99 +271,64 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLHjA4nWu1YetbuirOV4otJLCuB3RzW00pyfnTmCWEdjptFs9uV-DJbWc3J4U"
         },
         {
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/choque-entre-dos-aviones-en-el-aeropuerto-jfk-deja-tres-personas-heridas-tmvo13254780",
-          "title": "Choque entre dos aviones en el aeropuerto JFK deja tres personas heridas",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhBtjQsPtbhmRDENsFmQYT7BpFH7YD476-e_SrFTpRrYrQZ6BfedJ3Hxre_wA"
-        },
-        {
           "url": "https://www.univision.com/noticias/estados-unidos/dos-aviones-chocan-sus-colas-contra-el-suelo-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-personas-heridas",
           "title": "Dos aviones chocan entre sí estando en tierra en el aeropuerto JFK de Nueva York; hay tres personas heridas",
           "publisher": "Univision",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQza1HqXvUdLXMmd5-R7nDBhPewW4m99XRCFfVsykc2rYQA0TudaqAFg6200_w"
+        },
+        {
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/choque-entre-dos-aviones-en-el-aeropuerto-jfk-deja-tres-personas-heridas-tmvo13254780",
+          "title": "Choque entre dos aviones en el aeropuerto JFK deja tres personas heridas",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhBtjQsPtbhmRDENsFmQYT7BpFH7YD476-e_SrFTpRrYrQZ6BfedJ3Hxre_wA"
         }
       ]
     },
     {
-      "query": "canada",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T15:10:00Z",
+      "query": "australia",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T14:30:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/economy/policy/articles/brazil-canada-mexico-form-group-131427959.html",
-        "https://www.reuters.com/world/americas/brazil-canada-mexico-agree-deepen-cooperation-after-g20-talks-2026-12-15/",
-        "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20"
+        "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a",
+        "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
+        "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9zwC3I8_EQ0hsw5a_hNjCxLgryvQl-HJZ1oirfJlu9smtL2j6SG-wdcZG-Lk",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmIF8nSGfiYhtFRbkhFdLPymVWHhXWAjDfa5qSIQ9kuf4_rQEJ2N3wV6JTM-c",
+      "image_credit": "WSJ",
       "news": [
         {
-          "url": "https://finance.yahoo.com/economy/policy/articles/brazil-canada-mexico-form-group-131427959.html",
-          "title": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a",
+          "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9zwC3I8_EQ0hsw5a_hNjCxLgryvQl-HJZ1oirfJlu9smtL2j6SG-wdcZG-Lk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmIF8nSGfiYhtFRbkhFdLPymVWHhXWAjDfa5qSIQ9kuf4_rQEJ2N3wV6JTM-c"
         },
         {
-          "url": "https://www.reuters.com/world/americas/brazil-canada-mexico-agree-deepen-cooperation-after-g20-talks-2026-12-15/",
-          "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks",
-          "publisher": "Reuters",
+          "url": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
+          "title": "Australian central bank sells almost half its gold reserves",
+          "publisher": "Financial Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJQhwIgOc-Vv8I7Xj9Wr2Z8lSmzaCdFADVzjCI1P8Y3jYLXik2WnnvqaEkV_Q"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQorI4s6D2s7xnXgSEKe8-AiXQxvoa9aog4j_wTprS9DWQdgAvJ1yVG4_9iFPE"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20",
-          "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
-          "publisher": "Al Jazeera",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
+          "title": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9wZXe1OdbnriY38xQflaAcgY_TbDSV13j6oWukmULjpMVpTfqoMiXjFYrnRM"
-        }
-      ]
-    },
-    {
-      "query": "al-hazem vs al qadsiah",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T14:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
-        "https://www.vietnam.vn/en/nhan-dinh-al-hazm-vs-al-qadisiyah-fc-co-hoi-bam-duoi-ngoi-dau",
-        "https://m.dongqiudi.com/en/news/412172"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
-          "title": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://www.vietnam.vn/en/nhan-dinh-al-hazm-vs-al-qadisiyah-fc-co-hoi-bam-duoi-ngoi-dau",
-          "title": "Al-Hazm vs Al-Qadisiyah FC Prediction: Opportunity to chase the top spot",
-          "publisher": "Vietnam.vn",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQijib8HRd5ukV2Kle71p_BOX_eEorbL5c9LnRJoZD7l7bCVny3zzzOHCoRf_A"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/412172",
-          "title": "Al Hazem vs Al-Qadisiya head-to-head: Al-Qadisiya have won all 3 meetings",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTByCD9YCGmXaTH_Scul_hlZJ7n-iq8Q_7bemXRU99NeQ53H0d5f3ESdohUevo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_EUJEHUppyS8eXTs8rm99oP6PRuQUlWFwF_vtlGfz2zlF-uE-57P0RqvD_u4"
         }
       ]
     },
     {
       "query": "us housing market mortgage rates",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-15T14:20:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
-        "https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure",
-        "https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/"
+        "https://www.bloomberg.com/news/newsletters/2026-12-15/why-buyers-and-sellers-are-stuck-in-a-housing-rut?srnd=undefined",
+        "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTjQ7y714AQMvnsCzIz_Dr4omODxVYxDOWzwIbf-6DzItPeIhfMIkDK2h8IoY",
       "image_credit": "CNN",
@@ -236,123 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTjQ7y714AQMvnsCzIz_Dr4omODxVYxDOWzwIbf-6DzItPeIhfMIkDK2h8IoY"
         },
         {
-          "url": "https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure",
-          "title": "A Housing Recession Is Taking Hold Across the US, Hurting Both Buyers and Sellers",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/why-buyers-and-sellers-are-stuck-in-a-housing-rut?srnd=undefined",
+          "title": "Why Buyers and Sellers Are Stuck in a Housing Rut",
           "publisher": "Bloomberg",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgk7Koeo9sQ89HhRgRFjKtTiNSvsxjioZZQMEGlu7cjZje3Y-7Mll1IPqiVLg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBwwle2phr6_IuhTnidkPBj-Ny6SiSeZzRJHkniPEcMZTu3psUG82F3Bnndg"
         },
         {
-          "url": "https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/",
-          "title": "A housing recession is taking hold, hurting both buyers and sellers",
-          "publisher": "The Seattle Times",
+          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+          "title": "November home sales plunge nearly 15%, even as prices finally fall",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREOwX74t8WwQiDPXUTxakoo_m1jVd0UWZHV5kj3ZI1siPz5x1HEmiz6-mwb58"
-        }
-      ]
-    },
-    {
-      "query": "world chess",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T14:20:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
-        "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match",
-        "https://english.elpais.com/sports/2026-12-14/javokhir-sindarov-world-chess-champion-i-want-to-be-like-carlsen-enjoying-chess-and-life.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
-          "title": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk"
-        },
-        {
-          "url": "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match",
-          "title": "Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYm6Z2ESsKxG78XssB7ToVJS-jqVjIRtFdd8U6KtGv5DTsn7zaR4zowCCGH-E"
-        },
-        {
-          "url": "https://english.elpais.com/sports/2026-12-14/javokhir-sindarov-world-chess-champion-i-want-to-be-like-carlsen-enjoying-chess-and-life.html",
-          "title": "Javokhir Sindarov, world chess champion: ‘I want to be like Carlsen, enjoying chess and life’",
-          "publisher": "EL PAÍS English",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROaofNoIQDDCSvUKnk-O-Tnbrf2gijpOwbx0vFdexyeE3kVKlt8iukbw5AC5M"
-        }
-      ]
-    },
-    {
-      "query": "colin farrell",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T14:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
-        "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
-        "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4ekrC9e8Y3Qh9b991uRL7p8jb-bBO72JLLM61UI8fObcz4jkiyRhRsehSuw",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
-          "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4ekrC9e8Y3Qh9b991uRL7p8jb-bBO72JLLM61UI8fObcz4jkiyRhRsehSuw"
-        },
-        {
-          "url": "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
-          "title": "Colin Farrell To Headline ‘We Begin At The End’ Drama Series At Prime Video",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQxyLW8TLXbTES9EQkjjk9Ctpp_L9eLxz535l-VJJ_yXtm3nhkw1J1lY1nTo"
-        },
-        {
-          "url": "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/",
-          "title": "‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuCfouLmLIyJV3ZAhbMke_bsmlPTpxeGSF6Jcd7zRxs2qFenSDxKqycElsZfA"
-        }
-      ]
-    },
-    {
-      "query": "las vegas raiders football",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T14:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
-        "https://sports.yahoo.com/general/videos/broncos-vs-raiders-bold-predictions-150544480.html",
-        "https://www.azcentral.com/story/sports/nfl/2026/12/14/denver-broncos-las-vegas-raiders-picks-predictions-odds-nfl-week-15/90759672007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTavS7rIuYKfXnqiz0_cugtEQm-w5J6JT3tI0IV53z5GagCwc2ZVPL-uPKqFPk",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
-          "title": "Bills 40-37 Packers (Dec 13, 2026) Final Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTavS7rIuYKfXnqiz0_cugtEQm-w5J6JT3tI0IV53z5GagCwc2ZVPL-uPKqFPk"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/broncos-vs-raiders-bold-predictions-150544480.html",
-          "title": "Broncos vs. Raiders Bold Predictions: Pat Bryant Breakout, Brock Bowers Rebound",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3O7azwfpiHb8lTOFngjVyNVemqzebH-amDPm2gZ61kq2oZB_b1kvR1ND_scY"
-        },
-        {
-          "url": "https://www.azcentral.com/story/sports/nfl/2026/12/14/denver-broncos-las-vegas-raiders-picks-predictions-odds-nfl-week-15/90759672007/",
-          "title": "Broncos vs Raiders picks, predictions, odds for NFL Week 15 Sunday",
-          "publisher": "azcentral.com and The Arizona Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSxm02VZXXtjyeJpzkcmWQPemYVOKrAwd5X29lSgnJDXG2uF_lKFm8ZGcd_5U"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrYFkdB1gf75zPTf2shG3rr9ZgysRzGncz06Nrw8cdV6ZEPL5VIr4CnKMuS44"
         }
       ]
     }
