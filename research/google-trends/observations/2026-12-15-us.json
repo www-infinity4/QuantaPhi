@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T21:01:35.523032Z",
+  "checked_at": "2026-12-15T21:31:46.324721Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "married news anchors retiring together",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T21:00:00Z",
+      "related_news_urls": [
+        "https://www.startribune.com/frank-vascellaro-and-amelia-santaniello-announce-theyre-leaving-wcco-tv/601945139",
+        "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858",
+        "https://patch.com/minnesota/minneapolis/another-wcco-exit-longtime-meteorologist-teases-big-reveal-whats-next"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCwXvmyh7VJaTSoLB5iCeseOj1nlLtNRQs1gw0bSkxtoj-gS-ocO3N5Jvsi6A",
+      "image_credit": "Star Tribune",
+      "news": [
+        {
+          "url": "https://www.startribune.com/frank-vascellaro-and-amelia-santaniello-announce-theyre-leaving-wcco-tv/601945139",
+          "title": "Frank Vascellaro and Amelia Santaniello announce they’re leaving WCCO-TV",
+          "publisher": "Star Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCwXvmyh7VJaTSoLB5iCeseOj1nlLtNRQs1gw0bSkxtoj-gS-ocO3N5Jvsi6A"
+        },
+        {
+          "url": "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858",
+          "title": "Husband and Wife Co-Anchors Announce They’ll Retire Together After Over 20 Years on the Air",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtmVu_xrKMBhpNuWno-YY6UzwpaZoxlTGIdUuWihH6Qj-kmZu_2MqAQkegbuU"
+        },
+        {
+          "url": "https://patch.com/minnesota/minneapolis/another-wcco-exit-longtime-meteorologist-teases-big-reveal-whats-next",
+          "title": "Another WCCO Exit: Longtime Meteorologist Teases 'Big Reveal' On What's Next",
+          "publisher": "Patch",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAABTFn7tbj9oSMWtLiriI_54cj45zbR9zw8KYUjkC86nMggAFS1RPiBteAy4"
+        }
+      ]
+    },
+    {
+      "query": "holy innocents football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T21:00:00Z",
+      "related_news_urls": [
+        "https://www.ajc.com/sports/2026/12/ghsa-football-champs-scores-updates-livestream/",
+        "https://www.maxpreps.com/ga/football/game/holy-innocents-episcopal-atlanta-vs-prince-avenue-christian-athens/12-15-2026/?c=81e02cc1-94af-4b3a-80e2-f60752be4044",
+        "https://sports.yahoo.com/high-school-sports/articles/prince-avenue-christian-vs-holy-163001140.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE3YngPq_oxQrXD5KnqLZFrpY2OxzFSxpv10w2EmJF2YdWg8AaKRL8_6HQrWM",
+      "image_credit": "The Atlanta Journal-Constitution",
+      "news": [
+        {
+          "url": "https://www.ajc.com/sports/2026/12/ghsa-football-champs-scores-updates-livestream/",
+          "title": "GHSA football championships game scores, updates, livestream info",
+          "publisher": "The Atlanta Journal-Constitution",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE3YngPq_oxQrXD5KnqLZFrpY2OxzFSxpv10w2EmJF2YdWg8AaKRL8_6HQrWM"
+        },
+        {
+          "url": "https://www.maxpreps.com/ga/football/game/holy-innocents-episcopal-atlanta-vs-prince-avenue-christian-athens/12-15-2026/?c=81e02cc1-94af-4b3a-80e2-f60752be4044",
+          "title": "HIEHS Varsity Football vs. PACHS",
+          "publisher": "MaxPreps",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvIFq7lG6MYOWD8gF5O6iz7THK2t29JIOJxxfPguozdBqRWzABGG1l-h0q-OE"
+        },
+        {
+          "url": "https://sports.yahoo.com/high-school-sports/articles/prince-avenue-christian-vs-holy-163001140.html",
+          "title": "Prince Avenue Christian vs. Holy Innocents': How to Watch Georgia Private Football Championship Live",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtMoauUL1cmqmtVs8-sa-WndNKMfWH6t1QeZmsgyOkp5AEgHORoNps82brwYE"
+        }
+      ]
+    },
+    {
+      "query": "christian pulisic",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T20:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/christian-pulisic-packs-pda-country-195730552.html",
+        "https://www.cosmopolitan.com/entertainment/celebs/a74712633/christian-pulisic-megan-moroney-dating/",
+        "https://www.justjared.com/2026/12/15/megan-moroney-christian-pulisic-dating-rumors-holding-hands-photos/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKwkIly-dMVD23td7ja29sbRtOtjuHA4WIarApm36eFxENaf-E9wFArC8rl60",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/christian-pulisic-packs-pda-country-195730552.html",
+          "title": "Christian Pulisic packs on PDA with country music star Megan Moroney",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKwkIly-dMVD23td7ja29sbRtOtjuHA4WIarApm36eFxENaf-E9wFArC8rl60"
+        },
+        {
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74712633/christian-pulisic-megan-moroney-dating/",
+          "title": "Megan Moroney and Christian Pulisic Were Spotted Holding Hands in Milan Amid Dating Rumors",
+          "publisher": "Cosmopolitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSz9okKKZqe6fYweUAs3oOj7dOsX8eTBzP_B5UR4o5odaOVz9od4eAScbO0-8"
+        },
+        {
+          "url": "https://www.justjared.com/2026/12/15/megan-moroney-christian-pulisic-dating-rumors-holding-hands-photos/",
+          "title": "Megan Moroney & Christian Pulisic Seemingly Confirm Dating Rumors with Hand-Holding Photos",
+          "publisher": "Just Jared",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoqPLT1SCt3cLHnfcIExoWix1jYXERWHlCJfdCsmPcMtY8FH6zKyZrMoVb79c"
+        }
+      ]
+    },
     {
       "query": "mackenzie scott",
       "approx_searches": "500+",
@@ -34,10 +139,45 @@
         },
         {
           "url": "https://www.wcvb.com/article/boston-food-bank-mackenzie-scott-gift-dec-15-2026/74711754",
-          "title": "MacKenzie Scott's $1B anti-hunger gift includes $6.25M for Greater Boston Food Bank",
+          "title": "MacKenzie Scott's $1B anti-hunger gift includes $6.25M for Boston",
           "publisher": "WCVB",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQV-YJUThmDH0VJy4EY6DyvnRaezBMdrXOtQZmMBXFVrRJGUnu0LQDfFQce3ls"
+        }
+      ]
+    },
+    {
+      "query": "barron's nvidia share downgrade",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T20:40:00Z",
+      "related_news_urls": [
+        "https://www.barrons.com/articles/nvidia-stock-sell-shares-could-drop-to-100-f490e6f8",
+        "https://finance.yahoo.com/markets/stocks/articles/history-suggests-happens-nvidia-stock-205301783.html",
+        "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP81MMrpzQenEC9DHA6SM_qA_7gHEtzgXNH6il9KHsguwtudcDMLLi6Pmhxi8",
+      "image_credit": "Barron's",
+      "news": [
+        {
+          "url": "https://www.barrons.com/articles/nvidia-stock-sell-shares-could-drop-to-100-f490e6f8",
+          "title": "We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On.",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP81MMrpzQenEC9DHA6SM_qA_7gHEtzgXNH6il9KHsguwtudcDMLLi6Pmhxi8"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/history-suggests-happens-nvidia-stock-205301783.html",
+          "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtZN5nAyihCYl9doSJIsVsOmbPVfnuVxpkPhInQxrQ2GCfq3N0WoIzaX2kQ9U"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+          "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThPpGJZdTIjt6uxVxjwfodufytZUHSVfTMIuzbC-e8IQlMz5iUWiUiOBKLh8c"
         }
       ]
     },
@@ -47,7 +187,7 @@
       "published_at": "2026-12-15T20:40:00Z",
       "related_news_urls": [
         "https://deadline.com/gallery/rhonj-season-15-trailer-video-bravo/",
-        "https://extratv.com/2026/12/15/teresa-giudice-and-melissa-gorga-are-friends-again-in-rhonj-trailer/"
+        "https://www.yahoo.com/entertainment/tv/articles/teresa-giudice-gets-emotional-rhonj-195700674.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpU5BxgbGTahVvj1e1YcimltyL0VZ-lbqd0PbolNuXeDU6_VkeNQcgDnGA7xY",
       "image_credit": "Deadline",
@@ -60,46 +200,46 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpU5BxgbGTahVvj1e1YcimltyL0VZ-lbqd0PbolNuXeDU6_VkeNQcgDnGA7xY"
         },
         {
-          "url": "https://extratv.com/2026/12/15/teresa-giudice-and-melissa-gorga-are-friends-again-in-rhonj-trailer/",
-          "title": "Teresa Giudice & Melissa Gorga Are Friends Again in ‘RHONJ' Trailer!",
-          "publisher": "Extra",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/teresa-giudice-gets-emotional-rhonj-195700674.html",
+          "title": "Teresa Giudice Gets Emotional in ‘RHONJ’ Trailer When Admitting She ‘Feels Bad’ for Her Daughters",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBYQ2QV0BEr5rODGo2wLSbzCulGylHVjZftR66BYrKXEyW5YwyXDuCHNuWuR4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw6YCqEbfkL9GixYFqQHceODRbImhW8DgYmfAsSm8SAJijAp-jM1egvFBYUJs"
         }
       ]
     },
     {
-      "query": "karim adeyemi",
+      "query": "kayda and zach",
       "approx_searches": "200+",
       "published_at": "2026-12-15T20:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/european-roundup-gro-havertz-end-235900993.html",
-        "https://www.goal.com/en-in/news/cancelo-the-provider-barcelona-bare-their-teeth-against-zaragoza-with-two-goals-in-12-minutes/blt8112b4da018a5157",
-        "https://www.101greatgoals.com/football/watch-gabriel-jesus-karim-adeyemi-fire-barcelona-two-goal-lead-real-zaragoza/"
+        "https://people.com/love-island-usa-stars-kayda-bosse-and-zach-georgiou-split-12382997",
+        "https://www.yahoo.com/entertainment/tv/articles/love-island-usa-kayda-bosse-205848944.html",
+        "https://www.cosmopolitan.com/entertainment/celebs/a74711920/kayda-zach-breakup-fighting-clips/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkKPvoahEo-cnnlljkl01VeBYLwCl0SKl3kFYa_8zgeyvxjgwzjbCniTTG4SQ",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWDYomYYr32xlLaR2T0bLrxidB2FYxnDEPfWXlJzb-M1iYzLScvqkTxmWKFMc",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://sports.yahoo.com/soccer/articles/european-roundup-gro-havertz-end-235900993.html",
-          "title": "European Roundup: Groß & Havertz end winless Premier League runs, Adeyemi back among the goals in LaLiga",
-          "publisher": "Yahoo Sports",
+          "url": "https://people.com/love-island-usa-stars-kayda-bosse-and-zach-georgiou-split-12382997",
+          "title": "‘Love Island USA’ Stars Kayda Bosse and Zach Georgiou Split",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkKPvoahEo-cnnlljkl01VeBYLwCl0SKl3kFYa_8zgeyvxjgwzjbCniTTG4SQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWDYomYYr32xlLaR2T0bLrxidB2FYxnDEPfWXlJzb-M1iYzLScvqkTxmWKFMc"
         },
         {
-          "url": "https://www.goal.com/en-in/news/cancelo-the-provider-barcelona-bare-their-teeth-against-zaragoza-with-two-goals-in-12-minutes/blt8112b4da018a5157",
-          "title": "Cancelo the provider: Barcelona bare their teeth against Zaragoza with two goals in 12 minutes",
-          "publisher": "Goal.com",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/love-island-usa-kayda-bosse-205848944.html",
+          "title": "‘Love Island USA’s Kayda Bosse Splits From Zach Georgiou",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlBBxR0C1aDKM8x9oMXCFd7msTNtz4oNHaPxgD0rAwGKln33ixNvABvWjHF_w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStQ9qMlq-cS0eiQrWoWc1SSgsoDVRX53nkxJVCUbzXrgbNPerMcdmQybuQvwk"
         },
         {
-          "url": "https://www.101greatgoals.com/football/watch-gabriel-jesus-karim-adeyemi-fire-barcelona-two-goal-lead-real-zaragoza/",
-          "title": "Gabriel Jesus and Karim Adeyemi fire Barcelona into early two-goal lead against Real Zaragoza",
-          "publisher": "101 Great Goals",
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74711920/kayda-zach-breakup-fighting-clips/",
+          "title": "Kayda Says She Broke Up With Zach a Week Before That Video of Their Argument Went Viral",
+          "publisher": "Cosmopolitan",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDDSv1gUJ5l1lrdmZ1g6lFmWnEWpW5sBmmy87nOjRXW0eZoP4Ih5Kk_PooEWE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQV0RDbN0zObKD8iPN9JVvaGUSx-Z-WpwDZP5qJUkr939kQYdbfTnwEmHPMNw"
         }
       ]
     },
@@ -139,6 +279,41 @@
       ]
     },
     {
+      "query": "fa cup",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T20:10:00Z",
+      "related_news_urls": [
+        "https://guiseleyafc.co.uk/lions-locked-in-stalemate-after-lancaster-leveller/",
+        "https://www.beyond.radio/news/local-sport/hawley-strikes-on-lancaster-city-debut-to-earn-point-against-guiseley/",
+        "https://demokratis.co.id/en/guiseley-lancaster-city-draw"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfswtyEVbpFPZAnlu123eSX_STmfECHMDUz-lJ6C5YzIVGtnITwpa0iucPGCE",
+      "image_credit": "Guiseley AFC",
+      "news": [
+        {
+          "url": "https://guiseleyafc.co.uk/lions-locked-in-stalemate-after-lancaster-leveller/",
+          "title": "Lions Locked In Stalemate After Lancaster Leveller",
+          "publisher": "Guiseley AFC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfswtyEVbpFPZAnlu123eSX_STmfECHMDUz-lJ6C5YzIVGtnITwpa0iucPGCE"
+        },
+        {
+          "url": "https://www.beyond.radio/news/local-sport/hawley-strikes-on-lancaster-city-debut-to-earn-point-against-guiseley/",
+          "title": "Hawley strikes on Lancaster City debut to earn point against Guiseley",
+          "publisher": "Beyond Radio",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP2c3clPpQToFzP6d-HRchcQRIgm1_219ORGYzkb6k51mmgF0GCUbemqh92zA"
+        },
+        {
+          "url": "https://demokratis.co.id/en/guiseley-lancaster-city-draw",
+          "title": "Guiseley Draw 1-1 With Lancaster City After Late Equalizer",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrSVlAe9J1Bg15KPgXz1Fl8mLPI92w73muPtPPqJXHuf2ykDVceZRyMdBTVkQ"
+        }
+      ]
+    },
+    {
       "query": "barcelona schedule",
       "approx_searches": "500+",
       "published_at": "2026-12-15T20:10:00Z",
@@ -170,181 +345,6 @@
           "publisher": "Action Network",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK2yENspSkUzQ7p433vYktzg_n_bge6R4HSCY-ceTjNmytWbS6vft5tk6YDqM"
-        }
-      ]
-    },
-    {
-      "query": "fa cup",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T20:10:00Z",
-      "related_news_urls": [
-        "https://guiseleyafc.co.uk/lions-locked-in-stalemate-after-lancaster-leveller/",
-        "https://www.beyond.radio/news/local-sport/hawley-strikes-on-lancaster-city-debut-to-earn-point-against-guiseley/",
-        "https://cwibc.co.id/en/guiseley-lancaster-city-draw"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfswtyEVbpFPZAnlu123eSX_STmfECHMDUz-lJ6C5YzIVGtnITwpa0iucPGCE",
-      "image_credit": "Guiseley AFC",
-      "news": [
-        {
-          "url": "https://guiseleyafc.co.uk/lions-locked-in-stalemate-after-lancaster-leveller/",
-          "title": "Lions Locked In Stalemate After Lancaster Leveller",
-          "publisher": "Guiseley AFC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfswtyEVbpFPZAnlu123eSX_STmfECHMDUz-lJ6C5YzIVGtnITwpa0iucPGCE"
-        },
-        {
-          "url": "https://www.beyond.radio/news/local-sport/hawley-strikes-on-lancaster-city-debut-to-earn-point-against-guiseley/",
-          "title": "Hawley strikes on Lancaster City debut to earn point against Guiseley",
-          "publisher": "Beyond Radio",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP2c3clPpQToFzP6d-HRchcQRIgm1_219ORGYzkb6k51mmgF0GCUbemqh92zA"
-        },
-        {
-          "url": "https://cwibc.co.id/en/guiseley-lancaster-city-draw",
-          "title": "Guiseley Draws 1-1 With Lancaster City After Late Equalizer",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBChCBqENzFcQh1tWAcC9O22VdUcfw2WDxBzo9XL-lc6ctDWReD9Ofcje1Ntg"
-        }
-      ]
-    },
-    {
-      "query": "knicks hornets karl-anthony towns trade",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T20:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/knicks-signed-three-players-afford-040506444.html",
-        "https://www.nytimes.com/athletic/7856554/2026/12/14/knicks-trade-rumors-towns-brunson-mcbride/",
-        "https://bleacherreport.com/articles/25545601-who-knicks-are-reluctant-trade-revealed-new-nba-rumors-amid-struggles-after-winning-title"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMF6NmxrvrzALzwNODEZwX6z8kRm5ZlBV8M694z0U_2HFv11YvfVE5YNBSxc0",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/knicks-signed-three-players-afford-040506444.html",
-          "title": "Knicks Signed Three Players to Afford Karl-Anthony Towns in 2024, Two Years Later They Won the NBA Title",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMF6NmxrvrzALzwNODEZwX6z8kRm5ZlBV8M694z0U_2HFv11YvfVE5YNBSxc0"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7856554/2026/12/14/knicks-trade-rumors-towns-brunson-mcbride/",
-          "title": "Knicks trade tiers and intel: Jalen Brunson is untouchable. Why Towns is a tougher call - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-rc19EjNq8HjQ2RwvpwO-2LU_qKNT8oAMDX6ZAl6Mle2ZSPzdI2kiDIumuaY"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25545601-who-knicks-are-reluctant-trade-revealed-new-nba-rumors-amid-struggles-after-winning-title",
-          "title": "Who Knicks 'Are Reluctant' to Trade Revealed in New NBA Rumors amid Struggles After Winning Title",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQymC2gk-RouJxuSRz1DV17YdQxLlEIbr9j5_gatNjiKSsAjCeLX7nbe4U8WtM"
-        }
-      ]
-    },
-    {
-      "query": "damian lillard",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T20:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
-        "https://bleacherreport.com/articles/25545667-damian-lillard-reportedly-assessed-potential-blood-clot-calf-blazers-star-responds",
-        "https://www.hoopsrumors.com/2026/12/damian-lillard-being-assessed-by-fitness-to-play-panel.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSisodKVKx6Qk3RXE-Jdruo_6rzk3SAo3Rw4vuw1ii4wuDQaTokh2F59ng6zyw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
-          "title": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSisodKVKx6Qk3RXE-Jdruo_6rzk3SAo3Rw4vuw1ii4wuDQaTokh2F59ng6zyw"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25545667-damian-lillard-reportedly-assessed-potential-blood-clot-calf-blazers-star-responds",
-          "title": "Damian Lillard Reportedly Assessed for Potential Blood Clot in Calf, Blazers Star Responds",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVuh0jGl7a6xR2ZGxpy8GO1LTQdhipqaZ2Oj0vaqxprSDxkyVMnjbJXQoLmqo"
-        },
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/damian-lillard-being-assessed-by-fitness-to-play-panel.html",
-          "title": "Damian Lillard Being Assessed By Fitness-To-Play Panel",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQbsSdy29-A9e4J3m3f2NDVwvCCgUVMkBr92JjFKkGlWpAHUUodS3s4dhgeZY"
-        }
-      ]
-    },
-    {
-      "query": "zamora cf vs real betis",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T20:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cre3d7g2x1v7t",
-        "https://www.espn.com/video/clip/_/id/50790849/alvaro-fidalgo-scores-goal-real-betis",
-        "https://www.espn.com/video/clip/_/id/50791457/zamora-cf-vs-real-betis-game-highlights"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cre3d7g2x1v7t",
-          "title": "Zamora vs Real Betis: Copa del Rey stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50790849/alvaro-fidalgo-scores-goal-real-betis",
-          "title": "Álvaro Fidalgo scores goal for Real Betis",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf_atpUuGI8HeZH5mXrqkLLYf4XtvbpCN_Ks78BEWYKyPqZ1QwMf5d1iyi9ns"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50791457/zamora-cf-vs-real-betis-game-highlights",
-          "title": "Zamora CF vs. Real Betis - Game Highlights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl1_W3HyD-EgNr1lACJh7moFDKhfVtIbJbQgAQeagEshPkYnmbSacXKvNwnlg"
-        }
-      ]
-    },
-    {
-      "query": "fc cartagena vs sevilla",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T20:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/team-stats/_/gameId/401938087/league/esp.copa_del_rey",
-        "https://www.espn.com/soccer/match/_/gameId/401943796/kansas-city-current-portland-thorns-fc",
-        "https://www.espn.com/soccer/team-stats/_/gameId/401938071"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0WaOv0neGJSZ5_BAealSkaih-RmonSSvk_WnaDqHjXO13w87mxp2x58BgrM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401938087/league/esp.copa_del_rey",
-          "title": "Antequera CF vs. Villarreal (Dec 15, 2026) Team Stats",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0WaOv0neGJSZ5_BAealSkaih-RmonSSvk_WnaDqHjXO13w87mxp2x58BgrM"
-        },
-        {
-          "url": "https://www.espn.com/soccer/match/_/gameId/401943796/kansas-city-current-portland-thorns-fc",
-          "title": "Portland vs. Kansas City (Feb 13, 2027) Live Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG2eKMRPxUwqpm0SW3Yw5Clo7o-GXO7tSZ_-skFeZWzui5W1JscZGuvy56ASw"
-        },
-        {
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401938071",
-          "title": "Zamora CF vs. Betis (Dec 15, 2026) Team Stats",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCvnvGJnzAyW2PQ_jgZEApak3SZShzNGrVBaqdp3HhGQWoMVaANgAz0g89lMk"
         }
       ]
     }
