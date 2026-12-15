@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T10:01:26.334553Z",
+  "checked_at": "2026-12-15T10:33:15.449119Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "browns standings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T10:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+        "https://www.nfl.com/news/nfl-week-14-sunday-aftermath-can-anyone-stop-49ers-seahawks-commanders-make-playoff-push",
+        "https://www.profootballhof.com/news/extra-points-from-nfl-week-14-games"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFr9W3hI8YU8K9wkRmAJ85rUC_GArZWfSOgSXrjnRlrTJeEj64w_Ojvla7Qps",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+          "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFr9W3hI8YU8K9wkRmAJ85rUC_GArZWfSOgSXrjnRlrTJeEj64w_Ojvla7Qps"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-week-14-sunday-aftermath-can-anyone-stop-49ers-seahawks-commanders-make-playoff-push",
+          "title": "NFL Week 14 Sunday aftermath: Can anyone stop 49ers? Seahawks, Commanders make playoff push",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuGxr2r9WcufxKto07kLprvsoFBpGxAo5L8SHKaEXLYIijsE-IOabKtGOrrco"
+        },
+        {
+          "url": "https://www.profootballhof.com/news/extra-points-from-nfl-week-14-games",
+          "title": "Extra Points from NFL Week 14 games",
+          "publisher": "Pro Football Hall of Fame",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQUVW48z3afXUEIm6PmekJiSL-4uXrQFgtEdcvohcEqyHT1CqlTn71qxggi8Y"
+        }
+      ]
+    },
+    {
+      "query": "is school cancelled today due to weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T10:00:00Z",
+      "related_news_urls": [
+        "https://www.firstalert4.com/2026/12/15/superintendents-say-snow-day-decisions-draw-more-scrutiny-than-other-decisions/",
+        "https://www.komu.com/news/midmissourinews/winter-weather-causes-closures-and-late-starts-monday/article_f0f40535-70c3-4c8d-ac80-ddd44f0ffc04.html",
+        "https://krcgtv.com/news/local/its-pretty-but-i-hate-it-mid-missourians-react-to-monday-snowfall"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgacK997obXA0RIToHt3bd4Bs-pXbHhCgh3_KwySvzhCzSStY5vieLs57mPHo",
+      "image_credit": "KMOV",
+      "news": [
+        {
+          "url": "https://www.firstalert4.com/2026/12/15/superintendents-say-snow-day-decisions-draw-more-scrutiny-than-other-decisions/",
+          "title": "Superintendents say snow day decisions draw more scrutiny than other decisions",
+          "publisher": "KMOV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgacK997obXA0RIToHt3bd4Bs-pXbHhCgh3_KwySvzhCzSStY5vieLs57mPHo"
+        },
+        {
+          "url": "https://www.komu.com/news/midmissourinews/winter-weather-causes-closures-and-late-starts-monday/article_f0f40535-70c3-4c8d-ac80-ddd44f0ffc04.html",
+          "title": "Winter weather causes closures and late starts Monday",
+          "publisher": "KOMU 8",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbIiB4axLpaIZur7p-QMoh41SURoP2NzyImnXh_CBrRVZszsRz3QCdOBjDjjA"
+        },
+        {
+          "url": "https://krcgtv.com/news/local/its-pretty-but-i-hate-it-mid-missourians-react-to-monday-snowfall",
+          "title": "'It’s pretty, but I hate it': Mid-Missourians react to Monday snowfall",
+          "publisher": "KRCG",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf9GQv5NWjsKvtv7LnOrzfxCz3a6pgiKkNx32R1kkBsNP5LOQUExA_FJS_qfQ"
+        }
+      ]
+    },
+    {
+      "query": "play store",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T10:00:00Z",
+      "related_news_urls": [
+        "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps/",
+        "https://www.phonearena.com/news/google-makes-change-to-play-store-purchase-verifications_id185526",
+        "https://www.martincid.com/technology-sv/google-play-biometric-purchase-verification-default-fingerprint/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-wQsXh-QHv4m56wBiSsqiG6GQguWtu8nWin6d1TmCp_WbtKUcdJujKRSBzOs",
+      "image_credit": "CNET",
+      "news": [
+        {
+          "url": "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps/",
+          "title": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
+          "publisher": "CNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-wQsXh-QHv4m56wBiSsqiG6GQguWtu8nWin6d1TmCp_WbtKUcdJujKRSBzOs"
+        },
+        {
+          "url": "https://www.phonearena.com/news/google-makes-change-to-play-store-purchase-verifications_id185526",
+          "title": "If you use the Play Store to buy paid apps and make in-app purchases, you need to know this",
+          "publisher": "PhoneArena",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcT2TYRZlLCs4You2bwphyQOfFsaDWmadumfjkWTUIlpfKb4HmMtYLj0OrbkY"
+        },
+        {
+          "url": "https://www.martincid.com/technology-sv/google-play-biometric-purchase-verification-default-fingerprint/",
+          "title": "Google Play will let any fingerprint on your phone approve purchases by default",
+          "publisher": "Martin Cid Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6vTNYeMjzzCQncDxhDH4kxdIR6oEWpn4G2pGqPQnCuyqAPAnKxt3ff2cu2gg"
+        }
+      ]
+    },
     {
       "query": "gta 6 online",
       "approx_searches": "100+",
@@ -46,109 +151,39 @@
       "approx_searches": "100+",
       "published_at": "2026-12-15T09:20:00Z",
       "related_news_urls": [
-        "https://www.elconfidencial.com/espana/2026-12-15/roberto-brasero-tiempo-espana-partir-semana-llover-nevar-1qrt_4484530/",
-        "https://www.xataka.com/ecologia-y-naturaleza/50-centimetros-nieve-justo-antes-navidad-algo-se-esta-moviendo-atlantico-nos-va-a-dar-lleno",
-        "https://www.lavanguardia.com/natural/20261215/11708743/frente-atlantico-dejara-lluvias-amplias-zonas-peninsula-partir-miercoles.html"
+        "https://www.lavozdegalicia.es/noticia/ourense/ourense/2026/12/14/fallece-alumno-escuela-ingeneiria-aeroespacial-ourense-avalancha-bulgaria/00031797267335891827278.htm",
+        "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
+        "https://www.laregion.es/provincia/primer-cafe-martes-15-diciembre_1_20261215-4531386.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx3ge-h-oojZ_hXH0pUhL-h_9g-j5kzGTRpbISTACyd0waH84JBocTSZSc-HU",
-      "image_credit": "El Confidencial",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSezxu59jdeN5jJ3LnQiNMSb3Y3lmOQOA7LUTZdkC0ylgJT4owS_G4hRmORd1g",
+      "image_credit": "La Voz de Galicia",
       "news": [
         {
-          "url": "https://www.elconfidencial.com/espana/2026-12-15/roberto-brasero-tiempo-espana-partir-semana-llover-nevar-1qrt_4484530/",
-          "title": "Roberto Brasero, sobre el tiempo en España a partir de esta semana: \"Veremos llegar esos frentes, veremos llover y sí veremos nevar\"",
-          "publisher": "El Confidencial",
+          "url": "https://www.lavozdegalicia.es/noticia/ourense/ourense/2026/12/14/fallece-alumno-escuela-ingeneiria-aeroespacial-ourense-avalancha-bulgaria/00031797267335891827278.htm",
+          "title": "Muere un alumno de la Escuela de Ingeniería Aeroespacial del campus de Ourense en una avalancha de nieve en Bulgaria",
+          "publisher": "La Voz de Galicia",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx3ge-h-oojZ_hXH0pUhL-h_9g-j5kzGTRpbISTACyd0waH84JBocTSZSc-HU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSezxu59jdeN5jJ3LnQiNMSb3Y3lmOQOA7LUTZdkC0ylgJT4owS_G4hRmORd1g"
         },
         {
-          "url": "https://www.xataka.com/ecologia-y-naturaleza/50-centimetros-nieve-justo-antes-navidad-algo-se-esta-moviendo-atlantico-nos-va-a-dar-lleno",
-          "title": "50 centímetros de nieve justo antes de Navidad: algo se está moviendo en el Atlántico y nos va a dar de lleno",
-          "publisher": "Xataka",
+          "url": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html",
+          "title": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
+          "publisher": "El Mundo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWCRsOySXMKysPDljHxznFVl2b5XHCP1p8hdyD-uKTjTBYVW9RJLXyw_M6XEM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpVS8atv7E8u5S1An6k5f8gTSdWr4aQJiYn2C1L8njNdfxKLG-qPIurZfIDOw"
         },
         {
-          "url": "https://www.lavanguardia.com/natural/20261215/11708743/frente-atlantico-dejara-lluvias-amplias-zonas-peninsula-partir-miercoles.html",
-          "title": "Un frente atlántico dejará lluvias en amplias zonas de la Península a partir del miércoles",
-          "publisher": "La Vanguardia",
+          "url": "https://www.laregion.es/provincia/primer-cafe-martes-15-diciembre_1_20261215-4531386.html",
+          "title": "El primer café | Martes, 15 de diciembre",
+          "publisher": "La Región",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMd-DqdQUz9Ebez-dgvPJOyw7mLAHAqsfulughXVQpPJfnt57wNj4h12zuF_M"
-        }
-      ]
-    },
-    {
-      "query": "5",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T09:20:00Z",
-      "related_news_urls": [
-        "https://www.actionnews5.com/2026/12/14/drier-weather-monday-night-comes-with-much-colder-temperatures/",
-        "https://www.newsbreak.com/fox-13-memphis-whbq-523010/5068026404881-rainy-chilly-monday-ahead-as-memphis-approaches-potentially-record-late-first-freeze",
-        "https://desotocountynews.com/desoto-county-news/desoto-county-hard-freeze-midweek/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJOcdTJ0qvvAUr5NJ4DvfajmTX5RhHKMUOVeYFw-PwcLqW5_z97X-Z8D9BsDk",
-      "image_credit": "Action News 5",
-      "news": [
-        {
-          "url": "https://www.actionnews5.com/2026/12/14/drier-weather-monday-night-comes-with-much-colder-temperatures/",
-          "title": "Drier weather Monday night comes with much colder temperatures",
-          "publisher": "Action News 5",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJOcdTJ0qvvAUr5NJ4DvfajmTX5RhHKMUOVeYFw-PwcLqW5_z97X-Z8D9BsDk"
-        },
-        {
-          "url": "https://www.newsbreak.com/fox-13-memphis-whbq-523010/5068026404881-rainy-chilly-monday-ahead-as-memphis-approaches-potentially-record-late-first-freeze",
-          "title": "Rainy, chilly Monday ahead as Memphis approaches potentially record-late first freeze",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF9RyQNSApJudMfh521EHdJWRpsuj0YqTq0oDZ0o-lbbM2fZwEow37xD-uIyk"
-        },
-        {
-          "url": "https://desotocountynews.com/desoto-county-news/desoto-county-hard-freeze-midweek/",
-          "title": "DeSoto County Hard Freeze Likely Midweek After Cold Front",
-          "publisher": "DeSoto County News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfYKPMdAR7biiL2kWkl2qMKfZbL17jc-5l3UVVEQTzB2HiTe4rdm-kSmk1gWc"
-        }
-      ]
-    },
-    {
-      "query": "polina iatcenko",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T09:10:00Z",
-      "related_news_urls": [
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/2575af4e-1f5f-4630-ad73-a6f0da183e69/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/36408a5f-5cbd-452c-bc6d-b22fb2b4c51e/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/627971d4-0bbd-4031-a7be-ce3573b4160a/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQqKGSVDvwCvu_H3wPKBZJqlmINbEfZGYeMtQU3mQRcxfLTwkBWFHrf5VrX1I",
-      "image_credit": "Robinhood",
-      "news": [
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/2575af4e-1f5f-4630-ad73-a6f0da183e69/",
-          "title": "December 15, 2026: Yaroslav Demin vs James Kent Trotter Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQqKGSVDvwCvu_H3wPKBZJqlmINbEfZGYeMtQU3mQRcxfLTwkBWFHrf5VrX1I"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/36408a5f-5cbd-452c-bc6d-b22fb2b4c51e/",
-          "title": "December 14, 2026: Nicolas Zanellato vs Gonzalo Villanueva Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyHiOSgrWHn1Sl4V776fRBE_tpzWcRkG6EQuKrI0BStSurhrmKO4YqbbMOaWU"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/627971d4-0bbd-4031-a7be-ce3573b4160a/",
-          "title": "December 13, 2026: Kunanan Pantaratorn vs Jesse Delaney Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ5PMpOToWTafR4dIX26ISIbcmLabqkrGMYu8bEpnN_TSTihmwS1Yb6Qws3hg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1W6ztQvAjOK_U7ODpt_sZ-N4Rjf1STO8LEqo52IPw7aVfOfP7CdMtSctibUw"
         }
       ]
     },
     {
       "query": "closings and delays",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-15T09:10:00Z",
       "related_news_urls": [
         "https://www.kob.com/news/top-news/santa-fe-slowly-loosens-up-after-surprise-winter-storm-dumps-10-inches-of-snow/",
@@ -182,13 +217,48 @@
       ]
     },
     {
+      "query": "polina iatcenko",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T09:10:00Z",
+      "related_news_urls": [
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/46d4378a-ef06-4fb1-b746-9f0208084c55/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/36408a5f-5cbd-452c-bc6d-b22fb2b4c51e/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/822e5fb3-4b60-49cb-ae0c-1a84bdea82bd/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4-pCWgVeQRojZHbhzfBWYnDHmY3qXUBq27qKzND4Fo50Ka9RSajWqChpfQ1g",
+      "image_credit": "Robinhood",
+      "news": [
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/46d4378a-ef06-4fb1-b746-9f0208084c55/",
+          "title": "December 15, 2026: Fitriadi M Rifqi vs Robert Strombachs Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4-pCWgVeQRojZHbhzfBWYnDHmY3qXUBq27qKzND4Fo50Ka9RSajWqChpfQ1g"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/36408a5f-5cbd-452c-bc6d-b22fb2b4c51e/",
+          "title": "December 14, 2026: Nicolas Zanellato vs Gonzalo Villanueva Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyHiOSgrWHn1Sl4V776fRBE_tpzWcRkG6EQuKrI0BStSurhrmKO4YqbbMOaWU"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/822e5fb3-4b60-49cb-ae0c-1a84bdea82bd/",
+          "title": "December 14, 2026: Nicolas Kicker vs Victor Hugo Remondy Pagotto Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-yzz2IdCIxYA4RsROnh07Y4B6JL1hzSep98gwl0spXaZN2oWD6Ew1-jnB9rQ"
+        }
+      ]
+    },
+    {
       "query": "palworld side by side",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-15T09:00:00Z",
       "related_news_urls": [
         "https://www.mmorpg.com/news/recruit-tower-bosses-in-palworld-11-coming-tomorrow-along-with-epic-games-store-launch-2000139494",
         "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
-        "https://www.pocketpair.jp/en/game-news/play-palworld-for-free-on-steam-this-weekend/"
+        "https://cwibc.co.id/en/palworld-astralym-egg-quest"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAze-QKsicE0nsUxrYcehhiQtewGj_aV4huSR70btnF2UeOqaaYlkye60Ezyk",
       "image_credit": "MMORPG.com",
@@ -208,151 +278,81 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbJtpaWdPhbndh5x4iJaeT3IE3vz-6lsMypunUo1IcoWPmtuVVnH-0RZySVys"
         },
         {
-          "url": "https://www.pocketpair.jp/en/game-news/play-palworld-for-free-on-steam-this-weekend/",
-          "title": "Play Palworld for Free on Steam This Weekend!",
-          "publisher": "株式会社ポケットペア",
+          "url": "https://cwibc.co.id/en/palworld-astralym-egg-quest",
+          "title": "Palworld 1.1 Adds Astralym Egg Through New Quest",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFwtWFNZuzGL_25drwYovdJElrS_t_GvluBNKYK3tyKQKsMg7H4beM5m5B3Zk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHnjx_zSmYi8dgNSB_bgrtJJjiqw_SfPeByZMQfc156SuoXtKLQRPWQyxNMA8"
         }
       ]
     },
     {
-      "query": "nicola coughlan",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T08:10:00Z",
+      "query": "school delays",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T08:50:00Z",
       "related_news_urls": [
-        "https://people.com/nicola-coughlan-addresses-13-year-age-gap-boyfriend-jake-dunn-12380724",
-        "https://www.imdb.com/news/ni66154454/?ref_=nwc_art_perm",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/bridgerton-star-nicola-coughlan-makes-183857280.html"
+        "https://www.koat.com/article/new-mexico-school-closings-delays-december-2026/74689665",
+        "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
+        "https://www.kfvs12.com/2026/12/15/mt-vernon-township-high-school-plans-e-learning-day-tues-after-cyber-incident/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNyPUmub3jH2Oxo0rVuYkZw012fe5OJHnTTv1_o9JOiiXZFLSePNt4QCjGqe4",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuE2DGTh4NetUHGvIUmnSdf3Axcq0w4qEUHIEiLaLny7FTZaezQcCNCTmsBb8",
+      "image_credit": "KOAT",
       "news": [
         {
-          "url": "https://people.com/nicola-coughlan-addresses-13-year-age-gap-boyfriend-jake-dunn-12380724",
-          "title": "Nicola Coughlan Defends Her 13-Year Age Gap Relationship with Boyfriend Jake Dunn: ‘I Wouldn’t Change Anything’",
-          "publisher": "People.com",
+          "url": "https://www.koat.com/article/new-mexico-school-closings-delays-december-2026/74689665",
+          "title": "New Mexico school delays and closings",
+          "publisher": "KOAT",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNyPUmub3jH2Oxo0rVuYkZw012fe5OJHnTTv1_o9JOiiXZFLSePNt4QCjGqe4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuE2DGTh4NetUHGvIUmnSdf3Axcq0w4qEUHIEiLaLny7FTZaezQcCNCTmsBb8"
         },
         {
-          "url": "https://www.imdb.com/news/ni66154454/?ref_=nwc_art_perm",
-          "title": "Nicola Coughlan Shares Rare Update About Relationship With Jake Dunn",
-          "publisher": "IMDb",
+          "url": "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
+          "title": "Metro Detroit school closings: Check the list for Tuesday, Dec. 15, 2026",
+          "publisher": "ClickOnDetroit | WDIV Local 4",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROQZmhhhf5VShor3TncVbWiDk7cU94hqShlZpu-C19ow_29FepbETJzyYTP8Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQA6nUfoFvHk5_iwCVVrORojGEpQoaReoKhaKl9edQIoRTdjPaBxP7IDn3tr0g"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/bridgerton-star-nicola-coughlan-makes-183857280.html",
-          "title": "‘Bridgerton’ star Nicola Coughlan makes rare comment on age-gap romance with boyfriend 13 years her junior",
-          "publisher": "Yahoo",
+          "url": "https://www.kfvs12.com/2026/12/15/mt-vernon-township-high-school-plans-e-learning-day-tues-after-cyber-incident/",
+          "title": "Mt. Vernon Township High School plans E-learning day on Tues. after ‘cyber incident’",
+          "publisher": "KFVS12",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqY_Cizmh3udCAu2V0kv2B4xZqXXCBHboAqDGHAsJQ9QUw7l4YCLqSnzrmoz4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmkNMeb6yqbcKGZsqYgVxnolNM6FcQd9YzO0TGm2G6SLgYTvCBxpQl1XBd3Jc"
         }
       ]
     },
     {
-      "query": "azure",
+      "query": "wthr",
       "approx_searches": "200+",
-      "published_at": "2026-12-15T08:00:00Z",
+      "published_at": "2026-12-15T08:30:00Z",
       "related_news_urls": [
-        "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-        "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-        "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html"
+        "https://fox59.com/news/indiana-board-of-pharmacy-suspends-license-of-company-that-reportedly-supplied-drugs-used-to-execute-vanderburgh-county-man/",
+        "https://www.wthr.com/article/news/local/indiana-suspends-license-pharmacy-tied-to-state-execution-drug-purchases/531-26563cee-0992-4c44-aa85-b30b34b01631",
+        "https://www.ibj.com/articles/indianapolis-pharmacy-linked-to-execution-drugs-ordered-to-suspend-operations?utm_source=ibj&utm_medium=home-headlines"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd4pstpYKRZp_MFqtpnY_Hb0lsiguMxpf3m8xtjbFBkevQ1mUxiu-u336wttc",
-      "image_credit": "Ars Technica",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7QcMOJ1BilyAsFIOuxuJPcppa_QW4wmdB_7-U-k_IWNqw1vRhGbzUh1-whPU",
+      "image_credit": "Fox 59",
       "news": [
         {
-          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-          "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-          "publisher": "Ars Technica",
+          "url": "https://fox59.com/news/indiana-board-of-pharmacy-suspends-license-of-company-that-reportedly-supplied-drugs-used-to-execute-vanderburgh-county-man/",
+          "title": "Indiana Board of Pharmacy suspends license of company that reportedly supplied drugs used to execute Vanderburgh County man",
+          "publisher": "Fox 59",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd4pstpYKRZp_MFqtpnY_Hb0lsiguMxpf3m8xtjbFBkevQ1mUxiu-u336wttc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7QcMOJ1BilyAsFIOuxuJPcppa_QW4wmdB_7-U-k_IWNqw1vRhGbzUh1-whPU"
         },
         {
-          "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-          "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-          "publisher": "The Guardian",
+          "url": "https://www.wthr.com/article/news/local/indiana-suspends-license-pharmacy-tied-to-state-execution-drug-purchases/531-26563cee-0992-4c44-aa85-b30b34b01631",
+          "title": "Indiana suspends license of pharmacy tied to state's execution drug purchases",
+          "publisher": "WTHR",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQrCKfo1JURt3H8bIqAXFJOEtOZEXTfpstWtcrxzKxvX85235H47wKn-upitw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGhSwG8Kh3q5lzmtjFDhS1Gfkpv23CWywtYbLK-3g0XB2QSexBZnAlWoqErA8"
         },
         {
-          "url": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html",
-          "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.ibj.com/articles/indianapolis-pharmacy-linked-to-execution-drugs-ordered-to-suspend-operations?utm_source=ibj&utm_medium=home-headlines",
+          "title": "Indianapolis pharmacy linked to execution drugs ordered to suspend operations",
+          "publisher": "Indianapolis Business Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLfVX5jUGmX5tN2dblV9Ha8b60tpICJ8GNtdMofRB0H9FajOV04RRE2VmAwvI"
-        }
-      ]
-    },
-    {
-      "query": "ps5 pro",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T08:00:00Z",
-      "related_news_urls": [
-        "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-        "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-14",
-        "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ6Q-InNXoDBp02pWAKPh4YiDv_JvU7BWJ1E7oIzSWNuk8wFR1o0WmmtE0HCg",
-      "image_credit": "The Verge",
-      "news": [
-        {
-          "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-          "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ6Q-InNXoDBp02pWAKPh4YiDv_JvU7BWJ1E7oIzSWNuk8wFR1o0WmmtE0HCg"
-        },
-        {
-          "url": "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-14",
-          "title": "PS5 and PS5 Pro stock updates live — latest news and info on the final restocks before Christmas",
-          "publisher": "TechRadar",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUY8r_UvdZJWMaJItcni3qoYAjeHGeVBuo5ACrk74mXWEPUFmgM3TbxsBdgD4"
-        },
-        {
-          "url": "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out",
-          "title": "​How to save Christmas when all the games consoles are sold out",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKosPLx82VOpTm6-91NcmNTTEQHc9SlIyTYCdMut4PMq-1zMPqNipSOc-Hsg"
-        }
-      ]
-    },
-    {
-      "query": "iman vellani",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T08:00:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66148851/?ref_=hm_tpnw_tp_2",
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-big-casting-spoiler-181637895.html",
-        "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWZuFX7CkS-nfuJBj1MMJ4QHlQhdqEKsUateEIn-kEJQOPDPLAOoCCn2xXhc",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66148851/?ref_=hm_tpnw_tp_2",
-          "title": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWZuFX7CkS-nfuJBj1MMJ4QHlQhdqEKsUateEIn-kEJQOPDPLAOoCCn2xXhc"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-big-casting-spoiler-181637895.html",
-          "title": "Avengers: Doomsday’s Big Casting Spoiler Was Ruined by Andy Serkis Nearly a Year Ago",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4r_AgiNy3_y0PBw03BOKuKRmWYlKWx6wis6DVjD7MAINeD47YGOP77SZaMKY"
-        },
-        {
-          "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/",
-          "title": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTELzKF6PXgP6MfbJNAnOgvMSUeHctR5l1u4Wo5XFH4SVMtj6iV2HvIFe1Jg-k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwHFyn8SZzI4Z79mOXWpOXbjpyV_4Fpa7oUu1E10a0RgerrZ93hXTefB9P-5k"
         }
       ]
     }
