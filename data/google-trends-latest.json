@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T07:35:12.685806Z",
+  "checked_at": "2026-12-15T08:01:23.750802Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "what is the mystery virus going around",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T07:30:00Z",
+      "related_news_urls": [
+        "https://time.com/article/2026/12/14/mystery-virus-going-around/",
+        "https://www.axios.com/2026/12/12/mystery-cold-cough-sick-covid-flu",
+        "https://www.emjreviews.com/microbiology-infectious-diseases/news/what-you-need-to-know-about-the-2026-mystery-illness/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU8Yg-zYYMDF5V4BKONmJxGcYB4KqBosMJlzyLBcPRVluA0MY2FYvi2AJsOwQ",
+      "image_credit": "Time Magazine",
+      "news": [
+        {
+          "url": "https://time.com/article/2026/12/14/mystery-virus-going-around/",
+          "title": "What Is the 'Mystery Virus' That's Going Around?",
+          "publisher": "Time Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU8Yg-zYYMDF5V4BKONmJxGcYB4KqBosMJlzyLBcPRVluA0MY2FYvi2AJsOwQ"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/12/mystery-cold-cough-sick-covid-flu",
+          "title": "What's really behind the \"mystery cold\" making everyone sick",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-dpMxmsc7dgvkqF6fwV88octUwF6bqWC98jDtWRWqyXFe10g-9eo-xTVUuU4"
+        },
+        {
+          "url": "https://www.emjreviews.com/microbiology-infectious-diseases/news/what-you-need-to-know-about-the-2026-mystery-illness/",
+          "title": "What You Need to Know About the 2026 Mystery Illness",
+          "publisher": "EMJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPI8u9PSD2R_AGA29R3CzKl4h-LNJpiseTyCmkcVN_RE6fQL5wwqYQvy72wRk"
+        }
+      ]
+    },
     {
       "query": "xqc",
       "approx_searches": "100+",
@@ -43,12 +78,12 @@
     },
     {
       "query": "fitness",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-15T07:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html",
-        "https://newshub.medianet.com.au/2026/12/your-muscles-dont-know-its-january-five-expert-tips-for-a-stronger-2027/186862/",
-        "https://www.womenshealthmag.com/uk/fitness/strength-training/a74697365/jenni-falconer-strength-training-lower-body/"
+        "https://www.newswire.com/newsroom/en/computers-technology-and-internet/which-healthy-aging-trends-of-2026-will-stick-split-or-quit-in-2027-1553109",
+        "https://runlovers.it/en/2026/gen-z-strength-training-long-term-strava/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdNhZC0TNYdNaBpu6JA74emho9tGFdQ-C0vYdiAMlhsWpHD0uil1UNHA_yU6I",
       "image_credit": "The New York Times",
@@ -61,53 +96,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdNhZC0TNYdNaBpu6JA74emho9tGFdQ-C0vYdiAMlhsWpHD0uil1UNHA_yU6I"
         },
         {
-          "url": "https://newshub.medianet.com.au/2026/12/your-muscles-dont-know-its-january-five-expert-tips-for-a-stronger-2027/186862/",
-          "title": "Your muscles don’t know it’s January: Five expert tips for a stronger 2027",
-          "publisher": "Medianet News Hub",
+          "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/which-healthy-aging-trends-of-2026-will-stick-split-or-quit-in-2027-1553109",
+          "title": "Which Healthy Aging Trends of 2026 Will Stick, Split or Quit in 2027?",
+          "publisher": "Newswire",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIGxFIaFk3dJ0zFeLK74ecaOujjGJbzXYqJXpSs5vSLcOdNXgCUvoMcLjYBBM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbUaTJOUJKyAhRhPDIxXTra3YP8a245zzz7P0AFH0wmKVU9YGVQK1YwB63xDY"
         },
         {
-          "url": "https://www.womenshealthmag.com/uk/fitness/strength-training/a74697365/jenni-falconer-strength-training-lower-body/",
-          "title": "Jenni Falconer, 50, says strong legs are key to longevity – 3 'essential' lower-body exercises she relies on",
-          "publisher": "Women's Health",
+          "url": "https://runlovers.it/en/2026/gen-z-strength-training-long-term-strava/",
+          "title": "Twenty-Somethings Are Already Training for the Body They’ll Have at Eighty",
+          "publisher": "Runlovers",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmj2VeSLsSHdNXX9uvu-zVN74PCEGPw73vCQHMf603U7ie4m-Hi2frilF0jww"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd_M0zU4ojyMDbA8SECBkdSS9G2UYbQIS1zUC4Fb2I9dus4kF-CypsaoCzVJ8"
         }
       ]
     },
     {
-      "query": "jfk",
-      "approx_searches": "200+",
+      "query": "restaurant",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T07:10:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
-        "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
-        "https://www.jpost.com/israel-news/article-918235"
+        "https://www.bostonglobe.com/2026/12/14/lifestyle/michelin-guide-boston-2026-live-updates/",
+        "https://ny.eater.com/news/415507/nyc-michelin-starred-restaurants-2026",
+        "https://www.nytimes.com/2026/12/14/dining/michelin-star-awards-new-york-chicago-washington-dc.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRbFYxOUre5uxVaeLzreXes9Mfb42E_Z6TeyOtcZ3Fhr_1i45BO84Rs-mRhf8",
+      "image_credit": "The Boston Globe",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
-          "title": "Two planes collide on JFK airport tarmac, officials say",
-          "publisher": "CNN",
+          "url": "https://www.bostonglobe.com/2026/12/14/lifestyle/michelin-guide-boston-2026-live-updates/",
+          "title": "Boston stays a one-star city with no new Michelin-starred restaurants added. Here’s how the night unfolded.",
+          "publisher": "The Boston Globe",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRbFYxOUre5uxVaeLzreXes9Mfb42E_Z6TeyOtcZ3Fhr_1i45BO84Rs-mRhf8"
         },
         {
-          "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
-          "title": "At Least 2 Injured in Plane Collision at J.F.K.",
+          "url": "https://ny.eater.com/news/415507/nyc-michelin-starred-restaurants-2026",
+          "title": "These Are the 2026 New York City Michelin-Starred Restaurants",
+          "publisher": "Eater New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXJnH3sTSsDWhXFH8UrTPc844dWbCewYUpNfZk-r86gD_x0q6cUEy-5NEM4Kg"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/14/dining/michelin-star-awards-new-york-chicago-washington-dc.html",
+          "title": "Michelin Awards New Stars for New York, Chicago and Washington",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbGKJMSiLbD2wIwZDn7djcHes5EUUJH_9m8Ofs570upNe2VFHYW7R11rPD_sc"
-        },
-        {
-          "url": "https://www.jpost.com/israel-news/article-918235",
-          "title": "El Al flight collides with another aircraft while pushing back from its gate in New York",
-          "publisher": "The Jerusalem Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpHBXEY2utjszpfpB7cL7diV6Qya5EBe_X7dZrXfvw1nULB3peKQBdysyni5M"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPdEIVChcXf0XTyXRsXbsmUudPar08wsxSHqSZgziEDsGzEQ-CVKG5PgckEzk"
         }
       ]
     },
@@ -143,6 +178,41 @@
           "publisher": "Clipperholics",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThqKWqGLFGnXm9BmFCKBpTyoYGAlCppomEkn91ZAC0BqhB7XSm4vyZ3vDGsUk"
+        }
+      ]
+    },
+    {
+      "query": "jfk airport",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T06:50:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
+        "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
+        "https://www.reuters.com/world/us/two-aircraft-collide-taxiway-new-yorks-jfk-airport-cnn-reports-2026-12-15/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
+          "title": "Two planes collide on JFK airport tarmac, officials say",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
+          "title": "At Least 2 Injured in Plane Collision at J.F.K.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbGKJMSiLbD2wIwZDn7djcHes5EUUJH_9m8Ofs570upNe2VFHYW7R11rPD_sc"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/two-aircraft-collide-taxiway-new-yorks-jfk-airport-cnn-reports-2026-12-15/",
+          "title": "Two aircraft collide on taxiway at New York's JFK airport, CNN reports",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdjgc_Rqq2aA3-LB0nTSpK5IAMFJObtqNMdp3CdrdW-JcWr6LbyQwmyHh_eFM"
         }
       ]
     },
@@ -218,7 +288,7 @@
     },
     {
       "query": "zendaya tom holland costume battle",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-15T06:30:00Z",
       "related_news_urls": [
         "https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872/",
@@ -252,107 +322,37 @@
       ]
     },
     {
-      "query": "peter thiel",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T06:30:00Z",
-      "related_news_urls": [
-        "https://www.fool.com/investing/2026/12/13/billionaire-peter-thiel-buys-index-fund-crush-sp-500/",
-        "https://hedgeweek.com/news/peter-thiels-hedge-fund-makes-semiconductor-etf-its-largest-holding",
-        "https://www.nasdaq.com/articles/palantir-billionaire-peter-thiel-just-bought-ishares-semiconductor-etf-soxx-it-buy-2027"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiUl4TadyNrLkp-9JP_0luBaDMpLx9lkpcPTboQmv2qODnp6ZCdbxgMM1Cu3M",
-      "image_credit": "The Motley Fool",
-      "news": [
-        {
-          "url": "https://www.fool.com/investing/2026/12/13/billionaire-peter-thiel-buys-index-fund-crush-sp-500/",
-          "title": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiUl4TadyNrLkp-9JP_0luBaDMpLx9lkpcPTboQmv2qODnp6ZCdbxgMM1Cu3M"
-        },
-        {
-          "url": "https://hedgeweek.com/news/peter-thiels-hedge-fund-makes-semiconductor-etf-its-largest-holding",
-          "title": "Peter Thiel's hedge fund makes semiconductor ETF its largest holding",
-          "publisher": "Hedgeweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpJ0_gqtBlbu38TJqYf30SeBv_Ah-IYvZs-JKvrfLIZ1Tpy0GkQ7Zh_jpbDiU"
-        },
-        {
-          "url": "https://www.nasdaq.com/articles/palantir-billionaire-peter-thiel-just-bought-ishares-semiconductor-etf-soxx-it-buy-2027",
-          "title": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
-          "publisher": "Nasdaq",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjE67x5TSC4rj_xYAc7SY4pgKASbDQ26d6pgANslRqcysl0vTttch1msabZQ"
-        }
-      ]
-    },
-    {
-      "query": "silver palace redeem code",
-      "approx_searches": "200+",
+      "query": "rotten tomatoes",
+      "approx_searches": "1000+",
       "published_at": "2026-12-15T06:10:00Z",
       "related_news_urls": [
-        "https://insider-gaming.com/all-silver-palace-codes-how-to-redeem-them-december-2026/",
-        "https://www.gamespress.com/Silver-Palace-Officially-Launches-Today",
-        "https://steamdeckhq.com/news/silver-palace-is-a-detective-gacha-steam-deck/"
+        "https://editorial.rottentomatoes.com/article/who-is-doctor-doom-and-why-does-he-matter-so-much/",
+        "https://nerdist.com/article/will-avengers-doomsday-make-us-cheer-for-villain-doctor-doom/",
+        "https://screenrant.com/doctor-dooms-powers-real-face-and-official-marvel-origin-explained/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQanBhFHXk7NLZ3bI7dlar67LPA0DbpBpyMLxXJHGEb5AblIEFiI1JE8V7WbrM",
-      "image_credit": "Insider Gaming",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlL7ARZ6WeeGK7qRlhIaXCJH2RnpdaCpSJNnUUbmnqtkOimsBWUrjmCOOqQwM",
+      "image_credit": "Rotten Tomatoes",
       "news": [
         {
-          "url": "https://insider-gaming.com/all-silver-palace-codes-how-to-redeem-them-december-2026/",
-          "title": "All Silver Palace Codes & How To Redeem Them (December 2026)",
-          "publisher": "Insider Gaming",
+          "url": "https://editorial.rottentomatoes.com/article/who-is-doctor-doom-and-why-does-he-matter-so-much/",
+          "title": "Who Is Doctor Doom And Why Does He Matter So Much?",
+          "publisher": "Rotten Tomatoes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQanBhFHXk7NLZ3bI7dlar67LPA0DbpBpyMLxXJHGEb5AblIEFiI1JE8V7WbrM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlL7ARZ6WeeGK7qRlhIaXCJH2RnpdaCpSJNnUUbmnqtkOimsBWUrjmCOOqQwM"
         },
         {
-          "url": "https://www.gamespress.com/Silver-Palace-Officially-Launches-Today",
-          "title": "Silver Palace Officially Launches Today!",
-          "publisher": "Games Press",
+          "url": "https://nerdist.com/article/will-avengers-doomsday-make-us-cheer-for-villain-doctor-doom/",
+          "title": "Will AVENGERS: DOOMSDAY Make Us Cheer for Doctor Doom?",
+          "publisher": "Nerdist",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfLNyTcY2vkg1z2jr69hiPDsuLJzxxefkoWpV8R5RNlcENp-F5MyNUGnC3fyE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTINwAsUe1YiICt71-X-I-R6DWW4HgD8H0fCYz4sR3E4KrpgpCP3IWKls1UKcQ"
         },
         {
-          "url": "https://steamdeckhq.com/news/silver-palace-is-a-detective-gacha-steam-deck/",
-          "title": "Silver Palace is An Interesting Detective Gacha Game That is Playable on the Steam Deck",
-          "publisher": "Steam Deck HQ",
+          "url": "https://screenrant.com/doctor-dooms-powers-real-face-and-official-marvel-origin-explained/",
+          "title": "Doctor Doom’s Powers, Real Face and Official Marvel Origin Explained",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzcATVI6Q2hI6rXVDkbUL673JSMCmch3CgFk7H8L1GTCGb_dFOiMqio9NkW-c"
-        }
-      ]
-    },
-    {
-      "query": "lil tjay",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T06:00:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/11/us/video/cnn-sitroom-pamela-brown-xavier-mcelrath-bey-sentencing-youth-brooklyn-chef-jacky-liang-conviction-arrest",
-        "https://www.foxnews.com/video/6409507726112",
-        "https://nypost.com/2026/12/09/us-news/hasan-piker-says-jacky-liangs-accused-killer-should-be-given-therapy-not-jail-reintegrated-into-normal-society/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0SlzD1Hl0M0Qvymk_yUKx63fqC3-nQY-zRPbeLJcnafUK0kAjCf-otV22kHk",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/11/us/video/cnn-sitroom-pamela-brown-xavier-mcelrath-bey-sentencing-youth-brooklyn-chef-jacky-liang-conviction-arrest",
-          "title": "Youth advocate who was formerly incarcerated shares his thoughts on the youngest NYC subway suspect",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0SlzD1Hl0M0Qvymk_yUKx63fqC3-nQY-zRPbeLJcnafUK0kAjCf-otV22kHk"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409507726112",
-          "title": "Hasan Piker calls for therapy for teen subway murder suspect",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSX5x3AR-HqdH6jGVp7V1Uive_-jlaIZWRFS3Dowk8VLQNgd7AoedyaoXYJGn0"
-        },
-        {
-          "url": "https://nypost.com/2026/12/09/us-news/hasan-piker-says-jacky-liangs-accused-killer-should-be-given-therapy-not-jail-reintegrated-into-normal-society/",
-          "title": "Hasan Piker says Jacky Liang’s accused killer should be given therapy not jail: ‘Reintegrated into normal society’",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfgJ8Hh2nYthvm337sWCB5hhuSq_AaOk5yXMX0D33OsoPF2kOWQF-0t3kKaok"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvY_-f-sqUbXAfMoqpUWszReVjMSWk_lQW5kbPffnqY6OA5LhKtdrxe2ommFk"
         }
       ]
     }
