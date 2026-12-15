@@ -3,87 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T04:01:42.036781Z",
+  "checked_at": "2026-12-15T04:37:16.635624Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "darnell washington",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T03:40:00Z",
+      "query": "utah jazz",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T04:20:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/videos/peyton-describes-calling-a-snap-manningcast",
-        "https://www.nfl.com/videos/the-bills-outlast-the-packers-in-a-thriller-the-nfl-report",
-        "https://www.wgrz.com/article/life/people/bills-mafia/bills-mafia-watches-bills-packers-game-sunday-buffalo-bars-fill-up/71-1f9fe773-88a5-4293-bf87-6b22ce955b80"
+        "https://www.slcdunk.com/utah-jazz-game-coverage/71126/great-news-on-the-utah-jazz-injury-report",
+        "https://www.hoopsrumors.com/2026/12/jaren-jackson-jr-returns-for-jazz.html",
+        "https://sports.yahoo.com/nba/articles/jusuf-nurkic-says-jazz-may-203001973.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXqWcB23tSDIRJjoLKSOTYOFM-xIyCkXT6rpiCOYzVX4bmaFFC9aGGnrjXB7g",
-      "image_credit": "NFL.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPUV7G_Yfbq_r1a8TtDagAvPvBK6OCUhSpkUnkIMS-Y3li7lw5yaOQap7KR3E",
+      "image_credit": "SLC Dunk",
       "news": [
         {
-          "url": "https://www.nfl.com/videos/peyton-describes-calling-a-snap-manningcast",
-          "title": "Peyton Manning describes calling a snap | 'ManningCast'",
-          "publisher": "NFL.com",
+          "url": "https://www.slcdunk.com/utah-jazz-game-coverage/71126/great-news-on-the-utah-jazz-injury-report",
+          "title": "Great news on the Utah Jazz injury report",
+          "publisher": "SLC Dunk",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXqWcB23tSDIRJjoLKSOTYOFM-xIyCkXT6rpiCOYzVX4bmaFFC9aGGnrjXB7g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPUV7G_Yfbq_r1a8TtDagAvPvBK6OCUhSpkUnkIMS-Y3li7lw5yaOQap7KR3E"
         },
         {
-          "url": "https://www.nfl.com/videos/the-bills-outlast-the-packers-in-a-thriller-the-nfl-report",
-          "title": "The Buffalo Bills outlast the Green Bay Packers in a thriller | 'The NFL Report'",
-          "publisher": "NFL.com",
+          "url": "https://www.hoopsrumors.com/2026/12/jaren-jackson-jr-returns-for-jazz.html",
+          "title": "Jaren Jackson Jr. Returns For Jazz",
+          "publisher": "Hoops Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrAZiZw7ZmbZBq_JukYY5-XkRi1X8wbouXlGOCCnhJFK5Av8qr89EYCK_zre0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE0m9tx4JYwKzqQ_tDd1ur_i35Vmwoqs0jt4A49PImQfyPznOZUqxTkO-5K_E"
         },
         {
-          "url": "https://www.wgrz.com/article/life/people/bills-mafia/bills-mafia-watches-bills-packers-game-sunday-buffalo-bars-fill-up/71-1f9fe773-88a5-4293-bf87-6b22ce955b80",
-          "title": "Buffalo bars fill up as Bills Mafia watches the Bills-Packers game Sunday",
-          "publisher": "WGRZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2yxZexRM655c6h0lEzBtTjvos9kxU-QgPeyYhBeV4sjs92qgNQ482Mih_W4U"
-        }
-      ]
-    },
-    {
-      "query": "luka doncic",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T03:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
-        "https://www.latimes.com/sports/lakers/story/2026-12-14/lakers-luka-doncic-injury-new-orleans-pelicans",
-        "https://sports.yahoo.com/nba/articles/lakers-being-cautious-luka-doncic-022402841.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
-          "title": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s"
-        },
-        {
-          "url": "https://www.latimes.com/sports/lakers/story/2026-12-14/lakers-luka-doncic-injury-new-orleans-pelicans",
-          "title": "Lakers hopeful Luka Doncic can return from injury against Timberwolves",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAGkgo0imt59DDIqcho_78h2pgDSezh3rDWJJl7Bk73bMSEAcUZm1SMkcaERQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/lakers-being-cautious-luka-doncic-022402841.html",
-          "title": "Lakers being ‘cautious’ with Luka Doncic, hope he returns on upcoming trip",
+          "url": "https://sports.yahoo.com/nba/articles/jusuf-nurkic-says-jazz-may-203001973.html",
+          "title": "Jusuf Nurkic Says Jazz May Face Challenges Upon Jaren Jackson Jr.'s Return",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrCMCwRNQHY5yeNb1YkgWTSThz9veKHxgEKWgrrJvF6zuTWFkN4KPBzSTd35w"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7qx4PaMxM4dxWuB5N4dHF6qVpTgivVkt1ipFq3BViBVTVwnorRLFDav7Cp9s"
         }
       ]
     },
     {
-      "query": "lakers schedule",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T03:30:00Z",
+      "query": "lindsay lohan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T04:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
+        "https://ew.com/kathy-hilton-nicky-hilton-lobster-salad-drama-12378281",
+        "https://www.scmp.com/magazines/style/people/celebrities/article/3377957/lobstergate-meet-nicky-hiltons-husband-james-rothschild-who-she-wed-trillion-dollar-wedding-2015"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEWtEGopTzEjBVfQ5C7qXPXl76wZw1-0RP9KbkXZut1lLkAQnH0BKKSIQb8n4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
+          "title": "The Nicky Hilton and Lobster Salad Controversy, Explained",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEWtEGopTzEjBVfQ5C7qXPXl76wZw1-0RP9KbkXZut1lLkAQnH0BKKSIQb8n4"
+        },
+        {
+          "url": "https://ew.com/kathy-hilton-nicky-hilton-lobster-salad-drama-12378281",
+          "title": "Kathy Hilton reacts to daughter Nicky Hilton’s lobster salad drama",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUOFygl0zhU0eZOHzD24aFXrVz7FqRvD3EBXDjVXyyMBc3ilCy7SzH3u5X5CQ"
+        },
+        {
+          "url": "https://www.scmp.com/magazines/style/people/celebrities/article/3377957/lobstergate-meet-nicky-hiltons-husband-james-rothschild-who-she-wed-trillion-dollar-wedding-2015",
+          "title": "Lobstergate? Meet Nicky Hilton’s husband, James Rothschild",
+          "publisher": "South China Morning Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2BRoOITC_ZSvWNuf0-LfRJXvmz_0txwdeiFxuYObdD5NY_HWse69EbKywlQc"
+        }
+      ]
+    },
+    {
+      "query": "lakers",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-15T04:10:00Z",
       "related_news_urls": [
         "https://puck.news/sports/2026/12/the-lakers-200m-tv-headache-world-cup-netflix-fallout",
-        "https://digg.com/entertainment/skd0qs1k",
-        "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season"
+        "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
+        "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKD3g-d0i60xnJGtfbVSt5CZcpF0Q-7eHzcEuK8_RPyaOQ5H5Eft_3wuC8-dI",
       "image_credit": "Puck",
@@ -96,247 +96,263 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKD3g-d0i60xnJGtfbVSt5CZcpF0Q-7eHzcEuK8_RPyaOQ5H5Eft_3wuC8-dI"
         },
         {
-          "url": "https://digg.com/entertainment/skd0qs1k",
-          "title": "Puck: Spectrum plans to pull the plug on SportsNet and stop paying Lakers’ $200M annual fee",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbZyn-eG0jC9BhZ1ReKa683L8tGUFpUx3qnV9Xjl3stbXfasXZd4kbMBe1nRk"
-        },
-        {
           "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
           "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaPabRN4cTzkq0cg9lRxmTh5T0EmzSaTZjUcOkZ8Lb1-MKnjuYnoNYanaKYDs"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+          "title": "Read the email threatening to end the Lakers' TV deal",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTtb2qbghTqxEeD1KR3IS3jI69v8QS-vQsmGDrPin6xXMr00DEFS2fJCHx-64"
         }
       ]
     },
     {
-      "query": "trump sleeping at g20",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T03:30:00Z",
+      "query": "afc north standings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T04:10:00Z",
       "related_news_urls": [
-        "https://nymag.com/intelligencer/article/trump-falls-aslee-g20-summit-sleepy-don.html",
-        "https://www.yahoo.com/news/politics/articles/trump-insult-g20-leader-crypto-032230391.html",
-        "https://www.news.com.au/world/world-news-g20-summit-live-putin-accused-of-cyber-hack/live-coverage/76b89efc3cf2794fd3883e641008eb51"
+        "https://www.usatoday.com/story/sports/nfl/steelers/2026/12/14/steelers-playoff-picture-chances-odds-standings/93240096007/",
+        "https://sports.yahoo.com/nfl/articles/afc-wild-card-standings-steelers-041309446.html",
+        "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsXb6GRSR4AekPxvUV7jAD8FcefPQ3vvMcbrMgyyb2SAMaU-l1iN4bWYZ7lms",
-      "image_credit": "New York Magazine",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReQtgk9CUGW4c82yW4BzUJl8wWq4JjSIaGNSuDaJAZ9eOCCqlTp6B1uP9MzeU",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://nymag.com/intelligencer/article/trump-falls-aslee-g20-summit-sleepy-don.html",
-          "title": "‘Sleepy Don’ Returns: Trump Falls Asleep at His Own G20 Summit",
-          "publisher": "New York Magazine",
+          "url": "https://www.usatoday.com/story/sports/nfl/steelers/2026/12/14/steelers-playoff-picture-chances-odds-standings/93240096007/",
+          "title": "Steelers playoff picture: How loss to Jaguars shakes up AFC seeding race",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsXb6GRSR4AekPxvUV7jAD8FcefPQ3vvMcbrMgyyb2SAMaU-l1iN4bWYZ7lms"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReQtgk9CUGW4c82yW4BzUJl8wWq4JjSIaGNSuDaJAZ9eOCCqlTp6B1uP9MzeU"
         },
         {
-          "url": "https://www.yahoo.com/news/politics/articles/trump-insult-g20-leader-crypto-032230391.html",
-          "title": "Will Trump Insult a G20 Leader? Crypto Punters Wager as President Mocks ‘Long’ Speeches, Asks Guests to Stay ‘Silent’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO6b0HrU9euMSnGlI6Jxja3gVZjCrfMHaQnby8QMNUtBcxsHUOaaxBCCetk4A"
-        },
-        {
-          "url": "https://www.news.com.au/world/world-news-g20-summit-live-putin-accused-of-cyber-hack/live-coverage/76b89efc3cf2794fd3883e641008eb51",
-          "title": "Disbelief at Britain’s ‘catastrophic U-turn’",
-          "publisher": "News.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRX6_eC6srm1t9BaKF5qCD8A9XL1RT-uRt1NFGg3im4gbCP1hHSfWmChzfwrbE"
-        }
-      ]
-    },
-    {
-      "query": "winthrop vs wyoming",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T03:30:00Z",
-      "related_news_urls": [
-        "https://www.newsbreak.com/iheartsports-399562707/5068289154396-mwc-basketball-tv-schedule-december-14",
-        "https://www.accuscore.com/game/cmxm72wuaerf9pb01xznxfbhy"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM-35XCy2ZlsmMa3wB-3MHO772yT0jkfPyAnPSMwdykvGn8DX7RU7pcL2jtjA",
-      "image_credit": "News Letter Journal",
-      "news": [
-        {
-          "url": "https://www.newsbreak.com/iheartsports-399562707/5068289154396-mwc-basketball-tv-schedule-december-14",
-          "title": "MWC Basketball TV & Schedule - December 14",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5NFgCYbZ4u5Xbg9WAE3EGAmAkMoJuSVFq8WBZH3vUTYBW65vcQ_ko4bkv7As"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmxm72wuaerf9pb01xznxfbhy",
-          "title": "Winthrop vs Wyoming Prediction (Dec 14): Wyoming 95% — Odds & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvY-0jxFjvMGW2O3mWBJjp38uTcKbqfYRCh9n78ByhsJIlzy9YNXVgKMf8MTo"
-        }
-      ]
-    },
-    {
-      "query": "marlo thomas",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T03:20:00Z",
-      "related_news_urls": [
-        "https://www.limapagi.id/en/marlo-thomas-surgery-speculation",
-        "https://www.aol.com/articles/girl-actress-marlo-thomas-89-100000000.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVWttSgxxe_6V-R1u0Qam4uRPg_79tfJo4z9gSuylLog4NaJnBpjta055FkN8",
-      "image_credit": "Limapagi",
-      "news": [
-        {
-          "url": "https://www.limapagi.id/en/marlo-thomas-surgery-speculation",
-          "title": "Marlo Thomas Faces Renewed Surgery Speculation at 89",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVWttSgxxe_6V-R1u0Qam4uRPg_79tfJo4z9gSuylLog4NaJnBpjta055FkN8"
-        },
-        {
-          "url": "https://www.aol.com/articles/girl-actress-marlo-thomas-89-100000000.html",
-          "title": "That Girl actress Marlo Thomas, 89, looks completely different after denying surgery claim",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYh0CmPte8-s8QOb_3uZP4HR3TlfPrcXo7Q4BF6WQcLOvcn88o9CIiTIwkBFM"
-        }
-      ]
-    },
-    {
-      "query": "jj watt",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T03:20:00Z",
-      "related_news_urls": [
-        "https://www.houstonchronicle.com/sports/texans/article/cj-stroud-interception-red-zone-issues-commanders-22576956.php",
-        "https://sports.yahoo.com/nfl/articles/j-j-watt-drops-blunt-233834043.html",
-        "https://www.thefantasyfootballers.com/news/653078/cj-stroud-just-one-td-in-tough-loss-to-washington/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfzjM7iAC3rmWVxjB7gTmgcgIXuLAXaL637Zx9mEIku8AmRMxhwsJ60HzX4oM",
-      "image_credit": "Houston Chronicle",
-      "news": [
-        {
-          "url": "https://www.houstonchronicle.com/sports/texans/article/cj-stroud-interception-red-zone-issues-commanders-22576956.php",
-          "title": "C.J. Stroud explains uncharacteristic mistakes in Texans' OT loss to Commanders",
-          "publisher": "Houston Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfzjM7iAC3rmWVxjB7gTmgcgIXuLAXaL637Zx9mEIku8AmRMxhwsJ60HzX4oM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/j-j-watt-drops-blunt-233834043.html",
-          "title": "J.J. Watt Drops Blunt Truth About C.J. Stroud, Houston Texans",
+          "url": "https://sports.yahoo.com/nfl/articles/afc-wild-card-standings-steelers-041309446.html",
+          "title": "AFC wild-card standings: What Steelers' loss to Jaguars means for Browns, Bengals and more",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxn6qHEkn0MOO7QZ6PvantFGM7l_gCwz1o64ptVkemV5Ck1ryeLcS5jrYuXbc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTazkh6mXOb59yzbwdRwIri7N2NyiswTCgpKk02ANVdJTI0pXQkJ0j3OOyzFTE"
         },
         {
-          "url": "https://www.thefantasyfootballers.com/news/653078/cj-stroud-just-one-td-in-tough-loss-to-washington/",
-          "title": "C.J. Stroud Just one TD in tough loss to Washington",
-          "publisher": "Fantasy Footballers Podcast",
+          "url": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars",
+          "title": "NFL Playoff Bracket Scenarios 2026-27 Week 15 After Steelers' Loss to Jaguars",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYkPhVYdOPBmLcTW7awECV4wZMT97wyvzndui_7cSoO2OcdKpofhHMdZpeXiA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKL_Je4dO2lBraJL-UtJ1XkCPE9dLqBmx1OyvGTpRUakzYlhNUNApvkqEivn8"
         }
       ]
     },
     {
-      "query": "selena gomez",
+      "query": "afc playoff picture",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T04:10:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/examining-afc-and-nfc-playoff-pictures-after-snf-in-week-14-nfl-gameday-final",
+        "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
+        "https://www.nytimes.com/athletic/7850692/2026/12/09/nfl-playoff-scenarios-49ers-bills-week-14/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHxJdt8b-t0Iw9gaf4k9lVaURUN8Yb2tmP8i97qY6BtZRiMqEycYelfVsqCmA",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/examining-afc-and-nfc-playoff-pictures-after-snf-in-week-14-nfl-gameday-final",
+          "title": "Examining AFC and NFC playoff pictures after 'SNF' in Week 14 | 'NFL GameDay Final'",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHxJdt8b-t0Iw9gaf4k9lVaURUN8Yb2tmP8i97qY6BtZRiMqEycYelfVsqCmA"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
+          "title": "NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsOvQcFDoCs-B5gI-CQbNkvEvCjEkGCL86xNrXFAsXSnWEaNmdWFLBrygn6rA"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7850692/2026/12/09/nfl-playoff-scenarios-49ers-bills-week-14/",
+          "title": "NFL playoff scenarios: 49ers can clinch NFC West, Bills can grab playoff spot in Week 14",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi56SZeqcvNHPRX2JIHR02y4G076PlSegEHqwEGOlouIstljucjQQSMx_88Mc"
+        }
+      ]
+    },
+    {
+      "query": "darryn peterson",
       "approx_searches": "500+",
-      "published_at": "2026-12-15T03:20:00Z",
+      "published_at": "2026-12-15T04:10:00Z",
       "related_news_urls": [
-        "https://people.com/real-life-lives-of-only-murders-in-the-building-cast-12367579",
-        "https://www.cartoonbrew.com/feature-film/not-alone-trailer-illumination-universal-pictures-270378.html",
-        "https://movieweb.com/not-alone-timothee-chalamet-full-trailer/"
+        "https://www.si.com/nba/jazz/onsi/jazz-s-darryn-peterson-suffers-injury-won-t-return-vs-timberwolves",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/darryn-peterson-adductor-will-not-return-monday",
+        "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-limps-to-locker-room/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX931dqrvQJoe2G7rnp6weFJ8b1jotFASw3RkeM1d8zHECMftbBi0zMIh72IY",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT184ulGvb-TFvYTZm_WLmrejIgXQCQm8XQbFXZYBrqrSb80KMI4Lf6ZGHYSw",
+      "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://people.com/real-life-lives-of-only-murders-in-the-building-cast-12367579",
-          "title": "Meet the Real-Life Loves of the ‘Only Murders in the Building’ Cast",
-          "publisher": "People.com",
+          "url": "https://www.si.com/nba/jazz/onsi/jazz-s-darryn-peterson-suffers-injury-won-t-return-vs-timberwolves",
+          "title": "Jazz's Darryn Peterson Suffers Injury, Won't Return vs. Timberwolves",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX931dqrvQJoe2G7rnp6weFJ8b1jotFASw3RkeM1d8zHECMftbBi0zMIh72IY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT184ulGvb-TFvYTZm_WLmrejIgXQCQm8XQbFXZYBrqrSb80KMI4Lf6ZGHYSw"
         },
         {
-          "url": "https://www.cartoonbrew.com/feature-film/not-alone-trailer-illumination-universal-pictures-270378.html",
-          "title": "Illumination’s Original Sci-Fi Rom-Com ‘Not Alone’ Gets A Full Trailer",
-          "publisher": "Cartoon Brew",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/darryn-peterson-adductor-will-not-return-monday",
+          "title": "Darryn Peterson (adductor) will not return Monday",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkvjmwwiDtYhGuQM8FUtxJKse3_FTF2nX1RdwWCSJhyIM66VdzXbPLKWpLCWE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy0PBDFBAvWV0XTiGwUGaS9S8BZ7qyhY2B3GIR-SP_P5_OHpO2cvcyaHASYFQ"
         },
         {
-          "url": "https://movieweb.com/not-alone-timothee-chalamet-full-trailer/",
-          "title": "Timothée Chalamet Trades 'Dune' for an Epic Sci-Fi Adventure in New Trailer",
-          "publisher": "MovieWeb",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-limps-to-locker-room/",
+          "title": "Jazz's Darryn Peterson: Limps to locker room",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAaHiIK8itpCsFHdx4d3FOMGKAGmoYvbdoQnqFTw3XspXyRrKxauLxMz3KiM8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
         }
       ]
     },
     {
-      "query": "norman powell",
+      "query": "drew allar",
       "approx_searches": "200+",
-      "published_at": "2026-12-15T03:20:00Z",
+      "published_at": "2026-12-15T04:10:00Z",
       "related_news_urls": [
-        "https://chicago.suntimes.com/bulls/2026/12/13/bulls-hoping-doctors-clear-caleb-wilson-for-contact",
-        "https://www.hoopsrumors.com/2026/12/injury-notes-wilson-powell-jackson-ball-irving-leonard-duren.html",
-        "https://www.chicagotribune.com/2026/12/10/caleb-wilson-injury-chicago-bulls/"
+        "https://sports.yahoo.com/nfl/articles/steelers-predicted-land-star-sec-231644778.html",
+        "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/13/pittsburgh-steelers-2027-quarterback-plan-mason-rudolph-drew-allar-will-howard/93216966007/",
+        "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-2027-mock-draft-big-first-round-swing-quarterback"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHHgrdjyc_ys9i-Jc6KuLTMxRpoF7oP0sU52wDZPcBTK4QK0QwB4BWv0Pi1Mo",
-      "image_credit": "Chicago Sun-Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ7DOzhkJ5MyDVcy13SprP_jS-17Yf2ox2O99M0lxun-5eMyRSyBfqKcxIoRI",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://chicago.suntimes.com/bulls/2026/12/13/bulls-hoping-doctors-clear-caleb-wilson-for-contact",
-          "title": "Bulls hoping this is the week doctors clear Caleb Wilson for contact",
-          "publisher": "Chicago Sun-Times",
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-predicted-land-star-sec-231644778.html",
+          "title": "Steelers Predicted to Land Star SEC Quarterback in 2027 NFL Draft",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHHgrdjyc_ys9i-Jc6KuLTMxRpoF7oP0sU52wDZPcBTK4QK0QwB4BWv0Pi1Mo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ7DOzhkJ5MyDVcy13SprP_jS-17Yf2ox2O99M0lxun-5eMyRSyBfqKcxIoRI"
         },
         {
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-wilson-powell-jackson-ball-irving-leonard-duren.html",
-          "title": "Injury Notes: Wilson, Powell, Jackson, Ball, Irving, Leonard, Duren",
-          "publisher": "Hoops Rumors",
+          "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/13/pittsburgh-steelers-2027-quarterback-plan-mason-rudolph-drew-allar-will-howard/93216966007/",
+          "title": "Steelers insider reveals potential $20 million quarterback plan for Mason Rudolph, Drew Allar, and Will Howard in 2027",
+          "publisher": "Steelers Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKJttsvlApv0WbpCwqUKcjotf3SVQA5KUk8_RPDtJ3Pgw80ub4-xb68GbZkSg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgSFgu1Yhvqx17iaKG6XvJa4pWrChokGwYVltu0qcThK6oNRhOqZVjMBGYe-I"
         },
         {
-          "url": "https://www.chicagotribune.com/2026/12/10/caleb-wilson-injury-chicago-bulls/",
-          "title": "Chicago Bulls rookie Caleb Wilson hits the 4-week recovery mark — but still isn’t cleared for contact",
-          "publisher": "Chicago Tribune",
+          "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-2027-mock-draft-big-first-round-swing-quarterback",
+          "title": "Steelers 2027 Mock Draft: Big First-Round Swing at QB",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfLV5Xb2m3Mp78mR94e_clluWMnoJQ8okN95OoMULc7oUMwC-p49CfZueC364"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXfeX_Syi9H1NFmA9vy57icOasMpvWokLiKB8YGixTNG2RxoP8DJGASnEcmic"
         }
       ]
     },
     {
-      "query": "cam heyward",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T03:10:00Z",
+      "query": "avs",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T04:10:00Z",
       "related_news_urls": [
-        "https://roundtable.io/sports/nfl/steelers/news/steelers-cam-heywards-big-business-move-may-point-to-retirement",
-        "https://heavy.com/sports/nfl/pittsburgh-steelers/cameron-heyward-nfl-news-rumors-montag-group/",
-        "https://www.yardbarker.com/nfl/articles/why_steelers_captain_cam_heyward_faces_backlash_over_playoff_record_media_plans/s1_17101_44688541"
+        "https://www.tsn.ca/nhl/article/sakic-mutual-interest-in-avalanche-pending-ufa-lehkonen-in-reaching-extension/",
+        "https://www.si.com/nhl/avalanche/onsi/news/artturi-lehkonen-quietly-becoming-one-of-nhl-s-premier-goal-scorers",
+        "https://milehighsticking.com/joe-sakic-just-delivered-the-artturi-lehkonen-update-everyone-wanted-to-hear-01m9v0qnebxm"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW9snjnx3nfL9FabeEhXKMAmWXN6EWKoq8mhDnUtFt19mcFf8OA0CBLxhFVzY",
-      "image_credit": "roundtable.io",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnF04EE6SsJF8aNklUaJHGPC4OdJQVDlOZAk9u5JsONpyunH5YD09sSOH18WU",
+      "image_credit": "TSN",
       "news": [
         {
-          "url": "https://roundtable.io/sports/nfl/steelers/news/steelers-cam-heywards-big-business-move-may-point-to-retirement",
-          "title": "Steelers' Cam Heyward's Big Business Move May Point to Retirement",
-          "publisher": "roundtable.io",
+          "url": "https://www.tsn.ca/nhl/article/sakic-mutual-interest-in-avalanche-pending-ufa-lehkonen-in-reaching-extension/",
+          "title": "Sakic: Mutual interest between Avalanche, pending UFA Lehkonen in reaching extension",
+          "publisher": "TSN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW9snjnx3nfL9FabeEhXKMAmWXN6EWKoq8mhDnUtFt19mcFf8OA0CBLxhFVzY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnF04EE6SsJF8aNklUaJHGPC4OdJQVDlOZAk9u5JsONpyunH5YD09sSOH18WU"
         },
         {
-          "url": "https://heavy.com/sports/nfl/pittsburgh-steelers/cameron-heyward-nfl-news-rumors-montag-group/",
-          "title": "Steelers’ Cameron Heyward Makes Significant Career Announcement",
-          "publisher": "Heavy.com",
+          "url": "https://www.si.com/nhl/avalanche/onsi/news/artturi-lehkonen-quietly-becoming-one-of-nhl-s-premier-goal-scorers",
+          "title": "Artturi Lehkonen Is Quietly Becoming One of the NHL's Premier Goal Scorers",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC0wDlwT26YfArWKaGhwz3-z2GSwcYU5peREIiZKKm2S72ZbPVHuoCIzmGvtQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStB0XP0n0oBwEcIXYJppWINBBj32ZZ1O01pAEwHa0kWuRS_C2wvmJHm-GqE0I"
         },
         {
-          "url": "https://www.yardbarker.com/nfl/articles/why_steelers_captain_cam_heyward_faces_backlash_over_playoff_record_media_plans/s1_17101_44688541",
-          "title": "Why Steelers Captain Cam Heyward Faces Backlash Over Playoff Record, Media Plans",
-          "publisher": "Yardbarker",
+          "url": "https://milehighsticking.com/joe-sakic-just-delivered-the-artturi-lehkonen-update-everyone-wanted-to-hear-01m9v0qnebxm",
+          "title": "Joe Sakic just delivered the Artturi Lehkonen update everyone wanted to hear",
+          "publisher": "Mile High Sticking",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSPUAo50u2uqdNZ-9TOcJ0IALcEet3i3NsKXdI6dRNy_HRlzRK3DvM-axMO9g"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5SE5Ne9Y7xZrS95k2-Q_XgoWHwL1fvsWSdxnRKBqRQ0NXas3aExItbAgolk4"
+        }
+      ]
+    },
+    {
+      "query": "knicks",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-15T04:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-rockets-010000351.html",
+        "https://www.newsday.com/sports/columnists/steve-popper/knicks-jalen-brunson-ts8u0sc5",
+        "https://fansided.com/nba/is-jalen-brunson-playing-tonight-latest-nba-injury-report-for-knicks-vs-rockets"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRwBErBlF6mu6OYavRYVuCaJa1YOHxQEwctJm_c3Kyb5xlUQT2XVhP5JqBoMk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-rockets-010000351.html",
+          "title": "Game Discussion Thread: Knicks at Rockets, December 14, 2026",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRwBErBlF6mu6OYavRYVuCaJa1YOHxQEwctJm_c3Kyb5xlUQT2XVhP5JqBoMk"
+        },
+        {
+          "url": "https://www.newsday.com/sports/columnists/steve-popper/knicks-jalen-brunson-ts8u0sc5",
+          "title": "Steve Popper: Taking some of the weight off Jalen Brunson might lift Knicks",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTHeukcdxLAtprWaHBFR1gU_ROhrWX-nT6bns7mL4rQQcIFm0QeeIUhwz4BLw"
+        },
+        {
+          "url": "https://fansided.com/nba/is-jalen-brunson-playing-tonight-latest-nba-injury-report-for-knicks-vs-rockets",
+          "title": "Is Jalen Brunson playing tonight? Latest NBA injury report for Knicks vs. Rockets",
+          "publisher": "FanSided",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU7FbAqKNWVyvx1yyujRb8SZTCuB8B74cas-UGxBqJQSqOjwfe8qduvS0ODVQ"
+        }
+      ]
+    },
+    {
+      "query": "norm nixon",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T04:00:00Z",
+      "related_news_urls": [
+        "https://www.ocregister.com/2026/12/14/lakers-honor-norm-nixon-team-is-hopeful-luka-doncic-returns-during-road-trip/",
+        "https://sports.yahoo.com/nba/articles/norm-nixon-becomes-first-lakers-213222835.html",
+        "https://m.dongqiudi.com/en/news/427658"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxHFVduEpFHFqR03OUXlT3GcTKpX1TSsCFqLK9ykZ6jMDYYDqf0pFI3BEBcPM",
+      "image_credit": "Orange County Register",
+      "news": [
+        {
+          "url": "https://www.ocregister.com/2026/12/14/lakers-honor-norm-nixon-team-is-hopeful-luka-doncic-returns-during-road-trip/",
+          "title": "Lakers honor Norm Nixon; team is hopeful Luka Doncic returns during road trip",
+          "publisher": "Orange County Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxHFVduEpFHFqR03OUXlT3GcTKpX1TSsCFqLK9ykZ6jMDYYDqf0pFI3BEBcPM"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/norm-nixon-becomes-first-lakers-213222835.html",
+          "title": "Norm Nixon becomes first Lakers’ League of Stars honoree to fans benefit",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPI7m4IltVA54O5MEPJE4s93sjc3aXB_rBsKWlkkmVzAiThJGVsqNu3DFZFpM"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/427658",
+          "title": "Norm Nixon named first Lakers League of Stars honoree, honored Monday vs Pelicans",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSpesKtpy-mBrxXXMN242RfC7YzqR3i75eX-2LCbQixtlf_0CeW5mSIWSr_J4"
         }
       ]
     }
