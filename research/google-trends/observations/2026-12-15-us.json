@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T02:01:40.910627Z",
+  "checked_at": "2026-12-15T02:37:17.150936Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jk dobbins",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-15T01:40:00Z",
+      "query": "shiloh hill",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T02:20:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-12",
-        "https://www.espn.com/nfl/story/_/id/50744982/jaguars-jk-dobbins-talks-1-game-broncos-suspension",
-        "https://www.cbssports.com/fantasy/football/news/jaguars-j-k-dobbins-officially-set-for-jaguars-debut/"
+        "https://www.wwe.com/shows/the-john-cena-classic/2026/kevin-owens-vs-shiloh-hill",
+        "https://www.fightful.com/wrestling/shiloh-hill-says-facing-kevin-owens-during-john-cena-classic-is-almost-like-a-passing-the-torch-type-of-thing/",
+        "https://www.sportskeeda.com/wwe/news-john-cena-calls-27-year-old-wwe-star-favourite-talent"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s",
-      "image_credit": "NFL.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL01uVfNY7zlE_10C2oX4L1APlRhjK8kXYsGxwqGDwtUamGE90yY_rDBaO9HQ",
+      "image_credit": "WWE",
       "news": [
         {
-          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-12",
-          "title": "NFL news roundup: J.K. Dobbins set to make Jaguars debut; Eagles waiving A.J. Epenesa",
-          "publisher": "NFL.com",
+          "url": "https://www.wwe.com/shows/the-john-cena-classic/2026/kevin-owens-vs-shiloh-hill",
+          "title": "Kevin Owens vs. Shiloh Hill",
+          "publisher": "WWE",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL01uVfNY7zlE_10C2oX4L1APlRhjK8kXYsGxwqGDwtUamGE90yY_rDBaO9HQ"
         },
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50744982/jaguars-jk-dobbins-talks-1-game-broncos-suspension",
-          "title": "New Jaguars RB J.K. Dobbins tries to set record straight on Broncos suspension",
-          "publisher": "ESPN",
+          "url": "https://www.fightful.com/wrestling/shiloh-hill-says-facing-kevin-owens-during-john-cena-classic-is-almost-like-a-passing-the-torch-type-of-thing/",
+          "title": "Shiloh Hill Says Facing Kevin Owens During John Cena Classic Is Almost Like A ‘Passing The Torch Type Of Thing’",
+          "publisher": "Fightful",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUO4i0xQkJ36SOAKjLC1yYxA9AT_pwy3vHaKtH-qg-GXE_qklGqfFBruikjKw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3Pb9v1oAtjqWV6qPVwmak31S_ihaT4Olt5HbFCJE733EQwgvfsIPZFuUj-sw"
         },
         {
-          "url": "https://www.cbssports.com/fantasy/football/news/jaguars-j-k-dobbins-officially-set-for-jaguars-debut/",
-          "title": "Jaguars' J.K. Dobbins: Officially set for Jaguars debut",
+          "url": "https://www.sportskeeda.com/wwe/news-john-cena-calls-27-year-old-wwe-star-favourite-talent",
+          "title": "John Cena calls 27-year-old WWE star his favourite talent",
+          "publisher": "Sportskeeda",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCwI5pmFyWM1po9gEpJ0TaeT5WxgCykCVNGZFgonuEhFGP9TmrUIamBWYwNow"
+        }
+      ]
+    },
+    {
+      "query": "cedric coward",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T02:20:00Z",
+      "related_news_urls": [
+        "https://sportsbook.fanduel.com/basketball/ebasketball-h2h-gg-league-4x5-mins/mil-bucks-(azure)-@-mem-grizzlies-(vandal)-36429133",
+        "https://www.cbssports.com/watch/nba/video/highlights-bucks-at-grizzlies-1212",
+        "https://www.foxsports.com/articles/nba/spencer-and-coward-each-score-25-as-the-grizzlies-beat-the-bucks-136103"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXO6ttGWCnn9zOYb1B6oqMrEuSDRuh1NH6CwoZd-x8nT_E8qF-_ajBQIw40TM",
+      "image_credit": "FanDuel Sportsbook",
+      "news": [
+        {
+          "url": "https://sportsbook.fanduel.com/basketball/ebasketball-h2h-gg-league-4x5-mins/mil-bucks-(azure)-@-mem-grizzlies-(vandal)-36429133",
+          "title": "MIL Bucks (AZURE) @ MEM Grizzlies (VANDAL) Odds",
+          "publisher": "FanDuel Sportsbook",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXO6ttGWCnn9zOYb1B6oqMrEuSDRuh1NH6CwoZd-x8nT_E8qF-_ajBQIw40TM"
+        },
+        {
+          "url": "https://www.cbssports.com/watch/nba/video/highlights-bucks-at-grizzlies-1212",
+          "title": "Highlights: Bucks at Grizzlies (12/12)",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLllQBcrOF1AuNQfy4a5zF3OV3kUuiW31JNm-Xv8Zwdj91uSFLIW0jIfu_ig"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGKmYrX1nU0MBWuTc6oWB-08Hx8MgRrRuf5Uavp9NZI8Tu3N_fwK3uEWUzWAA"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/nba/spencer-and-coward-each-score-25-as-the-grizzlies-beat-the-bucks-136103",
+          "title": "Spencer and Coward each score 25 as the Grizzlies beat the Bucks 136-103",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
         }
       ]
     },
     {
-      "query": "troy aikman joe buck",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T01:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-calls-agency-audible-in-advance-of-looming-espn-exit",
-        "https://www.nytimes.com/athletic/7864298/2026/12/14/troy-aikman-espn-dallas-cowboys-documentary/",
-        "https://www.usatoday.com/story/sports/media/2026/12/14/espn-troy-aikman-agent-josh-pyatt/93231384007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoU6tmuGMqPboT-oD3ckKacVNbB4NsCJBG4pCIb7VfznQJHmKZ6faKIcg7RJQ",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-calls-agency-audible-in-advance-of-looming-espn-exit",
-          "title": "Troy Aikman calls agency audible in advance of looming ESPN exit",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoU6tmuGMqPboT-oD3ckKacVNbB4NsCJBG4pCIb7VfznQJHmKZ6faKIcg7RJQ"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7864298/2026/12/14/troy-aikman-espn-dallas-cowboys-documentary/",
-          "title": "Troy Aikman, ESPN not done yet: Cowboys-focused documentary in development",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbU2g8Y_a3fBK0UA6jThNEG-d4NRpQgrx2qYjoOUiwVrptS4dyWmhFl_gs0fI"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/media/2026/12/14/espn-troy-aikman-agent-josh-pyatt/93231384007/",
-          "title": "Troy Aikman hires former agent to lead way after ESPN exit, report says",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsyiOzApiSFt3d8qJvbnqLrljZPWcHuBB8I1CZb9FzDyPLL4F4eCuGCnYumAo"
-        }
-      ]
-    },
-    {
-      "query": "cam little",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T01:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
-        "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-kickers-for-week-14",
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-trey-smack-tyrell-shavers"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe5rst_OouvfD55J2LMu7dA4lBnTl_vWTLkba2ffHyKQu7g7gn3i723nmjanY",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
-          "title": "Fantasy football rankings for Week 14: Kicker",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe5rst_OouvfD55J2LMu7dA4lBnTl_vWTLkba2ffHyKQu7g7gn3i723nmjanY"
-        },
-        {
-          "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-kickers-for-week-14",
-          "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Kickers for Week 14",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB_ONnRdlsbh3MtNjmMwepjpNWoJgpFNT_p9yhjLWFy9IepzDy_GSxSEzP8lo"
-        },
-        {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-trey-smack-tyrell-shavers",
-          "title": "Trey Smack or Tyrell Shavers: Who Should I Start in Week 14? Fantasy Football",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQthzUpBVU13S46qzCy9pZZSQvO8SO2IwFTQISMdyk00WrF_JHTOUTIi_7I26o"
-        }
-      ]
-    },
-    {
-      "query": "alex highsmith",
+      "query": "paul rudd",
       "approx_searches": "500+",
-      "published_at": "2026-12-15T01:30:00Z",
+      "published_at": "2026-12-15T02:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/j-j-watt-terry-mcaulay-180005962.html",
-        "https://www.post-gazette.com/sports/steelers/alex-highsmith-roughing-the-passer-2MNH2MMQJFFD3BEOIG5PEPIUTA/",
-        "https://www.steelers.com/news/asked-and-answered-dec-8-x0093"
+        "https://www.osvnews.com/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-in-rome/",
+        "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html",
+        "https://aleteia.org/2026/12/10/pope-leo-xivs-prayer-to-the-immaculate-conception/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoOFpRljn-K57UjP_rZrgSr7lcBlp91VNBU7yg4VmpWiLYD6wQLNZNMmnx2Fs",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNdbbQet--Bzhk9P9r0X_EaLxn9nxATtbExozQN80h4LXhXyYfiU1AoMxgeuA",
+      "image_credit": "OSV News",
+      "news": [
+        {
+          "url": "https://www.osvnews.com/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-in-rome/",
+          "title": "Pope Leo celebrates Immaculate Conception feast near Spanish Steps in Rome",
+          "publisher": "OSV News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNdbbQet--Bzhk9P9r0X_EaLxn9nxATtbExozQN80h4LXhXyYfiU1AoMxgeuA"
+        },
+        {
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html",
+          "title": "Pope at Angelus: God frees us from what dehumanizes us",
+          "publisher": "Vatican News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDDnhDUTsuZPo_nAYlKT2cpBwhscOgaD-Jo6eKMVqbutRM6H-xIHQM5sN7Jt4"
+        },
+        {
+          "url": "https://aleteia.org/2026/12/10/pope-leo-xivs-prayer-to-the-immaculate-conception/",
+          "title": "Pope Leo XIV’s prayer to the Immaculate Conception",
+          "publisher": "Aleteia EN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOmjNqr9kFAhPtMkGV9vPRyPET9w02vnCWXqBIYPfd8SAwZg5xMNXOlfxAa3Y"
+        }
+      ]
+    },
+    {
+      "query": "pelicans vs lakers",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-15T02:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/lakers-vs-pelicans-preview-look-042445177.html",
+        "https://www.nytimes.com/athletic/7863780/2026/12/14/pelicans-vs-lakers-stream-how-to-watch-dec-14/",
+        "https://www.nba.com/pelicans/news/behind-the-numbers-pelicans-at-lakers-12-14-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9NHMOffeFFp0LhaMbuv4sq0nzr-Pq0tu6h61Fj19w-t3DjhoPTDyvcE8A1_Q",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/j-j-watt-terry-mcaulay-180005962.html",
-          "title": "J.J. Watt, Terry McAulay feud over referee criticism",
+          "url": "https://sports.yahoo.com/nba/articles/lakers-vs-pelicans-preview-look-042445177.html",
+          "title": "Lakers vs. Pelicans Preview: A new look opponent",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoOFpRljn-K57UjP_rZrgSr7lcBlp91VNBU7yg4VmpWiLYD6wQLNZNMmnx2Fs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9NHMOffeFFp0LhaMbuv4sq0nzr-Pq0tu6h61Fj19w-t3DjhoPTDyvcE8A1_Q"
         },
         {
-          "url": "https://www.post-gazette.com/sports/steelers/alex-highsmith-roughing-the-passer-2MNH2MMQJFFD3BEOIG5PEPIUTA/",
-          "title": "Alex Highsmith and the Steelers are still miffed about those roughing the passer calls in the Texans game",
-          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://www.nytimes.com/athletic/7863780/2026/12/14/pelicans-vs-lakers-stream-how-to-watch-dec-14/",
+          "title": "How to watch Pelicans vs. Lakers: TV channel and streaming options for December 14",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTes65RDfIKBBXfQbAk3HDWNQHX6nN7VGdB4uXUAogfyGKJImqaZeGEFMbSrQk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRS_JqJAqyZFJ9cAh8GjD4TT8-HkLuzb9YdHgFY-_-qPy26zUsbDE-msFLrat0"
         },
         {
-          "url": "https://www.steelers.com/news/asked-and-answered-dec-8-x0093",
-          "title": "Asked and Answered: Dec. 8",
-          "publisher": "Steelers.com",
+          "url": "https://www.nba.com/pelicans/news/behind-the-numbers-pelicans-at-lakers-12-14-2026",
+          "title": "Behind the Numbers: Pelicans at Lakers (12/14/2026)",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTygL5BztsXU6YMnT1F8-zwPzT6VT6oW92eUMbnr1GriFlWG4A8BiBZDvhAjHE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo1gFgmnk5gqwgnSTx9NT86aLyvUyceUG0DMuRtl-28uQO6J5Sg5Bd7l5iF3M"
         }
       ]
     },
     {
-      "query": "jalen suggs",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T01:30:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/orl-starting-suggs-bane-da-silva-wcj-bitadze",
-        "https://www.espn.com/college-football/game/_/gameId/401874404/buffalo-north-texas",
-        "https://www.espn.com/nba/boxscore/_/gameId/401938765"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdKFwV9y0ZeUXEGWgKVOOHHGpKYm0VZQ5yF2Ym0fNc2TfHNTUCJwaZ0JhTnBY",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/orl-starting-suggs-bane-da-silva-wcj-bitadze",
-          "title": "ORL starting Suggs, Bane, da Silva, WCJ, Bitadze",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdKFwV9y0ZeUXEGWgKVOOHHGpKYm0VZQ5yF2Ym0fNc2TfHNTUCJwaZ0JhTnBY"
-        },
-        {
-          "url": "https://www.espn.com/college-football/game/_/gameId/401874404/buffalo-north-texas",
-          "title": "Buffalo vs. North Texas (Dec 15, 2026) Live Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTuGpj9EHkhvFZHTWYFeR8i5Q6PXCIRX-im1UHZd1CFd1SkahJarXZmfidUL4"
-        },
-        {
-          "url": "https://www.espn.com/nba/boxscore/_/gameId/401938765",
-          "title": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Box Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjh3D_rLNtQL1D653UsnY60r1Ym3j-CW-HE4OSZx3fuWmG5JhouU21QLndzzM"
-        }
-      ]
-    },
-    {
-      "query": "the tv app",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T01:30:00Z",
-      "related_news_urls": [
-        "https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/",
-        "https://www.theapplepost.com/2026/12/14/74887/apple-brings-video-podcasts-to-the-apple-tv-app-on-iphone-ipad-mac-and-carplay/",
-        "https://jeu.video/en/article/siri-ai-27-3-update-apple-tv-4k-french"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgv7VmVjHVY9_G9Zn6cJFbEM8r4K73F6PofOrdWmNQMWdGlBzhrX3TEi9qP9k",
-      "image_credit": "MacRumors",
-      "news": [
-        {
-          "url": "https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/",
-          "title": "Apple Releases watchOS 27.3",
-          "publisher": "MacRumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgv7VmVjHVY9_G9Zn6cJFbEM8r4K73F6PofOrdWmNQMWdGlBzhrX3TEi9qP9k"
-        },
-        {
-          "url": "https://www.theapplepost.com/2026/12/14/74887/apple-brings-video-podcasts-to-the-apple-tv-app-on-iphone-ipad-mac-and-carplay/",
-          "title": "Apple brings video podcasts to the Apple TV app on iPhone, iPad, Mac and CarPlay",
-          "publisher": "The Apple Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPjhtKACQ_NaxSJnewfq-m28XiT6UoMrrUenyyM0OhKPb0jJCel9izM6YRCVs"
-        },
-        {
-          "url": "https://jeu.video/en/article/siri-ai-27-3-update-apple-tv-4k-french",
-          "title": "Siri AI 27.3 adds French support on Apple TV 4K",
-          "publisher": "jeu.video",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4DMnLO1KLr4IqwFoqZJAYxwd_kz5ehTYOfdipTIUwQcMRBOxmYRCNqiC0224"
-        }
-      ]
-    },
-    {
-      "query": "michael pittman jr",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T01:30:00Z",
-      "related_news_urls": [
-        "https://triblive.com/sports/steelers-wr-michael-pittman-welcomes-heavy-rain-forecast-for-mondays-game-at-jaguars/",
-        "https://sports.yahoo.com/general/videos/steelers-practice-report-pittman-welcomes-120000174.html",
-        "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179424/steelers-wr-michael-pittman-jr-makes-odd-admission-about-playing-in-the-rain"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYKnMWOEi9M-jNe3YroYpLnpyJhcv0owEcjXtJAIU5XwSjHXghf56vQScqtp4",
-      "image_credit": "TribLIVE.com",
-      "news": [
-        {
-          "url": "https://triblive.com/sports/steelers-wr-michael-pittman-welcomes-heavy-rain-forecast-for-mondays-game-at-jaguars/",
-          "title": "Steelers WR Michael Pittman welcomes heavy rain forecast for Monday’s game at Jaguars",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYKnMWOEi9M-jNe3YroYpLnpyJhcv0owEcjXtJAIU5XwSjHXghf56vQScqtp4"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/steelers-practice-report-pittman-welcomes-120000174.html",
-          "title": "Steelers Practice Report: Pittman Welcomes Rain, Metcalf Wants the Run vs. Jaguars",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKJt79eUbpWa5j7qqQ6Hz43yNbmq8pOdG45WFfo7SD6_boNHStvoHEu5nCVm4"
-        },
-        {
-          "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179424/steelers-wr-michael-pittman-jr-makes-odd-admission-about-playing-in-the-rain",
-          "title": "Steelers WR Michael Pittman Jr. makes odd admission about playing in the rain",
-          "publisher": "Behind the Steel Curtain",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCwQog2__7Wch3DiktUxOmtdMrbYQ2V47jybG2oTNgTloPLco0h1cf65yjkr4"
-        }
-      ]
-    },
-    {
-      "query": "aj dybantsa",
+      "query": "canucks vs sharks",
       "approx_searches": "1000+",
-      "published_at": "2026-12-15T01:20:00Z",
+      "published_at": "2026-12-15T02:10:00Z",
       "related_news_urls": [
-        "https://www.celticsblog.com/celtics-features-profiles/152369/aj-dybantsa-on-making-td-garden-debut-against-celtics-he-once-loved",
-        "https://www.bulletsforever.com/washington-wizards-gamethreads/74778/wizards-at-celtics-discussion",
-        "https://www.wcvb.com/article/aj-dybantsa-brockton-no-1-nba-draft-pick-1797291250/74702039"
+        "https://www.nhl.com/news/vancouver-canucks-san-jose-sharks-game-preview-december-14-2026",
+        "https://sports.yahoo.com/nhl/articles/canucks-activate-forward-brendan-gallagher-223018336.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/vancouver-canucks-vs-san-jose-sharks-prediction-odds-2026-12-14/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrtkxxkdW4N5XBS8bWacvprGEkaj9YW6EKdyz03iaL41kOGwPyuQkvZPx5SVg",
-      "image_credit": "CelticsBlog",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.celticsblog.com/celtics-features-profiles/152369/aj-dybantsa-on-making-td-garden-debut-against-celtics-he-once-loved",
-          "title": "AJ Dybantsa on making TD Garden debut against Celtics he once loved",
-          "publisher": "CelticsBlog",
+          "url": "https://www.nhl.com/news/vancouver-canucks-san-jose-sharks-game-preview-december-14-2026",
+          "title": "Canucks at Sharks projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrtkxxkdW4N5XBS8bWacvprGEkaj9YW6EKdyz03iaL41kOGwPyuQkvZPx5SVg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://www.bulletsforever.com/washington-wizards-gamethreads/74778/wizards-at-celtics-discussion",
-          "title": "Wizards at Celtics Discussion",
-          "publisher": "Bullets Forever",
+          "url": "https://sports.yahoo.com/nhl/articles/canucks-activate-forward-brendan-gallagher-223018336.html",
+          "title": "Canucks Activate Forward Brendan Gallagher Off Injured-Reserve",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHFDu-EFTsY5KPNeTJAszOr9Rvb0W34w-ximlSIW0OtuAVctS9SkL-vFrVz8Q"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1JszlUMv71u9y5bUtgWpfZk3LJko4KUbm6iJVR7gkY2mrE1sXqQIq1yjq29U"
         },
         {
-          "url": "https://www.wcvb.com/article/aj-dybantsa-brockton-no-1-nba-draft-pick-1797291250/74702039",
-          "title": "Brockton’s AJ Dybantsa Jr. selected No. 1 in NBA Draft",
-          "publisher": "WCVB",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/vancouver-canucks-vs-san-jose-sharks-prediction-odds-2026-12-14/",
+          "title": "Vancouver Canucks vs San Jose Sharks Prediction, Picks & Odds | 14 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9M1z9UjUKfuycCWEOjroEVO2lv1kAy5HOMfkS7Nu0W7NQWqsSPexrfY-xRj4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtMH1BxMYRoXFtf2405fLUZKSNq8_9HaBteLEBHwWqGbniETDbM1ULN7yhxc8"
         }
       ]
     },
     {
-      "query": "steelers qb",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T01:20:00Z",
+      "query": "sydney sweeney",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T02:10:00Z",
       "related_news_urls": [
-        "https://www.tvinsider.com/swooon/1326240/mason-rudolph-girlfriend-relationship-history-eugenie-bouchard/",
-        "https://www.imdb.com/news/ni66154355/?ref_=nwc_art_perm",
-        "https://www.newsbreak.com/tv-insider-332879323/5069890658595-all-about-steelers-qb-mason-rudolph-s-relationship-history"
+        "https://www.instyle.com/sydney-sweeney-black-lace-lingerie-thigh-high-boots-syrn-holiday-campaign-12363726",
+        "https://www.maxim.com/style/sydney-sweeney-unveils-ice-queen-holiday-lingerie-collection/",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sydney-sweeney-proves-best-gift-183000618.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1DUt8kyLQILwew9tFqzL1csdIgvGi6hjYtT5MYsdslmjQyukR-LhTNmmTmpE",
-      "image_credit": "TV Insider",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGQ0ykVRtOb1PmfGIuMG17Sneh6lEkjTBEx-3SeU9c2hux8qma-xUWCWpRNPU",
+      "image_credit": "InStyle",
       "news": [
         {
-          "url": "https://www.tvinsider.com/swooon/1326240/mason-rudolph-girlfriend-relationship-history-eugenie-bouchard/",
-          "title": "All About Steelers QB Mason Rudolph's Relationship History",
-          "publisher": "TV Insider",
+          "url": "https://www.instyle.com/sydney-sweeney-black-lace-lingerie-thigh-high-boots-syrn-holiday-campaign-12363726",
+          "title": "Sydney Sweeney Strips Down to Gothic Black Lace Lingerie and Thigh-High Latex Boots With Eerie Makeup",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1DUt8kyLQILwew9tFqzL1csdIgvGi6hjYtT5MYsdslmjQyukR-LhTNmmTmpE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGQ0ykVRtOb1PmfGIuMG17Sneh6lEkjTBEx-3SeU9c2hux8qma-xUWCWpRNPU"
         },
         {
-          "url": "https://www.imdb.com/news/ni66154355/?ref_=nwc_art_perm",
-          "title": "Does Steelers Qb Mason Rudolph Have a Girlfriend? All About His Love Life",
-          "publisher": "IMDb",
+          "url": "https://www.maxim.com/style/sydney-sweeney-unveils-ice-queen-holiday-lingerie-collection/",
+          "title": "Sydney Sweeney Unveils ‘Ice Queen’ Holiday Lingerie Collection",
+          "publisher": "Maxim",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLPbC_wtArVK-mHKC0epAxvLw8EgWhTAMEU0fxgvkWOakFU_7uA_0bl9gq3po"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdDyLVn-GOohMSCO9v9TEhm_NA0c6-gzilEDmlHc6kVLEn-G0n7fkL41rkIYk"
         },
         {
-          "url": "https://www.newsbreak.com/tv-insider-332879323/5069890658595-all-about-steelers-qb-mason-rudolph-s-relationship-history",
-          "title": "All About Steelers QB Mason Rudolph’s Relationship History",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sydney-sweeney-proves-best-gift-183000618.html",
+          "title": "Sydney Sweeney Proves ‘The Best Gift Comes With Bows’ in SYRN Photos",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTICfYW-zFD7Nj2Lo6jTLubA3gY5OK1CuRHnn5bSZNRymcxLWrjlfjTj8WURsY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGq1R_RqBIQrAZ6sRSsKOADW7oY9dA77epNLWAYC6_E4N1E5oKNVgzN-Y9g0Q"
         }
       ]
     },
     {
-      "query": "steelers quarterback",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T01:20:00Z",
+      "query": "gsw",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T02:10:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/news/tommy-devito-rib-injury-patriots-chiefs-availability",
-        "https://sports.yahoo.com/nfl/articles/tommy-devito-clears-air-status-004335689.html",
-        "https://www.espn.com/nfl/story/_/id/50770379/sources-patriots-qb-tommy-devito-dealing-rib-injury"
+        "https://sfstandard.com/2026/12/14/warriors-brandin-podziemski-breakout-season-stats/",
+        "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/brandin-podziemski-yaxel-lendeborg-cleveland-cavaliers/1988060/",
+        "https://twaslnews1.twaslnews.com/9489514/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcgxkyN1CZiz45WGGUhBqrbzVLSNne7pzGcI_ABIyEA6glmneoDqhx6u7FT0s",
-      "image_credit": "NFL.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrVwFO20_C7JTL19b3f8n6Y9F5vZdi3mLE5x7-zTbTuzoO-ntLS9bBJgoNBdM",
+      "image_credit": "The San Francisco Standard",
       "news": [
         {
-          "url": "https://www.nfl.com/news/tommy-devito-rib-injury-patriots-chiefs-availability",
-          "title": "NFL Network: Tommy DeVito suffered rib injury in loss; status in doubt for Patriots' Week 15 game",
+          "url": "https://sfstandard.com/2026/12/14/warriors-brandin-podziemski-breakout-season-stats/",
+          "title": "The 3 plays vs. Cleveland that show Brandin Podziemski is leveling up",
+          "publisher": "The San Francisco Standard",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrVwFO20_C7JTL19b3f8n6Y9F5vZdi3mLE5x7-zTbTuzoO-ntLS9bBJgoNBdM"
+        },
+        {
+          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/brandin-podziemski-yaxel-lendeborg-cleveland-cavaliers/1988060/",
+          "title": "What we learned as Brandin Podziemski, Yaxel Lendeborg stay hot in Warriors' win",
+          "publisher": "NBC Sports Bay Area & California",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAUsaQQX0dHVgsV_YysipfQeJ8kqpBLQpI14z6zmL788qwW99T25eqPBBzhcg"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9489514/",
+          "title": "Takeaways from Warriors' Win Over Cavs: Yaxel, Podz Have Record-Setting 2-Game Run",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5hgmn9ZsaftW2z6f2hjTnhobX2yr4k2aLANesaHX9-jggJ8njCzP1jv_Nv50"
+        }
+      ]
+    },
+    {
+      "query": "channing tatum",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T02:10:00Z",
+      "related_news_urls": [
+        "https://collider.com/avengers-doomsday-channing-tatum-gambit-emotional-side-deadpool-wolverine/",
+        "https://www.nola.com/entertainment_life/movies_tv/channing-tatum-avengers-accent/article_378f5836-6ee8-40bd-9b68-78bd5c8c0f16.html",
+        "https://tbreak.com/avengers-doomsday-gambit-channing-tatum-red-eyes/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy6m5W6UUAXBoEFb45a5J2xw1p8n_RxCJRzuJyzTBzt6F5twV4AuFu6S74huQ",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/avengers-doomsday-channing-tatum-gambit-emotional-side-deadpool-wolverine/",
+          "title": "Forget ‘Deadpool & Wolverine,’ Channing Tatum Says the Real Gambit Arrives in ‘Doomsday’",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy6m5W6UUAXBoEFb45a5J2xw1p8n_RxCJRzuJyzTBzt6F5twV4AuFu6S74huQ"
+        },
+        {
+          "url": "https://www.nola.com/entertainment_life/movies_tv/channing-tatum-avengers-accent/article_378f5836-6ee8-40bd-9b68-78bd5c8c0f16.html",
+          "title": "Channing Tatum’s Gulf Coast roots helped him nail Gambit’s Cajun accent in 'Avengers'",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB04oUw6MyvLVFKi9OQB88XVZef-orTeCLth2UnPL8TzjNbSeRSWXpLqbC5hw"
+        },
+        {
+          "url": "https://tbreak.com/avengers-doomsday-gambit-channing-tatum-red-eyes/",
+          "title": "Avengers: Doomsday Star Says Marvel Balked at Gambit’s Eyes",
+          "publisher": "Tbreak UAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyZg5ktJ0KjKreZloLPgDtghH4SgRMKmsPDokcETpVmZEVjPgYSiQ7RQ5_Gws"
+        }
+      ]
+    },
+    {
+      "query": "james harrison",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-15T02:00:00Z",
+      "related_news_urls": [
+        "https://decider.com/2026/12/14/monday-night-football-abc-tonight-channel-how-watch-tonights-mnf-game-free/",
+        "https://www.laughingplace.com/disney-entertainment/manningcast-steelers-jaguars-james-harrison-steve-van-zandt/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStPF3fXmc2IplS_tu8hd_dRsfybG9Jzbmxkpwk02QIohUDz2WsnsVH3g_Qbo4",
+      "image_credit": "Decider",
+      "news": [
+        {
+          "url": "https://decider.com/2026/12/14/monday-night-football-abc-tonight-channel-how-watch-tonights-mnf-game-free/",
+          "title": "Is ‘Monday Night Football’ on ABC? How to watch tonight’s ‘MNF’ game",
+          "publisher": "Decider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStPF3fXmc2IplS_tu8hd_dRsfybG9Jzbmxkpwk02QIohUDz2WsnsVH3g_Qbo4"
+        },
+        {
+          "url": "https://www.laughingplace.com/disney-entertainment/manningcast-steelers-jaguars-james-harrison-steve-van-zandt/",
+          "title": "ManningCast Reveals Guests for Steelers-Jaguars ESPN2 Coverage",
+          "publisher": "LaughingPlace.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXBBTxiBnuuZ7BrtevIDKJ8IPPR7x--gTMbap_WvxktI4DysTFkZpYPkglZlc"
+        }
+      ]
+    },
+    {
+      "query": "travon walker",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T02:00:00Z",
+      "related_news_urls": [
+        "https://www.jaguars.com/news/travon-walker-named-jacksonville-jaguars-club-winner-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
+        "https://www.nfl.com/honors/man-of-the-year/nominees/2026/jaguars",
+        "https://sports.yahoo.com/nfl/articles/travon-walker-pledged-44-4-000345686.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6z5RPb9U9Zbxk-0hzUMffiq31JNalH4FPW-vIWqU8QalAd2-12k91TFNctGE",
+      "image_credit": "Jacksonville Jaguars",
+      "news": [
+        {
+          "url": "https://www.jaguars.com/news/travon-walker-named-jacksonville-jaguars-club-winner-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
+          "title": "Travon Walker Named Jacksonville Jaguars' Club Winner for Walter Payton NFL Man of the Year Award Presented by Nationwide",
+          "publisher": "Jacksonville Jaguars",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6z5RPb9U9Zbxk-0hzUMffiq31JNalH4FPW-vIWqU8QalAd2-12k91TFNctGE"
+        },
+        {
+          "url": "https://www.nfl.com/honors/man-of-the-year/nominees/2026/jaguars",
+          "title": "JACKSONVILLE JAGUARS",
           "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcgxkyN1CZiz45WGGUhBqrbzVLSNne7pzGcI_ABIyEA6glmneoDqhx6u7FT0s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYi_A30KnmKauo8wJBg9RBf1_DPzOTbjVLB_KHyhmiUCPoBtBP2en3dt6HQow"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-clears-air-status-004335689.html",
-          "title": "Tommy DeVito clears the air on status for Chiefs game amid rib injury",
+          "url": "https://sports.yahoo.com/nfl/articles/travon-walker-pledged-44-4-000345686.html",
+          "title": "Travon Walker pledged 44 $4,400 donations to Georgia, honoring his jersey number; he has made 10, worth $44,000",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzgwTT0YRE5dw6GQtoxpj5Zgemprl44JzuDmkyW9x1-7d_QfcXtyqDSRkNlGs"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50770379/sources-patriots-qb-tommy-devito-dealing-rib-injury",
-          "title": "Sources: Patriots QB Tommy DeVito dealing with painful rib injury",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyGKvJLRclWjoHxuSEEjD7uu59o49PpJUcUKjbNFzy4LpRQeC0rHwN9bwKJWs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw1Kz0uzIcWVSFtxIT5NTy-GiLtOssn1cVFHTQeCLaY32v-VGv_1NoqQo9H0o"
         }
       ]
     }
