@@ -3,27 +3,244 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T00:52:07.182282Z",
+  "checked_at": "2026-12-15T01:05:50.923277Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "knicks vs rockets",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T00:30:00Z",
+      "query": "raptors",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T00:50:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/knicks-call-jalen-brunsons-injury-190923808.html",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/joel-embiid-hip-upgraded-to-available-monday",
-        "https://www.thedreamshake.com/rockets-game-previews/42977/houston-rockets-vs-new-york-knicks-game-preview"
+        "https://www.espn.com/nba/recap/_/gameId/401910099",
+        "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/13/thunder-raptors-score-nba-game-shai-gilgeous-alexander-scottie-barnes-stats/93220302007/",
+        "https://www.nba.com/watch/video/tor-okc-on-2026-12-13-raptors-away"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3_PohutvsaDMl7BBJrd9ESvvdmEOwnp2kS6yVeJ2ylDIrmh1FYf_F-DgpQp4",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF7vD1sbrACV8V9VixDXadyaM5S4IlNxqc1SrKQjZ-kv4SgWy5svNuccCkAiA",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910099",
+          "title": "Thunder 116-110 Raptors (Dec 13, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF7vD1sbrACV8V9VixDXadyaM5S4IlNxqc1SrKQjZ-kv4SgWy5svNuccCkAiA"
+        },
+        {
+          "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/13/thunder-raptors-score-nba-game-shai-gilgeous-alexander-scottie-barnes-stats/93220302007/",
+          "title": "Aday Mara's free throws help OKC Thunder seal win over Toronto Raptors",
+          "publisher": "The Oklahoman",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLHQon_AymWsszNn03-N4-U0LsOlO8DeP-skgcdUeNi83Ia4-d7uVfgsifICg"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/tor-okc-on-2026-12-13-raptors-away",
+          "title": "TOR @ OKC on 2026-12-13-Raptors-away",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7IZgAYQ3J-8L1iqqgZmduwxnXkh9JbZ3OZWAcxmDPiz5262g-psLatQ0eRbE"
+        }
+      ]
+    },
+    {
+      "query": "pat mcafee",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T00:50:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-sports/sophie-cunningham-shows-off-football-kicking-skills-fans-want-her-pat-mcafee-kicking-contest",
+        "https://sports.yahoo.com/high-school-sports/articles/sophie-cunningham-45-yard-kick-212414943.html",
+        "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/14/sophie-cunningham-s-skill-in-another-sport-has-led-her-to-question-her-future-in-basketball.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeIm2enRl5Di7eh9OWCIDD68wZIs6YuP_VopXj4j242HwfwhoNTwAN_MUenxA",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-sports/sophie-cunningham-shows-off-football-kicking-skills-fans-want-her-pat-mcafee-kicking-contest",
+          "title": "Sophie Cunningham shows off her football kicking skills and fans want her in Pat McAfee's Kicking Contest",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeIm2enRl5Di7eh9OWCIDD68wZIs6YuP_VopXj4j242HwfwhoNTwAN_MUenxA"
+        },
+        {
+          "url": "https://sports.yahoo.com/high-school-sports/articles/sophie-cunningham-45-yard-kick-212414943.html",
+          "title": "Sophie Cunningham’s 45-Yard Kick Proves She Belongs In McAfee’s Contest",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC-tGE-3gkTpGk3bImiqGG9bleM0tOdsFdupPutxVTefrDcFMVDOdQHcuC7jo"
+        },
+        {
+          "url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/14/sophie-cunningham-s-skill-in-another-sport-has-led-her-to-question-her-future-in-basketball.html",
+          "title": "Sophie Cunningham's skill in another sport has led her to question her future in basketball",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-qGa7t4yOxh6_vLiCbpH4mTQQXMBxRP5EWTiF10c4DIHUwo6zg4LVsry8S38"
+        }
+      ]
+    },
+    {
+      "query": "jacksonville jaguars stadium",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T00:50:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/video/138902609/",
+        "https://www.jacksonville.com/picture-gallery/sports/nfl/jaguars/2026/12/13/everbank-stadium-construction-jacksonville-jaguars/93190038007/",
+        "https://www.reutersconnect.com/item/the-sun-sets-thursday-december-10-2026-as-the-jaguars-headquarters-bottom-left-and-the-four-seasons-hotel-and-residences/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjQyMzI"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKjbsAVfaOwgB_U7ISg-ye3j0VXpknXUwnxBDGf8rSRjQXV8qsJ9LL1hnILDA",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/video/138902609/",
+          "title": "Video Jacksonville Jaguars stadium renovation creates career opportunities",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKjbsAVfaOwgB_U7ISg-ye3j0VXpknXUwnxBDGf8rSRjQXV8qsJ9LL1hnILDA"
+        },
+        {
+          "url": "https://www.jacksonville.com/picture-gallery/sports/nfl/jaguars/2026/12/13/everbank-stadium-construction-jacksonville-jaguars/93190038007/",
+          "title": "Construction update: EverBank Stadium roof structure advances",
+          "publisher": "The Florida Times-Union",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8sMvPyWBP2QZ9sFw5CaL6gRh8sp_6a5gxp-OLGR0lFXmV1bIAswgEWdh1vcI"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/the-sun-sets-thursday-december-10-2026-as-the-jaguars-headquarters-bottom-left-and-the-four-seasons-hotel-and-residences/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjQyMzI",
+          "title": "Licensable picture: The sun sets Thursday December 10, 2026 as the Jaguars headquarters, bottom left and the Four Seasons Hotel and Residences",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRydNnPn0MFDeMFYJ0AIMDP1B0poakzkqJLDPbD6nLjbgY8EOgOGsIWp5UT73w"
+        }
+      ]
+    },
+    {
+      "query": "jaylen warren",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T00:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/jaguars-star-sends-bold-warning-191515427.html",
+        "https://steelersdepot.com/2026/12/jaguars-defense-scouting-report-dont-get-tricky-on-jacksonville/",
+        "https://www.oddsshopper.com/articles/expert-picks/underdog-picks-2026-12-14"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPE325GP5M2lasmjlJFNaKPOxTZRSx9Aws_7MVFfTPmKC6nZXdnxLM5NpYOjw",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/knicks-call-jalen-brunsons-injury-190923808.html",
-          "title": "Knicks Make Call on Jalen Brunson's Injury Status Before Rockets Game",
+          "url": "https://sports.yahoo.com/nfl/articles/jaguars-star-sends-bold-warning-191515427.html",
+          "title": "Jaguars star sends bold warning to Steelers RB Jaylen Warren before Week 14 clash",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3_PohutvsaDMl7BBJrd9ESvvdmEOwnp2kS6yVeJ2ylDIrmh1FYf_F-DgpQp4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPE325GP5M2lasmjlJFNaKPOxTZRSx9Aws_7MVFfTPmKC6nZXdnxLM5NpYOjw"
+        },
+        {
+          "url": "https://steelersdepot.com/2026/12/jaguars-defense-scouting-report-dont-get-tricky-on-jacksonville/",
+          "title": "Jaguars Defense Scouting Report: Don’t Get Tricky On Jacksonville",
+          "publisher": "Steelers Depot",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLq7H9hmQf1E09WS-Sg54STVpG2848znXNb5GNx6wAPNm7cMfuCOfCpHHcw9Q"
+        },
+        {
+          "url": "https://www.oddsshopper.com/articles/expert-picks/underdog-picks-2026-12-14",
+          "title": "Underdog NFL Picks Today: Warren Lower, Lawrence Lower",
+          "publisher": "OddsShopper",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCKvJHiJA-sQn3x1eIulbcQdnafYiuVwj4ckfo8xNNvByGcWYZU-RW40jii1Q"
+        }
+      ]
+    },
+    {
+      "query": "michael gross",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T00:40:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/why-meredith-baxter-missed-family-ties-reunion-nbc100-1236775018/",
+        "https://www.cbc.ca/news/entertainment/family-ties-reunion-nbc-100-9.7457913",
+        "https://people.com/michael-gross-on-steven-keaton-becoming-role-model-for-fathers-exclusive-12368256"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFWwfLRF3Kizfft9LPeovVoPaTkTw1GZob4l_ReJVBw2V_pmUn0152ESD6y08",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/why-meredith-baxter-missed-family-ties-reunion-nbc100-1236775018/",
+          "title": "Why Meredith Baxter Was Missing From ‘Family Ties’ Reunion at ‘NBC100’",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFWwfLRF3Kizfft9LPeovVoPaTkTw1GZob4l_ReJVBw2V_pmUn0152ESD6y08"
+        },
+        {
+          "url": "https://www.cbc.ca/news/entertainment/family-ties-reunion-nbc-100-9.7457913",
+          "title": "Michael J. Fox reunites with Family Ties clan on a nostalgia night for NBC",
+          "publisher": "CBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWsdgiZ3ocF_DjhCadAY_uJVXOyN4P8RP1yYqtiFsAoHaMFwvBoX6846386jA"
+        },
+        {
+          "url": "https://people.com/michael-gross-on-steven-keaton-becoming-role-model-for-fathers-exclusive-12368256",
+          "title": "‘Family Ties’ Star Michael Gross Says He Didn’t Realize ‘How Important’ His Portrayal of Steven Keaton Was for Real-Life Fathers (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRw2-pOdOxnRI4QBOzMY0Au_v8AAAyG5kmw3RArYRxDV_N8S7cvGNamtIqN7PI"
+        }
+      ]
+    },
+    {
+      "query": "david corenswet",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T00:40:00Z",
+      "related_news_urls": [
+        "https://www.thewrap.com/creative-content/movies/david-corenswet-teases-more-scenes-with-nicholas-hoult-man-of-tomorrow/",
+        "https://collider.com/superman-man-of-tomorrow-script-update-david-corenswet/",
+        "https://www.darkhorizons.com/man-of-tomorrow-has-lots-more-supes-lex/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs3kiAz_4xoZOvTNmV_1V97i1WJDEGG_Lp5nDvLT-2y9JP7Zh0SXgf13HFslk",
+      "image_credit": "TheWrap",
+      "news": [
+        {
+          "url": "https://www.thewrap.com/creative-content/movies/david-corenswet-teases-more-scenes-with-nicholas-hoult-man-of-tomorrow/",
+          "title": "David Corenswet Teases More Scenes With Nicholas Hoult in ‘Man of Tomorrow’",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs3kiAz_4xoZOvTNmV_1V97i1WJDEGG_Lp5nDvLT-2y9JP7Zh0SXgf13HFslk"
+        },
+        {
+          "url": "https://collider.com/superman-man-of-tomorrow-script-update-david-corenswet/",
+          "title": "James Gunn’s ‘Superman’ Sequel Already Has One Major Advantage Over the Original",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeIU2_bF28Z-NedY0RuhoRYAw6KeBZbgNbcCae2BN9QW4UN0VqKPImA_V7l3s"
+        },
+        {
+          "url": "https://www.darkhorizons.com/man-of-tomorrow-has-lots-more-supes-lex/",
+          "title": "\"Man of Tomorrow\" Has Lots More Supes & Lex",
+          "publisher": "Dark Horizons",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzj71qpmbZ6ZuZdfPPmPcg0tisfa1JKLGO6RxM1VfOqiZGckfUyrNNHmpDLyo"
+        }
+      ]
+    },
+    {
+      "query": "knicks vs rockets",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-15T00:30:00Z",
+      "related_news_urls": [
+        "https://www.thedreamshake.com/rockets-game-previews/42977/houston-rockets-vs-new-york-knicks-game-preview",
+        "https://sports.yahoo.com/nba/articles/knicks-kevin-durant-rockets-jalen-201314654.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/joel-embiid-hip-upgraded-to-available-monday"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3_0ZzAEyjVQL0FYfQ6_ZhPoKdC6RbGe4rT-AHNxlzvGJOkNCuLgoKLLhjH_4",
+      "image_credit": "The Dream Shake",
+      "news": [
+        {
+          "url": "https://www.thedreamshake.com/rockets-game-previews/42977/houston-rockets-vs-new-york-knicks-game-preview",
+          "title": "Houston Rockets vs. New York Knicks game preview",
+          "publisher": "The Dream Shake",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3_0ZzAEyjVQL0FYfQ6_ZhPoKdC6RbGe4rT-AHNxlzvGJOkNCuLgoKLLhjH_4"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/knicks-kevin-durant-rockets-jalen-201314654.html",
+          "title": "Knicks Take On Kevin Durant And Rockets With Jalen Brunson Questionable: Injury Report, X-Factors, And Prediction",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFnwGABMinhLTgJtxUduboyRG3g09fNRmrurrUce7vRTO4IR7qaxZCtybH5S4"
         },
         {
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/joel-embiid-hip-upgraded-to-available-monday",
@@ -31,13 +248,6 @@
           "publisher": "NBC Sports",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ktedc2ZRjm13nP5yCJsLNYm8paDt-Ci5qzbVKKhs53SDsm-HL8SXy8KjSQg"
-        },
-        {
-          "url": "https://www.thedreamshake.com/rockets-game-previews/42977/houston-rockets-vs-new-york-knicks-game-preview",
-          "title": "Houston Rockets vs. New York Knicks game preview",
-          "publisher": "The Dream Shake",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3_0ZzAEyjVQL0FYfQ6_ZhPoKdC6RbGe4rT-AHNxlzvGJOkNCuLgoKLLhjH_4"
         }
       ]
     },
@@ -77,13 +287,48 @@
       ]
     },
     {
+      "query": "hbo harry potter character changes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T00:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/",
+        "https://movieweb.com/harry-potter-hbo-changes-petunia-dursley/",
+        "https://www.yahoo.com/entertainment/tv/articles/harry-potter-series-stars-intimidating-190000820.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQNGrDyVbemOjXuB2IJo0RUl1A8FmEJns1yisVaffHBOoIo4xvu6wksR_-GGA",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/",
+          "title": "Bel Powley: HBO’s ‘Harry Potter’ Series Shows Petunia Dursley’s Secret Love For Young Wizard",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQNGrDyVbemOjXuB2IJo0RUl1A8FmEJns1yisVaffHBOoIo4xvu6wksR_-GGA"
+        },
+        {
+          "url": "https://movieweb.com/harry-potter-hbo-changes-petunia-dursley/",
+          "title": "'Harry Potter' Reboot Actor Confirms Major Change to a Hated Villain",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTp_r9eou1T-bqLeXX091Qu751hs0Mm1wZJ0L2nJBmy3xihjFYggQsgqz9DXxM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-series-stars-intimidating-190000820.html",
+          "title": "Harry Potter series stars say it was \"intimidating\" bringing Petunia and Vernon Dursley to life after the movies",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3Tm9Q4mmzUwvCG4Wjhrbz-nL9OgmvXgnPkgnHw_5d9f9dblRaFeQIavBUdFE"
+        }
+      ]
+    },
+    {
       "query": "liam coen",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-15T00:20:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
-        "https://www.espnlacrosse.com/2026/12/14/is-trevor-lawrence-living-up-to-the-hype-under-liam-coen-what-the-jaguars-qb-still-needs-to-prove/",
-        "https://sports.yahoo.com/nfl/articles/worst-season-just-stop-nfl-025057770.html"
+        "https://sports.yahoo.com/nfl/articles/worst-season-just-stop-nfl-025057770.html",
+        "https://www.rotoballer.com/player-news/trevor-lawrence-losing-momentum-amid-injuries-to-supporting-cast/2017304"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHmOnMf9zrgOGXMILKm0iQ0l_O2iUDSZezwHvcI3d1GpE1hl24aywVEsK8kU",
       "image_credit": "ESPN",
@@ -96,239 +341,20 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHmOnMf9zrgOGXMILKm0iQ0l_O2iUDSZezwHvcI3d1GpE1hl24aywVEsK8kU"
         },
         {
-          "url": "https://www.espnlacrosse.com/2026/12/14/is-trevor-lawrence-living-up-to-the-hype-under-liam-coen-what-the-jaguars-qb-still-needs-to-prove/",
-          "title": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
-          "publisher": "ESPN La Crosse 105.5",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwxGG4XyDZxlF7P6eoi9eM4mQ-4s0dNGNeGzFtOvQMt49OWGWC4HYbPSC3zrM"
-        },
-        {
           "url": "https://sports.yahoo.com/nfl/articles/worst-season-just-stop-nfl-025057770.html",
           "title": "‘Worst Take of the Season,’ ‘Just Stop It’ — NFL Fans Call Out 2-Time Super Bowl Champ for Urging Jaguars to ‘Move On’ From Trevor Lawrence",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJaJaPhKfQvDQrll5gbxtOW4Tv6t2RO7W7AF6av_FjFl2tQ0_9gaxB2VR6LgU"
+        },
+        {
+          "url": "https://www.rotoballer.com/player-news/trevor-lawrence-losing-momentum-amid-injuries-to-supporting-cast/2017304",
+          "title": "Trevor Lawrence - Fantasy Football Fallers, Bust Candidates for Week 14 (2026)? - NFL News",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH1gZWAHR9MWhkFibNvahVo28H_17UEAy6r0Z5poiN9KP1xin0-3y-8oeF6pE"
         }
       ]
-    },
-    {
-      "query": "elkins park",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T00:20:00Z",
-      "related_news_urls": [
-        "https://6abc.com/post/man-hospitalized-being-shot-abdomen-montgomery-county/20157017/",
-        "https://www.nbcphiladelphia.com/news/local/philadelphia-firefighter-fatally-shot-after-possibly-going-to-wrong-home/4512053/",
-        "https://abcnews.com/US/philadelphia-medic-fatally-shot-after-wrong-house-montgomery/story?id=138904145"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ3N-J4miVUjKGNVjZWnZHTHwX0d7Lhq8RcUpCGHZXTQPiPysjX2WKHXkl9xY",
-      "image_credit": "6abc Philadelphia",
-      "news": [
-        {
-          "url": "https://6abc.com/post/man-hospitalized-being-shot-abdomen-montgomery-county/20157017/",
-          "title": "Philadelphia firefighter Rich Thomas fatally shot after going to wrong house in Montgomery County, family says",
-          "publisher": "6abc Philadelphia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ3N-J4miVUjKGNVjZWnZHTHwX0d7Lhq8RcUpCGHZXTQPiPysjX2WKHXkl9xY"
-        },
-        {
-          "url": "https://www.nbcphiladelphia.com/news/local/philadelphia-firefighter-fatally-shot-after-possibly-going-to-wrong-home/4512053/",
-          "title": "Philadelphia firefighter fatally shot after possibly going to wrong home",
-          "publisher": "NBC10 Philadelphia",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3badr0YQvTNY-H2TqAwpDkiN3sYGJOoMRr-7ADeraXpEGMiL0zTYG0nUScWo"
-        },
-        {
-          "url": "https://abcnews.com/US/philadelphia-medic-fatally-shot-after-wrong-house-montgomery/story?id=138904145",
-          "title": "Philadelphia firefighter fatally shot after going to wrong house, family says",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbf3HHjO6ZcNxFfuHOoy3L5iex0tHTt3wKusSpTIzZTWCMWTLl_ENO_CYRtj8"
-        }
-      ]
-    },
-    {
-      "query": "stetson vs cincinnati",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T00:20:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/stetson-hatters-vs-cincinnati-bearcats-prediction-odds-2026-12-14/",
-        "https://www.cincinnati.com/story/sports/college/university-of-cincinnati/2026/12/11/after-exam-lay-off-uc-bearcats-host-stetson-hatters/93153338007/",
-        "https://www.bleachernation.com/picks/2026/12/13/big-12-basketball-predictions-computer-picks-and-best-bets-december-15/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIT7AgNd7IOxYYMUTV4MrJMuez__s593uU0Llonwxc_HpS0mDDWdq5-CTYo5w",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/stetson-hatters-vs-cincinnati-bearcats-prediction-odds-2026-12-14/",
-          "title": "Stetson vs Cincinnati Prediction, Picks & Odds | 14 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIT7AgNd7IOxYYMUTV4MrJMuez__s593uU0Llonwxc_HpS0mDDWdq5-CTYo5w"
-        },
-        {
-          "url": "https://www.cincinnati.com/story/sports/college/university-of-cincinnati/2026/12/11/after-exam-lay-off-uc-bearcats-host-stetson-hatters/93153338007/",
-          "title": "UC Bearcats look to continue Crosstown Shootout swagger vs. Stetson",
-          "publisher": "Cincinnati Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpvxp_ckF5IVupYRY-xA0pp6WfPanCBdD2gqXITwLAhOkQduB_gyzCD5FMntc"
-        },
-        {
-          "url": "https://www.bleachernation.com/picks/2026/12/13/big-12-basketball-predictions-computer-picks-and-best-bets-december-15/",
-          "title": "Big 12 Basketball Predictions, Computer Picks and Best Bets | December 15",
-          "publisher": "Bleacher Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbZubB_3w_zF_0ED-lD_wDAUkKPkHsQjosYPdljdUHkCILVILlnV75SyyHozM"
-        }
-      ]
-    },
-    {
-      "query": "avengers doomsday cast",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T00:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/",
-        "https://www.imdb.com/news/ni66153021/?ref_=nmnw_art_perm",
-        "https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-kai-cenat-stream-evans-tatum-marvel-b3102000.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhq7q_t7tZ-m8uOnEmoM1uMFpUSekVQEwwq7SpoD1A96OofQNDAAat_d9Ich0",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/",
-          "title": "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going ",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhq7q_t7tZ-m8uOnEmoM1uMFpUSekVQEwwq7SpoD1A96OofQNDAAat_d9Ich0"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66153021/?ref_=nmnw_art_perm",
-          "title": "“Visible Regret”: Why the Avengers: Doomsday Cast’s Kai Cenat Stream Was a Disaster for Marvel",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG4YO9Q8hVDZ40v_QXIbMBawlUbR6AUVcpZB1ZKyx_sQn-AL-H853G4Sv-m6c"
-        },
-        {
-          "url": "https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-kai-cenat-stream-evans-tatum-marvel-b3102000.html",
-          "title": "Marvel fans rip Kai Cenat over awkward interview with Avengers: ‘This was so hard to watch’",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_8rW4n0QVYyRdFof2jxsQ4q0se7UaD1JvYjtkPAcG7Wd7r8jjFnKjR91H6qs"
-        }
-      ]
-    },
-    {
-      "query": "dylan raiola",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T00:10:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/oregon/longformarticle/2027-oregon-football-transfer-portal-tracker-latest-news-rumors-commitments-and-departures-294125066/",
-        "https://www.oregonlive.com/ducks/2026/12/oregon-football-transfer-portal-tracker-whos-in-whos-out-for-the-ducks.html",
-        "https://sports.yahoo.com/college-football/articles/alabama-reaching-60-million-hc-045627450.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwmyhD3mNFnBJmY7x5pI7TW6CrGKmfMJUFrXf5D9lH09NO9CShk1wiNpPspas",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/oregon/longformarticle/2027-oregon-football-transfer-portal-tracker-latest-news-rumors-commitments-and-departures-294125066/",
-          "title": "2027 Oregon Football Transfer Portal Tracker: Latest news, rumors, commitments and departures",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwmyhD3mNFnBJmY7x5pI7TW6CrGKmfMJUFrXf5D9lH09NO9CShk1wiNpPspas"
-        },
-        {
-          "url": "https://www.oregonlive.com/ducks/2026/12/oregon-football-transfer-portal-tracker-whos-in-whos-out-for-the-ducks.html",
-          "title": "Oregon football transfer portal tracker: Who’s in, who’s out for the Ducks?",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvneM-7jOX8OvUJk_2HXgWalOiwvCoK0c8-qI5VVt4aSm_uzZdIJZyhaVzoFU"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/alabama-reaching-60-million-hc-045627450.html",
-          "title": "Alabama ‘Reaching Out’ to $60 Million HC Amid Kalen DeBoer Rumors, Claims Ex-QB",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjaM3BPmKB47Xyo8irLiggWr1ZRO6owEizwXRJ-DUQxZYBPaEzsYvKVtaqVX8"
-        }
-      ]
-    },
-    {
-      "query": "chipotle teflon",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T00:10:00Z",
-      "related_news_urls": [
-        "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
-        "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
-        "https://finance.yahoo.com/markets/article/chipotle-removing-non-stick-grills-after-backlash-says-our-guests-trust-matters-most-213645811.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpNe545B_tiOHe97hmAa66PA6qKYdTdY31BD_Ssj4ZEmWVTC4XP8xgPkoL59c",
-      "image_credit": "Chipotle",
-      "news": [
-        {
-          "url": "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
-          "title": "Dual-Sided Plancha Grill FAQ",
-          "publisher": "Chipotle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpNe545B_tiOHe97hmAa66PA6qKYdTdY31BD_Ssj4ZEmWVTC4XP8xgPkoL59c"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
-          "title": "Chipotle to remove nonstick cooking surface after online backlash",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsDtOx8PE5rDbU7P24Q5aFgnOUsZCbEfPoPrdj-AJp_2BpIqgd8XIbpgHaHTM"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/article/chipotle-removing-non-stick-grills-after-backlash-says-our-guests-trust-matters-most-213645811.html",
-          "title": "Chipotle removing non-stick grills after backlash, says 'our guests' trust matters most'",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRofCenn5Uhud2RJ5wkBVidpMvXqevc3gCRvS2yIInxbynrJh6lQXR-KYoXcY"
-        }
-      ]
-    },
-    {
-      "query": "justin timberlake documentary where to watch",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T00:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/article/the-key-revelations-from-justin-timberlakes-new-documentary-from-britney-spears-to-janet-jackson-104200859.html",
-        "https://www.theguardian.com/tv-and-radio/2026/dec/11/justin-timberlake-documentary-review-fisher-stevens",
-        "https://www.today.com/popculture/tv/timberlake-britney-spears-reshares-memoir-excerpt-breakup-rcna614223"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3845OA3D7sx3fUxC-ggODygwxQo2Yn8isrBp-4VvtuIl4ZaQK1sZrcLFyRpc",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/article/the-key-revelations-from-justin-timberlakes-new-documentary-from-britney-spears-to-janet-jackson-104200859.html",
-          "title": "5 key revelations from Justin Timberlake's new documentary, from Britney Spears to Janet Jackson",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3845OA3D7sx3fUxC-ggODygwxQo2Yn8isrBp-4VvtuIl4ZaQK1sZrcLFyRpc"
-        },
-        {
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/justin-timberlake-documentary-review-fisher-stevens",
-          "title": "Timberlake review – you end up really hoping the scandal-hit pop star is OK",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQj8wZbAMRQ-sTyW2p2XDJ6yKB0OBT0-gYR7sUYSz38wd700553vW7Ij1A8RE"
-        },
-        {
-          "url": "https://www.today.com/popculture/tv/timberlake-britney-spears-reshares-memoir-excerpt-breakup-rcna614223",
-          "title": "After ‘Timberlake’ Release, Britney Spears Reshares Memoir Excerpt About Justin Timberlake Breakup",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHWANoLKlKsYJrRdKn55WGheXZ4IGVfbEm6Psfo_r8NSfPK3KwUd1CH28R-GQ"
-        }
-      ]
-    },
-    {
-      "query": "hilary swank",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T00:10:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
     }
   ]
 }
