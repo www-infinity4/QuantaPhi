@@ -3,12 +3,222 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T13:33:49.104531Z",
+  "checked_at": "2026-12-15T14:01:29.270914Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ppi report",
+      "query": "kodansha",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T13:40:00Z",
+      "related_news_urls": [
+        "https://www.toy-people.com/en/?p=117714",
+        "https://www.razonysaber.com/en/2026/entertainment/nakayoshi-mashiro-sensei-cancelacion-natsuzono-2026-en/",
+        "https://www.toy-people.com/en/?p=117745"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEFtYg9B4VJ8aJ0XqEI3d8FNsRypLU9JxsjEcMU6raTRMwzM77kUsH0jmSIzw",
+      "image_credit": "玩具人 TOY PEOPLE",
+      "news": [
+        {
+          "url": "https://www.toy-people.com/en/?p=117714",
+          "title": "Kodansha’s New Nakayoshi Shojo Manga Canceled After Just Two Chapters; Editors Apologize for Damaging Creator’s Trust",
+          "publisher": "玩具人 TOY PEOPLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEFtYg9B4VJ8aJ0XqEI3d8FNsRypLU9JxsjEcMU6raTRMwzM77kUsH0jmSIzw"
+        },
+        {
+          "url": "https://www.razonysaber.com/en/2026/entertainment/nakayoshi-mashiro-sensei-cancelacion-natsuzono-2026-en/",
+          "title": "Kodansha cancels “Mashiro-sensei wa Amakunai” after trust breaks down with its creator",
+          "publisher": "www.razonysaber.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx8F31S1-JhS72ezF3OB_jnDvszBEmOxklBWwnhMDRfsoTzH0YhdSU6MAk4FA"
+        },
+        {
+          "url": "https://www.toy-people.com/en/?p=117745",
+          "title": "Kodansha's \"Nakayoshi\" Axes New Manga After Just Two Chapters; Creator Calls Out \"Unacceptable Handling\" and Says Readers Should Not Be Used as Shields",
+          "publisher": "玩具人 TOY PEOPLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1xcMwA4sV3UKGFJ3UWF09Uws1qyCz_mURq2_2O4uK9QZD8jbHxu6fk3EBwV8"
+        }
+      ]
+    },
+    {
+      "query": "economic calendar",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T13:40:00Z",
+      "related_news_urls": [
+        "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
+        "https://seekingalpha.com/news/4682114-tuesdays-economic-calendar",
+        "https://www.investing.com/news/stock-market-news/us-economic-data-and-fed-speakers-to-watch-this-week-93CH-5085815"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqJdfqDb3eiduKl9tLw_UVkNc_rgE4a0MCGi-2h3dNK4fHPREZOMZVDaal7C0",
+      "image_credit": "Investing.com",
+      "news": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
+          "title": "PPI data and Fed speakers headline Tuesday’s U.S. economic calendar",
+          "publisher": "Investing.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqJdfqDb3eiduKl9tLw_UVkNc_rgE4a0MCGi-2h3dNK4fHPREZOMZVDaal7C0"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4682114-tuesdays-economic-calendar",
+          "title": "Tuesday's Economic Calendar",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStejFtWbvbew8i1bFGDq_ih0-gnitD3esnprLu6g66GnLDWL3eNXEd5EAivHM"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/us-economic-data-and-fed-speakers-to-watch-this-week-93CH-5085815",
+          "title": "U.S. economic data and Fed speakers to watch this week",
+          "publisher": "Investing.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVHexZxJiavE9gPSNNVscIV-Z5tkqmKSq3nrDMUfjME4KrUgu8CC5YtFP6_gE"
+        }
+      ]
+    },
+    {
+      "query": "wholesale inflation report",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T13:40:00Z",
+      "related_news_urls": [
+        "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/trump-xi-dinner-lutnick-testifies-what-to-watch-this-week-EWCzmm888CIVnnqXqmFH",
+        "https://finance.yahoo.com/economy/policy/articles/markets-await-wholesale-inflation-report-150200130.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRdW8-6lhQP2sSEH1ToBdltP60tiEjfdL3u9weuBsHROm2ic_FOhod_ykIe0o",
+      "image_credit": "Fox Business",
+      "news": [
+        {
+          "url": "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
+          "title": "Week ahead: G20 talks, AI-linked earnings and Lutnick on the Hill",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRdW8-6lhQP2sSEH1ToBdltP60tiEjfdL3u9weuBsHROm2ic_FOhod_ykIe0o"
+        },
+        {
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/trump-xi-dinner-lutnick-testifies-what-to-watch-this-week-EWCzmm888CIVnnqXqmFH",
+          "title": "Trump-Xi Dinner, Lutnick Testifies: What to Watch This Week",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTun6ZpY6Qni-afxARjF0ZJ4W1YTo87Z5yOBRzvwcwYMafSbN9M5XSbY_zBwgc"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/markets-await-wholesale-inflation-report-150200130.html",
+          "title": "Markets Await Wholesale Inflation Report",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPZnD7E5GPMxr2eopuRPskELvPZYZ7KNYaiiqzFAbirOCL1TlUiO1GYFFRlDA"
+        }
+      ]
+    },
+    {
+      "query": "bucky irving",
       "approx_searches": "500+",
+      "published_at": "2026-12-15T13:30:00Z",
+      "related_news_urls": [
+        "https://www.tampabay.com/sports/bucs/2026/12/09/bucky-irving-todd-bowles-baker-mayfield-tristan-wirfs-james-wilder/",
+        "https://www.miamiherald.com/sports/article318494475.html",
+        "https://bvmsports.com/2026/12/13/bucky-irving-expected-to-handle-heavy-workload-vs-ravens/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXPVcRoMnAv0Y1f5cCxlc8PvyW0lUVdct7BDSSgEO3iawigGjoh8JaaES3gUw",
+      "image_credit": "Tampa Bay Times",
+      "news": [
+        {
+          "url": "https://www.tampabay.com/sports/bucs/2026/12/09/bucky-irving-todd-bowles-baker-mayfield-tristan-wirfs-james-wilder/",
+          "title": "Too many carries for Bucky Irving? Not if you ask the Bucs",
+          "publisher": "Tampa Bay Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXPVcRoMnAv0Y1f5cCxlc8PvyW0lUVdct7BDSSgEO3iawigGjoh8JaaES3gUw"
+        },
+        {
+          "url": "https://www.miamiherald.com/sports/article318494475.html",
+          "title": "Should you start Buccaneers RBs in fantasy football in Week 14?",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHqK9o8f6uIqouZMSgYeMmMtWURUgc_NtgWnLglRQ8C1tP3ynDSmCsmERQkBs"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/13/bucky-irving-expected-to-handle-heavy-workload-vs-ravens/",
+          "title": "Bucky Irving Expected to Handle Heavy Workload vs. Ravens",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQU4S0w4bYQ41ViR6HixJsxZf7hMRXNucmg1aIelGRFDzoWAyiktzaTyNQyVh8"
+        }
+      ]
+    },
+    {
+      "query": "arresto",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T13:30:00Z",
+      "related_news_urls": [
+        "https://tgpadova.telenuovo.it/cronaca/2026/12/15/camposampiero-stretta-contro-lo-spaccio-arrestato-giovanissimo-di-origine-algerina",
+        "https://www.vitawebtv.it/barra-evade-dai-domiciliari-tratto-in-arresto-un-39enne-dalla-polizia-di-stato-2/",
+        "https://www.ilgazzettinovesuviano.com/2026/12/14/napoli-evade-dagli-arresti-domiciliari-e-tenta-di-eludere-il-controllo-arrestato-39enne-a-barra/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRyuljEZ_9em0MTXOcmVbPc47uHcg_gsUABKXqfr7oVb6POColqf6ZpEvevk",
+      "image_credit": "TgPadova",
+      "news": [
+        {
+          "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/15/camposampiero-stretta-contro-lo-spaccio-arrestato-giovanissimo-di-origine-algerina",
+          "title": "CAMPOSAMPIERO | Stretta contro lo spaccio: arrestato giovanissimo di origine algerina",
+          "publisher": "TgPadova",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRyuljEZ_9em0MTXOcmVbPc47uHcg_gsUABKXqfr7oVb6POColqf6ZpEvevk"
+        },
+        {
+          "url": "https://www.vitawebtv.it/barra-evade-dai-domiciliari-tratto-in-arresto-un-39enne-dalla-polizia-di-stato-2/",
+          "title": "Barra: evade dai domiciliari. Tratto in arresto un 39enne dalla Polizia di Stato.",
+          "publisher": "Vita Web TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAUKbDLZF2WWtsYMLsXAbFpwfaRuX6TBlfUoM3zdl1mp85M_fxJzBaRtqoaW0"
+        },
+        {
+          "url": "https://www.ilgazzettinovesuviano.com/2026/12/14/napoli-evade-dagli-arresti-domiciliari-e-tenta-di-eludere-il-controllo-arrestato-39enne-a-barra/",
+          "title": "Napoli, evade dagli arresti domiciliari e tenta di eludere il controllo: arrestato 39enne a Barra",
+          "publisher": "il Gazzettino vesuviano",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-CePYzbPrFDmoc7QeQTXGcpH-ar9b3fEh4kHz_ZuTkxWqg2XLd8FZeDk1nxI"
+        }
+      ]
+    },
+    {
+      "query": "doug wilson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T13:30:00Z",
+      "related_news_urls": [
+        "https://www.newyorker.com/magazine/2026/12/21/my-sin-was-saying-no-life-under-doug-wilsons-biblical-patriarchy",
+        "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
+        "https://baptistnews.com/article/du-mez-says-atlantic-article-is-must-read-to-understand-doug-wilson/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2QIwXTCUc5FZ7K7Ic8mwhf2GhHfw9bzzescSL59knYXfm7Gv7DZEBuUf6gK8",
+      "image_credit": "The New Yorker",
+      "news": [
+        {
+          "url": "https://www.newyorker.com/magazine/2026/12/21/my-sin-was-saying-no-life-under-doug-wilsons-biblical-patriarchy",
+          "title": "“My Sin Was Saying No”: Life Under Doug Wilson’s Biblical Patriarchy",
+          "publisher": "The New Yorker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2QIwXTCUc5FZ7K7Ic8mwhf2GhHfw9bzzescSL59knYXfm7Gv7DZEBuUf6gK8"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
+          "title": "Why women left pastor Doug Wilson's denomination?",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://baptistnews.com/article/du-mez-says-atlantic-article-is-must-read-to-understand-doug-wilson/",
+          "title": "du Mez says Atlantic article is must-read to understand Doug Wilson",
+          "publisher": "Baptist News Global",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIgLYBrir1QiLmMURnyquJSFBeHvHroWD6xu7D17HrAMiZL_uloO9sM9xAJeY"
+        }
+      ]
+    },
+    {
+      "query": "ppi report",
+      "approx_searches": "1000+",
       "published_at": "2026-12-15T13:20:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
@@ -20,7 +230,7 @@
       "news": [
         {
           "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-          "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
+          "title": "Stocks futures rise as tech rebounds after Oracle earnings beat: Live updates",
           "publisher": "CNBC",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSB5jjneNf4rIgp1fr76uphQ3sfmaqFjKRDm5rltyTPh9r2rP_LVgE9Pnnqt3I"
@@ -38,6 +248,41 @@
           "publisher": "Yahoo Finance",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpMFgWQLPzSP4UAuHrZl08UsgeuLX8TN7RCH4O95wFJHvuglbt8ePa7oxjqjI"
+        }
+      ]
+    },
+    {
+      "query": "ppi",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T13:20:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+        "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
+        "https://www.tipranks.com/news/u-s-producer-prices-are-expected-to-drop-0-2-today-while-core-inflation-rises-to-5-1"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTywnpvlJ91BpAuCzLhHzLdjvdM_ZEbCJJGA935-JZqnCMADl66kTU8SUhAeB8",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTywnpvlJ91BpAuCzLhHzLdjvdM_ZEbCJJGA935-JZqnCMADl66kTU8SUhAeB8"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
+          "title": "Key Gauge of US Producer Prices Advances at Firm Pace",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfj2-Hj0HSACd3qFZzJTY-GHRudwp9qiQBkrdwVIK_RxWvXJc_SCL2qVnY-7w"
+        },
+        {
+          "url": "https://www.tipranks.com/news/u-s-producer-prices-are-expected-to-drop-0-2-today-while-core-inflation-rises-to-5-1",
+          "title": "U.S. Producer Prices Are Expected to Drop 0.2% Today While Core Inflation Rises to 5.1%",
+          "publisher": "TipRanks",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ2lQyvflUxu35CxWemla3jcT8_nKjB5fMsgyKP4KbPMuTMxIVd3k2R90TlkA"
         }
       ]
     },
@@ -77,219 +322,9 @@
       ]
     },
     {
-      "query": "the rock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T13:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/rocks-returning-2-billion-franchise-172017472.html",
-        "https://sports.yahoo.com/wrestling/articles/tnas-matt-jeff-hardy-share-193000298.html",
-        "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtVLfAX7pY_jmJlyjMgnV3eBlJ58pgfrrwMl5Vx_lYvjY_vz91E2kXCbjlag8",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/rocks-returning-2-billion-franchise-172017472.html",
-          "title": "The Rock's Returning $2 Billion Franchise Will Be The End Of An Era (& He's Already Started A New One)",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtVLfAX7pY_jmJlyjMgnV3eBlJ58pgfrrwMl5Vx_lYvjY_vz91E2kXCbjlag8"
-        },
-        {
-          "url": "https://sports.yahoo.com/wrestling/articles/tnas-matt-jeff-hardy-share-193000298.html",
-          "title": "TNA's Matt And Jeff Hardy Share Favorite WWE Memories Of The Rock",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2SmEyRhSUW_w-364MgYTKMdF_TbnfFJ4bH8F8Gco3ftGk45dmfuu5z900T5Y"
-        },
-        {
-          "url": "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock/",
-          "title": "TNA's Matt And Jeff Hardy Share Favorite WWE Memories Of The Rock",
-          "publisher": "Wrestling Inc.",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSAqpUJ1JJ-nBrkgMFrekgE0SR0jmYe_qTSGN6F7yl9jL1ltWNWnML5-8fo70"
-        }
-      ]
-    },
-    {
-      "query": "kevin o'leary housing market advice",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T13:00:00Z",
-      "related_news_urls": [
-        "https://fortune.com/2026/12/15/kevin-oleary-americans-smaller-homes-mortgage-rates-ai/",
-        "https://www.newsnationnow.com/prime/mr-wonderful-ai-kill-switch-could-kill-the-american-dream/",
-        "https://www.tradingview.com/news/benzinga:91b3d7b0f094b:0-we-don-t-need-more-regulation-kevin-o-leary-warns-government-ai-rules-could-kill-the-american-dream/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYKproF944lSqy4BbKKu-1V80ad5xC4aPa7oOKBzDW8SDWiIrpkLTPuJ1aGj8",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/2026/12/15/kevin-oleary-americans-smaller-homes-mortgage-rates-ai/",
-          "title": "Kevin O'Leary tells Americans earning $140,000 to expect a two-bedroom home, not a 3,500-square-foot one",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYKproF944lSqy4BbKKu-1V80ad5xC4aPa7oOKBzDW8SDWiIrpkLTPuJ1aGj8"
-        },
-        {
-          "url": "https://www.newsnationnow.com/prime/mr-wonderful-ai-kill-switch-could-kill-the-american-dream/",
-          "title": "Mr. Wonderful: AI kill switch could kill the American Dream",
-          "publisher": "NewsNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQRY0IHuQqhpEfNIdR_59eslXQJ8QOz0FJoH3bA8Muhxyzu1Tbz3vAgOXrp5w"
-        },
-        {
-          "url": "https://www.tradingview.com/news/benzinga:91b3d7b0f094b:0-we-don-t-need-more-regulation-kevin-o-leary-warns-government-ai-rules-could-kill-the-american-dream/",
-          "title": "‘We Don’t Need More Regulation’: Kevin O’Leary Warns Government AI Rules Could Kill the American Dream",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        }
-      ]
-    },
-    {
-      "query": "weather this week",
+      "query": "jumanji cast",
       "approx_searches": "1000+",
-      "published_at": "2026-12-15T13:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/weather-news/article/severe-winter-weather-puts-more-than-10-million-under-flood-watches-with-tornado-threats-in-florida-and-snow-in-the-midwest-113311488.html",
-        "https://www.foxweather.com/weather-news/powerful-storm-heavy-rain-damaging-winds-midwest-east-coast",
-        "https://apnews.com/article/winter-storm-east-coast-florida-4e889ffba4adfb0d3ab1b699ef63f796"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrEY2wtmH4d4wm4K9slhQoYbf0GTkaUzzWmgD4FATOpaRqyfHZhYxfacYVVE",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/weather-news/article/severe-winter-weather-puts-more-than-10-million-under-flood-watches-with-tornado-threats-in-florida-and-snow-in-the-midwest-113311488.html",
-          "title": "Severe winter weather puts more than 10 million under flood watches, with tornado threats in Florida and snow in the Midwest",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrEY2wtmH4d4wm4K9slhQoYbf0GTkaUzzWmgD4FATOpaRqyfHZhYxfacYVVE"
-        },
-        {
-          "url": "https://www.foxweather.com/weather-news/powerful-storm-heavy-rain-damaging-winds-midwest-east-coast",
-          "title": "Powerful storm unleashes heavy rain, damaging winds and snow from Midwest to East Coast",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1VoRRigdS5Y3gEWG7PfBhw6OaRqCyffFOvvK7JqP5olWu06O_gmgmifC3fw"
-        },
-        {
-          "url": "https://apnews.com/article/winter-storm-east-coast-florida-4e889ffba4adfb0d3ab1b699ef63f796",
-          "title": "Storm system brings rain, wind and higher temperatures along the East Coast",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYHMHWBD52AgdN1x_8ZAj_y-QkzrZNkteCLDtSURyXd3JAQ0QmY__1ndTTTdc"
-        }
-      ]
-    },
-    {
-      "query": "mongolia",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T13:00:00Z",
-      "related_news_urls": [
-        "https://news.cornell.edu/stories/2026/12/how-alum-shaping-next-generation-leaders-mongolia",
-        "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
-        "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLtA3-JJfBj0FmavBzYABknI9OiUpqIfbH7rfAqr4pnxtSUjHYBqPoLkBg_Fk",
-      "image_credit": "Cornell Chronicle",
-      "news": [
-        {
-          "url": "https://news.cornell.edu/stories/2026/12/how-alum-shaping-next-generation-leaders-mongolia",
-          "title": "How an alum is shaping the next generation of leaders in Mongolia",
-          "publisher": "Cornell Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLtA3-JJfBj0FmavBzYABknI9OiUpqIfbH7rfAqr4pnxtSUjHYBqPoLkBg_Fk"
-        },
-        {
-          "url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
-          "title": "New dinosaur discovery shows bird relatives evolved along different paths",
-          "publisher": "Phys.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAwmyEMFHEx-Dwz8MYgUcTc3qHYA8Qjx2ZrjH-znrr0-07h1jIdOVHD4lj0go"
-        },
-        {
-          "url": "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/",
-          "title": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
-          "publisher": "New Scientist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ699wW_MbU8KUhWrC0Pi5bsWAFR-g4En2MTXhwDGfED-nKywdiwJ79UULgaok"
-        }
-      ]
-    },
-    {
-      "query": "g20 summit donald trump",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T12:50:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/15/politics/g20-trump-world-leaders-america-first",
-        "https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/",
-        "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo1PTK26U0WsdOleXrVkY8UfbFPOtxgFShPrNVT4fMWozgFZEt4JkBEkbPZdw",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/15/politics/g20-trump-world-leaders-america-first",
-          "title": "Trump is showcasing the global system he destroyed at the G20",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo1PTK26U0WsdOleXrVkY8UfbFPOtxgFShPrNVT4fMWozgFZEt4JkBEkbPZdw"
-        },
-        {
-          "url": "https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/",
-          "title": "Trump tells G20 leaders he doesn’t respect some of them ‘even the slightest’",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6pOS3fG2uq1ykomXSWXxgWGxdgDSFy_KcySOqbM7sCGRVPWP5BgM4899Jhkw"
-        },
-        {
-          "url": "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d",
-          "title": "See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsKhVBIpH1YEL0QFGwXPK66rwi9tRziMcShNq_rbbI68ojYkwyUBZr0ffCNTk"
-        }
-      ]
-    },
-    {
-      "query": "kim raver new podcast venture",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T12:50:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/14/kim-raver-health-podcast-greys-anatomy-exit/93229500007/",
-        "https://people.com/kim-raver-on-launching-health-podcast-after-playing-doctor-on-greys-anatomy-exclusive-12357505",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/leaving-grey-anatomy-kim-raver-150059080.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjrhpgvRqbH7NQKlLJ055RTeTj_97jA-xkvaUbC1HOPakYAMNH6g1j8s1QBHA",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/14/kim-raver-health-podcast-greys-anatomy-exit/93229500007/",
-          "title": "Dr. Teddy left 'Grey's Anatomy,' but Kim Raver's 2027 gig has her back on call",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjrhpgvRqbH7NQKlLJ055RTeTj_97jA-xkvaUbC1HOPakYAMNH6g1j8s1QBHA"
-        },
-        {
-          "url": "https://people.com/kim-raver-on-launching-health-podcast-after-playing-doctor-on-greys-anatomy-exclusive-12357505",
-          "title": "Kim Raver on Launching Health Podcast After Playing a Doctor in ‘Grey’s Anatomy’ (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDSlU07ftCfALF2dkMYz0Jk42WDHzlRzudnoDOKh2OgVITJC9Q2B0tDkTIL8I"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/leaving-grey-anatomy-kim-raver-150059080.html",
-          "title": "After Leaving ‘Grey’s Anatomy,’ Kim Raver Reveals Why She’s Launching a Health Podcast",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-jhMsHpZx7rADuiQK1Amq_hs6fMuq3SyAcIcot9LuqNNnuP5HrjOMdXTL4a8"
-        }
-      ]
-    },
-    {
-      "query": "jumanji open world",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T12:40:00Z",
+      "published_at": "2026-12-15T13:10:00Z",
       "related_news_urls": [
         "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
         "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
@@ -318,41 +353,6 @@
           "publisher": "MovieWeb",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4NVJEP-sBHMLmG3SIzALaVcou7viN0N48J6BUwIof_XAg6O5nRTfFtaab5Xo"
-        }
-      ]
-    },
-    {
-      "query": "travel vaccine",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T12:40:00Z",
-      "related_news_urls": [
-        "https://wyofile.com/measles-outbreak-in-eastern-wyoming-jumps-to-29-infections/",
-        "https://www.kotatv.com/2026/12/14/black-hills-pediatrics-suspends-walk-in-visits-amid-measles-outbreak/",
-        "https://www.thesheridanpress.com/news/local/sheridan-memorial-hospital-identifies-measles-case-in-sheridan-county/article_06ddc704-79e9-493d-abb1-5af1e6149f41.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcRYrkmfGxKsEonIkA9s4oUbLv_rwTNwx_zDIQD5CMYWdqiw44qJp7MJdNt2s",
-      "image_credit": "WyoFile",
-      "news": [
-        {
-          "url": "https://wyofile.com/measles-outbreak-in-eastern-wyoming-jumps-to-29-infections/",
-          "title": "Measles outbreak in eastern Wyoming jumps to 29 infections",
-          "publisher": "WyoFile",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcRYrkmfGxKsEonIkA9s4oUbLv_rwTNwx_zDIQD5CMYWdqiw44qJp7MJdNt2s"
-        },
-        {
-          "url": "https://www.kotatv.com/2026/12/14/black-hills-pediatrics-suspends-walk-in-visits-amid-measles-outbreak/",
-          "title": "Black Hills Pediatrics suspends walk-in visits amid measles outbreak",
-          "publisher": "KOTA Territory News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlhYdLgbTr7N9iSf-L3eoafHVQsZquVq4QZIgXD_g5aZHUPv3xoSWhvNv35qQ"
-        },
-        {
-          "url": "https://www.thesheridanpress.com/news/local/sheridan-memorial-hospital-identifies-measles-case-in-sheridan-county/article_06ddc704-79e9-493d-abb1-5af1e6149f41.html",
-          "title": "Sheridan Memorial Hospital identifies measles case in Sheridan County",
-          "publisher": "The Sheridan Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSob-3rxwJsxiWKpUqE_66OS2YkYQZTMPBSvTXo-klmSpVLf6pX5TYmdccQjlM"
         }
       ]
     }
