@@ -3,41 +3,251 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T04:37:16.635624Z",
+  "checked_at": "2026-12-15T05:01:57.340788Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "utah jazz",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T04:20:00Z",
+      "query": "week 15 fantasy rankings",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T04:40:00Z",
       "related_news_urls": [
-        "https://www.slcdunk.com/utah-jazz-game-coverage/71126/great-news-on-the-utah-jazz-injury-report",
-        "https://www.hoopsrumors.com/2026/12/jaren-jackson-jr-returns-for-jazz.html",
-        "https://sports.yahoo.com/nba/articles/jusuf-nurkic-says-jazz-may-203001973.html"
+        "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-leads-pickups-for-the-first-week-of-the-playoffs-185528524.html",
+        "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
+        "https://www.usatoday.com/story/sports/fantasy/football/2026/12/14/fantasy-football-rankings-week-15-waiver-wire-targets-sleepers/93232791007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPUV7G_Yfbq_r1a8TtDagAvPvBK6OCUhSpkUnkIMS-Y3li7lw5yaOQap7KR3E",
-      "image_credit": "SLC Dunk",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_BQ3iN_nUAERYncT5WiQKfDchtC31-uuLcIK112viYmI9fwskxQD_Fs778Yk",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.slcdunk.com/utah-jazz-game-coverage/71126/great-news-on-the-utah-jazz-injury-report",
-          "title": "Great news on the Utah Jazz injury report",
-          "publisher": "SLC Dunk",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPUV7G_Yfbq_r1a8TtDagAvPvBK6OCUhSpkUnkIMS-Y3li7lw5yaOQap7KR3E"
-        },
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/jaren-jackson-jr-returns-for-jazz.html",
-          "title": "Jaren Jackson Jr. Returns For Jazz",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE0m9tx4JYwKzqQ_tDd1ur_i35Vmwoqs0jt4A49PImQfyPznOZUqxTkO-5K_E"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/jusuf-nurkic-says-jazz-may-203001973.html",
-          "title": "Jusuf Nurkic Says Jazz May Face Challenges Upon Jaren Jackson Jr.'s Return",
+          "url": "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-leads-pickups-for-the-first-week-of-the-playoffs-185528524.html",
+          "title": "Week 15 Fantasy Football Waiver Wire: Ted Hurst III leads pickups for the first week of the playoffs",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7qx4PaMxM4dxWuB5N4dHF6qVpTgivVkt1ipFq3BViBVTVwnorRLFDav7Cp9s"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_BQ3iN_nUAERYncT5WiQKfDchtC31-uuLcIK112viYmI9fwskxQD_Fs778Yk"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
+          "title": "2026 NFL fantasy football waiver wire, Week 15: QB Cam Ward, WR Ted Hurst III among top 15 targets",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/fantasy/football/2026/12/14/fantasy-football-rankings-week-15-waiver-wire-targets-sleepers/93232791007/",
+          "title": "Early Week 15 fantasy football rankings: 15 risers and sleepers",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzpm53M05a7X2HA11Q2O1KEfZaeEz7Z74MDVQUvTHlCUv-rMyQGWWouL7qzkI"
+        }
+      ]
+    },
+    {
+      "query": "ivar stenberg",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T04:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/",
+        "https://www.sportsnet.ca/nhl/article/sharks-ivar-stenberg-leading-charge-of-rookie-forwards-in-calder-race/",
+        "https://www.fantasypros.com/nhl/news/626654/ivar-stenberg-notches-two-points-fridays-win-over-kings.php"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ5X-CmkuLiCbzGRbWx1bEZ5XwNgQaf-PqdNJlyj_I5G4j8fZuF2xcBwSobDA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7849431/2026/12/09/ivar-stenberg-sharks-calder/",
+          "title": "How the Sharks’ Ivar Stenberg is playing his way into the Calder Trophy conversation",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ5X-CmkuLiCbzGRbWx1bEZ5XwNgQaf-PqdNJlyj_I5G4j8fZuF2xcBwSobDA"
+        },
+        {
+          "url": "https://www.sportsnet.ca/nhl/article/sharks-ivar-stenberg-leading-charge-of-rookie-forwards-in-calder-race/",
+          "title": "Sharks' Ivar Stenberg leading charge of rookie forwards in Calder race",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctBpU_-41u76md4fW8KzlTricefmTy1ATCZYMKjfFbjy9m_ZtOIChMHQg8h0"
+        },
+        {
+          "url": "https://www.fantasypros.com/nhl/news/626654/ivar-stenberg-notches-two-points-fridays-win-over-kings.php",
+          "title": "Ivar Stenberg notches two points in Friday's win over Kings",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHlGzpvLXeEStTRbJu6v-Drh6hCV27d5WFVelTAvSSh571q4RQghxIBlA57Qc"
+        }
+      ]
+    },
+    {
+      "query": "steelers nfl standings",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-15T04:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+        "https://www.foxsports.com/stories/nfl/bills-josh-allen-bounce-back-chiefs-patrick-mahomes-struggles",
+        "https://www.nfl.com/news/nfl-week-14-sunday-aftermath-can-anyone-stop-49ers-seahawks-commanders-make-playoff-push"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFr9W3hI8YU8K9wkRmAJ85rUC_GArZWfSOgSXrjnRlrTJeEj64w_Ojvla7Qps",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+          "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFr9W3hI8YU8K9wkRmAJ85rUC_GArZWfSOgSXrjnRlrTJeEj64w_Ojvla7Qps"
+        },
+        {
+          "url": "https://www.foxsports.com/stories/nfl/bills-josh-allen-bounce-back-chiefs-patrick-mahomes-struggles",
+          "title": "NFL Best & Worst: From Josh Allen's Bounce-Back To Patrick Mahomes' Very Bad Day",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRgnbKblu2TnQvjvfqX7Cbb771UHLgN0-kMYOFoUJAvvWV7OhTtvoBFn7e76o"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-week-14-sunday-aftermath-can-anyone-stop-49ers-seahawks-commanders-make-playoff-push",
+          "title": "NFL Week 14 Sunday aftermath: Can anyone stop 49ers? Seahawks, Commanders make playoff push",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuGxr2r9WcufxKto07kLprvsoFBpGxAo5L8SHKaEXLYIijsE-IOabKtGOrrco"
+        }
+      ]
+    },
+    {
+      "query": "copa del rey",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T04:30:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17639900/barcelona-hansi-flick-pedri-espart-copa-rey-rotaciones",
+        "https://elpais.com/deportes/futbol/2026-12-15/real-zaragoza-y-barcelona-se-reencuentran-en-copa-del-rey-19-anos-despues-un-viaje-al-pasado-con-una-nueva-historia-por-escribir.html",
+        "https://www.si.com/es-us/pronostico-zaragoza-vs-barcelona-probabilidades-estadisticas-bajas-y-prediccion-ia-15-12-2026"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZwd3udzetGjxKQFpZuTV4slnIu4PjVbYOUQr8Oz4HhLi62B4WicBeln1ti6E",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17639900/barcelona-hansi-flick-pedri-espart-copa-rey-rotaciones",
+          "title": "Barcelona: Flick pone freno a Pedri y Espart y anuncia rotaciones para la Copa",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZwd3udzetGjxKQFpZuTV4slnIu4PjVbYOUQr8Oz4HhLi62B4WicBeln1ti6E"
+        },
+        {
+          "url": "https://elpais.com/deportes/futbol/2026-12-15/real-zaragoza-y-barcelona-se-reencuentran-en-copa-del-rey-19-anos-despues-un-viaje-al-pasado-con-una-nueva-historia-por-escribir.html",
+          "title": "Real Zaragoza y Barcelona se reencuentran en Copa del Rey 19 años después: un viaje al pasado con una nueva historia por escribir",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHa0wnwZQbY50w57kg3ls6QbUChM4ke_Yr0mMGjRPZWNjVn2iryJlkgNpyut4"
+        },
+        {
+          "url": "https://www.si.com/es-us/pronostico-zaragoza-vs-barcelona-probabilidades-estadisticas-bajas-y-prediccion-ia-15-12-2026",
+          "title": "Pronóstico Zaragoza vs Barcelona: probabilidades, estadísticas, bajas y predicción IA",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4RJFuSODKhr4VyFzArVRUhPPLYkv2QHjtAJjqXad0p4Yhf4xW_Nv5IMkR_ko"
+        }
+      ]
+    },
+    {
+      "query": "nfl week 15",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T04:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
+        "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season",
+        "https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXGb9FmhBM2vk_JTPNRFk1Weev9gTBG9_5_V2A5japiTkEarjmCKUFaVM50jo",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
+          "title": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXGb9FmhBM2vk_JTPNRFk1Weev9gTBG9_5_V2A5japiTkEarjmCKUFaVM50jo"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season",
+          "title": "NFL Power Rankings, Week 14: Bills, Bengals fall after stunning losses; Steelers crack top 10",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7BWZmWZUxFL7Gggo2bHz0771ShjzNk5PeDyQ8EAgTjAoMDHKqtK7SrkDEZNo"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/",
+          "title": "NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable? - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi56SZeqcvNHPRX2JIHR02y4G076PlSegEHqwEGOlouIstljucjQQSMx_88Mc"
+        }
+      ]
+    },
+    {
+      "query": "collin gillespie",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T04:30:00Z",
+      "related_news_urls": [
+        "https://arizonasports.com/nba/phoenix-suns/collin-gillespie-exits-late-during-blowout-win-after-suffering-apparent-ankle-injury",
+        "https://burncitysports.com/2026/12/14/collin-gillespie-injury-phoenix-suns/",
+        "https://www.rotowire.com/basketball/headlines/collin-gillespie-injury-exits-with-ankle-injury-543666"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEpSdhEp8xDxIo1orwuoXe4bv1j9_ZTdpjxP-XvCxpoP6zs5Jr6fXlp2x4m10",
+      "image_credit": "Arizona Sports",
+      "news": [
+        {
+          "url": "https://arizonasports.com/nba/phoenix-suns/collin-gillespie-exits-late-during-blowout-win-after-suffering-apparent-ankle-injury",
+          "title": "Collin Gillespie exits vs. Hawks with apparent ankle injury",
+          "publisher": "Arizona Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEpSdhEp8xDxIo1orwuoXe4bv1j9_ZTdpjxP-XvCxpoP6zs5Jr6fXlp2x4m10"
+        },
+        {
+          "url": "https://burncitysports.com/2026/12/14/collin-gillespie-injury-phoenix-suns/",
+          "title": "Collin Gillespie suffers injury after dominant night in Phoenix Suns’ win over Hawks",
+          "publisher": "Burn City Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS65dFlaeVBhftuXYxZouHDkthQa5X5Rdkiaw8CavIGXJFhJHZvqbeOq4NdgGE"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/collin-gillespie-injury-exits-with-ankle-injury-543666",
+          "title": "Collin Gillespie Injury: Exits with ankle injury",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3WgZNXq7wF3LTVNSalpA8JvERD7zqubt0x_92BW5coMPAMSOqjpbf3Osc-vY"
+        }
+      ]
+    },
+    {
+      "query": "knicks vs houston rockets",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T04:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/recap?gameId=401910111",
+        "https://sports.yahoo.com/nba/articles/mikal-bridges-landry-shamet-play-043356843.html",
+        "https://www.nba.com/inside-the-game/blueprint/0022600362"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4ZdwoPpTAxOC9ogX0Ofe9rC78kTiqnvgb3uZokZsqFfcapTuKrZLS3PfPk0Q",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/recap?gameId=401910111",
+          "title": "Knicks 113-107 Rockets (Dec 14, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4ZdwoPpTAxOC9ogX0Ofe9rC78kTiqnvgb3uZokZsqFfcapTuKrZLS3PfPk0Q"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/mikal-bridges-landry-shamet-play-043356843.html",
+          "title": "Mikal Bridges, Landry Shamet play unlikely heroes as Knicks hold off Rockets for needed win",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTldtgM0yc9dsGC7rhHrrBfmDG2M_HTdhRpq56BRsoTlbAJZ_-N2n-z1DHrBtU"
+        },
+        {
+          "url": "https://www.nba.com/inside-the-game/blueprint/0022600362",
+          "title": "The New York Knicks pull away late with Hart's decisive layup.",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_w8r31-FE6PcNL7YTTvYYRHo6RuH-PeGsGX3wtcKHZ1rs-pjqqv-5gjSaPGY"
         }
       ]
     },
@@ -112,247 +322,37 @@
       ]
     },
     {
-      "query": "afc north standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T04:10:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/sports/nfl/steelers/2026/12/14/steelers-playoff-picture-chances-odds-standings/93240096007/",
-        "https://sports.yahoo.com/nfl/articles/afc-wild-card-standings-steelers-041309446.html",
-        "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReQtgk9CUGW4c82yW4BzUJl8wWq4JjSIaGNSuDaJAZ9eOCCqlTp6B1uP9MzeU",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/steelers/2026/12/14/steelers-playoff-picture-chances-odds-standings/93240096007/",
-          "title": "Steelers playoff picture: How loss to Jaguars shakes up AFC seeding race",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReQtgk9CUGW4c82yW4BzUJl8wWq4JjSIaGNSuDaJAZ9eOCCqlTp6B1uP9MzeU"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/afc-wild-card-standings-steelers-041309446.html",
-          "title": "AFC wild-card standings: What Steelers' loss to Jaguars means for Browns, Bengals and more",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTazkh6mXOb59yzbwdRwIri7N2NyiswTCgpKk02ANVdJTI0pXQkJ0j3OOyzFTE"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars",
-          "title": "NFL Playoff Bracket Scenarios 2026-27 Week 15 After Steelers' Loss to Jaguars",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKL_Je4dO2lBraJL-UtJ1XkCPE9dLqBmx1OyvGTpRUakzYlhNUNApvkqEivn8"
-        }
-      ]
-    },
-    {
-      "query": "afc playoff picture",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T04:10:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/videos/examining-afc-and-nfc-playoff-pictures-after-snf-in-week-14-nfl-gameday-final",
-        "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
-        "https://www.nytimes.com/athletic/7850692/2026/12/09/nfl-playoff-scenarios-49ers-bills-week-14/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHxJdt8b-t0Iw9gaf4k9lVaURUN8Yb2tmP8i97qY6BtZRiMqEycYelfVsqCmA",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/videos/examining-afc-and-nfc-playoff-pictures-after-snf-in-week-14-nfl-gameday-final",
-          "title": "Examining AFC and NFC playoff pictures after 'SNF' in Week 14 | 'NFL GameDay Final'",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHxJdt8b-t0Iw9gaf4k9lVaURUN8Yb2tmP8i97qY6BtZRiMqEycYelfVsqCmA"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
-          "title": "NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsOvQcFDoCs-B5gI-CQbNkvEvCjEkGCL86xNrXFAsXSnWEaNmdWFLBrygn6rA"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7850692/2026/12/09/nfl-playoff-scenarios-49ers-bills-week-14/",
-          "title": "NFL playoff scenarios: 49ers can clinch NFC West, Bills can grab playoff spot in Week 14",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi56SZeqcvNHPRX2JIHR02y4G076PlSegEHqwEGOlouIstljucjQQSMx_88Mc"
-        }
-      ]
-    },
-    {
-      "query": "darryn peterson",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T04:10:00Z",
-      "related_news_urls": [
-        "https://www.si.com/nba/jazz/onsi/jazz-s-darryn-peterson-suffers-injury-won-t-return-vs-timberwolves",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/darryn-peterson-adductor-will-not-return-monday",
-        "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-limps-to-locker-room/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT184ulGvb-TFvYTZm_WLmrejIgXQCQm8XQbFXZYBrqrSb80KMI4Lf6ZGHYSw",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/nba/jazz/onsi/jazz-s-darryn-peterson-suffers-injury-won-t-return-vs-timberwolves",
-          "title": "Jazz's Darryn Peterson Suffers Injury, Won't Return vs. Timberwolves",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT184ulGvb-TFvYTZm_WLmrejIgXQCQm8XQbFXZYBrqrSb80KMI4Lf6ZGHYSw"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/darryn-peterson-adductor-will-not-return-monday",
-          "title": "Darryn Peterson (adductor) will not return Monday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy0PBDFBAvWV0XTiGwUGaS9S8BZ7qyhY2B3GIR-SP_P5_OHpO2cvcyaHASYFQ"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-limps-to-locker-room/",
-          "title": "Jazz's Darryn Peterson: Limps to locker room",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
-        }
-      ]
-    },
-    {
-      "query": "drew allar",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T04:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/steelers-predicted-land-star-sec-231644778.html",
-        "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/13/pittsburgh-steelers-2027-quarterback-plan-mason-rudolph-drew-allar-will-howard/93216966007/",
-        "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-2027-mock-draft-big-first-round-swing-quarterback"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ7DOzhkJ5MyDVcy13SprP_jS-17Yf2ox2O99M0lxun-5eMyRSyBfqKcxIoRI",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/steelers-predicted-land-star-sec-231644778.html",
-          "title": "Steelers Predicted to Land Star SEC Quarterback in 2027 NFL Draft",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ7DOzhkJ5MyDVcy13SprP_jS-17Yf2ox2O99M0lxun-5eMyRSyBfqKcxIoRI"
-        },
-        {
-          "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/13/pittsburgh-steelers-2027-quarterback-plan-mason-rudolph-drew-allar-will-howard/93216966007/",
-          "title": "Steelers insider reveals potential $20 million quarterback plan for Mason Rudolph, Drew Allar, and Will Howard in 2027",
-          "publisher": "Steelers Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgSFgu1Yhvqx17iaKG6XvJa4pWrChokGwYVltu0qcThK6oNRhOqZVjMBGYe-I"
-        },
-        {
-          "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-2027-mock-draft-big-first-round-swing-quarterback",
-          "title": "Steelers 2027 Mock Draft: Big First-Round Swing at QB",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXfeX_Syi9H1NFmA9vy57icOasMpvWokLiKB8YGixTNG2RxoP8DJGASnEcmic"
-        }
-      ]
-    },
-    {
-      "query": "avs",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T04:10:00Z",
-      "related_news_urls": [
-        "https://www.tsn.ca/nhl/article/sakic-mutual-interest-in-avalanche-pending-ufa-lehkonen-in-reaching-extension/",
-        "https://www.si.com/nhl/avalanche/onsi/news/artturi-lehkonen-quietly-becoming-one-of-nhl-s-premier-goal-scorers",
-        "https://milehighsticking.com/joe-sakic-just-delivered-the-artturi-lehkonen-update-everyone-wanted-to-hear-01m9v0qnebxm"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnF04EE6SsJF8aNklUaJHGPC4OdJQVDlOZAk9u5JsONpyunH5YD09sSOH18WU",
-      "image_credit": "TSN",
-      "news": [
-        {
-          "url": "https://www.tsn.ca/nhl/article/sakic-mutual-interest-in-avalanche-pending-ufa-lehkonen-in-reaching-extension/",
-          "title": "Sakic: Mutual interest between Avalanche, pending UFA Lehkonen in reaching extension",
-          "publisher": "TSN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnF04EE6SsJF8aNklUaJHGPC4OdJQVDlOZAk9u5JsONpyunH5YD09sSOH18WU"
-        },
-        {
-          "url": "https://www.si.com/nhl/avalanche/onsi/news/artturi-lehkonen-quietly-becoming-one-of-nhl-s-premier-goal-scorers",
-          "title": "Artturi Lehkonen Is Quietly Becoming One of the NHL's Premier Goal Scorers",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStB0XP0n0oBwEcIXYJppWINBBj32ZZ1O01pAEwHa0kWuRS_C2wvmJHm-GqE0I"
-        },
-        {
-          "url": "https://milehighsticking.com/joe-sakic-just-delivered-the-artturi-lehkonen-update-everyone-wanted-to-hear-01m9v0qnebxm",
-          "title": "Joe Sakic just delivered the Artturi Lehkonen update everyone wanted to hear",
-          "publisher": "Mile High Sticking",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5SE5Ne9Y7xZrS95k2-Q_XgoWHwL1fvsWSdxnRKBqRQ0NXas3aExItbAgolk4"
-        }
-      ]
-    },
-    {
-      "query": "knicks",
+      "query": "timberwolves",
       "approx_searches": "10000+",
-      "published_at": "2026-12-15T04:00:00Z",
+      "published_at": "2026-12-15T04:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-rockets-010000351.html",
-        "https://www.newsday.com/sports/columnists/steve-popper/knicks-jalen-brunson-ts8u0sc5",
-        "https://fansided.com/nba/is-jalen-brunson-playing-tonight-latest-nba-injury-report-for-knicks-vs-rockets"
+        "https://timberwolves.com/news/minnesota-timberwolves-injury-updates-2",
+        "https://www.canishoopus.com/timberwolves-analysis/73025/sbnation-react-nba-survey-lamelo-ball-bench-injuries",
+        "https://www.hoopsrumors.com/2026/12/injury-notes-ball-doncic-wagner-banchero-murphy-bucks.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRwBErBlF6mu6OYavRYVuCaJa1YOHxQEwctJm_c3Kyb5xlUQT2XVhP5JqBoMk",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfrGxsIn82HTFzfs9CRM7CP8JXahuajkG6aVvQ5IjXB_Ort1zFcp9Lz-yUbGU",
+      "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-rockets-010000351.html",
-          "title": "Game Discussion Thread: Knicks at Rockets, December 14, 2026",
-          "publisher": "Yahoo Sports",
+          "url": "https://timberwolves.com/news/minnesota-timberwolves-injury-updates-2",
+          "title": "Minnesota Timberwolves Injury Updates",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRwBErBlF6mu6OYavRYVuCaJa1YOHxQEwctJm_c3Kyb5xlUQT2XVhP5JqBoMk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfrGxsIn82HTFzfs9CRM7CP8JXahuajkG6aVvQ5IjXB_Ort1zFcp9Lz-yUbGU"
         },
         {
-          "url": "https://www.newsday.com/sports/columnists/steve-popper/knicks-jalen-brunson-ts8u0sc5",
-          "title": "Steve Popper: Taking some of the weight off Jalen Brunson might lift Knicks",
-          "publisher": "Newsday",
+          "url": "https://www.canishoopus.com/timberwolves-analysis/73025/sbnation-react-nba-survey-lamelo-ball-bench-injuries",
+          "title": "NBA Survey: LaMelo Ball is back; who should stay in the rotation?",
+          "publisher": "Canis Hoopus",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTHeukcdxLAtprWaHBFR1gU_ROhrWX-nT6bns7mL4rQQcIFm0QeeIUhwz4BLw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmwO_ftSj5m7H3ez9eFgvwO7_XOyY8fINVFocROEKSL4B-n4_-SQu7Ahjq5hs"
         },
         {
-          "url": "https://fansided.com/nba/is-jalen-brunson-playing-tonight-latest-nba-injury-report-for-knicks-vs-rockets",
-          "title": "Is Jalen Brunson playing tonight? Latest NBA injury report for Knicks vs. Rockets",
-          "publisher": "FanSided",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-ball-doncic-wagner-banchero-murphy-bucks.html",
+          "title": "Injury Notes: Ball, Doncic, Wagner, Banchero, Murphy, Bucks",
+          "publisher": "Hoops Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU7FbAqKNWVyvx1yyujRb8SZTCuB8B74cas-UGxBqJQSqOjwfe8qduvS0ODVQ"
-        }
-      ]
-    },
-    {
-      "query": "norm nixon",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T04:00:00Z",
-      "related_news_urls": [
-        "https://www.ocregister.com/2026/12/14/lakers-honor-norm-nixon-team-is-hopeful-luka-doncic-returns-during-road-trip/",
-        "https://sports.yahoo.com/nba/articles/norm-nixon-becomes-first-lakers-213222835.html",
-        "https://m.dongqiudi.com/en/news/427658"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxHFVduEpFHFqR03OUXlT3GcTKpX1TSsCFqLK9ykZ6jMDYYDqf0pFI3BEBcPM",
-      "image_credit": "Orange County Register",
-      "news": [
-        {
-          "url": "https://www.ocregister.com/2026/12/14/lakers-honor-norm-nixon-team-is-hopeful-luka-doncic-returns-during-road-trip/",
-          "title": "Lakers honor Norm Nixon; team is hopeful Luka Doncic returns during road trip",
-          "publisher": "Orange County Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxHFVduEpFHFqR03OUXlT3GcTKpX1TSsCFqLK9ykZ6jMDYYDqf0pFI3BEBcPM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/norm-nixon-becomes-first-lakers-213222835.html",
-          "title": "Norm Nixon becomes first Lakers’ League of Stars honoree to fans benefit",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPI7m4IltVA54O5MEPJE4s93sjc3aXB_rBsKWlkkmVzAiThJGVsqNu3DFZFpM"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/427658",
-          "title": "Norm Nixon named first Lakers League of Stars honoree, honored Monday vs Pelicans",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSpesKtpy-mBrxXXMN242RfC7YzqR3i75eX-2LCbQixtlf_0CeW5mSIWSr_J4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRP8wVo33kuPNeBPGpF0miSVmWwxsSnZzeNZwhoBid82sul_LjqdyoIkjswWQ8"
         }
       ]
     }
