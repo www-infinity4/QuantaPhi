@@ -3,358 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T00:01:53.789220Z",
+  "checked_at": "2026-12-15T00:52:07.182282Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "oilers vs canadiens",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T23:40:00Z",
+      "query": "knicks vs rockets",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T00:30:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-14-2026",
-        "https://sports.yahoo.com/nhl/articles/canadiens-surprising-david-reinbacher-decision-183728869.html",
-        "https://www.sportsnet.ca/nhl/article/canadiens-adam-engstrom-draws-in-for-david-reinbacher-against-oilers/"
+        "https://sports.yahoo.com/nba/articles/knicks-call-jalen-brunsons-injury-190923808.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/joel-embiid-hip-upgraded-to-available-monday",
+        "https://www.thedreamshake.com/rockets-game-previews/42977/houston-rockets-vs-new-york-knicks-game-preview"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjBC2lyFmgaNFxA_Nrysx_3vIX-1Cdq437yoB8rbVKCp7rgj6riYBCsPimeQk",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-14-2026",
-          "title": "NHL On Tap: Oilers visit Canadiens seeking eighth straight win",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjBC2lyFmgaNFxA_Nrysx_3vIX-1Cdq437yoB8rbVKCp7rgj6riYBCsPimeQk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/canadiens-surprising-david-reinbacher-decision-183728869.html",
-          "title": "Canadiens Make Surprising David Reinbacher Decision For Oilers Game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSofJJ7KY8_PZpycO93XVS2bUJXKvZl4uS3TFEitr2rVornRbGNWlqWvqsWQ4E"
-        },
-        {
-          "url": "https://www.sportsnet.ca/nhl/article/canadiens-adam-engstrom-draws-in-for-david-reinbacher-against-oilers/",
-          "title": "Canadiens' Adam Engstrom draws in for David Reinbacher against Oilers",
-          "publisher": "Sportsnet.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6Q9qXzZPf9DzaPSWZc-MZ3lcNfr2xqnBDLsmUySCw8H7D3pRCyD_3wbWXf5o"
-        }
-      ]
-    },
-    {
-      "query": "rico dowdle",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T23:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-rb-rico-dowdle-is-questionable-to-play-on-monday-night",
-        "https://triblive.com/sports/steelers-rico-dowdle-practices-4-days-after-concussion-jack-sawyer-returns-to-practice/",
-        "https://www.si.com/betting/rico-dowdle-injury-update-betting-impact-for-steelers-vs-jaguars-in-nfl-week-14-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgsLyBwNasJyWapSxnc2uVxMB46WqtKft7w0OTF_6Vx8oqneTSfxM9l_B3JOw",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-rb-rico-dowdle-is-questionable-to-play-on-monday-night",
-          "title": "Steelers RB Rico Dowdle is questionable to play on Monday night",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgsLyBwNasJyWapSxnc2uVxMB46WqtKft7w0OTF_6Vx8oqneTSfxM9l_B3JOw"
-        },
-        {
-          "url": "https://triblive.com/sports/steelers-rico-dowdle-practices-4-days-after-concussion-jack-sawyer-returns-to-practice/",
-          "title": "Steelers’ Rico Dowdle practices 4 days after concussion; Jack Sawyer returns to practice",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_IBJ2Fpx0_AbbDkLepDecBoeFAf3Hfzk0uvCcQCSgJrvgOYH-qD1ANa2hcNE"
-        },
-        {
-          "url": "https://www.si.com/betting/rico-dowdle-injury-update-betting-impact-for-steelers-vs-jaguars-in-nfl-week-14-2026",
-          "title": "Is Rico Dowdle Playing Tonight? (Injury Update, Betting Impact for Steelers vs. Jaguars in NFL Week 14)",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq4iSoMITryOCBXeTDoTXJD9RsQzVqwXkqiQoZcnSh-Hd7QDunPUDctYc9DSQ"
-        }
-      ]
-    },
-    {
-      "query": "the rookie",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-14T23:40:00Z",
-      "related_news_urls": [
-        "https://www.goodhousekeeping.com/entertainment/tv-shows/a74613871/the-rookie-season-9-episodes-promo-chenford-instagram/",
-        "https://adigitalboom.com/culture/the-rookie-cast/",
-        "https://www.yahoo.com/entertainment/tv/articles/abc-formalizes-rookie-titular-character-205025993.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqzlPbeFFUcMia1KVjQjlGA1SHqrXAOzr-pAVJz_iz0h_zLPJTG6o5K19r0Wg",
-      "image_credit": "Good Housekeeping",
-      "news": [
-        {
-          "url": "https://www.goodhousekeeping.com/entertainment/tv-shows/a74613871/the-rookie-season-9-episodes-promo-chenford-instagram/",
-          "title": "‘The Rookie’ Fans Are Spiraling Over Tim and Lucy’s Fate in New Season 9 Promo: “We’re Suing”",
-          "publisher": "Good Housekeeping",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqzlPbeFFUcMia1KVjQjlGA1SHqrXAOzr-pAVJz_iz0h_zLPJTG6o5K19r0Wg"
-        },
-        {
-          "url": "https://adigitalboom.com/culture/the-rookie-cast/",
-          "title": "The Rookie Cast: Who Plays Who in Season 9, and Who Is New",
-          "publisher": "Digital Boom",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS61RiwABvcJ_fkVki3y7tsvM4YlYYz3r2eE7SE76hjX1o3LWsO4w-DyqBhOnA"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/abc-formalizes-rookie-titular-character-205025993.html",
-          "title": "ABC Formalizes The Rookie’s Titular Character Recast",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiE6dieuuCmNxF-RaEcHp6uWTdPVfySZhctlA7ut0hqPhtiMjkL0MMqP4JGlY"
-        }
-      ]
-    },
-    {
-      "query": "hailey bieber",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T23:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-jenner-stuns-electric-blue-193801316.html",
-        "https://www.vogue.com/article/hailey-bieber-and-kendall-jenner-season-for-statement-sleeves-2026-12-13",
-        "https://www.harpersbazaar.com/celebrity/latest/a74687357/kendall-jenner-royal-blue-color-trend-tom-ford-holiday-dress-photos/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9gX7z9LQv2YxSe9aRGhIkCH_5YDPs7ZaEIfbjwVz-eWyy2PxronxwoYUo7yE",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-jenner-stuns-electric-blue-193801316.html",
-          "title": "Kendall Jenner Stuns in an Electric-Blue Optical Illusion Dress With This Daring Back Detail",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9gX7z9LQv2YxSe9aRGhIkCH_5YDPs7ZaEIfbjwVz-eWyy2PxronxwoYUo7yE"
-        },
-        {
-          "url": "https://www.vogue.com/article/hailey-bieber-and-kendall-jenner-season-for-statement-sleeves-2026-12-13",
-          "title": "Hailey Bieber and Kendall Jenner Agree: ’Tis the Season for Statement Sleeves",
-          "publisher": "Vogue",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDUNz8wAY5xjPxSdiPvhn5XCCxT7uRcVK5MoLdf1AArbyCbuorNVoXWH-GoUI"
-        },
-        {
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74687357/kendall-jenner-royal-blue-color-trend-tom-ford-holiday-dress-photos/",
-          "title": "Kendall Jenner Is the Latest It Girl to Embrace This Trending Shade of Blue",
-          "publisher": "Harper's BAZAAR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwEZT5xi6DB16JXJ2P26F4sVEPcvTCGsT1IyyQJpuUk6lf0CV-32tpyVWDxuU"
-        }
-      ]
-    },
-    {
-      "query": "chris rodriguez",
-      "approx_searches": "500+",
-      "published_at": "2026-12-14T23:40:00Z",
-      "related_news_urls": [
-        "https://www.fantasypros.com/nfl/notes/516969/chris-rodriguez-jr-2026-week-14-outlook.php",
-        "https://www.rotoballer.com/player-news/chris-rodriguez-jr-has-low-upside-with-potential-demotion-in-week-14/2020078",
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-max-hurleman-travis-hunter"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx0n2EQI5ufQX8870J9e8UmrRWVZ7yAiT0F8q3MVcnXpHKWSpW1SeNHdfDJzY",
-      "image_credit": "FantasyPros",
-      "news": [
-        {
-          "url": "https://www.fantasypros.com/nfl/notes/516969/chris-rodriguez-jr-2026-week-14-outlook.php",
-          "title": "Chris Rodriguez Jr. Week 14 Outlook - Steelers at Jaguars",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx0n2EQI5ufQX8870J9e8UmrRWVZ7yAiT0F8q3MVcnXpHKWSpW1SeNHdfDJzY"
-        },
-        {
-          "url": "https://www.rotoballer.com/player-news/chris-rodriguez-jr-has-low-upside-with-potential-demotion-in-week-14/2020078",
-          "title": "Chris Rodriguez Jr. Week 14 Outlook for Fantasy Football (2026)",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj6fl7uMD-PvztNe0DIN3uX_B5UP5n1uCKlgOssMTKeYtB82NOEO_lMFHfUiw"
-        },
-        {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-max-hurleman-travis-hunter",
-          "title": "Max Hurleman or Travis Hunter: Who Should I Start in Week 14? Fantasy Football",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXZ1satMZ550SsK6m5ejgjQwA8euUDA7FX4KEXBN0LiYaDTYpXrsG7wPUwXio"
-        }
-      ]
-    },
-    {
-      "query": "adamari lópez",
-      "approx_searches": "200+",
-      "published_at": "2026-12-14T23:40:00Z",
-      "related_news_urls": [
-        "https://www.univision.com/famosos/toni-costa-responde-sorprenden-verlo-adamari-lopez-hija",
-        "https://peopleenespanol.com/familiares-celebridades-reaccionan-baile-familiar-adamari-lopez-toni-costa-hija-12377476",
-        "https://www.primerahora.com/entretenimiento/farandula/notas/adamari-lopez-y-toni-costa-se-reencuentran-en-la-pista-de-baile-con-alaia/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHOXIascSnxh3pXjVMEE6KJ20GZThGDTU0R8YpJs6Za-Q0Dp9DHz7Qu0VOvfk",
-      "image_credit": "Univision",
-      "news": [
-        {
-          "url": "https://www.univision.com/famosos/toni-costa-responde-sorprenden-verlo-adamari-lopez-hija",
-          "title": "Toni Costa responde a quienes se sorprenden de verlo con Adamari López y su hija conviviendo como familia",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHOXIascSnxh3pXjVMEE6KJ20GZThGDTU0R8YpJs6Za-Q0Dp9DHz7Qu0VOvfk"
-        },
-        {
-          "url": "https://peopleenespanol.com/familiares-celebridades-reaccionan-baile-familiar-adamari-lopez-toni-costa-hija-12377476",
-          "title": "“Demasiado amor”: Familiares y celebridades reaccionan al emotivo baile de Adamari López, Toni Costa y su hija Alaïa",
-          "publisher": "People en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpgVEjLXqj5d0wDk6QFvVw-2Jn8RtwGcB3xRg4QuhMA9LMjYp72WjQ9u_Ac_4"
-        },
-        {
-          "url": "https://www.primerahora.com/entretenimiento/farandula/notas/adamari-lopez-y-toni-costa-se-reencuentran-en-la-pista-de-baile-con-alaia/",
-          "title": "Adamari López y Toni Costa se reencuentran en la pista de baile con Alaïa",
-          "publisher": "Primera Hora",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCgn1q_XFBwhnUz7A9mI2BLenvR75-_pLb8UMmpy9sHHo4_3ONGOEdKLc3DBc"
-        }
-      ]
-    },
-    {
-      "query": "wizards vs celtics",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T23:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/article/celtics-jayson-tatum-sitting-out-mondays-matchup-with-wizards-due-to-rest-for-second-of-back-to-back-games-182824837.html",
-        "https://www.celticsblog.com/boston-celtics-news/152165/celtics-wizards-injury-report-payton-pritchard-jayson-tatum",
-        "https://celtics.com/news/gamepreview-20261214-wasbos"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTbz7SV3Ab_Jd2o2MNqknTwJC_0gxI5YzQJlXH029n5LRUmHp6xBRY9Ou28yk",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3_PohutvsaDMl7BBJrd9ESvvdmEOwnp2kS6yVeJ2ylDIrmh1FYf_F-DgpQp4",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/article/celtics-jayson-tatum-sitting-out-mondays-matchup-with-wizards-due-to-rest-for-second-of-back-to-back-games-182824837.html",
-          "title": "Celtics' Jayson Tatum sitting out Monday's matchup with Wizards due to rest for second of back-to-back games",
+          "url": "https://sports.yahoo.com/nba/articles/knicks-call-jalen-brunsons-injury-190923808.html",
+          "title": "Knicks Make Call on Jalen Brunson's Injury Status Before Rockets Game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTbz7SV3Ab_Jd2o2MNqknTwJC_0gxI5YzQJlXH029n5LRUmHp6xBRY9Ou28yk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3_PohutvsaDMl7BBJrd9ESvvdmEOwnp2kS6yVeJ2ylDIrmh1FYf_F-DgpQp4"
         },
         {
-          "url": "https://www.celticsblog.com/boston-celtics-news/152165/celtics-wizards-injury-report-payton-pritchard-jayson-tatum",
-          "title": "Celtics injury report reveals team will be shorthanded vs. Wizards",
-          "publisher": "CelticsBlog",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/joel-embiid-hip-upgraded-to-available-monday",
+          "title": "Joel Embiid (hip) upgraded to available Monday",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvaD0CqPulisbvsdyCs9cmPSzavmCAEr50UeYTEBq-9rC_K0aPu6DC6QLsZfg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ktedc2ZRjm13nP5yCJsLNYm8paDt-Ci5qzbVKKhs53SDsm-HL8SXy8KjSQg"
         },
         {
-          "url": "https://celtics.com/news/gamepreview-20261214-wasbos",
-          "title": "12/14 Game Preview: Wizards at Celtics",
-          "publisher": "NBA.com",
+          "url": "https://www.thedreamshake.com/rockets-game-previews/42977/houston-rockets-vs-new-york-knicks-game-preview",
+          "title": "Houston Rockets vs. New York Knicks game preview",
+          "publisher": "The Dream Shake",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQr82ONdWfSbFTL8BetghIYtKjo4P6v5YYUQHKMLVsPCw-56mJUVqRDARi0kNc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3_0ZzAEyjVQL0FYfQ6_ZhPoKdC6RbGe4rT-AHNxlzvGJOkNCuLgoKLLhjH_4"
         }
       ]
     },
     {
-      "query": "jaguars",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-14T23:30:00Z",
+      "query": "florida panthers",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T00:30:00Z",
       "related_news_urls": [
-        "https://www.elpasotimes.com/story/sports/football/nfl/2026/12/14/whos-playing-on-monday-night-football-tonight-steelers-vs-jaguars/93235571007/",
-        "https://www.cbssports.com/betting/news/monday-night-football-prediction-odds-line-spread-time-steelers-jaguars-expert-picks-week-14-2026/",
-        "https://www.cbsnews.com/pittsburgh/news/how-to-watch-tonight-pittsburgh-steelers-jacksonville-jaguars-game-week-14-nfl-schedule/"
+        "https://www.si.com/nhl/bruins/onsi/news/how-to-watch-florida-panthers-at-boston-bruins",
+        "https://www.nhl.com/panthers/video/matthew-tkachuk-mic-d-up-vs-boston-12-9-26-6409526761112",
+        "https://www.bostonglobe.com/2026/12/09/sports/nhl-bruins-panthers-observations/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgR7MyeSCGJbEmKGTC7m9n73JwHuiR_MQ-pDQlO6GD56n-HGlvKYNuNeY-WhI",
-      "image_credit": "El Paso Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8FtDxb5nc8TkJh045zSRn_NdymlqhFxBTTb2bKp7w-5T7U_ihXwdJ-icKFtc",
+      "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://www.elpasotimes.com/story/sports/football/nfl/2026/12/14/whos-playing-on-monday-night-football-tonight-steelers-vs-jaguars/93235571007/",
-          "title": "Who's playing on Monday Night Football tonight? Steelers vs Jaguars",
-          "publisher": "El Paso Times",
+          "url": "https://www.si.com/nhl/bruins/onsi/news/how-to-watch-florida-panthers-at-boston-bruins",
+          "title": "How to Watch: Florida Panthers at Boston Bruins",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgR7MyeSCGJbEmKGTC7m9n73JwHuiR_MQ-pDQlO6GD56n-HGlvKYNuNeY-WhI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8FtDxb5nc8TkJh045zSRn_NdymlqhFxBTTb2bKp7w-5T7U_ihXwdJ-icKFtc"
         },
         {
-          "url": "https://www.cbssports.com/betting/news/monday-night-football-prediction-odds-line-spread-time-steelers-jaguars-expert-picks-week-14-2026/",
-          "title": "'Monday Night Football' prediction, odds, time: Steelers vs. Jaguars picks from expert on 40-22 roll",
-          "publisher": "CBS Sports",
+          "url": "https://www.nhl.com/panthers/video/matthew-tkachuk-mic-d-up-vs-boston-12-9-26-6409526761112",
+          "title": "Matthew Tkachuk Mic'd Up vs Boston | 12/9/26 | Florida Panthers",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAoOC1OMSPwPZ0NM__W9InzsVBmOdlaw5iHITF1sejaSj8e512GSS90HAPthk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYdFA_ooDuX-QiT-6nTtkv2-nX-0MALkzLzgWerawLBfUL1EbYHMC7qxPb_Vs"
         },
         {
-          "url": "https://www.cbsnews.com/pittsburgh/news/how-to-watch-tonight-pittsburgh-steelers-jacksonville-jaguars-game-week-14-nfl-schedule/",
-          "title": "How to watch tonight's Pittsburgh Steelers vs. Jacksonville Jaguars game in Week 14 of the NFL schedule",
-          "publisher": "CBS News",
+          "url": "https://www.bostonglobe.com/2026/12/09/sports/nhl-bruins-panthers-observations/",
+          "title": "Bruins had no chance once Brady Tkachuk got Panthers rolling, and other observations",
+          "publisher": "The Boston Globe",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0r4dbln4fEhVMGdEeBQiQO-110IHSD61DYG6gWM3i445RmCjt6MSo_LTQboU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWNvChvqSWc76bDIveJWSU4M_sk9DV-SJGI5EIcOBOheflsUMsT9sKr7VWpgw"
         }
       ]
     },
     {
-      "query": "andrew ross sorkin",
+      "query": "liam coen",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T00:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
+        "https://www.espnlacrosse.com/2026/12/14/is-trevor-lawrence-living-up-to-the-hype-under-liam-coen-what-the-jaguars-qb-still-needs-to-prove/",
+        "https://sports.yahoo.com/nfl/articles/worst-season-just-stop-nfl-025057770.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHmOnMf9zrgOGXMILKm0iQ0l_O2iUDSZezwHvcI3d1GpE1hl24aywVEsK8kU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
+          "title": "Is Jaguars QB Trevor Lawrence living up to his predraft hype under Liam Coen?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHmOnMf9zrgOGXMILKm0iQ0l_O2iUDSZezwHvcI3d1GpE1hl24aywVEsK8kU"
+        },
+        {
+          "url": "https://www.espnlacrosse.com/2026/12/14/is-trevor-lawrence-living-up-to-the-hype-under-liam-coen-what-the-jaguars-qb-still-needs-to-prove/",
+          "title": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
+          "publisher": "ESPN La Crosse 105.5",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwxGG4XyDZxlF7P6eoi9eM4mQ-4s0dNGNeGzFtOvQMt49OWGWC4HYbPSC3zrM"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/worst-season-just-stop-nfl-025057770.html",
+          "title": "‘Worst Take of the Season,’ ‘Just Stop It’ — NFL Fans Call Out 2-Time Super Bowl Champ for Urging Jaguars to ‘Move On’ From Trevor Lawrence",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJaJaPhKfQvDQrll5gbxtOW4Tv6t2RO7W7AF6av_FjFl2tQ0_9gaxB2VR6LgU"
+        }
+      ]
+    },
+    {
+      "query": "elkins park",
       "approx_searches": "200+",
-      "published_at": "2026-12-14T23:30:00Z",
+      "published_at": "2026-12-15T00:20:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/14/business/video/ai-ceo-on-how-we-should-prepare-for-a-rise-in-cyberattacks-the-lead-jake-tapper",
-        "https://www.cnbc.com/video/2026/12/11/microsoft-founder-bill-gates-on-ai-regulation-future-of-philanthropy-and-trump-accounts.html",
-        "https://www.usatoday.com/story/tech/2026/12/11/bill-gates-warns-increased-cyberattacks-2027-preparation-tips/93188966007/"
+        "https://6abc.com/post/man-hospitalized-being-shot-abdomen-montgomery-county/20157017/",
+        "https://www.nbcphiladelphia.com/news/local/philadelphia-firefighter-fatally-shot-after-possibly-going-to-wrong-home/4512053/",
+        "https://abcnews.com/US/philadelphia-medic-fatally-shot-after-wrong-house-montgomery/story?id=138904145"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgR7BfzhZQZ3FV6EaalfGxWzFaoLmgPqW-ye7oeeGrERfJkd1DxR-kLACQ8MQ",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ3N-J4miVUjKGNVjZWnZHTHwX0d7Lhq8RcUpCGHZXTQPiPysjX2WKHXkl9xY",
+      "image_credit": "6abc Philadelphia",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/14/business/video/ai-ceo-on-how-we-should-prepare-for-a-rise-in-cyberattacks-the-lead-jake-tapper",
-          "title": "AI CEO on how we should prepare for a rise in cyberattacks",
-          "publisher": "CNN",
+          "url": "https://6abc.com/post/man-hospitalized-being-shot-abdomen-montgomery-county/20157017/",
+          "title": "Philadelphia firefighter Rich Thomas fatally shot after going to wrong house in Montgomery County, family says",
+          "publisher": "6abc Philadelphia",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgR7BfzhZQZ3FV6EaalfGxWzFaoLmgPqW-ye7oeeGrERfJkd1DxR-kLACQ8MQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ3N-J4miVUjKGNVjZWnZHTHwX0d7Lhq8RcUpCGHZXTQPiPysjX2WKHXkl9xY"
         },
         {
-          "url": "https://www.cnbc.com/video/2026/12/11/microsoft-founder-bill-gates-on-ai-regulation-future-of-philanthropy-and-trump-accounts.html",
-          "title": "Microsoft founder Bill Gates on AI regulation, future of philanthropy and Trump Accounts",
-          "publisher": "CNBC",
+          "url": "https://www.nbcphiladelphia.com/news/local/philadelphia-firefighter-fatally-shot-after-possibly-going-to-wrong-home/4512053/",
+          "title": "Philadelphia firefighter fatally shot after possibly going to wrong home",
+          "publisher": "NBC10 Philadelphia",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrBQnO03qM8wTOIHDznUQIwuJmgj9IjfqDWoW13mW1OZIvNwjwMO5Bs5GhC1Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3badr0YQvTNY-H2TqAwpDkiN3sYGJOoMRr-7ADeraXpEGMiL0zTYG0nUScWo"
         },
         {
-          "url": "https://www.usatoday.com/story/tech/2026/12/11/bill-gates-warns-increased-cyberattacks-2027-preparation-tips/93188966007/",
-          "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
-          "publisher": "USA Today",
+          "url": "https://abcnews.com/US/philadelphia-medic-fatally-shot-after-wrong-house-montgomery/story?id=138904145",
+          "title": "Philadelphia firefighter fatally shot after going to wrong house, family says",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLFiOytOWWplnvFglTbb2uOeelmSeWnlMBd9Bvm87AieGYM0wcBlyUOtexEkE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbf3HHjO6ZcNxFfuHOoy3L5iex0tHTt3wKusSpTIzZTWCMWTLl_ENO_CYRtj8"
         }
       ]
     },
     {
-      "query": "dionne warwick",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-14T23:20:00Z",
+      "query": "stetson vs cincinnati",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T00:20:00Z",
       "related_news_urls": [
-        "https://variety.com/2026/music/news/dionee-warwick-retires-performing-1236974423/",
-        "https://people.com/dionne-warwick-announces-retirement-after-recent-concert-cancelations-12379595",
-        "https://www.al.com/life/2026/12/6-time-grammy-winner-announces-retirement-time-now-for-me-to-say-thank-you.html"
+        "https://www.sportsgambler.com/betting-tips/basketball/stetson-hatters-vs-cincinnati-bearcats-prediction-odds-2026-12-14/",
+        "https://www.cincinnati.com/story/sports/college/university-of-cincinnati/2026/12/11/after-exam-lay-off-uc-bearcats-host-stetson-hatters/93153338007/",
+        "https://www.bleachernation.com/picks/2026/12/13/big-12-basketball-predictions-computer-picks-and-best-bets-december-15/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9TPui7ZK-17-amQQaWmXnh_Q83BdAQfousxYCBVyqhaM2-bLSXcncztgvTAM",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIT7AgNd7IOxYYMUTV4MrJMuez__s593uU0Llonwxc_HpS0mDDWdq5-CTYo5w",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/stetson-hatters-vs-cincinnati-bearcats-prediction-odds-2026-12-14/",
+          "title": "Stetson vs Cincinnati Prediction, Picks & Odds | 14 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIT7AgNd7IOxYYMUTV4MrJMuez__s593uU0Llonwxc_HpS0mDDWdq5-CTYo5w"
+        },
+        {
+          "url": "https://www.cincinnati.com/story/sports/college/university-of-cincinnati/2026/12/11/after-exam-lay-off-uc-bearcats-host-stetson-hatters/93153338007/",
+          "title": "UC Bearcats look to continue Crosstown Shootout swagger vs. Stetson",
+          "publisher": "Cincinnati Enquirer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpvxp_ckF5IVupYRY-xA0pp6WfPanCBdD2gqXITwLAhOkQduB_gyzCD5FMntc"
+        },
+        {
+          "url": "https://www.bleachernation.com/picks/2026/12/13/big-12-basketball-predictions-computer-picks-and-best-bets-december-15/",
+          "title": "Big 12 Basketball Predictions, Computer Picks and Best Bets | December 15",
+          "publisher": "Bleacher Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbZubB_3w_zF_0ED-lD_wDAUkKPkHsQjosYPdljdUHkCILVILlnV75SyyHozM"
+        }
+      ]
+    },
+    {
+      "query": "avengers doomsday cast",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T00:20:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/",
+        "https://www.imdb.com/news/ni66153021/?ref_=nmnw_art_perm",
+        "https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-kai-cenat-stream-evans-tatum-marvel-b3102000.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhq7q_t7tZ-m8uOnEmoM1uMFpUSekVQEwwq7SpoD1A96OofQNDAAat_d9Ich0",
       "image_credit": "Variety",
       "news": [
         {
-          "url": "https://variety.com/2026/music/news/dionee-warwick-retires-performing-1236974423/",
-          "title": "Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/",
+          "title": "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going ",
           "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9TPui7ZK-17-amQQaWmXnh_Q83BdAQfousxYCBVyqhaM2-bLSXcncztgvTAM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhq7q_t7tZ-m8uOnEmoM1uMFpUSekVQEwwq7SpoD1A96OofQNDAAat_d9Ich0"
         },
         {
-          "url": "https://people.com/dionne-warwick-announces-retirement-after-recent-concert-cancelations-12379595",
-          "title": "Dionne Warwick, 86, Announces Retirement in Emotional Statement After Recent Concert Cancelations: ‘Thank You’",
-          "publisher": "People.com",
+          "url": "https://www.imdb.com/news/ni66153021/?ref_=nmnw_art_perm",
+          "title": "“Visible Regret”: Why the Avengers: Doomsday Cast’s Kai Cenat Stream Was a Disaster for Marvel",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq7zMiOofVS_3Y3ipK2On_wV9IbrFMxQEGCZAC9Dkneb8BC1z8Uyz0JQI2XZ0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG4YO9Q8hVDZ40v_QXIbMBawlUbR6AUVcpZB1ZKyx_sQn-AL-H853G4Sv-m6c"
         },
         {
-          "url": "https://www.al.com/life/2026/12/6-time-grammy-winner-announces-retirement-time-now-for-me-to-say-thank-you.html",
-          "title": "6-time Grammy winner announces retirement: ‘Time now for me to say thank you’",
-          "publisher": "AL.com",
+          "url": "https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-kai-cenat-stream-evans-tatum-marvel-b3102000.html",
+          "title": "Marvel fans rip Kai Cenat over awkward interview with Avengers: ‘This was so hard to watch’",
+          "publisher": "The Independent",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjyQNvproDqppOJZP8zM7-BbVCKTtFXscI2lbXZz53aApx9_B-C4RgwZWlXNo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_8rW4n0QVYyRdFof2jxsQ4q0se7UaD1JvYjtkPAcG7Wd7r8jjFnKjR91H6qs"
         }
       ]
+    },
+    {
+      "query": "dylan raiola",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T00:10:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/oregon/longformarticle/2027-oregon-football-transfer-portal-tracker-latest-news-rumors-commitments-and-departures-294125066/",
+        "https://www.oregonlive.com/ducks/2026/12/oregon-football-transfer-portal-tracker-whos-in-whos-out-for-the-ducks.html",
+        "https://sports.yahoo.com/college-football/articles/alabama-reaching-60-million-hc-045627450.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwmyhD3mNFnBJmY7x5pI7TW6CrGKmfMJUFrXf5D9lH09NO9CShk1wiNpPspas",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/oregon/longformarticle/2027-oregon-football-transfer-portal-tracker-latest-news-rumors-commitments-and-departures-294125066/",
+          "title": "2027 Oregon Football Transfer Portal Tracker: Latest news, rumors, commitments and departures",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwmyhD3mNFnBJmY7x5pI7TW6CrGKmfMJUFrXf5D9lH09NO9CShk1wiNpPspas"
+        },
+        {
+          "url": "https://www.oregonlive.com/ducks/2026/12/oregon-football-transfer-portal-tracker-whos-in-whos-out-for-the-ducks.html",
+          "title": "Oregon football transfer portal tracker: Who’s in, who’s out for the Ducks?",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvneM-7jOX8OvUJk_2HXgWalOiwvCoK0c8-qI5VVt4aSm_uzZdIJZyhaVzoFU"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/alabama-reaching-60-million-hc-045627450.html",
+          "title": "Alabama ‘Reaching Out’ to $60 Million HC Amid Kalen DeBoer Rumors, Claims Ex-QB",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjaM3BPmKB47Xyo8irLiggWr1ZRO6owEizwXRJ-DUQxZYBPaEzsYvKVtaqVX8"
+        }
+      ]
+    },
+    {
+      "query": "chipotle teflon",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T00:10:00Z",
+      "related_news_urls": [
+        "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+        "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+        "https://finance.yahoo.com/markets/article/chipotle-removing-non-stick-grills-after-backlash-says-our-guests-trust-matters-most-213645811.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpNe545B_tiOHe97hmAa66PA6qKYdTdY31BD_Ssj4ZEmWVTC4XP8xgPkoL59c",
+      "image_credit": "Chipotle",
+      "news": [
+        {
+          "url": "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+          "title": "Dual-Sided Plancha Grill FAQ",
+          "publisher": "Chipotle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpNe545B_tiOHe97hmAa66PA6qKYdTdY31BD_Ssj4ZEmWVTC4XP8xgPkoL59c"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+          "title": "Chipotle to remove nonstick cooking surface after online backlash",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsDtOx8PE5rDbU7P24Q5aFgnOUsZCbEfPoPrdj-AJp_2BpIqgd8XIbpgHaHTM"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/chipotle-removing-non-stick-grills-after-backlash-says-our-guests-trust-matters-most-213645811.html",
+          "title": "Chipotle removing non-stick grills after backlash, says 'our guests' trust matters most'",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRofCenn5Uhud2RJ5wkBVidpMvXqevc3gCRvS2yIInxbynrJh6lQXR-KYoXcY"
+        }
+      ]
+    },
+    {
+      "query": "justin timberlake documentary where to watch",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T00:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/article/the-key-revelations-from-justin-timberlakes-new-documentary-from-britney-spears-to-janet-jackson-104200859.html",
+        "https://www.theguardian.com/tv-and-radio/2026/dec/11/justin-timberlake-documentary-review-fisher-stevens",
+        "https://www.today.com/popculture/tv/timberlake-britney-spears-reshares-memoir-excerpt-breakup-rcna614223"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3845OA3D7sx3fUxC-ggODygwxQo2Yn8isrBp-4VvtuIl4ZaQK1sZrcLFyRpc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/article/the-key-revelations-from-justin-timberlakes-new-documentary-from-britney-spears-to-janet-jackson-104200859.html",
+          "title": "5 key revelations from Justin Timberlake's new documentary, from Britney Spears to Janet Jackson",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3845OA3D7sx3fUxC-ggODygwxQo2Yn8isrBp-4VvtuIl4ZaQK1sZrcLFyRpc"
+        },
+        {
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/justin-timberlake-documentary-review-fisher-stevens",
+          "title": "Timberlake review – you end up really hoping the scandal-hit pop star is OK",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQj8wZbAMRQ-sTyW2p2XDJ6yKB0OBT0-gYR7sUYSz38wd700553vW7Ij1A8RE"
+        },
+        {
+          "url": "https://www.today.com/popculture/tv/timberlake-britney-spears-reshares-memoir-excerpt-breakup-rcna614223",
+          "title": "After ‘Timberlake’ Release, Britney Spears Reshares Memoir Excerpt About Justin Timberlake Breakup",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHWANoLKlKsYJrRdKn55WGheXZ4IGVfbEm6Psfo_r8NSfPK3KwUd1CH28R-GQ"
+        }
+      ]
+    },
+    {
+      "query": "hilary swank",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T00:10:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
     }
   ]
 }
