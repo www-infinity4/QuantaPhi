@@ -3,17 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T19:01:37.555194Z",
+  "checked_at": "2026-12-15T19:31:18.458739Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "man city vs bradford city",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-15T19:10:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live",
+        "https://www.skysports.com/football/news/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points",
+        "https://www.si.com/soccer/enzo-maresca-breaks-silence-start-man-city-appeal-guilty-verdict"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIpIVrRkzIi6oF2lhh8i3K8uBk-oYc15dY8h1BTuopig-nYebtPDnyTtuHWVE",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live",
+          "title": "Manchester City v Bradford City: Carabao Cup quarter-final – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIpIVrRkzIi6oF2lhh8i3K8uBk-oYc15dY8h1BTuopig-nYebtPDnyTtuHWVE"
+        },
+        {
+          "url": "https://www.skysports.com/football/news/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points",
+          "title": "Man City must avoid cupset against Bradford, and an opportunity Everton cannot miss - Carabao Cup talking points",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxFm9RsXNUB4U8XkzEUHshaSwKvzHyV4ArXE0OnBeBx28nNqekoHNh4NJznr4"
+        },
+        {
+          "url": "https://www.si.com/soccer/enzo-maresca-breaks-silence-start-man-city-appeal-guilty-verdict",
+          "title": "‘I’m Thinking’—Enzo Maresca Breaks Silence on Start of Man City’s Appeal Against Guilty Verdict",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-EYNC6f7_rem6xEifq5-9KZ29yozzvXuVDLB2eyvOvePV2tNl7aQtzxDU5tA"
+        }
+      ]
+    },
+    {
+      "query": "tosh lupoi",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T18:40:00Z",
+      "related_news_urls": [
+        "https://www.si.com/college/olemiss/football/ole-miss-finalizing-deal-to-hire-tosh-lupoi-as-next-defensive-coordinator",
+        "https://247sports.com/college/ole-miss/article/sources-ole-miss-finalizing-a-deal-with-former-cal-coach-tosh-lupoi-294426521/",
+        "https://www.si.com/college/cal/football/former-cal-star-jahvid-best-criticizes-the-bears-coaching-move-01m8t8dn7ega"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI0szEmCUGsO1lk0PY1ukokz8nyOK_m52WLmol_vMN5Abla6gWC0Ivzz7GB8w",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/college/olemiss/football/ole-miss-finalizing-deal-to-hire-tosh-lupoi-as-next-defensive-coordinator",
+          "title": "Ole Miss Finalizing Deal to Hire Tosh Lupoi as Next Defensive Coordinator",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI0szEmCUGsO1lk0PY1ukokz8nyOK_m52WLmol_vMN5Abla6gWC0Ivzz7GB8w"
+        },
+        {
+          "url": "https://247sports.com/college/ole-miss/article/sources-ole-miss-finalizing-a-deal-with-former-cal-coach-tosh-lupoi-294426521/",
+          "title": "Sources: Ole Miss finalizing a deal with former Cal coach Tosh Lupoi",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgtsv0j545N8Uu49Zb51Sh1G8LMtozfN9l2apzf8mQSvLG0UpHOa6GhVMNRWY"
+        },
+        {
+          "url": "https://www.si.com/college/cal/football/former-cal-star-jahvid-best-criticizes-the-bears-coaching-move-01m8t8dn7ega",
+          "title": "Former Cal Star Jahvid Best Criticizes the Bears' Coaching Move",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROZFbGiEXqKuxD99rEPXtRnNdiKYSP38yOqJeLPAfeGf3LQIXT2nAB4gCcmkc"
+        }
+      ]
+    },
+    {
+      "query": "snow squall warning",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T18:40:00Z",
+      "related_news_urls": [
+        "https://cedarnews.net/newstasks/1287957/snow-squall-warning-gooding-jerome-twin-falls-idaho/",
+        "https://demokratis.co.id/en/snow-squalls-idaho-montana",
+        "https://cedarnews.net/newstasks/1287318/snow-squall-warning-idaho-montana/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwZl-ikJbgPEZgO_U9D2vxIvbhB6s6V40KukISA08WvAgTbOfqjNsAbsoyfiI",
+      "image_credit": "cedarnews.net",
+      "news": [
+        {
+          "url": "https://cedarnews.net/newstasks/1287957/snow-squall-warning-gooding-jerome-twin-falls-idaho/",
+          "title": "Snow Squall Warning Issued in Gooding, Jerome and Twin Falls, Idaho",
+          "publisher": "cedarnews.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwZl-ikJbgPEZgO_U9D2vxIvbhB6s6V40KukISA08WvAgTbOfqjNsAbsoyfiI"
+        },
+        {
+          "url": "https://demokratis.co.id/en/snow-squalls-idaho-montana",
+          "title": "Snow Squalls Threaten Travel Across Idaho and Montana",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRLMcJ7_0XJxqcZpjv9Usfl5TCBoa4g3mpmXCvLaZKWi7A7kVrbEKeZfPE0g"
+        },
+        {
+          "url": "https://cedarnews.net/newstasks/1287318/snow-squall-warning-idaho-montana/",
+          "title": "Snow Squall Warning Issued for Parts of Idaho and Montana",
+          "publisher": "cedarnews.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjUEGq90QNY4-_lLUhY4JAs731tiSyJzS-sT-5q4fyJHeXSRIpWw40djXa2rU"
+        }
+      ]
+    },
+    {
       "query": "chad lowe",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T18:40:00Z",
       "related_news_urls": [
         "https://people.com/rob-lowe-on-support-for-brother-chad-lowe-s-family-after-niece-fiona-s-death-exclusive-12149011",
-        "https://ew.com/rob-lowe-speaks-out-niece-fiona-death-by-suicide-12382227",
-        "https://www.eonline.com/news/1436669/rob-lowe-mourns-death-of-13-year-old-niece-fiona-lowe"
+        "https://www.eonline.com/news/1436669/rob-lowe-mourns-death-of-13-year-old-niece-fiona-lowe",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/rob-lowe-breaks-silence-13-145553334.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRB4Ectv7yA2Grp2ZxDZP_u4RhnPtfsY0m5a7QgnMcOBYZl4D_rGCFX5yn29ik",
       "image_credit": "People.com",
@@ -26,40 +131,33 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRB4Ectv7yA2Grp2ZxDZP_u4RhnPtfsY0m5a7QgnMcOBYZl4D_rGCFX5yn29ik"
         },
         {
-          "url": "https://ew.com/rob-lowe-speaks-out-niece-fiona-death-by-suicide-12382227",
-          "title": "Rob Lowe makes first comment about late niece Fiona after the 13-year-old’s death by suicide",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1JkrbsFKjx20f_xH0UiudLx-dXbkeqx_nYNaM-j-yxP1SwrF-zNDwwo5F3a0"
-        },
-        {
           "url": "https://www.eonline.com/news/1436669/rob-lowe-mourns-death-of-13-year-old-niece-fiona-lowe",
           "title": "Rob Lowe Breaks Silence on 13-Year-Old Niece Fiona Lowe’s Unimaginable” Death",
           "publisher": "E! News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYLeZ4FOVA1ePsATes9o0kuUPJKNlB_AgBtucvk5XAahYmehB3vWgRr47Eo-g"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/rob-lowe-breaks-silence-13-145553334.html",
+          "title": "Rob Lowe breaks his silence on 13-year-old niece Fiona’s tragic death: ‘We face that tragedy as a family’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiHaeWfw1CwSKo2Hq2UkjbOvWweMyChLnOfbXM6nRHz4cO0KIBmw8laY4kIEo"
         }
       ]
     },
     {
       "query": "oba femi",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-15T18:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/wrestling/article/oba-femi-speaks-for-first-time-since-bronson-reeds-death-gives-update-on-wwe-future-170904238.html",
         "https://www.cbssports.com/wwe/news/oba-femi-bronson-reed-death-wwe-future-retirement/",
-        "https://bleacherreport.com/articles/25545600-oba-femi-honors-bronson-reed-and-addresses-wwe-return-video-chris-van-vliet"
+        "https://bleacherreport.com/articles/25545600-oba-femi-honors-bronson-reed-and-addresses-wwe-return-video-chris-van-vliet",
+        "https://sports.yahoo.com/wrestling/articles/oba-femi-breaks-silence-bronson-165141015.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOFK0-KobBtTLJEWaEhKz_ziIZ8o5gFvDNuQRfFuNjMo53PTHfH7636jcjlCI",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0p6knZE3pHB5LJW8WeOqSyOFLH2AmAENBREVF_MUqsQ6CCfBubfTEa2rnCkM",
+      "image_credit": "CBS Sports",
       "news": [
-        {
-          "url": "https://sports.yahoo.com/wrestling/article/oba-femi-speaks-for-first-time-since-bronson-reeds-death-gives-update-on-wwe-future-170904238.html",
-          "title": "Oba Femi speaks for first time since Bronson Reed's death, gives update on WWE future",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOFK0-KobBtTLJEWaEhKz_ziIZ8o5gFvDNuQRfFuNjMo53PTHfH7636jcjlCI"
-        },
         {
           "url": "https://www.cbssports.com/wwe/news/oba-femi-bronson-reed-death-wwe-future-retirement/",
           "title": "Oba Femi remembers Bronson Reed, addresses WWE return in first appearance since Reed's death",
@@ -73,41 +171,48 @@
           "publisher": "Bleacher Report",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN-9pVmiPJ2yY_v0awAvtQguBy2xFtDDMPkd-v2cPJxnCtHUJGIpy6pLKtysU"
+        },
+        {
+          "url": "https://sports.yahoo.com/wrestling/articles/oba-femi-breaks-silence-bronson-165141015.html",
+          "title": "Oba Femi Breaks His Silence On Bronson Reed’s Passing, Provides WWE Return Update",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0pjmUwo2-B9Cwizf8o94oVUrmrPzFKdSXLXfHNqoSsujH7gdVr911oev0RNk"
         }
       ]
     },
     {
       "query": "snow squall",
-      "approx_searches": "1000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T18:30:00Z",
       "related_news_urls": [
-        "https://cedarnews.net/newstasks/1287957/snow-squall-warning-gooding-jerome-twin-falls-idaho/",
-        "https://cedarnews.net/newstasks/1287318/snow-squall-warning-idaho-montana/",
-        "https://www.blogto.com/city/2026/12/parts-ontario-walloped-20-cm-snow/"
+        "https://www.blogto.com/city/2026/12/parts-ontario-walloped-20-cm-snow/",
+        "https://sarnianewstoday.ca/news/2026/12/15/snow-squalls-possible-for-north-and-east-lambton",
+        "https://www.ctvnews.ca/london/article/heavy-rain-to-give-way-to-snow-squalls-as-colder-temperatures-move-into-southern-ontario/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwZl-ikJbgPEZgO_U9D2vxIvbhB6s6V40KukISA08WvAgTbOfqjNsAbsoyfiI",
-      "image_credit": "cedarnews.net",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRElAOHxj4tNmT-EVtvcmUjkaD0qVZwh05VwhpW8P2qQlwZziAopHQaksyDB_s",
+      "image_credit": "blogTO",
       "news": [
-        {
-          "url": "https://cedarnews.net/newstasks/1287957/snow-squall-warning-gooding-jerome-twin-falls-idaho/",
-          "title": "Snow Squall Warning Issued in Gooding, Jerome and Twin Falls, Idaho",
-          "publisher": "cedarnews.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwZl-ikJbgPEZgO_U9D2vxIvbhB6s6V40KukISA08WvAgTbOfqjNsAbsoyfiI"
-        },
-        {
-          "url": "https://cedarnews.net/newstasks/1287318/snow-squall-warning-idaho-montana/",
-          "title": "Snow Squall Warning Issued for Parts of Idaho and Montana",
-          "publisher": "cedarnews.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjUEGq90QNY4-_lLUhY4JAs731tiSyJzS-sT-5q4fyJHeXSRIpWw40djXa2rU"
-        },
         {
           "url": "https://www.blogto.com/city/2026/12/parts-ontario-walloped-20-cm-snow/",
           "title": "Parts of Ontario about to be walloped with up to 20 cm of snow",
           "publisher": "blogTO",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRElAOHxj4tNmT-EVtvcmUjkaD0qVZwh05VwhpW8P2qQlwZziAopHQaksyDB_s"
+        },
+        {
+          "url": "https://sarnianewstoday.ca/news/2026/12/15/snow-squalls-possible-for-north-and-east-lambton",
+          "title": "Snow squalls possible for North and East Lambton",
+          "publisher": "Sarnia News Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRep5MBWp0Oq7XjDDDx76gGktu-aUWRr00eBtSgPN2GGyoeOEBpIAZ1S9LJUM0"
+        },
+        {
+          "url": "https://www.ctvnews.ca/london/article/heavy-rain-to-give-way-to-snow-squalls-as-colder-temperatures-move-into-southern-ontario/",
+          "title": "Heavy rain to give way to snow squalls as colder temperatures move into southern Ontario",
+          "publisher": "CTV News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR93f2oRRoG24Iozfuic_obyZwmozfaU5d8RuE2_yFKnkGU095CxX2XfNg-5JA"
         }
       ]
     },
@@ -148,11 +253,11 @@
     },
     {
       "query": "donald trump arch",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-15T18:20:00Z",
       "related_news_urls": [
         "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/",
-        "https://6abc.com/story/dc-totally-vulnerable-attack-trumps-arch-justice-department-says/20165887/",
+        "https://www.motherjones.com/politics/2026/12/the-trump-administration-says-his-arch-will-stop-terrorists/",
         "https://apnews.com/article/trump-arch-appeal-lawsuit-veterans-7561f2faf0550cced26f0668a3e98061"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKhv_b7ZpIy0nmmf4X38fz1CLCNR7XqrIvYClN83sMWQDLnlQsqPEwyrzjM6U",
@@ -166,11 +271,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKhv_b7ZpIy0nmmf4X38fz1CLCNR7XqrIvYClN83sMWQDLnlQsqPEwyrzjM6U"
         },
         {
-          "url": "https://6abc.com/story/dc-totally-vulnerable-attack-trumps-arch-justice-department-says/20165887/",
-          "title": "DC 'totally vulnerable to attack' without Trump’s arch, Justice Department says",
-          "publisher": "6abc Philadelphia",
+          "url": "https://www.motherjones.com/politics/2026/12/the-trump-administration-says-his-arch-will-stop-terrorists/",
+          "title": "The Trump Administration Says His Arch Will Stop Terrorists",
+          "publisher": "Mother Jones",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQjoQwKh4F9f9xHat6O9pSM7z4KZZSBKEX87_w-R_a__iHwnkbNv4SJJh5ntM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRt0xQRuyTa15Uhrl99_bpxhxbZ7-ibZx5amshca4YSkiq9bKuZH82sqFjL34k"
         },
         {
           "url": "https://apnews.com/article/trump-arch-appeal-lawsuit-veterans-7561f2faf0550cced26f0668a3e98061",
@@ -183,11 +288,11 @@
     },
     {
       "query": "galleri cancer test",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-15T18:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-        "https://www.kcra.com/article/should-you-get-fda-approved-blood-test-cancer-healthy-people/74711470",
+        "https://www.nbcnews.com/health/cancer/fda-approves-cancer-blood-test-rcna614764",
         "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvjG_10G78tyhR8SmgaoncO5REOTUnjBG4uEwRKlL9id7dedMIbYClxHFcjgc",
@@ -201,11 +306,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvjG_10G78tyhR8SmgaoncO5REOTUnjBG4uEwRKlL9id7dedMIbYClxHFcjgc"
         },
         {
-          "url": "https://www.kcra.com/article/should-you-get-fda-approved-blood-test-cancer-healthy-people/74711470",
-          "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
-          "publisher": "KCRA",
+          "url": "https://www.nbcnews.com/health/cancer/fda-approves-cancer-blood-test-rcna614764",
+          "title": "The FDA just approved a blood test that can look for cancer. Should you get one?",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbSSkeXCCobVsQITdp-LNc1y13DCfBFJpssxAo9Q-0YbKaTVgoiCs1sc3eB-o"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYr9DBlbe6KcRHgqEW6uGpxLR6cpY4YphRIgBMZbbOTMF093UFxAU3RmK9dNM"
         },
         {
           "url": "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri",
@@ -218,7 +323,7 @@
     },
     {
       "query": "denzel washington new netflix thriller",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-15T18:00:00Z",
       "related_news_urls": [
         "https://movieweb.com/the-take-denzel-washington-netflix-genres/",
@@ -248,111 +353,6 @@
           "publisher": "Columbia School of the Arts",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2WVkraxrDotkcHCy1DiCSUMmiIVxkaxQ2wFJRBzqwka_4mePWNsZAMP7LdxY"
-        }
-      ]
-    },
-    {
-      "query": "west indies vs pakistan",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T18:00:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-3rd-t20i-1564610/match-report",
-        "https://www.cricbuzz.com/cricket-news/141209/dottin-claxton-power-west-indies-to-thumping-win-over-pakistan-cricbuzzcom",
-        "https://www.wisden.com/cricket-news/wi-vs-pak-odis-live-streaming-tv-channels-pakistan-west-indies"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6MhSjQXcupz1SjAFco3KHnREZcGkE3E5cund4QPVYr8XNJuRvve3RMGo7-U8",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-3rd-t20i-1564610/match-report",
-          "title": "Matthews tops Zulfiqar to take West Indies to T20I series win",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6MhSjQXcupz1SjAFco3KHnREZcGkE3E5cund4QPVYr8XNJuRvve3RMGo7-U8"
-        },
-        {
-          "url": "https://www.cricbuzz.com/cricket-news/141209/dottin-claxton-power-west-indies-to-thumping-win-over-pakistan-cricbuzzcom",
-          "title": "Dottin, Claxton power West Indies to thumping win over Pakistan",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHSEzTF6lwaO2HIJWE6pEj4jF5mMYR7tfwSynf5l01CKZq03UxxrFxApjzeVE"
-        },
-        {
-          "url": "https://www.wisden.com/cricket-news/wi-vs-pak-odis-live-streaming-tv-channels-pakistan-west-indies",
-          "title": "WI-W vs PAK-W ODIs, live streaming and TV channels: Where to watch and match timings for Pakistan Women’s tour of West Indies",
-          "publisher": "Wisden",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsnXdRhjvmZT1hOUORBsOR6xmZTC4cG0Vp3w_13lrbssFvkgTjqgEt8Lk3jd8"
-        }
-      ]
-    },
-    {
-      "query": "wsl",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T18:00:00Z",
-      "related_news_urls": [
-        "https://www.surfline.com/surf-news/lexus-pipe-masters-official-surf-forecast-wsl-event-more-xl-swell/5PqmV75zmYczqFfRhXgxob",
-        "https://sports.yahoo.com/womens-college-basketball/articles/beata-olsson-makes-wsl-history-111900231.html",
-        "https://global.espn.com/football/story/_/id/50770472/liverpool-beata-olsson-wsl-history-birmingham-city"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIMVzGpoTn_pYLDcgSBzvXLPAP1VNMX8tFVulJBUHZ3SOmJpRqbJ7R7FDFXVU",
-      "image_credit": "Surfline",
-      "news": [
-        {
-          "url": "https://www.surfline.com/surf-news/lexus-pipe-masters-official-surf-forecast-wsl-event-more-xl-swell/5PqmV75zmYczqFfRhXgxob",
-          "title": "Lexus Pipe Masters Official Forecast (Mon PM Update)",
-          "publisher": "Surfline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIMVzGpoTn_pYLDcgSBzvXLPAP1VNMX8tFVulJBUHZ3SOmJpRqbJ7R7FDFXVU"
-        },
-        {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/beata-olsson-makes-wsl-history-111900231.html",
-          "title": "Beata Olsson makes WSL history in Liverpool win over Birmingham",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX82bgdzZN9_tuRmyDKWTGCcdshJlIqnhNdyK2fsGpPG5jZRVFq4YkM_f0Heg"
-        },
-        {
-          "url": "https://global.espn.com/football/story/_/id/50770472/liverpool-beata-olsson-wsl-history-birmingham-city",
-          "title": "Liverpool's Beata Olsson makes WSL history with 16-minute four-goal salvo",
-          "publisher": "ESPN Global",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5leFePeslWLPrBQ5C_w51mDLNyx0T1g4-GYHREq3OKoggL-K3ewAWQWzf2mY"
-        }
-      ]
-    },
-    {
-      "query": "europa - málaga",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T17:50:00Z",
-      "related_news_urls": [
-        "https://as.com/futbol/copa_del_rey/ce-europa-malaga-cf-en-directo-tercera-ronda-de-copa-del-rey-hoy-en-vivo-f202612-d/",
-        "https://www.101tv.es/malagacf/larrubia-y-alfonso-herrero-fuera-de-la-convocatoria-de-bravo-para-el-partido-contra-el-europa/",
-        "https://www.malagacf.com/en/news/22-futbolistas-convocados-para-el-europamalaga"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKwpD4yVefadqTIGVIcEdS1llMR2k1F3Zdkn-Y5h2Dgo2wkc0yynSETz_wZBk",
-      "image_credit": "Diario AS",
-      "news": [
-        {
-          "url": "https://as.com/futbol/copa_del_rey/ce-europa-malaga-cf-en-directo-tercera-ronda-de-copa-del-rey-hoy-en-vivo-f202612-d/",
-          "title": "CE Europa - Málaga CF, en directo: tercera ronda de Copa del Rey, hoy en vivo",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKwpD4yVefadqTIGVIcEdS1llMR2k1F3Zdkn-Y5h2Dgo2wkc0yynSETz_wZBk"
-        },
-        {
-          "url": "https://www.101tv.es/malagacf/larrubia-y-alfonso-herrero-fuera-de-la-convocatoria-de-bravo-para-el-partido-contra-el-europa/",
-          "title": "Larrubia y Alfonso Herrero, fuera de la convocatoria de Bravo para el partido contra el Europa",
-          "publisher": "101TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjBAjV-mL5sy_SQVWamm-Bz753XOeJk-dVsqAKja14HiNbsTFk1vVWv8DNVv0"
-        },
-        {
-          "url": "https://www.malagacf.com/en/news/22-futbolistas-convocados-para-el-europamalaga",
-          "title": "22 players called up for #EuropaMálaga",
-          "publisher": "Málaga CF",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBROyLsFa9QyMhjlRIij9u-L0hIknDNIr3j6e4JAzZkFpGtGftyTk0Zd744ak"
         }
       ]
     }
