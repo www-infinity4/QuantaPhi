@@ -3,12 +3,152 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T16:35:50.355701Z",
+  "checked_at": "2026-12-15T17:01:33.387431Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ncis cbs mark harmon news",
+      "query": "product recall",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T16:40:00Z",
+      "related_news_urls": [
+        "https://www.foxbusiness.com/economy/sliced-breads-sold-shoprite-wegmans-recalled-over-aluminum-contamination",
+        "https://www.nbcnewyork.com/news/recall-alert/bread-recall-flower-foods-daves-killer-country-kitchen-list/6584972/",
+        "https://www.allrecipes.com/daves-killer-bread-natures-own-bread-recall-dec-2026-12379650"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmMb3Ekp3pFyJv4w-V95ECAEmQapQAi6rYSBYjHO486k67q9yZ3fTZ8J5lIuE",
+      "image_credit": "Fox Business",
+      "news": [
+        {
+          "url": "https://www.foxbusiness.com/economy/sliced-breads-sold-shoprite-wegmans-recalled-over-aluminum-contamination",
+          "title": "Sliced breads sold at ShopRite, Wegmans recalled over aluminum contamination",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmMb3Ekp3pFyJv4w-V95ECAEmQapQAi6rYSBYjHO486k67q9yZ3fTZ8J5lIuE"
+        },
+        {
+          "url": "https://www.nbcnewyork.com/news/recall-alert/bread-recall-flower-foods-daves-killer-country-kitchen-list/6584972/",
+          "title": "Popular bread brands sold in NY, NJ, CT recalled over aluminum fears",
+          "publisher": "NBC New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4uyfBnTLC9SWTsGzelc73COQ4epqYH8Xem0QfJaeo0NfBzAnXUAKz95AYbqg"
+        },
+        {
+          "url": "https://www.allrecipes.com/daves-killer-bread-natures-own-bread-recall-dec-2026-12379650",
+          "title": "11 Popular Bread Products Recalled for Potential Aluminum Contamination",
+          "publisher": "Allrecipes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0LNk1yaurs5UAjqZG4YB6eE17NAzueJChR-Uv82u6BwEOlME6sUcsMi6PTmA"
+        }
+      ]
+    },
+    {
+      "query": "naperville shooting",
       "approx_searches": "200+",
+      "published_at": "2026-12-15T16:40:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/post/naperville-shooting-today-4-shot-1500-block-fairway-drive-police-say/20165453/",
+        "https://wgntv.com/western-suburbs/police-4-shot-in-naperville/",
+        "https://www.cbsnews.com/chicago/news/naperville-illinois-apartment-shooting/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQedfefye641lBr4uQ3hpWTnlKZOldBmQcpCLd2ldSAJKArH77rPF_choUpM_w",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/post/naperville-shooting-today-4-shot-1500-block-fairway-drive-police-say/20165453/",
+          "title": "Naperville shooting, today: 4 shot in 1500-block of Fairway Drive, police say",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQedfefye641lBr4uQ3hpWTnlKZOldBmQcpCLd2ldSAJKArH77rPF_choUpM_w"
+        },
+        {
+          "url": "https://wgntv.com/western-suburbs/police-4-shot-in-naperville/",
+          "title": "Police: 4 shot in Naperville",
+          "publisher": "WGN-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpVTETSyMX99fobq0eC3o8uxOaCRv-ryMIQhYTFOIa-3r2QJTZ1X3nkzaL8uY"
+        },
+        {
+          "url": "https://www.cbsnews.com/chicago/news/naperville-illinois-apartment-shooting/",
+          "title": "Four shot at apartment complex in Naperville, Illinois",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI3ZF0WM2rxf_Go1DLMfZWn4yE6ySGpFvufP32PHWqPCQzg9pfEe6h9x6Jc5M"
+        }
+      ]
+    },
+    {
+      "query": "ufc rankings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T16:30:00Z",
+      "related_news_urls": [
+        "https://www.sherdog.com/news/rankings/1/Sherdogs-official-mixed-martial-arts-rankings-Diego-Lopes-Alex-Pereira-make-big-moves-at-UFC-335-203982",
+        "https://www.si.com/fannation/mma/news/ufc-335-stars-lined-up-title-fights-latest-ufc-rankings-update",
+        "https://bloodyelbow.com/2026/12/15/diego-lopes-leapfrogs-ilia-topuria-and-arman-tsarukyan-in-lightweight-rankings-after-ufc-335/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMS_yEV4pFzOKoSHhVv_8l8YdpjpI_AYS330iH9RqurE1n80bxG1FnYM-b0vM",
+      "image_credit": "Sherdog",
+      "news": [
+        {
+          "url": "https://www.sherdog.com/news/rankings/1/Sherdogs-official-mixed-martial-arts-rankings-Diego-Lopes-Alex-Pereira-make-big-moves-at-UFC-335-203982",
+          "title": "Sherdog's official mixed martial arts rankings: Diego Lopes & Alex Pereira make big moves at UFC 335",
+          "publisher": "Sherdog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMS_yEV4pFzOKoSHhVv_8l8YdpjpI_AYS330iH9RqurE1n80bxG1FnYM-b0vM"
+        },
+        {
+          "url": "https://www.si.com/fannation/mma/news/ufc-335-stars-lined-up-title-fights-latest-ufc-rankings-update",
+          "title": "UFC 335 Stars Lined Up for Potential Title Fights in Latest UFC Rankings Update",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQqWXolqE2Xj3BVZtrbU-HlDc8YTPmYxZP8c3kN7qzyND3oFsqJl4-RbRAOMg"
+        },
+        {
+          "url": "https://bloodyelbow.com/2026/12/15/diego-lopes-leapfrogs-ilia-topuria-and-arman-tsarukyan-in-lightweight-rankings-after-ufc-335/",
+          "title": "Diego Lopes becomes No. 1 lightweight contender in Meta UFC rankings",
+          "publisher": "Bloody Elbow",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPhz0gG3U4AWUbrRKfYDLAwQWVJfESUwONucLwYSWA7nEC7UnluXJ4i8tPDbo"
+        }
+      ]
+    },
+    {
+      "query": "otto warmbier",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T16:30:00Z",
+      "related_news_urls": [
+        "https://www.nknews.org/2026/12/otto-warmbiers-family-secures-another-3-27m-in-funds-linked-to-north-korea/",
+        "https://www.koreaherald.com/article/10970554",
+        "https://www.modernghana.com/videonews/cnn/1/772269"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPlj8zz4EfTt4zWrTU0o8RBQa2EsLgmavCb8qo6lHuDv7_pQi4g9N8P2gxltY",
+      "image_credit": "NK News",
+      "news": [
+        {
+          "url": "https://www.nknews.org/2026/12/otto-warmbiers-family-secures-another-3-27m-in-funds-linked-to-north-korea/",
+          "title": "Otto Warmbier’s family secures another $3.27M in funds linked to North Korea",
+          "publisher": "NK News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPlj8zz4EfTt4zWrTU0o8RBQa2EsLgmavCb8qo6lHuDv7_pQi4g9N8P2gxltY"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10970554",
+          "title": "US court orders $3.27m in N. Korea-linked assets transferred to deceased American student",
+          "publisher": "The Korea Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzERtbqPzOVWSPK2cUpItBMLH3c38IotLy0JbquaM_FuOiN5TVLBWIglAL9W8"
+        },
+        {
+          "url": "https://www.modernghana.com/videonews/cnn/1/772269",
+          "title": "Otto Warmbier’s family awarded another $3M from North Korea",
+          "publisher": "Modern Ghana",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfborJX3-JtrkZNdjhB_5Lai9zRv0Pj4L-XlaeS8gmCCdgiCBXT_yP5sqBySs"
+        }
+      ]
+    },
+    {
+      "query": "ncis cbs mark harmon news",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T16:20:00Z",
       "related_news_urls": [
         "https://collider.com/mark-harmon-ncis-future-addressed-cbs-boss/",
@@ -78,51 +218,58 @@
     },
     {
       "query": "sherrod brown",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T15:40:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/sherrod-brown-senate-ohio-democrat-swearing-cee68a4b5540231a0a638b25836010cf",
+        "https://thehill.com/homenews/senate/6279720-brown-ohio-senate-sworn-in/",
         "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
-        "https://www.c-span.org/program/public-affairs-event/sen-sherrod-brown-ceremonial-swearing-in/688982"
+        "https://apnews.com/article/sherrod-brown-senate-ohio-democrat-swearing-cee68a4b5540231a0a638b25836010cf"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiHLNEbn3MuKD_m58ifR_5ZSX2pjZBwX9n3QVKqgF9vvSrUK_uNzOGX2FFar8",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQo6cJjZyApMly4tBV0rdogBzTQLgvYgeI5vJ_TJrjF-NJ5rx1WlMuRnDYWEok",
+      "image_credit": "The Hill",
       "news": [
         {
-          "url": "https://apnews.com/article/sherrod-brown-senate-ohio-democrat-swearing-cee68a4b5540231a0a638b25836010cf",
-          "title": "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days",
-          "publisher": "AP News",
+          "url": "https://thehill.com/homenews/senate/6279720-brown-ohio-senate-sworn-in/",
+          "title": "Brown sworn in for remainder of Vance’s Senate term",
+          "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiHLNEbn3MuKD_m58ifR_5ZSX2pjZBwX9n3QVKqgF9vvSrUK_uNzOGX2FFar8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQo6cJjZyApMly4tBV0rdogBzTQLgvYgeI5vJ_TJrjF-NJ5rx1WlMuRnDYWEok"
         },
         {
           "url": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
           "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
           "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV2-hUwGwk1glc8ja3SGMlHdyLYRAqTPCskf2Owd9VVDD96sV3Zy48eljGmhE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3vMb3HNPE54kYl968XL5s3XXLegRAzyz9dHkulAFn6hRGfhmXGD_XR9jCEGE"
         },
         {
-          "url": "https://www.c-span.org/program/public-affairs-event/sen-sherrod-brown-ceremonial-swearing-in/688982",
-          "title": "Sen. Sherrod Brown Ceremonial Swearing-In",
-          "publisher": "C-SPAN",
+          "url": "https://apnews.com/article/sherrod-brown-senate-ohio-democrat-swearing-cee68a4b5540231a0a638b25836010cf",
+          "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpR4wDkc3PFo3kjj4RDdEVPiDw93FlBktriUxhPEVA3ePb8xjBD2CG_Oj-jD0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtqYHj0gf_ZFp92ow72VfGPCahQH-q0aJDnVIbQg34R6YpHE-04WQgUWnGTpA"
         }
       ]
     },
     {
       "query": "heidi klum avengers doomsday premiere",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T15:40:00Z",
       "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-rarely-seen-teen-151110460.html",
         "https://people.com/heidi-klum-steps-out-with-daughter-lou-samuel-17-at-avengers-doomsday-premiere-12381331",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-stuns-lace-velvet-102540797.html",
-        "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/"
+        "https://www.instyle.com/heidi-klum-daughter-lou-wear-contrasting-gowns-avengers-doomsday-premiere-12381954"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvPnJLiiH6mbLxPpKQojCWaiBwXiRm_88tDWgYSR2M8KhjPttQUn3HkWfaHlc",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROLuEXkanqgkexj-Huav_VmpYv-Uh5NaLCAI3wdo-coAXJI-yrMjZLeOxJdBY",
+      "image_credit": "Yahoo",
       "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-rarely-seen-teen-151110460.html",
+          "title": "Heidi Klum’s Rarely Seen Teen Daughter Lou Joins Her on the Red Carpet",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROLuEXkanqgkexj-Huav_VmpYv-Uh5NaLCAI3wdo-coAXJI-yrMjZLeOxJdBY"
+        },
         {
           "url": "https://people.com/heidi-klum-steps-out-with-daughter-lou-samuel-17-at-avengers-doomsday-premiere-12381331",
           "title": "Heidi Klum and Daughter Lou Samuel, 17, Step Out in Contrasting Looks at Avengers: Doomsday Premiere",
@@ -131,18 +278,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvPnJLiiH6mbLxPpKQojCWaiBwXiRm_88tDWgYSR2M8KhjPttQUn3HkWfaHlc"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-stuns-lace-velvet-102540797.html",
-          "title": "Heidi Klum stuns in lace and velvet gown alongside daughter Lou at Avengers premiere",
-          "publisher": "Yahoo",
+          "url": "https://www.instyle.com/heidi-klum-daughter-lou-wear-contrasting-gowns-avengers-doomsday-premiere-12381954",
+          "title": "Heidi Klum’s Daughter Lou, 17, Is Just as Tall as Her as They Get Dolled Up in Contrasting Gowns",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSzkBx2Ho5OKbSEOW6iJXHpAk-HWGiFU8xMjrMCBfAVIJdAMgI5O2U15t1IzE"
-        },
-        {
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/",
-          "title": "Heidi Klum’s Rarely Seen Teen Daughter Lou Joins Her on the Red Carpet",
-          "publisher": "Harper's BAZAAR",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4O8nLJ7OxXaQ2hn3zD0x64bAPDHNj6loU7vU4SvWFguTLmVSuOPyDjuJxwd8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBptkzkz3hHrhkGlcwhhW6Spnz6C2dQt59XgXw77HZlrdwvN2pCAjpJEXVzaM"
         }
       ]
     },
@@ -187,7 +327,7 @@
       "published_at": "2026-12-15T15:40:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/11/tv/video/secrets-bob-woodward-amanpour",
-        "https://theconversation.com/american-investigative-journalist-bob-woodward-unveils-his-secret-sources-in-new-book-298296",
+        "https://www.yahoo.com/news/videos/bob-woodward-discusses-trump-admin-153731038.html",
         "https://www.abc.net.au/news/2026-12-15/why-trump-is-the-us-president-that-scares-bob-woodward-the-most/107503838"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv84_91xuVOKJRHJUEiZRBkio9QPJO1-YJLzLZKLjKuDnJSF9NGaMioQuzG8c",
@@ -201,11 +341,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv84_91xuVOKJRHJUEiZRBkio9QPJO1-YJLzLZKLjKuDnJSF9NGaMioQuzG8c"
         },
         {
-          "url": "https://theconversation.com/american-investigative-journalist-bob-woodward-unveils-his-secret-sources-in-new-book-298296",
-          "title": "American investigative journalist Bob Woodward unveils his secret sources in new book",
-          "publisher": "The Conversation",
+          "url": "https://www.yahoo.com/news/videos/bob-woodward-discusses-trump-admin-153731038.html",
+          "title": "Bob Woodward discusses the Trump admin, his new memoir 'Secrets' and more",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCsDLNlUsmTemSqTvnFcImZ3BDYnnlSNulAeKoTRqAoEH9p2xlLlGvEVOYTs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfrYDt0xtYJTXqZCofUJNnohqZbiIL4xUkhPCNGPJwn_c5gqPd1gVx4IqROnw"
         },
         {
           "url": "https://www.abc.net.au/news/2026-12-15/why-trump-is-the-us-president-that-scares-bob-woodward-the-most/107503838",
@@ -213,146 +353,6 @@
           "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQySTaPT7ii-EOrT61tjkoQ87s7NMUUr6L5dSfjEkrXbcy5hPP6XYlFzn7q6GY"
-        }
-      ]
-    },
-    {
-      "query": "superdrag",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T15:20:00Z",
-      "related_news_urls": [
-        "https://stereogum.com/2540742/superdrag-split-with-founding-drummer-don-coffey-jr/news",
-        "https://www.vice.com/en/article/90s-alt-rock-drummer-involuntarily-exits-band-he-co-founded-over-reported-scary-health-crisis/",
-        "https://demokratis.co.id/en/superdrag-replaces-founding-drummer"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEkSBP1FqHKNTpDyJRr3MHwHi5w7de243Bc37DrEih6xbBEr87mGcdO9SHT08",
-      "image_credit": "Stereogum",
-      "news": [
-        {
-          "url": "https://stereogum.com/2540742/superdrag-split-with-founding-drummer-don-coffey-jr/news",
-          "title": "Superdrag Split With Founding Drummer Don Coffey Jr.",
-          "publisher": "Stereogum",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEkSBP1FqHKNTpDyJRr3MHwHi5w7de243Bc37DrEih6xbBEr87mGcdO9SHT08"
-        },
-        {
-          "url": "https://www.vice.com/en/article/90s-alt-rock-drummer-involuntarily-exits-band-he-co-founded-over-reported-scary-health-crisis/",
-          "title": "90s Alt-Rock Drummer Involuntarily Exits Band He Co-Founded Over Reported 'Scary' Health Crisis",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0-1qQzLxW5BEWlbdqDckbFH7BGQyg4GJfhojSvK1ZXFWNlgL_xznnuaUloAM"
-        },
-        {
-          "url": "https://demokratis.co.id/en/superdrag-replaces-founding-drummer",
-          "title": "Superdrag Replaces Founding Drummer Don Coffey Jr.",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnQjWJPA6yhl3I8MaiIZj43UKCmow0IYwqTzqyBpivEDOF2upPlV1bK1q9FfQ"
-        }
-      ]
-    },
-    {
-      "query": "avión",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T15:20:00Z",
-      "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/15/eeuu/dos-aviones-chocaron-en-la-pista-del-aeropuerto-jfk-segun-informaron-las-autoridades",
-        "https://www.univision.com/noticias/estados-unidos/dos-aviones-chocan-sus-colas-contra-el-suelo-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-personas-heridas",
-        "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/choque-entre-dos-aviones-en-el-aeropuerto-jfk-deja-tres-personas-heridas-tmvo13254780"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLHjA4nWu1YetbuirOV4otJLCuB3RzW00pyfnTmCWEdjptFs9uV-DJbWc3J4U",
-      "image_credit": "CNN en Español",
-      "news": [
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/15/eeuu/dos-aviones-chocaron-en-la-pista-del-aeropuerto-jfk-segun-informaron-las-autoridades",
-          "title": "Dos aviones chocaron en el aeropuerto JFK, dejando tres personas heridas, según informaron las autoridades",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLHjA4nWu1YetbuirOV4otJLCuB3RzW00pyfnTmCWEdjptFs9uV-DJbWc3J4U"
-        },
-        {
-          "url": "https://www.univision.com/noticias/estados-unidos/dos-aviones-chocan-sus-colas-contra-el-suelo-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-personas-heridas",
-          "title": "Dos aviones chocan entre sí estando en tierra en el aeropuerto JFK de Nueva York; hay tres personas heridas",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQza1HqXvUdLXMmd5-R7nDBhPewW4m99XRCFfVsykc2rYQA0TudaqAFg6200_w"
-        },
-        {
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/choque-entre-dos-aviones-en-el-aeropuerto-jfk-deja-tres-personas-heridas-tmvo13254780",
-          "title": "Choque entre dos aviones en el aeropuerto JFK deja tres personas heridas",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhBtjQsPtbhmRDENsFmQYT7BpFH7YD476-e_SrFTpRrYrQZ6BfedJ3Hxre_wA"
-        }
-      ]
-    },
-    {
-      "query": "australia",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T14:30:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a",
-        "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
-        "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmIF8nSGfiYhtFRbkhFdLPymVWHhXWAjDfa5qSIQ9kuf4_rQEJ2N3wV6JTM-c",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a",
-          "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmIF8nSGfiYhtFRbkhFdLPymVWHhXWAjDfa5qSIQ9kuf4_rQEJ2N3wV6JTM-c"
-        },
-        {
-          "url": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
-          "title": "Australian central bank sells almost half its gold reserves",
-          "publisher": "Financial Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQorI4s6D2s7xnXgSEKe8-AiXQxvoa9aog4j_wTprS9DWQdgAvJ1yVG4_9iFPE"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
-          "title": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_EUJEHUppyS8eXTs8rm99oP6PRuQUlWFwF_vtlGfz2zlF-uE-57P0RqvD_u4"
-        }
-      ]
-    },
-    {
-      "query": "us housing market mortgage rates",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-15T14:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
-        "https://www.bloomberg.com/news/newsletters/2026-12-15/why-buyers-and-sellers-are-stuck-in-a-housing-rut?srnd=undefined",
-        "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTjQ7y714AQMvnsCzIz_Dr4omODxVYxDOWzwIbf-6DzItPeIhfMIkDK2h8IoY",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
-          "title": "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTjQ7y714AQMvnsCzIz_Dr4omODxVYxDOWzwIbf-6DzItPeIhfMIkDK2h8IoY"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/why-buyers-and-sellers-are-stuck-in-a-housing-rut?srnd=undefined",
-          "title": "Why Buyers and Sellers Are Stuck in a Housing Rut",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBwwle2phr6_IuhTnidkPBj-Ny6SiSeZzRJHkniPEcMZTu3psUG82F3Bnndg"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
-          "title": "November home sales plunge nearly 15%, even as prices finally fall",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrYFkdB1gf75zPTf2shG3rr9ZgysRzGncz06Nrw8cdV6ZEPL5VIr4CnKMuS44"
         }
       ]
     }
