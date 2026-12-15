@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T23:01:24.636608Z",
+  "checked_at": "2026-12-15T23:31:23.003787Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "meghan, duchess of sussex",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T22:40:00Z",
+      "query": "panthers vs bruins",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-15T23:10:00Z",
       "related_news_urls": [
-        "https://people.com/meghan-markle-prince-harry-reveal-christmas-card-new-photo-prince-archie-princess-lilibet-12382100",
-        "https://www.yahoo.com/entertainment/celebrity/royals/articles/harry-meghan-share-christmas-card-220125032.html",
-        "https://www.vogue.com/article/meghan-markle-prince-harry-holiday-card-2026"
+        "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-panthers-x2409",
+        "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-panthers-220000288.html",
+        "https://bostonhockeynow.com/2026-12-15-daily-bean-bruins-gameday-michkov-marchand-nhl-trade-buzz/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRygP2VDhEYppzJHzzanj10pwThlrosqpznCKfjAKS71o5S4gM66NL_rSHq6aM",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://people.com/meghan-markle-prince-harry-reveal-christmas-card-new-photo-prince-archie-princess-lilibet-12382100",
-          "title": "Meghan Markle and Prince Harry Reveal Christmas Card with Rare New Photo of Prince Archie and Princess Lilibet",
-          "publisher": "People.com",
+          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-panthers-x2409",
+          "title": "Need to Know: Bruins vs. Panthers | Boston Bruins",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRygP2VDhEYppzJHzzanj10pwThlrosqpznCKfjAKS71o5S4gM66NL_rSHq6aM"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/harry-meghan-share-christmas-card-220125032.html",
-          "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
-          "publisher": "Yahoo",
+          "url": "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-panthers-220000288.html",
+          "title": "Public Skate: Bruins vs. Panthers",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWHgx-P5bAoaldKbq7PHwS_pa-BYy4MgcysCswJgDW2yeL9Gp_RXd1SSUmb1I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9kW5f7503VPGi4xKjFLLJQ4avGoKP7AN3ypqcxz-dupLyKfHFCqlpdB2bV_w"
         },
         {
-          "url": "https://www.vogue.com/article/meghan-markle-prince-harry-holiday-card-2026",
-          "title": "Meghan Markle and Prince Harry Celebrate Their First UK Christmas With a Cozy New Holiday Card",
-          "publisher": "Vogue",
+          "url": "https://bostonhockeynow.com/2026-12-15-daily-bean-bruins-gameday-michkov-marchand-nhl-trade-buzz/",
+          "title": "Daily Bean: Bruins Gameday; Michkov-Marchand Drama; NHL Trade Buzz",
+          "publisher": "Boston Hockey Now",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMTy1PCmfsiRt1H-k7g_58zQhOpHnBO3sToIoBIdhYlFiNWGk-iZzr4NanPwI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReqxSOWlV5csQB13DDvQszUbsOTC5AHYTNouaMttcXefK7ZKjXQHDR_PqCV18"
         }
       ]
     },
     {
-      "query": "cris reisert",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T22:40:00Z",
+      "query": "lightning vs penguins",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T23:10:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/georgia-tech-jordon-hankins-ncaa-college-football-c596812424f4c6be9a0a019758b46d0d",
-        "https://heavy.com/sports/college-football/georgia-tech-jordon-hankins-reveals-biggest-reason-joined/"
+        "https://www.nhl.com/news/tampa-bay-lightning-pittsburgh-penguins-game-preview-december-15-2026",
+        "https://sports.yahoo.com/nhl/articles/rematch-penguins-game-34-vs-210719297.html",
+        "https://triblive.com/sports/penguins-finding-more-success-at-shootouts/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8v8Jff0kDsLtUVKpJCzSRZNgVJc45K2TQ6u-1Kh2dui_Rg7GC2OOYkr3mtCs",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://apnews.com/article/georgia-tech-jordon-hankins-ncaa-college-football-c596812424f4c6be9a0a019758b46d0d",
-          "title": "Georgia Tech hires Jordon Hankins as defensive coordinator after 3-9 season",
-          "publisher": "AP News",
+          "url": "https://www.nhl.com/news/tampa-bay-lightning-pittsburgh-penguins-game-preview-december-15-2026",
+          "title": "Lightning at Penguins projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8v8Jff0kDsLtUVKpJCzSRZNgVJc45K2TQ6u-1Kh2dui_Rg7GC2OOYkr3mtCs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://heavy.com/sports/college-football/georgia-tech-jordon-hankins-reveals-biggest-reason-joined/",
-          "title": "Georgia Tech DC Jordon Hankins Reveals Biggest Reason he Joined Yellow Jackets",
-          "publisher": "Heavy.com",
+          "url": "https://sports.yahoo.com/nhl/articles/rematch-penguins-game-34-vs-210719297.html",
+          "title": "It’s a rematch! Penguins Game 34 Vs. Lightning preview",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFOZnyUpYJJdBAEFqFm8WIkhXhFoClkfl6_nv_yqBEjd1blFafaaZb7lV5Qlc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKkvIeAR1q8aHPDfpWEXKyjHz5Ywmn8JirGL0MYTLQAIZYTI3EZLTcs79Le-s"
+        },
+        {
+          "url": "https://triblive.com/sports/penguins-finding-more-success-at-shootouts/",
+          "title": "Penguins finding more success at shootouts",
+          "publisher": "TribLIVE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJrSijXug-UNGVgkZ77K39GIa-Ch4oiPPrs6mJT9-OZcfB61JKDAG0MDswlGA"
         }
       ]
     },
     {
-      "query": "servicio de control de inmigración y aduanas",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T22:30:00Z",
+      "query": "rangers vs devils",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T23:10:00Z",
       "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/15/eeuu/ice-detenciones-emoji-corazon-ap",
-        "https://apnews.com/article/san-francisco-ice-arrestos-migrantes-e00c05f8df204c0320ff6691d77cf4f4",
-        "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/agentes-de-ice-admiten-que-detenian-automovilistas-sin-una-orden-de-arresto-tmvo13254786"
+        "https://www.nhl.com/news/new-york-rangers-new-jersey-devils-game-preview-december-15-2026",
+        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-34-jersey-221500341.html",
+        "https://www.si.com/nhl/rangers/onsi/news/how-to-watch-ny-rangers-attempt-to-snap-nj-devils-win-streak-television-preview-start-time"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXhBd0C2kG4LZMDw4AEpoDMaS-Pvn5uHe1XxlfGMGkXwAK8-BlytRsgGAgbbw",
-      "image_credit": "CNN en Español",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://cnnespanol.cnn.com/2026/12/15/eeuu/ice-detenciones-emoji-corazon-ap",
-          "title": "Agentes de ICE declararon que les dieron luz verde para detener inmigrantes en San Francisco usando emojis",
-          "publisher": "CNN en Español",
+          "url": "https://www.nhl.com/news/new-york-rangers-new-jersey-devils-game-preview-december-15-2026",
+          "title": "Rangers at Devils projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXhBd0C2kG4LZMDw4AEpoDMaS-Pvn5uHe1XxlfGMGkXwAK8-BlytRsgGAgbbw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://apnews.com/article/san-francisco-ice-arrestos-migrantes-e00c05f8df204c0320ff6691d77cf4f4",
-          "title": "Agentes de ICE: Detenciones en San Francisco se aprobaron con emojis, no con orden de arresto",
-          "publisher": "AP News",
+          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-34-jersey-221500341.html",
+          "title": "2026-27 Gamethread #34: New Jersey Devils vs. New York Rangers",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9mATzyfttqofPwvYnukjkxb3Wx6zAYuw4992RdUAEqgCL6t7Xv__avSsJLfk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDC0VFA5al6L00cDrNy72gL6eiHviAHXns19ZZu4JHBb1GQ-9TF9kgUi4-7pA"
         },
         {
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/agentes-de-ice-admiten-que-detenian-automovilistas-sin-una-orden-de-arresto-tmvo13254786",
-          "title": "Agentes de ICE admiten que detenían automovilistas sin una orden de arresto",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHSN6M45bm1JA3baPDvhvpr-wgKEvFj8EiScmDkp2HLLnrGHObK77fF72H0cM"
-        }
-      ]
-    },
-    {
-      "query": "ben sauls",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T22:30:00Z",
-      "related_news_urls": [
-        "https://www.giants.com/news/giants-sign-kicker-ben-sauls-to-practice-squad-roster-move-2026-dominic-zvada-john-harbaugh",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick",
-        "https://www.newsday.com/sports/columnists/evan-barnes/giants-kicker-zvada-g7vsk039"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8-IZVjPNIsrQg63O3z13wlJ6eV68RqO4GXWfj3OwHKngzBEHxvfYyl_ml1hs",
-      "image_credit": "Giants.com",
-      "news": [
-        {
-          "url": "https://www.giants.com/news/giants-sign-kicker-ben-sauls-to-practice-squad-roster-move-2026-dominic-zvada-john-harbaugh",
-          "title": "Giants sign kicker Ben Sauls to practice squad",
-          "publisher": "Giants.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8-IZVjPNIsrQg63O3z13wlJ6eV68RqO4GXWfj3OwHKngzBEHxvfYyl_ml1hs"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick",
-          "title": "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsNu1397OZFa0IJXLeri78US5e6veq8_CeRMVkZksySUK5sCfeWuQGMMnVfaM"
-        },
-        {
-          "url": "https://www.newsday.com/sports/columnists/evan-barnes/giants-kicker-zvada-g7vsk039",
-          "title": "Evan Barnes: Now is the time for Giants, John Harbaugh to bring in kicking competition for Dominic Zvada",
-          "publisher": "Newsday",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyXjjLxIlv-4PqklmsOZ1SzQ5IqNawI-FZEy3KAbB6STFSwlBdnGqY70_COTg"
-        }
-      ]
-    },
-    {
-      "query": "lions re-sign cedrick wilson jr",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T22:30:00Z",
-      "related_news_urls": [
-        "https://www.prideofdetroit.com/detroit-lions-news/185404/detroit-lions-sign-veteran-wr-cedrick-wilson-jr-practice-squad",
-        "https://www.cbssports.com/fantasy/football/news/cedrick-wilson-signs-to-detroits-ps/",
-        "https://www.si.com/nfl/lions/onsi/detroit-lions-sign-veteran-wr-practice-squad-release-myles-bryant"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFBSAISTWwUj66tQvVkSGtHedxhDW3Haiqladpy5_UpZL__GqrSRiKB65GDfU",
-      "image_credit": "Pride Of Detroit",
-      "news": [
-        {
-          "url": "https://www.prideofdetroit.com/detroit-lions-news/185404/detroit-lions-sign-veteran-wr-cedrick-wilson-jr-practice-squad",
-          "title": "Detroit Lions bring back veteran WR to practice squad",
-          "publisher": "Pride Of Detroit",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFBSAISTWwUj66tQvVkSGtHedxhDW3Haiqladpy5_UpZL__GqrSRiKB65GDfU"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/cedrick-wilson-signs-to-detroits-ps/",
-          "title": "Cedrick Wilson: Signs to Detroit's PS",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHr3qozC1OwbPXQuZAGw0LmWmjXBg6tMHLEHa4DnMN7NSK6HtOonaX6RtTG24"
-        },
-        {
-          "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-sign-veteran-wr-practice-squad-release-myles-bryant",
-          "title": "Detroit Lions Sign Veteran WR To Practice Squad, Release DB Myles Bryant",
+          "url": "https://www.si.com/nhl/rangers/onsi/news/how-to-watch-ny-rangers-attempt-to-snap-nj-devils-win-streak-television-preview-start-time",
+          "title": "How to Watch NY Rangers Attempt to Snap NJ Devils Win Streak: Television, Preview, Start Time",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6FXAXfGVAk8u2wvDKNuMcdYGB-i0fAekDw8f4JIo38M6dBSrlerj3iFJRtUM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnzoLS6YAb-qMSww4ExtLrXv9FRDekn09Qn6Gjfwn_bm2pPGEivJ7n0mcWz8M"
         }
       ]
     },
     {
-      "query": "ndaa",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T22:30:00Z",
-      "related_news_urls": [
-        "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/",
-        "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
-        "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv7_yIH8rkpem5pT75KgscP7BvzwUFG5tU2RM3BpgBS6L8oiPk00clt1qwsis",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/",
-          "title": "House fails to advance $1.15 trillion defense policy bill",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv7_yIH8rkpem5pT75KgscP7BvzwUFG5tU2RM3BpgBS6L8oiPk00clt1qwsis"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
-          "title": "House GOP revolt tanks bid to advance defense policy bill",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxp2gwP5Vr2CyT9pTNSq3KKT4Gi4y_GiBrN4MBcZs4YzOeZqf9tyaprENDNJQ"
-        },
-        {
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-          "title": "Democrats refuse to back Republicans’ $1.14tn defense bill without Iran war limits",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5U96_XZZy-9yOg6cBsOJqhBxEdeDJh7aaeZMQV-_AaJwKVGmcD_rUan0p_sI"
-        }
-      ]
-    },
-    {
-      "query": "maren wade taylor swift lawsuit",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T22:30:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/legal/litigation/las-vegas-showgirl-files-new-lawsuit-against-taylor-swift-2026-12-15/",
-        "https://www.billboard.com/pro/taylor-swift-life-of-a-showgirl-trademark-feud-new-lawsuit/",
-        "https://news.bloomberglaw.com/california-brief/taylor-swift-sued-again-by-showgirl-trademark-rival-over-posts"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM4JZtG8qUuia6q8RbYLRGBomOh_f8OSQCnm_zq4vbJeu3t6bzfCIesSsMzFY",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/legal/litigation/las-vegas-showgirl-files-new-lawsuit-against-taylor-swift-2026-12-15/",
-          "title": "Las Vegas showgirl files new lawsuit against Taylor Swift",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM4JZtG8qUuia6q8RbYLRGBomOh_f8OSQCnm_zq4vbJeu3t6bzfCIesSsMzFY"
-        },
-        {
-          "url": "https://www.billboard.com/pro/taylor-swift-life-of-a-showgirl-trademark-feud-new-lawsuit/",
-          "title": "Taylor Swift Sued Again by Vegas Performer in ‘Life of a Showgirl’ Trademark Dispute",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-hYKPFoD7LQo0lVgCjyDbC_BrhROi3nAy5MovGCwrqMizvHgPtAjooDvE-kc"
-        },
-        {
-          "url": "https://news.bloomberglaw.com/california-brief/taylor-swift-sued-again-by-showgirl-trademark-rival-over-posts",
-          "title": "Taylor Swift Sued Again by ‘Showgirl’ Trademark Rival Over Posts",
-          "publisher": "Bloomberg Law News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcUqSB1ZigLh-VebQ6ecuolxZnuR7ZPABBJiuDewivCDTiv2due13g_yt7h6Y"
-        }
-      ]
-    },
-    {
-      "query": "crimea",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T22:20:00Z",
-      "related_news_urls": [
-        "https://www.ukrinform.net/rubric-ato/4195339-fire-breaks-out-in-krasnoperekopsk-after-series-of-strikes-in-crimea-gunfire-heard-near-kerch-social-media.html",
-        "https://prm.ua/en/f-8217-ive-to-six-strikes-near-the-railway-station-a-fire-broke-out-in-crimea-after-explosions/",
-        "https://english.nv.ua/nation/new-photo-shows-damaged-crimean-bridge-as-russia-faces-obstacles-to-repairs-50667707.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbAOX1veernmZ5iMz-ffwaDWl4PKZDOnwLemjolLNossr-n6cyT3x6DGvx3mI",
-      "image_credit": "Ukrinform",
-      "news": [
-        {
-          "url": "https://www.ukrinform.net/rubric-ato/4195339-fire-breaks-out-in-krasnoperekopsk-after-series-of-strikes-in-crimea-gunfire-heard-near-kerch-social-media.html",
-          "title": "Fire breaks out in Krasnoperekopsk after series of strikes in Crimea, gunfire heard near Kerch – social media",
-          "publisher": "Ukrinform",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbAOX1veernmZ5iMz-ffwaDWl4PKZDOnwLemjolLNossr-n6cyT3x6DGvx3mI"
-        },
-        {
-          "url": "https://prm.ua/en/f-8217-ive-to-six-strikes-near-the-railway-station-a-fire-broke-out-in-crimea-after-explosions/",
-          "title": "Attack on Crimea: fire broke out in Krasnoperekopsk after strikes",
-          "publisher": "Прямий",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAKABhQql_Y92fB2glBaupykBDE7sNqDu8cG16Q_4CtSniuVL3JOFOje-labg"
-        },
-        {
-          "url": "https://english.nv.ua/nation/new-photo-shows-damaged-crimean-bridge-as-russia-faces-obstacles-to-repairs-50667707.html",
-          "title": "Photos show how the Crimean Bridge looks now and what is happening in the Kerch Strait",
-          "publisher": "The New Voice of Ukraine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-hS2OZhyFm3Bbf87ZQ9CjGXWIEYlki-ia_cp0_gdyCQuierjr_zvWmP5O2WQ"
-        }
-      ]
-    },
-    {
-      "query": "unitedhealth outlook for 2027",
+      "query": "hurricanes vs blue jackets",
       "approx_searches": "500+",
-      "published_at": "2026-12-15T22:20:00Z",
+      "published_at": "2026-12-15T23:10:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-        "https://www.bloomberg.com/news/articles/2026-12-15/unitedhealth-s-initial-2027-profit-view-tops-estimates-by-a-hair",
-        "https://www.forbes.com/sites/brucejapsen/2026/12/15/unitedhealth-group-2027-revenue-to-eclipse-457-billion-on-13-earnings-growth/"
+        "https://www.nhl.com/hurricanes/news/preview-december-15-at-columbus",
+        "https://www.canescountry.com/general/54879/carolina-hurricanes-columbus-blue-jackets-preview-how-to-watch-and-game-thread",
+        "https://www.nytimes.com/athletic/7865630/2026/12/15/hurricanes-vs-blue-jackets-stream-how-to-watch-dec-15/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpPfVAugNXuc1ex1kEpX5ebeoDQ2usHvs1sGm9HFaYdbroKF5qmdU96_tx7YU",
-      "image_credit": "CNBC",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-b4nkexLh2_7W0s-EZLnnmn7HmH9IzuntFL7wFwFGFz9_t1BJyS6i3RQnpbA",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-          "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-          "publisher": "CNBC",
+          "url": "https://www.nhl.com/hurricanes/news/preview-december-15-at-columbus",
+          "title": "Preview: December 15 at Columbus",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpPfVAugNXuc1ex1kEpX5ebeoDQ2usHvs1sGm9HFaYdbroKF5qmdU96_tx7YU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-b4nkexLh2_7W0s-EZLnnmn7HmH9IzuntFL7wFwFGFz9_t1BJyS6i3RQnpbA"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/unitedhealth-s-initial-2027-profit-view-tops-estimates-by-a-hair",
-          "title": "UnitedHealth’s Initial 2027 Profit View Tops Estimates by a Hair",
-          "publisher": "Bloomberg",
+          "url": "https://www.canescountry.com/general/54879/carolina-hurricanes-columbus-blue-jackets-preview-how-to-watch-and-game-thread",
+          "title": "Hurricanes look to avenge last loss against Blue Jackets: Preview, How to Watch and Game Thread",
+          "publisher": "Canes Country",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScngc8xdpqpaarfprBTdg45_5bVYN8bNXeOYn8n1Fz0xI6UMBLU6L4HjMXAJg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtyTKx2yPo9eefk31Pbjn13tr1cPZEYgUyXCKdum7ltQy5Q7UwLg9BiqVWhOE"
         },
         {
-          "url": "https://www.forbes.com/sites/brucejapsen/2026/12/15/unitedhealth-group-2027-revenue-to-eclipse-457-billion-on-13-earnings-growth/",
-          "title": "UnitedHealth Group 2027 Revenue To Eclipse $457 Billion On 13% Earnings Growth",
-          "publisher": "Forbes",
+          "url": "https://www.nytimes.com/athletic/7865630/2026/12/15/hurricanes-vs-blue-jackets-stream-how-to-watch-dec-15/",
+          "title": "How to watch Hurricanes vs. Blue Jackets: TV channel and streaming options for December 15",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFj5n4rRPcP7Gj6dKzUVxTsUcZCjdTuWargU-Vh3EJXj_HXg7PcA9-qM-G3v4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3RCnnnJ0gw00h5yJY2mBMMdUI0AM5E4i8sz9gcgeWxoKbDoluRW8armPbToI"
         }
       ]
     },
     {
-      "query": "shedeur sanders cleveland browns win",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T22:20:00Z",
+      "query": "flames vs sabres",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T23:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
-        "https://sports.yahoo.com/nfl/breaking-news/article/shedeur-sanders-completes-first-16-passes-in-win-over-falcons-setting-browns-franchise-record-210306514.html",
-        "https://www.bostonglobe.com/2026/12/14/sports/nfl-week-14-takeaways-falcons-brown-patriots/"
+        "https://www.espn.com/nhl/story/_/id/50790959/flames-huberdeau-hip-surgery-make-season-debut",
+        "https://www.nhl.com/news/calgary-flames-jonathan-huberdeau-playing-status-update-december-15-2026",
+        "https://www.sportsnet.ca/nhl/article/jonathan-huberdeaus-possible-return-arriving-with-assist-from-patrick-kane/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeW2Mm5y0fG_Xvh9PZjp-wAMKeH1Bd3tq_FtEuVNoAsQMO2LEcOR2qDBODuQ",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyBRCeD59-YhlRkK7-6DyPC9ceU6f8hoIbdYinNtIe_7_YgO6Ys8-rEXb2Fm4",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
-          "title": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win",
+          "url": "https://www.espn.com/nhl/story/_/id/50790959/flames-huberdeau-hip-surgery-make-season-debut",
+          "title": "Flames' Jonathan Huberdeau (hip) to make season debut Tuesday",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeW2Mm5y0fG_Xvh9PZjp-wAMKeH1Bd3tq_FtEuVNoAsQMO2LEcOR2qDBODuQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyBRCeD59-YhlRkK7-6DyPC9ceU6f8hoIbdYinNtIe_7_YgO6Ys8-rEXb2Fm4"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/shedeur-sanders-completes-first-16-passes-in-win-over-falcons-setting-browns-franchise-record-210306514.html",
-          "title": "Shedeur Sanders completes first 16 passes in win over Falcons, setting Browns franchise record",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nhl.com/news/calgary-flames-jonathan-huberdeau-playing-status-update-december-15-2026",
+          "title": "Huberdeau to make season debut for Flames at Sabres",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIgYHspC9hHxkWpKFtfTdOI-u2iBqASYeiWaYLXv5ot87zQGYeL2_KTxVRgNw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwcqaThaU579-ERztereBVCKnTFxO0kbz9mMMQ_Ww5BHr05W6K1P621q58p4g"
         },
         {
-          "url": "https://www.bostonglobe.com/2026/12/14/sports/nfl-week-14-takeaways-falcons-brown-patriots/",
-          "title": "Falcons do the Patriots no favors in blowout loss to Browns, and other NFL Week 14 takeaways",
-          "publisher": "The Boston Globe",
+          "url": "https://www.sportsnet.ca/nhl/article/jonathan-huberdeaus-possible-return-arriving-with-assist-from-patrick-kane/",
+          "title": "Jonathan Huberdeau's return arriving with assist from Patrick Kane",
+          "publisher": "Sportsnet.ca",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW16rMNZu4hLGdo3W8tn8M_ZyrNkStPH6uTgAl02xxrVU9i0MyBuNWCA7DTYc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfg4MMTTqpSbEQOILbXBKck1uKY3aLFfj-YJgMMK-6Qjy-UbYGrT7016jo1wc"
+        }
+      ]
+    },
+    {
+      "query": "anthropic ceo frontier ai risks",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T23:10:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
+        "https://www.businessinsider.com/openai-changes-rsi-team-name-2026-12",
+        "https://www.the-independent.com/tech/openai-ai-artificial-intelligence-warning-chatgpt-b3103254.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB8MAfsh91Iran7ER-Rz-F2DC-Cgo7QJ8RVOy-R7bpc9dHzPOG53AENRzdJdM",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
+          "title": "Anthropic's AI 'hypocrisy needs to be called out,' David Sacks says",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB8MAfsh91Iran7ER-Rz-F2DC-Cgo7QJ8RVOy-R7bpc9dHzPOG53AENRzdJdM"
+        },
+        {
+          "url": "https://www.businessinsider.com/openai-changes-rsi-team-name-2026-12",
+          "title": "OpenAI quietly changed the name of one of its teams as RSI concerns mount",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQksbtEbj5mzB4GhM6_Eq4_UXsAZvhWkYcCIH44c_Cnf-h47oglHGuzPv7uIeg"
+        },
+        {
+          "url": "https://www.the-independent.com/tech/openai-ai-artificial-intelligence-warning-chatgpt-b3103254.html",
+          "title": "OpenAI gives major warning about a new threat from artificial intelligence",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVKA_ug3Ea7i_f0f-HhyqWHxfnjMMEW0hcdqX6JW-NE9WgoTrXDKTUbmsOORc"
+        }
+      ]
+    },
+    {
+      "query": "valerie bertinelli",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T23:10:00Z",
+      "related_news_urls": [
+        "https://people.com/valerie-bertinelli-shares-sweet-throwback-photo-with-son-wolfgang-12382927",
+        "https://twaslnews1.twaslnews.com/9646674/",
+        "https://ew.com/valerie-bertinelli-gifts-drew-barrymore-one-of-her-hair-extensions-12379441"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfzShLRwEe_jFLdA7B21DLqK52sqPuT_0nfBZbs9J2nBB58RvcmG5QsAA1SGU",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/valerie-bertinelli-shares-sweet-throwback-photo-with-son-wolfgang-12382927",
+          "title": "Valerie Bertinelli Shares Sweet 1990s Vacation Photo Alongside Young Son Wolfgang Van Halen",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfzShLRwEe_jFLdA7B21DLqK52sqPuT_0nfBZbs9J2nBB58RvcmG5QsAA1SGU"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9646674/",
+          "title": "Valerie Bertinelli Shares Sweet 1990s Vacation Photo Alongside Young Son Wolfgang Van Halen",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwKM_y3G74hMf6N_V4rfh-OS1_zRlsUaIK7AJ1H0IC4uvl27QdxprYCy99cWk"
+        },
+        {
+          "url": "https://ew.com/valerie-bertinelli-gifts-drew-barrymore-one-of-her-hair-extensions-12379441",
+          "title": "Valerie Bertinelli gifts Drew Barrymore 1 of her extensions and compliments her ‘JBF’ hair",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCLj_-VAUIxHD4YAH8q4OJSLZIQ0r5K_XgLGYaXyPTarG4oGHVUb5-GceScAI"
+        }
+      ]
+    },
+    {
+      "query": "stony brook vs ohio state",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T23:00:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-hosts-stony-brook-seawolves-294416881/",
+        "https://www.yahoo.com/news/videos/columbus-dispatch-writer-adam-jardy-213222590.html",
+        "https://www.newsbreak.com/iheartsports-399562707/5070234179113-big-ten-basketball-tv-schedule-december-15"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgrsljEWDxsriKtZK0xLKF2TTHgY0hZzkKlselHcFJNvIq2bJ0ITE-762s--o",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-hosts-stony-brook-seawolves-294416881/",
+          "title": "What To Watch: Ohio State looks to bounce back by hosting Stony Brook",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgrsljEWDxsriKtZK0xLKF2TTHgY0hZzkKlselHcFJNvIq2bJ0ITE-762s--o"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/columbus-dispatch-writer-adam-jardy-213222590.html",
+          "title": "Columbus Dispatch writer Adam Jardy previews Ohio State vs Stony Brook",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZPv8FgOz3bY30F-SbaePc7dRHiwdXr6z2k7cHazzOx1N9S_HMcYYCRp7ECw8"
+        },
+        {
+          "url": "https://www.newsbreak.com/iheartsports-399562707/5070234179113-big-ten-basketball-tv-schedule-december-15",
+          "title": "Big Ten Basketball TV & Schedule - December 15",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCISjjqZsMrMimr_H-TAj365XKQeJEkLZsq-xyInCyrTE_p8AqRabpj6BTV8k"
+        }
+      ]
+    },
+    {
+      "query": "game of thrones spin-off",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T23:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/prime-video-very-r-rated-211512969.html",
+        "https://collider.com/hbo-best-game-of-thrones-spinoff-series-knight-of-the-seven-kingdoms/",
+        "https://www.themovieblog.com/2026/12/a-knight-of-the-seven-kingdoms-most-popular-fantasy-series-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCk8BVrA1urzdRA9-LkmYTSlIUMNyrqW4OoDsan7_equyxXkdunRzY-UpMKh8",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/prime-video-very-r-rated-211512969.html",
+          "title": "Prime Video’s Very R-Rated Sci-Fi Series Is Officially IMDb’s Biggest Show of 2026",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCk8BVrA1urzdRA9-LkmYTSlIUMNyrqW4OoDsan7_equyxXkdunRzY-UpMKh8"
+        },
+        {
+          "url": "https://collider.com/hbo-best-game-of-thrones-spinoff-series-knight-of-the-seven-kingdoms/",
+          "title": "HBO’s 6-Part Fantasy Spin-Off Is the Perfect Show To Binge in a Day",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXeRJmYIMBW_2H5lAEpZiFcMhCVgpp0iEqRGiapW7uBizsjlzkigaX1BvX9MI"
+        },
+        {
+          "url": "https://www.themovieblog.com/2026/12/a-knight-of-the-seven-kingdoms-most-popular-fantasy-series-2026/",
+          "title": "A Knight of the Seven Kingdoms Named 2026’s Most Popular Fantasy Series",
+          "publisher": "The Movie Blog",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiOL5BTbAmryWyvah5Ugj_Ehl8EA0TFrn5fs-3pZyzSjeG8PMZMkA9nfRUOhE"
+        }
+      ]
+    },
+    {
+      "query": "vanguard value etf vs voo",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T22:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/news/vanguards-value-etf-beating-voo-183501335.html",
+        "https://www.fool.com/investing/2026/12/15/vanguard-s-value-etf-is-beating-voo-for-the-first-time-in-4-years-history-says-this-is-what-happens-next/",
+        "https://twaslnews1.twaslnews.com/9651398/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW8BmELQKCshqLviEfaxpHaSR3rhG2EGLEq2sDpMrbUViUO1qXDTug_KGxC2I",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/news/vanguards-value-etf-beating-voo-183501335.html",
+          "title": "Vanguard's Value ETF Is Beating VOO for the First Time in 4 Years. History Says This Is What Happens Next.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW8BmELQKCshqLviEfaxpHaSR3rhG2EGLEq2sDpMrbUViUO1qXDTug_KGxC2I"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/15/vanguard-s-value-etf-is-beating-voo-for-the-first-time-in-4-years-history-says-this-is-what-happens-next/",
+          "title": "Vanguard's Value ETF Is Beating VOO for the First Time in 4 Years. History Says This Is What Happens Next.",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSlPwB2rKdij2hDYRIZF3La17jghKmW2Za6b4nEowf8AoC57Ies-5qP0CnInc"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9651398/",
+          "title": "Vanguard Value ETF Vs VOO: 15.6% beats 4.3% through Dec. 11",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRijRDLYtRoPZyEqWgU3WWAtaszWOBBAuQpYHwSddnbrA4PKHoJKMtTwgcN6u4"
         }
       ]
     }
