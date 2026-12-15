@@ -3,9 +3,289 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T12:40:06.308439Z",
+  "checked_at": "2026-12-15T13:01:28.583947Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "travel vaccine",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T12:40:00Z",
+      "related_news_urls": [
+        "https://wyofile.com/measles-outbreak-in-eastern-wyoming-jumps-to-29-infections/",
+        "https://www.kotatv.com/2026/12/14/black-hills-pediatrics-suspends-walk-in-visits-amid-measles-outbreak/",
+        "https://www.thesheridanpress.com/news/local/sheridan-memorial-hospital-identifies-measles-case-in-sheridan-county/article_06ddc704-79e9-493d-abb1-5af1e6149f41.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcRYrkmfGxKsEonIkA9s4oUbLv_rwTNwx_zDIQD5CMYWdqiw44qJp7MJdNt2s",
+      "image_credit": "WyoFile",
+      "news": [
+        {
+          "url": "https://wyofile.com/measles-outbreak-in-eastern-wyoming-jumps-to-29-infections/",
+          "title": "Measles outbreak in eastern Wyoming jumps to 29 infections",
+          "publisher": "WyoFile",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcRYrkmfGxKsEonIkA9s4oUbLv_rwTNwx_zDIQD5CMYWdqiw44qJp7MJdNt2s"
+        },
+        {
+          "url": "https://www.kotatv.com/2026/12/14/black-hills-pediatrics-suspends-walk-in-visits-amid-measles-outbreak/",
+          "title": "Black Hills Pediatrics suspends walk-in visits amid measles outbreak",
+          "publisher": "KOTA Territory News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlhYdLgbTr7N9iSf-L3eoafHVQsZquVq4QZIgXD_g5aZHUPv3xoSWhvNv35qQ"
+        },
+        {
+          "url": "https://www.thesheridanpress.com/news/local/sheridan-memorial-hospital-identifies-measles-case-in-sheridan-county/article_06ddc704-79e9-493d-abb1-5af1e6149f41.html",
+          "title": "Sheridan Memorial Hospital identifies measles case in Sheridan County",
+          "publisher": "The Sheridan Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSob-3rxwJsxiWKpUqE_66OS2YkYQZTMPBSvTXo-klmSpVLf6pX5TYmdccQjlM"
+        }
+      ]
+    },
+    {
+      "query": "jumanji open world",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T12:40:00Z",
+      "related_news_urls": [
+        "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
+        "https://pagesix.com/2026/12/12/photos/jumanji-open-world-takes-paris-dwayne-johnson-jack-black-kevin-hart-and-more-hit-the-red-carpet/",
+        "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX6SUXekGJcDjcQI1N2Mlm3KgBYrljpTbw90G6bqzwyhyOhqon6lESU2Emt0E",
+      "image_credit": "The Independent",
+      "news": [
+        {
+          "url": "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
+          "title": "Dwayne Johnson pays touching tribute to late Robin Williams before final Jumanji movie",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX6SUXekGJcDjcQI1N2Mlm3KgBYrljpTbw90G6bqzwyhyOhqon6lESU2Emt0E"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/12/photos/jumanji-open-world-takes-paris-dwayne-johnson-jack-black-kevin-hart-and-more-hit-the-red-carpet/",
+          "title": "‘Jumanji: Open World’ takes Paris! Dwayne Johnson, Jack Black, Kevin Hart and more hit the red carpet",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7W__fT5RcVSYCTOLrjxEkcXR1Zz-5khUVWfqRxS-ar1HNRffmPoLrUHrCspQ"
+        },
+        {
+          "url": "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/",
+          "title": "Dwayne Johnson's Blockbuster Adventure Franchise Gets Definitive Update From Kevin Hart",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4NVJEP-sBHMLmG3SIzALaVcou7viN0N48J6BUwIof_XAg6O5nRTfFtaab5Xo"
+        }
+      ]
+    },
+    {
+      "query": "in and out burger expansion",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T12:30:00Z",
+      "related_news_urls": [
+        "https://www.inc.com/chloe-rosenberg/in-n-out-expanding-again-ceo-says-1-part-of-america-still-off-limits/91451209",
+        "https://www.foxbusiness.com/lifestyle/in-n-out-burger-breaks-ground-first-two-new-mexico-restaurants-expansion-continues",
+        "https://ktla.com/news/in-n-out-new-mexico-expansion/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSem6uTY5-TSnkCNEBasZItkt4QLKse5-5cg_MAgtwSJfnv5vlCYw8FSMxpF_E",
+      "image_credit": "Inc.com",
+      "news": [
+        {
+          "url": "https://www.inc.com/chloe-rosenberg/in-n-out-expanding-again-ceo-says-1-part-of-america-still-off-limits/91451209",
+          "title": "In-N-Out Is Expanding Again. But Its CEO Says 1 Part of America Is Still Off-Limits",
+          "publisher": "Inc.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSem6uTY5-TSnkCNEBasZItkt4QLKse5-5cg_MAgtwSJfnv5vlCYw8FSMxpF_E"
+        },
+        {
+          "url": "https://www.foxbusiness.com/lifestyle/in-n-out-burger-breaks-ground-first-two-new-mexico-restaurants-expansion-continues",
+          "title": "In-N-Out Burger breaks ground on first two New Mexico restaurants as expansion continues",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmdrMCrA5gtyCMgPeL4ZJJ6CqdFyGeIyqKNNVM5E-XLSLh37VuSfxIt6ubU6w"
+        },
+        {
+          "url": "https://ktla.com/news/in-n-out-new-mexico-expansion/",
+          "title": "In-N-Out’s next expansion milestone is taking shape",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFbIJfemj7Nqw325VrdjQINJL8dgOixOvJHRNsQw2lHX5y33Wv-CiJqM687w8"
+        }
+      ]
+    },
+    {
+      "query": "cybercab",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T12:30:00Z",
+      "related_news_urls": [
+        "https://shattered.io/tesla-cybercab-uber-surge-austin-nearly-70-percent-youtuber-dav-dec-15/",
+        "https://www.benzinga.com/markets/tech/26/12/64152788/elon-musks-tesla-cybercab-undercuts-uber-by-nearly-70-during-surge-pricing-in-austin-says-youtuber-dave-lee-cant-wait-to-see",
+        "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8sQQVWrjaF6stdONmOKgcybQKeUdQyLTzBKy00kihoZGEOWomAFpDLWo2sXQ",
+      "image_credit": "shattered.io",
+      "news": [
+        {
+          "url": "https://shattered.io/tesla-cybercab-uber-surge-austin-nearly-70-percent-youtuber-dav-dec-15/",
+          "title": "Tesla Cybercab vs Uber Surge: Nearly 70% Cheaper Claim",
+          "publisher": "shattered.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8sQQVWrjaF6stdONmOKgcybQKeUdQyLTzBKy00kihoZGEOWomAFpDLWo2sXQ"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/tech/26/12/64152788/elon-musks-tesla-cybercab-undercuts-uber-by-nearly-70-during-surge-pricing-in-austin-says-youtuber-dave-lee-cant-wait-to-see",
+          "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dav",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGdTdGs3pT3FeReUQuZFsuLZoStQkwb2o9Dl2DgyMrrJU0J7moVcTQWo6ulvY"
+        },
+        {
+          "url": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
+          "title": "Pickup truck makes improper turn, collides with Cybercab in Miami, police say",
+          "publisher": "NBC 6 South Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSilPP6riSC7vWn1MmquS2sIwP7ZyI_rx-obBJmkH2c4Xm_DS4o7n2Iq6IfgtA"
+        }
+      ]
+    },
+    {
+      "query": "pfe stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T12:30:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+        "https://www.bloomberg.com/news/articles/2026-12-15/pfizer-s-2027-outlook-underscores-a-long-road-back-to-growth",
+        "https://www.wsj.com/business/earnings/pfizer-projects-lower-2027-revenue-profit-70cbd4e7"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR77ZOAmMVu-1X5T8QIC32GzWhxkArLZ1lie2vAtIaN0G2y-KqYtsG2jWYgQKw",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+          "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR77ZOAmMVu-1X5T8QIC32GzWhxkArLZ1lie2vAtIaN0G2y-KqYtsG2jWYgQKw"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/pfizer-s-2027-outlook-underscores-a-long-road-back-to-growth",
+          "title": "Pfizer’s 2027 Outlook Signals a Long Road Back to Growth",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1MIbkueCEtK89n1WCMTy8HFeLQeezUCswIZGcv4LfwkZaXOkx9UQqsjB1YWc"
+        },
+        {
+          "url": "https://www.wsj.com/business/earnings/pfizer-projects-lower-2027-revenue-profit-70cbd4e7",
+          "title": "Pfizer Projects Lower 2027 Revenue, Profit",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTb2J3mzripQCbua385e6CHLVoB2AcZctsptSTuqMDMAeA63LrAG1ounAVNuY"
+        }
+      ]
+    },
+    {
+      "query": "connie chung",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T12:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/maury-povich-sensationally-claims-david-222635439.html",
+        "https://www.thedailybeast.com/obsessed/tv-legend-maury-povich-drops-bombshell-about-his-wife-and-david-letterman",
+        "https://ew.com/maury-povich-says-david-letterman-was-in-love-with-his-wife-connie-chung-12379157"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfGs51xeDKVaico32GxBLbpfwGBBVZ03Mqha0i4w5Q-jQoeHiatR05Id7Zqlc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/maury-povich-sensationally-claims-david-222635439.html",
+          "title": "Maury Povich sensationally claims David Letterman ‘fell in love with’ his wife Connie Chung as he reveals truth about their ‘feud’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfGs51xeDKVaico32GxBLbpfwGBBVZ03Mqha0i4w5Q-jQoeHiatR05Id7Zqlc"
+        },
+        {
+          "url": "https://www.thedailybeast.com/obsessed/tv-legend-maury-povich-drops-bombshell-about-his-wife-and-david-letterman",
+          "title": "TV Legend Drops Bombshell About His Wife and David Letterman",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx2JibUjN7p_OhwOwnNC8kz0cIK4xsD8TOKmkGmvREU6BLLEACUr95xE6BYVI"
+        },
+        {
+          "url": "https://ew.com/maury-povich-says-david-letterman-was-in-love-with-his-wife-connie-chung-12379157",
+          "title": "Maury Povich recalls David Letterman not liking him because late-night host was ‘in love’ with his wife Connie Chung",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXmaf-ona--lDNTPCcJgB7LL7lEAiAVSC_DNOUascgowFt5dFtN6jPbh2dous"
+        }
+      ]
+    },
+    {
+      "query": "el nino",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T12:10:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/15/climate/el-nino-noreaster-snow-storm",
+        "https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-from-california-to-the-amazon-and-its-not-over/a-80191976",
+        "https://phys.org/news/2026-12-strongest-el-nios-peak-science.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZCigqJ9NOOOcENbvaq3o5onXFS1F6mNSKXwGEgQnJNQLNXIg7fZ6kgQtw7cA",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/15/climate/el-nino-noreaster-snow-storm",
+          "title": "El Niño could make or break a snowy Northeast winter. What you should watch for",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZCigqJ9NOOOcENbvaq3o5onXFS1F6mNSKXwGEgQnJNQLNXIg7fZ6kgQtw7cA"
+        },
+        {
+          "url": "https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-from-california-to-the-amazon-and-its-not-over/a-80191976",
+          "title": "Cited by many as the strongest ever, the current El Niño is causing havoc from California to the Amazon",
+          "publisher": "DW.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXmCcYKNG4P3YhdBABJWayv9ZNOSrFcWfawL7W15EZYFqgMo1I1DLCzzuql7g"
+        },
+        {
+          "url": "https://phys.org/news/2026-12-strongest-el-nios-peak-science.html",
+          "title": "One of the strongest El Niños on record is about to peak: What science can tell us",
+          "publisher": "Phys.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrQ1bBJvvNKF9-jl4R9z7Pd92zCshz6TCX6iCplKV0sRj4_xfnT7UEVg1GgCE"
+        }
+      ]
+    },
+    {
+      "query": "christian horner",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T12:10:00Z",
+      "related_news_urls": [
+        "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
+        "https://sports.yahoo.com/general/videos/christian-horner-emerges-candidate-replace-122535466.html",
+        "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtjx_6RBYA1lPVUJhM-FHPH6gUfWTTFagb72befsg5WIn10y7FOssGa-tykgQ",
+      "image_credit": "Formula 1",
+      "news": [
+        {
+          "url": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
+          "title": "Why Vasseur has walked away from Ferrari on his own terms",
+          "publisher": "Formula 1",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtjx_6RBYA1lPVUJhM-FHPH6gUfWTTFagb72befsg5WIn10y7FOssGa-tykgQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/christian-horner-emerges-candidate-replace-122535466.html",
+          "title": "Christian Horner Emerges as a Candidate to Replace Fred Vasseur at Ferrari",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjpicKm9Z-m_tJTCtHPfhWwk28UdOF_R3KNcLhoVE3ADTjoZ2-gVX62BmhZ8k"
+        },
+        {
+          "url": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone",
+          "title": "Lewis Hamilton and Charles Leclerc 'got rid of' Fred Vasseur - Bernie Ecclestone",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8o4eEZztn1FLV09CTPKMSVd765GR7GBXcJtLazOqrfQY72o4gjZQrbWfwQxo"
+        }
+      ]
+    },
     {
       "query": "one of a kind strands",
       "approx_searches": "100+",
@@ -13,7 +293,7 @@
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/14/crosswords/strands-sidekick-1017.html",
         "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-15-puzzle-1017/",
-        "https://www.theunionstar.com/strands-hints-and-answers-today-december-12-2026-1014-theme-spangram-and-every-theme-word/"
+        "https://www.theunionstar.com/this-theme-is-hiding-in-plain-sight-strands-hints-and-answers-today-december-15-2026-1017-theme-spangram-and-every-word-inside/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv4--6pbPYauaLyLeq56bd745eyiUnjvnDUdt4_x8N9u8YDDMlSqPpIXz1Da0",
       "image_credit": "The New York Times",
@@ -33,87 +313,17 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE-JCWL-geJx4ZmEuJSL2MbatsaViOuWBrYsFoL_UcSGxPWQxX7f99YbDZYeQ"
         },
         {
-          "url": "https://www.theunionstar.com/strands-hints-and-answers-today-december-12-2026-1014-theme-spangram-and-every-theme-word/",
-          "title": "Strands Hints and Answers Today (December 12, 2026, #1014): Theme, Spangram and Every Theme Word",
+          "url": "https://www.theunionstar.com/this-theme-is-hiding-in-plain-sight-strands-hints-and-answers-today-december-15-2026-1017-theme-spangram-and-every-word-inside/",
+          "title": "This Theme Is Hiding in Plain Sight — Strands Hints and Answers Today (December 15, 2026, #1017): Theme, Spangram and Every Word Inside?",
           "publisher": "The Union Star",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYqNbNhexiMO2o5LjSBqUflDqVrkcnQPYHuLW3W7q7op-DuK7NeLuwrPrT7PY"
-        }
-      ]
-    },
-    {
-      "query": "christian horner",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T12:10:00Z",
-      "related_news_urls": [
-        "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
-        "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
-        "https://www.nytimes.com/athletic/7862737/2026/12/14/christian-horner-ferrari-team-principal-candidates/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtjx_6RBYA1lPVUJhM-FHPH6gUfWTTFagb72befsg5WIn10y7FOssGa-tykgQ",
-      "image_credit": "Formula 1",
-      "news": [
-        {
-          "url": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
-          "title": "Why Vasseur has walked away from Ferrari on his own terms",
-          "publisher": "Formula 1",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtjx_6RBYA1lPVUJhM-FHPH6gUfWTTFagb72befsg5WIn10y7FOssGa-tykgQ"
-        },
-        {
-          "url": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari",
-          "title": "Martin Brundle: Lewis Hamilton, Charles Leclerc 'shocked' by Vasseur exit",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyer5_M821xAqIH34h3pOlUkw4SFOnepLpkcRD69WPbCAIxuuxm1RZTuLWzxo"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7862737/2026/12/14/christian-horner-ferrari-team-principal-candidates/",
-          "title": "Could Christian Horner manage F1’s ‘impossible job’ and take Ferrari back to the top?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOiJADnh9vGq0EFeN0UXCp1cf14ouFc-u4hxKnaymiYz1gluNBZHiLN44l1ek"
-        }
-      ]
-    },
-    {
-      "query": "week 15 afc postseason scenarios",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T12:00:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars",
-        "https://sports.yahoo.com/nfl/articles/patriots-receive-much-needed-assistance-112853723.html",
-        "https://www.cincyjungle.com/cincinnati-bengals-news/208629/cincinnati-now-a-near-lock-to-make-nfl-playoffs"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKL_Je4dO2lBraJL-UtJ1XkCPE9dLqBmx1OyvGTpRUakzYlhNUNApvkqEivn8",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars",
-          "title": "NFL Playoff Bracket Scenarios 2026-27 Week 15 After Steelers' Loss to Jaguars",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKL_Je4dO2lBraJL-UtJ1XkCPE9dLqBmx1OyvGTpRUakzYlhNUNApvkqEivn8"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/patriots-receive-much-needed-assistance-112853723.html",
-          "title": "Patriots Receive Much-Needed Assistance From Jaguars On Monday Night",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPnLiEduG31MYe6XpKE-yvoE1lgIjTfJ0cv8uA09Czqc1S8C_gIVSz-ONgJAY"
-        },
-        {
-          "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208629/cincinnati-now-a-near-lock-to-make-nfl-playoffs",
-          "title": "Cincinnati now a near-lock to make NFL Playoffs",
-          "publisher": "Cincy Jungle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgNPqzavOLpxkTIJkkouJh7YWV6Rvmro93MlkKKZrmJXGAXth64eSWkOUGZNs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSba2Vsz7KgP3jNPKCLopnOpbd1GAenbv_Q7R6E3ZbD16Do89wPR-m_-sz6wEo"
         }
       ]
     },
     {
       "query": "kim jong-hyeon dating rumors confirmed",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-15T12:00:00Z",
       "related_news_urls": [
         "https://biz.chosun.com/en/en-entertainment/2026/12/15/MD4I6GZODBAG3KIM72LWOP7ROM/",
@@ -143,216 +353,6 @@
           "publisher": "스포츠조선",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY3NTj2PeGyBbRsHJFfipXPlCP86subP5w2m5-w8W6DQKofsp79ns7cRG6PMk"
-        }
-      ]
-    },
-    {
-      "query": "bay area ice detention testimony",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T12:00:00Z",
-      "related_news_urls": [
-        "https://www.huffpost.com/entry/ice-officers-emoji-arrests_n_6b211daae4b00ca103275b0b",
-        "https://www.kron4.com/news/bay-area-ice-raids/san-francisco-ice-officials-face-federal-court-questioning/",
-        "https://abc7news.com/post/ice-agents-say-heart-emojis-microsoft-teams-prompted-bay-area-arrests-before-saw-warrants/20163345/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKZqpf5hVuEIGpXBXYI75sAG6Gh19hoMHb0srhnAvGhKwDUCjF2k8NbrfxioU",
-      "image_credit": "HuffPost",
-      "news": [
-        {
-          "url": "https://www.huffpost.com/entry/ice-officers-emoji-arrests_n_6b211daae4b00ca103275b0b",
-          "title": "ICE Officers Reveal How Immigration Detentions Were Greenlit With Just An Emoji",
-          "publisher": "HuffPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKZqpf5hVuEIGpXBXYI75sAG6Gh19hoMHb0srhnAvGhKwDUCjF2k8NbrfxioU"
-        },
-        {
-          "url": "https://www.kron4.com/news/bay-area-ice-raids/san-francisco-ice-officials-face-federal-court-questioning/",
-          "title": "San Francisco ICE officials face federal court questioning",
-          "publisher": "KRON4",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4x-4T7EuanFCuKHJPBlw2tusUIF6BE7oPXPObXoOuucmkOF1D9z-wZUlHhNM"
-        },
-        {
-          "url": "https://abc7news.com/post/ice-agents-say-heart-emojis-microsoft-teams-prompted-bay-area-arrests-before-saw-warrants/20163345/",
-          "title": "ICE agents say heart emojis on Microsoft Teams prompted Bay Area arrests before they saw warrants",
-          "publisher": "ABC7 Bay Area",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsXfVEqMhEuJWN80q3CPFR_PU6YwjB_xi7fbBVphfZDegh_5_itLF4x91JPs8"
-        }
-      ]
-    },
-    {
-      "query": "measles symptoms",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T12:00:00Z",
-      "related_news_urls": [
-        "https://thereport.live/health/5-more-children-die-with-suspected-measles-symptoms/43227",
-        "https://www.dhakatribune.com/bangladesh/health/427530/measles-outbreak-death-toll-reaches-1-456-as-four",
-        "https://www.newagebd.net/post/childrens-health/326829/measles-dengue-claim-eight-more-lives"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjApaEEcbNmX61ecNaZP1mKleFROIJPEoXokDRW1cAe39Oa6xDo74zMPlZspk",
-      "image_credit": "The Report",
-      "news": [
-        {
-          "url": "https://thereport.live/health/5-more-children-die-with-suspected-measles-symptoms/43227",
-          "title": "5 more children die with suspected measles symptoms",
-          "publisher": "The Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjApaEEcbNmX61ecNaZP1mKleFROIJPEoXokDRW1cAe39Oa6xDo74zMPlZspk"
-        },
-        {
-          "url": "https://www.dhakatribune.com/bangladesh/health/427530/measles-outbreak-death-toll-reaches-1-456-as-four",
-          "title": "Measles outbreak: Death toll reaches 1,456 as four die in 24 hours",
-          "publisher": "Dhaka Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9iH6xVhYIeliOr3EIsdrl9CN-z0auZtOFnqKyQd50uDyraRJsCgvCYi7emA4"
-        },
-        {
-          "url": "https://www.newagebd.net/post/childrens-health/326829/measles-dengue-claim-eight-more-lives",
-          "title": "Measles, dengue claim eight more lives",
-          "publisher": "New Age BD",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2nGL1Zi27qq5El9Y-9BMotGWBs3svx1Dc3auwGzlK32CVTP8-Ne0vUTOfdtQ"
-        }
-      ]
-    },
-    {
-      "query": "weather near me",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T12:00:00Z",
-      "related_news_urls": [
-        "https://www.khou.com/article/weather/weather-impact/golf-ball-sized-hail-reported-as-severe-storms-move-through-southeast-texas-houston-katy/285-ef559b8a-3d84-4feb-aa3c-efa5c2c8d456",
-        "https://www.fox26houston.com/weather/houston-weather-sunday-storm-alert-ahead-late-night-cold-front",
-        "https://spacecityweather.com/keep-an-eye-out-in-the-fog-for-some-strong-thunderstorms-in-parts-of-the-houston-area-today/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg",
-      "image_credit": "KHOU",
-      "news": [
-        {
-          "url": "https://www.khou.com/article/weather/weather-impact/golf-ball-sized-hail-reported-as-severe-storms-move-through-southeast-texas-houston-katy/285-ef559b8a-3d84-4feb-aa3c-efa5c2c8d456",
-          "title": "Golf ball-sized hail reported as severe storms move through Southeast Texas",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg"
-        },
-        {
-          "url": "https://www.fox26houston.com/weather/houston-weather-sunday-storm-alert-ahead-late-night-cold-front",
-          "title": "Houston weather: Sunday Storm Alert ahead of late-night cold front",
-          "publisher": "FOX 26 Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWmIUZxS7uKJE45B0Bcyo6yUPUz8bv2QP8cZvAKUUygUBR50LlYAt8YGiMzg4"
-        },
-        {
-          "url": "https://spacecityweather.com/keep-an-eye-out-in-the-fog-for-some-strong-thunderstorms-in-parts-of-the-houston-area-today/",
-          "title": "Keep an eye out in the fog for some strong thunderstorms in parts of the Houston area today",
-          "publisher": "Space City Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYNw7Kf60l0b5KTAim2EsrjJzqqJw98Q6eQxYTubR76BHMtc4tNCEbZxrqetY"
-        }
-      ]
-    },
-    {
-      "query": "weather nyc",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T11:50:00Z",
-      "related_news_urls": [
-        "https://abc7ny.com/live-updates/heavy-rain-strong-wind-gusts-could-slam-nyc-area-monday-updates/20158006/",
-        "https://www.cbsnews.com/newyork/video/another-rainy-day-with-record-highs-possible-in-nyc/",
-        "https://www.foxweather.com/weather-news/powerful-storm-heavy-rain-damaging-winds-midwest-east-coast"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxOF12K1LmEKNkdTWz4d2BMikUdfdKShgPxUSyb41gkOz8t9-fdfMgT7jnFi8",
-      "image_credit": "ABC7 New York",
-      "news": [
-        {
-          "url": "https://abc7ny.com/live-updates/heavy-rain-strong-wind-gusts-could-slam-nyc-area-monday-updates/20158006/",
-          "title": "Winds stay gusty as heavy rain tapers off across NYC, Tri-State | Live updates",
-          "publisher": "ABC7 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxOF12K1LmEKNkdTWz4d2BMikUdfdKShgPxUSyb41gkOz8t9-fdfMgT7jnFi8"
-        },
-        {
-          "url": "https://www.cbsnews.com/newyork/video/another-rainy-day-with-record-highs-possible-in-nyc/",
-          "title": "Another rainy day with record highs possible in NYC",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJOE2rDIFAn_yByMukzaeStNL-Bmldyto0YTGNeNCqzAe3vz4TwLY5N-aOnWs"
-        },
-        {
-          "url": "https://www.foxweather.com/weather-news/powerful-storm-heavy-rain-damaging-winds-midwest-east-coast",
-          "title": "Powerful storm unleashes heavy rain, damaging winds and snow from Midwest to East Coast",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1VoRRigdS5Y3gEWG7PfBhw6OaRqCyffFOvvK7JqP5olWu06O_gmgmifC3fw"
-        }
-      ]
-    },
-    {
-      "query": "kratom",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T11:50:00Z",
-      "related_news_urls": [
-        "https://www.ktvb.com/article/news/local/208/as-local-shops-synthetic-kratom-products-shelves-sisters-push-natural-plant-restrictions/277-5247ae91-736e-488b-b225-e6b437f8291a",
-        "https://www.northwestgeorgianews.com/rome/news/local/around-town-mr-and-mrs-claus-drop-by-for-cocoa-plus-new-law-enforcement-grads/article_f95908cb-e75a-4355-9d95-282a9b66e284.html",
-        "https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/mecklenburg-county-health-officials-hope-federal-kratom-ban-helps-curb-overdose-calls/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF5tKJ-v6pJeDosFnqz6cQKASA3XEIzMenN_4j9GuaLoanJrZdmUcqCvuiWZI",
-      "image_credit": "KTVB",
-      "news": [
-        {
-          "url": "https://www.ktvb.com/article/news/local/208/as-local-shops-synthetic-kratom-products-shelves-sisters-push-natural-plant-restrictions/277-5247ae91-736e-488b-b225-e6b437f8291a",
-          "title": "As local shops take synthetic kratom products off shelves, sisters push for natural plant restrictions",
-          "publisher": "KTVB",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF5tKJ-v6pJeDosFnqz6cQKASA3XEIzMenN_4j9GuaLoanJrZdmUcqCvuiWZI"
-        },
-        {
-          "url": "https://www.northwestgeorgianews.com/rome/news/local/around-town-mr-and-mrs-claus-drop-by-for-cocoa-plus-new-law-enforcement-grads/article_f95908cb-e75a-4355-9d95-282a9b66e284.html",
-          "title": "Around Town: Mr. and Mrs. Claus drop by for cocoa. Plus, new law enforcement grads report for duty",
-          "publisher": "The Rome News-Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC6uErFjqfiPqGoVH_cCKScna3cSZIvnKe9LtNe5gZYERpbT_WjsExOjXW8b0"
-        },
-        {
-          "url": "https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/mecklenburg-county-health-officials-hope-federal-kratom-ban-helps-curb-overdose-calls/",
-          "title": "Mecklenburg County health officials hope federal kratom ban helps curb overdose calls",
-          "publisher": "Queen City News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST3DYcyT_vptFPg1mGCWZMqmVQ9wpHfD6W0KBcSPr0MlOVw5-HjMYRWYqSIsQ"
-        }
-      ]
-    },
-    {
-      "query": "clima hoy",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T11:50:00Z",
-      "related_news_urls": [
-        "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-chicago-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-15-de-diciembre-nid15122026/",
-        "https://eldiariony.com/2026/12/15/chicago-el-tiempo-para-hoy-martes-15-de-diciembre/",
-        "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-naranja-y-roja-por-tormentas-para-este-martes-15-de-diciembre-las-provincias-nid15122026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz2ZngnaZvfxCB4GWM90WGbSd6euxktWkfzRhpbnXiO9AeOdtIwCRMMSB8Vic",
-      "image_credit": "La Nación",
-      "news": [
-        {
-          "url": "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-chicago-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-15-de-diciembre-nid15122026/",
-          "title": "Clima en Chicago, Illinois hoy: cuál es el pronóstico del tiempo para hoy 15 de diciembre",
-          "publisher": "La Nación",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz2ZngnaZvfxCB4GWM90WGbSd6euxktWkfzRhpbnXiO9AeOdtIwCRMMSB8Vic"
-        },
-        {
-          "url": "https://eldiariony.com/2026/12/15/chicago-el-tiempo-para-hoy-martes-15-de-diciembre/",
-          "title": "Chicago: el tiempo para hoy martes 15 de diciembre",
-          "publisher": "El Diario NY",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTipO02VLGVGQBH6WjlPI7d3AuHwrEvysJpEEhb_uMOUaW6Ouc-3VGvRhRIYTs"
-        },
-        {
-          "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-naranja-y-roja-por-tormentas-para-este-martes-15-de-diciembre-las-provincias-nid15122026/",
-          "title": "Se espera una jornada calurosa y sin lluvias en el AMBA este martes 15 de diciembre",
-          "publisher": "La Nación",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTpHF_GH5AJAsyGXXRHoDpgxjFASPXl5nyITueYkzL2r9C8a8b81UGypM3jMM"
         }
       ]
     }
