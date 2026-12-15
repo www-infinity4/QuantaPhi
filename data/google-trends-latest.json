@@ -3,41 +3,76 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T05:35:35.337773Z",
+  "checked_at": "2026-12-15T06:01:55.109745Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "dune 2",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T05:40:00Z",
+      "related_news_urls": [
+        "https://www.latimes.com/entertainment-arts/awards/newsletter/2026-12-14/dune-part-three-oscars-analysis",
+        "https://www.stltoday.com/life-entertainment/local/movies-tv/article_0910900e-f339-4bab-b776-29e11613550e.html",
+        "https://www.bostonglobe.com/2026/12/09/arts/dune-part-three-review/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0FM7hg9BtgDbRKBiTTHiISXPxNNJJCfv7bCyUCzd78EPDOlnjoZRL5b3tO1Q",
+      "image_credit": "Los Angeles Times",
+      "news": [
+        {
+          "url": "https://www.latimes.com/entertainment-arts/awards/newsletter/2026-12-14/dune-part-three-oscars-analysis",
+          "title": "I thought ‘Dune’ might go out with an Oscars bang. Instead, it’ll be a whimper",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0FM7hg9BtgDbRKBiTTHiISXPxNNJJCfv7bCyUCzd78EPDOlnjoZRL5b3tO1Q"
+        },
+        {
+          "url": "https://www.stltoday.com/life-entertainment/local/movies-tv/article_0910900e-f339-4bab-b776-29e11613550e.html",
+          "title": "Movie review: 'Dune: Part Three' gets bogged down in the storytelling",
+          "publisher": "STLtoday.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU3EZSyi3p36VWm1TPZYv27q1UJImucs2UxTto2N672HepzshylW1gUiw_Dio"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/09/arts/dune-part-three-review/",
+          "title": "‘Dune: Part Three’ is more soap opera than space opera",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa03fJ6zeGJboIskc4ey2nyX5pQll8DTKVTmNKDU_SQZJ6LmEEgSpKsPss_Ms"
+        }
+      ]
+    },
     {
       "query": "trevor lawrence concussion",
       "approx_searches": "200+",
       "published_at": "2026-12-15T05:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/jaguars-qb-trevor-lawrence-enters-051349444.html",
-        "https://www.bigcatcountry.com/jacksonville-jaguars-discussion/92452/jags-reacts-survey-injuries-parker-washington-bhayshul-tuten",
-        "https://www.13newsnow.com/video/sports/locked-on/lo-jacksonville/jaguars-show/resilience-jacksonville-jaguars-and-trevor-lawrence-fight-for-playoff-run-despite-devastating-injuries/535-a6f0dcfe-590c-4c48-ab3e-96aa2e067b1f"
+        "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+        "https://www.nfl.com/news/jaguars-qb-trevor-lawrence-placed-in-concussion-protocol-following-monday-night-win",
+        "https://www.usatoday.com/story/sports/nfl/jaguars/2026/12/15/trevor-lawrence-injury-update-jaguars-concussion-protocol/93241285007/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQT7WTGfD5BQY1HcjGxDscrGN7Z8mIIUP8FXaZLuELLlJfEOPfKYwMsYarzNIY",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmUMlACvCrptCicfuAdjExX9N2s6xDEU7Q2OsQMhRwDL4Ih4cr5gPHfXwJDPQ",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/jaguars-qb-trevor-lawrence-enters-051349444.html",
-          "title": "Jaguars QB Trevor Lawrence enters concussion protocol",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+          "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQT7WTGfD5BQY1HcjGxDscrGN7Z8mIIUP8FXaZLuELLlJfEOPfKYwMsYarzNIY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmUMlACvCrptCicfuAdjExX9N2s6xDEU7Q2OsQMhRwDL4Ih4cr5gPHfXwJDPQ"
         },
         {
-          "url": "https://www.bigcatcountry.com/jacksonville-jaguars-discussion/92452/jags-reacts-survey-injuries-parker-washington-bhayshul-tuten",
-          "title": "Jaguars Reacts Survey: Which injured player is missed the most right now?",
-          "publisher": "Big Cat Country",
+          "url": "https://www.nfl.com/news/jaguars-qb-trevor-lawrence-placed-in-concussion-protocol-following-monday-night-win",
+          "title": "Jaguars QB Trevor Lawrence placed in concussion protocol following Monday night win",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1oe1fnEllbhiRDZnwkDMwdFbC_E89HFS1VNNe1q6SyBc3yYliv_wzFFgKBxg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4k31UTRtLzz3wV025aMwpgcX1x1P9lA8KL8yRnFzynKo3GX9SdMmi3GGxBqA"
         },
         {
-          "url": "https://www.13newsnow.com/video/sports/locked-on/lo-jacksonville/jaguars-show/resilience-jacksonville-jaguars-and-trevor-lawrence-fight-for-playoff-run-despite-devastating-injuries/535-a6f0dcfe-590c-4c48-ab3e-96aa2e067b1f",
-          "title": "RESILIENCE: Jacksonville Jaguars and Trevor Lawrence FIGHT for Playoff Run Despite Devastating Injuries",
-          "publisher": "13newsnow.com",
+          "url": "https://www.usatoday.com/story/sports/nfl/jaguars/2026/12/15/trevor-lawrence-injury-update-jaguars-concussion-protocol/93241285007/",
+          "title": "Trevor Lawrence lands in concussion protocol after Jaguars' win over Steelers",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjLbdDEjlp8B4xQYPGw09Xy9yQpIOVIcu7HE5KQegdH8B-dg7DTApvl2UqAMI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUNbBw4vFANlIGSsOpWJ0ZuXD0fTNEf7lrYstQUaIuOPi6hpmQ8zvfwsMD1x8"
         }
       ]
     },
@@ -77,13 +112,13 @@
       ]
     },
     {
-      "query": "kevin hart",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T05:10:00Z",
+      "query": "dwayne johnson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T05:00:00Z",
       "related_news_urls": [
         "https://people.com/kevin-hart-dresses-as-dwayne-johnson-viral-photo-exclusive-12380366",
         "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
-        "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/"
+        "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdlU74ocADCN-7s9BqEOnGw5c4YypDKmzf_I5e9jTS7DSQ70AWfWA6nuCyGD4",
       "image_credit": "People.com",
@@ -103,41 +138,6 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnfzXmGedQXV4wvqQGzsDNK20r5meYn5U668H0gNJeRZGz32COVjqYsmLGa2E"
         },
         {
-          "url": "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/",
-          "title": "Dwayne Johnson's Blockbuster Adventure Franchise Gets Definitive Update From Kevin Hart",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4NVJEP-sBHMLmG3SIzALaVcou7viN0N48J6BUwIof_XAg6O5nRTfFtaab5Xo"
-        }
-      ]
-    },
-    {
-      "query": "dwayne johnson",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T05:00:00Z",
-      "related_news_urls": [
-        "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
-        "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/",
-        "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnfzXmGedQXV4wvqQGzsDNK20r5meYn5U668H0gNJeRZGz32COVjqYsmLGa2E",
-      "image_credit": "Rotten Tomatoes",
-      "news": [
-        {
-          "url": "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
-          "title": "The Cast Of Jumanji: Open World On A Decade Of Jumanji Movies",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnfzXmGedQXV4wvqQGzsDNK20r5meYn5U668H0gNJeRZGz32COVjqYsmLGa2E"
-        },
-        {
-          "url": "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/",
-          "title": "Dwayne Johnson's Blockbuster Adventure Franchise Gets Definitive Update From Kevin Hart",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4NVJEP-sBHMLmG3SIzALaVcou7viN0N48J6BUwIof_XAg6O5nRTfFtaab5Xo"
-        },
-        {
           "url": "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
           "title": "Dwayne Johnson pays touching tribute to late Robin Williams before final Jumanji movie",
           "publisher": "The Independent",
@@ -152,8 +152,8 @@
       "published_at": "2026-12-15T05:00:00Z",
       "related_news_urls": [
         "https://www.silverscreenandroll.com/lakers-news/130071/lakers-news-jake-laravia",
-        "https://sports.yahoo.com/nba/articles/inside-lakers-unorthodox-approach-building-162400485.html",
-        "https://lakeshowlife.com/lakers-defense-already-showing-it-can-impose-style-on-anyone"
+        "https://lakeshowlife.com/los-angeles-lakers-have-looming-jake-laravia-problem-forced-playoff-benching",
+        "https://bvmsports.com/2026/12/08/jake-laravia-on-how-lakers-can-improve-defensive-rebounding/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_jbJUYzIICQtltwV_B7vbB9dvSU59vSaGVRgf8ycPsybJksO6dIn--WB7QP4",
       "image_credit": "Silver Screen and Roll",
@@ -166,53 +166,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_jbJUYzIICQtltwV_B7vbB9dvSU59vSaGVRgf8ycPsybJksO6dIn--WB7QP4"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/inside-lakers-unorthodox-approach-building-162400485.html",
-          "title": "Inside the Lakers’ unorthodox approach to building a top 10 defense",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMUcmRUid5GoTU7V28ZAjgwSN1o65k6hxO6Sic4Be1mSVHHNyJCeAucBfnTKk"
-        },
-        {
-          "url": "https://lakeshowlife.com/lakers-defense-already-showing-it-can-impose-style-on-anyone",
-          "title": "The Lakers defense is already showing it can impose its style on anyone",
+          "url": "https://lakeshowlife.com/los-angeles-lakers-have-looming-jake-laravia-problem-forced-playoff-benching",
+          "title": "Lakers have looming Jake LaRavia problem that forced playoff benching",
           "publisher": "Lake Show Life",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGdJfBi5Ceo1T8SZmNPE5WOsRbybu43LtDA3hiUvRuaWFkgD4zLU8m90TxujY"
-        }
-      ]
-    },
-    {
-      "query": "quentin grimes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T05:00:00Z",
-      "related_news_urls": [
-        "https://www.silverscreenandroll.com/lakers-news/130031/quentin-grimes-lakers-jazz-starting-lineup-luka-doncic-austin-reaves",
-        "https://m.dongqiudi.com/en/news/416791",
-        "https://www.nba.com/watch/video/quentin-grimes-rises-up-for-the-dunk-8"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9IkgfEzJIquSg-coQWEpil_5FMlWS6Qk3eicfwNCPt04gcRjj1luILbLC-WU",
-      "image_credit": "Silver Screen and Roll",
-      "news": [
-        {
-          "url": "https://www.silverscreenandroll.com/lakers-news/130031/quentin-grimes-lakers-jazz-starting-lineup-luka-doncic-austin-reaves",
-          "title": "Quentin Grimes talked about why he’s found success as a starter this season",
-          "publisher": "Silver Screen and Roll",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9IkgfEzJIquSg-coQWEpil_5FMlWS6Qk3eicfwNCPt04gcRjj1luILbLC-WU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgPaZbJLUUS0aWQbweFxiGBYBKirIJgTU0Jto-qqgb5mVcRz_EtOhgwq4ROFM"
         },
         {
-          "url": "https://m.dongqiudi.com/en/news/416791",
-          "title": "Quentin Grimes: Lakers Must Close Better After 120-119 Loss to Jazz",
-          "publisher": "懂球帝",
+          "url": "https://bvmsports.com/2026/12/08/jake-laravia-on-how-lakers-can-improve-defensive-rebounding/",
+          "title": "Jake LaRavia on how Lakers can improve defensive rebounding",
+          "publisher": "BVM Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3Daml3KY9IFZEpzDd4hwZZj0VXa-nzNtF694JvckNDau2QPZOWtmoRdmoZOI"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/quentin-grimes-rises-up-for-the-dunk-8",
-          "title": "Quentin Grimes rises up for the dunk",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5NszR0chudhjdINDBMisuZnS8tKaptGqR_IPTguaLlESFR4R0fM55G1F3O6E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoMEjltT6eff7J2Wwsd2_NI0t4KaFeV8kSvPh1ru8t8dYAvFcd2NpIVdP9tiM"
         }
       ]
     },
@@ -222,6 +187,7 @@
       "published_at": "2026-12-15T05:00:00Z",
       "related_news_urls": [
         "https://collider.com/netflix-true-detective-replacement-tainted-crime-thriller/",
+        "https://demokratis.co.id/en/netflix-tainted-crime-thriller-premiere",
         "https://collider.com/best-detective-shows-new-case-every-season-ranked/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG-SRd8VxmPY0GJc-J7b7riSxm3p5G9eRDDPqNLWrUWC0wQjgBjO4mRnxNy9o",
@@ -235,11 +201,88 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG-SRd8VxmPY0GJc-J7b7riSxm3p5G9eRDDPqNLWrUWC0wQjgBjO4mRnxNy9o"
         },
         {
+          "url": "https://demokratis.co.id/en/netflix-tainted-crime-thriller-premiere",
+          "title": "Netflix Sets January 2027 Premiere for Crime Thriller Tainted",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQi2hRteNZhq04M8DUt5CJvll2aE6n87cRXrQuAw-u11K2dzeBIN4hO6GkgaZo"
+        },
+        {
           "url": "https://collider.com/best-detective-shows-new-case-every-season-ranked/",
           "title": "8 Best Detective Shows With a Different Case Every Season, Ranked",
           "publisher": "Collider",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4cmhWpfH4ae3jucWWXeq4pNN4_VWKX85qpeaOACIZAQ7So_gOG0UPD2w3lA"
+        }
+      ]
+    },
+    {
+      "query": "quentin grimes",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T05:00:00Z",
+      "related_news_urls": [
+        "https://www.silverscreenandroll.com/lakers-news/130031/quentin-grimes-lakers-jazz-starting-lineup-luka-doncic-austin-reaves",
+        "https://lakersnation.com/quentin-grimes-discusses-how-lakers-can-be-better-in-late-game-situations/",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/quentin-grimes-scores-24-on-17-shots-with-no-luka"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9IkgfEzJIquSg-coQWEpil_5FMlWS6Qk3eicfwNCPt04gcRjj1luILbLC-WU",
+      "image_credit": "Silver Screen and Roll",
+      "news": [
+        {
+          "url": "https://www.silverscreenandroll.com/lakers-news/130031/quentin-grimes-lakers-jazz-starting-lineup-luka-doncic-austin-reaves",
+          "title": "Quentin Grimes talked about why he’s found success as a starter this season",
+          "publisher": "Silver Screen and Roll",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9IkgfEzJIquSg-coQWEpil_5FMlWS6Qk3eicfwNCPt04gcRjj1luILbLC-WU"
+        },
+        {
+          "url": "https://lakersnation.com/quentin-grimes-discusses-how-lakers-can-be-better-in-late-game-situations/",
+          "title": "Quentin Grimes on how Lakers can be better closing out games",
+          "publisher": "Lakers Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3Daml3KY9IFZEpzDd4hwZZj0VXa-nzNtF694JvckNDau2QPZOWtmoRdmoZOI"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/quentin-grimes-scores-24-on-17-shots-with-no-luka",
+          "title": "Quentin Grimes scores 24 on 17 shots with no Luka",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD93Lz-i-Sr82zhh7mTNCTiEOaavL1mYlAM_qSZo8fnBxtL035DohkGM3HYNQ"
+        }
+      ]
+    },
+    {
+      "query": "doomsday leaks",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T05:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-leaks-real-assessing-025212559.html",
+        "https://www.jubileecast.com/articles/41869/20261214/tobey-maguire-rumored-to-wear-iron-spider-armor-in-avengers-doomsday.htm",
+        "https://www.imdb.com/news/ni66144985/?ref_=ttnw_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRENXiR0FBeA0srViyNNsJS1WB4z4FE0YXNYpXd2-L5NAA1zdkB2kGKhuHoYc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-leaks-real-assessing-025212559.html",
+          "title": "Are the 'Avengers: Doomsday' leaks real? Assessing viral 'spoilers'",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRENXiR0FBeA0srViyNNsJS1WB4z4FE0YXNYpXd2-L5NAA1zdkB2kGKhuHoYc"
+        },
+        {
+          "url": "https://www.jubileecast.com/articles/41869/20261214/tobey-maguire-rumored-to-wear-iron-spider-armor-in-avengers-doomsday.htm",
+          "title": "Tobey Maguire Rumored to Wear Iron Spider Armor in \"Avengers: Doomsday\"",
+          "publisher": "JubileeCast",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6xxtbT3yiUYtcvneU_-KOABXFoaqzCt5EWnnz9WRc7HAYiaHSldeOYQAnHE8"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66144985/?ref_=ttnw_art_perm",
+          "title": "Tobey Maguire’s Spider-Man Officially Sets Return Ahead of ‘Avengers: Doomsday’",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4AhT5FlGWJEcQNEkFXhYgXTGdpccHMCd2m3zIiQnpROEF7ioAMXM1n0hbDV4"
         }
       ]
     },
@@ -250,7 +293,7 @@
       "related_news_urls": [
         "https://www.nba.com/game/phi-vs-orl-0022600357/play-by-play",
         "https://www.nba.com/game/hou-vs-chi-0022600352/box-score",
-        "https://www.nba.com/game/nyk-vs-mia-0022600345/box-score"
+        "https://www.nba.com/game/hou-vs-lac-0022601226/box-score"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFmzI71uPToFVBiU254AXWam7_uPoN3hCo5_l_rlgSqPusv5HcZZ-KV5XpcAs",
       "image_credit": "NBA.com",
@@ -267,14 +310,14 @@
           "title": "Houston Rockets vs Chicago Bulls Dec 13, 2026 Box Scores",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU4jNy56G9QHEcgWykinvQ-9tC6BBUTdb2Zkutiq7EiOs2V9Pks0V5mb2lOzQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiOhlxFZXNm3_QPeayEd24sIo9Zg5N2ZVoGHWIhL8Rn1DgvhSMAoVGKKUngjU"
         },
         {
-          "url": "https://www.nba.com/game/nyk-vs-mia-0022600345/box-score",
-          "title": "New York Knicks vs Miami Heat Dec 12, 2026 Box Scores",
+          "url": "https://www.nba.com/game/hou-vs-lac-0022601226/box-score",
+          "title": "Houston Rockets vs LA Clippers Dec 10, 2026 Box Scores",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb6V_fsPbnIhLucTykmthQWbJ5idlKTN9F23tgjnguySEwmxqdzppWop1oxjo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfDIQ5jlxhpi-oLgG32SJ2uYscFJBA3a5wR8OXYh5iqsGG-emIx1scNZdg7-A"
         }
       ]
     },
@@ -283,68 +326,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-15T05:00:00Z",
       "related_news_urls": [
-        "https://www.si.com/college/cal/basketball/unbeaten-cal-women-continue-recent-dominance-over-stanford-01m9r75g86va",
-        "https://writeforcalifornia.com/p/cal-womens-basketball-beats-stanford",
-        "https://bearinsider.com/s/5421/tell-the-whole-damn-world-this-is-bear-territory"
+        "https://abc7news.com/post/nick-townsend-drops-22-points-stanfords-92-80-win-northern-colorado/20164099/",
+        "https://www.sportsgambler.com/betting-tips/basketball/northern-colorado-bears-vs-stanford-cardinal-prediction-odds-2026-12-14/",
+        "https://www.on3.com/sites/cardinal-sports-report/news/preview-stanford-mens-basketball-welcomes-northern-colorado-to-maples-pavilion/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIiYEvZUL8s_t3C_3PjBqcmaYBIYc2bU3pQXLjBWdMECNzCKj80Wf3w7YNm78",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReGN16VNTSOBIgTyGXOpx-OjjkI4yF3nkfZHhurxT0L89-Uu9vb3MuXLX-BOY",
+      "image_credit": "ABC7 Bay Area",
       "news": [
         {
-          "url": "https://www.si.com/college/cal/basketball/unbeaten-cal-women-continue-recent-dominance-over-stanford-01m9r75g86va",
-          "title": "Unbeaten Cal Women Continue Recent Dominance Over Stanford",
-          "publisher": "Sports Illustrated",
+          "url": "https://abc7news.com/post/nick-townsend-drops-22-points-stanfords-92-80-win-northern-colorado/20164099/",
+          "title": "Nick Townsend drops 22 points in Stanford's 92-80 win over Northern Colorado",
+          "publisher": "ABC7 Bay Area",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIiYEvZUL8s_t3C_3PjBqcmaYBIYc2bU3pQXLjBWdMECNzCKj80Wf3w7YNm78"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReGN16VNTSOBIgTyGXOpx-OjjkI4yF3nkfZHhurxT0L89-Uu9vb3MuXLX-BOY"
         },
         {
-          "url": "https://writeforcalifornia.com/p/cal-womens-basketball-beats-stanford",
-          "title": "Cal Women’s Basketball Beats Stanford In The Battle Of The Bay, 66-57",
-          "publisher": "Write For California",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/northern-colorado-bears-vs-stanford-cardinal-prediction-odds-2026-12-14/",
+          "title": "Northern Colorado vs Stanford Prediction, Picks & Odds | 14 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJndCXoSDkHtapv-co2DmVmDOVtNPG4Kar4rNkPLij_3Xi6fHJB3Vl5S2dwiU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo"
         },
         {
-          "url": "https://bearinsider.com/s/5421/tell-the-whole-damn-world-this-is-bear-territory",
-          "title": "Cal Women's Basketball : Tell the Whole Damn World This is Bear Territory",
-          "publisher": "Bear Insider",
+          "url": "https://www.on3.com/sites/cardinal-sports-report/news/preview-stanford-mens-basketball-welcomes-northern-colorado-to-maples-pavilion/",
+          "title": "Preview: Stanford Men’s Basketball welcomes Northern Colorado to Maples Pavilion",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSCYwRVwsJctpagR_YFNl8q2bAAQqtpBMSgV8J6yEqLiCW3bXxVQvKq2lVECE"
-        }
-      ]
-    },
-    {
-      "query": "austin reaves",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T04:50:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25540732-austin-reaves-trade-idea-actually-helps-los-angeles-lakers",
-        "https://lakeshowlife.com/new-austin-reaves-mock-trade-actually-makes-sense-for-lakers",
-        "https://beritajejaring.co.id/en/lakers-reaves-trade-restriction"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt7erQvYLAsr270y0gdl-s9H_F37pXGMx2t0C0UJRQRpMBJZDeaWR8QZ9nccE",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25540732-austin-reaves-trade-idea-actually-helps-los-angeles-lakers",
-          "title": "An Austin Reaves Trade Idea That Actually Helps the Los Angeles Lakers",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt7erQvYLAsr270y0gdl-s9H_F37pXGMx2t0C0UJRQRpMBJZDeaWR8QZ9nccE"
-        },
-        {
-          "url": "https://lakeshowlife.com/new-austin-reaves-mock-trade-actually-makes-sense-for-lakers",
-          "title": "New Austin Reaves mock trade actually makes a lot of sense for the Lakers",
-          "publisher": "Lake Show Life",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4FERTbYpw6KJkD5m_4xnmC4sCv7hMhhXJOAax9DATZmf9k2Cc8_zsQnuDj4A"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/lakers-reaves-trade-restriction",
-          "title": "Lakers Face Reaves Trade Restriction as NBA Window Opens",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1QVM0UV_MC9qoHhAcduZNwNh361aGixtHLDU868pLjy4gq22wsBzhA52znPo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4bxQ-SRBHfDtVzkQpMsxNlW74F3dnG0aQ5i4jX6QAxmLaER6vbr45Pjj4IcY"
         }
       ]
     }
