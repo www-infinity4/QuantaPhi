@@ -3,16 +3,51 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T14:34:03.221536Z",
+  "checked_at": "2026-12-15T15:01:28.099681Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "us housing market mortgage rates",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-15T14:20:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
+        "https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure",
+        "https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTjQ7y714AQMvnsCzIz_Dr4omODxVYxDOWzwIbf-6DzItPeIhfMIkDK2h8IoY",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
+          "title": "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTjQ7y714AQMvnsCzIz_Dr4omODxVYxDOWzwIbf-6DzItPeIhfMIkDK2h8IoY"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure",
+          "title": "A Housing Recession Is Taking Hold Across the US, Hurting Both Buyers and Sellers",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgk7Koeo9sQ89HhRgRFjKtTiNSvsxjioZZQMEGlu7cjZje3Y-7Mll1IPqiVLg"
+        },
+        {
+          "url": "https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/",
+          "title": "A housing recession is taking hold, hurting both buyers and sellers",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREOwX74t8WwQiDPXUTxakoo_m1jVd0UWZHV5kj3ZI1siPz5x1HEmiz6-mwb58"
+        }
+      ]
+    },
+    {
       "query": "al-hazem vs al qadsiah",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T14:20:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
-        "https://m.dongqiudi.com/en/odds/54533708",
+        "https://www.vietnam.vn/en/nhan-dinh-al-hazm-vs-al-qadisiyah-fc-co-hoi-bam-duoi-ngoi-dau",
         "https://m.dongqiudi.com/en/news/412172"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
@@ -26,11 +61,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
         },
         {
-          "url": "https://m.dongqiudi.com/en/odds/54533708",
-          "title": "Al Hazem vs Al-Qadisiya Odds: 1X2 (6.65 / 5.13 / 1.34), Asian Handicap & Over/Under | Saudi Pro League",
-          "publisher": "懂球帝",
+          "url": "https://www.vietnam.vn/en/nhan-dinh-al-hazm-vs-al-qadisiyah-fc-co-hoi-bam-duoi-ngoi-dau",
+          "title": "Al-Hazm vs Al-Qadisiyah FC Prediction: Opportunity to chase the top spot",
+          "publisher": "Vietnam.vn",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQijib8HRd5ukV2Kle71p_BOX_eEorbL5c9LnRJoZD7l7bCVny3zzzOHCoRf_A"
         },
         {
           "url": "https://m.dongqiudi.com/en/news/412172",
@@ -46,20 +81,13 @@
       "approx_searches": "500+",
       "published_at": "2026-12-15T14:20:00Z",
       "related_news_urls": [
-        "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/",
         "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
-        "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/"
+        "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
+        "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuCfouLmLIyJV3ZAhbMke_bsmlPTpxeGSF6Jcd7zRxs2qFenSDxKqycElsZfA",
-      "image_credit": "Collider",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4ekrC9e8Y3Qh9b991uRL7p8jb-bBO72JLLM61UI8fObcz4jkiyRhRsehSuw",
+      "image_credit": "Variety",
       "news": [
-        {
-          "url": "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/",
-          "title": "‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuCfouLmLIyJV3ZAhbMke_bsmlPTpxeGSF6Jcd7zRxs2qFenSDxKqycElsZfA"
-        },
         {
           "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
           "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
@@ -73,6 +101,48 @@
           "publisher": "Deadline",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQxyLW8TLXbTES9EQkjjk9Ctpp_L9eLxz535l-VJJ_yXtm3nhkw1J1lY1nTo"
+        },
+        {
+          "url": "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/",
+          "title": "‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuCfouLmLIyJV3ZAhbMke_bsmlPTpxeGSF6Jcd7zRxs2qFenSDxKqycElsZfA"
+        }
+      ]
+    },
+    {
+      "query": "world chess",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T14:20:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
+        "https://edition.cnn.com/2026/12/10/sport/chess-world-championship-winner-sindarov-intl-hnk-spt",
+        "https://english.elpais.com/sports/2026-12-14/javokhir-sindarov-world-chess-champion-i-want-to-be-like-carlsen-enjoying-chess-and-life.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
+          "title": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk"
+        },
+        {
+          "url": "https://edition.cnn.com/2026/12/10/sport/chess-world-championship-winner-sindarov-intl-hnk-spt",
+          "title": "Uzbekistan’s Sindarov beats India’s Gukesh to become chess world champion",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRv-tYlHK_307bRI7z0Vs6LabyYsx9sM3weSou1eXYL0nJhkJuiVzLUfHz_RwQ"
+        },
+        {
+          "url": "https://english.elpais.com/sports/2026-12-14/javokhir-sindarov-world-chess-champion-i-want-to-be-like-carlsen-enjoying-chess-and-life.html",
+          "title": "Javokhir Sindarov, world chess champion: ‘I want to be like Carlsen, enjoying chess and life’",
+          "publisher": "EL PAÍS English",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROaofNoIQDDCSvUKnk-O-Tnbrf2gijpOwbx0vFdexyeE3kVKlt8iukbw5AC5M"
         }
       ]
     },
@@ -82,8 +152,8 @@
       "published_at": "2026-12-15T14:10:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
-        "https://sports.yahoo.com/college-football/articles/raiders-back-drafting-number-one-104108912.html",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-has-been-sacked-at-least-five-times-in-each-of-his-three-starts"
+        "https://sports.yahoo.com/nfl/articles/raiders-chargers-proved-fernando-mendoza-140135886.html",
+        "https://www.reviewjournal.com/sports/raiders/fernando-mendoza-takes-yet-another-pounding-sacks-pile-up-for-raiders-qb-3926809/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTavS7rIuYKfXnqiz0_cugtEQm-w5J6JT3tI0IV53z5GagCwc2ZVPL-uPKqFPk",
       "image_credit": "ESPN",
@@ -96,18 +166,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTavS7rIuYKfXnqiz0_cugtEQm-w5J6JT3tI0IV53z5GagCwc2ZVPL-uPKqFPk"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/raiders-back-drafting-number-one-104108912.html",
-          "title": "“Raiders Will Be Back Drafting Number One Within a Couple of Years”: FOX Radio Host Spells Doom for Fernando Mendoza’s Career if Rookie QB’s Struggles Continue",
+          "url": "https://sports.yahoo.com/nfl/articles/raiders-chargers-proved-fernando-mendoza-140135886.html",
+          "title": "Raiders-Chargers proved Fernando Mendoza needs a WR1 in the worst way",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_0FQSu8X7WfvbvqGIkcN_5QUp1vqdT_8S8eS7-XV4qAxAz_Ngfht2bhWwFX4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT00JXX3uSDuBGBSOisz3fFtksI1D7ZSjbE_y2EKOZF0n4Gf8nP4Jk565NUmI"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-has-been-sacked-at-least-five-times-in-each-of-his-three-starts",
-          "title": "Fernando Mendoza has been sacked at least five times in each of his three starts",
-          "publisher": "NBC Sports",
+          "url": "https://www.reviewjournal.com/sports/raiders/fernando-mendoza-takes-yet-another-pounding-sacks-pile-up-for-raiders-qb-3926809/",
+          "title": "Fernando Mendoza takes yet another pounding; sacks pile up for Raiders QB",
+          "publisher": "Las Vegas Review-Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjj0SINv8a-Mz5NSJgtYwc16T0yVYdlUKObEwmxk6g0POKTwLMaALRCNdyFnE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfyX0yu5IU8ar-YLeFRJ98I7-3Z8coa7RGVUWHcFiiysOhqM5FYW0kmxwADOI"
         }
       ]
     },
@@ -117,8 +187,8 @@
       "published_at": "2026-12-15T14:00:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-        "https://www.prideofdetroit.com/detroit-lions-news/185327/detroit-lions-lose-a-third-offensive-tackle-to-long-term-injury",
-        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/14/detroit-lions-injury-updates-cade-mays-minnesota-vikings-sione-vaki/93234579007/"
+        "https://www.freep.com/story/sports/nfl/lions/2026/12/15/detroit-lions-devin-cochran-season-ending-injury/93243487007/",
+        "https://www.prideofdetroit.com/detroit-lions-news/185327/detroit-lions-lose-a-third-offensive-tackle-to-long-term-injury"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84",
       "image_credit": "ESPN",
@@ -131,18 +201,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84"
         },
         {
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/15/detroit-lions-devin-cochran-season-ending-injury/93243487007/",
+          "title": "Hits keep coming for Detroit Lions OL as Devin Cochran out for season",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSK2zxLEmCZ-yfTTvl-90rcY0m0NHd5XopYjYI7LRAsTniJMZeJYoBYUXUWops"
+        },
+        {
           "url": "https://www.prideofdetroit.com/detroit-lions-news/185327/detroit-lions-lose-a-third-offensive-tackle-to-long-term-injury",
           "title": "Detroit Lions lose a third offensive tackle to long-term injury",
           "publisher": "Pride Of Detroit",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCI6mSN79NzliR_AgnxDNVWyhJ-9T7CRjHkrWRYbGfyLqj81RDT8eXbDjs7HM"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/14/detroit-lions-injury-updates-cade-mays-minnesota-vikings-sione-vaki/93234579007/",
-          "title": "Lions not expecting Cade Mays back vs. Vikings",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeshhctIvYElxE0fUCudULJAvwmt2nFeigGX7ozZW5XyK-JqrlVKZHxg9J-n4"
         }
       ]
     },
@@ -151,13 +221,20 @@
       "approx_searches": "200+",
       "published_at": "2026-12-15T13:50:00Z",
       "related_news_urls": [
+        "https://cwibc.co.id/en/regina-king-children-blood-bone",
         "https://aktualita.co/en/entertainment/regina-king-children-of-blood-and-bone",
-        "https://www.broadwayworld.com/bwwtv/article/Regina-King-Discusses-CHILDREN-OF-BLOOD-AND-BONE-Shoot-in-South-Africa-Dentist-Dreams-20261214",
-        "https://www.instagram.com/p/Dg3pnKUGCNS/"
+        "https://www.broadwayworld.com/bwwtv/article/Regina-King-Discusses-CHILDREN-OF-BLOOD-AND-BONE-Shoot-in-South-Africa-Dentist-Dreams-20261214"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRw1MLXqD0kVMeM1L1Php-Lv6N8RxPxsj_DqRAvsA86fAM4gtos4mlgVEY2vqs",
-      "image_credit": "Aktualita.co",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQedhPK0p1Vj8U8OYlRTOtH6c5AmlpkIyVc3h5jftf4LqxtIG9CPJgNPvjnj7M",
+      "image_credit": "cwibc.co.id",
       "news": [
+        {
+          "url": "https://cwibc.co.id/en/regina-king-children-blood-bone",
+          "title": "Regina King Discusses Fantasy Film Children of Blood and Bone",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQedhPK0p1Vj8U8OYlRTOtH6c5AmlpkIyVc3h5jftf4LqxtIG9CPJgNPvjnj7M"
+        },
         {
           "url": "https://aktualita.co/en/entertainment/regina-king-children-of-blood-and-bone",
           "title": "Regina King Talks Children of Blood and Bone Ahead of January 2027 Release",
@@ -171,13 +248,6 @@
           "publisher": "BroadwayWorld",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2c6fuV4iYYizqos_z8pNrMSQLH1z5AdWASlVAcIRboAcNF0wL8aLiwZ0E6C8"
-        },
-        {
-          "url": "https://www.instagram.com/p/Dg3pnKUGCNS/",
-          "title": "#SWIPE : Roomies y’all know we love fashion and we had to highlight Eni @enigivensunday for breaking necks at the first African World Premiere of a Hollywood movie in Lagos, Nigeri",
-          "publisher": "Instagram",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYCptQ97HNsU1qNRTyoyw9ZSnC-d4SINOyIWOQXgG8uxrcFSlIdjW8qr9SpA4"
         }
       ]
     },
@@ -218,7 +288,7 @@
     },
     {
       "query": "kodansha",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T13:40:00Z",
       "related_news_urls": [
         "https://www.toy-people.com/en/?p=117714",
@@ -252,107 +322,37 @@
       ]
     },
     {
-      "query": "economic calendar",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T13:40:00Z",
-      "related_news_urls": [
-        "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
-        "https://seekingalpha.com/news/4682114-tuesdays-economic-calendar",
-        "https://aktualita.co/en/money/forex-factory-calendar-this-week-december-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqJdfqDb3eiduKl9tLw_UVkNc_rgE4a0MCGi-2h3dNK4fHPREZOMZVDaal7C0",
-      "image_credit": "Investing.com",
-      "news": [
-        {
-          "url": "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
-          "title": "PPI data and Fed speakers headline Tuesday’s U.S. economic calendar",
-          "publisher": "Investing.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqJdfqDb3eiduKl9tLw_UVkNc_rgE4a0MCGi-2h3dNK4fHPREZOMZVDaal7C0"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4682114-tuesdays-economic-calendar",
-          "title": "Tuesday's Economic Calendar",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStejFtWbvbew8i1bFGDq_ih0-gnitD3esnprLu6g66GnLDWL3eNXEd5EAivHM"
-        },
-        {
-          "url": "https://aktualita.co/en/money/forex-factory-calendar-this-week-december-2026",
-          "title": "Forex Factory Calendar This Week: US Economic Data and Three Central Bank Decisions in Focus",
-          "publisher": "Aktualita.co",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGcAxXcfn2yVfor3eQYkllaazyUxWd3--lUR0SwlgNQ-PczkW1MuESylOOY0Q"
-        }
-      ]
-    },
-    {
       "query": "bucky irving",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-15T13:30:00Z",
       "related_news_urls": [
-        "https://www.joebucsfan.com/2026/12/bucky-irving-meltdown-moves-to-social-media/",
-        "https://www.fantasypros.com/nfl/news/626270/bucky-irving-quiet-week-14-win.php",
-        "https://www.newsweek.com/sports/nfl/buccaneers-bucky-irving-erupts-in-heated-sideline-exchange-vs-ravens-12820866"
+        "https://www.usatoday.com/story/sports/nfl/buccaneers/2026/12/15/buccaneers-bucky-irving-instagram-posts-retirement/93243350007/",
+        "https://sports.yahoo.com/nfl/breaking-news/article/bucky-irving-sparks-retirement-rumors-after-cryptic-posts-if-i-leave-the-game-would-the-fans-still-love-me-144547522.html",
+        "https://www.joebucsfan.com/2026/12/bucky-irving-meltdown-moves-to-social-media/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVfzQNoegBO86-pmyIuAkxoXpwmqYOJGwJ_yTktIfgJ0_EQiCo2FK1trW2t8M",
-      "image_credit": "JoeBucsFan.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRRu_-pYMYlwXDZW88Qj0khJlidJi1ZiE4GgaU_TMoRb52NYb3wTAjA5dmBIk",
+      "image_credit": "USA Today",
       "news": [
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/buccaneers/2026/12/15/buccaneers-bucky-irving-instagram-posts-retirement/93243350007/",
+          "title": "Buccaneers' Bucky Irving hints at retirement in cryptic Instagram posts",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRRu_-pYMYlwXDZW88Qj0khJlidJi1ZiE4GgaU_TMoRb52NYb3wTAjA5dmBIk"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/bucky-irving-sparks-retirement-rumors-after-cryptic-posts-if-i-leave-the-game-would-the-fans-still-love-me-144547522.html",
+          "title": "Bucky Irving sparks retirement rumors after cryptic posts: 'If I leave the game, would the fans still love me'",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXcLPq9XZXQbqlsIe6y9RIqS1Ej3XJGX9ioJrr87hHheYe-88Z4U4bCNdnv50"
+        },
         {
           "url": "https://www.joebucsfan.com/2026/12/bucky-irving-meltdown-moves-to-social-media/",
           "title": "Bucky Irving Meltdown Moves To Social Media",
           "publisher": "JoeBucsFan.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVfzQNoegBO86-pmyIuAkxoXpwmqYOJGwJ_yTktIfgJ0_EQiCo2FK1trW2t8M"
-        },
-        {
-          "url": "https://www.fantasypros.com/nfl/news/626270/bucky-irving-quiet-week-14-win.php",
-          "title": "Bucky Irving quiet in Week 14 win",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI89wUEAujvNUMwsif7WxH9YNzwbS9SdHfZgCRHL7U2KHytHEQ-rR1D87qm94"
-        },
-        {
-          "url": "https://www.newsweek.com/sports/nfl/buccaneers-bucky-irving-erupts-in-heated-sideline-exchange-vs-ravens-12820866",
-          "title": "Buccaneers' Bucky Irving Erupts in Heated Sideline Exchange vs. Ravens: Watch",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjWBq-b7O_KH99HtpIm97rjg9Wkk8xTRk0bbWAq8jAKBMrLm-xs-wVXTcAUj8"
-        }
-      ]
-    },
-    {
-      "query": "arresto",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T13:30:00Z",
-      "related_news_urls": [
-        "https://www.ilfattoquotidiano.it/2026/12/15/fabrizio-poletti-arresto-torino-notizie/8603334/",
-        "https://questure.poliziadistato.it/Ravenna/articolo/33486b2119359c74e127749399",
-        "https://www.ferraratoday.it/cronaca/ricercato-fabrizio-poletti-anziano-costa-rica-arresto-polizia-squadra-mobile.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi0BUGk7JOjPYaycOjp2PuZSusdUsKfFAQ8HBdROxmkakJe4Jhn-WUZK5tzyg",
-      "image_credit": "Il Fatto Quotidiano",
-      "news": [
-        {
-          "url": "https://www.ilfattoquotidiano.it/2026/12/15/fabrizio-poletti-arresto-torino-notizie/8603334/",
-          "title": "Fabrizio Poletti arrestato: da Italia-Germania 4-3 e Meroni alle truffe in Costa Rica",
-          "publisher": "Il Fatto Quotidiano",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi0BUGk7JOjPYaycOjp2PuZSusdUsKfFAQ8HBdROxmkakJe4Jhn-WUZK5tzyg"
-        },
-        {
-          "url": "https://questure.poliziadistato.it/Ravenna/articolo/33486b2119359c74e127749399",
-          "title": "LA POLIZIA DI STATO ARRESTA CITTADINO ITALIANO DA ESTRADARE",
-          "publisher": "Polizia di Stato — Questure sul web",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2GtiwLDdLWoF6L8Uz8HtBK7NRX-j8O74iaC6gF2x_K6UxY68kY-NRFgisrhY"
-        },
-        {
-          "url": "https://www.ferraratoday.it/cronaca/ricercato-fabrizio-poletti-anziano-costa-rica-arresto-polizia-squadra-mobile.html",
-          "title": "Ricercato per una condanna a 12 anni in Costa Rica, arrestato l'ex calciatore",
-          "publisher": "FerraraToday",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS86ByM7tk3ftBi-hC7XZDxX1lYohbb9ZPuV752H-faPsSs8-EMCWFMApxUgJQ"
         }
       ]
     }
