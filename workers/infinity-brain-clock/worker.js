@@ -2212,7 +2212,7 @@ export default{
      }catch{/* Context retrieval still succeeds when credit infrastructure is down. */}
     }
     return output(request,result);
-   }catch{return output(request,{ok:false,error:'conversation_sync_failed'},500)}
+   }catch(error){return output(request,{ok:false,error:'conversation_sync_failed',detail:String(error?.message||error).slice(0,300)},500)}
   }
   if(path==='/work/autopilot/status'&&request.method==='GET'){
    const origin=request.headers.get('Origin');
@@ -2258,7 +2258,7 @@ export default{
    }catch(error){
     if(path==='/work/continuity'&&error?.status===413)return output(request,{ok:false,error:'request_too_large'},413);
     if(path==='/work/continuity'&&error instanceof SyntaxError)return output(request,{ok:false,error:'invalid_continuity_request'},400);
-    return output(request,{ok:false,error:'owner_ticket_request_failed'},500);
+    return output(request,{ok:false,error:'owner_ticket_request_failed',detail:String(error?.message||error).slice(0,300)},500);
    }
   }
   if((path==='/work/evidence'||path==='/work/evidence/list')&&request.method==='GET'){
