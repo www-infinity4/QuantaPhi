@@ -3,17 +3,227 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T14:01:29.270914Z",
+  "checked_at": "2026-12-15T14:34:03.221536Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "al-hazem vs al qadsiah",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T14:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
+        "https://m.dongqiudi.com/en/odds/54533708",
+        "https://m.dongqiudi.com/en/news/412172"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
+          "title": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/odds/54533708",
+          "title": "Al Hazem vs Al-Qadisiya Odds: 1X2 (6.65 / 5.13 / 1.34), Asian Handicap & Over/Under | Saudi Pro League",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/412172",
+          "title": "Al Hazem vs Al-Qadisiya head-to-head: Al-Qadisiya have won all 3 meetings",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTByCD9YCGmXaTH_Scul_hlZJ7n-iq8Q_7bemXRU99NeQ53H0d5f3ESdohUevo"
+        }
+      ]
+    },
+    {
+      "query": "colin farrell",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T14:20:00Z",
+      "related_news_urls": [
+        "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/",
+        "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
+        "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuCfouLmLIyJV3ZAhbMke_bsmlPTpxeGSF6Jcd7zRxs2qFenSDxKqycElsZfA",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/",
+          "title": "‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuCfouLmLIyJV3ZAhbMke_bsmlPTpxeGSF6Jcd7zRxs2qFenSDxKqycElsZfA"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
+          "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4ekrC9e8Y3Qh9b991uRL7p8jb-bBO72JLLM61UI8fObcz4jkiyRhRsehSuw"
+        },
+        {
+          "url": "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
+          "title": "Colin Farrell To Headline ‘We Begin At The End’ Drama Series At Prime Video",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQxyLW8TLXbTES9EQkjjk9Ctpp_L9eLxz535l-VJJ_yXtm3nhkw1J1lY1nTo"
+        }
+      ]
+    },
+    {
+      "query": "las vegas raiders football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T14:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
+        "https://sports.yahoo.com/college-football/articles/raiders-back-drafting-number-one-104108912.html",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-has-been-sacked-at-least-five-times-in-each-of-his-three-starts"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTavS7rIuYKfXnqiz0_cugtEQm-w5J6JT3tI0IV53z5GagCwc2ZVPL-uPKqFPk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTavS7rIuYKfXnqiz0_cugtEQm-w5J6JT3tI0IV53z5GagCwc2ZVPL-uPKqFPk"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/raiders-back-drafting-number-one-104108912.html",
+          "title": "“Raiders Will Be Back Drafting Number One Within a Couple of Years”: FOX Radio Host Spells Doom for Fernando Mendoza’s Career if Rookie QB’s Struggles Continue",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_0FQSu8X7WfvbvqGIkcN_5QUp1vqdT_8S8eS7-XV4qAxAz_Ngfht2bhWwFX4"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-has-been-sacked-at-least-five-times-in-each-of-his-three-starts",
+          "title": "Fernando Mendoza has been sacked at least five times in each of his three starts",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjj0SINv8a-Mz5NSJgtYwc16T0yVYdlUKObEwmxk6g0POKTwLMaALRCNdyFnE"
+        }
+      ]
+    },
+    {
+      "query": "devin cochran",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T14:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
+        "https://www.prideofdetroit.com/detroit-lions-news/185327/detroit-lions-lose-a-third-offensive-tackle-to-long-term-injury",
+        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/14/detroit-lions-injury-updates-cade-mays-minnesota-vikings-sione-vaki/93234579007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
+          "title": "Lions right tackle Miller to miss six weeks with knee injury",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_f7TmDfMRj_8E_wyQduFBfb2tTqwnwuCJQwFwgSyalSovnwS3gbTLgUJ6Y84"
+        },
+        {
+          "url": "https://www.prideofdetroit.com/detroit-lions-news/185327/detroit-lions-lose-a-third-offensive-tackle-to-long-term-injury",
+          "title": "Detroit Lions lose a third offensive tackle to long-term injury",
+          "publisher": "Pride Of Detroit",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCI6mSN79NzliR_AgnxDNVWyhJ-9T7CRjHkrWRYbGfyLqj81RDT8eXbDjs7HM"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/14/detroit-lions-injury-updates-cade-mays-minnesota-vikings-sione-vaki/93234579007/",
+          "title": "Lions not expecting Cade Mays back vs. Vikings",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeshhctIvYElxE0fUCudULJAvwmt2nFeigGX7ozZW5XyK-JqrlVKZHxg9J-n4"
+        }
+      ]
+    },
+    {
+      "query": "regina king",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T13:50:00Z",
+      "related_news_urls": [
+        "https://aktualita.co/en/entertainment/regina-king-children-of-blood-and-bone",
+        "https://www.broadwayworld.com/bwwtv/article/Regina-King-Discusses-CHILDREN-OF-BLOOD-AND-BONE-Shoot-in-South-Africa-Dentist-Dreams-20261214",
+        "https://www.instagram.com/p/Dg3pnKUGCNS/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRw1MLXqD0kVMeM1L1Php-Lv6N8RxPxsj_DqRAvsA86fAM4gtos4mlgVEY2vqs",
+      "image_credit": "Aktualita.co",
+      "news": [
+        {
+          "url": "https://aktualita.co/en/entertainment/regina-king-children-of-blood-and-bone",
+          "title": "Regina King Talks Children of Blood and Bone Ahead of January 2027 Release",
+          "publisher": "Aktualita.co",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRw1MLXqD0kVMeM1L1Php-Lv6N8RxPxsj_DqRAvsA86fAM4gtos4mlgVEY2vqs"
+        },
+        {
+          "url": "https://www.broadwayworld.com/bwwtv/article/Regina-King-Discusses-CHILDREN-OF-BLOOD-AND-BONE-Shoot-in-South-Africa-Dentist-Dreams-20261214",
+          "title": "Regina King Discusses CHILDREN OF BLOOD AND BONE Shoot in South Africa, Dentist Dreams",
+          "publisher": "BroadwayWorld",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2c6fuV4iYYizqos_z8pNrMSQLH1z5AdWASlVAcIRboAcNF0wL8aLiwZ0E6C8"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg3pnKUGCNS/",
+          "title": "#SWIPE : Roomies y’all know we love fashion and we had to highlight Eni @enigivensunday for breaking necks at the first African World Premiere of a Hollywood movie in Lagos, Nigeri",
+          "publisher": "Instagram",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYCptQ97HNsU1qNRTyoyw9ZSnC-d4SINOyIWOQXgG8uxrcFSlIdjW8qr9SpA4"
+        }
+      ]
+    },
+    {
+      "query": "ppi data",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T13:50:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+        "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
+        "https://www.cnbc.com/2026/12/14/dollar-federal-reserve-euro-price-today.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxfwR3xIbLI1PUPtp8rIRs8hOB1pS2lFizbqMvH1wJul5XxbpkQg4wmhlhylU",
+      "image_credit": "Bloomberg",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+          "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxfwR3xIbLI1PUPtp8rIRs8hOB1pS2lFizbqMvH1wJul5XxbpkQg4wmhlhylU"
+        },
+        {
+          "url": "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
+          "title": "Dollar rises into slew of central bank meetings",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRoPxHy2o1LC8qVEPYsJ9hMxJPuYkkacq1YVPUM2MO7srvb5JA-8FKAb9bUvc"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/dollar-federal-reserve-euro-price-today.html",
+          "title": "Dollar edges higher as traders await slew of key central bank decisions",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTllWhWUjPvGYDGzX4LD9epeLhe5Oc8EGxWInDCsZZexMs1TfyYIa1RE6W_UO0"
+        }
+      ]
+    },
     {
       "query": "kodansha",
       "approx_searches": "200+",
       "published_at": "2026-12-15T13:40:00Z",
       "related_news_urls": [
         "https://www.toy-people.com/en/?p=117714",
-        "https://www.razonysaber.com/en/2026/entertainment/nakayoshi-mashiro-sensei-cancelacion-natsuzono-2026-en/",
-        "https://www.toy-people.com/en/?p=117745"
+        "https://www.limapagi.id/en/kodansha-nakayoshi-manga-cancellation",
+        "https://www.razonysaber.com/en/2026/entertainment/nakayoshi-mashiro-sensei-cancelacion-natsuzono-2026-en/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEFtYg9B4VJ8aJ0XqEI3d8FNsRypLU9JxsjEcMU6raTRMwzM77kUsH0jmSIzw",
       "image_credit": "玩具人 TOY PEOPLE",
@@ -26,29 +236,29 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEFtYg9B4VJ8aJ0XqEI3d8FNsRypLU9JxsjEcMU6raTRMwzM77kUsH0jmSIzw"
         },
         {
+          "url": "https://www.limapagi.id/en/kodansha-nakayoshi-manga-cancellation",
+          "title": "Kodansha Ends Nakayoshi Manga After Creator Loses Trust",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThZTC0MMDROrpf3QMPSFUmIBdgFPkw0bMW7itC95fVn_w1nvmuoT9gsLya038"
+        },
+        {
           "url": "https://www.razonysaber.com/en/2026/entertainment/nakayoshi-mashiro-sensei-cancelacion-natsuzono-2026-en/",
           "title": "Kodansha cancels “Mashiro-sensei wa Amakunai” after trust breaks down with its creator",
           "publisher": "www.razonysaber.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx8F31S1-JhS72ezF3OB_jnDvszBEmOxklBWwnhMDRfsoTzH0YhdSU6MAk4FA"
-        },
-        {
-          "url": "https://www.toy-people.com/en/?p=117745",
-          "title": "Kodansha's \"Nakayoshi\" Axes New Manga After Just Two Chapters; Creator Calls Out \"Unacceptable Handling\" and Says Readers Should Not Be Used as Shields",
-          "publisher": "玩具人 TOY PEOPLE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1xcMwA4sV3UKGFJ3UWF09Uws1qyCz_mURq2_2O4uK9QZD8jbHxu6fk3EBwV8"
         }
       ]
     },
     {
       "query": "economic calendar",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T13:40:00Z",
       "related_news_urls": [
         "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
         "https://seekingalpha.com/news/4682114-tuesdays-economic-calendar",
-        "https://www.investing.com/news/stock-market-news/us-economic-data-and-fed-speakers-to-watch-this-week-93CH-5085815"
+        "https://aktualita.co/en/money/forex-factory-calendar-this-week-december-2026"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqJdfqDb3eiduKl9tLw_UVkNc_rgE4a0MCGi-2h3dNK4fHPREZOMZVDaal7C0",
       "image_credit": "Investing.com",
@@ -68,291 +278,81 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStejFtWbvbew8i1bFGDq_ih0-gnitD3esnprLu6g66GnLDWL3eNXEd5EAivHM"
         },
         {
-          "url": "https://www.investing.com/news/stock-market-news/us-economic-data-and-fed-speakers-to-watch-this-week-93CH-5085815",
-          "title": "U.S. economic data and Fed speakers to watch this week",
-          "publisher": "Investing.com",
+          "url": "https://aktualita.co/en/money/forex-factory-calendar-this-week-december-2026",
+          "title": "Forex Factory Calendar This Week: US Economic Data and Three Central Bank Decisions in Focus",
+          "publisher": "Aktualita.co",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVHexZxJiavE9gPSNNVscIV-Z5tkqmKSq3nrDMUfjME4KrUgu8CC5YtFP6_gE"
-        }
-      ]
-    },
-    {
-      "query": "wholesale inflation report",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T13:40:00Z",
-      "related_news_urls": [
-        "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
-        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/trump-xi-dinner-lutnick-testifies-what-to-watch-this-week-EWCzmm888CIVnnqXqmFH",
-        "https://finance.yahoo.com/economy/policy/articles/markets-await-wholesale-inflation-report-150200130.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRdW8-6lhQP2sSEH1ToBdltP60tiEjfdL3u9weuBsHROm2ic_FOhod_ykIe0o",
-      "image_credit": "Fox Business",
-      "news": [
-        {
-          "url": "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
-          "title": "Week ahead: G20 talks, AI-linked earnings and Lutnick on the Hill",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRdW8-6lhQP2sSEH1ToBdltP60tiEjfdL3u9weuBsHROm2ic_FOhod_ykIe0o"
-        },
-        {
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/trump-xi-dinner-lutnick-testifies-what-to-watch-this-week-EWCzmm888CIVnnqXqmFH",
-          "title": "Trump-Xi Dinner, Lutnick Testifies: What to Watch This Week",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTun6ZpY6Qni-afxARjF0ZJ4W1YTo87Z5yOBRzvwcwYMafSbN9M5XSbY_zBwgc"
-        },
-        {
-          "url": "https://finance.yahoo.com/economy/policy/articles/markets-await-wholesale-inflation-report-150200130.html",
-          "title": "Markets Await Wholesale Inflation Report",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPZnD7E5GPMxr2eopuRPskELvPZYZ7KNYaiiqzFAbirOCL1TlUiO1GYFFRlDA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGcAxXcfn2yVfor3eQYkllaazyUxWd3--lUR0SwlgNQ-PczkW1MuESylOOY0Q"
         }
       ]
     },
     {
       "query": "bucky irving",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-15T13:30:00Z",
       "related_news_urls": [
-        "https://www.tampabay.com/sports/bucs/2026/12/09/bucky-irving-todd-bowles-baker-mayfield-tristan-wirfs-james-wilder/",
-        "https://www.miamiherald.com/sports/article318494475.html",
-        "https://bvmsports.com/2026/12/13/bucky-irving-expected-to-handle-heavy-workload-vs-ravens/"
+        "https://www.joebucsfan.com/2026/12/bucky-irving-meltdown-moves-to-social-media/",
+        "https://www.fantasypros.com/nfl/news/626270/bucky-irving-quiet-week-14-win.php",
+        "https://www.newsweek.com/sports/nfl/buccaneers-bucky-irving-erupts-in-heated-sideline-exchange-vs-ravens-12820866"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXPVcRoMnAv0Y1f5cCxlc8PvyW0lUVdct7BDSSgEO3iawigGjoh8JaaES3gUw",
-      "image_credit": "Tampa Bay Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVfzQNoegBO86-pmyIuAkxoXpwmqYOJGwJ_yTktIfgJ0_EQiCo2FK1trW2t8M",
+      "image_credit": "JoeBucsFan.com",
       "news": [
         {
-          "url": "https://www.tampabay.com/sports/bucs/2026/12/09/bucky-irving-todd-bowles-baker-mayfield-tristan-wirfs-james-wilder/",
-          "title": "Too many carries for Bucky Irving? Not if you ask the Bucs",
-          "publisher": "Tampa Bay Times",
+          "url": "https://www.joebucsfan.com/2026/12/bucky-irving-meltdown-moves-to-social-media/",
+          "title": "Bucky Irving Meltdown Moves To Social Media",
+          "publisher": "JoeBucsFan.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXPVcRoMnAv0Y1f5cCxlc8PvyW0lUVdct7BDSSgEO3iawigGjoh8JaaES3gUw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVfzQNoegBO86-pmyIuAkxoXpwmqYOJGwJ_yTktIfgJ0_EQiCo2FK1trW2t8M"
         },
         {
-          "url": "https://www.miamiherald.com/sports/article318494475.html",
-          "title": "Should you start Buccaneers RBs in fantasy football in Week 14?",
-          "publisher": "Miami Herald",
+          "url": "https://www.fantasypros.com/nfl/news/626270/bucky-irving-quiet-week-14-win.php",
+          "title": "Bucky Irving quiet in Week 14 win",
+          "publisher": "FantasyPros",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHqK9o8f6uIqouZMSgYeMmMtWURUgc_NtgWnLglRQ8C1tP3ynDSmCsmERQkBs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI89wUEAujvNUMwsif7WxH9YNzwbS9SdHfZgCRHL7U2KHytHEQ-rR1D87qm94"
         },
         {
-          "url": "https://bvmsports.com/2026/12/13/bucky-irving-expected-to-handle-heavy-workload-vs-ravens/",
-          "title": "Bucky Irving Expected to Handle Heavy Workload vs. Ravens",
-          "publisher": "BVM Sports",
+          "url": "https://www.newsweek.com/sports/nfl/buccaneers-bucky-irving-erupts-in-heated-sideline-exchange-vs-ravens-12820866",
+          "title": "Buccaneers' Bucky Irving Erupts in Heated Sideline Exchange vs. Ravens: Watch",
+          "publisher": "Newsweek",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQU4S0w4bYQ41ViR6HixJsxZf7hMRXNucmg1aIelGRFDzoWAyiktzaTyNQyVh8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjWBq-b7O_KH99HtpIm97rjg9Wkk8xTRk0bbWAq8jAKBMrLm-xs-wVXTcAUj8"
         }
       ]
     },
     {
       "query": "arresto",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T13:30:00Z",
-      "related_news_urls": [
-        "https://tgpadova.telenuovo.it/cronaca/2026/12/15/camposampiero-stretta-contro-lo-spaccio-arrestato-giovanissimo-di-origine-algerina",
-        "https://www.vitawebtv.it/barra-evade-dai-domiciliari-tratto-in-arresto-un-39enne-dalla-polizia-di-stato-2/",
-        "https://www.ilgazzettinovesuviano.com/2026/12/14/napoli-evade-dagli-arresti-domiciliari-e-tenta-di-eludere-il-controllo-arrestato-39enne-a-barra/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRyuljEZ_9em0MTXOcmVbPc47uHcg_gsUABKXqfr7oVb6POColqf6ZpEvevk",
-      "image_credit": "TgPadova",
-      "news": [
-        {
-          "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/15/camposampiero-stretta-contro-lo-spaccio-arrestato-giovanissimo-di-origine-algerina",
-          "title": "CAMPOSAMPIERO | Stretta contro lo spaccio: arrestato giovanissimo di origine algerina",
-          "publisher": "TgPadova",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRyuljEZ_9em0MTXOcmVbPc47uHcg_gsUABKXqfr7oVb6POColqf6ZpEvevk"
-        },
-        {
-          "url": "https://www.vitawebtv.it/barra-evade-dai-domiciliari-tratto-in-arresto-un-39enne-dalla-polizia-di-stato-2/",
-          "title": "Barra: evade dai domiciliari. Tratto in arresto un 39enne dalla Polizia di Stato.",
-          "publisher": "Vita Web TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAUKbDLZF2WWtsYMLsXAbFpwfaRuX6TBlfUoM3zdl1mp85M_fxJzBaRtqoaW0"
-        },
-        {
-          "url": "https://www.ilgazzettinovesuviano.com/2026/12/14/napoli-evade-dagli-arresti-domiciliari-e-tenta-di-eludere-il-controllo-arrestato-39enne-a-barra/",
-          "title": "Napoli, evade dagli arresti domiciliari e tenta di eludere il controllo: arrestato 39enne a Barra",
-          "publisher": "il Gazzettino vesuviano",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-CePYzbPrFDmoc7QeQTXGcpH-ar9b3fEh4kHz_ZuTkxWqg2XLd8FZeDk1nxI"
-        }
-      ]
-    },
-    {
-      "query": "doug wilson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T13:30:00Z",
-      "related_news_urls": [
-        "https://www.newyorker.com/magazine/2026/12/21/my-sin-was-saying-no-life-under-doug-wilsons-biblical-patriarchy",
-        "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
-        "https://baptistnews.com/article/du-mez-says-atlantic-article-is-must-read-to-understand-doug-wilson/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2QIwXTCUc5FZ7K7Ic8mwhf2GhHfw9bzzescSL59knYXfm7Gv7DZEBuUf6gK8",
-      "image_credit": "The New Yorker",
-      "news": [
-        {
-          "url": "https://www.newyorker.com/magazine/2026/12/21/my-sin-was-saying-no-life-under-doug-wilsons-biblical-patriarchy",
-          "title": "“My Sin Was Saying No”: Life Under Doug Wilson’s Biblical Patriarchy",
-          "publisher": "The New Yorker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2QIwXTCUc5FZ7K7Ic8mwhf2GhHfw9bzzescSL59knYXfm7Gv7DZEBuUf6gK8"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
-          "title": "Why women left pastor Doug Wilson's denomination?",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://baptistnews.com/article/du-mez-says-atlantic-article-is-must-read-to-understand-doug-wilson/",
-          "title": "du Mez says Atlantic article is must-read to understand Doug Wilson",
-          "publisher": "Baptist News Global",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIgLYBrir1QiLmMURnyquJSFBeHvHroWD6xu7D17HrAMiZL_uloO9sM9xAJeY"
-        }
-      ]
-    },
-    {
-      "query": "ppi report",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T13:20:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-        "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
-        "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSB5jjneNf4rIgp1fr76uphQ3sfmaqFjKRDm5rltyTPh9r2rP_LVgE9Pnnqt3I",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-          "title": "Stocks futures rise as tech rebounds after Oracle earnings beat: Live updates",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSB5jjneNf4rIgp1fr76uphQ3sfmaqFjKRDm5rltyTPh9r2rP_LVgE9Pnnqt3I"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
-          "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2bY8eF2hEtVvCiYxmmcfPPSzjEfTfwOGzHLKGIrTWT6RiQPX5NAHILGpZSvo"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpMFgWQLPzSP4UAuHrZl08UsgeuLX8TN7RCH4O95wFJHvuglbt8ePa7oxjqjI"
-        }
-      ]
-    },
-    {
-      "query": "ppi",
       "approx_searches": "500+",
-      "published_at": "2026-12-15T13:20:00Z",
+      "published_at": "2026-12-15T13:30:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-        "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
-        "https://www.tipranks.com/news/u-s-producer-prices-are-expected-to-drop-0-2-today-while-core-inflation-rises-to-5-1"
+        "https://www.ilfattoquotidiano.it/2026/12/15/fabrizio-poletti-arresto-torino-notizie/8603334/",
+        "https://questure.poliziadistato.it/Ravenna/articolo/33486b2119359c74e127749399",
+        "https://www.ferraratoday.it/cronaca/ricercato-fabrizio-poletti-anziano-costa-rica-arresto-polizia-squadra-mobile.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTywnpvlJ91BpAuCzLhHzLdjvdM_ZEbCJJGA935-JZqnCMADl66kTU8SUhAeB8",
-      "image_credit": "CNBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi0BUGk7JOjPYaycOjp2PuZSusdUsKfFAQ8HBdROxmkakJe4Jhn-WUZK5tzyg",
+      "image_credit": "Il Fatto Quotidiano",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-          "publisher": "CNBC",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/15/fabrizio-poletti-arresto-torino-notizie/8603334/",
+          "title": "Fabrizio Poletti arrestato: da Italia-Germania 4-3 e Meroni alle truffe in Costa Rica",
+          "publisher": "Il Fatto Quotidiano",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTywnpvlJ91BpAuCzLhHzLdjvdM_ZEbCJJGA935-JZqnCMADl66kTU8SUhAeB8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi0BUGk7JOjPYaycOjp2PuZSusdUsKfFAQ8HBdROxmkakJe4Jhn-WUZK5tzyg"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
-          "title": "Key Gauge of US Producer Prices Advances at Firm Pace",
-          "publisher": "Bloomberg",
+          "url": "https://questure.poliziadistato.it/Ravenna/articolo/33486b2119359c74e127749399",
+          "title": "LA POLIZIA DI STATO ARRESTA CITTADINO ITALIANO DA ESTRADARE",
+          "publisher": "Polizia di Stato — Questure sul web",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfj2-Hj0HSACd3qFZzJTY-GHRudwp9qiQBkrdwVIK_RxWvXJc_SCL2qVnY-7w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2GtiwLDdLWoF6L8Uz8HtBK7NRX-j8O74iaC6gF2x_K6UxY68kY-NRFgisrhY"
         },
         {
-          "url": "https://www.tipranks.com/news/u-s-producer-prices-are-expected-to-drop-0-2-today-while-core-inflation-rises-to-5-1",
-          "title": "U.S. Producer Prices Are Expected to Drop 0.2% Today While Core Inflation Rises to 5.1%",
-          "publisher": "TipRanks",
+          "url": "https://www.ferraratoday.it/cronaca/ricercato-fabrizio-poletti-anziano-costa-rica-arresto-polizia-squadra-mobile.html",
+          "title": "Ricercato per una condanna a 12 anni in Costa Rica, arrestato l'ex calciatore",
+          "publisher": "FerraraToday",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ2lQyvflUxu35CxWemla3jcT8_nKjB5fMsgyKP4KbPMuTMxIVd3k2R90TlkA"
-        }
-      ]
-    },
-    {
-      "query": "forex factory",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T13:20:00Z",
-      "related_news_urls": [
-        "https://www.indexbox.io/blog/ons-publishes-regional-labour-market-statistics-for-december-2026/",
-        "https://www.indexbox.io/blog/uk-payrolled-employment-and-pay-december-2026-estimates/",
-        "https://www.indexbox.io/blog/uk-labour-market-release-employment-unemployment-earnings-and-vacancies/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuSA06x37FUx1YRNWqKdOC5D07NJSt52GbLl8OOoPnMc3P-Ww7wJLn0bqY9pg",
-      "image_credit": "IndexBox",
-      "news": [
-        {
-          "url": "https://www.indexbox.io/blog/ons-publishes-regional-labour-market-statistics-for-december-2026/",
-          "title": "UK regional labour market statistics: December 2026 ONS release - News and Statistics",
-          "publisher": "IndexBox",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuSA06x37FUx1YRNWqKdOC5D07NJSt52GbLl8OOoPnMc3P-Ww7wJLn0bqY9pg"
-        },
-        {
-          "url": "https://www.indexbox.io/blog/uk-payrolled-employment-and-pay-december-2026-estimates/",
-          "title": "UK Payrolled Employment and Pay, December 2026 - News and Statistics",
-          "publisher": "IndexBox",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH2595ON3Du-ifxIa03xsKAO_9qD9PmNgeY7YL_WeoLEeQWkvBopnKJSJA9Nk"
-        },
-        {
-          "url": "https://www.indexbox.io/blog/uk-labour-market-release-employment-unemployment-earnings-and-vacancies/",
-          "title": "UK Labour Market Statistics and Supporting Tables | ONS - News and Statistics",
-          "publisher": "IndexBox",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP3bDWFCt65KsfudYtRyYXJEoE47R6mrhgOyyADTE08TorAdWxgMfaqcU47w4"
-        }
-      ]
-    },
-    {
-      "query": "jumanji cast",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T13:10:00Z",
-      "related_news_urls": [
-        "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
-        "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
-        "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxdBG4M7EVikrV_9R0-OjfpkKzboHKFIZ6Ah4EVg3PNfDh98Y88rWtIeKZkA4",
-      "image_credit": "Rotten Tomatoes",
-      "news": [
-        {
-          "url": "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
-          "title": "The Cast Of Jumanji: Open World On A Decade Of Jumanji Movies",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxdBG4M7EVikrV_9R0-OjfpkKzboHKFIZ6Ah4EVg3PNfDh98Y88rWtIeKZkA4"
-        },
-        {
-          "url": "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
-          "title": "Dwayne Johnson pays touching tribute to late Robin Williams before final Jumanji movie",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX6SUXekGJcDjcQI1N2Mlm3KgBYrljpTbw90G6bqzwyhyOhqon6lESU2Emt0E"
-        },
-        {
-          "url": "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/",
-          "title": "Dwayne Johnson's Blockbuster Adventure Franchise Gets Definitive Update From Kevin Hart",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4NVJEP-sBHMLmG3SIzALaVcou7viN0N48J6BUwIof_XAg6O5nRTfFtaab5Xo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS86ByM7tk3ftBi-hC7XZDxX1lYohbb9ZPuV752H-faPsSs8-EMCWFMApxUgJQ"
         }
       ]
     }
