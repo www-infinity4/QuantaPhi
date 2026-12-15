@@ -1368,6 +1368,14 @@ async function suggestRepositoryTargets(request,preview=false){
  if(!repositorySelectionExplicit){
   try{
    if(!repositoryCatalogComplete)await loadRepositoryCatalog();
+   const namedRepo=repositoryCatalog.find(repo=>new RegExp('\\b'+repo.split('/')[1].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b','i').test(request));
+   if(namedRepo){repositorySelection.clear();repositorySelection.add(namedRepo);
+    repositoryState.textContent='Named repository selected: '+namedRepo+'. Direct GitHub action.';
+    renderRepositoryOptions();
+    return {ok:true,status:'repository_suggestions',catalogComplete:true,
+     candidates:[{repository:namedRepo,score:100,reason:'named by owner'}],
+     selection:[namedRepo],confidence:'high',requiresReview:false,
+     source:'owner-named-repository',reason:'Owner named the repository.'};}
    if(repositoryCatalogComplete){
     const discovery=await import('/bubbles-project-discovery.mjs?v=20261106-contextual1');
     const ownerTurns=messages.filter(m=>m.role==='user'&&typeof m.text==='string'&&m.text!==request).slice(-8);
