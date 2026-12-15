@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T11:32:22.539529Z",
+  "checked_at": "2026-12-15T12:01:30.938956Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "13abc",
+      "query": "cameo",
       "approx_searches": "200+",
-      "published_at": "2026-12-15T11:10:00Z",
+      "published_at": "2026-12-15T11:40:00Z",
       "related_news_urls": [
-        "https://www.13abc.com/2026/12/14/multiple-crashes-reported-toledo-highways-monday-morning/",
-        "https://www.wtol.com/article/news/local/anthony-wayne-bridge-reopens-tuesday-after-at-least-7-vehicle-crashes/512-abc60ba7-93a6-484d-8011-2a39712b79f0",
-        "https://www.toledoblade.com/local/police-fire/2026/12/08/slick-conditions-on-anthony-wayne-bridge-snarls-morning-traffic/stories/20261208110"
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/r-b-legend-dies-73-100131264.html",
+        "https://www.usatoday.com/story/entertainment/music/2026/12/14/nathan-leftenant-dead-cameo-member/93235997007/",
+        "https://soultracks.com/nathan-leftenant-cameo-dies/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjnvj4f8Ck583B2O1EL6y-Fg7WdyIxMFSOSxqFDaSwOL6gXYeXkf0Jzx2G4_k",
-      "image_credit": "WTVG",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMJ7yeaYp_e8f1rjyoDosByjXb3K5UQbYeyiO8M8nYwGumaFSt2xmZQtrLTeM",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.13abc.com/2026/12/14/multiple-crashes-reported-toledo-highways-monday-morning/",
-          "title": "Multiple crashes reported on Toledo highways Monday morning",
-          "publisher": "WTVG",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/r-b-legend-dies-73-100131264.html",
+          "title": "R&B legend dies at 73: ‘Helped create some of the most memorable music of our time’",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjnvj4f8Ck583B2O1EL6y-Fg7WdyIxMFSOSxqFDaSwOL6gXYeXkf0Jzx2G4_k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMJ7yeaYp_e8f1rjyoDosByjXb3K5UQbYeyiO8M8nYwGumaFSt2xmZQtrLTeM"
         },
         {
-          "url": "https://www.wtol.com/article/news/local/anthony-wayne-bridge-reopens-tuesday-after-at-least-7-vehicle-crashes/512-abc60ba7-93a6-484d-8011-2a39712b79f0",
-          "title": "Anthony Wayne Bridge reopens Tuesday after at least 7 vehicle crashes",
-          "publisher": "wtol.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSP7gWzm5hCeItP949uPpjg2Hew9HYnuzmvrf-uA3ftVUUqWu1digmGL2-uCAU"
-        },
-        {
-          "url": "https://www.toledoblade.com/local/police-fire/2026/12/08/slick-conditions-on-anthony-wayne-bridge-snarls-morning-traffic/stories/20261208110",
-          "title": "Slick conditions on Anthony Wayne Bridge snarl morning traffic",
-          "publisher": "Toledo Blade",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdsNWHyFGF8l-g7oj5aXMRoE-SPRuWWsM5fpy-C-sG5XftLDbNsH17IOCctjE"
-        }
-      ]
-    },
-    {
-      "query": "wthr weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T11:10:00Z",
-      "related_news_urls": [
-        "https://fox59.com/weather/weather-blog/forecasts-show-a-chilly-week-ahead/",
-        "https://www.wthr.com/article/weather/weather-blog/rain-changes-to-snow-today-across-indiana-timing-and-totals-snowfall-monday-when-expect-indianapolis-december-2026/531-5b955d0e-4a87-4b28-9140-7d8ed82fff5a",
-        "https://www.indystar.com/story/weather/indianapolis/2026/12/13/indianapolis-forecast-includes-first-snow-of-season-heres-when/93216877007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQx9G3ItLKr3R_Vjc0DwVZkoSGOLOmDM-0l-R-37_frxfUR70ldwKSAF0MwCQ",
-      "image_credit": "Fox 59",
-      "news": [
-        {
-          "url": "https://fox59.com/weather/weather-blog/forecasts-show-a-chilly-week-ahead/",
-          "title": "Forecasts show a chilly week ahead",
-          "publisher": "Fox 59",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQx9G3ItLKr3R_Vjc0DwVZkoSGOLOmDM-0l-R-37_frxfUR70ldwKSAF0MwCQ"
-        },
-        {
-          "url": "https://www.wthr.com/article/weather/weather-blog/rain-changes-to-snow-today-across-indiana-timing-and-totals-snowfall-monday-when-expect-indianapolis-december-2026/531-5b955d0e-4a87-4b28-9140-7d8ed82fff5a",
-          "title": "Burst of snow expected in Indy metro area this evening, tricky Tuesday morning commute possible | 13Weather Blog",
-          "publisher": "WTHR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2w9OzE0szRV8EOPEXnD1FUmnXiRzRFXKK1i_BEa6NAD5B2vbEgHHzeTuqNjE"
-        },
-        {
-          "url": "https://www.indystar.com/story/weather/indianapolis/2026/12/13/indianapolis-forecast-includes-first-snow-of-season-heres-when/93216877007/",
-          "title": "Indy could see first snow of the season this week",
-          "publisher": "IndyStar",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpysptTRbxrmyrAxRzzf47pDFwHK9sW0J4RV7fPf2C2r-XV-AjIDvg7eytHB0"
-        }
-      ]
-    },
-    {
-      "query": "delays and closings",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T11:10:00Z",
-      "related_news_urls": [
-        "https://www.953mnc.com/2026/12/15/school-delays-and-closings-for-tuesday-dec-16-2026/",
-        "https://www.usatoday.com/story/money/money-essentials/insurance/worst-airports-for-cancellations/91599319007/",
-        "https://www.newsbreak.com/royal-caribbean-blog-331805811/5061192385120-three-florida-airports-lead-ranking-of-worst-u-s-airports-for-holiday-travel"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw64BT2_wtb-SiOTahbUiPbRJIstAuZiGbu0mDV-vbF2RBigdkngEMGTmRW3k",
-      "image_credit": "95.3 MNC",
-      "news": [
-        {
-          "url": "https://www.953mnc.com/2026/12/15/school-delays-and-closings-for-tuesday-dec-16-2026/",
-          "title": "School Delays and Closings for Tuesday, Dec. 16, 2026",
-          "publisher": "95.3 MNC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw64BT2_wtb-SiOTahbUiPbRJIstAuZiGbu0mDV-vbF2RBigdkngEMGTmRW3k"
-        },
-        {
-          "url": "https://www.usatoday.com/story/money/money-essentials/insurance/worst-airports-for-cancellations/91599319007/",
-          "title": "These are the worst US airports for delays and cancellations in 2026",
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/14/nathan-leftenant-dead-cameo-member/93235997007/",
+          "title": "Nathan Leftenant, funk band Cameo original member, dies at 73",
           "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz03jjhQS-dUOZMex57W_vDZJCbFHEKDa1rY4PUsdB41wX932-hPa0QssVoEI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi758-kvxcIyS87yo9O9IOvtapaBp8Uo7RSBsFN6H_rNsrX647U-GXUD2gv2w"
         },
         {
-          "url": "https://www.newsbreak.com/royal-caribbean-blog-331805811/5061192385120-three-florida-airports-lead-ranking-of-worst-u-s-airports-for-holiday-travel",
-          "title": "Three Florida airports lead ranking of worst U.S. airports for holiday travel",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://soultracks.com/nathan-leftenant-cameo-dies/",
+          "title": "Nathan Leftenant, co-founder of legendary funk group Cameo, dies at 73",
+          "publisher": "SoulTracks",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcGP-X-JQo4-cc3J1qS98CbntQ-LVdAqveb1lwBsB7NfryVvgq_f_Cswk8NhE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdyMfqhD3fKiVuU1ib4zFWe7xq6MWLVdt5PFeZsSpBW61j7qOcfmL0MhEzcyA"
         }
       ]
     },
     {
-      "query": "wtol",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T11:10:00Z",
+      "query": "donald trump g20 summit",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-15T11:40:00Z",
       "related_news_urls": [
-        "https://www.wkyc.com/article/weather/weather-impact/geauga-county-winter-storm-watch-lake-effect-snow-northeast-ohio-national-weather-service/95-a3271c49-3205-44a5-9e37-2ccdff609e30",
-        "https://fox8.com/weather/winter-weather-advisory-when-roads-could-turn-slick/",
-        "https://www.cleveland19.com/2026/12/14/19-first-alert-day-lake-effect-snow-tomorrow-wednesday/"
+        "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+        "https://www.yahoo.com/news/world/articles/uk-stance-ukraine-unchanged-burnham-111014386.html",
+        "https://www.bbc.com/news/articles/c5y4jzjxy7wko"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0aH-KVTK2p3Op9BZWJo6Ho1Fvm4rabIDsitFWJ8nP0j_LFwb2xXbVr32m39o",
-      "image_credit": "WKYC",
-      "news": [
-        {
-          "url": "https://www.wkyc.com/article/weather/weather-impact/geauga-county-winter-storm-watch-lake-effect-snow-northeast-ohio-national-weather-service/95-a3271c49-3205-44a5-9e37-2ccdff609e30",
-          "title": "Geauga County now under a Winter Weather Advisory after initial Winter Storm Watch was issued ahead of expected lake-effect snow",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0aH-KVTK2p3Op9BZWJo6Ho1Fvm4rabIDsitFWJ8nP0j_LFwb2xXbVr32m39o"
-        },
-        {
-          "url": "https://fox8.com/weather/winter-weather-advisory-when-roads-could-turn-slick/",
-          "title": "Winter Weather Advisory: When roads could turn slick",
-          "publisher": "FOX 8 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEftD3E0CzU4h11L3gfNOwjkeowmHGTqREO4t5h8v7apW2rDJi5pIP2CYedl0"
-        },
-        {
-          "url": "https://www.cleveland19.com/2026/12/14/19-first-alert-day-lake-effect-snow-tomorrow-wednesday/",
-          "title": "19 First Alert Days: Lake-effect snow expected Tuesday, Wednesday",
-          "publisher": "Cleveland 19 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_wFBTQzwCKVnetd8n1X1XaQ_y-R3gk7lWJiiRzuTamFt_fUXoBSoyxNxt3b0"
-        }
-      ]
-    },
-    {
-      "query": "browns schedule",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T11:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50774742/browns-shedeur-sanders-dazzles-deion-hand",
-        "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-closing-book-110000201.html",
-        "https://www.bostonglobe.com/2026/12/14/sports/nfl-week-14-takeaways-falcons-brown-patriots/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg04Dz7Wko9qkJnatJThIp7RxCtiR12gqWAn9mqol2dXM4xvi-0uFSudD_b-I",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50774742/browns-shedeur-sanders-dazzles-deion-hand",
-          "title": "Browns' Shedeur Sanders completes 30 of 33 passes, beats dad's former team",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg04Dz7Wko9qkJnatJThIp7RxCtiR12gqWAn9mqol2dXM4xvi-0uFSudD_b-I"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-closing-book-110000201.html",
-          "title": "Cleveland Browns news: Closing the book on the win over Atlanta",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJDXREkTTdIGa4ZKSpENSQWnOcsTWThCNQC1pagLHMZwH3jANL4D8EPCzB5z0"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/14/sports/nfl-week-14-takeaways-falcons-brown-patriots/",
-          "title": "Falcons do the Patriots no favors in blowout loss to Browns, and other NFL Week 14 takeaways",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW16rMNZu4hLGdo3W8tn8M_ZyrNkStPH6uTgAl02xxrVU9i0MyBuNWCA7DTYc"
-        }
-      ]
-    },
-    {
-      "query": "nvidia stock forecast 2027",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T11:10:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-        "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
-        "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThPpGJZdTIjt6uxVxjwfodufytZUHSVfTMIuzbC-e8IQlMz5iUWiUiOBKLh8c",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-          "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThPpGJZdTIjt6uxVxjwfodufytZUHSVfTMIuzbC-e8IQlMz5iUWiUiOBKLh8c"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
-          "title": "Nvidia investors may be walking into a dangerous trap",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuwkla1W-wA4iuECDKLc3UHVZEANHit0OhfyRrst8fZ-zXYBdwxiKHnLvJL4s"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/",
-          "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGKPdZ7BmuXXNgxHT38ilY5qaaW3axfElFMLuiRizHY9WiQDM_KV17CsoFcrA"
-        }
-      ]
-    },
-    {
-      "query": "nfl power rankings week 15",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T11:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7863095/2026/12/15/nfl-power-rankings-week-15-bills-broncos-bengals-chiefs/",
-        "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-110000960.html",
-        "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPIg5OMpAjIySXgR80d12Y_SO5oh3BJuPW1-z6AtRKOAHJq1OwUgOA_GTuESA",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjpui6NKtr5DIqw_pGppqjDNkH3Z9oXVDqKYEAvIX8Mwi4J0JayXBKDi5cIK4",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7863095/2026/12/15/nfl-power-rankings-week-15-bills-broncos-bengals-chiefs/",
-          "title": "NFL Week 15 power rankings: Bills, Broncos, Bengals rising as Chiefs show some cracks",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+          "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPIg5OMpAjIySXgR80d12Y_SO5oh3BJuPW1-z6AtRKOAHJq1OwUgOA_GTuESA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjpui6NKtr5DIqw_pGppqjDNkH3Z9oXVDqKYEAvIX8Mwi4J0JayXBKDi5cIK4"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-110000960.html",
-          "title": "NFL Power Rankings for Week 15: Bears get big NFC wake-up call",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.yahoo.com/news/world/articles/uk-stance-ukraine-unchanged-burnham-111014386.html",
+          "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbu4sJZj3r-ouYHRO4slUdhOp4cYHvSAeutsa3EkebeGTZpMatOoAvEGjOKxE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvutQ3CTJkg8XxZVlC8O4d5Q2wkhdKJla4IFXxiwDIMosOqKfrwjoDBAvguJI"
         },
         {
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season",
-          "title": "NFL Power Rankings, Week 14: Bills, Bengals fall after stunning losses; Steelers crack top 10",
-          "publisher": "NFL.com",
+          "url": "https://www.bbc.com/news/articles/c5y4jzjxy7wko",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7BWZmWZUxFL7Gggo2bHz0771ShjzNk5PeDyQ8EAgTjAoMDHKqtK7SrkDEZNo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7D0EZxV6T5bi8_yZn9QgwIQg4wKEJmEpIWQA1VK7vDSnpeZF8XmE_BTxm7LU"
         }
       ]
     },
     {
-      "query": "mtg commander brackets",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-15T11:00:00Z",
+      "query": "aeropuerto internacional john f. kennedy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T11:40:00Z",
       "related_news_urls": [
-        "https://icv2.com/articles/news/view/64102/two-powerhouse-magic-the-gathering-commander-cards-unbanned",
-        "https://www.ign.com/articles/wizards-of-the-coast-just-issued-the-biggest-commander-rules-change-in-years",
-        "https://mtgrocks.com/sweeping-mtg-bracket-changes-dont-fix-commanders-biggest-issue/"
+        "https://cnnespanol.cnn.com/2026/12/15/eeuu/dos-aviones-chocaron-en-la-pista-del-aeropuerto-jfk-segun-informaron-las-autoridades",
+        "https://elpais.com/internacional/2026-12-15/tres-heridos-al-colisionar-dos-aeronaves-en-una-pista-del-aeropuerto-jfk-de-nueva-york.html",
+        "https://www.infobae.com/estados-unidos/2026/12/15/dos-aviones-chocaron-en-tierra-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-heridos/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQhcRZJyt8S0ZiHHL0sQvXak5q5ITosGnk6arHJkACQQ7Y3vTllUetGfXv4Xw",
-      "image_credit": "ICv2",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9Rc_RP68frysEfy8kAIxczTb3J_174c5a_HNXkXzkIYo7sf825oDeDVUft_c",
+      "image_credit": "CNN en Español",
       "news": [
         {
-          "url": "https://icv2.com/articles/news/view/64102/two-powerhouse-magic-the-gathering-commander-cards-unbanned",
-          "title": "Two Powerhouse 'Magic: The Gathering' Commander Cards Unbanned",
-          "publisher": "ICv2",
+          "url": "https://cnnespanol.cnn.com/2026/12/15/eeuu/dos-aviones-chocaron-en-la-pista-del-aeropuerto-jfk-segun-informaron-las-autoridades",
+          "title": "Dos aviones chocaron en el aeropuerto JFK, dejando tres personas heridas, según informaron las autoridades",
+          "publisher": "CNN en Español",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQhcRZJyt8S0ZiHHL0sQvXak5q5ITosGnk6arHJkACQQ7Y3vTllUetGfXv4Xw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9Rc_RP68frysEfy8kAIxczTb3J_174c5a_HNXkXzkIYo7sf825oDeDVUft_c"
         },
         {
-          "url": "https://www.ign.com/articles/wizards-of-the-coast-just-issued-the-biggest-commander-rules-change-in-years",
-          "title": "Wizards of the Coast Just Issued the Biggest Commander Rules Change in Years",
-          "publisher": "IGN",
+          "url": "https://elpais.com/internacional/2026-12-15/tres-heridos-al-colisionar-dos-aeronaves-en-una-pista-del-aeropuerto-jfk-de-nueva-york.html",
+          "title": "Tres heridos al colisionar dos aeronaves en el aeropuerto JFK de Nueva York",
+          "publisher": "EL PAÍS",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp8-qLnkZW7KIfOa9PumfekcvWCjZLqHuW3hyK_RGWVzVix_vBMRwsK4X9pPQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvGgkTDfvJ7grd6ql7vnazp7c-kohg6mPqi3Bh8SW5kJlW91jemVTTlDM17VM"
         },
         {
-          "url": "https://mtgrocks.com/sweeping-mtg-bracket-changes-dont-fix-commanders-biggest-issue/",
-          "title": "Sweeping MTG Bracket Changes Don’t Fix Commander’s Biggest Issue",
-          "publisher": "MTG Rocks",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/15/dos-aviones-chocaron-en-tierra-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-heridos/",
+          "title": "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York: hay tres heridos",
+          "publisher": "Infobae",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZHhVIodw_yft0v4tYGjpNjbgf81-8_I0wNJ_kCL2mxlAiCF1LzLQcQBfjv3E"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu7TnfiLIzODyp9nCBc8Lap3nc6Jr4RaRfQiViHyvKy9aOsyKabew0I8psN2Y"
         }
       ]
     },
     {
-      "query": "2 hour delay",
+      "query": "jacky liang suspects",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T11:40:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/15/us/new-video-jacky-liang-subway-attack",
+        "https://thehill.com/homenews/administration/6280445-trump-jacky-liang-attack-progressive-politicians/",
+        "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQEtm_yQZ8DteZDe3Tp8TQ5aYvG7RL-A2fg1FLXsVgpzCz-Xe4v9sV2r9tcn0",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/15/us/new-video-jacky-liang-subway-attack",
+          "title": "Newly released video shows moments leading up to brutal subway attack of Jacky Liang",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQEtm_yQZ8DteZDe3Tp8TQ5aYvG7RL-A2fg1FLXsVgpzCz-Xe4v9sV2r9tcn0"
+        },
+        {
+          "url": "https://thehill.com/homenews/administration/6280445-trump-jacky-liang-attack-progressive-politicians/",
+          "title": "Trump puts New York liberals in a bind with Jacky Liang pressure campaign",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpI2l7vRZvOQm3fEDi1wUTQa3fnSY5AZh3OUBvGZHTMdP0eIYuy2tXKrljou4"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html",
+          "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9gfRtLmJV_CVhUGDSW756E9MN_SB9VNY6yc-5psQJARu2BXYEgTVaFkstbjk"
+        }
+      ]
+    },
+    {
+      "query": "crime",
       "approx_searches": "200+",
-      "published_at": "2026-12-15T11:00:00Z",
+      "published_at": "2026-12-15T11:30:00Z",
       "related_news_urls": [
-        "https://www.krqe.com/news/community/city-of-santa-fe-on-2-hour-delay-municipal-court-closed/",
-        "https://elkhornmediagroup.com/harney-county-school-district-3-announces-two-hour-delay-for-monday-december-14-2026/",
-        "https://cedarnews.net/newstasks/1282384/harney-county-school-district-3-announces-two/"
+        "https://www.usatoday.com/story/travel/destinations/2026/12/14/barbados-travel-advisory-raised-crime/93232520007/",
+        "https://www.foxnews.com/travel/americans-warned-sexual-assaults-armed-robbery-popular-caribbean-hot-spot",
+        "https://www.traveloffpath.com/after-yesterdays-surprise-downgrade-these-5-caribbean-islands-still-hold-the-lowest-u-s-safety-warning-for-2027/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-LkfTIxgxiJEGFTkp0XVXeCP_kU5BxOZJQ0cI3o-9FEM-pezX4KeYi9htJfs",
-      "image_credit": "KRQE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST6O1w5yMcf0mhlOeLWkNR50l3taPFJX5RGsOxa7kEmEFcwseMxIKtFbS41Kc",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://www.krqe.com/news/community/city-of-santa-fe-on-2-hour-delay-municipal-court-closed/",
-          "title": "City of Santa Fe on 2-hour delay, Municipal Court closed",
-          "publisher": "KRQE",
+          "url": "https://www.usatoday.com/story/travel/destinations/2026/12/14/barbados-travel-advisory-raised-crime/93232520007/",
+          "title": "US warns Americans traveling to this Caribbean island due to crime",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-LkfTIxgxiJEGFTkp0XVXeCP_kU5BxOZJQ0cI3o-9FEM-pezX4KeYi9htJfs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST6O1w5yMcf0mhlOeLWkNR50l3taPFJX5RGsOxa7kEmEFcwseMxIKtFbS41Kc"
         },
         {
-          "url": "https://elkhornmediagroup.com/harney-county-school-district-3-announces-two-hour-delay-for-monday-december-14-2026/",
-          "title": "Harney County School District #3 announces two-hour delay for Monday, December 14, 2026",
-          "publisher": "Elkhorn Media Group",
+          "url": "https://www.foxnews.com/travel/americans-warned-sexual-assaults-armed-robbery-popular-caribbean-hot-spot",
+          "title": "Americans warned of sexual assaults, armed robbery at popular Caribbean hot spot",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8slbPSErJIbagyuedlWaOl8i_lVe3R1VCZ7XhWc7fpvehhUSlPFqapqGwXV0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtHB2tTIHjRDfYSIhMaKHktRXWUzUfAaxWjgQKQtws9jUADrm9D1u2tt12Q7U"
         },
         {
-          "url": "https://cedarnews.net/newstasks/1282384/harney-county-school-district-3-announces-two/",
-          "title": "Harney County School District #3 announces two-hour delay for Monday, December 14, 2026",
-          "publisher": "cedarnews.net",
+          "url": "https://www.traveloffpath.com/after-yesterdays-surprise-downgrade-these-5-caribbean-islands-still-hold-the-lowest-u-s-safety-warning-for-2027/",
+          "title": "After Yesterday's Surprise Downgrade, These 5 Caribbean Islands Still Hold The Lowest U.S. Safety Warning For 2027",
+          "publisher": "Travel Off Path",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjUEGq90QNY4-_lLUhY4JAs731tiSyJzS-sT-5q4fyJHeXSRIpWw40djXa2rU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI7SIMKqqu5P--LU30jc7ZIPkmxX226IHm6ufENab4sTmUVNX4-kIvJj-1R_M"
         }
       ]
     },
     {
-      "query": "playstation plus",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T11:00:00Z",
+      "query": "samira de stefano",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T11:30:00Z",
       "related_news_urls": [
-        "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
-        "https://kotaku.com/the-december-2026-ps-plus-catalog-update-is-unbelievably-good-2001006735",
-        "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games"
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/46d4378a-ef06-4fb1-b746-9f0208084c55/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/627971d4-0bbd-4031-a7be-ce3573b4160a/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/0b77ca3f-9e57-4290-9ed5-efb6776b4348/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6GqnrZsqPYwGsDwvx8NohTcyzr8fBjCjJShz8tFYUCkVskPVoKQUUYlFf3GY",
-      "image_credit": "PlayStation.Blog",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4-pCWgVeQRojZHbhzfBWYnDHmY3qXUBq27qKzND4Fo50Ka9RSajWqChpfQ1g",
+      "image_credit": "Robinhood",
       "news": [
         {
-          "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
-          "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
-          "publisher": "PlayStation.Blog",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/46d4378a-ef06-4fb1-b746-9f0208084c55/",
+          "title": "December 15, 2026: Fitriadi M Rifqi vs Robert Strombachs Tennis Prediction Market",
+          "publisher": "Robinhood",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6GqnrZsqPYwGsDwvx8NohTcyzr8fBjCjJShz8tFYUCkVskPVoKQUUYlFf3GY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4-pCWgVeQRojZHbhzfBWYnDHmY3qXUBq27qKzND4Fo50Ka9RSajWqChpfQ1g"
         },
         {
-          "url": "https://kotaku.com/the-december-2026-ps-plus-catalog-update-is-unbelievably-good-2001006735",
-          "title": "The December 2026 PS Plus Catalog Update Is Unbelievably Good",
-          "publisher": "Kotaku",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/627971d4-0bbd-4031-a7be-ce3573b4160a/",
+          "title": "December 13, 2026: Kunanan Pantaratorn vs Jesse Delaney Prediction Market",
+          "publisher": "Robinhood",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw0GOlTQaYvCySsw6AYM6nHIGa6hpXlkLOUIIQHce1gkbsvrPq2PtBfroQmRk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ5PMpOToWTafR4dIX26ISIbcmLabqkrGMYu8bEpnN_TSTihmwS1Yb6Qws3hg"
         },
         {
-          "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games",
-          "title": "Poll: Are You Hyped for December's 9 New PS Plus Games?",
-          "publisher": "Push Square",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/0b77ca3f-9e57-4290-9ed5-efb6776b4348/",
+          "title": "December 13, 2026: Josip Simundza vs Naoya Honda Prediction Market",
+          "publisher": "Robinhood",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV_z0kv7d_5szb5RNsXs5wpzM9kQkEJpu5ZHiDl9GsYmBjvx4VSZ2T7-GSlGw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaQTqoDuzcMe_oXu_AHaoCzaGsj-_J-L5FtwaCbEc7eKtteA286fvQISLD774"
+        }
+      ]
+    },
+    {
+      "query": "погода",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T11:30:00Z",
+      "related_news_urls": [
+        "https://24tv.ua/ru/pogoda-ukraine-gde-prognozirujut-15-gradusov-moroza-gololed_n3226306",
+        "https://www.unian.net/pogoda/news/zhara-v-ukraine-sinoptik-nazval-tochnye-daty-kogda-nastupit-pik-tepla-13591677.html",
+        "https://kyiv.novyny.live/ru/do-8-degc-sneg-i-gololed-prognoz-pogody-na-kievskuiu-oblast-na-zavtra-359355.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiV_RqdEZ4Rpvoe-0k1VtHLtlyA-3bUG4rALU9n4DyJhAOCyx8U6YKhWizdYA",
+      "image_credit": "24 Канал",
+      "news": [
+        {
+          "url": "https://24tv.ua/ru/pogoda-ukraine-gde-prognozirujut-15-gradusov-moroza-gololed_n3226306",
+          "title": "Ударят морозы до -15 градусов: часть регионов Украины предупредили о непогоде",
+          "publisher": "24 Канал",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiV_RqdEZ4Rpvoe-0k1VtHLtlyA-3bUG4rALU9n4DyJhAOCyx8U6YKhWizdYA"
+        },
+        {
+          "url": "https://www.unian.net/pogoda/news/zhara-v-ukraine-sinoptik-nazval-tochnye-daty-kogda-nastupit-pik-tepla-13591677.html",
+          "title": "С каждым днем температура будет повышаться: синоптик сообщил, когда наступит пик тепла",
+          "publisher": "УНИАН",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTURpz-O4r5DcSXa1Hy1gxAvnU9LxsAe5SY2M4X5yhZyHQPpgxFZRKNQw9R9oc"
+        },
+        {
+          "url": "https://kyiv.novyny.live/ru/do-8-degc-sneg-i-gololed-prognoz-pogody-na-kievskuiu-oblast-na-zavtra-359355.html",
+          "title": "До -8 °C, снег и гололед: прогноз погоды на Киевскую область на завтра",
+          "publisher": "Novyny.LIVE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJZpMmK1uIDhElA79WoZYPXxcWhJd1iYlol1eJ1ELs2tkds45FTjpXyWcYlDo"
+        }
+      ]
+    },
+    {
+      "query": "vico escorcia soap opera departure",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T11:30:00Z",
+      "related_news_urls": [
+        "https://people.com/vico-escorcia-leaving-days-of-our-lives-after-2-seasons-12380700",
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/beloved-days-lives-star-confirms-064249622.html",
+        "https://www.soapoperadigest.com/content/days-of-our-lives-vico-escorcia-confirms-exit-as-ari-horton-a-transformative-experience/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_ZZ4Y4dte8FqLe_cHQyWmNg0AaVpY_VRkGlL52cNrBEcYgC_Tgw5FgSLrXA",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/vico-escorcia-leaving-days-of-our-lives-after-2-seasons-12380700",
+          "title": "Vico Escorcia Announces She’s Leaving Days of Our Lives After 2 Seasons, Calls It ‘A Transformative Experience’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_ZZ4Y4dte8FqLe_cHQyWmNg0AaVpY_VRkGlL52cNrBEcYgC_Tgw5FgSLrXA"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/beloved-days-lives-star-confirms-064249622.html",
+          "title": "Beloved Days of Our Lives Star Confirms Exit After 2 Seasons, Leaving Date Revealed",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxs-i91nnSaloq0_b08ihLeT6Ba5bfAM9KSGVZ3ZmlAb0C1ngO9kv0ZrvoaE4"
+        },
+        {
+          "url": "https://www.soapoperadigest.com/content/days-of-our-lives-vico-escorcia-confirms-exit-as-ari-horton-a-transformative-experience/",
+          "title": "Days of our Lives: Vico Escorcia Confirms Exit as Ari Horton: ‘A Transformative Experience’",
+          "publisher": "Soap Opera Digest",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL-0oz3Kj1iH077XDQIm0PnKXuQ1xIE3Z16VFey60m2DZZExnfT1wEnoWJ9eQ"
+        }
+      ]
+    },
+    {
+      "query": "날씨",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T11:30:00Z",
+      "related_news_urls": [
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894486",
+        "https://news.kbs.co.kr/news/view.do?ncd=8739163",
+        "https://www.segye.com/newsView/20261215502485"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPiHsSwSWt9mTYka93ELj6oToa45OWDWpn-h0HYbhB7qwbYLPslgZts51-BfQ",
+      "image_credit": "SBS 뉴스",
+      "news": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894486",
+          "title": "눈폭탄에 \"지붕 붕괴될라\"…허리까지 쌓이고 '고립'",
+          "publisher": "SBS 뉴스",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPiHsSwSWt9mTYka93ELj6oToa45OWDWpn-h0HYbhB7qwbYLPslgZts51-BfQ"
+        },
+        {
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8739163",
+          "title": "내일~모레도 전국에 비나 눈…금요일부터 ‘영하’",
+          "publisher": "KBS 뉴스",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShMQZaCcUkju98nR5YRkuKT8abm_XIBEHAoLHg3EHxEsrror_N4NbdBVEL284"
+        },
+        {
+          "url": "https://www.segye.com/newsView/20261215502485",
+          "title": "서울·수도권 종일 흐리고 온화… 내일 오전 출근길부터 5~20mm 비 [오늘날씨]",
+          "publisher": "세계일보",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxbHyQ9aZIs-jC7EisMMlLHFUUZA-_A_ohsvKxyXjqt2AnLmz2OzKPqEyHaVg"
+        }
+      ]
+    },
+    {
+      "query": "charlotte weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T11:30:00Z",
+      "related_news_urls": [
+        "https://www.wsoctv.com/news/charlotte-approves-1m-contract-new-commercial-fire-training-building/2e926fec-5332-4b2f-af90-d2381747a543/",
+        "https://www.yahoo.com/news/us/articles/charlotte-fire-department-awaits-vote-205510533.html",
+        "https://www.yahoo.com/news/videos/coldest-air-weeks-arrives-charlotte-172905171.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfn5O0AHDqugiTauWAPPuuu06BLP52IfW1u3rtGHr8WsI2SdHQh5uI-2HJ-ck",
+      "image_credit": "WSOC TV",
+      "news": [
+        {
+          "url": "https://www.wsoctv.com/news/charlotte-approves-1m-contract-new-commercial-fire-training-building/2e926fec-5332-4b2f-af90-d2381747a543/",
+          "title": "Charlotte approves $1M contract for new commercial fire training building",
+          "publisher": "WSOC TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfn5O0AHDqugiTauWAPPuuu06BLP52IfW1u3rtGHr8WsI2SdHQh5uI-2HJ-ck"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/charlotte-fire-department-awaits-vote-205510533.html",
+          "title": "Charlotte approves $1M contract for new commercial fire training building",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4JcxbRad5mmFdX7jJwWUof3ER02Y80S9asdGgh9OGTNlow8FZ6UBmq1Cf4Vc"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/coldest-air-weeks-arrives-charlotte-172905171.html",
+          "title": "Coldest air in weeks arrives in Charlotte Monday night",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfAwPzjfCyzk55y_sDvsH20PWky_lOqt8uZvzWEdZP715mcEQ5b15RlkxgH1Y"
         }
       ]
     }
