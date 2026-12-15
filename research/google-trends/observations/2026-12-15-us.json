@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T22:32:54.265190Z",
+  "checked_at": "2026-12-15T23:01:24.636608Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "dow jones industrial average",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-15T22:10:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/15/investing/us-stocks-dow",
-        "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-        "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDR3CofW569BI_DLoZtpcZ3vrrmmKLj5lq_IJ2YZqmpML4AW-CxGRL_rEf0ZQ",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/15/investing/us-stocks-dow",
-          "title": "The Dow just wiped out its 2026 gains",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDR3CofW569BI_DLoZtpcZ3vrrmmKLj5lq_IJ2YZqmpML4AW-CxGRL_rEf0ZQ"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-          "title": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcSjOa1vYRtnpcplWCgwR3tWnDW2Dj-QA9Hp1C4U2KkweX4XF7F6y6iQwit9o"
-        },
-        {
-          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381",
-          "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTY565uF4BlG4iSE_w4ywU47hKlsw7S_lukkGoEva7lCbCt3aojNaPCg_DLZg"
-        }
-      ]
-    },
-    {
-      "query": "north alabama basketball",
+      "query": "meghan, duchess of sussex",
       "approx_searches": "500+",
-      "published_at": "2026-12-15T22:10:00Z",
+      "published_at": "2026-12-15T22:40:00Z",
       "related_news_urls": [
-        "https://www.foxsports.com/articles/cbk/north-alabama-plays-morehead-state-on-4game-road-skid",
-        "https://athlonsports.com/college-basketball/north-alabama-lions-at-morehead-state-eagles-ncaab-prediction-picks-odds-dec15-2026",
-        "https://roarlions.com/news/2026/12/14/mens-basketball-mens-basketball-travels-to-morehead-state.aspx"
+        "https://people.com/meghan-markle-prince-harry-reveal-christmas-card-new-photo-prince-archie-princess-lilibet-12382100",
+        "https://www.yahoo.com/entertainment/celebrity/royals/articles/harry-meghan-share-christmas-card-220125032.html",
+        "https://www.vogue.com/article/meghan-markle-prince-harry-holiday-card-2026"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk",
-      "image_credit": "FOX Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.foxsports.com/articles/cbk/north-alabama-plays-morehead-state-on-4game-road-skid",
-          "title": "North Alabama plays Morehead State on 4-game road skid",
-          "publisher": "FOX Sports",
+          "url": "https://people.com/meghan-markle-prince-harry-reveal-christmas-card-new-photo-prince-archie-princess-lilibet-12382100",
+          "title": "Meghan Markle and Prince Harry Reveal Christmas Card with Rare New Photo of Prince Archie and Princess Lilibet",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko"
         },
         {
-          "url": "https://athlonsports.com/college-basketball/north-alabama-lions-at-morehead-state-eagles-ncaab-prediction-picks-odds-dec15-2026",
-          "title": "Morehead State vs. North Alabama Preview: Lions Visit Eagles After Scoring Season-High 118 Points",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtyorsZ4pe6OoQvdJfQ9BjJ9lzM2WnabQ3HAtIKA42P3Gkb7m2A1O8vnXabGA"
-        },
-        {
-          "url": "https://roarlions.com/news/2026/12/14/mens-basketball-mens-basketball-travels-to-morehead-state.aspx",
-          "title": "Men’s Basketball travels to Morehead State - University of North Alabama Athletics",
-          "publisher": "University of North Alabama Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIvALCm03YKCaLMBZeMrAXpIwP5KOqD9ooXtWpYrq-42NdE2Xe1Url3vNp9DI"
-        }
-      ]
-    },
-    {
-      "query": "christina applegate",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T22:10:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/15/christina-applegate-health-update-ms-misdiagnosis/93248316007/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/christina-applegate-delays-nerve-test-192621102.html",
-        "https://pagesix.com/2026/12/15/celebrity-news/christina-applegate-admits-she-wakes-up-screaming-in-pain-amid-ms-misdiagnosis/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0pyZ1TVySS2GWBpvKJzis8f37GCyIeoSbEGoRd3m-C4l5iIOORtYtaOY9Q8M",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/15/christina-applegate-health-update-ms-misdiagnosis/93248316007/",
-          "title": "Christina Applegate says she's 'screaming in pain' daily after MS misdiagnosis",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0pyZ1TVySS2GWBpvKJzis8f37GCyIeoSbEGoRd3m-C4l5iIOORtYtaOY9Q8M"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/christina-applegate-delays-nerve-test-192621102.html",
-          "title": "Christina Applegate Delays Nerve Test Despite Debilitating Daily Pain",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/harry-meghan-share-christmas-card-220125032.html",
+          "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyAXtWIwvA8xz1UUoqoy3pi7WHZUYpebY2boYNJR2vy4eYDGBvRGzaBMhs9jA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWHgx-P5bAoaldKbq7PHwS_pa-BYy4MgcysCswJgDW2yeL9Gp_RXd1SSUmb1I"
         },
         {
-          "url": "https://pagesix.com/2026/12/15/celebrity-news/christina-applegate-admits-she-wakes-up-screaming-in-pain-amid-ms-misdiagnosis/",
-          "title": "Christina Applegate admits she wakes up ‘screaming’ in pain amid MS misdiagnosis",
-          "publisher": "Page Six",
+          "url": "https://www.vogue.com/article/meghan-markle-prince-harry-holiday-card-2026",
+          "title": "Meghan Markle and Prince Harry Celebrate Their First UK Christmas With a Cozy New Holiday Card",
+          "publisher": "Vogue",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-CFWbRkbQ8Bs_TFnVpSMeiGXEHC7ga0-ByUM2GeCOEpiuyc7RmHoJ5YPX00s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMTy1PCmfsiRt1H-k7g_58zQhOpHnBO3sToIoBIdhYlFiNWGk-iZzr4NanPwI"
         }
       ]
     },
     {
-      "query": "doral florida",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T22:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-        "https://www.bloomberg.com/news/articles/2026-12-15/world-leaders-look-past-trump-at-g20-that-put-him-at-its-center",
-        "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEpyNMUJngq0K7vT5ah3cVM3mdx_4dcCtbTCgoZbGNf_QyrSpNYjoEmXjTX4g",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "title": "G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEpyNMUJngq0K7vT5ah3cVM3mdx_4dcCtbTCgoZbGNf_QyrSpNYjoEmXjTX4g"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/world-leaders-look-past-trump-at-g20-that-put-him-at-its-center",
-          "title": "World Leaders Look Past Trump at G20 That Put Him at Its Center",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj18cGzsZz3m1gKSSwZyombpRwNOFpYo6UM5kf7zwi9qDb82xaBFPQy2WA0G4"
-        },
-        {
-          "url": "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d",
-          "title": "See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsKhVBIpH1YEL0QFGwXPK66rwi9tRziMcShNq_rbbI68ojYkwyUBZr0ffCNTk"
-        }
-      ]
-    },
-    {
-      "query": "siena basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T22:00:00Z",
-      "related_news_urls": [
-        "https://www.foxsports.com/articles/cbk/siena-visits-spartalis-and-monmouth",
-        "https://monmouthhawks.com/news/2026/12/14/monmouth-mens-basketball-returns-home-to-host-siena-on-tuesday.aspx",
-        "https://www.accuscore.com/game/cmxnqs99w9yjyp701mevh6otw"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk",
-      "image_credit": "FOX Sports",
-      "news": [
-        {
-          "url": "https://www.foxsports.com/articles/cbk/siena-visits-spartalis-and-monmouth",
-          "title": "Siena visits Spartalis and Monmouth",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
-        },
-        {
-          "url": "https://monmouthhawks.com/news/2026/12/14/monmouth-mens-basketball-returns-home-to-host-siena-on-tuesday.aspx",
-          "title": "Monmouth Men's Basketball Returns Home to Host Siena on Tuesday",
-          "publisher": "Monmouth University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ0M2Cw_99tbB0IOjEwX5DFQvt9SU1Tag0Nvo-_rai9aOz6Eh0YeN9dqksjfc"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmxnqs99w9yjyp701mevh6otw",
-          "title": "Siena vs Monmouth Prediction (Dec 15): Siena 70% — Odds & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSw6r4LxgXbazcotUs3wuMbKHLUAWZc7RvfG_HxmS7SBd_JEen_dF58H03flHk"
-        }
-      ]
-    },
-    {
-      "query": "space exploration technologies corp.",
+      "query": "cris reisert",
       "approx_searches": "200+",
-      "published_at": "2026-12-15T22:00:00Z",
+      "published_at": "2026-12-15T22:40:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/technology/article/teslas-merger-premium-is-gone-spacex-has-nearly-erased-its-losses-145414341.html",
-        "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/",
-        "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a"
+        "https://apnews.com/article/georgia-tech-jordon-hankins-ncaa-college-football-c596812424f4c6be9a0a019758b46d0d",
+        "https://heavy.com/sports/college-football/georgia-tech-jordon-hankins-reveals-biggest-reason-joined/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSNVmAdhyiVCLR9ZXrwJkj8OLtz9-PFrKN5_oCTrDWoJYvYsr_aUvRtogYcGM",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8v8Jff0kDsLtUVKpJCzSRZNgVJc45K2TQ6u-1Kh2dui_Rg7GC2OOYkr3mtCs",
+      "image_credit": "AP News",
       "news": [
         {
-          "url": "https://finance.yahoo.com/technology/article/teslas-merger-premium-is-gone-spacex-has-nearly-erased-its-losses-145414341.html",
-          "title": "Tesla's merger premium is gone. SpaceX has nearly erased its losses.",
-          "publisher": "Yahoo Finance",
+          "url": "https://apnews.com/article/georgia-tech-jordon-hankins-ncaa-college-football-c596812424f4c6be9a0a019758b46d0d",
+          "title": "Georgia Tech hires Jordon Hankins as defensive coordinator after 3-9 season",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSNVmAdhyiVCLR9ZXrwJkj8OLtz9-PFrKN5_oCTrDWoJYvYsr_aUvRtogYcGM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8v8Jff0kDsLtUVKpJCzSRZNgVJc45K2TQ6u-1Kh2dui_Rg7GC2OOYkr3mtCs"
         },
         {
-          "url": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/",
-          "title": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
-          "publisher": "The Motley Fool",
+          "url": "https://heavy.com/sports/college-football/georgia-tech-jordon-hankins-reveals-biggest-reason-joined/",
+          "title": "Georgia Tech DC Jordon Hankins Reveals Biggest Reason he Joined Yellow Jackets",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTt8wlOctvbjbhiPA63hYV-3OOOaOht33Fh2tUK0gAzps-mdJVx5rdDSUoojdg"
-        },
-        {
-          "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a",
-          "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjT76-jXRbd7-qwEBOlFoTzknLqgv1dymM9GPjZR5wpQB6j9s_oTLMqFnhw30"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFOZnyUpYJJdBAEFqFm8WIkhXhFoClkfl6_nv_yqBEjd1blFafaaZb7lV5Qlc"
         }
       ]
     },
     {
-      "query": "buddy johnson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T21:50:00Z",
+      "query": "servicio de control de inmigración y aduanas",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T22:30:00Z",
       "related_news_urls": [
-        "https://steelersnow.com/nfc-contender-signs-former-steelers-linebacker-to-active-roster/",
-        "https://www.nytimes.com/athletic/7864457/2026/12/15/chicago-bears-injuries-playoff-hopes/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-place-devin-bush-stephen-carlson-on-injured-reserve"
+        "https://cnnespanol.cnn.com/2026/12/15/eeuu/ice-detenciones-emoji-corazon-ap",
+        "https://apnews.com/article/san-francisco-ice-arrestos-migrantes-e00c05f8df204c0320ff6691d77cf4f4",
+        "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/agentes-de-ice-admiten-que-detenian-automovilistas-sin-una-orden-de-arresto-tmvo13254786"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeTZgfJtfnkcn10GORwG40bD2dRwWhmfjKOClqNPi_OOJkUOGET5y6cBp2m-0",
-      "image_credit": "Steelers Now",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXhBd0C2kG4LZMDw4AEpoDMaS-Pvn5uHe1XxlfGMGkXwAK8-BlytRsgGAgbbw",
+      "image_credit": "CNN en Español",
       "news": [
         {
-          "url": "https://steelersnow.com/nfc-contender-signs-former-steelers-linebacker-to-active-roster/",
-          "title": "NFC Contender Signs Former Steelers Linebacker to Active Roster",
-          "publisher": "Steelers Now",
+          "url": "https://cnnespanol.cnn.com/2026/12/15/eeuu/ice-detenciones-emoji-corazon-ap",
+          "title": "Agentes de ICE declararon que les dieron luz verde para detener inmigrantes en San Francisco usando emojis",
+          "publisher": "CNN en Español",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeTZgfJtfnkcn10GORwG40bD2dRwWhmfjKOClqNPi_OOJkUOGET5y6cBp2m-0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXhBd0C2kG4LZMDw4AEpoDMaS-Pvn5uHe1XxlfGMGkXwAK8-BlytRsgGAgbbw"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7864457/2026/12/15/chicago-bears-injuries-playoff-hopes/",
-          "title": "Can Bears outlast injuries and find playoff vibes with four games left? - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://apnews.com/article/san-francisco-ice-arrestos-migrantes-e00c05f8df204c0320ff6691d77cf4f4",
+          "title": "Agentes de ICE: Detenciones en San Francisco se aprobaron con emojis, no con orden de arresto",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRrRTJ88LQYoAIoESm0YC6se7J5GmlPlULqM0ihvd22ymnwcFIjKN5xfrtJHI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9mATzyfttqofPwvYnukjkxb3Wx6zAYuw4992RdUAEqgCL6t7Xv__avSsJLfk"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-place-devin-bush-stephen-carlson-on-injured-reserve",
-          "title": "Bears place Devin Bush, Stephen Carlson on injured reserve",
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/agentes-de-ice-admiten-que-detenian-automovilistas-sin-una-orden-de-arresto-tmvo13254786",
+          "title": "Agentes de ICE admiten que detenían automovilistas sin una orden de arresto",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHSN6M45bm1JA3baPDvhvpr-wgKEvFj8EiScmDkp2HLLnrGHObK77fF72H0cM"
+        }
+      ]
+    },
+    {
+      "query": "ben sauls",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T22:30:00Z",
+      "related_news_urls": [
+        "https://www.giants.com/news/giants-sign-kicker-ben-sauls-to-practice-squad-roster-move-2026-dominic-zvada-john-harbaugh",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick",
+        "https://www.newsday.com/sports/columnists/evan-barnes/giants-kicker-zvada-g7vsk039"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8-IZVjPNIsrQg63O3z13wlJ6eV68RqO4GXWfj3OwHKngzBEHxvfYyl_ml1hs",
+      "image_credit": "Giants.com",
+      "news": [
+        {
+          "url": "https://www.giants.com/news/giants-sign-kicker-ben-sauls-to-practice-squad-roster-move-2026-dominic-zvada-john-harbaugh",
+          "title": "Giants sign kicker Ben Sauls to practice squad",
+          "publisher": "Giants.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8-IZVjPNIsrQg63O3z13wlJ6eV68RqO4GXWfj3OwHKngzBEHxvfYyl_ml1hs"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick",
+          "title": "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqwqyxu7ttomnE59-jLL4GUAuURB3MC6sHs-FEIZ8EeD55BUwniZjGxy8kzdc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsNu1397OZFa0IJXLeri78US5e6veq8_CeRMVkZksySUK5sCfeWuQGMMnVfaM"
+        },
+        {
+          "url": "https://www.newsday.com/sports/columnists/evan-barnes/giants-kicker-zvada-g7vsk039",
+          "title": "Evan Barnes: Now is the time for Giants, John Harbaugh to bring in kicking competition for Dominic Zvada",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyXjjLxIlv-4PqklmsOZ1SzQ5IqNawI-FZEy3KAbB6STFSwlBdnGqY70_COTg"
         }
       ]
     },
     {
-      "query": "raccoon attack baby",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T21:50:00Z",
-      "related_news_urls": [
-        "https://www.wesh.com/article/deadly-florida-daycare-raccoon-attack-infant-dies/74707574",
-        "https://www.fox13news.com/news/raccoon-daycare-bit-child-deadly-attack",
-        "https://www.wtsp.com/article/news/local/highlandscounty/raccoon-kills-4-month-old-baby-avon-park-unlicensed-daycare-highlands-deputy-woman-charged/67-a506057f-38a1-4df4-9d8c-e66a84fa7aaf"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiV7YGVLMEydBbaT4k8xlbQdJCnwWZzIzMVxpmBTKhvhHHGeCTyWCqD4Qm1PA",
-      "image_credit": "WESH",
-      "news": [
-        {
-          "url": "https://www.wesh.com/article/deadly-florida-daycare-raccoon-attack-infant-dies/74707574",
-          "title": "4-month-old girl dies after pet raccoon attack at home daycare in Florida, sheriff says",
-          "publisher": "WESH",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiV7YGVLMEydBbaT4k8xlbQdJCnwWZzIzMVxpmBTKhvhHHGeCTyWCqD4Qm1PA"
-        },
-        {
-          "url": "https://www.fox13news.com/news/raccoon-daycare-bit-child-deadly-attack",
-          "title": "Pet raccoon roamed freely at daycare, previously bit another child before deadly attack: HCSO",
-          "publisher": "FOX 13 Tampa Bay",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnMxxZuNtWvBUpJLePrKU9fe9YJGeO9K9NjIgj1UsXwrztX1t6rQGbCexsS6I"
-        },
-        {
-          "url": "https://www.wtsp.com/article/news/local/highlandscounty/raccoon-kills-4-month-old-baby-avon-park-unlicensed-daycare-highlands-deputy-woman-charged/67-a506057f-38a1-4df4-9d8c-e66a84fa7aaf",
-          "title": "Raccoon kills 4-month-old baby in Avon Park as Highlands deputy and woman face charges",
-          "publisher": "wtsp.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw1q4b3dtPYBl8-cFZBHgO_V38D-iuaZ2cC27C47doRUvUeyw7YBo-wzbxWg8"
-        }
-      ]
-    },
-    {
-      "query": "winter 2027 anime lineup",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T21:40:00Z",
-      "related_news_urls": [
-        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
-        "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
-        "https://www.cbr.com/most-anticipated-new-anime-2027-no-sequels/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSbg5SVxvkq3BwjEi5Hi9mgKrATlM-EPeGixuDx17AS4jIYGERJswE78hw4uQ",
-      "image_credit": "Crunchyroll",
-      "news": [
-        {
-          "url": "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
-          "title": "Crunchyroll Winter 2027 Anime Season Lineup Announced!",
-          "publisher": "Crunchyroll",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSbg5SVxvkq3BwjEi5Hi9mgKrATlM-EPeGixuDx17AS4jIYGERJswE78hw4uQ"
-        },
-        {
-          "url": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
-          "title": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
-          "publisher": "Anime News Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQJxj7LeyWCA2IWqk33KdxxZzKwtd_auIGYADCjXf2aZ8Xwguf7fYCeD_JdlI"
-        },
-        {
-          "url": "https://www.cbr.com/most-anticipated-new-anime-2027-no-sequels/",
-          "title": "10 Most Anticipated New Anime of 2027 That Aren't Sequels",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR96ZZzMtwAyazLR5JUGflVNAKayfRupJOd1OcT4OQql8D1x-U61nNlV4WTxDs"
-        }
-      ]
-    },
-    {
-      "query": "cael sanderson",
+      "query": "lions re-sign cedrick wilson jr",
       "approx_searches": "200+",
-      "published_at": "2026-12-15T21:40:00Z",
+      "published_at": "2026-12-15T22:30:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/virginia-tech/article/osu-cowboys-wrestling-david-taylor-challenges-penn-state-prize-money-294370190/",
-        "https://www.on3.com/news/cael-sanderson-issues-response-to-david-taylor-call-out-for-penn-state-vs-oklahoma-state/",
-        "https://www.oklahoman.com/story/sports/college/cowboys/2026/12/15/penn-state-wrestling-coach-cael-sanderson-responds-oklahoma-state-challenge-david-taylor-osu-cowboys/93248467007/"
+        "https://www.prideofdetroit.com/detroit-lions-news/185404/detroit-lions-sign-veteran-wr-cedrick-wilson-jr-practice-squad",
+        "https://www.cbssports.com/fantasy/football/news/cedrick-wilson-signs-to-detroits-ps/",
+        "https://www.si.com/nfl/lions/onsi/detroit-lions-sign-veteran-wr-practice-squad-release-myles-bryant"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34BLJywYdC2j59KkcAPQ35KtV0gXQMQ3iiIntwZKJI2ktc1a0zwI1rVMXOao",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFBSAISTWwUj66tQvVkSGtHedxhDW3Haiqladpy5_UpZL__GqrSRiKB65GDfU",
+      "image_credit": "Pride Of Detroit",
       "news": [
         {
-          "url": "https://247sports.com/college/virginia-tech/article/osu-cowboys-wrestling-david-taylor-challenges-penn-state-prize-money-294370190/",
-          "title": "OSU coach David Taylor offers $250k in winner-take-all dual with Penn State",
-          "publisher": "247Sports",
+          "url": "https://www.prideofdetroit.com/detroit-lions-news/185404/detroit-lions-sign-veteran-wr-cedrick-wilson-jr-practice-squad",
+          "title": "Detroit Lions bring back veteran WR to practice squad",
+          "publisher": "Pride Of Detroit",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34BLJywYdC2j59KkcAPQ35KtV0gXQMQ3iiIntwZKJI2ktc1a0zwI1rVMXOao"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFBSAISTWwUj66tQvVkSGtHedxhDW3Haiqladpy5_UpZL__GqrSRiKB65GDfU"
         },
         {
-          "url": "https://www.on3.com/news/cael-sanderson-issues-response-to-david-taylor-call-out-for-penn-state-vs-oklahoma-state/",
-          "title": "Cael Sanderson issues response to David Taylor call out for Penn State vs. Oklahoma State",
-          "publisher": "On3",
+          "url": "https://www.cbssports.com/fantasy/football/news/cedrick-wilson-signs-to-detroits-ps/",
+          "title": "Cedrick Wilson: Signs to Detroit's PS",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRscxtylAjROYdwa37v5oiX8RJhHTn9LSkhNtgLC3wBAohXZ_Wqwi5QNaMcGX4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHr3qozC1OwbPXQuZAGw0LmWmjXBg6tMHLEHa4DnMN7NSK6HtOonaX6RtTG24"
         },
         {
-          "url": "https://www.oklahoman.com/story/sports/college/cowboys/2026/12/15/penn-state-wrestling-coach-cael-sanderson-responds-oklahoma-state-challenge-david-taylor-osu-cowboys/93248467007/",
-          "title": "Penn State wrestling coach Cael Sanderson responds to Oklahoma State challenge",
-          "publisher": "The Oklahoman",
+          "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-sign-veteran-wr-practice-squad-release-myles-bryant",
+          "title": "Detroit Lions Sign Veteran WR To Practice Squad, Release DB Myles Bryant",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7zA8F3mlSQ6mF3wWDR9rKWw84uz9ySFSdROZta2q1jtPhtgUDAYeQ00W_5o4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6FXAXfGVAk8u2wvDKNuMcdYGB-i0fAekDw8f4JIo38M6dBSrlerj3iFJRtUM"
+        }
+      ]
+    },
+    {
+      "query": "ndaa",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T22:30:00Z",
+      "related_news_urls": [
+        "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/",
+        "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
+        "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv7_yIH8rkpem5pT75KgscP7BvzwUFG5tU2RM3BpgBS6L8oiPk00clt1qwsis",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/",
+          "title": "House fails to advance $1.15 trillion defense policy bill",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv7_yIH8rkpem5pT75KgscP7BvzwUFG5tU2RM3BpgBS6L8oiPk00clt1qwsis"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
+          "title": "House GOP revolt tanks bid to advance defense policy bill",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxp2gwP5Vr2CyT9pTNSq3KKT4Gi4y_GiBrN4MBcZs4YzOeZqf9tyaprENDNJQ"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+          "title": "Democrats refuse to back Republicans’ $1.14tn defense bill without Iran war limits",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5U96_XZZy-9yOg6cBsOJqhBxEdeDJh7aaeZMQV-_AaJwKVGmcD_rUan0p_sI"
+        }
+      ]
+    },
+    {
+      "query": "maren wade taylor swift lawsuit",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T22:30:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/legal/litigation/las-vegas-showgirl-files-new-lawsuit-against-taylor-swift-2026-12-15/",
+        "https://www.billboard.com/pro/taylor-swift-life-of-a-showgirl-trademark-feud-new-lawsuit/",
+        "https://news.bloomberglaw.com/california-brief/taylor-swift-sued-again-by-showgirl-trademark-rival-over-posts"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM4JZtG8qUuia6q8RbYLRGBomOh_f8OSQCnm_zq4vbJeu3t6bzfCIesSsMzFY",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/las-vegas-showgirl-files-new-lawsuit-against-taylor-swift-2026-12-15/",
+          "title": "Las Vegas showgirl files new lawsuit against Taylor Swift",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM4JZtG8qUuia6q8RbYLRGBomOh_f8OSQCnm_zq4vbJeu3t6bzfCIesSsMzFY"
+        },
+        {
+          "url": "https://www.billboard.com/pro/taylor-swift-life-of-a-showgirl-trademark-feud-new-lawsuit/",
+          "title": "Taylor Swift Sued Again by Vegas Performer in ‘Life of a Showgirl’ Trademark Dispute",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-hYKPFoD7LQo0lVgCjyDbC_BrhROi3nAy5MovGCwrqMizvHgPtAjooDvE-kc"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/california-brief/taylor-swift-sued-again-by-showgirl-trademark-rival-over-posts",
+          "title": "Taylor Swift Sued Again by ‘Showgirl’ Trademark Rival Over Posts",
+          "publisher": "Bloomberg Law News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcUqSB1ZigLh-VebQ6ecuolxZnuR7ZPABBJiuDewivCDTiv2due13g_yt7h6Y"
+        }
+      ]
+    },
+    {
+      "query": "crimea",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T22:20:00Z",
+      "related_news_urls": [
+        "https://www.ukrinform.net/rubric-ato/4195339-fire-breaks-out-in-krasnoperekopsk-after-series-of-strikes-in-crimea-gunfire-heard-near-kerch-social-media.html",
+        "https://prm.ua/en/f-8217-ive-to-six-strikes-near-the-railway-station-a-fire-broke-out-in-crimea-after-explosions/",
+        "https://english.nv.ua/nation/new-photo-shows-damaged-crimean-bridge-as-russia-faces-obstacles-to-repairs-50667707.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbAOX1veernmZ5iMz-ffwaDWl4PKZDOnwLemjolLNossr-n6cyT3x6DGvx3mI",
+      "image_credit": "Ukrinform",
+      "news": [
+        {
+          "url": "https://www.ukrinform.net/rubric-ato/4195339-fire-breaks-out-in-krasnoperekopsk-after-series-of-strikes-in-crimea-gunfire-heard-near-kerch-social-media.html",
+          "title": "Fire breaks out in Krasnoperekopsk after series of strikes in Crimea, gunfire heard near Kerch – social media",
+          "publisher": "Ukrinform",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbAOX1veernmZ5iMz-ffwaDWl4PKZDOnwLemjolLNossr-n6cyT3x6DGvx3mI"
+        },
+        {
+          "url": "https://prm.ua/en/f-8217-ive-to-six-strikes-near-the-railway-station-a-fire-broke-out-in-crimea-after-explosions/",
+          "title": "Attack on Crimea: fire broke out in Krasnoperekopsk after strikes",
+          "publisher": "Прямий",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAKABhQql_Y92fB2glBaupykBDE7sNqDu8cG16Q_4CtSniuVL3JOFOje-labg"
+        },
+        {
+          "url": "https://english.nv.ua/nation/new-photo-shows-damaged-crimean-bridge-as-russia-faces-obstacles-to-repairs-50667707.html",
+          "title": "Photos show how the Crimean Bridge looks now and what is happening in the Kerch Strait",
+          "publisher": "The New Voice of Ukraine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-hS2OZhyFm3Bbf87ZQ9CjGXWIEYlki-ia_cp0_gdyCQuierjr_zvWmP5O2WQ"
+        }
+      ]
+    },
+    {
+      "query": "unitedhealth outlook for 2027",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T22:20:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+        "https://www.bloomberg.com/news/articles/2026-12-15/unitedhealth-s-initial-2027-profit-view-tops-estimates-by-a-hair",
+        "https://www.forbes.com/sites/brucejapsen/2026/12/15/unitedhealth-group-2027-revenue-to-eclipse-457-billion-on-13-earnings-growth/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpPfVAugNXuc1ex1kEpX5ebeoDQ2usHvs1sGm9HFaYdbroKF5qmdU96_tx7YU",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+          "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpPfVAugNXuc1ex1kEpX5ebeoDQ2usHvs1sGm9HFaYdbroKF5qmdU96_tx7YU"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/unitedhealth-s-initial-2027-profit-view-tops-estimates-by-a-hair",
+          "title": "UnitedHealth’s Initial 2027 Profit View Tops Estimates by a Hair",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScngc8xdpqpaarfprBTdg45_5bVYN8bNXeOYn8n1Fz0xI6UMBLU6L4HjMXAJg"
+        },
+        {
+          "url": "https://www.forbes.com/sites/brucejapsen/2026/12/15/unitedhealth-group-2027-revenue-to-eclipse-457-billion-on-13-earnings-growth/",
+          "title": "UnitedHealth Group 2027 Revenue To Eclipse $457 Billion On 13% Earnings Growth",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFj5n4rRPcP7Gj6dKzUVxTsUcZCjdTuWargU-Vh3EJXj_HXg7PcA9-qM-G3v4"
+        }
+      ]
+    },
+    {
+      "query": "shedeur sanders cleveland browns win",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T22:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
+        "https://sports.yahoo.com/nfl/breaking-news/article/shedeur-sanders-completes-first-16-passes-in-win-over-falcons-setting-browns-franchise-record-210306514.html",
+        "https://www.bostonglobe.com/2026/12/14/sports/nfl-week-14-takeaways-falcons-brown-patriots/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeW2Mm5y0fG_Xvh9PZjp-wAMKeH1Bd3tq_FtEuVNoAsQMO2LEcOR2qDBODuQ",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
+          "title": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeW2Mm5y0fG_Xvh9PZjp-wAMKeH1Bd3tq_FtEuVNoAsQMO2LEcOR2qDBODuQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/shedeur-sanders-completes-first-16-passes-in-win-over-falcons-setting-browns-franchise-record-210306514.html",
+          "title": "Shedeur Sanders completes first 16 passes in win over Falcons, setting Browns franchise record",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIgYHspC9hHxkWpKFtfTdOI-u2iBqASYeiWaYLXv5ot87zQGYeL2_KTxVRgNw"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/14/sports/nfl-week-14-takeaways-falcons-brown-patriots/",
+          "title": "Falcons do the Patriots no favors in blowout loss to Browns, and other NFL Week 14 takeaways",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW16rMNZu4hLGdo3W8tn8M_ZyrNkStPH6uTgAl02xxrVU9i0MyBuNWCA7DTYc"
         }
       ]
     }
