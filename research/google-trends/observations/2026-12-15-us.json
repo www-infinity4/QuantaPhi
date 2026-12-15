@@ -3,19 +3,194 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T03:37:44.130047Z",
+  "checked_at": "2026-12-15T04:01:42.036781Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "darnell washington",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/peyton-describes-calling-a-snap-manningcast",
+        "https://www.nfl.com/videos/the-bills-outlast-the-packers-in-a-thriller-the-nfl-report",
+        "https://www.wgrz.com/article/life/people/bills-mafia/bills-mafia-watches-bills-packers-game-sunday-buffalo-bars-fill-up/71-1f9fe773-88a5-4293-bf87-6b22ce955b80"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXqWcB23tSDIRJjoLKSOTYOFM-xIyCkXT6rpiCOYzVX4bmaFFC9aGGnrjXB7g",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/peyton-describes-calling-a-snap-manningcast",
+          "title": "Peyton Manning describes calling a snap | 'ManningCast'",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXqWcB23tSDIRJjoLKSOTYOFM-xIyCkXT6rpiCOYzVX4bmaFFC9aGGnrjXB7g"
+        },
+        {
+          "url": "https://www.nfl.com/videos/the-bills-outlast-the-packers-in-a-thriller-the-nfl-report",
+          "title": "The Buffalo Bills outlast the Green Bay Packers in a thriller | 'The NFL Report'",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrAZiZw7ZmbZBq_JukYY5-XkRi1X8wbouXlGOCCnhJFK5Av8qr89EYCK_zre0"
+        },
+        {
+          "url": "https://www.wgrz.com/article/life/people/bills-mafia/bills-mafia-watches-bills-packers-game-sunday-buffalo-bars-fill-up/71-1f9fe773-88a5-4293-bf87-6b22ce955b80",
+          "title": "Buffalo bars fill up as Bills Mafia watches the Bills-Packers game Sunday",
+          "publisher": "WGRZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2yxZexRM655c6h0lEzBtTjvos9kxU-QgPeyYhBeV4sjs92qgNQ482Mih_W4U"
+        }
+      ]
+    },
+    {
+      "query": "luka doncic",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T03:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
+        "https://www.latimes.com/sports/lakers/story/2026-12-14/lakers-luka-doncic-injury-new-orleans-pelicans",
+        "https://sports.yahoo.com/nba/articles/lakers-being-cautious-luka-doncic-022402841.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
+          "title": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s"
+        },
+        {
+          "url": "https://www.latimes.com/sports/lakers/story/2026-12-14/lakers-luka-doncic-injury-new-orleans-pelicans",
+          "title": "Lakers hopeful Luka Doncic can return from injury against Timberwolves",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAGkgo0imt59DDIqcho_78h2pgDSezh3rDWJJl7Bk73bMSEAcUZm1SMkcaERQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/lakers-being-cautious-luka-doncic-022402841.html",
+          "title": "Lakers being ‘cautious’ with Luka Doncic, hope he returns on upcoming trip",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrCMCwRNQHY5yeNb1YkgWTSThz9veKHxgEKWgrrJvF6zuTWFkN4KPBzSTd35w"
+        }
+      ]
+    },
+    {
+      "query": "lakers schedule",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T03:30:00Z",
+      "related_news_urls": [
+        "https://puck.news/sports/2026/12/the-lakers-200m-tv-headache-world-cup-netflix-fallout",
+        "https://digg.com/entertainment/skd0qs1k",
+        "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKD3g-d0i60xnJGtfbVSt5CZcpF0Q-7eHzcEuK8_RPyaOQ5H5Eft_3wuC8-dI",
+      "image_credit": "Puck",
+      "news": [
+        {
+          "url": "https://puck.news/sports/2026/12/the-lakers-200m-tv-headache-world-cup-netflix-fallout",
+          "title": "The Lakers’ $200M TV Headache & World Cup–Netflix Fallout",
+          "publisher": "Puck",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKD3g-d0i60xnJGtfbVSt5CZcpF0Q-7eHzcEuK8_RPyaOQ5H5Eft_3wuC8-dI"
+        },
+        {
+          "url": "https://digg.com/entertainment/skd0qs1k",
+          "title": "Puck: Spectrum plans to pull the plug on SportsNet and stop paying Lakers’ $200M annual fee",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbZyn-eG0jC9BhZ1ReKa683L8tGUFpUx3qnV9Xjl3stbXfasXZd4kbMBe1nRk"
+        },
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
+          "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaPabRN4cTzkq0cg9lRxmTh5T0EmzSaTZjUcOkZ8Lb1-MKnjuYnoNYanaKYDs"
+        }
+      ]
+    },
+    {
+      "query": "trump sleeping at g20",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T03:30:00Z",
+      "related_news_urls": [
+        "https://nymag.com/intelligencer/article/trump-falls-aslee-g20-summit-sleepy-don.html",
+        "https://www.yahoo.com/news/politics/articles/trump-insult-g20-leader-crypto-032230391.html",
+        "https://www.news.com.au/world/world-news-g20-summit-live-putin-accused-of-cyber-hack/live-coverage/76b89efc3cf2794fd3883e641008eb51"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsXb6GRSR4AekPxvUV7jAD8FcefPQ3vvMcbrMgyyb2SAMaU-l1iN4bWYZ7lms",
+      "image_credit": "New York Magazine",
+      "news": [
+        {
+          "url": "https://nymag.com/intelligencer/article/trump-falls-aslee-g20-summit-sleepy-don.html",
+          "title": "‘Sleepy Don’ Returns: Trump Falls Asleep at His Own G20 Summit",
+          "publisher": "New York Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsXb6GRSR4AekPxvUV7jAD8FcefPQ3vvMcbrMgyyb2SAMaU-l1iN4bWYZ7lms"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/trump-insult-g20-leader-crypto-032230391.html",
+          "title": "Will Trump Insult a G20 Leader? Crypto Punters Wager as President Mocks ‘Long’ Speeches, Asks Guests to Stay ‘Silent’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO6b0HrU9euMSnGlI6Jxja3gVZjCrfMHaQnby8QMNUtBcxsHUOaaxBCCetk4A"
+        },
+        {
+          "url": "https://www.news.com.au/world/world-news-g20-summit-live-putin-accused-of-cyber-hack/live-coverage/76b89efc3cf2794fd3883e641008eb51",
+          "title": "Disbelief at Britain’s ‘catastrophic U-turn’",
+          "publisher": "News.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRX6_eC6srm1t9BaKF5qCD8A9XL1RT-uRt1NFGg3im4gbCP1hHSfWmChzfwrbE"
+        }
+      ]
+    },
+    {
+      "query": "winthrop vs wyoming",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T03:30:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/iheartsports-399562707/5068289154396-mwc-basketball-tv-schedule-december-14",
+        "https://www.accuscore.com/game/cmxm72wuaerf9pb01xznxfbhy"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM-35XCy2ZlsmMa3wB-3MHO772yT0jkfPyAnPSMwdykvGn8DX7RU7pcL2jtjA",
+      "image_credit": "News Letter Journal",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/iheartsports-399562707/5068289154396-mwc-basketball-tv-schedule-december-14",
+          "title": "MWC Basketball TV & Schedule - December 14",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5NFgCYbZ4u5Xbg9WAE3EGAmAkMoJuSVFq8WBZH3vUTYBW65vcQ_ko4bkv7As"
+        },
+        {
+          "url": "https://www.accuscore.com/game/cmxm72wuaerf9pb01xznxfbhy",
+          "title": "Winthrop vs Wyoming Prediction (Dec 14): Wyoming 95% — Odds & Live Score",
+          "publisher": "AccuScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvY-0jxFjvMGW2O3mWBJjp38uTcKbqfYRCh9n78ByhsJIlzy9YNXVgKMf8MTo"
+        }
+      ]
+    },
     {
       "query": "marlo thomas",
       "approx_searches": "500+",
       "published_at": "2026-12-15T03:20:00Z",
       "related_news_urls": [
+        "https://www.limapagi.id/en/marlo-thomas-surgery-speculation",
         "https://www.aol.com/articles/girl-actress-marlo-thomas-89-100000000.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYh0CmPte8-s8QOb_3uZP4HR3TlfPrcXo7Q4BF6WQcLOvcn88o9CIiTIwkBFM",
-      "image_credit": "AOL.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVWttSgxxe_6V-R1u0Qam4uRPg_79tfJo4z9gSuylLog4NaJnBpjta055FkN8",
+      "image_credit": "Limapagi",
       "news": [
+        {
+          "url": "https://www.limapagi.id/en/marlo-thomas-surgery-speculation",
+          "title": "Marlo Thomas Faces Renewed Surgery Speculation at 89",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVWttSgxxe_6V-R1u0Qam4uRPg_79tfJo4z9gSuylLog4NaJnBpjta055FkN8"
+        },
         {
           "url": "https://www.aol.com/articles/girl-actress-marlo-thomas-89-100000000.html",
           "title": "That Girl actress Marlo Thomas, 89, looks completely different after denying surgery claim",
@@ -32,7 +207,7 @@
       "related_news_urls": [
         "https://www.houstonchronicle.com/sports/texans/article/cj-stroud-interception-red-zone-issues-commanders-22576956.php",
         "https://sports.yahoo.com/nfl/articles/j-j-watt-drops-blunt-233834043.html",
-        "https://www.star-telegram.com/sports/article318552953.html"
+        "https://www.thefantasyfootballers.com/news/653078/cj-stroud-just-one-td-in-tough-loss-to-washington/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfzjM7iAC3rmWVxjB7gTmgcgIXuLAXaL637Zx9mEIku8AmRMxhwsJ60HzX4oM",
       "image_credit": "Houston Chronicle",
@@ -52,11 +227,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxn6qHEkn0MOO7QZ6PvantFGM7l_gCwz1o64ptVkemV5Ck1ryeLcS5jrYuXbc"
         },
         {
-          "url": "https://www.star-telegram.com/sports/article318552953.html",
-          "title": "Texans QB C.J. Stroud on Washington's second-half defensive adjustments in OT loss",
-          "publisher": "Fort Worth Star-Telegram",
+          "url": "https://www.thefantasyfootballers.com/news/653078/cj-stroud-just-one-td-in-tough-loss-to-washington/",
+          "title": "C.J. Stroud Just one TD in tough loss to Washington",
+          "publisher": "Fantasy Footballers Podcast",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH_dAQN8wAzKkSceAaHWJPEUFG6lCC1JWFrGXYF5AxMzqYuUeZC_erO4lnZXs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYkPhVYdOPBmLcTW7awECV4wZMT97wyvzndui_7cSoO2OcdKpofhHMdZpeXiA"
         }
       ]
     },
@@ -96,6 +271,41 @@
       ]
     },
     {
+      "query": "norman powell",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T03:20:00Z",
+      "related_news_urls": [
+        "https://chicago.suntimes.com/bulls/2026/12/13/bulls-hoping-doctors-clear-caleb-wilson-for-contact",
+        "https://www.hoopsrumors.com/2026/12/injury-notes-wilson-powell-jackson-ball-irving-leonard-duren.html",
+        "https://www.chicagotribune.com/2026/12/10/caleb-wilson-injury-chicago-bulls/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHHgrdjyc_ys9i-Jc6KuLTMxRpoF7oP0sU52wDZPcBTK4QK0QwB4BWv0Pi1Mo",
+      "image_credit": "Chicago Sun-Times",
+      "news": [
+        {
+          "url": "https://chicago.suntimes.com/bulls/2026/12/13/bulls-hoping-doctors-clear-caleb-wilson-for-contact",
+          "title": "Bulls hoping this is the week doctors clear Caleb Wilson for contact",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHHgrdjyc_ys9i-Jc6KuLTMxRpoF7oP0sU52wDZPcBTK4QK0QwB4BWv0Pi1Mo"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-wilson-powell-jackson-ball-irving-leonard-duren.html",
+          "title": "Injury Notes: Wilson, Powell, Jackson, Ball, Irving, Leonard, Duren",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKJttsvlApv0WbpCwqUKcjotf3SVQA5KUk8_RPDtJ3Pgw80ub4-xb68GbZkSg"
+        },
+        {
+          "url": "https://www.chicagotribune.com/2026/12/10/caleb-wilson-injury-chicago-bulls/",
+          "title": "Chicago Bulls rookie Caleb Wilson hits the 4-week recovery mark — but still isn’t cleared for contact",
+          "publisher": "Chicago Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfLV5Xb2m3Mp78mR94e_clluWMnoJQ8okN95OoMULc7oUMwC-p49CfZueC364"
+        }
+      ]
+    },
+    {
       "query": "cam heyward",
       "approx_searches": "1000+",
       "published_at": "2026-12-15T03:10:00Z",
@@ -127,216 +337,6 @@
           "publisher": "Yardbarker",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSPUAo50u2uqdNZ-9TOcJ0IALcEet3i3NsKXdI6dRNy_HRlzRK3DvM-axMO9g"
-        }
-      ]
-    },
-    {
-      "query": "james marsden",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T03:10:00Z",
-      "related_news_urls": [
-        "https://extratv.com/2026/12/14/james-marsden-says-it-was-emotional-getting-x-men-family-back-together-for-avengers-doomsday-exclusive/",
-        "https://abc7ny.com/videoClip/20162599/",
-        "https://www.ign.com/videos/avengers-doomsday-official-you-messed-with-the-wrong-earth-clip"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9AWNeKH-3W35ovTOG8KNh4QNLpV3YsPxlq4P9aI5aYxIeLJ81ZniM0UUCLqY",
-      "image_credit": "extratv.com",
-      "news": [
-        {
-          "url": "https://extratv.com/2026/12/14/james-marsden-says-it-was-emotional-getting-x-men-family-back-together-for-avengers-doomsday-exclusive/",
-          "title": "James Marsden Says It Was Emotional Getting X-Men Family Back Together for ‘Avengers: Doomsday’ (Exclusive)",
-          "publisher": "extratv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9AWNeKH-3W35ovTOG8KNh4QNLpV3YsPxlq4P9aI5aYxIeLJ81ZniM0UUCLqY"
-        },
-        {
-          "url": "https://abc7ny.com/videoClip/20162599/",
-          "title": "James Marsden opens up about 'To me, my X-Men' line",
-          "publisher": "ABC7 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQz62L-jWluXH2w7ug3wOJvp5qM2QZNRfX95X6HVNemNumX39sTbyO8QHYe_Gs"
-        },
-        {
-          "url": "https://www.ign.com/videos/avengers-doomsday-official-you-messed-with-the-wrong-earth-clip",
-          "title": "Avengers: Doomsday - Official 'You Messed With The Wrong Earth' Clip",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7NuAx6QOTqApnJtrmEizF6GBLh1qeyqmvkDXwQS7j1g4L86hZKjX4ecWojFM"
-        }
-      ]
-    },
-    {
-      "query": "brandon williams",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T03:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-hilarious-brandon-williams/1987378/",
-        "https://sports.yahoo.com/nba/articles/warriors-stephen-curry-drops-hilariously-004740357.html",
-        "https://www.nba.com/watch/video/stephen-curry-drills-the-triple-23?plsrc=nba&collection=steph-curry"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-MZMsk-fx100ZsaTuzF2R0NizAsixTX2mxjcqzizWHHunXcZa7L8dqHJeHTs",
-      "image_credit": "NBC Sports Bay Area & California",
-      "news": [
-        {
-          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-hilarious-brandon-williams/1987378/",
-          "title": "Warriors star Steph Curry drops hilarious quote about Brandon Williams' speed",
-          "publisher": "NBC Sports Bay Area & California",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-MZMsk-fx100ZsaTuzF2R0NizAsixTX2mxjcqzizWHHunXcZa7L8dqHJeHTs"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/warriors-stephen-curry-drops-hilariously-004740357.html",
-          "title": "Warriors’ Stephen Curry drops hilariously blunt response to Brandon Williams question",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-noQy7hUkELVFWMUPC7f8SNatss26OKJgK3LwinDWnSrCTFwfHULFagd2Ius"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/stephen-curry-drills-the-triple-23?plsrc=nba&collection=steph-curry",
-          "title": "Stephen Curry drills the triple",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSe9mO4P-S_x4SAI6aw8cbnFsnNkBNP-0xI17L5h9ow3hO10p2leWryXAtDr_o"
-        }
-      ]
-    },
-    {
-      "query": "preinstalled android malware kaspersky report",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T03:10:00Z",
-      "related_news_urls": [
-        "https://www.the-independent.com/tech/android-phone-malware-warning-b3102588.html",
-        "https://www.cybersecurity-insiders.com/over-222000-new-android-smartphones-found-with-pre-installed-malware/",
-        "https://finance.biggo.com/news/b1b61991-b04c-499f-8009-2f55995bef68"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfEN8dwHJvffBJIg3AhK-y44ZRSQMaajeJvAI2YZaKse_RcIDjOBvVSsO1gQw",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.the-independent.com/tech/android-phone-malware-warning-b3102588.html",
-          "title": "Warning for Android users over hidden malware found on more than 220,000 new devices",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfEN8dwHJvffBJIg3AhK-y44ZRSQMaajeJvAI2YZaKse_RcIDjOBvVSsO1gQw"
-        },
-        {
-          "url": "https://www.cybersecurity-insiders.com/over-222000-new-android-smartphones-found-with-pre-installed-malware/",
-          "title": "Over 222,000 new Android Smartphones found with Pre installed Malware",
-          "publisher": "Cybersecurity Insiders",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJZgroucsw78AaQlnzIMoK7ER0a9_eoEfYZIgdfmQ6LU-xYrkGRf_sDEtb1NI"
-        },
-        {
-          "url": "https://finance.biggo.com/news/b1b61991-b04c-499f-8009-2f55995bef68",
-          "title": "Malware Found Preinstalled on New Android Devices; Kaspersky Detections Reach 920,000 a Month as System-Level Infections Resist Factory Resets",
-          "publisher": "BigGo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT2zu40jsPHlHaMjTLRX_ahOf6rfQw3o-7-lwfa2HdXu5Mc6wjgYjULW9tJ-M"
-        }
-      ]
-    },
-    {
-      "query": "martin short",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T03:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/40-years-ago-one-martin-132806831.html",
-        "https://people.com/chevy-chase-steve-martin-martin-short-reflect-three-amigos-40th-anniversary-12367399",
-        "https://parade.com/entertainment/steve-martin-martin-short-starred-in-80s-classic-with-chevy-chase-that-endured-big-changes"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSls_QZ8ByqRpp-1avfDc_Z3BvY4l5MQOI-IxugpjJriDEtjq2JStkEQn-WFbw",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/40-years-ago-one-martin-132806831.html",
-          "title": "40 Years Ago, One of 'Martin Short's Best Movies' Was Released — But It Almost Starred Two Different Comedy Legends",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSls_QZ8ByqRpp-1avfDc_Z3BvY4l5MQOI-IxugpjJriDEtjq2JStkEQn-WFbw"
-        },
-        {
-          "url": "https://people.com/chevy-chase-steve-martin-martin-short-reflect-three-amigos-40th-anniversary-12367399",
-          "title": "Reflecting on 40 Years of Three Amigos! : Insights from Chevy Chase, Steve Martin and Martin Short",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrFgtiIHBHmGljNbzR5MS8mjZn9TTwN0myqbXat8Q77hhiTom6nklOm2dOUEw"
-        },
-        {
-          "url": "https://parade.com/entertainment/steve-martin-martin-short-starred-in-80s-classic-with-chevy-chase-that-endured-big-changes",
-          "title": "Steve Martin, Martin Short, Chevy Chase's '80s Classic Endured Big Changes",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmDb2MlbWPsoBMlqol4aOmhMLfwalY_2jFyOSNpFCs03q8qQYWfWcbGcWaPDc"
-        }
-      ]
-    },
-    {
-      "query": "rebecca romijn",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T03:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/rebecca-romijn-shuts-down-alleged-065526224.html",
-        "https://blackgirlnerds.com/rebecca-romijn-on-mystiques-martial-arts-inspired-return-and-finally-wearing-boots-in-avengers-doomsday/",
-        "https://comicbook.com/movies/news/rebecca-romijn-debunks-reported-condition-for-returning-as-mystique-not-true/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCIEkC8D98FhSbInG0ksngHFycTy8wqGix8zTmzGSyHqZziFCqamjnmRv6yOk",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/rebecca-romijn-shuts-down-alleged-065526224.html",
-          "title": "Rebecca Romijn Shuts Down Alleged Quote About Her Marvel Return as Mystique",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCIEkC8D98FhSbInG0ksngHFycTy8wqGix8zTmzGSyHqZziFCqamjnmRv6yOk"
-        },
-        {
-          "url": "https://blackgirlnerds.com/rebecca-romijn-on-mystiques-martial-arts-inspired-return-and-finally-wearing-boots-in-avengers-doomsday/",
-          "title": "Rebecca Romijn on Mystique’s Martial Arts-Inspired Return and Finally Wearing Boots in ‘Avengers: Doomsday’",
-          "publisher": "Black Girl Nerds",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbVYw31kXAhALmbCEZwIroDunszIdhiu3sAJ3ZmsCiyTebvvxLBlqJjV80Rj4"
-        },
-        {
-          "url": "https://comicbook.com/movies/news/rebecca-romijn-debunks-reported-condition-for-returning-as-mystique-not-true/",
-          "title": "Rebecca Romijn Debunks Reported Condition for Returning as Mystique: “Not True”",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStT3q0WqfXPUKB1ozqa4GowxYjnQT6EqCC8sGT5clAVoRXbY0I1TK37Ama4Pg"
-        }
-      ]
-    },
-    {
-      "query": "thor",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T03:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsday-poster-paints-grim-224646871.html",
-        "https://screenrant.com/avengers-doomsday-thor-lose-arm-doctor-doom-mcu-art/",
-        "https://www.imdb.com/news/ni66151915/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo3ZVwpMh0m6OOR8fOF39DDZL_WqidFkvTfz2TS0oYDk4ZOw0Pv94wJHuDznc",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsday-poster-paints-grim-224646871.html",
-          "title": "Avengers: Doomsday’s New Poster Paints a Grim Picture of What’s Coming for the MCU",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo3ZVwpMh0m6OOR8fOF39DDZL_WqidFkvTfz2TS0oYDk4ZOw0Pv94wJHuDznc"
-        },
-        {
-          "url": "https://screenrant.com/avengers-doomsday-thor-lose-arm-doctor-doom-mcu-art/",
-          "title": "Doctor Doom Tears Off Thor’s Arm In New Avengers: Doomsday Fan Art Ahead Of Release",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTresUfDMUz-WbXeClQI42Dp_BexCIW7M4xzY3ds4iLRoR6MxI_COEIDN5YHMc"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66151915/",
-          "title": "“Avengers: Doomsday” in Thailand",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXecjRpe8OdEL6U_HDGMZZ6spgklQ4fAISnBzcg4uHkpBQyt34mF92p90doVk"
         }
       ]
     }
