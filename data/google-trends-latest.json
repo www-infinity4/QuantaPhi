@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T17:31:39.420906Z",
+  "checked_at": "2026-12-15T18:01:45.263869Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "galleri",
+      "query": "max preps",
       "approx_searches": "500+",
+      "published_at": "2026-12-15T17:40:00Z",
+      "related_news_urls": [
+        "https://www.latimes.com/sports/highschool/newsletter/2026-12-14/high-school-football-state-finals",
+        "https://www.sfchronicle.com/sports/high-school/article/de-la-salle-concord-falls-state-championship-22570019.php",
+        "https://sports.yahoo.com/high-school-sports/articles/st-john-bosco-routs-la-075146532.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKG47JeJnjBLe-PYG2FrQTTWBTwthv4KC8RDDmO11dTJoPAnCDQCcZ5hngRGw",
+      "image_credit": "Los Angeles Times",
+      "news": [
+        {
+          "url": "https://www.latimes.com/sports/highschool/newsletter/2026-12-14/high-school-football-state-finals",
+          "title": "Prep Rally: Reviewing the big wins by St. John Bosco and Long Beach Poly",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKG47JeJnjBLe-PYG2FrQTTWBTwthv4KC8RDDmO11dTJoPAnCDQCcZ5hngRGw"
+        },
+        {
+          "url": "https://www.sfchronicle.com/sports/high-school/article/de-la-salle-concord-falls-state-championship-22570019.php",
+          "title": "De La Salle’s hopes dashed by St. John Bosco’s speed in state championship game",
+          "publisher": "San Francisco Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1mYKahKgnH8UHV5fw2bqZjJ0c6OM2KZGnW_HqsSRGmpj5PGlLm1Jd5TUsXcg"
+        },
+        {
+          "url": "https://sports.yahoo.com/high-school-sports/articles/st-john-bosco-routs-la-075146532.html",
+          "title": "St. John Bosco routs De La Salle, wins CIF Open Division state title",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLjz4zTg6Czwr70f-dw17Er-1Nx0vrc-SSgwHjd2unRViSUou6hMBSzhF6iK8"
+        }
+      ]
+    },
+    {
+      "query": "zamora - real betis",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T17:30:00Z",
+      "related_news_urls": [
+        "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/ramos-betis-sufrir-tiempo-niebla-campo-20261215100914-nts.html",
+        "https://www.benaventedigital.es/galeria-ambiente-aficion-zamora-cf-real-betis-copa-del-rey/",
+        "https://www.za49.es/deportes/zamora-autobuses-especiales-copa-rey-horarios-15-diciembre_1_6133219.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpYzqDb_rHIpi-mR1KDfP60SihboDj6G9RFQ4oQ0dR0IvyfO7CVo2PZoe4pCc",
+      "image_credit": "ABC",
+      "news": [
+        {
+          "url": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/ramos-betis-sufrir-tiempo-niebla-campo-20261215100914-nts.html",
+          "title": "Ramos: «El Betis va a sufrir aquí con el tiempo, con la niebla y con el campo»",
+          "publisher": "ABC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpYzqDb_rHIpi-mR1KDfP60SihboDj6G9RFQ4oQ0dR0IvyfO7CVo2PZoe4pCc"
+        },
+        {
+          "url": "https://www.benaventedigital.es/galeria-ambiente-aficion-zamora-cf-real-betis-copa-del-rey/",
+          "title": "GALERÍA | Ilusión rojiblanca a prueba de frío en el Ruta de la Plata",
+          "publisher": "Benavente Digital",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDK6e0RaG4u7SlXDcaIGBALY1RkxlcSP5_-jU_ePQLBcBb1X_m0iqEYAgWYcU"
+        },
+        {
+          "url": "https://www.za49.es/deportes/zamora-autobuses-especiales-copa-rey-horarios-15-diciembre_1_6133219.html",
+          "title": "Autobuses especiales en Zamora esta tarde por la Copa del Rey: consulta los horarios",
+          "publisher": "ZA49",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyOvi3oSTLxABugJpbYy6AWFuSex640uOIwYiwOU5KmR8O4zX3SQEmaO1o0Fk"
+        }
+      ]
+    },
+    {
+      "query": "ai scientists criticize sam altman",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T17:30:00Z",
+      "related_news_urls": [
+        "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
+        "https://startupfortune.com/jordan-and-lecun-tear-into-altman-and-amodei-over-ai-doomsday-hypocrisy-at-paris-summit/",
+        "https://timesofindia.indiatimes.com/technology/tech-news/american-scientist-michael-jordan-and-father-of-ai-yann-lecun-are-very-angry-with-sam-altman-and-dario-amodei-say-we-have-been-around-for-40-years-together-and-these-two-came-and-grabbed-everything-and-then-went-on-to-destroy-/articleshow/136729198.cms"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROQDQrInnCWRLc-FgrZUhQ2ql6cpBx102uT4U9DNDoWSDzwipjYMHJMx74Q_M",
+      "image_credit": "Futurism",
+      "news": [
+        {
+          "url": "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
+          "title": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \"Grabbed\" the Tech and Warped It to Their Own Purposes",
+          "publisher": "Futurism",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROQDQrInnCWRLc-FgrZUhQ2ql6cpBx102uT4U9DNDoWSDzwipjYMHJMx74Q_M"
+        },
+        {
+          "url": "https://startupfortune.com/jordan-and-lecun-tear-into-altman-and-amodei-over-ai-doomsday-hypocrisy-at-paris-summit/",
+          "title": "Jordan and LeCun tear into Altman and Amodei over AI doomsday hypocrisy at Paris summit",
+          "publisher": "Startup Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVN5ElRxa0CIjH2cKIUyg2_WauW1JgVCEugrRWgaaxdRqY1RHa0nq8rxZlDgI"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/american-scientist-michael-jordan-and-father-of-ai-yann-lecun-are-very-angry-with-sam-altman-and-dario-amodei-say-we-have-been-around-for-40-years-together-and-these-two-came-and-grabbed-everything-and-then-went-on-to-destroy-/articleshow/136729198.cms",
+          "title": "American scientist Michael Jordan and father of AI Yann LeCun are very angry with Sam Altman and Dario Am",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlUFZsAcjwrN14OTr-eDGxikI2K4Nc9_VZ4m3o4H-kazCMv9cEibAUCxQQgds"
+        }
+      ]
+    },
+    {
+      "query": "nba all star voting",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T17:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
+        "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15",
+        "https://www.thescore.com/nba/news/3684217/report-harden-close-minded-in-cavs-meeting-after-50-point-loss"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjCdzHMv2v32uunQW5PMqs189p_F9mM6vhZbSwNeId1H9Qo9nlXRNDzL-Jdo4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
+          "title": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjCdzHMv2v32uunQW5PMqs189p_F9mM6vhZbSwNeId1H9Qo9nlXRNDzL-Jdo4"
+        },
+        {
+          "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15",
+          "title": "Voting for 2027 NBA All-Star Game set to tip off on December 15",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStyO8ulOdaS77BzmY8Fang-rKn56yGA338opuGm0-YVF3PTAA0hLhYWGqi5TM"
+        },
+        {
+          "url": "https://www.thescore.com/nba/news/3684217/report-harden-close-minded-in-cavs-meeting-after-50-point-loss",
+          "title": "Report: Harden 'close-minded' in Cavs meeting after 50-point loss",
+          "publisher": "theScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnZG573FOOfqItzXhvQ8rCcTErslK9IR8VKKy8enDL3My44ftbTTzCReh6nZk"
+        }
+      ]
+    },
+    {
+      "query": "greta gerwig",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T17:20:00Z",
+      "related_news_urls": [
+        "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+        "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
+        "https://www.netflix.com/tudum/articles/narnia-the-magicians-nephew-trailer"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo-1GdXImbErxnCilhU8I_v4D3IAIXShXHw2sW0XFLct1GNt6vhysUv0wew9I",
+      "image_credit": "Ars Technica",
+      "news": [
+        {
+          "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+          "title": "A majestic Aslan is front and center in new Magician’s Nephew trailer",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo-1GdXImbErxnCilhU8I_v4D3IAIXShXHw2sW0XFLct1GNt6vhysUv0wew9I"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
+          "title": "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQraIX9EZ4Vdt0irsdcynpU6-vUTYT10xnWffnkGWZO8KoqimUExa0jHavR-hU"
+        },
+        {
+          "url": "https://www.netflix.com/tudum/articles/narnia-the-magicians-nephew-trailer",
+          "title": "Narnia: The Magician’s Nephew Trailer Sings a World into Existence",
+          "publisher": "Netflix",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMMDPBTOjZXxgaj7FFl2k5BMpX6r3JQFVsuXyfTXhZSDfd8q6v_CeajLHhj7o"
+        }
+      ]
+    },
+    {
+      "query": "galleri",
+      "approx_searches": "2000+",
       "published_at": "2026-12-15T17:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-        "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
-        "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
+        "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri",
+        "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvjG_10G78tyhR8SmgaoncO5REOTUnjBG4uEwRKlL9id7dedMIbYClxHFcjgc",
       "image_credit": "The New York Times",
@@ -26,29 +201,64 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvjG_10G78tyhR8SmgaoncO5REOTUnjBG4uEwRKlL9id7dedMIbYClxHFcjgc"
         },
         {
+          "url": "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri",
+          "title": "FDA grants first approval to multicancer test for people 50 and older",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3qSecticYhLoZ9qFc9-E2GVwxl9cHOnsxCWUVCHQ5Qgq8-Q8_sd2A-ySVkqU"
+        },
+        {
           "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
           "title": "FDA Approves GRAIL’s Galleri® as the First and Only Approved Multi-Cancer Detection Test",
           "publisher": "GRAIL",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Fb--2ACcNOzNF2k-oONbYJt3qBkdE1BFvKd-lEOreouY3YKyXMW7ENGZ6CE"
+        }
+      ]
+    },
+    {
+      "query": "al-hazem f.c. vs al-qadsiah fc standings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T17:00:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en/news/quinones-hat-trick-in-six-goal-rout-of-al-hazem-not-enough-as-one-goal-keeps-al-qadsiah-off-top-spot-behind-al-hilal/bltd3958e5127c0a7cb",
+        "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
+        "https://www.vietnam.vn/en/nhan-dinh-al-hazm-vs-al-qadisiyah-fc-co-hoi-bam-duoi-ngoi-dau"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ30H8Mjb3VKBTMPt144sgx2yz5YcyBMC2mFxuf1eShfk_GvdhSWY_OHRnplsc",
+      "image_credit": "Goal.com",
+      "news": [
+        {
+          "url": "https://www.goal.com/en/news/quinones-hat-trick-in-six-goal-rout-of-al-hazem-not-enough-as-one-goal-keeps-al-qadsiah-off-top-spot-behind-al-hilal/bltd3958e5127c0a7cb",
+          "title": "Quiñones hat-trick in six-goal rout of Al-Hazem not enough as one goal keeps Al-Qadsiah off top spot behind Al-Hilal",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ30H8Mjb3VKBTMPt144sgx2yz5YcyBMC2mFxuf1eShfk_GvdhSWY_OHRnplsc"
         },
         {
-          "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
-          "title": "FDA grants broad approval to Grail’s cancer detection blood test",
-          "publisher": "STAT",
+          "url": "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
+          "title": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyy2-CNQ9qa5fKEbSsevQKhvdy6wJVBqf3nkhBb8whRmjKIwyEIFu50MO0vyc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.vietnam.vn/en/nhan-dinh-al-hazm-vs-al-qadisiyah-fc-co-hoi-bam-duoi-ngoi-dau",
+          "title": "Al-Hazm vs Al-Qadisiyah FC Prediction: Opportunity to chase the top spot",
+          "publisher": "Vietnam.vn",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQijib8HRd5ukV2Kle71p_BOX_eEorbL5c9LnRJoZD7l7bCVny3zzzOHCoRf_A"
         }
       ]
     },
     {
       "query": "rockstar comments gta 6 dlc",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-15T17:00:00Z",
       "related_news_urls": [
         "https://www.vice.com/en/article/is-gta-6-getting-more-chapters-rockstar-dlc/",
-        "https://aroundprague.cz/en/news/technology/gta-6-rumor-5-more-chapters-in-january-and-niko-bellic-s-return-what-we-know",
-        "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
+        "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
+        "https://demokratis.co.id/en/rockstar-gta6-story-expansion-plans"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjfE4ZOfeh7MOS53g80tGLquFhs31QYStWMSA2D-68TTIfUiU7PnlOzWp3ISI",
       "image_credit": "VICE",
@@ -61,18 +271,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjfE4ZOfeh7MOS53g80tGLquFhs31QYStWMSA2D-68TTIfUiU7PnlOzWp3ISI"
         },
         {
-          "url": "https://aroundprague.cz/en/news/technology/gta-6-rumor-5-more-chapters-in-january-and-niko-bellic-s-return-what-we-know",
-          "title": "GTA 6 Rumor: 5 More Chapters in January and Niko Bellic's Return? What We Know",
-          "publisher": "Around Prague",
+          "url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
+          "title": "GTA 6 Post-Credits Scene Explained: What Did Cal See?",
+          "publisher": "SVG",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrJHcgn_K66wxcgTWiyP2gSATmPvaqHh2ZknJJftAYNqoppFNLSN9Cvf4f2EI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc-KhPsEfGY6pu2lkEaBtB1YohamiOxiglPhjdatT4YxhZT4jTzNfqMy0zOvQ"
         },
         {
-          "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-          "title": "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027",
-          "publisher": "Kotaku",
+          "url": "https://demokratis.co.id/en/rockstar-gta6-story-expansion-plans",
+          "title": "Rockstar Leaves GTA 6 Story Expansion Plans Unconfirmed",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4mhKrSwzF5Mnc_PnYPpjx8V-qiGYiG2wcc1WqbhFM7qdTvqlwyRTdxL0Fw8Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqNn25nwOitOuOe9Ztrf7ETTIrgC4zo_J_hQbwAv3uD_0vPH6vPbjWVPwjQWk"
         }
       ]
     },
@@ -143,216 +353,6 @@
           "publisher": "LiveScore",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM8J6IEmbDCMO4dEG7Co8CEKrw7nzYf6U3yESp-9cP3kTfh4pb946c3oqtUEU"
-        }
-      ]
-    },
-    {
-      "query": "rivian r2",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T16:50:00Z",
-      "related_news_urls": [
-        "https://www.caranddriver.com/features/a74643439/10best-2027-rivian-r2/",
-        "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-        "https://www.greencars.com/expert-insights/2027-rivian-r2-performance-review-656-hp-307-miles-and-a-premium-cabin"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfnBOTEdpdagZWT-IO60vfpPO2Rre2PGj52HhptmTPYbEF1D8heL9kDyhgDoU",
-      "image_credit": "Car and Driver",
-      "news": [
-        {
-          "url": "https://www.caranddriver.com/features/a74643439/10best-2027-rivian-r2/",
-          "title": "Rivian R2: Car and Driver 2027 10Best",
-          "publisher": "Car and Driver",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfnBOTEdpdagZWT-IO60vfpPO2Rre2PGj52HhptmTPYbEF1D8heL9kDyhgDoU"
-        },
-        {
-          "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-          "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-          "publisher": "Ars Technica",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOQIhXP0Kk1Rbf_lRxOcJhKlne6wRgyd0lEC2xuTanpyVNycjTKyaYCwi8b30"
-        },
-        {
-          "url": "https://www.greencars.com/expert-insights/2027-rivian-r2-performance-review-656-hp-307-miles-and-a-premium-cabin",
-          "title": "2027 Rivian R2 Performance Review: 656 HP, 307 Miles, and a Premium Cabin",
-          "publisher": "GreenCars",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDmunk-ljhdD5Z-la18p9gv_82E_nMam5d4Kp_o_XPGPc-_725qGAJFl-mbCQ"
-        }
-      ]
-    },
-    {
-      "query": "product recall",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T16:40:00Z",
-      "related_news_urls": [
-        "https://www.foxbusiness.com/economy/sliced-breads-sold-shoprite-wegmans-recalled-over-aluminum-contamination",
-        "https://www.eatingwell.com/bread-recall-contamination-12382142",
-        "https://www.nbcnewyork.com/news/recall-alert/bread-recall-flower-foods-daves-killer-country-kitchen-list/6584972/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmMb3Ekp3pFyJv4w-V95ECAEmQapQAi6rYSBYjHO486k67q9yZ3fTZ8J5lIuE",
-      "image_credit": "Fox Business",
-      "news": [
-        {
-          "url": "https://www.foxbusiness.com/economy/sliced-breads-sold-shoprite-wegmans-recalled-over-aluminum-contamination",
-          "title": "Sliced breads sold at ShopRite, Wegmans recalled over aluminum contamination",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmMb3Ekp3pFyJv4w-V95ECAEmQapQAi6rYSBYjHO486k67q9yZ3fTZ8J5lIuE"
-        },
-        {
-          "url": "https://www.eatingwell.com/bread-recall-contamination-12382142",
-          "title": "Over 30 Types of Bread Recalled Due to Contamination—Nature’s Own, Great Value and More Affected",
-          "publisher": "EatingWell",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZITdhlLUb0k45zGoAiMO7lUMaWM8H20y6z6y1eZeQxIf4_rSlhkhaasJVDUw"
-        },
-        {
-          "url": "https://www.nbcnewyork.com/news/recall-alert/bread-recall-flower-foods-daves-killer-country-kitchen-list/6584972/",
-          "title": "Popular bread brands sold in NY, NJ, CT recalled over aluminum fears",
-          "publisher": "NBC New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4uyfBnTLC9SWTsGzelc73COQ4epqYH8Xem0QfJaeo0NfBzAnXUAKz95AYbqg"
-        }
-      ]
-    },
-    {
-      "query": "naperville shooting",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T16:40:00Z",
-      "related_news_urls": [
-        "https://abc7chicago.com/post/naperville-shooting-today-4-shot-1500-block-fairway-drive-police-say/20165453/",
-        "https://www.nbcchicago.com/news/local/shooting-investigation-sparks-large-police-response-road-closures-in-naperville/4029596/",
-        "https://wgntv.com/western-suburbs/police-4-shot-in-naperville/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQedfefye641lBr4uQ3hpWTnlKZOldBmQcpCLd2ldSAJKArH77rPF_choUpM_w",
-      "image_credit": "ABC7 Chicago",
-      "news": [
-        {
-          "url": "https://abc7chicago.com/post/naperville-shooting-today-4-shot-1500-block-fairway-drive-police-say/20165453/",
-          "title": "Naperville shooting, today: 4 shot in 1500-block of Fairway Drive, police say",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQedfefye641lBr4uQ3hpWTnlKZOldBmQcpCLd2ldSAJKArH77rPF_choUpM_w"
-        },
-        {
-          "url": "https://www.nbcchicago.com/news/local/shooting-investigation-sparks-large-police-response-road-closures-in-naperville/4029596/",
-          "title": "Shooting investigation sparks large police response, road closures in Naperville",
-          "publisher": "NBC 5 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRALHaZfvGBuzFso8wP5t9hgPk21Y-HrJZfNt7bDIZ_Q8OX24ipc05U7ic1iDI"
-        },
-        {
-          "url": "https://wgntv.com/western-suburbs/police-4-shot-in-naperville/",
-          "title": "Police: 4 shot in Naperville",
-          "publisher": "WGN-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpVTETSyMX99fobq0eC3o8uxOaCRv-ryMIQhYTFOIa-3r2QJTZ1X3nkzaL8uY"
-        }
-      ]
-    },
-    {
-      "query": "ufc rankings",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T16:30:00Z",
-      "related_news_urls": [
-        "https://www.si.com/fannation/mma/news/ufc-335-stars-lined-up-title-fights-latest-ufc-rankings-update",
-        "https://www.sherdog.com/news/rankings/1/Sherdogs-official-mixed-martial-arts-rankings-Diego-Lopes-Alex-Pereira-make-big-moves-at-UFC-335-203982",
-        "https://bloodyelbow.com/2026/12/15/diego-lopes-leapfrogs-ilia-topuria-and-arman-tsarukyan-in-lightweight-rankings-after-ufc-335/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQqWXolqE2Xj3BVZtrbU-HlDc8YTPmYxZP8c3kN7qzyND3oFsqJl4-RbRAOMg",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/fannation/mma/news/ufc-335-stars-lined-up-title-fights-latest-ufc-rankings-update",
-          "title": "UFC 335 Stars Lined Up for Potential Title Fights in Latest UFC Rankings Update",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQqWXolqE2Xj3BVZtrbU-HlDc8YTPmYxZP8c3kN7qzyND3oFsqJl4-RbRAOMg"
-        },
-        {
-          "url": "https://www.sherdog.com/news/rankings/1/Sherdogs-official-mixed-martial-arts-rankings-Diego-Lopes-Alex-Pereira-make-big-moves-at-UFC-335-203982",
-          "title": "Sherdog's official mixed martial arts rankings: Diego Lopes & Alex Pereira make big moves at UFC 335",
-          "publisher": "Sherdog",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMS_yEV4pFzOKoSHhVv_8l8YdpjpI_AYS330iH9RqurE1n80bxG1FnYM-b0vM"
-        },
-        {
-          "url": "https://bloodyelbow.com/2026/12/15/diego-lopes-leapfrogs-ilia-topuria-and-arman-tsarukyan-in-lightweight-rankings-after-ufc-335/",
-          "title": "Diego Lopes becomes No. 1 lightweight contender in Meta UFC rankings",
-          "publisher": "Bloody Elbow",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPhz0gG3U4AWUbrRKfYDLAwQWVJfESUwONucLwYSWA7nEC7UnluXJ4i8tPDbo"
-        }
-      ]
-    },
-    {
-      "query": "otto warmbier",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T16:30:00Z",
-      "related_news_urls": [
-        "https://www.nknews.org/2026/12/otto-warmbiers-family-secures-another-3-27m-in-funds-linked-to-north-korea/",
-        "https://peradaban.id/en/court-orders-north-korea-assets",
-        "https://www.koreaherald.com/article/10970554"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPlj8zz4EfTt4zWrTU0o8RBQa2EsLgmavCb8qo6lHuDv7_pQi4g9N8P2gxltY",
-      "image_credit": "NK News",
-      "news": [
-        {
-          "url": "https://www.nknews.org/2026/12/otto-warmbiers-family-secures-another-3-27m-in-funds-linked-to-north-korea/",
-          "title": "Otto Warmbier’s family secures another $3.27M in funds linked to North Korea",
-          "publisher": "NK News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPlj8zz4EfTt4zWrTU0o8RBQa2EsLgmavCb8qo6lHuDv7_pQi4g9N8P2gxltY"
-        },
-        {
-          "url": "https://peradaban.id/en/court-orders-north-korea-assets",
-          "title": "US Court Orders $3.27 Million in North Korea Linked Assets Released",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpbTNOWjxPPvqVJrVZVrL3nXanH5QDmc8ku_QCOHUBooXDo0Tk3_MmpznW_l8"
-        },
-        {
-          "url": "https://www.koreaherald.com/article/10970554",
-          "title": "US court orders $3.27m in N. Korea-linked assets transferred to deceased American student",
-          "publisher": "The Korea Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzERtbqPzOVWSPK2cUpItBMLH3c38IotLy0JbquaM_FuOiN5TVLBWIglAL9W8"
-        }
-      ]
-    },
-    {
-      "query": "ncis cbs mark harmon news",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T16:20:00Z",
-      "related_news_urls": [
-        "https://collider.com/mark-harmon-ncis-future-addressed-cbs-boss/",
-        "https://cwibc.co.id/en/mark-harmon-ncis-origins-future",
-        "https://www.cbr.com/ncis-origins-season-3-ending-after-10-episodes-cbs/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwirPQNiDnHPL4MENoDegqc0ury-sxpTK2h8IKe0uoK8FDxL944v81vnurGuE",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/mark-harmon-ncis-future-addressed-cbs-boss/",
-          "title": "Mark Harmon’s NCIS Future Officially Addressed by CBS Boss",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwirPQNiDnHPL4MENoDegqc0ury-sxpTK2h8IKe0uoK8FDxL944v81vnurGuE"
-        },
-        {
-          "url": "https://cwibc.co.id/en/mark-harmon-ncis-origins-future",
-          "title": "CBS Addresses Mark Harmon's Future on NCIS Origins",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ27FClRMwvmGIBrTezmvBiDjItKc-oIxJXorUJ519utxmCLBASLdpQYPN51Y"
-        },
-        {
-          "url": "https://www.cbr.com/ncis-origins-season-3-ending-after-10-episodes-cbs/",
-          "title": "CBS Is Cutting Mark Harmon's NCIS Comeback Short After Just 10 Episodes",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5roNbaiHVRvtYXP7NwJ-hq4k0RVQO-o2SwqEozoyOu5Nt-dpJM-WBFHyJJww"
         }
       ]
     }
