@@ -3,21 +3,63 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T09:35:32.196348Z",
+  "checked_at": "2026-12-15T10:01:26.334553Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "gta 6 online",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T09:30:00Z",
+      "related_news_urls": [
+        "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+        "https://www.gamingbible.com/news/gta-6-dlc-roadmap-752463-20261209",
+        "https://fanboydestroy.com/games/gta-6-raymond-actor-jaime-lincoln-smith-wants-dlc-return/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4mhKrSwzF5Mnc_PnYPpjx8V-qiGYiG2wcc1WqbhFM7qdTvqlwyRTdxL0Fw8Y",
+      "image_credit": "Kotaku",
+      "news": [
+        {
+          "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+          "title": "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027",
+          "publisher": "Kotaku",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4mhKrSwzF5Mnc_PnYPpjx8V-qiGYiG2wcc1WqbhFM7qdTvqlwyRTdxL0Fw8Y"
+        },
+        {
+          "url": "https://www.gamingbible.com/news/gta-6-dlc-roadmap-752463-20261209",
+          "title": "GTA 6 has already started teasing what comes after the main story",
+          "publisher": "GAMINGbible",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkfJ8vLPxgSCFaeoHUFLDe4qwOCIK2cDYXT0rL3l3rsK7EoMt8zWAWVdYHLN0"
+        },
+        {
+          "url": "https://fanboydestroy.com/games/gta-6-raymond-actor-jaime-lincoln-smith-wants-dlc-return/",
+          "title": "GTA 6 Actor Jaime Lincoln Smith Wants Raymond Back in DLC",
+          "publisher": "destroy all fanboys!",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFeb4ZMgFLlfX-nwv2x5V6l9xevaJAYaD1H3TB7migGVEHXs5DWpi4G8bQvpg"
+        }
+      ]
+    },
     {
       "query": "nieve",
       "approx_searches": "100+",
       "published_at": "2026-12-15T09:20:00Z",
       "related_news_urls": [
+        "https://www.elconfidencial.com/espana/2026-12-15/roberto-brasero-tiempo-espana-partir-semana-llover-nevar-1qrt_4484530/",
         "https://www.xataka.com/ecologia-y-naturaleza/50-centimetros-nieve-justo-antes-navidad-algo-se-esta-moviendo-atlantico-nos-va-a-dar-lleno",
-        "https://www.lavanguardia.com/natural/20261215/11708743/frente-atlantico-dejara-lluvias-amplias-zonas-peninsula-partir-miercoles.html",
-        "https://nuevecuatrouno.com/2026/12/14/tiempo-rioja-cambio-sol-lluvia-nieblas-miercoles/"
+        "https://www.lavanguardia.com/natural/20261215/11708743/frente-atlantico-dejara-lluvias-amplias-zonas-peninsula-partir-miercoles.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWCRsOySXMKysPDljHxznFVl2b5XHCP1p8hdyD-uKTjTBYVW9RJLXyw_M6XEM",
-      "image_credit": "Xataka",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx3ge-h-oojZ_hXH0pUhL-h_9g-j5kzGTRpbISTACyd0waH84JBocTSZSc-HU",
+      "image_credit": "El Confidencial",
       "news": [
+        {
+          "url": "https://www.elconfidencial.com/espana/2026-12-15/roberto-brasero-tiempo-espana-partir-semana-llover-nevar-1qrt_4484530/",
+          "title": "Roberto Brasero, sobre el tiempo en España a partir de esta semana: \"Veremos llegar esos frentes, veremos llover y sí veremos nevar\"",
+          "publisher": "El Confidencial",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx3ge-h-oojZ_hXH0pUhL-h_9g-j5kzGTRpbISTACyd0waH84JBocTSZSc-HU"
+        },
         {
           "url": "https://www.xataka.com/ecologia-y-naturaleza/50-centimetros-nieve-justo-antes-navidad-algo-se-esta-moviendo-atlantico-nos-va-a-dar-lleno",
           "title": "50 centímetros de nieve justo antes de Navidad: algo se está moviendo en el Atlántico y nos va a dar de lleno",
@@ -31,48 +73,146 @@
           "publisher": "La Vanguardia",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMd-DqdQUz9Ebez-dgvPJOyw7mLAHAqsfulughXVQpPJfnt57wNj4h12zuF_M"
-        },
-        {
-          "url": "https://nuevecuatrouno.com/2026/12/14/tiempo-rioja-cambio-sol-lluvia-nieblas-miercoles/",
-          "title": "La Rioja cambiará el sol por lluvia y nieblas a partir del miércoles",
-          "publisher": "NueveCuatroUno",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvFvBWwx6z45Dot3RUaQMrz6MeQnQTf1xCm2vYARke5IuzZ0r2y1lgUtTOBlw"
         }
       ]
     },
     {
       "query": "5",
-      "approx_searches": "5000+",
+      "approx_searches": "200+",
       "published_at": "2026-12-15T09:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50781954/illinois-jumps-no-2-houston-ap-top-25-shakeup",
-        "https://www.cbssports.com/college-basketball/news/ncaa-rankings-ap-top-25-poll-prediction-illinois-new-no-1-houston-kentucky/",
-        "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-illinois-jumps-up-to-no-1-after-houstons-rough-loss-to-lsu-180406075.html"
+        "https://www.actionnews5.com/2026/12/14/drier-weather-monday-night-comes-with-much-colder-temperatures/",
+        "https://www.newsbreak.com/fox-13-memphis-whbq-523010/5068026404881-rainy-chilly-monday-ahead-as-memphis-approaches-potentially-record-late-first-freeze",
+        "https://desotocountynews.com/desoto-county-news/desoto-county-hard-freeze-midweek/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XIapcbrAbujxwGbotGL0b4-PvwpX6T3Mu_3V7g4oSPd9QNxpbhc1fI0sYmw",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJOcdTJ0qvvAUr5NJ4DvfajmTX5RhHKMUOVeYFw-PwcLqW5_z97X-Z8D9BsDk",
+      "image_credit": "Action News 5",
       "news": [
         {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50781954/illinois-jumps-no-2-houston-ap-top-25-shakeup",
-          "title": "Illinois men's hoops grabs No. 1 spot AP in poll for 1st time since 2004-05",
-          "publisher": "ESPN",
+          "url": "https://www.actionnews5.com/2026/12/14/drier-weather-monday-night-comes-with-much-colder-temperatures/",
+          "title": "Drier weather Monday night comes with much colder temperatures",
+          "publisher": "Action News 5",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XIapcbrAbujxwGbotGL0b4-PvwpX6T3Mu_3V7g4oSPd9QNxpbhc1fI0sYmw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJOcdTJ0qvvAUr5NJ4DvfajmTX5RhHKMUOVeYFw-PwcLqW5_z97X-Z8D9BsDk"
         },
         {
-          "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-ap-top-25-poll-prediction-illinois-new-no-1-houston-kentucky/",
-          "title": "Tomorrow's Top 25 Today: Illinois to jump Houston for No. 1 spot in rankings, Kentucky re-enters AP poll",
-          "publisher": "CBS Sports",
+          "url": "https://www.newsbreak.com/fox-13-memphis-whbq-523010/5068026404881-rainy-chilly-monday-ahead-as-memphis-approaches-potentially-record-late-first-freeze",
+          "title": "Rainy, chilly Monday ahead as Memphis approaches potentially record-late first freeze",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8VkbeJy3APfHb_3YBA2mfPJU6NoDPJsLgvpnw2uvBNW7_8JGfungOLj2hcE8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF9RyQNSApJudMfh521EHdJWRpsuj0YqTq0oDZ0o-lbbM2fZwEow37xD-uIyk"
         },
         {
-          "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-illinois-jumps-up-to-no-1-after-houstons-rough-loss-to-lsu-180406075.html",
-          "title": "Men's basketball AP poll: Illinois jumps up to No. 1 after Houston's rough loss to LSU",
-          "publisher": "Yahoo Sports",
+          "url": "https://desotocountynews.com/desoto-county-news/desoto-county-hard-freeze-midweek/",
+          "title": "DeSoto County Hard Freeze Likely Midweek After Cold Front",
+          "publisher": "DeSoto County News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRLtEGJXZvw6tJ-Ic4spBgA5DXhtAPdKMEMzm4NAT5dTpANHBTYD3hNIkYg5k"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfYKPMdAR7biiL2kWkl2qMKfZbL17jc-5l3UVVEQTzB2HiTe4rdm-kSmk1gWc"
+        }
+      ]
+    },
+    {
+      "query": "polina iatcenko",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T09:10:00Z",
+      "related_news_urls": [
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/2575af4e-1f5f-4630-ad73-a6f0da183e69/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/36408a5f-5cbd-452c-bc6d-b22fb2b4c51e/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/627971d4-0bbd-4031-a7be-ce3573b4160a/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQqKGSVDvwCvu_H3wPKBZJqlmINbEfZGYeMtQU3mQRcxfLTwkBWFHrf5VrX1I",
+      "image_credit": "Robinhood",
+      "news": [
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/2575af4e-1f5f-4630-ad73-a6f0da183e69/",
+          "title": "December 15, 2026: Yaroslav Demin vs James Kent Trotter Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQqKGSVDvwCvu_H3wPKBZJqlmINbEfZGYeMtQU3mQRcxfLTwkBWFHrf5VrX1I"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/36408a5f-5cbd-452c-bc6d-b22fb2b4c51e/",
+          "title": "December 14, 2026: Nicolas Zanellato vs Gonzalo Villanueva Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyHiOSgrWHn1Sl4V776fRBE_tpzWcRkG6EQuKrI0BStSurhrmKO4YqbbMOaWU"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/627971d4-0bbd-4031-a7be-ce3573b4160a/",
+          "title": "December 13, 2026: Kunanan Pantaratorn vs Jesse Delaney Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ5PMpOToWTafR4dIX26ISIbcmLabqkrGMYu8bEpnN_TSTihmwS1Yb6Qws3hg"
+        }
+      ]
+    },
+    {
+      "query": "closings and delays",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T09:10:00Z",
+      "related_news_urls": [
+        "https://www.kob.com/news/top-news/santa-fe-slowly-loosens-up-after-surprise-winter-storm-dumps-10-inches-of-snow/",
+        "https://www.koat.com/article/new-mexico-school-closings-delays-december-2026/74689665",
+        "https://www.santafenewmexican.com/news/local_news/icy-conditions-prompt-snow-day-at-santa-fe-public-schools/article_6a6ff329-941b-4c48-8324-8bd6a957444a.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHApQioBg6il_wVYSJ6GDYx8ou1Ryt4q-u6K7XDqSJcEC5aqu2NCqxgN-ekcw",
+      "image_credit": "KOB 4",
+      "news": [
+        {
+          "url": "https://www.kob.com/news/top-news/santa-fe-slowly-loosens-up-after-surprise-winter-storm-dumps-10-inches-of-snow/",
+          "title": "Santa Fe slowly loosens up after surprise winter storm dumps 10 inches of snow",
+          "publisher": "KOB 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHApQioBg6il_wVYSJ6GDYx8ou1Ryt4q-u6K7XDqSJcEC5aqu2NCqxgN-ekcw"
+        },
+        {
+          "url": "https://www.koat.com/article/new-mexico-school-closings-delays-december-2026/74689665",
+          "title": "New Mexico school delays and closings",
+          "publisher": "KOAT",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuE2DGTh4NetUHGvIUmnSdf3Axcq0w4qEUHIEiLaLny7FTZaezQcCNCTmsBb8"
+        },
+        {
+          "url": "https://www.santafenewmexican.com/news/local_news/icy-conditions-prompt-snow-day-at-santa-fe-public-schools/article_6a6ff329-941b-4c48-8324-8bd6a957444a.html",
+          "title": "Icy conditions prompt snow day at Santa Fe Public Schools",
+          "publisher": "Santa Fe New Mexican",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTCNzref2zPMsjlon268cva-WTEo_3Zt2XB6OLzEBi2wMv2xSrIzg8kHiLcMc"
+        }
+      ]
+    },
+    {
+      "query": "palworld side by side",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T09:00:00Z",
+      "related_news_urls": [
+        "https://www.mmorpg.com/news/recruit-tower-bosses-in-palworld-11-coming-tomorrow-along-with-epic-games-store-launch-2000139494",
+        "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
+        "https://www.pocketpair.jp/en/game-news/play-palworld-for-free-on-steam-this-weekend/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAze-QKsicE0nsUxrYcehhiQtewGj_aV4huSR70btnF2UeOqaaYlkye60Ezyk",
+      "image_credit": "MMORPG.com",
+      "news": [
+        {
+          "url": "https://www.mmorpg.com/news/recruit-tower-bosses-in-palworld-11-coming-tomorrow-along-with-epic-games-store-launch-2000139494",
+          "title": "Recruit Tower Bosses in Palworld 1.1, Coming Tomorrow, Along With Epic Games Store Launch",
+          "publisher": "MMORPG.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAze-QKsicE0nsUxrYcehhiQtewGj_aV4huSR70btnF2UeOqaaYlkye60Ezyk"
+        },
+        {
+          "url": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
+          "title": "The brilliant 'Pokémon with guns' game Palworld is completely free to play for a limited time",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbJtpaWdPhbndh5x4iJaeT3IE3vz-6lsMypunUo1IcoWPmtuVVnH-0RZySVys"
+        },
+        {
+          "url": "https://www.pocketpair.jp/en/game-news/play-palworld-for-free-on-steam-this-weekend/",
+          "title": "Play Palworld for Free on Steam This Weekend!",
+          "publisher": "株式会社ポケットペア",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFwtWFNZuzGL_25drwYovdJElrS_t_GvluBNKYK3tyKQKsMg7H4beM5m5B3Zk"
         }
       ]
     },
@@ -83,7 +223,7 @@
       "related_news_urls": [
         "https://people.com/nicola-coughlan-addresses-13-year-age-gap-boyfriend-jake-dunn-12380724",
         "https://www.imdb.com/news/ni66154454/?ref_=nwc_art_perm",
-        "https://www.eonline.com/news/1438831/bridgertons-nicola-coughlan-addresses-age-gap-with-boyfriend-jake-dunn"
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/bridgerton-star-nicola-coughlan-makes-183857280.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNyPUmub3jH2Oxo0rVuYkZw012fe5OJHnTTv1_o9JOiiXZFLSePNt4QCjGqe4",
       "image_credit": "People.com",
@@ -103,11 +243,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROQZmhhhf5VShor3TncVbWiDk7cU94hqShlZpu-C19ow_29FepbETJzyYTP8Y"
         },
         {
-          "url": "https://www.eonline.com/news/1438831/bridgertons-nicola-coughlan-addresses-age-gap-with-boyfriend-jake-dunn",
-          "title": "Bridgerton’s Nicola Coughlan Addresses 13-Year Age Gap With Boyfriend Jake Dunn",
-          "publisher": "E! News",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/bridgerton-star-nicola-coughlan-makes-183857280.html",
+          "title": "‘Bridgerton’ star Nicola Coughlan makes rare comment on age-gap romance with boyfriend 13 years her junior",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0dfRzfN2sjJklVTlQ6SwIOR4D3QTJi6ErZa-bn9uwHfEnv6EjqZ6DNWLZeZ0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqY_Cizmh3udCAu2V0kv2B4xZqXXCBHboAqDGHAsJQ9QUw7l4YCLqSnzrmoz4"
         }
       ]
     },
@@ -118,7 +258,7 @@
       "related_news_urls": [
         "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
         "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-        "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+        "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd4pstpYKRZp_MFqtpnY_Hb0lsiguMxpf3m8xtjbFBkevQ1mUxiu-u336wttc",
       "image_credit": "Ars Technica",
@@ -138,11 +278,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQrCKfo1JURt3H8bIqAXFJOEtOZEXTfpstWtcrxzKxvX85235H47wKn-upitw"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-          "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-          "publisher": "CNBC",
+          "url": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html",
+          "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXurC8C1utyYuCGLsgQ-Ge1lINZ02YGGb4faEJK6gbgoB9J25faVueWTP-7NQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLfVX5jUGmX5tN2dblV9Ha8b60tpICJ8GNtdMofRB0H9FajOV04RRE2VmAwvI"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "TheWrap",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTELzKF6PXgP6MfbJNAnOgvMSUeHctR5l1u4Wo5XFH4SVMtj6iV2HvIFe1Jg-k"
-        }
-      ]
-    },
-    {
-      "query": "spectrum outage",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T07:50:00Z",
-      "related_news_urls": [
-        "https://inshorts.com/en/news/-internet-will-shut-down-in-42-hours--prediction-goes-viral-after-outages-1797242075522",
-        "https://peradaban.id/en/meta-microsoft-outage-clarifications",
-        "https://www.infrastructure-now.co.uk/article/511758/mysterious-message-claiming-the-internet-will-shut-down-tomorrow-has-millions-bracing-for-disaster?utm_source=civilengineering&utm_medium=newsfeed&utm_campaign=civilengineering-articleId-511758"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6E71vcZIhnZTPEd8oqKDrgqsvNm7Z_V9c4-wTsCs6MBPbTruqBHJOUsw4UWk",
-      "image_credit": "Inshorts",
-      "news": [
-        {
-          "url": "https://inshorts.com/en/news/-internet-will-shut-down-in-42-hours--prediction-goes-viral-after-outages-1797242075522",
-          "title": "'Internet will shut down in 42 hours' prediction goes viral after outages",
-          "publisher": "Inshorts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6E71vcZIhnZTPEd8oqKDrgqsvNm7Z_V9c4-wTsCs6MBPbTruqBHJOUsw4UWk"
-        },
-        {
-          "url": "https://peradaban.id/en/meta-microsoft-outage-clarifications",
-          "title": "Meta and Microsoft Rule Out Cyberattacks After Global Outages",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ1xpBqxW4H7q9ssjyFbsnPmxbDmVrcvrfr20BP4qBOtMYDa0TLxvVh7Ziyq0"
-        },
-        {
-          "url": "https://www.infrastructure-now.co.uk/article/511758/mysterious-message-claiming-the-internet-will-shut-down-tomorrow-has-millions-bracing-for-disaster?utm_source=civilengineering&utm_medium=newsfeed&utm_campaign=civilengineering-articleId-511758",
-          "title": "Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
-          "publisher": "Trending Now Infrastructure",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ14ChNq41IRiS3QsTNK5r7ZT-qM2GJlurk_a7BS81nCL6ukq9dwsNbX8_o0Q"
-        }
-      ]
-    },
-    {
-      "query": "chicago weather snowfall",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T07:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
-        "https://chicago.suntimes.com/weather/2026/12/14/first-snow-record",
-        "https://wgntv.com/weather/chicago-weather-monday-12142026/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWlYiRQ97HiIAGDl8z6_wt2ACSWi1UTzNpze6xHhbLv6xQOeA3BXP-7jLlos0",
-      "image_credit": "NBC 5 Chicago",
-      "news": [
-        {
-          "url": "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
-          "title": "Winter weather advisory issued for parts of area as snow continues to fall",
-          "publisher": "NBC 5 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWlYiRQ97HiIAGDl8z6_wt2ACSWi1UTzNpze6xHhbLv6xQOeA3BXP-7jLlos0"
-        },
-        {
-          "url": "https://chicago.suntimes.com/weather/2026/12/14/first-snow-record",
-          "title": "First snow of season hits Chicago, setting record",
-          "publisher": "Chicago Sun-Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWjJzO7q1AcLNf2JNIDIAGBRdXDMnYrP0-sbnh86YwQYVY8xSszduPuLSq-Ww"
-        },
-        {
-          "url": "https://wgntv.com/weather/chicago-weather-monday-12142026/",
-          "title": "Record breaking snow drought finally comes to an end",
-          "publisher": "WGN-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBjtXcUSDiRXl9u82lIwoDu_eY5aGdkVURji-RHTMi7nHPMUsqlpTOysKXr60"
-        }
-      ]
-    },
-    {
-      "query": "what is the mystery virus going around",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T07:30:00Z",
-      "related_news_urls": [
-        "https://time.com/article/2026/12/14/mystery-virus-going-around/",
-        "https://www.emjreviews.com/microbiology-infectious-diseases/news/what-you-need-to-know-about-the-2026-mystery-illness/",
-        "https://www.axios.com/2026/12/12/mystery-cold-cough-sick-covid-flu"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU8Yg-zYYMDF5V4BKONmJxGcYB4KqBosMJlzyLBcPRVluA0MY2FYvi2AJsOwQ",
-      "image_credit": "Time Magazine",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/14/mystery-virus-going-around/",
-          "title": "What Is the 'Mystery Virus' That's Going Around?",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU8Yg-zYYMDF5V4BKONmJxGcYB4KqBosMJlzyLBcPRVluA0MY2FYvi2AJsOwQ"
-        },
-        {
-          "url": "https://www.emjreviews.com/microbiology-infectious-diseases/news/what-you-need-to-know-about-the-2026-mystery-illness/",
-          "title": "What You Need to Know About the 2026 Mystery Illness",
-          "publisher": "EMJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPI8u9PSD2R_AGA29R3CzKl4h-LNJpiseTyCmkcVN_RE6fQL5wwqYQvy72wRk"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/12/mystery-cold-cough-sick-covid-flu",
-          "title": "What's really behind the \"mystery cold\" making everyone sick",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-dpMxmsc7dgvkqF6fwV88octUwF6bqWC98jDtWRWqyXFe10g-9eo-xTVUuU4"
-        }
-      ]
-    },
-    {
-      "query": "xqc",
-      "approx_searches": "100+",
-      "published_at": "2026-12-15T07:20:00Z",
-      "related_news_urls": [
-        "https://x.com/i/trending/2131792954289422681",
-        "https://sports.ndtv.com/us/us-streamers/qc-deletes-his-upcoming-unreal-engine-5-snowboarding-game-and-fires-his-ai-agents-calling-it-basically-a-virus-12460892",
-        "https://cryptoslate.com/openais-codex-chief-shows-xqc-how-to-put-up-to-128-ai-agents-to-work-on-his-game/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U",
-      "image_credit": "X",
-      "news": [
-        {
-          "url": "https://x.com/i/trending/2131792954289422681",
-          "title": "xQc Builds Game with AI Swarms and Zero Code",
-          "publisher": "X",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U"
-        },
-        {
-          "url": "https://sports.ndtv.com/us/us-streamers/qc-deletes-his-upcoming-unreal-engine-5-snowboarding-game-and-fires-his-ai-agents-calling-it-basically-a-virus-12460892",
-          "title": "Qc Deletes His Upcoming Unreal Engine 5 Snowboarding Game And Fires His AI Agents, Calling It 'Basically A Virus'",
-          "publisher": "NDTV Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKKqd8H7BJJqeSIhwlfYH1hCCW0GclrsFRyDntphNdXkMBUDSIav88oI2Y8UM"
-        },
-        {
-          "url": "https://cryptoslate.com/openais-codex-chief-shows-xqc-how-to-put-up-to-128-ai-agents-to-work-on-his-game/",
-          "title": "OpenAI’s Codex chief shows xQc how to put up to 128 AI agents to work on his game",
-          "publisher": "CryptoSlate",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1u3pCOLJftZwMS--10cPSEQ8iLUoqA8GTjW8fP8awRkuMV1S7u4YFWiZY-0Y"
         }
       ]
     }
