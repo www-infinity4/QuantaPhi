@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T08:01:23.750802Z",
+  "checked_at": "2026-12-15T08:37:21.261611Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "azure",
+      "approx_searches": "100+",
+      "published_at": "2026-12-15T08:00:00Z",
+      "related_news_urls": [
+        "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+        "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+        "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd4pstpYKRZp_MFqtpnY_Hb0lsiguMxpf3m8xtjbFBkevQ1mUxiu-u336wttc",
+      "image_credit": "Ars Technica",
+      "news": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+          "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd4pstpYKRZp_MFqtpnY_Hb0lsiguMxpf3m8xtjbFBkevQ1mUxiu-u336wttc"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+          "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQrCKfo1JURt3H8bIqAXFJOEtOZEXTfpstWtcrxzKxvX85235H47wKn-upitw"
+        },
+        {
+          "url": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html",
+          "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLfVX5jUGmX5tN2dblV9Ha8b60tpICJ8GNtdMofRB0H9FajOV04RRE2VmAwvI"
+        }
+      ]
+    },
+    {
+      "query": "ps5 pro",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T08:00:00Z",
+      "related_news_urls": [
+        "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+        "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-14",
+        "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ6Q-InNXoDBp02pWAKPh4YiDv_JvU7BWJ1E7oIzSWNuk8wFR1o0WmmtE0HCg",
+      "image_credit": "The Verge",
+      "news": [
+        {
+          "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+          "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ6Q-InNXoDBp02pWAKPh4YiDv_JvU7BWJ1E7oIzSWNuk8wFR1o0WmmtE0HCg"
+        },
+        {
+          "url": "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-14",
+          "title": "PS5 and PS5 Pro stock updates live — latest news and info on the final restocks before Christmas",
+          "publisher": "TechRadar",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUY8r_UvdZJWMaJItcni3qoYAjeHGeVBuo5ACrk74mXWEPUFmgM3TbxsBdgD4"
+        },
+        {
+          "url": "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out",
+          "title": "​How to save Christmas when all the games consoles are sold out",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKosPLx82VOpTm6-91NcmNTTEQHc9SlIyTYCdMut4PMq-1zMPqNipSOc-Hsg"
+        }
+      ]
+    },
+    {
+      "query": "iman vellani",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T08:00:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66148851/?ref_=hm_tpnw_tp_2",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-big-casting-spoiler-181637895.html",
+        "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWZuFX7CkS-nfuJBj1MMJ4QHlQhdqEKsUateEIn-kEJQOPDPLAOoCCn2xXhc",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66148851/?ref_=hm_tpnw_tp_2",
+          "title": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWZuFX7CkS-nfuJBj1MMJ4QHlQhdqEKsUateEIn-kEJQOPDPLAOoCCn2xXhc"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-big-casting-spoiler-181637895.html",
+          "title": "Avengers: Doomsday’s Big Casting Spoiler Was Ruined by Andy Serkis Nearly a Year Ago",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4r_AgiNy3_y0PBw03BOKuKRmWYlKWx6wis6DVjD7MAINeD47YGOP77SZaMKY"
+        },
+        {
+          "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/",
+          "title": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTELzKF6PXgP6MfbJNAnOgvMSUeHctR5l1u4Wo5XFH4SVMtj6iV2HvIFe1Jg-k"
+        }
+      ]
+    },
+    {
+      "query": "spectrum outage",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T07:50:00Z",
+      "related_news_urls": [
+        "https://inshorts.com/en/news/-internet-will-shut-down-in-42-hours--prediction-goes-viral-after-outages-1797242075522",
+        "https://www.wbng.com/2026/12/14/broome-county-mobile-dmv-reopen-after-internet-outage-shut-down-services/",
+        "https://www.theweek.in/news/sci-tech/2026/12/14/meta-internet-shutdown-prediction-clarified.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6E71vcZIhnZTPEd8oqKDrgqsvNm7Z_V9c4-wTsCs6MBPbTruqBHJOUsw4UWk",
+      "image_credit": "Inshorts",
+      "news": [
+        {
+          "url": "https://inshorts.com/en/news/-internet-will-shut-down-in-42-hours--prediction-goes-viral-after-outages-1797242075522",
+          "title": "'Internet will shut down in 42 hours' prediction goes viral after outages",
+          "publisher": "Inshorts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6E71vcZIhnZTPEd8oqKDrgqsvNm7Z_V9c4-wTsCs6MBPbTruqBHJOUsw4UWk"
+        },
+        {
+          "url": "https://www.wbng.com/2026/12/14/broome-county-mobile-dmv-reopen-after-internet-outage-shut-down-services/",
+          "title": "Broome County Mobile DMV to reopen after internet outage shut down services",
+          "publisher": "WBNG",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQa2AuNzmGPdghCrjJ56wz0P16HP29nkw64D4e1BmLO7yzsvOPAtKUPY5HUizY"
+        },
+        {
+          "url": "https://www.theweek.in/news/sci-tech/2026/12/14/meta-internet-shutdown-prediction-clarified.html",
+          "title": "Meta, Microsoft rule out cyber attack as viral prediction on internet shutdown sparks concerns",
+          "publisher": "The Week",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEwmkzhLFilla9Czq_vVXWEKOEOP3T1I4u-bqnIqC0TVtPwgWyrp4dNIG6HaY"
+        }
+      ]
+    },
+    {
+      "query": "chicago weather snowfall",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T07:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
+        "https://wgntv.com/weather/chicago-weather-monday-12142026/",
+        "https://abc7chicago.com/post/chicago-weather-forecast-parts-area-could-see-1st-snow-season-monday/20160773/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWlYiRQ97HiIAGDl8z6_wt2ACSWi1UTzNpze6xHhbLv6xQOeA3BXP-7jLlos0",
+      "image_credit": "NBC 5 Chicago",
+      "news": [
+        {
+          "url": "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
+          "title": "Winter weather advisory issued for parts of area as snow continues to fall",
+          "publisher": "NBC 5 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWlYiRQ97HiIAGDl8z6_wt2ACSWi1UTzNpze6xHhbLv6xQOeA3BXP-7jLlos0"
+        },
+        {
+          "url": "https://wgntv.com/weather/chicago-weather-monday-12142026/",
+          "title": "Monday forecast: Chicagoland’s first accumulating snowfall of the season",
+          "publisher": "WGN-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBjtXcUSDiRXl9u82lIwoDu_eY5aGdkVURji-RHTMi7nHPMUsqlpTOysKXr60"
+        },
+        {
+          "url": "https://abc7chicago.com/post/chicago-weather-forecast-parts-area-could-see-1st-snow-season-monday/20160773/",
+          "title": "Chicago weather forecast: City officially records 1st snow of season",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnG7aCUfQycJAIdMiCYL4Q3UJiJANTJrYGJuyO3tAS1tpiEP204Y9v5kqJPqI"
+        }
+      ]
+    },
     {
       "query": "what is the mystery virus going around",
       "approx_searches": "200+",
@@ -47,7 +222,7 @@
       "published_at": "2026-12-15T07:20:00Z",
       "related_news_urls": [
         "https://x.com/i/trending/2131792954289422681",
-        "https://sports.ndtv.com/us/us-streamers/qc-deletes-his-upcoming-unreal-engine-5-snowboarding-game-and-fires-his-ai-agents-calling-it-basically-a-virus-12460892",
+        "https://www.limapagi.id/en/xqc-scraps-ai-snowboarding-game",
         "https://www.techflowpost.com/en-US/article/36189/xqc-ai-swarm-unlimited-gpt-6-3-astra-quota-human-touch"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U",
@@ -61,11 +236,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U"
         },
         {
-          "url": "https://sports.ndtv.com/us/us-streamers/qc-deletes-his-upcoming-unreal-engine-5-snowboarding-game-and-fires-his-ai-agents-calling-it-basically-a-virus-12460892",
-          "title": "Qc Deletes His Upcoming Unreal Engine 5 Snowboarding Game And Fires His AI Agents, Calling It 'Basically A Virus'",
-          "publisher": "NDTV Sports",
+          "url": "https://www.limapagi.id/en/xqc-scraps-ai-snowboarding-game",
+          "title": "xQc Scraps AI-Built Snowboarding Game in Unreal Engine 5",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKKqd8H7BJJqeSIhwlfYH1hCCW0GclrsFRyDntphNdXkMBUDSIav88oI2Y8UM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlJ5kyrICCiEuhQTd_9BmE5aa6eIXf74x_mNTDW7iNtAbnX0W7CtmY5It7Tz4"
         },
         {
           "url": "https://www.techflowpost.com/en-US/article/36189/xqc-ai-swarm-unlimited-gpt-6-3-astra-quota-human-touch",
@@ -81,19 +256,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-15T07:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html",
+        "https://runlovers.it/en/2026/gen-z-strength-training-long-term-strava/",
         "https://www.newswire.com/newsroom/en/computers-technology-and-internet/which-healthy-aging-trends-of-2026-will-stick-split-or-quit-in-2027-1553109",
-        "https://runlovers.it/en/2026/gen-z-strength-training-long-term-strava/"
+        "https://www.limapagi.id/en/gen-z-strength-training-aging"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdNhZC0TNYdNaBpu6JA74emho9tGFdQ-C0vYdiAMlhsWpHD0uil1UNHA_yU6I",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd_M0zU4ojyMDbA8SECBkdSS9G2UYbQIS1zUC4Fb2I9dus4kF-CypsaoCzVJ8",
+      "image_credit": "Runlovers",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html",
-          "title": "Want to Get Stronger in 2027? Sign Up for Well’s January Challenge.",
-          "publisher": "The New York Times",
+          "url": "https://runlovers.it/en/2026/gen-z-strength-training-long-term-strava/",
+          "title": "Twenty-Somethings Are Already Training for the Body They’ll Have at Eighty",
+          "publisher": "Runlovers",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdNhZC0TNYdNaBpu6JA74emho9tGFdQ-C0vYdiAMlhsWpHD0uil1UNHA_yU6I"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd_M0zU4ojyMDbA8SECBkdSS9G2UYbQIS1zUC4Fb2I9dus4kF-CypsaoCzVJ8"
         },
         {
           "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/which-healthy-aging-trends-of-2026-will-stick-split-or-quit-in-2027-1553109",
@@ -103,11 +278,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbUaTJOUJKyAhRhPDIxXTra3YP8a245zzz7P0AFH0wmKVU9YGVQK1YwB63xDY"
         },
         {
-          "url": "https://runlovers.it/en/2026/gen-z-strength-training-long-term-strava/",
-          "title": "Twenty-Somethings Are Already Training for the Body They’ll Have at Eighty",
-          "publisher": "Runlovers",
+          "url": "https://www.limapagi.id/en/gen-z-strength-training-aging",
+          "title": "Gen Z Embraces Strength Training for Long-Term Health",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd_M0zU4ojyMDbA8SECBkdSS9G2UYbQIS1zUC4Fb2I9dus4kF-CypsaoCzVJ8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt9L9j8jIiZc-JGd_iG81qX3VqXhbqgoh5PGwuSGi3rjuVC5MaeeFk7FkAgTI"
         }
       ]
     },
@@ -178,181 +353,6 @@
           "publisher": "Clipperholics",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThqKWqGLFGnXm9BmFCKBpTyoYGAlCppomEkn91ZAC0BqhB7XSm4vyZ3vDGsUk"
-        }
-      ]
-    },
-    {
-      "query": "jfk airport",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T06:50:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
-        "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
-        "https://www.reuters.com/world/us/two-aircraft-collide-taxiway-new-yorks-jfk-airport-cnn-reports-2026-12-15/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
-          "title": "Two planes collide on JFK airport tarmac, officials say",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
-          "title": "At Least 2 Injured in Plane Collision at J.F.K.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbGKJMSiLbD2wIwZDn7djcHes5EUUJH_9m8Ofs570upNe2VFHYW7R11rPD_sc"
-        },
-        {
-          "url": "https://www.reuters.com/world/us/two-aircraft-collide-taxiway-new-yorks-jfk-airport-cnn-reports-2026-12-15/",
-          "title": "Two aircraft collide on taxiway at New York's JFK airport, CNN reports",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdjgc_Rqq2aA3-LB0nTSpK5IAMFJObtqNMdp3CdrdW-JcWr6LbyQwmyHh_eFM"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 march 2027",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T06:40:00Z",
-      "related_news_urls": [
-        "https://tech.yahoo.com/gaming/articles/gta-6-officially-sets-brand-014512706.html",
-        "https://demokratis.co.id/en/rockstar-sets-vice-city-dreamin-album-for-march-2027",
-        "https://www.imdb.com/news/ni66151660/?ref_=ttnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_zfTrxfspGmHSVTgF9Hwu2j5Ahtf74dIa8kuJUZy9Ly7Ew4_hVleeWSysr5c",
-      "image_credit": "Yahoo Tech",
-      "news": [
-        {
-          "url": "https://tech.yahoo.com/gaming/articles/gta-6-officially-sets-brand-014512706.html",
-          "title": "‘GTA 6’ Officially Sets a Brand-New Release for March 2027",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_zfTrxfspGmHSVTgF9Hwu2j5Ahtf74dIa8kuJUZy9Ly7Ew4_hVleeWSysr5c"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rockstar-sets-vice-city-dreamin-album-for-march-2027",
-          "title": "Rockstar Sets Vice City Dreamin Album for March 2027",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5knw9v7RP7f2QFIBJWAQaThO9t4hksDlWuE5ZrFgldpU0fJKFpMSh7jRI4Q0"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66151660/?ref_=ttnw_art_perm",
-          "title": "Rockstar Confirms New GTA 6 Album for March 2027",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3LfyldEOSyiMWE29GiwigtdRLsvR7YmYXKf83x1n5MkWuTChdtyMHT1SSFM0"
-        }
-      ]
-    },
-    {
-      "query": "snow weather forecast",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T06:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
-        "https://wgntv.com/weather/chicago-weather-monday-12142026/",
-        "https://abc7chicago.com/post/chicago-weather-forecast-parts-area-could-see-1st-snow-season-monday/20160773/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWlYiRQ97HiIAGDl8z6_wt2ACSWi1UTzNpze6xHhbLv6xQOeA3BXP-7jLlos0",
-      "image_credit": "NBC 5 Chicago",
-      "news": [
-        {
-          "url": "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
-          "title": "Winter weather advisory issued for parts of area as snow continues to fall",
-          "publisher": "NBC 5 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWlYiRQ97HiIAGDl8z6_wt2ACSWi1UTzNpze6xHhbLv6xQOeA3BXP-7jLlos0"
-        },
-        {
-          "url": "https://wgntv.com/weather/chicago-weather-monday-12142026/",
-          "title": "Monday forecast: Chicagoland’s first accumulating snowfall of the season",
-          "publisher": "WGN-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBjtXcUSDiRXl9u82lIwoDu_eY5aGdkVURji-RHTMi7nHPMUsqlpTOysKXr60"
-        },
-        {
-          "url": "https://abc7chicago.com/post/chicago-weather-forecast-parts-area-could-see-1st-snow-season-monday/20160773/",
-          "title": "Chicago weather forecast: City officially records 1st snow of season",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnG7aCUfQycJAIdMiCYL4Q3UJiJANTJrYGJuyO3tAS1tpiEP204Y9v5kqJPqI"
-        }
-      ]
-    },
-    {
-      "query": "zendaya tom holland costume battle",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T06:30:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872/",
-        "https://twaslnews1.twaslnews.com/9587142/",
-        "https://www.imdb.com/news/ni66154723/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcaoTgIsCbhHj99Jpx7LSxqdxSEpRZT7GscL7YNcO10GV-rPq6KdYwCF2KQxk",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872/",
-          "title": "Zendaya Reveals the “Ongoing Battle” Between Her and Tom Holland",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcaoTgIsCbhHj99Jpx7LSxqdxSEpRZT7GscL7YNcO10GV-rPq6KdYwCF2KQxk"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/9587142/",
-          "title": "Zendaya Tom Holland Costume Battle: she says her suit is harder",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfPLpDrpcCPc28g-6JycwVeTenKxJB2loXZ1Xp9EYnZAldH-wnDX8JX8mJomw"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66154723/?ref_=nwc_art_perm",
-          "title": "Zendaya Reveals the “Ongoing Battle” Between Her and Tom Holland",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSApsDdTF9ZR4RVZztQ5sKCTs47B2nnjWZst2XUPfFsdFW30tr3Rjcqlxa74XA"
-        }
-      ]
-    },
-    {
-      "query": "rotten tomatoes",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T06:10:00Z",
-      "related_news_urls": [
-        "https://editorial.rottentomatoes.com/article/who-is-doctor-doom-and-why-does-he-matter-so-much/",
-        "https://nerdist.com/article/will-avengers-doomsday-make-us-cheer-for-villain-doctor-doom/",
-        "https://screenrant.com/doctor-dooms-powers-real-face-and-official-marvel-origin-explained/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlL7ARZ6WeeGK7qRlhIaXCJH2RnpdaCpSJNnUUbmnqtkOimsBWUrjmCOOqQwM",
-      "image_credit": "Rotten Tomatoes",
-      "news": [
-        {
-          "url": "https://editorial.rottentomatoes.com/article/who-is-doctor-doom-and-why-does-he-matter-so-much/",
-          "title": "Who Is Doctor Doom And Why Does He Matter So Much?",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlL7ARZ6WeeGK7qRlhIaXCJH2RnpdaCpSJNnUUbmnqtkOimsBWUrjmCOOqQwM"
-        },
-        {
-          "url": "https://nerdist.com/article/will-avengers-doomsday-make-us-cheer-for-villain-doctor-doom/",
-          "title": "Will AVENGERS: DOOMSDAY Make Us Cheer for Doctor Doom?",
-          "publisher": "Nerdist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTINwAsUe1YiICt71-X-I-R6DWW4HgD8H0fCYz4sR3E4KrpgpCP3IWKls1UKcQ"
-        },
-        {
-          "url": "https://screenrant.com/doctor-dooms-powers-real-face-and-official-marvel-origin-explained/",
-          "title": "Doctor Doom’s Powers, Real Face and Official Marvel Origin Explained",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvY_-f-sqUbXAfMoqpUWszReVjMSWk_lQW5kbPffnqY6OA5LhKtdrxe2ommFk"
         }
       ]
     }
