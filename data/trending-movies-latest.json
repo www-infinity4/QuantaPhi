@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-15T18:06:33.292229Z",
+  "checked_at": "2026-12-15T18:40:24.326764Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "ImMjmjkt3Yc",
+      "title": "The Young People",
+      "video_id": "ImMjmjkt3Yc",
+      "video_title": "The Young People Teaser Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-15T18:03:43Z",
+      "source_url": "https://www.youtube.com/watch?v=ImMjmjkt3Yc",
+      "poster": "https://i.ytimg.com/vi/ImMjmjkt3Yc/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "bajz9GBpLYc",
@@ -735,18 +747,6 @@
       "published_at": "2026-11-16T23:00:05Z",
       "source_url": "https://www.youtube.com/watch?v=V7f0cMdPdCQ",
       "poster": "https://i.ytimg.com/vi/V7f0cMdPdCQ/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "stT41kosuqM",
-      "title": "Remain",
-      "video_id": "stT41kosuqM",
-      "video_title": "Remain Trailer #1 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-16T21:01:38Z",
-      "source_url": "https://www.youtube.com/watch?v=stT41kosuqM",
-      "poster": "https://i.ytimg.com/vi/stT41kosuqM/hqdefault.jpg",
       "google_trending": false
     }
   ]
