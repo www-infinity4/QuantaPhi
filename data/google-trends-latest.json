@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-15T18:01:45.263869Z",
+  "checked_at": "2026-12-15T18:38:14.464340Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "donald trump arch",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T18:20:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/",
+        "https://apnews.com/article/trump-arch-appeal-lawsuit-veterans-7561f2faf0550cced26f0668a3e98061",
+        "https://www.reuters.com/legal/litigation/trump-administration-asks-court-let-arch-work-begin-citing-drone-threat-2026-12-15/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKhv_b7ZpIy0nmmf4X38fz1CLCNR7XqrIvYClN83sMWQDLnlQsqPEwyrzjM6U",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/",
+          "title": "DOJ lawyers claim people may die unless Trump can build his arch",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKhv_b7ZpIy0nmmf4X38fz1CLCNR7XqrIvYClN83sMWQDLnlQsqPEwyrzjM6U"
+        },
+        {
+          "url": "https://apnews.com/article/trump-arch-appeal-lawsuit-veterans-7561f2faf0550cced26f0668a3e98061",
+          "title": "Trump administration cites national security in asking an appeals court to lift blocks on arch",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHj0bYHO1Z3jwvWK6nUUzK2K4kC6_6gWsReMBqoEJMf5xxvKTv5sXjExo6hTI"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/trump-administration-asks-court-let-arch-work-begin-citing-drone-threat-2026-12-15/",
+          "title": "Trump administration asks court to let arch work begin, citing drone threat",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBvIlwfDxcYZydlw2XS3Z92suStkrbs_p7LZyU1UmVkpz70T5noI5-2lC8AQk"
+        }
+      ]
+    },
+    {
+      "query": "denzel washington new netflix thriller",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T18:00:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/the-take-denzel-washington-netflix-genres/",
+        "https://www.empireonline.com/movies/news/the-take-robert-pattinson-netflix-heist-movie-exclusive/",
+        "https://www.thehandbook.com/the-take-netflix/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcVBOFqqTNX0RMxIrLzjos00L_XrFnh5h0YP2KLt58wYTEWUb4hNRvA-D-bwQ",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/the-take-denzel-washington-netflix-genres/",
+          "title": "Denzel Washington's Unpredictable New Netflix Thriller Jumps Across 3 Genres in Its First 20 Minutes",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcVBOFqqTNX0RMxIrLzjos00L_XrFnh5h0YP2KLt58wYTEWUb4hNRvA-D-bwQ"
+        },
+        {
+          "url": "https://www.empireonline.com/movies/news/the-take-robert-pattinson-netflix-heist-movie-exclusive/",
+          "title": "The Take: Robert Pattinson Left His Director ‘So Impressed’ On Twisty Netflix Heist Movie",
+          "publisher": "Empire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjNoSsIrbVVl6naiOEsGswHWFR_aNnzaqvG5QCyNNMBa9Hb8AnPXXvEK7jbXQ"
+        },
+        {
+          "url": "https://www.thehandbook.com/the-take-netflix/",
+          "title": "Everything We Know About The Take, Robert Pattinson And Daisy Edgar-Jones’ New Crime Thriller",
+          "publisher": "The Handbook",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT1sBts-vEFjkgQkmd9kFWMk0se03iVcFtwaEf-MoXUXvt3VtbaXSGnM_WDg4"
+        }
+      ]
+    },
+    {
+      "query": "wsl",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T18:00:00Z",
+      "related_news_urls": [
+        "https://www.surfline.com/surf-news/lexus-pipe-masters-official-surf-forecast-wsl-event-more-xl-swell/5PqmV75zmYczqFfRhXgxob",
+        "https://sports.yahoo.com/womens-college-basketball/articles/beata-olsson-makes-wsl-history-111900231.html",
+        "https://global.espn.com/football/story/_/id/50770472/liverpool-beata-olsson-wsl-history-birmingham-city"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIMVzGpoTn_pYLDcgSBzvXLPAP1VNMX8tFVulJBUHZ3SOmJpRqbJ7R7FDFXVU",
+      "image_credit": "Surfline",
+      "news": [
+        {
+          "url": "https://www.surfline.com/surf-news/lexus-pipe-masters-official-surf-forecast-wsl-event-more-xl-swell/5PqmV75zmYczqFfRhXgxob",
+          "title": "Lexus Pipe Masters Official Forecast (Mon PM Update)",
+          "publisher": "Surfline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIMVzGpoTn_pYLDcgSBzvXLPAP1VNMX8tFVulJBUHZ3SOmJpRqbJ7R7FDFXVU"
+        },
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/beata-olsson-makes-wsl-history-111900231.html",
+          "title": "Beata Olsson makes WSL history in Liverpool win over Birmingham",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX82bgdzZN9_tuRmyDKWTGCcdshJlIqnhNdyK2fsGpPG5jZRVFq4YkM_f0Heg"
+        },
+        {
+          "url": "https://global.espn.com/football/story/_/id/50770472/liverpool-beata-olsson-wsl-history-birmingham-city",
+          "title": "Liverpool's Beata Olsson makes WSL history with 16-minute four-goal salvo",
+          "publisher": "ESPN Global",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5leFePeslWLPrBQ5C_w51mDLNyx0T1g4-GYHREq3OKoggL-K3ewAWQWzf2mY"
+        }
+      ]
+    },
+    {
+      "query": "west indies vs pakistan",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T18:00:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-3rd-t20i-1564610/match-report",
+        "https://www.dawn.com/news/2050946",
+        "https://guyanachronicle.com/2026/12/14/matthews-helps-windies-seal-series/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6MhSjQXcupz1SjAFco3KHnREZcGkE3E5cund4QPVYr8XNJuRvve3RMGo7-U8",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-3rd-t20i-1564610/match-report",
+          "title": "Matthews tops Zulfiqar to take West Indies to T20I series win",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6MhSjQXcupz1SjAFco3KHnREZcGkE3E5cund4QPVYr8XNJuRvve3RMGo7-U8"
+        },
+        {
+          "url": "https://www.dawn.com/news/2050946",
+          "title": "West Indies women beat Pakistan by three wickets to clinch T20I series 2-1",
+          "publisher": "Dawn",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9ECDUp64fwi6BtFR0a7eptf_P0PTIzHHryNtiZJBKEhv_qyQ_419YI0PTwAk"
+        },
+        {
+          "url": "https://guyanachronicle.com/2026/12/14/matthews-helps-windies-seal-series/",
+          "title": "Matthews helps Windies seal series",
+          "publisher": "Guyana Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoPv4JBh0A9Yz_PXDVh2aOTIEew6KcyijBICDPTl4vtoY2Z1TR6CnqRHBYg38"
+        }
+      ]
+    },
+    {
+      "query": "europa - málaga",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T17:50:00Z",
+      "related_news_urls": [
+        "https://www.marca.com/futbol/copa-del-rey/europa-malaga/2026/12/15/01_0105_20261215_2503_182-directo.html",
+        "https://www.101tv.es/malagacf/larrubia-y-alfonso-herrero-fuera-de-la-convocatoria-de-bravo-para-el-partido-contra-el-europa/",
+        "https://www.malagacf.com/en/news/22-futbolistas-convocados-para-el-europamalaga"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyPEp9aP8XTDtwPil3mZbK2Jn9h8Q892L2YGgqNaz4n5qTzEr2y6HeJTodJA0",
+      "image_credit": "MARCA",
+      "news": [
+        {
+          "url": "https://www.marca.com/futbol/copa-del-rey/europa-malaga/2026/12/15/01_0105_20261215_2503_182-directo.html",
+          "title": "Europa - Málaga en directo | Última hora de Copa del Rey en vivo hoy",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyPEp9aP8XTDtwPil3mZbK2Jn9h8Q892L2YGgqNaz4n5qTzEr2y6HeJTodJA0"
+        },
+        {
+          "url": "https://www.101tv.es/malagacf/larrubia-y-alfonso-herrero-fuera-de-la-convocatoria-de-bravo-para-el-partido-contra-el-europa/",
+          "title": "Larrubia y Alfonso Herrero, fuera de la convocatoria de Bravo para el partido contra el Europa",
+          "publisher": "101TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjBAjV-mL5sy_SQVWamm-Bz753XOeJk-dVsqAKja14HiNbsTFk1vVWv8DNVv0"
+        },
+        {
+          "url": "https://www.malagacf.com/en/news/22-futbolistas-convocados-para-el-europamalaga",
+          "title": "22 players called up for #EuropaMálaga",
+          "publisher": "Málaga CF",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBROyLsFa9QyMhjlRIij9u-L0hIknDNIr3j6e4JAzZkFpGtGftyTk0Zd744ak"
+        }
+      ]
+    },
     {
       "query": "max preps",
       "approx_searches": "500+",
       "published_at": "2026-12-15T17:40:00Z",
       "related_news_urls": [
         "https://www.latimes.com/sports/highschool/newsletter/2026-12-14/high-school-football-state-finals",
-        "https://www.sfchronicle.com/sports/high-school/article/de-la-salle-concord-falls-state-championship-22570019.php",
-        "https://sports.yahoo.com/high-school-sports/articles/st-john-bosco-routs-la-075146532.html"
+        "https://www.maxpreps.com/news/bMk4iMqHG0S8pliW06MyFw/high-school-football-rankings-st-john-bosco-climbs-in-this-weeks-maxpreps-top-25-after-69-28-win-over-de-la-salle-in-california-open-division-state-championship.htm",
+        "https://www.sfchronicle.com/sports/high-school/article/de-la-salle-concord-falls-state-championship-22570019.php"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKG47JeJnjBLe-PYG2FrQTTWBTwthv4KC8RDDmO11dTJoPAnCDQCcZ5hngRGw",
       "image_credit": "Los Angeles Times",
@@ -26,29 +201,29 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKG47JeJnjBLe-PYG2FrQTTWBTwthv4KC8RDDmO11dTJoPAnCDQCcZ5hngRGw"
         },
         {
+          "url": "https://www.maxpreps.com/news/bMk4iMqHG0S8pliW06MyFw/high-school-football-rankings-st-john-bosco-climbs-in-this-weeks-maxpreps-top-25-after-69-28-win-over-de-la-salle-in-california-open-division-state-championship.htm",
+          "title": "High school football rankings: St. John Bosco climbs in this week's MaxPreps Top 25 after 69-28 win over De La Salle in California Open Division state championship",
+          "publisher": "MaxPreps",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4rMdCmVrsJumeEQBtTbPPi9E6LJBlSX8JJL4_6nkWFQ6MqyOMVTIFC7hOo-k"
+        },
+        {
           "url": "https://www.sfchronicle.com/sports/high-school/article/de-la-salle-concord-falls-state-championship-22570019.php",
           "title": "De La Salle’s hopes dashed by St. John Bosco’s speed in state championship game",
           "publisher": "San Francisco Chronicle",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1mYKahKgnH8UHV5fw2bqZjJ0c6OM2KZGnW_HqsSRGmpj5PGlLm1Jd5TUsXcg"
-        },
-        {
-          "url": "https://sports.yahoo.com/high-school-sports/articles/st-john-bosco-routs-la-075146532.html",
-          "title": "St. John Bosco routs De La Salle, wins CIF Open Division state title",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLjz4zTg6Czwr70f-dw17Er-1Nx0vrc-SSgwHjd2unRViSUou6hMBSzhF6iK8"
         }
       ]
     },
     {
       "query": "zamora - real betis",
-      "approx_searches": "1000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-15T17:30:00Z",
       "related_news_urls": [
         "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/ramos-betis-sufrir-tiempo-niebla-campo-20261215100914-nts.html",
-        "https://www.benaventedigital.es/galeria-ambiente-aficion-zamora-cf-real-betis-copa-del-rey/",
-        "https://www.za49.es/deportes/zamora-autobuses-especiales-copa-rey-horarios-15-diciembre_1_6133219.html"
+        "https://cadenaser.com/castillayleon/2026/12/15/lleno-historico-en-el-ruta-de-la-plata-radio-zamora/",
+        "https://www.zamora24horas.com/local/horario-especial-autobus-urbano-ruta-plata"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpYzqDb_rHIpi-mR1KDfP60SihboDj6G9RFQ4oQ0dR0IvyfO7CVo2PZoe4pCc",
       "image_credit": "ABC",
@@ -61,29 +236,29 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpYzqDb_rHIpi-mR1KDfP60SihboDj6G9RFQ4oQ0dR0IvyfO7CVo2PZoe4pCc"
         },
         {
-          "url": "https://www.benaventedigital.es/galeria-ambiente-aficion-zamora-cf-real-betis-copa-del-rey/",
-          "title": "GALERÍA | Ilusión rojiblanca a prueba de frío en el Ruta de la Plata",
-          "publisher": "Benavente Digital",
+          "url": "https://cadenaser.com/castillayleon/2026/12/15/lleno-historico-en-el-ruta-de-la-plata-radio-zamora/",
+          "title": "Lleno histórico en el Ruta de la Plata",
+          "publisher": "Cadena SER",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDK6e0RaG4u7SlXDcaIGBALY1RkxlcSP5_-jU_ePQLBcBb1X_m0iqEYAgWYcU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3sbiWqoHHgIeMZdxbtJ2oo2S8h0F5lKONlb-7Vvb0763lCSTcaPFHHV3mivc"
         },
         {
-          "url": "https://www.za49.es/deportes/zamora-autobuses-especiales-copa-rey-horarios-15-diciembre_1_6133219.html",
-          "title": "Autobuses especiales en Zamora esta tarde por la Copa del Rey: consulta los horarios",
-          "publisher": "ZA49",
+          "url": "https://www.zamora24horas.com/local/horario-especial-autobus-urbano-ruta-plata",
+          "title": "Horario especial de autobús urbano al Ruta de la Plata",
+          "publisher": "Zamora24horas",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyOvi3oSTLxABugJpbYy6AWFuSex640uOIwYiwOU5KmR8O4zX3SQEmaO1o0Fk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIdlNCPjaXTDrQUxKnSes8FXs-AwkYtFgKzx0Q5G_4tZPK99VW2BOnqXPtkRw"
         }
       ]
     },
     {
       "query": "ai scientists criticize sam altman",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T17:30:00Z",
       "related_news_urls": [
         "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
-        "https://startupfortune.com/jordan-and-lecun-tear-into-altman-and-amodei-over-ai-doomsday-hypocrisy-at-paris-summit/",
-        "https://timesofindia.indiatimes.com/technology/tech-news/american-scientist-michael-jordan-and-father-of-ai-yann-lecun-are-very-angry-with-sam-altman-and-dario-amodei-say-we-have-been-around-for-40-years-together-and-these-two-came-and-grabbed-everything-and-then-went-on-to-destroy-/articleshow/136729198.cms"
+        "https://cwibc.co.id/en/jordan-lecun-challenge-ai-executives",
+        "https://startupfortune.com/jordan-and-lecun-tear-into-altman-and-amodei-over-ai-doomsday-hypocrisy-at-paris-summit/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROQDQrInnCWRLc-FgrZUhQ2ql6cpBx102uT4U9DNDoWSDzwipjYMHJMx74Q_M",
       "image_credit": "Futurism",
@@ -96,29 +271,64 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROQDQrInnCWRLc-FgrZUhQ2ql6cpBx102uT4U9DNDoWSDzwipjYMHJMx74Q_M"
         },
         {
+          "url": "https://cwibc.co.id/en/jordan-lecun-challenge-ai-executives",
+          "title": "Jordan and LeCun Challenge Altman and Amodei Over AI Warnings",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp8-os94XoseCJ014zR7XeqAS7mIeKBWQ-2moXZX52uJKbtSTHI2ntcEFcMQ0"
+        },
+        {
           "url": "https://startupfortune.com/jordan-and-lecun-tear-into-altman-and-amodei-over-ai-doomsday-hypocrisy-at-paris-summit/",
           "title": "Jordan and LeCun tear into Altman and Amodei over AI doomsday hypocrisy at Paris summit",
           "publisher": "Startup Fortune",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVN5ElRxa0CIjH2cKIUyg2_WauW1JgVCEugrRWgaaxdRqY1RHa0nq8rxZlDgI"
+        }
+      ]
+    },
+    {
+      "query": "the sticks netflix",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T17:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/gallery/the-sticks-release-date-netflix-photos-trailer/",
+        "https://www.hollywoodreporter.com/tv/tv-news/the-sticks-hockey-drama-netflix-trailer-1236776638/",
+        "https://www.yahoo.com/entertainment/movies/trailers/articles/em-sticks-em-trailer-photos-160000473.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW2I_zxMpEeAf0x0_1gMRMbrQ25QyA0lD_R3ksjv4sVi542fEhLppyDC5nDnk",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/gallery/the-sticks-release-date-netflix-photos-trailer/",
+          "title": "‘The Sticks’: YA Hockey Series Sets Netflix Release Date; First Photos & Trailer",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW2I_zxMpEeAf0x0_1gMRMbrQ25QyA0lD_R3ksjv4sVi542fEhLppyDC5nDnk"
         },
         {
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/american-scientist-michael-jordan-and-father-of-ai-yann-lecun-are-very-angry-with-sam-altman-and-dario-amodei-say-we-have-been-around-for-40-years-together-and-these-two-came-and-grabbed-everything-and-then-went-on-to-destroy-/articleshow/136729198.cms",
-          "title": "American scientist Michael Jordan and father of AI Yann LeCun are very angry with Sam Altman and Dario Am",
-          "publisher": "The Times of India",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-sticks-hockey-drama-netflix-trailer-1236776638/",
+          "title": "Michelle Monaghan Leads A High School Hockey Team Following Tragedy in First Trailer for ‘The Sticks’",
+          "publisher": "The Hollywood Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlUFZsAcjwrN14OTr-eDGxikI2K4Nc9_VZ4m3o4H-kazCMv9cEibAUCxQQgds"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPezNgqNOCb7kuL-OTcDrTwlnJyqVWuVdJR_8l-rVpsGMvJn4RuwgLeFi6y8g"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/em-sticks-em-trailer-photos-160000473.html",
+          "title": "The Sticks Trailer, Photos, Release Date, and Everything You Need to Know About Netflix's New Hockey Drama",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4YuoSjN-4Y8hQDVzHhKX3mckrIUcQ22ALureKpWrW8PHA90J7LLwDqISdQG8"
         }
       ]
     },
     {
       "query": "nba all star voting",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-15T17:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
         "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15",
-        "https://www.thescore.com/nba/news/3684217/report-harden-close-minded-in-cavs-meeting-after-50-point-loss"
+        "https://www.thescore.com/nba/news/3684527/flagg-passes-le-brons-teen-milestone-as-mavericks-beat-bucks"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjCdzHMv2v32uunQW5PMqs189p_F9mM6vhZbSwNeId1H9Qo9nlXRNDzL-Jdo4",
       "image_credit": "ESPN",
@@ -138,221 +348,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStyO8ulOdaS77BzmY8Fang-rKn56yGA338opuGm0-YVF3PTAA0hLhYWGqi5TM"
         },
         {
-          "url": "https://www.thescore.com/nba/news/3684217/report-harden-close-minded-in-cavs-meeting-after-50-point-loss",
-          "title": "Report: Harden 'close-minded' in Cavs meeting after 50-point loss",
+          "url": "https://www.thescore.com/nba/news/3684527/flagg-passes-le-brons-teen-milestone-as-mavericks-beat-bucks",
+          "title": "Flagg passes LeBron's teen milestone as Mavericks beat Bucks",
           "publisher": "theScore",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnZG573FOOfqItzXhvQ8rCcTErslK9IR8VKKy8enDL3My44ftbTTzCReh6nZk"
-        }
-      ]
-    },
-    {
-      "query": "greta gerwig",
-      "approx_searches": "500+",
-      "published_at": "2026-12-15T17:20:00Z",
-      "related_news_urls": [
-        "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-        "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
-        "https://www.netflix.com/tudum/articles/narnia-the-magicians-nephew-trailer"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo-1GdXImbErxnCilhU8I_v4D3IAIXShXHw2sW0XFLct1GNt6vhysUv0wew9I",
-      "image_credit": "Ars Technica",
-      "news": [
-        {
-          "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-          "title": "A majestic Aslan is front and center in new Magician’s Nephew trailer",
-          "publisher": "Ars Technica",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo-1GdXImbErxnCilhU8I_v4D3IAIXShXHw2sW0XFLct1GNt6vhysUv0wew9I"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
-          "title": "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQraIX9EZ4Vdt0irsdcynpU6-vUTYT10xnWffnkGWZO8KoqimUExa0jHavR-hU"
-        },
-        {
-          "url": "https://www.netflix.com/tudum/articles/narnia-the-magicians-nephew-trailer",
-          "title": "Narnia: The Magician’s Nephew Trailer Sings a World into Existence",
-          "publisher": "Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMMDPBTOjZXxgaj7FFl2k5BMpX6r3JQFVsuXyfTXhZSDfd8q6v_CeajLHhj7o"
-        }
-      ]
-    },
-    {
-      "query": "galleri",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T17:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-        "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri",
-        "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvjG_10G78tyhR8SmgaoncO5REOTUnjBG4uEwRKlL9id7dedMIbYClxHFcjgc",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-          "title": "F.D.A. Approves Blood Test for Detecting Cancer",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvjG_10G78tyhR8SmgaoncO5REOTUnjBG4uEwRKlL9id7dedMIbYClxHFcjgc"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri",
-          "title": "FDA grants first approval to multicancer test for people 50 and older",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3qSecticYhLoZ9qFc9-E2GVwxl9cHOnsxCWUVCHQ5Qgq8-Q8_sd2A-ySVkqU"
-        },
-        {
-          "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
-          "title": "FDA Approves GRAIL’s Galleri® as the First and Only Approved Multi-Cancer Detection Test",
-          "publisher": "GRAIL",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Fb--2ACcNOzNF2k-oONbYJt3qBkdE1BFvKd-lEOreouY3YKyXMW7ENGZ6CE"
-        }
-      ]
-    },
-    {
-      "query": "al-hazem f.c. vs al-qadsiah fc standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-15T17:00:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en/news/quinones-hat-trick-in-six-goal-rout-of-al-hazem-not-enough-as-one-goal-keeps-al-qadsiah-off-top-spot-behind-al-hilal/bltd3958e5127c0a7cb",
-        "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
-        "https://www.vietnam.vn/en/nhan-dinh-al-hazm-vs-al-qadisiyah-fc-co-hoi-bam-duoi-ngoi-dau"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ30H8Mjb3VKBTMPt144sgx2yz5YcyBMC2mFxuf1eShfk_GvdhSWY_OHRnplsc",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en/news/quinones-hat-trick-in-six-goal-rout-of-al-hazem-not-enough-as-one-goal-keeps-al-qadsiah-off-top-spot-behind-al-hilal/bltd3958e5127c0a7cb",
-          "title": "Quiñones hat-trick in six-goal rout of Al-Hazem not enough as one goal keeps Al-Qadsiah off top spot behind Al-Hilal",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ30H8Mjb3VKBTMPt144sgx2yz5YcyBMC2mFxuf1eShfk_GvdhSWY_OHRnplsc"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
-          "title": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://www.vietnam.vn/en/nhan-dinh-al-hazm-vs-al-qadisiyah-fc-co-hoi-bam-duoi-ngoi-dau",
-          "title": "Al-Hazm vs Al-Qadisiyah FC Prediction: Opportunity to chase the top spot",
-          "publisher": "Vietnam.vn",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQijib8HRd5ukV2Kle71p_BOX_eEorbL5c9LnRJoZD7l7bCVny3zzzOHCoRf_A"
-        }
-      ]
-    },
-    {
-      "query": "rockstar comments gta 6 dlc",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T17:00:00Z",
-      "related_news_urls": [
-        "https://www.vice.com/en/article/is-gta-6-getting-more-chapters-rockstar-dlc/",
-        "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
-        "https://demokratis.co.id/en/rockstar-gta6-story-expansion-plans"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjfE4ZOfeh7MOS53g80tGLquFhs31QYStWMSA2D-68TTIfUiU7PnlOzWp3ISI",
-      "image_credit": "VICE",
-      "news": [
-        {
-          "url": "https://www.vice.com/en/article/is-gta-6-getting-more-chapters-rockstar-dlc/",
-          "title": "Is GTA 6 Getting More Chapters? What Rockstar Has Said About DLC",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjfE4ZOfeh7MOS53g80tGLquFhs31QYStWMSA2D-68TTIfUiU7PnlOzWp3ISI"
-        },
-        {
-          "url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
-          "title": "GTA 6 Post-Credits Scene Explained: What Did Cal See?",
-          "publisher": "SVG",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc-KhPsEfGY6pu2lkEaBtB1YohamiOxiglPhjdatT4YxhZT4jTzNfqMy0zOvQ"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rockstar-gta6-story-expansion-plans",
-          "title": "Rockstar Leaves GTA 6 Story Expansion Plans Unconfirmed",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqNn25nwOitOuOe9Ztrf7ETTIrgC4zo_J_hQbwAv3uD_0vPH6vPbjWVPwjQWk"
-        }
-      ]
-    },
-    {
-      "query": "television show",
-      "approx_searches": "200+",
-      "published_at": "2026-12-15T17:00:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/lists/best-tv-episodes-2026/",
-        "https://www.washingtonpost.com/entertainment/tv/2026/12/14/our-favorite-tv-shows-2026/",
-        "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcaXjb3p5ldgXbjB_JoUerR6pOqXiI6aX0kPGyocFILOw-pgjGIxH4a5GNrls",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/lists/best-tv-episodes-2026/",
-          "title": "The 10 Best TV Episodes of 2026",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcaXjb3p5ldgXbjB_JoUerR6pOqXiI6aX0kPGyocFILOw-pgjGIxH4a5GNrls"
-        },
-        {
-          "url": "https://www.washingtonpost.com/entertainment/tv/2026/12/14/our-favorite-tv-shows-2026/",
-          "title": "Our favorite TV shows of 2026",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-KeH2JULEKm4KsTo9nBe7_p9gJivuHKonIsWbk5EFKn0vWxbxgQCW1Z6jIOg"
-        },
-        {
-          "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
-          "title": "The 50 best TV shows of 2026: 50-5 | Television",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToNl3nToJA7gK4PfVM6wO69WHSTlOa-VdXI6P4IG6_YQIE9rfve6uE5WfKoBo"
-        }
-      ]
-    },
-    {
-      "query": "al-ahli vs al-ettifaq",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-15T16:50:00Z",
-      "related_news_urls": [
-        "https://khelnow.com/football/al-ahli-vs-al-ettifaq-where-to-watch-saudi-pro-league-202612",
-        "https://demokratis.co.id/en/pusik-al-ahli-inconsistent-form",
-        "https://www.livescore.com/en/news/football/more/im-not-satisfied-pui-admits-al-ahli-saudis-form-has-been-inconsistent-ahead-of-al-ettifaq-clash-goal/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd32eTfFeIBKbpmiI0aMLv9uu56oQUisUASxCevdnSbb60B75-IUFcqTmBYr0",
-      "image_credit": "Khel Now",
-      "news": [
-        {
-          "url": "https://khelnow.com/football/al-ahli-vs-al-ettifaq-where-to-watch-saudi-pro-league-202612",
-          "title": "Al Ahli vs Al Ettifaq LIVE streaming, TV channel, kick-off time & where to watch Saudi Pro League 2026-27",
-          "publisher": "Khel Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd32eTfFeIBKbpmiI0aMLv9uu56oQUisUASxCevdnSbb60B75-IUFcqTmBYr0"
-        },
-        {
-          "url": "https://demokratis.co.id/en/pusik-al-ahli-inconsistent-form",
-          "title": "Pušić Admits Al-Ahli Struggles With Inconsistent Form",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlvzdM4cLzVHFj2BmIgDaEYhlpahh55s2xSHRg2WyDVE7ZGsvu3ng7T9LS5aQ"
-        },
-        {
-          "url": "https://www.livescore.com/en/news/football/more/im-not-satisfied-pui-admits-al-ahli-saudis-form-has-been-inconsistent-ahead-of-al-ettifaq-clash-goal/",
-          "title": "\"I'm not satisfied\": Pušić admits Al-Ahli Saudi's form has been inconsistent ahead of Al-Ettifaq clash",
-          "publisher": "LiveScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM8J6IEmbDCMO4dEG7Co8CEKrw7nzYf6U3yESp-9cP3kTfh4pb946c3oqtUEU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSvkT8eTq7JQENusUR1rrV5rC8TztGd5SBBsER12zjHJGsSrhJuG26cAkbQek"
         }
       ]
     }
