@@ -3,48 +3,153 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T04:01:13.464454Z",
+  "checked_at": "2026-12-16T04:30:58.575941Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "utah mammoth",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T03:40:00Z",
+      "query": "jayson kent",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T04:10:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/islanders/news/game-preview-islanders-at-mammoth-dec-15-2026",
-        "https://sports.yahoo.com/nhl/articles/ilya-sorokin-only-sure-thing-215930727.html",
-        "https://www.nytimes.com/athletic/7865973/2026/12/15/islanders-vs-mammoth-stream-how-to-watch-dec-15/"
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/update-jayson-kent-to-start-tuesday-vs-denver",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/luka-doncic-calf-questionable-wednesday-vs-min",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/dylan-harper-ankle-downgraded-to-out-tuesday"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJv8-n0egjkaAf4mXcc5jCiufTHMSZI3YJmWGzx3IBdiGItFeu6w6pxVL9Jtw",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfQ_JqBdGuBbxdv5eq-g5YRIv_WgsJuWR1x24haq9D6PaQ9A0L5KWLUVV7QI",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-at-mammoth-dec-15-2026",
-          "title": "Game Preview: Islanders at Mammoth",
-          "publisher": "NHL.com",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/update-jayson-kent-to-start-tuesday-vs-denver",
+          "title": "Update: Jayson Kent to start Tuesday vs. Denver",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJv8-n0egjkaAf4mXcc5jCiufTHMSZI3YJmWGzx3IBdiGItFeu6w6pxVL9Jtw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfQ_JqBdGuBbxdv5eq-g5YRIv_WgsJuWR1x24haq9D6PaQ9A0L5KWLUVV7QI"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/ilya-sorokin-only-sure-thing-215930727.html",
-          "title": "Ilya Sorokin Is Only Sure Thing in NY Islanders Lineup Against Mammoth",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/luka-doncic-calf-questionable-wednesday-vs-min",
+          "title": "Luka Dončić (calf) questionable Wednesday vs. MIN",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR7C8frCN-U1YKQ9qv6bS8fl07jR7ybn7tcNCJxX8CP0xn9MCat-zj6Bp5j5U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzR-895BwVPZof270QYFAOTqayHjA12lVcGsff9FVFvjE18y7hj4E1iql7G0"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7865973/2026/12/15/islanders-vs-mammoth-stream-how-to-watch-dec-15/",
-          "title": "How to watch Islanders vs. Mammoth: TV channel and streaming options for December 15",
-          "publisher": "The New York Times",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/dylan-harper-ankle-downgraded-to-out-tuesday",
+          "title": "Dylan Harper (ankle) downgraded to out Tuesday",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR52IFSfG-xTQdL8NUhSurWZN-EDGEltThPbvWugvOOl5i8qOUlvn50e_Pqk1g"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw4TIJ6RWkCKlAUuP-SAhe91SgX1BQPMchnRWT1h8zLBbUI8-KH_qQD5bv2Oo"
         }
       ]
     },
     {
-      "query": "nikola jokic",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T03:40:00Z",
+      "query": "ipl auction",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T04:00:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/story/ipl-2027-auction-how-the-ten-teams-look-and-what-they-need-1566135",
+        "https://www.cricbuzz.com/cricket-news/141299/ipl-2027-auction-18-new-names-added-to-register-4-players-removed",
+        "https://sports.yahoo.com/cricket/articles/ipl-2027-mini-auction-results-040001664.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-XIS60VVOuU-JlmTO-856wEt-DJex1oBwbvXHg7PlDjReXpJdYb7QRd511bg",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/story/ipl-2027-auction-how-the-ten-teams-look-and-what-they-need-1566135",
+          "title": "IPL 2027 auction: how the ten teams look, and what they need",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-XIS60VVOuU-JlmTO-856wEt-DJex1oBwbvXHg7PlDjReXpJdYb7QRd511bg"
+        },
+        {
+          "url": "https://www.cricbuzz.com/cricket-news/141299/ipl-2027-auction-18-new-names-added-to-register-4-players-removed",
+          "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT72NdgxZKnRyZ9ixlFIltjGQUemJHYTcK2IdsjGaPKV9U-d3L-8bx1dogClgI"
+        },
+        {
+          "url": "https://sports.yahoo.com/cricket/articles/ipl-2027-mini-auction-results-040001664.html",
+          "title": "IPL 2027 mini auction results: Complete list of players sold",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcBiJqWmtJ628wiVevrFlAAHBJGI7CPOD9Bk3nipDgG2M7YOw23Eib3J40lRY"
+        }
+      ]
+    },
+    {
+      "query": "alex ovechkin",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T04:00:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/news/washington-wizards-to-honor-alex-ovechkin",
+        "https://www.nhl.com/news/topic/short-shifts/wizards-to-honor-alex-ovechkin-on-gr8ness-night",
+        "https://russianmachineneverbreaks.com/2026/12/15/alex-ovechkin-great-8-cowboy-boots-dallas-stars-farewell-game-mikko-rantanen-diet/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_f6Q849IJmJ_5jS6f1HScbfHtuBrD-x5qGydQ-N-3aCyvfRR3oVd9BK6gr6A",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/news/washington-wizards-to-honor-alex-ovechkin",
+          "title": "Wizards to honor Alex Ovechkin with Wizard of Gr8ness Night",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_f6Q849IJmJ_5jS6f1HScbfHtuBrD-x5qGydQ-N-3aCyvfRR3oVd9BK6gr6A"
+        },
+        {
+          "url": "https://www.nhl.com/news/topic/short-shifts/wizards-to-honor-alex-ovechkin-on-gr8ness-night",
+          "title": "NBA’s Wizards to honor Ovechkin on ‘Gr8ness Night’",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_2g-9iFzJd4Q0cYRKUiJDhp6oLoHRMbKmYeAQf2Ue5vG8bZjjhFTNTIDbS5Q"
+        },
+        {
+          "url": "https://russianmachineneverbreaks.com/2026/12/15/alex-ovechkin-great-8-cowboy-boots-dallas-stars-farewell-game-mikko-rantanen-diet/",
+          "title": "Stars players get Alex Ovechkin ‘The Great 8’ cowboy boots ahead of farewell tour game in Dallas, Mikko Rantanen jokes he might need Ovi’s diet plan",
+          "publisher": "RMNB",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlgJRqTxIYQqn3Rix0FXbvx72gDdbRaMu7qjw1f0XwtJunWOL0KcRKp_bK5s0"
+        }
+      ]
+    },
+    {
+      "query": "zoe saldana",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T04:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/goodbye-lioness-zoe-salda-108-120016735.html",
+        "https://www.imdb.com/news/ni66155043/?ref_=nmnw_art_perm",
+        "https://movieweb.com/colombiana-zoe-saldana-streaming-free-december-2026/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgP33b-kSdic2HOjM817xSNfG5n7mTkHlnPmeevbyRd6jookSasagthscE2Io",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/goodbye-lioness-zoe-salda-108-120016735.html",
+          "title": "Goodbye 'Lioness,' Zoe Saldaña's 108-Minute Action Thriller Officially Scores New Free Streaming Home",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgP33b-kSdic2HOjM817xSNfG5n7mTkHlnPmeevbyRd6jookSasagthscE2Io"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66155043/?ref_=nmnw_art_perm",
+          "title": "Goodbye 'Lioness,' Zoe Saldaña's 108-Minute Action Thriller Officially Scores New Free Streaming Home",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo37tvexGVFbk5ajlVN51KgTHYwIiyHfj1zHqCSDLbAX-mK_s48PGmPT-MbYQ"
+        },
+        {
+          "url": "https://movieweb.com/colombiana-zoe-saldana-streaming-free-december-2026/",
+          "title": "Goodbye 'Lioness,' Zoe Saldaña's 108-Minute Action Thriller Officially Scores New Free Streaming Home",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyqmM7U9yilErX3e2xDKBMn7o3Voo3tpUNWz6yfzfytD8U9pnIH1-TW8exVFU"
+        }
+      ]
+    },
+    {
+      "query": "denver nuggets",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-16T03:50:00Z",
       "related_news_urls": [
         "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
         "https://sports.yahoo.com/nba/breaking-news/article/nuggets-reportedly-wont-trade-nikola-jokic-ahead-of-deadline-amid-teams-struggles-but-rest-of-roster-is-available-224219033.html",
@@ -77,113 +182,78 @@
       ]
     },
     {
-      "query": "julian champagnie",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T03:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/sas-castle-vassell-champagnie-bryant-wemby",
-        "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
-        "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTE-OYoHm8yQ5fptJuaCUVd_eQFLlwa5dO1bZryM-QiETKVWGsLr8WGdhtL1IU",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/sas-castle-vassell-champagnie-bryant-wemby",
-          "title": "SAS: Castle, Vassell, Champagnie, Bryant, Wemby",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTE-OYoHm8yQ5fptJuaCUVd_eQFLlwa5dO1bZryM-QiETKVWGsLr8WGdhtL1IU"
-        },
-        {
-          "url": "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
-          "title": "Harrison Barnes News: Reverting to bench role vs. Cavs",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRQdpYBIzCpt1WLLmsv9XoSIaEKEI5A2rK47SZoXYDh8kjFPKGyZRU-vTnEBM"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/",
-          "title": "Spurs' Carter Bryant: Starting Tuesday",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglIlPswpO4ps4tpipXPA7lYl_hnIOSojnY8OT6eiG72BbIETalP2C_8rCuuw"
-        }
-      ]
-    },
-    {
-      "query": "wembanyama",
+      "query": "artificial intelligence completes degree classes",
       "approx_searches": "500+",
-      "published_at": "2026-12-16T03:40:00Z",
+      "published_at": "2026-12-16T03:50:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/kendrick-perkins-calls-victor-wembanyama-013109629.html",
-        "https://www.talkbasket.net/234284-mcgrady-victor-wembanyama-not-ready-to-close-games",
-        "https://www.newsbreak.com/the-big-lead-289607885/5071873764379-tracy-mcgrady-questions-victor-wembanyama-s-clutch-ability-following-incredible-performance"
+        "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+        "https://www.sfgate.com/opinion/article/san-francisco-engineer-nyt-experiment-22582905.php",
+        "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvt65XKog_3JskF0iQto3hZwLt-KTtoT1mnN_5H90J2TOhSku3iCkA_MY0x4",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRymZ7JbuY_6TWRElkTC7GceMMUKRMIKLuI5eVBN5DkX5kco4PYjyEjSRSUJAM",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/kendrick-perkins-calls-victor-wembanyama-013109629.html",
-          "title": "Kendrick Perkins calls out Victor Wembanyama for fourth quarter struggles",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+          "title": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated.",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvt65XKog_3JskF0iQto3hZwLt-KTtoT1mnN_5H90J2TOhSku3iCkA_MY0x4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRymZ7JbuY_6TWRElkTC7GceMMUKRMIKLuI5eVBN5DkX5kco4PYjyEjSRSUJAM"
         },
         {
-          "url": "https://www.talkbasket.net/234284-mcgrady-victor-wembanyama-not-ready-to-close-games",
-          "title": "McGrady: Victor Wembanyama not ready to close games",
-          "publisher": "TalkBasket.net",
+          "url": "https://www.sfgate.com/opinion/article/san-francisco-engineer-nyt-experiment-22582905.php",
+          "title": "San Francisco software engineer deceives teacher in needless 'experiment'",
+          "publisher": "SFGATE",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVIxSbPw7F8fLCigwDcoxw2hY3ug-mAx-L7yIOk-DaSgjiNMGQswRA3Bk8RsY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV6GCBn6YX8klTjq-N42nEH505TMg9izBcyXfUAK-w_ibT4q2NBU0vvmO-9xY"
         },
         {
-          "url": "https://www.newsbreak.com/the-big-lead-289607885/5071873764379-tracy-mcgrady-questions-victor-wembanyama-s-clutch-ability-following-incredible-performance",
-          "title": "Tracy McGrady questions Victor Wembanyama’s clutch ability following incredible performance",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html",
+          "title": "A software engineer enrolled an AI bot in an online college. It graduated and earned a degree.",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYfbLMJfuMNao_KyAMNC0LkSYhJwzkkSu8Q_O6X0QFq-NkL1W6lLva_HguGQ0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf5O6lRHvpE0yzw5A8Q8FBx3rpn5SMIQVNdr6NDAEOMOmpige0BfUGgxF-ivU"
         }
       ]
     },
     {
-      "query": "anders lee",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T03:40:00Z",
+      "query": "nueva york",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T03:50:00Z",
       "related_news_urls": [
-        "https://www.newsday.com/sports/hockey/islanders/islanders-anders-lee-mammoth-ovf1m5kd",
-        "https://sports.yahoo.com/nhl/articles/islanders-utah-game-thread-anders-003542791.html",
-        "https://sports.ksl.com/nhl/utah-mammoth/why-anders-lee-chose-the-utah-mammoth/579597"
+        "https://apnews.com/article/ny-metro-seguridad-liang-jiecai-e12d27b6afee6752b2e31b9a0e2bb3c7",
+        "https://cnnespanol.cnn.com/2026/12/15/eeuu/video/nueva-york-seguridad-metro-jacky-trax",
+        "https://www.telemundo47.com/video/videos/videos-noticias/nueva-york-toma-medidas-ante-inseguridad-en-el-subway/2672191/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl68u9KvgUj0sRo3x55gdXJTFWuDfPwbH9WHtmzm3pSDJKYQZxZIPtlvgKn7E",
-      "image_credit": "Newsday",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAu-iMQPN5wXsa-XjPTOxA6gUS_r1ryN9fSEbU-Vg7hmsTemmmrdtIu3HwR_I",
+      "image_credit": "AP News",
       "news": [
         {
-          "url": "https://www.newsday.com/sports/hockey/islanders/islanders-anders-lee-mammoth-ovf1m5kd",
-          "title": "Former Islanders captain Anders Lee emotional before first game vs. former team",
-          "publisher": "Newsday",
+          "url": "https://apnews.com/article/ny-metro-seguridad-liang-jiecai-e12d27b6afee6752b2e31b9a0e2bb3c7",
+          "title": "Nueva York instalará nuevos torniquetes en más estaciones del metro tras muerte de chef chino",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl68u9KvgUj0sRo3x55gdXJTFWuDfPwbH9WHtmzm3pSDJKYQZxZIPtlvgKn7E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAu-iMQPN5wXsa-XjPTOxA6gUS_r1ryN9fSEbU-Vg7hmsTemmmrdtIu3HwR_I"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/islanders-utah-game-thread-anders-003542791.html",
-          "title": "Islanders @ Utah game thread: Anders Lee reunion",
-          "publisher": "Yahoo Sports",
+          "url": "https://cnnespanol.cnn.com/2026/12/15/eeuu/video/nueva-york-seguridad-metro-jacky-trax",
+          "title": "La gobernadora de Nueva York anuncia US$ 350 millones para la seguridad del metro",
+          "publisher": "CNN en Español",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRD7D809D683bPAJ6R83tNzvrIgUxCoqRf7ReP4I2-ES-iLBlgeqwD__gzGps"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSirRPvG6CkhtQB_1lOhuJLPW6-4I5O9ipA3DEMQn50gWwjdAt5wJb1o9xx5F0"
         },
         {
-          "url": "https://sports.ksl.com/nhl/utah-mammoth/why-anders-lee-chose-the-utah-mammoth/579597",
-          "title": "How a call from Nate Schmidt helped the Utah Mammoth land Anders Lee",
-          "publisher": "KSL Sports",
+          "url": "https://www.telemundo47.com/video/videos/videos-noticias/nueva-york-toma-medidas-ante-inseguridad-en-el-subway/2672191/",
+          "title": "Nueva York toma medidas ante inseguridad en el subway",
+          "publisher": "Telemundo New York",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9LS_uIY24udu_R3lnWGmE3gOywD9leGQ1cOEfvgzvSTVHiFzvVmJDWauGpuM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUZNzppRDCWLp9t-4wzKSlHKybD5IHfQ1EvP6iEAumzQS4R4JLuVh8LVneoKk"
         }
       ]
     },
     {
       "query": "sabonis move kings mavericks deal",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-16T03:40:00Z",
       "related_news_urls": [
         "https://athlonsports.com/nba/sacramento-kings/domantas-sabonis-kings-richaun-holmes-trade-mavericks-2023-extension",
@@ -213,6 +283,41 @@
           "publisher": "BVM Sports",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKM3J09Seqboqob9qdBdyxWGrKn_0oRrp69212ueBz5L0pbYEOAixLPZ88rPY"
+        }
+      ]
+    },
+    {
+      "query": "utah mammoth",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/islanders/news/game-preview-islanders-at-mammoth-dec-15-2026",
+        "https://sports.yahoo.com/nhl/articles/ilya-sorokin-only-sure-thing-215930727.html",
+        "https://www.bleachernation.com/picks/2026/12/15/will-logan-cooley-score-a-goal-vs-the-new-york-islanders-on-december-15/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJv8-n0egjkaAf4mXcc5jCiufTHMSZI3YJmWGzx3IBdiGItFeu6w6pxVL9Jtw",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-at-mammoth-dec-15-2026",
+          "title": "Game Preview: Islanders at Mammoth",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJv8-n0egjkaAf4mXcc5jCiufTHMSZI3YJmWGzx3IBdiGItFeu6w6pxVL9Jtw"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/ilya-sorokin-only-sure-thing-215930727.html",
+          "title": "Ilya Sorokin Is Only Sure Thing in NY Islanders Lineup Against Mammoth",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR7C8frCN-U1YKQ9qv6bS8fl07jR7ybn7tcNCJxX8CP0xn9MCat-zj6Bp5j5U"
+        },
+        {
+          "url": "https://www.bleachernation.com/picks/2026/12/15/will-logan-cooley-score-a-goal-vs-the-new-york-islanders-on-december-15/",
+          "title": "Will Logan Cooley Score a Goal vs. the New York Islanders on December 15?",
+          "publisher": "Bleacher Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM_bOhzAYlfkIZCJ4kAWWo2f7nVJVtdH4jpcFMkl1q6ySl1S1fwkNgc4zeEIQ"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "Sheep Esports",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqu2yXh-xNK4SGK70e2Erw2qTFvm-n5Z9MvppA05JzoDlPOdzkID0Z8ztVWWc"
-        }
-      ]
-    },
-    {
-      "query": "luke kornet",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T03:40:00Z",
-      "related_news_urls": [
-        "https://www.expressnews.com/sports/spurs/article/spurs-face-cavaliers-kornet-22581351.php",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/luke-kornet-personal-absent-from-injury-report",
-        "https://www.cbssports.com/fantasy/basketball/news/spurs-luke-kornet-off-injury-report-for-sunday/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSY1WbQbnnhf-D4gWiMxnHOkYmPa5Eji-Eweam7MrDCdGdzrFW3FbSBKzYnCU",
-      "image_credit": "San Antonio Express-News",
-      "news": [
-        {
-          "url": "https://www.expressnews.com/sports/spurs/article/spurs-face-cavaliers-kornet-22581351.php",
-          "title": "Spurs to face Cavaliers without Kornet",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSY1WbQbnnhf-D4gWiMxnHOkYmPa5Eji-Eweam7MrDCdGdzrFW3FbSBKzYnCU"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/luke-kornet-personal-absent-from-injury-report",
-          "title": "Luke Kornet (personal) absent from injury report",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIzVJlD8xkTUBG9wnP2TYdCvQ9vSuLUhC844oxPuFhq6NXcLCBYv7FwhVi1xc"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-luke-kornet-off-injury-report-for-sunday/",
-          "title": "Spurs' Luke Kornet: Off injury report for Sunday",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8TvAbe8viu9KG52jw6wkRSJo6gm0qCOwPKktfN0pklIZTXv0uIoL_NRATx-k"
-        }
-      ]
-    },
-    {
-      "query": "wild score",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T03:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/wild/news/minnesota-wild-signs-forward-arthur-kaliyev-to-a-two-way-contract-121526",
-        "https://sports.yahoo.com/nhl/articles/wild-sign-controversial-former-top-183757475.html",
-        "https://www.sportsnet.ca/nhl/article/wilds-kaliyev-blues-rosen-hit-waivers-as-flames-pachal-clears/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9EGueTTXoHUlZh9nab3Q3cHqzRczhs5jINMVLwuPjEcWVyrIC81CKriQr35g",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/wild/news/minnesota-wild-signs-forward-arthur-kaliyev-to-a-two-way-contract-121526",
-          "title": "Minnesota Wild Signs Forward Arthur Kaliyev to a Two-Way Contract",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9EGueTTXoHUlZh9nab3Q3cHqzRczhs5jINMVLwuPjEcWVyrIC81CKriQr35g"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/wild-sign-controversial-former-top-183757475.html",
-          "title": "Wild sign controversial former top prospect",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfdJMNRZrhb6qKY4wQwx6yeuW2-ysOoMpI53M_fvQNGruKB1DKJxM0NjB61VI"
-        },
-        {
-          "url": "https://www.sportsnet.ca/nhl/article/wilds-kaliyev-blues-rosen-hit-waivers-as-flames-pachal-clears/",
-          "title": "Wild's Kaliyev, Blues' Rosen hit waivers as Flames' Pachal clears",
-          "publisher": "Sportsnet.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR56711IAC6icHxI3gR4F9G-sHkYNnl8L1y5r9EzXgamccmabsBEKkcu2yMpb8"
-        }
-      ]
-    },
-    {
-      "query": "tom hiddleston",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T03:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/tom-hiddleston-reveals-unexpected-loki-181233488.html",
-        "https://fandomwire.com/tom-hiddleston-loki-disney-plus-streaming-hit-avengers-doomsday/",
-        "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-why-tom-hiddleston-loki-is-essential-viewing-3059202-2026-12-12"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzf2SQMLOKEWT63GahJ23KX9n2AIdMac5qvswAVAjoTchtIYOgS8hyyroCkCQ",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/tom-hiddleston-reveals-unexpected-loki-181233488.html",
-          "title": "Tom Hiddleston Reveals an Unexpected Loki & Thor Dynamic Ahead of Avengers: Doomsday",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzf2SQMLOKEWT63GahJ23KX9n2AIdMac5qvswAVAjoTchtIYOgS8hyyroCkCQ"
-        },
-        {
-          "url": "https://fandomwire.com/tom-hiddleston-loki-disney-plus-streaming-hit-avengers-doomsday/",
-          "title": "Tom Hiddleston's Last MCU Saga Is a Global Streaming Giant 8 Days Before Avengers: Doomsday",
-          "publisher": "FandomWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO12kxU2QLgjuOTwrO_BZm5NCSuTWTbkuUy1frQncbSu2TtgvAEP6YLHlsuHA"
-        },
-        {
-          "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-why-tom-hiddleston-loki-is-essential-viewing-3059202-2026-12-12",
-          "title": "Tom Hiddleston says Loki is essential before Doomsday: Here's your quick recap",
-          "publisher": "India Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLUWkqDYrsl1AkpxSPIyvIVy9RI7d6rxu4slydcteq5j_j_XPS0wTUE2n-lus"
         }
       ]
     }
