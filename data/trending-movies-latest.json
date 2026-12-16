@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-15T23:33:13.020720Z",
+  "checked_at": "2026-12-16T00:11:33.317182Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "BEKopVzEijU",
+      "title": "Chiikawa the Movie: The Secret of Mermaid Island",
+      "video_id": "BEKopVzEijU",
+      "video_title": "Chiikawa the Movie: The Secret of Mermaid Island Teaser Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-15T23:48:52Z",
+      "source_url": "https://www.youtube.com/watch?v=BEKopVzEijU",
+      "poster": "https://i.ytimg.com/vi/BEKopVzEijU/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "ImMjmjkt3Yc",
@@ -735,18 +747,6 @@
       "published_at": "2026-11-18T13:45:06Z",
       "source_url": "https://www.youtube.com/watch?v=naGmiGQea-M",
       "poster": "https://i.ytimg.com/vi/naGmiGQea-M/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "V7f0cMdPdCQ",
-      "title": "Close enough to touch. Watch the",
-      "video_id": "V7f0cMdPdCQ",
-      "video_title": "Close enough to touch. Watch the new trailer for #RemainMovie - only in theaters February 5.",
-      "kind": "trailer",
-      "publisher": "Warner Bros. Pictures",
-      "published_at": "2026-11-16T23:00:05Z",
-      "source_url": "https://www.youtube.com/watch?v=V7f0cMdPdCQ",
-      "poster": "https://i.ytimg.com/vi/V7f0cMdPdCQ/hqdefault.jpg",
       "google_trending": false
     }
   ]
