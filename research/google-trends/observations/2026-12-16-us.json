@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T11:31:01.056254Z",
+  "checked_at": "2026-12-16T12:01:22.983767Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "gta 6 march 2027",
+      "query": "lindsey vonn net worth",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T11:40:00Z",
+      "related_news_urls": [
+        "https://fortune.com/2026/12/16/despite-16-million-net-worth-three-olympic-medals-lindsey-vonn-says-she-still-has-no-work-life-balance-routine/",
+        "https://www.nytimes.com/athletic/7866038/2026/12/16/lindsey-vonn-operation-cancer/",
+        "https://www.cnn.com/2026/12/14/sport/lindsey-vonn-cancer-surgery-eyelid-intl-scli"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRjRLYS6qj8JzW5cVz4iXI6dUvuMR_R_2k68PyZb79cuM8XqIPLMrneDJs55o",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/2026/12/16/despite-16-million-net-worth-three-olympic-medals-lindsey-vonn-says-she-still-has-no-work-life-balance-routine/",
+          "title": "Despite a $16 million net worth, Olympian Lindsey Vonn says she still has no work-life balance",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRjRLYS6qj8JzW5cVz4iXI6dUvuMR_R_2k68PyZb79cuM8XqIPLMrneDJs55o"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7866038/2026/12/16/lindsey-vonn-operation-cancer/",
+          "title": "Lindsey Vonn wants you to know everything about her health. This is why - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDhjm4Z8D5Siyukpt_fkDB8TP0Kj0nj1BpnCxrHQpoY8llhVqBxA7-Katl0C8"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/14/sport/lindsey-vonn-cancer-surgery-eyelid-intl-scli",
+          "title": "Lindsey Vonn says she had cancerous mole removed from eyelid",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0_EQVcrjQeczPZ5adzLj1BY5e6fhMe3CpHO5S01pe_UUroUVNMq2B8SOSPg8"
+        }
+      ]
+    },
+    {
+      "query": "donald trump g20 summit",
       "approx_searches": "1000+",
-      "published_at": "2026-12-16T11:10:00Z",
+      "published_at": "2026-12-16T11:40:00Z",
       "related_news_urls": [
-        "https://tech.yahoo.com/gaming/articles/gta-6-officially-sets-brand-014512706.html",
-        "https://cwibc.co.id/en/vice-city-dreamin-march-2027",
-        "https://www.limapagi.id/en/rockstar-gta6-music-album"
+        "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+        "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b",
+        "https://www.cnn.com/2026/12/15/politics/g20-news-conference-trump-takeaways"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_zfTrxfspGmHSVTgF9Hwu2j5Ahtf74dIa8kuJUZy9Ly7Ew4_hVleeWSysr5c",
-      "image_credit": "Yahoo Tech",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmgviq8OQOjWfB_eqE6r12TmEqbz1OhXa5atUtoo0u3TbU9w8hGuseReW_WEQ",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://tech.yahoo.com/gaming/articles/gta-6-officially-sets-brand-014512706.html",
-          "title": "‘GTA 6’ Officially Sets a Brand-New Release for March 2027",
-          "publisher": "Yahoo Tech",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+          "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_zfTrxfspGmHSVTgF9Hwu2j5Ahtf74dIa8kuJUZy9Ly7Ew4_hVleeWSysr5c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmgviq8OQOjWfB_eqE6r12TmEqbz1OhXa5atUtoo0u3TbU9w8hGuseReW_WEQ"
         },
         {
-          "url": "https://cwibc.co.id/en/vice-city-dreamin-march-2027",
-          "title": "Rockstar Sets Vice City Dreamin Album for March 2027",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b",
+          "title": "Miami’s G-20 Was Big on Glamour, Low on Cooperation",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5knw9v7RP7f2QFIBJWAQaThO9t4hksDlWuE5ZrFgldpU0fJKFpMSh7jRI4Q0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrIK5pgwV9ibGpvUHFmgl8ewZ05KYeu3jnFMvvTjkFSaUpXTwg1yg5Xgy2yos"
         },
         {
-          "url": "https://www.limapagi.id/en/rockstar-gta6-music-album",
-          "title": "Rockstar Games Schedules GTA 6 Music Album for March 2027",
-          "publisher": "Limapagi",
+          "url": "https://www.cnn.com/2026/12/15/politics/g20-news-conference-trump-takeaways",
+          "title": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5knw9v7RP7f2QFIBJWAQaThO9t4hksDlWuE5ZrFgldpU0fJKFpMSh7jRI4Q0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSup-wKSXcehhMyyY1hAsmJPXbUzjkUYc2ZrLwgpW16pU0c__x0oO_MrrSdYNQ"
         }
       ]
     },
     {
-      "query": "russell brand",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T11:10:00Z",
-      "related_news_urls": [
-        "https://www.the-independent.com/bulletin/news/russell-brand-wife-laura-gallacher-christmas-visit-b3102589.html",
-        "https://www.yahoo.com/entertainment/celebrity/articles/russell-brand-reportedly-throws-fit-153954008.html",
-        "https://www.thesun.co.uk/tvandshowbiz/41380878/russell-brand-banned-prison-christmas-family-day/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0eRrT8lJXLhHUWQGas3-qPThzq0mONx0jI1XAvfux8hW46MKVqGa-4fdwfSw",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.the-independent.com/bulletin/news/russell-brand-wife-laura-gallacher-christmas-visit-b3102589.html",
-          "title": "Why Russell Brand’s family has been ‘barred from visiting him in prison’ over Christmas",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0eRrT8lJXLhHUWQGas3-qPThzq0mONx0jI1XAvfux8hW46MKVqGa-4fdwfSw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/russell-brand-reportedly-throws-fit-153954008.html",
-          "title": "Russell Brand Reportedly Throws Fit Over Missing Out on Christmas Prison Perk — Source",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf3t2fle7ajvxF7_SVACsNGkC2WgOw7Z7pwz_x3UGxtWOT-7Ru7aFs266qNho"
-        },
-        {
-          "url": "https://www.thesun.co.uk/tvandshowbiz/41380878/russell-brand-banned-prison-christmas-family-day/",
-          "title": "Russell Brand ‘devastated’ after jail bosses block him from Christmas family day with his kids and receiving their gifts",
-          "publisher": "The Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDiSKB7_lgKNzLtove47o2tRs10-KUUgxLRC2nB1VPRnrWUENglhZI2x4eHU"
-        }
-      ]
-    },
-    {
-      "query": "whats the weather",
+      "query": "погода",
       "approx_searches": "200+",
-      "published_at": "2026-12-16T11:10:00Z",
+      "published_at": "2026-12-16T11:40:00Z",
       "related_news_urls": [
-        "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK",
-        "https://racingnews365.com/george-russell-makes-1-million-mercedes-impulse-buy-carmen-is-going-to-be-p-d",
-        "https://www.thenationalnews.com/sport/f1/2026/12/06/formula-one-and-abu-dhabi-sign-10-year-contract-extension-until-2040/"
+        "https://gorcom36.ru/content/silnyy-snegopad-nakroet-15-dekabrya-zhiteley-voronezha-i-oblasti/",
+        "https://moe-online.ru/news/weather/1275586",
+        "https://tv-gubernia.ru/novosti/obwestvo/prognoz-pogody-v-voronezhe-na-sredu-16-dekabrya/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_4pbSRnNRv76ycoGbjarQoTO4ZmqUP4Fk9-u6ui963hLMkHK5bBfj6ePzstc",
-      "image_credit": "Formula 1",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMVORtOIptjfz47lxyPCXp1tfzxgxLKTqugayryy3vBxCWjhmORo8HXhmX4nY",
+      "image_credit": "Горком36",
       "news": [
         {
-          "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK",
-          "title": "4 Winners and 5 Losers from Abu Dhabi",
-          "publisher": "Formula 1",
+          "url": "https://gorcom36.ru/content/silnyy-snegopad-nakroet-15-dekabrya-zhiteley-voronezha-i-oblasti/",
+          "title": "Сильный снегопад накроет 15 декабря жителей Воронежа и области",
+          "publisher": "Горком36",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_4pbSRnNRv76ycoGbjarQoTO4ZmqUP4Fk9-u6ui963hLMkHK5bBfj6ePzstc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMVORtOIptjfz47lxyPCXp1tfzxgxLKTqugayryy3vBxCWjhmORo8HXhmX4nY"
         },
         {
-          "url": "https://racingnews365.com/george-russell-makes-1-million-mercedes-impulse-buy-carmen-is-going-to-be-p-d",
-          "title": "George Russell makes €1 million impulse buy: 'She's going to be p****d'",
-          "publisher": "RacingNews365",
+          "url": "https://moe-online.ru/news/weather/1275586",
+          "title": "Потепление до +2° и снегопады с дождём нагрянут в Воронеж",
+          "publisher": "МОЁ! Online. Все новости Воронежа",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKqaqXeT1GbZY5evh0aiUtNyXsNn41UqJIA1D7TVXmb_D5d1iGmRcflzbHnKg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5ikSYDXT96umiZbglJWbuhVO-nciBjm6jbOVPH_2CWlWYezD8EpTJ8XUcIts"
         },
         {
-          "url": "https://www.thenationalnews.com/sport/f1/2026/12/06/formula-one-and-abu-dhabi-sign-10-year-contract-extension-until-2040/",
-          "title": "Formula One and Abu Dhabi sign 10-year contract extension until 2040",
-          "publisher": "The National",
+          "url": "https://tv-gubernia.ru/novosti/obwestvo/prognoz-pogody-v-voronezhe-na-sredu-16-dekabrya/",
+          "title": "Прогноз погоды в Воронеже на среду, 16 декабря",
+          "publisher": "TV Губерния",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDmVLP_5vUIy-x4Xf__QwHqg2ACs82nLuiArJ-cs1g8qzJzk6E1fpgaj3iy_s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzx-hUZlkIWlBjF5zfVE3sroFH2aw8MNmhYNiGMg6CLE8AjObTg50l8LR5_7Y"
         }
       ]
     },
     {
-      "query": "local weather",
+      "query": "allrecipes",
       "approx_searches": "100+",
-      "published_at": "2026-12-16T11:10:00Z",
+      "published_at": "2026-12-16T11:40:00Z",
       "related_news_urls": [
-        "https://www.wbbjtv.com/2026/12/15/plenty-sunshine-chilly-today/",
-        "https://www.wsmv.com/2026/12/15/blast-cold-air-impact-last-shopping-weekend-before-christmas-tennessee/",
-        "https://www.local3news.com/local-weather/another-chilly-day-on-tap-with-plenty-of-sunshine/article_28b882ae-5ddd-4a88-8e3c-24b019ce3c0e.html"
+        "https://www.allrecipes.com/sliced-peaches-recall-dec-2026-lead-contamination-12381812",
+        "https://www.wavy.com/news/national/recall-of-possibly-lead-contaminated-canned-peaches-given-class-ii-severity-level-fda/",
+        "https://adigitalboom.com/news/canned-peaches-recall/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk701aMf76K4TiUuwED4EWrs-eNLjLiWO99N7X5X8KZk_55P2ai53bX8H3GV8",
-      "image_credit": "WBBJ-TV",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnR944rjqFylQ_PBjCavX0gA6dCz0WZEjkN8pWv0fvksqnFxwk2bsP_HgxdZA",
+      "image_credit": "Allrecipes",
       "news": [
         {
-          "url": "https://www.wbbjtv.com/2026/12/15/plenty-sunshine-chilly-today/",
-          "title": "Plenty Of Sunshine But Chilly Today",
-          "publisher": "WBBJ-TV",
+          "url": "https://www.allrecipes.com/sliced-peaches-recall-dec-2026-lead-contamination-12381812",
+          "title": "FDA Announces Recall on More Than 14,000 Cans of Popular Walmart Product for Possible Lead Contamination",
+          "publisher": "Allrecipes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk701aMf76K4TiUuwED4EWrs-eNLjLiWO99N7X5X8KZk_55P2ai53bX8H3GV8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnR944rjqFylQ_PBjCavX0gA6dCz0WZEjkN8pWv0fvksqnFxwk2bsP_HgxdZA"
         },
         {
-          "url": "https://www.wsmv.com/2026/12/15/blast-cold-air-impact-last-shopping-weekend-before-christmas-tennessee/",
-          "title": "Blast of cold air to impact the last shopping weekend before Christmas in Tennessee",
-          "publisher": "WSMV",
+          "url": "https://www.wavy.com/news/national/recall-of-possibly-lead-contaminated-canned-peaches-given-class-ii-severity-level-fda/",
+          "title": "Recall of possibly lead-contaminated canned peaches given Class II severity level: FDA",
+          "publisher": "WAVY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQW_uvnfKMevzFtn-vTAvLDs5kliQwA5PUbfycYDyr1Ovzw-Bjh9nle-4hJ68"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT42oWI6NRp1qNEIP0muWhNat2BJAeGA4XC65145iuYvoTeVuM1VMB83Pd3S6M"
         },
         {
-          "url": "https://www.local3news.com/local-weather/another-chilly-day-on-tap-with-plenty-of-sunshine/article_28b882ae-5ddd-4a88-8e3c-24b019ce3c0e.html",
-          "title": "Another chilly day on tap with plenty of sunshine",
-          "publisher": "Local 3 News",
+          "url": "https://adigitalboom.com/news/canned-peaches-recall/",
+          "title": "Great Value and Food Lion Canned Peaches Recalled Over Lead",
+          "publisher": "Digital Boom",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0PcH8gK8jAZ--G12_xhpSAcxQBBkCvGlepLC5ZWmbtx4rv2o-k2aTYzA6iw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThaamiD-C_TqGYz4SZ7zJBgYcs5ARFMPBXknHuriQgmIgusEK_mTuTUmYOu7M"
         }
       ]
     },
     {
-      "query": "weather baltimore",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T11:10:00Z",
-      "related_news_urls": [
-        "https://www.wbaltv.com/article/baltimore-weather-tuesday-december-15-2026-fog-heavy-rain-returns-turning-colder/74702684",
-        "https://www.cbsnews.com/baltimore/news/today-is-a-first-alert-weather-day-for-heavy-rain-and-wind/",
-        "https://foxbaltimore.com/news/local/mild-with-more-rain-before-a-wintry-feel-for-the-rest-of-the-week"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMZj0I2uc2enmxmNT9cn_bI4gE26PTPS20khgQInZIGe1JKH_iJPlPCcHFnjM",
-      "image_credit": "WBAL-TV",
-      "news": [
-        {
-          "url": "https://www.wbaltv.com/article/baltimore-weather-tuesday-december-15-2026-fog-heavy-rain-returns-turning-colder/74702684",
-          "title": "Rain ends Tuesday night in Maryland as colder winds develop",
-          "publisher": "WBAL-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMZj0I2uc2enmxmNT9cn_bI4gE26PTPS20khgQInZIGe1JKH_iJPlPCcHFnjM"
-        },
-        {
-          "url": "https://www.cbsnews.com/baltimore/news/today-is-a-first-alert-weather-day-for-heavy-rain-and-wind/",
-          "title": "Showers, storms moving out as colder air returns to Maryland",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlmehHBl9ETho0hN32eF2czlhyocgkxi0UbPVMHyHqk7SczaQTEYbtSfit4vM"
-        },
-        {
-          "url": "https://foxbaltimore.com/news/local/mild-with-more-rain-before-a-wintry-feel-for-the-rest-of-the-week",
-          "title": "Mild with more rain before a wintry feel for the rest of the week",
-          "publisher": "WBFF",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZmpcM5GCZDYrvgf_Q06B0bYy8A92RDdgvwhRwb8smYK8suxv7FALyKk0nq6Y"
-        }
-      ]
-    },
-    {
-      "query": "blue bloods star returning cbs",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T11:00:00Z",
-      "related_news_urls": [
-        "https://cwibc.co.id/en/blue-bloods-catholicism-casting-controversy",
-        "https://www.newsbreak.com/wealth-of-geeks-368512803/5066340235106-podcast-host-accuses-blue-bloods-of-watering-down-catholicism",
-        "https://www.imdb.com/news/ni66152547/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzUaAxwX05dmUAL6e39WepZ3U8awimo7hVxZ-ohUHlmfEu-qt22aCK0WGK708",
-      "image_credit": "cwibc.co.id",
-      "news": [
-        {
-          "url": "https://cwibc.co.id/en/blue-bloods-catholicism-casting-controversy",
-          "title": "Blue Bloods Faces Catholicism Debate as Wahlberg Recalls Casting Bridget Moynahan",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzUaAxwX05dmUAL6e39WepZ3U8awimo7hVxZ-ohUHlmfEu-qt22aCK0WGK708"
-        },
-        {
-          "url": "https://www.newsbreak.com/wealth-of-geeks-368512803/5066340235106-podcast-host-accuses-blue-bloods-of-watering-down-catholicism",
-          "title": "Podcast Host Accuses ‘Blue Bloods’ of Watering Down Catholicism",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXxdiJdScn6CRrSwoJNg2Y68SO06HX-2OcRzEL3mv1GVZAC-r1bGNQ3OUlI1M"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66152547/",
-          "title": "Donnie Wahlberg Made Bridget Moynahan An Offer She Couldn't Refuse For Blue Bloods",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcdCBpudJuaQmZT9tc6413cVBoxxxMPatYTm2r7vE5w4eEsnf04F7RUCr5sSU"
-        }
-      ]
-    },
-    {
-      "query": "red sox lose catcher yankees",
+      "query": "mahomes message to joe burrow",
       "approx_searches": "100+",
-      "published_at": "2026-12-16T11:00:00Z",
+      "published_at": "2026-12-16T11:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/boston-red-sox-abruptly-lose-201354443.html",
-        "https://bosoxinjection.com/former-red-sox-catching-prospect-stolen-by-yankees-after-team-control-expired",
-        "https://heavy.com/sports/mlb/new-york-yankees/new-york-yankees-sign-red-sox-prospect-rosario-in-quiet-offseason-move/"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/despite-fox-having-chiefs-bengals-cbs-s-week-14-1-00-p-m-et-window-averaged-15-27-million",
+        "https://sports.yahoo.com/nfl/articles/chiefs-patrick-mahomes-had-interesting-103128010.html",
+        "https://www.wlwt.com/article/rainy-game-day-weather-across-cincinnati/74686703"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2eoEX6YTGd7zRKM0XmE7bdPqnxsew2DPtGgKnExDB1TtNx0ury3zD78NhU18",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwMNaSzQOOHCu-VdHQZC3IMTIiBr6dLg2fV9RaqVLhGY2DnClsJmtFPR1xDXE",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/mlb/articles/boston-red-sox-abruptly-lose-201354443.html",
-          "title": "Boston Red Sox Abruptly Lose 23-Year-Old Catcher to Yankees",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/despite-fox-having-chiefs-bengals-cbs-s-week-14-1-00-p-m-et-window-averaged-15-27-million",
+          "title": "Despite Fox having Chiefs-Bengals, CBS's Week 14 1:00 p.m. ET window averaged 15.27 million",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwMNaSzQOOHCu-VdHQZC3IMTIiBr6dLg2fV9RaqVLhGY2DnClsJmtFPR1xDXE"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/chiefs-patrick-mahomes-had-interesting-103128010.html",
+          "title": "Chiefs’ Patrick Mahomes had some interesting words for Joe Burrow",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2eoEX6YTGd7zRKM0XmE7bdPqnxsew2DPtGgKnExDB1TtNx0ury3zD78NhU18"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9e7fDWxbak4m3vkx0eUmXwRDGmLVMgqAXQCmw-wNy-It8rW5_QEolQ32qcgA"
         },
         {
-          "url": "https://bosoxinjection.com/former-red-sox-catching-prospect-stolen-by-yankees-after-team-control-expired",
-          "title": "Former Red Sox catching prospect stolen by Yankees after team control expired",
-          "publisher": "BoSox Injection",
+          "url": "https://www.wlwt.com/article/rainy-game-day-weather-across-cincinnati/74686703",
+          "title": "Rainy game day weather across Cincinnati",
+          "publisher": "WLWT",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYDE1pLGiwvcFc_6H-wkBaDj-A-ZuGWoOWHc5ertKglCEi-RWCM3bD37hoEnc"
-        },
-        {
-          "url": "https://heavy.com/sports/mlb/new-york-yankees/new-york-yankees-sign-red-sox-prospect-rosario-in-quiet-offseason-move/",
-          "title": "New York Yankees Sign Former Red Sox Prospect in Quiet Offseason Move",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1IdjzmqKjVi2YDoatS2HM81z3XfwHPcSvu9voraR6QqixLLW9F0xrDcEOfDA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXCdp6Do5XZVwgEPzAE1OjAObmvU2ssZIFvp61b6E5eNzWOSxnY2ilk5brBqs"
         }
       ]
     },
     {
-      "query": "clima de hoy",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T11:00:00Z",
-      "related_news_urls": [
-        "https://laopinion.com/2026/12/16/clima-de-hoy-en-miami-para-este-miercoles-16-de-diciembre/",
-        "https://www.identidadcorrentina.com.ar/noticia/48948_miami-vivi-un-domingo-de-lluvia-humedad-y-cielo-cubierto.htm",
-        "https://www.telemundo51.com/video/el-tiempo/el-tiempo-pronostico/pronostico-del-tiempo-en-miami-y-el-sur-de-florida-96/2859965/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjOIvo3gxH8w8xIe9WaYOIiUxyo7o_Ws35z2DLhURrhAoj3TZGGyeqK7TBE7c",
-      "image_credit": "La Opinión",
-      "news": [
-        {
-          "url": "https://laopinion.com/2026/12/16/clima-de-hoy-en-miami-para-este-miercoles-16-de-diciembre/",
-          "title": "Clima de hoy en Miami para este miércoles 16 de diciembre",
-          "publisher": "La Opinión",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjOIvo3gxH8w8xIe9WaYOIiUxyo7o_Ws35z2DLhURrhAoj3TZGGyeqK7TBE7c"
-        },
-        {
-          "url": "https://www.identidadcorrentina.com.ar/noticia/48948_miami-vivi-un-domingo-de-lluvia-humedad-y-cielo-cubierto.htm",
-          "title": "Miami vivió un domingo de lluvia, humedad y cielo cubierto",
-          "publisher": "Identidad Correntina",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDliJpLNpXRGulT0jIO4BJ-WXp7bb4PymWl-lJMhFsjj0LmUyOXeu6nDui1g"
-        },
-        {
-          "url": "https://www.telemundo51.com/video/el-tiempo/el-tiempo-pronostico/pronostico-del-tiempo-en-miami-y-el-sur-de-florida-96/2859965/",
-          "title": "Pronóstico del tiempo en Miami y el sur de Florida",
-          "publisher": "Telemundo Miami (51)",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiMKx4SxE0PcoIcgREX1Epo-U8T1MbxnRqJFPE1ZInFQD0AfuDKbgXJMzY5ac"
-        }
-      ]
-    },
-    {
-      "query": "variety",
+      "query": "kevin mccallister",
       "approx_searches": "100+",
-      "published_at": "2026-12-16T11:00:00Z",
+      "published_at": "2026-12-16T11:40:00Z",
       "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/gus-van-sant-to-receive-berlin-golden-bear-lifetime-honor-1236778127/",
-        "https://digg.com/entertainment/7t3i3ywf",
-        "https://www.imdb.com/news/ni66156375/?ref_=nwc_art_perm"
+        "https://people.com/macaulay-culkin-reveals-his-yearly-christmas-greeting-to-home-alone-director-chris-columbus-12352371",
+        "https://www.unian.info/en/light/44-year-old-macaulay-culkin-revealed-why-his-children-dont-r-6290",
+        "https://www.bbc.co.uk/programmes/articles/1r1NycRllfMh0x5TtghYKXh/home-alone-star-macaulay-culkin-gets-candid-about-christmas"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRXgxpH9VlzXa3im8rC3WdHSnU_q7nNuMAj-CJ3OioWnGGta3k9Aiepv9ezQc",
-      "image_credit": "The Hollywood Reporter",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQy8HHYUNgRwERTbeshXo-xp91wwLV_1ZDUD4mZ4ej1e2G4a5dTlhYPs0Pb8CI",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/gus-van-sant-to-receive-berlin-golden-bear-lifetime-honor-1236778127/",
-          "title": "Gus Van Sant to Be Honored With Berlin Golden Bear",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://people.com/macaulay-culkin-reveals-his-yearly-christmas-greeting-to-home-alone-director-chris-columbus-12352371",
+          "title": "Macaulay Culkin Reveals His Yearly Christmas Greeting to Director Chris Columbus (Yes, It’s a Nod to Home Alone",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRXgxpH9VlzXa3im8rC3WdHSnU_q7nNuMAj-CJ3OioWnGGta3k9Aiepv9ezQc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQy8HHYUNgRwERTbeshXo-xp91wwLV_1ZDUD4mZ4ej1e2G4a5dTlhYPs0Pb8CI"
         },
         {
-          "url": "https://digg.com/entertainment/7t3i3ywf",
-          "title": "Gus Van Sant’s Berlin reunion comes with an Honorary Golden Bear",
-          "publisher": "Digg",
+          "url": "https://www.unian.info/en/light/44-year-old-macaulay-culkin-revealed-why-his-children-dont-r-6290",
+          "title": "44-year-old Macaulay Culkin revealed why his children don't recognize him as Kevin McCallister",
+          "publisher": "www.unian.info",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn2HXLoK7R6wQMlfR1m3mgdLHidC-qD90k9-6Ie86uX6JTFEea8g3qTcs0CLs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpMfbXYcA6r2yvtZYX5AL01hYiFqGeLsJtLynftzCIQFij1MDmar-h_JqUwrA"
         },
         {
-          "url": "https://www.imdb.com/news/ni66156375/?ref_=nwc_art_perm",
-          "title": "Gus Van Sant to receive honorary Golden Bear at Berlinale",
-          "publisher": "IMDb",
+          "url": "https://www.bbc.co.uk/programmes/articles/1r1NycRllfMh0x5TtghYKXh/home-alone-star-macaulay-culkin-gets-candid-about-christmas",
+          "title": "Home Alone star Macaulay Culkin gets candid about Christmas",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHI9BtAiJflNZuOM2yIALzCWhQlhrcPCelFWguKv0Mt4DnYzm_nChp3Uej0kk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPUVbu5tgHgZqBcOqEtEgbOcBBQpeAAGooAK7eg9IGhS1B5cLcJs3d6CgrZjs"
         }
       ]
     },
     {
-      "query": "page six",
+      "query": "wsaz",
       "approx_searches": "100+",
-      "published_at": "2026-12-16T11:00:00Z",
+      "published_at": "2026-12-16T11:30:00Z",
       "related_news_urls": [
-        "https://pagesix.com/2026/12/15/celebrity-news/jordon-hudson-makes-savage-move-against-ex-bill-belichick-amid-split-from-unc-coach/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/jordon-hudson-leaves-no-doubt-222204384.html",
-        "https://www.thecut.com/article/bill-belichick-and-jordon-hudson-attended-a-gala-together.html"
+        "https://weather.com/2026/12/16/holiday/christmas/white-christmas-forecast-el-nino-2026",
+        "https://www.kcci.com/article/why-you-mightve-heard-about-snow-coming-right-before-christmas/74712771",
+        "https://www.sltrib.com/news/2026/12/14/white-christmas-northern-utah/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxlXHBelZ-kiOpm_Dw-mRCWsNVbT2PbyQIW5bmpfRXDGjTmV_Te3qmE_XL6Jk",
-      "image_credit": "Page Six",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStwB0fJs8BjUULwnWXA5WeNjCBog30e7RV2IgcGsIWD-puj4WiF5A99nxdb4o",
+      "image_credit": "The Weather Channel",
       "news": [
         {
-          "url": "https://pagesix.com/2026/12/15/celebrity-news/jordon-hudson-makes-savage-move-against-ex-bill-belichick-amid-split-from-unc-coach/",
-          "title": "Jordon Hudson makes savage move against ex Bill Belichick amid split from UNC coach",
-          "publisher": "Page Six",
+          "url": "https://weather.com/2026/12/16/holiday/christmas/white-christmas-forecast-el-nino-2026",
+          "title": "White Christmas forecast could hinge on a holiday week storm",
+          "publisher": "The Weather Channel",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxlXHBelZ-kiOpm_Dw-mRCWsNVbT2PbyQIW5bmpfRXDGjTmV_Te3qmE_XL6Jk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStwB0fJs8BjUULwnWXA5WeNjCBog30e7RV2IgcGsIWD-puj4WiF5A99nxdb4o"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jordon-hudson-leaves-no-doubt-222204384.html",
-          "title": "Jordon Hudson leaves no doubt about relationship status with Bill Belichick",
+          "url": "https://www.kcci.com/article/why-you-mightve-heard-about-snow-coming-right-before-christmas/74712771",
+          "title": "Why you might've heard about snow coming right before Christmas",
+          "publisher": "KCCI",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGToo5edblfNYpDBrXzcoQqcXVSUtAn3WrQRrbwBh2MakYvu5ssy6LO4YPJos"
+        },
+        {
+          "url": "https://www.sltrib.com/news/2026/12/14/white-christmas-northern-utah/",
+          "title": "Will northern Utah see a white Christmas? Here’s what forecasters say.",
+          "publisher": "The Salt Lake Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhk5DprtkioisUCTl76aEfZ0UBWafZyQPhdm9jIpVg2uTfYGzo0IADL-1R57Y"
+        }
+      ]
+    },
+    {
+      "query": "world",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-16T11:30:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/world/the-g-20-summit-was-the-trump-showbut-some-world-leaders-tuned-out-d461c8d0",
+        "https://www.thetimes.com/us/american-politics/article/world-leaders-turn-back-president-trump-g20-53zscrwlf",
+        "https://www.bbc.com/news/videos/crjwjed5jn2vo"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW7oEGGCI9KaSLJdVDsrDF424ROcu_tciXOMi2JZWZHUnIh6YS8s8vUUoqXJM",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/world/the-g-20-summit-was-the-trump-showbut-some-world-leaders-tuned-out-d461c8d0",
+          "title": "The G-20 Summit Was the Trump Show—but Some World Leaders Tuned Out",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW7oEGGCI9KaSLJdVDsrDF424ROcu_tciXOMi2JZWZHUnIh6YS8s8vUUoqXJM"
+        },
+        {
+          "url": "https://www.thetimes.com/us/american-politics/article/world-leaders-turn-back-president-trump-g20-53zscrwlf",
+          "title": "Inside the ‘grin-and-bear-it’ G20 summit as world leaders tire of Trump",
+          "publisher": "The Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUr3o18NqOQ19P_UCZuogjudoX5lxKGuxTw9nhvfz3tSRfYqesiz3newHIyR4"
+        },
+        {
+          "url": "https://www.bbc.com/news/videos/crjwjed5jn2vo",
+          "title": "'Some of them I do not like': Trump on G20 leaders",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVxSjhOleTxW5T7Dvv4xtQmR-F3HGpwuifCNeG44j92iTBtzQTl8DmyHBxtEc"
+        }
+      ]
+    },
+    {
+      "query": "connie chung",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T11:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/maury-povich-sensationally-claims-david-222635439.html",
+        "https://people.com/maury-povich-claims-david-letterman-was-in-love-connie-chung-12382176",
+        "https://www.thedailybeast.com/obsessed/tv-legend-maury-povich-drops-bombshell-about-his-wife-and-david-letterman"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfGs51xeDKVaico32GxBLbpfwGBBVZ03Mqha0i4w5Q-jQoeHiatR05Id7Zqlc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/maury-povich-sensationally-claims-david-222635439.html",
+          "title": "Maury Povich sensationally claims David Letterman ‘fell in love with’ his wife Connie Chung as he reveals truth about their ‘feud’",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG6tQ4Mnl0Fu7yWR9mSbEpP287BqHBdbnHmXiC0F55V1DejNDRryu0B4hIqJY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfGs51xeDKVaico32GxBLbpfwGBBVZ03Mqha0i4w5Q-jQoeHiatR05Id7Zqlc"
         },
         {
-          "url": "https://www.thecut.com/article/bill-belichick-and-jordon-hudson-attended-a-gala-together.html",
-          "title": "Jordon Hudson and Bill Belichick Hung Out at a Black-Tie Gala",
-          "publisher": "The Cut",
+          "url": "https://people.com/maury-povich-claims-david-letterman-was-in-love-connie-chung-12382176",
+          "title": "Maury Povich Claims David Letterman ‘Did Not Like Me’ Because He Was ‘in Love’ with His Wife Connie Chung",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6hT4Gq7OVSb03vxmS8vl-xruDsDMGerj6gr7cjPHUmA3eqLHByZVJozGtBzs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2nirSITB1hTNJ7dOUNdTnFaz884pXrKtqEGCTnK_kuJxUkM3igmlu3K_LqR0"
+        },
+        {
+          "url": "https://www.thedailybeast.com/obsessed/tv-legend-maury-povich-drops-bombshell-about-his-wife-and-david-letterman",
+          "title": "TV Legend Drops Bombshell About His Wife and David Letterman",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx2JibUjN7p_OhwOwnNC8kz0cIK4xsD8TOKmkGmvREU6BLLEACUr95xE6BYVI"
+        }
+      ]
+    },
+    {
+      "query": "school delays today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T11:20:00Z",
+      "related_news_urls": [
+        "https://www.953mnc.com/2026/12/15/school-delays-and-closings-for-tuesday-dec-16-2026/",
+        "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
+        "https://www.fox2detroit.com/news/michigan-snow-totals-what-cities-got-most-after-winter-storm"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw64BT2_wtb-SiOTahbUiPbRJIstAuZiGbu0mDV-vbF2RBigdkngEMGTmRW3k",
+      "image_credit": "95.3 MNC",
+      "news": [
+        {
+          "url": "https://www.953mnc.com/2026/12/15/school-delays-and-closings-for-tuesday-dec-16-2026/",
+          "title": "School Delays and Closings for Tuesday, Dec. 16, 2026",
+          "publisher": "95.3 MNC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw64BT2_wtb-SiOTahbUiPbRJIstAuZiGbu0mDV-vbF2RBigdkngEMGTmRW3k"
+        },
+        {
+          "url": "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
+          "title": "Metro Detroit school closings: Check the list for Tuesday, Dec. 15, 2026",
+          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQA6nUfoFvHk5_iwCVVrORojGEpQoaReoKhaKl9edQIoRTdjPaBxP7IDn3tr0g"
+        },
+        {
+          "url": "https://www.fox2detroit.com/news/michigan-snow-totals-what-cities-got-most-after-winter-storm",
+          "title": "Michigan Snow Totals: What cities got the most after winter storm?",
+          "publisher": "FOX 2 Detroit",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRx7yzfwMbx9tUcvwYnB1VbinbuM5Eg2wGWgTx51NJ36CD5sfQUsPPzehP9B8"
         }
       ]
     }
