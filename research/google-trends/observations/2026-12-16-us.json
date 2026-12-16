@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-16T00:02:00.180849Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "kings vs red wings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T23:40:00Z",
+      "related_news_urls": [
+        "https://lakingsinsider.com/2026/12/15/12-15-preview-byfield-expected-haula-to-play-emphasis-on-secondary-scoring-kuemper-starts-laferrieres-play/",
+        "https://www.nhl.com/news/los-angeles-kings-detroit-red-wings-game-preview-december-15-2026",
+        "https://detroithockeynow.com/detroit-red-wings-los-angeles-kings-nhl-preview-notes-lines-goalies-tv/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRean50gwEXB1XlcoPvfV-lyFHRVpyBGJ8a-i0C2GkufOgtKXW8Wn9OLU-ItqY",
+      "image_credit": "LA Kings Insider",
+      "news": [
+        {
+          "url": "https://lakingsinsider.com/2026/12/15/12-15-preview-byfield-expected-haula-to-play-emphasis-on-secondary-scoring-kuemper-starts-laferrieres-play/",
+          "title": "12/15 Preview - Byfield Expected, Haula To Play + Emphasis on Secondary Scoring, Kuemper Starts, Laferriere's Play",
+          "publisher": "LA Kings Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRean50gwEXB1XlcoPvfV-lyFHRVpyBGJ8a-i0C2GkufOgtKXW8Wn9OLU-ItqY"
+        },
+        {
+          "url": "https://www.nhl.com/news/los-angeles-kings-detroit-red-wings-game-preview-december-15-2026",
+          "title": "Kings at Red Wings projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://detroithockeynow.com/detroit-red-wings-los-angeles-kings-nhl-preview-notes-lines-goalies-tv/",
+          "title": "Kings at Red Wings: Notes, Lines, Goalies, How to Watch",
+          "publisher": "Detroit Hockey Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF90Qhdis08vnHqjju4Ljbq6i_ZjgViaUXXCiZ6qrUQy769FkeE7aENkg3_as"
+        }
+      ]
+    },
+    {
+      "query": "avengers infinity war",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T23:40:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66155571/?ref_=nwc_art_perm",
+        "https://www.yahoo.com/entertainment/movies/articles/sebastian-stan-just-spoiled-avengers-162309516.html",
+        "https://www.mk.co.kr/en/entertain/12235212"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrq4_DkSMzTa1X-ZXTfSweqb-DvAcp4HjfenNzMpcOtrIgTv-oUEYcMifFMHM",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66155571/?ref_=nwc_art_perm",
+          "title": "Sebastian Stan Possibly Drops Major ‘Avengers: Doomsday’ Spoiler in Viral Interview, Leaving Co-Stars Visibly Shocked",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrq4_DkSMzTa1X-ZXTfSweqb-DvAcp4HjfenNzMpcOtrIgTv-oUEYcMifFMHM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/sebastian-stan-just-spoiled-avengers-162309516.html",
+          "title": "Sebastian Stan Just Spoiled Avengers: Doomsday Like Mark Ruffalo Spoiled Infinity War",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS882Sw2BKJnCHqVxtEq1TF4yggVq-sqbuDAbSQPCmQikIh3YwBq1DMhIWqUFw"
+        },
+        {
+          "url": "https://www.mk.co.kr/en/entertain/12235212",
+          "title": "‘Doomsday’ Opens Today (16th); Lead Actor’s Major Spoiler Gaffe Stuns Co-Stars",
+          "publisher": "매일경제",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS79LEnEU5vlTxIJ7krRgfdDGNHYIHF6oJaOviCcps0sJ-yDHDe7wUquvEhGeM"
+        }
+      ]
+    },
+    {
+      "query": "delcy rodríguez",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T23:40:00Z",
+      "related_news_urls": [
+        "https://www.lmtonline.com/news/world/article/delcy-rodr-guez-pide-a-la-ue-que-retire-de-su-22582812.php",
+        "https://www.france24.com/es/minuto-a-minuto/20261214-el-pp-de-espa%C3%B1a-pide-a-la-ue-que-mantenga-las-sanciones-contra-la-presidenta-de-venezuela",
+        "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCvjJdjbc9gNNQvsO3FJBMgbMvzwYfiIUuqooPwLwijAGLTLmIIsvcU2fZiUA",
+      "image_credit": "Laredo Morning Times",
+      "news": [
+        {
+          "url": "https://www.lmtonline.com/news/world/article/delcy-rodr-guez-pide-a-la-ue-que-retire-de-su-22582812.php",
+          "title": "Delcy Rodríguez pide a la UE que retire de su agenda el tema del levantamiento de sanciones",
+          "publisher": "Laredo Morning Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCvjJdjbc9gNNQvsO3FJBMgbMvzwYfiIUuqooPwLwijAGLTLmIIsvcU2fZiUA"
+        },
+        {
+          "url": "https://www.france24.com/es/minuto-a-minuto/20261214-el-pp-de-espa%C3%B1a-pide-a-la-ue-que-mantenga-las-sanciones-contra-la-presidenta-de-venezuela",
+          "title": "El PP de España pide a la UE que mantenga las sanciones contra la presidenta de Venezuela",
+          "publisher": "France 24",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCXlqbauiu60VXmNVI5h8zmC_9ofn0UA8SgFtzySZaSzyQ2IE3TfX__M4NEmk"
+        },
+        {
+          "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
+          "title": "Delcy Rodríguez advierte a Feijoó de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqPzuvsUi5hPiqvyxo1SDh5qFR-Sby3pkwDTfVY0mRhpYyjtV0NS44FBJInfQ"
+        }
+      ]
+    },
+    {
+      "query": "chris henchy",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T23:40:00Z",
+      "related_news_urls": [
+        "https://people.com/brooke-shields-husband-chris-henchy-arrested-on-suspicion-of-dwi-in-the-hamptons-12383290",
+        "https://pagesix.com/2026/12/15/celebrity-news/brooke-shields-producer-husband-chris-henchy-arrested-for-dwi-in-the-hamptons/",
+        "https://www.usatoday.com/story/entertainment/movies/2026/12/15/brooke-shields-chris-henchy-arrested-dwi-hamptons/93248320007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSk7U8xX4ix6bdHDOtVOW1vxixb5BTqiv2hY93t8Y5_dwMkk0i2LguzgO2Ielo",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/brooke-shields-husband-chris-henchy-arrested-on-suspicion-of-dwi-in-the-hamptons-12383290",
+          "title": "Brooke Shields’ Husband Chris Henchy Arrested on Suspicion of DWI in the Hamptons",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSk7U8xX4ix6bdHDOtVOW1vxixb5BTqiv2hY93t8Y5_dwMkk0i2LguzgO2Ielo"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/15/celebrity-news/brooke-shields-producer-husband-chris-henchy-arrested-for-dwi-in-the-hamptons/",
+          "title": "Exclusive | Brooke Shields’ producer husband Chris Henchy arrested for DWI in the Hamptons",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREMo3aoSsbYXPu0Q7mdOCtkKpGtZXTNq8fjdgufCYVXqjA_AF32PQHU34Rbls"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/15/brooke-shields-chris-henchy-arrested-dwi-hamptons/93248320007/",
+          "title": "Brooke Shields' husband, producer Chris Henchy, arrested for DWI",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4ER6wHznfsWpwCv9r34a2gBTedmKcqNLZeRO8nB67QAfi7oPMvC_AR2BsHIg"
+        }
+      ]
+    },
+    {
+      "query": "bergen reilly",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T23:40:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/teams/nebraska-cornhuskers/news/bergen-reilly-moves-on-from-nebraska-volleyball-after-four-incredible-seasons/",
+        "https://journalstar.com/sports/huskers/volleyball/article_0cda33c9-488b-55e4-a931-31f4f93ba959.html",
+        "https://www.ketv.com/article/bergen-reilly-announces-end-of-nebraska-volleyball-career/74713790"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5RAYG662I0IP69eXMRaXYKWayFKIafSQF1iA854NP9FpRTF2WGkBb0eCCyBI",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/bergen-reilly-moves-on-from-nebraska-volleyball-after-four-incredible-seasons/",
+          "title": "Bergen Reilly moves on from Nebraska volleyball after four incredible seasons",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5RAYG662I0IP69eXMRaXYKWayFKIafSQF1iA854NP9FpRTF2WGkBb0eCCyBI"
+        },
+        {
+          "url": "https://journalstar.com/sports/huskers/volleyball/article_0cda33c9-488b-55e4-a931-31f4f93ba959.html",
+          "title": "Husker setter Bergen Reilly's time at Nebraska has 'come to a close' after 4 years",
+          "publisher": "JournalStar.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLjj7FdSf-I_ezCmR0rYjcmPv1PVEZ3RIU98Cg7JS2aSEXrI7QKpT4ZArRTTg"
+        },
+        {
+          "url": "https://www.ketv.com/article/bergen-reilly-announces-end-of-nebraska-volleyball-career/74713790",
+          "title": "Nebraska setter Bergen Reilly says goodbye after four seasons",
+          "publisher": "KETV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1cc9PIYVPNCpa8AdiHoZwUpE7JT5wKeIYF_IJtAREbA17yKXpYy1_ISdxzNo"
+        }
+      ]
+    },
+    {
+      "query": "timothy busfield",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T23:40:00Z",
+      "related_news_urls": [
+        "https://www.kob.com/new-mexico/new-charges-filed-against-actor-timothy-busfield/",
+        "https://abcnews.com/GMA/Culture/new-charges-filed-actor-timothy-busfield-after-judge/story?id=138956236",
+        "https://www.koat.com/article/charges-refiled-against-timothy-busfield/74713209"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgeQmrHXfaMg8mibBjiPCsw-uF6D0cDYU6ruhNT0QaVf4EeGllMjp4dntHwDU",
+      "image_credit": "KOB 4",
+      "news": [
+        {
+          "url": "https://www.kob.com/new-mexico/new-charges-filed-against-actor-timothy-busfield/",
+          "title": "New charges filed against actor Timothy Busfield",
+          "publisher": "KOB 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgeQmrHXfaMg8mibBjiPCsw-uF6D0cDYU6ruhNT0QaVf4EeGllMjp4dntHwDU"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Culture/new-charges-filed-actor-timothy-busfield-after-judge/story?id=138956236",
+          "title": "New charges filed against actor Timothy Busfield after judge dismissed indictment",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRLM5WEDzMGaB02hzjkuEgj6kXZX9juHAl_EDQygwl4LbDo42HN1kNZKjuceQ"
+        },
+        {
+          "url": "https://www.koat.com/article/charges-refiled-against-timothy-busfield/74713209",
+          "title": "Charges refiled against Timothy Busfield",
+          "publisher": "KOAT",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNK5q2tQpXxsnxUlYpFk_t6UaOzoBJbA7jfbAGJhvjNP0xcItLyflpjykmsf4"
+        }
+      ]
+    },
+    {
+      "query": "dune 3 rotten tomatoes",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-15T23:30:00Z",
+      "related_news_urls": [
+        "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/",
+        "https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249/",
+        "https://www.bostonglobe.com/2026/12/09/arts/dune-part-three-review/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvawbNTAI0wYWj92Cg46mdhiG6benT3bcG8k-eLXaCJYCb64tBxjcwiFGVT1o",
+      "image_credit": "Rotten Tomatoes",
+      "news": [
+        {
+          "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/",
+          "title": "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacular Action",
+          "publisher": "Rotten Tomatoes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvawbNTAI0wYWj92Cg46mdhiG6benT3bcG8k-eLXaCJYCb64tBxjcwiFGVT1o"
+        },
+        {
+          "url": "https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249/",
+          "title": "‘Dune: Part Three’ Review: Denis Villeneuve’s Epic Spice Opera Ends with a Fun but Frustrating Whimper",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_j-Uo_TKbQrDjCxCnWgM1Lphv9IebXmUou540wf97c_31MqFMeZop_n4fNIw"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/09/arts/dune-part-three-review/",
+          "title": "‘Dune: Part Three’ is more soap opera than space opera",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa03fJ6zeGJboIskc4ey2nyX5pQll8DTKVTmNKDU_SQZJ6LmEEgSpKsPss_Ms"
+        }
+      ]
+    },
+    {
+      "query": "chipotle cooking method policy update",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-15T23:30:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+        "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+        "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV02VYPcasHq6lAbvGs-b1MOmIQCJOd9dOYjoJyb_U0K5_wFS7T7JFN5p0iTE",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+          "title": "Chipotle to remove nonstick cooking surface after online backlash",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV02VYPcasHq6lAbvGs-b1MOmIQCJOd9dOYjoJyb_U0K5_wFS7T7JFN5p0iTE"
+        },
+        {
+          "url": "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+          "title": "Dual-Sided Plancha Grill FAQ",
+          "publisher": "Chipotle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpNe545B_tiOHe97hmAa66PA6qKYdTdY31BD_Ssj4ZEmWVTC4XP8xgPkoL59c"
+        },
+        {
+          "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+          "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+          "publisher": "WIRED",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtIsNGTQsyWYT4RQ3_Cr78yPFSWcGo_oD-MC-fljW2qBvf36-kQ72nWglHPgI"
+        }
+      ]
+    },
+    {
+      "query": "evan mobley",
+      "approx_searches": "200+",
+      "published_at": "2026-12-15T23:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/cavaliers-unwelcome-evan-mobley-news-210012259.html",
+        "https://www.newsbreak.com/usa-today-sports-media-group-561432/5069820212444-during-various-conversations-i-ve-had-with-league",
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/09/also-rebounding-as-well-coming-in-and-trying-to/93167161007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROv8nhe-J06eiXEewxG_wJQyGW3GesQ2_BEeJclV4Xw_cB957WRjnDoixtOvk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/cavaliers-unwelcome-evan-mobley-news-210012259.html",
+          "title": "Cavaliers Get Unwelcome Evan Mobley News Ahead of Victor Wembanyama Matchup",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROv8nhe-J06eiXEewxG_wJQyGW3GesQ2_BEeJclV4Xw_cB957WRjnDoixtOvk"
+        },
+        {
+          "url": "https://www.newsbreak.com/usa-today-sports-media-group-561432/5069820212444-during-various-conversations-i-ve-had-with-league",
+          "title": "During various conversations I’ve had with league …",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRta67yxVXUOPB15qktyUUtL584qfDDtLUQEG5tG-fyEPYt6_3A-NC6M2jBqE"
+        },
+        {
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/09/also-rebounding-as-well-coming-in-and-trying-to/93167161007/",
+          "title": "“Also rebounding as well, coming in and trying to …",
+          "publisher": "HoopsHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKx8Jabf_4SnGTzpZyOHy8FiZbZT1PNJFBC3icbGkHMCDnyIcknsY0EpjJuxo"
+        }
+      ]
+    },
+    {
+      "query": "sunshine protection act blocked",
+      "approx_searches": "500+",
+      "published_at": "2026-12-15T23:20:00Z",
+      "related_news_urls": [
+        "https://www.politico.com/live-updates/2026/12/15/congress/scott-fails-to-lock-the-clock-01212584",
+        "https://www.usatoday.com/story/news/politics/2026/12/15/permanent-daylight-saving-time-sunshine-protection-act-blocked/93250300007/",
+        "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_5O-EBS_j2uQJfbuixSJ6q66JANTGHHCS8GHgjkyhUHuQmX6GvhS4slPLJX4",
+      "image_credit": "Politico",
+      "news": [
+        {
+          "url": "https://www.politico.com/live-updates/2026/12/15/congress/scott-fails-to-lock-the-clock-01212584",
+          "title": "Rick Scott isn’t giving up his crusade to ‘lock the clock’",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_5O-EBS_j2uQJfbuixSJ6q66JANTGHHCS8GHgjkyhUHuQmX6GvhS4slPLJX4"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/15/permanent-daylight-saving-time-sunshine-protection-act-blocked/93250300007/",
+          "title": "Republican tanks Trump-backed permanent daylight saving time bill",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNn5LKbDAnFxToe5PXdns-_btGlgiNzY7ASq9s9zzQpQC8UKvnimsnCcDlvkI"
+        },
+        {
+          "url": "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/",
+          "title": "Cotton blocks permanent daylight saving time, warns of ‘late and dangerous’ sunrises",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5nXEfprmp_iNZNGXV9JcsHBwUB5QmuUxECDxV-J1EiSaa7E5O6XHk5Rk2kRg"
+        }
+      ]
+    }
+  ]
+}
