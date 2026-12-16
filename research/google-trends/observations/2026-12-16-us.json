@@ -3,41 +3,251 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T12:32:17.991771Z",
+  "checked_at": "2026-12-16T13:01:26.833955Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "sydney sweeney",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T12:40:00Z",
+      "related_news_urls": [
+        "https://www.instyle.com/sydney-sweeney-nod-scooter-braun-kids-holiday-decor-12382555",
+        "https://www.realtor.com/news/celebrity-real-estate/sydney-sweeney-shows-off-florida-holiday-home-complete-with-gingerbread-house/",
+        "https://people.com/sydney-sweeney-transforms-her-home-into-glistening-winter-wonderland-12381347"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnM42Ktb699RDZoJa9-A9tGg60pYCdi0WQ9ZAxMEDKRTfHHXRkS8VpsGvdMRU",
+      "image_credit": "InStyle",
+      "news": [
+        {
+          "url": "https://www.instyle.com/sydney-sweeney-nod-scooter-braun-kids-holiday-decor-12382555",
+          "title": "Sydney Sweeney Gives a Sweet Nod to Scooter Braun’s 3 Kids in Holiday Decor",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnM42Ktb699RDZoJa9-A9tGg60pYCdi0WQ9ZAxMEDKRTfHHXRkS8VpsGvdMRU"
+        },
+        {
+          "url": "https://www.realtor.com/news/celebrity-real-estate/sydney-sweeney-shows-off-florida-holiday-home-complete-with-gingerbread-house/",
+          "title": "Sydney Sweeney Gives Fans a Peek Inside Her Dazzling Florida Home—Complete With a Massive Gingerbread House",
+          "publisher": "Realtor.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxvgM_OlPXYHaAzxxECsw4U1u0DNZE0cbGe5JFmdbNIrkDuIycHjuyL2sXtlk"
+        },
+        {
+          "url": "https://people.com/sydney-sweeney-transforms-her-home-into-glistening-winter-wonderland-12381347",
+          "title": "Sydney Sweeney Transforms Her Home into a Glistening Winter Wonderland",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR5EhDW574i6ul3jE4gFcJNk1b1mPvzn69-wR0UhLMDJHi27qGWpLCQqRDijk"
+        }
+      ]
+    },
+    {
+      "query": "stellantis stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T12:40:00Z",
+      "related_news_urls": [
+        "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027",
+        "https://www.autonews.com/stellantis/ane-stellantis-production-cuts-us-turnaround-inventory-1216/",
+        "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSicqUAeQRTrOHVVoLDoQJrwSoxdJSAEY0n2RGEr4SsQxpRJSvy48SwVMvLOok",
+      "image_credit": "Fox Business",
+      "news": [
+        {
+          "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027",
+          "title": "Stellantis to pause production at North American plants in early 2027",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSicqUAeQRTrOHVVoLDoQJrwSoxdJSAEY0n2RGEr4SsQxpRJSvy48SwVMvLOok"
+        },
+        {
+          "url": "https://www.autonews.com/stellantis/ane-stellantis-production-cuts-us-turnaround-inventory-1216/",
+          "title": "Stellantis output cuts deepen investor doubts over U.S. recovery",
+          "publisher": "Automotive News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCrQjZKit11KaaYBrKnaUmeo9baMHZynovUHM_oWvWHMfei3CL2G456W8ckv8"
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog",
+          "title": "Stellantis cuts North American production amid vehicle backlog",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAD5yB43bYN4QMxosOv7oTx15E1e6z8LnrKlHosr7B5SCmmni0aPRHjakfmk"
+        }
+      ]
+    },
+    {
+      "query": "ea",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T12:40:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+        "https://www.theatlantic.com/international/2026/12/xi-trump-relationship-breakdown/689761/",
+        "https://www.cnbc.com/video/2026/12/16/china-has-been-preparing-for-a-full-blown-trade-war-with-the-us.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2m04jOXmypkMuPgTX4XfGKgn1cv4o7yFbJsD6_w6rNqqjAHz-tyrQ36YnNf4",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+          "title": "G20 leaders diverge from Trump before he dines with Xi",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2m04jOXmypkMuPgTX4XfGKgn1cv4o7yFbJsD6_w6rNqqjAHz-tyrQ36YnNf4"
+        },
+        {
+          "url": "https://www.theatlantic.com/international/2026/12/xi-trump-relationship-breakdown/689761/",
+          "title": "Trump’s Weakness Is a Problem for China",
+          "publisher": "The Atlantic",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF3VRzKHjCr3YkKRK7KlBbe_3mZ516giBsClbYtNWZBdh7sNO1gvZa-11r_xI"
+        },
+        {
+          "url": "https://www.cnbc.com/video/2026/12/16/china-has-been-preparing-for-a-full-blown-trade-war-with-the-us.html",
+          "title": "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "511",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T12:40:00Z",
+      "related_news_urls": [
+        "https://www.democrata.es/en/agriculture-food/cantabria-grants-695-578-euros-in-aid-to-511-dairy-production-farms/",
+        "https://www.democrata.es/en/agriculture-food/cantabria-requests-almost-11-million-in-aid-for-agro-livestock-for-8-671-professionals/",
+        "https://www.cnn.com/2026/12/15/investing/us-stocks-dow"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgHs1Vy8JgVEwdbwqY1AQsAPR8afQGxGa_6Ea166Kg9XLy1tkbiWzwR1ljor8",
+      "image_credit": "Demócrata",
+      "news": [
+        {
+          "url": "https://www.democrata.es/en/agriculture-food/cantabria-grants-695-578-euros-in-aid-to-511-dairy-production-farms/",
+          "title": "Cantabria grants 695,578 euros in aid to 511 dairy production farms",
+          "publisher": "Demócrata",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgHs1Vy8JgVEwdbwqY1AQsAPR8afQGxGa_6Ea166Kg9XLy1tkbiWzwR1ljor8"
+        },
+        {
+          "url": "https://www.democrata.es/en/agriculture-food/cantabria-requests-almost-11-million-in-aid-for-agro-livestock-for-8-671-professionals/",
+          "title": "Cantabria requests almost 11 million in aid for agro-livestock for 8,671 professionals",
+          "publisher": "Demócrata",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPu3Vy-knEd5c9wbsgwLRLswLopYS4r6VQSIuI5p6QR9-eF0JKNi_PhWNq6Rw"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/15/investing/us-stocks-dow",
+          "title": "The Dow just wiped out its 2026 gains",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDR3CofW569BI_DLoZtpcZ3vrrmmKLj5lq_IJ2YZqmpML4AW-CxGRL_rEf0ZQ"
+        }
+      ]
+    },
+    {
+      "query": "tesla autopilot",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T12:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cmd61d5d6dvxo",
+        "https://www.businessinsider.com/tesla-self-driving-software-europe-stock-outlook-spacex-merger-collapse-2026-12",
+        "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjgtQrt1jzkn3Hg_CwXU8GSSosCR_I2m8_kef8TNE7OjcPowKM32VUDXYwd8Y",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cmd61d5d6dvxo",
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjgtQrt1jzkn3Hg_CwXU8GSSosCR_I2m8_kef8TNE7OjcPowKM32VUDXYwd8Y"
+        },
+        {
+          "url": "https://www.businessinsider.com/tesla-self-driving-software-europe-stock-outlook-spacex-merger-collapse-2026-12",
+          "title": "Tesla's next big bet after SpaceX is self-driving software for the cars already in customers' driveways",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-6ullPWwZ1-eH4qN0E4Q0ZguTTN8snBfoENjB3cYpZfGBc6onEfIIJQD-msk"
+        },
+        {
+          "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+          "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+          "publisher": "WIRED",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShIWxua9o5t4uT1OW46hGD1dhmUEWdyI6AGFIAW5IJhjOx21YWQ3e_QY4GNdI"
+        }
+      ]
+    },
     {
       "query": "weather miami",
       "approx_searches": "200+",
       "published_at": "2026-12-16T12:10:00Z",
       "related_news_urls": [
-        "https://www.wesh.com/article/severe-weather-monday-florida-flood-tornado-possible/74690374",
-        "https://cbs12.com/news/local/tornado-watch-issued-until-3-am-tuesday-for-broward-miami-dade-and-palm-beach",
-        "https://www.gulfcoastnewsnow.com/article/lee-charlotte-desoto-flood-threat-rain-weather-florida/74710346"
+        "https://www.wftv.com/news/local/cold-front-brings-freezing-conditions-central-florida/GB6UVUFJ6VF7DPS632S4T56S5Y/",
+        "https://www.cbsnews.com/miami/news/south-florida-weather-cooler-temperatures-severe-storm-risk-forecast/",
+        "https://www.tampabay.com/news/weather/2026/12/15/cold-front-rain-tornadoes-flooding/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyinN4QWAB_FBYEFg3K2MBkX0BsI6TocFNeSJh6GV2cKJ-TMd9EnucX0l_eQE",
-      "image_credit": "WESH",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqlTkfTWUJGz2GktPrsoMUa4kQsv-NvYtBGRCNHBLxsttS80t9hH7q_4kTWj0",
+      "image_credit": "WFTV",
       "news": [
         {
-          "url": "https://www.wesh.com/article/severe-weather-monday-florida-flood-tornado-possible/74690374",
-          "title": "Tracking severe weather threats across Central Florida",
-          "publisher": "WESH",
+          "url": "https://www.wftv.com/news/local/cold-front-brings-freezing-conditions-central-florida/GB6UVUFJ6VF7DPS632S4T56S5Y/",
+          "title": "Cold front brings freezing conditions to Central Florida",
+          "publisher": "WFTV",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyinN4QWAB_FBYEFg3K2MBkX0BsI6TocFNeSJh6GV2cKJ-TMd9EnucX0l_eQE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqlTkfTWUJGz2GktPrsoMUa4kQsv-NvYtBGRCNHBLxsttS80t9hH7q_4kTWj0"
         },
         {
-          "url": "https://cbs12.com/news/local/tornado-watch-issued-until-3-am-tuesday-for-broward-miami-dade-and-palm-beach",
-          "title": "Tornado watch issued until 3 a.m. Tuesday for Broward, Miami-Dade and Palm Beach",
-          "publisher": "WPEC",
+          "url": "https://www.cbsnews.com/miami/news/south-florida-weather-cooler-temperatures-severe-storm-risk-forecast/",
+          "title": "South Florida gets a chilly break from the rain before another round of potentially severe storms",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqvC65AiqQ-IT3Kil7iGxfjx_9_xrMG7iGBH6IiMJIfcRT6EpX4tclZKsKHDk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhJUPwZ-Ej0MrNf-Noxu-M4YLTHTdbKMXsOxeqXqzIgqicQCNOrZ-QpbNupuc"
         },
         {
-          "url": "https://www.gulfcoastnewsnow.com/article/lee-charlotte-desoto-flood-threat-rain-weather-florida/74710346",
-          "title": "Weather Impact Day: Persistent rain brings flood threat to Florida's Gulf Coast",
-          "publisher": "Gulf Coast News and Weather",
+          "url": "https://www.tampabay.com/news/weather/2026/12/15/cold-front-rain-tornadoes-flooding/",
+          "title": "Tampa Bay’s forecast remained wet Tuesday. It will take a turn for the cold",
+          "publisher": "Tampa Bay Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8ZH56dHd57-KDS0s4WurXWGSUuVWk0qEO8Y8QF4QOPieGUFqnPFPL-ubxNDE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwTATXtjNomCT_81Kmrhs3hzg4bGXiJNRYT4ca5xTCgt8AntvaPuD_DrVejpk"
+        }
+      ]
+    },
+    {
+      "query": "weather this week",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T12:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
+        "https://www.sportsline.com/insiders/nfl-odds-lines-spreads-2026-week-15-picks-predictions-from-proven-model/",
+        "https://www.cbssports.com/nfl/news/nfl-week-15-picks-score-predictions-bears-shock-bills-buffalo-browns-giant-upset/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX6KHmmCIpY2irvDB_TqrMJxOOJ-OR8xW57s5meMubwPp31_WsXPfiErBaW3k",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
+          "title": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX6KHmmCIpY2irvDB_TqrMJxOOJ-OR8xW57s5meMubwPp31_WsXPfiErBaW3k"
+        },
+        {
+          "url": "https://www.sportsline.com/insiders/nfl-odds-lines-spreads-2026-week-15-picks-predictions-from-proven-model/",
+          "title": "NFL odds, lines, spreads: 2026 Week 15 picks, predictions from proven model",
+          "publisher": "SportsLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq3qMUDZOTpE2FHTQCHyDG23KD00SY-WzUaq8iwOtb1hMScee08o0X01c6iVE"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-score-predictions-bears-shock-bills-buffalo-browns-giant-upset/",
+          "title": "NFL Week 15 picks and score predictions: Bears shock Bills in Buffalo, Browns pull off Giant-sized upset",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrFIfpzf3kqntbwjd7WDkrIRqbcMco1iKRy5kEKNio-dHQLDFFv8omTfvw4fY"
         }
       ]
     },
@@ -46,13 +256,20 @@
       "approx_searches": "500+",
       "published_at": "2026-12-16T12:10:00Z",
       "related_news_urls": [
+        "https://www.the-independent.com/news/uk/home-news/covid-variant-perijove-symptoms-new-strain-b3103554.html",
         "https://www.13newsnow.com/article/news/health/coronavirus/new-covid-variant-detected-in-the-us-norfolk-doctor-explains-symptoms-risks-and-prevention/291-a236414f-2ba7-41ef-beb8-6c613f523d00",
-        "https://www.sfgate.com/bayarea/article/mutant-covid-strain-22580582.php",
-        "https://www.centralillinoisproud.com/news/local-news/mclean-county-holiday-illness-warnings/"
+        "https://www.sfgate.com/bayarea/article/mutant-covid-strain-22580582.php"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjbjxoV9O9srr5ac7GLp0VmkrsWzQcKL3iyheYwlzzTFBLej7O073EDPWJEhU",
-      "image_credit": "13newsnow.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5qhGXeOIDoQSmMaH3aXogJiFydN5PnDRVUiZF4nZMBH5m0hkjXCRaIIg0Xy0",
+      "image_credit": "The Independent",
       "news": [
+        {
+          "url": "https://www.the-independent.com/news/uk/home-news/covid-variant-perijove-symptoms-new-strain-b3103554.html",
+          "title": "A new Covid variant is spreading. Here’s what we know about ‘perijove’",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5qhGXeOIDoQSmMaH3aXogJiFydN5PnDRVUiZF4nZMBH5m0hkjXCRaIIg0Xy0"
+        },
         {
           "url": "https://www.13newsnow.com/article/news/health/coronavirus/new-covid-variant-detected-in-the-us-norfolk-doctor-explains-symptoms-risks-and-prevention/291-a236414f-2ba7-41ef-beb8-6c613f523d00",
           "title": "New COVID variant detected in the US; Norfolk doctor explains symptoms, risks and prevention",
@@ -66,48 +283,6 @@
           "publisher": "SFGATE",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwgZljEjCtnMVw2A2CdI5cPbimyBqGZUJu8NMQSLt3XoK4EUYZjbSAvzHfV0w"
-        },
-        {
-          "url": "https://www.centralillinoisproud.com/news/local-news/mclean-county-holiday-illness-warnings/",
-          "title": "Officials monitor new COVID-19 subvariants rise during holidays",
-          "publisher": "CIProud.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRrdQxUk_gk4qFKym4LllZIQl7__E7tc2QWsWP_yaXeUXmnXpX2YTUyi29b9Q"
-        }
-      ]
-    },
-    {
-      "query": "weather this week",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T12:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
-        "https://www.cbssports.com/nfl/news/nfl-week-15-picks-score-predictions-bears-shock-bills-buffalo-browns-giant-upset/",
-        "https://www.sportsline.com/insiders/nfl-odds-lines-spreads-2026-week-15-picks-predictions-from-proven-model/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX6KHmmCIpY2irvDB_TqrMJxOOJ-OR8xW57s5meMubwPp31_WsXPfiErBaW3k",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
-          "title": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX6KHmmCIpY2irvDB_TqrMJxOOJ-OR8xW57s5meMubwPp31_WsXPfiErBaW3k"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-score-predictions-bears-shock-bills-buffalo-browns-giant-upset/",
-          "title": "NFL Week 15 picks and score predictions: Bears shock Bills in Buffalo, Browns pull off Giant-sized upset",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrFIfpzf3kqntbwjd7WDkrIRqbcMco1iKRy5kEKNio-dHQLDFFv8omTfvw4fY"
-        },
-        {
-          "url": "https://www.sportsline.com/insiders/nfl-odds-lines-spreads-2026-week-15-picks-predictions-from-proven-model/",
-          "title": "NFL odds, lines, spreads: 2026 Week 15 picks, predictions from proven model",
-          "publisher": "SportsLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq3qMUDZOTpE2FHTQCHyDG23KD00SY-WzUaq8iwOtb1hMScee08o0X01c6iVE"
         }
       ]
     },
@@ -116,26 +291,26 @@
       "approx_searches": "200+",
       "published_at": "2026-12-16T12:00:00Z",
       "related_news_urls": [
-        "https://www.nine.com.au/tv-shows/love-island-australia/finale-reunion-event-live-blog-2026-winners-crowned-season-8-20261216-p61n02.html",
         "https://www.elle.com.au/culture/entertainment/how-to-vote-love-island-australia-2026/",
+        "https://www.nine.com.au/tv-shows/love-island-australia/finale-reunion-event-live-blog-2026-winners-crowned-season-8-20261216-p61n02.html",
         "https://thetab.com/realityshrine/2026/12/16/hes-the-narrator-of-love-island-australia-and-stars-in-the-reunion-meet-eoghan-mcdermott/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0ueOPawgT-QSjvFImoMUJXuBA0vzWTPlQ30vs6LVpq2u7AC6Uexz8JLaqSUw",
-      "image_credit": "Nine.com.au",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwOCoYCIKwoCgI4mVik-teA-EsEId2A-lq7JR-Rk2eVzD6boj0Ng4Z6494Y_U",
+      "image_credit": "ELLE Australia",
       "news": [
-        {
-          "url": "https://www.nine.com.au/tv-shows/love-island-australia/finale-reunion-event-live-blog-2026-winners-crowned-season-8-20261216-p61n02.html",
-          "title": "Love Island Australia Finale LIVE: Every dramatic moment before the 2026 winners are crowned",
-          "publisher": "Nine.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0ueOPawgT-QSjvFImoMUJXuBA0vzWTPlQ30vs6LVpq2u7AC6Uexz8JLaqSUw"
-        },
         {
           "url": "https://www.elle.com.au/culture/entertainment/how-to-vote-love-island-australia-2026/",
           "title": "How To Vote For The Winning Couple In Tonight’s Love Island Australia Finale",
           "publisher": "ELLE Australia",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwOCoYCIKwoCgI4mVik-teA-EsEId2A-lq7JR-Rk2eVzD6boj0Ng4Z6494Y_U"
+        },
+        {
+          "url": "https://www.nine.com.au/tv-shows/love-island-australia/finale-reunion-event-live-blog-2026-winners-crowned-season-8-20261216-p61n02.html",
+          "title": "Love Island Australia Finale as it happened: Every dramatic moment as the 2026 winners are crowned",
+          "publisher": "Nine.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0ueOPawgT-QSjvFImoMUJXuBA0vzWTPlQ30vs6LVpq2u7AC6Uexz8JLaqSUw"
         },
         {
           "url": "https://thetab.com/realityshrine/2026/12/16/hes-the-narrator-of-love-island-australia-and-stars-in-the-reunion-meet-eoghan-mcdermott/",
@@ -147,212 +322,37 @@
       ]
     },
     {
-      "query": "live cricket",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T12:00:00Z",
-      "related_news_urls": [
-        "https://www.cricbuzz.com/player-match-highlights/165611/1/14659/bowling",
-        "https://www.bcci.tv/matches/f513702c-585e-41d5-a162-6991d518b963/gujarat-vs-saurashtra/commentary",
-        "https://www.indiatoday.in/live-score/cricket/gujarat-saurashtra-live-cricket-scorecard-272789"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1sS-IX-o_71JA2kQ9XjxgYDkbCT1tL5M__GOlK0i5BnnVQEG_bPwgkYweXWc",
-      "image_credit": "Cricbuzz",
-      "news": [
-        {
-          "url": "https://www.cricbuzz.com/player-match-highlights/165611/1/14659/bowling",
-          "title": "Cricket match player highlights | GUJ vs SAUR, Group B, Vijay Hazare Trophy Elite 2026-27",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1sS-IX-o_71JA2kQ9XjxgYDkbCT1tL5M__GOlK0i5BnnVQEG_bPwgkYweXWc"
-        },
-        {
-          "url": "https://www.bcci.tv/matches/f513702c-585e-41d5-a162-6991d518b963/gujarat-vs-saurashtra/commentary",
-          "title": "Gujarat vs Saurashtra at Bengaluru, Vijay Hazare Trophy Elite, 16 Dec 2026",
-          "publisher": "BCCI",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv8hbV-sakqAzcORwt6Uhf4IpOYvq4xmIgn2ijWTP_wwDABEgmpwYu7PwLjyA"
-        },
-        {
-          "url": "https://www.indiatoday.in/live-score/cricket/gujarat-saurashtra-live-cricket-scorecard-272789",
-          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "publisher": "India Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2TVozts-0Ge02psZu9KvOdbuRDoT_S71yLsaCwVyMgieFDWc0C1mYOAcuw4"
-        }
-      ]
-    },
-    {
       "query": "weather",
       "approx_searches": "100000+",
       "published_at": "2026-12-16T11:50:00Z",
       "related_news_urls": [
-        "https://fox8.com/news/heading-out-heres-a-look-at-road-conditions/",
-        "https://www.cleveland19.com/2026/12/16/19-first-alert-day-snow-area/",
-        "https://www.wkyc.com/article/weather/weather-impact/snow-blankets-northeast-ohio-roads-winter-weather-advisory-movie-crew-chardon/95-4ddee937-992e-495d-acba-25ca08e41d87"
+        "https://weather.com/2026/12/16/holiday/christmas/white-christmas-forecast-el-nino-2026",
+        "https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130",
+        "https://www.keyc.com/2026/12/16/light-snow-today-watching-christmas-week-snow-chances/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO9KJfDw_d72umrfPFhfTmM9fkKrUNDGCLRS5ke2KuWyzG4OxreGCsFSPm7Dw",
-      "image_credit": "FOX 8 News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStwB0fJs8BjUULwnWXA5WeNjCBog30e7RV2IgcGsIWD-puj4WiF5A99nxdb4o",
+      "image_credit": "The Weather Channel",
       "news": [
         {
-          "url": "https://fox8.com/news/heading-out-heres-a-look-at-road-conditions/",
-          "title": "Road conditions near me in Northeast Ohio, Cleveland, Akron, Canton",
-          "publisher": "FOX 8 News",
+          "url": "https://weather.com/2026/12/16/holiday/christmas/white-christmas-forecast-el-nino-2026",
+          "title": "White Christmas forecast could hinge on a holiday week storm",
+          "publisher": "The Weather Channel",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO9KJfDw_d72umrfPFhfTmM9fkKrUNDGCLRS5ke2KuWyzG4OxreGCsFSPm7Dw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStwB0fJs8BjUULwnWXA5WeNjCBog30e7RV2IgcGsIWD-puj4WiF5A99nxdb4o"
         },
         {
-          "url": "https://www.cleveland19.com/2026/12/16/19-first-alert-day-snow-area/",
-          "title": "19 First Alert Day: Snow in the area",
-          "publisher": "Cleveland 19 News",
+          "url": "https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130",
+          "title": "Christmas 2026 could be one of the least snowy in more than 20 years",
+          "publisher": "AccuWeather",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoCj1KHvqst_Nyro9MOdC3VC6Tddg9wR9mtU2Y5NPlgaPk_jrgFmN_kq7H8ZQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd_O4DFj-ks2gON7z6C1JAXRpZUrtNH4nPQxqK7RH4WH_9BHxHOcg0ibnVoSw"
         },
         {
-          "url": "https://www.wkyc.com/article/weather/weather-impact/snow-blankets-northeast-ohio-roads-winter-weather-advisory-movie-crew-chardon/95-4ddee937-992e-495d-acba-25ca08e41d87",
-          "title": "Snow blankets Northeast Ohio roads as winter weather advisory continues; movie crew embraces snowfall in Chardon",
-          "publisher": "WKYC",
+          "url": "https://www.keyc.com/2026/12/16/light-snow-today-watching-christmas-week-snow-chances/",
+          "title": "Light snow today; watching Christmas week snow chances",
+          "publisher": "KEYC News Now",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRxslj9J-vCmKnq0ixQ-KCw0EgrKAXxFWgCsT7jQd-pC7H2l0FtMxTBwoI-aQ"
-        }
-      ]
-    },
-    {
-      "query": "clima",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-16T11:50:00Z",
-      "related_news_urls": [
-        "https://www.minuto30.com/clima-en-medellin-este-martes-15-de-diciembre/464389/",
-        "https://www.infobae.com/colombia/2026/12/14/adios-a-la-incertidumbre-conoce-las-condiciones-climaticas-en-medellin-este-14-de-diciembre/",
-        "https://www.infobae.com/colombia/2026/12/09/prevision-meteorologica-del-estado-del-tiempo-en-medellin-para-este-miercoles-9-de-diciembre/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1GPwwAvcGVC2oD6FxqfSSgvIAyxc90jZVYuvxC92KAF3xZGwMLV4WWAWUvTo",
-      "image_credit": "Minuto30",
-      "news": [
-        {
-          "url": "https://www.minuto30.com/clima-en-medellin-este-martes-15-de-diciembre/464389/",
-          "title": "Clima en Medellín este martes 15 de diciembre: neblina al amanecer y sol el resto del día",
-          "publisher": "Minuto30",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1GPwwAvcGVC2oD6FxqfSSgvIAyxc90jZVYuvxC92KAF3xZGwMLV4WWAWUvTo"
-        },
-        {
-          "url": "https://www.infobae.com/colombia/2026/12/14/adios-a-la-incertidumbre-conoce-las-condiciones-climaticas-en-medellin-este-14-de-diciembre/",
-          "title": "Adiós a la incertidumbre, conoce las condiciones climáticas en Medellín este 14 de diciembre",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYk7F7EroHwZ0b79D3NDc3l4xcgxa-B8V0-ib3UtySQ_WwBk_luY0qtXYZrQY"
-        },
-        {
-          "url": "https://www.infobae.com/colombia/2026/12/09/prevision-meteorologica-del-estado-del-tiempo-en-medellin-para-este-miercoles-9-de-diciembre/",
-          "title": "Previsión meteorológica del estado del tiempo en Medellín para este miércoles 9 de diciembre",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiytPS4BnIFZbFv-5KcGT9a5q2e9xKskG70_4lMuYYy_K1x8xrDYFWqePcL3Q"
-        }
-      ]
-    },
-    {
-      "query": "boston weather",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T11:50:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/15/metro/new-england-warm-december-weather/",
-        "https://www.nbcboston.com/news/local/weather-boston-rain-radar-record-warm-temperatures-wind/4064279/",
-        "https://www.masslive.com/weather/2026/12/mass-could-break-temperature-records-tuesday-as-storm-exits-region.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwB3VPaQBySpo1yoy1VYY9IBHNPoufLKRZK1c78NJQ3OGBFv2eHrCgeVNCNTQ",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/15/metro/new-england-warm-december-weather/",
-          "title": "Here’s how this incredible December warmth stacks up against past years",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwB3VPaQBySpo1yoy1VYY9IBHNPoufLKRZK1c78NJQ3OGBFv2eHrCgeVNCNTQ"
-        },
-        {
-          "url": "https://www.nbcboston.com/news/local/weather-boston-rain-radar-record-warm-temperatures-wind/4064279/",
-          "title": "Possible record warmth in Boston before another round of rain today",
-          "publisher": "NBC Boston",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE4pO29hovAvbAVCUYvPW5OmFljN7q5QAwr_xldKco0FeNYXP07TGe412yiA4"
-        },
-        {
-          "url": "https://www.masslive.com/weather/2026/12/mass-could-break-temperature-records-tuesday-as-storm-exits-region.html",
-          "title": "Mid-60s in December? Mass. flirts with record highs Tuesday",
-          "publisher": "MassLive",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXZL-NrpkOyW9gnXwaBymCS1St4o_EpDU46pT_xNzYSyCqJa1eifcZQf79-QM"
-        }
-      ]
-    },
-    {
-      "query": "temp",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T11:50:00Z",
-      "related_news_urls": [
-        "https://www.kvue.com/article/weather/weather-impact/weather-impact-alert-widespread-freeze-tuesday-morning-austin-area/269-6ae586a6-e902-411b-9056-a5e9c5b81951",
-        "https://www.kxan.com/weather/forecast/cool-afternoon-sun-near-freezing-overnight/",
-        "https://www.click2houston.com/weather/2026/12/15/cold-morning-sunny-afternoon-houston-gets-a-taste-of-winter-before-warming-up/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfJMhBbIQ7J5Pm2bS2pz05wNqIUzUJptohG9YAbtlFtDg59otAIxIOILF6mx4",
-      "image_credit": "KVUE",
-      "news": [
-        {
-          "url": "https://www.kvue.com/article/weather/weather-impact/weather-impact-alert-widespread-freeze-tuesday-morning-austin-area/269-6ae586a6-e902-411b-9056-a5e9c5b81951",
-          "title": "Weather Impact Alert: Freeze Warning issued for the Austin area Tuesday morning",
-          "publisher": "KVUE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfJMhBbIQ7J5Pm2bS2pz05wNqIUzUJptohG9YAbtlFtDg59otAIxIOILF6mx4"
-        },
-        {
-          "url": "https://www.kxan.com/weather/forecast/cool-afternoon-sun-near-freezing-overnight/",
-          "title": "Another freezing night makes way for another front",
-          "publisher": "KXAN Austin",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPUli4ir34_lRV368fe3MddUPY6RycS1xJuACwrtjew28DCoSApb1BXDew2js"
-        },
-        {
-          "url": "https://www.click2houston.com/weather/2026/12/15/cold-morning-sunny-afternoon-houston-gets-a-taste-of-winter-before-warming-up/",
-          "title": "Another chilly start for Houston but sunshine makes for a warm Wendesday!",
-          "publisher": "Click2Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-9KAuoQpuap1LEIz9YPtj_4J_q07qhmM5NoZ0js9djIpJOmP2zAxZ9qtFPyM"
-        }
-      ]
-    },
-    {
-      "query": "wcpo",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T11:50:00Z",
-      "related_news_urls": [
-        "https://www.wcpo.com/news/local-news/report-multiple-crashes-close-i-275-ramps-to-i-71-75-in-northern-kentucky",
-        "https://www.newsbreak.com/wcpo-9-cincinnati-563664/5073471025981-report-multiple-crashes-close-i-275-ramps-to-i-71-75-in-northern-kentucky",
-        "https://demokratis.co.id/en/kentucky-i275-ramp-crashes"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVrqAm9oCRfB6LP0SLtyglt_2SuR0crWz5ny75lgVSojCMg04tp7RL6LJNGh0",
-      "image_credit": "WCPO 9 Cincinnati",
-      "news": [
-        {
-          "url": "https://www.wcpo.com/news/local-news/report-multiple-crashes-close-i-275-ramps-to-i-71-75-in-northern-kentucky",
-          "title": "Report: Multiple crashes close I-275 ramps to I-71/75 in Northern Kentucky",
-          "publisher": "WCPO 9 Cincinnati",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVrqAm9oCRfB6LP0SLtyglt_2SuR0crWz5ny75lgVSojCMg04tp7RL6LJNGh0"
-        },
-        {
-          "url": "https://www.newsbreak.com/wcpo-9-cincinnati-563664/5073471025981-report-multiple-crashes-close-i-275-ramps-to-i-71-75-in-northern-kentucky",
-          "title": "Report: Multiple crashes close I-275 ramps to I-71/75 in Northern Kentucky",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg6R4vaTJLhv5BhXNDnRerIWJ6FdpBMVbpyMGl-H8fiAqU6FOlpxnwUGXjPuc"
-        },
-        {
-          "url": "https://demokratis.co.id/en/kentucky-i275-ramp-crashes",
-          "title": "Multiple Crashes Close I-275 Ramps Near I-71 and I-75",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxdfQrszA7gIu_ub5d7Y0rKyt7HHJNUUEyuRmgRpxtgkoDaQwwv4iRS6EhtS0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOBKIuUGLadkE4oOrO0Nsk1E6W3dH1hIQmoC4n1-wyHkmRrJpEfsBIPPI7_cM"
         }
       ]
     }
