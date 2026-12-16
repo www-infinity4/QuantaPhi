@@ -3,16 +3,156 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T08:01:14.569598Z",
+  "checked_at": "2026-12-16T08:32:49.925531Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "ind vs sl",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T08:10:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+        "https://www.cricbuzz.com/cricket-news/141269/indias-world-cup-check-arrives-in-the-unlikeliest-of-circumstances-cricbuzzcom",
+        "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+          "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA"
+        },
+        {
+          "url": "https://www.cricbuzz.com/cricket-news/141269/indias-world-cup-check-arrives-in-the-unlikeliest-of-circumstances-cricbuzzcom",
+          "title": "India's World Cup check arrives in the unlikeliest of circumstances",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8UV2pTnY-klmgq0ni8IPsWuru9RGwinRa2r4XaPn3fF_Kaxb9O8yKW6OIRec"
+        },
+        {
+          "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
+          "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
+          "publisher": "Rediff.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnWmVZYc-UPesGdJtbIvOE2bwA5M9lYqUA9y8jC-toQYZVL2NutZnnLnLWcsM"
+        }
+      ]
+    },
+    {
+      "query": "cbs",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T08:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
+        "https://www.hollywoodreporter.com/business/business-news/cbs-news-research-bias-trust-concerns-60-minutes-1236777680/",
+        "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSvTxjsA0zYT3c_eNUd5bMGynC_cmhLsDQDL_9xYwcchLkyqo9GkZJN_xOlOg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
+          "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSvTxjsA0zYT3c_eNUd5bMGynC_cmhLsDQDL_9xYwcchLkyqo9GkZJN_xOlOg"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/business/business-news/cbs-news-research-bias-trust-concerns-60-minutes-1236777680/",
+          "title": "Some ‘60 Minutes’ Viewers Told Skydance They Stopped Watching Over “Trust” Concerns",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt7tk7u4l1HGx4QAn4z5wrPPML_OBr7UPDVL8-tuKcjkyrWg3OJFbd6vPv56s"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
+          "title": "'60 Minutes' Ratings Dips Tied to Negative Views on CBS News Changes",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1i-lEfdTGT5IRZhrIwHAXA2VSNlbFH6GeuXPznD4rn_ovmU_Z5WLMOXcScbA"
+        }
+      ]
+    },
+    {
+      "query": "jeep",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T08:10:00Z",
+      "related_news_urls": [
+        "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+        "https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/",
+        "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI3X9OczybKqdgrUKrFTw2UV5eb7D8s_uPzFSau91o3y9wgt1qeFCB2DYUFBI",
+      "image_credit": "Edmunds",
+      "news": [
+        {
+          "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+          "title": "Stellantis to Pause Production at Nine North American Plants",
+          "publisher": "Edmunds",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI3X9OczybKqdgrUKrFTw2UV5eb7D8s_uPzFSau91o3y9wgt1qeFCB2DYUFBI"
+        },
+        {
+          "url": "https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/",
+          "title": "Stellantis cutting Q1 production across North America to reduce inventory",
+          "publisher": "Automotive News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZED9rgJDN5xZDuFJIdrPfR3shWJvi5BX2TgPvd1_Ui0wEalFh0Oys37_EKlw"
+        },
+        {
+          "url": "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/",
+          "title": "Stellantis factory cuts put US turnaround efforts in focus",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYqznbiVWhY8P-B8YUftYazumBP7i6Kpbff-6FRkQwYVuHD8oYO15gMFWBY3w"
+        }
+      ]
+    },
+    {
+      "query": "uday saharan",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T07:50:00Z",
+      "related_news_urls": [
+        "https://www.sportskeeda.com/cricket/news-ajinkya-rahane-picks-former-csk-star-expensive-capped-indian-ipl-2027-auction",
+        "https://www.newsbytesapp.com/news/sports/deepak-chahar-to-play-for-this-team-in-ipl-2027/story",
+        "https://www.iplt20.com/videos/s-lsg-swing-deepak-chahar-bid-their-way-at-inr-4-crore-whpob3"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB4rzryymFk31Upicat3pvG3D_SrzmA7NLBI41s2Ql7gjDzEz_UR6l8Ub2vtc",
+      "image_credit": "Sportskeeda",
+      "news": [
+        {
+          "url": "https://www.sportskeeda.com/cricket/news-ajinkya-rahane-picks-former-csk-star-expensive-capped-indian-ipl-2027-auction",
+          "title": "Ajinkya Rahane picks former CSK star as most expensive capped Indian of IPL 2027 auction",
+          "publisher": "Sportskeeda",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB4rzryymFk31Upicat3pvG3D_SrzmA7NLBI41s2Ql7gjDzEz_UR6l8Ub2vtc"
+        },
+        {
+          "url": "https://www.newsbytesapp.com/news/sports/deepak-chahar-to-play-for-this-team-in-ipl-2027/story",
+          "title": "IPL 2027 auction: LSG buy Deepak Chahar for ₹4 crore",
+          "publisher": "NewsBytes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYnqpM2EbQxef7UN_rK9nK3hFjT5Ull426ZQezJEn2Ebx6h8Nicm9DTPsBd4c"
+        },
+        {
+          "url": "https://www.iplt20.com/videos/s-lsg-swing-deepak-chahar-bid-their-way-at-inr-4-crore-whpob3",
+          "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
+          "publisher": "IPL",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhujNktY-Q96YouIKkHutHdVQmnqfSp6PN1GJwCzfSg6P7FfUdCZ-ZFSnLb4I"
+        }
+      ]
+    },
     {
       "query": "nvidia ceo jensen huang",
       "approx_searches": "5000+",
       "published_at": "2026-12-16T07:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-        "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/",
+        "https://www.yahoo.com/news/politics/articles/nvidia-chief-huang-admits-further-074822214.html",
         "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg",
@@ -26,11 +166,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg"
         },
         {
-          "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/",
-          "title": "Nvidia CEO Jensen Huang’s Reported Admission Of More Affairs Triggers Scrutiny Of Congressional Testimony",
-          "publisher": "Forbes",
+          "url": "https://www.yahoo.com/news/politics/articles/nvidia-chief-huang-admits-further-074822214.html",
+          "title": "Nvidia chief Huang admits to further foreign affairs, US media report",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN7RRRCicAw0t-JEy5BQlCUy84Bl0Q2GziFsgIpcasxSX2ZOdeqHM2PCuKDkc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWvvi-QYg0GASyKsQdMWs94uz8RK3kAl7b7owFTyBo9CEnqhf3KqLRTVgIQ3M"
         },
         {
           "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7",
@@ -38,41 +178,6 @@
           "publisher": "WSJ",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeo7-rAzD7u80KAsZv16aHA-iOeiuj7rLN1ZTax-fcpTEhO_AM-3akGHliLS0"
-        }
-      ]
-    },
-    {
-      "query": "anya taylor joy",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T07:40:00Z",
-      "related_news_urls": [
-        "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
-        "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
-        "https://digg.com/entertainment/n4x6y0sn"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFRZ8mSUXu3F9pf4Jw4qmTO3DW77aI-PLwqv4SJfDSSMwLXkl_s1rrQvaLmmE",
-      "image_credit": "WWD",
-      "news": [
-        {
-          "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
-          "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
-          "publisher": "WWD",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFRZ8mSUXu3F9pf4Jw4qmTO3DW77aI-PLwqv4SJfDSSMwLXkl_s1rrQvaLmmE"
-        },
-        {
-          "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
-          "title": "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVYWpfFm1EuQT8IhoiMYv4NK2VcY1YihEZ-E0sdlPGUN1jIz2Aucs__0RW89M"
-        },
-        {
-          "url": "https://digg.com/entertainment/n4x6y0sn",
-          "title": "Extra: Zendaya and Anya Taylor-Joy make a surprise ‘Dune: Part Three’ stop at FIT",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8FYo0DkVMeVTwFf-PXxnmEl1BGL228LpUhLklW49_K0AwtdDtZnzMKgkrLhY"
         }
       ]
     },
@@ -147,6 +252,41 @@
       ]
     },
     {
+      "query": "anya taylor joy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T07:40:00Z",
+      "related_news_urls": [
+        "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
+        "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
+        "https://digg.com/entertainment/n4x6y0sn"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFRZ8mSUXu3F9pf4Jw4qmTO3DW77aI-PLwqv4SJfDSSMwLXkl_s1rrQvaLmmE",
+      "image_credit": "WWD",
+      "news": [
+        {
+          "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
+          "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
+          "publisher": "WWD",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFRZ8mSUXu3F9pf4Jw4qmTO3DW77aI-PLwqv4SJfDSSMwLXkl_s1rrQvaLmmE"
+        },
+        {
+          "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
+          "title": "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVYWpfFm1EuQT8IhoiMYv4NK2VcY1YihEZ-E0sdlPGUN1jIz2Aucs__0RW89M"
+        },
+        {
+          "url": "https://digg.com/entertainment/n4x6y0sn",
+          "title": "Extra: Zendaya and Anya Taylor-Joy make a surprise ‘Dune: Part Three’ stop at FIT",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8FYo0DkVMeVTwFf-PXxnmEl1BGL228LpUhLklW49_K0AwtdDtZnzMKgkrLhY"
+        }
+      ]
+    },
+    {
       "query": "sa-w vs indw",
       "approx_searches": "200+",
       "published_at": "2026-12-16T07:30:00Z",
@@ -213,146 +353,6 @@
           "publisher": "Around Prague",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNTZb8rDCc52a52ovZTpc-M_Ce85eS6i7PAIzgHjKuOhmc9J_RQeDmt46XoF4"
-        }
-      ]
-    },
-    {
-      "query": "bear bachmeier",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T07:30:00Z",
-      "related_news_urls": [
-        "https://byucougars.com/news/2026/12/14/byu-football-game-week-2026-cfp-first-round-byu-vs-indiana",
-        "https://iuhoosiers.com/news/2026/12/15/football-iu-athletics-announces-rally-towel-and-spirit-poster-pick-up-ahead-of-cfp-first-round-matchup-against-byu",
-        "https://www.newscentermaine.com/video/sports/locked-on/lo-national/big-10-show/byu-is-overconfident-vs-indiana-in-college-football-playoff-matchup-georgia-waits-for-winner/535-5678a00e-24d7-4aeb-84a9-4f5c21f7fead"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB8hymYZyhY5qH0zem8iaHtdvVcCGlw-qXawvgcWNTI9BIt3utsfTQ3mIduUo",
-      "image_credit": "BYU Athletics",
-      "news": [
-        {
-          "url": "https://byucougars.com/news/2026/12/14/byu-football-game-week-2026-cfp-first-round-byu-vs-indiana",
-          "title": "BYU Football Game Week 2026 — CFP First Round: BYU vs. Indiana",
-          "publisher": "BYU Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB8hymYZyhY5qH0zem8iaHtdvVcCGlw-qXawvgcWNTI9BIt3utsfTQ3mIduUo"
-        },
-        {
-          "url": "https://iuhoosiers.com/news/2026/12/15/football-iu-athletics-announces-rally-towel-and-spirit-poster-pick-up-ahead-of-cfp-first-round-matchup-against-byu",
-          "title": "IU Athletics Announces Rally Towel and Spirit Poster Pick-Up Ahead of CFP First-Round Matchup Against BYU",
-          "publisher": "Indiana University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmdnO6wEU3Y-PmpxVMXB5YJ4FBHJbAQ2JMdJilIyg9b4Pf0x7u10gf459ZN5Y"
-        },
-        {
-          "url": "https://www.newscentermaine.com/video/sports/locked-on/lo-national/big-10-show/byu-is-overconfident-vs-indiana-in-college-football-playoff-matchup-georgia-waits-for-winner/535-5678a00e-24d7-4aeb-84a9-4f5c21f7fead",
-          "title": "BYU is OVERCONFIDENT vs Indiana in College Football Playoff Matchup? Georgia Waits for Winner!",
-          "publisher": "newscentermaine.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj8F0BT_ssyo4V6U200k3LERIeMZHPhBdqDRl23QvVrh1THaXzBNXzTgljSyg"
-        }
-      ]
-    },
-    {
-      "query": "plummer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T07:20:00Z",
-      "related_news_urls": [
-        "https://www.altogetherfuneral.com/obituaries/crown-cremation-services/portland-oregon/james-plummer/december-2026?ttm_pid=212983731&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy",
-        "https://www.times-news.com/sports/plummer-furstenberg-lead-fort-hill-to-first-win/article_e10e56d0-902d-483a-9ea7-7b63ab648881.html",
-        "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa29pgcsNQlOnfrAl3xe5zONrJ0WQQZ4ukARkHvaA-XY79jFTGc_wV5HWQiTI",
-      "image_credit": "Altogether Funeral",
-      "news": [
-        {
-          "url": "https://www.altogetherfuneral.com/obituaries/crown-cremation-services/portland-oregon/james-plummer/december-2026?ttm_pid=212983731&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy",
-          "title": "James Fredrick Plummer Obituary Dec 7, 2026 - Altogether",
-          "publisher": "Altogether Funeral",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa29pgcsNQlOnfrAl3xe5zONrJ0WQQZ4ukARkHvaA-XY79jFTGc_wV5HWQiTI"
-        },
-        {
-          "url": "https://www.times-news.com/sports/plummer-furstenberg-lead-fort-hill-to-first-win/article_e10e56d0-902d-483a-9ea7-7b63ab648881.html",
-          "title": "Plummer, Furstenberg lead Fort Hill to first win",
-          "publisher": "The Cumberland Times-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNBysi-9cSio7CO8r74PtEFQzvnYLntJAAv42HxsREO4P_x0T7_0tXcYUhDzg"
-        },
-        {
-          "url": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features",
-          "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals — Task Manager creator Dave Plummer explains how Micro",
-          "publisher": "Tom's Hardware",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBHUe0ad5h3Mrlh7NJ3hftVKlZl8zUJhmoUuXPXrP40qE56ybnpa3SURSKMfE"
-        }
-      ]
-    },
-    {
-      "query": "covid test",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T07:00:00Z",
-      "related_news_urls": [
-        "https://www.medicaldaily.com/chicago-covid-positivity-winter-rise-482388",
-        "https://time.com/article/2026/12/14/mystery-virus-going-around/",
-        "https://www.axios.com/2026/12/12/mystery-cold-cough-sick-covid-flu"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAHR9Yj07XA3MVCYcOYFppFuOa8gX8bgRVAZdDRlV9Nl1A67uNlALebO_zDgo",
-      "image_credit": "Medical Daily",
-      "news": [
-        {
-          "url": "https://www.medicaldaily.com/chicago-covid-positivity-winter-rise-482388",
-          "title": "COVID Test Positivity More Than Doubled in Chicago to 6.2% as Health Officials Track a Winter Rise",
-          "publisher": "Medical Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAHR9Yj07XA3MVCYcOYFppFuOa8gX8bgRVAZdDRlV9Nl1A67uNlALebO_zDgo"
-        },
-        {
-          "url": "https://time.com/article/2026/12/14/mystery-virus-going-around/",
-          "title": "What Is the 'Mystery Virus' That's Going Around?",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU8Yg-zYYMDF5V4BKONmJxGcYB4KqBosMJlzyLBcPRVluA0MY2FYvi2AJsOwQ"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/12/mystery-cold-cough-sick-covid-flu",
-          "title": "What's really behind the \"mystery cold\" making everyone sick",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-dpMxmsc7dgvkqF6fwV88octUwF6bqWC98jDtWRWqyXFe10g-9eo-xTVUuU4"
-        }
-      ]
-    },
-    {
-      "query": "xqc",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T07:00:00Z",
-      "related_news_urls": [
-        "https://x.com/i/trending/2131792954289422681",
-        "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
-        "https://gadget.qoo10.co.id/en/news/openai-codex-128-agents-xqc/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE",
-      "image_credit": "X",
-      "news": [
-        {
-          "url": "https://x.com/i/trending/2131792954289422681",
-          "title": "xQc Builds Game with AI Swarms and Zero Code",
-          "publisher": "X",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE"
-        },
-        {
-          "url": "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
-          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjMZOhRusOlCee07kQvY-ZEi1bZBB9rz0cXLJ_NKjEvp8545G9R3xpboFBnpI"
-        },
-        {
-          "url": "https://gadget.qoo10.co.id/en/news/openai-codex-128-agents-xqc/",
-          "title": "OpenAI Demonstrates Codex Deployment of Up to 128 Agents With xQc",
-          "publisher": "gadget.qoo10.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7kQ7PmE740pp1YTNxaF7UhEP9j4fRZ1nzE4tYROcRv3O35uYhMXxplb0f16k"
         }
       ]
     }
