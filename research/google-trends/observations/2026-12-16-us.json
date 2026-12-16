@@ -3,76 +3,286 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T20:00:34.531120Z",
+  "checked_at": "2026-12-16T20:30:38.073550Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "mirandés - deportivo",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T20:10:00Z",
+      "related_news_urls": [
+        "https://www.lavozdegalicia.es/retransmision/deportes/2026/12/16/directo-deportivo-mirandes-arosa-atletico-madrid/01071797444238524880779.htm",
+        "https://www.diariodeburgos.es/noticia/z7aa1b6c2-1913-402b-b378406169fe7957/202612/el-mirandes-y-su-idilio-con-la-copa",
+        "https://www.dazn.com/es-ES/news/futbol/mirandes-vs-deportivo-de-a-coruna-dieciseisavos-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/n9fsc37sia5m1vd4nue9p3fss"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStR3aL-SvYbOD9pV2O7Zvbpn6F3STCmSrGXYOR-RuE6-DXIHshmtIeNtPLNcU",
+      "image_credit": "La Voz de Galicia",
+      "news": [
+        {
+          "url": "https://www.lavozdegalicia.es/retransmision/deportes/2026/12/16/directo-deportivo-mirandes-arosa-atletico-madrid/01071797444238524880779.htm",
+          "title": "En directo: Mirandés-Deportivo y Arousa-Atlético de Madrid",
+          "publisher": "La Voz de Galicia",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStR3aL-SvYbOD9pV2O7Zvbpn6F3STCmSrGXYOR-RuE6-DXIHshmtIeNtPLNcU"
+        },
+        {
+          "url": "https://www.diariodeburgos.es/noticia/z7aa1b6c2-1913-402b-b378406169fe7957/202612/el-mirandes-y-su-idilio-con-la-copa",
+          "title": "El Mirandés busca ante el Dépor la sorpresa en la Copa del Rey",
+          "publisher": "Diario de Burgos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpqhJoKqDf-MP6xynkjj5ANGmrC0ksG150UUMoOKb_lqq_W8IQbujq7TacND8"
+        },
+        {
+          "url": "https://www.dazn.com/es-ES/news/futbol/mirandes-vs-deportivo-de-a-coruna-dieciseisavos-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/n9fsc37sia5m1vd4nue9p3fss",
+          "title": "Mirandés vs Deportivo de A Coruña de dieciseisavos de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
+          "publisher": "DAZN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUM1yExkQZsC4P-jTX7SbKKuLDXiYF2pV0qX4bE7O48hMqBI6e076Kinv8myg"
+        }
+      ]
+    },
+    {
+      "query": "scarlett johansson joins batman sequel",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T20:00:00Z",
+      "related_news_urls": [
+        "https://nz.news.yahoo.com/scarlett-johansson-says-she-signed-164903058.html",
+        "https://ew.com/why-scarlett-johansson-signed-on-dc-the-batman-part-ii-12386586",
+        "https://thedirect.com/article/the-batman-2-scarlett-johansson-dc-villain-poison-ivy"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsz6exULZBVMu109GCeBPuRT0qcA4N_rBEhguM1Qfxu9_2zKt0_9vAFNMKBxU",
+      "image_credit": "Yahoo News New Zealand",
+      "news": [
+        {
+          "url": "https://nz.news.yahoo.com/scarlett-johansson-says-she-signed-164903058.html",
+          "title": "Scarlett Johansson Says She Signed on to Robert Pattinson’s “Batman” Sequel After Trying to Work with Him ‘for a Long Time’",
+          "publisher": "Yahoo News New Zealand",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsz6exULZBVMu109GCeBPuRT0qcA4N_rBEhguM1Qfxu9_2zKt0_9vAFNMKBxU"
+        },
+        {
+          "url": "https://ew.com/why-scarlett-johansson-signed-on-dc-the-batman-part-ii-12386586",
+          "title": "Scarlett Johansson explains why she signed on to DC’s ‘The Batman Part II’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpk34iV8XN8rA87UpYfrcRFxld_0fkMklKcpUD3jWu1fUoyffYguRNG-pMnXk"
+        },
+        {
+          "url": "https://thedirect.com/article/the-batman-2-scarlett-johansson-dc-villain-poison-ivy",
+          "title": "The Batman 2: Why Scarlett Johansson's Rumored DC Villain Would Be Better Than Poison Ivy",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7YJeJ8kTytEz0DxMnrQLaV7uDE9O7KNHA3lpbYSi9NKpaXs_Xp7GTVXhJqqA"
+        }
+      ]
+    },
+    {
+      "query": "is luka playing tonight",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T20:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/fantasy/article/fantasy-basketball-nerves-starting-to-kick-in-over-luka-doncics-latest-calf-ailment-and-more-injury-notes-for-every-nba-team-174035081.html",
+        "https://www.hoopsrumors.com/2026/12/injury-notes-luka-mccollum-gillespie-knicks.html",
+        "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDSx1P58NXRSX0t-JzM4D47W6agB-kyh7q1NGcwZ-3aV9B0CgSBZhbuCmVLV4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-nerves-starting-to-kick-in-over-luka-doncics-latest-calf-ailment-and-more-injury-notes-for-every-nba-team-174035081.html",
+          "title": "Fantasy Basketball: Nerves starting to kick in over Luka Dončić's latest calf ailment, and more injury notes for every NBA team",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDSx1P58NXRSX0t-JzM4D47W6agB-kyh7q1NGcwZ-3aV9B0CgSBZhbuCmVLV4"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-luka-mccollum-gillespie-knicks.html",
+          "title": "Injury Notes: Luka, McCollum, Gillespie, Knicks",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkTfWFUpDXBy-bKy3FcFtuq_mszhREdt41bfl0s3xDAKjInJFlfrmyQawzL-A"
+        },
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
+          "title": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmqtcO3Gcfyr967S5JeYBVDkuoUAFyyUhwFn4nLNygJ4iI3pKRc2cNmuPX10s"
+        }
+      ]
+    },
+    {
+      "query": "sant andreu - valencia c. f.",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T19:50:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17642953/javier-aguirre-valencia-no-hemos-hecho-nada-aun",
+        "https://as.com/futbol/copa_del_rey/hugo-duro-y-diez-mas-para-la-copa-f202612-n/",
+        "https://www.valenciacf.com/linformatiu-del-valencia-cf---16/12/26"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaIhy7j1nMh8HFHtS7O9S-V6E6hWm7_HVROWLjKUJLs_3sgmnsqlz_BnU-vOI",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17642953/javier-aguirre-valencia-no-hemos-hecho-nada-aun",
+          "title": "Javier Aguirre sobre el Valencia: \"no hemos hecho nada aún\"",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaIhy7j1nMh8HFHtS7O9S-V6E6hWm7_HVROWLjKUJLs_3sgmnsqlz_BnU-vOI"
+        },
+        {
+          "url": "https://as.com/futbol/copa_del_rey/hugo-duro-y-diez-mas-para-la-copa-f202612-n/",
+          "title": "Hugo Duro y diez más para la Copa",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfDvi8kMekRDn6q8qFLRWE0gbMm1ALDRtL6mwx8UjxiSRIcDO9cwY3kDknJ1Y"
+        },
+        {
+          "url": "https://www.valenciacf.com/linformatiu-del-valencia-cf---16/12/26",
+          "title": "L'INFORMATIU DEL VALENCIA CF - 16/12/26",
+          "publisher": "Valencia CF",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQnYUBReh7njO7XRodKnjnMqyeHB0MMgQ6kCrTHyIcATsg3LxSn6X7GX2M78s"
+        }
+      ]
+    },
+    {
+      "query": "rayo majadahonda - osasuna",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T19:50:00Z",
+      "related_news_urls": [
+        "https://as.com/futbol/copa_del_rey/rayo-majadahonda-osasuna-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+        "https://www.osasuna.es/ruedaprensa-rayomajadahondaosasuna-jagobaarrasate-copadelrey-previa",
+        "https://www.rayomajadahonda.com/post/tarsi-este-formato-de-copa-es-s%C3%BAper-ilusionante-para-los-equipos-m%C3%A1s-peque%C3%B1os-sabemos-que-ser%C3%A1-un"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmoTLPIWiT7lxXX7yXDqMwQNS3BWslqKu1EOqJ25P1IYWZgBtqClqtHIWlWM4",
+      "image_credit": "Diario AS",
+      "news": [
+        {
+          "url": "https://as.com/futbol/copa_del_rey/rayo-majadahonda-osasuna-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+          "title": "Rayo Majadahonda - Osasuna, en directo: Copa del Rey, hoy en vivo",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmoTLPIWiT7lxXX7yXDqMwQNS3BWslqKu1EOqJ25P1IYWZgBtqClqtHIWlWM4"
+        },
+        {
+          "url": "https://www.osasuna.es/ruedaprensa-rayomajadahondaosasuna-jagobaarrasate-copadelrey-previa",
+          "title": "Jagoba Arrasate: “El equipo está convencido de que mañana es un día importante”",
+          "publisher": "Osasuna",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiKp9biFBdURrVZkYFG4IiQyTynDN4wncXq2ZI01GW8YeRRtOVOEAmwz3ZobM"
+        },
+        {
+          "url": "https://www.rayomajadahonda.com/post/tarsi-este-formato-de-copa-es-s%C3%BAper-ilusionante-para-los-equipos-m%C3%A1s-peque%C3%B1os-sabemos-que-ser%C3%A1-un",
+          "title": "Tarsi: Este formato de Copa es súper ilusionante para los equipos más pequeños. Sabemos que será un partido complicado ante un primera, pero nosotros jugamos delante de nuestra gen",
+          "publisher": "Rayo Majadahonda",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdehAKrTkjT1aAKfiTqmtE6T91TI6fkRJng8iT50W7w0NS9tHuH80PsjpLBik"
+        }
+      ]
+    },
+    {
+      "query": "kim jong un",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T19:50:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/world/asia/kim-jong-un-wants-north-koreans-to-use-an-app-to-send-him-donations-ad5747c4",
+        "https://www.yahoo.com/news/world/articles/really-pays-kim-jong-uns-182816253.html",
+        "https://www.38north.org/2026/12/north-koreas-push-to-put-idle-money-to-use/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdG61CwfyzqfDz6ELtHUM3S7WIr6syN4qYZ0u-P0QelDDCld8hz7OSkyEypmE",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/world/asia/kim-jong-un-wants-north-koreans-to-use-an-app-to-send-him-donations-ad5747c4",
+          "title": "Kim Jong Un Wants North Koreans to Use an App to Send Him ‘Donations’",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdG61CwfyzqfDz6ELtHUM3S7WIr6syN4qYZ0u-P0QelDDCld8hz7OSkyEypmE"
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/really-pays-kim-jong-uns-182816253.html",
+          "title": "Who really pays for Kim Jong Un's warships?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBFzAoKJ2ZwU8KxnhB6D_R8GrfmaWUmIZLFOiPCj0UxF5zBtMnCfgMUB-fCBw"
+        },
+        {
+          "url": "https://www.38north.org/2026/12/north-koreas-push-to-put-idle-money-to-use/",
+          "title": "North Korea’s Push to Put Idle Money to Use",
+          "publisher": "38 North",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7FknV6BWMhY4q-Xgc-68pCJtPS-P19vifFrHCQSxvKTEe6dl0-NPtbgWymjg"
+        }
+      ]
+    },
+    {
+      "query": "appling county football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T19:50:00Z",
+      "related_news_urls": [
+        "https://www.maxpreps.com/ga/football/game/appling-county-baxley-vs-kipp-atlanta-collegiate/12-16-2026/?c=079073e0-f427-4f59-95c8-fd04f4a3e11d",
+        "https://www.ajc.com/sports/2026/12/ghsa-football-champs-scores-updates-livestream/",
+        "https://www.si.com/high-school/georgia/appling-county-vs-kipp-atlanta-collegiate-how-to-watch-georgia-3a-football-state-championship-live-01m9rengqa3h"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-qK6kjOk4DyJ-6skQI3gdir0If2YhMzmhzs3bIId1wctJUdMalFdHiHM2ahc",
+      "image_credit": "MaxPreps",
+      "news": [
+        {
+          "url": "https://www.maxpreps.com/ga/football/game/appling-county-baxley-vs-kipp-atlanta-collegiate/12-16-2026/?c=079073e0-f427-4f59-95c8-fd04f4a3e11d",
+          "title": "Appling County Varsity Football vs. KIPPAC",
+          "publisher": "MaxPreps",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-qK6kjOk4DyJ-6skQI3gdir0If2YhMzmhzs3bIId1wctJUdMalFdHiHM2ahc"
+        },
+        {
+          "url": "https://www.ajc.com/sports/2026/12/ghsa-football-champs-scores-updates-livestream/",
+          "title": "GHSA football championships game scores, updates, livestream info",
+          "publisher": "The Atlanta Journal-Constitution",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEU0Yb_ZlOUQCcqqFRHWiQng5fJQJtYdR7Xp7_OrjLg7g0mwJ7Fv99Sc5XNr0"
+        },
+        {
+          "url": "https://www.si.com/high-school/georgia/appling-county-vs-kipp-atlanta-collegiate-how-to-watch-georgia-3a-football-state-championship-live-01m9rengqa3h",
+          "title": "Appling County vs. KIPP Atlanta Collegiate: How to Watch Georgia 3A Football State Championship Live",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzR94R4capUVSa63nMcQarQBwV6BbJ6K1o8_HNW-cugXwI4X8qWGT2WTZxuh4"
+        }
+      ]
+    },
     {
       "query": "psv - vitesse",
       "approx_searches": "500+",
       "published_at": "2026-12-16T19:40:00Z",
       "related_news_urls": [
-        "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-peter-bosz-gooit-basiself-psv-om-voor-duel-met-vitesse/166260565.html",
-        "https://www.psvfans.nl/bosz-klaar-voor-speciale-wedstrijd-ben-blij-dat-ze-er-nog-zijn/",
-        "https://www.ad.nl/voetbal/live-eredivisie-lammers-flamingo-en-olij-in-basis-psv-voor-bekerduel-met-vitesse~a842fd25/"
+        "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-sterk-gewijzigd-psv-begonnen-aan-duel-met-vitesse/166260565.html",
+        "https://www.vi.nl/nieuws/bosz-verklaart-duo-pepi-lammers-en-gaat-in-op-stadionplannen-in-eindhoven",
+        "https://www.gld.nl/sport/8558905/vitesse-wil-stunten-beslissende-dag-voor-housheer"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTj27BsUb8PMRKEKnzuHGJs_XfhrGt584liDi8KKNIeoIDYocvm6k4DZCScgk0",
       "image_credit": "De Telegraaf",
       "news": [
         {
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-peter-bosz-gooit-basiself-psv-om-voor-duel-met-vitesse/166260565.html",
-          "title": "LIVE KNVB-beker | Peter Bosz gooit basiself PSV om voor duel met Vitesse",
+          "url": "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-sterk-gewijzigd-psv-begonnen-aan-duel-met-vitesse/166260565.html",
+          "title": "LIVE KNVB-beker | Sterk gewijzigd PSV begonnen aan duel met Vitesse",
           "publisher": "De Telegraaf",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTj27BsUb8PMRKEKnzuHGJs_XfhrGt584liDi8KKNIeoIDYocvm6k4DZCScgk0"
         },
         {
-          "url": "https://www.psvfans.nl/bosz-klaar-voor-speciale-wedstrijd-ben-blij-dat-ze-er-nog-zijn/",
-          "title": "Bosz klaar voor speciale wedstrijd: \"Ben blij dat ze er nog zijn\"",
-          "publisher": "PSVFans",
+          "url": "https://www.vi.nl/nieuws/bosz-verklaart-duo-pepi-lammers-en-gaat-in-op-stadionplannen-in-eindhoven",
+          "title": "Bosz verklaart duo Pepi-Lammers en gaat in op stadionplannen in Eindhoven",
+          "publisher": "Voetbal International",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFH4bOpgCxAgSv8WdjqbSNaWVNh3_fcHTslyhPQeze_0He4eNqJJCnkcw9p9Y"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvu47lyV_7LVF4pTsMBVwhiPDK9bgnvuBfK4a7pLuiBpXQidU_1qedKAaIx5E"
         },
         {
-          "url": "https://www.ad.nl/voetbal/live-eredivisie-lammers-flamingo-en-olij-in-basis-psv-voor-bekerduel-met-vitesse~a842fd25/",
-          "title": "LIVE eredivisie | Lammers, Flamingo en Olij in basis PSV voor bekerduel met Vitesse",
-          "publisher": "AD.nl",
+          "url": "https://www.gld.nl/sport/8558905/vitesse-wil-stunten-beslissende-dag-voor-housheer",
+          "title": "Vitesse ontkent zoektocht naar nieuwe trainer • nieuwe ploeg Koen Bouwman",
+          "publisher": "Omroep Gelderland",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx7gkL0I8UHp75QK3KwshYhqFlxqHP4DQm2w88bNE4jtUtheNlBuMnLy5Ff5U"
-        }
-      ]
-    },
-    {
-      "query": "severance",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T19:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/severance-silo-good-apples-6-220116559.html",
-        "https://movieweb.com/121212-stream-apple-december-2026/",
-        "https://www.aol.com/articles/apple-tvs-2-season-sci-185812000.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSldsqDfxeprDzySUvLDKIqaddOZW06hzQbyHu1yxBpws_KnYK4rC47dAQVb1Y",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/severance-silo-good-apples-6-220116559.html",
-          "title": "'Severance' & 'Silo' Are Good, But Apple's 6-Part Thriller Masterpiece Is a 700 Day Streaming Hit",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSldsqDfxeprDzySUvLDKIqaddOZW06hzQbyHu1yxBpws_KnYK4rC47dAQVb1Y"
-        },
-        {
-          "url": "https://movieweb.com/121212-stream-apple-december-2026/",
-          "title": "'Severance' & 'Silo' Are Good, but Apple's New 8-Part Thriller Is Beating Both on Streaming",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScHEuN6Lf4e1tNWZkuDDn21rbOu8MEvJP6xr7z9JIhlHGpGPhNzN_y30Xy4Jw"
-        },
-        {
-          "url": "https://www.aol.com/articles/apple-tvs-2-season-sci-185812000.html",
-          "title": "Apple TV's 2-Season Sci-Fi Thriller Is the Perfect Holiday Escape",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgPtVMpAo2gvLcsttOYeJhWGoaqEMjxQuXGxmexH0KnO6QgFsJO0K0NRNFkVI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxu6-VvQ1eVxdAgFWjDJdL3OFtcAbclYTzfWvpcPlymY-IhAD_rovgrL1ytlQ"
         }
       ]
     },
@@ -112,247 +322,37 @@
       ]
     },
     {
-      "query": "oh leuven vs chelsea",
-      "approx_searches": "200+",
+      "query": "severance",
+      "approx_searches": "500+",
       "published_at": "2026-12-16T19:40:00Z",
       "related_news_urls": [
-        "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-oh-leuven",
-        "https://sports.yahoo.com/womens-college-basketball/articles/oh-leuven-vs-chelsea-women-185841907.html",
-        "https://www.sportsmole.co.uk/football/oh-leuven-w/women-champions-league/preview/oh-leuven-w-vs-chelsea-prediction-team-news-lineups_611208.html"
+        "https://appleinsider.com/articles/26/12/11/how-to-watch-apple-tv-12-12-12-on-saturday-december-12-for-free",
+        "https://movieweb.com/121212-stream-apple-december-2026/",
+        "https://adigitalboom.com/culture/12-12-12-cast/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx3zZ5olYpshyJURpx68Ck7H6nxUpQsxvRykEqn6dJzAsPT0LhvP6xB8qSILc",
-      "image_credit": "Chelsea Football Club",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKBXptxoU6b8CnupqRxmYddja2Vlc-yeCO_RI93UwJ4ajXJGLj-IcBXtCNZjU",
+      "image_credit": "AppleInsider",
       "news": [
         {
-          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-oh-leuven",
-          "title": "Confirmed Chelsea line up vs OH Leuven | News | Official Site",
-          "publisher": "Chelsea Football Club",
+          "url": "https://appleinsider.com/articles/26/12/11/how-to-watch-apple-tv-12-12-12-on-saturday-december-12-for-free",
+          "title": "How to watch Apple TV '12 12 12' on Saturday December 12 for free",
+          "publisher": "AppleInsider",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx3zZ5olYpshyJURpx68Ck7H6nxUpQsxvRykEqn6dJzAsPT0LhvP6xB8qSILc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKBXptxoU6b8CnupqRxmYddja2Vlc-yeCO_RI93UwJ4ajXJGLj-IcBXtCNZjU"
         },
         {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/oh-leuven-vs-chelsea-women-185841907.html",
-          "title": "OH Leuven vs. Chelsea, Women’s Champions League: Confirmed lineups; how to watch",
-          "publisher": "Yahoo Sports",
+          "url": "https://movieweb.com/121212-stream-apple-december-2026/",
+          "title": "'Severance' & 'Silo' Are Good, but Apple's New 8-Part Thriller Is Beating Both on Streaming",
+          "publisher": "MovieWeb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPTKuG_DYrktB17Bo5f2RIY4ONdtZvLD6mvvyROioo4QK4uk8Xl9BIoc-5G9A"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScHEuN6Lf4e1tNWZkuDDn21rbOu8MEvJP6xr7z9JIhlHGpGPhNzN_y30Xy4Jw"
         },
         {
-          "url": "https://www.sportsmole.co.uk/football/oh-leuven-w/women-champions-league/preview/oh-leuven-w-vs-chelsea-prediction-team-news-lineups_611208.html",
-          "title": "Preview: OH Leuven W vs Chelsea Women - prediction, team news, lineups",
-          "publisher": "Sports Mole",
+          "url": "https://adigitalboom.com/culture/12-12-12-cast/",
+          "title": "12 12 12 Cast: Who Plays Who in the Apple TV Heist Drama",
+          "publisher": "Digital Boom",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ1mPWpkXwUFaRpyMnzWeSNrOCC3T46dk8zaTuTyIhaYdbT_8w-6eAYOGb-NE"
-        }
-      ]
-    },
-    {
-      "query": "aqib talib",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T19:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos",
-        "https://www.nfl.com/news/j-k-dobbins-runs-for-touchdown-in-jaguars-debut-says-he-was-done-dirty-by-broncos",
-        "https://www.denverpost.com/2026/12/15/jk-dobbins-done-dirty-broncos-jaguars/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR72eetXtjJMO_V1sSxx6-DCvh_G4UgWdxqIKVrYsi7L7qZwbylsPgxWGE2CEM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos",
-          "title": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR72eetXtjJMO_V1sSxx6-DCvh_G4UgWdxqIKVrYsi7L7qZwbylsPgxWGE2CEM"
-        },
-        {
-          "url": "https://www.nfl.com/news/j-k-dobbins-runs-for-touchdown-in-jaguars-debut-says-he-was-done-dirty-by-broncos",
-          "title": "J.K. Dobbins runs for touchdown in Jaguars debut, says he was 'done dirty' by Broncos",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBNKqUuTyqhmj5x8dB3pQCRUCHIkOggpCrqitsTfYi6wV5CbVLsSA1Lm8vVT0"
-        },
-        {
-          "url": "https://www.denverpost.com/2026/12/15/jk-dobbins-done-dirty-broncos-jaguars/",
-          "title": "J.K. Dobbins says he was ‘done dirty’ in Denver and loves his new role in Jaguars’ Monday night win",
-          "publisher": "The Denver Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk5maubHASpAOCPGKiJ9-NMveZhDeWzZURDhXrK8jApU_zmiFdF2mvsYdA-NY"
-        }
-      ]
-    },
-    {
-      "query": "psv vs vitesse",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T19:30:00Z",
-      "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/psv-eindhoven/knvb-beker/preview/psv-vs-vitesse-prediction-team-news-lineups_611194.html",
-        "https://www.goal.com/en/news/peter-bosz-reshuffles-psv-line-up-for-cup-tie-against-vitesse/bltc7db93488db1e039",
-        "https://www.tufutbolero.com/en/news/nick-olij-is-psv-s-cup-keeper-again-bosz-confirms-512afe"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKMC8C2vRly5wvHVGOYx8jJkve70tHCRI7IFqD1iFXHqQaL172E1Nxn0GVoZk",
-      "image_credit": "Sports Mole",
-      "news": [
-        {
-          "url": "https://www.sportsmole.co.uk/football/psv-eindhoven/knvb-beker/preview/psv-vs-vitesse-prediction-team-news-lineups_611194.html",
-          "title": "Preview: PSV Eindhoven vs. Vitesse - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKMC8C2vRly5wvHVGOYx8jJkve70tHCRI7IFqD1iFXHqQaL172E1Nxn0GVoZk"
-        },
-        {
-          "url": "https://www.goal.com/en/news/peter-bosz-reshuffles-psv-line-up-for-cup-tie-against-vitesse/bltc7db93488db1e039",
-          "title": "Peter Bosz reshuffles PSV line-up for cup tie against Vitesse",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ27_NbIoGlabEafrvN4JPdIMeQyziuxmUVY5fXpp5vax6rPkIYsaQYHTu4vNI"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/nick-olij-is-psv-s-cup-keeper-again-bosz-confirms-512afe",
-          "title": "Nick Olij is PSV's cup keeper again, Bosz confirms",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFpnYCicVNQUWFOjxDHshMLlemUHsEysuGK-ul9Y4-ErtG1mK3HNdwuIFmayE"
-        }
-      ]
-    },
-    {
-      "query": "uga football schedule 2027",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T19:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
-        "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule",
-        "https://www.al.com/alabamafootball/2026/12/alabamas-complete-football-schedule-revealed-for-2027.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
-          "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4"
-        },
-        {
-          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule",
-          "title": "SEC releases 2027 football schedule",
-          "publisher": "Southeastern Conference",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoMszYY4xHS-lF8VIFt7YxPrZbXxh_kE8tQg3tfseSZiZDoOmUuyLUucvxygo"
-        },
-        {
-          "url": "https://www.al.com/alabamafootball/2026/12/alabamas-complete-football-schedule-revealed-for-2027.html",
-          "title": "Alabama’s complete football schedule revealed for 2027",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf0H3buc_SnA9xLcZjhVhkzS38WsEBn8DBOFidcoSVjgbfrW8vS8c1s3iM0HU"
-        }
-      ]
-    },
-    {
-      "query": "auburn football schedule 2027",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T19:30:00Z",
-      "related_news_urls": [
-        "https://www.on3.com/teams/auburn-tigers/news/auburn-releases-2027-football-schedule-with-several-marquee-matchups/",
-        "https://www.wkrn.com/sports/vandy-athletics/vanderbilt-auburn-to-play-in-music-city-kickoff-at-new-nissan-stadium-in-2027/",
-        "https://vucommodores.com/news/2026/12/15/vanderbilt-football-to-make-history"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmI2_TxPkNML2_HSbeuo31VQ4oPE-aUfXblNRBlN7YCttkFWCbhKCJQu6EMZQ",
-      "image_credit": "On3",
-      "news": [
-        {
-          "url": "https://www.on3.com/teams/auburn-tigers/news/auburn-releases-2027-football-schedule-with-several-marquee-matchups/",
-          "title": "Auburn releases 2027 football schedule with several marquee matchups",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmI2_TxPkNML2_HSbeuo31VQ4oPE-aUfXblNRBlN7YCttkFWCbhKCJQu6EMZQ"
-        },
-        {
-          "url": "https://www.wkrn.com/sports/vandy-athletics/vanderbilt-auburn-to-play-in-music-city-kickoff-at-new-nissan-stadium-in-2027/",
-          "title": "Vanderbilt, Auburn to play in Music City Kickoff at new Nissan Stadium in 2027",
-          "publisher": "WKRN News 2",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzLydgYx7vlOnn1Rn4n3AB3uGJe_9lrSU9NnJOjfv3ufZt0ZLJkqrimh1maMc"
-        },
-        {
-          "url": "https://vucommodores.com/news/2026/12/15/vanderbilt-football-to-make-history",
-          "title": "Vanderbilt Football To Make History",
-          "publisher": "Vanderbilt Commodores",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbBMYC9a3mGzGY_2vdqTIl5Jc9A3Igtx-9e_WCY-s3JzazjnuRLlPgw4K_ajA"
-        }
-      ]
-    },
-    {
-      "query": "napoli vs fiorentina",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T19:20:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-        "https://mediasetinfinity.mediaset.it/video/coppaitalia/marin-partita-importante_F313474502029C01",
-        "https://pianetanapoli.it/le-scelte-di-allegri-per-la-sfida-contro-la-viola/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDb3iw-IjCwNjr0xstc82GFBVXOFaVIq3eNkWgnPR2dfsWRG2JcCRWgJLkvSg",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-          "title": "LIVE Coppa Italia - Alle 21 Napoli-Fiorentina, le ufficiali: Allegri rilancia Lucca, Vanoli con Beto",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDb3iw-IjCwNjr0xstc82GFBVXOFaVIq3eNkWgnPR2dfsWRG2JcCRWgJLkvSg"
-        },
-        {
-          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/marin-partita-importante_F313474502029C01",
-          "title": "Coppa Italia: Marin: \"Partita importante\" Video",
-          "publisher": "Mediaset Infinity",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6joa8SLdq8qTCUSyJ91ID65tYkFZzqQnTWZh0aEqbJpz0q0EvGbRhFPRBElA"
-        },
-        {
-          "url": "https://pianetanapoli.it/le-scelte-di-allegri-per-la-sfida-contro-la-viola/",
-          "title": "Le scelte di Allegri per la sfida contro la Viola",
-          "publisher": "Pianeta Napoli",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZspTZqRsZiP55ok1hyT-CZJYgGzdJSd719iG9TSrgTPwQLwLeaUa3-6JmYuI"
-        }
-      ]
-    },
-    {
-      "query": "apple tv owen wilson show",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T19:20:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
-        "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
-        "https://www.hollywoodreporter.com/tv/tv-news/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1236777560/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
-          "title": "'Stick' Renewed For Season 3 At Apple TV; Owen Wilson Golf Comedy",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA"
-        },
-        {
-          "url": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
-          "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9dj-98vACM0t3IbFVLnMXnlWOysQCRR9NCohdBDZbxRoeiv1BM1lUwRnc7ws"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1236777560/",
-          "title": "‘Stick’ Renewed by Apple TV for Season 3",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjypbpat8_2KeUl5WpGRsrE0YyIS9zjW5KI0f-hcvuKutFyBkjASLfiiDWsmc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvOg7KHC4MySDK7JEB_sfhE_0drsY8MPLFY1R2Yoma_cN7dy9ombDW6hrtL-0"
         }
       ]
     }
