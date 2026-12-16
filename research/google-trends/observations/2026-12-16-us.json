@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T09:01:10.716141Z",
+  "checked_at": "2026-12-16T09:30:56.103744Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "nyt spelling bee",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T08:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
+        "https://beritajejaring.co.id/en/nyt-spelling-bee-december-16-answers",
+        "https://cwibc.co.id/en/new-york-times-opens-spelling-bee-forum-for-december-12"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
+          "title": "NYT Spelling Bee Answers for December 16, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I"
+        },
+        {
+          "url": "https://beritajejaring.co.id/en/nyt-spelling-bee-december-16-answers",
+          "title": "NYT Spelling Bee Lists December 16 Puzzle Answers",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu1SZGKdYYOpFnamZxdRSIEQpBn0FjOvKRodcxLIa8U3DjJMk8DFuPI16rhYg"
+        },
+        {
+          "url": "https://cwibc.co.id/en/new-york-times-opens-spelling-bee-forum-for-december-12",
+          "title": "New York Times Opens Spelling Bee Forum for December 12",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1mxxdp7OIfwQxsXU4-kPKrXsDab4IVbrMUefAAW6AAF_LMYkNTcMJUWwGVms"
+        }
+      ]
+    },
     {
       "query": "india vs south africa",
       "approx_searches": "200+",
@@ -13,7 +48,7 @@
       "related_news_urls": [
         "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
         "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
-        "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/"
+        "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgsfdbvyjllkpZRDynRwLgqUv0BVHh6TjfGp1ZjAhYmVVrsFngq6PadaXK8U",
       "image_credit": "Cricinfo",
@@ -33,22 +68,22 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcd5PRVJs3Tq8-IMgkVwUINBwMjJeglsfnGPYHeIlWHVo_o7OBy-IgXVngXI8"
         },
         {
-          "url": "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/",
-          "title": "Mandla Mashimbyi backs Proteas Women to 'make a statement' in India ODI series",
-          "publisher": "thenational.co.za",
+          "url": "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first",
+          "title": "IND vs SA, 1st ODI: India win toss, opt to bat first",
+          "publisher": "www.indiagazette.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQTGZ6nsU-e7WUPcDkN_3HYTljGZaCIvPUxApPpYDO17pGSnJ35DcuqELEVwQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpM_HCDC_Po-L9zrnq5a11g7G8NpiBH1E2RnusxL5k_8EPjWoE7vQN-fwEwco"
         }
       ]
     },
     {
       "query": "week 15 defense rankings",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-16T08:30:00Z",
       "related_news_urls": [
         "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
         "https://sports.yahoo.com/fantasy/articles/fantasy-football-quarterback-rankings-week-070119810.html",
-        "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te"
+        "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-waiver-wire-targets/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc",
       "image_credit": "NFL.com",
@@ -68,46 +103,46 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMMDHYeZgj4RSbBXdfJkwdMJ84gicXc2mfV_9TAVU_3KVELDAbgMtz2zaY5Mg"
         },
         {
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-          "title": "Fantasy football flex and superflex rankings for Week 15",
-          "publisher": "ESPN",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-waiver-wire-targets/",
+          "title": "Fantasy football Week 15 waiver wire targets: Anthony Richardson, Raheim Sanders offer league-winning upside",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOU5ZOMzeWY4A02vgMl_1pq84lLy3at8x4qjkjSyt9Nc1af_YOqkN5vJV0Cg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHr3qozC1OwbPXQuZAGw0LmWmjXBg6tMHLEHa4DnMN7NSK6HtOonaX6RtTG24"
         }
       ]
     },
     {
-      "query": "keke palmer",
+      "query": "haiti",
       "approx_searches": "100+",
       "published_at": "2026-12-16T08:30:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/actor-awards-keke-palmer-11230628e4714267787722e686c04793",
-        "https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
-        "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/"
+        "https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html",
+        "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+        "https://apnews.com/article/haiti-carrefour-un-killed-salvador-vectus-gangs-80f76b87f2bd1e1f6bac0a0206b719de"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuzg4m--DNAO1xt6jdT8_b2bL5tb229iO9a7hScOXe011fhFvcCXCklAbDl0g",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi-ONxS9al4vfbbkCTQa_XJJ0rz53gqIzZ45QXWxY-p5GcHtTFtIGbeS8V9lg",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://apnews.com/article/actor-awards-keke-palmer-11230628e4714267787722e686c04793",
-          "title": "Keke Palmer to host 2027 Actor Awards, formerly known as the SAG Awards",
+          "url": "https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html",
+          "title": "Opinion | In Haiti, the Gangs Are Finally on the Run",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi-ONxS9al4vfbbkCTQa_XJJ0rz53gqIzZ45QXWxY-p5GcHtTFtIGbeS8V9lg"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+          "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9QLniCDjQuPWEEOhOjC35EyTgio5PpSShFqb3LCa8u_ZzLPg1dMRoiMOjAa0"
+        },
+        {
+          "url": "https://apnews.com/article/haiti-carrefour-un-killed-salvador-vectus-gangs-80f76b87f2bd1e1f6bac0a0206b719de",
+          "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
           "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuzg4m--DNAO1xt6jdT8_b2bL5tb229iO9a7hScOXe011fhFvcCXCklAbDl0g"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
-          "title": "Keke Palmer to Host SAG-AFTRA's Actor Awards on Feb. 28",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSSLvh6STfLUQJubOEqiRxjzl1NkmECyOeBCXxvc6Ho57y3Chq1FYTP3TjVe8"
-        },
-        {
-          "url": "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/",
-          "title": "Keke Palmer Tapped To Host SAG-AFTRA’s Actor Awards Ceremony On Netflix",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSslaPsJLgbDo0B_0CJUyHnQbQJMOyMrcLYQkH4FSjWXkinzcE1WiqUFb5J3I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9e72znHlyK-QkrtXdLDhyyJov2c9VBW0mNZwjnx889tLAJlRU9_4S9YciBeo"
         }
       ]
     },
@@ -117,8 +152,8 @@
       "published_at": "2026-12-16T08:10:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
-        "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
-        "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm"
+        "https://sports.yahoo.com/general/articles/no-room-error-gautam-gambhir-085800567.html",
+        "https://www.foxsports.com/articles/soccer/sri-lanka-wins-the-toss-and-decides-to-bowl-against-india-in-the-second-odi-cricket-match"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA",
       "image_credit": "Cricinfo",
@@ -131,18 +166,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA"
         },
         {
-          "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
-          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+          "url": "https://sports.yahoo.com/general/articles/no-room-error-gautam-gambhir-085800567.html",
+          "title": "No Room For Error! Gautam Gambhir, Shubman Gill need quick answers as Sri Lanka eye first ODI series win on Indian soil",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbiY-1-QXiOemZzcNcOPRkGc3UP1acRexENgwn8AUGz7wRPtzILLM9S0H99wU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT-bcLOFH4CfWwhrrkzZtcSVg0ZstjMVgrMuM4JMJD54J42c8lLnhGiYfj6ZU"
         },
         {
-          "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
-          "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
-          "publisher": "Rediff.com",
+          "url": "https://www.foxsports.com/articles/soccer/sri-lanka-wins-the-toss-and-decides-to-bowl-against-india-in-the-second-odi-cricket-match",
+          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnWmVZYc-UPesGdJtbIvOE2bwA5M9lYqUA9y8jC-toQYZVL2NutZnnLnLWcsM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnRw3_MsNi3h37UNPQPJPzijCOZK0W-dC4-gT5NTxRXeSfjRSlouIyrH0zV18"
         }
       ]
     },
@@ -221,33 +256,33 @@
       "approx_searches": "500+",
       "published_at": "2026-12-16T07:50:00Z",
       "related_news_urls": [
-        "https://inshorts.com/en/news/22-year-old-uday-saharan-sold-for-2-033--above-his-base-price-1797408487634",
+        "https://www.cricbuzz.com/cricket-news/141307/who-are-uday-saharan-and-vikalp-tiwari",
         "https://www.moneycontrol.com/sports/cricket/ipl/ipl-auction-2027-live-updates-full-list-of-players-sold-unsold-team-wise-squads-liveblog-14104917.html",
         "https://indianexpress.com/article/sports/cricket/uday-saharan-lsg-lucknow-super-giants-ipl-2027-rs-6-40-crore-auction-11007415/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjEGcIKs0ZVnELvKOev4dH35dGZZyoiI6bEPds-8rpYX-I4ML-MnXkl-taW8w",
-      "image_credit": "Inshorts",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcxQRP4827E28L0sypHZnXYZNdqbvSyFky6QZgM_LT3JfpSFD8K3uDBI3GmNw",
+      "image_credit": "Cricbuzz",
       "news": [
         {
-          "url": "https://inshorts.com/en/news/22-year-old-uday-saharan-sold-for-2-033--above-his-base-price-1797408487634",
-          "title": "22-year-old Uday Saharan sold for 2,033% above his base price | To follow the auction live | Inshorts",
-          "publisher": "Inshorts",
+          "url": "https://www.cricbuzz.com/cricket-news/141307/who-are-uday-saharan-and-vikalp-tiwari",
+          "title": "Who are Uday Saharan and Vikalp Tiwari?",
+          "publisher": "Cricbuzz",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjEGcIKs0ZVnELvKOev4dH35dGZZyoiI6bEPds-8rpYX-I4ML-MnXkl-taW8w"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcxQRP4827E28L0sypHZnXYZNdqbvSyFky6QZgM_LT3JfpSFD8K3uDBI3GmNw"
         },
         {
           "url": "https://www.moneycontrol.com/sports/cricket/ipl/ipl-auction-2027-live-updates-full-list-of-players-sold-unsold-team-wise-squads-liveblog-14104917.html",
-          "title": "IPL auction 2027 live updates: KKR buy Nehal Wadhera for Rs 6 crore; U19 star Uday Saharan joins LSG for Rs 6.4 crore",
+          "title": "IPL auction 2027 live updates: CSK buy Prashant Veer for Rs 30 lakh; Nehal Wadhera joins KKR for Rs 6 crore",
           "publisher": "Moneycontrol.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuMx1FQ_wUl_J2IS1fjuZOmj24IYIvCYsHXHxVCLPRk6wsXXCiZdKWVX0XU68"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2zJH-csAiyRK3bhdym89TEgvZt5c4zOw7VxQFJew0vcPxyTW6khH29wiUwPY"
         },
         {
           "url": "https://indianexpress.com/article/sports/cricket/uday-saharan-lsg-lucknow-super-giants-ipl-2027-rs-6-40-crore-auction-11007415/",
-          "title": "Why did LSG spend Rs 6.40 crore on young Uday Saharan, who’s played only 10 T20s",
+          "title": "Uday Saharan, Punjab’s young captain on whom LSG splurged Rs 6.40 crore at 2027 IPL Auction",
           "publisher": "The Indian Express",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbZV2YK2acJLbCwtFzLAVOr2fmWvS4R0wWGX5aKkPp3DyK7XetAtbXK87p630"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzayDN8Vv-pg_kNXiJJiakPFoUuLigriyzywNznJqIS8WBM-rL5z28qDHNfzE"
         }
       ]
     },
@@ -292,8 +327,8 @@
       "published_at": "2026-12-16T07:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-        "https://www.bloomberg.com/news/videos/2026-12-16/daybreak-europe-12-16-2026-video",
-        "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+        "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-new-affairs-confession-nvidia-b3103615.html",
+        "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-affairs-foreign-women-054359043.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg",
       "image_credit": "The New York Times",
@@ -306,53 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg"
         },
         {
-          "url": "https://www.bloomberg.com/news/videos/2026-12-16/daybreak-europe-12-16-2026-video",
-          "title": "Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals",
-          "publisher": "Bloomberg",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-new-affairs-confession-nvidia-b3103615.html",
+          "title": "Jensen Huang admits to at least two other affairs in new revelations",
+          "publisher": "The Independent",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1pBD3OMYsqZdlW2VZL5sLRLBheUV37Jl1xbKtYUx1tAIvJ3lo8-7AMtYpSmU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKC2Ro6Wes2miCeHA9Ca_-zYyrZLIGSN07j4o8txqbl4ndZ8gh_wcZTrM89PI"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-          "publisher": "CNBC",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-affairs-foreign-women-054359043.html",
+          "title": "Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9RFbCS6Iby70X573lJmmR1X-h_i0uA3lPEwNy8_H0y-lVcuEYwXki_ipdw1Y"
-        }
-      ]
-    },
-    {
-      "query": "hugh jackman",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T07:40:00Z",
-      "related_news_urls": [
-        "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de",
-        "https://www.domain.com.au/news/hugh-jackman-and-deborra-lee-furness-sever-marital-tie-with-43m-deal/",
-        "https://www.dailymail.com/tvshowbiz/article-16372065/hugh-jackman-deborra-lee-furness-manhattan-apartment-sale.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQJdKVoERxB3LGBkX7hQp6xt4VXXc4mDdGQt0yzc9uDDfQN1jxoReYv7aGPHs",
-      "image_credit": "Mansion Global",
-      "news": [
-        {
-          "url": "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de",
-          "title": "Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment",
-          "publisher": "Mansion Global",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQJdKVoERxB3LGBkX7hQp6xt4VXXc4mDdGQt0yzc9uDDfQN1jxoReYv7aGPHs"
-        },
-        {
-          "url": "https://www.domain.com.au/news/hugh-jackman-and-deborra-lee-furness-sever-marital-tie-with-43m-deal/",
-          "title": "Hugh Jackman and Deborra-Lee Furness sever marital tie with $43m deal",
-          "publisher": "Domain",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVpHhi3CmIsT_up2KGdH7KpL53NzV298-s6YpVMtf8jTHv58GNIABTAZ88Rqw"
-        },
-        {
-          "url": "https://www.dailymail.com/tvshowbiz/article-16372065/hugh-jackman-deborra-lee-furness-manhattan-apartment-sale.html",
-          "title": "Hugh Jackman finally sells $43million New York apartment",
-          "publisher": "Daily Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7KJciaATbV-RgaVb3NQgrPnfGqh8GhnzsuyhD6VNT_tAHDThz9zRmmUNJsaU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS85FnT4wqXYaTo86mUtdiFAp22rLDzmEHMIwuEPVR7kbMi3wrB8SjvxBi0VHs"
         }
       ]
     }
