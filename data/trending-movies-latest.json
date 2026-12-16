@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-16T16:03:38.205794Z",
+  "checked_at": "2026-12-16T16:32:44.957976Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "qxCeBBrjl20",
+      "title": "Mr. Irrelevant",
+      "video_id": "qxCeBBrjl20",
+      "video_title": "Mr. Irrelevant Final Trailer (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-16T16:07:43Z",
+      "source_url": "https://www.youtube.com/watch?v=qxCeBBrjl20",
+      "poster": "https://i.ytimg.com/vi/qxCeBBrjl20/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "BEKopVzEijU",
@@ -735,18 +747,6 @@
       "published_at": "2026-11-18T16:36:13Z",
       "source_url": "https://www.youtube.com/watch?v=Jmt9KUqotlo",
       "poster": "https://i.ytimg.com/vi/Jmt9KUqotlo/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "naGmiGQea-M",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "video_id": "naGmiGQea-M",
-      "video_title": "The Further Mis-Adventures of Cliff Booth Teaser - Get Tickets Now (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-18T13:45:06Z",
-      "source_url": "https://www.youtube.com/watch?v=naGmiGQea-M",
-      "poster": "https://i.ytimg.com/vi/naGmiGQea-M/hqdefault.jpg",
       "google_trending": false
     }
   ]
