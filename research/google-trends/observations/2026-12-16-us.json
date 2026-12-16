@@ -3,12 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T17:01:05.824146Z",
+  "checked_at": "2026-12-16T17:30:56.844473Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "nancy mace",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T17:00:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man",
+        "https://www.postandcourier.com/politics/nancy-mace-farewell-speech-sled-keel-wilson/article_95d4deb8-2817-4512-9f75-60ba4a0e26f1.html",
+        "https://wpde.com/news/local/rep-mace-reflects-on-waffle-house-citadel-and-congressional-record-in-farewell-speech"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjrhOtkwDffJVrR66wU9-o_1ICXNhQeP0zXwPoVT_gSZJUdZY5aJWJA2NFPk4",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man",
+          "title": "Rep Nancy Mace takes aim at trans House Dem during farewell speech: ‘McBride is a man'",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjrhOtkwDffJVrR66wU9-o_1ICXNhQeP0zXwPoVT_gSZJUdZY5aJWJA2NFPk4"
+        },
+        {
+          "url": "https://www.postandcourier.com/politics/nancy-mace-farewell-speech-sled-keel-wilson/article_95d4deb8-2817-4512-9f75-60ba4a0e26f1.html",
+          "title": "Nancy Mace calls out SLED chief, Charleston solicitor in farewell speech to Congress",
+          "publisher": "Post and Courier",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS0BEG0U6BmCPcgoF1pN0YknUPDR-omlkJdakclzd_0vl18E7FFqMvGzTzXUk"
+        },
+        {
+          "url": "https://wpde.com/news/local/rep-mace-reflects-on-waffle-house-citadel-and-congressional-record-in-farewell-speech",
+          "title": "Rep. Mace reflects on Waffle House, Citadel and Congressional record in farewell speech",
+          "publisher": "WPDE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkauQOLKaFxkzlk8p72puqyC-DD0_-jnQN94Px1CH-6iM2v55oB6IheKkqVV4"
+        }
+      ]
+    },
+    {
+      "query": "gustavo petro",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T17:00:00Z",
+      "related_news_urls": [
+        "https://www.semana.com/nacion/articulo/retrato-de-gustavo-petro-seguira-fuera-de-la-galeria-de-expresidentes-esta-es-la-decision-de-un-juez/202645/",
+        "https://www.las2orillas.co/una-juez-puso-al-dapre-de-carlos-rios-a-responder-por-el-desmonte-del-cuadro-de-petro-en-la-casa-de-narino/",
+        "https://www.infobae.com/colombia/2026/12/09/jose-obdulio-gaviria-exsenador-e-ideologo-del-centro-democratico-pidio-aplicarle-la-condena-del-olvido-romano-a-gustavo-petro-en-que-consiste/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2aV6RjQXtj5jWBVicONGisTAcFFHwFj56WXo0VSb4BHRn0ZfoRPs3UK0SpiM",
+      "image_credit": "Revista Semana",
+      "news": [
+        {
+          "url": "https://www.semana.com/nacion/articulo/retrato-de-gustavo-petro-seguira-fuera-de-la-galeria-de-expresidentes-esta-es-la-decision-de-un-juez/202645/",
+          "title": "Retrato de Gustavo Petro seguirá fuera de la galería de expresidentes; esta es la decisión de un juez",
+          "publisher": "Revista Semana",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2aV6RjQXtj5jWBVicONGisTAcFFHwFj56WXo0VSb4BHRn0ZfoRPs3UK0SpiM"
+        },
+        {
+          "url": "https://www.las2orillas.co/una-juez-puso-al-dapre-de-carlos-rios-a-responder-por-el-desmonte-del-cuadro-de-petro-en-la-casa-de-narino/",
+          "title": "Una jueza puso al Dapre de Carlos Ríos a responder por el desmonte del cuadro de Petro en la Casa de Nariño",
+          "publisher": "Las2orillas",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7TXBDp_v911YpMD3HPbyxBEw8pgFcT8SKoUoMef94niyBkqVbOlpko3wXZK8"
+        },
+        {
+          "url": "https://www.infobae.com/colombia/2026/12/09/jose-obdulio-gaviria-exsenador-e-ideologo-del-centro-democratico-pidio-aplicarle-la-condena-del-olvido-romano-a-gustavo-petro-en-que-consiste/",
+          "title": "José Obdulio Gaviria, exsenador e ideólogo del Centro Democrático, pidió aplicarle la condena del “olvido romano” a Gustavo Petro: en qué consiste",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdHmvv0fe3dpZFXR5Z1U0jhmTULG995eiJyywvSA8zCPlVChHz6ctBtevqRng"
+        }
+      ]
+    },
+    {
+      "query": "anthony mackie",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T16:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/anthony-mackie-names-marvel-superheroes-114000984.html",
+        "https://www.aol.com/articles/watch-anthony-mackie-hilariously-recast-160833000.html",
+        "https://demokratis.co.id/en/mackie-athletes-marvel-superhero-comparisons"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSewzAaeZxN39Whbjsl9Y9mSVXfqRsD3whCyPiHDDepACo6kIJmw0t4gKLH_AY",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/anthony-mackie-names-marvel-superheroes-114000984.html",
+          "title": "Anthony Mackie names which Marvel superheroes Lionel Messi, LeBron James, and Tom Brady would be",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSewzAaeZxN39Whbjsl9Y9mSVXfqRsD3whCyPiHDDepACo6kIJmw0t4gKLH_AY"
+        },
+        {
+          "url": "https://www.aol.com/articles/watch-anthony-mackie-hilariously-recast-160833000.html",
+          "title": "Watch Anthony Mackie Hilariously Recast Avengers: Doomsday With Professional Athletes",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmURIoXOss5jRHXVVTTfcC8MMEUkH9-eVBYppFj9ii9t34_dkMRVF2VFLPcsg"
+        },
+        {
+          "url": "https://demokratis.co.id/en/mackie-athletes-marvel-superhero-comparisons",
+          "title": "Anthony Mackie Matches Global Sports Stars With Marvel Heroes",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN8DRehPx-pflrxnvcgz32bIoJ9e90f1GlvYeCiK-7HvdkSlWCIrz_ZQvs90E"
+        }
+      ]
+    },
+    {
       "query": "psg",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-16T16:40:00Z",
       "related_news_urls": [
         "https://www.lequipe.fr/Football/Actualites/Combien-va-toucher-le-psg-en-cas-de-victoire-a-la-coupe-intercontinentale/1751275",
@@ -42,12 +147,48 @@
       ]
     },
     {
+      "query": "geep wade",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T16:40:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/nebraska/article/geep-wade-clemson-leaving-nebraska-294471522/",
+        "https://www.si.com/college/nebraska/football/nebraska-offensive-line-coach-geep-wade-expected-to-be-hired-by-an-acc-school-2026",
+        "https://sports.yahoo.com/college-football/articles/husker-offensive-line-coached-headed-170331407.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQtvxgXdNOr5NJUiRTurWkSOA-1P7vHJ5pQikVuVio6FlfkNIWbIXEmm62GSk",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/nebraska/article/geep-wade-clemson-leaving-nebraska-294471522/",
+          "title": "Clemson expected to hire Husker O-line coach Geep Wade",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQtvxgXdNOr5NJUiRTurWkSOA-1P7vHJ5pQikVuVio6FlfkNIWbIXEmm62GSk"
+        },
+        {
+          "url": "https://www.si.com/college/nebraska/football/nebraska-offensive-line-coach-geep-wade-expected-to-be-hired-by-an-acc-school-2026",
+          "title": "Nebraska Offensive Line Coach Geep Wade Expected to be Hired by an ACC School",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuYODSY-b8hBEzWfN058MTa5C-5riHp6cJ8qI-My1BMecsivBNsxDcbKhCxvY"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/husker-offensive-line-coached-headed-170331407.html",
+          "title": "Husker offensive line coached headed to Clemson",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvV_cCIihwr4UqcIMoo_xt0D9rSlC51KevGuvPrws-EcWT5thTtPCdanCHk2I"
+        }
+      ]
+    },
+    {
       "query": "travis kelce jason kelce parenting",
       "approx_searches": "200+",
       "published_at": "2026-12-16T16:40:00Z",
       "related_news_urls": [
         "https://people.com/travis-kelce-talks-about-parenting-watches-jason-kelce-handle-issue-with-daughter-wyatt-12385278",
-        "https://www.tmz.com/2026/12/16/kylie-jason-kelce-toy-gun-christmas-gift-dispute/"
+        "https://www.instyle.com/travis-kelce-future-parenting-technique-12385917",
+        "https://www.imdb.com/news/ni66156858/?ref_=nwc_art_perm"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoKoV0Mfe8pBXSGAPEMLy99ihTwq1rzqa1E-udH3VTz_iKBBP3Hsp-thAGgtI",
       "image_credit": "People.com",
@@ -60,11 +201,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoKoV0Mfe8pBXSGAPEMLy99ihTwq1rzqa1E-udH3VTz_iKBBP3Hsp-thAGgtI"
         },
         {
-          "url": "https://www.tmz.com/2026/12/16/kylie-jason-kelce-toy-gun-christmas-gift-dispute/",
-          "title": "Kylie Kelce Flips Out After Jason Buys AR-15 Laser Tag Guns for Kids' Christmas Gifts",
-          "publisher": "TMZ",
+          "url": "https://www.instyle.com/travis-kelce-future-parenting-technique-12385917",
+          "title": "Travis Kelce Reveals the “Absolutely Electric” Parenting Technique He’ll Use When He Becomes a Dad",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReXAZ2bfZMXIHtDsi0m0-6Hf4gRjVR7q-bsloB1gD6gwCmTmF27R-rDKO-LbM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSWSr4N-8RmKbeBjLy6s4XeVhW_6YC6ohp6BE6DwpaxZYHUQk5cPm41lFvlYg"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66156858/?ref_=nwc_art_perm",
+          "title": "Travis Kelce Reveals the Parenting Trick He’s Stealing From Dad Ed After Watching Jason in Dad Mode",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDrpz9xaJfc3UVnriUt4sIn3Oi4NXf8usKqwlq4lvCGyFn7BoIa8rjNE_Yjgw"
         }
       ]
     },
@@ -75,7 +223,7 @@
       "related_news_urls": [
         "https://fox2now.com/news/missouri/child-dies-after-crawling-into-south-st-louis-school-hvac-duct/",
         "https://www.ksdk.com/article/news/crime/st-louis-police-investigating-death-child-elementary-school/63-dd5a125f-e22e-49ad-b3ed-5e10a5242068",
-        "https://www.stlpr.org/news-briefs/2026-12-16/child-dies-hvac-system-mann-elementary"
+        "https://www.firstalert4.com/2026/12/16/child-dies-after-being-found-schools-hvac-system-officials-say/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlsB1lmAe8FI1u5UkAjvLcXVfljyKB_3IqxNbIIrpy6Zau_ngWM2IDPjlFDX8",
       "image_credit": "FOX 2",
@@ -95,11 +243,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLuYeDn3DCSUQw5yB--7vKmHkHKF-xr4k3wUXx6ZR1j_nbVxgSuNHfNvZQp2A"
         },
         {
-          "url": "https://www.stlpr.org/news-briefs/2026-12-16/child-dies-hvac-system-mann-elementary",
-          "title": "Child dies after being found in HVAC system at Mann Elementary in St. Louis",
-          "publisher": "STLPR",
+          "url": "https://www.firstalert4.com/2026/12/16/child-dies-after-being-found-schools-hvac-system-officials-say/",
+          "title": "Child dies after being found in school’s HVAC system, officials say",
+          "publisher": "KMOV",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_v1RFwX8HM0vWT0TKkb8COHn_HigGxkNVrFKvRB-es9PVFUFrnMD6LMKAUQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF41rjOIKD2ktGTN0-IW2rt2CY1wow1zXqPQzAXVbmMFxXslZZZ9mcPzjWD0c"
         }
       ]
     },
@@ -108,26 +256,26 @@
       "approx_searches": "500+",
       "published_at": "2026-12-16T16:30:00Z",
       "related_news_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
         "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
         "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQfZwQ1ODPVU2fX29F11v4IXZVxhFm-07Rchn_9bGkAjDiuRPpE49CvyA_rAY",
-      "image_credit": "blog.google",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-8UMDYZR6VKWvh9Iht3HJiW_YkVn53kJ8YvdBNHhSmhrzjrI25JFTYkM-F_k",
+      "image_credit": "CNBC",
       "news": [
-        {
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "publisher": "blog.google",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQfZwQ1ODPVU2fX29F11v4IXZVxhFm-07Rchn_9bGkAjDiuRPpE49CvyA_rAY"
-        },
         {
           "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
           "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
           "publisher": "CNBC",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-8UMDYZR6VKWvh9Iht3HJiW_YkVn53kJ8YvdBNHhSmhrzjrI25JFTYkM-F_k"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "publisher": "blog.google",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQfZwQ1ODPVU2fX29F11v4IXZVxhFm-07Rchn_9bGkAjDiuRPpE49CvyA_rAY"
         },
         {
           "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
@@ -178,20 +326,13 @@
       "approx_searches": "500+",
       "published_at": "2026-12-16T16:20:00Z",
       "related_news_urls": [
-        "https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other",
         "https://www.foxbusiness.com/politics/doj-debanking-probe-finds-top-us-banks-denied-services-based-americans-political-religious-views",
-        "https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation/"
+        "https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other",
+        "https://www.c-span.org/event/news-conference/us-attorney-jeanine-pirro-holds-briefing-on-debanking-investigation/450516"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0F3GKmBBPuZ3mEMyfHgFkTC5h-ZO-JUaqkHOnL5N4ACCzbXeRnEowrYA8h68",
-      "image_credit": "Department of Justice (.gov)",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7sTBAjL6Keuf9yn3Gc510GdTNT7LYtZ8RY9-48_9OoNR1Vn4OAjk6FSmkSKk",
+      "image_credit": "Fox Business",
       "news": [
-        {
-          "url": "https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other",
-          "title": "U.S. Attorney's Office Releases Debanking Report Finding President Trump and Other Americans Lost Financial Services Based on Political or Religious Views",
-          "publisher": "Department of Justice (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0F3GKmBBPuZ3mEMyfHgFkTC5h-ZO-JUaqkHOnL5N4ACCzbXeRnEowrYA8h68"
-        },
         {
           "url": "https://www.foxbusiness.com/politics/doj-debanking-probe-finds-top-us-banks-denied-services-based-americans-political-religious-views",
           "title": "DOJ debanking probe finds top US banks denied services based on Americans' political, religious views",
@@ -200,151 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7sTBAjL6Keuf9yn3Gc510GdTNT7LYtZ8RY9-48_9OoNR1Vn4OAjk6FSmkSKk"
         },
         {
-          "url": "https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation/",
-          "title": "Watch live: Pirro outlines probe of major banks over political debanking",
-          "publisher": "The Hill",
+          "url": "https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other",
+          "title": "U.S. Attorney's Office Releases Debanking Report Finding President Trump and Other Americans Lost Financial Services Based on Political or Religious Views",
+          "publisher": "Department of Justice (.gov)",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJeQJJMX08PJdwtfRNGo_ZXUwCQ_s2VoPfFdVYxFCl5PI_C0mUsaBahZzx0jw"
-        }
-      ]
-    },
-    {
-      "query": "saber interactive game awards leak",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T16:20:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak",
-        "https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer",
-        "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjF2hmVs5eGlxDk2v-aNgD484h76eqLoc6-nt2KdSgugLUrxKNFIJyH8TWamc",
-      "image_credit": "Bloomberg.com",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak",
-          "title": "‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjF2hmVs5eGlxDk2v-aNgD484h76eqLoc6-nt2KdSgugLUrxKNFIJyH8TWamc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf0Bm0Gl3duaShdS2XGoMKLXmVK7GCYWb17SBD6Gk9jkHDdyh2zdKaP9et0_c"
         },
         {
-          "url": "https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer",
-          "title": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview",
-          "publisher": "StarWars.com",
+          "url": "https://www.c-span.org/event/news-conference/us-attorney-jeanine-pirro-holds-briefing-on-debanking-investigation/450516",
+          "title": "U.S. Attorney Jeanine Pirro Holds Briefing on Debanking Investigation",
+          "publisher": "C-SPAN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsD_HJf_EGOMxfPE3H3tMjmR6Mn6AFaYa6v6tnNxXxEzsyjMSesNAu7C8qrHs"
-        },
-        {
-          "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
-          "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
-          "publisher": "XBOX Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi8tkDoAHLee4P1X3x3-9MxxXTVb1t_l2StCdUY6sfOdKZdxvufr253hU23pk"
-        }
-      ]
-    },
-    {
-      "query": "jordan rodgers",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T16:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
-        "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-long-term-qb-what-stats-film-offseason-decision/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deion-sanders-fires-back-at-critics-after-shedeurs-2026-success"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4wYeY_9u7werI4T5N8Wg7kg--sTc31zutCBvhXrs7Kz2NQXa6RHAF7wHKwUg",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
-          "title": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4wYeY_9u7werI4T5N8Wg7kg--sTc31zutCBvhXrs7Kz2NQXa6RHAF7wHKwUg"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-long-term-qb-what-stats-film-offseason-decision/",
-          "title": "Can Shedeur Sanders be the Browns long-term answer at QB? What the stats, film say amid big offseason decision",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwlwAXSPXILg4nwL80ks8Pxu8hJ1otNIVfxkyxO6BWHOY6i_5Sjoquz7OfCtU"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deion-sanders-fires-back-at-critics-after-shedeurs-2026-success",
-          "title": "Deion Sanders fires back at critics after Shedeur’s 2026 success",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_Veyf0bJ-P2iAq2u3B9k5CHsOBkrWhp4_m1v-NhkMn5eMq9mHYf5dnHaoFnM"
-        }
-      ]
-    },
-    {
-      "query": "nvidia stock price today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T16:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
-        "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/",
-        "https://www.rttnews.com/3723799/u-s-stocks-mixed-as-weak-economic-data-offsets-ai-rally.aspx?type=ts"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWgp-NMpUj77Qpe9oLjf9BoBaGhrlykteKptELnqClr3DSDa1lEb4lXO9stqQ",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
-          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as tech leads shaky recovery, Nvidia stock edges higher",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWgp-NMpUj77Qpe9oLjf9BoBaGhrlykteKptELnqClr3DSDa1lEb4lXO9stqQ"
-        },
-        {
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/",
-          "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
-          "publisher": "Investor's Business Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRclT2qYw7_8PaOFE3cGud6QKdtm4q4HMF7Rkn6fkERmS02xZtAUbqGHGSqNLY"
-        },
-        {
-          "url": "https://www.rttnews.com/3723799/u-s-stocks-mixed-as-weak-economic-data-offsets-ai-rally.aspx?type=ts",
-          "title": "U.S. Stocks Mixed As Weak Economic Data Offsets AI Rally",
-          "publisher": "RTTNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU3moP71-o9Zt7MzM7RaypPLXsXeeGNj_RgweHOv2WvKWmC-QCAjSfO2YgHIo"
-        }
-      ]
-    },
-    {
-      "query": "luke fahey responds announcement",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T16:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-dbs-jaylen-mcclain-jermaine-mathews-declare-for-nfl-draft",
-        "https://www.nbc4i.com/sports/buckeyes/buckeyes-cornerback-jermaine-mathews-jr-declares-for-nfl-draft/",
-        "https://www.cleveland.com/osu/2026/12/ohio-state-has-lost-its-first-impact-player-to-the-nfl-draft.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQzlSibew_5BbwBpyoWxFzNomOBTeTK2aQiDkLkVd-UNvsHNQB3cVA3bclnJ4",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-dbs-jaylen-mcclain-jermaine-mathews-declare-for-nfl-draft",
-          "title": "Ohio State DBs Jaylen McClain, Jermaine Mathews declare for NFL draft",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQzlSibew_5BbwBpyoWxFzNomOBTeTK2aQiDkLkVd-UNvsHNQB3cVA3bclnJ4"
-        },
-        {
-          "url": "https://www.nbc4i.com/sports/buckeyes/buckeyes-cornerback-jermaine-mathews-jr-declares-for-nfl-draft/",
-          "title": "Buckeyes defensive backs Jermaine Mathews Jr., Jaylen McClain declare for NFL Draft",
-          "publisher": "NBC4 WCMH-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkQ2NE2OGYd8pw1la4BvpwzuexbwHsAZcMLUo1TOokT_gEQKPM2vv0eia8E5U"
-        },
-        {
-          "url": "https://www.cleveland.com/osu/2026/12/ohio-state-has-lost-its-first-impact-player-to-the-nfl-draft.html",
-          "title": "Ohio State has lost its first impact player to the NFL Draft",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4d1DIy-dwtdSzIxJVI94HVI-0LYcA1ZOGjIw4tIHyGUPl7ggVIaDND7PHW2U"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_tETmpMWtSgwJJZ51mAGutwWbCm6H_s_FcQO9QPhVWfL_COWjpcnkJLNF_ew"
         }
       ]
     }
