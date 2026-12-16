@@ -3,13 +3,172 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T15:01:17.547028Z",
+  "checked_at": "2026-12-16T15:30:54.947195Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "american airlines elite status requirements",
+      "query": "psg vs mamelodi sundowns",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-16T15:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns",
+        "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final",
+        "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBo8o6POkemXBVZPKtcKsWobB897nm1jKeDTd3Z6SlJET9l9RxmXZHi0QLVZg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns",
+          "title": "Intercontinental Cup: Luis Enrique sends PSG warning over 'surprise' finalists",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBo8o6POkemXBVZPKtcKsWobB897nm1jKeDTd3Z6SlJET9l9RxmXZHi0QLVZg"
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final",
+          "title": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIcQpvNABcv-hc_KJlrMCzPVfMUdYzTs8A-S-E1VJKL3yfG7R5DI2ue9uDGRA"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt",
+          "title": "Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        }
+      ]
+    },
+    {
+      "query": "mu stock",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T15:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/micron-ai-memory-prices-could-124341567.html",
+        "https://www.fool.com/investing/2026/12/16/micron-vs-sandisk-which-memory-stock-is-the-better-buy-for-2027/",
+        "https://247wallst.com/investing/2026/12/15/if-micron-stock-doubles-by-2030-how-much-could-your-investment-grow/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdkCSKRMI7MLyZxGkcehTxCO7dXoM6oVF5fGXlv2NY3s35NE04_Trzj_z7yM4",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-ai-memory-prices-could-124341567.html",
+          "title": "Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdkCSKRMI7MLyZxGkcehTxCO7dXoM6oVF5fGXlv2NY3s35NE04_Trzj_z7yM4"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/16/micron-vs-sandisk-which-memory-stock-is-the-better-buy-for-2027/",
+          "title": "Micron vs. Sandisk: Which Memory Stock Is the Better Buy for 2027?",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnsnKe1WdaQGKvtAr-z7L1XMMgTxQnGepFHtEpuVC66dRj7k2CHo425r6Yxb8"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/15/if-micron-stock-doubles-by-2030-how-much-could-your-investment-grow/",
+          "title": "If Micron Stock Doubles by 2030, How Much Could Your Investment Grow?",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHImQ8O6xlAWjjFtnE-d8WTFUNoe97J06Kq1ZnIac-I4u0docLXldd3hwPz-s"
+        }
+      ]
+    },
+    {
+      "query": "e jean carroll",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T15:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+        "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court",
+        "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuOOQ8krYJ0laP3QUOVaPSf1IcseRXnipWXzYRH4G72qb7bCbKHBIpGSo5Z8A",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+          "title": "Supreme Court Will Hear Appeal of $83 Million E. Jean Carroll Payment",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuOOQ8krYJ0laP3QUOVaPSf1IcseRXnipWXzYRH4G72qb7bCbKHBIpGSo5Z8A"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court",
+          "title": "Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZAleDV7ygsmdR8Qw5ONvrIQA-5svcj86jJNgN0iI_-0VwhVluV1InUsieuJM"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/",
+          "title": "Supreme Court to hear Trump’s bid to toss $83M judgment in E. Jean Carroll case",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuptcolMHbIiFeNihufOsHsaK0yMc3tGFqySrhQkGeaJBy4z3sgUngR7SRE2M"
+        }
+      ]
+    },
+    {
+      "query": "chris jansing",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T15:00:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/tv/news/chris-jansing-signs-off-ms-now-1236976280/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfSBafto5kZ8HfVaVjr5Sztkpw5kgjdGZKarxd1BRTPGb2xd53_XeqL90iZ1g",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/tv/news/chris-jansing-signs-off-ms-now-1236976280/",
+          "title": "Chris Jansing Signs Off From MS NOW After Years of Delivering News to Viewers",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfSBafto5kZ8HfVaVjr5Sztkpw5kgjdGZKarxd1BRTPGb2xd53_XeqL90iZ1g"
+        }
+      ]
+    },
+    {
+      "query": "brightspeed",
       "approx_searches": "200+",
-      "published_at": "2026-12-16T14:40:00Z",
+      "published_at": "2026-12-16T15:00:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/pro/bankruptcy/brightspeed-gets-2-5-billion-bankruptcy-loan-as-it-files-for-chapter-11-b3d1fd71",
+        "https://www.lightreading.com/broadband/brightspeed-files-chapter-11-with-2-5b-lifeline",
+        "https://www.reuters.com/legal/litigation/telecom-company-brightspeed-approved-draw-600-million-initial-bankruptcy-funding-2026-12-15/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvOzd-QRZgAOp0opInh5KkWSlw6bz2t5BsCAnFOd-WMonlS-6plmQIG3IP84I",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/pro/bankruptcy/brightspeed-gets-2-5-billion-bankruptcy-loan-as-it-files-for-chapter-11-b3d1fd71",
+          "title": "Apollo $4 Billion Brightspeed Bet at Stake in Bankruptcy",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvOzd-QRZgAOp0opInh5KkWSlw6bz2t5BsCAnFOd-WMonlS-6plmQIG3IP84I"
+        },
+        {
+          "url": "https://www.lightreading.com/broadband/brightspeed-files-chapter-11-with-2-5b-lifeline",
+          "title": "Brightspeed files Chapter 11 with $2.5B lifeline",
+          "publisher": "Light Reading",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS42_EXwp3vmQeDRHKzt7p06K7jloypVAv8JqAkObCSbYiZF1UeuPZUHtV6ezM"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/telecom-company-brightspeed-approved-draw-600-million-initial-bankruptcy-funding-2026-12-15/",
+          "title": "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDujXMN4g1GZ6IuOxE3VHSwjBgmKnVj0IrKF4HzkMNxfFzqbFWSj5ZN5kDXuY"
+        }
+      ]
+    },
+    {
+      "query": "american airlines aadvantage status changes",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T14:50:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
         "https://www.dallasnews.com/business/airlines/article/american-airlines-aadvantage-frequent-flyer-change-22579771.php",
@@ -42,6 +201,103 @@
       ]
     },
     {
+      "query": "dog survives mountain leads parade",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T14:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/lifestyle/pets-animals/articles/senior-labrador-nearly-died-being-172639371.html",
+        "https://www.yahoo.com/news/videos/community-bands-together-rescue-dog-004426564.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwPgNu4ImsWGBiOS3Zbf1fIZ42s4VLqMWmxYvtwI5EmJHpJVWJYNMX8HHqxCc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/senior-labrador-nearly-died-being-172639371.html",
+          "title": "Senior Labrador Who Nearly Died After Being Stranded for 2 Days on a Mountain Becomes Christmas Parade Grand Marshal",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwPgNu4ImsWGBiOS3Zbf1fIZ42s4VLqMWmxYvtwI5EmJHpJVWJYNMX8HHqxCc"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/community-bands-together-rescue-dog-004426564.html",
+          "title": "Community bands together to rescue dog who went missing and fell off cliff",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlpcZEbO7HK1kURBrmHyO_1-6ivfnwqDyJMqWjrFH4iT15bkUcaRiVdFGXX4E"
+        }
+      ]
+    },
+    {
+      "query": "aapl stock",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T14:50:00Z",
+      "related_news_urls": [
+        "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/",
+        "https://www.moomoo.com/community/feed/staying-patient-in-this-tech-dip-holding-aapl-steady-117766315245574",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnypqUWuX8H4okCKqYnzQ1MtaCrB3Bd_qjmoUMJtcxT9zPcivTB9SRsA6Gb4g",
+      "image_credit": "24/7 Wall St.",
+      "news": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/",
+          "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnypqUWuX8H4okCKqYnzQ1MtaCrB3Bd_qjmoUMJtcxT9zPcivTB9SRsA6Gb4g"
+        },
+        {
+          "url": "https://www.moomoo.com/community/feed/staying-patient-in-this-tech-dip-holding-aapl-steady-117766315245574",
+          "title": "Staying Patient in This Tech Dip: Holding AAPL Steady 📈",
+          "publisher": "Moomoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzxELOHooHiOXLZy4nqX1expuqHSegrNWMKM-qP5Z36wIagSaF05_pLr7UDws"
+        },
+        {
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2",
+          "title": "What's Going On With Apple Stock Friday?",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTObZMXlZt-ExTe0cX8FegP_TijcsdCEMSiSNp0TH6nPB64i4ZSGax11tYOR4g"
+        }
+      ]
+    },
+    {
+      "query": "the lincoln lawyer season 5",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T14:40:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
+        "https://collider.com/netflix-the-lincoln-lawyer-season-5-release-date-first-look-images/",
+        "https://variety.com/2026/tv/news/lincoln-lawyer-final-season-5-release-date-netflix-1236976547/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2imJZtPp_FimUD2if-ymT2oRB7UYcpMYzLaNM0vttU9uWT1xISmDYnND44ek",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
+          "title": "‘The Lincoln Lawyer’ Sets Premiere Date For Fifth & Final Season As First-Look Images Drop",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2imJZtPp_FimUD2if-ymT2oRB7UYcpMYzLaNM0vttU9uWT1xISmDYnND44ek"
+        },
+        {
+          "url": "https://collider.com/netflix-the-lincoln-lawyer-season-5-release-date-first-look-images/",
+          "title": "Netflix’s Hit Legal Thriller ‘The Lincoln Lawyer’ Officially Sets Final Return",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuCfouLmLIyJV3ZAhbMke_bsmlPTpxeGSF6Jcd7zRxs2qFenSDxKqycElsZfA"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/lincoln-lawyer-final-season-5-release-date-netflix-1236976547/",
+          "title": "‘Lincoln Lawyer’ Sets Fifth and Final Season Release Date at Netflix",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg0f38NkygrVmZDgbwCa7nOwriaqNhLpGpy8vkCpR6PeXsnmlacZiWlKdbGlo"
+        }
+      ]
+    },
+    {
       "query": "ndaa bill",
       "approx_searches": "10000+",
       "published_at": "2026-12-16T14:40:00Z",
@@ -65,7 +321,7 @@
           "title": "National Defense Authorization Act delays leave US 'vulnerable'",
           "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuQLHfLN2jXr4k_8OHVR5WAquAyxf2ZBxQjkhRwjN45dzNv_y__AAOCim4y_I"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYBJc6N5_oy_LYsmpa8k7Lx8TMm_W7zNw5X5LMp61Q2RsY4ft_aJYj-4YMsds"
         },
         {
           "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
@@ -73,286 +329,6 @@
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5U96_XZZy-9yOg6cBsOJqhBxEdeDJh7aaeZMQV-_AaJwKVGmcD_rUan0p_sI"
-        }
-      ]
-    },
-    {
-      "query": "the lincoln lawyer season 5",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T14:40:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
-        "https://adigitalboom.com/culture/lincoln-lawyer-cast/",
-        "https://www.whats-on-netflix.com/news/the-lincoln-lawyer-season-5-sets-release-date-for-february-2027-first-looks-revealed/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2imJZtPp_FimUD2if-ymT2oRB7UYcpMYzLaNM0vttU9uWT1xISmDYnND44ek",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
-          "title": "‘The Lincoln Lawyer’ Sets Premiere Date For Fifth & Final Season As First-Look Images Drop",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2imJZtPp_FimUD2if-ymT2oRB7UYcpMYzLaNM0vttU9uWT1xISmDYnND44ek"
-        },
-        {
-          "url": "https://adigitalboom.com/culture/lincoln-lawyer-cast/",
-          "title": "Lincoln Lawyer Cast: Who Plays Who, Up to Season 5",
-          "publisher": "Digital Boom",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVgtcZTmqwdPJZkrmwmQuNTe6VAZJfRCQYukcqOpSxa9A8Eb4Ee8fjr-SCjkc"
-        },
-        {
-          "url": "https://www.whats-on-netflix.com/news/the-lincoln-lawyer-season-5-sets-release-date-for-february-2027-first-looks-revealed/",
-          "title": "‘The Lincoln Lawyer’ Season 5 Sets Earlier Than Expected Netflix Release Date",
-          "publisher": "What's on Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZVRq15Wsh9HbM6yLR5HAKqAEaC-plQDhekiPI454xRuuqHSWn0udH8_m9wX0"
-        }
-      ]
-    },
-    {
-      "query": "snow weather forecast",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T14:30:00Z",
-      "related_news_urls": [
-        "https://www.rochesterfirst.com/weather/weather-forecasts/weather-forecast-light-morning-snow/",
-        "https://www.newsbreak.com/news/5071498875235-temperatures-fall-today-some-snow-flies-tonight-and-wednesday",
-        "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtrUFt4nPKA5S4iDD-uVxHeeVf-Wbu3VJmyqecIHCQkt_4WTWyctEs1c8O2Iw",
-      "image_credit": "RochesterFirst",
-      "news": [
-        {
-          "url": "https://www.rochesterfirst.com/weather/weather-forecasts/weather-forecast-light-morning-snow/",
-          "title": "Weather forecast: Light morning snow",
-          "publisher": "RochesterFirst",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtrUFt4nPKA5S4iDD-uVxHeeVf-Wbu3VJmyqecIHCQkt_4WTWyctEs1c8O2Iw"
-        },
-        {
-          "url": "https://www.newsbreak.com/news/5071498875235-temperatures-fall-today-some-snow-flies-tonight-and-wednesday",
-          "title": "Temperatures fall today, some snow flies tonight and Wednesday",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0i4L8YORsTE42DtJ50aFJgHJdxgCBb-pbOJm1lQp-2WMzLEFObAzH83-4Q2o"
-        },
-        {
-          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
-          "title": "Potentially powerful Christmas week storms threatens millions with heavy rain, severe weather and snow",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaKBnswq_Z85SiYDLn5Et-SqgWC9kKncp5birhFztNtYF3NPEEA4B3gh3RkuM"
-        }
-      ]
-    },
-    {
-      "query": "dunkin new donut",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T14:30:00Z",
-      "related_news_urls": [
-        "https://www.allrecipes.com/dunkin-jan-2027-menu-12382751",
-        "https://www.today.com/food/drinks/dunkin-debuts-banana-milk-2027-rcna614780",
-        "https://www.democratandchronicle.com/story/news/2026/12/16/dunkin-2027-menu-new-drinks-food-banana-protein/93259033007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXCV4d0kpUbs-iGrHImyOfwe2adyMsOGnUIuKw78munSQlEOBgMegMuEghOAE",
-      "image_credit": "Allrecipes",
-      "news": [
-        {
-          "url": "https://www.allrecipes.com/dunkin-jan-2027-menu-12382751",
-          "title": "Dunkin’ Is Introducing a First-Of-Its-Kind Donut We’re Racing To Try",
-          "publisher": "Allrecipes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXCV4d0kpUbs-iGrHImyOfwe2adyMsOGnUIuKw78munSQlEOBgMegMuEghOAE"
-        },
-        {
-          "url": "https://www.today.com/food/drinks/dunkin-debuts-banana-milk-2027-rcna614780",
-          "title": "Dunkin’ Is Going Totally Bananas in the New Year With New Milk Option",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRriOI4ImD0YwfqNF2wsj7LgWKXmrwV5_kxZf5YXwJxhlmkfY3umuwMQpbQNvo"
-        },
-        {
-          "url": "https://www.democratandchronicle.com/story/news/2026/12/16/dunkin-2027-menu-new-drinks-food-banana-protein/93259033007/",
-          "title": "Dunkin' unveils 2027 menu with new banana drinks, protein options. See what's coming",
-          "publisher": "Democrat and Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfMQVK2iGSVkhPaMm4cGu0wtwnpkC8VrL5Mh5WuT43keQHbcg49R8sj0OFHJY"
-        }
-      ]
-    },
-    {
-      "query": "tiffany stratton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T14:30:00Z",
-      "related_news_urls": [
-        "https://www.wwe.com/videos/top-10-moments-from-wrestlepalooza-perth-wwe-top-10-dec-12-2026",
-        "https://www.foxnews.com/outkick-sports/kevin-owens-wwe-world-title-drought-lingers-tough-loss-sami-zayn-wrestlepalooza",
-        "https://whatculture.com/wwe/4-ups-4-downs-from-wwe-wrestlepalooza-perth-results-review"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzO4ndZdsB0dpWY-YzHT4daVDWloGd4ZbA5ZCBTyRnWTS2BjtMl-z7L7VvLEQ",
-      "image_credit": "WWE",
-      "news": [
-        {
-          "url": "https://www.wwe.com/videos/top-10-moments-from-wrestlepalooza-perth-wwe-top-10-dec-12-2026",
-          "title": "Top 10 moments from Wrestlepalooza: Perth | WWE Top 10, Dec. 12, 2026",
-          "publisher": "WWE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzO4ndZdsB0dpWY-YzHT4daVDWloGd4ZbA5ZCBTyRnWTS2BjtMl-z7L7VvLEQ"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/kevin-owens-wwe-world-title-drought-lingers-tough-loss-sami-zayn-wrestlepalooza",
-          "title": "Kevin Owens' WWE world title drought lingers on after tough loss to Sami Zayn at Wrestlepalooza",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKi5zqivVodOe1QndcD9U61EZyLmTH8__79Ss6XD3gXgH0upo2I_hOGgfPC78"
-        },
-        {
-          "url": "https://whatculture.com/wwe/4-ups-4-downs-from-wwe-wrestlepalooza-perth-results-review",
-          "title": "4 Ups & 4 Downs From WWE Wrestlepalooza: Perth (Results & Review)",
-          "publisher": "WhatCulture.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpMlEwLyxUcbXsUJPQGvbQEsUk6zTxEedSlCwdoyKpD7KdAoPc8s0VcC4W7VY"
-        }
-      ]
-    },
-    {
-      "query": "ben barnes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T14:30:00Z",
-      "related_news_urls": [
-        "https://people.com/ben-barnes-and-victoria-clark-join-broadways-the-sound-of-music-revival-exclusive-12385277",
-        "https://www.townandcountrymag.com/leisure/arts-and-culture/a74533376/the-sound-of-music-broadway-revival-2026-news/",
-        "https://www.aol.com/articles/sound-music-finally-coming-back-120000000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7Afagv2L4FHv8cb8NPRUqTdMvkpjd8xyY41yp_2AHMsMAAASk_7UIKifR34",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/ben-barnes-and-victoria-clark-join-broadways-the-sound-of-music-revival-exclusive-12385277",
-          "title": "Ben Barnes and Victoria Clark Join Broadway’s ‘The Sound of Music’ Revival: See the Exclusive First Look",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7Afagv2L4FHv8cb8NPRUqTdMvkpjd8xyY41yp_2AHMsMAAASk_7UIKifR34"
-        },
-        {
-          "url": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74533376/the-sound-of-music-broadway-revival-2026-news/",
-          "title": "‘The Sound of Music’ Is Finally Coming Back to Broadway",
-          "publisher": "Town & Country Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_ZXmnceU3f1VwsifY6w5Epd_N3-AwqUCcKyhQWZ9rD_LZj8ZB5tOu8gyhHSo"
-        },
-        {
-          "url": "https://www.aol.com/articles/sound-music-finally-coming-back-120000000.html",
-          "title": "‘The Sound of Music’ Is Finally Coming Back to Broadway",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScDr5Th48Iuc7KgVKS81iWeUBLcL0Ufnj9u1JlGQfE5C3_reC6EaubzfclojQ"
-        }
-      ]
-    },
-    {
-      "query": "micron stock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T14:20:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-        "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
-        "https://www.barrons.com/articles/micron-stock-apple-deal-memory-f1a1e4e5"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4XO_y33Ve6kUTOEQMIwIqvjUk6ORQ6bgq3wNWqgdS4saeRDSwxceGV47iC84",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-          "title": "Apple announces $8.5 billion deal with Micron for memory",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4XO_y33Ve6kUTOEQMIwIqvjUk6ORQ6bgq3wNWqgdS4saeRDSwxceGV47iC84"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
-          "title": "Apple and Micron Enter $8.5 Billion Partnership for Memory",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNgTm4EBM4GzX_oIsdsDNJ9jDCcSHYyyH25pBR_ThIp2ishtFh-X_UFGniozM"
-        },
-        {
-          "url": "https://www.barrons.com/articles/micron-stock-apple-deal-memory-f1a1e4e5",
-          "title": "Micron Stock Rallies on $8.5 Billion Apple Deal. Memory Chips Aren’t Just for AI.",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYnCd3rw4zGZjc7ORUDz6-JbIlDlqEvIQuLQcfbfkrc4i2mQ7rKSHa9bjFS0E"
-        }
-      ]
-    },
-    {
-      "query": "world chess",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T14:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
-        "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match",
-        "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
-          "title": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_pkyUvc19Gf_8ZPNMWPjo8ZbIU78Lkd-iuYwAsk58hgiMlojo8t-GiEArWxk"
-        },
-        {
-          "url": "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match",
-          "title": "Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYm6Z2ESsKxG78XssB7ToVJS-jqVjIRtFdd8U6KtGv5DTsn7zaR4zowCCGH-E"
-        },
-        {
-          "url": "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video",
-          "title": "Sindarov Reveals Team Behind World Title, Including Shevchenko, In New Chess.com Video",
-          "publisher": "Chess.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsyHSQADg_bId59D1tkV6OILMrSNSBtlaV-lhpvu9IHc5NqJG9S8uobxn84Vg"
-        }
-      ]
-    },
-    {
-      "query": "edible arrangements",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T14:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/business/ceo-interviews/edible-arrangements-dealing-cost-tariffs-rcna612883",
-        "https://www.today.com/food/news/edible-arrangements-ceo-embraces-jokes-rcna614702",
-        "https://www.nbcnews.com/video/edible-brands-ceo-somia-farid-silber-on-growing-the-family-business-for-the-next-generation-of-customers-275335237926"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQRacWAyteXdBE3889BqXlhbk5qRQrQohyuBKYrbv6CUakcbotGGpvevpJcXk",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/business/ceo-interviews/edible-arrangements-dealing-cost-tariffs-rcna612883",
-          "title": "How Edible Arrangements is dealing with the cost of tariffs",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQRacWAyteXdBE3889BqXlhbk5qRQrQohyuBKYrbv6CUakcbotGGpvevpJcXk"
-        },
-        {
-          "url": "https://www.today.com/food/news/edible-arrangements-ceo-embraces-jokes-rcna614702",
-          "title": "Edible Arrangements CEO Embraces the Jokes About the Company on ‘SNL’ and ‘Fallon’",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4Fnbba7k1f8B1IHFMEUc5ctXEgwwhcoBlYpFDEWt4EK2_1tU01vrgMIjiYcg"
-        },
-        {
-          "url": "https://www.nbcnews.com/video/edible-brands-ceo-somia-farid-silber-on-growing-the-family-business-for-the-next-generation-of-customers-275335237926",
-          "title": "Edible Brands CEO Somia Farid Silber on growing the family business for the next generation of customers",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxmF9fzcDs3qdiMaXqoWGFYYcE2it6EAEzpdefiee1549H45N9jInC9mYhxVo"
         }
       ]
     }
