@@ -3,13 +3,83 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T04:30:58.575941Z",
+  "checked_at": "2026-12-16T05:01:03.163242Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jayson kent",
+      "query": "black panther",
       "approx_searches": "200+",
-      "published_at": "2026-12-16T04:10:00Z",
+      "published_at": "2026-12-16T04:40:00Z",
+      "related_news_urls": [
+        "https://abc7ny.com/videoClip/20167148/",
+        "https://www.denofgeek.com/movies/black-panther-2-tchalla-best-stories-king-of-the-dead/",
+        "https://www.redcarpet-fashionawards.com/2026/12/15/letitia-wright-saved-her-most-glamorous-prada-look-for-the-avengers-doomsday-world-premiere/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTngBAtYFsX7n9wTsnRAdmW1k1IvJ21bM6wRgXZQfE3361rdkyVPXTgxsN6GJ8",
+      "image_credit": "ABC7 New York",
+      "news": [
+        {
+          "url": "https://abc7ny.com/videoClip/20167148/",
+          "title": "Letitia Wright had plenty to say about the massive scale of 'Avengers: Doomsday'",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTngBAtYFsX7n9wTsnRAdmW1k1IvJ21bM6wRgXZQfE3361rdkyVPXTgxsN6GJ8"
+        },
+        {
+          "url": "https://www.denofgeek.com/movies/black-panther-2-tchalla-best-stories-king-of-the-dead/",
+          "title": "Black Panther 2 Would Have Set the Stage for One of T’Challa’s Best Stories",
+          "publisher": "Den of Geek",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKe1WBZamX4NNRbohDmyNJ6EvpCIBzz_3P0EqJu7BZTADdwqagGSZhCstxZZE"
+        },
+        {
+          "url": "https://www.redcarpet-fashionawards.com/2026/12/15/letitia-wright-saved-her-most-glamorous-prada-look-for-the-avengers-doomsday-world-premiere/",
+          "title": "Letitia Wright’s Crystal Prada Dress for ‘Avengers: Doomsday’",
+          "publisher": "Red Carpet Fashion Awards",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsyBH9VzwrDsiJ14_OrcZn5XmV_KmdzahfpLecDzT3sPQMZlHyfev7nlVPaCY"
+        }
+      ]
+    },
+    {
+      "query": "jarred shaw",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T04:30:00Z",
+      "related_news_urls": [
+        "https://www.dallasnews.com/news/texas/article/jarred-shaw-family-reunion-22581082.php",
+        "https://www.usatoday.com/story/sports/basketball/2026/12/15/jarred-shaw-returns-dallas-prison-indonesia-cannabis-cbd-gummies/93253788007/",
+        "https://www.wfaa.com/article/news/local/dallas-basketball-player-returns-mother-embrace-after-19-months-indonesian-prison/287-e560efe1-bf9d-4305-bbfc-d7ea45a4deee"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUopbHavJofsqdkm8FkSCvptdWJJe_8gawRHxWU4nI-iwBsbw32Wdxhfbfsc",
+      "image_credit": "Dallas News",
+      "news": [
+        {
+          "url": "https://www.dallasnews.com/news/texas/article/jarred-shaw-family-reunion-22581082.php",
+          "title": "Former Carter HS basketball star Jarred Shaw returns to D-FW after Indonesian prison pardon",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUopbHavJofsqdkm8FkSCvptdWJJe_8gawRHxWU4nI-iwBsbw32Wdxhfbfsc"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/basketball/2026/12/15/jarred-shaw-returns-dallas-prison-indonesia-cannabis-cbd-gummies/93253788007/",
+          "title": "Basketball player Jarred Shaw returns to US after 19 months in Indonesia prison",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTS2q_69y9DjKGM7Pt2iwSjQ81OBQmzhyH4nURgnWCi-AHqvmw69X74TszCC74"
+        },
+        {
+          "url": "https://www.wfaa.com/article/news/local/dallas-basketball-player-returns-mother-embrace-after-19-months-indonesian-prison/287-e560efe1-bf9d-4305-bbfc-d7ea45a4deee",
+          "title": "Dallas basketball player returns to mother's embrace after 19 months in Indonesian prison",
+          "publisher": "WFAA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJhKe36-epTUgr6qUG_Ne_NjBHfUO03AIh5Kblg5EWtTCYoz_MG2uFQ1C54ko"
+        }
+      ]
+    },
+    {
+      "query": "deni avdija",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T04:20:00Z",
       "related_news_urls": [
         "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/update-jayson-kent-to-start-tuesday-vs-denver",
         "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/luka-doncic-calf-questionable-wednesday-vs-min",
@@ -42,43 +112,202 @@
       ]
     },
     {
-      "query": "ipl auction",
+      "query": "demar derozan",
       "approx_searches": "500+",
-      "published_at": "2026-12-16T04:00:00Z",
+      "published_at": "2026-12-16T04:20:00Z",
       "related_news_urls": [
-        "https://www.cricinfo.com/story/ipl-2027-auction-how-the-ten-teams-look-and-what-they-need-1566135",
-        "https://www.cricbuzz.com/cricket-news/141299/ipl-2027-auction-18-new-names-added-to-register-4-players-removed",
-        "https://sports.yahoo.com/cricket/articles/ipl-2027-mini-auction-results-040001664.html"
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/15/stephen-curry-passes-demar-derozan-in-scoring/93242047007/",
+        "https://www.espn.com/fantasy/basketball/story/_/id/50781460/fantasy-basketball-risers-fallers-keep-cut-add-today",
+        "https://demokratis.co.id/en/barnes-williamson-fantasy-basketball-risers"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-XIS60VVOuU-JlmTO-856wEt-DJex1oBwbvXHg7PlDjReXpJdYb7QRd511bg",
-      "image_credit": "Cricinfo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxLtoRmFCWfm_wtbyNI4YDInmfah2bLKOvLqOQdfsY-ou2kSk2VIeqtsnzdCM",
+      "image_credit": "HoopsHype",
       "news": [
         {
-          "url": "https://www.cricinfo.com/story/ipl-2027-auction-how-the-ten-teams-look-and-what-they-need-1566135",
-          "title": "IPL 2027 auction: how the ten teams look, and what they need",
-          "publisher": "Cricinfo",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/15/stephen-curry-passes-demar-derozan-in-scoring/93242047007/",
+          "title": "Stephen Curry passes DeMar DeRozan in scoring",
+          "publisher": "HoopsHype",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-XIS60VVOuU-JlmTO-856wEt-DJex1oBwbvXHg7PlDjReXpJdYb7QRd511bg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxLtoRmFCWfm_wtbyNI4YDInmfah2bLKOvLqOQdfsY-ou2kSk2VIeqtsnzdCM"
         },
         {
-          "url": "https://www.cricbuzz.com/cricket-news/141299/ipl-2027-auction-18-new-names-added-to-register-4-players-removed",
-          "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
-          "publisher": "Cricbuzz",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50781460/fantasy-basketball-risers-fallers-keep-cut-add-today",
+          "title": "Risers and fallers: Barnes, Williamson reaching new heights; Time to drop DeRozan",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT72NdgxZKnRyZ9ixlFIltjGQUemJHYTcK2IdsjGaPKV9U-d3L-8bx1dogClgI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRX4nQvii8v7Ni1VDzyKhFIkQjqrx6ECqpGbg60huyHB39bJ7unYAmBxmiqQ0"
         },
         {
-          "url": "https://sports.yahoo.com/cricket/articles/ipl-2027-mini-auction-results-040001664.html",
-          "title": "IPL 2027 mini auction results: Complete list of players sold",
+          "url": "https://demokratis.co.id/en/barnes-williamson-fantasy-basketball-risers",
+          "title": "Barnes and Williamson Lead ESPN Fantasy Basketball Risers",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTMBNXwsLRubnD3AIJkKZ006g19ezLvJGt8K69E2Hqgw-ncUYIIOCLEi1lJAs"
+        }
+      ]
+    },
+    {
+      "query": "thunderbolts",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T04:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/unannounced-thunderbolts-superman-star-shot-155218104.html",
+        "https://creepycatalog.com/wendell-pierce-wasnt-sure-he-was-still-in-avengers-doomsday/",
+        "https://demokratis.co.id/en/wendell-pierce-avengers-doomsday-filming"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlMh5-YpiEfc4nYLr_u000-q3ubIUN2Vdx_zF78IVkcHzqrtCMnBCi2oMWqlA",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/unannounced-thunderbolts-superman-star-shot-155218104.html",
+          "title": "Unannounced Thunderbolts* & Superman Star Also Shot Scenes for Avengers: Doomsday",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlMh5-YpiEfc4nYLr_u000-q3ubIUN2Vdx_zF78IVkcHzqrtCMnBCi2oMWqlA"
+        },
+        {
+          "url": "https://creepycatalog.com/wendell-pierce-wasnt-sure-he-was-still-in-avengers-doomsday/",
+          "title": "Wendell Pierce Wasn’t Sure He Was Still in ‘Avengers: Doomsday’",
+          "publisher": "Creepy Catalog",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3wQRSp-fxNMpONe-tzEgtIV75e53g_SS-BdHOdS2UFt1JQxyIwHVbsHue0MI"
+        },
+        {
+          "url": "https://demokratis.co.id/en/wendell-pierce-avengers-doomsday-filming",
+          "title": "Wendell Pierce Confirms Avengers Doomsday Filming",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0SZotgsrODSySlgL0qKVeaLuEKokP9DK5P_a7wm-JJmZujIGVoXadeXFGp_o"
+        }
+      ]
+    },
+    {
+      "query": "kendall jenner",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T04:20:00Z",
+      "related_news_urls": [
+        "https://www.instyle.com/kendall-jenner-wears-tiny-thong-bikini-frolic-beach-12378681",
+        "https://www.aol.com/articles/kendall-jenner-goes-nearly-bare-195824000.html",
+        "https://demokratis.co.id/en/kendall-jenner-beach-bikini-photos"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7WG_LsDjVnX7TviBCU7i39dza9yWHbl_hbJxcRKuA4KCI4zwHjlVmYbsrKxw",
+      "image_credit": "InStyle",
+      "news": [
+        {
+          "url": "https://www.instyle.com/kendall-jenner-wears-tiny-thong-bikini-frolic-beach-12378681",
+          "title": "Kendall Jenner Wears Tiny Thong Bikini to Frolic on the Beach",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7WG_LsDjVnX7TviBCU7i39dza9yWHbl_hbJxcRKuA4KCI4zwHjlVmYbsrKxw"
+        },
+        {
+          "url": "https://www.aol.com/articles/kendall-jenner-goes-nearly-bare-195824000.html",
+          "title": "Kendall Jenner Goes Nearly Bare in a Thong Bikini That Offers Next to No Coverage",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGhgjGdqXtdc46L7H3lJ3xp6dbLLfsrlkpmwwf97YjajP7dQ_UGRcx3-PMcho"
+        },
+        {
+          "url": "https://demokratis.co.id/en/kendall-jenner-beach-bikini-photos",
+          "title": "Kendall Jenner Shares New Beach Bikini Photos on Instagram",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkY2PyPIMC7Zx8aBcaIg2J6KeGS6yXx5IbWgu0wtcRLPks8qfkLb7JaJVYqEM"
+        }
+      ]
+    },
+    {
+      "query": "aaron gordon",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T04:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/kings-eye-103-million-star-210647399.html",
+        "https://kingsherald.com/articles/kings-among-teams-interested-in-aaron-gordon/",
+        "https://basketnews.com/news-261268-denver-nuggets-expected-to-make-a-trade-aaron-gordon-draws-interest.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBRaUFW33s5tvt8OHwzyZp2dnfHBXEAY2HxYlF4S8TSXUllvjM55wXiX60gqA",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/kings-eye-103-million-star-210647399.html",
+          "title": "Kings eye $103 million star in risky trade pursuit",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcBiJqWmtJ628wiVevrFlAAHBJGI7CPOD9Bk3nipDgG2M7YOw23Eib3J40lRY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBRaUFW33s5tvt8OHwzyZp2dnfHBXEAY2HxYlF4S8TSXUllvjM55wXiX60gqA"
+        },
+        {
+          "url": "https://kingsherald.com/articles/kings-among-teams-interested-in-aaron-gordon/",
+          "title": "Kings among teams interested in Aaron Gordon",
+          "publisher": "The Kings Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVXdKEGcwsVxdDwcoY-qBkJA5vN3Cr0WdJNrGL9VPyLmpGpq--8DV164kBT1M"
+        },
+        {
+          "url": "https://basketnews.com/news-261268-denver-nuggets-expected-to-make-a-trade-aaron-gordon-draws-interest.html",
+          "title": "Denver Nuggets expected to make a trade, Aaron Gordon draws interest",
+          "publisher": "BasketNews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7Y6inDOU-EdgM_vBXh-lZFJ9_H0KclT8GE9js3ivHpLL6LfSBsM5RESRvzpE"
+        }
+      ]
+    },
+    {
+      "query": "whitney thore pregnancy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T04:10:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/tvshowsace-510093/5072471280098-mbffl-whitney-way-thore-finally-pregnant-after-iui-with-fianc"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT13RchMdTd3555IPxCcEPG2s0GHxFNOI5mOAnviSibzxafD4oNYSIRn9aPA_A",
+      "image_credit": "NewsBreak: Local News & Alerts",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/tvshowsace-510093/5072471280098-mbffl-whitney-way-thore-finally-pregnant-after-iui-with-fianc",
+          "title": "‘MBFFL’ Whitney Way Thore Finally Pregnant After IUI With Fiancé?",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT13RchMdTd3555IPxCcEPG2s0GHxFNOI5mOAnviSibzxafD4oNYSIRn9aPA_A"
+        }
+      ]
+    },
+    {
+      "query": "waiver wire week 15",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T04:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-anthony-richardson-sr-headline-pickups-as-playoffs-open-162622608.html",
+        "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+        "https://establishtherun.com/waiver-wire-analysis-week-15-8/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_BQ3iN_nUAERYncT5WiQKfDchtC31-uuLcIK112viYmI9fwskxQD_Fs778Yk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-anthony-richardson-sr-headline-pickups-as-playoffs-open-162622608.html",
+          "title": "Week 15 Fantasy Football Waiver Wire: Ted Hurst III, Anthony Richardson Sr. headline pickups as playoffs open",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_BQ3iN_nUAERYncT5WiQKfDchtC31-uuLcIK112viYmI9fwskxQD_Fs778Yk"
+        },
+        {
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+          "title": "Fantasy football flex and superflex rankings for Week 15",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOU5ZOMzeWY4A02vgMl_1pq84lLy3at8x4qjkjSyt9Nc1af_YOqkN5vJV0Cg"
+        },
+        {
+          "url": "https://establishtherun.com/waiver-wire-analysis-week-15-8/",
+          "title": "Waiver Wire Analysis: Week 15",
+          "publisher": "Establish The Run",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjT86-Lae8GGotOqjwMSaV85BNAuDEkEQM_Q1-fOVYxk_buASgzYpmh8GhsF4"
         }
       ]
     },
     {
       "query": "alex ovechkin",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-16T04:00:00Z",
       "related_news_urls": [
         "https://www.nba.com/news/washington-wizards-to-honor-alex-ovechkin",
@@ -108,251 +337,6 @@
           "publisher": "RMNB",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlgJRqTxIYQqn3Rix0FXbvx72gDdbRaMu7qjw1f0XwtJunWOL0KcRKp_bK5s0"
-        }
-      ]
-    },
-    {
-      "query": "zoe saldana",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T04:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/goodbye-lioness-zoe-salda-108-120016735.html",
-        "https://www.imdb.com/news/ni66155043/?ref_=nmnw_art_perm",
-        "https://movieweb.com/colombiana-zoe-saldana-streaming-free-december-2026/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgP33b-kSdic2HOjM817xSNfG5n7mTkHlnPmeevbyRd6jookSasagthscE2Io",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/goodbye-lioness-zoe-salda-108-120016735.html",
-          "title": "Goodbye 'Lioness,' Zoe Saldaña's 108-Minute Action Thriller Officially Scores New Free Streaming Home",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgP33b-kSdic2HOjM817xSNfG5n7mTkHlnPmeevbyRd6jookSasagthscE2Io"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66155043/?ref_=nmnw_art_perm",
-          "title": "Goodbye 'Lioness,' Zoe Saldaña's 108-Minute Action Thriller Officially Scores New Free Streaming Home",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo37tvexGVFbk5ajlVN51KgTHYwIiyHfj1zHqCSDLbAX-mK_s48PGmPT-MbYQ"
-        },
-        {
-          "url": "https://movieweb.com/colombiana-zoe-saldana-streaming-free-december-2026/",
-          "title": "Goodbye 'Lioness,' Zoe Saldaña's 108-Minute Action Thriller Officially Scores New Free Streaming Home",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyqmM7U9yilErX3e2xDKBMn7o3Voo3tpUNWz6yfzfytD8U9pnIH1-TW8exVFU"
-        }
-      ]
-    },
-    {
-      "query": "denver nuggets",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-16T03:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
-        "https://sports.yahoo.com/nba/breaking-news/article/nuggets-reportedly-wont-trade-nikola-jokic-ahead-of-deadline-amid-teams-struggles-but-rest-of-roster-is-available-224219033.html",
-        "https://bleacherreport.com/articles/25545670-new-nba-trade-rumors-jamal-murray-nuggets-having-only-1-untouchable-deadline"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
-          "title": "Sources--Jokic is Nuggets' only untouchable in trade talks",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-reportedly-wont-trade-nikola-jokic-ahead-of-deadline-amid-teams-struggles-but-rest-of-roster-is-available-224219033.html",
-          "title": "Nuggets reportedly won't trade Nikola Jokić ahead of deadline amid team's struggles, but rest of roster is available",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxz3SE3a9E7r3Pbft7-UIUueUNfXLRtEbUAHyE1Oj7uNrWqk_uYj3bPxAOjig"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25545670-new-nba-trade-rumors-jamal-murray-nuggets-having-only-1-untouchable-deadline",
-          "title": "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFb_30mZfVnfXiPjLYUFNl4eQdyEJxkC4WjqOEfgsSlThwNurTojrFYvHNnvE"
-        }
-      ]
-    },
-    {
-      "query": "artificial intelligence completes degree classes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T03:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
-        "https://www.sfgate.com/opinion/article/san-francisco-engineer-nyt-experiment-22582905.php",
-        "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRymZ7JbuY_6TWRElkTC7GceMMUKRMIKLuI5eVBN5DkX5kco4PYjyEjSRSUJAM",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
-          "title": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRymZ7JbuY_6TWRElkTC7GceMMUKRMIKLuI5eVBN5DkX5kco4PYjyEjSRSUJAM"
-        },
-        {
-          "url": "https://www.sfgate.com/opinion/article/san-francisco-engineer-nyt-experiment-22582905.php",
-          "title": "San Francisco software engineer deceives teacher in needless 'experiment'",
-          "publisher": "SFGATE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV6GCBn6YX8klTjq-N42nEH505TMg9izBcyXfUAK-w_ibT4q2NBU0vvmO-9xY"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html",
-          "title": "A software engineer enrolled an AI bot in an online college. It graduated and earned a degree.",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf5O6lRHvpE0yzw5A8Q8FBx3rpn5SMIQVNdr6NDAEOMOmpige0BfUGgxF-ivU"
-        }
-      ]
-    },
-    {
-      "query": "nueva york",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T03:50:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/ny-metro-seguridad-liang-jiecai-e12d27b6afee6752b2e31b9a0e2bb3c7",
-        "https://cnnespanol.cnn.com/2026/12/15/eeuu/video/nueva-york-seguridad-metro-jacky-trax",
-        "https://www.telemundo47.com/video/videos/videos-noticias/nueva-york-toma-medidas-ante-inseguridad-en-el-subway/2672191/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAu-iMQPN5wXsa-XjPTOxA6gUS_r1ryN9fSEbU-Vg7hmsTemmmrdtIu3HwR_I",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/ny-metro-seguridad-liang-jiecai-e12d27b6afee6752b2e31b9a0e2bb3c7",
-          "title": "Nueva York instalará nuevos torniquetes en más estaciones del metro tras muerte de chef chino",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAu-iMQPN5wXsa-XjPTOxA6gUS_r1ryN9fSEbU-Vg7hmsTemmmrdtIu3HwR_I"
-        },
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/15/eeuu/video/nueva-york-seguridad-metro-jacky-trax",
-          "title": "La gobernadora de Nueva York anuncia US$ 350 millones para la seguridad del metro",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSirRPvG6CkhtQB_1lOhuJLPW6-4I5O9ipA3DEMQn50gWwjdAt5wJb1o9xx5F0"
-        },
-        {
-          "url": "https://www.telemundo47.com/video/videos/videos-noticias/nueva-york-toma-medidas-ante-inseguridad-en-el-subway/2672191/",
-          "title": "Nueva York toma medidas ante inseguridad en el subway",
-          "publisher": "Telemundo New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUZNzppRDCWLp9t-4wzKSlHKybD5IHfQ1EvP6iEAumzQS4R4JLuVh8LVneoKk"
-        }
-      ]
-    },
-    {
-      "query": "sabonis move kings mavericks deal",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T03:40:00Z",
-      "related_news_urls": [
-        "https://athlonsports.com/nba/sacramento-kings/domantas-sabonis-kings-richaun-holmes-trade-mavericks-2023-extension",
-        "https://www.si.com/nba/kings/onsi/nba-trade-idea-revamps-kings-and-bucks-in-seven-player-swap",
-        "https://bvmsports.com/2026/12/15/nba-trade-proposal-sends-sabonis-to-bucks-turner-to-kings/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQydKot5zgyu8BxxcaOesRMZR1bDwcyBMc7VNeSrWQ6NH9aWci_who1JREi6Uw",
-      "image_credit": "Athlon Sports",
-      "news": [
-        {
-          "url": "https://athlonsports.com/nba/sacramento-kings/domantas-sabonis-kings-richaun-holmes-trade-mavericks-2023-extension",
-          "title": "Kings and Mavericks Agreed to a Trade Ahead of Domantas Sabonis Move",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQydKot5zgyu8BxxcaOesRMZR1bDwcyBMc7VNeSrWQ6NH9aWci_who1JREi6Uw"
-        },
-        {
-          "url": "https://www.si.com/nba/kings/onsi/nba-trade-idea-revamps-kings-and-bucks-in-seven-player-swap",
-          "title": "NBA Trade Idea Revamps Kings and Bucks in Seven-Player Swap",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUwBvLQl8WzGbU0-IXzcHLbliwi6OICK1KZHzOusYPt6-9QWc11F34Dz5YRsk"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/15/nba-trade-proposal-sends-sabonis-to-bucks-turner-to-kings/",
-          "title": "NBA Trade Proposal Sends Sabonis to Bucks, Turner to Kings",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKM3J09Seqboqob9qdBdyxWGrKn_0oRrp69212ueBz5L0pbYEOAixLPZ88rPY"
-        }
-      ]
-    },
-    {
-      "query": "utah mammoth",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T03:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/islanders/news/game-preview-islanders-at-mammoth-dec-15-2026",
-        "https://sports.yahoo.com/nhl/articles/ilya-sorokin-only-sure-thing-215930727.html",
-        "https://www.bleachernation.com/picks/2026/12/15/will-logan-cooley-score-a-goal-vs-the-new-york-islanders-on-december-15/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJv8-n0egjkaAf4mXcc5jCiufTHMSZI3YJmWGzx3IBdiGItFeu6w6pxVL9Jtw",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-at-mammoth-dec-15-2026",
-          "title": "Game Preview: Islanders at Mammoth",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJv8-n0egjkaAf4mXcc5jCiufTHMSZI3YJmWGzx3IBdiGItFeu6w6pxVL9Jtw"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/ilya-sorokin-only-sure-thing-215930727.html",
-          "title": "Ilya Sorokin Is Only Sure Thing in NY Islanders Lineup Against Mammoth",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR7C8frCN-U1YKQ9qv6bS8fl07jR7ybn7tcNCJxX8CP0xn9MCat-zj6Bp5j5U"
-        },
-        {
-          "url": "https://www.bleachernation.com/picks/2026/12/15/will-logan-cooley-score-a-goal-vs-the-new-york-islanders-on-december-15/",
-          "title": "Will Logan Cooley Score a Goal vs. the New York Islanders on December 15?",
-          "publisher": "Bleacher Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM_bOhzAYlfkIZCJ4kAWWo2f7nVJVtdH4jpcFMkl1q6ySl1S1fwkNgc4zeEIQ"
-        }
-      ]
-    },
-    {
-      "query": "unblemished",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T03:40:00Z",
-      "related_news_urls": [
-        "https://fieldlevelmedia.com/esports/gentle-mates-make-unblemished-run-to-title-at-rlcs-club-championship-2027-kick-off/",
-        "https://www.insideworldfootball.com/2026/12/09/rocket-league-returns-to-london-with-man-city-and-wolves-chasing-300k-prize/",
-        "https://www.sheepesports.com/en/articles/stock-up-stock-down-after-day-five-of-the-rlcs-club-kick-off/en"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5x09AUJhwltqW3TT9G0bnaTd8Zo4Hh8TrpJTaoinrMXp3Yxtt0N10VpPqcJQ",
-      "image_credit": "Field Level Media",
-      "news": [
-        {
-          "url": "https://fieldlevelmedia.com/esports/gentle-mates-make-unblemished-run-to-title-at-rlcs-club-championship-2027-kick-off/",
-          "title": "Gentle Mates make unblemished run to title at RLCS Club Championship 2027 Kick-Off",
-          "publisher": "Field Level Media",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5x09AUJhwltqW3TT9G0bnaTd8Zo4Hh8TrpJTaoinrMXp3Yxtt0N10VpPqcJQ"
-        },
-        {
-          "url": "https://www.insideworldfootball.com/2026/12/09/rocket-league-returns-to-london-with-man-city-and-wolves-chasing-300k-prize/",
-          "title": "Rocket League returns to London with Man City and Wolves chasing $300k prize",
-          "publisher": "Inside World Football",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLMLkCWcMo28naozOpYC2lvHK4bCLtbrQoP4v8dO1n-b-q_8MU37zEp1dJQf0"
-        },
-        {
-          "url": "https://www.sheepesports.com/en/articles/stock-up-stock-down-after-day-five-of-the-rlcs-club-kick-off/en",
-          "title": "Stock up, stock down after day five of the RLCS Club Kick-Off",
-          "publisher": "Sheep Esports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqu2yXh-xNK4SGK70e2Erw2qTFvm-n5Z9MvppA05JzoDlPOdzkID0Z8ztVWWc"
         }
       ]
     }
