@@ -3,41 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T18:01:31.538693Z",
+  "checked_at": "2026-12-16T18:31:10.163477Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "al-fayha vs al-nassr standings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T18:10:00Z",
+      "related_news_urls": [
+        "https://www.foxsports.com/soccer/saudi-pro-league-al-fayha-fc-vs-al-nassr-fc-dec-16-2026-game-boxscore-1101134",
+        "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
+        "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo",
+      "image_credit": "FOX Sports",
+      "news": [
+        {
+          "url": "https://www.foxsports.com/soccer/saudi-pro-league-al-fayha-fc-vs-al-nassr-fc-dec-16-2026-game-boxscore-1101134",
+          "title": "Al-Fayha FC vs. Al-Nassr FC - Live Score - December 16, 2026",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
+          "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU",
+          "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgwgcTs1uFPJxBQlyhu8a-IXNKTrw3tZCM2PKAsbOztcsqZjP3w1Tkjj64e_8"
+        }
+      ]
+    },
+    {
+      "query": "riley green on ella langley",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T18:00:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/15/arts/ella-langley-phantom-no-1-song/",
+        "https://www.foxnews.com/outkick-culture/riley-green-watching-ella-langley-rise-country-music-pretty-amazing",
+        "https://holler.country/news/breaking/riley-green-recalls-how-he-helped-shape-ella-langleys-you-look-like-you-love-me-in-what-way-can-i-help/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUNAfHycE7pzJoYAY0BHBHV7aNudlj9nOmzcsG6WaLOzRlmi5p52SV9lh7lPM",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/15/arts/ella-langley-phantom-no-1-song/",
+          "title": "This song spent a record-setting 30 weeks at No. 1 on the Hot 100. You still might not have heard it.",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUNAfHycE7pzJoYAY0BHBHV7aNudlj9nOmzcsG6WaLOzRlmi5p52SV9lh7lPM"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-culture/riley-green-watching-ella-langley-rise-country-music-pretty-amazing",
+          "title": "Riley Green says watching Ella Langley's rise in country music has been 'pretty amazing' | OutKick",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcNIlmeMxsjfE2m0pBOJxC2OmIj5IKaNDkYx8tkut3DNUHMYYgSLkkrcdLWV8"
+        },
+        {
+          "url": "https://holler.country/news/breaking/riley-green-recalls-how-he-helped-shape-ella-langleys-you-look-like-you-love-me-in-what-way-can-i-help/",
+          "title": "Riley Green Recalls How He Helped Shape Ella Langley’s ‘you look like you love me’: “In What Way Can I Help?’",
+          "publisher": "Holler Country",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Zsqdmp9vY-pz0rRyR_z-jXtcX2_x2kTi4Kc4yOCAe8qtWZy7Bs1XZKmu4kw"
+        }
+      ]
+    },
     {
       "query": "reus fcr - real sociedad",
       "approx_searches": "20000+",
       "published_at": "2026-12-16T17:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50800342/kaelyn-flowers-knocks-basket",
-        "https://www.espn.com/video/clip/_/id/50800283/vera-soderblom-drills-shot-vs-kennesaw-state-owls",
-        "https://www.espn.com/college-football/game/_/gameId/401874404/buffalo-north-texas"
+        "https://www.espn.com/video/clip/_/id/50800476/bryanna-preston-hits-shot-vs-little-rock-trojans",
+        "https://www.espn.com/video/clip/_/id/50800506/game-highlights",
+        "https://www.espn.com/video/clip/_/id/50800342/kaelyn-flowers-knocks-basket"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy-fQWZ9WLANJGATBesIh6N0tSRidh_0dvuDBzdWgBxTAI7FLFUtEUf5xta-g",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLYcGx7tdJskv2qJoH_3qG1nV5DcAuV5sSZbRsN0BWon2kENLhpmdo2QHWb34",
       "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50800476/bryanna-preston-hits-shot-vs-little-rock-trojans",
+          "title": "Bryanna Preston hits the shot vs. Little Rock Trojans",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLYcGx7tdJskv2qJoH_3qG1nV5DcAuV5sSZbRsN0BWon2kENLhpmdo2QHWb34"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50800506/game-highlights",
+          "title": "Tennessee Tech Golden Eagles vs. Gardner-Webb Runnin' Bulldogs: Game Highlights",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNjQA5yfrL1pE7QRosqa5tBpXZ8slRJ8ZMNnOg7riSqSyQoMzZkwT9rzFJji0"
+        },
         {
           "url": "https://www.espn.com/video/clip/_/id/50800342/kaelyn-flowers-knocks-basket",
           "title": "Kaelyn Flowers knocks down basket",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy-fQWZ9WLANJGATBesIh6N0tSRidh_0dvuDBzdWgBxTAI7FLFUtEUf5xta-g"
+        }
+      ]
+    },
+    {
+      "query": "al nassr",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-16T17:40:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en/news/cristiano-ronaldo-jr-al-nassr-three-year-contract-salary/bltf89cdf041e809949",
+        "https://worldsoccertalk.com/news/cristiano-ronaldos-son-could-share-pitch-with-his-father-at-al-nassr-but-family-friend-suggests-one-thing-comes-first/",
+        "https://bolavip.com/en/soccer/report-pours-cold-water-on-cristiano-ronaldo-jr-s-alleged-salary-in-potential-al-nassr-deal"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV5unzRIQ-SUcfIR4oUlbblhBqJuUC0Wj3USdKnbvbOkg5-sqeJVQNTmCA4Kg",
+      "image_credit": "Goal.com",
+      "news": [
+        {
+          "url": "https://www.goal.com/en/news/cristiano-ronaldo-jr-al-nassr-three-year-contract-salary/bltf89cdf041e809949",
+          "title": "Cristiano Ronaldo Jr set for first professional contract with Al-Nassr worth nearly €1 million a year",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV5unzRIQ-SUcfIR4oUlbblhBqJuUC0Wj3USdKnbvbOkg5-sqeJVQNTmCA4Kg"
         },
         {
-          "url": "https://www.espn.com/video/clip/_/id/50800283/vera-soderblom-drills-shot-vs-kennesaw-state-owls",
-          "title": "Vera Soderblom drills shot vs. Kennesaw State Owls",
-          "publisher": "ESPN",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldos-son-could-share-pitch-with-his-father-at-al-nassr-but-family-friend-suggests-one-thing-comes-first/",
+          "title": "Cristiano Ronaldo’s son could share pitch with his father at Al-Nassr, but family friend suggests one thing...",
+          "publisher": "World Soccer Talk",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-mXjDeM3H7P_-6Dt44YGbl7cTOiAaspnQFZc4WeTtNGG4RoVHTBECHYCPFLI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgoJmv8CpmEh4OMhsC6shDmWkpcWJ6HCrGNXBg_WCXiIyNP4_-bmiPrIog35A"
         },
         {
-          "url": "https://www.espn.com/college-football/game/_/gameId/401874404/buffalo-north-texas",
-          "title": "North Texas 44-35 Buffalo (Dec 15, 2026) Final Score",
-          "publisher": "ESPN",
+          "url": "https://bolavip.com/en/soccer/report-pours-cold-water-on-cristiano-ronaldo-jr-s-alleged-salary-in-potential-al-nassr-deal",
+          "title": "Report pours cold water on Cristiano Ronaldo Jr.’s alleged salary in potential Al Nassr deal",
+          "publisher": "Bolavip US",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgwdPUob9Z0uu4Dlh0b5mX-g1NW1PrFnenhUwAIaWncBn_5M67L3oonI3dz0I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMIxhZff0oPc2ZfORnyfKAIdJX10JykIMpNHfeddq-dBUr3GDFQqtyhucQapA"
         }
       ]
     },
@@ -77,13 +182,83 @@
       ]
     },
     {
+      "query": "dulles airport flights turbulence emergency",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T17:40:00Z",
+      "related_news_urls": [
+        "https://simpleflying.com/passenger-jets-declare-emergencies-severe-turbulence-washington-dulles/",
+        "https://wjla.com/news/local/storms-prompt-ground-stops-at-reagan-national-and-dulles-international-airports",
+        "https://foxbaltimore.com/news/local/storms-prompt-ground-stops-at-reagan-national-and-dulles-international-airports"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAGS17qmRog9vQE40WDuf2l5VVrI4cdqDMg4mh-VGO2DwjwAuj6kSHvwLXdOw",
+      "image_credit": "Simple Flying",
+      "news": [
+        {
+          "url": "https://simpleflying.com/passenger-jets-declare-emergencies-severe-turbulence-washington-dulles/",
+          "title": "At Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAGS17qmRog9vQE40WDuf2l5VVrI4cdqDMg4mh-VGO2DwjwAuj6kSHvwLXdOw"
+        },
+        {
+          "url": "https://wjla.com/news/local/storms-prompt-ground-stops-at-reagan-national-and-dulles-international-airports",
+          "title": "Storms prompt ground stops at Reagan National and Dulles International airports",
+          "publisher": "WJLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPPOtD9T9U5MrrEc0aLMvuC8-bEJJaohNDu7fJbsIYas__UJUSAQ0wlxyjfE4"
+        },
+        {
+          "url": "https://foxbaltimore.com/news/local/storms-prompt-ground-stops-at-reagan-national-and-dulles-international-airports",
+          "title": "Storms prompt ground stops at Reagan National and Dulles International airports",
+          "publisher": "WBFF",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd1j5WiUOePsv7V_FA2qlo-Xadaphb_UMHBKkK6XeFYpUVOJmrZJMRwrpnY4Y"
+        }
+      ]
+    },
+    {
+      "query": "gvvv - feyenoord",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T17:40:00Z",
+      "related_news_urls": [
+        "https://www.vi.nl/nieuws/hulshoff-ontdaan-door-vertrek-van-bronckhorst-en-licht-afwezigheid-valente-toe",
+        "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-feyenoord-dicht-bij-openingstreffer-tegen-gvvv/166259165.html",
+        "https://www.fr12.nl/nieuws/materiaalman-gvvv-ontvangt-bijzonder-cadeau-van-feyenoord"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJW8S_Qxk5D5z3WOks8FNgVyu2SUdW1vE4V8HDEzp4WXZFcj2oZEmMN9d_G4w",
+      "image_credit": "Voetbal International",
+      "news": [
+        {
+          "url": "https://www.vi.nl/nieuws/hulshoff-ontdaan-door-vertrek-van-bronckhorst-en-licht-afwezigheid-valente-toe",
+          "title": "Hulshoff ontdaan door vertrek Van Bronckhorst en licht afwezigheid Valente toe",
+          "publisher": "Voetbal International",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJW8S_Qxk5D5z3WOks8FNgVyu2SUdW1vE4V8HDEzp4WXZFcj2oZEmMN9d_G4w"
+        },
+        {
+          "url": "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-feyenoord-dicht-bij-openingstreffer-tegen-gvvv/166259165.html",
+          "title": "LIVE KNVB-beker | Feyenoord dicht bij openingstreffer tegen GVVV",
+          "publisher": "De Telegraaf",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxOeZMesAAd0HHQ9S7LANRLRMiKRsccfuTyRt4J1fTv2H7y2zhPZHAszacaMI"
+        },
+        {
+          "url": "https://www.fr12.nl/nieuws/materiaalman-gvvv-ontvangt-bijzonder-cadeau-van-feyenoord",
+          "title": "Materiaalman GVVV ontvangt bijzonder cadeau van Feyenoord",
+          "publisher": "FR12.nl",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBL58EGyDIdJQHgxR9EXcJsiF4-GyUhCuRiv_5-dghJRxXXTFkq9eq-sNhvdk"
+        }
+      ]
+    },
+    {
       "query": "girona - alavés",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-16T17:30:00Z",
       "related_news_urls": [
         "https://www.dazn.com/es-ES/news/futbol/girona-vs-deportivo-alaves-dieciseisavos-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/1bh2ho6jcnc9t181e1dabgnhek",
-        "https://as.com/futbol/copa_del_rey/quique-es-un-rival-que-conserva-todo-su-carisma-f202612-n/",
-        "https://www.elcorreo.com/alaves/alaves-girona-boye-cae-convocatoria-copa-20261216121632-nt.html"
+        "https://www.naiz.eus/info/noticia/20261215/el-camino-a-octavos-pasa-por-montilivi-un-campo-de-mal-recuerdo-copero-para-el-alaves",
+        "https://as.com/futbol/copa_del_rey/quique-es-un-rival-que-conserva-todo-su-carisma-f202612-n/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQcM1NbO0_x4htOYrqvtFENI2U4FRkEwzd4etCtQxdEKvcOf8i11sfz7Aqllg",
       "image_credit": "DAZN",
@@ -96,64 +271,29 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQcM1NbO0_x4htOYrqvtFENI2U4FRkEwzd4etCtQxdEKvcOf8i11sfz7Aqllg"
         },
         {
+          "url": "https://www.naiz.eus/info/noticia/20261215/el-camino-a-octavos-pasa-por-montilivi-un-campo-de-mal-recuerdo-copero-para-el-alaves",
+          "title": "El camino a octavos pasa por Montilivi, un campo de mal recuerdo copero para el Alavés",
+          "publisher": "naiz:",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-ub4ty6Dw9Ga6HlaKjQ2d4wojEVdZGP1MlqPV31HUhRIKdJeNsdIWw2OUyKo"
+        },
+        {
           "url": "https://as.com/futbol/copa_del_rey/quique-es-un-rival-que-conserva-todo-su-carisma-f202612-n/",
           "title": "Quique: “Es un rival que conserva todo su carisma”",
           "publisher": "Diario AS",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsYMVBzXpGaU4O3EpFTXpjGETyxsA2j3kJdJtVG-HM_gONPuAw1pjMKFfFAwQ"
-        },
-        {
-          "url": "https://www.elcorreo.com/alaves/alaves-girona-boye-cae-convocatoria-copa-20261216121632-nt.html",
-          "title": "Boyé se cae de la convocatoria en la Copa",
-          "publisher": "El Correo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0J-dNTOtCwkAxdP0ZJQeSANjsP0DS8LEDFsK1oG3e873p0mbGDwoiTs6C1Yg"
-        }
-      ]
-    },
-    {
-      "query": "girona vs alavés",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T17:30:00Z",
-      "related_news_urls": [
-        "https://oddsscanner.com/predictions/football/girona-x-alaves-16-12-2026",
-        "https://onefootball.com/en/news/quique-alvarez-we-would-like-to-bring-joy-to-our-people-43965353",
-        "https://www.gironafc.cat/en/news/girona-seeks-the-copa-del-rey-round-of-16-against-alaves"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToGsyLfOQ4bpzVt1ebcFMT-Pg9jm4Er33mMIBg1AjYvT5rXxEe7ktyPpC4kok",
-      "image_credit": "Odds Scanner",
-      "news": [
-        {
-          "url": "https://oddsscanner.com/predictions/football/girona-x-alaves-16-12-2026",
-          "title": "Girona vs Alaves – Prediction, Where to Watch, Kick-off Time and Lineups 16-12",
-          "publisher": "Odds Scanner",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToGsyLfOQ4bpzVt1ebcFMT-Pg9jm4Er33mMIBg1AjYvT5rXxEe7ktyPpC4kok"
-        },
-        {
-          "url": "https://onefootball.com/en/news/quique-alvarez-we-would-like-to-bring-joy-to-our-people-43965353",
-          "title": "Quique Álvarez: \"We would like to bring joy to our people\"",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLcScy9RuSbho0cwnwA8QlztLrJT77iYboTmy0ziwhQ7ApJYvy6z9-aJGv61I"
-        },
-        {
-          "url": "https://www.gironafc.cat/en/news/girona-seeks-the-copa-del-rey-round-of-16-against-alaves",
-          "title": "Girona seeks the Copa del Rey round of 16 against Alavés",
-          "publisher": "Girona FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDW__at8_O2Vn-eWnmrckGk1O3A0fMYZTl6H5Ishy8DnvLhUr-vN24VxMTMao"
         }
       ]
     },
     {
       "query": "lyondellbasell",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-16T17:30:00Z",
       "related_news_urls": [
         "https://www.click2houston.com/news/local/2026/12/16/minor-fire-reported-at-lyondellbasell-channelview-facility-company-says/",
         "https://www.khou.com/article/news/local/lyondellbasell-channelview-complex-fire-sheldon-road/285-ca13ccab-1855-4d4b-9414-a03004bfb69a",
-        "https://www.fox26houston.com/news/emergency-crews-respond-minor-fire-lyondellbasell-channelview-complex-east-houston"
+        "https://www.fox26houston.com/news/lyondellbasell-channelview-complex-houston-fire-live-updates"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3doiuiE1l1whRw_uwd6NZLagCiBs6QHxYe_vOVfE5c40JIzC5wVl1kNHh4DI",
       "image_credit": "Click2Houston",
@@ -173,17 +313,17 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmQEwIgz3tR4Ypx4Jnus5N1EGySMua7ybaBOKHZJwzeURveLcSps83CKG3TkA"
         },
         {
-          "url": "https://www.fox26houston.com/news/emergency-crews-respond-minor-fire-lyondellbasell-channelview-complex-east-houston",
-          "title": "Emergency crews respond to fire at LyondellBasell Channelview Complex east of Houston",
+          "url": "https://www.fox26houston.com/news/lyondellbasell-channelview-complex-houston-fire-live-updates",
+          "title": "Live updates: LyondellBasell Channelview fire near Houston; shelter-in-place",
           "publisher": "FOX 26 Houston",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLT-qpBbATNrCx2jiWgRaJYVD7STF7crhht_bKu1kZRMWvCt6sFp89exqVj-M"
         }
       ]
     },
     {
       "query": "houston fire",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-16T17:30:00Z",
       "related_news_urls": [
         "https://www.khou.com/article/news/local/houston-ripplebrook-drive-house-fire/285-8671d689-8add-41a0-8abc-24cdc731db8d",
@@ -205,146 +345,6 @@
           "publisher": "KHOU",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu6Rd-28b6vF4Sll1QhFQz1skyFpHjzuxJFzRzdTcwvvszSyjEsgXLr39kTYI"
-        }
-      ]
-    },
-    {
-      "query": "2027 stock market outlook",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T17:20:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
-        "https://www.investors.com/news/nasdaq-100-death-cross/",
-        "https://www.businessinsider.com/stock-market-analyis-nasdaq-bank-of-america-2026-12"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVFSo7Wtsg347NWoNLa8I8mBX7U8gcWR2J1SLLSkK3QsTYtuKdukLq0ukloD0",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
-          "title": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVFSo7Wtsg347NWoNLa8I8mBX7U8gcWR2J1SLLSkK3QsTYtuKdukLq0ukloD0"
-        },
-        {
-          "url": "https://www.investors.com/news/nasdaq-100-death-cross/",
-          "title": "The Nasdaq-100 Flashes The 'Death Cross' Signal. Is It Time To Flee The Stock Market?",
-          "publisher": "Investor's Business Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQynX0YngLoHZOm7_tG7s_qkiEudvYwAQXTRdkda0P_f_fP245JYMt76ECVyjU"
-        },
-        {
-          "url": "https://www.businessinsider.com/stock-market-analyis-nasdaq-bank-of-america-2026-12",
-          "title": "History says this year’s run-up in stocks warrants a 30% plunge in the Nasdaq",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEysAf93FQ5G4tCp-qkpAIF1WnlBwF0TzzYHtA06q_kWy480lZ3hc2sfVaeIg"
-        }
-      ]
-    },
-    {
-      "query": "courtland guillory",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T17:20:00Z",
-      "related_news_urls": [
-        "https://www.news9.com/sports/university-of-oklahoma/ou-football-courtland-guillory-norman-crash-dui-warrant",
-        "https://247sports.com/college/oklahoma/article/oklahoma-cb-courtland-guillory-involved-in-single-car-crash-per-report-294471244/",
-        "https://www.on3.com/teams/oklahoma-sooners/news/oklahoma-cornerback-courtland-guillory-involved-in-single-car-crash-police-seeking-dui-warrant/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBCkFQzHSTNXjsi0ZXmRwYGEZxmlsHUY2MJIBqkOhzOjVSCDHDJNo4Rf9VSJk",
-      "image_credit": "News 9",
-      "news": [
-        {
-          "url": "https://www.news9.com/sports/university-of-oklahoma/ou-football-courtland-guillory-norman-crash-dui-warrant",
-          "title": "OU football player Courtland Guillory involved in Norman crash",
-          "publisher": "News 9",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBCkFQzHSTNXjsi0ZXmRwYGEZxmlsHUY2MJIBqkOhzOjVSCDHDJNo4Rf9VSJk"
-        },
-        {
-          "url": "https://247sports.com/college/oklahoma/article/oklahoma-cb-courtland-guillory-involved-in-single-car-crash-per-report-294471244/",
-          "title": "Oklahoma CB Courtland Guillory involved in single-car crash, per report",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjlmxHziTf2ZZgwPV0F6zvW9fTulBb41e4PXLFuRixRJ0lCMy-e_62-QDDAQA"
-        },
-        {
-          "url": "https://www.on3.com/teams/oklahoma-sooners/news/oklahoma-cornerback-courtland-guillory-involved-in-single-car-crash-police-seeking-dui-warrant/",
-          "title": "Oklahoma cornerback Courtland Guillory involved in single-car crash; police seeking DUI warrant",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIdClLgE8WUyyY1w8WbJf48Vk6UAmiuNF04f5SIS-8pQf7yTuaXuAQE0xecqw"
-        }
-      ]
-    },
-    {
-      "query": "gustavo petro",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T17:00:00Z",
-      "related_news_urls": [
-        "https://www.semana.com/nacion/articulo/retrato-de-gustavo-petro-seguira-fuera-de-la-galeria-de-expresidentes-esta-es-la-decision-de-un-juez/202645/",
-        "https://www.infobae.com/colombia/2026/12/16/dapre-aclaro-que-se-hizo-con-el-retrato-de-gustavo-petro-que-fue-desmontado-de-la-casa-de-narino-ni-destruidos-alterados-enajenados/",
-        "https://www.boyacaradio.com/noticia.php?id=65639"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2aV6RjQXtj5jWBVicONGisTAcFFHwFj56WXo0VSb4BHRn0ZfoRPs3UK0SpiM",
-      "image_credit": "Revista Semana",
-      "news": [
-        {
-          "url": "https://www.semana.com/nacion/articulo/retrato-de-gustavo-petro-seguira-fuera-de-la-galeria-de-expresidentes-esta-es-la-decision-de-un-juez/202645/",
-          "title": "Retrato de Gustavo Petro seguirá fuera de la galería de expresidentes; esta es la decisión de un juez",
-          "publisher": "Revista Semana",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2aV6RjQXtj5jWBVicONGisTAcFFHwFj56WXo0VSb4BHRn0ZfoRPs3UK0SpiM"
-        },
-        {
-          "url": "https://www.infobae.com/colombia/2026/12/16/dapre-aclaro-que-se-hizo-con-el-retrato-de-gustavo-petro-que-fue-desmontado-de-la-casa-de-narino-ni-destruidos-alterados-enajenados/",
-          "title": "Dapre aclaró que se hizo con el retrato de Gustavo Petro que fue desmontado de la Casa de Nariño: “Ni destruidos, alterados, enajenados”",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5yTJtENJkxiNDzzgfBaJ1H5rJZP31NPZLM_wPiRZlihgeBTvrDudPT2ibPSc"
-        },
-        {
-          "url": "https://www.boyacaradio.com/noticia.php?id=65639",
-          "title": "Rechazan tutela que buscaba reinstalar el retrato del expresidente Petro en la Casa de Nariño",
-          "publisher": "Boyaca Radio",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDSnajSKOQS_Pe45E2AICBrT8kFrsGPyw8x2l62j0cPh8GihgsTPZrVHBZohk"
-        }
-      ]
-    },
-    {
-      "query": "nancy mace",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T17:00:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man",
-        "https://www.yahoo.com/news/politics/articles/nancy-mace-calls-sled-chief-160500143.html",
-        "https://wpde.com/news/local/rep-mace-reflects-on-waffle-house-citadel-and-congressional-record-in-farewell-speech"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjrhOtkwDffJVrR66wU9-o_1ICXNhQeP0zXwPoVT_gSZJUdZY5aJWJA2NFPk4",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man",
-          "title": "Rep Nancy Mace takes aim at trans House Dem during farewell speech: ‘McBride is a man'",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjrhOtkwDffJVrR66wU9-o_1ICXNhQeP0zXwPoVT_gSZJUdZY5aJWJA2NFPk4"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/nancy-mace-calls-sled-chief-160500143.html",
-          "title": "Nancy Mace calls out SLED chief, Charleston solicitor in farewell speech to Congress",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5N6xt3d4Z3DBIIAIJwaQde0-i0kXyJ1GWTNUSTbn_CH0pM74KnqqX_NB5jjs"
-        },
-        {
-          "url": "https://wpde.com/news/local/rep-mace-reflects-on-waffle-house-citadel-and-congressional-record-in-farewell-speech",
-          "title": "Rep. Mace reflects on Waffle House, Citadel and Congressional record in farewell speech",
-          "publisher": "WPDE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkauQOLKaFxkzlk8p72puqyC-DD0_-jnQN94Px1CH-6iM2v55oB6IheKkqVV4"
         }
       ]
     }
