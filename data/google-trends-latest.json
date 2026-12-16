@@ -3,17 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T23:01:00.779438Z",
+  "checked_at": "2026-12-16T23:31:03.864625Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "spurs injury report",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T22:30:00Z",
+      "query": "cavaliers vs magic",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-16T23:10:00Z",
+      "related_news_urls": [
+        "https://www.cleveland.com/cavs/2026/12/cavs-at-magic-preview-odds-injury-report-tv.html",
+        "https://sports.yahoo.com/nba/articles/watch-magic-vs-cavaliers-injury-210104209.html",
+        "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/16/cavaliers-at-magic-odds-picks-and-predictions/93263198007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3oTJq_ZJzqkS-P2GnsPJv2GNumQAhQdQVOrwzJmGKyJqsEizJTV2dsW0FSww",
+      "image_credit": "Cleveland.com",
+      "news": [
+        {
+          "url": "https://www.cleveland.com/cavs/2026/12/cavs-at-magic-preview-odds-injury-report-tv.html",
+          "title": "Cavs at Magic: preview, odds, injury report, TV",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3oTJq_ZJzqkS-P2GnsPJv2GNumQAhQdQVOrwzJmGKyJqsEizJTV2dsW0FSww"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/watch-magic-vs-cavaliers-injury-210104209.html",
+          "title": "How to Watch Magic vs Cavaliers, Injury Reports and More",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4xESVssbhtsNh_cy5C8t57oo9nTEQDYjoHJFCZaE9ZMG0g1IK6vHc38wXvlU"
+        },
+        {
+          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/16/cavaliers-at-magic-odds-picks-and-predictions/93263198007/",
+          "title": "Cleveland Cavaliers at Orlando Magic odds, picks and predictions",
+          "publisher": "Sportsbook Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTZhzIdPQf1g8LqLGPOV3IY_uB3z2ZTuJhMreGmAB3GKOkcKZWZyP6RUBOqF4"
+        }
+      ]
+    },
+    {
+      "query": "clippers vs hornets",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/clippers/news/clippers-vs-hornets-preview-2026-12-16",
+        "https://sports.yahoo.com/nba/articles/score-predictions-hornets-vs-clippers-173209919.html",
+        "https://www.si.com/betting/clippers-vs-hornets-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-16-2026"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStjHZM5n_qMNwyxyCW4DiW1U-iYdGHFRVVD8Ee4A_AsYTTY3KMoYOVLcvbxJk",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/clippers/news/clippers-vs-hornets-preview-2026-12-16",
+          "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Hornets",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStjHZM5n_qMNwyxyCW4DiW1U-iYdGHFRVVD8Ee4A_AsYTTY3KMoYOVLcvbxJk"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/score-predictions-hornets-vs-clippers-173209919.html",
+          "title": "Score Predictions for Hornets vs. Clippers Rematch",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReo_DQTIvckoFIKbn1kNEVefoxhw_s5lV9Cxkc9h3CtWI0otx_imuFPHZW6p8"
+        },
+        {
+          "url": "https://www.si.com/betting/clippers-vs-hornets-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-16-2026",
+          "title": "Clippers vs. Hornets Prediction, Odds and Best NBA Prop Bets for Wednesday, Dec. 16",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRftKYYPQ21epMwNOAdiEnkeicztx1hy9yR1hCNjey4AQs37Zt0ov5QhRjFm54"
+        }
+      ]
+    },
+    {
+      "query": "is wemby playing tonight",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T23:10:00Z",
       "related_news_urls": [
         "https://www.expressnews.com/sports/spurs/article/spurs-lengthy-injury-report-wednesday-includes-22584212.php",
-        "https://sports.yahoo.com/nba/articles/spurs-call-victor-wembanyamas-injury-184125512.html",
-        "https://www.covers.com/nba/spurs-vs-raptors-prediction-picks-dec-16-2026"
+        "https://sports.yahoo.com/nba/articles/spurs-hit-victor-wembanyama-injury-214508793.html",
+        "https://www.poundingtherock.com/spurs-game-previews/112059/game-preview-san-antonio-spurs-at-toronto-raptors"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLFDbsaXmddkrhNeyXa_VFCHRc-VNMRhBLctAgtMWtJt9muKjGfkmyVP6kxH0",
       "image_credit": "San Antonio Express-News",
@@ -26,333 +96,263 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLFDbsaXmddkrhNeyXa_VFCHRc-VNMRhBLctAgtMWtJt9muKjGfkmyVP6kxH0"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/spurs-call-victor-wembanyamas-injury-184125512.html",
-          "title": "Spurs Make Call on Victor Wembanyama's Injury Status Before Raptors Game",
+          "url": "https://sports.yahoo.com/nba/articles/spurs-hit-victor-wembanyama-injury-214508793.html",
+          "title": "Spurs Hit With Victor Wembanyama Injury News Hours After 39-Point Night",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZx3QzlB4OWYTyeIc5DsMdmss6IFxYTpTTrJaK6Mxac7U2JotyFf9zTAMEY34"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3bGQyNiszwrRgbey35KIsGtYswTsuML10tYInQ7JOSaTqtWqsnBMazoNGR3Y"
         },
         {
-          "url": "https://www.covers.com/nba/spurs-vs-raptors-prediction-picks-dec-16-2026",
-          "title": "Spurs vs Raptors Prediction, Picks & Best Bet for Tonight's NBA Game",
-          "publisher": "Covers.com",
+          "url": "https://www.poundingtherock.com/spurs-game-previews/112059/game-preview-san-antonio-spurs-at-toronto-raptors",
+          "title": "Game Preview: San Antonio Spurs at Toronto Raptors",
+          "publisher": "Pounding The Rock",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXv4msgPoOw9d2oMIPxE_qoBNh__cB8b11V0kPuqe1qXl2R7EC8k0JI7EVqBg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6iJGR71xanS__llDkFyZcSPJeQMvkbB3WYVR0ZNwbyzOYaUgtnOArCbxRwUY"
         }
       ]
     },
     {
-      "query": "national park",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T22:30:00Z",
+      "query": "warriors vs pacers",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-16T23:00:00Z",
       "related_news_urls": [
-        "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/",
-        "https://www.wbaltv.com/article/national-park-service-guns-public-areas/74725408",
-        "https://www.washingtonpost.com/nation/2026/12/16/national-parks-now-allow-guns-visitor-centers-other-public-facilities/"
+        "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers",
+        "https://sports.yahoo.com/nba/articles/warriors-pacers-watch-stream-lineups-214842653.html",
+        "https://www.indystar.com/picture-gallery/sports/nba/pacers/2026/12/16/indiana-pacers-face-golden-state-warriors-at-gainbridge-fieldhouse/93270062007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWGJiGsNSrFwhsLK49J1LPUX__gbaWfmPWVz3bCNON54_3orOi5El3oMThyW8",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/",
-          "title": "National Park Service will allow visitors to carry guns into public facilities",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWGJiGsNSrFwhsLK49J1LPUX__gbaWfmPWVz3bCNON54_3orOi5El3oMThyW8"
-        },
-        {
-          "url": "https://www.wbaltv.com/article/national-park-service-guns-public-areas/74725408",
-          "title": "National Park Service will now allow guns in visitor centers, other public building areas",
-          "publisher": "WBAL-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6fWqir6FgQltPVKM8gH0BLrewn9A1wZNYtRmcW1dM-_QPmm9t8GrLLaEigho"
-        },
-        {
-          "url": "https://www.washingtonpost.com/nation/2026/12/16/national-parks-now-allow-guns-visitor-centers-other-public-facilities/",
-          "title": "National parks to allow guns in visitor centers, other public facilities",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_6AJboE5aLjaZu2b8Afj2en_UENnF-BRHtNM9XEJoiu_BEhJVXXozue1AV0"
-        }
-      ]
-    },
-    {
-      "query": "bowl games today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T22:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/espn/betting/story/_/id/50782308/college-football-playoff-first-round-odds-favorite-best-bets",
-        "https://www.10tv.com/article/syndication/associatedpress/college-football-playoff-picks-indiana-tennessee-texas-miami-will-move-on-to-quarterfinals/616-b63bbbd5-e7da-46fb-a739-72cb1dfc9719",
-        "https://sports.yahoo.com/college-football/article/college-football-playoff-bracket-predictions-who-will-win-national-championship-this-season-143925578.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO8p8yEeUmkyQAxJRw4XanGAg-wtCv9la3iQuOTJ3DS0qibbrEwTt7RmTRG_0",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTegv4nb5CB1bD_Jn5tF73Ii8Q3dI47keKPPdNiugJmx2xdFZZa4QmPQ74kwfI",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/espn/betting/story/_/id/50782308/college-football-playoff-first-round-odds-favorite-best-bets",
-          "title": "Best bets for the first round of the CFP: Overs for Miami/Texas Tech, Boise State",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers",
+          "title": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO8p8yEeUmkyQAxJRw4XanGAg-wtCv9la3iQuOTJ3DS0qibbrEwTt7RmTRG_0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTegv4nb5CB1bD_Jn5tF73Ii8Q3dI47keKPPdNiugJmx2xdFZZa4QmPQ74kwfI"
         },
         {
-          "url": "https://www.10tv.com/article/syndication/associatedpress/college-football-playoff-picks-indiana-tennessee-texas-miami-will-move-on-to-quarterfinals/616-b63bbbd5-e7da-46fb-a739-72cb1dfc9719",
-          "title": "College Football Playoff Picks: Indiana, Tennessee, Texas, Miami will move on to quarterfinals",
-          "publisher": "10TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGnpIhsD542ItIkKLwTCivGLTdw44vLycts8Sjtzkn3xna4TlGAkFDWqxCOKk"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/article/college-football-playoff-bracket-predictions-who-will-win-national-championship-this-season-143925578.html",
-          "title": "College Football Playoff bracket predictions: Who will win national championship this season?",
+          "url": "https://sports.yahoo.com/nba/articles/warriors-pacers-watch-stream-lineups-214842653.html",
+          "title": "Warriors at Pacers: How to watch, stream, lineups, injury report for Wednesday's game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-Ng1yDzQpufEGBDUVHiFPG-9uGucUqt2diGjR-N2pz8E0lqNa6jo31quvSDM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJA4xbbwc2SNI20hMuF0jPnpaBPXa5HoXQxNJBOXNQ8WmkX1DOYZnwk7OfKsM"
+        },
+        {
+          "url": "https://www.indystar.com/picture-gallery/sports/nba/pacers/2026/12/16/indiana-pacers-face-golden-state-warriors-at-gainbridge-fieldhouse/93270062007/",
+          "title": "See photos from the Indiana Pacers game against the Golden State Warriors",
+          "publisher": "IndyStar",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCdfpHlrq3ULICDoZQwCnlNzWcLkCUESLJ6MqeAl3qcDw5bMd_UttdrGwW14M"
         }
       ]
     },
     {
-      "query": "adamari lópez",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T22:20:00Z",
+      "query": "suns vs pistons",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T23:00:00Z",
       "related_news_urls": [
-        "https://www.univision.com/shows/quien-caera/le-conto-a-adamari-que-a-los-4-anos-su-hija-escribio-un-libro-video-vertical",
-        "https://vix.com/es-es/detail/video-5031636",
-        "https://peopleenespanol.com/adamari-lopez-cierra-2026-gran-noticia-terreno-profesional-12385056"
+        "https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-detroit-pistons-36437188",
+        "https://sports.yahoo.com/nba/articles/game-preview-suns-face-pistons-200000143.html",
+        "https://www.foxnews.com/outkick-betting/why-suns-point-spread-nba-betting-play-tonight-pistons"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF0-TfuMvScGIJWUXAYnp7PRIMZhkHvmhGBObIyd5-FsbjegE8tiO3MNXQ3DM",
-      "image_credit": "Univision",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
+      "image_credit": "FanDuel Sportsbook",
       "news": [
         {
-          "url": "https://www.univision.com/shows/quien-caera/le-conto-a-adamari-que-a-los-4-anos-su-hija-escribio-un-libro-video-vertical",
-          "title": "Le contó a Adamari que a los 4 años su hija escribió un libro",
-          "publisher": "Univision",
+          "url": "https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-detroit-pistons-36437188",
+          "title": "Phoenix Suns @ Detroit Pistons Odds",
+          "publisher": "FanDuel Sportsbook",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF0-TfuMvScGIJWUXAYnp7PRIMZhkHvmhGBObIyd5-FsbjegE8tiO3MNXQ3DM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
         },
         {
-          "url": "https://vix.com/es-es/detail/video-5031636",
-          "title": "Le contó a Adamari que a los 4 años su hija escribió un libro",
-          "publisher": "VIX",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFi-gWKNmZ9e2biUNJv7OsAiAaxiPF5a24JydGI2-DPkkttMKmtaSuHMtJTNg"
-        },
-        {
-          "url": "https://peopleenespanol.com/adamari-lopez-cierra-2026-gran-noticia-terreno-profesional-12385056",
-          "title": "Adamari López cierra 2026 con una gran noticia en el terreno profesional que la llena de ilusión de cara al 2027",
-          "publisher": "People en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMll1wctnGLEASlXa2MpqpR0W9eHVUtOZtwPiGkG0d9N1sD6vCu5lSDGRtqpk"
-        }
-      ]
-    },
-    {
-      "query": "troy aikman joe buck deal",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T22:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/article/troy-aikman-reportedly-sidelines-caa-hires-new-agent-with-espn-breakup-looming-162149379.html",
-        "https://www.theguardian.com/sport/2026/dec/15/troy-aikman-replacements-espn-monday-night-football",
-        "https://nypost.com/2026/12/16/sports/troy-aikman-convinced-joe-buck-backstabbed-him-as-details-of-broken-friendship-emerge/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLgxcf7oBNmcyeI4L-W8ihDY_VsjNHc9gBsWd_OK9ghM9QIUkhMv4B4DPHc8A",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/article/troy-aikman-reportedly-sidelines-caa-hires-new-agent-with-espn-breakup-looming-162149379.html",
-          "title": "Troy Aikman reportedly 'sidelines' CAA, hires new agent with ESPN breakup looming",
+          "url": "https://sports.yahoo.com/nba/articles/game-preview-suns-face-pistons-200000143.html",
+          "title": "Game Preview: Suns face Pistons as Dejounte Murray prepares for first start",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLgxcf7oBNmcyeI4L-W8ihDY_VsjNHc9gBsWd_OK9ghM9QIUkhMv4B4DPHc8A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQe_udMuHZyiKhI99k1kd-91dVzKWgiAGpStudsqsn0O1r4PkHK1xP93Nbcl94"
         },
         {
-          "url": "https://www.theguardian.com/sport/2026/dec/15/troy-aikman-replacements-espn-monday-night-football",
-          "title": "Olsen, Stephen A … McVay? The candidates to replace Troy Aikman on Monday Night Football",
-          "publisher": "The Guardian",
+          "url": "https://www.foxnews.com/outkick-betting/why-suns-point-spread-nba-betting-play-tonight-pistons",
+          "title": "Why the Suns plus the point spread is the NBA betting play tonight against the Pistons",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT1ZeDjwfEBXOnuePWHOZibWT7702hrwF2hW_0W9sr_ys7u6veujkmfID46oY"
-        },
-        {
-          "url": "https://nypost.com/2026/12/16/sports/troy-aikman-convinced-joe-buck-backstabbed-him-as-details-of-broken-friendship-emerge/",
-          "title": "Troy Aikman convinced Joe Buck ‘backstabbed’ him as details of broken friendship emerge",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpHfAH7a24-0dYXUCW5pWIXrwxACPyoNcC0d8rXEQZNI7vQETWthLTrsBn4wY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyxg2aGoTa3N9yyotVhV-_gPcL_IXE6yYHp1nUi0XDto-k9kgq6H5w5ESmg74"
         }
       ]
     },
     {
-      "query": "robert downey jr warning chalamet",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T22:20:00Z",
-      "related_news_urls": [
-        "https://ew.com/robert-downey-jr-threatens-timothee-chalamet-ahead-of-doomsday-dune-release-12385625",
-        "https://www.ign.com/articles/robert-downey-jr-re-recorded-all-his-avengers-doomsday-dialogue-halfway-through-shooting-the-movie-after-a-chance-encounter-with-a-latvian-hotel-worker",
-        "https://parade.com/news/robert-downey-jr-reveals-the-latvian-man-behind-dr-dooms-accent"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSzr-Pwoaq6lnQDTJki5z_LS_PIn0Vzso5bZK9teVlAwbeqvjmLdZxQjd4nJc",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/robert-downey-jr-threatens-timothee-chalamet-ahead-of-doomsday-dune-release-12385625",
-          "title": "Robert Downey Jr. threatens Timothée Chalamet ahead of ‘Doomsday’ and ‘Dune’ release day",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSzr-Pwoaq6lnQDTJki5z_LS_PIn0Vzso5bZK9teVlAwbeqvjmLdZxQjd4nJc"
-        },
-        {
-          "url": "https://www.ign.com/articles/robert-downey-jr-re-recorded-all-his-avengers-doomsday-dialogue-halfway-through-shooting-the-movie-after-a-chance-encounter-with-a-latvian-hotel-worker",
-          "title": "Robert Downey Jr. Reveals He Changed His Doom Accent Halfway Through Shooting Avengers: Doomsday",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQODRId6GDlEnHqDtDVFkJakPrD2HeouLR0xKt29m-udlTyGqqxD6DXRxhggRU"
-        },
-        {
-          "url": "https://parade.com/news/robert-downey-jr-reveals-the-latvian-man-behind-dr-dooms-accent",
-          "title": "Robert Downey Jr. Reveals the Latvian Man Behind Dr. Doom’s Accent",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmv9c1e6WMP5iG3XYXRodzvarImypIThRU0cQb7Docp22dXeb7VdC1ZcoCL2A"
-        }
-      ]
-    },
-    {
-      "query": "nasdaq composite",
+      "query": "pluribus season 2",
       "approx_searches": "1000+",
-      "published_at": "2026-12-16T22:10:00Z",
+      "published_at": "2026-12-16T23:00:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-        "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
-        "https://finance.yahoo.com/markets/article/the-sp-500-is-having-its-fourth-worst-start-to-december-since-1950-but-history-says-a-santa-claus-rally-could-still-be-coming-125014042.html"
+        "https://sg.news.yahoo.com/emmy-winner-recalls-wildly-humbling-205348878.html",
+        "https://demokratis.co.id/en/rhea-seehorn-pluribus-season-two",
+        "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRADWciVz32e6f-cRbEQTmPbtnQtEiagsGVpU_u3-B4XV41ZfvV7eKsiBLYoxo",
-      "image_credit": "CNBC",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHRGKhVkKORyzD3dcLxy6bb0C2xWxLqanqQhO2tLToq623C_tAxaamiQ58DjI",
+      "image_credit": "Yahoo News Singapore",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-          "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-          "publisher": "CNBC",
+          "url": "https://sg.news.yahoo.com/emmy-winner-recalls-wildly-humbling-205348878.html",
+          "title": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts",
+          "publisher": "Yahoo News Singapore",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRADWciVz32e6f-cRbEQTmPbtnQtEiagsGVpU_u3-B4XV41ZfvV7eKsiBLYoxo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHRGKhVkKORyzD3dcLxy6bb0C2xWxLqanqQhO2tLToq623C_tAxaamiQ58DjI"
         },
         {
-          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
-          "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026",
-          "publisher": "AP News",
+          "url": "https://demokratis.co.id/en/rhea-seehorn-pluribus-season-two",
+          "title": "Rhea Seehorn Films Pluribus Season 2 in Albuquerque",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi2VYq6mYnvSOyPQw8pKC5JxLkD5Hwg69x2oFOZC4_7HuPSrpa_tgdMNKfukw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdkwyhH86dmSuhqdJTqsUl-ykvEFn_itV7JITFSjMD5OBqOp6Q3fwUZI0_JJ4"
         },
         {
-          "url": "https://finance.yahoo.com/markets/article/the-sp-500-is-having-its-fourth-worst-start-to-december-since-1950-but-history-says-a-santa-claus-rally-could-still-be-coming-125014042.html",
-          "title": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216",
+          "title": "Rhea Seehorn on Shooting PLURIBUS Season 2 and a Red Carpet Mix-Up",
+          "publisher": "BroadwayWorld",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Cbofc_7ZUkny-l9IUstU7UtjOjuBwk2CUdCb0aB2VfvFv3KcEXuWCZtVp-A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrRfZt87RKLxDWzO4toePmJwa67WDoUglRaGdcAyEWUcYSY2eHGLIU7V69D98"
         }
       ]
     },
     {
-      "query": "charlie sheen new comedy series",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T22:10:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/tv/news/miranda-cosgrove-charlie-martin-sheen-amc-happy-jack-1236976701/",
-        "https://deadline.com/2026/12/miranda-cosgrove-joins-happy-jack-amc-1237251385/",
-        "https://screenrant.com/charlie-sheen-happy-jack-show-miranda-cosgrove-cast/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnBOeIrbt1fy5Glhk4k8YeZbrO5v53xsbvr97-D4Euni05y4tBW1uRTbbaILo",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/tv/news/miranda-cosgrove-charlie-martin-sheen-amc-happy-jack-1236976701/",
-          "title": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnBOeIrbt1fy5Glhk4k8YeZbrO5v53xsbvr97-D4Euni05y4tBW1uRTbbaILo"
-        },
-        {
-          "url": "https://deadline.com/2026/12/miranda-cosgrove-joins-happy-jack-amc-1237251385/",
-          "title": "Miranda Cosgrove Joins Charlie & Martin Sheen In AMC Sitcom ‘Happy Jack’",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJFYjLlNBimCphV6DNBroJibDsIwUzJMEicxI7cTNadBgOLx_YaLsBV3L1iT4"
-        },
-        {
-          "url": "https://screenrant.com/charlie-sheen-happy-jack-show-miranda-cosgrove-cast/",
-          "title": "Charlie Sheen’s New Two And A Half Men Replacement Series Casts Iconic Comedy Star",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiUuJjqkk-n4LKBvoCvKMTy3WI75RUMA2ISgMGWTAlSbLLujXEtDQEVXPirbA"
-        }
-      ]
-    },
-    {
-      "query": "laney choboy",
+      "query": "learjet",
       "approx_searches": "500+",
-      "published_at": "2026-12-16T22:00:00Z",
+      "published_at": "2026-12-16T23:00:00Z",
       "related_news_urls": [
-        "https://huskercorner.com/nebraska-volleyball-laney-choboy-fifth-year-decision-2027",
-        "https://journalstar.com/sports/huskers/volleyball/collection_59cd2e50-e5e1-546a-a02e-1c49f4f86d6f.html",
-        "https://peradaban.id/en/choboy-nebraska-volleyball-future"
+        "https://abcnews.com/US/ntsb-details-learjets-deadly-50000-feet-minute-nosedive/story?id=138969764",
+        "https://www.local10.com/news/local/2026/12/16/ntsb-report-details-final-moments-of-leerjet-before-palm-beach-county-crash/",
+        "https://www.cnn.com/2026/12/16/us/florida-learjet-crash-ntsb-preliminary-report"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIhLg2VLQ4ffg9MDwQ5t7mxQbVnPl5OTh93mUNIArAF2kS5W2TsQEPBo4_BeQ",
-      "image_credit": "Husker Corner",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtRMmP2Vd90Xd2EiSrZm3n1BDCxdu8cUgAwejlnvfwPYl9vTefF-dnrJmtCnc",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
       "news": [
         {
-          "url": "https://huskercorner.com/nebraska-volleyball-laney-choboy-fifth-year-decision-2027",
-          "title": "Laney Choboy leaves Nebraska volleyball with one big offseason question unanswered",
-          "publisher": "Husker Corner",
+          "url": "https://abcnews.com/US/ntsb-details-learjets-deadly-50000-feet-minute-nosedive/story?id=138969764",
+          "title": "NTSB details Learjet's deadly 50,000 feet per minute nosedive in Florida",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIhLg2VLQ4ffg9MDwQ5t7mxQbVnPl5OTh93mUNIArAF2kS5W2TsQEPBo4_BeQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtRMmP2Vd90Xd2EiSrZm3n1BDCxdu8cUgAwejlnvfwPYl9vTefF-dnrJmtCnc"
         },
         {
-          "url": "https://journalstar.com/sports/huskers/volleyball/collection_59cd2e50-e5e1-546a-a02e-1c49f4f86d6f.html",
-          "title": "Photos: Laney Choboy through the years",
-          "publisher": "JournalStar.com",
+          "url": "https://www.local10.com/news/local/2026/12/16/ntsb-report-details-final-moments-of-leerjet-before-palm-beach-county-crash/",
+          "title": "NTSB report details final moments of Leerjet before Palm Beach County crash",
+          "publisher": "WPLG Local 10",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqTxjC2Hizjs4Tvp4fyjAwj3pMtPgfC1-CtbSH7mC-OnUjEQvL5W6PN40nP6g"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQmKSf4A5f9a-E8gk0AXMTINvaE2NC1LqC7bB7c7aFe-dyBkkwGVBiwaum3n4"
         },
         {
-          "url": "https://peradaban.id/en/choboy-nebraska-volleyball-future",
-          "title": "Laney Choboy Hints at Nebraska Volleyball Exit After Loss",
-          "publisher": "Peradaban.id",
+          "url": "https://www.cnn.com/2026/12/16/us/florida-learjet-crash-ntsb-preliminary-report",
+          "title": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbYqFZvpuNQTIDqzH-T4JN3xMgXH2kBRqmfA4TDngEUichN1AIh3dLS1xMnuA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMJpQYGW6YbR_iJmunACvY2uCyRJIkHdjTzx9fw_RhULbXxTtr2C8QXeKQHuY"
         }
       ]
     },
     {
-      "query": "kara swisher",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T22:00:00Z",
+      "query": "jimmy kimmel",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T23:00:00Z",
       "related_news_urls": [
-        "https://www.vanityfair.com/story/alex-gibney-kara-swisher-elon-musk",
-        "https://www.limapagi.id/en/swisher-musk-maddow-appearances",
-        "https://cwibc.co.id/en/swisher-musk-maddow-media-appearances"
+        "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/jimmy-kimmel-live-renewed-abc-disney-one-year/93268553007/",
+        "https://www.cnn.com/2026/12/16/media/abc-disney-jimmy-kimmel-contract-trump"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXy-KjZVoylbczNbKFSVxcTElD4acqTv8ng-WZGTQ18NaOTSuPUfuTQ2OYE4c",
-      "image_credit": "Vanity Fair",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4jS2-r7X4fN-aiw4_ApAMRKUijYd8RgTt935uLqaBHzk0BibenlsLGKr9CqE",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.vanityfair.com/story/alex-gibney-kara-swisher-elon-musk",
-          "title": "Alex Gibney and Kara Swisher Think Elon Musk Has Daddy Issues",
-          "publisher": "Vanity Fair",
+          "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+          "title": "Jimmy Kimmel Extends Late-Night Run by a Year",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXy-KjZVoylbczNbKFSVxcTElD4acqTv8ng-WZGTQ18NaOTSuPUfuTQ2OYE4c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4jS2-r7X4fN-aiw4_ApAMRKUijYd8RgTt935uLqaBHzk0BibenlsLGKr9CqE"
         },
         {
-          "url": "https://www.limapagi.id/en/swisher-musk-maddow-appearances",
-          "title": "Kara Swisher Challenges Musk and Jokes With Rachel Maddow",
-          "publisher": "Limapagi",
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/jimmy-kimmel-live-renewed-abc-disney-one-year/93268553007/",
+          "title": "'Jimmy Kimmel Live!' renewed by ABC for one more year",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxO4YoGU5SSCjNNs4tUA2CvktRj4od_bvMS6XhbZD543mN-F157cw2-KB__78"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaqVyxCRNyODk3Z9I6ltg60X0CElQujVqwiLkF0pna-203CUT-orBvyEhw-Ls"
         },
         {
-          "url": "https://cwibc.co.id/en/swisher-musk-maddow-media-appearances",
-          "title": "Kara Swisher Challenges Musk and Joins Maddow for Ice Fishing",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.cnn.com/2026/12/16/media/abc-disney-jimmy-kimmel-contract-trump",
+          "title": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxO4YoGU5SSCjNNs4tUA2CvktRj4od_bvMS6XhbZD543mN-F157cw2-KB__78"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQThonw-veYMOB6hnQBiPSdb2Wt41hs5QZIGjf8Ks0kxHi7nU29iZG9fl-MSN8"
+        }
+      ]
+    },
+    {
+      "query": "2027 football schedule",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T23:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+        "https://sports.yahoo.com/college-football/breaking-news/article/2027-sec-football-schedule-full-week-by-week-schedule-dates-matchups-for-all-16-teams-195519165.html",
+        "https://12thman.com/news/2026/12/16/2027-texas-aandm-football-schedule-announced"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+          "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/2027-sec-football-schedule-full-week-by-week-schedule-dates-matchups-for-all-16-teams-195519165.html",
+          "title": "2027 SEC football schedule: Full week-by-week schedule, dates, matchups for all 16 teams",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbfNJwlgmn3a3P_CuR0sWeaNd5rqa_miYmKh8ZX6Ig6VJtqyRsDwp2CJ4WTJk"
+        },
+        {
+          "url": "https://12thman.com/news/2026/12/16/2027-texas-aandm-football-schedule-announced",
+          "title": "2027 Texas A&M Football Schedule Announced",
+          "publisher": "Texas A&M Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi-JyPgu9RIn_XANPhz2X5DAnblrxm7wSEErrYdNXW_nuXy__PvYsJ8LTLRAs"
+        }
+      ]
+    },
+    {
+      "query": "nba injury report",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T23:00:00Z",
+      "related_news_urls": [
+        "https://timberwolves.com/news/joan-beringer-injury-update",
+        "https://www.hoopsrumors.com/2026/12/timberwolves-beringer-to-miss-time-due-to-knee-sprain.html",
+        "https://sports.yahoo.com/nba/articles/mn-timberwolves-big-man-back-195402597.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNziAq2Y8IrJ3UWXkEjGNseMjjEiDK54BHFgAQeFVRbp23MkCaz567Jxqw5XI",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://timberwolves.com/news/joan-beringer-injury-update",
+          "title": "Joan Beringer Injury Update | Minnesota Timberwolves",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNziAq2Y8IrJ3UWXkEjGNseMjjEiDK54BHFgAQeFVRbp23MkCaz567Jxqw5XI"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/timberwolves-beringer-to-miss-time-due-to-knee-sprain.html",
+          "title": "Timberwolves’ Beringer To Miss Time Due To Knee Sprain",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1i8DWtilFTavHnSrmJAY3Tq3VTm9qHkuudkB-TNfiBNbjBORr1tIOWikDx7E"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/mn-timberwolves-big-man-back-195402597.html",
+          "title": "MN Timberwolves Big Man Back on the Shelf",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD__soXFQviYNaTGw91ObIZ7gWyh_ysTZFTUgFkqOoSFR-SAmD4lmyJsiUSo0"
         }
       ]
     }
