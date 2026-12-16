@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T02:01:11.120890Z",
+  "checked_at": "2026-12-16T02:30:27.918051Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "capitals vs stars",
+      "query": "protect college sports act",
       "approx_searches": "1000+",
-      "published_at": "2026-12-16T01:40:00Z",
+      "published_at": "2026-12-16T02:10:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/stars/news/game-day-guide-washington-capitals-vs-dallas-stars",
-        "https://russianmachineneverbreaks.com/2026/12/14/capitals-practice-update-dallas-boone-jenner-carbery-defense-chychrun-kyrou-injuries/",
-        "https://sports.yahoo.com/nhl/articles/line-combinations-stars-vs-capitals-190742825.html"
+        "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+        "https://www.bloomberg.com/news/articles/2026-12-16/house-passes-college-sports-bill-capping-coach-buyouts",
+        "https://247sports.com/college/mississippi-state/article/mississippi-state-nil-pcsa-sec-self-governance-294396814/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStkzwtTmsqjc0F8vL9mYEyRNB7xIpq-7Kd7aWjtI6m7Yhcz_AYb2aaox0FJac",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgpIS5MrW9lXCgL1_PlR2UCQEFzafTcO4pBnphCkWCEuW45utEZK6zsxJ0gSc",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.nhl.com/stars/news/game-day-guide-washington-capitals-vs-dallas-stars",
-          "title": "Game Day Guide: Capitals vs Stars",
-          "publisher": "NHL.com",
+          "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+          "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStkzwtTmsqjc0F8vL9mYEyRNB7xIpq-7Kd7aWjtI6m7Yhcz_AYb2aaox0FJac"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgpIS5MrW9lXCgL1_PlR2UCQEFzafTcO4pBnphCkWCEuW45utEZK6zsxJ0gSc"
         },
         {
-          "url": "https://russianmachineneverbreaks.com/2026/12/14/capitals-practice-update-dallas-boone-jenner-carbery-defense-chychrun-kyrou-injuries/",
-          "title": "Capitals practice update in Dallas: Jenner misses skate, Carbery discusses improved defense, and Chychrun and Kyrou near returns",
-          "publisher": "RMNB",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/house-passes-college-sports-bill-capping-coach-buyouts",
+          "title": "House Passes College Sports Bill Capping Coach Buyouts",
+          "publisher": "Bloomberg",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZWkuFAiGK_IEkoh9fFbZquUQ6_GMFML1A7z7_yIi9fITSx78KEL__izEwFC4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-EX9ibLBxRdFiK-MLcyfI-j5Ajz8JOgfK-hqbOl9riIrbDwkkCTkTeeAuKMg"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/line-combinations-stars-vs-capitals-190742825.html",
-          "title": "Line Combinations: Stars vs Capitals",
+          "url": "https://247sports.com/college/mississippi-state/article/mississippi-state-nil-pcsa-sec-self-governance-294396814/",
+          "title": "BONEYARD: Player compensation changing soon one way or another",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-WVpIYFzdoJ1-8CmKX6QNNjNjlz0sxOH-qDwIQBcC633CTbewvwabqxxAIvA"
+        }
+      ]
+    },
+    {
+      "query": "buffalo bulls football",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T02:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders",
+        "https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers",
+        "https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaaGzw371FuJ64qpieOiXZwuCGKyE9djMdxOwuiAdsvzqWvzFi3XgUErjgi9M",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders",
+          "title": "Chargers 41-18 Raiders (Dec 13, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaaGzw371FuJ64qpieOiXZwuCGKyE9djMdxOwuiAdsvzqWvzFi3XgUErjgi9M"
+        },
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers",
+          "title": "Jazz 120-119 Lakers (Dec 10, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOIm-WvfEuNSMkrH60DlqT2crJPlfqGsv5RYzJA9rdDt9KZQU8JwRFsu7Qq40"
+        },
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers",
+          "title": "Magic 118-105 Cavaliers (Dec 6, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOqInpQOLjLU0OG5C07IkrqpBsmcW5itv1fFmNje2K7glN1vW-Cd6sxcfCm04"
+        }
+      ]
+    },
+    {
+      "query": "jarrett allen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T02:10:00Z",
+      "related_news_urls": [
+        "https://theringer.com/nba-ranked/offer-sheet/donovan-mitchell",
+        "https://sports.yahoo.com/general/videos/why-cavaliers-must-look-inward-005111795.html",
+        "https://www.fearthesword.com/cavs-news/55462/cavs-trade-cleveland-cavaliers-james-harden-donovan-mitchell-peyton-watson"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShR2pwbbwKmcN80hFVYL4n_Vitt4yRtO5_wXAoR94P5ds5KTPN-9hbX_46lXQ",
+      "image_credit": "The Ringer",
+      "news": [
+        {
+          "url": "https://theringer.com/nba-ranked/offer-sheet/donovan-mitchell",
+          "title": "Donovan Mitchell — Should the Cavs blow it up?",
+          "publisher": "The Ringer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShR2pwbbwKmcN80hFVYL4n_Vitt4yRtO5_wXAoR94P5ds5KTPN-9hbX_46lXQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/why-cavaliers-must-look-inward-005111795.html",
+          "title": "Why Cavaliers must look inward to right the ship",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdY47NV9jdNxW-omm_OYwKhaeofExoQ-WwqfmeJGSS0pXJ3icROfCQ6OwkTYo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKLIKKUHbYCeYS1PtpsliEO-0XT4QES9AhpHMOXHejoNEZdp-ntv6Uf4Gol5Y"
+        },
+        {
+          "url": "https://www.fearthesword.com/cavs-news/55462/cavs-trade-cleveland-cavaliers-james-harden-donovan-mitchell-peyton-watson",
+          "title": "Two additional Cavaliers are now eligible to be traded",
+          "publisher": "Fear The Sword",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmCtshyx5L_dDAFRs_qTpXebsv6yw3ReVyEL5gEMKkhu4QXueebOCrIsVC0W8"
         }
       ]
     },
     {
-      "query": "harrison barnes",
+      "query": "mercer vs new mexico",
       "approx_searches": "200+",
-      "published_at": "2026-12-16T01:40:00Z",
+      "published_at": "2026-12-16T02:10:00Z",
       "related_news_urls": [
-        "https://www.olympics.com/en/news/caitlin-clark-idol-harrison-barnes-victor-wembanyama",
-        "https://lindyssports.com/other-sports/caitlin-clark-harrison-barnes-idol-nba-cup",
-        "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/13/sophie-cunningham-takes-step-toward-reaching-out-to-the-indiana-fever-s-new-general-manager-becky-bonner-amid-her-uncertain-future.html"
+        "https://www.abqjournal.com/sports/route-66-game-in-the-pit-isnt-time-for-lobos-to-hit-cruise-control-olen-says/3180954",
+        "https://sports.betmgm.com/en/blog/ncaab/mercer-new-mexico-prediction-odds-picks-dec-15-college-basketball-jaa/",
+        "https://www.dunkelindex.com/news/new-mexico-mercer-ncaa-basketball-dunkel-predictions-12-15-2026"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOZZ2mz-2FbudEohVQrU_-7qGaOD6uPCGfs5gMKK2tN9ka7fwZQ3P1mbqyMTo",
-      "image_credit": "Olympics",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfEVjc6Jyj2T5LyrrWfNGh-DoNjqI_h_mw8ukUiJXYD0ZIbSBgauxrJXilCV8",
+      "image_credit": "Albuquerque Journal",
       "news": [
         {
-          "url": "https://www.olympics.com/en/news/caitlin-clark-idol-harrison-barnes-victor-wembanyama",
-          "title": "Caitlin Clark looks for a sign from “idol“ Harrison Barnes with an assist from Victor Wembanyama",
-          "publisher": "Olympics",
+          "url": "https://www.abqjournal.com/sports/route-66-game-in-the-pit-isnt-time-for-lobos-to-hit-cruise-control-olen-says/3180954",
+          "title": "Lobos urged to stay sharp for Route 66 night",
+          "publisher": "Albuquerque Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOZZ2mz-2FbudEohVQrU_-7qGaOD6uPCGfs5gMKK2tN9ka7fwZQ3P1mbqyMTo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfEVjc6Jyj2T5LyrrWfNGh-DoNjqI_h_mw8ukUiJXYD0ZIbSBgauxrJXilCV8"
         },
         {
-          "url": "https://lindyssports.com/other-sports/caitlin-clark-harrison-barnes-idol-nba-cup",
-          "title": "Caitlin Clark sends heartfelt 4-word message to Harrison Barnes",
-          "publisher": "Lyndy's Sports Annuals",
+          "url": "https://sports.betmgm.com/en/blog/ncaab/mercer-new-mexico-prediction-odds-picks-dec-15-college-basketball-jaa/",
+          "title": "Mercer vs New Mexico Prediction, Odds & Best Bets Today – NCAAB, Dec. 15",
+          "publisher": "sports.betmgm.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZAbnPkdCZ5pjBdF_OJwfk9dtzzpDD6YsRVvas70-GupfKwBEYovAD9uoR7rc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4XjORoTRS6-IG2-oEWZiQQCrgPpDT9srxHlY7zEld0Y_E40WHfyASqQv4PXI"
         },
         {
-          "url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/13/sophie-cunningham-takes-step-toward-reaching-out-to-the-indiana-fever-s-new-general-manager-becky-bonner-amid-her-uncertain-future.html",
-          "title": "Sophie Cunningham takes a step toward reaching out to the Indiana Fever's new general manager, Becky Bonner, amid her uncertain future",
-          "publisher": "MARCA",
+          "url": "https://www.dunkelindex.com/news/new-mexico-mercer-ncaa-basketball-dunkel-predictions-12-15-2026",
+          "title": "New Mexico vs. Mercer Dunkel Predictions & Vegas Odds - Dec. 15",
+          "publisher": "The Dunkel Index",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrN_4g2WxRcOEZ4eE6ouNUXcpk2QPIhie-SKhymzptyTOGT7N-DkJ79Ez_RD4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9lSklmMwMmFEJOCmi2LDD_sJDChmuTZ4YoaeVx6y9dbDuizAVGSMq9OeMzq8"
         }
       ]
     },
     {
-      "query": "bill murray",
+      "query": "tayven jackson",
       "approx_searches": "200+",
-      "published_at": "2026-12-16T01:40:00Z",
+      "published_at": "2026-12-16T02:10:00Z",
       "related_news_urls": [
-        "https://www.showbiz411.com/2026/12/15/christmas-at-the-carlyle-bill-murray-joined-by-maya-rudolph-paul-shaffer-steve-jordan-and-more-for-unexpected-holiday-show-videos-pix",
-        "https://www.newsday.com/entertainment/celebrities/national-lampoon-chevy-chase-uy7qt7pn",
-        "https://variety.com/2026/film/news/national-lampoon-live-show-chevy-chase-bill-murray-1236964650/"
+        "https://dentonrc.com/sports/colleges/mean_green/tayven-jackson-cherishes-time-at-unt-as-uncertain-finale-in-bowl-game-looms/article_d4596a0f-e607-49e2-87dc-ef896d460b7e.html",
+        "https://www.sportsline.com/insiders/buffalo-vs-north-texas-odds-picks-time-2026-frisco-football-classic-prediction-from-proven-model/",
+        "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-buffalo-north-texas-college-football-bowl-game-picks/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMb21D8r0X5vYxG880OqD9puxzh6sKst51EhdY5L3McQ7mX32sJFes4BSuneA",
-      "image_credit": "Showbiz411",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSQdc7NL42vcwxnfnE6oXudHWataCpD8eDqIALWpKOIQXbjD5k0bbRyPJzrAo",
+      "image_credit": "Denton Record-Chronicle",
       "news": [
         {
-          "url": "https://www.showbiz411.com/2026/12/15/christmas-at-the-carlyle-bill-murray-joined-by-maya-rudolph-paul-shaffer-steve-jordan-and-more-for-unexpected-holiday-show-videos-pix",
-          "title": "Christmas at the Carlyle: Bill Murray Joined by Maya Rudolph, Paul Shaffer, Steve Jordan, and More for Unexpected Holiday Show (Videos, Pix)",
-          "publisher": "Showbiz411",
+          "url": "https://dentonrc.com/sports/colleges/mean_green/tayven-jackson-cherishes-time-at-unt-as-uncertain-finale-in-bowl-game-looms/article_d4596a0f-e607-49e2-87dc-ef896d460b7e.html",
+          "title": "Tayven Jackson cherishes time at UNT as uncertain finale in bowl game looms",
+          "publisher": "Denton Record-Chronicle",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMb21D8r0X5vYxG880OqD9puxzh6sKst51EhdY5L3McQ7mX32sJFes4BSuneA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSQdc7NL42vcwxnfnE6oXudHWataCpD8eDqIALWpKOIQXbjD5k0bbRyPJzrAo"
         },
         {
-          "url": "https://www.newsday.com/entertainment/celebrities/national-lampoon-chevy-chase-uy7qt7pn",
-          "title": "Chevy Chase, Bill Murray coming to UBS for National Lampoon show",
-          "publisher": "Newsday",
+          "url": "https://www.sportsline.com/insiders/buffalo-vs-north-texas-odds-picks-time-2026-frisco-football-classic-prediction-from-proven-model/",
+          "title": "Buffalo vs. North Texas odds, picks, time: 2026 Frisco Football Classic prediction from proven model",
+          "publisher": "SportsLine",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcoUo_0bFCPobwkABTsMBo--fMsH39MnWELuLyAnwGQceCaRD3taqO_J61MsE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQffb5_NurSbO8m_s8Vj4Q8Zb3jJ7bBAxwFWiOXYS3PKfFxuYQDBvmYelqAxrI"
         },
         {
-          "url": "https://variety.com/2026/film/news/national-lampoon-live-show-chevy-chase-bill-murray-1236964650/",
-          "title": "National Lampoon Live Show Set With Chevy Chase, Bill Murray",
-          "publisher": "Variety",
+          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-buffalo-north-texas-college-football-bowl-game-picks/",
+          "title": "Novig promo code CBSSPORTS: Claim $50 bonus for Buffalo-North Texas, college football bowl game picks",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSeT4KH_grz9exVxal1aHplNTo_I6twVuO_REKQPq8Ph7oH9FQwzeMeOmrxhg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWa9RJIyE_P3GCoWs913i7bE5Cnq_BSgMk53jbJazAIr5U0FxXW-Q1ZP3YRlU"
         }
       ]
     },
     {
-      "query": "dune 3",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-16T01:30:00Z",
+      "query": "dune cast",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T02:10:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/dunesday-doomsday-dune-box-office-5e3ebdd116ec2bdeeca98af529776035",
-        "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-        "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/"
+        "https://www.vogue.com/article/zendaya-alexander-mcqueen-armadillo-boots-dune-part-3-2026-12-09",
+        "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/",
+        "https://www.theguardian.com/film/2026/dec/11/method-dressing-zendaya-shows-she-is-fashions-mvp-in-coveted-mcqueen-look-at-dune-premiere"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWkxnD4OeZ95VZZKC67bZ4cP7D8YGBx299POtmnJinjYcHD-KSd_k7-lWFwY0",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR96PsUGV-58lO9nSzXxt3q-jioh0HQqAykiYEwIs2mIfqewOIt3DYCiPuY9UA",
+      "image_credit": "Vogue",
       "news": [
         {
-          "url": "https://apnews.com/article/dunesday-doomsday-dune-box-office-5e3ebdd116ec2bdeeca98af529776035",
-          "title": "Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever",
-          "publisher": "AP News",
+          "url": "https://www.vogue.com/article/zendaya-alexander-mcqueen-armadillo-boots-dune-part-3-2026-12-09",
+          "title": "Zendaya Brings McQueen’s Legendary Armadillo Boots Out of the Archive",
+          "publisher": "Vogue",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWkxnD4OeZ95VZZKC67bZ4cP7D8YGBx299POtmnJinjYcHD-KSd_k7-lWFwY0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR96PsUGV-58lO9nSzXxt3q-jioh0HQqAykiYEwIs2mIfqewOIt3DYCiPuY9UA"
         },
         {
-          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-          "title": "'Doomsday' & 'Dune 3' $612M+ Global Presales Point To $1.1B Combined Opening Weekend: Box Office Preview",
-          "publisher": "Deadline",
+          "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/",
+          "title": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour",
+          "publisher": "ELLE",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR9o50tEwFPQrH9fRyPMEUxbVQ3M8jXhUQQohNB67zh-UAZVjyAE2nHcjvXzI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc_g-1SO4rr0abj-F_SIUCV7h5CeXJc1crymGRfp1x7NxiNqsGddRuSognpR8"
         },
         {
-          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/",
-          "title": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZHh_ZHr5IA4NHdflje6PhwgdYDrmVRfazsbinjW6_6dP23iRlM8mxs9WpR5g"
-        }
-      ]
-    },
-    {
-      "query": "only murders in london",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T01:30:00Z",
-      "related_news_urls": [
-        "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html",
-        "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
-        "https://www.forbes.com/sites/erikkain/2026/12/13/only-murders-in-the-building-season-6-release-schedule-hulu/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA4YeSXWIC4Ou3WlVECaqJHYlN4X0N0WnWL3B5yLx171CdihJ2wQY-wthXQzo",
-      "image_credit": "Vulture",
-      "news": [
-        {
-          "url": "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html",
-          "title": "Only Murders in the Building Recap: Planted Evidence",
-          "publisher": "Vulture",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA4YeSXWIC4Ou3WlVECaqJHYlN4X0N0WnWL3B5yLx171CdihJ2wQY-wthXQzo"
-        },
-        {
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
-          "title": "Only Murders in London review – back to its best. What a relief! | Television & radio",
+          "url": "https://www.theguardian.com/film/2026/dec/11/method-dressing-zendaya-shows-she-is-fashions-mvp-in-coveted-mcqueen-look-at-dune-premiere",
+          "title": "Method dressing: Zendaya shows she is fashion’s MVP in coveted McQueen look at Dune premiere",
           "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAxnnw05UwjBMbaQMJ7J4iSFyr5ioEX19waqHbJbEnzun6vbXRTZwlsD04CsE"
-        },
-        {
-          "url": "https://www.forbes.com/sites/erikkain/2026/12/13/only-murders-in-the-building-season-6-release-schedule-hulu/",
-          "title": "When Do New Episodes Of ‘Only Murders In The Building’ Season 6 Come Out On Hulu?",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHJLjVLb_9AcVk3aKNgl82O9KSGFpLm-eGdtpOYWCArIvkKqbJ8kILktAe4qM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThgEvdKvfQhnZIooiibFuHBjMcqyAllhQ_OC1nPFYf7GHnmD6luZYW5jC0SvY"
         }
       ]
     },
     {
-      "query": "clima para amanhã",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T01:30:00Z",
-      "related_news_urls": [
-        "https://www.bra1.com.br/clima/id-698760/previsao_do_tempo_em_manaus__nublado_com_87__de_chance_de_chuva_e_max_de_32.5_c",
-        "https://novo2026.portaldoholanda.com.br/amazonas/sol-forte-e-calor-de-ate-37c-veja-como-fica-o-tempo-nesta-terca-no-amazonas",
-        "https://portalunico.com/chuva-intensa-e-qualidade-do-ar-ruim-em-municipios-do-amazonas-nesta-terca/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT19SJ4zPmrUwERMc3EFUQJ9c1pzFFyd-J8bC_2fKVzNuVIVUFBSx2AmgIznS4",
-      "image_credit": "www.bra1.com.br",
-      "news": [
-        {
-          "url": "https://www.bra1.com.br/clima/id-698760/previsao_do_tempo_em_manaus__nublado_com_87__de_chance_de_chuva_e_max_de_32.5_c",
-          "title": "Previsão do tempo em Manaus: nublado com 87% de chance de chuva e máx de 32.5°C",
-          "publisher": "www.bra1.com.br",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT19SJ4zPmrUwERMc3EFUQJ9c1pzFFyd-J8bC_2fKVzNuVIVUFBSx2AmgIznS4"
-        },
-        {
-          "url": "https://novo2026.portaldoholanda.com.br/amazonas/sol-forte-e-calor-de-ate-37c-veja-como-fica-o-tempo-nesta-terca-no-amazonas",
-          "title": "Sol forte e calor de até 37°C: veja como fica o tempo nesta terça no Amazonas",
-          "publisher": "Portal do Holanda",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQqR8NNeaPaOoOT0rGZOAEsstYMIhPzfrbb-Im1lI_z3-7Ie8h1ypnuyecEF0"
-        },
-        {
-          "url": "https://portalunico.com/chuva-intensa-e-qualidade-do-ar-ruim-em-municipios-do-amazonas-nesta-terca/",
-          "title": "Chuva intensa e qualidade do ar ruim em municípios do Amazonas nesta terça",
-          "publisher": "Portal Único",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXvJiZQ641g2U1rvHFfXRGnergiPcdj1TI4HOUngEVTb_sYRFA9SVQbaVXxQw"
-        }
-      ]
-    },
-    {
-      "query": "is dylan harper playing tonight",
+      "query": "carter bryant",
       "approx_searches": "500+",
-      "published_at": "2026-12-16T01:30:00Z",
+      "published_at": "2026-12-16T02:00:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/deaaron-fox-dylan-harper-playing-200437700.html",
-        "https://www.poundingtherock.com/spurs-analysis/111972/week-in-review-injury-bug-bites-the-spurs-during-the-cup-tournament",
-        "https://basketnews.com/news-261188-spurs-reveal-huge-victor-wembanyama-dylan-harper-final-status-vs-la-clippers.html"
+        "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/",
+        "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
+        "https://www.rotowire.com/basketball/headlines/carter-bryant-news-starting-tuesday-543851"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6bHCqIMSKMKGWwfEGcvibyb9e7IIq-fM-rQJvF8iTjCpvWcvBy_BByhLPXkQ",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglIlPswpO4ps4tpipXPA7lYl_hnIOSojnY8OT6eiG72BbIETalP2C_8rCuuw",
+      "image_credit": "CBS Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/deaaron-fox-dylan-harper-playing-200437700.html",
-          "title": "Are De'Aaron Fox and Dylan Harper playing tonight? Latest NBA injury report for Spurs vs. Cavs",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/",
+          "title": "Spurs' Carter Bryant: Starting Tuesday",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6bHCqIMSKMKGWwfEGcvibyb9e7IIq-fM-rQJvF8iTjCpvWcvBy_BByhLPXkQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglIlPswpO4ps4tpipXPA7lYl_hnIOSojnY8OT6eiG72BbIETalP2C_8rCuuw"
         },
         {
-          "url": "https://www.poundingtherock.com/spurs-analysis/111972/week-in-review-injury-bug-bites-the-spurs-during-the-cup-tournament",
-          "title": "Week in Review: Injury bug bites the Spurs during the Cup Tournament",
-          "publisher": "Pounding The Rock",
+          "url": "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
+          "title": "Harrison Barnes News: Reverting to bench role vs. Cavs",
+          "publisher": "RotoWire",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUne0UxcxHW7R_QJMahTEBBP7EbcVnjhp_HFWCcGlZBeuv0k0QDpdt4IxRrJY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRQdpYBIzCpt1WLLmsv9XoSIaEKEI5A2rK47SZoXYDh8kjFPKGyZRU-vTnEBM"
         },
         {
-          "url": "https://basketnews.com/news-261188-spurs-reveal-huge-victor-wembanyama-dylan-harper-final-status-vs-la-clippers.html",
-          "title": "Spurs reveal huge Victor Wembanyama, Dylan Harper final status vs. LA Clippers",
-          "publisher": "BasketNews.com",
+          "url": "https://www.rotowire.com/basketball/headlines/carter-bryant-news-starting-tuesday-543851",
+          "title": "Carter Bryant News: Starting Tuesday",
+          "publisher": "RotoWire",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6t2N--_VrAidKdVXTWcS2NuuUIveJMNg6G7iw3i9fe3HM5W42wIlzWHBltOY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl9j093jESUolTapCI-R3rbYC9z7qw9f0z1Odc-rXCiC7aIYQzFyYvkl9qNtY"
         }
       ]
     },
     {
-      "query": "maggie hassan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T01:30:00Z",
+      "query": "russo brothers",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T02:00:00Z",
       "related_news_urls": [
-        "https://www.politico.com/news/2026/12/14/senate-homeland-security-ai-oversight-01208625",
-        "https://www.unionleader.com/news/politics/hassan-targets-ai-threats-ice-reforms-as-chair-c3bad507"
+        "https://variety.com/2026/film/news/ian-mckellen-russo-brothers-avengers-doomsday-1236975178/",
+        "https://people.com/ian-mckellen-channing-tatum-were-both-confused-while-filming-key-scenes-avengers-doomsday-12368672",
+        "https://www.yahoo.com/entertainment/movies/articles/ian-mckellen-joins-brotherhood-mutants-143057752.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlCuuo-vQtBMMrUsq3NPOuIP51tfdUZelsfjo2n9v8whIbd8te8aM2GMFEkx4",
-      "image_credit": "Politico",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqr67BOD38-7SkMIx4iCLQTNz_HkDnLFFNpefsLckE9RZUu6QxWCdn2wEVa40",
+      "image_credit": "Variety",
       "news": [
         {
-          "url": "https://www.politico.com/news/2026/12/14/senate-homeland-security-ai-oversight-01208625",
-          "title": "Key Senate Democrat previews committee oversight agenda",
-          "publisher": "Politico",
+          "url": "https://variety.com/2026/film/news/ian-mckellen-russo-brothers-avengers-doomsday-1236975178/",
+          "title": "Ian McKellen: Russo Brothers Say He's Joking About 'Avengers: Doomsday'",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlCuuo-vQtBMMrUsq3NPOuIP51tfdUZelsfjo2n9v8whIbd8te8aM2GMFEkx4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqr67BOD38-7SkMIx4iCLQTNz_HkDnLFFNpefsLckE9RZUu6QxWCdn2wEVa40"
         },
         {
-          "url": "https://www.unionleader.com/news/politics/hassan-targets-ai-threats-ice-reforms-as-chair-c3bad507",
-          "title": "Hassan targets AI threats, ICE reforms as chair",
-          "publisher": "New Hampshire Union Leader",
+          "url": "https://people.com/ian-mckellen-channing-tatum-were-both-confused-while-filming-key-scenes-avengers-doomsday-12368672",
+          "title": "Ian McKellen and Channing Tatum Were Both Confused While Filming Key Scenes in Avengers: Doomsday: ‘I Have No Idea What’s Going On’",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvDd5G_ruuZTFVcfEyRDIkFBXm380x1Z41wbDsfwIbXcwrZ4NeWkWdp15OQeM"
-        }
-      ]
-    },
-    {
-      "query": "jonathan majors",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T01:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/kang-mcu-return-teased-kevin-220042821.html",
-        "https://www.cbr.com/avengers-doomsday-kevin-feige-kang-return-mcu/",
-        "https://comicbook.com/movies/news/kangs-mcu-return-still-a-possibility-according-to-mcu-boss-one-of-the-greatest-marvel-villains/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyz0jWtruxtU31g9uw68cdlC5Z4icJv2KmkTyydZA07spACzVJI3Vaqfeht-I",
-      "image_credit": "Yahoo",
-      "news": [
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz2HYaIPoktTP6RZyWP71LIrAgGTlX_EnOVdbrtEItRodP_oYJ3-WFADjF9-I"
+        },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/kang-mcu-return-teased-kevin-220042821.html",
-          "title": "Kang’s MCU Return Teased by Kevin Feige After Jonathan Majors’ Firing: ‘Of Course’",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/ian-mckellen-joins-brotherhood-mutants-143057752.html",
+          "title": "Ian McKellen joins Brotherhood Of Mutants who had \"no idea what's going on\" while filming Avengers: Doomsday",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyz0jWtruxtU31g9uw68cdlC5Z4icJv2KmkTyydZA07spACzVJI3Vaqfeht-I"
-        },
-        {
-          "url": "https://www.cbr.com/avengers-doomsday-kevin-feige-kang-return-mcu/",
-          "title": "Marvel Boss Kevin Feige Teases Kang's MCU Return 4 Days Before Avengers: Doomsday",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFVv7otplbOQ2_QvDdTE1M4cyp0qfGqTZdA5PAxh838AEwl_Mjs5UwYhpvjxc"
-        },
-        {
-          "url": "https://comicbook.com/movies/news/kangs-mcu-return-still-a-possibility-according-to-mcu-boss-one-of-the-greatest-marvel-villains/",
-          "title": "Kang's MCU Return Still a Possibility According to MCU Boss, \"One of the Greatest Marvel Villains\"",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZPo-T6lve9cxuuxBbkcXuCKzaWgCk0qWFXdhfQJdeaSGwbGDBrz0lsH8Akyk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCvlFTR6Umuwp8sUwO35RoDB5GUsjqMGTnCnOELyIq0EJhYnmUaGdfvwMseqI"
         }
       ]
     },
     {
-      "query": "echo & rig",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T01:30:00Z",
+      "query": "morgan state basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T02:00:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/news/articles/echo-rig-locked-las-vegas-233438448.html",
-        "https://www.ktnv.com/news/all-three-echo-rig-restaurants-close-following-months-of-payroll-problems",
-        "https://www.lasvegasadvisor.com/blog/echo-rigs-henderson-location-unlikely-to-reopen-tivoli-village-remains-open/"
+        "https://www.testudotimes.com/maryland-terps-basketball/96978/maryland-mens-basketball-vs-morgan-state-game-thread-updates-highlights-more",
+        "https://247sports.com/college/maryland/article/maryland-hosts-morgan-state-and-former-terps-assistant-for-what-should-be-a-glorified-exhibition-294420481/",
+        "https://www.accuscore.com/game/cmxnqslt7a21xp701zkcryanl"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgpL24g4Sb1tKp53kh5llNFbOt_suKeWwfXvYZKVl4xlvx5jTm_dCEdbADTos",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj3W6628_zh05QI-r0bOFWImOK9kYK56e55djoMFpIJlx5Wbv5YwzlUCfPR_o",
+      "image_credit": "Testudo Times",
       "news": [
         {
-          "url": "https://www.yahoo.com/news/articles/echo-rig-locked-las-vegas-233438448.html",
-          "title": "Echo & Rig locked out of Las Vegas location, all 3 operations closed",
+          "url": "https://www.testudotimes.com/maryland-terps-basketball/96978/maryland-mens-basketball-vs-morgan-state-game-thread-updates-highlights-more",
+          "title": "Maryland men’s basketball vs. Morgan State game thread: updates, highlights & more",
+          "publisher": "Testudo Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj3W6628_zh05QI-r0bOFWImOK9kYK56e55djoMFpIJlx5Wbv5YwzlUCfPR_o"
+        },
+        {
+          "url": "https://247sports.com/college/maryland/article/maryland-hosts-morgan-state-and-former-terps-assistant-for-what-should-be-a-glorified-exhibition-294420481/",
+          "title": "Maryland hosts Morgan State and former Terps assistant for what should be a glorified exhibition",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOllZ8-yQs2u8KrOeBRmeAxxYcj_x4GqBFYLT4Fczx9aX56OOIXXzK2nXJY7Q"
+        },
+        {
+          "url": "https://www.accuscore.com/game/cmxnqslt7a21xp701zkcryanl",
+          "title": "Morgan State vs Maryland Prediction (Dec 15): Maryland 100% — Odds, TV Channel & Live Score",
+          "publisher": "AccuScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFcrp9d2bWkr6mGeXbgZpJupELA5V6ukp77vJJm7ALAbZQqj-WfibGiZvreC8"
+        }
+      ]
+    },
+    {
+      "query": "lindsay lohan",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T02:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kathy-hilton-responds-nicky-lobster-224556785.html",
+        "https://pagesix.com/2026/12/15/society/upper-east-side-babysitters-score-big-on-holiday-tips-amid-nicky-hilton-lobster-salad-drama/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEWtEGopTzEjBVfQ5C7qXPXl76wZw1-0RP9KbkXZut1lLkAQnH0BKKSIQb8n4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
+          "title": "The Nicky Hilton and Lobster Salad Controversy, Explained",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEWtEGopTzEjBVfQ5C7qXPXl76wZw1-0RP9KbkXZut1lLkAQnH0BKKSIQb8n4"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kathy-hilton-responds-nicky-lobster-224556785.html",
+          "title": "Kathy Hilton Responds to Nicky’s Lobster Salad Backlash: ‘We Bought the Salad’",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgpL24g4Sb1tKp53kh5llNFbOt_suKeWwfXvYZKVl4xlvx5jTm_dCEdbADTos"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRllHUJXoeTqXKXqjLNw5gVYdX2wlcPf_XOVziqPMS8e6VnJ-jLlZwoCuFh1dU"
         },
         {
-          "url": "https://www.ktnv.com/news/all-three-echo-rig-restaurants-close-following-months-of-payroll-problems",
-          "title": "All three Echo & Rig restaurants close amid ongoing payroll problems",
-          "publisher": "KTNV Las Vegas",
+          "url": "https://pagesix.com/2026/12/15/society/upper-east-side-babysitters-score-big-on-holiday-tips-amid-nicky-hilton-lobster-salad-drama/",
+          "title": "Exclusive | Upper East Side babysitters score big on holiday tips after Nicky Hilton lobster salad drama",
+          "publisher": "Page Six",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPeBkZTXMW9ORO30IQmYvNiOvGbXI-o4tpXPOPfvEgOL48TWSmIJ5EFt0K3xI"
-        },
-        {
-          "url": "https://www.lasvegasadvisor.com/blog/echo-rigs-henderson-location-unlikely-to-reopen-tivoli-village-remains-open/",
-          "title": "Echo & Rig’s Henderson Location Unlikely to Reopen; Tivoli Village Remains Open",
-          "publisher": "Las Vegas Advisor",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3Ozydb6Yb6EA0sjTI-VMYesaA7esTIkEzDB7egBZkU8oxoLN-lZsg6z5dwAA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVx8POVIWGs8xA8xF0vsew-o11XC5dTUvmeC0yOJcigptVlZFZpt5KGbDEdVY"
         }
       ]
     }
