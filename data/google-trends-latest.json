@@ -3,54 +3,264 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T18:31:10.163477Z",
+  "checked_at": "2026-12-16T19:01:00.890995Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "palace vs sunderland",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T18:40:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/football/live-blog/13624371/crystal-palace-vs-sunderland-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch",
+        "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+        "https://www.thetimes.com/sport/football/article/crystal-palace-sunderland-league-cup-premier-league-frank-score-vs7hzt802"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuAQ7AnbeDUMVFWV3zF4JQX95T6guVf0YDPCkIyL4AHDsznzIfisRAQ_oTaPE",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/football/live-blog/13624371/crystal-palace-vs-sunderland-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch",
+          "title": "Crystal Palace vs Sunderland LIVE! Carabao Cup quarter-final match updates, news, score and how to stream and watch",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuAQ7AnbeDUMVFWV3zF4JQX95T6guVf0YDPCkIyL4AHDsznzIfisRAQ_oTaPE"
+        },
+        {
+          "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+          "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeaVANW43arTT0UGA0krM1h0szj6qcmY_C4RN_Lngih1xxEGSNq-kSB5U-9BA"
+        },
+        {
+          "url": "https://www.thetimes.com/sport/football/article/crystal-palace-sunderland-league-cup-premier-league-frank-score-vs7hzt802",
+          "title": "Two games in a week, but is cup or league priority for Palace and Sunderland?",
+          "publisher": "The Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH0096EMJaU5RgcSWNwxYEJRTbiD-Kdu7tN_3Uz0Snshk63Ii2FzzT5kZTIh8"
+        }
+      ]
+    },
+    {
+      "query": "carson hocevar",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T18:40:00Z",
+      "related_news_urls": [
+        "https://www.nascar.com/news-media/2026/12/15/roush-fenway-racing-enters-next-phase-with-rebrand/",
+        "https://www.jayski.com/2026/12/15/rfk-racing-rebrands-as-roush-fenway-racing-unveils-new-look/",
+        "https://sports.yahoo.com/nascar/articles/nascar-fans-don-t-hold-170241463.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnzH8pUW3yJqp6qTGR7tG7ekvlBWAdDvN7YES_lQUCntpciY5knhQLTTxLRk4",
+      "image_credit": "NASCAR.com",
+      "news": [
+        {
+          "url": "https://www.nascar.com/news-media/2026/12/15/roush-fenway-racing-enters-next-phase-with-rebrand/",
+          "title": "Roush Fenway Racing enters next phase with rebrand",
+          "publisher": "NASCAR.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnzH8pUW3yJqp6qTGR7tG7ekvlBWAdDvN7YES_lQUCntpciY5knhQLTTxLRk4"
+        },
+        {
+          "url": "https://www.jayski.com/2026/12/15/rfk-racing-rebrands-as-roush-fenway-racing-unveils-new-look/",
+          "title": "RFK Racing rebrands as Roush Fenway Racing, unveils new look",
+          "publisher": "Jayski",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMFyMw_irY-0YvpSKQ8LvOaxwfH1ObUsOYHO7VJ49IW6-oc8rkb60PvdZKqMs"
+        },
+        {
+          "url": "https://sports.yahoo.com/nascar/articles/nascar-fans-don-t-hold-170241463.html",
+          "title": "NASCAR Fans Don’t Hold Back After RFK Racing Unveils New Identity",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJl1Xs79YgD4AAK8WrPSRNOEMsH9NSrYAaVECgjjAra4XmFxtI-2D-kjxMaxU"
+        }
+      ]
+    },
+    {
+      "query": "harlan coben",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T18:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/chilling-harlan-coben-thriller-netflix-114630522.html",
+        "https://www.the-independent.com/bulletin/culture/michelle-keegan-netflix-thriller-first-look-b3104007.html",
+        "https://tbreak.com/the-woods-netflix-harlan-coben-2027/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVeIkDnzXq-P4LuE01GmhZbK-iDicTbDLJQVjwSkgklVEaopM0jgjuOu_MwJg",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/chilling-harlan-coben-thriller-netflix-114630522.html",
+          "title": "'Chilling' new Harlan Coben thriller will have Netflix fans completely hooked",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVeIkDnzXq-P4LuE01GmhZbK-iDicTbDLJQVjwSkgklVEaopM0jgjuOu_MwJg"
+        },
+        {
+          "url": "https://www.the-independent.com/bulletin/culture/michelle-keegan-netflix-thriller-first-look-b3104007.html",
+          "title": "Netflix shares first look at Michelle Keegan in ‘gripping’ new Harlan Coben thriller",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmoUA8aZuRLM_kZm1L5J5z72qOMdQcHZaO8qO0yuY-i2cc2vX1IVMBDyWz92I"
+        },
+        {
+          "url": "https://tbreak.com/the-woods-netflix-harlan-coben-2027/",
+          "title": "The Woods Reportedly Lined Up for April 2027",
+          "publisher": "tbreak.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzPy8Ui0aU3xC_bZ-rdr0a629dNVG0-rybCG9UgOFSMcS8_A7FIYWPjxISiPU"
+        }
+      ]
+    },
+    {
+      "query": "weather forecast snow storm",
+      "approx_searches": "200000+",
+      "published_at": "2026-12-16T18:30:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+        "https://www.accuweather.com/en/travel/cross-country-storm-threatens-widespread-travel-delays-during-christmas-week/1974882",
+        "https://www.wjcl.com/article/christmas-week-travel-forecast-includes-big-temperature-swings-rain-chances/74714762"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaKBnswq_Z85SiYDLn5Et-SqgWC9kKncp5birhFztNtYF3NPEEA4B3gh3RkuM",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+          "title": "Potentially powerful Christmas week storms threaten millions with heavy rain, severe weather and snow",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaKBnswq_Z85SiYDLn5Et-SqgWC9kKncp5birhFztNtYF3NPEEA4B3gh3RkuM"
+        },
+        {
+          "url": "https://www.accuweather.com/en/travel/cross-country-storm-threatens-widespread-travel-delays-during-christmas-week/1974882",
+          "title": "Cross-country storm threatens widespread travel delays during Christmas week",
+          "publisher": "AccuWeather",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-a6d8yhQxw9hjKBuIwLu4J6klnheZpXGvl40mVBWYKxb3rqLmFKtqdTQ1Ojc"
+        },
+        {
+          "url": "https://www.wjcl.com/article/christmas-week-travel-forecast-includes-big-temperature-swings-rain-chances/74714762",
+          "title": "Christmas week storm system to deliver big changes to Southeast Georgia, Lowcountry",
+          "publisher": "WJCL",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5H2kdbutpOPBGYVA8ZNt7aP0TqkMvL0gYWXS78CuRm-N8OZN9bPzG6MJRyM4"
+        }
+      ]
+    },
+    {
+      "query": "owen wilson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T18:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/popular-owen-wilson-tv-show-170041739.html",
+        "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
+          "title": "'Stick' Renewed For Season 3 At Apple TV; Owen Wilson Golf Comedy",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/popular-owen-wilson-tv-show-170041739.html",
+          "title": "Popular Owen Wilson TV Show Gets Renewed Weeks Before Season 2 Finale Even Airs",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSs4RvDQKfFGNEGIQYmCEuIy7dNBSPikv47oRumf4x3NIjPBTph0b1xizf57Dg"
+        },
+        {
+          "url": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
+          "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9dj-98vACM0t3IbFVLnMXnlWOysQCRR9NCohdBDZbxRoeiv1BM1lUwRnc7ws"
+        }
+      ]
+    },
+    {
+      "query": "girona fc",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T18:30:00Z",
+      "related_news_urls": [
+        "https://onefootball.com/en/video/quique-el-girona-nos-va-a-meter-una-apretada-importantisima-43968645",
+        "https://www.football.com/gh/news/176550",
+        "https://www.gironafc.cat/en/news/girona-seeks-the-copa-del-rey-round-of-16-against-alaves"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq-Y3pN6kskJQAskuIyJybCIBgD83pM8u83ShP-SZOIBvBPu7oD1MnH2iJH3M",
+      "image_credit": "OneFootball",
+      "news": [
+        {
+          "url": "https://onefootball.com/en/video/quique-el-girona-nos-va-a-meter-una-apretada-importantisima-43968645",
+          "title": "Quique: \"El Girona nos va a meter una apretada importantísima\"",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq-Y3pN6kskJQAskuIyJybCIBgD83pM8u83ShP-SZOIBvBPu7oD1MnH2iJH3M"
+        },
+        {
+          "url": "https://www.football.com/gh/news/176550",
+          "title": "Girona vs Alaves Preview: Copa del Rey Prediction",
+          "publisher": "Football.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQaBJXMjg3kSznYf07JLo6r9Q_wPQMRbAALo9EOdcDTXre9O65wR4BaOnN9uE"
+        },
+        {
+          "url": "https://www.gironafc.cat/en/news/girona-seeks-the-copa-del-rey-round-of-16-against-alaves",
+          "title": "Girona seeks the Copa del Rey round of 16 against Alavés",
+          "publisher": "Girona FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDW__at8_O2Vn-eWnmrckGk1O3A0fMYZTl6H5Ishy8DnvLhUr-vN24VxMTMao"
+        }
+      ]
+    },
+    {
       "query": "al-fayha vs al-nassr standings",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-16T18:10:00Z",
       "related_news_urls": [
         "https://www.foxsports.com/soccer/saudi-pro-league-al-fayha-fc-vs-al-nassr-fc-dec-16-2026-game-boxscore-1101134",
-        "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
-        "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU"
+        "https://www.usatoday.com/story/sports/soccer/2026/12/16/cristiano-ronaldo-goal-highlights-1000-goal-milestone-goals-990-991/93263827007/",
+        "https://africa.espn.com/football/story/_/id/50761904/cristiano-ronaldo-goal-989-al-nassr-al-shabab"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo",
       "image_credit": "FOX Sports",
       "news": [
         {
           "url": "https://www.foxsports.com/soccer/saudi-pro-league-al-fayha-fc-vs-al-nassr-fc-dec-16-2026-game-boxscore-1101134",
-          "title": "Al-Fayha FC vs. Al-Nassr FC - Live Score - December 16, 2026",
+          "title": "Al-Fayha FC vs. Al-Nassr FC - Final Score - December 16, 2026",
           "publisher": "FOX Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo"
         },
         {
-          "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
-          "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.usatoday.com/story/sports/soccer/2026/12/16/cristiano-ronaldo-goal-highlights-1000-goal-milestone-goals-990-991/93263827007/",
+          "title": "Cristiano Ronaldo moves closer to 1,000 goals, with double in Al-Nassr away win",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlq6RBBzGKMeRjze3YHNT4vGDq1hHg8_o9H51LUI8gWkX5ckyrTqBSyTvqE74"
         },
         {
-          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU",
-          "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
-          "publisher": "Reuters Connect",
+          "url": "https://africa.espn.com/football/story/_/id/50761904/cristiano-ronaldo-goal-989-al-nassr-al-shabab",
+          "title": "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgwgcTs1uFPJxBQlyhu8a-IXNKTrw3tZCM2PKAsbOztcsqZjP3w1Tkjj64e_8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzGfnUM8ukNC8KG4_e4AhJPch2dnx5TrwSjs1f9ZRsRJdyVMqKCgCguiMfyZ0"
         }
       ]
     },
     {
       "query": "riley green on ella langley",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-16T18:00:00Z",
       "related_news_urls": [
         "https://www.bostonglobe.com/2026/12/15/arts/ella-langley-phantom-no-1-song/",
         "https://www.foxnews.com/outkick-culture/riley-green-watching-ella-langley-rise-country-music-pretty-amazing",
         "https://holler.country/news/breaking/riley-green-recalls-how-he-helped-shape-ella-langleys-you-look-like-you-love-me-in-what-way-can-i-help/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUNAfHycE7pzJoYAY0BHBHV7aNudlj9nOmzcsG6WaLOzRlmi5p52SV9lh7lPM",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHoci7JxEt6FkQRzJinhS6mzO5yimp_FfNysebMNXbEvX1-CrQXGQLps1_IWk",
       "image_credit": "The Boston Globe",
       "news": [
         {
@@ -58,7 +268,7 @@
           "title": "This song spent a record-setting 30 weeks at No. 1 on the Hot 100. You still might not have heard it.",
           "publisher": "The Boston Globe",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUNAfHycE7pzJoYAY0BHBHV7aNudlj9nOmzcsG6WaLOzRlmi5p52SV9lh7lPM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHoci7JxEt6FkQRzJinhS6mzO5yimp_FfNysebMNXbEvX1-CrQXGQLps1_IWk"
         },
         {
           "url": "https://www.foxnews.com/outkick-culture/riley-green-watching-ella-langley-rise-country-music-pretty-amazing",
@@ -77,17 +287,59 @@
       ]
     },
     {
+      "query": "reus fcr vs real sociedad",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T17:50:00Z",
+      "related_news_urls": [
+        "https://ca.sports.yahoo.com/news/reus-v-real-sociedad-line-165000940.html",
+        "https://www.idman.biz/en/news/world-football/172113",
+        "https://en.yenisafak.com/sports/football/live-match/reus-fc-reddis-real-sociedad-2128026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgJl6EM50ZDaimTMepDd2x3D8O3z0asW-xwcGZygTiSOmZLESzd6SIkAbjln4",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://ca.sports.yahoo.com/news/reus-v-real-sociedad-line-165000940.html",
+          "title": "🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgJl6EM50ZDaimTMepDd2x3D8O3z0asW-xwcGZygTiSOmZLESzd6SIkAbjln4"
+        },
+        {
+          "url": "https://www.idman.biz/en/news/world-football/172113",
+          "title": "Real Sociedad's opponents combine football with their day jobs",
+          "publisher": "İdman.Biz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeYfpR98f82eblwhcO5Mho5_YVp8RAyH42wWHYt2lzkZk9ijgu1pr1TzSXwxI"
+        },
+        {
+          "url": "https://en.yenisafak.com/sports/football/live-match/reus-fc-reddis-real-sociedad-2128026",
+          "title": "Reus FC Reddis Real Sociedad 16 December 2026 Live Score and Match Summary",
+          "publisher": "Yeni Safak English",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP1gzPY2esGD_C1RvduCoVM6vNtwZVONwk5W5Oc_j7j3Mh4ZHdGjPx3CoYWhM"
+        }
+      ]
+    },
+    {
       "query": "reus fcr - real sociedad",
       "approx_searches": "20000+",
       "published_at": "2026-12-16T17:40:00Z",
       "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50800538/kaelyn-flowers-hits-shot-vs-south-carolina-upstate-spartans",
         "https://www.espn.com/video/clip/_/id/50800476/bryanna-preston-hits-shot-vs-little-rock-trojans",
-        "https://www.espn.com/video/clip/_/id/50800506/game-highlights",
         "https://www.espn.com/video/clip/_/id/50800342/kaelyn-flowers-knocks-basket"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLYcGx7tdJskv2qJoH_3qG1nV5DcAuV5sSZbRsN0BWon2kENLhpmdo2QHWb34",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglQ_R5bHcOMekW14uTxedB4tbTYPg61vEwBu47hM_cVo8qmcKeiZBk2uFXyg",
       "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50800538/kaelyn-flowers-hits-shot-vs-south-carolina-upstate-spartans",
+          "title": "Kaelyn Flowers hits the shot vs. South Carolina Upstate Spartans",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglQ_R5bHcOMekW14uTxedB4tbTYPg61vEwBu47hM_cVo8qmcKeiZBk2uFXyg"
+        },
         {
           "url": "https://www.espn.com/video/clip/_/id/50800476/bryanna-preston-hits-shot-vs-little-rock-trojans",
           "title": "Bryanna Preston hits the shot vs. Little Rock Trojans",
@@ -96,255 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLYcGx7tdJskv2qJoH_3qG1nV5DcAuV5sSZbRsN0BWon2kENLhpmdo2QHWb34"
         },
         {
-          "url": "https://www.espn.com/video/clip/_/id/50800506/game-highlights",
-          "title": "Tennessee Tech Golden Eagles vs. Gardner-Webb Runnin' Bulldogs: Game Highlights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNjQA5yfrL1pE7QRosqa5tBpXZ8slRJ8ZMNnOg7riSqSyQoMzZkwT9rzFJji0"
-        },
-        {
           "url": "https://www.espn.com/video/clip/_/id/50800342/kaelyn-flowers-knocks-basket",
           "title": "Kaelyn Flowers knocks down basket",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy-fQWZ9WLANJGATBesIh6N0tSRidh_0dvuDBzdWgBxTAI7FLFUtEUf5xta-g"
-        }
-      ]
-    },
-    {
-      "query": "al nassr",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-16T17:40:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en/news/cristiano-ronaldo-jr-al-nassr-three-year-contract-salary/bltf89cdf041e809949",
-        "https://worldsoccertalk.com/news/cristiano-ronaldos-son-could-share-pitch-with-his-father-at-al-nassr-but-family-friend-suggests-one-thing-comes-first/",
-        "https://bolavip.com/en/soccer/report-pours-cold-water-on-cristiano-ronaldo-jr-s-alleged-salary-in-potential-al-nassr-deal"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV5unzRIQ-SUcfIR4oUlbblhBqJuUC0Wj3USdKnbvbOkg5-sqeJVQNTmCA4Kg",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en/news/cristiano-ronaldo-jr-al-nassr-three-year-contract-salary/bltf89cdf041e809949",
-          "title": "Cristiano Ronaldo Jr set for first professional contract with Al-Nassr worth nearly €1 million a year",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV5unzRIQ-SUcfIR4oUlbblhBqJuUC0Wj3USdKnbvbOkg5-sqeJVQNTmCA4Kg"
-        },
-        {
-          "url": "https://worldsoccertalk.com/news/cristiano-ronaldos-son-could-share-pitch-with-his-father-at-al-nassr-but-family-friend-suggests-one-thing-comes-first/",
-          "title": "Cristiano Ronaldo’s son could share pitch with his father at Al-Nassr, but family friend suggests one thing...",
-          "publisher": "World Soccer Talk",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgoJmv8CpmEh4OMhsC6shDmWkpcWJ6HCrGNXBg_WCXiIyNP4_-bmiPrIog35A"
-        },
-        {
-          "url": "https://bolavip.com/en/soccer/report-pours-cold-water-on-cristiano-ronaldo-jr-s-alleged-salary-in-potential-al-nassr-deal",
-          "title": "Report pours cold water on Cristiano Ronaldo Jr.’s alleged salary in potential Al Nassr deal",
-          "publisher": "Bolavip US",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMIxhZff0oPc2ZfORnyfKAIdJX10JykIMpNHfeddq-dBUr3GDFQqtyhucQapA"
-        }
-      ]
-    },
-    {
-      "query": "aek athens",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T17:40:00Z",
-      "related_news_urls": [
-        "https://romapress.net/roma-monitoring-aek-athens-zini/",
-        "https://www.edinburghnews.scotsman.com/sport/football/hearts/former-hearts-player-in-rangers-transfer-discussions-ace-makes-permanent-desire-clear-9509050",
-        "https://cwibc.co.id/en/penrice-rangers-rejection-success"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd1epygAayDBWeZc1gkVyse6NRd3DDl5cfuYYyWAbQ7vI1EEMifjitZKEPHAg",
-      "image_credit": "RomaPress",
-      "news": [
-        {
-          "url": "https://romapress.net/roma-monitoring-aek-athens-zini/",
-          "title": "Roma monitoring AEK Athens’ Zini",
-          "publisher": "RomaPress",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd1epygAayDBWeZc1gkVyse6NRd3DDl5cfuYYyWAbQ7vI1EEMifjitZKEPHAg"
-        },
-        {
-          "url": "https://www.edinburghnews.scotsman.com/sport/football/hearts/former-hearts-player-in-rangers-transfer-discussions-ace-makes-permanent-desire-clear-9509050",
-          "title": "Former Hearts player in Rangers transfer ‘discussions’ as ace makes permanent desire clear",
-          "publisher": "Edinburgh News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8mxuGGA6ECfluYGi4TLvsxsiG1JWk7zI0ykJSIqhy6gGzWzGwcPeqH1KlPUg"
-        },
-        {
-          "url": "https://cwibc.co.id/en/penrice-rangers-rejection-success",
-          "title": "James Penrice Turns Rangers Rejection Into Football Success",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL3uM44SNauKW_wlHMFBR9N0z5pqqfe0HuoYH-vEW8Oe0gox8V__AR9fmR8VI"
-        }
-      ]
-    },
-    {
-      "query": "dulles airport flights turbulence emergency",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T17:40:00Z",
-      "related_news_urls": [
-        "https://simpleflying.com/passenger-jets-declare-emergencies-severe-turbulence-washington-dulles/",
-        "https://wjla.com/news/local/storms-prompt-ground-stops-at-reagan-national-and-dulles-international-airports",
-        "https://foxbaltimore.com/news/local/storms-prompt-ground-stops-at-reagan-national-and-dulles-international-airports"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAGS17qmRog9vQE40WDuf2l5VVrI4cdqDMg4mh-VGO2DwjwAuj6kSHvwLXdOw",
-      "image_credit": "Simple Flying",
-      "news": [
-        {
-          "url": "https://simpleflying.com/passenger-jets-declare-emergencies-severe-turbulence-washington-dulles/",
-          "title": "At Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles",
-          "publisher": "Simple Flying",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAGS17qmRog9vQE40WDuf2l5VVrI4cdqDMg4mh-VGO2DwjwAuj6kSHvwLXdOw"
-        },
-        {
-          "url": "https://wjla.com/news/local/storms-prompt-ground-stops-at-reagan-national-and-dulles-international-airports",
-          "title": "Storms prompt ground stops at Reagan National and Dulles International airports",
-          "publisher": "WJLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPPOtD9T9U5MrrEc0aLMvuC8-bEJJaohNDu7fJbsIYas__UJUSAQ0wlxyjfE4"
-        },
-        {
-          "url": "https://foxbaltimore.com/news/local/storms-prompt-ground-stops-at-reagan-national-and-dulles-international-airports",
-          "title": "Storms prompt ground stops at Reagan National and Dulles International airports",
-          "publisher": "WBFF",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd1j5WiUOePsv7V_FA2qlo-Xadaphb_UMHBKkK6XeFYpUVOJmrZJMRwrpnY4Y"
-        }
-      ]
-    },
-    {
-      "query": "gvvv - feyenoord",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T17:40:00Z",
-      "related_news_urls": [
-        "https://www.vi.nl/nieuws/hulshoff-ontdaan-door-vertrek-van-bronckhorst-en-licht-afwezigheid-valente-toe",
-        "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-feyenoord-dicht-bij-openingstreffer-tegen-gvvv/166259165.html",
-        "https://www.fr12.nl/nieuws/materiaalman-gvvv-ontvangt-bijzonder-cadeau-van-feyenoord"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJW8S_Qxk5D5z3WOks8FNgVyu2SUdW1vE4V8HDEzp4WXZFcj2oZEmMN9d_G4w",
-      "image_credit": "Voetbal International",
-      "news": [
-        {
-          "url": "https://www.vi.nl/nieuws/hulshoff-ontdaan-door-vertrek-van-bronckhorst-en-licht-afwezigheid-valente-toe",
-          "title": "Hulshoff ontdaan door vertrek Van Bronckhorst en licht afwezigheid Valente toe",
-          "publisher": "Voetbal International",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJW8S_Qxk5D5z3WOks8FNgVyu2SUdW1vE4V8HDEzp4WXZFcj2oZEmMN9d_G4w"
-        },
-        {
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-feyenoord-dicht-bij-openingstreffer-tegen-gvvv/166259165.html",
-          "title": "LIVE KNVB-beker | Feyenoord dicht bij openingstreffer tegen GVVV",
-          "publisher": "De Telegraaf",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxOeZMesAAd0HHQ9S7LANRLRMiKRsccfuTyRt4J1fTv2H7y2zhPZHAszacaMI"
-        },
-        {
-          "url": "https://www.fr12.nl/nieuws/materiaalman-gvvv-ontvangt-bijzonder-cadeau-van-feyenoord",
-          "title": "Materiaalman GVVV ontvangt bijzonder cadeau van Feyenoord",
-          "publisher": "FR12.nl",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBL58EGyDIdJQHgxR9EXcJsiF4-GyUhCuRiv_5-dghJRxXXTFkq9eq-sNhvdk"
-        }
-      ]
-    },
-    {
-      "query": "girona - alavés",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T17:30:00Z",
-      "related_news_urls": [
-        "https://www.dazn.com/es-ES/news/futbol/girona-vs-deportivo-alaves-dieciseisavos-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/1bh2ho6jcnc9t181e1dabgnhek",
-        "https://www.naiz.eus/info/noticia/20261215/el-camino-a-octavos-pasa-por-montilivi-un-campo-de-mal-recuerdo-copero-para-el-alaves",
-        "https://as.com/futbol/copa_del_rey/quique-es-un-rival-que-conserva-todo-su-carisma-f202612-n/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQcM1NbO0_x4htOYrqvtFENI2U4FRkEwzd4etCtQxdEKvcOf8i11sfz7Aqllg",
-      "image_credit": "DAZN",
-      "news": [
-        {
-          "url": "https://www.dazn.com/es-ES/news/futbol/girona-vs-deportivo-alaves-dieciseisavos-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/1bh2ho6jcnc9t181e1dabgnhek",
-          "title": "Girona vs Deportivo Alavés de dieciseisavos de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
-          "publisher": "DAZN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQcM1NbO0_x4htOYrqvtFENI2U4FRkEwzd4etCtQxdEKvcOf8i11sfz7Aqllg"
-        },
-        {
-          "url": "https://www.naiz.eus/info/noticia/20261215/el-camino-a-octavos-pasa-por-montilivi-un-campo-de-mal-recuerdo-copero-para-el-alaves",
-          "title": "El camino a octavos pasa por Montilivi, un campo de mal recuerdo copero para el Alavés",
-          "publisher": "naiz:",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-ub4ty6Dw9Ga6HlaKjQ2d4wojEVdZGP1MlqPV31HUhRIKdJeNsdIWw2OUyKo"
-        },
-        {
-          "url": "https://as.com/futbol/copa_del_rey/quique-es-un-rival-que-conserva-todo-su-carisma-f202612-n/",
-          "title": "Quique: “Es un rival que conserva todo su carisma”",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsYMVBzXpGaU4O3EpFTXpjGETyxsA2j3kJdJtVG-HM_gONPuAw1pjMKFfFAwQ"
-        }
-      ]
-    },
-    {
-      "query": "lyondellbasell",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T17:30:00Z",
-      "related_news_urls": [
-        "https://www.click2houston.com/news/local/2026/12/16/minor-fire-reported-at-lyondellbasell-channelview-facility-company-says/",
-        "https://www.khou.com/article/news/local/lyondellbasell-channelview-complex-fire-sheldon-road/285-ca13ccab-1855-4d4b-9414-a03004bfb69a",
-        "https://www.fox26houston.com/news/lyondellbasell-channelview-complex-houston-fire-live-updates"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3doiuiE1l1whRw_uwd6NZLagCiBs6QHxYe_vOVfE5c40JIzC5wVl1kNHh4DI",
-      "image_credit": "Click2Houston",
-      "news": [
-        {
-          "url": "https://www.click2houston.com/news/local/2026/12/16/minor-fire-reported-at-lyondellbasell-channelview-facility-company-says/",
-          "title": "Minor fire reported at LyondellBasell Channelview facility, company says",
-          "publisher": "Click2Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3doiuiE1l1whRw_uwd6NZLagCiBs6QHxYe_vOVfE5c40JIzC5wVl1kNHh4DI"
-        },
-        {
-          "url": "https://www.khou.com/article/news/local/lyondellbasell-channelview-complex-fire-sheldon-road/285-ca13ccab-1855-4d4b-9414-a03004bfb69a",
-          "title": "Fire reported at LyondellBasell Channelview facility as emergency crews respond",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmQEwIgz3tR4Ypx4Jnus5N1EGySMua7ybaBOKHZJwzeURveLcSps83CKG3TkA"
-        },
-        {
-          "url": "https://www.fox26houston.com/news/lyondellbasell-channelview-complex-houston-fire-live-updates",
-          "title": "Live updates: LyondellBasell Channelview fire near Houston; shelter-in-place",
-          "publisher": "FOX 26 Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLT-qpBbATNrCx2jiWgRaJYVD7STF7crhht_bKu1kZRMWvCt6sFp89exqVj-M"
-        }
-      ]
-    },
-    {
-      "query": "houston fire",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T17:30:00Z",
-      "related_news_urls": [
-        "https://www.khou.com/article/news/local/houston-ripplebrook-drive-house-fire/285-8671d689-8add-41a0-8abc-24cdc731db8d",
-        "https://www.khou.com/video/news/local/houston-ripplebrook-drive-house-fire/285-378b1b11-fa24-4385-b076-e369a0603cc6"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu6Rd-28b6vF4Sll1QhFQz1skyFpHjzuxJFzRzdTcwvvszSyjEsgXLr39kTYI",
-      "image_credit": "KHOU",
-      "news": [
-        {
-          "url": "https://www.khou.com/article/news/local/houston-ripplebrook-drive-house-fire/285-8671d689-8add-41a0-8abc-24cdc731db8d",
-          "title": "Houston family escapes house fire but suffers heartbreaking loss",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu6Rd-28b6vF4Sll1QhFQz1skyFpHjzuxJFzRzdTcwvvszSyjEsgXLr39kTYI"
-        },
-        {
-          "url": "https://www.khou.com/video/news/local/houston-ripplebrook-drive-house-fire/285-378b1b11-fa24-4385-b076-e369a0603cc6",
-          "title": "Southwest Houston house fire kills animals; family escapes safely",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu6Rd-28b6vF4Sll1QhFQz1skyFpHjzuxJFzRzdTcwvvszSyjEsgXLr39kTYI"
         }
       ]
     }
