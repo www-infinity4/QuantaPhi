@@ -3,16 +3,121 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T08:32:49.925531Z",
+  "checked_at": "2026-12-16T09:01:10.716141Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "india vs south africa",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T08:40:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
+        "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
+        "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgsfdbvyjllkpZRDynRwLgqUv0BVHh6TjfGp1ZjAhYmVVrsFngq6PadaXK8U",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
+          "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgsfdbvyjllkpZRDynRwLgqUv0BVHh6TjfGp1ZjAhYmVVrsFngq6PadaXK8U"
+        },
+        {
+          "url": "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
+          "title": "This Indian team is known to respond to challenges: Amol Muzumdar",
+          "publisher": "BCCI",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcd5PRVJs3Tq8-IMgkVwUINBwMjJeglsfnGPYHeIlWHVo_o7OBy-IgXVngXI8"
+        },
+        {
+          "url": "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/",
+          "title": "Mandla Mashimbyi backs Proteas Women to 'make a statement' in India ODI series",
+          "publisher": "thenational.co.za",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQTGZ6nsU-e7WUPcDkN_3HYTljGZaCIvPUxApPpYDO17pGSnJ35DcuqELEVwQ"
+        }
+      ]
+    },
+    {
+      "query": "week 15 defense rankings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T08:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
+        "https://sports.yahoo.com/fantasy/articles/fantasy-football-quarterback-rankings-week-070119810.html",
+        "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
+          "title": "2026 NFL fantasy football waiver wire, Week 15: QB Cam Ward, WR Ted Hurst III among top 15 targets",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-quarterback-rankings-week-070119810.html",
+          "title": "Fantasy Football Quarterback Rankings: Week 15 2026",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMMDHYeZgj4RSbBXdfJkwdMJ84gicXc2mfV_9TAVU_3KVELDAbgMtz2zaY5Mg"
+        },
+        {
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+          "title": "Fantasy football flex and superflex rankings for Week 15",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOU5ZOMzeWY4A02vgMl_1pq84lLy3at8x4qjkjSyt9Nc1af_YOqkN5vJV0Cg"
+        }
+      ]
+    },
+    {
+      "query": "keke palmer",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T08:30:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/actor-awards-keke-palmer-11230628e4714267787722e686c04793",
+        "https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
+        "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuzg4m--DNAO1xt6jdT8_b2bL5tb229iO9a7hScOXe011fhFvcCXCklAbDl0g",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/actor-awards-keke-palmer-11230628e4714267787722e686c04793",
+          "title": "Keke Palmer to host 2027 Actor Awards, formerly known as the SAG Awards",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuzg4m--DNAO1xt6jdT8_b2bL5tb229iO9a7hScOXe011fhFvcCXCklAbDl0g"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
+          "title": "Keke Palmer to Host SAG-AFTRA's Actor Awards on Feb. 28",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSSLvh6STfLUQJubOEqiRxjzl1NkmECyOeBCXxvc6Ho57y3Chq1FYTP3TjVe8"
+        },
+        {
+          "url": "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/",
+          "title": "Keke Palmer Tapped To Host SAG-AFTRA’s Actor Awards Ceremony On Netflix",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSslaPsJLgbDo0B_0CJUyHnQbQJMOyMrcLYQkH4FSjWXkinzcE1WiqUFb5J3I"
+        }
+      ]
+    },
+    {
       "query": "ind vs sl",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-16T08:10:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
-        "https://www.cricbuzz.com/cricket-news/141269/indias-world-cup-check-arrives-in-the-unlikeliest-of-circumstances-cricbuzzcom",
+        "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
         "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA",
@@ -26,11 +131,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA"
         },
         {
-          "url": "https://www.cricbuzz.com/cricket-news/141269/indias-world-cup-check-arrives-in-the-unlikeliest-of-circumstances-cricbuzzcom",
-          "title": "India's World Cup check arrives in the unlikeliest of circumstances",
-          "publisher": "Cricbuzz",
+          "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
+          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8UV2pTnY-klmgq0ni8IPsWuru9RGwinRa2r4XaPn3fF_Kaxb9O8yKW6OIRec"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbiY-1-QXiOemZzcNcOPRkGc3UP1acRexENgwn8AUGz7wRPtzILLM9S0H99wU"
         },
         {
           "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
@@ -47,8 +152,8 @@
       "published_at": "2026-12-16T08:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
-        "https://www.hollywoodreporter.com/business/business-news/cbs-news-research-bias-trust-concerns-60-minutes-1236777680/",
-        "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/"
+        "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
+        "https://www.thedailybeast.com/obsessed/maga-curious-cbs-boss-bari-weiss-hit-by-bombshell-leak-of-viewers-disgust"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSvTxjsA0zYT3c_eNUd5bMGynC_cmhLsDQDL_9xYwcchLkyqo9GkZJN_xOlOg",
       "image_credit": "The New York Times",
@@ -61,18 +166,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSvTxjsA0zYT3c_eNUd5bMGynC_cmhLsDQDL_9xYwcchLkyqo9GkZJN_xOlOg"
         },
         {
-          "url": "https://www.hollywoodreporter.com/business/business-news/cbs-news-research-bias-trust-concerns-60-minutes-1236777680/",
-          "title": "Some ‘60 Minutes’ Viewers Told Skydance They Stopped Watching Over “Trust” Concerns",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt7tk7u4l1HGx4QAn4z5wrPPML_OBr7UPDVL8-tuKcjkyrWg3OJFbd6vPv56s"
-        },
-        {
           "url": "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
           "title": "'60 Minutes' Ratings Dips Tied to Negative Views on CBS News Changes",
           "publisher": "Variety",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1i-lEfdTGT5IRZhrIwHAXA2VSNlbFH6GeuXPznD4rn_ovmU_Z5WLMOXcScbA"
+        },
+        {
+          "url": "https://www.thedailybeast.com/obsessed/maga-curious-cbs-boss-bari-weiss-hit-by-bombshell-leak-of-viewers-disgust",
+          "title": "MAGA-Curious CBS Boss Hit by Bombshell Leak of Viewers’ Disgust",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQilrIDOmwTzWMdkVQTmfpuSamW1WGFNfIjU3u7Mifd7MiFVaa73ZGIiW_CY9w"
         }
       ]
     },
@@ -116,33 +221,68 @@
       "approx_searches": "500+",
       "published_at": "2026-12-16T07:50:00Z",
       "related_news_urls": [
-        "https://www.sportskeeda.com/cricket/news-ajinkya-rahane-picks-former-csk-star-expensive-capped-indian-ipl-2027-auction",
-        "https://www.newsbytesapp.com/news/sports/deepak-chahar-to-play-for-this-team-in-ipl-2027/story",
-        "https://www.iplt20.com/videos/s-lsg-swing-deepak-chahar-bid-their-way-at-inr-4-crore-whpob3"
+        "https://inshorts.com/en/news/22-year-old-uday-saharan-sold-for-2-033--above-his-base-price-1797408487634",
+        "https://www.moneycontrol.com/sports/cricket/ipl/ipl-auction-2027-live-updates-full-list-of-players-sold-unsold-team-wise-squads-liveblog-14104917.html",
+        "https://indianexpress.com/article/sports/cricket/uday-saharan-lsg-lucknow-super-giants-ipl-2027-rs-6-40-crore-auction-11007415/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB4rzryymFk31Upicat3pvG3D_SrzmA7NLBI41s2Ql7gjDzEz_UR6l8Ub2vtc",
-      "image_credit": "Sportskeeda",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjEGcIKs0ZVnELvKOev4dH35dGZZyoiI6bEPds-8rpYX-I4ML-MnXkl-taW8w",
+      "image_credit": "Inshorts",
       "news": [
         {
-          "url": "https://www.sportskeeda.com/cricket/news-ajinkya-rahane-picks-former-csk-star-expensive-capped-indian-ipl-2027-auction",
-          "title": "Ajinkya Rahane picks former CSK star as most expensive capped Indian of IPL 2027 auction",
-          "publisher": "Sportskeeda",
+          "url": "https://inshorts.com/en/news/22-year-old-uday-saharan-sold-for-2-033--above-his-base-price-1797408487634",
+          "title": "22-year-old Uday Saharan sold for 2,033% above his base price | To follow the auction live | Inshorts",
+          "publisher": "Inshorts",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB4rzryymFk31Upicat3pvG3D_SrzmA7NLBI41s2Ql7gjDzEz_UR6l8Ub2vtc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjEGcIKs0ZVnELvKOev4dH35dGZZyoiI6bEPds-8rpYX-I4ML-MnXkl-taW8w"
         },
         {
-          "url": "https://www.newsbytesapp.com/news/sports/deepak-chahar-to-play-for-this-team-in-ipl-2027/story",
-          "title": "IPL 2027 auction: LSG buy Deepak Chahar for ₹4 crore",
-          "publisher": "NewsBytes",
+          "url": "https://www.moneycontrol.com/sports/cricket/ipl/ipl-auction-2027-live-updates-full-list-of-players-sold-unsold-team-wise-squads-liveblog-14104917.html",
+          "title": "IPL auction 2027 live updates: KKR buy Nehal Wadhera for Rs 6 crore; U19 star Uday Saharan joins LSG for Rs 6.4 crore",
+          "publisher": "Moneycontrol.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYnqpM2EbQxef7UN_rK9nK3hFjT5Ull426ZQezJEn2Ebx6h8Nicm9DTPsBd4c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuMx1FQ_wUl_J2IS1fjuZOmj24IYIvCYsHXHxVCLPRk6wsXXCiZdKWVX0XU68"
         },
         {
-          "url": "https://www.iplt20.com/videos/s-lsg-swing-deepak-chahar-bid-their-way-at-inr-4-crore-whpob3",
-          "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
-          "publisher": "IPL",
+          "url": "https://indianexpress.com/article/sports/cricket/uday-saharan-lsg-lucknow-super-giants-ipl-2027-rs-6-40-crore-auction-11007415/",
+          "title": "Why did LSG spend Rs 6.40 crore on young Uday Saharan, who’s played only 10 T20s",
+          "publisher": "The Indian Express",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhujNktY-Q96YouIKkHutHdVQmnqfSp6PN1GJwCzfSg6P7FfUdCZ-ZFSnLb4I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbZV2YK2acJLbCwtFzLAVOr2fmWvS4R0wWGX5aKkPp3DyK7XetAtbXK87p630"
+        }
+      ]
+    },
+    {
+      "query": "shameless",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T07:50:00Z",
+      "related_news_urls": [
+        "https://ilovemanchester.com/event/a-shameless-night-evening-with-the-cast-stockport",
+        "https://www.warringtonguardian.co.uk/news/26819592.shameless-star-chris-bisson-reunite-cast-next-month/",
+        "https://www.rochvalleyradio.com/news-features/6/lifestyle-entertainment/1547/shameless-cast-to-reunite-for-live-show-at-stockport-plaza"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXqZr5QNKhwvGA_wKt-RrZPFklEQA1BvUdDLKAugVqlp3qcGuMVLnBUspDwK0",
+      "image_credit": "I Love Manchester",
+      "news": [
+        {
+          "url": "https://ilovemanchester.com/event/a-shameless-night-evening-with-the-cast-stockport",
+          "title": "A Shameless Night: Evening with the Cast + Q&A | Stockport Plaza",
+          "publisher": "I Love Manchester",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXqZr5QNKhwvGA_wKt-RrZPFklEQA1BvUdDLKAugVqlp3qcGuMVLnBUspDwK0"
+        },
+        {
+          "url": "https://www.warringtonguardian.co.uk/news/26819592.shameless-star-chris-bisson-reunite-cast-next-month/",
+          "title": "Warrington actor who starred in cult classic series to join live reunion show",
+          "publisher": "Warrington Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ16mu9zvKA6u6B8E4GNBPeYTZxJRicePolKzvPCV_SN3ZWOp2IphKSR4YzO0s"
+        },
+        {
+          "url": "https://www.rochvalleyradio.com/news-features/6/lifestyle-entertainment/1547/shameless-cast-to-reunite-for-live-show-at-stockport-plaza",
+          "title": "Shameless cast to reunite for live show at Stockport Plaza",
+          "publisher": "Roch Valley Radio",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQQ8Nj-G2-0Co0M1bwvQla0KcQXl925uPX1HwVvecBEUgcT-TgMOtyRtIOxRk"
         }
       ]
     },
@@ -152,8 +292,8 @@
       "published_at": "2026-12-16T07:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-        "https://www.yahoo.com/news/politics/articles/nvidia-chief-huang-admits-further-074822214.html",
-        "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7"
+        "https://www.bloomberg.com/news/videos/2026-12-16/daybreak-europe-12-16-2026-video",
+        "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg",
       "image_credit": "The New York Times",
@@ -166,29 +306,29 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg"
         },
         {
-          "url": "https://www.yahoo.com/news/politics/articles/nvidia-chief-huang-admits-further-074822214.html",
-          "title": "Nvidia chief Huang admits to further foreign affairs, US media report",
-          "publisher": "Yahoo",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/daybreak-europe-12-16-2026-video",
+          "title": "Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals",
+          "publisher": "Bloomberg",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWvvi-QYg0GASyKsQdMWs94uz8RK3kAl7b7owFTyBo9CEnqhf3KqLRTVgIQ3M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1pBD3OMYsqZdlW2VZL5sLRLBheUV37Jl1xbKtYUx1tAIvJ3lo8-7AMtYpSmU"
         },
         {
-          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7",
-          "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia",
-          "publisher": "WSJ",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeo7-rAzD7u80KAsZv16aHA-iOeiuj7rLN1ZTax-fcpTEhO_AM-3akGHliLS0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9RFbCS6Iby70X573lJmmR1X-h_i0uA3lPEwNy8_H0y-lVcuEYwXki_ipdw1Y"
         }
       ]
     },
     {
       "query": "hugh jackman",
-      "approx_searches": "200+",
+      "approx_searches": "100+",
       "published_at": "2026-12-16T07:40:00Z",
       "related_news_urls": [
         "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de",
-        "https://www.realestate.com.au/news/hugh-jackman-and-ex-deborralee-furness-sell-new-york-apartment-for-43m/",
-        "https://secretnyc.co/hugh-jackman-deborra-lee-perry-triplex/"
+        "https://www.domain.com.au/news/hugh-jackman-and-deborra-lee-furness-sever-marital-tie-with-43m-deal/",
+        "https://www.dailymail.com/tvshowbiz/article-16372065/hugh-jackman-deborra-lee-furness-manhattan-apartment-sale.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQJdKVoERxB3LGBkX7hQp6xt4VXXc4mDdGQt0yzc9uDDfQN1jxoReYv7aGPHs",
       "image_credit": "Mansion Global",
@@ -201,158 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQJdKVoERxB3LGBkX7hQp6xt4VXXc4mDdGQt0yzc9uDDfQN1jxoReYv7aGPHs"
         },
         {
-          "url": "https://www.realestate.com.au/news/hugh-jackman-and-ex-deborralee-furness-sell-new-york-apartment-for-43m/",
-          "title": "Hugh Jackman and ex Deborra-Lee Furness sell New York apartment for $43m",
-          "publisher": "Real Estate",
+          "url": "https://www.domain.com.au/news/hugh-jackman-and-deborra-lee-furness-sever-marital-tie-with-43m-deal/",
+          "title": "Hugh Jackman and Deborra-Lee Furness sever marital tie with $43m deal",
+          "publisher": "Domain",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ3XtZrbCHWn6f-h0s6ncNW-FqNKlfzRMRoXfhqpsPJLj0RdHf-ssIA5Cjll4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVpHhi3CmIsT_up2KGdH7KpL53NzV298-s6YpVMtf8jTHv58GNIABTAZ88Rqw"
         },
         {
-          "url": "https://secretnyc.co/hugh-jackman-deborra-lee-perry-triplex/",
-          "title": "Hugh Jackman's Perry Street triplex sells for $28.75M",
-          "publisher": "Secret NYC",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16372065/hugh-jackman-deborra-lee-furness-manhattan-apartment-sale.html",
+          "title": "Hugh Jackman finally sells $43million New York apartment",
+          "publisher": "Daily Mail",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiFjqVSpooEtT45SJ4TdQWtY--N11eODlFSSMnedsP1qFIEXEZ6LZ2ypKoFzE"
-        }
-      ]
-    },
-    {
-      "query": "nba trade rumors",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T07:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-        "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/",
-        "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-          "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8"
-        },
-        {
-          "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/",
-          "title": "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlbP53_rnBT5b1LYQzoN6EFdgfH0g3d5WhrtGcwXfYmWsbVP6S0ePrYewytpI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html",
-          "title": "Anthony Davis, Julius Randle among 14 players to watch as NBA trade season opens",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCJSq0WlQjHpfZ5VGBySZATSGcgmn2s3f1KsTkLFzCeNMy6rmxdOVLd2zghCA"
-        }
-      ]
-    },
-    {
-      "query": "anya taylor joy",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T07:40:00Z",
-      "related_news_urls": [
-        "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
-        "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
-        "https://digg.com/entertainment/n4x6y0sn"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFRZ8mSUXu3F9pf4Jw4qmTO3DW77aI-PLwqv4SJfDSSMwLXkl_s1rrQvaLmmE",
-      "image_credit": "WWD",
-      "news": [
-        {
-          "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
-          "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
-          "publisher": "WWD",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFRZ8mSUXu3F9pf4Jw4qmTO3DW77aI-PLwqv4SJfDSSMwLXkl_s1rrQvaLmmE"
-        },
-        {
-          "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
-          "title": "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVYWpfFm1EuQT8IhoiMYv4NK2VcY1YihEZ-E0sdlPGUN1jIz2Aucs__0RW89M"
-        },
-        {
-          "url": "https://digg.com/entertainment/n4x6y0sn",
-          "title": "Extra: Zendaya and Anya Taylor-Joy make a surprise ‘Dune: Part Three’ stop at FIT",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8FYo0DkVMeVTwFf-PXxnmEl1BGL228LpUhLklW49_K0AwtdDtZnzMKgkrLhY"
-        }
-      ]
-    },
-    {
-      "query": "sa-w vs indw",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T07:30:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-a-thriller-for-the-sake-of-it-as-test-draw-leaves-women-wanting-more-1566762",
-        "https://www.cricbuzz.com/cricket-news/141223/harmanpreets-historic-hundred-puts-india-in-command-in-gqeberha",
-        "https://theherald.co.za/sport/cricket/2026-12-12-india-survive-late-proteas-onslaught-to-secure-draw/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQPCv4yJO33ljmV-nsqSKZD5OAtnrLYqgffs_bgno3y2ps3qyIYYMrljff9hg",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-a-thriller-for-the-sake-of-it-as-test-draw-leaves-women-wanting-more-1566762",
-          "title": "A thriller for the sake of it, as Test draw leaves women wanting more",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQPCv4yJO33ljmV-nsqSKZD5OAtnrLYqgffs_bgno3y2ps3qyIYYMrljff9hg"
-        },
-        {
-          "url": "https://www.cricbuzz.com/cricket-news/141223/harmanpreets-historic-hundred-puts-india-in-command-in-gqeberha",
-          "title": "Harmanpreet's historic hundred puts India in command in Gqeberha",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7d9xxKcrSu592GtMNK9oJwz4Vz1JoDaCrQhUGvP2Aaax9yv7dClRglFPunAs"
-        },
-        {
-          "url": "https://theherald.co.za/sport/cricket/2026-12-12-india-survive-late-proteas-onslaught-to-secure-draw/",
-          "title": "India survive late Proteas onslaught to secure draw",
-          "publisher": "HeraldLIVE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRwuCLZgvYws-_2AgiqR0mysF_B5pHUQF0gTATsangQughQIo6PdyE0jEhmAE"
-        }
-      ]
-    },
-    {
-      "query": "wandavision",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T07:30:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/videos/entertainment/movies/2026/12/16/doomsday-cast-reveals-who-would-save-the-world-in-real-life/93257415007/",
-        "https://screenrant.com/avengers-doomsday-wanda-maximoff-return-vanessa-kirby-reaction/",
-        "https://aroundprague.cz/en/news/us/avengers-doomsday-press-tour-kirby-s-wanda-slip-and-marsden-s-cyclops-comments"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqmNslOjjZch0FBUqWBs49m5NpxrlheHS8QcdS181gmpXmNfy17TmGfX7PDhc",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/16/doomsday-cast-reveals-who-would-save-the-world-in-real-life/93257415007/",
-          "title": "'Avengers: Doomsday' stars debate which cast member could save the world",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqmNslOjjZch0FBUqWBs49m5NpxrlheHS8QcdS181gmpXmNfy17TmGfX7PDhc"
-        },
-        {
-          "url": "https://screenrant.com/avengers-doomsday-wanda-maximoff-return-vanessa-kirby-reaction/",
-          "title": "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwP2uTPq-vmgkz3RA0SiYTilR09e1ogDfJUd8Lz6vAWwKkS6RGTDONdrmhM3k"
-        },
-        {
-          "url": "https://aroundprague.cz/en/news/us/avengers-doomsday-press-tour-kirby-s-wanda-slip-and-marsden-s-cyclops-comments",
-          "title": "Avengers: Doomsday Press Tour: Kirby's Wanda Slip and Marsden's Cyclops Comments",
-          "publisher": "Around Prague",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNTZb8rDCc52a52ovZTpc-M_Ce85eS6i7PAIzgHjKuOhmc9J_RQeDmt46XoF4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7KJciaATbV-RgaVb3NQgrPnfGqh8GhnzsuyhD6VNT_tAHDThz9zRmmUNJsaU"
         }
       ]
     }
