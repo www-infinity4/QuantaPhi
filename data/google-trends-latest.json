@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T21:31:15.837882Z",
+  "checked_at": "2026-12-16T22:01:10.610973Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "is steph curry playing tonight",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T21:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-officially-ruled-out-vs-pacers-with-right-elbow-issue-213553866.html",
+        "https://www.goldenstateofmind.com/warriors-injury-report/114122/golden-state-warriors-injury-news-steph-curry-questionable-for-tonight-against-pacers-right-elbow-injury",
+        "https://www.si.com/nba/pacers/onsi/haliburton-curry-draymond-s-status-for-pacers-warriors-injuries-odds-how-to-watch-01ma042kx9zn"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrzg6nkZGTJeeq1jVUgOfzbOX7nn6cmpQbxtOoZtLxRs7sB5QaPv_KzaMyCPs",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-officially-ruled-out-vs-pacers-with-right-elbow-issue-213553866.html",
+          "title": "Stephen Curry officially ruled out vs. Pacers with right elbow issue",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrzg6nkZGTJeeq1jVUgOfzbOX7nn6cmpQbxtOoZtLxRs7sB5QaPv_KzaMyCPs"
+        },
+        {
+          "url": "https://www.goldenstateofmind.com/warriors-injury-report/114122/golden-state-warriors-injury-news-steph-curry-questionable-for-tonight-against-pacers-right-elbow-injury",
+          "title": "Steph Curry questionable for tonight against Pacers",
+          "publisher": "Golden State Of Mind",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJCxrHLTmTsIo2vP6e_5m0S1WWoFZGBHF4jZTaqqGSBxtRsLwWdaMABvecl9Y"
+        },
+        {
+          "url": "https://www.si.com/nba/pacers/onsi/haliburton-curry-draymond-s-status-for-pacers-warriors-injuries-odds-how-to-watch-01ma042kx9zn",
+          "title": "Haliburton, Curry & Draymond's status for Pacers-Warriors: Injuries, Odds & How to Watch",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnMC0G34abt8gU78dyNS0hVHmpomDu_Fx7snPCF5YOL6EYeZyZzWM0yn2qk9s"
+        }
+      ]
+    },
+    {
+      "query": "atlético madrid",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T21:40:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/atletico-madrid/copa-del-rey/preview/arosa-vs-atletico-prediction-team-news-lineups_611198.html",
+        "https://canadiansoccerdaily.com/2026/12/16/canada-star-jonathan-david-set-for-atletico-madrid-start-in-copa-del-rey-clash-with-arosa/",
+        "https://en.fnnews.com/news/202612160842582471"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe7VN4sih5F_5tNVKFYvv0JluKM7HQFu-rDOVIzejB3hCR438-9q0J8kArVt0",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/copa-del-rey/preview/arosa-vs-atletico-prediction-team-news-lineups_611198.html",
+          "title": "Preview: Arosa vs Atletico Madrid - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe7VN4sih5F_5tNVKFYvv0JluKM7HQFu-rDOVIzejB3hCR438-9q0J8kArVt0"
+        },
+        {
+          "url": "https://canadiansoccerdaily.com/2026/12/16/canada-star-jonathan-david-set-for-atletico-madrid-start-in-copa-del-rey-clash-with-arosa/",
+          "title": "Canada star Jonathan David set for Atletico Madrid start in Copa del Rey clash with Arosa",
+          "publisher": "Canadian Soccer Daily -",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRat-4ESnNJAwkJFVGpLgtpt3RcO2vCyMP9cmRFTjsFfZlGN2NV7uVhfQrs4zc"
+        },
+        {
+          "url": "https://en.fnnews.com/news/202612160842582471",
+          "title": "“A Real Disaster if Knocked Out by a Fourth-Tier Team”... Lee Kang-in Set to Lead ATM’s Revival Bid, Targeting First Goal in Three Weeks",
+          "publisher": "파이낸셜뉴스",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsSUdBlSOZI171xvGFX4kci4ZQrtKjBO-IGECjYkY20rktK5-PhlJ0CfJRR0s"
+        }
+      ]
+    },
+    {
+      "query": "michael jackson estate response paris",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T21:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/paris-jackson-estate-feud-latest-1237252490/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/paris-jackson-suffers-legal-setback-194951082.html",
+        "https://www.thewrap.com/industry-news/public-policy-legal/michael-jackson-estate-responds-paris-600-million-family-trust-lawsuit/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTqwJOOGeAkf-So6Mh5tyxYDM54YgkJZvFob4LHQPJonOjR7vmxZvRH_5rMz0",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/paris-jackson-estate-feud-latest-1237252490/",
+          "title": "Michael Jackson Estate Upbraids Paris Jackson’s $600M Trust Request, “Vitriol & Personal Attacks”",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTqwJOOGeAkf-So6Mh5tyxYDM54YgkJZvFob4LHQPJonOjR7vmxZvRH_5rMz0"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/paris-jackson-suffers-legal-setback-194951082.html",
+          "title": "Paris Jackson Suffers Legal Setback Over $1M in Private Jet Spending",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn5LUNbDri2y0fHJpfBauJjmmE52rUnC9IB7RBVn7hlxhdvkwTw5vPAP71aQU"
+        },
+        {
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/michael-jackson-estate-responds-paris-600-million-family-trust-lawsuit/",
+          "title": "Michael Jackson Estate Says $600 Million Inquest From Singer’s Daughter Is ‘Riddled With Factual Errors’",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPu8v_OJ7UXtsNthfoJSdmiU3WOvkh4OK3JuC5XBGt8JipXQ8zwK38uF3oISo"
+        }
+      ]
+    },
+    {
+      "query": "nicole wallace",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T21:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/postcards-from-italy-nicole-wallace-first-look-prime-video-1237249529/",
+        "https://uk.news.yahoo.com/prime-videos-postcards-italy-gets-142500539.html",
+        "https://adigitalboom.com/culture/postcards-from-italy/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM8WmEjc-3jDYXdY8ZsQzgtnOx79VAlsPPpyMmqSF4nX09PqbAudc783Bs3vc",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/postcards-from-italy-nicole-wallace-first-look-prime-video-1237249529/",
+          "title": "‘Postcards From Italy’: First Look At Nicole Wallace In Prime Video Series",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM8WmEjc-3jDYXdY8ZsQzgtnOx79VAlsPPpyMmqSF4nX09PqbAudc783Bs3vc"
+        },
+        {
+          "url": "https://uk.news.yahoo.com/prime-videos-postcards-italy-gets-142500539.html",
+          "title": "Prime Video's Postcards from Italy gets exciting first look with March 2027 release date",
+          "publisher": "Yahoo News UK",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcRUqmMwn-d_57wRZt5i6N_OZ3QilfRoIX09AUlZ1grgTtRtvwdYnomN-lJZg"
+        },
+        {
+          "url": "https://adigitalboom.com/culture/postcards-from-italy/",
+          "title": "Postcards from Italy: Release Date, Cast and First Look",
+          "publisher": "Digital Boom",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpOibzgfOkYfCnonVyGzeZ29s6794u5Q7jjv4hKv7EDvckVOabq4gT3VQYcxI"
+        }
+      ]
+    },
+    {
+      "query": "michael fassbender",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T21:20:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/hope-fassbender-sci-fi-action-stream-netflix-december-2026/",
+        "https://www.recorderonline.com/features/entertainment_news/new-on-dvd-hope-to-prevail-against-alien-invaders-in-korean-action-thriller/article_580e8c60-36c6-5606-8da6-729f25a18bd9.html",
+        "https://demokratis.co.id/en/hope-netflix-global-chart"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWKKjmKs1nnZi2Ghn0jDpnNFd79fLiEPs-0-B99dkJ_auYdX0nAsxICdkiF9A",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/hope-fassbender-sci-fi-action-stream-netflix-december-2026/",
+          "title": "Michael Fassbender's 2026 Instant Cult Classic Sci-Fi Action Thriller Is Already a Hit on Netflix",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWKKjmKs1nnZi2Ghn0jDpnNFd79fLiEPs-0-B99dkJ_auYdX0nAsxICdkiF9A"
+        },
+        {
+          "url": "https://www.recorderonline.com/features/entertainment_news/new-on-dvd-hope-to-prevail-against-alien-invaders-in-korean-action-thriller/article_580e8c60-36c6-5606-8da6-729f25a18bd9.html",
+          "title": "New on DVD: 'Hope' to prevail against alien invaders in Korean action thriller",
+          "publisher": "Porterville Recorder",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtbzAAbN325MLppWc6coicyP-Vhu8RgDo7lDo6CYMdyxYZunf3RCDYRyM6Jtw"
+        },
+        {
+          "url": "https://demokratis.co.id/en/hope-netflix-global-chart",
+          "title": "Hope Climbs to Sixth on Netflix Global Film Chart",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjnX2DHe5MJZ5Peh2xxXX8yzn7JLkZzTIzRcjryz6w1g58BuRL6NzLeaFjvDM"
+        }
+      ]
+    },
+    {
+      "query": "robert downey jr indio appearance",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-16T21:20:00Z",
+      "related_news_urls": [
+        "https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/",
+        "https://www.instyle.com/robert-downey-jr-son-indio-rare-joint-appearance-hollywood-walk-fame-ceremony-12385708",
+        "https://people.com/robert-downey-jr-says-wife-susan-helped-him-reclaim-my-ambition-walk-of-fame-12383190"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyH6r-7Q-aaxqIxcTvL1ThtI8Obbq40zKL3h1SZ_DicoCQg_KLDRkk3aQCrGU",
+      "image_credit": "KTLA",
+      "news": [
+        {
+          "url": "https://ktla.com/entertainment/robert-downey-jr-receives-star-on-hollywood-walk-of-fame/",
+          "title": "Robert Downey Jr. receives star on Hollywood Walk of Fame",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyH6r-7Q-aaxqIxcTvL1ThtI8Obbq40zKL3h1SZ_DicoCQg_KLDRkk3aQCrGU"
+        },
+        {
+          "url": "https://www.instyle.com/robert-downey-jr-son-indio-rare-joint-appearance-hollywood-walk-fame-ceremony-12385708",
+          "title": "Robert Downey Jr.’s Son Indio, 33, Towers Over Him at First Joint Appearance in 4 Years",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkgcHiKBaLZLGKVQtWVAJSnDnLjJQMn5ZSOZJmnZ2-vZLzbXgj7GoyJZhL37c"
+        },
+        {
+          "url": "https://people.com/robert-downey-jr-says-wife-susan-helped-him-reclaim-my-ambition-walk-of-fame-12383190",
+          "title": "Robert Downey Jr. Says Wife Susan Helped Him ‘Reclaim My Ambition’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8h7b3OW9olcECiPLugF3cRwRGHkDfVwXWy1Bb_0QgnINK782hFCgTCvnwDHQ"
+        }
+      ]
+    },
+    {
+      "query": "landman season 3",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T21:20:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/tv/news/landman-season-3-first-look-2027-1236976626/",
+        "https://deadline.com/gallery/landman-season-3-first-look-photos-paramount-plus/",
+        "https://people.com/sam-elliott-billy-bob-thornton-ali-larter-landman-season-3-first-look-12385979"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLG36Ii9lKI2iv4l7KpcFPzaIewtezOg7HB6GL8CJOL5IlmN-vLqHudrnI9E",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/tv/news/landman-season-3-first-look-2027-1236976626/",
+          "title": "‘Landman’ Reveals Season 3 First-Look Photos, Oil Industry Drama to Return in Early 2027",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLG36Ii9lKI2iv4l7KpcFPzaIewtezOg7HB6GL8CJOL5IlmN-vLqHudrnI9E"
+        },
+        {
+          "url": "https://deadline.com/gallery/landman-season-3-first-look-photos-paramount-plus/",
+          "title": "‘Landman’ Season 3 First Look Photos: Billy Bob Thornton, Demi Moore, Ali Larter & More In Paramount+ Series",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPurj28uX3_fJAsN0OkO6Kn5nr9lYr56jvMrhx2GfEhgHCNsuBDVq9gquRghI"
+        },
+        {
+          "url": "https://people.com/sam-elliott-billy-bob-thornton-ali-larter-landman-season-3-first-look-12385979",
+          "title": "‘Landman’ Season 3 Sets Early 2027 Return as Billy Bob Thornton and Sam Elliott Reunite in First-Look Photos",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZMVuob7KDUrhR3W5SBJRcJ8sIoff2yC1hYtATam0eNqMgq3UwEs0wVWGtqo4"
+        }
+      ]
+    },
+    {
+      "query": "henry cuellar house ethics",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T21:10:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/",
+        "https://www.politico.com/live-updates/2026/12/16/congress/house-panel-finds-cuellar-accepted-over-600-000-in-impermissible-gifts-recommends-censure-01215971",
+        "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRisfvlqNMu0SCRh4uLNnlcagwqURCTEN0xWJ9BOKIAuyzLLjbscG1q5XBANLw",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/",
+          "title": "Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in \"impermissible gifts\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRisfvlqNMu0SCRh4uLNnlcagwqURCTEN0xWJ9BOKIAuyzLLjbscG1q5XBANLw"
+        },
+        {
+          "url": "https://www.politico.com/live-updates/2026/12/16/congress/house-panel-finds-cuellar-accepted-over-600-000-in-impermissible-gifts-recommends-censure-01215971",
+          "title": "House panel finds Cuellar accepted over $600,000 in impermissible gifts, recommends censure",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWUUcKYVsxHyhddVTOXxnSWWVrf_biUh11qZpQHDA9A1kChLRlzJufd0mSB3w"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon",
+          "title": "House Ethics recommends censuring pardoned Democrat Henry Cuellar",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPZ_fIc9UF7gY2kK4YuBEPKSjADpvLkjt5gsvD2ELtTcWruNYksklM5AeKq8U"
+        }
+      ]
+    },
+    {
+      "query": "missouri valley conference",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T21:10:00Z",
+      "related_news_urls": [
+        "https://www.ketv.com/article/omaha-mavericks-join-missouri-valley-conference/74723784",
+        "https://www.espn.com/mens-college-basketball/story/_/id/50802382/omaha-accepts-invite-missouri-valley-conf-2027-28",
+        "https://247sports.com/college/basketball/article/omaha-finalizing-agreement-to-join-missouri-valley-conference-for-2027-28-season-294477978/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLnVV0VvpRVhNUPNo1VbycDHFTGdMjQPZEpq-5c-WbIqj8sKElHS-9az6lPpQ",
+      "image_credit": "KETV",
+      "news": [
+        {
+          "url": "https://www.ketv.com/article/omaha-mavericks-join-missouri-valley-conference/74723784",
+          "title": "Mavericks to join Missouri Valley in fall 2027",
+          "publisher": "KETV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLnVV0VvpRVhNUPNo1VbycDHFTGdMjQPZEpq-5c-WbIqj8sKElHS-9az6lPpQ"
+        },
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50802382/omaha-accepts-invite-missouri-valley-conf-2027-28",
+          "title": "Omaha accepts invite to Missouri Valley Conf. in 2027-28",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCSK8cEKTf-yEPoxVOuE6KJZ5wPxnnXoPnNepXeewUN1FJefv5rJSI5Mlkrag"
+        },
+        {
+          "url": "https://247sports.com/college/basketball/article/omaha-finalizing-agreement-to-join-missouri-valley-conference-for-2027-28-season-294477978/",
+          "title": "Omaha finalizing agreement to join Missouri Valley Conference for 2027-28 season",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt3vtMEsD1zVzIlGqwW3DkXKegzAJwEBKhltviwkK5E9Rn6ZISDofPCN6JRPQ"
+        }
+      ]
+    },
     {
       "query": "erin andrews",
       "approx_searches": "500+",
@@ -13,7 +328,7 @@
       "related_news_urls": [
         "https://www.usmagazine.com/celebrity-news/news/erin-andrews-talks-ivf-heartbreak-cancer-and-giving-back/",
         "https://www.yahoo.com/entertainment/celebrity/interviews/articles/erin-andrews-48-shares-heartbreaking-172143650.html",
-        "https://littlethings.com/entertainment/erin-andrews-second-baby-struggle"
+        "https://demokratis.co.id/en/erin-andrews-second-child-ivf"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtJ7iWwzNfD-_tDhrB-B_hJ55gTb8Oo0u1DDGwP8IONyrWI5sRhjlEEQlyRvc",
       "image_credit": "Us Weekly",
@@ -33,326 +348,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM0VKFgCWdLIcSquXUo6kgiTwIo3nRGUjfRGU-c7cPfWzcpoG4DQdrJAxEWvI"
         },
         {
-          "url": "https://littlethings.com/entertainment/erin-andrews-second-baby-struggle",
-          "title": "Erin Andrews Refuses To Sugarcoat the Reality of IVF",
-          "publisher": "LittleThings.com",
+          "url": "https://demokratis.co.id/en/erin-andrews-second-child-ivf",
+          "title": "Erin Andrews Reveals Ongoing Struggle to Have Second Child",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx5h3MWUgnwwKhYv4F7D9dZ9TQLDY2U9VR23RU4c-sGMVafdhOiXnNrKFfgz0"
-        }
-      ]
-    },
-    {
-      "query": "henry cuellar house ethics",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T21:10:00Z",
-      "related_news_urls": [
-        "https://www.politico.com/live-updates/2026/12/16/congress/house-panel-finds-cuellar-accepted-over-600-000-in-impermissible-gifts-recommends-censure-01215971",
-        "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/",
-        "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWUUcKYVsxHyhddVTOXxnSWWVrf_biUh11qZpQHDA9A1kChLRlzJufd0mSB3w",
-      "image_credit": "Politico",
-      "news": [
-        {
-          "url": "https://www.politico.com/live-updates/2026/12/16/congress/house-panel-finds-cuellar-accepted-over-600-000-in-impermissible-gifts-recommends-censure-01215971",
-          "title": "House panel finds Cuellar accepted over $600,000 in impermissible gifts, recommends censure",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWUUcKYVsxHyhddVTOXxnSWWVrf_biUh11qZpQHDA9A1kChLRlzJufd0mSB3w"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/",
-          "title": "Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in \"impermissible gifts\"",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRisfvlqNMu0SCRh4uLNnlcagwqURCTEN0xWJ9BOKIAuyzLLjbscG1q5XBANLw"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon",
-          "title": "House Ethics recommends censuring pardoned Democrat Henry Cuellar",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPZ_fIc9UF7gY2kK4YuBEPKSjADpvLkjt5gsvD2ELtTcWruNYksklM5AeKq8U"
-        }
-      ]
-    },
-    {
-      "query": "missouri valley conference",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T21:10:00Z",
-      "related_news_urls": [
-        "https://www.ketv.com/article/omaha-mavericks-join-missouri-valley-conference/74723784",
-        "https://247sports.com/college/basketball/article/omaha-finalizing-agreement-to-join-missouri-valley-conference-for-2027-28-season-294477978/",
-        "https://www.extrapointsmb.com/p/xxx-a8a728e29a2700ba"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLnVV0VvpRVhNUPNo1VbycDHFTGdMjQPZEpq-5c-WbIqj8sKElHS-9az6lPpQ",
-      "image_credit": "KETV",
-      "news": [
-        {
-          "url": "https://www.ketv.com/article/omaha-mavericks-join-missouri-valley-conference/74723784",
-          "title": "Mavericks to join Missouri Valley in fall 2027",
-          "publisher": "KETV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLnVV0VvpRVhNUPNo1VbycDHFTGdMjQPZEpq-5c-WbIqj8sKElHS-9az6lPpQ"
-        },
-        {
-          "url": "https://247sports.com/college/basketball/article/omaha-finalizing-agreement-to-join-missouri-valley-conference-for-2027-28-season-294477978/",
-          "title": "Omaha finalizing agreement to join Missouri Valley Conference for 2027-28 season",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt3vtMEsD1zVzIlGqwW3DkXKegzAJwEBKhltviwkK5E9Rn6ZISDofPCN6JRPQ"
-        },
-        {
-          "url": "https://www.extrapointsmb.com/p/xxx-a8a728e29a2700ba",
-          "title": "What I'm hearing about conference realignment in the MVC, Summit and more",
-          "publisher": "Extra Points",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEDPRaNFEDEdgR8gsNh0x8dKjqKpSjlGYY0e8qRhddmBO3aTvvFL50unuDjAg"
-        }
-      ]
-    },
-    {
-      "query": "beyonce",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T21:10:00Z",
-      "related_news_urls": [
-        "https://pagesix.com/2026/12/16/entertainment/beyonce-set-to-perform-with-husband-jay-z-during-super-bowl-2027-halftime-show/",
-        "https://patch.com/maryland/baltimore/calendar/event/20261216/045b77ab-5858-434c-add8-b45b462733bb/city-of-baltimore-60-days-until-nfl-super-bowl-lxi-jay-z-halftime-show-day-15-mlb-lockout",
-        "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-show-timeline-1236401803/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgJyl9w4CNkyXS7_Cw2vr4MOuDkQHBULtgP6A86fILJLomy5t4u7PeFonhszY",
-      "image_credit": "Page Six",
-      "news": [
-        {
-          "url": "https://pagesix.com/2026/12/16/entertainment/beyonce-set-to-perform-with-husband-jay-z-during-super-bowl-2027-halftime-show/",
-          "title": "Beyoncé set to perform with husband Jay-Z during Super Bowl 2027 halftime show: report",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgJyl9w4CNkyXS7_Cw2vr4MOuDkQHBULtgP6A86fILJLomy5t4u7PeFonhszY"
-        },
-        {
-          "url": "https://patch.com/maryland/baltimore/calendar/event/20261216/045b77ab-5858-434c-add8-b45b462733bb/city-of-baltimore-60-days-until-nfl-super-bowl-lxi-jay-z-halftime-show-day-15-mlb-lockout",
-          "title": "Local Event: City of Baltimore: 60-Days Until NFL Super Bowl LXI Jay-Z Halftime Show, Day-15 MLB Lockout",
-          "publisher": "Patch",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxFW_aED0sWHWwBrU-CkN7SasVe4Xp6Oij9DZC2aZdFHJ--Z4EPdjQiDyoEVo"
-        },
-        {
-          "url": "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-show-timeline-1236401803/",
-          "title": "All the Clues Jay-Z Dropped About Headlining The Super Bowl",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuQ9QYMkNLZm5ozqCNQfhMspbyIM2TP9cpuw0eBznxhk1Qmm_invYFUdwIJhQ"
-        }
-      ]
-    },
-    {
-      "query": "white christmas snow forecast map",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T21:00:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/graphics/2026/12/16/who-will-see-a-white-christmas-map-shows-where-chances-are-highest/93246289007/",
-        "https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130",
-        "https://komonews.com/news/local/seattles-chance-of-a-white-christmas-this-year-stays-slim-but-not-impossible-weather-forecast-snow-rain-ice-travel-commute-traffic-holiday-school-inches-storm-mountains-ocean"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiu_20NuCEv8HD2a58hgOtTg-ltzBhwxqCuKQ_DXOGcmBnWbaI70I-POHWsiM",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/graphics/2026/12/16/who-will-see-a-white-christmas-map-shows-where-chances-are-highest/93246289007/",
-          "title": "Who will see a White Christmas? Map shows where snow is most likely",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiu_20NuCEv8HD2a58hgOtTg-ltzBhwxqCuKQ_DXOGcmBnWbaI70I-POHWsiM"
-        },
-        {
-          "url": "https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130",
-          "title": "Christmas 2026 could be one of the least snowy in more than 20 years",
-          "publisher": "AccuWeather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd_O4DFj-ks2gON7z6C1JAXRpZUrtNH4nPQxqK7RH4WH_9BHxHOcg0ibnVoSw"
-        },
-        {
-          "url": "https://komonews.com/news/local/seattles-chance-of-a-white-christmas-this-year-stays-slim-but-not-impossible-weather-forecast-snow-rain-ice-travel-commute-traffic-holiday-school-inches-storm-mountains-ocean",
-          "title": "White Christmas in Seattle? Odds are definitely against it, but it's not impossible",
-          "publisher": "KOMO",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvwScnW9r6kRhXAgHdxqZbZCwI6zuacUfO38OuMeosEcCcpj-3FnPO13weT_E"
-        }
-      ]
-    },
-    {
-      "query": "charlie woods",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T21:00:00Z",
-      "related_news_urls": [
-        "https://www.golfchannel.com/ncaa/news/why-charlie-woods-isnt-playing-in-this-weeks-pnc-championship-with-dad-tiger",
-        "https://golfweek.usatoday.com/story/sports/golf/amateur/2026/12/15/why-tiger-woods-charlie-woods-not-playing-pnc-championship-2026/93252300007/",
-        "https://www.pgatour.com/article/news/latest/2026/12/14/purse-breakdown-prize-money-pnc-championship-team-event-scramble-the-ritz-carlton-golf-club-orlando-florida"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPnRSq7YrUmX8wNrLhifKd-TAD0nO6Bq9klxxe5zWlrsTse8iwFXlf9I2nthM",
-      "image_credit": "Golf Channel",
-      "news": [
-        {
-          "url": "https://www.golfchannel.com/ncaa/news/why-charlie-woods-isnt-playing-in-this-weeks-pnc-championship-with-dad-tiger",
-          "title": "Why Charlie Woods isn’t playing in this week’s PNC Championship with dad Tiger",
-          "publisher": "Golf Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPnRSq7YrUmX8wNrLhifKd-TAD0nO6Bq9klxxe5zWlrsTse8iwFXlf9I2nthM"
-        },
-        {
-          "url": "https://golfweek.usatoday.com/story/sports/golf/amateur/2026/12/15/why-tiger-woods-charlie-woods-not-playing-pnc-championship-2026/93252300007/",
-          "title": "Mystery solved? Here's why Tiger Woods, son Charlie won't play in PNC Championship",
-          "publisher": "Golfweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaxhqWSC3nFTd2xpfhBXw-cADCTSa59QnTNlHzelBKCWIi_11H2xpjD0q7Rcs"
-        },
-        {
-          "url": "https://www.pgatour.com/article/news/latest/2026/12/14/purse-breakdown-prize-money-pnc-championship-team-event-scramble-the-ritz-carlton-golf-club-orlando-florida",
-          "title": "Purse breakdown: See what teams earn at PNC Championship",
-          "publisher": "PGA Tour",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEQV9cazfwwDtBukMXsH_Rq4UMpmIlfbWc9AkNKqYJ4TNmmXPOi6zfMAU1alE"
-        }
-      ]
-    },
-    {
-      "query": "nba expansion",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-16T20:50:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
-        "https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe",
-        "https://www.nytimes.com/athletic/7866415/2026/12/16/nba-board-of-governors-meeting-expansion-europe-sales/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglIlPswpO4ps4tpipXPA7lYl_hnIOSojnY8OT6eiG72BbIETalP2C_8rCuuw",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
-          "title": "NBA expected to approve Las Vegas expansion team for $10.5 billion; Seattle process will go into 2027",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglIlPswpO4ps4tpipXPA7lYl_hnIOSojnY8OT6eiG72BbIETalP2C_8rCuuw"
-        },
-        {
-          "url": "https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe",
-          "title": "Commissioner Silver touches on expansion, NBA Europe, future of Emirates NBA Cup ahead of championship",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Xt29tgq7SavY4dS4BIS0I6KBMnV_it4hFt-j2yUNRjPd8Vua3-PyEmKsZaE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7866415/2026/12/16/nba-board-of-governors-meeting-expansion-europe-sales/",
-          "title": "NBA board of governors to meet virtually. Here’s what could be discussed",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLaFqnFiPgYHkPbPqBf5FBk4c_ibyv_1czEeyvnB5V0VYwF7Um1xwn9hI1zHM"
-        }
-      ]
-    },
-    {
-      "query": "jensen huang nvidia stock",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-16T20:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-        "https://www.forbes.com/sites/alisondurkee/2026/12/16/jensen-huang-reportedly-disclosed-more-affairs-to-congress-billionaires-wife-could-get-half-their-100-billion-fortune-in-a-divorce/",
-        "https://www.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg"
-        },
-        {
-          "url": "https://www.forbes.com/sites/alisondurkee/2026/12/16/jensen-huang-reportedly-disclosed-more-affairs-to-congress-billionaires-wife-could-get-half-their-100-billion-fortune-in-a-divorce/",
-          "title": "Jensen Huang Divorce Speculation As He Discloses More Affairs: Why Wife Lori Huang Could Walk Away With Half",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcKbG7RCS0_AeBITiCp8tplksFFDG9Eui_pgdeWhZSKtNeE_Rap4yn2-h5V5w"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia",
-          "title": "New York Attorney General Letitia James opened probe into Nvidia",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzLmmb1soGRd2EYC21ExTzGwOIUHCoT2ky-UmGKY8PsS7esjLd7p7XYFMv0sw"
-        }
-      ]
-    },
-    {
-      "query": "sex pistols",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T20:40:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/sex-pistols-cancel-concerts-last-minute-guitarist-steve-jones-hospitalized",
-        "https://www.latimes.com/entertainment-arts/story/2026-12-16/sex-pistols-guitarist-steve-jones-hospitalized-cancel-uk-shows",
-        "https://www.kcra.com/article/sex-pistols-founding-guitarist-steve-jones/74723128"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDDRbrS4IuRd1pp-I_A9R7FmpUPRDdEfEsZcVuLmzG8S1mQUcmBEy8mkrDNKQ",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/sex-pistols-cancel-concerts-last-minute-guitarist-steve-jones-hospitalized",
-          "title": "Sex Pistols cancel concerts last-minute as guitarist Steve Jones is hospitalized",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDDRbrS4IuRd1pp-I_A9R7FmpUPRDdEfEsZcVuLmzG8S1mQUcmBEy8mkrDNKQ"
-        },
-        {
-          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-16/sex-pistols-guitarist-steve-jones-hospitalized-cancel-uk-shows",
-          "title": "Sex Pistols cancel England shows as guitarist Steve Jones reportedly hospitalized",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbvdjumADg23pDflkYbuPg29-3oOGFoNUoovPNI65BOPbDGBePUlTUlqo2bcY"
-        },
-        {
-          "url": "https://www.kcra.com/article/sex-pistols-founding-guitarist-steve-jones/74723128",
-          "title": "Sex Pistols founding guitarist rushed to hospital as band cancels shows last minute",
-          "publisher": "KCRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1_54Sg-F-KbZIsdYHRmTNkVy_R0--k4AN9rf3fON-7WCncAzG368XvvFoS34"
-        }
-      ]
-    },
-    {
-      "query": "ben sauls",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T20:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7868548/2026/12/16/new-york-giants-bench-dominic-zvada-ben-sauls/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-bench-k-dominic-zvada-but-he-will-remain-on-roster",
-        "https://www.cbssports.com/fantasy/football/news/giants-dominic-zvada-replaced-as-placekicker/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQchfEi19Kw7Rl1RzGtjRIDTwqW5_UNkBXvInBaG1jfi10BVdLq_5APl7PrmN0",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7868548/2026/12/16/new-york-giants-bench-dominic-zvada-ben-sauls/",
-          "title": "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQchfEi19Kw7Rl1RzGtjRIDTwqW5_UNkBXvInBaG1jfi10BVdLq_5APl7PrmN0"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-bench-k-dominic-zvada-but-he-will-remain-on-roster",
-          "title": "Giants bench K Dominic Zvada, but he will remain on roster",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkAf0u8yTyPCt1p5T2qLd3Kwwb7OIJ1UBy5TJyTx6SWkeVoNsXPNDS9BV1D6I"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/giants-dominic-zvada-replaced-as-placekicker/",
-          "title": "Giants' Dominic Zvada: Replaced as placekicker",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo11F8rK_TFzqoT_GugvBIvPC27hWhkwq3MRAwWvoxAzO5Djbxts_QF14A-7o"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLT4JTZR9XjcvXc4TmGm5Tqo-OC1faTOjN79qzyml3PKZKSq1O_Iru7DNR7wo"
         }
       ]
     }
