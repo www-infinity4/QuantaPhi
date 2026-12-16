@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T10:01:03.403727Z",
+  "checked_at": "2026-12-16T10:30:44.772586Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "closings and delays",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T10:10:00Z",
+      "related_news_urls": [
+        "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
+        "https://www.fox2detroit.com/news/michigan-snow-totals-what-cities-got-most-after-winter-storm",
+        "https://www.weather.gov/dtx/winter-weather-12142026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQA6nUfoFvHk5_iwCVVrORojGEpQoaReoKhaKl9edQIoRTdjPaBxP7IDn3tr0g",
+      "image_credit": "ClickOnDetroit | WDIV Local 4",
+      "news": [
+        {
+          "url": "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
+          "title": "Metro Detroit school closings: Check the list for Tuesday, Dec. 15, 2026",
+          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQA6nUfoFvHk5_iwCVVrORojGEpQoaReoKhaKl9edQIoRTdjPaBxP7IDn3tr0g"
+        },
+        {
+          "url": "https://www.fox2detroit.com/news/michigan-snow-totals-what-cities-got-most-after-winter-storm",
+          "title": "Michigan Snow Totals: What cities got the most after winter storm?",
+          "publisher": "FOX 2 Detroit",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRx7yzfwMbx9tUcvwYnB1VbinbuM5Eg2wGWgTx51NJ36CD5sfQUsPPzehP9B8"
+        },
+        {
+          "url": "https://www.weather.gov/dtx/winter-weather-12142026",
+          "title": "December 14, 2026 Winter Weather Advisory",
+          "publisher": "National Weather Service (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBQ6Of3Tku3c2bzXmUn-wPZjdYKlF48bJQPEQX9O7tgnZg0d5QpUXhepY8krY"
+        }
+      ]
+    },
+    {
+      "query": "delays and closings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T10:10:00Z",
+      "related_news_urls": [
+        "https://www.953mnc.com/2026/12/15/school-delays-and-closings-for-tuesday-dec-16-2026/",
+        "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
+        "https://www.fox2detroit.com/news/michigan-snow-totals-what-cities-got-most-after-winter-storm"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw64BT2_wtb-SiOTahbUiPbRJIstAuZiGbu0mDV-vbF2RBigdkngEMGTmRW3k",
+      "image_credit": "95.3 MNC",
+      "news": [
+        {
+          "url": "https://www.953mnc.com/2026/12/15/school-delays-and-closings-for-tuesday-dec-16-2026/",
+          "title": "School Delays and Closings for Tuesday, Dec. 16, 2026",
+          "publisher": "95.3 MNC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw64BT2_wtb-SiOTahbUiPbRJIstAuZiGbu0mDV-vbF2RBigdkngEMGTmRW3k"
+        },
+        {
+          "url": "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
+          "title": "Metro Detroit school closings: Check the list for Tuesday, Dec. 15, 2026",
+          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQA6nUfoFvHk5_iwCVVrORojGEpQoaReoKhaKl9edQIoRTdjPaBxP7IDn3tr0g"
+        },
+        {
+          "url": "https://www.fox2detroit.com/news/michigan-snow-totals-what-cities-got-most-after-winter-storm",
+          "title": "Michigan Snow Totals: What cities got the most after winter storm?",
+          "publisher": "FOX 2 Detroit",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRx7yzfwMbx9tUcvwYnB1VbinbuM5Eg2wGWgTx51NJ36CD5sfQUsPPzehP9B8"
+        }
+      ]
+    },
+    {
+      "query": "housing market",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T10:00:00Z",
+      "related_news_urls": [
+        "https://nationalmortgageprofessional.com/news/housing-recession-deepens-what-los-need-prepare-2027",
+        "https://www.morningbrew.com/stories/colormaxxing-cat-amenities-to-saturate-27-housing-market",
+        "https://www.nationalmortgagenews.com/news/renovation-adu-boom-opens-2027-home-equity-lane-for-lenders"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVRer_jN_WoGHyRSM_ZbAZ-fuoecRD0p1QoiqFAd5Tu_Oz2mPr_xqs7RV0Kvw",
+      "image_credit": "National Mortgage Professional",
+      "news": [
+        {
+          "url": "https://nationalmortgageprofessional.com/news/housing-recession-deepens-what-los-need-prepare-2027",
+          "title": "Housing Recession Deepens: What LOs Need To Prepare For in 2027",
+          "publisher": "National Mortgage Professional",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVRer_jN_WoGHyRSM_ZbAZ-fuoecRD0p1QoiqFAd5Tu_Oz2mPr_xqs7RV0Kvw"
+        },
+        {
+          "url": "https://www.morningbrew.com/stories/colormaxxing-cat-amenities-to-saturate-27-housing-market",
+          "title": "Colormaxxing, cat amenities to saturate ’27 housing market",
+          "publisher": "Morning Brew",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZgO_C5fP0Mb7y8XI6sdRODRGlGsZIwbw32D_TsqIrwH8uTnu6hRIdZsLXp_g"
+        },
+        {
+          "url": "https://www.nationalmortgagenews.com/news/renovation-adu-boom-opens-2027-home-equity-lane-for-lenders",
+          "title": "Renovation, ADU boom opens 2027 home equity lane for lenders",
+          "publisher": "National Mortgage News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgvkE8u4SApCNqbQj2LbH3OuI__uPsMuBa92oGuhpsJg3OxBMW2X2hI9SBNFc"
+        }
+      ]
+    },
+    {
+      "query": "wkyt",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T09:50:00Z",
+      "related_news_urls": [
+        "https://www.wymt.com/2026/12/16/kentucky-state-police-trooper-arrested-federal-child-sexual-abuse-material-charge/",
+        "https://www.wkyt.com/2026/12/16/kentucky-state-trooper-arrested-federal-child-sex-abuse-material-charges/",
+        "https://www.lex18.com/news/covering-kentucky/ksp-trooper-arrested-on-federal-child-pornography-charge"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM6RK-c3cEKkh0_mT5pwoEICeayzvfNylHJAve7DjXNCSoeatFbDJlbjRrpms",
+      "image_credit": "WYMT",
+      "news": [
+        {
+          "url": "https://www.wymt.com/2026/12/16/kentucky-state-police-trooper-arrested-federal-child-sexual-abuse-material-charge/",
+          "title": "Kentucky State Police trooper arrested on federal child sexual abuse material charge",
+          "publisher": "WYMT",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM6RK-c3cEKkh0_mT5pwoEICeayzvfNylHJAve7DjXNCSoeatFbDJlbjRrpms"
+        },
+        {
+          "url": "https://www.wkyt.com/2026/12/16/kentucky-state-trooper-arrested-federal-child-sex-abuse-material-charges/",
+          "title": "Kentucky state trooper arrested on federal child sex abuse material charges",
+          "publisher": "WKYT",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM6RK-c3cEKkh0_mT5pwoEICeayzvfNylHJAve7DjXNCSoeatFbDJlbjRrpms"
+        },
+        {
+          "url": "https://www.lex18.com/news/covering-kentucky/ksp-trooper-arrested-on-federal-child-pornography-charge",
+          "title": "KSP trooper arrested on federal child sexual abuse material charge",
+          "publisher": "LEX 18 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd4bAeZPam5FtA087VGET9DyJH710tAesJd7IU5FRpD6YYACFZAbxngSwUxTo"
+        }
+      ]
+    },
+    {
+      "query": "react",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T09:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+        "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
+        "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9-s11EvrF8J7J_o5aTXKS8jAk2tzqKQMYlMycUyCyQkderYMUFYrRbqdFvRw",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+          "title": "Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9-s11EvrF8J7J_o5aTXKS8jAk2tzqKQMYlMycUyCyQkderYMUFYrRbqdFvRw"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
+          "title": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMbvCWBTV1hYOIWkuYWseRrCheasOU-HcuXr1QwTxCJHj-bud_10q8FoQcWAs"
+        },
+        {
+          "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+          "title": "Court declines to hear cases on Ten Commandments in public schools",
+          "publisher": "SCOTUSblog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0TPYgB-EFxEvnCsJuvIy3QvjMR4UQvQTbrDeHjB9GpmrN6ebJIT6cnLVjdWI"
+        }
+      ]
+    },
+    {
+      "query": "out",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T09:50:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/15/politics/g20-news-conference-trump-takeaways",
+        "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
+        "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSup-wKSXcehhMyyY1hAsmJPXbUzjkUYc2ZrLwgpW16pU0c__x0oO_MrrSdYNQ",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/15/politics/g20-news-conference-trump-takeaways",
+          "title": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSup-wKSXcehhMyyY1hAsmJPXbUzjkUYc2ZrLwgpW16pU0c__x0oO_MrrSdYNQ"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
+          "title": "Trump-hosted G20 summit wraps up",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d",
+          "title": "See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsKhVBIpH1YEL0QFGwXPK66rwi9tRziMcShNq_rbbI68ojYkwyUBZr0ffCNTk"
+        }
+      ]
+    },
     {
       "query": "school closings and delays",
       "approx_searches": "500+",
@@ -82,8 +292,8 @@
       "published_at": "2026-12-16T08:50:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
-        "https://demokratis.co.id/en/nyt-spelling-bee-forum-december-16",
-        "https://www.theunionstar.com/spelling-bee-hints-and-answers-today-december-12-2026-pangram-and-full-word-list/"
+        "https://beritajejaring.co.id/en/nyt-spelling-bee-december-16-answers",
+        "https://demokratis.co.id/en/nyt-spelling-bee-forum-december-16"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I",
       "image_credit": "The New York Times",
@@ -96,18 +306,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I"
         },
         {
+          "url": "https://beritajejaring.co.id/en/nyt-spelling-bee-december-16-answers",
+          "title": "NYT Spelling Bee Lists December 16 Puzzle Answers",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu1SZGKdYYOpFnamZxdRSIEQpBn0FjOvKRodcxLIa8U3DjJMk8DFuPI16rhYg"
+        },
+        {
           "url": "https://demokratis.co.id/en/nyt-spelling-bee-forum-december-16",
           "title": "New York Times Opens December 16 Spelling Bee Forum",
           "publisher": "Demokratis.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrbSCH5OILmW8msV80D_6jqqLHijVsiOScOnf_DWfEnACUaE1pUznSwjFgunQ"
-        },
-        {
-          "url": "https://www.theunionstar.com/spelling-bee-hints-and-answers-today-december-12-2026-pangram-and-full-word-list/",
-          "title": "Spelling Bee Hints and Answers Today (December 12, 2026): Pangram and Full Word List",
-          "publisher": "The Union Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO1VWTx9eaf1x2HFWEWkastTx2hyg2hN93uWfjlXkGaLqdEGjz5gp3lntPdfQ"
         }
       ]
     },
@@ -118,7 +328,7 @@
       "related_news_urls": [
         "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
         "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
-        "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/"
+        "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgsfdbvyjllkpZRDynRwLgqUv0BVHh6TjfGp1ZjAhYmVVrsFngq6PadaXK8U",
       "image_credit": "Cricinfo",
@@ -138,221 +348,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcd5PRVJs3Tq8-IMgkVwUINBwMjJeglsfnGPYHeIlWHVo_o7OBy-IgXVngXI8"
         },
         {
-          "url": "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/",
-          "title": "Mandla Mashimbyi backs Proteas Women to 'make a statement' in India ODI series",
-          "publisher": "thenational.co.za",
+          "url": "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first",
+          "title": "IND vs SA, 1st ODI: India win toss, opt to bat first",
+          "publisher": "www.indiagazette.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQTGZ6nsU-e7WUPcDkN_3HYTljGZaCIvPUxApPpYDO17pGSnJ35DcuqELEVwQ"
-        }
-      ]
-    },
-    {
-      "query": "haiti",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T08:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html",
-        "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-        "https://www.cnn.com/2026/12/12/americas/haiti-thousands-evacuated-battles-gangs-intl-latam"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi-ONxS9al4vfbbkCTQa_XJJ0rz53gqIzZ45QXWxY-p5GcHtTFtIGbeS8V9lg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html",
-          "title": "Opinion | In Haiti, the Gangs Are Finally on the Run",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi-ONxS9al4vfbbkCTQa_XJJ0rz53gqIzZ45QXWxY-p5GcHtTFtIGbeS8V9lg"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-          "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9QLniCDjQuPWEEOhOjC35EyTgio5PpSShFqb3LCa8u_ZzLPg1dMRoiMOjAa0"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/12/americas/haiti-thousands-evacuated-battles-gangs-intl-latam",
-          "title": "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQajo1XwyY52dMPYlMgmaJ7mi5jX2qkm1m8MpFUy3qn3ImA6dyjleWY14UlwE"
-        }
-      ]
-    },
-    {
-      "query": "week 15 defense rankings",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T08:30:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
-        "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-        "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-anthony-richardson-sr-headline-pickups-as-playoffs-open-162622608.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
-          "title": "2026 NFL fantasy football waiver wire, Week 15: QB Cam Ward, WR Ted Hurst III among top 15 targets",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc"
-        },
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-          "title": "Fantasy football flex and superflex rankings for Week 15",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOU5ZOMzeWY4A02vgMl_1pq84lLy3at8x4qjkjSyt9Nc1af_YOqkN5vJV0Cg"
-        },
-        {
-          "url": "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-anthony-richardson-sr-headline-pickups-as-playoffs-open-162622608.html",
-          "title": "Week 15 Fantasy Football Waiver Wire: Ted Hurst III, Anthony Richardson Sr. headline pickups as playoffs open",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_BQ3iN_nUAERYncT5WiQKfDchtC31-uuLcIK112viYmI9fwskxQD_Fs778Yk"
-        }
-      ]
-    },
-    {
-      "query": "ind vs sl",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-16T08:10:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
-        "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
-        "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
-          "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA"
-        },
-        {
-          "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
-          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbiY-1-QXiOemZzcNcOPRkGc3UP1acRexENgwn8AUGz7wRPtzILLM9S0H99wU"
-        },
-        {
-          "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
-          "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnWmVZYc-UPesGdJtbIvOE2bwA5M9lYqUA9y8jC-toQYZVL2NutZnnLnLWcsM"
-        }
-      ]
-    },
-    {
-      "query": "cbs",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T08:10:00Z",
-      "related_news_urls": [
-        "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
-        "https://www.cbsnews.com/minnesota/video/heather-brown-announces-her-departure-from-wcco/",
-        "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIRuL2yMRqgU2tg1u9AZRz6hCPToEy-gJrF_fjQJ1rJYQhEwEFt7DCF82ldOo",
-      "image_credit": "MPR News",
-      "news": [
-        {
-          "url": "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
-          "title": "Longtime WCCO anchors Amelia Santaniello and Frank Vascellaro retiring",
-          "publisher": "MPR News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIRuL2yMRqgU2tg1u9AZRz6hCPToEy-gJrF_fjQJ1rJYQhEwEFt7DCF82ldOo"
-        },
-        {
-          "url": "https://www.cbsnews.com/minnesota/video/heather-brown-announces-her-departure-from-wcco/",
-          "title": "Heather Brown announces her departure from WCCO",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPLx-Zks6areTN3rDIH1K-XAQqHkqArAp17WU2Vbae6mwJtz5peBMkyXajEJs"
-        },
-        {
-          "url": "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858",
-          "title": "Husband and Wife Co-Anchors Announce They’ll Retire Together After Over 20 Years on the Air",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtmVu_xrKMBhpNuWno-YY6UzwpaZoxlTGIdUuWihH6Qj-kmZu_2MqAQkegbuU"
-        }
-      ]
-    },
-    {
-      "query": "jeep",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T08:10:00Z",
-      "related_news_urls": [
-        "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
-        "https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/",
-        "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI3X9OczybKqdgrUKrFTw2UV5eb7D8s_uPzFSau91o3y9wgt1qeFCB2DYUFBI",
-      "image_credit": "Edmunds",
-      "news": [
-        {
-          "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
-          "title": "Stellantis to Pause Production at Nine North American Plants",
-          "publisher": "Edmunds",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI3X9OczybKqdgrUKrFTw2UV5eb7D8s_uPzFSau91o3y9wgt1qeFCB2DYUFBI"
-        },
-        {
-          "url": "https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/",
-          "title": "Stellantis cutting Q1 production across North America to reduce inventory",
-          "publisher": "Automotive News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZED9rgJDN5xZDuFJIdrPfR3shWJvi5BX2TgPvd1_Ui0wEalFh0Oys37_EKlw"
-        },
-        {
-          "url": "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/",
-          "title": "Stellantis factory cuts put US turnaround efforts in focus",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYqznbiVWhY8P-B8YUftYazumBP7i6Kpbff-6FRkQwYVuHD8oYO15gMFWBY3w"
-        }
-      ]
-    },
-    {
-      "query": "uday saharan",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T07:50:00Z",
-      "related_news_urls": [
-        "https://www.cricbuzz.com/cricket-news/141307/who-are-uday-saharan-and-vikalp-tiwari",
-        "https://www.ndtvprofit.com/sports/ipl-auction-2027-this-uncapped-players-rs-30-lakh-base-price-soars-to-rs-6-40-crore-who-is-uday-saharan-12472022",
-        "https://inshorts.com/en/news/who-is-uday-saharan--bought-by-lsg-for--6-4-crore--1797413332000"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcxQRP4827E28L0sypHZnXYZNdqbvSyFky6QZgM_LT3JfpSFD8K3uDBI3GmNw",
-      "image_credit": "Cricbuzz",
-      "news": [
-        {
-          "url": "https://www.cricbuzz.com/cricket-news/141307/who-are-uday-saharan-and-vikalp-tiwari",
-          "title": "Who are Uday Saharan and Vikalp Tiwari?",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcxQRP4827E28L0sypHZnXYZNdqbvSyFky6QZgM_LT3JfpSFD8K3uDBI3GmNw"
-        },
-        {
-          "url": "https://www.ndtvprofit.com/sports/ipl-auction-2027-this-uncapped-players-rs-30-lakh-base-price-soars-to-rs-6-40-crore-who-is-uday-saharan-12472022",
-          "title": "IPL Auction 2027: This Uncapped Player's Rs 30 Lakh Base Price Soars To Rs 6.40 Crore, Who Is Uday Saharan?",
-          "publisher": "NDTV Profit",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFw4ns9qhsE2DNpeVOLxugVIc35nojyqiCsWadMLaGvoM_iWWiP18wT8XiKrs"
-        },
-        {
-          "url": "https://inshorts.com/en/news/who-is-uday-saharan--bought-by-lsg-for--6-4-crore--1797413332000",
-          "title": "Who is Uday Saharan, bought by LSG for ₹6.4 crore? | Saharan has also taken one first-class wicket | Inshorts",
-          "publisher": "Inshorts",
-          "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpM_HCDC_Po-L9zrnq5a11g7G8NpiBH1E2RnusxL5k_8EPjWoE7vQN-fwEwco"
         }
       ]
     }
