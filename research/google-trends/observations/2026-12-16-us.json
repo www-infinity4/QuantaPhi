@@ -3,41 +3,111 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T09:30:56.103744Z",
+  "checked_at": "2026-12-16T10:01:03.403727Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "school closings and delays",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T09:30:00Z",
+      "related_news_urls": [
+        "https://www.eastidahonews.com/2026/12/itd-closes-multiple-highways-due-to-high-winds-and-drifting-snow/",
+        "https://localnews8.com/alerts/2026/12/15/madison-school-district-closes-all-schools-tuesday-due-to-icy-roads/",
+        "https://www.eastidahonews.com/2026/12/classes-canceled-wednesday-for-schools-in-bonneville-district-93/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8-evXVxI49oOnF40skXkY84uSv3Eyo017bvp0u9fwVAJv1ZNXCgN0QJjwM0E",
+      "image_credit": "East Idaho News",
+      "news": [
+        {
+          "url": "https://www.eastidahonews.com/2026/12/itd-closes-multiple-highways-due-to-high-winds-and-drifting-snow/",
+          "title": "ITD closes multiple highways due to high winds and drifting snow",
+          "publisher": "East Idaho News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8-evXVxI49oOnF40skXkY84uSv3Eyo017bvp0u9fwVAJv1ZNXCgN0QJjwM0E"
+        },
+        {
+          "url": "https://localnews8.com/alerts/2026/12/15/madison-school-district-closes-all-schools-tuesday-due-to-icy-roads/",
+          "title": "Multiple Schools Close Tuesday Due to Icy Roads",
+          "publisher": "Local News 8",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0JtKzEb8izkGM19_tT3sljy8ZIE9KQ-SlFQeS5_ru7ysVzpFEYZXdU6dsdXo"
+        },
+        {
+          "url": "https://www.eastidahonews.com/2026/12/classes-canceled-wednesday-for-schools-in-bonneville-district-93/",
+          "title": "These schools are closed Wednesday due to severe weather",
+          "publisher": "East Idaho News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm0fK5fNkiXMMQZvH67fWzjpSAxPjr85-VIwHbyv292-7Q1IX_ZsEnLdBItAo"
+        }
+      ]
+    },
+    {
+      "query": "elsa pataky",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T09:20:00Z",
+      "related_news_urls": [
+        "https://www.eonline.com/news/1438860/chris-hemsworth-elsa-pataky-do-date-night-at-avengers-doomsday-premiere",
+        "https://www.realestate.com.au/news/chris-hemsworth-and-elsa-patakys-50m-byron-bay-mansion-amid-marriage-split-rumours/",
+        "https://www.dailytelegraph.com.au/entertainment/sydney-confidential/chris-hemsworth-reunites-with-elsa-pataky-on-red-carpet-after-wedding-ring-rumours/news-story/99b004d359d06141eff3d1ec41ff9aeb"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHSi4xpGBGKVBrvdWdSGvPQ1pXlr_qsguAcQN8whqz5LRXQ6YDaTgmdr5qRQw",
+      "image_credit": "E! News",
+      "news": [
+        {
+          "url": "https://www.eonline.com/news/1438860/chris-hemsworth-elsa-pataky-do-date-night-at-avengers-doomsday-premiere",
+          "title": "Chris Hemsworth and Elsa Pataky’s Avengers: Doomsday Premiere Date Night Will Leave You Thunderstruck",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHSi4xpGBGKVBrvdWdSGvPQ1pXlr_qsguAcQN8whqz5LRXQ6YDaTgmdr5qRQw"
+        },
+        {
+          "url": "https://www.realestate.com.au/news/chris-hemsworth-and-elsa-patakys-50m-byron-bay-mansion-amid-marriage-split-rumours/",
+          "title": "Chris Hemsworth and Elsa Pataky’s $50m Byron Bay mansion amid marriage split rumours",
+          "publisher": "Real Estate",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKixj-iWoaldbv-lbdbOFFYzlL2k4nMXsboUWO1ZX7VxX0rxUUrUZaZQWUjlU"
+        },
+        {
+          "url": "https://www.dailytelegraph.com.au/entertainment/sydney-confidential/chris-hemsworth-reunites-with-elsa-pataky-on-red-carpet-after-wedding-ring-rumours/news-story/99b004d359d06141eff3d1ec41ff9aeb",
+          "title": "After missing ring furore, Hemsworth and Pataky reunite at star-studded Marvel LA premiere",
+          "publisher": "The Daily Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIOzZNTw7EDHsUQn8m_KMPl8cTHIYM9EfUG8b-ba2x_g1DbbZ37PHBModHy0o"
+        }
+      ]
+    },
     {
       "query": "nyt spelling bee",
       "approx_searches": "100+",
       "published_at": "2026-12-16T08:50:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
-        "https://beritajejaring.co.id/en/nyt-spelling-bee-december-16-answers",
-        "https://cwibc.co.id/en/new-york-times-opens-spelling-bee-forum-for-december-12"
+        "https://demokratis.co.id/en/nyt-spelling-bee-forum-december-16",
+        "https://www.theunionstar.com/spelling-bee-hints-and-answers-today-december-12-2026-pangram-and-full-word-list/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I",
       "image_credit": "The New York Times",
       "news": [
         {
           "url": "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
-          "title": "NYT Spelling Bee Answers for December 16, 2026",
+          "title": "Spelling Bee Forum",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I"
         },
         {
-          "url": "https://beritajejaring.co.id/en/nyt-spelling-bee-december-16-answers",
-          "title": "NYT Spelling Bee Lists December 16 Puzzle Answers",
-          "publisher": "BeritaJejaring.co.id",
+          "url": "https://demokratis.co.id/en/nyt-spelling-bee-forum-december-16",
+          "title": "New York Times Opens December 16 Spelling Bee Forum",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu1SZGKdYYOpFnamZxdRSIEQpBn0FjOvKRodcxLIa8U3DjJMk8DFuPI16rhYg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrbSCH5OILmW8msV80D_6jqqLHijVsiOScOnf_DWfEnACUaE1pUznSwjFgunQ"
         },
         {
-          "url": "https://cwibc.co.id/en/new-york-times-opens-spelling-bee-forum-for-december-12",
-          "title": "New York Times Opens Spelling Bee Forum for December 12",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.theunionstar.com/spelling-bee-hints-and-answers-today-december-12-2026-pangram-and-full-word-list/",
+          "title": "Spelling Bee Hints and Answers Today (December 12, 2026): Pangram and Full Word List",
+          "publisher": "The Union Star",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1mxxdp7OIfwQxsXU4-kPKrXsDab4IVbrMUefAAW6AAF_LMYkNTcMJUWwGVms"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO1VWTx9eaf1x2HFWEWkastTx2hyg2hN93uWfjlXkGaLqdEGjz5gp3lntPdfQ"
         }
       ]
     },
@@ -48,7 +118,7 @@
       "related_news_urls": [
         "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
         "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
-        "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first"
+        "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgsfdbvyjllkpZRDynRwLgqUv0BVHh6TjfGp1ZjAhYmVVrsFngq6PadaXK8U",
       "image_credit": "Cricinfo",
@@ -68,57 +138,22 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcd5PRVJs3Tq8-IMgkVwUINBwMjJeglsfnGPYHeIlWHVo_o7OBy-IgXVngXI8"
         },
         {
-          "url": "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first",
-          "title": "IND vs SA, 1st ODI: India win toss, opt to bat first",
-          "publisher": "www.indiagazette.com",
+          "url": "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/",
+          "title": "Mandla Mashimbyi backs Proteas Women to 'make a statement' in India ODI series",
+          "publisher": "thenational.co.za",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpM_HCDC_Po-L9zrnq5a11g7G8NpiBH1E2RnusxL5k_8EPjWoE7vQN-fwEwco"
-        }
-      ]
-    },
-    {
-      "query": "week 15 defense rankings",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T08:30:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
-        "https://sports.yahoo.com/fantasy/articles/fantasy-football-quarterback-rankings-week-070119810.html",
-        "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-waiver-wire-targets/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
-          "title": "2026 NFL fantasy football waiver wire, Week 15: QB Cam Ward, WR Ted Hurst III among top 15 targets",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc"
-        },
-        {
-          "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-quarterback-rankings-week-070119810.html",
-          "title": "Fantasy Football Quarterback Rankings: Week 15 2026",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMMDHYeZgj4RSbBXdfJkwdMJ84gicXc2mfV_9TAVU_3KVELDAbgMtz2zaY5Mg"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-waiver-wire-targets/",
-          "title": "Fantasy football Week 15 waiver wire targets: Anthony Richardson, Raheim Sanders offer league-winning upside",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHr3qozC1OwbPXQuZAGw0LmWmjXBg6tMHLEHa4DnMN7NSK6HtOonaX6RtTG24"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQTGZ6nsU-e7WUPcDkN_3HYTljGZaCIvPUxApPpYDO17pGSnJ35DcuqELEVwQ"
         }
       ]
     },
     {
       "query": "haiti",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-16T08:30:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html",
         "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-        "https://apnews.com/article/haiti-carrefour-un-killed-salvador-vectus-gangs-80f76b87f2bd1e1f6bac0a0206b719de"
+        "https://www.cnn.com/2026/12/12/americas/haiti-thousands-evacuated-battles-gangs-intl-latam"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi-ONxS9al4vfbbkCTQa_XJJ0rz53gqIzZ45QXWxY-p5GcHtTFtIGbeS8V9lg",
       "image_credit": "The New York Times",
@@ -138,22 +173,57 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9QLniCDjQuPWEEOhOjC35EyTgio5PpSShFqb3LCa8u_ZzLPg1dMRoiMOjAa0"
         },
         {
-          "url": "https://apnews.com/article/haiti-carrefour-un-killed-salvador-vectus-gangs-80f76b87f2bd1e1f6bac0a0206b719de",
-          "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
-          "publisher": "AP News",
+          "url": "https://www.cnn.com/2026/12/12/americas/haiti-thousands-evacuated-battles-gangs-intl-latam",
+          "title": "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9e72znHlyK-QkrtXdLDhyyJov2c9VBW0mNZwjnx889tLAJlRU9_4S9YciBeo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQajo1XwyY52dMPYlMgmaJ7mi5jX2qkm1m8MpFUy3qn3ImA6dyjleWY14UlwE"
+        }
+      ]
+    },
+    {
+      "query": "week 15 defense rankings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T08:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
+        "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+        "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-anthony-richardson-sr-headline-pickups-as-playoffs-open-162622608.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
+          "title": "2026 NFL fantasy football waiver wire, Week 15: QB Cam Ward, WR Ted Hurst III among top 15 targets",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc"
+        },
+        {
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+          "title": "Fantasy football flex and superflex rankings for Week 15",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOU5ZOMzeWY4A02vgMl_1pq84lLy3at8x4qjkjSyt9Nc1af_YOqkN5vJV0Cg"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-anthony-richardson-sr-headline-pickups-as-playoffs-open-162622608.html",
+          "title": "Week 15 Fantasy Football Waiver Wire: Ted Hurst III, Anthony Richardson Sr. headline pickups as playoffs open",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_BQ3iN_nUAERYncT5WiQKfDchtC31-uuLcIK112viYmI9fwskxQD_Fs778Yk"
         }
       ]
     },
     {
       "query": "ind vs sl",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-16T08:10:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
-        "https://sports.yahoo.com/general/articles/no-room-error-gautam-gambhir-085800567.html",
-        "https://www.foxsports.com/articles/soccer/sri-lanka-wins-the-toss-and-decides-to-bowl-against-india-in-the-second-odi-cricket-match"
+        "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
+        "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA",
       "image_credit": "Cricinfo",
@@ -166,53 +236,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA"
         },
         {
-          "url": "https://sports.yahoo.com/general/articles/no-room-error-gautam-gambhir-085800567.html",
-          "title": "No Room For Error! Gautam Gambhir, Shubman Gill need quick answers as Sri Lanka eye first ODI series win on Indian soil",
+          "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
+          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT-bcLOFH4CfWwhrrkzZtcSVg0ZstjMVgrMuM4JMJD54J42c8lLnhGiYfj6ZU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbiY-1-QXiOemZzcNcOPRkGc3UP1acRexENgwn8AUGz7wRPtzILLM9S0H99wU"
         },
         {
-          "url": "https://www.foxsports.com/articles/soccer/sri-lanka-wins-the-toss-and-decides-to-bowl-against-india-in-the-second-odi-cricket-match",
-          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
-          "publisher": "FOX Sports",
+          "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
+          "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
+          "publisher": "Rediff.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnRw3_MsNi3h37UNPQPJPzijCOZK0W-dC4-gT5NTxRXeSfjRSlouIyrH0zV18"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnWmVZYc-UPesGdJtbIvOE2bwA5M9lYqUA9y8jC-toQYZVL2NutZnnLnLWcsM"
         }
       ]
     },
     {
       "query": "cbs",
-      "approx_searches": "200+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-16T08:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
-        "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
-        "https://www.thedailybeast.com/obsessed/maga-curious-cbs-boss-bari-weiss-hit-by-bombshell-leak-of-viewers-disgust"
+        "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
+        "https://www.cbsnews.com/minnesota/video/heather-brown-announces-her-departure-from-wcco/",
+        "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSvTxjsA0zYT3c_eNUd5bMGynC_cmhLsDQDL_9xYwcchLkyqo9GkZJN_xOlOg",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIRuL2yMRqgU2tg1u9AZRz6hCPToEy-gJrF_fjQJ1rJYQhEwEFt7DCF82ldOo",
+      "image_credit": "MPR News",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
-          "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
-          "publisher": "The New York Times",
+          "url": "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
+          "title": "Longtime WCCO anchors Amelia Santaniello and Frank Vascellaro retiring",
+          "publisher": "MPR News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSvTxjsA0zYT3c_eNUd5bMGynC_cmhLsDQDL_9xYwcchLkyqo9GkZJN_xOlOg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIRuL2yMRqgU2tg1u9AZRz6hCPToEy-gJrF_fjQJ1rJYQhEwEFt7DCF82ldOo"
         },
         {
-          "url": "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
-          "title": "'60 Minutes' Ratings Dips Tied to Negative Views on CBS News Changes",
-          "publisher": "Variety",
+          "url": "https://www.cbsnews.com/minnesota/video/heather-brown-announces-her-departure-from-wcco/",
+          "title": "Heather Brown announces her departure from WCCO",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1i-lEfdTGT5IRZhrIwHAXA2VSNlbFH6GeuXPznD4rn_ovmU_Z5WLMOXcScbA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPLx-Zks6areTN3rDIH1K-XAQqHkqArAp17WU2Vbae6mwJtz5peBMkyXajEJs"
         },
         {
-          "url": "https://www.thedailybeast.com/obsessed/maga-curious-cbs-boss-bari-weiss-hit-by-bombshell-leak-of-viewers-disgust",
-          "title": "MAGA-Curious CBS Boss Hit by Bombshell Leak of Viewers’ Disgust",
-          "publisher": "The Daily Beast",
+          "url": "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858",
+          "title": "Husband and Wife Co-Anchors Announce They’ll Retire Together After Over 20 Years on the Air",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQilrIDOmwTzWMdkVQTmfpuSamW1WGFNfIjU3u7Mifd7MiFVaa73ZGIiW_CY9w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtmVu_xrKMBhpNuWno-YY6UzwpaZoxlTGIdUuWihH6Qj-kmZu_2MqAQkegbuU"
         }
       ]
     },
@@ -257,8 +327,8 @@
       "published_at": "2026-12-16T07:50:00Z",
       "related_news_urls": [
         "https://www.cricbuzz.com/cricket-news/141307/who-are-uday-saharan-and-vikalp-tiwari",
-        "https://www.moneycontrol.com/sports/cricket/ipl/ipl-auction-2027-live-updates-full-list-of-players-sold-unsold-team-wise-squads-liveblog-14104917.html",
-        "https://indianexpress.com/article/sports/cricket/uday-saharan-lsg-lucknow-super-giants-ipl-2027-rs-6-40-crore-auction-11007415/"
+        "https://www.ndtvprofit.com/sports/ipl-auction-2027-this-uncapped-players-rs-30-lakh-base-price-soars-to-rs-6-40-crore-who-is-uday-saharan-12472022",
+        "https://inshorts.com/en/news/who-is-uday-saharan--bought-by-lsg-for--6-4-crore--1797413332000"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcxQRP4827E28L0sypHZnXYZNdqbvSyFky6QZgM_LT3JfpSFD8K3uDBI3GmNw",
       "image_credit": "Cricbuzz",
@@ -271,88 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcxQRP4827E28L0sypHZnXYZNdqbvSyFky6QZgM_LT3JfpSFD8K3uDBI3GmNw"
         },
         {
-          "url": "https://www.moneycontrol.com/sports/cricket/ipl/ipl-auction-2027-live-updates-full-list-of-players-sold-unsold-team-wise-squads-liveblog-14104917.html",
-          "title": "IPL auction 2027 live updates: CSK buy Prashant Veer for Rs 30 lakh; Nehal Wadhera joins KKR for Rs 6 crore",
-          "publisher": "Moneycontrol.com",
+          "url": "https://www.ndtvprofit.com/sports/ipl-auction-2027-this-uncapped-players-rs-30-lakh-base-price-soars-to-rs-6-40-crore-who-is-uday-saharan-12472022",
+          "title": "IPL Auction 2027: This Uncapped Player's Rs 30 Lakh Base Price Soars To Rs 6.40 Crore, Who Is Uday Saharan?",
+          "publisher": "NDTV Profit",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2zJH-csAiyRK3bhdym89TEgvZt5c4zOw7VxQFJew0vcPxyTW6khH29wiUwPY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFw4ns9qhsE2DNpeVOLxugVIc35nojyqiCsWadMLaGvoM_iWWiP18wT8XiKrs"
         },
         {
-          "url": "https://indianexpress.com/article/sports/cricket/uday-saharan-lsg-lucknow-super-giants-ipl-2027-rs-6-40-crore-auction-11007415/",
-          "title": "Uday Saharan, Punjab’s young captain on whom LSG splurged Rs 6.40 crore at 2027 IPL Auction",
-          "publisher": "The Indian Express",
+          "url": "https://inshorts.com/en/news/who-is-uday-saharan--bought-by-lsg-for--6-4-crore--1797413332000",
+          "title": "Who is Uday Saharan, bought by LSG for ₹6.4 crore? | Saharan has also taken one first-class wicket | Inshorts",
+          "publisher": "Inshorts",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzayDN8Vv-pg_kNXiJJiakPFoUuLigriyzywNznJqIS8WBM-rL5z28qDHNfzE"
-        }
-      ]
-    },
-    {
-      "query": "shameless",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T07:50:00Z",
-      "related_news_urls": [
-        "https://ilovemanchester.com/event/a-shameless-night-evening-with-the-cast-stockport",
-        "https://www.warringtonguardian.co.uk/news/26819592.shameless-star-chris-bisson-reunite-cast-next-month/",
-        "https://www.rochvalleyradio.com/news-features/6/lifestyle-entertainment/1547/shameless-cast-to-reunite-for-live-show-at-stockport-plaza"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXqZr5QNKhwvGA_wKt-RrZPFklEQA1BvUdDLKAugVqlp3qcGuMVLnBUspDwK0",
-      "image_credit": "I Love Manchester",
-      "news": [
-        {
-          "url": "https://ilovemanchester.com/event/a-shameless-night-evening-with-the-cast-stockport",
-          "title": "A Shameless Night: Evening with the Cast + Q&A | Stockport Plaza",
-          "publisher": "I Love Manchester",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXqZr5QNKhwvGA_wKt-RrZPFklEQA1BvUdDLKAugVqlp3qcGuMVLnBUspDwK0"
-        },
-        {
-          "url": "https://www.warringtonguardian.co.uk/news/26819592.shameless-star-chris-bisson-reunite-cast-next-month/",
-          "title": "Warrington actor who starred in cult classic series to join live reunion show",
-          "publisher": "Warrington Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ16mu9zvKA6u6B8E4GNBPeYTZxJRicePolKzvPCV_SN3ZWOp2IphKSR4YzO0s"
-        },
-        {
-          "url": "https://www.rochvalleyradio.com/news-features/6/lifestyle-entertainment/1547/shameless-cast-to-reunite-for-live-show-at-stockport-plaza",
-          "title": "Shameless cast to reunite for live show at Stockport Plaza",
-          "publisher": "Roch Valley Radio",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQQ8Nj-G2-0Co0M1bwvQla0KcQXl925uPX1HwVvecBEUgcT-TgMOtyRtIOxRk"
-        }
-      ]
-    },
-    {
-      "query": "nvidia ceo jensen huang",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-16T07:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-        "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-new-affairs-confession-nvidia-b3103615.html",
-        "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-affairs-foreign-women-054359043.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg"
-        },
-        {
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-new-affairs-confession-nvidia-b3103615.html",
-          "title": "Jensen Huang admits to at least two other affairs in new revelations",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKC2Ro6Wes2miCeHA9Ca_-zYyrZLIGSN07j4o8txqbl4ndZ8gh_wcZTrM89PI"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-affairs-foreign-women-054359043.html",
-          "title": "Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS85FnT4wqXYaTo86mUtdiFAp22rLDzmEHMIwuEPVR7kbMi3wrB8SjvxBi0VHs"
+          "image_url": null
         }
       ]
     }
