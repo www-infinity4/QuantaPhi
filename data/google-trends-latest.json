@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T06:35:02.430646Z",
+  "checked_at": "2026-12-16T07:01:16.019398Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "复仇者联盟5",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T06:40:00Z",
+      "related_news_urls": [
+        "https://ent.sina.cn/2026-12-16/detail-inkeieyu8013046.d.html?oid=m88%E3%80%90PG66.CYOU%E3%80%91.ceht&vt=4",
+        "https://www.straitstimes.com/zh-hans/life/entertainment/avengers-doomsday-stokes-just-enough-curiosity-and-nostalgia-but-leaves-big-questions-unanswered",
+        "https://ent.china.com/movie/newszh/11005281/20261216/50048869.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZ7pTm-VjMZF3tV8QML1jM8uUqc8bCsFMfo9ti1mUV7RnrIS2XzZugKBSJYQE",
+      "image_credit": "手机新浪网",
+      "news": [
+        {
+          "url": "https://ent.sina.cn/2026-12-16/detail-inkeieyu8013046.d.html?oid=m88%E3%80%90PG66.CYOU%E3%80%91.ceht&vt=4",
+          "title": "复联5口碑两极分化的原因是什么？",
+          "publisher": "手机新浪网",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZ7pTm-VjMZF3tV8QML1jM8uUqc8bCsFMfo9ti1mUV7RnrIS2XzZugKBSJYQE"
+        },
+        {
+          "url": "https://www.straitstimes.com/zh-hans/life/entertainment/avengers-doomsday-stokes-just-enough-curiosity-and-nostalgia-but-leaves-big-questions-unanswered",
+          "title": "《复仇者联盟：末日》激起足够的好奇心和怀旧情怀，但留下重大疑问未解",
+          "publisher": "The Straits Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRf4T4p-zWSz_JV6ZCpRvPWlyFdxmqtkQZR1IilphbQH--izxLgxsvU7mGKNEI"
+        },
+        {
+          "url": "https://ent.china.com/movie/newszh/11005281/20261216/50048869.html",
+          "title": "《复联5》难成超英片救命稻草 高昂成本与口碑分裂引发担忧",
+          "publisher": "中华网",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYSWOTUcwjt98J20LNQhaHFZwygq6BonOuUW55-pS4mHpARr_eGt_QcY-s3k0"
+        }
+      ]
+    },
+    {
+      "query": "wired",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T06:40:00Z",
+      "related_news_urls": [
+        "https://www.slashgear.com/2344372/justin-biebers-skylrk-audio-line-what-it-costs/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/target-shoppers-fight-over-justin-153254152.html",
+        "https://www.complex.com/music/pop/justin-bieber/posts/0Xm419nJH6"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw6bXRcU4tiJ8P-mFbCNdIEtOb096lDXHpAr4aacaH_roWUnVcRTmEfIrWMz4",
+      "image_credit": "SlashGear",
+      "news": [
+        {
+          "url": "https://www.slashgear.com/2344372/justin-biebers-skylrk-audio-line-what-it-costs/",
+          "title": "Justin Bieber's New Skylrk Audio Line Just Dropped At Target - Here's What It Costs",
+          "publisher": "SlashGear",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw6bXRcU4tiJ8P-mFbCNdIEtOb096lDXHpAr4aacaH_roWUnVcRTmEfIrWMz4"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/target-shoppers-fight-over-justin-153254152.html",
+          "title": "Target Shoppers Fight Over Justin Bieber's $25 Earbuds in Viral Video",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0FEK3gIWR4i-TwMZ2Hls2uAYn70e8K_PMGxKNN4ZlRdwYPTnWKK1mMdJhciI"
+        },
+        {
+          "url": "https://www.complex.com/music/pop/justin-bieber/posts/0Xm419nJH6",
+          "title": "Justin Bieber’s SKYLRK Audio headphones have sold more than 105,000 units at Target within their first five days on shelves.",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_rzkDZ-op5Wz2ZswKQfSyd9-kSydM1PYwRQaX2nwRZYqVN3JF7NPrGGUUnxc"
+        }
+      ]
+    },
+    {
+      "query": "alexa musser",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T06:30:00Z",
+      "related_news_urls": [
+        "https://www.sfchronicle.com/bayarea/article/los-gatos-nevada-crash-22582253.php",
+        "https://losgatan.com/student-athletes-mourned-following-fatal-crash-in-nevada/",
+        "https://www.yahoo.com/news/articles/three-california-college-girls-killed-231829586.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXXf-UaYgDdZgzRp1InUGnqXWQvxM8e_R2VELCts5MMA3CS2bPR8zpBjmGFUI",
+      "image_credit": "San Francisco Chronicle",
+      "news": [
+        {
+          "url": "https://www.sfchronicle.com/bayarea/article/los-gatos-nevada-crash-22582253.php",
+          "title": "3 Bay Area college students killed in Nevada crash while driving home for winter break",
+          "publisher": "San Francisco Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXXf-UaYgDdZgzRp1InUGnqXWQvxM8e_R2VELCts5MMA3CS2bPR8zpBjmGFUI"
+        },
+        {
+          "url": "https://losgatan.com/student-athletes-mourned-following-fatal-crash-in-nevada/",
+          "title": "LGHS alumni mourned following fatal crash in Nevada",
+          "publisher": "Los Gatan",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeoNK8dwXfWf5tMFV35BO6GgPL9ZeTATeDCD8i-9tlrfYkUVWLld522J5QXY4"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/three-california-college-girls-killed-231829586.html",
+          "title": "Three California college girls killed in massive car crash that left six dead",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnoMBT6X7fyCB4Qp9Zpue24fUbovAWlMnr5PaZwrnIdrIRVguOJjnXX2kCr2A"
+        }
+      ]
+    },
+    {
+      "query": "sidy cissoko",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T06:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/general/videos/smash-sidy-cissoko-3-point-144425544.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/update-jayson-kent-to-start-tuesday-vs-denver",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/bronny-james-illness-remains-out-wednesday"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9clevGhjDR5GHWfTyQcfzr_djg8PP3NX26v_touNkbwduIImBWW_XQ1E8stA",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/general/videos/smash-sidy-cissoko-3-point-144425544.html",
+          "title": "Smash Sidy Cissoko’s 3-Point Prop Tonight",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9clevGhjDR5GHWfTyQcfzr_djg8PP3NX26v_touNkbwduIImBWW_XQ1E8stA"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/update-jayson-kent-to-start-tuesday-vs-denver",
+          "title": "Update: Jayson Kent to start Tuesday vs. Denver",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfQ_JqBdGuBbxdv5eq-g5YRIv_WgsJuWR1x24haq9D6PaQ9A0L5KWLUVV7QI"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/bronny-james-illness-remains-out-wednesday",
+          "title": "Bronny James (illness) remains out Wednesday",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqL-Gqlxft0iY9rE88nu4ymGpi0_6_wHeON99jLh9Me9dprjkpulvLVLiUEWE"
+        }
+      ]
+    },
+    {
+      "query": "countries",
+      "approx_searches": "100+",
+      "published_at": "2026-12-16T06:30:00Z",
+      "related_news_urls": [
+        "https://www.euronews.com/2026/12/15/only-10-countries-in-the-world-are-havens-from-climate-change-nine-of-them-are-in-europe",
+        "https://www.yahoo.com/news/us/articles/world-most-stable-place-live-225000495.html",
+        "https://financialpost.com/news/canada-beats-u-s-global-ranking-stable-places/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnAY0SMz4jc-u_XWs347Pp0CtMBo2x-npIYoze6XerGkKq-smeMn0mNo7zjeA",
+      "image_credit": "Euronews.com",
+      "news": [
+        {
+          "url": "https://www.euronews.com/2026/12/15/only-10-countries-in-the-world-are-havens-from-climate-change-nine-of-them-are-in-europe",
+          "title": "Ranked: The world’s most stable places to live as the planet warms",
+          "publisher": "Euronews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnAY0SMz4jc-u_XWs347Pp0CtMBo2x-npIYoze6XerGkKq-smeMn0mNo7zjeA"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/world-most-stable-place-live-225000495.html",
+          "title": "The World’s Most Stable Place to Live Isn’t Switzerland, Norway or Even New Zealand, and the United States Ranks Behind Grenada",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUVNqw87qVPGDznQD7_9lQ8yL8AgBNB15k2N7826H5SPQSqXuvIsV0w7RU70g"
+        },
+        {
+          "url": "https://financialpost.com/news/canada-beats-u-s-global-ranking-stable-places/",
+          "title": "Posthaste: Why Canada wipes U.S. off the map in this ranking of the world's most stable places to live",
+          "publisher": "Financial Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkW4ImPiTkzHXPSZT7ZRulO7O4u0rnf5-KigyZBjnrfpCFfKYptlPIPot_q7M"
+        }
+      ]
+    },
     {
       "query": "donovan clingan",
       "approx_searches": "200+",
@@ -38,41 +213,6 @@
           "publisher": "懂球帝",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlSNWVOcNOC2iOAOIWaGHuMC-AalNhXoYRPotZ4IK23bkvk4pDPUMYC7xvfKc"
-        }
-      ]
-    },
-    {
-      "query": "nathan smith",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T06:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/cricket/articles/three-seasons-without-playoffs-csk-060000737.html",
-        "https://m.economictimes.com/news/sports/cricket/chennai-super-kings-full-list-of-players-bought-at-auction-ahead-of-ipl-2027/articleshow/136779487.cms",
-        "https://www.hindustantimes.com/cricket/life-after-ms-dhoni-how-chennai-super-kings-can-use-28-05-crore-to-engineer-a-revival-at-the-ipl-2027-auction-101797330831460.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmDAtrUd1to_IQN_ELNxwB8XXV1Bl5ZTWedEdhNIMzB78PuIgPI2wrmSrZ4Ac",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/cricket/articles/three-seasons-without-playoffs-csk-060000737.html",
-          "title": "Three seasons without playoffs: Can CSK rebuild their winning formula at IPL 2027 auction?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmDAtrUd1to_IQN_ELNxwB8XXV1Bl5ZTWedEdhNIMzB78PuIgPI2wrmSrZ4Ac"
-        },
-        {
-          "url": "https://m.economictimes.com/news/sports/cricket/chennai-super-kings-full-list-of-players-bought-at-auction-ahead-of-ipl-2027/articleshow/136779487.cms",
-          "title": "Chennai Super Kings full list of players bought at auction ahead of IPL 2027",
-          "publisher": "The Economic Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuyz2uOCFej5h26e0h5Fk_xNc9Cday4-ENWSEHrOoALPCB4EPJhhk2Doy4Z7A"
-        },
-        {
-          "url": "https://www.hindustantimes.com/cricket/life-after-ms-dhoni-how-chennai-super-kings-can-use-28-05-crore-to-engineer-a-revival-at-the-ipl-2027-auction-101797330831460.html",
-          "title": "Life after MS Dhoni: How Chennai Super Kings can use ₹28.05 crore to engineer a revival at the IPL 2027 auction | Cricket",
-          "publisher": "Hindustan Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNeCrG4wr6oB2URqFgsMl0tpRD7HAjOgiDmzSHLefr7cokUEJqSkAYYdOHSk8"
         }
       ]
     },
@@ -135,7 +275,7 @@
           "title": "Crash at Lincoln Arby’s prompts emergency response",
           "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYpm2fAoUmPGf-QypOXtBy5dXWquJac_6ZfDJydCiLKS9SsYiUCjmeZ_xzYrY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8YIoVtdEEyrUjzWbidAU-fbq6hyS_QEjlnkZC1_a62idjKfYfMffJbCV5484"
         },
         {
           "url": "https://www.ketv.com/article/omaha-arbys-car-crash-no-injuries/74700309",
@@ -153,7 +293,7 @@
       "related_news_urls": [
         "https://www.scmp.com/news/world/article/3377943/eileen-gu-faces-backlash-hong-kong-billionaire-heirs-wedding-5-weekend-reads-you-missed",
         "https://www.zaobao.com.sg/en/news/china/bosideng-removes-eileen-gu-promotional-images-amid-backlash-over-liang-jiecai-case",
-        "https://www.foxnews.com/outkick-sports/eileen-gu-accuses-influencer-bullying-harassment-backlash-delayed-jacky-liang-response"
+        "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwd69jqTUezuH2XuECjzrUJEaEeIHcvAM1LAOfByVDKhxa4dPUX5DP_JRHqos",
       "image_credit": "South China Morning Post",
@@ -173,11 +313,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0LuFoI8lIH0xQG5DnkvsjmbgaBbb2-OC4_j_s5_4oDVHVeoPfFX1YBmqPxmw"
         },
         {
-          "url": "https://www.foxnews.com/outkick-sports/eileen-gu-accuses-influencer-bullying-harassment-backlash-delayed-jacky-liang-response",
-          "title": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
-          "publisher": "Fox News",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+          "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNp_l1dsUz8ABLses6h3dRQsKudtiPi8w4NnR3vIFblpL4VAAmvULCXvcO9A8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrEjYscDpxzOPH5Bnt5jeBYnyKYVF1wqhrcDAtB0rIS1mY1YseeyxSHa3GazQ"
         }
       ]
     },
@@ -186,79 +326,9 @@
       "approx_searches": "5000+",
       "published_at": "2026-12-16T06:00:00Z",
       "related_news_urls": [
-        "https://www.kxan.com/news/texas/amber-alert-issued-for-caldwell-county-4-year-old/",
-        "https://foxsanantonio.com/news/local/ambert-alert-issued-for-4-year-old-zorianna-powell-missing-child-zorianna-powell-san-antonio-luling-caldwell-county-sheriffs-department",
-        "https://www.kens5.com/article/news/crime/amber-alert-zorianna-powell/273-2d3f83b5-f658-45ac-96f5-eef858c264ac"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB1Oq2RxavlGfy3DpIhfdhzGAm72rpqnrmtlH34G5QkJiCz9LPCXaieYgG5pU",
-      "image_credit": "KXAN Austin",
-      "news": [
-        {
-          "url": "https://www.kxan.com/news/texas/amber-alert-issued-for-caldwell-county-4-year-old/",
-          "title": "Caldwell County 4-year-old found, AMBER alert ended",
-          "publisher": "KXAN Austin",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB1Oq2RxavlGfy3DpIhfdhzGAm72rpqnrmtlH34G5QkJiCz9LPCXaieYgG5pU"
-        },
-        {
-          "url": "https://foxsanantonio.com/news/local/ambert-alert-issued-for-4-year-old-zorianna-powell-missing-child-zorianna-powell-san-antonio-luling-caldwell-county-sheriffs-department",
-          "title": "4-year-old Zorianna Powell has been found",
-          "publisher": "KABB",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLAwCw_LAET1pKKZPMaBMGGcy42g1e4e-buFOW1Cugflo-yZE5DOzw1Md5CcM"
-        },
-        {
-          "url": "https://www.kens5.com/article/news/crime/amber-alert-zorianna-powell/273-2d3f83b5-f658-45ac-96f5-eef858c264ac",
-          "title": "4-year-old girl found, AMBER Alert canceled in Texas",
-          "publisher": "kens5.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuLSufC4G1GPPaF6vLeq8eTUGCpO4z0gWlCAnVYARJvgOGq34i6VBWo8Piu84"
-        }
-      ]
-    },
-    {
-      "query": "busy philipps",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T06:00:00Z",
-      "related_news_urls": [
-        "https://people.com/busy-philipps-details-why-she-and-marc-silverstein-are-not-divorced-following-her-separation-announcement-in-2022-12380376",
-        "https://www.yahoo.com/entertainment/celebrity/articles/busy-philipps-reveals-why-she-004210541.html",
-        "https://pagesix.com/2026/12/15/celebrity-news/why-busy-philipps-hasnt-filed-for-divorce-from-marc-silverstein-despite-separating-5-years-ago/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO5Z7tp2c7AQIv8RVtraKnJ18weGhTy-X_3eqkXgB8vxAdT6v6tePVdoEwGNc",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/busy-philipps-details-why-she-and-marc-silverstein-are-not-divorced-following-her-separation-announcement-in-2022-12380376",
-          "title": "Busy Philipps Details Why She and Marc Silverstein Are Not Divorced",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO5Z7tp2c7AQIv8RVtraKnJ18weGhTy-X_3eqkXgB8vxAdT6v6tePVdoEwGNc"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/busy-philipps-reveals-why-she-004210541.html",
-          "title": "Busy Philipps Reveals Why She’s Still Married to Marc Silverstein Despite Both of Them Dating Other People",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlPml50V_nJBw2pvqUZKAufGngiG_7L1Dfsk68iuwv7rnfVhS0QDKcRJ21bPE"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/15/celebrity-news/why-busy-philipps-hasnt-filed-for-divorce-from-marc-silverstein-despite-separating-5-years-ago/",
-          "title": "The surprising reason Busy Philipps hasn’t filed for divorce from Marc Silverstein despite separating 5 years ago",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBzkWTY-2C4OaihJ5AXce58k8Qg8kzHZsYnUJQgpGwCwxbf9fSj1dEnANf0ZY"
-        }
-      ]
-    },
-    {
-      "query": "amber alert near philadelphia, pa",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T06:00:00Z",
-      "related_news_urls": [
         "https://6abc.com/post/boy-2-inside-vehicle-stolen-philadelphias-cobbs-creek-neighborhood-police/20167440/",
         "https://www.nbcphiladelphia.com/news/local/2-year-old-child-abducted-after-car-stolen-in-west-philly/4513273/",
-        "https://www.cbsnews.com/philadelphia/video/vehicle-stolen-from-doordash-driver-in-west-philly-with-2-year-old-inside-police-say/"
+        "https://www.fox29.com/news/amber-alert-issued-abduction-2-year-old-philadelphia"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_JecBNUX8V9vUmx_MvTNKEXGVOFSD73gfmKeXectEwyVZw5iuVDnGwFo-ePY",
       "image_credit": "6abc Philadelphia",
@@ -275,84 +345,14 @@
           "title": "2-year-old child abducted after car stolen in West Philly",
           "publisher": "NBC10 Philadelphia",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_nvjDkeRt5cf2ParqnFHSfO_CG2YcUEsCceGDgUN7qhUZKPi1QIIpwAXch3Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHaqdvyPCDmTNRKUOk1JHG4DB09Fu0kuzprzR9ZXGjivVRMKzamRkJVGO9yRw"
         },
         {
-          "url": "https://www.cbsnews.com/philadelphia/video/vehicle-stolen-from-doordash-driver-in-west-philly-with-2-year-old-inside-police-say/",
-          "title": "Vehicle stolen from DoorDash driver in West Philly with 2-year-old inside, police say",
-          "publisher": "CBS News",
+          "url": "https://www.fox29.com/news/amber-alert-issued-abduction-2-year-old-philadelphia",
+          "title": "Amber Alert issued in abduction of 2-year-old boy in Philadelphia",
+          "publisher": "FOX 29 Philadelphia",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOcZiKTxQmIoAdaHmGLgbpeR296TeKei-zRrYReG_AjxOmuMDnwnshiZYje8o"
-        }
-      ]
-    },
-    {
-      "query": "tracy morgan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T06:00:00Z",
-      "related_news_urls": [
-        "https://www.avclub.com/the-fall-and-rise-of-reggie-dinkins-s2-e6-review",
-        "https://www.yahoo.com/entertainment/tv/articles/reggie-dinkins-toys-just-much-020049035.html",
-        "https://variety.com/2026/tv/news/30-rock-reunion-jack-mcbrayer-tracy-morgan-nbc100-1236969299/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiSsXK8lJ7GuqmwhEx_aNTvs79nylpmnEMLLg3fWNp_2uArorYAnFvhd1xNB8",
-      "image_credit": "A.V. Club",
-      "news": [
-        {
-          "url": "https://www.avclub.com/the-fall-and-rise-of-reggie-dinkins-s2-e6-review",
-          "title": "Reggie Dinkins toys with just how much we're willing to forgive its protagonist",
-          "publisher": "A.V. Club",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiSsXK8lJ7GuqmwhEx_aNTvs79nylpmnEMLLg3fWNp_2uArorYAnFvhd1xNB8"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/reggie-dinkins-toys-just-much-020049035.html",
-          "title": "Reggie Dinkins toys with just how much we're willing to forgive its protagonist",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb8rFaMYIqY1x1ioUIcvkpFrs1nIDe-Z-FLgFFNeLR4kK88TErNXFrxoRHqKE"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/30-rock-reunion-jack-mcbrayer-tracy-morgan-nbc100-1236969299/",
-          "title": "‘30 Rock’ Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During ‘NBC100’ Live Show",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM_8VymVZUENGxQX3ypA9zq5LhnGQYB9rIbE4kzFB4pcYsu4Rn-XDdf8dS0wc"
-        }
-      ]
-    },
-    {
-      "query": "portos",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T06:00:00Z",
-      "related_news_urls": [
-        "https://www.mpba.mp.br/area/criminal/noticias/84966",
-        "https://www.saude.pr.gov.br/Galeria-de-Imagens/Parana-reforca-prevencao-contra-sarampo-e-febre-amarela-e-alerta-para-cuidados",
-        "https://www.radioeducadora.com/educadora/noticia/123107/aes-de-inteligncia-e-revistas-marcam-a-participao-do-paran-na-14-fase-da-operao-mute"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwiQAzpH2thdhTuJouXn1f03otNhB_DFU4xeJK1OAKQCogyCndP39wAEU34jE",
-      "image_credit": "Ministério Público do Estado da Bahia. |",
-      "news": [
-        {
-          "url": "https://www.mpba.mp.br/area/criminal/noticias/84966",
-          "title": "Notícias",
-          "publisher": "Ministério Público do Estado da Bahia. |",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwiQAzpH2thdhTuJouXn1f03otNhB_DFU4xeJK1OAKQCogyCndP39wAEU34jE"
-        },
-        {
-          "url": "https://www.saude.pr.gov.br/Galeria-de-Imagens/Parana-reforca-prevencao-contra-sarampo-e-febre-amarela-e-alerta-para-cuidados",
-          "title": "Paraná reforça prevenção contra sarampo e febre amarela e alerta para cuidados antes de viajar",
-          "publisher": "Secretaria de Saúde do Paraná",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGaHQgkXp5VsIlrwYlkFB1sCKLH-VtwHRIIONIwZEDds_xaooYv2Y8YTN9QBI"
-        },
-        {
-          "url": "https://www.radioeducadora.com/educadora/noticia/123107/aes-de-inteligncia-e-revistas-marcam-a-participao-do-paran-na-14-fase-da-operao-mute",
-          "title": "Ações de inteligência e revistas marcam a participação do Paraná na 14ª fase da Operação Mute",
-          "publisher": "Educadora AM 630 - A rádio povo!",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRR1SS6ItwaApOVn3f0fWwI1q9uZvSH3cBmb44bgnIvxU8fohUPYdSfE3LTUic"
+          "image_url": null
         }
       ]
     }
