@@ -3,21 +3,168 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T05:31:02.474809Z",
+  "checked_at": "2026-12-16T06:01:16.752907Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cole hutson",
+      "query": "pluribus",
       "approx_searches": "200+",
+      "published_at": "2026-12-16T05:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/apple-tvs-9-episode-sci-234112752.html",
+        "https://collider.com/pluribus-apple-tv-sci-fi-undefeated-worldbuilding/",
+        "https://www.abqjournal.com/business/lindas-dolci-finds-sweet-success-with-cream-stuffed-dessert-featured-in-pluribus/3178145"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCFXVfq5bVmPVuRkuQpqRQM93lb1tk-8py4v8ojEp_q3VpeOZiBfjzIGEBCCw",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/apple-tvs-9-episode-sci-234112752.html",
+          "title": "Apple TV's 9-Episode Sci-Fi Series Is Still Undefeated in Worldbuilding",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCFXVfq5bVmPVuRkuQpqRQM93lb1tk-8py4v8ojEp_q3VpeOZiBfjzIGEBCCw"
+        },
+        {
+          "url": "https://collider.com/pluribus-apple-tv-sci-fi-undefeated-worldbuilding/",
+          "title": "Apple TV's 9-Episode Sci-Fi Series Is Still Undefeated in Worldbuilding",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQW58n1vro2Jo70hH4oVmdRjQUdCSXXDeCnx-USNCflTTv1qVq1DV0Smvw0zbw"
+        },
+        {
+          "url": "https://www.abqjournal.com/business/lindas-dolci-finds-sweet-success-with-cream-stuffed-dessert-featured-in-pluribus/3178145",
+          "title": "Linda’s Dolci finds sweet success with cream-stuffed dessert featured in ‘Pluribus’",
+          "publisher": "Albuquerque Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTg78Qp1o28jJnyuZgvVxSytF9ZHw5P9ntu-3yjZttWKFo4fjVMgVuQkM71BgU"
+        }
+      ]
+    },
+    {
+      "query": "jake paul",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T05:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/boxing/article/jake-paul-offers-to-forfeit-entire-fight-purse-and-retire-from-boxing-if-cedric-doumbe-beats-him-012407741.html",
+        "https://bleacherreport.com/articles/25545687-jake-paul-makes-bold-wager-cedric-doumbe-fight-trending-video-talk-cheap",
+        "https://www.thescore.com/boxing/news/3679524/joshua-jake-paul-brave-for-boxing-again-after-broken-jaw"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi_bPbuKgAPR0AjdQvXDuY67u7Z8fXq0mYf0g6hMhND1V17qfKILfF720jC9Q",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/boxing/article/jake-paul-offers-to-forfeit-entire-fight-purse-and-retire-from-boxing-if-cedric-doumbe-beats-him-012407741.html",
+          "title": "Jake Paul offers to forfeit entire fight purse and retire from boxing if Cedric Doumbe beats him",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi_bPbuKgAPR0AjdQvXDuY67u7Z8fXq0mYf0g6hMhND1V17qfKILfF720jC9Q"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25545687-jake-paul-makes-bold-wager-cedric-doumbe-fight-trending-video-talk-cheap",
+          "title": "Jake Paul Makes Bold Wager on Cedric Doumbe Fight in Trending Video, 'Talk is Cheap'",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNvPED9006U09-4evsajzIwF48rZPrISaKR8jNjG5cujeFFn6SoVc2QbcjAM8"
+        },
+        {
+          "url": "https://www.thescore.com/boxing/news/3679524/joshua-jake-paul-brave-for-boxing-again-after-broken-jaw",
+          "title": "Joshua: Jake Paul 'brave' for boxing again after broken jaw",
+          "publisher": "theScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaRxG5DxFGanzm07P4WQwZ5g4_U8KZe9S2-uM4OJj7Zvg7vL3JwotDWDbnYW8"
+        }
+      ]
+    },
+    {
+      "query": "fitness",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T05:20:00Z",
+      "related_news_urls": [
+        "https://athletechnews.com/trainer-talks-peloton-jess-sims-on-having-a-coach-staying-consistent-and-keeping-fitness-personal-exclusive-interview/",
+        "https://demokratis.co.id/en/jess-sims-fitness-recovery-consistency",
+        "https://www.limapagi.id/en/jess-sims-fitness-recovery-consistency"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE5WH0HOxZ7JJOZmd48JJzS7Nf8L0cmf676K8tvJpB1RMhP0Ht8FKYa9MlEto",
+      "image_credit": "Athletech News",
+      "news": [
+        {
+          "url": "https://athletechnews.com/trainer-talks-peloton-jess-sims-on-having-a-coach-staying-consistent-and-keeping-fitness-personal-exclusive-interview/",
+          "title": "Trainer Talks: Peloton’s Jess Sims on Having a Coach, Staying Consistent & Keeping Fitness Personal",
+          "publisher": "Athletech News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE5WH0HOxZ7JJOZmd48JJzS7Nf8L0cmf676K8tvJpB1RMhP0Ht8FKYa9MlEto"
+        },
+        {
+          "url": "https://demokratis.co.id/en/jess-sims-fitness-recovery-consistency",
+          "title": "Jess Sims Prioritizes Recovery and Consistency in Fitness",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAKLrccF4RTmWImDxs1rLZFUUD94WMmgOUH68NSkS-WM9bJc0kUuRE02tkuxk"
+        },
+        {
+          "url": "https://www.limapagi.id/en/jess-sims-fitness-recovery-consistency",
+          "title": "Jess Sims Prioritizes Recovery and Consistency in Fitness Routine",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAKLrccF4RTmWImDxs1rLZFUUD94WMmgOUH68NSkS-WM9bJc0kUuRE02tkuxk"
+        }
+      ]
+    },
+    {
+      "query": "nvidia jensen huang",
+      "approx_searches": "5000+",
       "published_at": "2026-12-16T05:10:00Z",
       "related_news_urls": [
-        "https://www.sportsnet.ca/nhl/article/hutson-vs-hutson-is-cole-already-better-than-lane/",
-        "https://www.nhl.com/news/topic/short-shifts/capitals-rookie-cole-hutson-no-look-assist",
-        "https://www.bostonglobe.com/2026/12/12/sports/sunday-hockey-notes-cole-hutson-capitals/"
+        "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+        "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
+        "https://www.cnn.com/2026/12/15/politics/video/keep-it-in-your-pants-man-political-strategist-on-jensen-huang-new-revelations-lcl"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgFUGQwmB2ttfivvwz706brUymK93K0erV8_4FZKjiXjhgwIagK8UoLtYQmXE",
-      "image_credit": "Sportsnet.ca",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg",
+      "image_credit": "The New York Times",
       "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg"
+        },
+        {
+          "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
+          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnO-FnL8HpTdHfE4bq5O5EWSgwbk-hjI6AZ7Dt88Q9nTN1sKlws9IbKnm5vf4"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/15/politics/video/keep-it-in-your-pants-man-political-strategist-on-jensen-huang-new-revelations-lcl",
+          "title": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbQUMJZRCC2ZvKS9u1A3xdjvH0GKFbS_bu1t3om85SQ7fegC5Tpvjk8txFD5o"
+        }
+      ]
+    },
+    {
+      "query": "cole hutson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T05:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50795886/cole-hutson-nets-goal-capitals",
+        "https://www.sportsnet.ca/nhl/article/hutson-vs-hutson-is-cole-already-better-than-lane/",
+        "https://www.nhl.com/news/topic/short-shifts/capitals-rookie-cole-hutson-no-look-assist"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd4XlgqGQNmqButmGigpSJuMWX8DOcv6uSMikUEMxDUKCK8cJyTdiJUgJq3rk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50795886/cole-hutson-nets-goal-capitals",
+          "title": "Cole Hutson nets goal for Capitals",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd4XlgqGQNmqButmGigpSJuMWX8DOcv6uSMikUEMxDUKCK8cJyTdiJUgJq3rk"
+        },
         {
           "url": "https://www.sportsnet.ca/nhl/article/hutson-vs-hutson-is-cole-already-better-than-lane/",
           "title": "Hutson vs. Hutson: Is Cole already better than Lane?",
@@ -31,48 +178,41 @@
           "publisher": "NHL.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP6mrr5K1dxuMO9nW_qAkr_9DVw4hw5277uPKI2EbgvKieRpwnIOon5bZnLzk"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/12/sports/sunday-hockey-notes-cole-hutson-capitals/",
-          "title": "Former BU defenseman Cole Hutson is playing like a Calder Trophy favorite this season for the Capitals",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROOP-38jI4gknuokfSJnVDV_if73oEJDqGEKXQAJ7fnIShw_uTZOnbd9v1QZw"
         }
       ]
     },
     {
       "query": "esquire",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-16T05:00:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/15/books/hidden-gems-books-favorites.html",
-        "https://www.wsj.com/arts-culture/books/who-read-what-in-2026-399ebe70",
-        "https://lithub.com/the-34-best-old-books-we-read-in-2026/"
+        "https://shopping.yahoo.com/gift-ideas/article/the-best-last-minute-christmas-gifts-thatll-still-arrive-on-time--and-still-feel-thoughtful-170338327.html",
+        "https://www.cnn.com/cnn-underscored/deals/last-minute-gift-sales",
+        "https://www.wired.com/gallery/uber-eats-last-minute-gifts/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvm1_kbe0vpb3ABDRQXjnpGgyADLd858oBcwxrfZaq49Lak_9p7D3WX8FdP6Q",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0de7FtrVpe17602hmOJU0uoZXAYGzK9E3ZVsffgzcsUQeD3oqWdZJgnR6cTI",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/15/books/hidden-gems-books-favorites.html",
-          "title": "Our Favorite Hidden Gem Books of 2026",
-          "publisher": "The New York Times",
+          "url": "https://shopping.yahoo.com/gift-ideas/article/the-best-last-minute-christmas-gifts-thatll-still-arrive-on-time--and-still-feel-thoughtful-170338327.html",
+          "title": "The best last-minute Christmas gifts that'll still arrive on time — and still feel thoughtful",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvm1_kbe0vpb3ABDRQXjnpGgyADLd858oBcwxrfZaq49Lak_9p7D3WX8FdP6Q"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0de7FtrVpe17602hmOJU0uoZXAYGzK9E3ZVsffgzcsUQeD3oqWdZJgnR6cTI"
         },
         {
-          "url": "https://www.wsj.com/arts-culture/books/who-read-what-in-2026-399ebe70",
-          "title": "Who Read What in 2026",
-          "publisher": "WSJ",
+          "url": "https://www.cnn.com/cnn-underscored/deals/last-minute-gift-sales",
+          "title": "These last-minute gifts on sale will make your giftee and your wallet happy",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7R6uuKsVsBHVn5xeyr1bljgGIiMksrrPrNtRoS7kJ012HIZ0bakj8mfnAYNQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBafz-2dVU7v7pv6RHETJI0TOUMaxJLmi8wq2rcGRBEkYz--4QQU5XwwJu51E"
         },
         {
-          "url": "https://lithub.com/the-34-best-old-books-we-read-in-2026/",
-          "title": "The 34 Best (Old) Books We Read in 2026",
-          "publisher": "Literary Hub",
+          "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
+          "title": "The Best Last-Minute Gifts You Can Get Delivered",
+          "publisher": "WIRED",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR_Ec3FY5HraEcdn1daOiEIRd1oFyTChnzKdUtobFDJZhgw4U5UpiRxfgFWZ4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRee3Rcr_GujY5dXV-Ud4hW17uGsjrsDOzuifJQR3tI8-ipgjdM5Tl5P5fCsMs"
         }
       ]
     },
@@ -148,23 +288,16 @@
     },
     {
       "query": "jarred shaw",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-16T04:30:00Z",
       "related_news_urls": [
-        "https://www.dallasnews.com/news/texas/article/jarred-shaw-family-reunion-22581082.php",
         "https://www.wfaa.com/article/news/local/dallas-basketball-player-returns-mother-embrace-after-19-months-indonesian-prison/287-e560efe1-bf9d-4305-bbfc-d7ea45a4deee",
-        "https://www.usatoday.com/story/sports/basketball/2026/12/15/jarred-shaw-returns-dallas-prison-indonesia-cannabis-cbd-gummies/93253788007/"
+        "https://www.nbcdfw.com/news/local/emotional-reunion-as-dallas-basketball-player-returns-after-detention-in-indonesia/4118856/",
+        "https://www.dallasnews.com/news/texas/article/jarred-shaw-family-reunion-22581082.php"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUopbHavJofsqdkm8FkSCvptdWJJe_8gawRHxWU4nI-iwBsbw32Wdxhfbfsc",
-      "image_credit": "Dallas News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJhKe36-epTUgr6qUG_Ne_NjBHfUO03AIh5Kblg5EWtTCYoz_MG2uFQ1C54ko",
+      "image_credit": "WFAA",
       "news": [
-        {
-          "url": "https://www.dallasnews.com/news/texas/article/jarred-shaw-family-reunion-22581082.php",
-          "title": "Former Carter HS basketball star Jarred Shaw returns to D-FW after Indonesian prison pardon",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUopbHavJofsqdkm8FkSCvptdWJJe_8gawRHxWU4nI-iwBsbw32Wdxhfbfsc"
-        },
         {
           "url": "https://www.wfaa.com/article/news/local/dallas-basketball-player-returns-mother-embrace-after-19-months-indonesian-prison/287-e560efe1-bf9d-4305-bbfc-d7ea45a4deee",
           "title": "Dallas basketball player returns to mother's embrace after 19 months in Indonesian prison",
@@ -173,22 +306,29 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJhKe36-epTUgr6qUG_Ne_NjBHfUO03AIh5Kblg5EWtTCYoz_MG2uFQ1C54ko"
         },
         {
-          "url": "https://www.usatoday.com/story/sports/basketball/2026/12/15/jarred-shaw-returns-dallas-prison-indonesia-cannabis-cbd-gummies/93253788007/",
-          "title": "Basketball player Jarred Shaw returns to US after 19 months in Indonesia prison",
-          "publisher": "USA Today",
+          "url": "https://www.nbcdfw.com/news/local/emotional-reunion-as-dallas-basketball-player-returns-after-detention-in-indonesia/4118856/",
+          "title": "Emotional reunion as Dallas basketball player returns after detention in Indonesia",
+          "publisher": "NBC 5 Dallas-Fort Worth",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuOlwtTfUlLnQHDdTHklQE74Ko_Y1lj51_c8Wp64U5OtJAxA9VO64zxqT3z_s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTurmzdi0MPS_gMWmpCJRO5pjo3zPBg-aU3J5cF-lfxGcgSZ3zlNeYNjLKhq2s"
+        },
+        {
+          "url": "https://www.dallasnews.com/news/texas/article/jarred-shaw-family-reunion-22581082.php",
+          "title": "Former Carter HS basketball star Jarred Shaw returns to D-FW after Indonesian prison pardon",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUopbHavJofsqdkm8FkSCvptdWJJe_8gawRHxWU4nI-iwBsbw32Wdxhfbfsc"
         }
       ]
     },
     {
       "query": "disney hulu hallmark streaming deal",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-16T04:30:00Z",
       "related_news_urls": [
         "https://www.hollywoodreporter.com/business/digital/hallmark-movies-coming-disney-plus-hulu-holiday-deal-1236777347/",
         "https://whatsondisneyplus.com/hallmark-movies-coming-to-disney-hulu/",
-        "https://www.yahoo.com/entertainment/movies/articles/dozen-beloved-hallmark-christmas-movies-220820539.html"
+        "https://www.cbr.com/disney-hulu-streaming-deal-hallmark/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSABIMtcds-94iv6CZgLViDLIZBwUS3Dx2VTZm3mD_igX1Tca4Ezzr65zWN1MU",
       "image_credit": "The Hollywood Reporter",
@@ -208,151 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8AGHPq-8Ec1zFaOAkQ2kyQmlejJaAArgSyCDoEpmkWKdIjnSoc6ABhzdjR0o"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/dozen-beloved-hallmark-christmas-movies-220820539.html",
-          "title": "A Dozen Beloved Hallmark Christmas Movies Were Just Added to Disney+ and Hulu in Just-Announced Deal",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpbqkwbn_CrwzuLAC1vGzurW37gSp0SPppzbFX1MeogeGuvsyl9BiPVqmUVoE"
-        }
-      ]
-    },
-    {
-      "query": "demar derozan",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T04:20:00Z",
-      "related_news_urls": [
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/15/stephen-curry-passes-demar-derozan-in-scoring/93242047007/",
-        "https://www.espn.com/fantasy/basketball/story/_/id/50781460/fantasy-basketball-risers-fallers-keep-cut-add-today",
-        "https://demokratis.co.id/en/barnes-williamson-fantasy-basketball-risers"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxLtoRmFCWfm_wtbyNI4YDInmfah2bLKOvLqOQdfsY-ou2kSk2VIeqtsnzdCM",
-      "image_credit": "HoopsHype",
-      "news": [
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/15/stephen-curry-passes-demar-derozan-in-scoring/93242047007/",
-          "title": "Stephen Curry passes DeMar DeRozan in scoring",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxLtoRmFCWfm_wtbyNI4YDInmfah2bLKOvLqOQdfsY-ou2kSk2VIeqtsnzdCM"
-        },
-        {
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50781460/fantasy-basketball-risers-fallers-keep-cut-add-today",
-          "title": "Risers and fallers: Barnes, Williamson reaching new heights; Time to drop DeRozan",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRX4nQvii8v7Ni1VDzyKhFIkQjqrx6ECqpGbg60huyHB39bJ7unYAmBxmiqQ0"
-        },
-        {
-          "url": "https://demokratis.co.id/en/barnes-williamson-fantasy-basketball-risers",
-          "title": "Barnes and Williamson Lead ESPN Fantasy Basketball Risers",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTMBNXwsLRubnD3AIJkKZ006g19ezLvJGt8K69E2Hqgw-ncUYIIOCLEi1lJAs"
-        }
-      ]
-    },
-    {
-      "query": "deni avdija",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T04:20:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/update-jayson-kent-to-start-tuesday-vs-denver",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/dylan-harper-ankle-downgraded-to-out-tuesday",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/blazers-start-morant-kent-deni-camara-clingan"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfQ_JqBdGuBbxdv5eq-g5YRIv_WgsJuWR1x24haq9D6PaQ9A0L5KWLUVV7QI",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/update-jayson-kent-to-start-tuesday-vs-denver",
-          "title": "Update: Jayson Kent to start Tuesday vs. Denver",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfQ_JqBdGuBbxdv5eq-g5YRIv_WgsJuWR1x24haq9D6PaQ9A0L5KWLUVV7QI"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/dylan-harper-ankle-downgraded-to-out-tuesday",
-          "title": "Dylan Harper (ankle) downgraded to out Tuesday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw4TIJ6RWkCKlAUuP-SAhe91SgX1BQPMchnRWT1h8zLBbUI8-KH_qQD5bv2Oo"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/blazers-start-morant-kent-deni-camara-clingan",
-          "title": "Blazers start Morant, Kent, Deni, Camara, Clingan",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfQ_JqBdGuBbxdv5eq-g5YRIv_WgsJuWR1x24haq9D6PaQ9A0L5KWLUVV7QI"
-        }
-      ]
-    },
-    {
-      "query": "kendall jenner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T04:20:00Z",
-      "related_news_urls": [
-        "https://www.instyle.com/kendall-jenner-wears-tiny-thong-bikini-frolic-beach-12378681",
-        "https://www.mandatory.com/news/1916907-kendall-jenner-thong-bikini-instagram",
-        "https://cwibc.co.id/en/kendall-jenner-beach-bikini-photos"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7WG_LsDjVnX7TviBCU7i39dza9yWHbl_hbJxcRKuA4KCI4zwHjlVmYbsrKxw",
-      "image_credit": "InStyle",
-      "news": [
-        {
-          "url": "https://www.instyle.com/kendall-jenner-wears-tiny-thong-bikini-frolic-beach-12378681",
-          "title": "Kendall Jenner Wears Tiny Thong Bikini to Frolic on the Beach",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7WG_LsDjVnX7TviBCU7i39dza9yWHbl_hbJxcRKuA4KCI4zwHjlVmYbsrKxw"
-        },
-        {
-          "url": "https://www.mandatory.com/news/1916907-kendall-jenner-thong-bikini-instagram",
-          "title": "Kendall Jenner Goes Nearly Bare in a Thong Bikini That Offers Next to No Coverage",
-          "publisher": "www.mandatory.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm9ms-HnLlbE3KWrO5-swv6-rAaTLTWvw6YxxMrvX8jB7SFbZ49TqsGvL628Q"
-        },
-        {
-          "url": "https://cwibc.co.id/en/kendall-jenner-beach-bikini-photos",
-          "title": "Kendall Jenner Shares New Beach Bikini Photos on Instagram",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL3-jO4r66b_lWI6C2TIso4HQCdrsFBXmuDT4ytgLNaFbvroBVVsGAzMNeCH0"
-        }
-      ]
-    },
-    {
-      "query": "thunderbolts",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T04:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/2-mcu-movies-being-rewatched-214651113.html",
-        "https://www.cbr.com/thunderbotls-action-disney-plus-success-december-2026/",
-        "https://cwibc.co.id/en/endgame-thunderbolts-doomsday-marvel"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr6IPyNn9K591hUa6gKrlg0T1QmNrg-7WrRmks_OUA52wlPMHJ9cq_jd1tZAE",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/2-mcu-movies-being-rewatched-214651113.html",
-          "title": "These 2 MCU Movies Are Being Rewatched the Most as Fans Prepare for Avengers: Doomsday",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr6IPyNn9K591hUa6gKrlg0T1QmNrg-7WrRmks_OUA52wlPMHJ9cq_jd1tZAE"
-        },
-        {
-          "url": "https://www.cbr.com/thunderbotls-action-disney-plus-success-december-2026/",
-          "title": "Florence Pugh's 127-Minute Sci-Fi Action Is a Global Streaming Hit 8 Days Before Return",
+          "url": "https://www.cbr.com/disney-hulu-streaming-deal-hallmark/",
+          "title": "Disney+ & Hulu Strike Major Streaming Deal With the King of Christmas Movies",
           "publisher": "Comic Book Resources",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZRJmAq9Uihv8k6IsUsQ80FBPz_nb9nYxkE_8FuVwzvxqiBplYI4ymZjwOxU"
-        },
-        {
-          "url": "https://cwibc.co.id/en/endgame-thunderbolts-doomsday-marvel",
-          "title": "Marvel Fans Revisit Endgame and Thunderbolts Before Doomsday",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ669nwosn4eJ2fUDgD0NTzKP7006EGHPfxtLb_UmdiaY9EHtYxAbb16CeiRM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReuVo9vxEebZnDQjZvuBWvLWRBZHx6Fau6Y7VRQjzizq1eDJDuHSK36_z2qD8"
         }
       ]
     }
