@@ -3,41 +3,111 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T14:01:12.414590Z",
+  "checked_at": "2026-12-16T14:31:01.436091Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "danica patrick",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T13:40:00Z",
+      "query": "canada",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T14:00:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nascar/articles/danica-patrick-carl-edwards-floated-232451335.html",
-        "https://www.foxnews.com/outkick-sports/nascars-natalie-decker-sense-humor-checkered-flag-bikini",
-        "https://sports.yahoo.com/nascar/articles/female-nascar-driver-quit-mid-222743123.html"
+        "https://finance.yahoo.com/economy/policy/articles/brazil-canada-mexico-form-group-131427959.html",
+        "https://www.wsj.com/logistics-report/canada-mexico-and-brazil-to-launch-trade-group-to-curb-dependence-on-u-s-c70a3d42",
+        "https://www.pm.gc.ca/en/news/statements/2026/12/15/statement-prime-minister-carney-president-lula-and-president-sheinbaum"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWi09rEwwg_II3Ws29BehTHNlsyhtFCCUZiRC9INovmQF4DFU49BJ3YmIAE4M",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9zwC3I8_EQ0hsw5a_hNjCxLgryvQl-HJZ1oirfJlu9smtL2j6SG-wdcZG-Lk",
+      "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nascar/articles/danica-patrick-carl-edwards-floated-232451335.html",
-          "title": "Danica Patrick, Carl Edwards Floated as Possible Candidates for 2027 NASCAR Return",
-          "publisher": "Yahoo Sports",
+          "url": "https://finance.yahoo.com/economy/policy/articles/brazil-canada-mexico-form-group-131427959.html",
+          "title": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWi09rEwwg_II3Ws29BehTHNlsyhtFCCUZiRC9INovmQF4DFU49BJ3YmIAE4M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9zwC3I8_EQ0hsw5a_hNjCxLgryvQl-HJZ1oirfJlu9smtL2j6SG-wdcZG-Lk"
         },
         {
-          "url": "https://www.foxnews.com/outkick-sports/nascars-natalie-decker-sense-humor-checkered-flag-bikini",
-          "title": "NASCAR's Natalie Decker put her sense of humor on full display in a checkered flag bikini",
-          "publisher": "Fox News",
+          "url": "https://www.wsj.com/logistics-report/canada-mexico-and-brazil-to-launch-trade-group-to-curb-dependence-on-u-s-c70a3d42",
+          "title": "Canada, Mexico and Brazil to Launch Trade Group to Curb Dependence on U.S.",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuW4pQIAUP_QXefyc9_2fv1lMTmdspcHPGMlfROKpDyXxmkS1rtUEfa9Y3gzI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMrJal9sz2n9QpKW7nLe6WCtz9uXjLgcLDFfrnEe7cRu9TufKT50GBlu-U8sc"
         },
         {
-          "url": "https://sports.yahoo.com/nascar/articles/female-nascar-driver-quit-mid-222743123.html",
-          "title": "Female NASCAR Driver Who Quit Mid-Race Gets a Multi-Year Sponsorship With a Catch",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/statement-prime-minister-carney-president-lula-and-president-sheinbaum",
+          "title": "Statement by Prime Minister Carney, President Lula, and President Sheinbaum",
+          "publisher": "Prime Minister of Canada",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5vdhsE8QllQ_aUF2_V5kVMvLzY276Y8cIxJ-kGkyNr_mpdJ3uDGdQV8yY7CQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaqQVOvkqfEhEMEMFUg-SYOlHp1uZhfbpIaZavEDMjLOKqyFygzsMvAq_Tor8"
+        }
+      ]
+    },
+    {
+      "query": "wendell smallwood",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T13:50:00Z",
+      "related_news_urls": [
+        "https://www.delawareonline.com/story/news/2026/12/16/ex-philadelphia-eagles-wendell-smallwood-missed-dying-daughters-final-days/93231564007/",
+        "https://www.reutersconnect.com/item/stockings-of-mila-blaze-and-scottie-smallwood-hang-above-the-smallwood-familys-fireplace-in-mulica-hill-new-jersey-dec-9/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MDA4MzE",
+        "https://www.reutersconnect.com/item/former-eagles-running-back-wendell-smallwood-spoke-on-dec-9-2026-about-his-daughter-milas-battle-with-stage-4-cancer-and-his/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MDA4MjY"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwdtaPY758X17X2cUWrCXdkpcoWaURDYjZF017LsJ-vk6LqJxLgQevmvc5Jwo",
+      "image_credit": "Delawareonline.com",
+      "news": [
+        {
+          "url": "https://www.delawareonline.com/story/news/2026/12/16/ex-philadelphia-eagles-wendell-smallwood-missed-dying-daughters-final-days/93231564007/",
+          "title": "Prison denied this former NFL player's quest to hold his dying daughter",
+          "publisher": "Delawareonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwdtaPY758X17X2cUWrCXdkpcoWaURDYjZF017LsJ-vk6LqJxLgQevmvc5Jwo"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/stockings-of-mila-blaze-and-scottie-smallwood-hang-above-the-smallwood-familys-fireplace-in-mulica-hill-new-jersey-dec-9/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MDA4MzE",
+          "title": "Licensable picture: Stockings of Mila, Blaze and Scottie Smallwood hang above the Smallwood family's fireplace in Mulica Hill, New Jersey, Dec. 9",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjWXr6MlSTmfT1fZc63mMpjGKRjS2BPayX-l6X5JwRlT6c--L2y2g7mUEOaJo"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/former-eagles-running-back-wendell-smallwood-spoke-on-dec-9-2026-about-his-daughter-milas-battle-with-stage-4-cancer-and-his/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MDA4MjY",
+          "title": "Licensable picture: Former Eagles running back Wendell Smallwood spoke on Dec. 9, 2026, about his daughter Mila's battle with Stage 4 cancer and his",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvDd7M8Lzef66QY3RSVJgdsA4pr6iHWkSOgcaPdzYf6QmkaAsq0y1bAnBFvqM"
+        }
+      ]
+    },
+    {
+      "query": "sara bareilles",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T13:50:00Z",
+      "related_news_urls": [
+        "https://people.com/sara-bareilles-donates-good-grief-tour-mental-health-organizations-12383346",
+        "https://jedfoundation.org/sara-bareilles-donates-1-million-in-proceeds-from-her-good-grief-tour-to-nami-and-jed/",
+        "https://www.famemagazine.co.uk/sara-bareilles-good-grief-tour-mental-health-fundraising/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ZWFZtamSKsMFg0QkBFTWoeK8ewER5ygF-1EcMFJf5nCJfYYB-LeXcAlA4EM",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/sara-bareilles-donates-good-grief-tour-mental-health-organizations-12383346",
+          "title": "Sara Bareilles Donates $1 Million in Good Grief Tour Proceeds to Mental Health Organizations",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ZWFZtamSKsMFg0QkBFTWoeK8ewER5ygF-1EcMFJf5nCJfYYB-LeXcAlA4EM"
+        },
+        {
+          "url": "https://jedfoundation.org/sara-bareilles-donates-1-million-in-proceeds-from-her-good-grief-tour-to-nami-and-jed/",
+          "title": "SARA BAREILLES DONATES $1 MILLION IN PROCEEDS FROM HER GOOD GRIEF TOUR TO NAMI AND JED",
+          "publisher": "The Jed Foundation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQz2NE2JQKT-pM8KJTuwRCqF3DvOxAkBrakLple9GIysiqwSXnnYFJDkemNyc"
+        },
+        {
+          "url": "https://www.famemagazine.co.uk/sara-bareilles-good-grief-tour-mental-health-fundraising/",
+          "title": "Sara Bareilles’ ‘Good Grief’ Tour Raises $1 Million",
+          "publisher": "famemagazine.co.uk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5dcU9I-hwswOmr4rubySXtXWLiLcV_5IAGVRthb1PZEL6tTxK0g9o97qY9Ak"
         }
       ]
     },
@@ -47,8 +117,8 @@
       "published_at": "2026-12-16T13:40:00Z",
       "related_news_urls": [
         "https://corporate.universaldestinationsandexperiences.com/udx_and_sphere_entertainment_announce_intent_to_develop_sphere_venue_at_universal_orlando/",
-        "https://www.hollywoodreporter.com/business/business-news/new-sphere-orlando-universal-epic-universe-1236777953/",
-        "https://www.bizjournals.com/orlando/news/2026/12/16/universal-sphere-epic-universe-new-venue.html"
+        "https://variety.com/2026/biz/news/sphere-universal-orlando-epic-universe-immersive-venue-1236976313/",
+        "https://www.hollywoodreporter.com/business/business-news/new-sphere-orlando-universal-epic-universe-1236777953/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDyRy0IG70TE0kr35dePw2EIDGGzfrTEKrjd6jjwfegEbrrNxaHHhb5FFvqkU",
       "image_credit": "Universal Destinations & Experiences",
@@ -61,18 +131,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDyRy0IG70TE0kr35dePw2EIDGGzfrTEKrjd6jjwfegEbrrNxaHHhb5FFvqkU"
         },
         {
+          "url": "https://variety.com/2026/biz/news/sphere-universal-orlando-epic-universe-immersive-venue-1236976313/",
+          "title": "Sphere Entertainment and Universal Orlando Unveil Plan to Build Immersive Venue Next to Epic Universe Theme Park",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2Ae6OAr_1qNmY1r4j2Me5IHZuxHJaK7BpWDwOw6qIkSCxVk772CdW7mjZ85s"
+        },
+        {
           "url": "https://www.hollywoodreporter.com/business/business-news/new-sphere-orlando-universal-epic-universe-1236777953/",
           "title": "The Sphere Is Coming to Orlando: NBCUniversal Developing 18,000-Seat Venue Next to Epic Universe",
           "publisher": "The Hollywood Reporter",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRbgQMina5CFo-WJj1EWOHixVpfyHfwQPCEiFPpGkPbSFlUWXqt-IJRA17ypY"
+        }
+      ]
+    },
+    {
+      "query": "danica patrick",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T13:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nascar/articles/danica-patrick-carl-edwards-floated-232451335.html",
+        "https://www.kauligracing.com/news/2026/december/09/haley-queen-lajoie-return-to-lead-kaulig-racing-s-ram-1500-effort-in-2027",
+        "https://www.si.com/onsi/racing-america/news/kaulig-racing-confirms-2027-full-time-truck-series-driver-lineup"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWi09rEwwg_II3Ws29BehTHNlsyhtFCCUZiRC9INovmQF4DFU49BJ3YmIAE4M",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nascar/articles/danica-patrick-carl-edwards-floated-232451335.html",
+          "title": "Danica Patrick, Carl Edwards Floated as Possible Candidates for 2027 NASCAR Return",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWi09rEwwg_II3Ws29BehTHNlsyhtFCCUZiRC9INovmQF4DFU49BJ3YmIAE4M"
         },
         {
-          "url": "https://www.bizjournals.com/orlando/news/2026/12/16/universal-sphere-epic-universe-new-venue.html",
-          "title": "Universal and Las Vegas Sphere group proposes new venue near Epic Universe",
-          "publisher": "The Business Journals",
+          "url": "https://www.kauligracing.com/news/2026/december/09/haley-queen-lajoie-return-to-lead-kaulig-racing-s-ram-1500-effort-in-2027",
+          "title": "Haley, Queen, LaJoie Return to Lead Kaulig Racing’s Ram 1500 Effort in 2027",
+          "publisher": "Kaulig Racing",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWLDJTgv9MnxztBEgKfQoW441r3YipzUDT90jHvhN1TZVYH3H50LVqALDzGi8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPlMUxrlFGamrwJO60GoGwl9vvV3h24-Ttx9prOp7iRc9tIiWggGETzhS4acA"
+        },
+        {
+          "url": "https://www.si.com/onsi/racing-america/news/kaulig-racing-confirms-2027-full-time-truck-series-driver-lineup",
+          "title": "Kaulig Racing Confirms 2027 Full-Time Truck Series Driver Lineup",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvT9_RSA0CHXoyVDM0UFAE20nnHBgFDO31bBpaz0guDg4f1s8bWVh_koItggE"
         }
       ]
     },
@@ -147,13 +252,48 @@
       ]
     },
     {
+      "query": "walmart canned peaches recall",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T13:20:00Z",
+      "related_news_urls": [
+        "https://www.allrecipes.com/sliced-peaches-recall-dec-2026-lead-contamination-12381812",
+        "https://www.kxan.com/news/national-news/recall-of-possibly-lead-contaminated-canned-peaches-given-class-ii-severity-level-fda/",
+        "https://www.nacionale.com/en/articles/which-canned-peaches-recalled-lead-great-value-food-lion-walmart-lot-code"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnR944rjqFylQ_PBjCavX0gA6dCz0WZEjkN8pWv0fvksqnFxwk2bsP_HgxdZA",
+      "image_credit": "Allrecipes",
+      "news": [
+        {
+          "url": "https://www.allrecipes.com/sliced-peaches-recall-dec-2026-lead-contamination-12381812",
+          "title": "FDA Announces Recall on More Than 14,000 Cans of Popular Walmart Product for Possible Lead Contamination",
+          "publisher": "Allrecipes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnR944rjqFylQ_PBjCavX0gA6dCz0WZEjkN8pWv0fvksqnFxwk2bsP_HgxdZA"
+        },
+        {
+          "url": "https://www.kxan.com/news/national-news/recall-of-possibly-lead-contaminated-canned-peaches-given-class-ii-severity-level-fda/",
+          "title": "Recall of possibly lead-contaminated canned peaches given Class II severity level: FDA",
+          "publisher": "KXAN Austin",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT42oWI6NRp1qNEIP0muWhNat2BJAeGA4XC65145iuYvoTeVuM1VMB83Pd3S6M"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/which-canned-peaches-recalled-lead-great-value-food-lion-walmart-lot-code",
+          "title": "Which canned peaches are recalled for lead? Great Value and Food Lion cans with one lot code",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV6A1SFJaUsZFFQRXaSqJLWQePbKUYqDRYG3MDoYz9meCpWpY0Fi1lheiimpA"
+        }
+      ]
+    },
+    {
       "query": "apple iphone settlement claim",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-16T13:20:00Z",
       "related_news_urls": [
         "https://www.click2houston.com/news/local/2026/12/16/iphone-owners-could-claim-up-to-95-in-apple-settlement/",
-        "https://www.usatoday.com/story/money/2026/12/14/can-i-still-claim-apple-class-action-settlement-check-how-much-money/93228635007/",
-        "https://appleinsider.com/articles/26/12/10/time-is-running-out-to-claim-your-apple-siri-settlement-payout"
+        "https://appleinsider.com/articles/26/12/10/time-is-running-out-to-claim-your-apple-siri-settlement-payout",
+        "https://www.ksl.com/article/51651137/get-gephardt-investigates-is-that-settlement-notice-real-or-a-scam"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg-O6yjzo3lgyl03xaEEA0wdpK0axXNd8Z1FSlw7YRJsSO3AJiK3suYVEnUtw",
       "image_credit": "Click2Houston",
@@ -166,193 +306,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg-O6yjzo3lgyl03xaEEA0wdpK0axXNd8Z1FSlw7YRJsSO3AJiK3suYVEnUtw"
         },
         {
-          "url": "https://www.usatoday.com/story/money/2026/12/14/can-i-still-claim-apple-class-action-settlement-check-how-much-money/93228635007/",
-          "title": "Can I still get money from Apple class action? How, when to claim",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi056vKDOONN70G4T6WgomumLm_j8Fr7ahenUXrb_7EkzYCDmeLahXsaVD9tM"
-        },
-        {
           "url": "https://appleinsider.com/articles/26/12/10/time-is-running-out-to-claim-your-apple-siri-settlement-payout",
           "title": "Time is running out to claim your Apple Siri settlement payout",
           "publisher": "AppleInsider",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtLau5_ni7IRlHb2EvOTQ4fE7h3yFDZuXSGYxcway6eTURy0l9IdrMPKM8Xmk"
+        },
+        {
+          "url": "https://www.ksl.com/article/51651137/get-gephardt-investigates-is-that-settlement-notice-real-or-a-scam",
+          "title": "Get Gephardt Investigates: Is that settlement notice real or a scam?",
+          "publisher": "KSL News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnZuKzoGuP57xX7emOA8ywY8NIv3blzVdhw0Ciq3f_bz2g9J9mBalQa-YB8E8"
         }
       ]
     },
     {
       "query": "israel iran war",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-16T13:20:00Z",
       "related_news_urls": [
-        "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
-        "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/",
-        "https://www.thetimes.com/world/middle-east/article/iran-warning-fire-us-ships-blockade-strait-hormuz-p2ztzr92v"
+        "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+        "https://www.cnn.com/2026/12/14/world/video/iran-attacks-ships-hormuz-intensify-us-corridor-digvid-invs",
+        "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4M7SvjPw_E2BM7wNbuMe8nc1_-cr77WvLvNTMSgFzZPbBuFgjoh0vXYyoitQ",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJnXizp0Lh7hmu3s5Kh-nHKtyFo7ooyQtA5kAjNMKNMZwH_xNUpZhTK4Wcxxw",
       "image_credit": "Al Jazeera",
       "news": [
         {
-          "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
-          "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+          "title": "Iran war live: Vessels struck in Gulf",
           "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4M7SvjPw_E2BM7wNbuMe8nc1_-cr77WvLvNTMSgFzZPbBuFgjoh0vXYyoitQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJnXizp0Lh7hmu3s5Kh-nHKtyFo7ooyQtA5kAjNMKNMZwH_xNUpZhTK4Wcxxw"
         },
         {
-          "url": "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/",
-          "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTLy1uP3Bqqg4o9D6PIUAEibMkfs0qNxj9jDI895l364MJ_pqIoZfzlg_XI5A"
-        },
-        {
-          "url": "https://www.thetimes.com/world/middle-east/article/iran-warning-fire-us-ships-blockade-strait-hormuz-p2ztzr92v",
-          "title": "Iran warns US warships will come under fire if they enforce Hormuz blackade",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo5NFEfVmiZTYu32EGYPTX1-aDPZlskzAK-5gkFymjLFDNnzGNSGBnVE9cuew"
-        }
-      ]
-    },
-    {
-      "query": "commerce secretary howard lutnick",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T13:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html",
-        "https://www.cnn.com/2026/12/15/politics/howard-lutnick-lawyer-unauthorized-statement-senate-testimony",
-        "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToq7zaa5GbuiNCnEs8ZBPFWg8eGSzZHSXk22RhSfSbMOqGrQnss9RQvRzch-M",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html",
-          "title": "Opinion | Howard Lutnick Failed the Country. He Should Answer These Five Questions.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToq7zaa5GbuiNCnEs8ZBPFWg8eGSzZHSXk22RhSfSbMOqGrQnss9RQvRzch-M"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/15/politics/howard-lutnick-lawyer-unauthorized-statement-senate-testimony",
-          "title": "Howard Lutnick’s ‘personal counsel’ issued a statement ahead of his Senate testimony. But it wasn’t his lawyer",
+          "url": "https://www.cnn.com/2026/12/14/world/video/iran-attacks-ships-hormuz-intensify-us-corridor-digvid-invs",
+          "title": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor",
           "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaorB-OrCb-FB0PZH4d8GruAjoKaUynbdP1utn2w51P2Uhdaf7OxU8BG4EtDA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5YaJV4lpkgXIG2KsnXBjEE-VHcBQWmGGis2kxOqofMiTPgzJjRpNDLvrMexc"
         },
         {
-          "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
-          "title": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
-          "publisher": "NBC News",
+          "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3",
+          "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSofLo06EdDSFah8Sqx6USPS6e_bTBD-Z0V3KB8DdQClU7XpifglZB2qslvUq8"
-        }
-      ]
-    },
-    {
-      "query": "asiana airlines",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T13:10:00Z",
-      "related_news_urls": [
-        "https://news.delta.com/delta-congratulates-korean-air-completion-asiana-integration-marking-new-chapter-delta-korean-air",
-        "https://www.koreatimes.co.kr/business/companies/20261216/asiana-airlines-fades-into-aviation-history",
-        "https://biz.chosun.com/en/en-entertainment/2026/12/16/CLW6J7PJHVCGZFQUMFF3WVXWQA/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLi3m3aHQmTyuSLdAvDSdxS5f-tn9oq9rJqlACQy8f8P3_I1YkGnQ9Ux75XdE",
-      "image_credit": "Delta News Hub",
-      "news": [
-        {
-          "url": "https://news.delta.com/delta-congratulates-korean-air-completion-asiana-integration-marking-new-chapter-delta-korean-air",
-          "title": "Delta congratulates Korean Air on completion of Asiana integration, marking a new chapter for the Delta-Korean Air partnership",
-          "publisher": "Delta News Hub",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLi3m3aHQmTyuSLdAvDSdxS5f-tn9oq9rJqlACQy8f8P3_I1YkGnQ9Ux75XdE"
-        },
-        {
-          "url": "https://www.koreatimes.co.kr/business/companies/20261216/asiana-airlines-fades-into-aviation-history",
-          "title": "Asiana Airlines fades into aviation history",
-          "publisher": "The Korea Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREBlEqWBtzRvYlLMF4OSNNYbXaA4mXVIX5RYc8HtcIxTWc1U1_IrijMQtAvJo"
-        },
-        {
-          "url": "https://biz.chosun.com/en/en-entertainment/2026/12/16/CLW6J7PJHVCGZFQUMFF3WVXWQA/",
-          "title": "Former flight attendant Ryu Yi-seo mourns Asiana Airlines’ final day",
-          "publisher": "Chosunbiz",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLtFtguS5pqG9a_RVJDml16YFZhbfGpEZk7qsG75cCzWQ5DGC1I5wAjAOKta8"
-        }
-      ]
-    },
-    {
-      "query": "american economic leverage over cuba",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T13:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-        "https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/",
-        "https://nbc24.com/news/nation-world/us-pressed-cuba-to-give-up-control-of-key-industries-for-sanctions-relief-report"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Bvl047fOpC4s8-WWgu45h_NqYozmZUyRcSGFSlAL9OqxtNUoh0fyw0GMLu8",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-          "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Bvl047fOpC4s8-WWgu45h_NqYozmZUyRcSGFSlAL9OqxtNUoh0fyw0GMLu8"
-        },
-        {
-          "url": "https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/",
-          "title": "'Extortion' | Inside Trump's plan to sell off Cuba's oil, land",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO3K6LTobeuDuhP2DGi34W9Q_UnJZUOpg5d5KWE06-6NRZXxWEk8tDIYVshZM"
-        },
-        {
-          "url": "https://nbc24.com/news/nation-world/us-pressed-cuba-to-give-up-control-of-key-industries-for-sanctions-relief-report",
-          "title": "US pressed Cuba to give up control of key industries for sanctions relief: report",
-          "publisher": "WNWO",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgL8K0sFdNTao8V-Vez_825lY1ZhipdfMax_xcHzoq7xe2YwXCG_jUm7n6u6Q"
-        }
-      ]
-    },
-    {
-      "query": "anthrax",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T13:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/c6205rz9np0ro",
-        "https://people.com/5-dead-including-12-year-old-girl-after-eating-anthrax-infected-hippo-meat-12385005",
-        "https://apnews.com/article/kenya-hippo-anthrax-meat-contamination-kilifi-80f24fb9fd6dc58757b5387993d0d1f9"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCe2Z0oRuv4E1KZNlxQG512zhCy8cfikDMJz0Seor1Cboe0Z9zJPiXgfWr5zQ",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/c6205rz9np0ro",
-          "title": "Anthrax outbreak: Five die in Kenya after eating infected hippo meat",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCe2Z0oRuv4E1KZNlxQG512zhCy8cfikDMJz0Seor1Cboe0Z9zJPiXgfWr5zQ"
-        },
-        {
-          "url": "https://people.com/5-dead-including-12-year-old-girl-after-eating-anthrax-infected-hippo-meat-12385005",
-          "title": "12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm4f2B5p3FHOZ5nFf1hfbGyKpYwkMCugbEg27ThjoYhTIIs6ERla7JJcK1KWE"
-        },
-        {
-          "url": "https://apnews.com/article/kenya-hippo-anthrax-meat-contamination-kilifi-80f24fb9fd6dc58757b5387993d0d1f9",
-          "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQQwdItW3bDTONKyYYbfNdvwKvDJK4vW4KZaNSSXqbMDY1QE1WBJSeFQvHnxg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ01OeeeZzFY-mJmrUxvdM0jdWmOW5osdRXFdQp0qrc-uXW9-6soHTpbGR7Slk"
         }
       ]
     }
