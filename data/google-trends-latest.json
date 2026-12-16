@@ -3,76 +3,251 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T15:30:54.947195Z",
+  "checked_at": "2026-12-16T16:01:01.898839Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "kate middleton prince william arrival",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T15:30:00Z",
+      "related_news_urls": [
+        "https://people.com/meghan-markle-prince-harry-not-invited-royals-pre-christmas-lunch-12378678",
+        "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+        "https://www.harpersbazaar.com/celebrity/latest/a74720429/royal-family-king-charles-christmas-lunch-guests-prince-william-kate-middleton-photos/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8x0ur9SPLgkknHl3fSmc-LjAV9vmAC6Qhp1T2GAx94sv3fz822awjrapxLg",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/meghan-markle-prince-harry-not-invited-royals-pre-christmas-lunch-12378678",
+          "title": "Meghan Markle and Prince Harry Not Invited to King Charles’ Christmas Lunch as Royals Gather at Buckingham Palace",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8x0ur9SPLgkknHl3fSmc-LjAV9vmAC6Qhp1T2GAx94sv3fz822awjrapxLg"
+        },
+        {
+          "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+          "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch",
+          "publisher": "Town & Country Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe92wv74bt9QUteqHbfW8lUbMiUuTtqE2wIKsxyQU-FeaOrgK8aL2a5n59Xx8"
+        },
+        {
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74720429/royal-family-king-charles-christmas-lunch-guests-prince-william-kate-middleton-photos/",
+          "title": "All the Royals Who Attended King Charles’s Christmas Lunch Today",
+          "publisher": "Harper's BAZAAR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyyrAOBMryUJic2gH2LHQCnlEhgD0hG3H0JXgRIdqXtk44oXtygCF-WErvd6c"
+        }
+      ]
+    },
+    {
+      "query": "al-fayha vs al-nassr",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T15:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
+        "https://www.goal.com/en-us/tickets-travel/match/al-fateh-fc-al-nassr-fc-tickets/A~bltf36da536fca08cb7",
+        "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-fayha-al-nassr_mtc21923597/live.shtml"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
+          "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.goal.com/en-us/tickets-travel/match/al-fateh-fc-al-nassr-fc-tickets/A~bltf36da536fca08cb7",
+          "title": "How to get Al Fateh FC vs Al Nassr FC tickets: Saudi Pro League prices, fixture information, last-minute sales & more",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnwzFgyJ_AWWLJlVm835IF5Jgypx8Ymm9MxbTrw5Q1u-DCYeJ4NSaTx3-DAzg"
+        },
+        {
+          "url": "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-fayha-al-nassr_mtc21923597/live.shtml",
+          "title": "Al Fayha - Al Nassr Live - Saudi Arabian Premier League: Football Scores & Highlights - 16/12/2026",
+          "publisher": "TNT Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJsSJ_UeK7XfFld2Rz9YwBT6_ys-gVwF6ByVw0yA-U9LcwuQ7C8Tr2Is1fJBk"
+        }
+      ]
+    },
+    {
+      "query": "kathryn newton",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T15:20:00Z",
+      "related_news_urls": [
+        "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
+        "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/",
+        "https://abc7ny.com/videoClip/20166523/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYzBlMKZmJhM91Zwj3O62lD7G9_7bkQhYfdcejY3WANxJl8_rRi6YueIJMoZU",
+      "image_credit": "TODAY.com",
+      "news": [
+        {
+          "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
+          "title": "Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYzBlMKZmJhM91Zwj3O62lD7G9_7bkQhYfdcejY3WANxJl8_rRi6YueIJMoZU"
+        },
+        {
+          "url": "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/",
+          "title": "Deadline Hollywood. LISA · SaWaDiKa. Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://abc7ny.com/videoClip/20166523/",
+          "title": "Kathryn Newton has something she's especially curious to find out about in 'Avengers: Doomsday'",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0vWb43hJvGyKmcgbhyEIecjya7qYzzcfYzXtYgBicDEE8b7umj57zgHZoRK0"
+        }
+      ]
+    },
+    {
+      "query": "minnesota golden gophers football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T15:20:00Z",
+      "related_news_urls": [
+        "https://www.twincities.com/2026/12/15/gophers-football-a-third-qb-to-enter-the-transfer-portal/",
+        "https://247sports.com/college/minnesota/article/a-transfer-portal-wish-list-for-minnesotas-offense-294393634/",
+        "https://www.inforum.com/sports/college/another-gophers-qb-headed-to-the-transfer-portal"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3kB86EC6dMEqtNdoU-wcphuLI3OIyS45Sl5BXj7OiZHgkRKgL50cUmK2SU_Y",
+      "image_credit": "Pioneer Press",
+      "news": [
+        {
+          "url": "https://www.twincities.com/2026/12/15/gophers-football-a-third-qb-to-enter-the-transfer-portal/",
+          "title": "Gophers football: A third Minnesota QB is set to enter the transfer portal",
+          "publisher": "Pioneer Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3kB86EC6dMEqtNdoU-wcphuLI3OIyS45Sl5BXj7OiZHgkRKgL50cUmK2SU_Y"
+        },
+        {
+          "url": "https://247sports.com/college/minnesota/article/a-transfer-portal-wish-list-for-minnesotas-offense-294393634/",
+          "title": "A transfer portal wish list for Minnesota's offense",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCZhgrGmLALdQKKrfrdsVwnWoNWOIAfJWWNx5PZp2Ln1_C9MTpD74fpZoLyOs"
+        },
+        {
+          "url": "https://www.inforum.com/sports/college/another-gophers-qb-headed-to-the-transfer-portal",
+          "title": "Another Gophers QB headed to the transfer portal",
+          "publisher": "InForum",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkH6hDoqnqRPSWWv5EuJzYyWJuYDDFxtUEhjctv4rGA3izkTcd9ROIcmEqm4g"
+        }
+      ]
+    },
+    {
       "query": "psg vs mamelodi sundowns",
-      "approx_searches": "5000+",
+      "approx_searches": "20000+",
       "published_at": "2026-12-16T15:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns",
+        "https://www.espn.com/espn/story/_/id/50796767/paris-saint-germain-vs-mamelodi-sundowns-fifa-intercontinental-cup-final-live-happens",
         "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final",
-        "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
+        "https://www.reuters.com/sports/soccer/luis-enrique-relishes-unfamiliar-challenge-psg-face-sundowns-2026-12-15/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBo8o6POkemXBVZPKtcKsWobB897nm1jKeDTd3Z6SlJET9l9RxmXZHi0QLVZg",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQaGFtS25n-3-sP_-UU2rhCIn6eMN-wEuew-iJKplGnjum2Qm4jhMiCwO8Io",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns",
-          "title": "Intercontinental Cup: Luis Enrique sends PSG warning over 'surprise' finalists",
+          "url": "https://www.espn.com/espn/story/_/id/50796767/paris-saint-germain-vs-mamelodi-sundowns-fifa-intercontinental-cup-final-live-happens",
+          "title": "Paris Saint Germain vs. Mamelodi Sundowns - FIFA Intercontinental Cup final LIVE, as it happens",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBo8o6POkemXBVZPKtcKsWobB897nm1jKeDTd3Z6SlJET9l9RxmXZHi0QLVZg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQaGFtS25n-3-sP_-UU2rhCIn6eMN-wEuew-iJKplGnjum2Qm4jhMiCwO8Io"
         },
         {
           "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final",
           "title": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
           "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIcQpvNABcv-hc_KJlrMCzPVfMUdYzTs8A-S-E1VJKL3yfG7R5DI2ue9uDGRA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKX-4r6U-DwYCAvlT0n7cus8PAVlIWfVE5K68Zuf5xUpoKyqlsul8cO9DQtqY"
         },
         {
-          "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt",
-          "title": "Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.reuters.com/sports/soccer/luis-enrique-relishes-unfamiliar-challenge-psg-face-sundowns-2026-12-15/",
+          "title": "Luis Enrique relishes unfamiliar challenge as PSG face Sundowns",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT18x1JrgyngpZJyyjX6KgG8TYYNkQuvt8UBNaLEqrzt0VJA769qCtPwiYImbk"
         }
       ]
     },
     {
-      "query": "mu stock",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T15:00:00Z",
+      "query": "turtleboy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T15:10:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/micron-ai-memory-prices-could-124341567.html",
-        "https://www.fool.com/investing/2026/12/16/micron-vs-sandisk-which-memory-stock-is-the-better-buy-for-2027/",
-        "https://247wallst.com/investing/2026/12/15/if-micron-stock-doubles-by-2030-how-much-could-your-investment-grow/"
+        "https://www.cbsnews.com/boston/video/blogger-known-as-turtleboy-sent-back-to-jail/",
+        "https://www.nbcboston.com/news/local/aidan-kearney-blogger-known-as-turtleboy-taken-into-custody-after-bail-revocation/4064908/",
+        "https://www.masslive.com/boston/2026/12/judge-revokes-bail-for-blogger-turtleboy-over-comments-in-fundraiser.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdkCSKRMI7MLyZxGkcehTxCO7dXoM6oVF5fGXlv2NY3s35NE04_Trzj_z7yM4",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVDekxOzqywncXTNegoYuQxOILcEwGm5WnO6itQI-uoIlBrqdYXhSns6xvxRk",
+      "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-ai-memory-prices-could-124341567.html",
-          "title": "Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.cbsnews.com/boston/video/blogger-known-as-turtleboy-sent-back-to-jail/",
+          "title": "Blogger known as 'Turtleboy' sent back to jail",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdkCSKRMI7MLyZxGkcehTxCO7dXoM6oVF5fGXlv2NY3s35NE04_Trzj_z7yM4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVDekxOzqywncXTNegoYuQxOILcEwGm5WnO6itQI-uoIlBrqdYXhSns6xvxRk"
         },
         {
-          "url": "https://www.fool.com/investing/2026/12/16/micron-vs-sandisk-which-memory-stock-is-the-better-buy-for-2027/",
-          "title": "Micron vs. Sandisk: Which Memory Stock Is the Better Buy for 2027?",
-          "publisher": "The Motley Fool",
+          "url": "https://www.nbcboston.com/news/local/aidan-kearney-blogger-known-as-turtleboy-taken-into-custody-after-bail-revocation/4064908/",
+          "title": "Aidan Kearney, blogger known as ‘Turtleboy,' taken into custody after bail revocation",
+          "publisher": "NBC Boston",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnsnKe1WdaQGKvtAr-z7L1XMMgTxQnGepFHtEpuVC66dRj7k2CHo425r6Yxb8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7akmlkOALCRnQBPxBM3lHqndhtawDmSZ0XHVgWVKjUqVfSgo9XgB_tDT8pNU"
         },
         {
-          "url": "https://247wallst.com/investing/2026/12/15/if-micron-stock-doubles-by-2030-how-much-could-your-investment-grow/",
-          "title": "If Micron Stock Doubles by 2030, How Much Could Your Investment Grow?",
-          "publisher": "24/7 Wall St.",
+          "url": "https://www.masslive.com/boston/2026/12/judge-revokes-bail-for-blogger-turtleboy-over-comments-in-fundraiser.html",
+          "title": "'Turtleboy' blogger loses bail over livestream fundraiser remarks",
+          "publisher": "MassLive",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHImQ8O6xlAWjjFtnE-d8WTFUNoe97J06Kq1ZnIac-I4u0docLXldd3hwPz-s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPUR2U-Lr69ZjTZvgmopXDjJwkz_nBrVpiAEU8U7x8hl6tMcCPaccn2bvoMhQ"
+        }
+      ]
+    },
+    {
+      "query": "imposter",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T15:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+        "https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
+        "https://www.reuters.com/world/lisnard-blows-open-french-presidential-race-with-war-bureaucracy-2026-12-15/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJDVgnCZblsh2pWCkJIkObCY50U_m1XWRDNHRDAFG5m7dHqQBGsS_UsKC1gck",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+          "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJDVgnCZblsh2pWCkJIkObCY50U_m1XWRDNHRDAFG5m7dHqQBGsS_UsKC1gck"
+        },
+        {
+          "url": "https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
+          "title": "David Lisnard’s surge is upending France’s presidential race",
+          "publisher": "The Economist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqlnRti1Fq22w18WNNtOXOLmVG4dVnm2-MdamN9YtvCNrbBSnmVXxcsRfwvfM"
+        },
+        {
+          "url": "https://www.reuters.com/world/lisnard-blows-open-french-presidential-race-with-war-bureaucracy-2026-12-15/",
+          "title": "Lisnard blows open French presidential race with war on bureaucracy",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5kVIshHeqmFe2X_3LBs3yaelfRF-pDgLJZo09jPUNL087RmKq08diu_rKHBc"
         }
       ]
     },
@@ -107,7 +282,7 @@
           "title": "Supreme Court to hear Trump’s bid to toss $83M judgment in E. Jean Carroll case",
           "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuptcolMHbIiFeNihufOsHsaK0yMc3tGFqySrhQkGeaJBy4z3sgUngR7SRE2M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4M7dppx__n8jyjVa_jkkafjYTzeO56_dXvRtSry8QtVA0iZ9At5mXnsmBLA"
         }
       ]
     },
@@ -162,173 +337,6 @@
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDujXMN4g1GZ6IuOxE3VHSwjBgmKnVj0IrKF4HzkMNxfFzqbFWSj5ZN5kDXuY"
-        }
-      ]
-    },
-    {
-      "query": "american airlines aadvantage status changes",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T14:50:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
-        "https://www.dallasnews.com/business/airlines/article/american-airlines-aadvantage-frequent-flyer-change-22579771.php",
-        "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1H5rF1n1xtWMaN_Ispt63vay9rdpIQX-vPlPFT1pHvBz-FRD9oJ_TYwK47o8",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
-          "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1H5rF1n1xtWMaN_Ispt63vay9rdpIQX-vPlPFT1pHvBz-FRD9oJ_TYwK47o8"
-        },
-        {
-          "url": "https://www.dallasnews.com/business/airlines/article/american-airlines-aadvantage-frequent-flyer-change-22579771.php",
-          "title": "American Airlines is making a big change to its frequent flyer program",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU9PtCdsy9-V2591aZU-QEQbPltncOqUWY4lTPd6EktvGiiOxf4GgO-kSBpP8"
-        },
-        {
-          "url": "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d",
-          "title": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ5_20Yk2U-E1HYaVBEhQuSeeM6-mNrzOO_OJI7MVO9jCCuu4CwCeCW-BsXvE"
-        }
-      ]
-    },
-    {
-      "query": "dog survives mountain leads parade",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T14:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/lifestyle/pets-animals/articles/senior-labrador-nearly-died-being-172639371.html",
-        "https://www.yahoo.com/news/videos/community-bands-together-rescue-dog-004426564.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwPgNu4ImsWGBiOS3Zbf1fIZ42s4VLqMWmxYvtwI5EmJHpJVWJYNMX8HHqxCc",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/senior-labrador-nearly-died-being-172639371.html",
-          "title": "Senior Labrador Who Nearly Died After Being Stranded for 2 Days on a Mountain Becomes Christmas Parade Grand Marshal",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwPgNu4ImsWGBiOS3Zbf1fIZ42s4VLqMWmxYvtwI5EmJHpJVWJYNMX8HHqxCc"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/community-bands-together-rescue-dog-004426564.html",
-          "title": "Community bands together to rescue dog who went missing and fell off cliff",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlpcZEbO7HK1kURBrmHyO_1-6ivfnwqDyJMqWjrFH4iT15bkUcaRiVdFGXX4E"
-        }
-      ]
-    },
-    {
-      "query": "aapl stock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T14:50:00Z",
-      "related_news_urls": [
-        "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/",
-        "https://www.moomoo.com/community/feed/staying-patient-in-this-tech-dip-holding-aapl-steady-117766315245574",
-        "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnypqUWuX8H4okCKqYnzQ1MtaCrB3Bd_qjmoUMJtcxT9zPcivTB9SRsA6Gb4g",
-      "image_credit": "24/7 Wall St.",
-      "news": [
-        {
-          "url": "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/",
-          "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
-          "publisher": "24/7 Wall St.",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnypqUWuX8H4okCKqYnzQ1MtaCrB3Bd_qjmoUMJtcxT9zPcivTB9SRsA6Gb4g"
-        },
-        {
-          "url": "https://www.moomoo.com/community/feed/staying-patient-in-this-tech-dip-holding-aapl-steady-117766315245574",
-          "title": "Staying Patient in This Tech Dip: Holding AAPL Steady 📈",
-          "publisher": "Moomoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzxELOHooHiOXLZy4nqX1expuqHSegrNWMKM-qP5Z36wIagSaF05_pLr7UDws"
-        },
-        {
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2",
-          "title": "What's Going On With Apple Stock Friday?",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTObZMXlZt-ExTe0cX8FegP_TijcsdCEMSiSNp0TH6nPB64i4ZSGax11tYOR4g"
-        }
-      ]
-    },
-    {
-      "query": "the lincoln lawyer season 5",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T14:40:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
-        "https://collider.com/netflix-the-lincoln-lawyer-season-5-release-date-first-look-images/",
-        "https://variety.com/2026/tv/news/lincoln-lawyer-final-season-5-release-date-netflix-1236976547/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2imJZtPp_FimUD2if-ymT2oRB7UYcpMYzLaNM0vttU9uWT1xISmDYnND44ek",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
-          "title": "‘The Lincoln Lawyer’ Sets Premiere Date For Fifth & Final Season As First-Look Images Drop",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2imJZtPp_FimUD2if-ymT2oRB7UYcpMYzLaNM0vttU9uWT1xISmDYnND44ek"
-        },
-        {
-          "url": "https://collider.com/netflix-the-lincoln-lawyer-season-5-release-date-first-look-images/",
-          "title": "Netflix’s Hit Legal Thriller ‘The Lincoln Lawyer’ Officially Sets Final Return",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuCfouLmLIyJV3ZAhbMke_bsmlPTpxeGSF6Jcd7zRxs2qFenSDxKqycElsZfA"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/lincoln-lawyer-final-season-5-release-date-netflix-1236976547/",
-          "title": "‘Lincoln Lawyer’ Sets Fifth and Final Season Release Date at Netflix",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg0f38NkygrVmZDgbwCa7nOwriaqNhLpGpy8vkCpR6PeXsnmlacZiWlKdbGlo"
-        }
-      ]
-    },
-    {
-      "query": "ndaa bill",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-16T14:40:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/15/politics/house-vote-ndaa-fisa",
-        "https://www.foxnews.com/video/6409794419112",
-        "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8pD-AxoHR3O8YP9-W7-RZVqNUbVuAsC2vKUoWvEQnYDnlH2fG9H-_Ybvfcac",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/15/politics/house-vote-ndaa-fisa",
-          "title": "Bill that’s passed for 65 years straight collapses in House vote",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8pD-AxoHR3O8YP9-W7-RZVqNUbVuAsC2vKUoWvEQnYDnlH2fG9H-_Ybvfcac"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409794419112",
-          "title": "National Defense Authorization Act delays leave US 'vulnerable'",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYBJc6N5_oy_LYsmpa8k7Lx8TMm_W7zNw5X5LMp61Q2RsY4ft_aJYj-4YMsds"
-        },
-        {
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-          "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5U96_XZZy-9yOg6cBsOJqhBxEdeDJh7aaeZMQV-_AaJwKVGmcD_rUan0p_sI"
         }
       ]
     }
