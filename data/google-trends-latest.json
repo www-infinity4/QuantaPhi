@@ -3,328 +3,328 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T19:30:44.736588Z",
+  "checked_at": "2026-12-16T20:00:34.531120Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "bayern de múnich - barcelona",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T19:10:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17643065/uefa-womens-champions-league-ultima-jornada-posibilidades-clasificados",
-        "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263554/bayern-barca-partidazo-liderato-europeo-juego.html",
-        "https://www.rfi.fr/es/m%C3%A1s-noticias/20261216-el-real-madrid-espera-un-regalo-del-bar%C3%A7a-para-ir-a-cuartos-de-la-champions-femenina"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJx8wUn2P9n7WNVYZTb0nJ_S6QUHWKOfZCCZzFCpxQLhvmCAep8EeNRG4Ngz4",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17643065/uefa-womens-champions-league-ultima-jornada-posibilidades-clasificados",
-          "title": "Posibilidades en la Champions femenina: clasificados, eliminados y más",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJx8wUn2P9n7WNVYZTb0nJ_S6QUHWKOfZCCZzFCpxQLhvmCAep8EeNRG4Ngz4"
-        },
-        {
-          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263554/bayern-barca-partidazo-liderato-europeo-juego.html",
-          "title": "Bayern-Barça: partidazo con liderato europeo en juego",
-          "publisher": "Mundo Deportivo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWNOFacTU3yYpPHiWEJ9ObD1z22YC6O1fzb3D_pgKJMVoCI22QOORtqNcpS7g"
-        },
-        {
-          "url": "https://www.rfi.fr/es/m%C3%A1s-noticias/20261216-el-real-madrid-espera-un-regalo-del-bar%C3%A7a-para-ir-a-cuartos-de-la-champions-femenina",
-          "title": "El Real Madrid espera un \"regalo\" del Barça para ir a cuartos de la Champions femenina",
-          "publisher": "RFI",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTb_CGDdx8LIpDJKRy-BL3JCQMKeFyUF01t2lNZDUvaUqLD3_beDPMepeqgX0"
-        }
-      ]
-    },
-    {
-      "query": "liverpool vs bournemouth",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T19:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/ckj0532ndnrpt",
-        "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-        "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR6a4MO4A2Hlm8BupOQUDjAtCYx3GwXDEveLv62L_6mFtKa5Q1sIlRrqzw62s",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/ckj0532ndnrpt",
-          "title": "Liverpool vs Bournemouth: League Cup stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR6a4MO4A2Hlm8BupOQUDjAtCYx3GwXDEveLv62L_6mFtKa5Q1sIlRrqzw62s"
-        },
-        {
-          "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-          "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9l2C70K36PXZEflpCjw4jVsbeCOr1xovdFzGHKpVLEHfrSiMZDl0s6UHbmlM"
-        },
-        {
-          "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
-          "title": "LFC injury update: Virgil van Dijk, Ryan Gravenberch and Wataru Endo",
-          "publisher": "Liverpool FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmzAm5pFYSZkYglac8HE9n2GGgaBaGLIOtLOxn1_l1KAjjHAPG03_Jb1ZPmY"
-        }
-      ]
-    },
-    {
-      "query": "bill gates warning",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T19:10:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-        "https://www.businessinsider.com/bill-gates-warns-ai-nightmare-scenario-rising-cyberattacks-2026-12",
-        "https://www.cnn.com/2026/12/14/business/video/ai-ceo-on-how-we-should-prepare-for-a-rise-in-cyberattacks-the-lead-jake-tapper"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmvgm82hoxcZxbaxNfYFq7LMJ26zAyFc7RsQJI_2wp98B9ernBSt0q-TBKX78",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-          "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmvgm82hoxcZxbaxNfYFq7LMJ26zAyFc7RsQJI_2wp98B9ernBSt0q-TBKX78"
-        },
-        {
-          "url": "https://www.businessinsider.com/bill-gates-warns-ai-nightmare-scenario-rising-cyberattacks-2026-12",
-          "title": "Bill Gates says his nightmare AI scenario is one that's already happening — and he expects it to get worse in 2027",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNLJNHuR_YQPGEh72Wvyw_J8QfJvh5EX9_yI5DHlIRSibVge84Vfz_QwdjTKw"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/14/business/video/ai-ceo-on-how-we-should-prepare-for-a-rise-in-cyberattacks-the-lead-jake-tapper",
-          "title": "AI CEO on how we should prepare for a rise in cyberattacks",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgR7BfzhZQZ3FV6EaalfGxWzFaoLmgPqW-ye7oeeGrERfJkd1DxR-kLACQ8MQ"
-        }
-      ]
-    },
-    {
-      "query": "arosa vs atlético",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T19:10:00Z",
-      "related_news_urls": [
-        "https://www.si.com/es-us/la-posible-alineacion-titular-del-atletico-de-madrid-para-enfrentar-al-arosa-15-12-2026",
-        "https://www.cope.es/emisoras/galicia/pontevedra-provincia/podcast/episodios/15-30h-16-diciembre-2026-deportes-cope-provincia-pontevedra-20261216_3495195.html",
-        "https://www.atleticodemadrid.com/noticias/descubre-las-alineaciones-titulares-del-arosa-atletico-de-madrid"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxIXGdoaflvvu3sohqqu1AjAOp5lU26kaBBFP4IKJW8_c9uc0H2bJcFeOIx5U",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/es-us/la-posible-alineacion-titular-del-atletico-de-madrid-para-enfrentar-al-arosa-15-12-2026",
-          "title": "La posible alineación titular del Atlético de Madrid para enfrentar al Arosa",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxIXGdoaflvvu3sohqqu1AjAOp5lU26kaBBFP4IKJW8_c9uc0H2bJcFeOIx5U"
-        },
-        {
-          "url": "https://www.cope.es/emisoras/galicia/pontevedra-provincia/podcast/episodios/15-30h-16-diciembre-2026-deportes-cope-provincia-pontevedra-20261216_3495195.html",
-          "title": "15:30H | 16 DICIEMBRE 2026 | DEPORTES EN COPE EN LA PROVINCIA DE PONTEVEDRA",
-          "publisher": "COPE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNhjjlFhJNyvyFiJbD5i_VQ39k6_CZtRi3ksHJKOlxDb0Lv6CQZJoQv9RhPws"
-        },
-        {
-          "url": "https://www.atleticodemadrid.com/noticias/descubre-las-alineaciones-titulares-del-arosa-atletico-de-madrid",
-          "title": "Descubre las alineaciones titulares del Arosa-Atlético de Madrid",
-          "publisher": "Página oficial del Atlético de Madrid",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBSxZ-nXLwqQHM7V4RagY3tBgZQi9XuwsHhGTge1TNIybxqzp8g_VxaMUX1E0"
-        }
-      ]
-    },
-    {
-      "query": "palace vs sunderland",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-16T18:40:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cq20xjg545d4t",
-        "https://www.skysports.com/football/live-blog/13624371/crystal-palace-vs-sunderland-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch",
-        "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRQA9u5tcilnB_nVgGk23SiOhp0Ir-jm4HDSAdnSbvC9c3Ace02ncwJpBT9uA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cq20xjg545d4t",
-          "title": "Crystal Palace vs Sunderland: League Cup stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRQA9u5tcilnB_nVgGk23SiOhp0Ir-jm4HDSAdnSbvC9c3Ace02ncwJpBT9uA"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13624371/crystal-palace-vs-sunderland-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch",
-          "title": "Crystal Palace vs Sunderland LIVE! Carabao Cup quarter-final match updates, news, score and how to stream and watch",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuAQ7AnbeDUMVFWV3zF4JQX95T6guVf0YDPCkIyL4AHDsznzIfisRAQ_oTaPE"
-        },
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
-          "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeaVANW43arTT0UGA0krM1h0szj6qcmY_C4RN_Lngih1xxEGSNq-kSB5U-9BA"
-        }
-      ]
-    },
-    {
-      "query": "carson hocevar",
+      "query": "psv - vitesse",
       "approx_searches": "500+",
-      "published_at": "2026-12-16T18:40:00Z",
+      "published_at": "2026-12-16T19:40:00Z",
       "related_news_urls": [
-        "https://www.nascar.com/news-media/2026/12/15/roush-fenway-racing-enters-next-phase-with-rebrand/",
-        "https://www.jayski.com/2026/12/15/rfk-racing-rebrands-as-roush-fenway-racing-unveils-new-look/",
-        "https://sports.yahoo.com/nascar/articles/nascar-fans-don-t-hold-170241463.html"
+        "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-peter-bosz-gooit-basiself-psv-om-voor-duel-met-vitesse/166260565.html",
+        "https://www.psvfans.nl/bosz-klaar-voor-speciale-wedstrijd-ben-blij-dat-ze-er-nog-zijn/",
+        "https://www.ad.nl/voetbal/live-eredivisie-lammers-flamingo-en-olij-in-basis-psv-voor-bekerduel-met-vitesse~a842fd25/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnzH8pUW3yJqp6qTGR7tG7ekvlBWAdDvN7YES_lQUCntpciY5knhQLTTxLRk4",
-      "image_credit": "NASCAR.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTj27BsUb8PMRKEKnzuHGJs_XfhrGt584liDi8KKNIeoIDYocvm6k4DZCScgk0",
+      "image_credit": "De Telegraaf",
       "news": [
         {
-          "url": "https://www.nascar.com/news-media/2026/12/15/roush-fenway-racing-enters-next-phase-with-rebrand/",
-          "title": "Roush Fenway Racing enters next phase with rebrand",
-          "publisher": "NASCAR.com",
+          "url": "https://www.telegraaf.nl/sport/voetbal/live-knvb-beker-peter-bosz-gooit-basiself-psv-om-voor-duel-met-vitesse/166260565.html",
+          "title": "LIVE KNVB-beker | Peter Bosz gooit basiself PSV om voor duel met Vitesse",
+          "publisher": "De Telegraaf",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnzH8pUW3yJqp6qTGR7tG7ekvlBWAdDvN7YES_lQUCntpciY5knhQLTTxLRk4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTj27BsUb8PMRKEKnzuHGJs_XfhrGt584liDi8KKNIeoIDYocvm6k4DZCScgk0"
         },
         {
-          "url": "https://www.jayski.com/2026/12/15/rfk-racing-rebrands-as-roush-fenway-racing-unveils-new-look/",
-          "title": "RFK Racing rebrands as Roush Fenway Racing, unveils new look",
-          "publisher": "Jayski",
+          "url": "https://www.psvfans.nl/bosz-klaar-voor-speciale-wedstrijd-ben-blij-dat-ze-er-nog-zijn/",
+          "title": "Bosz klaar voor speciale wedstrijd: \"Ben blij dat ze er nog zijn\"",
+          "publisher": "PSVFans",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMFyMw_irY-0YvpSKQ8LvOaxwfH1ObUsOYHO7VJ49IW6-oc8rkb60PvdZKqMs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFH4bOpgCxAgSv8WdjqbSNaWVNh3_fcHTslyhPQeze_0He4eNqJJCnkcw9p9Y"
         },
         {
-          "url": "https://sports.yahoo.com/nascar/articles/nascar-fans-don-t-hold-170241463.html",
-          "title": "NASCAR Fans Don’t Hold Back After RFK Racing Unveils New Identity",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.ad.nl/voetbal/live-eredivisie-lammers-flamingo-en-olij-in-basis-psv-voor-bekerduel-met-vitesse~a842fd25/",
+          "title": "LIVE eredivisie | Lammers, Flamingo en Olij in basis PSV voor bekerduel met Vitesse",
+          "publisher": "AD.nl",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJl1Xs79YgD4AAK8WrPSRNOEMsH9NSrYAaVECgjjAra4XmFxtI-2D-kjxMaxU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx7gkL0I8UHp75QK3KwshYhqFlxqHP4DQm2w88bNE4jtUtheNlBuMnLy5Ff5U"
         }
       ]
     },
     {
-      "query": "harlan coben",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T18:40:00Z",
+      "query": "severance",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T19:40:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/chilling-harlan-coben-thriller-netflix-114630522.html",
-        "https://tbreak.com/the-woods-netflix-harlan-coben-2027/",
-        "https://movieweb.com/the-woods-netflix-release-first-look/"
+        "https://www.yahoo.com/entertainment/tv/articles/severance-silo-good-apples-6-220116559.html",
+        "https://movieweb.com/121212-stream-apple-december-2026/",
+        "https://www.aol.com/articles/apple-tvs-2-season-sci-185812000.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVeIkDnzXq-P4LuE01GmhZbK-iDicTbDLJQVjwSkgklVEaopM0jgjuOu_MwJg",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSldsqDfxeprDzySUvLDKIqaddOZW06hzQbyHu1yxBpws_KnYK4rC47dAQVb1Y",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/chilling-harlan-coben-thriller-netflix-114630522.html",
-          "title": "'Chilling' new Harlan Coben thriller will have Netflix fans completely hooked",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/severance-silo-good-apples-6-220116559.html",
+          "title": "'Severance' & 'Silo' Are Good, But Apple's 6-Part Thriller Masterpiece Is a 700 Day Streaming Hit",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVeIkDnzXq-P4LuE01GmhZbK-iDicTbDLJQVjwSkgklVEaopM0jgjuOu_MwJg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSldsqDfxeprDzySUvLDKIqaddOZW06hzQbyHu1yxBpws_KnYK4rC47dAQVb1Y"
         },
         {
-          "url": "https://tbreak.com/the-woods-netflix-harlan-coben-2027/",
-          "title": "The Woods Reportedly Lined Up for April 2027",
-          "publisher": "tbreak.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzPy8Ui0aU3xC_bZ-rdr0a629dNVG0-rybCG9UgOFSMcS8_A7FIYWPjxISiPU"
-        },
-        {
-          "url": "https://movieweb.com/the-woods-netflix-release-first-look/",
-          "title": "New Netflix Harlan Coben Thriller Officially Confirms Release Window With First Look",
+          "url": "https://movieweb.com/121212-stream-apple-december-2026/",
+          "title": "'Severance' & 'Silo' Are Good, but Apple's New 8-Part Thriller Is Beating Both on Streaming",
           "publisher": "MovieWeb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOvY1jy7Fr6Blpx9Uco5eqqWYOOI7wNtT1r3HZPY6OMF0jLh4lzQgvAOyA-KU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScHEuN6Lf4e1tNWZkuDDn21rbOu8MEvJP6xr7z9JIhlHGpGPhNzN_y30Xy4Jw"
+        },
+        {
+          "url": "https://www.aol.com/articles/apple-tvs-2-season-sci-185812000.html",
+          "title": "Apple TV's 2-Season Sci-Fi Thriller Is the Perfect Holiday Escape",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgPtVMpAo2gvLcsttOYeJhWGoaqEMjxQuXGxmexH0KnO6QgFsJO0K0NRNFkVI"
         }
       ]
     },
     {
-      "query": "lisa pigato",
+      "query": "landman season 3 release date",
       "approx_searches": "500+",
-      "published_at": "2026-12-16T18:40:00Z",
+      "published_at": "2026-12-16T19:40:00Z",
       "related_news_urls": [
-        "https://decrypt.co/predict/limoges-lisa-pigato-vs-liv-boulard--pxgwd",
-        "https://og.com/markets/lucrezia-stefanini-vs-jenny-lim-2026-12-14-3s6qq1",
-        "https://www.stevegtennis.com/head-to-head/women/Jenny_Lim/Lucrezia_Stefanini/"
+        "https://variety.com/2026/tv/news/landman-season-3-first-look-2027-1236976626/",
+        "https://deadline.com/gallery/landman-season-3-first-look-photos-paramount-plus/",
+        "https://people.com/sam-elliott-billy-bob-thornton-ali-larter-landman-season-3-first-look-12385979"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYsfMYZUZb2ks7wCueZ8nVb0WFTkJpE8EtHFlHn7Tei_cG-K0R4KPkZUprE0",
-      "image_credit": "Decrypt",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLG36Ii9lKI2iv4l7KpcFPzaIewtezOg7HB6GL8CJOL5IlmN-vLqHudrnI9E",
+      "image_credit": "Variety",
       "news": [
         {
-          "url": "https://decrypt.co/predict/limoges-lisa-pigato-vs-liv-boulard--pxgwd",
-          "title": "Limoges: Lisa Pigato vs Liv Boulard",
-          "publisher": "Decrypt",
+          "url": "https://variety.com/2026/tv/news/landman-season-3-first-look-2027-1236976626/",
+          "title": "‘Landman’ Reveals Season 3 First-Look Photos, Oil Industry Drama to Return in Early 2027",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYsfMYZUZb2ks7wCueZ8nVb0WFTkJpE8EtHFlHn7Tei_cG-K0R4KPkZUprE0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLG36Ii9lKI2iv4l7KpcFPzaIewtezOg7HB6GL8CJOL5IlmN-vLqHudrnI9E"
         },
         {
-          "url": "https://og.com/markets/lucrezia-stefanini-vs-jenny-lim-2026-12-14-3s6qq1",
-          "title": "Lucrezia Stefanini vs Jenny Lim Prediction & Odds - Tennis",
-          "publisher": "OG Prediction Markets",
+          "url": "https://deadline.com/gallery/landman-season-3-first-look-photos-paramount-plus/",
+          "title": "‘Landman’ Season 3 First Look Photos: Billy Bob Thornton, Demi Moore, Ali Larter & More In Paramount+ Series",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPFzphfmHraKly0YbePcxfBamvaSoOfCaKp0PaEDCMwAMFGVhDPMQImpCpuH8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPurj28uX3_fJAsN0OkO6Kn5nr9lYr56jvMrhx2GfEhgHCNsuBDVq9gquRghI"
         },
         {
-          "url": "https://www.stevegtennis.com/head-to-head/women/Jenny_Lim/Lucrezia_Stefanini/",
-          "title": "Jenny Lim vs Lucrezia Stefanini – H2H & Prediction",
-          "publisher": "SteveGTennis",
+          "url": "https://people.com/sam-elliott-billy-bob-thornton-ali-larter-landman-season-3-first-look-12385979",
+          "title": "‘Landman’ Season 3 Sets Early 2027 Return as Billy Bob Thornton and Sam Elliott Reunite in First-Look Photos",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk0lspSzAajbk0MMtWfJvWEHV4A7cLq_o_IZ2Z9fQ4OezIVgxjbglXyo2X6XQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZMVuob7KDUrhR3W5SBJRcJ8sIoff2yC1hYtATam0eNqMgq3UwEs0wVWGtqo4"
         }
       ]
     },
     {
-      "query": "weather forecast snow storm",
+      "query": "oh leuven vs chelsea",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T19:40:00Z",
+      "related_news_urls": [
+        "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-oh-leuven",
+        "https://sports.yahoo.com/womens-college-basketball/articles/oh-leuven-vs-chelsea-women-185841907.html",
+        "https://www.sportsmole.co.uk/football/oh-leuven-w/women-champions-league/preview/oh-leuven-w-vs-chelsea-prediction-team-news-lineups_611208.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx3zZ5olYpshyJURpx68Ck7H6nxUpQsxvRykEqn6dJzAsPT0LhvP6xB8qSILc",
+      "image_credit": "Chelsea Football Club",
+      "news": [
+        {
+          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-oh-leuven",
+          "title": "Confirmed Chelsea line up vs OH Leuven | News | Official Site",
+          "publisher": "Chelsea Football Club",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx3zZ5olYpshyJURpx68Ck7H6nxUpQsxvRykEqn6dJzAsPT0LhvP6xB8qSILc"
+        },
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/oh-leuven-vs-chelsea-women-185841907.html",
+          "title": "OH Leuven vs. Chelsea, Women’s Champions League: Confirmed lineups; how to watch",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPTKuG_DYrktB17Bo5f2RIY4ONdtZvLD6mvvyROioo4QK4uk8Xl9BIoc-5G9A"
+        },
+        {
+          "url": "https://www.sportsmole.co.uk/football/oh-leuven-w/women-champions-league/preview/oh-leuven-w-vs-chelsea-prediction-team-news-lineups_611208.html",
+          "title": "Preview: OH Leuven W vs Chelsea Women - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ1mPWpkXwUFaRpyMnzWeSNrOCC3T46dk8zaTuTyIhaYdbT_8w-6eAYOGb-NE"
+        }
+      ]
+    },
+    {
+      "query": "aqib talib",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T19:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos",
+        "https://www.nfl.com/news/j-k-dobbins-runs-for-touchdown-in-jaguars-debut-says-he-was-done-dirty-by-broncos",
+        "https://www.denverpost.com/2026/12/15/jk-dobbins-done-dirty-broncos-jaguars/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR72eetXtjJMO_V1sSxx6-DCvh_G4UgWdxqIKVrYsi7L7qZwbylsPgxWGE2CEM",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos",
+          "title": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR72eetXtjJMO_V1sSxx6-DCvh_G4UgWdxqIKVrYsi7L7qZwbylsPgxWGE2CEM"
+        },
+        {
+          "url": "https://www.nfl.com/news/j-k-dobbins-runs-for-touchdown-in-jaguars-debut-says-he-was-done-dirty-by-broncos",
+          "title": "J.K. Dobbins runs for touchdown in Jaguars debut, says he was 'done dirty' by Broncos",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBNKqUuTyqhmj5x8dB3pQCRUCHIkOggpCrqitsTfYi6wV5CbVLsSA1Lm8vVT0"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/12/15/jk-dobbins-done-dirty-broncos-jaguars/",
+          "title": "J.K. Dobbins says he was ‘done dirty’ in Denver and loves his new role in Jaguars’ Monday night win",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk5maubHASpAOCPGKiJ9-NMveZhDeWzZURDhXrK8jApU_zmiFdF2mvsYdA-NY"
+        }
+      ]
+    },
+    {
+      "query": "psv vs vitesse",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T19:30:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/psv-eindhoven/knvb-beker/preview/psv-vs-vitesse-prediction-team-news-lineups_611194.html",
+        "https://www.goal.com/en/news/peter-bosz-reshuffles-psv-line-up-for-cup-tie-against-vitesse/bltc7db93488db1e039",
+        "https://www.tufutbolero.com/en/news/nick-olij-is-psv-s-cup-keeper-again-bosz-confirms-512afe"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKMC8C2vRly5wvHVGOYx8jJkve70tHCRI7IFqD1iFXHqQaL172E1Nxn0GVoZk",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/psv-eindhoven/knvb-beker/preview/psv-vs-vitesse-prediction-team-news-lineups_611194.html",
+          "title": "Preview: PSV Eindhoven vs. Vitesse - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKMC8C2vRly5wvHVGOYx8jJkve70tHCRI7IFqD1iFXHqQaL172E1Nxn0GVoZk"
+        },
+        {
+          "url": "https://www.goal.com/en/news/peter-bosz-reshuffles-psv-line-up-for-cup-tie-against-vitesse/bltc7db93488db1e039",
+          "title": "Peter Bosz reshuffles PSV line-up for cup tie against Vitesse",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ27_NbIoGlabEafrvN4JPdIMeQyziuxmUVY5fXpp5vax6rPkIYsaQYHTu4vNI"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/nick-olij-is-psv-s-cup-keeper-again-bosz-confirms-512afe",
+          "title": "Nick Olij is PSV's cup keeper again, Bosz confirms",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFpnYCicVNQUWFOjxDHshMLlemUHsEysuGK-ul9Y4-ErtG1mK3HNdwuIFmayE"
+        }
+      ]
+    },
+    {
+      "query": "uga football schedule 2027",
       "approx_searches": "1000+",
-      "published_at": "2026-12-16T18:30:00Z",
+      "published_at": "2026-12-16T19:30:00Z",
       "related_news_urls": [
-        "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
-        "https://bringmethenews.com/minnesota-weather/multiple-snow-chances-in-minnesota-including-the-latest-on-what-might-happen-before-christmas",
-        "https://www.wjcl.com/article/christmas-week-travel-forecast-includes-big-temperature-swings-rain-chances/74714762"
+        "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+        "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule",
+        "https://www.al.com/alabamafootball/2026/12/alabamas-complete-football-schedule-revealed-for-2027.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaKBnswq_Z85SiYDLn5Et-SqgWC9kKncp5birhFztNtYF3NPEEA4B3gh3RkuM",
-      "image_credit": "FOX Weather",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
-          "title": "Potentially powerful Christmas week storms threaten millions with heavy rain, severe weather and snow",
-          "publisher": "FOX Weather",
+          "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+          "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaKBnswq_Z85SiYDLn5Et-SqgWC9kKncp5birhFztNtYF3NPEEA4B3gh3RkuM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4"
         },
         {
-          "url": "https://bringmethenews.com/minnesota-weather/multiple-snow-chances-in-minnesota-including-the-latest-on-what-might-happen-before-christmas",
-          "title": "Multiple snow chances in Minnesota, including the latest on what might happen before Christmas",
-          "publisher": "Bring Me The News",
+          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule",
+          "title": "SEC releases 2027 football schedule",
+          "publisher": "Southeastern Conference",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIorIneWnvUe6OZ1ai6ZFgMvza8sEyW0IWh6ZuWxqKKVy_lpHOi4TFQHFmiAU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoMszYY4xHS-lF8VIFt7YxPrZbXxh_kE8tQg3tfseSZiZDoOmUuyLUucvxygo"
         },
         {
-          "url": "https://www.wjcl.com/article/christmas-week-travel-forecast-includes-big-temperature-swings-rain-chances/74714762",
-          "title": "Christmas week storm system to deliver big changes to Southeast Georgia, Lowcountry",
-          "publisher": "WJCL",
+          "url": "https://www.al.com/alabamafootball/2026/12/alabamas-complete-football-schedule-revealed-for-2027.html",
+          "title": "Alabama’s complete football schedule revealed for 2027",
+          "publisher": "AL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5H2kdbutpOPBGYVA8ZNt7aP0TqkMvL0gYWXS78CuRm-N8OZN9bPzG6MJRyM4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf0H3buc_SnA9xLcZjhVhkzS38WsEBn8DBOFidcoSVjgbfrW8vS8c1s3iM0HU"
         }
       ]
     },
     {
-      "query": "owen wilson",
+      "query": "auburn football schedule 2027",
       "approx_searches": "500+",
-      "published_at": "2026-12-16T18:30:00Z",
+      "published_at": "2026-12-16T19:30:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/teams/auburn-tigers/news/auburn-releases-2027-football-schedule-with-several-marquee-matchups/",
+        "https://www.wkrn.com/sports/vandy-athletics/vanderbilt-auburn-to-play-in-music-city-kickoff-at-new-nissan-stadium-in-2027/",
+        "https://vucommodores.com/news/2026/12/15/vanderbilt-football-to-make-history"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmI2_TxPkNML2_HSbeuo31VQ4oPE-aUfXblNRBlN7YCttkFWCbhKCJQu6EMZQ",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/teams/auburn-tigers/news/auburn-releases-2027-football-schedule-with-several-marquee-matchups/",
+          "title": "Auburn releases 2027 football schedule with several marquee matchups",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmI2_TxPkNML2_HSbeuo31VQ4oPE-aUfXblNRBlN7YCttkFWCbhKCJQu6EMZQ"
+        },
+        {
+          "url": "https://www.wkrn.com/sports/vandy-athletics/vanderbilt-auburn-to-play-in-music-city-kickoff-at-new-nissan-stadium-in-2027/",
+          "title": "Vanderbilt, Auburn to play in Music City Kickoff at new Nissan Stadium in 2027",
+          "publisher": "WKRN News 2",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzLydgYx7vlOnn1Rn4n3AB3uGJe_9lrSU9NnJOjfv3ufZt0ZLJkqrimh1maMc"
+        },
+        {
+          "url": "https://vucommodores.com/news/2026/12/15/vanderbilt-football-to-make-history",
+          "title": "Vanderbilt Football To Make History",
+          "publisher": "Vanderbilt Commodores",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbBMYC9a3mGzGY_2vdqTIl5Jc9A3Igtx-9e_WCY-s3JzazjnuRLlPgw4K_ajA"
+        }
+      ]
+    },
+    {
+      "query": "napoli vs fiorentina",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T19:20:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
+        "https://mediasetinfinity.mediaset.it/video/coppaitalia/marin-partita-importante_F313474502029C01",
+        "https://pianetanapoli.it/le-scelte-di-allegri-per-la-sfida-contro-la-viola/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDb3iw-IjCwNjr0xstc82GFBVXOFaVIq3eNkWgnPR2dfsWRG2JcCRWgJLkvSg",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
+          "title": "LIVE Coppa Italia - Alle 21 Napoli-Fiorentina, le ufficiali: Allegri rilancia Lucca, Vanoli con Beto",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDb3iw-IjCwNjr0xstc82GFBVXOFaVIq3eNkWgnPR2dfsWRG2JcCRWgJLkvSg"
+        },
+        {
+          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/marin-partita-importante_F313474502029C01",
+          "title": "Coppa Italia: Marin: \"Partita importante\" Video",
+          "publisher": "Mediaset Infinity",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6joa8SLdq8qTCUSyJ91ID65tYkFZzqQnTWZh0aEqbJpz0q0EvGbRhFPRBElA"
+        },
+        {
+          "url": "https://pianetanapoli.it/le-scelte-di-allegri-per-la-sfida-contro-la-viola/",
+          "title": "Le scelte di Allegri per la sfida contro la Viola",
+          "publisher": "Pianeta Napoli",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZspTZqRsZiP55ok1hyT-CZJYgGzdJSd719iG9TSrgTPwQLwLeaUa3-6JmYuI"
+        }
+      ]
+    },
+    {
+      "query": "apple tv owen wilson show",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T19:20:00Z",
       "related_news_urls": [
         "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
         "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
