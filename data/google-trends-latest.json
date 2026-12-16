@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T03:31:05.824552Z",
+  "checked_at": "2026-12-16T04:01:13.464454Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jensen huang nvidia",
+      "query": "utah mammoth",
       "approx_searches": "500+",
-      "published_at": "2026-12-16T03:10:00Z",
+      "published_at": "2026-12-16T03:40:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-        "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
-        "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-drops-20-month-021552072.html"
+        "https://www.nhl.com/islanders/news/game-preview-islanders-at-mammoth-dec-15-2026",
+        "https://sports.yahoo.com/nhl/articles/ilya-sorokin-only-sure-thing-215930727.html",
+        "https://www.nytimes.com/athletic/7865973/2026/12/15/islanders-vs-mammoth-stream-how-to-watch-dec-15/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJv8-n0egjkaAf4mXcc5jCiufTHMSZI3YJmWGzx3IBdiGItFeu6w6pxVL9Jtw",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-at-mammoth-dec-15-2026",
+          "title": "Game Preview: Islanders at Mammoth",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJv8-n0egjkaAf4mXcc5jCiufTHMSZI3YJmWGzx3IBdiGItFeu6w6pxVL9Jtw"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/ilya-sorokin-only-sure-thing-215930727.html",
+          "title": "Ilya Sorokin Is Only Sure Thing in NY Islanders Lineup Against Mammoth",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR7C8frCN-U1YKQ9qv6bS8fl07jR7ybn7tcNCJxX8CP0xn9MCat-zj6Bp5j5U"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7865973/2026/12/15/islanders-vs-mammoth-stream-how-to-watch-dec-15/",
+          "title": "How to watch Islanders vs. Mammoth: TV channel and streaming options for December 15",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf3k76ePdnQRV0Uk7dq7GZ0nU8xaySGFZY-PB3UuGYvt2wCEOVwUGGMZljOMg"
-        },
-        {
-          "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
-          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnO-FnL8HpTdHfE4bq5O5EWSgwbk-hjI6AZ7Dt88Q9nTN1sKlws9IbKnm5vf4"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-drops-20-month-021552072.html",
-          "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ8BXTXOAe5JALsvPfzMkJEP9HlwNJuUJ5MO0C4hUzC4ykbvOYm1VuLCIcofY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR52IFSfG-xTQdL8NUhSurWZN-EDGEltThPbvWugvOOl5i8qOUlvn50e_Pqk1g"
         }
       ]
     },
     {
-      "query": "damon jones",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T03:10:00Z",
+      "query": "nikola jokic",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T03:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
-        "https://www.nytimes.com/athletic/7866570/2026/12/15/damon-jones-ty-lue-malik-beasley-gambling-indictment/",
-        "https://www.usatoday.com/story/sports/nba/2026/12/15/damon-jones-malik-beasley-bribes-ty-lue-gambling-case-explained/93253780007/"
+        "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
+        "https://sports.yahoo.com/nba/breaking-news/article/nuggets-reportedly-wont-trade-nikola-jokic-ahead-of-deadline-amid-teams-struggles-but-rest-of-roster-is-available-224219033.html",
+        "https://bleacherreport.com/articles/25545670-new-nba-trade-rumors-jamal-murray-nuggets-having-only-1-untouchable-deadline"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmLX8QO6EFPmjasbNvVRCqROjadY9vq-HY3WhVRMvOpdN4CvfJSwFCtSdwOjA",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
-          "title": "DOJ: Damon Jones sold injury info from Ty Lue without coach's knowledge",
+          "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
+          "title": "Sources--Jokic is Nuggets' only untouchable in trade talks",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmLX8QO6EFPmjasbNvVRCqROjadY9vq-HY3WhVRMvOpdN4CvfJSwFCtSdwOjA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7866570/2026/12/15/damon-jones-ty-lue-malik-beasley-gambling-indictment/",
-          "title": "Feds: Damon Jones tried to bribe Malik Beasley, used info from Ty Lue without coach’s knowledge - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKv1H3oiwzBgxUMBeXSKizmAJwSMDcHcPoSxcrCZWQt4oYKoHskG1Vb4qFxjg"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/nba/2026/12/15/damon-jones-malik-beasley-bribes-ty-lue-gambling-case-explained/93253780007/",
-          "title": "Feds say Damon Jones tried to bribe Malik Beasley to rig his play",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqik7etoovM9AS8RzD2_lCoFWJILVNG2MqTICwdM991yI97N2bXbDmqzZcX6Y"
-        }
-      ]
-    },
-    {
-      "query": "david beckham",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T03:10:00Z",
-      "related_news_urls": [
-        "https://www.fourfourtwo.com/team/manchester-united-close-to-full-takeover-agreement-following-david-beckham-approval-report",
-        "https://timesofindia.indiatimes.com/sports/international-sports/david-beckhams-emotional-old-trafford-post-sparks-takeover-speculation-amid-manchester-united-turmoil/articleshow/136719124.cms",
-        "https://sports.yahoo.com/sports-business/articles/manchester-united-takeover-david-beckhams-141149633.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6CLdE7xPhrKJlB5SQaI21Ci43baIMeElFp301B6YpCE5EuUePqBGuqa2GCBo",
-      "image_credit": "FourFourTwo",
-      "news": [
-        {
-          "url": "https://www.fourfourtwo.com/team/manchester-united-close-to-full-takeover-agreement-following-david-beckham-approval-report",
-          "title": "Manchester United 'close to full takeover agreement', following David Beckham approval: report",
-          "publisher": "FourFourTwo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6CLdE7xPhrKJlB5SQaI21Ci43baIMeElFp301B6YpCE5EuUePqBGuqa2GCBo"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/sports/international-sports/david-beckhams-emotional-old-trafford-post-sparks-takeover-speculation-amid-manchester-united-turmoil/articleshow/136719124.cms",
-          "title": "David Beckham's emotional Old Trafford post sparks takeover speculation amid Manchester United turmoil",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvK0olMVmQ6DV4qeLPgBcZzQ8NMyib9f-dcJRKy1ue772e3h9kGT8FDDxc1ZU"
-        },
-        {
-          "url": "https://sports.yahoo.com/sports-business/articles/manchester-united-takeover-david-beckhams-141149633.html",
-          "title": "Manchester United Takeover: David Beckham's Former AC Milan Teammate Estimated 10x Richer",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-reportedly-wont-trade-nikola-jokic-ahead-of-deadline-amid-teams-struggles-but-rest-of-roster-is-available-224219033.html",
+          "title": "Nuggets reportedly won't trade Nikola Jokić ahead of deadline amid team's struggles, but rest of roster is available",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxcqKdJDLkWmfF1xUBAB-ZGP1ML8-SlXQzN4dSuNabdA5VZ6JeQCbaRT531H0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxz3SE3a9E7r3Pbft7-UIUueUNfXLRtEbUAHyE1Oj7uNrWqk_uYj3bPxAOjig"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25545670-new-nba-trade-rumors-jamal-murray-nuggets-having-only-1-untouchable-deadline",
+          "title": "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFb_30mZfVnfXiPjLYUFNl4eQdyEJxkC4WjqOEfgsSlThwNurTojrFYvHNnvE"
         }
       ]
     },
     {
-      "query": "sean tucker",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T03:00:00Z",
+      "query": "julian champagnie",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T03:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/general/videos/stash-sean-tucker-possible-league-204911541.html",
-        "https://www.joebucsfan.com/2026/12/fresh-sean-tucker-saga-emerges/",
-        "https://www.si.com/nfl/buccaneers/onsi/todd-bowles-statement-about-why-sean-tucker-isn-t-playing-doesn-t-make-sense-2026"
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/sas-castle-vassell-champagnie-bryant-wemby",
+        "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
+        "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTLZrK2sBzjUlu0istAWFizSpUvwmsU-ECSs8xolznNcz61topj_w2g4IPuSY",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTE-OYoHm8yQ5fptJuaCUVd_eQFLlwa5dO1bZryM-QiETKVWGsLr8WGdhtL1IU",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/sas-castle-vassell-champagnie-bryant-wemby",
+          "title": "SAS: Castle, Vassell, Champagnie, Bryant, Wemby",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTE-OYoHm8yQ5fptJuaCUVd_eQFLlwa5dO1bZryM-QiETKVWGsLr8WGdhtL1IU"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
+          "title": "Harrison Barnes News: Reverting to bench role vs. Cavs",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRQdpYBIzCpt1WLLmsv9XoSIaEKEI5A2rK47SZoXYDh8kjFPKGyZRU-vTnEBM"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/",
+          "title": "Spurs' Carter Bryant: Starting Tuesday",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglIlPswpO4ps4tpipXPA7lYl_hnIOSojnY8OT6eiG72BbIETalP2C_8rCuuw"
+        }
+      ]
+    },
+    {
+      "query": "wembanyama",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T03:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/kendrick-perkins-calls-victor-wembanyama-013109629.html",
+        "https://www.talkbasket.net/234284-mcgrady-victor-wembanyama-not-ready-to-close-games",
+        "https://www.newsbreak.com/the-big-lead-289607885/5071873764379-tracy-mcgrady-questions-victor-wembanyama-s-clutch-ability-following-incredible-performance"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvt65XKog_3JskF0iQto3hZwLt-KTtoT1mnN_5H90J2TOhSku3iCkA_MY0x4",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/general/videos/stash-sean-tucker-possible-league-204911541.html",
-          "title": "Stash Sean Tucker: Possible League-Winning RB",
+          "url": "https://sports.yahoo.com/nba/articles/kendrick-perkins-calls-victor-wembanyama-013109629.html",
+          "title": "Kendrick Perkins calls out Victor Wembanyama for fourth quarter struggles",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTLZrK2sBzjUlu0istAWFizSpUvwmsU-ECSs8xolznNcz61topj_w2g4IPuSY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvt65XKog_3JskF0iQto3hZwLt-KTtoT1mnN_5H90J2TOhSku3iCkA_MY0x4"
         },
         {
-          "url": "https://www.joebucsfan.com/2026/12/fresh-sean-tucker-saga-emerges/",
-          "title": "New Chapter In Sean Tucker Saga Emerges",
-          "publisher": "JoeBucsFan.com",
+          "url": "https://www.talkbasket.net/234284-mcgrady-victor-wembanyama-not-ready-to-close-games",
+          "title": "McGrady: Victor Wembanyama not ready to close games",
+          "publisher": "TalkBasket.net",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR2xPTk0sJZr_Hc8S7s77pxqyJMOBzEVBxwjtdaiIj7BOyTXvcfsAFl80V6w8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVIxSbPw7F8fLCigwDcoxw2hY3ug-mAx-L7yIOk-DaSgjiNMGQswRA3Bk8RsY"
         },
         {
-          "url": "https://www.si.com/nfl/buccaneers/onsi/todd-bowles-statement-about-why-sean-tucker-isn-t-playing-doesn-t-make-sense-2026",
-          "title": "Buccaneers' Sean Tucker Situation Gets an Explanation From Todd Bowles",
+          "url": "https://www.newsbreak.com/the-big-lead-289607885/5071873764379-tracy-mcgrady-questions-victor-wembanyama-s-clutch-ability-following-incredible-performance",
+          "title": "Tracy McGrady questions Victor Wembanyama’s clutch ability following incredible performance",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYfbLMJfuMNao_KyAMNC0LkSYhJwzkkSu8Q_O6X0QFq-NkL1W6lLva_HguGQ0"
+        }
+      ]
+    },
+    {
+      "query": "anders lee",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T03:40:00Z",
+      "related_news_urls": [
+        "https://www.newsday.com/sports/hockey/islanders/islanders-anders-lee-mammoth-ovf1m5kd",
+        "https://sports.yahoo.com/nhl/articles/islanders-utah-game-thread-anders-003542791.html",
+        "https://sports.ksl.com/nhl/utah-mammoth/why-anders-lee-chose-the-utah-mammoth/579597"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl68u9KvgUj0sRo3x55gdXJTFWuDfPwbH9WHtmzm3pSDJKYQZxZIPtlvgKn7E",
+      "image_credit": "Newsday",
+      "news": [
+        {
+          "url": "https://www.newsday.com/sports/hockey/islanders/islanders-anders-lee-mammoth-ovf1m5kd",
+          "title": "Former Islanders captain Anders Lee emotional before first game vs. former team",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl68u9KvgUj0sRo3x55gdXJTFWuDfPwbH9WHtmzm3pSDJKYQZxZIPtlvgKn7E"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/islanders-utah-game-thread-anders-003542791.html",
+          "title": "Islanders @ Utah game thread: Anders Lee reunion",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRD7D809D683bPAJ6R83tNzvrIgUxCoqRf7ReP4I2-ES-iLBlgeqwD__gzGps"
+        },
+        {
+          "url": "https://sports.ksl.com/nhl/utah-mammoth/why-anders-lee-chose-the-utah-mammoth/579597",
+          "title": "How a call from Nate Schmidt helped the Utah Mammoth land Anders Lee",
+          "publisher": "KSL Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9LS_uIY24udu_R3lnWGmE3gOywD9leGQ1cOEfvgzvSTVHiFzvVmJDWauGpuM"
+        }
+      ]
+    },
+    {
+      "query": "sabonis move kings mavericks deal",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T03:40:00Z",
+      "related_news_urls": [
+        "https://athlonsports.com/nba/sacramento-kings/domantas-sabonis-kings-richaun-holmes-trade-mavericks-2023-extension",
+        "https://www.si.com/nba/kings/onsi/nba-trade-idea-revamps-kings-and-bucks-in-seven-player-swap",
+        "https://bvmsports.com/2026/12/15/nba-trade-proposal-sends-sabonis-to-bucks-turner-to-kings/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQydKot5zgyu8BxxcaOesRMZR1bDwcyBMc7VNeSrWQ6NH9aWci_who1JREi6Uw",
+      "image_credit": "Athlon Sports",
+      "news": [
+        {
+          "url": "https://athlonsports.com/nba/sacramento-kings/domantas-sabonis-kings-richaun-holmes-trade-mavericks-2023-extension",
+          "title": "Kings and Mavericks Agreed to a Trade Ahead of Domantas Sabonis Move",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQydKot5zgyu8BxxcaOesRMZR1bDwcyBMc7VNeSrWQ6NH9aWci_who1JREi6Uw"
+        },
+        {
+          "url": "https://www.si.com/nba/kings/onsi/nba-trade-idea-revamps-kings-and-bucks-in-seven-player-swap",
+          "title": "NBA Trade Idea Revamps Kings and Bucks in Seven-Player Swap",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSraakuN9N85Bu_JmLB5tA7hPQ1fuxuvICHkjgTBuTMFnTpN9WLZWSV-Mn2IsM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUwBvLQl8WzGbU0-IXzcHLbliwi6OICK1KZHzOusYPt6-9QWc11F34Dz5YRsk"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/15/nba-trade-proposal-sends-sabonis-to-bucks-turner-to-kings/",
+          "title": "NBA Trade Proposal Sends Sabonis to Bucks, Turner to Kings",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKM3J09Seqboqob9qdBdyxWGrKn_0oRrp69212ueBz5L0pbYEOAixLPZ88rPY"
         }
       ]
     },
     {
-      "query": "ford bronco",
+      "query": "unblemished",
       "approx_searches": "200+",
-      "published_at": "2026-12-16T03:00:00Z",
+      "published_at": "2026-12-16T03:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50791654/kelly-plans-stay-western-michigan-duration-deal",
-        "https://wwmt.com/news/local/brian-kelly-western-michigan-university-introduction-head-football-coach-press-conference-kalamazoo-sports-mac-broncos-wwmt",
-        "https://www.cbssports.com/college-football/news/brian-kelly-western-michigan-contract-lsu-buyout/"
+        "https://fieldlevelmedia.com/esports/gentle-mates-make-unblemished-run-to-title-at-rlcs-club-championship-2027-kick-off/",
+        "https://www.insideworldfootball.com/2026/12/09/rocket-league-returns-to-london-with-man-city-and-wolves-chasing-300k-prize/",
+        "https://www.sheepesports.com/en/articles/stock-up-stock-down-after-day-five-of-the-rlcs-club-kick-off/en"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCQ5whgshWrKLAtCa8D51EkJgAbvjpIyTO62DL3CQfxHbBpWaULv39uce7GK0",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5x09AUJhwltqW3TT9G0bnaTd8Zo4Hh8TrpJTaoinrMXp3Yxtt0N10VpPqcJQ",
+      "image_credit": "Field Level Media",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50791654/kelly-plans-stay-western-michigan-duration-deal",
-          "title": "Brian Kelly plans to stay at Western Michigan for duration of his 5-year deal",
-          "publisher": "ESPN",
+          "url": "https://fieldlevelmedia.com/esports/gentle-mates-make-unblemished-run-to-title-at-rlcs-club-championship-2027-kick-off/",
+          "title": "Gentle Mates make unblemished run to title at RLCS Club Championship 2027 Kick-Off",
+          "publisher": "Field Level Media",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCQ5whgshWrKLAtCa8D51EkJgAbvjpIyTO62DL3CQfxHbBpWaULv39uce7GK0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5x09AUJhwltqW3TT9G0bnaTd8Zo4Hh8TrpJTaoinrMXp3Yxtt0N10VpPqcJQ"
         },
         {
-          "url": "https://wwmt.com/news/local/brian-kelly-western-michigan-university-introduction-head-football-coach-press-conference-kalamazoo-sports-mac-broncos-wwmt",
-          "title": "\"This is my last job,\" Brian Kelly introduced as Western Michigan's head football coach",
-          "publisher": "WWMT",
+          "url": "https://www.insideworldfootball.com/2026/12/09/rocket-league-returns-to-london-with-man-city-and-wolves-chasing-300k-prize/",
+          "title": "Rocket League returns to London with Man City and Wolves chasing $300k prize",
+          "publisher": "Inside World Football",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYYCLwDeTXGmJZ32OLMuCqmiDcn_UpNlwRwhs8axBGOOyLeupoPunhoOYEIyQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLMLkCWcMo28naozOpYC2lvHK4bCLtbrQoP4v8dO1n-b-q_8MU37zEp1dJQf0"
         },
         {
-          "url": "https://www.cbssports.com/college-football/news/brian-kelly-western-michigan-contract-lsu-buyout/",
-          "title": "Brian Kelly's Western Michigan contract a steal for Broncos, but offers LSU little buyout relief",
+          "url": "https://www.sheepesports.com/en/articles/stock-up-stock-down-after-day-five-of-the-rlcs-club-kick-off/en",
+          "title": "Stock up, stock down after day five of the RLCS Club Kick-Off",
+          "publisher": "Sheep Esports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqu2yXh-xNK4SGK70e2Erw2qTFvm-n5Z9MvppA05JzoDlPOdzkID0Z8ztVWWc"
+        }
+      ]
+    },
+    {
+      "query": "luke kornet",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T03:40:00Z",
+      "related_news_urls": [
+        "https://www.expressnews.com/sports/spurs/article/spurs-face-cavaliers-kornet-22581351.php",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/luke-kornet-personal-absent-from-injury-report",
+        "https://www.cbssports.com/fantasy/basketball/news/spurs-luke-kornet-off-injury-report-for-sunday/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSY1WbQbnnhf-D4gWiMxnHOkYmPa5Eji-Eweam7MrDCdGdzrFW3FbSBKzYnCU",
+      "image_credit": "San Antonio Express-News",
+      "news": [
+        {
+          "url": "https://www.expressnews.com/sports/spurs/article/spurs-face-cavaliers-kornet-22581351.php",
+          "title": "Spurs to face Cavaliers without Kornet",
+          "publisher": "San Antonio Express-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSY1WbQbnnhf-D4gWiMxnHOkYmPa5Eji-Eweam7MrDCdGdzrFW3FbSBKzYnCU"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/luke-kornet-personal-absent-from-injury-report",
+          "title": "Luke Kornet (personal) absent from injury report",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIzVJlD8xkTUBG9wnP2TYdCvQ9vSuLUhC844oxPuFhq6NXcLCBYv7FwhVi1xc"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-luke-kornet-off-injury-report-for-sunday/",
+          "title": "Spurs' Luke Kornet: Off injury report for Sunday",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0npHxdibMo1-O2dk1U120mdZVU0hmNzR7zd5qAtZVcZdUmv71QRbigLD_GFg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8TvAbe8viu9KG52jw6wkRSJo6gm0qCOwPKktfN0pklIZTXv0uIoL_NRATx-k"
         }
       ]
     },
     {
-      "query": "sam houston basketball",
+      "query": "wild score",
       "approx_searches": "200+",
-      "published_at": "2026-12-16T03:00:00Z",
+      "published_at": "2026-12-16T03:40:00Z",
       "related_news_urls": [
-        "https://www.foxsports.com/articles/cbk/sam-houston-faces-omaha-on-3game-road-slide",
-        "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/sam-houston-bearkats-vs-omaha-mavericks-prediction-12-15-2026-college-basketball-picks-best-bets-odds.html",
-        "https://www.accuscore.com/game/cmxnqsm87a25rp701zqkgj5f4"
+        "https://www.nhl.com/wild/news/minnesota-wild-signs-forward-arthur-kaliyev-to-a-two-way-contract-121526",
+        "https://sports.yahoo.com/nhl/articles/wild-sign-controversial-former-top-183757475.html",
+        "https://www.sportsnet.ca/nhl/article/wilds-kaliyev-blues-rosen-hit-waivers-as-flames-pachal-clears/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk",
-      "image_credit": "FOX Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9EGueTTXoHUlZh9nab3Q3cHqzRczhs5jINMVLwuPjEcWVyrIC81CKriQr35g",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.foxsports.com/articles/cbk/sam-houston-faces-omaha-on-3game-road-slide",
-          "title": "Sam Houston faces Omaha on 3-game road slide",
-          "publisher": "FOX Sports",
+          "url": "https://www.nhl.com/wild/news/minnesota-wild-signs-forward-arthur-kaliyev-to-a-two-way-contract-121526",
+          "title": "Minnesota Wild Signs Forward Arthur Kaliyev to a Two-Way Contract",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9EGueTTXoHUlZh9nab3Q3cHqzRczhs5jINMVLwuPjEcWVyrIC81CKriQr35g"
         },
         {
-          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/sam-houston-bearkats-vs-omaha-mavericks-prediction-12-15-2026-college-basketball-picks-best-bets-odds.html",
-          "title": "Sam Houston Bearkats vs Omaha Mavericks Prediction, 12/15/2026 College Basketball Picks, Best Bets & Odds",
-          "publisher": "Doc's Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhf-NGd9voDZNEYDzdbCF5vdc_uwAQU-hSXCEMty9O4pQ8IKl9l-VOC3fAtK4"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmxnqsm87a25rp701zqkgj5f4",
-          "title": "Sam Houston vs Omaha Prediction (Dec 15): Sam Houston 70% — Odds & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ7LpCH47kQ_H6D3JWQTr_cWi5USZLvds6qqvb1e4g-S3lY0Ev6Tulh5Aj8G8"
-        }
-      ]
-    },
-    {
-      "query": "nuggets vs trail blazers",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-16T02:50:00Z",
-      "related_news_urls": [
-        "https://www.blazersedge.com/gameday-coverage/119780/portland-trail-blazers-denver-nuggets-time-tv-streaming-injury-report-preview",
-        "https://www.cbssports.com/prediction/news/nuggets-vs-trail-blazers-picks-odds-prediction-use-the-polymarket-promo-code-cbssports-and-get-a-25-bonus-dec-15/",
-        "https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToPDBuC8lbNjJhwBegl-IQRppzwvVQQh0daONEIr_5KZJDe5tZU_NsxMsNXNo",
-      "image_credit": "Blazer's Edge",
-      "news": [
-        {
-          "url": "https://www.blazersedge.com/gameday-coverage/119780/portland-trail-blazers-denver-nuggets-time-tv-streaming-injury-report-preview",
-          "title": "Trail Blazers Face Nikola Jokic and the Nuggets Tonight",
-          "publisher": "Blazer's Edge",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToPDBuC8lbNjJhwBegl-IQRppzwvVQQh0daONEIr_5KZJDe5tZU_NsxMsNXNo"
-        },
-        {
-          "url": "https://www.cbssports.com/prediction/news/nuggets-vs-trail-blazers-picks-odds-prediction-use-the-polymarket-promo-code-cbssports-and-get-a-25-bonus-dec-15/",
-          "title": "Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmfrXLcAndfygQWBk4BkVfHxP_pLQXZSIEoIEcDgsCL0RUcjScwZwz6A9E66k"
-        },
-        {
-          "url": "https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15",
-          "title": "Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight",
-          "publisher": "FanDuel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwWdmaItwboxnCI4cogtuWUAbcHUHnn_m5yt5kkW8UU7qdmnw5UlQ0fjtohP4"
-        }
-      ]
-    },
-    {
-      "query": "who killed jonbenet",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T02:50:00Z",
-      "related_news_urls": [
-        "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-ending-explained",
-        "https://variety.com/2026/tv/news/jonbenet-ramsey-family-reacts-netflix-series-1236973522/",
-        "https://people.com/jonbenet-ramsey-father-claims-infamous-ransom-note-could-not-have-been-written-by-wife-patsy-exclusive-12368764"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRUiJuYZGGMW458p6nWFYIekzboDFgRCKB9hyjxVcCDK18RLqIUp3FExx5RfI",
-      "image_credit": "Netflix",
-      "news": [
-        {
-          "url": "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-ending-explained",
-          "title": "The Murder of JonBenét Ramsey Ending Explained: What Happened to the Ramseys?",
-          "publisher": "Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRUiJuYZGGMW458p6nWFYIekzboDFgRCKB9hyjxVcCDK18RLqIUp3FExx5RfI"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/jonbenet-ramsey-family-reacts-netflix-series-1236973522/",
-          "title": "JonBenét Ramsey’s Family Says No One ‘Ever Contacted Us’ About Netflix Series: ‘When We Asked to See It First, Netflix Said No’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSelbK7_dQrEOstVk42u67_6xCBxRV5JYagCIHflz2QG7j5AulHPt6cigp9jSQ"
-        },
-        {
-          "url": "https://people.com/jonbenet-ramsey-father-claims-infamous-ransom-note-could-not-have-been-written-by-wife-patsy-exclusive-12368764",
-          "title": "JonBenét Ramsey’s Father Claims Ransom Note Could Not Have Been Written by His Wife Patsy (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWzuZlplci0e_3hJ-Z8J9g7hc9UmPvSaSgbmdojnJjolZctdf3ZuoDpWZRelE"
-        }
-      ]
-    },
-    {
-      "query": "iyo sky",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T02:50:00Z",
-      "related_news_urls": [
-        "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action/",
-        "https://411mania.com/wrestling/iyo-sky-attacked-at-wwe-performance-center-in-new-video/",
-        "https://nodq.com/news/breaking-news-iyo-sky-could-be-out-of-action-for-most-of-2027/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShTmY4kI2w1t_5yH6jtWlBf87zkStF_iGh0Kh9KbLiLASDUs_FtXdqfRt8lZk",
-      "image_credit": "Fightful",
-      "news": [
-        {
-          "url": "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action/",
-          "title": "IYO SKY Expected To Be Out Of Action",
-          "publisher": "Fightful",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShTmY4kI2w1t_5yH6jtWlBf87zkStF_iGh0Kh9KbLiLASDUs_FtXdqfRt8lZk"
-        },
-        {
-          "url": "https://411mania.com/wrestling/iyo-sky-attacked-at-wwe-performance-center-in-new-video/",
-          "title": "IYO SKY ‘Attacked’ At WWE Performance Center In New Video",
-          "publisher": "411Mania.",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxe1gw4xGH-0m9fc7DVUqVJqFfs04YoAsafq49Akx6tFeIDp1F0MQd7UD7kQU"
-        },
-        {
-          "url": "https://nodq.com/news/breaking-news-iyo-sky-could-be-out-of-action-for-most-of-2027/",
-          "title": "Breaking news: Iyo Sky could be out of action for most of 2027",
-          "publisher": "NoDQ.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRARcGSbGc6EGrn8dt52TEpZmxPnt1QlKG8lrAIzlyO-v-c7k3l7OOHlUTywSQ"
-        }
-      ]
-    },
-    {
-      "query": "jahiem white",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T02:50:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/notre-dame/article/notre-dame-fighting-irish-center-ashton-craig-named-college-football-comeback-player-of-the-year--294427309/",
-        "https://www.ydr.com/story/sports/college/penn-state/football/2026/12/15/why-tony-rojas-was-one-of-penn-state-footballs-best-ever-in-2026/93178279007/",
-        "https://sports.yahoo.com/college-football/articles/notre-dame-shares-ashton-craig-211232118.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH4tBTDUl5w76KBiOIbOVc1rPUQswcO9nL9NRtYuTOHcKRDjTn7lHkKIPUxwA",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/notre-dame/article/notre-dame-fighting-irish-center-ashton-craig-named-college-football-comeback-player-of-the-year--294427309/",
-          "title": "Notre Dame’s Ashton Craig Named Comeback Player of the Year",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH4tBTDUl5w76KBiOIbOVc1rPUQswcO9nL9NRtYuTOHcKRDjTn7lHkKIPUxwA"
-        },
-        {
-          "url": "https://www.ydr.com/story/sports/college/penn-state/football/2026/12/15/why-tony-rojas-was-one-of-penn-state-footballs-best-ever-in-2026/93178279007/",
-          "title": "How good was Tony Rojas for Penn State football? The numbers, honors",
-          "publisher": "York Daily Record",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7c7n_CS0WJPx2jFr1HUm8PxEt9CBxHUM_ggaLlQSWfnw0WAJtFg7XknwkI5k"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/notre-dame-shares-ashton-craig-211232118.html",
-          "title": "Notre Dame Shares Ashton Craig Honor Before Cotton Bowl Game",
+          "url": "https://sports.yahoo.com/nhl/articles/wild-sign-controversial-former-top-183757475.html",
+          "title": "Wild sign controversial former top prospect",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROpGGUDrDtLhDlortsCPCq8RrxrjtB6N00RIjhjUdUVw52qBaeO5MlLeb2k0M"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfdJMNRZrhb6qKY4wQwx6yeuW2-ysOoMpI53M_fvQNGruKB1DKJxM0NjB61VI"
+        },
+        {
+          "url": "https://www.sportsnet.ca/nhl/article/wilds-kaliyev-blues-rosen-hit-waivers-as-flames-pachal-clears/",
+          "title": "Wild's Kaliyev, Blues' Rosen hit waivers as Flames' Pachal clears",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR56711IAC6icHxI3gR4F9G-sHkYNnl8L1y5r9EzXgamccmabsBEKkcu2yMpb8"
+        }
+      ]
+    },
+    {
+      "query": "tom hiddleston",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T03:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/tom-hiddleston-reveals-unexpected-loki-181233488.html",
+        "https://fandomwire.com/tom-hiddleston-loki-disney-plus-streaming-hit-avengers-doomsday/",
+        "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-why-tom-hiddleston-loki-is-essential-viewing-3059202-2026-12-12"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzf2SQMLOKEWT63GahJ23KX9n2AIdMac5qvswAVAjoTchtIYOgS8hyyroCkCQ",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/tom-hiddleston-reveals-unexpected-loki-181233488.html",
+          "title": "Tom Hiddleston Reveals an Unexpected Loki & Thor Dynamic Ahead of Avengers: Doomsday",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzf2SQMLOKEWT63GahJ23KX9n2AIdMac5qvswAVAjoTchtIYOgS8hyyroCkCQ"
+        },
+        {
+          "url": "https://fandomwire.com/tom-hiddleston-loki-disney-plus-streaming-hit-avengers-doomsday/",
+          "title": "Tom Hiddleston's Last MCU Saga Is a Global Streaming Giant 8 Days Before Avengers: Doomsday",
+          "publisher": "FandomWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO12kxU2QLgjuOTwrO_BZm5NCSuTWTbkuUy1frQncbSu2TtgvAEP6YLHlsuHA"
+        },
+        {
+          "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-why-tom-hiddleston-loki-is-essential-viewing-3059202-2026-12-12",
+          "title": "Tom Hiddleston says Loki is essential before Doomsday: Here's your quick recap",
+          "publisher": "India Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLUWkqDYrsl1AkpxSPIyvIVy9RI7d6rxu4slydcteq5j_j_XPS0wTUE2n-lus"
         }
       ]
     }
