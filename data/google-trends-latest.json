@@ -3,16 +3,51 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T00:44:13.779100Z",
+  "checked_at": "2026-12-16T01:00:49.797094Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "carolina hurricanes",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T00:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/hurricanes/news/preview-december-15-at-columbus",
+        "https://www.canescountry.com/general/54879/carolina-hurricanes-columbus-blue-jackets-preview-how-to-watch-and-game-thread",
+        "https://www.nytimes.com/athletic/7865630/2026/12/15/hurricanes-vs-blue-jackets-stream-how-to-watch-dec-15/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-b4nkexLh2_7W0s-EZLnnmn7HmH9IzuntFL7wFwFGFz9_t1BJyS6i3RQnpbA",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/hurricanes/news/preview-december-15-at-columbus",
+          "title": "Preview: December 15 at Columbus",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-b4nkexLh2_7W0s-EZLnnmn7HmH9IzuntFL7wFwFGFz9_t1BJyS6i3RQnpbA"
+        },
+        {
+          "url": "https://www.canescountry.com/general/54879/carolina-hurricanes-columbus-blue-jackets-preview-how-to-watch-and-game-thread",
+          "title": "Hurricanes look to avenge last loss against Blue Jackets: Preview, How to Watch and Game Thread",
+          "publisher": "Canes Country",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtyTKx2yPo9eefk31Pbjn13tr1cPZEYgUyXCKdum7ltQy5Q7UwLg9BiqVWhOE"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7865630/2026/12/15/hurricanes-vs-blue-jackets-stream-how-to-watch-dec-15/",
+          "title": "How to watch Hurricanes vs. Blue Jackets: TV channel and streaming options for December 15",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3RCnnnJ0gw00h5yJY2mBMMdUI0AM5E4i8sz9gcgeWxoKbDoluRW8armPbToI"
+        }
+      ]
+    },
+    {
       "query": "dayton basketball",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-16T00:30:00Z",
       "related_news_urls": [
         "https://daytonflyers.com/news/2026/12/14/mens-basketball-returns-to-action-against-utrgv-tuesday-night.aspx",
-        "https://pickdawgz.com/college-basketball-picks/ut-rio-grande-valley-vs-dayton-prediction-12-15-2026-todays-college-basketball-picks/",
+        "https://www.accuscore.com/game/cmxnqsiwua19tp701006m9ab0",
         "https://www.daytondailynews.com/sports/dayton-basketball-flyers-have-losing-home-record-entering-game-vs-utrgv/article_6b9fd579-d3f5-57b9-9f4d-8fb838c24789.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQe3KFhRdp8GZ7moTE4P1tALOs_yW5TIZMezxuOatMNKXG3F3lTDdSAkY30Nk",
@@ -26,11 +61,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQe3KFhRdp8GZ7moTE4P1tALOs_yW5TIZMezxuOatMNKXG3F3lTDdSAkY30Nk"
         },
         {
-          "url": "https://pickdawgz.com/college-basketball-picks/ut-rio-grande-valley-vs-dayton-prediction-12-15-2026-todays-college-basketball-picks/",
-          "title": "UT Rio Grande Valley vs Dayton Prediction 12/15/2026 Today’s College Basketball Picks",
-          "publisher": "PickDawgz",
+          "url": "https://www.accuscore.com/game/cmxnqsiwua19tp701006m9ab0",
+          "title": "UT Rio Grande Valley vs Dayton Prediction (Dec 15): Dayton 85% — Odds, TV Channel & Live Score",
+          "publisher": "AccuScore",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfDmF6FSh296y58EJ_g_he7H8_9CVB6XfhYYXOPvcyUc7AdNAAL4dQZUlwf_Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpAaLPBpd7RU4mZE6KhdG3suAH23WuTWnPV1dCZURe3zuLrY2sSpW4-OZDrpA"
         },
         {
           "url": "https://www.daytondailynews.com/sports/dayton-basketball-flyers-have-losing-home-record-entering-game-vs-utrgv/article_6b9fd579-d3f5-57b9-9f4d-8fb838c24789.html",
@@ -81,20 +116,13 @@
       "approx_searches": "500+",
       "published_at": "2026-12-16T00:30:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
         "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html",
+        "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
         "https://www.sfgate.com/opinion/article/san-francisco-engineer-nyt-experiment-22582905.php"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRymZ7JbuY_6TWRElkTC7GceMMUKRMIKLuI5eVBN5DkX5kco4PYjyEjSRSUJAM",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf5O6lRHvpE0yzw5A8Q8FBx3rpn5SMIQVNdr6NDAEOMOmpige0BfUGgxF-ivU",
+      "image_credit": "Yahoo",
       "news": [
-        {
-          "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
-          "title": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRymZ7JbuY_6TWRElkTC7GceMMUKRMIKLuI5eVBN5DkX5kco4PYjyEjSRSUJAM"
-        },
         {
           "url": "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html",
           "title": "A software engineer enrolled an AI bot in an online college. It graduated and earned a degree.",
@@ -103,11 +131,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf5O6lRHvpE0yzw5A8Q8FBx3rpn5SMIQVNdr6NDAEOMOmpige0BfUGgxF-ivU"
         },
         {
+          "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+          "title": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRymZ7JbuY_6TWRElkTC7GceMMUKRMIKLuI5eVBN5DkX5kco4PYjyEjSRSUJAM"
+        },
+        {
           "url": "https://www.sfgate.com/opinion/article/san-francisco-engineer-nyt-experiment-22582905.php",
           "title": "San Francisco software engineer deceives teacher in needless 'experiment'",
           "publisher": "SFGATE",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV6GCBn6YX8klTjq-N42nEH505TMg9izBcyXfUAK-w_ibT4q2NBU0vvmO-9xY"
+        }
+      ]
+    },
+    {
+      "query": "social security solvency tax proposal",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T00:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/economy/policy/articles/social-security-proposal-raise-taxes-221200201.html",
+        "https://www.detroitnews.com/story/news/politics/2026/12/15/social-security-cuts-bill-lifts-cap-on-wages/93243800007/",
+        "https://www.plansponsor.com/senator-merkley-introduces-bill-increasing-tax-on-wealthy-to-fund-social-security/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkCGspHO4O6JBB2Qe37jSCA-VfojMG9dmiAn63zTp3F6135E79x6eUhuTGFG0",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/social-security-proposal-raise-taxes-221200201.html",
+          "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkCGspHO4O6JBB2Qe37jSCA-VfojMG9dmiAn63zTp3F6135E79x6eUhuTGFG0"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/news/politics/2026/12/15/social-security-cuts-bill-lifts-cap-on-wages/93243800007/",
+          "title": "Social Security faces $500-a-month cut. There’s a new effort to save it",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV4yvnUn-oHdcEpdeNI0anPk8b5r8w9zPbXSHaa0oUN6rMZq-5HmGp-RtY0lc"
+        },
+        {
+          "url": "https://www.plansponsor.com/senator-merkley-introduces-bill-increasing-tax-on-wealthy-to-fund-social-security/",
+          "title": "Senator Merkley Introduces Bill Increasing Tax on Wealthy to Fund Social Security",
+          "publisher": "plansponsor",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcHytqerrPbU1UYWcgVV60kVmP1CYetl9mIjTvkofnhk9sdAqy-lG-DSpN-5I"
         }
       ]
     },
@@ -147,59 +217,17 @@
       ]
     },
     {
-      "query": "social security solvency tax proposal",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T00:30:00Z",
-      "related_news_urls": [
-        "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9",
-        "https://www.plansponsor.com/senator-merkley-introduces-bill-increasing-tax-on-wealthy-to-fund-social-security/",
-        "https://www.detroitnews.com/story/news/politics/2026/12/15/social-security-cuts-bill-lifts-cap-on-wages/93243800007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF1gHHop2CKDS_-1guLv6UZcfbUg6BfMHg3Rwc7R8LRbJ3WEBBW-NpvUMsruU",
-      "image_credit": "MarketWatch",
-      "news": [
-        {
-          "url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9",
-          "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-          "publisher": "MarketWatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF1gHHop2CKDS_-1guLv6UZcfbUg6BfMHg3Rwc7R8LRbJ3WEBBW-NpvUMsruU"
-        },
-        {
-          "url": "https://www.plansponsor.com/senator-merkley-introduces-bill-increasing-tax-on-wealthy-to-fund-social-security/",
-          "title": "Senator Merkley Introduces Bill Increasing Tax on Wealthy to Fund Social Security",
-          "publisher": "plansponsor",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcHytqerrPbU1UYWcgVV60kVmP1CYetl9mIjTvkofnhk9sdAqy-lG-DSpN-5I"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/news/politics/2026/12/15/social-security-cuts-bill-lifts-cap-on-wages/93243800007/",
-          "title": "Social Security faces $500-a-month cut. There’s a new effort to save it",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV4yvnUn-oHdcEpdeNI0anPk8b5r8w9zPbXSHaa0oUN6rMZq-5HmGp-RtY0lc"
-        }
-      ]
-    },
-    {
       "query": "eamonn holmes",
       "approx_searches": "1000+",
       "published_at": "2026-12-16T00:20:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/c5zjrzgm3evgo",
         "https://www.cleveland.com/entertainment/2026/12/beloved-daytime-tv-host-laid-to-rest-after-death-at-67.html",
-        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/eamonn-holmes-girlfriend-arrives-belfast-223003784.html"
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/eamonn-holmes-girlfriend-arrives-belfast-223003784.html",
+        "https://www.bbc.com/news/articles/cmn0d778rdxro"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsYTXRf8Dsg0F_9T5YRY28feddPO_yBKOXxyuBiJnqs-8ov6J9sWzgbBQ_Bpk",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVj_V6vo4kJVIHZ-kbe37GBBdwEsAqx05IEGLGJCTqFEV7qQFQdIRvM95eE0o",
+      "image_credit": "Cleveland.com",
       "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/c5zjrzgm3evgo",
-          "title": "Eamonn Holmes: Broadcaster's funeral takes place in Belfast",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsYTXRf8Dsg0F_9T5YRY28feddPO_yBKOXxyuBiJnqs-8ov6J9sWzgbBQ_Bpk"
-        },
         {
           "url": "https://www.cleveland.com/entertainment/2026/12/beloved-daytime-tv-host-laid-to-rest-after-death-at-67.html",
           "title": "Funeral held for beloved daytime TV host who died at 67",
@@ -213,6 +241,13 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSidqpnVATeCu6M_DINGDDTOpI0jCGOA_UJ0Qz1b1lngSCSC_qa2JTiSfRcjiU"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cmn0d778rdxro",
+          "title": "Eamonn Holmes: Tributes continue to pour in for 'national treasure'",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDiz2QTqf3S3vs1Xctfwn94km7f8T4k0bKTo36uAGjEyN1wcdTMPuO4peIONo"
         }
       ]
     },
@@ -221,19 +256,19 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-16T00:20:00Z",
       "related_news_urls": [
-        "https://montrealgazette.com/sports/hockey/montreal-canadiens/cowan-dylan-larkin-showing-why-canadiens-gave-up-so-much-to-get-him/",
+        "https://www.nhl.com/video/edm-mtl-larkin-scores-ppg-against-devon-levi-6409712327112",
         "https://sports.yahoo.com/nhl/articles/arber-xhekaj-triggers-red-wings-232849545.html",
-        "https://www.nhl.com/video/edm-mtl-larkin-scores-ppg-against-devon-levi-6409712327112"
+        "https://montrealgazette.com/sports/hockey/montreal-canadiens/cowan-dylan-larkin-showing-why-canadiens-gave-up-so-much-to-get-him/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZfmEdJDs1v3-Iv_dnzdJuQixU19Q7vx75wYWCC-Oyst33PJh9Pk-C0LABTjA",
-      "image_credit": "Montreal Gazette",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsMZh_DEQEhewhwatSYeN1h4TBLJ35Jdbp-eDKv6Wa8mt_AWpWx9E3LsYygK8",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/cowan-dylan-larkin-showing-why-canadiens-gave-up-so-much-to-get-him/",
-          "title": "Cowan: Dylan Larkin showing why Canadiens gave up so much to get him",
-          "publisher": "Montreal Gazette",
+          "url": "https://www.nhl.com/video/edm-mtl-larkin-scores-ppg-against-devon-levi-6409712327112",
+          "title": "Larkin cleans up the loose change for PPG",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZfmEdJDs1v3-Iv_dnzdJuQixU19Q7vx75wYWCC-Oyst33PJh9Pk-C0LABTjA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsMZh_DEQEhewhwatSYeN1h4TBLJ35Jdbp-eDKv6Wa8mt_AWpWx9E3LsYygK8"
         },
         {
           "url": "https://sports.yahoo.com/nhl/articles/arber-xhekaj-triggers-red-wings-232849545.html",
@@ -243,11 +278,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4byXbgtAL9xGD82HlyIAuYVutnZVu5qjmDM3LH0E47GrcbmBcd4EWDo3Ogxk"
         },
         {
-          "url": "https://www.nhl.com/video/edm-mtl-larkin-scores-ppg-against-devon-levi-6409712327112",
-          "title": "Larkin cleans up the loose change for PPG",
-          "publisher": "NHL.com",
+          "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/cowan-dylan-larkin-showing-why-canadiens-gave-up-so-much-to-get-him/",
+          "title": "Cowan: Dylan Larkin showing why Canadiens gave up so much to get him",
+          "publisher": "Montreal Gazette",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsMZh_DEQEhewhwatSYeN1h4TBLJ35Jdbp-eDKv6Wa8mt_AWpWx9E3LsYygK8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZfmEdJDs1v3-Iv_dnzdJuQixU19Q7vx75wYWCC-Oyst33PJh9Pk-C0LABTjA"
+        }
+      ]
+    },
+    {
+      "query": "drexel vs pittsburgh",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T00:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/pittsburgh/article/pitt-basketball-preview-drexel-dragons-chase-foster-jonathan-powell-294413790/",
+        "https://www.foxsports.com/articles/cbk/drexel-dragons-to-take-on-the-pittsburgh-panthers-tuesday",
+        "https://www.altoonamirror.com/sports/local-sports/2026/12/basketball-hoopsdujour-dec15/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmhWxKdYDCKKgEHTzYyIQR8FCtCdPWtBXr-ejc1J8BmO5fJPPKMnRe1kROtT0",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/pittsburgh/article/pitt-basketball-preview-drexel-dragons-chase-foster-jonathan-powell-294413790/",
+          "title": "Staff Picks: Can Pitt get back on track against Drexel?",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmhWxKdYDCKKgEHTzYyIQR8FCtCdPWtBXr-ejc1J8BmO5fJPPKMnRe1kROtT0"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/drexel-dragons-to-take-on-the-pittsburgh-panthers-tuesday",
+          "title": "Drexel Dragons to take on the Pittsburgh Panthers Tuesday",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+        },
+        {
+          "url": "https://www.altoonamirror.com/sports/local-sports/2026/12/basketball-hoopsdujour-dec15/",
+          "title": "Hoops du Jour — Dec. 15",
+          "publisher": "Altoona Mirror",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIV_zAZ2GnLNZh1itHcyYfLlydphubXtP-e4VromRD-d4EGqu73BvI-jTkKLU"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "CBS News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeECMTNeH5gLTsg9bj4z8l_rkJ4zMcxDm4WhbhsnjWj1WiIJNKh8d9zMXRe3s"
-        }
-      ]
-    },
-    {
-      "query": "jameer whyce",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T00:20:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/ohio-state/article/ohio-2028-dl-jameer-whyce-decommits-from-ohio-state-294438698/",
-        "https://www.si.com/college/ohiostate/recruiting/ohio-state-loses-top-in-state-recruit-in-2028-class-to-decommitment-01m9y17zzja8",
-        "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-jameer-whyce-decommit-larry-johnson-ryan-day/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8WtRJO9VHgNvIQKrD9Vx8dfg7lva0n8kMmyezl424l8Gslj_VBHIdqgNmLr8",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/ohio-state/article/ohio-2028-dl-jameer-whyce-decommits-from-ohio-state-294438698/",
-          "title": "Ohio 2028 DL Jameer Whyce decommits from Ohio State",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8WtRJO9VHgNvIQKrD9Vx8dfg7lva0n8kMmyezl424l8Gslj_VBHIdqgNmLr8"
-        },
-        {
-          "url": "https://www.si.com/college/ohiostate/recruiting/ohio-state-loses-top-in-state-recruit-in-2028-class-to-decommitment-01m9y17zzja8",
-          "title": "Ohio State Loses Top In-State Recruit in 2028 Class to Decommitment",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIdmotTo9pjpwhu93wBtNlb8sNhFAQOdbd7cHrY_5m93EPyYkn538xqS7wERI"
-        },
-        {
-          "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-jameer-whyce-decommit-larry-johnson-ryan-day/",
-          "title": "Four-star defensive lineman Jameer Whyce decommits from Ohio State",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4v5SW9qYHOdHz26y9KAH1gphM1pBVHfLMUNF5ptuioVqrbV-gesuHURKniLw"
-        }
-      ]
-    },
-    {
-      "query": "maple leafs vs wild",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T00:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/wild/news/game-preview-maple-leafs-vs-wild-121526",
-        "https://www.pensionplanpuppets.com/tuesdays-ftb-leafs-in-minnesota/",
-        "https://www.nytimes.com/athletic/7865969/2026/12/15/maple-leafs-vs-wild-stream-how-to-watch-dec-15/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfA3uApRnN9Q4GEbMOTmXdaqrPxnMTjFamZ_sr6ud3nkF4oaU3cDcfALBALX4",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/wild/news/game-preview-maple-leafs-vs-wild-121526",
-          "title": "Game Preview: Maple Leafs vs Wild",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfA3uApRnN9Q4GEbMOTmXdaqrPxnMTjFamZ_sr6ud3nkF4oaU3cDcfALBALX4"
-        },
-        {
-          "url": "https://www.pensionplanpuppets.com/tuesdays-ftb-leafs-in-minnesota/",
-          "title": "Tuesday's FTB: Leafs in Minnesota",
-          "publisher": "PPP Leafs",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJprWKYNZ6_WZ_mzAD7i_iqtMTr7vewqo46J7Ljm5ZctX8ZJw0xriE1_vxjVw"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7865969/2026/12/15/maple-leafs-vs-wild-stream-how-to-watch-dec-15/",
-          "title": "How to watch Maple Leafs vs. Wild: TV channel and streaming options for December 15",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXDgipsJwFvGQYkQtTyNOG-ar0Ck5rrj0GJqfS_Ea2kSGvQ1iRRjMrCY1zPeY"
         }
       ]
     }
