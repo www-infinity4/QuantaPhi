@@ -3,13 +3,13 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T10:30:44.772586Z",
+  "checked_at": "2026-12-16T11:01:24.465153Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "closings and delays",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T10:10:00Z",
+      "query": "school closings",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-16T10:40:00Z",
       "related_news_urls": [
         "https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/",
         "https://www.fox2detroit.com/news/michigan-snow-totals-what-cities-got-most-after-winter-storm",
@@ -42,8 +42,113 @@
       ]
     },
     {
+      "query": "bailapudi yeswanth",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T10:30:00Z",
+      "related_news_urls": [
+        "https://www.iplt20.com/videos/s-staggering-inr-1525-cr-bid-srh-get-b-yeswanth-in-exciting-bidding-war-hyt1ab",
+        "https://openthemagazine.com/sports/ipl-2027-auction-who-is-bailapudi-yeswanth-the-1525-crore-uncapped-spinner-srh-bought-for-more-than-ben-stokes",
+        "https://sports.yahoo.com/general/articles/ipl-mini-auction-rcb-among-110200530.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE7agyVBI6Ep9VQvkQsksJQ9G_sECw0lbh_vcZOgjoGuhj8babwRzqkLT20Wc",
+      "image_credit": "IPL",
+      "news": [
+        {
+          "url": "https://www.iplt20.com/videos/s-staggering-inr-1525-cr-bid-srh-get-b-yeswanth-in-exciting-bidding-war-hyt1ab",
+          "title": "Staggering INR 15.25 Cr bid! SRH get B Yeswanth in exciting bidding war",
+          "publisher": "IPL",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE7agyVBI6Ep9VQvkQsksJQ9G_sECw0lbh_vcZOgjoGuhj8babwRzqkLT20Wc"
+        },
+        {
+          "url": "https://openthemagazine.com/sports/ipl-2027-auction-who-is-bailapudi-yeswanth-the-1525-crore-uncapped-spinner-srh-bought-for-more-than-ben-stokes",
+          "title": "IPL 2027 Auction: Bailapudi Yeswanth's Journey from Uncapped Spinner to ₹15.25 Crore SRH Star",
+          "publisher": "Open Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaovnOUZug10L5WfAzR0C9PqIL93O7CoBZ_t5acPyqspiHmMIF-g4k_zVHwMU"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/articles/ipl-mini-auction-rcb-among-110200530.html",
+          "title": "IPL mini-auction: RCB among five IPL teams show interest in Andhra leg-spinner B Yeshwanth",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQro1Lfq_6RkKLyct9kNzggK8SusjL20hMIHMxTLm4O_K3O-48QtjIOKOatoQ"
+        }
+      ]
+    },
+    {
+      "query": "ub football",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-16T10:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/game/_/gameId/401920802/auburn-mtsu",
+        "https://www.espn.com/video/clip/_/id/50790901/kirk-ferentz-opens-significance-iowa-cfp-appearance",
+        "https://www.espn.com/mens-college-basketball/game/_/gameId/401906798"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQegvLHuDlfaPk2md1eTUge7_R46lYHka2e9gUQlcmiKMPJGpmFUHWoc2-jYa4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920802/auburn-mtsu",
+          "title": "Auburn 87-64 Middle Tennessee (Dec 15, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQegvLHuDlfaPk2md1eTUge7_R46lYHka2e9gUQlcmiKMPJGpmFUHWoc2-jYa4"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50790901/kirk-ferentz-opens-significance-iowa-cfp-appearance",
+          "title": "Kirk Ferentz opens up about significance of Iowa's CFP appearance",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMYNgt14FP_Ytav66vw94iNnGzdnoNQtvt6ExJbQhwrvYgjqkfB_cKiL75tkQ"
+        },
+        {
+          "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906798",
+          "title": "Mississippi State 85-47 Mississippi Valley State (Dec 15, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdXO8iKML3GpzglfEkF6gu6enYTDW5n6ixdsZH5s_cMxA2kp498RYVUa3qUAI"
+        }
+      ]
+    },
+    {
+      "query": "vendula valdmannova",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T10:30:00Z",
+      "related_news_urls": [
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/7c13cff0-3d82-412f-bcab-6b9491a265a7/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/b0fac6c4-c3f8-4704-8506-3e5ac4539e34/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/0de15192-8010-487d-8239-363cc9657b19/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU2_8KF0Y9F2dA77Obhapnvvt1mtC12a9ZU3-Ds0I7CqfxzswUTkQInXy3Ctw",
+      "image_credit": "Robinhood",
+      "news": [
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/7c13cff0-3d82-412f-bcab-6b9491a265a7/",
+          "title": "December 17, 2026: Alan Magadan vs Adhithya Ganesan Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU2_8KF0Y9F2dA77Obhapnvvt1mtC12a9ZU3-Ds0I7CqfxzswUTkQInXy3Ctw"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/b0fac6c4-c3f8-4704-8506-3e5ac4539e34/",
+          "title": "December 14, 2026: Luca Castelnuovo vs Pierre Delage Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVwMBA41qPYOsAlZV5vvVC29aqFVC7VGweeychZPLXnOmat0NCHuwD1F9Wsac"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/0de15192-8010-487d-8239-363cc9657b19/",
+          "title": "December 14, 2026: James van Herzeele vs Fitriadi M Rifqi Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIt0cFj1ArIUPi1AF3jprjnk7i94DD-LLRJba3gM6jTtbip722ddjYz6kNajI"
+        }
+      ]
+    },
+    {
       "query": "delays and closings",
-      "approx_searches": "1000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-16T10:10:00Z",
       "related_news_urls": [
         "https://www.953mnc.com/2026/12/15/school-delays-and-closings-for-tuesday-dec-16-2026/",
@@ -78,36 +183,71 @@
     },
     {
       "query": "housing market",
-      "approx_searches": "100+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-16T10:00:00Z",
       "related_news_urls": [
-        "https://nationalmortgageprofessional.com/news/housing-recession-deepens-what-los-need-prepare-2027",
-        "https://www.morningbrew.com/stories/colormaxxing-cat-amenities-to-saturate-27-housing-market",
-        "https://www.nationalmortgagenews.com/news/renovation-adu-boom-opens-2027-home-equity-lane-for-lenders"
+        "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
+        "https://www.nar.realtor/news/real-estate-news/economy/as-home-sales-drop-agents-can-help-sellers-reset-expectations",
+        "https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVRer_jN_WoGHyRSM_ZbAZ-fuoecRD0p1QoiqFAd5Tu_Oz2mPr_xqs7RV0Kvw",
-      "image_credit": "National Mortgage Professional",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTjQ7y714AQMvnsCzIz_Dr4omODxVYxDOWzwIbf-6DzItPeIhfMIkDK2h8IoY",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://nationalmortgageprofessional.com/news/housing-recession-deepens-what-los-need-prepare-2027",
-          "title": "Housing Recession Deepens: What LOs Need To Prepare For in 2027",
-          "publisher": "National Mortgage Professional",
+          "url": "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
+          "title": "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVRer_jN_WoGHyRSM_ZbAZ-fuoecRD0p1QoiqFAd5Tu_Oz2mPr_xqs7RV0Kvw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTjQ7y714AQMvnsCzIz_Dr4omODxVYxDOWzwIbf-6DzItPeIhfMIkDK2h8IoY"
         },
         {
-          "url": "https://www.morningbrew.com/stories/colormaxxing-cat-amenities-to-saturate-27-housing-market",
-          "title": "Colormaxxing, cat amenities to saturate ’27 housing market",
-          "publisher": "Morning Brew",
+          "url": "https://www.nar.realtor/news/real-estate-news/economy/as-home-sales-drop-agents-can-help-sellers-reset-expectations",
+          "title": "As Home Sales Drop, Agents Can Help Sellers Reset Expectations",
+          "publisher": "National Association of REALTORS®",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZgO_C5fP0Mb7y8XI6sdRODRGlGsZIwbw32D_TsqIrwH8uTnu6hRIdZsLXp_g"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsLtiempQpCVddC97CzBl68Ae_RHq156fHfhPOgzLh6k4_bvc4UosuHlGXbzg"
         },
         {
-          "url": "https://www.nationalmortgagenews.com/news/renovation-adu-boom-opens-2027-home-equity-lane-for-lenders",
-          "title": "Renovation, ADU boom opens 2027 home equity lane for lenders",
-          "publisher": "National Mortgage News",
+          "url": "https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/",
+          "title": "A housing recession is taking hold, hurting both buyers and sellers",
+          "publisher": "The Seattle Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgvkE8u4SApCNqbQj2LbH3OuI__uPsMuBa92oGuhpsJg3OxBMW2X2hI9SBNFc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREOwX74t8WwQiDPXUTxakoo_m1jVd0UWZHV5kj3ZI1siPz5x1HEmiz6-mwb58"
+        }
+      ]
+    },
+    {
+      "query": "the walking dead: dead city",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T10:00:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/the-walking-dead-dead-city-canceled-anime-negan-genz-series-1237248891/",
+        "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110/",
+        "https://www.hollywoodreporter.com/tv/tv-news/walking-dead-dead-city-no-season-4-negan-spinoff-1236776222/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYIZlCc9B5odJSDI_cPIicYl5I9oPJdVQQmPZ5ncVjK8NMAgyLkP-2hKxs7hc",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/the-walking-dead-dead-city-canceled-anime-negan-genz-series-1237248891/",
+          "title": "‘The Walking Dead: Dead City’ Ends; Anime, Negan & Gen-Z Series Plans",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYIZlCc9B5odJSDI_cPIicYl5I9oPJdVQQmPZ5ncVjK8NMAgyLkP-2hKxs7hc"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110/",
+          "title": "‘Walking Dead: Dead City’ Will Not Return for Season 4 at AMC, Negan Spinoff in the Works",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1C9K7fw3ijYpOrMpDxdmDgv9hJPI73Wc-3g7vQ2UBnLXyJweYNzF7pdBN4qU"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/walking-dead-dead-city-no-season-4-negan-spinoff-1236776222/",
+          "title": "‘Walking Dead: Dead City’ Not Returning for Season 4 — But a Negan Spinoff Is in the Works",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2GOMJWLxKzE4dv3uvrqXNMxEsoREUOGkKP7vNCQ9iRa5mzP4yR0fhPZZ61Go"
         }
       ]
     },
@@ -116,24 +256,24 @@
       "approx_searches": "200+",
       "published_at": "2026-12-16T09:50:00Z",
       "related_news_urls": [
-        "https://www.wymt.com/2026/12/16/kentucky-state-police-trooper-arrested-federal-child-sexual-abuse-material-charge/",
         "https://www.wkyt.com/2026/12/16/kentucky-state-trooper-arrested-federal-child-sex-abuse-material-charges/",
+        "https://www.wymt.com/2026/12/16/kentucky-state-police-trooper-arrested-federal-child-sexual-abuse-material-charge/",
         "https://www.lex18.com/news/covering-kentucky/ksp-trooper-arrested-on-federal-child-pornography-charge"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM6RK-c3cEKkh0_mT5pwoEICeayzvfNylHJAve7DjXNCSoeatFbDJlbjRrpms",
-      "image_credit": "WYMT",
+      "image_credit": "WKYT",
       "news": [
-        {
-          "url": "https://www.wymt.com/2026/12/16/kentucky-state-police-trooper-arrested-federal-child-sexual-abuse-material-charge/",
-          "title": "Kentucky State Police trooper arrested on federal child sexual abuse material charge",
-          "publisher": "WYMT",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM6RK-c3cEKkh0_mT5pwoEICeayzvfNylHJAve7DjXNCSoeatFbDJlbjRrpms"
-        },
         {
           "url": "https://www.wkyt.com/2026/12/16/kentucky-state-trooper-arrested-federal-child-sex-abuse-material-charges/",
           "title": "Kentucky state trooper arrested on federal child sex abuse material charges",
           "publisher": "WKYT",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM6RK-c3cEKkh0_mT5pwoEICeayzvfNylHJAve7DjXNCSoeatFbDJlbjRrpms"
+        },
+        {
+          "url": "https://www.wymt.com/2026/12/16/kentucky-state-police-trooper-arrested-federal-child-sexual-abuse-material-charge/",
+          "title": "Kentucky State Police trooper arrested on federal child sexual abuse material charge",
+          "publisher": "WYMT",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM6RK-c3cEKkh0_mT5pwoEICeayzvfNylHJAve7DjXNCSoeatFbDJlbjRrpms"
         },
@@ -152,8 +292,8 @@
       "published_at": "2026-12-16T09:50:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
-        "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
-        "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+        "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+        "https://www.usatoday.com/story/news/state/texas/2026/12/15/ted-cruz-ken-paxton-react-supreme-court-texas-ten-commandments-law/93243348007/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9-s11EvrF8J7J_o5aTXKS8jAk2tzqKQMYlMycUyCyQkderYMUFYrRbqdFvRw",
       "image_credit": "The New York Times",
@@ -166,18 +306,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9-s11EvrF8J7J_o5aTXKS8jAk2tzqKQMYlMycUyCyQkderYMUFYrRbqdFvRw"
         },
         {
-          "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
-          "title": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMbvCWBTV1hYOIWkuYWseRrCheasOU-HcuXr1QwTxCJHj-bud_10q8FoQcWAs"
-        },
-        {
           "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
           "title": "Court declines to hear cases on Ten Commandments in public schools",
           "publisher": "SCOTUSblog",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0TPYgB-EFxEvnCsJuvIy3QvjMR4UQvQTbrDeHjB9GpmrN6ebJIT6cnLVjdWI"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/state/texas/2026/12/15/ted-cruz-ken-paxton-react-supreme-court-texas-ten-commandments-law/93243348007/",
+          "title": "Ted Cruz, Ken Paxton react to Supreme Court's Ten Commandments decision",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfbJH__HqpEzu87HADOwPt-3sPrHbqJl5-ZkkIu0HbGIMw2b-O5oDLvTCx8Bg"
         }
       ]
     },
@@ -187,8 +327,8 @@
       "published_at": "2026-12-16T09:50:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/15/politics/g20-news-conference-trump-takeaways",
-        "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
-        "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d"
+        "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b",
+        "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSup-wKSXcehhMyyY1hAsmJPXbUzjkUYc2ZrLwgpW16pU0c__x0oO_MrrSdYNQ",
       "image_credit": "CNN",
@@ -201,158 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSup-wKSXcehhMyyY1hAsmJPXbUzjkUYc2ZrLwgpW16pU0c__x0oO_MrrSdYNQ"
         },
         {
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
-          "title": "Trump-hosted G20 summit wraps up",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d",
-          "title": "See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago",
+          "url": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b",
+          "title": "Miami’s G-20 Was Big on Glamour, Low on Cooperation",
           "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsKhVBIpH1YEL0QFGwXPK66rwi9tRziMcShNq_rbbI68ojYkwyUBZr0ffCNTk"
-        }
-      ]
-    },
-    {
-      "query": "school closings and delays",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T09:30:00Z",
-      "related_news_urls": [
-        "https://www.eastidahonews.com/2026/12/itd-closes-multiple-highways-due-to-high-winds-and-drifting-snow/",
-        "https://localnews8.com/alerts/2026/12/15/madison-school-district-closes-all-schools-tuesday-due-to-icy-roads/",
-        "https://www.eastidahonews.com/2026/12/classes-canceled-wednesday-for-schools-in-bonneville-district-93/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8-evXVxI49oOnF40skXkY84uSv3Eyo017bvp0u9fwVAJv1ZNXCgN0QJjwM0E",
-      "image_credit": "East Idaho News",
-      "news": [
-        {
-          "url": "https://www.eastidahonews.com/2026/12/itd-closes-multiple-highways-due-to-high-winds-and-drifting-snow/",
-          "title": "ITD closes multiple highways due to high winds and drifting snow",
-          "publisher": "East Idaho News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8-evXVxI49oOnF40skXkY84uSv3Eyo017bvp0u9fwVAJv1ZNXCgN0QJjwM0E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrIK5pgwV9ibGpvUHFmgl8ewZ05KYeu3jnFMvvTjkFSaUpXTwg1yg5Xgy2yos"
         },
         {
-          "url": "https://localnews8.com/alerts/2026/12/15/madison-school-district-closes-all-schools-tuesday-due-to-icy-roads/",
-          "title": "Multiple Schools Close Tuesday Due to Icy Roads",
-          "publisher": "Local News 8",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0JtKzEb8izkGM19_tT3sljy8ZIE9KQ-SlFQeS5_ru7ysVzpFEYZXdU6dsdXo"
-        },
-        {
-          "url": "https://www.eastidahonews.com/2026/12/classes-canceled-wednesday-for-schools-in-bonneville-district-93/",
-          "title": "These schools are closed Wednesday due to severe weather",
-          "publisher": "East Idaho News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm0fK5fNkiXMMQZvH67fWzjpSAxPjr85-VIwHbyv292-7Q1IX_ZsEnLdBItAo"
-        }
-      ]
-    },
-    {
-      "query": "elsa pataky",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T09:20:00Z",
-      "related_news_urls": [
-        "https://www.eonline.com/news/1438860/chris-hemsworth-elsa-pataky-do-date-night-at-avengers-doomsday-premiere",
-        "https://www.realestate.com.au/news/chris-hemsworth-and-elsa-patakys-50m-byron-bay-mansion-amid-marriage-split-rumours/",
-        "https://www.dailytelegraph.com.au/entertainment/sydney-confidential/chris-hemsworth-reunites-with-elsa-pataky-on-red-carpet-after-wedding-ring-rumours/news-story/99b004d359d06141eff3d1ec41ff9aeb"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHSi4xpGBGKVBrvdWdSGvPQ1pXlr_qsguAcQN8whqz5LRXQ6YDaTgmdr5qRQw",
-      "image_credit": "E! News",
-      "news": [
-        {
-          "url": "https://www.eonline.com/news/1438860/chris-hemsworth-elsa-pataky-do-date-night-at-avengers-doomsday-premiere",
-          "title": "Chris Hemsworth and Elsa Pataky’s Avengers: Doomsday Premiere Date Night Will Leave You Thunderstruck",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHSi4xpGBGKVBrvdWdSGvPQ1pXlr_qsguAcQN8whqz5LRXQ6YDaTgmdr5qRQw"
-        },
-        {
-          "url": "https://www.realestate.com.au/news/chris-hemsworth-and-elsa-patakys-50m-byron-bay-mansion-amid-marriage-split-rumours/",
-          "title": "Chris Hemsworth and Elsa Pataky’s $50m Byron Bay mansion amid marriage split rumours",
-          "publisher": "Real Estate",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKixj-iWoaldbv-lbdbOFFYzlL2k4nMXsboUWO1ZX7VxX0rxUUrUZaZQWUjlU"
-        },
-        {
-          "url": "https://www.dailytelegraph.com.au/entertainment/sydney-confidential/chris-hemsworth-reunites-with-elsa-pataky-on-red-carpet-after-wedding-ring-rumours/news-story/99b004d359d06141eff3d1ec41ff9aeb",
-          "title": "After missing ring furore, Hemsworth and Pataky reunite at star-studded Marvel LA premiere",
-          "publisher": "The Daily Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIOzZNTw7EDHsUQn8m_KMPl8cTHIYM9EfUG8b-ba2x_g1DbbZ37PHBModHy0o"
-        }
-      ]
-    },
-    {
-      "query": "nyt spelling bee",
-      "approx_searches": "100+",
-      "published_at": "2026-12-16T08:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
-        "https://beritajejaring.co.id/en/nyt-spelling-bee-december-16-answers",
-        "https://demokratis.co.id/en/nyt-spelling-bee-forum-december-16"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
-          "title": "Spelling Bee Forum",
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+          "title": "G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/nyt-spelling-bee-december-16-answers",
-          "title": "NYT Spelling Bee Lists December 16 Puzzle Answers",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu1SZGKdYYOpFnamZxdRSIEQpBn0FjOvKRodcxLIa8U3DjJMk8DFuPI16rhYg"
-        },
-        {
-          "url": "https://demokratis.co.id/en/nyt-spelling-bee-forum-december-16",
-          "title": "New York Times Opens December 16 Spelling Bee Forum",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrbSCH5OILmW8msV80D_6jqqLHijVsiOScOnf_DWfEnACUaE1pUznSwjFgunQ"
-        }
-      ]
-    },
-    {
-      "query": "india vs south africa",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T08:40:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
-        "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
-        "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgsfdbvyjllkpZRDynRwLgqUv0BVHh6TjfGp1ZjAhYmVVrsFngq6PadaXK8U",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
-          "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgsfdbvyjllkpZRDynRwLgqUv0BVHh6TjfGp1ZjAhYmVVrsFngq6PadaXK8U"
-        },
-        {
-          "url": "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
-          "title": "This Indian team is known to respond to challenges: Amol Muzumdar",
-          "publisher": "BCCI",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcd5PRVJs3Tq8-IMgkVwUINBwMjJeglsfnGPYHeIlWHVo_o7OBy-IgXVngXI8"
-        },
-        {
-          "url": "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first",
-          "title": "IND vs SA, 1st ODI: India win toss, opt to bat first",
-          "publisher": "www.indiagazette.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpM_HCDC_Po-L9zrnq5a11g7G8NpiBH1E2RnusxL5k_8EPjWoE7vQN-fwEwco"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwO3EYMSM0-joelSoz4kvI8_2lycYvcNLW0OSgxOAB41Ej-C_xuojaSigt-4s"
         }
       ]
     }
