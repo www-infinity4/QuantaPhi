@@ -3,34 +3,314 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T22:30:42.760327Z",
+  "checked_at": "2026-12-17T23:00:46.083345Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "martin expands seven kingdoms franchise",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T22:40:00Z",
+      "related_news_urls": [
+        "https://collider.com/george-r-r-martin-writing-new-dunk-egg-stories/",
+        "https://www.yahoo.com/entertainment/tv/articles/best-hbo-show-2026-coming-180000771.html",
+        "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStwaAyGPev7Jf8-mVZq9n0aOM5WQCUyc_RJqlzrJXv7seScj3tIoZpswfIAzM",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/george-r-r-martin-writing-new-dunk-egg-stories/",
+          "title": "George R. R. Martin Officially Expands the ‘A Knight of the Seven Kingdoms’ Universe",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStwaAyGPev7Jf8-mVZq9n0aOM5WQCUyc_RJqlzrJXv7seScj3tIoZpswfIAzM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/best-hbo-show-2026-coming-180000771.html",
+          "title": "The best HBO show of 2026 is coming back way sooner than you probably thought",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxikX7dFdKO6Zfo93hSd0ns8XNYQ72Z02zW3QYzxSGMHh34YUyOMqhbxlEKA4"
+        },
+        {
+          "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+          "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZpWGssqxc7x91sDw_sUABDBaJubzcdkQ7tri0F5eo6drlCW4g2yucI9VhfOA"
+        }
+      ]
+    },
+    {
+      "query": "secret wars release date",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T22:40:00Z",
+      "related_news_urls": [
+        "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
+        "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-says-marvel-filmed-115517854.html",
+        "https://collider.com/marvel-avengers-secret-wars-production-update/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk",
+      "image_credit": "Hypebeast",
+      "news": [
+        {
+          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
+          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-says-marvel-filmed-115517854.html",
+          "title": "Kevin Feige says Marvel filmed some of Avengers: Secret Wars at the same time as Doomsday",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTONN7gQFT2iwTIT3ZzrV5N7dTA2j7MnzqhsWNNLpvgrb9zMPHjAqIO3h-s3pA"
+        },
+        {
+          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
+          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVNDre_RpdBjde_rBJhWnjhWYLc1EX-x7Cx_GPYJjnOBLU0WMrIbdPpVRuBc"
+        }
+      ]
+    },
+    {
+      "query": "nasdaq composite",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T22:30:00Z",
+      "related_news_urls": [
+        "https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/",
+        "https://www.tradingview.com/news/forexlive:77b16698a094b:0-buyers-in-the-nasdaq-composite-and-nasdaq-100-are-trying-to-give-buyers-some-hope/",
+        "https://insurancenewsnet.com/oarticle/nasdaq-100-forecast-ndx-set-for-weekly-fall-as-ai-financing-worries-hit"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLKN6ZQs6a60a90Mrsa6_L0BN-Hvn_muGgvQFsMeL6OdE3TQPRCW396ly4DcQ",
+      "image_credit": "investingLive",
+      "news": [
+        {
+          "url": "https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/",
+          "title": "Nasdaq analysis after yesterday's breakout - for investors, swing traders and prop traders",
+          "publisher": "investingLive",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLKN6ZQs6a60a90Mrsa6_L0BN-Hvn_muGgvQFsMeL6OdE3TQPRCW396ly4DcQ"
+        },
+        {
+          "url": "https://www.tradingview.com/news/forexlive:77b16698a094b:0-buyers-in-the-nasdaq-composite-and-nasdaq-100-are-trying-to-give-buyers-some-hope/",
+          "title": "Buyers in the Nasdaq Composite and Nasdaq 100 are trying to give buyers some hope.",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://insurancenewsnet.com/oarticle/nasdaq-100-forecast-ndx-set-for-weekly-fall-as-ai-financing-worries-hit",
+          "title": "Nasdaq 100 Forecast: NDX Set For Weekly Fall As AI Financing Worries Hit",
+          "publisher": "InsuranceNewsNet",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmJfoF8jSQLgBUiOUWhy7dYAzM-3OWZoYqG4P4vzmQLVOj3OnOev6NbJyfuFc"
+        }
+      ]
+    },
+    {
+      "query": "sue walsh",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T22:30:00Z",
+      "related_news_urls": [
+        "https://goheels.com/news/2026/12/17/general-carolina-mourns-the-passing-of-tar-heel-legend-sue-walsh",
+        "https://www.newsobserver.com/sports/college/acc/unc/article318609207.html",
+        "https://swimswam.com/11-time-collegiate-swimming-national-champion-sue-walsh-dies-at-64/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuAlrXHbGhb9X01xeXjIPqy537kZv5Je3A51XRnQz5Q3Fb-RZlIcJ_FhJfX1w",
+      "image_credit": "University of North Carolina Athletics",
+      "news": [
+        {
+          "url": "https://goheels.com/news/2026/12/17/general-carolina-mourns-the-passing-of-tar-heel-legend-sue-walsh",
+          "title": "Carolina Mourns The Passing Of Tar Heel Legend Sue Walsh",
+          "publisher": "University of North Carolina Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuAlrXHbGhb9X01xeXjIPqy537kZv5Je3A51XRnQz5Q3Fb-RZlIcJ_FhJfX1w"
+        },
+        {
+          "url": "https://www.newsobserver.com/sports/college/acc/unc/article318609207.html",
+          "title": "UNC mourns loss of legendary swimmer Sue Walsh, an all-time great ACC athlete",
+          "publisher": "Raleigh News & Observer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLFIxt7ICBJL6Oaz6KDfgH2wTr309xyn7KPUMuP_2qKj7KcV7g3gfdKh_lMCg"
+        },
+        {
+          "url": "https://swimswam.com/11-time-collegiate-swimming-national-champion-sue-walsh-dies-at-64/",
+          "title": "11-Time Collegiate Swimming National Champion Sue Walsh Dies at 64",
+          "publisher": "SwimSwam",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9lhejuWuCIf-V_AOmGPIb1Q6RAufId8MBI6-bgt9V2CzFkztpVLpWFZZ_9rw"
+        }
+      ]
+    },
+    {
+      "query": "49ers injury report",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T22:30:00Z",
+      "related_news_urls": [
+        "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac",
+        "https://sports.yahoo.com/nfl/articles/49ers-officially-rule-key-starter-005802752.html",
+        "https://lindyssports.com/nfl/san-francisco-49ers/49ers-injury-report-deommodore-lenoir-out-vs-chargers-as-mike-evans-deebo-samuel-stay-questionable"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXbZ7GLc5hwp4HH-VSEbOwCMf8Ww7onkyYPh2hKsCKQIlUtAtBvsDuM-Vo_Z8",
+      "image_credit": "San Francisco 49ers",
+      "news": [
+        {
+          "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac",
+          "title": "Lenoir Ruled OUT, Four Questionable vs. Chargers | Practice Report #SFvsLAC",
+          "publisher": "San Francisco 49ers",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXbZ7GLc5hwp4HH-VSEbOwCMf8Ww7onkyYPh2hKsCKQIlUtAtBvsDuM-Vo_Z8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-officially-rule-key-starter-005802752.html",
+          "title": "49ers Officially Rule Out Key Starter Against Chargers Thursday Night",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQZWXJhS0KimHYpL-_TyIu7FQq7fOfstokVMCxYEGAdXbpdwKmYUgp992ndoE"
+        },
+        {
+          "url": "https://lindyssports.com/nfl/san-francisco-49ers/49ers-injury-report-deommodore-lenoir-out-vs-chargers-as-mike-evans-deebo-samuel-stay-questionable",
+          "title": "49ers injury report: Deommodore Lenoir out vs. Chargers as Mike Evans, Deebo Samuel stay questionable",
+          "publisher": "Lyndy's Sports Annuals",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRt5p11HiuQ_imfyVFhVbgDrT-9ZalLyNQY60BIBh1l_ZBf-e7ATC8itHkBZk"
+        }
+      ]
+    },
+    {
+      "query": "kaliningrad",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T22:30:00Z",
+      "related_news_urls": [
+        "https://www.fr.de/politik/nato-spezialeinheit-bereitet-sich-auf-spontanen-einsatz-vor-94634779.html",
+        "https://www.berliner-zeitung.de/article/russlands-kaliningrad-plaene-litauens-praesident-haelt-ukrainische-warnungen-fuer-uebertrieben-10704865",
+        "https://www.merkur.de/politik/versperrt-fuer-putins-truppen-ist-der-landweg-94634996.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR12XzDr2NACvJN0p7dZpPA3YkKb5KlTQ7lc11BCDEKumx8mvb4oXR9PH0AqQg",
+      "image_credit": "Frankfurter Rundschau",
+      "news": [
+        {
+          "url": "https://www.fr.de/politik/nato-spezialeinheit-bereitet-sich-auf-spontanen-einsatz-vor-94634779.html",
+          "title": "„Es hat bereits begonnen“: NATO-Spezialeinheit wappnet sich für spontanen Einsatz – Putin schickt Tausende Soldaten",
+          "publisher": "Frankfurter Rundschau",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR12XzDr2NACvJN0p7dZpPA3YkKb5KlTQ7lc11BCDEKumx8mvb4oXR9PH0AqQg"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/article/russlands-kaliningrad-plaene-litauens-praesident-haelt-ukrainische-warnungen-fuer-uebertrieben-10704865",
+          "title": "Russlands Kaliningrad-Pläne: Litauens Präsident hält ukrainische Warnungen für „übertrieben“",
+          "publisher": "Berliner Zeitung",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa0XxX93SfdnESrG3JCG5S4TgccYfm_Psw0RQf9razPsdqGWW5rWBqiBOjFaw"
+        },
+        {
+          "url": "https://www.merkur.de/politik/versperrt-fuer-putins-truppen-ist-der-landweg-94634996.html",
+          "title": "Schmaler Korridor: Für Putins Truppen ist der Landweg versperrt",
+          "publisher": "Merkur.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6kocsCYKphB6wdy-plFGzsRQEcZwmKXTpYk-aHVXQlWovNmbn7dv5rPio_zw"
+        }
+      ]
+    },
+    {
+      "query": "brock purdy stats",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T22:20:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/week-15-nfl-mvp-tracker-brock-purdy-s-award-to-lose-heading-into-final-month-of-2026-season",
+        "https://www.nytimes.com/athletic/7664501/2026/12/14/nfl-mvp-odds-tracker-favorites/",
+        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-stats-2026-mvp-case/1989242/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHpmehMufOD3RbeltAyszUNwWrHjRPFCz0QsjBpAnFetQoTPUZQdIh3iO0hp4",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/week-15-nfl-mvp-tracker-brock-purdy-s-award-to-lose-heading-into-final-month-of-2026-season",
+          "title": "Week 15 NFL MVP tracker: Brock Purdy's award to lose heading into final month of 2026 season",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHpmehMufOD3RbeltAyszUNwWrHjRPFCz0QsjBpAnFetQoTPUZQdIh3iO0hp4"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7664501/2026/12/14/nfl-mvp-odds-tracker-favorites/",
+          "title": "Josh Allen jumps, but Brock Purdy is running away as favorite in NFL MVP odds - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvDNxpgFzKvZyLrpro0snhnaHQghaOD1xtcjKuTvwbNit0el8s9c5M1gdEHcs"
+        },
+        {
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-stats-2026-mvp-case/1989242/",
+          "title": "Brock Purdy's NFL MVP case validated by stats of former winners after 12 games",
+          "publisher": "NBC Sports Bay Area & California",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVLt_vjGd2pwKNnEblQwislXKXodi-ZNdtnxNsAKoMH98z0LAgeTPywQr_Dy8"
+        }
+      ]
+    },
+    {
+      "query": "oreo",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T22:20:00Z",
+      "related_news_urls": [
+        "https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it",
+        "https://parade.com/food/new-oreo-logo-leaks-before-2027-rollout-and-the-internet-has-thoughts",
+        "https://freeyork.org/branding/oreo-leaked-logo/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUXbO88tLA3-o_Ms_Tmscv5P8JaZpQZMVYMm25pU9SLjzzseN_26C8JkC8nEU",
+      "image_credit": "Creative Bloq",
+      "news": [
+        {
+          "url": "https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it",
+          "title": "Everyone's hating on the new OREO logo – but I kind of love it",
+          "publisher": "Creative Bloq",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUXbO88tLA3-o_Ms_Tmscv5P8JaZpQZMVYMm25pU9SLjzzseN_26C8JkC8nEU"
+        },
+        {
+          "url": "https://parade.com/food/new-oreo-logo-leaks-before-2027-rollout-and-the-internet-has-thoughts",
+          "title": "New OREO Logo Leaks Before 2027 Rollout and the Internet Has Thoughts",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJEHN3dpdpAuK8rVdCrVqubKPJ9nPKW5JjY-hCh1ZiNqU-oDLEOLk0xHf59PU"
+        },
+        {
+          "url": "https://freeyork.org/branding/oreo-leaked-logo/",
+          "title": "Oreo Leaked Logo: Fans Say Soulless, Writer Disagrees",
+          "publisher": "freeyork",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjKPVANA4C7KBAoK5L-UXm2x5RPoG06qlmrXIn-cT6KZHhw8AHBxtnScaE-yg"
+        }
+      ]
+    },
     {
       "query": "chargers schedule",
       "approx_searches": "500+",
       "published_at": "2026-12-17T22:10:00Z",
       "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-activate-s-derwin-james-before-thursdays-game-vs-49ers",
         "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
-        "https://sports.yahoo.com/nfl/articles/chargers-exciting-roster-move-pro-220123569.html",
         "https://www.thefantasyfootballers.com/news/653750/-activated-from-ir/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObvq9L-mwEVqd1Ly2SC9iOKIO7AIwv5-fKxC8NPq9-eEabTM6-_xEi2Ay2v8",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTABqssxqi3wjS7MJjGG3fKoALwafXE8-A7thpwLE2Edw7phkGw6_5atERp0Mw",
+      "image_credit": "NBC Sports",
       "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-activate-s-derwin-james-before-thursdays-game-vs-49ers",
+          "title": "Chargers activate S Derwin James before Thursday’s game vs. 49ers",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTABqssxqi3wjS7MJjGG3fKoALwafXE8-A7thpwLE2Edw7phkGw6_5atERp0Mw"
+        },
         {
           "url": "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
           "title": "Chargers star safety Derwin James activated from IR",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObvq9L-mwEVqd1Ly2SC9iOKIO7AIwv5-fKxC8NPq9-eEabTM6-_xEi2Ay2v8"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/chargers-exciting-roster-move-pro-220123569.html",
-          "title": "Chargers make exciting roster move with All-Pro Derwin James for 49ers game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbRO10jTgVTk-cfcx_vFdxpJR1mABSD96IYbmQXBvvMHI2xacCdKanXxPMVEY"
         },
         {
           "url": "https://www.thefantasyfootballers.com/news/653750/-activated-from-ir/",
@@ -42,48 +322,13 @@
       ]
     },
     {
-      "query": "st. louis cardinals",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T22:10:00Z",
-      "related_news_urls": [
-        "https://redbirdrants.com/top-prospect-rainiel-rodriguez-seems-to-agree-that-the-cardinals-should-extend-him",
-        "https://bvmsports.com/2026/12/17/how-good-were-the-2010s-cardinals-stlcards-cardinals-mlb-baseball-shorts/",
-        "https://sports.yahoo.com/mlb/articles/cardinals-struck-gold-19-old-193735974.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc1K2Y4KVduMiOWAwBRB9SNqz9DguN1okD-kxu_YrfFe7MIeItcmPMv3Cd-O0",
-      "image_credit": "Redbird Rants",
-      "news": [
-        {
-          "url": "https://redbirdrants.com/top-prospect-rainiel-rodriguez-seems-to-agree-that-the-cardinals-should-extend-him",
-          "title": "Top prospect Rainiel Rodriguez seems to agree that the Cardinals should extend him",
-          "publisher": "Redbird Rants",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc1K2Y4KVduMiOWAwBRB9SNqz9DguN1okD-kxu_YrfFe7MIeItcmPMv3Cd-O0"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/17/how-good-were-the-2010s-cardinals-stlcards-cardinals-mlb-baseball-shorts/",
-          "title": "How Good Were the 2010’s Cardinals? #STLCards #Cardinals #MLB #Baseball #Shorts",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN5T9JOf77eF7zhdYrg2kJuazNSTlRY_gSLXc3SbXUMtJfjK9ey00Op1HXyyk"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/cardinals-struck-gold-19-old-193735974.html",
-          "title": "Cardinals Struck Gold With 19-Year-Old Phenom Rainiel Rodriguez",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStrFHsOaJdlq894PqVapJ6Gr8mDgbSfM6pZTRO-CSe8BZNiy6utKxh2VRpTWs"
-        }
-      ]
-    },
-    {
       "query": "arkansas supreme court",
       "approx_searches": "200+",
       "published_at": "2026-12-17T22:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
-        "https://abcnews.com/US/arkansas-state-bar-exam-scandal-former-court-official/story?id=138983826",
-        "https://www.kait8.com/2026/12/17/paragould-attorney-calls-bar-exam-situation-unusual-case-first-impression/"
+        "https://apnews.com/article/arkansas-bar-exam-tampering-57a16a837a01bdb9475fe424965f486f",
+        "https://arkansasadvocate.com/2026/12/17/arkansas-chief-justice-plans-to-empanel-grand-jury-to-probe-bar-exam-scores-scandal/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR51RvkOBruipsXVMA0Ff8RrIc4hcP7pFBygdpuyZemeTFAJ8NgTUkhDp3tjn4",
       "image_credit": "The New York Times",
@@ -96,263 +341,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR51RvkOBruipsXVMA0Ff8RrIc4hcP7pFBygdpuyZemeTFAJ8NgTUkhDp3tjn4"
         },
         {
-          "url": "https://abcnews.com/US/arkansas-state-bar-exam-scandal-former-court-official/story?id=138983826",
-          "title": "Arkansas state bar exam scandal: Former court official pleads not guilty to 82 counts",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://apnews.com/article/arkansas-bar-exam-tampering-57a16a837a01bdb9475fe424965f486f",
+          "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtvlVOyRHD07LlhY4S5Bi6if-JPJLx6lpDra-6u18xinUtcuLoupO1RJQsgxE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHxxOBjnZ8N2N_VCy_8VV4d636018uXXuXi5sVTn2z9qikLsN64ONRUmbSuQ0"
         },
         {
-          "url": "https://www.kait8.com/2026/12/17/paragould-attorney-calls-bar-exam-situation-unusual-case-first-impression/",
-          "title": "Paragould attorney calls bar exam situation unusual: “A case of first impression”",
-          "publisher": "K8 News | Jonesboro, Arkansas",
+          "url": "https://arkansasadvocate.com/2026/12/17/arkansas-chief-justice-plans-to-empanel-grand-jury-to-probe-bar-exam-scores-scandal/",
+          "title": "Arkansas chief justice faces bipartisan calls to resign over bar exam scandal",
+          "publisher": "Arkansas Advocate",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR954SiBVaAvrl188t4mUEjKDi14muLHXpWDrxj-FYG3Cy3amkochAil_5wdcM"
-        }
-      ]
-    },
-    {
-      "query": "carabao cup draw",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T22:00:00Z",
-      "related_news_urls": [
-        "https://efl.com/news/2026/december/15/carabao-cup-semi-final-draw-details/",
-        "https://www.liverpoolfc.com/news/when-is-the-draw-for-carabao-cup-semi-finals",
-        "https://www.liverpool.com/liverpool-fc-news/features/carabao-cup-semifinal-draw-live-35071855"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD7S91PaS_pd1vwSpbk1weGk9urLkahk53ImpR_FyMOpaXqwmQrjJgsXsuXYc",
-      "image_credit": "EFL",
-      "news": [
-        {
-          "url": "https://efl.com/news/2026/december/15/carabao-cup-semi-final-draw-details/",
-          "title": "Carabao Cup Semi-Final draw details",
-          "publisher": "EFL",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD7S91PaS_pd1vwSpbk1weGk9urLkahk53ImpR_FyMOpaXqwmQrjJgsXsuXYc"
-        },
-        {
-          "url": "https://www.liverpoolfc.com/news/when-is-the-draw-for-carabao-cup-semi-finals",
-          "title": "When is the draw for the Carabao Cup semi-finals?",
-          "publisher": "Liverpool FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtBmxD1daDp7avahBtGfiWRthkNCypQplHyJD_rnyanrddyDAwGyVlY-IROVY"
-        },
-        {
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/carabao-cup-semifinal-draw-live-35071855",
-          "title": "Carabao Cup semi-final draw LIVE: Liverpool, Everton and Man City discover opponents in final four",
-          "publisher": "Liverpool.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGJ36btQvLbqfMeRZtNPJyA3Usw52IwIBoYWpcRqS-g9YvLoyLOPjsEzlGczM"
-        }
-      ]
-    },
-    {
-      "query": "is jaylen brown playing tonight",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T21:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-update-jaylen-brown-dean-wade-sixers-vs-mavericks/774839/",
-        "https://sports.yahoo.com/nba/articles/76ers-change-jaylen-browns-status-181114626.html",
-        "https://www.nba.com/news/jaylen-brown-could-return-thursday-vs-mavs"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0BRrBYA0MkFNymEIBbJQT9C3rSOA-jYrL3rm3jMeo9Fq4ocjZXCl0ymrulGk",
-      "image_credit": "NBC Sports Philadelphia",
-      "news": [
-        {
-          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-update-jaylen-brown-dean-wade-sixers-vs-mavericks/774839/",
-          "title": "Brown and Wade nearing returns for skidding Sixers",
-          "publisher": "NBC Sports Philadelphia",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0BRrBYA0MkFNymEIBbJQT9C3rSOA-jYrL3rm3jMeo9Fq4ocjZXCl0ymrulGk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/76ers-change-jaylen-browns-status-181114626.html",
-          "title": "76ers Change Jaylen Brown's Status Before Mavericks Game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFgEM_IAQ2oXM1y1KuUzZy64a2zram7RY68F7pOCyIzgvULt8ikiK4Rx8ebIM"
-        },
-        {
-          "url": "https://www.nba.com/news/jaylen-brown-could-return-thursday-vs-mavs",
-          "title": "Jaylen Brown could return to 76ers' lineup Thursday vs. Mavs",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSywOvrZYlAKJnY-3ivkF81pE9NmAWlKNc5sMf6_fscH6USUa-ZKAlBY2VH1Xc"
-        }
-      ]
-    },
-    {
-      "query": "kasie hunt",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T21:50:00Z",
-      "related_news_urls": [
-        "https://www.tvinsider.com/1326368/cnn-scott-jennings-kasie-hunt-trump-g20-doral-se-cupp/",
-        "https://www.rawstory.com/cnn-scott-jennings-trump/",
-        "https://www.imdb.com/news/ni66155142/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxVdEYuGh0Bduc923EDioDtzMTL9axLjIh0Ph0uR7w4S1AeMhAxg6wqbumSkE",
-      "image_credit": "TV Insider",
-      "news": [
-        {
-          "url": "https://www.tvinsider.com/1326368/cnn-scott-jennings-kasie-hunt-trump-g20-doral-se-cupp/",
-          "title": "CNN: Scott Jennings Gets Mocked on Kasie Hunt Show Over Bold Trump Claim",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxVdEYuGh0Bduc923EDioDtzMTL9axLjIh0Ph0uR7w4S1AeMhAxg6wqbumSkE"
-        },
-        {
-          "url": "https://www.rawstory.com/cnn-scott-jennings-trump/",
-          "title": "'Why believe them?' Scott Jennings' defense of Trump's summit profits instantly backfires",
-          "publisher": "Raw Story",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnZzT0fdGgBcvOH3N4O8WyhsX-VMk1vjqNY0zBMCdNXo4ERsLgRoLQgcdCnRk"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66155142/?ref_=nwc_art_perm",
-          "title": "CNN: Scott Jennings Gets Mocked on Kasie Hunt Show Over Bold Trump Claim",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs1SEGhyTwQqATeGzIZgPo7bZA7VaRgIpGv5B4QKsqEW2tN2L9NqH34PDHDec"
-        }
-      ]
-    },
-    {
-      "query": "sndk stock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T21:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/sandisk-rises-6-despite-wells-190656163.html",
-        "https://www.trefis.com/stock/sndk/articles/635882/what-sent-sandisk-stock-higher/2026-12-17",
-        "https://seekingalpha.com/article/4978354-sandisk-the-market-is-pricing-in-too-much-damage"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdkCSKRMI7MLyZxGkcehTxCO7dXoM6oVF5fGXlv2NY3s35NE04_Trzj_z7yM4",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-rises-6-despite-wells-190656163.html",
-          "title": "SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron’s Report",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdkCSKRMI7MLyZxGkcehTxCO7dXoM6oVF5fGXlv2NY3s35NE04_Trzj_z7yM4"
-        },
-        {
-          "url": "https://www.trefis.com/stock/sndk/articles/635882/what-sent-sandisk-stock-higher/2026-12-17",
-          "title": "What Sent Sandisk Stock Higher?",
-          "publisher": "Trefis",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUtRJkMs34AG9w8E7OjLJdBLrsBWpSWBilbpeA7Rgx5JW61-q8_BKJtGUiRfg"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4978354-sandisk-the-market-is-pricing-in-too-much-damage",
-          "title": "Sandisk: The Market Is Pricing In Too Much Damage (NASDAQ:SNDK)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5OSx_vYzpCQHvDrmMahed1AsG-Bc7piC-ZQkniEamSVwBHmplzZr1i-j3YaI"
-        }
-      ]
-    },
-    {
-      "query": "oscar naasei",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T21:40:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en/news/barefoot-with-a-mother-who-sold-charcoal-the-fairytale-story-of-oscar-naasei-mourinho-s-latest-weapon/blt47f2a00890b9de82",
-        "https://www.kickoff.com/world-news/african-football/ghanaian-defender-trains-with-real-madrid-ahead-of-copa-del-rey",
-        "https://www.tufutbolero.com/en/news/oscar-naasei-from-unloading-trucks-to-mourinho-s-squad-ea2038"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnSiY7VfBZpqblG9VMR8droQ7d14PXF92HziiQURAaJF2wolSMJXbnjijvdtc",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en/news/barefoot-with-a-mother-who-sold-charcoal-the-fairytale-story-of-oscar-naasei-mourinho-s-latest-weapon/blt47f2a00890b9de82",
-          "title": "\"Barefoot, with a mother who sold charcoal\": the fairytale story of Oscar Naasei, Mourinho's latest weapon",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnSiY7VfBZpqblG9VMR8droQ7d14PXF92HziiQURAaJF2wolSMJXbnjijvdtc"
-        },
-        {
-          "url": "https://www.kickoff.com/world-news/african-football/ghanaian-defender-trains-with-real-madrid-ahead-of-copa-del-rey",
-          "title": "African youngster gets Real Madrid call-up!",
-          "publisher": "KickOff",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWPL8NU1-v2J5HO6PbZU5FgXIs3McblgyllYdVnEv5qPzMMDzd0AvBtkyldo8"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/oscar-naasei-from-unloading-trucks-to-mourinho-s-squad-ea2038",
-          "title": "Óscar Naasei, from unloading trucks to Mourinho's squad",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpYNbQSPLMXKsuwhIQ0JwTSQgj_cjnO910CITJ4_tyz70-KvFRAiOexsvwIYY"
-        }
-      ]
-    },
-    {
-      "query": "is deebo samuel playing today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T21:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-16/mike-evans-deebo-samuel-questionable-for-tnf",
-        "https://www.ninersnation.com/san-francisco-49ers-injuries/167367/49ers-rule-out-deommodore-lenoir-on-a-short-week-mike-evans-is-officially-questionable",
-        "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/17/49ers-wrs-mike-evans-deebo-samuel-expected-to-play-vs-chargers/93280637007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8wINp24A3QMVG9HEcbQdQo8zvyScdA0M1OvrwwJpTsO5iF0v-id9HgyzXY14",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-16/mike-evans-deebo-samuel-questionable-for-tnf",
-          "title": "Mike Evans, Deebo Samuel questionable for TNF",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8wINp24A3QMVG9HEcbQdQo8zvyScdA0M1OvrwwJpTsO5iF0v-id9HgyzXY14"
-        },
-        {
-          "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167367/49ers-rule-out-deommodore-lenoir-on-a-short-week-mike-evans-is-officially-questionable",
-          "title": "49ers rule out Deommodore Lenoir on a short week; Mike Evans is officially questionable",
-          "publisher": "Niners Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8QPWBh3HPOps9BP88QcsEePr29WI8SEVGG2_A9NEtbIIlFz2ubRRNPRAPT4Y"
-        },
-        {
-          "url": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/17/49ers-wrs-mike-evans-deebo-samuel-expected-to-play-vs-chargers/93280637007/",
-          "title": "Insider has good news on Mike Evans, Deebo Samuel for Thursday night",
-          "publisher": "Niners Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRouJCGdTK6Vca3izoENVspyJqu7G41SxJotB4SNji77lKPtinCyQ66TC40NYc"
-        }
-      ]
-    },
-    {
-      "query": "agents of s.h.i.e.l.d.",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T21:40:00Z",
-      "related_news_urls": [
-        "https://thedirect.com/article/agents-of-shield-ming-na-wen-marvel-zodiac-spy-series",
-        "https://comicbook.com/tv-shows/news/agents-of-shield-favorite-addresses-return-for-marvels-new-spy-show-never-say-never/",
-        "https://www.aol.com/articles/agents-shield-star-addresses-potentially-192313000.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjFWTz48ktHgJkIqY0ZvGrjHRk7cAW1NtR8xxST9XofsyCxci22Jf5UfJTRGQ",
-      "image_credit": "The Direct",
-      "news": [
-        {
-          "url": "https://thedirect.com/article/agents-of-shield-ming-na-wen-marvel-zodiac-spy-series",
-          "title": "Agents Of SHIELD Star Ming-Na Wen Addresses Possible Return In Marvel's Zodiac Spy Series (Exclusive)",
-          "publisher": "The Direct",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjFWTz48ktHgJkIqY0ZvGrjHRk7cAW1NtR8xxST9XofsyCxci22Jf5UfJTRGQ"
-        },
-        {
-          "url": "https://comicbook.com/tv-shows/news/agents-of-shield-favorite-addresses-return-for-marvels-new-spy-show-never-say-never/",
-          "title": "Agents of SHIELD Favorite Addresses Return for Marvel's New Spy Show, \"Never Say Never\"",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZKPGIotDHKqPu3fRUWUIpAxQY5wEYTDjXe2wFfeBn0q1oWbUtoBm_VXwKF_g"
-        },
-        {
-          "url": "https://www.aol.com/articles/agents-shield-star-addresses-potentially-192313000.html",
-          "title": "Agents of SHIELD Star Addresses Potentially Reprising Role in Zodiac MCU Show",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmSFncDhmjoeuQHBoHJqNi4DwPqd-SaTj1WLSUbLbdto-kmsWCGt-FU-5FyTQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXD0XrvjtKcTqDr030V7wVYWiXXK07cJ_EhLsmuxCXjScOOQYgYWYfjHpUd30"
         }
       ]
     }
