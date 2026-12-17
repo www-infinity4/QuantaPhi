@@ -3,12 +3,222 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T00:41:37.761085Z",
+  "checked_at": "2026-12-17T01:00:56.046215Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "amen thompson",
+      "query": "bucks vs rockets",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T00:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/bucks-vs-rockets-milwaukee-looks-221830384.html",
+        "https://www.thedreamshake.com/rockets-game-previews/43041/houston-rockets-vs-milwaukee-bucks-game-preview",
+        "https://lindyssports.com/nba/houston-rockets/rockets-sweat-alperen-sengun-myles-turner-status-before-bucks-clash"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEJf0hmlC_qrhj4x0b0T5vsmxavl154Y6SZ5uObN35P6cOQlRkb32flTgabiw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/bucks-vs-rockets-milwaukee-looks-221830384.html",
+          "title": "Bucks vs. Rockets, Milwaukee looks to stop four-game losing streak",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEJf0hmlC_qrhj4x0b0T5vsmxavl154Y6SZ5uObN35P6cOQlRkb32flTgabiw"
+        },
+        {
+          "url": "https://www.thedreamshake.com/rockets-game-previews/43041/houston-rockets-vs-milwaukee-bucks-game-preview",
+          "title": "Houston Rockets vs. Milwaukee Bucks game preview",
+          "publisher": "The Dream Shake",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8G4M_8PbXciOCEE97y5a8tkWQ576g5eMBZJq9XySvLwq_-svUOrhvjK8aETk"
+        },
+        {
+          "url": "https://lindyssports.com/nba/houston-rockets/rockets-sweat-alperen-sengun-myles-turner-status-before-bucks-clash",
+          "title": "Rockets sweat Alperen Sengun, Myles Turner status before Bucks clash",
+          "publisher": "Lyndy's Sports Annuals",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlo6m27QX4UhRNV0nHZNzDtYdAyaJcKcfpWBoUN07lIqtDkQOawMyLtemRwn8"
+        }
+      ]
+    },
+    {
+      "query": "cavaliers",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-17T00:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+        "https://www.nba.com/news/starting-5-december-16-2026",
+        "https://www.poundingtherock.com/spurs-analysis/112105/what-we-learned-from-the-spurs-win-over-the-cavs"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcd1Jk9661Kqq55W5eyNNjjzwpkrN17XzVHv6ZUPDckKtasZGendkBCLQZtNU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+          "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcd1Jk9661Kqq55W5eyNNjjzwpkrN17XzVHv6ZUPDckKtasZGendkBCLQZtNU"
+        },
+        {
+          "url": "https://www.nba.com/news/starting-5-december-16-2026",
+          "title": "Starting 5: Victor Wembanyama’s clutch takeover, 13-game slate ahead",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjzPc7-x3nw5jd_T-7DFo1jGFjwwpcwBu5jMwV4zpabPNURtRNtQSymFIOV_0"
+        },
+        {
+          "url": "https://www.poundingtherock.com/spurs-analysis/112105/what-we-learned-from-the-spurs-win-over-the-cavs",
+          "title": "What We Learned from the Spurs win over the Cavs",
+          "publisher": "Pounding The Rock",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCjtlJEM7SVqJE7VEVudLeitRQKIhcyFzB7sx1f_pXMoaNh463vJohuZ1VnD0"
+        }
+      ]
+    },
+    {
+      "query": "ryan seacrest",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T00:30:00Z",
+      "related_news_urls": [
+        "https://z100.iheart.com/featured/ryan-seacrest/content/2026-12-15-tove-lo-to-guest-host-american-top-40-all-the-details/",
+        "https://kj103fm.iheart.com/featured/ryan-seacrest/content/2026-12-15-tove-lo-to-guest-host-american-top-40-all-the-details/",
+        "https://kiss108.iheart.com/featured/ryan-seacrest/content/2026-12-15-tove-lo-to-guest-host-american-top-40-all-the-details/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoCVtnn7zPeAIDG-cwQ63PjwO7rIykurs0QUJwBWrpHlNmlMlOeSVRZqg5z1g",
+      "image_credit": "Z100 New York",
+      "news": [
+        {
+          "url": "https://z100.iheart.com/featured/ryan-seacrest/content/2026-12-15-tove-lo-to-guest-host-american-top-40-all-the-details/",
+          "title": "Tove Lo to Guest Host 'American Top 40': All the Details",
+          "publisher": "Z100 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoCVtnn7zPeAIDG-cwQ63PjwO7rIykurs0QUJwBWrpHlNmlMlOeSVRZqg5z1g"
+        },
+        {
+          "url": "https://kj103fm.iheart.com/featured/ryan-seacrest/content/2026-12-15-tove-lo-to-guest-host-american-top-40-all-the-details/",
+          "title": "Tove Lo to Guest Host 'American Top 40': All the Details",
+          "publisher": "KJ103",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoCVtnn7zPeAIDG-cwQ63PjwO7rIykurs0QUJwBWrpHlNmlMlOeSVRZqg5z1g"
+        },
+        {
+          "url": "https://kiss108.iheart.com/featured/ryan-seacrest/content/2026-12-15-tove-lo-to-guest-host-american-top-40-all-the-details/",
+          "title": "Tove Lo to Guest Host 'American Top 40': All the Details",
+          "publisher": "Kiss 108",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoCVtnn7zPeAIDG-cwQ63PjwO7rIykurs0QUJwBWrpHlNmlMlOeSVRZqg5z1g"
+        }
+      ]
+    },
+    {
+      "query": "cowboy state daily",
       "approx_searches": "500+",
+      "published_at": "2026-12-17T00:30:00Z",
+      "related_news_urls": [
+        "https://cowboystatedaily.com/2026/12/16/incoming-lander-mayor-praises-police-chief-then-says-she-wont-reappoint-him/",
+        "https://county10.com/lander-police-chief-announces-he-will-not-be-reappointed-to-position-per-mayor-elects-decision/",
+        "https://buckrail.com/1-killed-in-traffic-accident-involving-unsecured-hay-bail/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4dJnzHfBbtCVW27CcBRxkpI4mgDr8LBQemfLoF38qxN6J5k33jHOdxDm9pAk",
+      "image_credit": "Cowboy State Daily",
+      "news": [
+        {
+          "url": "https://cowboystatedaily.com/2026/12/16/incoming-lander-mayor-praises-police-chief-then-says-she-wont-reappoint-him/",
+          "title": "Lander Police Chief Says Incoming Mayor Told Him He’s Out As City’s Top Cop",
+          "publisher": "Cowboy State Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4dJnzHfBbtCVW27CcBRxkpI4mgDr8LBQemfLoF38qxN6J5k33jHOdxDm9pAk"
+        },
+        {
+          "url": "https://county10.com/lander-police-chief-announces-he-will-not-be-reappointed-to-position-per-mayor-elects-decision/",
+          "title": "Lander Police Chief announces he will not be reappointed to position per mayor-elect's decision",
+          "publisher": "County 10",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrQe1DxCOZD4qjgu-jKUvPCs8JY_UHPDoaHp3He1wvjhI6IBpUy9-rubdybVY"
+        },
+        {
+          "url": "https://buckrail.com/1-killed-in-traffic-accident-involving-unsecured-hay-bail/",
+          "title": "1 killed in traffic accident involving unsecured hay bale",
+          "publisher": "Buckrail - Jackson Hole, news",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGw50oLg94So6duqdjVBPfdfIaZmy7OEmeQ6RodtfRQgt80lQTM065dnpLpMc"
+        }
+      ]
+    },
+    {
+      "query": "fbi",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T00:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
+        "https://www.nbcnews.com/news/us-news/police-cars-burglarized-oklahoma-town-70-year-old-woman-tased-rcna615032",
+        "https://apnews.com/article/oklahoma-police-taser-arrest-fbi-investigating-431994c596f9cb18192c06e5716dd077"
+      ],
+      "image_url": null,
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
+          "title": "Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/police-cars-burglarized-oklahoma-town-70-year-old-woman-tased-rcna615032",
+          "title": "Police cars burglarized in Oklahoma town where 70-year-old woman was pepper-sprayed and tased",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFriDOSNJDwsA4wx_bVgIUf_ldht4hrpDPsn4LWvB4gxqjotYOFTLVyXHIZvw"
+        },
+        {
+          "url": "https://apnews.com/article/oklahoma-police-taser-arrest-fbi-investigating-431994c596f9cb18192c06e5716dd077",
+          "title": "FBI says it’s investigating officer who shocked a 70-year-old woman with a Taser",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFFxBGEtoVEt50-hn9pALz7TfcvRnZV4GqfBChUtyNTRtbErG1HA0H2a5jKtI"
+        }
+      ]
+    },
+    {
+      "query": "tesla full self-driving new release",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T00:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/musk-calls-tesla-christmas-release-142716375.html",
+        "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally/",
+        "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVUDCMNbuvMSjve77zmZP4XqND-qwfOhT_QELBX4ZoAhJ-iU0Nxu6NcgJ4Sxw",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-calls-tesla-christmas-release-142716375.html",
+          "title": "Musk Calls Tesla’s Christmas Release “a Lot of Fun.” Owners Who Paid $15,000 for FSD Might Disagree",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVUDCMNbuvMSjve77zmZP4XqND-qwfOhT_QELBX4ZoAhJ-iU0Nxu6NcgJ4Sxw"
+        },
+        {
+          "url": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally/",
+          "title": "Tesla Holiday Update 2026.44.25 goes wide release for legacy HW3 and non-FSD HW4 cars globally",
+          "publisher": "Tesla Oracle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhw3A1gOCNZhWG8fM5CxsugVOPgmsAn7OlCAC93dUgix3d_KpfWHZzBPE_YwM"
+        },
+        {
+          "url": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
+          "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
+          "publisher": "InsideEVs",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyAAzDYAVFmFYAU193Dr2AAmqqLwsAcsa792X4nRDKNh2FTO65lrHet_-saGc"
+        }
+      ]
+    },
+    {
+      "query": "amen thompson",
+      "approx_searches": "1000+",
       "published_at": "2026-12-17T00:20:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/nba/articles/amen-thompson-looks-continue-strong-184802476.html",
@@ -42,83 +252,13 @@
       ]
     },
     {
-      "query": "anthony black",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T00:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/magic-reason-trading-anthony-black-192059922.html",
-        "https://thesmokingcuban.com/anthony-black-should-be-at-top-of-mavericks-trade-wish-list",
-        "https://clutchpoints.com/nba/orlando-magic/1-trade-magic-must-make-asap-crucial-trade-restrictions-lift"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQtFJSiC8tTlTGIYqP8O5isBR-joym7iv_sYo0zW2LUWKKfnL1qtnYRNCEBc",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/magic-reason-trading-anthony-black-192059922.html",
-          "title": "Magic Reason for Trading Anthony Black Wouldn’t Be His Fault",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQtFJSiC8tTlTGIYqP8O5isBR-joym7iv_sYo0zW2LUWKKfnL1qtnYRNCEBc"
-        },
-        {
-          "url": "https://thesmokingcuban.com/anthony-black-should-be-at-top-of-mavericks-trade-wish-list",
-          "title": "Anthony Black should be at the top of the Mavericks' trade wish list",
-          "publisher": "The Smoking Cuban",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUkT7RW96tevX3OIY3EKK6eJmW_olhxmGSnMHMmjnVMrdfNcvExv8CgQ991CI"
-        },
-        {
-          "url": "https://clutchpoints.com/nba/orlando-magic/1-trade-magic-must-make-asap-crucial-trade-restrictions-lift",
-          "title": "1 trade Magic must make ASAP as crucial Dec. 15 trade restrictions lift",
-          "publisher": "ClutchPoints",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE-rVC25ZzgrGel8J4u5dwRchMBCGu91mVyE64F1QBUjjYf4D8isIAC2m6Ejc"
-        }
-      ]
-    },
-    {
-      "query": "novena de aguinaldos colombia",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T00:20:00Z",
-      "related_news_urls": [
-        "https://www.eltiempo.com/cultura/gente/novena-de-aguinaldos-colombiana-2026-para-imprimir-en-pdf-descarguela-aca-gratis-para-navidad-3609697",
-        "https://elfrente.com.co/iniciando-juntos-el-camino-hacia-la-navidad/",
-        "https://cronicadelquindio.com/quindio/municipios-del-quindio-alistan-novenas-con-titeres-coros-y-recorridos-por-veredas/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFaL1ewYYUEXQO9-HQlu2fiul7Yg5XopbGNiE-bCFaiirPveYqawN7-dHgzi8",
-      "image_credit": "El Tiempo",
-      "news": [
-        {
-          "url": "https://www.eltiempo.com/cultura/gente/novena-de-aguinaldos-colombiana-2026-para-imprimir-en-pdf-descarguela-aca-gratis-para-navidad-3609697",
-          "title": "Novena de aguinaldos colombiana 2026 para imprimir en PDF: descárguela acá gratis para Navidad",
-          "publisher": "El Tiempo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFaL1ewYYUEXQO9-HQlu2fiul7Yg5XopbGNiE-bCFaiirPveYqawN7-dHgzi8"
-        },
-        {
-          "url": "https://elfrente.com.co/iniciando-juntos-el-camino-hacia-la-navidad/",
-          "title": "Iniciando juntos el camino hacia la Navidad",
-          "publisher": "El Frente",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNlqui1KB2IqVhyIwdrEMXxaNQdFAllPK8jJPPks94IULXaO_uFHysztKz1ww"
-        },
-        {
-          "url": "https://cronicadelquindio.com/quindio/municipios-del-quindio-alistan-novenas-con-titeres-coros-y-recorridos-por-veredas/",
-          "title": "Municipios del Quindío alistan novenas con títeres, coros y recorridos por veredas",
-          "publisher": "Crónica del Quindio",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvtqbF38uT7aCdHWvDBlNFRtGIZR5iVy_GIQQcertyHVfOpJ1e9m8ilSfnJ5E"
-        }
-      ]
-    },
-    {
       "query": "duke vs ucla",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-17T00:20:00Z",
       "related_news_urls": [
         "https://www.espn.com/womens-college-basketball/story/_/id/50794578/womens-basketball-2026-2027-power-rankings-ucla",
         "https://www.latimes.com/sports/ucla/story/2026-12-15/uclas-41-game-win-streak-faces-toughest-test-against-no-16-duke",
-        "https://247sports.com/college/ucla/article/ucla-womens-basketball-duke-preview-294425414/"
+        "https://247sports.com/college/ucla/article/ucla-womens-basketball-we-will-know-about-bruins-in-the-next-three-games-294472607/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrpOLuTrUOu1RWGf04vmmcruvsnesFjimLu8vB7Hm63GjqkF93fz2vAGASQrg",
       "image_credit": "ESPN",
@@ -138,221 +278,81 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHIBm2VFP6jPkU4b5J3pgPUcJTg6gvp-Nd2JbCgt3-Oz--viYnKjNeIjo3U9s"
         },
         {
-          "url": "https://247sports.com/college/ucla/article/ucla-womens-basketball-duke-preview-294425414/",
-          "title": "UCLA Women's Basketball: Duke Preview",
+          "url": "https://247sports.com/college/ucla/article/ucla-womens-basketball-we-will-know-about-bruins-in-the-next-three-games-294472607/",
+          "title": "We Will Know Quite a bit About UCLA in the Next Three Games",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmIjH6QJwrB3WsaAouEPYUyD0OBnc7TA6TfEn8qPleS7XYQF5N-bQU9rbsTro"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTwDI-5PmxwKE_tXdTUAd0l1WKOYZN1PfJX_SVPyPqEG0jKmCz2sFb1GF1hTc"
         }
       ]
     },
     {
-      "query": "knicks vs pelicans",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-17T00:10:00Z",
+      "query": "novena de aguinaldos colombia",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T00:20:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7865957/2026/12/16/knicks-wings-josh-hart-mikal-bridges-nba-wingstop/",
-        "https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-new-orleans-pelicans-36437180",
-        "https://www.postingandtoasting.com/knicks-game-previews/92419/game-preview-knicks-at-pelicans-december-16-2026"
+        "https://www.eltiempo.com/vida/religion/dia-1-de-la-novena-de-aguinaldos-2026-guia-de-oraciones-consideracion-gozos-y-villancicos-para-el-16-de-diciembre-3609778",
+        "https://elfrente.com.co/iniciando-juntos-el-camino-hacia-la-navidad/",
+        "https://cronicadelquindio.com/quindio/municipios-del-quindio-alistan-novenas-con-titeres-coros-y-recorridos-por-veredas/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2zAptI0tTeU8d7i8RRrgclkbP4yW8vPe1yy3hkSzXqwi5L1aand9Qk1Naxq4",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKPWupBXLvlZEVr0QypA8PGID7haOYivAZ-jeR2UYm4oAKvhHcZjVgjX8JUqg",
+      "image_credit": "El Tiempo",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7865957/2026/12/16/knicks-wings-josh-hart-mikal-bridges-nba-wingstop/",
-          "title": "The Knicks need ‘Wingstop’ for fuel. A ‘championship-caliber team’ depends on it",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2zAptI0tTeU8d7i8RRrgclkbP4yW8vPe1yy3hkSzXqwi5L1aand9Qk1Naxq4"
-        },
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-new-orleans-pelicans-36437180",
-          "title": "New York Knicks @ New Orleans Pelicans Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        },
-        {
-          "url": "https://www.postingandtoasting.com/knicks-game-previews/92419/game-preview-knicks-at-pelicans-december-16-2026",
-          "title": "Game Preview: Knicks at Pelicans, December 16, 2026",
-          "publisher": "Posting and Toasting",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRl_4mSddcBCGMY1aV8msFnVAUvG9atHFRVZUtYR-kh28gfv_6DjVWUiUMc2PI"
-        }
-      ]
-    },
-    {
-      "query": "kings vs thunder",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-17T00:10:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-oklahoma-city-thunder-prediction-odds-6019971/",
-        "https://sports.yahoo.com/nba/articles/kings-vs-thunder-live-updates-000035374.html",
-        "https://basketball.realgm.com/betting/picks/atlanta-hawks-vs-denver-nuggets-prediction-12-17-2026/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Iq8AHhZvo-PWHfexHj_azAOq9pNt__daHgKOhtxx8G0qx7geQ7OJWcBJYrI",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-oklahoma-city-thunder-prediction-odds-6019971/",
-          "title": "Sacramento Kings vs Oklahoma City Thunder Prediction, Picks & Odds | NBA Wednesday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Iq8AHhZvo-PWHfexHj_azAOq9pNt__daHgKOhtxx8G0qx7geQ7OJWcBJYrI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/kings-vs-thunder-live-updates-000035374.html",
-          "title": "Kings vs. Thunder: Live updates, highlights for Wednesday's game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCaclN4v3KKfswApE1X1xWi86SHP1x5-O8MjZjYTqYHBIMU7W-8lAnQBkDJVM"
-        },
-        {
-          "url": "https://basketball.realgm.com/betting/picks/atlanta-hawks-vs-denver-nuggets-prediction-12-17-2026/",
-          "title": "Hawks vs. Nuggets: free picks & statistics 12/18/2026",
-          "publisher": "RealGM",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV6HnbDQMS1CbI4QZ36Ni25JWwtLEybE8nAxzOvR5MvxE2NI8O6XYEjlwrQkk"
-        }
-      ]
-    },
-    {
-      "query": "heat vs grizzlies",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-17T00:10:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/miami-heat-vs-memphis-grizzlies-prediction-odds-6019959/",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/quinten-post-ankle-is-out-against-the-heat",
-        "https://sports.yahoo.com/nba/articles/miami-heat-reveal-nikola-jovics-210031566.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDze8PQF3jOmf2ruQWPvjwtJzlpUxUM5j20wY-Uv_dj1yRle_lH4lQxk7x9ZE",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/miami-heat-vs-memphis-grizzlies-prediction-odds-6019959/",
-          "title": "Miami Heat vs Memphis Grizzlies Prediction, Picks & Odds | NBA Wednesday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDze8PQF3jOmf2ruQWPvjwtJzlpUxUM5j20wY-Uv_dj1yRle_lH4lQxk7x9ZE"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/quinten-post-ankle-is-out-against-the-heat",
-          "title": "Quinten Post (ankle) is out against the Heat",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQILZk78fvT75RnZ82IhNMbnMN14xqJcxAzEik4sAh4Pb8LLSVmNVHGMg6FXVg"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/miami-heat-reveal-nikola-jovics-210031566.html",
-          "title": "Miami Heat Reveal Nikola Jovic's Status For Wednesday's Game Vs. Memphis Grizzlies",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUGyflNsAMleEujZQw_YTp8qD9sQZH9A9c_8-d80RKb_ati0qdy-f3EddYbSA"
-        }
-      ]
-    },
-    {
-      "query": "jazz vs bulls",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T00:10:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-chicago-bulls",
-        "https://sports.yahoo.com/nba/articles/bulls-vs-jazz-preview-watch-234517901.html",
-        "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-chicago-bulls-prediction-odds-6019968/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKytTvJaKirRsYiz7DI_idc00z_UT2_0iiwIPgzhbe6o2lW1OIp0lJv-3Q6EE",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-chicago-bulls",
-          "title": "Preview: Utah Jazz Begin Road Trip Against Chicago Bulls",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKytTvJaKirRsYiz7DI_idc00z_UT2_0iiwIPgzhbe6o2lW1OIp0lJv-3Q6EE"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/bulls-vs-jazz-preview-watch-234517901.html",
-          "title": "Bulls vs. Jazz Preview: How to Watch, Injury Report & Odds",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6i23t6VfqKTBRiN8pvaD0dhnFIQidB44XO2qylu-3g6fsmcVua7HgL_lPmzs"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-chicago-bulls-prediction-odds-6019968/",
-          "title": "Utah Jazz vs Chicago Bulls Prediction, Picks & Odds | NBA Wednesday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2oBTXkGEaa1vSRUf6stZE_FL_IXMuhhHaX9N7prz5sv8c5QdXyQB37lpa-bQ"
-        }
-      ]
-    },
-    {
-      "query": "brady stonehouse",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T00:10:00Z",
-      "related_news_urls": [
-        "https://www.dkpittsburghsports.com/team/penguins/feed/topic/justin-brazeau-brady-stonehouse-trade-penguins-oilers-tlh",
-        "https://www.dkpittsburghsports.com/team/penguins/feed/topic/155665b1-465b-4152-a66e-7fe37a599e47",
-        "https://sabrenoise.com/elliotte-friedman-says-buffalo-sabres-might-have-another-one-coming-01m9ta5gp0vy"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs8DYhPA56Qu28ppP0hiOaWN-VyiBwcxKblXWdKF1Dis0eW_IUudxGRW53OIg",
-      "image_credit": "DK Pittsburgh Sports",
-      "news": [
-        {
-          "url": "https://www.dkpittsburghsports.com/team/penguins/feed/topic/justin-brazeau-brady-stonehouse-trade-penguins-oilers-tlh",
-          "title": "Penguins trade Justin Brazeau to Oilers for AHL forward Brady Stonehouse",
-          "publisher": "DK Pittsburgh Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs8DYhPA56Qu28ppP0hiOaWN-VyiBwcxKblXWdKF1Dis0eW_IUudxGRW53OIg"
-        },
-        {
-          "url": "https://www.dkpittsburghsports.com/team/penguins/feed/topic/155665b1-465b-4152-a66e-7fe37a599e47",
-          "title": "Hendrix Lapierre was the hero for Team Gold today:",
-          "publisher": "DK Pittsburgh Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2LQNxa5ItuGxREK0phx96yjXGRkkg0mpkShS_YRnykRWFQP312IXLO1vq_Ak"
-        },
-        {
-          "url": "https://sabrenoise.com/elliotte-friedman-says-buffalo-sabres-might-have-another-one-coming-01m9ta5gp0vy",
-          "title": "Elliotte Friedman says Buffalo Sabres 'might have another one coming'",
-          "publisher": "Sabre Noise",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPyyXBR0Q8ixeZadyaHNAwj3zYMIBd25_3UvcF5PrTU2XPreOkdHn2KeIxk1Q"
-        }
-      ]
-    },
-    {
-      "query": "bucaramanga - santa fe",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T00:10:00Z",
-      "related_news_urls": [
-        "https://www.winsports.co/futbol-colombiano/noticias/en-vivo-bucaramanga-vs-santa-fe-minuto-a-minuto-y-goles-final-vuelta-486277",
-        "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17639649/bucaramanga-vs-santa-fe-en-vivo-final-vuelta-liga-betplay-2026",
-        "https://www.eltiempo.com/deportes/futbol-colombiano/nos-golpearon-fuerte-pero-vamos-a-revertir-ese-resultado-daniel-torres-a-la-remontada-de-santa-fe-3609642"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmRCwVxqkFBGCt-uq_MSMRuVofJ53Ki9ot1rzufSvXTlG9swErfqFpMgw-gyA",
-      "image_credit": "Win Sports",
-      "news": [
-        {
-          "url": "https://www.winsports.co/futbol-colombiano/noticias/en-vivo-bucaramanga-vs-santa-fe-minuto-a-minuto-y-goles-final-vuelta-486277",
-          "title": "🔴EN VIVO: Bucaramanga vs. Santa Fe - minuto a minuto y goles (final vuelta)",
-          "publisher": "Win Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmRCwVxqkFBGCt-uq_MSMRuVofJ53Ki9ot1rzufSvXTlG9swErfqFpMgw-gyA"
-        },
-        {
-          "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17639649/bucaramanga-vs-santa-fe-en-vivo-final-vuelta-liga-betplay-2026",
-          "title": "¡EN VIVO! A Bucaramanga le basta con el empate de local ante Santa Fe para volver a ser campeón de la Liga BetPlay",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZoHkGqfz7FKJx-BpSZ9OBJh_sDr2WKavrD0i_4_fUgwdNg8J9DkC65PsXxR0"
-        },
-        {
-          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/nos-golpearon-fuerte-pero-vamos-a-revertir-ese-resultado-daniel-torres-a-la-remontada-de-santa-fe-3609642",
-          "title": "‘Nos golpearon fuerte, pero vamos a revertir ese resultado’: Daniel Torres, a la remontada de Santa Fe",
+          "url": "https://www.eltiempo.com/vida/religion/dia-1-de-la-novena-de-aguinaldos-2026-guia-de-oraciones-consideracion-gozos-y-villancicos-para-el-16-de-diciembre-3609778",
+          "title": "Día 1 de la Novena de Aguinaldos 2026: guía de oraciones, consideración, gozos y villancicos para el 16 de diciembre",
           "publisher": "El Tiempo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkHV4l0zJUC7UtOVG3RSwsRMsUP2W0Q6iEzGXIoG47baqcXc1WqkYeO_2JxT4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKPWupBXLvlZEVr0QypA8PGID7haOYivAZ-jeR2UYm4oAKvhHcZjVgjX8JUqg"
+        },
+        {
+          "url": "https://elfrente.com.co/iniciando-juntos-el-camino-hacia-la-navidad/",
+          "title": "Iniciando juntos el camino hacia la Navidad",
+          "publisher": "El Frente",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNlqui1KB2IqVhyIwdrEMXxaNQdFAllPK8jJPPks94IULXaO_uFHysztKz1ww"
+        },
+        {
+          "url": "https://cronicadelquindio.com/quindio/municipios-del-quindio-alistan-novenas-con-titeres-coros-y-recorridos-por-veredas/",
+          "title": "Municipios del Quindío alistan novenas con títeres, coros y recorridos por veredas",
+          "publisher": "Crónica del Quindio",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvtqbF38uT7aCdHWvDBlNFRtGIZR5iVy_GIQQcertyHVfOpJ1e9m8ilSfnJ5E"
+        }
+      ]
+    },
+    {
+      "query": "anthony black",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T00:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/magic-reason-trading-anthony-black-192059922.html",
+        "https://thesmokingcuban.com/anthony-black-should-be-at-top-of-mavericks-trade-wish-list",
+        "https://orlandomagicdaily.com/orlando-magics-point-guard-plans-may-shifting-01m990rj75hh"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQtFJSiC8tTlTGIYqP8O5isBR-joym7iv_sYo0zW2LUWKKfnL1qtnYRNCEBc",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/magic-reason-trading-anthony-black-192059922.html",
+          "title": "Magic Reason for Trading Anthony Black Wouldn’t Be His Fault",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQtFJSiC8tTlTGIYqP8O5isBR-joym7iv_sYo0zW2LUWKKfnL1qtnYRNCEBc"
+        },
+        {
+          "url": "https://thesmokingcuban.com/anthony-black-should-be-at-top-of-mavericks-trade-wish-list",
+          "title": "Anthony Black should be at the top of the Mavericks' trade wish list",
+          "publisher": "The Smoking Cuban",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUkT7RW96tevX3OIY3EKK6eJmW_olhxmGSnMHMmjnVMrdfNcvExv8CgQ991CI"
+        },
+        {
+          "url": "https://orlandomagicdaily.com/orlando-magics-point-guard-plans-may-shifting-01m990rj75hh",
+          "title": "Orlando Magic's point guard plans may be shifting",
+          "publisher": "Orlando Magic Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy1e5dEO-HZUbXDx7zOzszHV-QM-6aQMDIfWNVimt2X2b75FnlzzYVKvcIBR0"
         }
       ]
     }
