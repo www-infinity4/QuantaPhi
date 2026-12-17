@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-17T18:04:25.264051Z",
+  "checked_at": "2026-12-17T18:32:45.453854Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "uQguvJaG1B8",
+      "title": "Jumanji: Open World",
+      "video_id": "uQguvJaG1B8",
+      "video_title": "Jumanji: Open World Final Trailer (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-17T18:02:26Z",
+      "source_url": "https://www.youtube.com/watch?v=uQguvJaG1B8",
+      "poster": "https://i.ytimg.com/vi/uQguvJaG1B8/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "kzzX7XtCIjA",
@@ -735,18 +747,6 @@
       "published_at": "2026-11-23T18:41:55Z",
       "source_url": "https://www.youtube.com/watch?v=dotg5b0oOSk",
       "poster": "https://i.ytimg.com/vi/dotg5b0oOSk/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "S-SNLzfrUNw",
-      "title": "Ice Age: Boiling Point",
-      "video_id": "S-SNLzfrUNw",
-      "video_title": "Ice Age: Boiling Point Trailer #1 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-19T18:53:24Z",
-      "source_url": "https://www.youtube.com/watch?v=S-SNLzfrUNw",
-      "poster": "https://i.ytimg.com/vi/S-SNLzfrUNw/hqdefault.jpg",
       "google_trending": false
     }
   ]
