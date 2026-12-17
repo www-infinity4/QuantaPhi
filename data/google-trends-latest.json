@@ -3,17 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T18:01:13.545139Z",
+  "checked_at": "2026-12-17T18:30:56.550487Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "new braunfels high school",
+      "query": "savannah chrisley comments chase baby",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T18:10:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/",
+        "https://people.com/chase-chrisley-shares-another-small-glimpse-at-his-newborn-baby-12385445",
+        "https://www.eonline.com/news/1438895/savannah-chrisley-defends-parents-todd-julie-as-brother-chase-shares-baby"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8wWvB-FMZsZV4Q5oYzNvuNicwobQthgYkrJaqehSTmVocI64ZZU_Lezfx4bM",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/",
+          "title": "Savannah Chrisley addresses parents' silence following brother's baby news",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8wWvB-FMZsZV4Q5oYzNvuNicwobQthgYkrJaqehSTmVocI64ZZU_Lezfx4bM"
+        },
+        {
+          "url": "https://people.com/chase-chrisley-shares-another-small-glimpse-at-his-newborn-baby-12385445",
+          "title": "Chase Chrisley Is Basking In Newborn Bliss as He Shares Another Small Glimpse of His Baby",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctgB9awRYjSv8NLJV4Ni-b9AnIXjoonUsEbj2z8uzpHg0d35KRy-iewAXIf8"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438895/savannah-chrisley-defends-parents-todd-julie-as-brother-chase-shares-baby",
+          "title": "Savannah Chrisley Defends Parents Todd, Julie as Brother Chase Shares Baby",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmJblkeu-7BbUqJgeEf9ZRU4_oG_mQOaYBtZwVZ3k9PUa4fmtB9WRweUMa2_o"
+        }
+      ]
+    },
+    {
+      "query": "west indies vs pakistan",
       "approx_searches": "200+",
+      "published_at": "2026-12-17T18:00:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report",
+        "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html",
+        "https://trinidadexpress.com/sports/local/wi-let-it-slip/article_fc6404fb-5ea4-4be4-9bfa-0714b316c467.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxwqftbSVMsDZVATZMvFMEnGdlVztp14ndGtSb5qN9QaZRRgmP23iL5n8Hw5o",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report",
+          "title": "Fatima Sana does it with ball and bat as Pakistan go 1-0 up against West Indies",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxwqftbSVMsDZVATZMvFMEnGdlVztp14ndGtSb5qN9QaZRRgmP23iL5n8Hw5o"
+        },
+        {
+          "url": "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html",
+          "title": "Fatima Sana leads from front with 3-47 and 77* as Pakistan begin ODI series on winning note",
+          "publisher": "Pakistan Cricket Board (PCB)",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPmEwt36K8T8tTdmPz1ubG1Dvym0sVZ8LAzNVLqiYzE399HqDC60apgI4ZdRA"
+        },
+        {
+          "url": "https://trinidadexpress.com/sports/local/wi-let-it-slip/article_fc6404fb-5ea4-4be4-9bfa-0714b316c467.html",
+          "title": "WI LET IT SLIP",
+          "publisher": "Trinidad Express Newspapers",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuD4Y-d6l58c_SAGrYRIvx76boGLKV2-ZrDckFbfc_uEfFy93A8k6F-qGbCUQ"
+        }
+      ]
+    },
+    {
+      "query": "new braunfels high school",
+      "approx_searches": "500+",
       "published_at": "2026-12-17T17:40:00Z",
       "related_news_urls": [
         "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/",
         "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
-        "https://herald-zeitung.com/news/new-braunfels-police-say-student-report-of-overheard-conversation-prompted-lchs-lockdown/article_34396559-d8f7-4b88-8ee6-98f838761ffb.html"
+        "https://cbsaustin.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStLNQFvmoE2ayTG4OIsxVK9tFgqnKNEnGt6Xs9bRA_ikKSCCzKShQZC7Vtmt8",
       "image_credit": "KSAT",
@@ -33,11 +103,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmHMkGU10MTD-55wljRFm1rNCDdHfvMg4QKpe9ya0OCfC0NI7N7ZZdCO-rTg"
         },
         {
-          "url": "https://herald-zeitung.com/news/new-braunfels-police-say-student-report-of-overheard-conversation-prompted-lchs-lockdown/article_34396559-d8f7-4b88-8ee6-98f838761ffb.html",
-          "title": "New Braunfels police say student report of overheard conversation prompted LCHS lockdown",
-          "publisher": "Herald-Zeitung",
+          "url": "https://cbsaustin.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
+          "title": "New Braunfels High School students evacuated by bus under police escort after threat",
+          "publisher": "KEYE",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTafGgxqCoRz4Yewiqigc2Xvho_W-42-n0X6n92UZRUc-bPQU0CW-czc7s99w4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmHMkGU10MTD-55wljRFm1rNCDdHfvMg4QKpe9ya0OCfC0NI7N7ZZdCO-rTg"
         }
       ]
     },
@@ -47,8 +117,8 @@
       "published_at": "2026-12-17T17:30:00Z",
       "related_news_urls": [
         "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/",
-        "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html",
-        "https://www.hawaiinewsnow.com/2026/12/16/carissa-moore-advances-lexus-pipe-masters-final-oahus-north-shore/"
+        "https://sports.yahoo.com/womens-college-basketball/articles/historic-womens-world-title-race-201108534.html",
+        "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJcmOhhVwHxyXLE14r_2W22PMpZUlWOauxSAiKPdUwA_ZU5kOtmhniTq1Zh0",
       "image_credit": "The Inertia",
@@ -61,29 +131,29 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJcmOhhVwHxyXLE14r_2W22PMpZUlWOauxSAiKPdUwA_ZU5kOtmhniTq1Zh0"
         },
         {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/historic-womens-world-title-race-201108534.html",
+          "title": "Historic Women's World Title Race Comes Down To One Heat At Pipeline",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI2011bPPLIA46PnuMo62iQzekt2Bf_cuoRz2Y5gTXzd_KidscAW5gerH8yic"
+        },
+        {
           "url": "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html",
           "title": "Massive Swell Sets Stage for Pipe Masters Showdown",
           "publisher": "picketfencemedia.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZFWd50DtPxiY6CQg8v9ia7XDJyG6Ng-FUNGRbLaSOPVUvcDiTshXkmrxke-A"
-        },
-        {
-          "url": "https://www.hawaiinewsnow.com/2026/12/16/carissa-moore-advances-lexus-pipe-masters-final-oahus-north-shore/",
-          "title": "Carissa Moore advances to Lexus Pipe Masters final on Oahu’s North Shore",
-          "publisher": "Hawaii News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmmQSBu-XnqT7dQeapft5gCx3BIJ2RsRtPhGmb7gDuJd-vS1agVMpQRmTKJGw"
         }
       ]
     },
     {
       "query": "connected vehicle security act 2026",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-17T17:00:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-        "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
-        "https://ca.finance.yahoo.com/news/us-senate-passes-chinese-car-000312535.html"
+        "https://www.freep.com/story/news/politics/2026/12/17/congress-passes-bill-banning-chinese-cars-linked-software/93278629007/",
+        "https://www.bbc.com/news/articles/c6g7llryv48ko"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRlOq-L9G5nfABV3U1i5Sg6yatLAcNytwX8Y7pJSJCiw4dCLHmLiz0bBWYGNI",
       "image_credit": "CNBC",
@@ -96,39 +166,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRlOq-L9G5nfABV3U1i5Sg6yatLAcNytwX8Y7pJSJCiw4dCLHmLiz0bBWYGNI"
         },
         {
-          "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
-          "title": "US set to ban Chinese cars despite fears it will backfire",
-          "publisher": "Reuters",
+          "url": "https://www.freep.com/story/news/politics/2026/12/17/congress-passes-bill-banning-chinese-cars-linked-software/93278629007/",
+          "title": "Bill banning Chinese cars, auto software goes to Trump for signature",
+          "publisher": "Detroit Free Press",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYja9Ds-MPVNMHmEWy2fNQLTO6TX2UCFjuklJkQh7Tjffz51O_UhmSxFmwlyo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8Pwegdm00Gco9KnQsb4m19X1OkUcWK_wr2swVApcPCcndDtJNAL2uk9Och_E"
         },
         {
-          "url": "https://ca.finance.yahoo.com/news/us-senate-passes-chinese-car-000312535.html",
-          "title": "US Senate passes Chinese car ban through at least 2042",
-          "publisher": "Yahoo! Finance Canada",
+          "url": "https://www.bbc.com/news/articles/c6g7llryv48ko",
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiXJoN2mHlb9zjIqFsC2YJpQlYayBRsUHejVlv18p2Ei_94npDYhrT-1oYn7Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8RdkE58BjkP0DU5j1yumI9-_G7mycbM6ZAsWqBevXNtHFVOk1ShfYgD-peGY"
         }
       ]
     },
     {
       "query": "buffalo bills dell pettus signing",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-17T17:00:00Z",
       "related_news_urls": [
-        "https://www.syracuse.com/buffalo-bills/2026/12/bills-signing-ex-patriots-s-dell-pettus.html",
-        "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-15-26",
-        "https://sports.yahoo.com/nfl/articles/bills-sign-former-patriots-player-144638346.html"
+        "https://buffalonews.com/sports/professional/nfl/bills/article_38320605-a23d-4310-a8ab-7e22b5239f9e.html",
+        "https://sports.yahoo.com/nfl/articles/former-patriots-defender-reportedly-signing-180102225.html",
+        "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-15-26"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjc5Mu_EAlERtbc76EVWzBOZNoPlUz3Ly0Fci4qiGxtYgNmsIzJabRLq27M5A",
-      "image_credit": "Syracuse.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5W-jHbNk9mp-JgR2o-dCtqaGWTUI5K1I71XN4tB1sjJisB1QNw7GNsbO7lU0",
+      "image_credit": "Buffalo News",
       "news": [
         {
-          "url": "https://www.syracuse.com/buffalo-bills/2026/12/bills-signing-ex-patriots-s-dell-pettus.html",
-          "title": "Bills signing Patriots safety who burned them on a fake punt",
-          "publisher": "Syracuse.com",
+          "url": "https://buffalonews.com/sports/professional/nfl/bills/article_38320605-a23d-4310-a8ab-7e22b5239f9e.html",
+          "title": "Bills add notable special teamer to practice squad before Bears game",
+          "publisher": "Buffalo News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjc5Mu_EAlERtbc76EVWzBOZNoPlUz3Ly0Fci4qiGxtYgNmsIzJabRLq27M5A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5W-jHbNk9mp-JgR2o-dCtqaGWTUI5K1I71XN4tB1sjJisB1QNw7GNsbO7lU0"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/former-patriots-defender-reportedly-signing-180102225.html",
+          "title": "Former Patriots defender reportedly signing with AFC East rival",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQT_yHPsYLt6huQo2a2PGqWmBci8y_XBjHTANOMg1agQHebJjxTTmIA_mtsBUA"
         },
         {
           "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-15-26",
@@ -136,13 +213,6 @@
           "publisher": "NFL Rumors - ProFootballRumors.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdk-w0cogBzTpWR-00J3b5kGKCEPnljPYaFEQyOferBejGuKo9ZrmgdswFGxo"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/bills-sign-former-patriots-player-144638346.html",
-          "title": "Bills sign former Patriots player ahead of Week 15 matchup vs Bears",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFDN2nBANeqEl6VYR47TVuBXdT6iNddcerYa-2brSfJ10c2pKF_5x14HdiP1A"
         }
       ]
     },
@@ -151,20 +221,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-17T17:00:00Z",
       "related_news_urls": [
-        "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/",
         "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026",
-        "https://wgntv.com/sports/bears-potential-home-playoff-games-go-on-sale-thursday/"
+        "https://www.cbsnews.com/chicago/news/bears-put-tickets-on-sale-potential-playoff-games/",
+        "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho",
-      "image_credit": "ABC7 Chicago",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7_mSEdqORT1yJPlQyep0P6wQwedtEbMmT-5qh-9Uvo2UrbCbFSNrNACC3gs",
+      "image_credit": "Chicago Bears",
       "news": [
-        {
-          "url": "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/",
-          "title": "Chicago Bears tickets for potential NFL playoff home games on sale Thursday",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
-        },
         {
           "url": "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026",
           "title": "Chicago Bears announce ticketing information for potential home playoff games",
@@ -173,11 +236,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7_mSEdqORT1yJPlQyep0P6wQwedtEbMmT-5qh-9Uvo2UrbCbFSNrNACC3gs"
         },
         {
-          "url": "https://wgntv.com/sports/bears-potential-home-playoff-games-go-on-sale-thursday/",
-          "title": "Bears: Potential home playoff games go on sale Thursday",
-          "publisher": "WGN-TV",
+          "url": "https://www.cbsnews.com/chicago/news/bears-put-tickets-on-sale-potential-playoff-games/",
+          "title": "Bears put tickets on sale for potential playoff games",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3j5rlCbZWmdB30xkZot7BMj0QxeZSWsByeROHWmFJ8_j_hT0WLdds6r5hfeg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMDSmUXL8PzYY-pt2-kE9aRZQnBXvey-b21BZ2moFru4B1l0cI_b32q5kqUYM"
+        },
+        {
+          "url": "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/",
+          "title": "Chicago Bears tickets for potential NFL playoff home games on sale Thursday",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
         }
       ]
     },
@@ -221,13 +291,20 @@
       "approx_searches": "200+",
       "published_at": "2026-12-17T17:00:00Z",
       "related_news_urls": [
+        "https://www.reutersconnect.com/item/israeli-right-wing-supporters-protest-against-new-pm-eisenkots-government-in-jerusalem/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlQ5UEFTWEhQUQ",
         "https://www.guardonline.com/news/world/aptopix-germany-daily-life/image_df5584f2-6a06-5d0c-8337-55c3b7e2c086.html",
-        "https://www.reutersconnect.com/collection/package/pictures-of-the-day-december-17-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDM1BLRzAwMDEwNzc2NQ",
-        "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFIUTA3Vw"
+        "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlA5UEFXVjFMSw"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhw_slQOSw8BwWI9m6dLAdrvKU3YnGeLhy3ksCfBmt3wakIntgpKVe1OWFCFM",
-      "image_credit": "The Batesville Daily Guard",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8U8tUFuVLHrOnzpg0W0ZXzdityJJcy1FjaHH91DJ2ASCFsFWdOPb09kqpbmc",
+      "image_credit": "Reuters Connect",
       "news": [
+        {
+          "url": "https://www.reutersconnect.com/item/israeli-right-wing-supporters-protest-against-new-pm-eisenkots-government-in-jerusalem/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlQ5UEFTWEhQUQ",
+          "title": "Licensable picture: Israeli right wing supporters protest against new PM Eisenkot's government, in Jerusalem",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8U8tUFuVLHrOnzpg0W0ZXzdityJJcy1FjaHH91DJ2ASCFsFWdOPb09kqpbmc"
+        },
         {
           "url": "https://www.guardonline.com/news/world/aptopix-germany-daily-life/image_df5584f2-6a06-5d0c-8337-55c3b7e2c086.html",
           "title": "APTOPIX Germany Daily Life",
@@ -236,59 +313,17 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhw_slQOSw8BwWI9m6dLAdrvKU3YnGeLhy3ksCfBmt3wakIntgpKVe1OWFCFM"
         },
         {
-          "url": "https://www.reutersconnect.com/collection/package/pictures-of-the-day-december-17-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDM1BLRzAwMDEwNzc2NQ",
-          "title": "Pictures of the Day | December 17, 2026",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-mkGe_jeofIzADXyXyvi5vL21amBcK3Q5sKGC3hsgfcNnbpwyzVyah5jTK_Y"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFIUTA3Vw",
+          "url": "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlA5UEFXVjFMSw",
           "title": "Licensable picture: Actors perform during a Living Nativity Scene at Postojna Cave",
           "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk3uUuIdDfKGllFGsZGo-8MurZDHJV6n8omXcY0PLq_hahgxR6gx8wEE-64FY"
-        }
-      ]
-    },
-    {
-      "query": "senator moreno",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T16:50:00Z",
-      "related_news_urls": [
-        "https://fox8.com/news/sen-moreno-demands-answers-from-norfolk-southern-i-team/",
-        "https://www.moreno.senate.gov/newsroom/press-releases/moreno-demands-norfolk-southern-restore-quality-service-for-ohio-business/",
-        "https://www.rollcall.com/2026/12/16/brown-plows-over-bennet-to-grab-ag-gavel"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGAvYndpZerXoWR7VS2QQgDXuNY7CNfZBB7JtXFHKT_n-msVZYq7du6ndTaQQ",
-      "image_credit": "FOX 8 News",
-      "news": [
-        {
-          "url": "https://fox8.com/news/sen-moreno-demands-answers-from-norfolk-southern-i-team/",
-          "title": "Sen. Moreno demands answers from Norfolk Southern: I-Team",
-          "publisher": "FOX 8 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGAvYndpZerXoWR7VS2QQgDXuNY7CNfZBB7JtXFHKT_n-msVZYq7du6ndTaQQ"
-        },
-        {
-          "url": "https://www.moreno.senate.gov/newsroom/press-releases/moreno-demands-norfolk-southern-restore-quality-service-for-ohio-business/",
-          "title": "Moreno Demands Norfolk Southern Restore Quality Service for Ohio Business",
-          "publisher": "U.S. Senate (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzlIlZIzhGPH9KfRG5syA4zSl6K8LMCQpm_9HPA7sTsgldeyC9bAPypz7nXtQ"
-        },
-        {
-          "url": "https://www.rollcall.com/2026/12/16/brown-plows-over-bennet-to-grab-ag-gavel",
-          "title": "Brown plows over Bennet to grab Ag gavel",
-          "publisher": "Roll Call",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSthFFRzeSQuLe5o2WN8Y_dDqhK80zmAzaMjSWSqE6gsKxolKXK_MY60g72UeI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU47_NjFztzH5Aap9R2W32zbp79qTe9XCfH3OmJ7nLVb3K-wfxhUBEy7-5h2Y"
         }
       ]
     },
     {
       "query": "south park",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-17T16:50:00Z",
       "related_news_urls": [
         "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
@@ -318,41 +353,6 @@
           "publisher": "HuffPost",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLn1-61_PBd19gZ3v4fMnoqoYwmuYjpEwrUbIyvNaw1U-sYYWyx49xvKan6Ig"
-        }
-      ]
-    },
-    {
-      "query": "blunt rochester",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T16:40:00Z",
-      "related_news_urls": [
-        "https://x.com/atrupar/status/2132534840096403724/video/1",
-        "https://x.com/atrupar/status/2132535477047558349/video/1",
-        "https://x.com/atrupar/status/2132873086772916707/video/1"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCYy7NKvFu1sueoKuF-Hx6-zgOApLvMOS6rSmv108BeeWrp3bMr2cEz_lkQRg",
-      "image_credit": "X",
-      "news": [
-        {
-          "url": "https://x.com/atrupar/status/2132534840096403724/video/1",
-          "title": "it's amazing how after two years of watching Trump fall asleep in meetings, his White House aides continue to subject him to unending, three-hour-long events for him where he falls",
-          "publisher": "X",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCYy7NKvFu1sueoKuF-Hx6-zgOApLvMOS6rSmv108BeeWrp3bMr2cEz_lkQRg"
-        },
-        {
-          "url": "https://x.com/atrupar/status/2132535477047558349/video/1",
-          "title": "Meloni: \"We have just heard President Putin speaking about growth and peace. But the hardest blow to global growth and peace in recent years, came from Russia's choice to unjustly ",
-          "publisher": "X",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeOEOGV3G57hvmwa3snqOIE7SZRwAhdjtmE4ZjJjZgk0QrxOQvsNwp0H_gxys"
-        },
-        {
-          "url": "https://x.com/atrupar/status/2132873086772916707/video/1",
-          "title": "Trump to the G20: \"We had a military conflict that was over very quickly, and we are now in working with the government and very much in control of what's happening in Venezuela. A",
-          "publisher": "X",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRzKryaY0JwbAYX0JvRiQj930YCyJCQmZZSAe94AkCGSECTKK2PbnxPfn-xCU"
         }
       ]
     }
