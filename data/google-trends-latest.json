@@ -3,16 +3,261 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T22:01:14.313354Z",
+  "checked_at": "2026-12-17T22:30:42.760327Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "chargers schedule",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T22:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
+        "https://sports.yahoo.com/nfl/articles/chargers-exciting-roster-move-pro-220123569.html",
+        "https://www.thefantasyfootballers.com/news/653750/-activated-from-ir/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObvq9L-mwEVqd1Ly2SC9iOKIO7AIwv5-fKxC8NPq9-eEabTM6-_xEi2Ay2v8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
+          "title": "Chargers star safety Derwin James activated from IR",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObvq9L-mwEVqd1Ly2SC9iOKIO7AIwv5-fKxC8NPq9-eEabTM6-_xEi2Ay2v8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/chargers-exciting-roster-move-pro-220123569.html",
+          "title": "Chargers make exciting roster move with All-Pro Derwin James for 49ers game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbRO10jTgVTk-cfcx_vFdxpJR1mABSD96IYbmQXBvvMHI2xacCdKanXxPMVEY"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/653750/-activated-from-ir/",
+          "title": "Derwin James Jr. Activated from IR",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbn4h-O3SfNPlSdM_X1YSib31Gi3qo3t4HMVm1IzcRHRQK2APnPsRhY1sw46k"
+        }
+      ]
+    },
+    {
+      "query": "st. louis cardinals",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T22:10:00Z",
+      "related_news_urls": [
+        "https://redbirdrants.com/top-prospect-rainiel-rodriguez-seems-to-agree-that-the-cardinals-should-extend-him",
+        "https://bvmsports.com/2026/12/17/how-good-were-the-2010s-cardinals-stlcards-cardinals-mlb-baseball-shorts/",
+        "https://sports.yahoo.com/mlb/articles/cardinals-struck-gold-19-old-193735974.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc1K2Y4KVduMiOWAwBRB9SNqz9DguN1okD-kxu_YrfFe7MIeItcmPMv3Cd-O0",
+      "image_credit": "Redbird Rants",
+      "news": [
+        {
+          "url": "https://redbirdrants.com/top-prospect-rainiel-rodriguez-seems-to-agree-that-the-cardinals-should-extend-him",
+          "title": "Top prospect Rainiel Rodriguez seems to agree that the Cardinals should extend him",
+          "publisher": "Redbird Rants",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc1K2Y4KVduMiOWAwBRB9SNqz9DguN1okD-kxu_YrfFe7MIeItcmPMv3Cd-O0"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/17/how-good-were-the-2010s-cardinals-stlcards-cardinals-mlb-baseball-shorts/",
+          "title": "How Good Were the 2010’s Cardinals? #STLCards #Cardinals #MLB #Baseball #Shorts",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN5T9JOf77eF7zhdYrg2kJuazNSTlRY_gSLXc3SbXUMtJfjK9ey00Op1HXyyk"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/cardinals-struck-gold-19-old-193735974.html",
+          "title": "Cardinals Struck Gold With 19-Year-Old Phenom Rainiel Rodriguez",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStrFHsOaJdlq894PqVapJ6Gr8mDgbSfM6pZTRO-CSe8BZNiy6utKxh2VRpTWs"
+        }
+      ]
+    },
+    {
+      "query": "arkansas supreme court",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T22:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+        "https://abcnews.com/US/arkansas-state-bar-exam-scandal-former-court-official/story?id=138983826",
+        "https://www.kait8.com/2026/12/17/paragould-attorney-calls-bar-exam-situation-unusual-case-first-impression/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR51RvkOBruipsXVMA0Ff8RrIc4hcP7pFBygdpuyZemeTFAJ8NgTUkhDp3tjn4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+          "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR51RvkOBruipsXVMA0Ff8RrIc4hcP7pFBygdpuyZemeTFAJ8NgTUkhDp3tjn4"
+        },
+        {
+          "url": "https://abcnews.com/US/arkansas-state-bar-exam-scandal-former-court-official/story?id=138983826",
+          "title": "Arkansas state bar exam scandal: Former court official pleads not guilty to 82 counts",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtvlVOyRHD07LlhY4S5Bi6if-JPJLx6lpDra-6u18xinUtcuLoupO1RJQsgxE"
+        },
+        {
+          "url": "https://www.kait8.com/2026/12/17/paragould-attorney-calls-bar-exam-situation-unusual-case-first-impression/",
+          "title": "Paragould attorney calls bar exam situation unusual: “A case of first impression”",
+          "publisher": "K8 News | Jonesboro, Arkansas",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR954SiBVaAvrl188t4mUEjKDi14muLHXpWDrxj-FYG3Cy3amkochAil_5wdcM"
+        }
+      ]
+    },
+    {
+      "query": "carabao cup draw",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T22:00:00Z",
+      "related_news_urls": [
+        "https://efl.com/news/2026/december/15/carabao-cup-semi-final-draw-details/",
+        "https://www.liverpoolfc.com/news/when-is-the-draw-for-carabao-cup-semi-finals",
+        "https://www.liverpool.com/liverpool-fc-news/features/carabao-cup-semifinal-draw-live-35071855"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD7S91PaS_pd1vwSpbk1weGk9urLkahk53ImpR_FyMOpaXqwmQrjJgsXsuXYc",
+      "image_credit": "EFL",
+      "news": [
+        {
+          "url": "https://efl.com/news/2026/december/15/carabao-cup-semi-final-draw-details/",
+          "title": "Carabao Cup Semi-Final draw details",
+          "publisher": "EFL",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD7S91PaS_pd1vwSpbk1weGk9urLkahk53ImpR_FyMOpaXqwmQrjJgsXsuXYc"
+        },
+        {
+          "url": "https://www.liverpoolfc.com/news/when-is-the-draw-for-carabao-cup-semi-finals",
+          "title": "When is the draw for the Carabao Cup semi-finals?",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtBmxD1daDp7avahBtGfiWRthkNCypQplHyJD_rnyanrddyDAwGyVlY-IROVY"
+        },
+        {
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/carabao-cup-semifinal-draw-live-35071855",
+          "title": "Carabao Cup semi-final draw LIVE: Liverpool, Everton and Man City discover opponents in final four",
+          "publisher": "Liverpool.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGJ36btQvLbqfMeRZtNPJyA3Usw52IwIBoYWpcRqS-g9YvLoyLOPjsEzlGczM"
+        }
+      ]
+    },
+    {
+      "query": "is jaylen brown playing tonight",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T21:50:00Z",
+      "related_news_urls": [
+        "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-update-jaylen-brown-dean-wade-sixers-vs-mavericks/774839/",
+        "https://sports.yahoo.com/nba/articles/76ers-change-jaylen-browns-status-181114626.html",
+        "https://www.nba.com/news/jaylen-brown-could-return-thursday-vs-mavs"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0BRrBYA0MkFNymEIBbJQT9C3rSOA-jYrL3rm3jMeo9Fq4ocjZXCl0ymrulGk",
+      "image_credit": "NBC Sports Philadelphia",
+      "news": [
+        {
+          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-update-jaylen-brown-dean-wade-sixers-vs-mavericks/774839/",
+          "title": "Brown and Wade nearing returns for skidding Sixers",
+          "publisher": "NBC Sports Philadelphia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0BRrBYA0MkFNymEIBbJQT9C3rSOA-jYrL3rm3jMeo9Fq4ocjZXCl0ymrulGk"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/76ers-change-jaylen-browns-status-181114626.html",
+          "title": "76ers Change Jaylen Brown's Status Before Mavericks Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFgEM_IAQ2oXM1y1KuUzZy64a2zram7RY68F7pOCyIzgvULt8ikiK4Rx8ebIM"
+        },
+        {
+          "url": "https://www.nba.com/news/jaylen-brown-could-return-thursday-vs-mavs",
+          "title": "Jaylen Brown could return to 76ers' lineup Thursday vs. Mavs",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSywOvrZYlAKJnY-3ivkF81pE9NmAWlKNc5sMf6_fscH6USUa-ZKAlBY2VH1Xc"
+        }
+      ]
+    },
+    {
+      "query": "kasie hunt",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T21:50:00Z",
+      "related_news_urls": [
+        "https://www.tvinsider.com/1326368/cnn-scott-jennings-kasie-hunt-trump-g20-doral-se-cupp/",
+        "https://www.rawstory.com/cnn-scott-jennings-trump/",
+        "https://www.imdb.com/news/ni66155142/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxVdEYuGh0Bduc923EDioDtzMTL9axLjIh0Ph0uR7w4S1AeMhAxg6wqbumSkE",
+      "image_credit": "TV Insider",
+      "news": [
+        {
+          "url": "https://www.tvinsider.com/1326368/cnn-scott-jennings-kasie-hunt-trump-g20-doral-se-cupp/",
+          "title": "CNN: Scott Jennings Gets Mocked on Kasie Hunt Show Over Bold Trump Claim",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxVdEYuGh0Bduc923EDioDtzMTL9axLjIh0Ph0uR7w4S1AeMhAxg6wqbumSkE"
+        },
+        {
+          "url": "https://www.rawstory.com/cnn-scott-jennings-trump/",
+          "title": "'Why believe them?' Scott Jennings' defense of Trump's summit profits instantly backfires",
+          "publisher": "Raw Story",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnZzT0fdGgBcvOH3N4O8WyhsX-VMk1vjqNY0zBMCdNXo4ERsLgRoLQgcdCnRk"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66155142/?ref_=nwc_art_perm",
+          "title": "CNN: Scott Jennings Gets Mocked on Kasie Hunt Show Over Bold Trump Claim",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs1SEGhyTwQqATeGzIZgPo7bZA7VaRgIpGv5B4QKsqEW2tN2L9NqH34PDHDec"
+        }
+      ]
+    },
+    {
+      "query": "sndk stock",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T21:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/sandisk-rises-6-despite-wells-190656163.html",
+        "https://www.trefis.com/stock/sndk/articles/635882/what-sent-sandisk-stock-higher/2026-12-17",
+        "https://seekingalpha.com/article/4978354-sandisk-the-market-is-pricing-in-too-much-damage"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdkCSKRMI7MLyZxGkcehTxCO7dXoM6oVF5fGXlv2NY3s35NE04_Trzj_z7yM4",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-rises-6-despite-wells-190656163.html",
+          "title": "SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron’s Report",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdkCSKRMI7MLyZxGkcehTxCO7dXoM6oVF5fGXlv2NY3s35NE04_Trzj_z7yM4"
+        },
+        {
+          "url": "https://www.trefis.com/stock/sndk/articles/635882/what-sent-sandisk-stock-higher/2026-12-17",
+          "title": "What Sent Sandisk Stock Higher?",
+          "publisher": "Trefis",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUtRJkMs34AG9w8E7OjLJdBLrsBWpSWBilbpeA7Rgx5JW61-q8_BKJtGUiRfg"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4978354-sandisk-the-market-is-pricing-in-too-much-damage",
+          "title": "Sandisk: The Market Is Pricing In Too Much Damage (NASDAQ:SNDK)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5OSx_vYzpCQHvDrmMahed1AsG-Bc7piC-ZQkniEamSVwBHmplzZr1i-j3YaI"
+        }
+      ]
+    },
     {
       "query": "oscar naasei",
       "approx_searches": "500+",
       "published_at": "2026-12-17T21:40:00Z",
       "related_news_urls": [
         "https://www.goal.com/en/news/barefoot-with-a-mother-who-sold-charcoal-the-fairytale-story-of-oscar-naasei-mourinho-s-latest-weapon/blt47f2a00890b9de82",
-        "https://getfootballnewsspain.com/real-madrid-trio-to-be-handed-rare-starts-in-copa-del-rey/",
+        "https://www.kickoff.com/world-news/african-football/ghanaian-defender-trains-with-real-madrid-ahead-of-copa-del-rey",
         "https://www.tufutbolero.com/en/news/oscar-naasei-from-unloading-trucks-to-mourinho-s-squad-ea2038"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnSiY7VfBZpqblG9VMR8droQ7d14PXF92HziiQURAaJF2wolSMJXbnjijvdtc",
@@ -26,11 +271,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnSiY7VfBZpqblG9VMR8droQ7d14PXF92HziiQURAaJF2wolSMJXbnjijvdtc"
         },
         {
-          "url": "https://getfootballnewsspain.com/real-madrid-trio-to-be-handed-rare-starts-in-copa-del-rey/",
-          "title": "Real Madrid trio to be handed rare starts in Copa del Rey",
-          "publisher": "Get Spanish Football News",
+          "url": "https://www.kickoff.com/world-news/african-football/ghanaian-defender-trains-with-real-madrid-ahead-of-copa-del-rey",
+          "title": "African youngster gets Real Madrid call-up!",
+          "publisher": "KickOff",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQexWEm6Yli8OFkBNOum-T9K-7rRSj7ZbmiWyHhHoGJMkk2RNYnWZtk5476OdY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWPL8NU1-v2J5HO6PbZU5FgXIs3McblgyllYdVnEv5qPzMMDzd0AvBtkyldo8"
         },
         {
           "url": "https://www.tufutbolero.com/en/news/oscar-naasei-from-unloading-trucks-to-mourinho-s-squad-ea2038",
@@ -43,29 +288,29 @@
     },
     {
       "query": "is deebo samuel playing today",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-17T21:40:00Z",
       "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-deommodore-lenoir-ruled-out-for-thursday-night",
-        "https://www.rotoballer.com/player-news/deebo-samuel-sr-s-questionable-tag-in-short-week-highlights-volatility/2023492",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-16/mike-evans-deebo-samuel-questionable-for-tnf",
+        "https://www.ninersnation.com/san-francisco-49ers-injuries/167367/49ers-rule-out-deommodore-lenoir-on-a-short-week-mike-evans-is-officially-questionable",
         "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/17/49ers-wrs-mike-evans-deebo-samuel-expected-to-play-vs-chargers/93280637007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_x54pwuTAMZj1_XVgfM0nmoH7ZP18t2Ioww98jQqeoB1cPrFnjlDh2HxAFGg",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8wINp24A3QMVG9HEcbQdQo8zvyScdA0M1OvrwwJpTsO5iF0v-id9HgyzXY14",
       "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-deommodore-lenoir-ruled-out-for-thursday-night",
-          "title": "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-16/mike-evans-deebo-samuel-questionable-for-tnf",
+          "title": "Mike Evans, Deebo Samuel questionable for TNF",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_x54pwuTAMZj1_XVgfM0nmoH7ZP18t2Ioww98jQqeoB1cPrFnjlDh2HxAFGg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8wINp24A3QMVG9HEcbQdQo8zvyScdA0M1OvrwwJpTsO5iF0v-id9HgyzXY14"
         },
         {
-          "url": "https://www.rotoballer.com/player-news/deebo-samuel-sr-s-questionable-tag-in-short-week-highlights-volatility/2023492",
-          "title": "Deebo Samuel Sr. Week 15 Outlook for Fantasy Football (2026)",
-          "publisher": "RotoBaller",
+          "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167367/49ers-rule-out-deommodore-lenoir-on-a-short-week-mike-evans-is-officially-questionable",
+          "title": "49ers rule out Deommodore Lenoir on a short week; Mike Evans is officially questionable",
+          "publisher": "Niners Nation",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB20SZh9fL5KZT45Dauq2j8RKJrtpG_RUf4daSZ3djzi3HcyqPNyNH_F5AcBI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8QPWBh3HPOps9BP88QcsEePr29WI8SEVGG2_A9NEtbIIlFz2ubRRNPRAPT4Y"
         },
         {
           "url": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/17/49ers-wrs-mike-evans-deebo-samuel-expected-to-play-vs-chargers/93280637007/",
@@ -108,251 +353,6 @@
           "publisher": "AOL.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmSFncDhmjoeuQHBoHJqNi4DwPqd-SaTj1WLSUbLbdto-kmsWCGt-FU-5FyTQ"
-        }
-      ]
-    },
-    {
-      "query": "david letterman",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T21:30:00Z",
-      "related_news_urls": [
-        "https://www.indystar.com/story/sports/nfl/colts/2026/12/17/pat-mcafee-called-excellent-by-david-letterman-for-espn-work/93262222007/",
-        "https://www.pennlive.com/sports/2026/12/david-letterman-has-strong-opinions-about-pat-mcafee-stephen-a-smith.html",
-        "https://www.profootballnetwork.com/david-letterman-stephen-smith-pat-mcafee-espn-face/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9kY87eS2e0XNPNOkt0WzP1yXcByfrgd-Re3g_TWbv8NYnS82NGTxw-pm7L2w",
-      "image_credit": "IndyStar",
-      "news": [
-        {
-          "url": "https://www.indystar.com/story/sports/nfl/colts/2026/12/17/pat-mcafee-called-excellent-by-david-letterman-for-espn-work/93262222007/",
-          "title": "Pat McAfee praised by David Letterman: 'In certain contexts, he's excellent'",
-          "publisher": "IndyStar",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9kY87eS2e0XNPNOkt0WzP1yXcByfrgd-Re3g_TWbv8NYnS82NGTxw-pm7L2w"
-        },
-        {
-          "url": "https://www.pennlive.com/sports/2026/12/david-letterman-has-strong-opinions-about-pat-mcafee-stephen-a-smith.html",
-          "title": "David Letterman has strong opinions about Pat McAfee, Stephen A. Smith",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl2vjwrVw28eKGAnKC_KaEiaoyeOrCyFvsde52lSNitKVUIDMIMR75fn7-aOM"
-        },
-        {
-          "url": "https://www.profootballnetwork.com/david-letterman-stephen-smith-pat-mcafee-espn-face/",
-          "title": "David Letterman Makes Feelings Clear on Sports Media’s Biggest Stars",
-          "publisher": "Pro Football Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa-C12d1t3b9AxJyluErd56komI8UGZJBtFENh1dC_IcWviVumDfKRUeqs2eI"
-        }
-      ]
-    },
-    {
-      "query": "is there a post credit scene in doomsday",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T21:20:00Z",
-      "related_news_urls": [
-        "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
-        "https://www.yahoo.com/entertainment/movies/trailers/articles/discover-exclusive-post-credit-scenes-182626818.html",
-        "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr2oj_RNs_Zc90WH-jHZi58_QXxOoaP0M0pG33FErmTFSpQ84eg1qPEySXysc",
-      "image_credit": "BGR",
-      "news": [
-        {
-          "url": "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
-          "title": "How Many Post-Credits Scenes Does Avengers: Doomsday Have? Here's Your Spoiler-Free Answer",
-          "publisher": "BGR",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr2oj_RNs_Zc90WH-jHZi58_QXxOoaP0M0pG33FErmTFSpQ84eg1qPEySXysc"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/discover-exclusive-post-credit-scenes-182626818.html",
-          "title": "Discover the Exclusive Post-Credit Scenes in 'Avengers: Doomsday' and Their Cost",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRySmljXhGQdRdlWLKSAjApgcLTsblXpLel4a71iko550_tNKM8j3VTSR4u80"
-        },
-        {
-          "url": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
-          "title": "Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQavf7mBX3QWjOC9goT6CS1BW4BOp0QJTAqebLPJanENQB2qV_BmA3GbH6t1SM"
-        }
-      ]
-    },
-    {
-      "query": "winter weather holiday travel forecast",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T21:20:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
-        "https://abc7news.com/post/christmas-bay-area-weather-possible-record-cold-temperatures-king-tides-storms-rain-holiday-week/20172794/",
-        "https://www.usatoday.com/story/news/weather/2026/12/17/christmas-weather-forecast-storms/93277429007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaKBnswq_Z85SiYDLn5Et-SqgWC9kKncp5birhFztNtYF3NPEEA4B3gh3RkuM",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
-          "title": "Powerful Christmas week storm threatens at least 35 states with heavy rain, severe weather and snow",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaKBnswq_Z85SiYDLn5Et-SqgWC9kKncp5birhFztNtYF3NPEEA4B3gh3RkuM"
-        },
-        {
-          "url": "https://abc7news.com/post/christmas-bay-area-weather-possible-record-cold-temperatures-king-tides-storms-rain-holiday-week/20172794/",
-          "title": "Christmas Bay Area Weather: Possible record cold temperatures, king tides, storms and rain over holiday week",
-          "publisher": "ABC7 Bay Area",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNaa3RP5qtqeke70FyVc5B6CseO4jxdszxV17tW-cyaDH8_wVmoax_P9WMY2s"
-        },
-        {
-          "url": "https://www.usatoday.com/story/news/weather/2026/12/17/christmas-weather-forecast-storms/93277429007/",
-          "title": "'Significant' Christmas week storm to hit huge swath of US",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJWhg_624m1Bo3AS9FNKpFBO93chaV0O-qYcsiY00alot-yA1N5lAl061_LLU"
-        }
-      ]
-    },
-    {
-      "query": "nke stock",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T21:10:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-        "https://www.bloomberg.com/news/articles/2026-12-17/nike-reports-another-weak-quarter-as-sales-slump-deepens",
-        "https://www.tikr.com/blog/nike-could-miss-street-views-oppenheimer-says-options-traders-expect-an-8-29-move-either-way?ref=yahoofinance&tlnk=yf-261217-5jmj35m9"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVdm-KORf3zhLdO4BGldEVm77aGbZPTbvfpRy5kHRL0irs972cpbZ_omri5Mo",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-          "title": "Nike is set to report earnings after the bell. Here's what to expect",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVdm-KORf3zhLdO4BGldEVm77aGbZPTbvfpRy5kHRL0irs972cpbZ_omri5Mo"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nike-reports-another-weak-quarter-as-sales-slump-deepens",
-          "title": "Nike Reports Another Weak Quarter as Sales Slump Deepens",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyz7sGSI4Ob4xDLQIVw0Bkcqm0AvOkhdFIJ-uWDZbkGr3faQInAHI9MaZbVWM"
-        },
-        {
-          "url": "https://www.tikr.com/blog/nike-could-miss-street-views-oppenheimer-says-options-traders-expect-an-8-29-move-either-way?ref=yahoofinance&tlnk=yf-261217-5jmj35m9",
-          "title": "Nike Could Miss Street Views, Oppenheimer Says. Options Traders Expect an 8.29% Move Either Way.",
-          "publisher": "TIKR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaR8k4OIRxiElwPRLP0vpLSwVE26oOnIrgYhetCr3JZdMeM46nPWPvi6a5m_g"
-        }
-      ]
-    },
-    {
-      "query": "cybercab",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T21:10:00Z",
-      "related_news_urls": [
-        "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/",
-        "https://www.nbcmiami.com/news/local/video-tesla-cybercab-miami-beach-beachwalk/3901439/",
-        "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzijJvWA05Ja96aKiKPBX1ZKikO_-nsKO8mMfOguyIN4q4nrCdO3wB7o5CEVk",
-      "image_credit": "WSVN",
-      "news": [
-        {
-          "url": "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/",
-          "title": "Bicyclist stops Tesla Cybercab that drove onto busy Miami Beach Beachwalk; no injuries reported",
-          "publisher": "WSVN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzijJvWA05Ja96aKiKPBX1ZKikO_-nsKO8mMfOguyIN4q4nrCdO3wB7o5CEVk"
-        },
-        {
-          "url": "https://www.nbcmiami.com/news/local/video-tesla-cybercab-miami-beach-beachwalk/3901439/",
-          "title": "Caught on video: Tesla Cybercab drives onto Miami Beach Beachwalk",
-          "publisher": "NBC 6 South Florida",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyukc8jyW6U9tggblAlbjFQK_ZBfxelxhEv4wso1SJgp-D1X9Wp3k-3YI1WJk"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html",
-          "title": "‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi3cGxpo0ScE71LWsgdlTeBDr245LeAhRpSMhn6NSIGKiue7CbaxRhUXxls4o"
-        }
-      ]
-    },
-    {
-      "query": "ncaa volleyball schedule",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T21:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026",
-        "https://www.ncaa.com/news/volleyball-women/article/2026-12-17/2026-di-womens-volleyball-championship-bracket-schedule-scores",
-        "https://www.statecollege.com/articles/penn-state-sports/the-number-of-women-head-coaches-in-volleyballs-final-four-just-one-katie-schumacher-cawley/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLCGhXv0wntzL9VX5h1_MAiI16_jkqrxW5vV3JEdtIqWkazABUbxH4H9SNDX4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026",
-          "title": "Women's volleyball semis, finals: Top storylines and players",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLCGhXv0wntzL9VX5h1_MAiI16_jkqrxW5vV3JEdtIqWkazABUbxH4H9SNDX4"
-        },
-        {
-          "url": "https://www.ncaa.com/news/volleyball-women/article/2026-12-17/2026-di-womens-volleyball-championship-bracket-schedule-scores",
-          "title": "2026 DI women’s volleyball championship: Bracket, schedule, scores",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgKy2Scmc2T1U92r7Twk-dEb2UIVVdVUUmxPpe1lIwWgyfPkDFkvcGihqR2CE"
-        },
-        {
-          "url": "https://www.statecollege.com/articles/penn-state-sports/the-number-of-women-head-coaches-in-volleyballs-final-four-just-one-katie-schumacher-cawley/",
-          "title": "The Number of Women Head Coaches in Volleyball’s Final Four? Just One: Katie Schumacher-Cawley",
-          "publisher": "StateCollege.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpZvUnT3G-vNJAlZ0o6lU5sw5gbV6BXggj9LgCz0K-SxMoM0Py6UOGD3hVbxI"
-        }
-      ]
-    },
-    {
-      "query": "mu stock",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-17T21:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-        "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
-        "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDqb_5wvDW3YTbrt3rntmmEv51zdAO6D6o2wHm2a4HAmJdoTkxjTrVooDRhU",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-          "title": "Micron beats on earnings as revenue more than quadruples",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDqb_5wvDW3YTbrt3rntmmEv51zdAO6D6o2wHm2a4HAmJdoTkxjTrVooDRhU"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
-          "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8dlRnGRsMAroZnqHojWmpbD-k8Rkx-KG4mi4GBbcLBM4rCk3Plp41mF4yWNc"
-        },
-        {
-          "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
-          "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY07uLRVAxqPAOqy0hYLAKDQdCC5dO-gEW80rKEMeYrDkIkAIXGzo9hMJrBwM"
         }
       ]
     }
