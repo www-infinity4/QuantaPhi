@@ -3,16 +3,86 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T06:35:44.840917Z",
+  "checked_at": "2026-12-17T07:01:08.461064Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "spacex",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T06:40:00Z",
+      "related_news_urls": [
+        "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts",
+        "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child",
+        "https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyPkSfyRCJhT1klgS3X4JGa-6HMpNBc5vtRxRSGjtT7UE8sVWo3tGuXTvA9s",
+      "image_credit": "Fox Business",
+      "news": [
+        {
+          "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts",
+          "title": "Musk gives update on SpaceX shares for Trump Accounts",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyPkSfyRCJhT1klgS3X4JGa-6HMpNBc5vtRxRSGjtT7UE8sVWo3tGuXTvA9s"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child",
+          "title": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmhhTXuCHImBmynXK2wbkiFNqEVqeuimBzGmS85HLIFs4laR0C4FAZDt7UGnY"
+        },
+        {
+          "url": "https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/",
+          "title": "SpaceX says Musk can gift shares to kids' Trump Accounts after Goldman Sach waiver",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNbZ4RTFFr-qzU8c-_AFqD8fsw7U7Tuvs6M26pI-y3MnWtdUmK7hdvToDMDBs"
+        }
+      ]
+    },
+    {
+      "query": "uhaul",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T06:30:00Z",
+      "related_news_urls": [
+        "https://ktla.com/news/local-news/stolen-uhaul-human-remains-torrance/",
+        "https://abc7.com/story/questions-swirl-28-peoples-remains-found-stolen-haul-torrance-15-bodies-13-cremated/20164129/",
+        "https://www.latimes.com/california/story/2026-12-15/28-sets-of-human-remains-found-inside-u-haul-in-torrance"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtwT48GQZQtH6ejH-kQmR9FgXsiRO_HqhOG2KgbU0bpulF-FHxa0y0NPNg6mo",
+      "image_credit": "KTLA",
+      "news": [
+        {
+          "url": "https://ktla.com/news/local-news/stolen-uhaul-human-remains-torrance/",
+          "title": "15 bodies found inside stolen U-Haul truck in Los Angeles County",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtwT48GQZQtH6ejH-kQmR9FgXsiRO_HqhOG2KgbU0bpulF-FHxa0y0NPNg6mo"
+        },
+        {
+          "url": "https://abc7.com/story/questions-swirl-28-peoples-remains-found-stolen-haul-torrance-15-bodies-13-cremated/20164129/",
+          "title": "Questions swirl after 28 people's remains found in stolen U-Haul in Torrance; 15 bodies, 13 cremated remains",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0ck16GBy3cYZHNFoZPdUSh7rMaVePKSw-OSzympfYn0Fodqmigw8PzJGdjZM"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-15/28-sets-of-human-remains-found-inside-u-haul-in-torrance",
+          "title": "28 sets of human remains found inside U-Haul in Torrance, almost double initial estimate",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZgXf5K7Mj46Nnxsc4PsZWwa0kjt_URlNrLittBCielm7oh98Rp_2LRaTmF0Q"
+        }
+      ]
+    },
     {
       "query": "spacex launch",
       "approx_searches": "500+",
       "published_at": "2026-12-17T06:20:00Z",
       "related_news_urls": [
         "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-        "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
         "https://www.vcstar.com/story/news/local/california/2026/12/16/spacex-falcon-9-rocket-launch-today-vandenberg/93227379007/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC3ZMPBYTPxbHhR_eB7lVkbh9Qyink7kkp77oDuWwp15mUQ6HTLTtxRhLQKnM",
@@ -26,11 +96,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC3ZMPBYTPxbHhR_eB7lVkbh9Qyink7kkp77oDuWwp15mUQ6HTLTtxRhLQKnM"
         },
         {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-          "title": "SpaceX launches classified Space Force mission from California (video, photos)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
+          "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
           "publisher": "Space",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4t-9tTedAVhalyQZgrEvFPuxlKncOfizf_35dKbj5ZhIrO8PbY-jDjywj3ok"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRojd_n3FcZcmhSdlQK8ivHktM8Y9Dm5l5dhL8wEU-nE3Q4S2hSUPtgjZDCr44"
         },
         {
           "url": "https://www.vcstar.com/story/news/local/california/2026/12/16/spacex-falcon-9-rocket-launch-today-vandenberg/93227379007/",
@@ -38,6 +108,41 @@
           "publisher": "Ventura County Star",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmqAkU1YzYyRQnGY-UYa3vsUX9fRTDpT9XV1tTZ7j82nsU4KANknsSEuysee0"
+        }
+      ]
+    },
+    {
+      "query": "xqc",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T06:20:00Z",
+      "related_news_urls": [
+        "https://x.com/i/trending/2132984213984915670",
+        "https://www.aol.com/articles/streamer-xqc-rage-prompting-video-202058000.html",
+        "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5_86v8TnEYeNQqwnSTcIAZemUa2AL8swxLTP0zacvE595phKt1ORDUR99DPI",
+      "image_credit": "X",
+      "news": [
+        {
+          "url": "https://x.com/i/trending/2132984213984915670",
+          "title": "xQc Streams AI 'Vibe Coding' to Build Games and Animations",
+          "publisher": "X",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5_86v8TnEYeNQqwnSTcIAZemUa2AL8swxLTP0zacvE595phKt1ORDUR99DPI"
+        },
+        {
+          "url": "https://www.aol.com/articles/streamer-xqc-rage-prompting-video-202058000.html",
+          "title": "Streamer xQc Is ‘Rage-Prompting’ a Video Game With OpenAI’s Help. He Should Probably Relax",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWWrDsHXtEgslREJveEpvC65y64Y3kOF4fnq4m--nTZMtfvdYjQtCID7ea7TM"
+        },
+        {
+          "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+          "publisher": "Decrypt",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEobaK4xbqY5tt5q0e4fwb_tNgrHQSAUrCArzd2AxA45oAZXXQt-w0HuDC7CA"
         }
       ]
     },
@@ -77,47 +182,12 @@
       ]
     },
     {
-      "query": "xqc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T06:20:00Z",
-      "related_news_urls": [
-        "https://x.com/i/trending/2132984213984915670",
-        "https://www.aol.com/articles/streamer-xqc-rage-prompting-video-202058000.html",
-        "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5_86v8TnEYeNQqwnSTcIAZemUa2AL8swxLTP0zacvE595phKt1ORDUR99DPI",
-      "image_credit": "X",
-      "news": [
-        {
-          "url": "https://x.com/i/trending/2132984213984915670",
-          "title": "xQc Dons Motion Capture Suit for AI Ping Pong Game",
-          "publisher": "X",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5_86v8TnEYeNQqwnSTcIAZemUa2AL8swxLTP0zacvE595phKt1ORDUR99DPI"
-        },
-        {
-          "url": "https://www.aol.com/articles/streamer-xqc-rage-prompting-video-202058000.html",
-          "title": "Streamer xQc Is ‘Rage-Prompting’ a Video Game With OpenAI’s Help. He Should Probably Relax",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWWrDsHXtEgslREJveEpvC65y64Y3kOF4fnq4m--nTZMtfvdYjQtCID7ea7TM"
-        },
-        {
-          "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-          "publisher": "Decrypt",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEobaK4xbqY5tt5q0e4fwb_tNgrHQSAUrCArzd2AxA45oAZXXQt-w0HuDC7CA"
-        }
-      ]
-    },
-    {
       "query": "sara duterte impeachment update",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-17T06:10:00Z",
       "related_news_urls": [
         "https://www.reuters.com/live/philippines-impeachment-live-vice-president-sara-duterte-could-be-removed-senate-2026-12-17/",
-        "https://www.bloomberg.com/news/live-blog/2026-12-17/philippines-sara-duterte-impeachment-trial-live-updates",
+        "https://newsinfo.inquirer.net/2359025/look-how-senator-judges-voted-on-sara-dutertes-impeachment-case",
         "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ9orcScK5yaSwmd7HR7rQX5lDoMIsA3hBPr-DkOCwGYUyfLJyntx71jHsoiQ",
@@ -131,11 +201,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ9orcScK5yaSwmd7HR7rQX5lDoMIsA3hBPr-DkOCwGYUyfLJyntx71jHsoiQ"
         },
         {
-          "url": "https://www.bloomberg.com/news/live-blog/2026-12-17/philippines-sara-duterte-impeachment-trial-live-updates",
-          "title": "Three Philippine Senators Vote to Convict Sara Duterte in Ongoing Trial",
-          "publisher": "Bloomberg",
+          "url": "https://newsinfo.inquirer.net/2359025/look-how-senator-judges-voted-on-sara-dutertes-impeachment-case",
+          "title": "LOOK: How senator-judges voted on Sara Duterte’s impeachment case",
+          "publisher": "Inquirer.net",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj_qO2S8pRNthJsk36ShaDXqYtbr9pOyDPINiJ6So3YiuEAnOXDkIgyylQ-hE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN_KgRvTZzwLlhR8PSVIBf5AFt5t-NFSlKdNlgNlvGUnnVHz25-E1Z5GEghPI"
         },
         {
           "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte",
@@ -182,48 +252,13 @@
       ]
     },
     {
-      "query": "mitch marner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T06:00:00Z",
-      "related_news_urls": [
-        "https://heavy.com/sports/nhl/toronto-maple-leafs/maple-leafs-matthews-unrecoverable-move/",
-        "https://www.tsn.ca/video/2026/12/10/o-dog-does-he-really-need-until-the-summer-to-figure-out-this-is-not-working/",
-        "https://sports.yahoo.com/nhl/articles/nhl-rumours-maple-leafs-may-124811869.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgqDVrGncOTjWv5fU5DWu-sZtZC4cbzK-4uE8rYtxjmx5pH-5Jgw0xY8ZVO7w",
-      "image_credit": "Heavy.com",
-      "news": [
-        {
-          "url": "https://heavy.com/sports/nhl/toronto-maple-leafs/maple-leafs-matthews-unrecoverable-move/",
-          "title": "Maple Leafs Doomed To Repeat \"Unrecoverable Move\"?",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgqDVrGncOTjWv5fU5DWu-sZtZC4cbzK-4uE8rYtxjmx5pH-5Jgw0xY8ZVO7w"
-        },
-        {
-          "url": "https://www.tsn.ca/video/2026/12/10/o-dog-does-he-really-need-until-the-summer-to-figure-out-this-is-not-working/",
-          "title": "O-Dog: 'Does he really need until the summer to figure out this is not working?'",
-          "publisher": "TSN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdGb83-PvZaFJyLENopLLxIPAek12FVlFwk8Qlja1EoZe3SctjmgynnY_8yW4"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/nhl-rumours-maple-leafs-may-124811869.html",
-          "title": "NHL Rumours: Maple Leafs May Face Nightmare Situation With Auston Matthews",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLun67z-FgGtqiL6mEg0ORa2BAWyCG-Evkpw0xeSOyLX9-A4qxqxSFUiCuZ-s"
-        }
-      ]
-    },
-    {
       "query": "jonah hill",
       "approx_searches": "200+",
       "published_at": "2026-12-17T06:00:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/celebrity/articles/fans-concerned-jonah-hills-health-154333430.html",
-        "https://twaslnews1.twaslnews.com/9749803/",
-        "https://www.complex.com/style/a/markelibert/jonah-hill-alex-moss-custom-iced-out-chain"
+        "https://www.complex.com/style/a/markelibert/jonah-hill-alex-moss-custom-iced-out-chain",
+        "https://twaslnews1.twaslnews.com/9749803/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeccvb3CrZoFPjcKheof3PMlNd0iU1_uJBdc0frgCpKnhlR5tMhdX5oYhzF4A",
       "image_credit": "Yahoo",
@@ -236,18 +271,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeccvb3CrZoFPjcKheof3PMlNd0iU1_uJBdc0frgCpKnhlR5tMhdX5oYhzF4A"
         },
         {
-          "url": "https://twaslnews1.twaslnews.com/9749803/",
-          "title": "Jonah Hill: photo shows notably thin appearance",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBq9ZiNEX8W-Zi8FK4VF4FffV3h-dfR5R2Gfg_leF553mTbL05V1UnoP3FEZI"
-        },
-        {
           "url": "https://www.complex.com/style/a/markelibert/jonah-hill-alex-moss-custom-iced-out-chain",
           "title": "Jonah Hill Joins Alex Moss' Star-Studded Hip-Hop Client List With Custom Iced-Out Chain",
           "publisher": "Complex",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUOI8h6FCACuG6UQkV7S-DCVi8JfSN8bFbJylGsS5YIAsx2WflBCbAVMml0hw"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9749803/",
+          "title": "Jonah Hill: photo shows notably thin appearance",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBq9ZiNEX8W-Zi8FK4VF4FffV3h-dfR5R2Gfg_leF553mTbL05V1UnoP3FEZI"
         }
       ]
     },
@@ -287,72 +322,37 @@
       ]
     },
     {
-      "query": "sentry",
-      "approx_searches": "100+",
+      "query": "mitch marner",
+      "approx_searches": "200+",
       "published_at": "2026-12-17T06:00:00Z",
       "related_news_urls": [
-        "https://aiptcomics.com/2026/12/16/the-sentry-lost-in-the-void-review/",
-        "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
-        "https://www.yahoo.com/entertainment/movies/articles/marvel-avengers-doomsday-rollout-entertaining-042100083.html"
+        "https://www.newsbreak.com/total-pro-sports-313944020/5073953021508-podcaster-exposes-alleged-toronto-human-trafficking-bust-with-nba-nhl-players-involved-names-2-big-time-superstars-that-have-everyone-in-shock-video",
+        "https://www.yardbarker.com/nba/articles/dj_akademiks_teases_major_scandal_involving_married_top_10_nba_star/s1_17759_44716047",
+        "https://peradaban.id/en/embiid-marner-trafficking-claims"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPLQ-YDek2hloeK8En48d2F7nvuo4OnhWNMcXaa0Koll67hTT-j2uO0Wmljlg",
-      "image_credit": "AIPT",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScxwEI7K7-xKjjdGf-sztNbyL_WIYcTjhEt8hPygGNfgWrgaokCNUJqzBHOfA",
+      "image_credit": "NewsBreak: Local News & Alerts",
       "news": [
         {
-          "url": "https://aiptcomics.com/2026/12/16/the-sentry-lost-in-the-void-review/",
-          "title": "‘The Sentry: Lost in the Void’ is visually and emotionally stirring",
-          "publisher": "AIPT",
+          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5073953021508-podcaster-exposes-alleged-toronto-human-trafficking-bust-with-nba-nhl-players-involved-names-2-big-time-superstars-that-have-everyone-in-shock-video",
+          "title": "Podcaster Exposes Alleged Toronto Human Trafficking Bust With NBA & NHL Players Involved, Names 2 Big-Time Superstars That Have Everyone In Shock [VIDEO]",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPLQ-YDek2hloeK8En48d2F7nvuo4OnhWNMcXaa0Koll67hTT-j2uO0Wmljlg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScxwEI7K7-xKjjdGf-sztNbyL_WIYcTjhEt8hPygGNfgWrgaokCNUJqzBHOfA"
         },
         {
-          "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
-          "title": "‘Avengers: Doomsday’ Review: Action-Packed but Tough to Follow",
-          "publisher": "The New York Times",
+          "url": "https://www.yardbarker.com/nba/articles/dj_akademiks_teases_major_scandal_involving_married_top_10_nba_star/s1_17759_44716047",
+          "title": "DJ Akademiks Teases Major Scandal Involving Married Top-10 NBA Star",
+          "publisher": "Yardbarker",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkNGryopqcWJbrImY1hTqZ9hyquNRTrxu77CgPeMgj9PS_Q1BULkM6JXwpeBo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwJu_GrfXSaKDptrW-OgFQKT7CJmzCXYJ3lYug3M0SRCkP3C8WwkVl7RKR1E4"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-avengers-doomsday-rollout-entertaining-042100083.html",
-          "title": "Marvel’s ‘Avengers: Doomsday’ Rollout Is An Entertaining Disaster",
-          "publisher": "Yahoo",
+          "url": "https://peradaban.id/en/embiid-marner-trafficking-claims",
+          "title": "Podcaster Names Embiid and Marner in Unverified Trafficking Claims",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTQG3JcPBu2JLBDYSSrxl6Zfrl_OngghBrXJyoUGBkxzYcmVyA-HpSre_Yuec"
-        }
-      ]
-    },
-    {
-      "query": "andrew garfield",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T05:50:00Z",
-      "related_news_urls": [
-        "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-        "https://www.yahoo.com/entertainment/movies/articles/andrew-garfield-makes-stark-admission-195349513.html",
-        "https://roanoke.com/life-entertainment/nation-world/home-garden/article_82a0afeb-5997-558c-878f-f676d2c8eba6.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-SscSAeP7yhOFgNQkQZGAYdC0MZohr5lMS2FCxMvP7gofeYF-050gp2RRcXQ",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-          "title": "Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-SscSAeP7yhOFgNQkQZGAYdC0MZohr5lMS2FCxMvP7gofeYF-050gp2RRcXQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/andrew-garfield-makes-stark-admission-195349513.html",
-          "title": "Andrew Garfield Makes Stark Admission About Playing Sam Altman in ‘Artificial’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8k5BKPkN4yvHxz8Kyuo7VzI5sG03AfkdGyylKg6e5XFD1piICGL87FbIuGAU"
-        },
-        {
-          "url": "https://roanoke.com/life-entertainment/nation-world/home-garden/article_82a0afeb-5997-558c-878f-f676d2c8eba6.html",
-          "title": "What it costs to install a heat pump in your state",
-          "publisher": "Roanoke Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHUVp2BxAF7k6VKL2ryiL3XzoX4LeYwZ2FO_mOdOfwLqVxoyk9Ki4ucRQA9-4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk56alCG4UJNq1cRd0m9J9Qm4lZnK_WjOjUVl6WlE-gFEHfXzzkaTZrfSmTNk"
         }
       ]
     }
