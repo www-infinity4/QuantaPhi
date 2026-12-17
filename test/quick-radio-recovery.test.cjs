@@ -44,8 +44,8 @@ function boot(failingTitles=[], delayed=false, missingFeed=false){
   },
   clearTimeout(id){timers.delete(id)},
   fetch:async url=>{
-   if(missingFeed && !url.startsWith("https:"))return {ok:false,status:404};
-   if(delayed && url.startsWith('https:')){
+   if(missingFeed && url!=='/quick-radio-catalog.json')return {ok:false,status:404};
+   if(delayed && url==='/quick-radio-catalog.json'){
     await supplemental;
     return {ok:true,json:async()=>({tracks:[...tracks].reverse()})};
    }
@@ -153,4 +153,18 @@ test('silent connection timeout advances once and pause cancels recovery',async(
  assert.equal(audio.src,app.tracks[1].url);
  play.dispatch('click');
  assert.equal(app.timers.size,0);
+});
+
+test('backup is a complete same-origin catalog of distinct public audio files',()=>{
+ const {tracks}=JSON.parse(fs.readFileSync('quick-radio-catalog.json','utf8'));
+ assert.equal(tracks.length,274);
+ assert.equal(new Set(tracks.map(row=>row.url)).size,274);
+ for(const {title,url} of tracks){
+  assert.ok(title.trim());
+  const file=new URL(url);
+  assert.equal(file.protocol,'https:');
+  assert.ok(['archive.org','www.orangefreesounds.com','orangefreesounds.com'].includes(file.hostname));
+  assert.equal(file.username+file.password+file.search,'');
+  assert.match(file.pathname,/\.(mp3|ogg)$/i);
+ }
 });
