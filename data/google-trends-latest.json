@@ -3,41 +3,321 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T11:31:00.165343Z",
+  "checked_at": "2026-12-17T12:01:24.404588Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "shuai zhang",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T11:00:00Z",
+      "query": "kcrg",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T11:40:00Z",
       "related_news_urls": [
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/5e14ba90-b183-4d72-812e-de44d0193ce2/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/e35191fd-20b4-4bcb-958c-03dd75f14ee4/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/b5e0c478-ad2c-40bd-b1f3-eae4559cb50d/"
+        "https://www.kcci.com/article/iowa-weather-light-snow-chances-return-wednesday-night-thursday-morning/74718235",
+        "https://www.kcrg.com/2026/12/16/first-alert-snow-could-create-slick-roads/",
+        "https://www.desmoinesregister.com/story/weather/iowa/2026/12/15/des-moines-weather-forecast-snow/93245676007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzWL0qotlZD7BGQncO9S5JdaF80EZNTbOS9_OWOKjY0J1wg_u4_cnj7lzgATY",
-      "image_credit": "Robinhood",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIZ-OmduJBR309KFVYTB0B99-hAZIiQ7SjuWmfLaTnSNjzOKDEeIxlmPXA4a0",
+      "image_credit": "KCCI",
       "news": [
         {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/5e14ba90-b183-4d72-812e-de44d0193ce2/",
-          "title": "December 17, 2026: Hiroki Moriya vs Hayato Matsuoka Tennis Prediction Market",
-          "publisher": "Robinhood",
+          "url": "https://www.kcci.com/article/iowa-weather-light-snow-chances-return-wednesday-night-thursday-morning/74718235",
+          "title": "Iowa weather: Light snow showers tonight with a warmup coming",
+          "publisher": "KCCI",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzWL0qotlZD7BGQncO9S5JdaF80EZNTbOS9_OWOKjY0J1wg_u4_cnj7lzgATY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIZ-OmduJBR309KFVYTB0B99-hAZIiQ7SjuWmfLaTnSNjzOKDEeIxlmPXA4a0"
         },
         {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/e35191fd-20b4-4bcb-958c-03dd75f14ee4/",
-          "title": "December 15, 2026: Joao Victor Couto Loureiro vs Gabriel Schenekenberg Tennis Prediction Market",
-          "publisher": "Robinhood",
+          "url": "https://www.kcrg.com/2026/12/16/first-alert-snow-could-create-slick-roads/",
+          "title": "FIRST ALERT: Flakes starting to fly, more into the night",
+          "publisher": "KCRG",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVu3FQF3DBBSEefiZXboOh2-EjDHrfPwS_TuxbOv-SY-QPBhYGjsB_StwzdiQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWm2Nv_ZtNQAQyRZdUVPWHhpWNan-woCiyTOrxByodThlxKXw2WLV3Mz3uRkI"
         },
         {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/b5e0c478-ad2c-40bd-b1f3-eae4559cb50d/",
-          "title": "December 15, 2026: Sergio Luis Hernandez Ramirez vs Matteo Covato Tennis Prediction Market",
-          "publisher": "Robinhood",
+          "url": "https://www.desmoinesregister.com/story/weather/iowa/2026/12/15/des-moines-weather-forecast-snow/93245676007/",
+          "title": "Des Moines to see first snow Wednesday, but don't expect much",
+          "publisher": "The Des Moines Register",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNexfKbxaQm5tdv2aJg1aOnFMVo-YhiWVZ_C2tj-nTurfTt0EkhbvrRoBTyfw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjl9cdDUKZwxobuJ1Z3xx9McM5IdN7llRPFkU3zaZXy30R5b9hulkcaLmfdVU"
+        }
+      ]
+    },
+    {
+      "query": "philadelphia phillies",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T11:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7868816/2026/12/17/phillies-lockout-mailbag-brandon-marsh-trade-talk-goals/",
+        "https://www.kens5.com/video/sports/locked-on/lo-philadelphia/phillies-show/lockout-standoff-philadelphia-phillies-face-mlb-chaos-as-early-lockout-talks-yield-no-positive-news/535-15d7e96d-cf26-421c-bb02-7a6206e319ae",
+        "https://www.si.com/mlb/phillies/onsi/why-phillies-brandon-marsh-feels-like-a-player-who-could-be-traded-after-mlb-lockout"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTN-6lbDgkJmCWfAkuGNvE8B__3kSUHprrJlk2ZxB53dSnVIGK_xC0Xf01Qj9I",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7868816/2026/12/17/phillies-lockout-mailbag-brandon-marsh-trade-talk-goals/",
+          "title": "Phillies lockout mailbag: Brandon Marsh’s place, trade talk, 2027 hopes",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTN-6lbDgkJmCWfAkuGNvE8B__3kSUHprrJlk2ZxB53dSnVIGK_xC0Xf01Qj9I"
+        },
+        {
+          "url": "https://www.kens5.com/video/sports/locked-on/lo-philadelphia/phillies-show/lockout-standoff-philadelphia-phillies-face-mlb-chaos-as-early-lockout-talks-yield-no-positive-news/535-15d7e96d-cf26-421c-bb02-7a6206e319ae",
+          "title": "LOCKOUT STANDOFF: Philadelphia Phillies Face MLB Chaos as Early Lockout Talks Yield NO Positive News",
+          "publisher": "kens5.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-IILlwbLLsImZcVoPlA87XmkQEQBlQYrMaozXRou3gp1BYlgBzyg6Ui0aDR8"
+        },
+        {
+          "url": "https://www.si.com/mlb/phillies/onsi/why-phillies-brandon-marsh-feels-like-a-player-who-could-be-traded-after-mlb-lockout",
+          "title": "Why Phillies' Brandon Marsh Feels Like a Player Who Could Be Traded After MLB Lockout",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnBzxcgmIhUUE6M-0tQz7DDNvdbJBBDQhH-f8vPg12zk6xqLqDDZBGg7oTGfc"
+        }
+      ]
+    },
+    {
+      "query": "undead walking",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T11:40:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/amc-dan-mcdermott-the-walking-dead-new-shows-interview-1237241789/",
+        "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110/",
+        "https://www.telegram.com/story/entertainment/2026/12/16/worcester-credit-to-fade-with-cancellation-of-the-walking-dead-dead-city/93247111007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmtX0B3oQiwcszL-05xXdbEY-XpBRvsJ2U5BSY1RSokf7MLLph54rfehd8ypA",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/amc-dan-mcdermott-the-walking-dead-new-shows-interview-1237241789/",
+          "title": "AMC's Dan McDermott Reveals New 'Walking Dead' Series, Talks Strategy",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmtX0B3oQiwcszL-05xXdbEY-XpBRvsJ2U5BSY1RSokf7MLLph54rfehd8ypA"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110/",
+          "title": "‘Walking Dead: Dead City’ Will Not Return for Season 4 at AMC, Negan Spinoff in the Works",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1C9K7fw3ijYpOrMpDxdmDgv9hJPI73Wc-3g7vQ2UBnLXyJweYNzF7pdBN4qU"
+        },
+        {
+          "url": "https://www.telegram.com/story/entertainment/2026/12/16/worcester-credit-to-fade-with-cancellation-of-the-walking-dead-dead-city/93247111007/",
+          "title": "Worcester credit to fade with cancellation of 'The Walking Dead: Dead City'",
+          "publisher": "Worcester Telegram",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEgCPM96EBBeZHnkRmwKMoEsHukam2ZJRfSbFNlxu9LJV0SHwmKh1pumQe8Wc"
+        }
+      ]
+    },
+    {
+      "query": "tom cotton",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T11:30:00Z",
+      "related_news_urls": [
+        "https://www.thefp.com/p/fight-club-stop-all-the-clock-changes-daylight-savings",
+        "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/",
+        "https://www.politico.com/live-updates/2026/12/15/congress/scott-fails-to-lock-the-clock-01212584"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdzYXg9BUvWuFdeC4HMm7ONRr-qXGIOkDO6jYIRpUPnmCb0VfSpZqraG0jKwg",
+      "image_credit": "The Free Press",
+      "news": [
+        {
+          "url": "https://www.thefp.com/p/fight-club-stop-all-the-clock-changes-daylight-savings",
+          "title": "Fight Club: Stop All the Clock Changes?",
+          "publisher": "The Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdzYXg9BUvWuFdeC4HMm7ONRr-qXGIOkDO6jYIRpUPnmCb0VfSpZqraG0jKwg"
+        },
+        {
+          "url": "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/",
+          "title": "Cotton blocks permanent daylight saving time, warns of ‘late and dangerous’ sunrises",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5nXEfprmp_iNZNGXV9JcsHBwUB5QmuUxECDxV-J1EiSaa7E5O6XHk5Rk2kRg"
+        },
+        {
+          "url": "https://www.politico.com/live-updates/2026/12/15/congress/scott-fails-to-lock-the-clock-01212584",
+          "title": "Rick Scott isn’t giving up his crusade to ‘lock the clock’",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_5O-EBS_j2uQJfbuixSJ6q66JANTGHHCS8GHgjkyhUHuQmX6GvhS4slPLJX4"
+        }
+      ]
+    },
+    {
+      "query": "nascar",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T11:30:00Z",
+      "related_news_urls": [
+        "https://www.jayski.com/2026/12/15/brad-keselowski-expected-to-run-truck-series-with-front-row-motorsports/",
+        "https://www.nytimes.com/athletic/7866759/2026/12/15/brad-keselowski-nascar-front-row-truck-series-deal/",
+        "https://sports.yahoo.com/nascar/articles/nascar-analyst-real-reason-behind-194452766.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXlumpNQgFsW71QyrjcGpJN91FoYF6aIGCVRE3-AWWHudG4UIslslNQBLtPI4",
+      "image_credit": "Jayski",
+      "news": [
+        {
+          "url": "https://www.jayski.com/2026/12/15/brad-keselowski-expected-to-run-truck-series-with-front-row-motorsports/",
+          "title": "Brad Keselowski expected to run Truck Series in 2027",
+          "publisher": "Jayski",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXlumpNQgFsW71QyrjcGpJN91FoYF6aIGCVRE3-AWWHudG4UIslslNQBLtPI4"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7866759/2026/12/15/brad-keselowski-nascar-front-row-truck-series-deal/",
+          "title": "NASCAR’s Brad Keselowski, after RFK exit, nears deal for Truck Series ride: Sources - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4AKB5V6-xon2YEzNPPN7Otb0ydla7mmzsl6jI3zKq_qqkqYhHGmgR9ymEMHU"
+        },
+        {
+          "url": "https://sports.yahoo.com/nascar/articles/nascar-analyst-real-reason-behind-194452766.html",
+          "title": "NASCAR Analyst: Real Reason Behind Brad Keselowski’s Surprise Truck Series Move",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcMtsxcKNVeO6VdsExr7KB0mU0PsP-qQPt3BBjcLcbcVJC9846XWpZqjuMNLU"
+        }
+      ]
+    },
+    {
+      "query": "connie chung",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T11:20:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/maury-povich-david-letterman-wife-connie-chung/93262811007/",
+        "https://www.yahoo.com/news/videos/tv-legend-drops-bombshell-wife-025154533.html",
+        "https://www.themainewire.com/2026/12/maines-famous-tv-celeb-in-a-fit-of-jealous-raging-resentment-over-wifes-secret-suitor/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiG5kDFpjabzeWGhC5MAdqs-ULQ5hOztgE-oHbCHyUVdfu5Rd41av2cAXP3O8",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/maury-povich-david-letterman-wife-connie-chung/93262811007/",
+          "title": "Maury Povich rips David Letterman for falling 'in love' with wife Connie Chung",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiG5kDFpjabzeWGhC5MAdqs-ULQ5hOztgE-oHbCHyUVdfu5Rd41av2cAXP3O8"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/tv-legend-drops-bombshell-wife-025154533.html",
+          "title": "TV Legend Drops Bombshell About His Wife and David Letterman",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4dup_ohBzXzf4cQhWnjZ72oamni2_tD0qnaz_BiWEt0wAoY_Pk3vhj8yvHZY"
+        },
+        {
+          "url": "https://www.themainewire.com/2026/12/maines-famous-tv-celeb-in-a-fit-of-jealous-raging-resentment-over-wifes-secret-suitor/",
+          "title": "Maine’s Famous TV Celeb In A Fit Of Jealous, Raging Resentment Over Wife’s Secret Suitor",
+          "publisher": "The Maine Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwr1_QY9GdMkS7Z9FifJIqi4vm8uNmRHe5LOdNkZphlB5pBGOuUIfX1KY6RUM"
+        }
+      ]
+    },
+    {
+      "query": "weather this week",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T11:10:00Z",
+      "related_news_urls": [
+        "https://www.kob.com/news/top-news/winter-storm-leaves-behind-messy-roads-in-new-mexico/",
+        "https://www.krqe.com/weather/bitterly-cold-temperatures-tonight-before-strong-winds-return-wednesday/",
+        "https://www.abqjournal.com/news/snow-snarls-new-mexico-traffic-as-cities-open-warming-shelters-for-frigid-temps/3180161"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_IdkiQWxvT-OO04jwySSW0vqF8iAwS1-02lnMWsyMauTx-9XmP3wdYvKulpw",
+      "image_credit": "KOB 4",
+      "news": [
+        {
+          "url": "https://www.kob.com/news/top-news/winter-storm-leaves-behind-messy-roads-in-new-mexico/",
+          "title": "Winter storm blankets parts of New Mexico in snow",
+          "publisher": "KOB 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_IdkiQWxvT-OO04jwySSW0vqF8iAwS1-02lnMWsyMauTx-9XmP3wdYvKulpw"
+        },
+        {
+          "url": "https://www.krqe.com/weather/bitterly-cold-temperatures-tonight-before-strong-winds-return-wednesday/",
+          "title": "Bitterly cold temperatures tonight before strong winds return Wednesday",
+          "publisher": "KRQE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBYOvWDeR0CkDSL4QmZJRugnjDOpUo-GpWYtouQAVR23XNiSMJRNOTncobGE"
+        },
+        {
+          "url": "https://www.abqjournal.com/news/snow-snarls-new-mexico-traffic-as-cities-open-warming-shelters-for-frigid-temps/3180161",
+          "title": "Snow Disrupts New Mexico Travel Before Frigid Air Arrives",
+          "publisher": "Albuquerque Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNpXMRfov78gmMPjxgd0bJasIFgqcvyudcW4Q1kjutmI77IV3qb8NDnaTuCM8"
+        }
+      ]
+    },
+    {
+      "query": "weather new york",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T11:10:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/",
+        "https://www.cnn.com/2026/12/15/climate/el-nino-noreaster-snow-storm",
+        "https://www.syracuse.com/us-news/2026/12/floridas-winter-weather-may-not-be-what-snowbirds-signed-up-for-this-year.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB3flzzWfSnihjrvWg_YsVmuF0rGhkt_-qPyp1yZ9wLGJw1U64RGP9f8Lhd2Q",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/",
+          "title": "Many flee to Florida for a mild winter. This year won’t be the same.",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB3flzzWfSnihjrvWg_YsVmuF0rGhkt_-qPyp1yZ9wLGJw1U64RGP9f8Lhd2Q"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/15/climate/el-nino-noreaster-snow-storm",
+          "title": "El Niño could make or break a snowy Northeast winter. What you should watch for",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZCigqJ9NOOOcENbvaq3o5onXFS1F6mNSKXwGEgQnJNQLNXIg7fZ6kgQtw7cA"
+        },
+        {
+          "url": "https://www.syracuse.com/us-news/2026/12/floridas-winter-weather-may-not-be-what-snowbirds-signed-up-for-this-year.html",
+          "title": "Florida is known for winter sunshine. Forecasters say this year could be different",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2UW5gXJtCyKbx8wug9aVL5bE-1m5-fXkk0F5A-YagwBRXyzWu2qUcSlyZxKE"
+        }
+      ]
+    },
+    {
+      "query": "shuai zhang",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T11:00:00Z",
+      "related_news_urls": [
+        "https://www.365scores.com/tennis/match/limoges-6192/julia-avdeeva-shuai-zhang-4055-71376-6192",
+        "https://demokratis.co.id/en/zhang-beats-avdeeva-limoges",
+        "https://og.com/markets/julia-avdeeva-vs-shuai-zhang-2026-12-14-qceaqc"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm7kghRxc_SynlQp_ePn7nGvip5vB76YDIK_--yayW4XruTx9BrkoqiWKveyQ",
+      "image_credit": "365Scores",
+      "news": [
+        {
+          "url": "https://www.365scores.com/tennis/match/limoges-6192/julia-avdeeva-shuai-zhang-4055-71376-6192",
+          "title": "Shuai Zhang vs Julia Avdeeva: Live Scores, Results, H2H & Odds",
+          "publisher": "365Scores",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm7kghRxc_SynlQp_ePn7nGvip5vB76YDIK_--yayW4XruTx9BrkoqiWKveyQ"
+        },
+        {
+          "url": "https://demokratis.co.id/en/zhang-beats-avdeeva-limoges",
+          "title": "Shuai Zhang Beats Avdeeva to Reach Limoges Round of 16",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsSQmvTOXfvIKeBFmkVr8coaPWDvDh2qJucNmfYGC2x5LzJ4rtT0tEIJVvkA4"
+        },
+        {
+          "url": "https://og.com/markets/julia-avdeeva-vs-shuai-zhang-2026-12-14-qceaqc",
+          "title": "Julia Avdeeva vs Shuai Zhang Prediction & Odds - Tennis",
+          "publisher": "OG Prediction Markets",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0HId6eF1bf6DelJIMSDD5ZVxQm-77ledbcz4iwrOxjs_1A7iTa2F1oAmGDnE"
         }
       ]
     },
@@ -73,278 +353,6 @@
           "publisher": "Yahoo Finance",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiZJZv5JKAy0Fs2BYzurtywFxAKF3VJ7hO57f2814HFWYTRIx8UtKw4xODSts"
-        }
-      ]
-    },
-    {
-      "query": "cooper flagg stats",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T11:00:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
-        "https://sports.yahoo.com/nba/articles/mavericks-cooper-flagg-insane-5-093840095.html",
-        "https://www.usatoday.com/story/sports/nba/mavericks/2026/12/14/cooper-flagg-teenage-records-stats-dallas-mavericks/93215939007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh9zi0HiuwuioPZgmMmTnMEjL5iB_jBCnrg8WsVQgaQ52hUOkiUxjSmZvOX08",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
-          "title": "Mavericks-Sixers preview: Flagg right on LeBron's heels in historical teenager race",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh9zi0HiuwuioPZgmMmTnMEjL5iB_jBCnrg8WsVQgaQ52hUOkiUxjSmZvOX08"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/mavericks-cooper-flagg-insane-5-093840095.html",
-          "title": "Mavericks’ Cooper Flagg’s insane 5-game stretch puts him in Michael Jordan company",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD6RkC2WXIPVaoasCnLcqy9VD5V3WGzlB-t5rgc6hddCztz6EI8hlNycZFWCM"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/nba/mavericks/2026/12/14/cooper-flagg-teenage-records-stats-dallas-mavericks/93215939007/",
-          "title": "As Cooper Flagg closes out his teenage years, he adds more NBA records",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUg4jkGZQYxdZMkP1POgDsxo2z6Z0rEIUUa1mdZk-3bG-IUkcDoQwBR9WB9k8"
-        }
-      ]
-    },
-    {
-      "query": "ios 27.3 features",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T10:50:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/tech/personal-tech/apple-health-app-aging-update-cedb2484",
-        "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-        "https://www.techrepublic.com/article/news-ios-27-3-standby-faces-iphone-how-to/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuUelSmgAHpUeocFl7nF7CKvYk1xAYSyLoXAI4pXB0fqlhbR5diFZU3hB9nvE",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/tech/personal-tech/apple-health-app-aging-update-cedb2484",
-          "title": "Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try.",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuUelSmgAHpUeocFl7nF7CKvYk1xAYSyLoXAI4pXB0fqlhbR5diFZU3hB9nvE"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-          "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRj7RtahyOLv49KB1ZeRVw8f7ZhNitBmzLrtouHDK49wFJmygMVI_NEY5Q5CU"
-        },
-        {
-          "url": "https://www.techrepublic.com/article/news-ios-27-3-standby-faces-iphone-how-to/",
-          "title": "iOS 27.3 StandBy Faces: What’s New and How to Use Them",
-          "publisher": "TechRepublic",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdED4tg_smc5ZuE31e6nGupkLx5bhtGUymkclFYirB4agx75xYOh_9RnyIxrs"
-        }
-      ]
-    },
-    {
-      "query": "thursday night football this week",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T10:40:00Z",
-      "related_news_urls": [
-        "https://www.chargers.com/news/49ers-game-preview-week-15",
-        "https://www.latimes.com/sports/chargers/story/2026-12-17/chargers-vs-49ers-how-to-watch-start-time-prediction",
-        "https://www.usatoday.com/story/sports/nfl/2026/12/17/thursday-night-football-game-tonight-nfl-schedule-week-15/93246778007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR468enGnzqi7mHwvIF5OQ5cUqC-KQMNnIQp9fuSIGt6blQkEAHJ7jHuf5Jf_E",
-      "image_credit": "Los Angeles Chargers",
-      "news": [
-        {
-          "url": "https://www.chargers.com/news/49ers-game-preview-week-15",
-          "title": "5 Final Thoughts Ahead of Chargers-49ers in Week 15",
-          "publisher": "Los Angeles Chargers",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR468enGnzqi7mHwvIF5OQ5cUqC-KQMNnIQp9fuSIGt6blQkEAHJ7jHuf5Jf_E"
-        },
-        {
-          "url": "https://www.latimes.com/sports/chargers/story/2026-12-17/chargers-vs-49ers-how-to-watch-start-time-prediction",
-          "title": "Chargers vs. 49ers: How to watch, start time and prediction",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkcnCjtcMAqcir8StE_qc3JKzH54drEq_ge70BOWOlHl0T6eiXLKuzQqe4szo"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/2026/12/17/thursday-night-football-game-tonight-nfl-schedule-week-15/93246778007/",
-          "title": "Is there a Thursday Night Football game tonight? NFL Week 15 schedule",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRde0tsIROcknZInBMTruXY4X8wr_vKVEX8azWNGo3twBbzu2MQL5tgafMNZCw"
-        }
-      ]
-    },
-    {
-      "query": "reuters",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T10:40:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/16/politics/trump-g20-summit-ai-warnings",
-        "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
-        "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtZNtmo2JHIMYjboP5SeiAczkL3MoQbKbSLHM4qc2sYC9-Ogc68ddm9llNSdI",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/16/politics/trump-g20-summit-ai-warnings",
-          "title": "The one real, significant shift from Trump’s G20 summit",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtZNtmo2JHIMYjboP5SeiAczkL3MoQbKbSLHM4qc2sYC9-Ogc68ddm9llNSdI"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
-          "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNYcy10uVxvg7lA7DVHO3cVlJL2LRgQ67sab7j27dGcX4K_THQoqBbBJIcnms"
-        },
-        {
-          "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/",
-          "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbqNSqqB4R_9IfGXklG9uF6QxL5FzCpkra7IXTW1tYWPWq3o-De3i_CKQK-LU"
-        }
-      ]
-    },
-    {
-      "query": "nba scores",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T10:30:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/watch/video/nba-nightly-recap-december-16-2026?plsrc=nba&collection=2026-27-game-recaps",
-        "https://www.nba.com/watch/video/player-of-the-night-luka-doncic-december-16?plsrc=nba&collection=luka-doncic",
-        "https://www.gmanetwork.com/news/sports/basketball/1012937/nba-scores-today-lakers-vs-wolves-celtics-vs-wizards-and-other-games/story/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk5eXMAoJdIVIqZ8Kg3_DfiY_aHa3srGS-gEFUMBu8tUeQAWsShJMILSv1l74",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/watch/video/nba-nightly-recap-december-16-2026?plsrc=nba&collection=2026-27-game-recaps",
-          "title": "NBA Nightly Recap | December 16, 2026",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk5eXMAoJdIVIqZ8Kg3_DfiY_aHa3srGS-gEFUMBu8tUeQAWsShJMILSv1l74"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/player-of-the-night-luka-doncic-december-16?plsrc=nba&collection=luka-doncic",
-          "title": "Player of the Night - Luka Dončić- December 16",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCiMHwfHVBlJrKVaJzER5EzPhHnsFjt96Wt0x-I8LaFd18lKUyq_0aHY6698"
-        },
-        {
-          "url": "https://www.gmanetwork.com/news/sports/basketball/1012937/nba-scores-today-lakers-vs-wolves-celtics-vs-wizards-and-other-games/story/",
-          "title": "NBA scores today: Lakers vs Wolves, Celtics vs Wizards, and other games",
-          "publisher": "GMA Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnwePstX-IjTvkR8ORbv_xUQphAQk6OKh2jFFuEnIfnySX54gH7_UhqeSbOXo"
-        }
-      ]
-    },
-    {
-      "query": "cuba",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T10:30:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
-        "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
-        "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZaN2ytYbB_GgvCXtn9Tz6NZD1V3Js_ndNGQBpl4gMCsScG7tKI2T_Yhj5qew",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
-          "title": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training, officials say",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZaN2ytYbB_GgvCXtn9Tz6NZD1V3Js_ndNGQBpl4gMCsScG7tKI2T_Yhj5qew"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
-          "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
-          "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTM-Ho882D5YruvUygmt-aKw9YjP1E3r4cIPIHzVP3ZdegT9oulRmPytmmfoDQ"
-        }
-      ]
-    },
-    {
-      "query": "wkyt",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T10:30:00Z",
-      "related_news_urls": [
-        "https://www.wkyt.com/2026/12/17/2-fayette-county-high-school-marching-bands-merge/",
-        "https://cedarnews.net/newstasks/1294299/2-fayette-county-high-school-marching-bands/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShAsVKTaDrJIHob563mu2PrF6f1MLnj0XyPpg8oK3-UfgJQR7BgUk_9Bw078o",
-      "image_credit": "WKYT",
-      "news": [
-        {
-          "url": "https://www.wkyt.com/2026/12/17/2-fayette-county-high-school-marching-bands-merge/",
-          "title": "2 Fayette County high school marching bands to merge",
-          "publisher": "WKYT",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShAsVKTaDrJIHob563mu2PrF6f1MLnj0XyPpg8oK3-UfgJQR7BgUk_9Bw078o"
-        },
-        {
-          "url": "https://cedarnews.net/newstasks/1294299/2-fayette-county-high-school-marching-bands/",
-          "title": "2 Fayette County high school marching bands to merge",
-          "publisher": "cedarnews.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqt-IXP0sDaLxUNAd6nnhUgOrVsOqsa6wC0SSVv9lPOrmy-IKtL7_2hTHcR1c"
-        }
-      ]
-    },
-    {
-      "query": "va lottery",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T10:30:00Z",
-      "related_news_urls": [
-        "https://cumberlink.com/news/state-regional/pennsylvania/article_8e972e0d-0094-5dd9-895e-b2d42d981bc2.html",
-        "https://www.citybiz.co/article/947792/award-winning-gift-responsibly-and-too-young-to-bet-campaign-reaches-record-participation-in-2026/",
-        "https://beritajejaring.co.id/en/youth-gambling-prevention-campaign"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0Yj_Hxpfgg20SvI7qIZbCu7T6SUd2FFQ7r25oPt2Cv0Q7YX2VD6ALmLd1RtE",
-      "image_credit": "Carlisle Sentinel",
-      "news": [
-        {
-          "url": "https://cumberlink.com/news/state-regional/pennsylvania/article_8e972e0d-0094-5dd9-895e-b2d42d981bc2.html",
-          "title": "This holiday season, save lottery tickets for the grown-ups | Opinion",
-          "publisher": "Carlisle Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0Yj_Hxpfgg20SvI7qIZbCu7T6SUd2FFQ7r25oPt2Cv0Q7YX2VD6ALmLd1RtE"
-        },
-        {
-          "url": "https://www.citybiz.co/article/947792/award-winning-gift-responsibly-and-too-young-to-bet-campaign-reaches-record-participation-in-2026/",
-          "title": "Award-Winning Gift Responsibly and Too Young to Bet Campaign Reaches Record Participation in 2026",
-          "publisher": "citybiz",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR--EzOz1fgPiHorfFfCF2QVQCPUduET6GdTyy99ITancw22YlB2xFfqUrHa84"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/youth-gambling-prevention-campaign",
-          "title": "Recovery Centers and Virginia Lottery Expand Youth Gambling Prevention",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3doBHQWNshYLWp1moMtvTpSUN2pIoVMVGdztTHy08olzir0-kHlL0BpW-mg8"
         }
       ]
     }
