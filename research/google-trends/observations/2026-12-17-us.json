@@ -3,340 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T02:30:31.197205Z",
+  "checked_at": "2026-12-17T03:01:14.241469Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "sharks vs golden knights",
+      "query": "kyrie irving",
       "approx_searches": "1000+",
-      "published_at": "2026-12-17T02:10:00Z",
+      "published_at": "2026-12-17T02:40:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-preview-december-16-2026",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-vegas-golden-knights-prediction-odds-2026-12-16/",
-        "https://www.nytimes.com/athletic/7868632/2026/12/16/sharks-vs-golden-knights-stream-how-to-watch-dec-16/"
+        "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
+        "https://sports.yahoo.com/nba/articles/kyrie-irving-injury-latest-mavericks-022606913.html",
+        "https://www.nba.com/news/kyrie-irving-out-hand-against-bucks"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-preview-december-16-2026",
-          "title": "Sharks at Golden Knights projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-vegas-golden-knights-prediction-odds-2026-12-16/",
-          "title": "San Jose Sharks vs Vegas Golden Knights Prediction, Picks & Odds | 16 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbCNW9ituFxfK-y6w5ymAiqHftH34a3QUtXcQL0LVH8-bUrqgtYohWTv-gEa4"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7868632/2026/12/16/sharks-vs-golden-knights-stream-how-to-watch-dec-16/",
-          "title": "How to watch Sharks vs. Golden Knights: TV channel and streaming options for December 16",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNrjrlyrxvEoCvdukexAAOSB5VwO7TSFDpuDif8f6G7WzjUoovs3VKd6YV37g"
-        }
-      ]
-    },
-    {
-      "query": "donovan mitchell",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-17T02:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
-        "https://www.poundingtherock.com/spurs-analysis/112105/what-we-learned-from-the-spurs-win-over-the-cavs",
-        "https://www.nba.com/watch/video/player-of-the-night-victor-wembanyama-december-15"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcd1Jk9661Kqq55W5eyNNjjzwpkrN17XzVHv6ZUPDckKtasZGendkBCLQZtNU",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpVGgTzPVLKkX_BQgGADifomAo1VQRklJZYlbCaPDZLHUFKvb3E6SyOP71i7I",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
-          "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
+          "title": "Mavericks' Kyrie Irving exits return with left knee soreness",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcd1Jk9661Kqq55W5eyNNjjzwpkrN17XzVHv6ZUPDckKtasZGendkBCLQZtNU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpVGgTzPVLKkX_BQgGADifomAo1VQRklJZYlbCaPDZLHUFKvb3E6SyOP71i7I"
         },
         {
-          "url": "https://www.poundingtherock.com/spurs-analysis/112105/what-we-learned-from-the-spurs-win-over-the-cavs",
-          "title": "What We Learned from the Spurs win over the Cavs",
-          "publisher": "Pounding The Rock",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCjtlJEM7SVqJE7VEVudLeitRQKIhcyFzB7sx1f_pXMoaNh463vJohuZ1VnD0"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/player-of-the-night-victor-wembanyama-december-15",
-          "title": "Player of the Night - Victor Wembanyama - December 15",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBvDhzep_Xgl1TKQQbHoK5eQ27lgX8Wl5NlwiZnlzqbHtWpjk_UItu-cExl-U"
-        }
-      ]
-    },
-    {
-      "query": "liu vs louisville",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:10:00Z",
-      "related_news_urls": [
-        "https://www.cardchronicle.com/basketball/106918/louisville-vs-long-island-preview",
-        "https://247sports.com/college/louisville/article/where-to-watch-louisville-hosts-long-island-tv-game-notes-294458290/",
-        "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/16/louisville-long-island-college-basketball-photos-ncaa-game/93264948007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8UYcTImSFFp3rznvKr1iqFoKqhyB1XHLr4n7nCwUwt845Lul-xcIACj_uQnw",
-      "image_credit": "Card Chronicle",
-      "news": [
-        {
-          "url": "https://www.cardchronicle.com/basketball/106918/louisville-vs-long-island-preview",
-          "title": "Louisville vs. Long Island preview",
-          "publisher": "Card Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8UYcTImSFFp3rznvKr1iqFoKqhyB1XHLr4n7nCwUwt845Lul-xcIACj_uQnw"
-        },
-        {
-          "url": "https://247sports.com/college/louisville/article/where-to-watch-louisville-hosts-long-island-tv-game-notes-294458290/",
-          "title": "Where to Watch Louisville hosts Long Island: TV, game notes",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGAQS3Ab89Wv-NKXj11XRnfYgxD53GC7z1mBeIAtCjtCbbdZf6R9z7iscJaeY"
-        },
-        {
-          "url": "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/16/louisville-long-island-college-basketball-photos-ncaa-game/93264948007/",
-          "title": "Louisville basketball takes on Long Island in game at KFC Yum Center",
-          "publisher": "The Courier-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzD8V1NTqLAzHT8G11-0uSDuIpK3w56fkmbkzVro7iZ0zJiGxPwQGfjalw9xo"
-        }
-      ]
-    },
-    {
-      "query": "memphis vs texas",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T02:10:00Z",
-      "related_news_urls": [
-        "https://dailymemphian.com/article/69486/memphis-tigers-vs-texas-longhorns-college-basketball-preview",
-        "https://www.burntorangenation.com/texas-longhorns-basketball/108905/texas-longhorns-memphis-tigers-game-time-tv",
-        "https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjmTzvm0rylhwTMRbcNQXXnD-pZF6XWcbZijWcQgw-DLMIkcx00q5tYLmMtEE",
-      "image_credit": "Daily Memphian",
-      "news": [
-        {
-          "url": "https://dailymemphian.com/article/69486/memphis-tigers-vs-texas-longhorns-college-basketball-preview",
-          "title": "Memphis at No. 2 Texas: What to know for Tigers’ tough road game",
-          "publisher": "Daily Memphian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjmTzvm0rylhwTMRbcNQXXnD-pZF6XWcbZijWcQgw-DLMIkcx00q5tYLmMtEE"
-        },
-        {
-          "url": "https://www.burntorangenation.com/texas-longhorns-basketball/108905/texas-longhorns-memphis-tigers-game-time-tv",
-          "title": "No. 2 Texas puts unbeaten start on the line in home tilt against Memphis",
-          "publisher": "Burnt Orange Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxl4VqMAXGUFcdvLTLjr0o2S-uUxgK_2p7Hf65f-gPqxdVomM6macu8u5YtxY"
-        },
-        {
-          "url": "https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16",
-          "title": "Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqWfxfTYxVfNYVum9Z_StUPMamoWwRlfDBwkDWdqGJ1MxWH3-F8GKsy8_WZYI"
-        }
-      ]
-    },
-    {
-      "query": "agresión",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:00:00Z",
-      "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/16/eeuu/repartidor-venezolano-disparo-ice-declara-culpable-agresion-ap",
-        "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/el-repartidor-venezolano-que-recibio-un-balazo-de-ice-en-austin-se-dec-rcna615009",
-        "https://elpais.com/us/migracion/2026-12-16/el-inmigrante-venezolano-herido-de-bala-por-el-ice-en-austin-se-declara-culpable-de-agresion-a-un-agente.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoM08tru815IC0rHLKC7rxPB-Jb07eqHC_eJozJQdnRLJ1-6izvoO7Apk_uNs",
-      "image_credit": "CNN en Español",
-      "news": [
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/16/eeuu/repartidor-venezolano-disparo-ice-declara-culpable-agresion-ap",
-          "title": "Repartidor venezolano baleado por un agente de ICE en Texas se declara culpable de agresión y no recibe más tiempo en prisión",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoM08tru815IC0rHLKC7rxPB-Jb07eqHC_eJozJQdnRLJ1-6izvoO7Apk_uNs"
-        },
-        {
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/el-repartidor-venezolano-que-recibio-un-balazo-de-ice-en-austin-se-dec-rcna615009",
-          "title": "Un juez sentencia a Wilber Garcés a tiempo cumplido en prisión. Ahora pasará a la custodia de ICE, dice su abogada",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQakUP1bkAdgeDz7BNP2S6r2NrEripCQEVkrG0CM8ySOUYMeC64tzRcW33y2NI"
-        },
-        {
-          "url": "https://elpais.com/us/migracion/2026-12-16/el-inmigrante-venezolano-herido-de-bala-por-el-ice-en-austin-se-declara-culpable-de-agresion-a-un-agente.html",
-          "title": "El inmigrante venezolano herido de bala por el ICE en Austin es sentenciado por agresión a un agente",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-jFgE6C6SI1UiB1b_S3B_ffH4LqR2QvX39coqfPNkP82RiqOW-NkGm47Hhf4"
-        }
-      ]
-    },
-    {
-      "query": "only murders in london",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:00:00Z",
-      "related_news_urls": [
-        "https://www.townandcountrymag.com/leisure/arts-and-culture/a74476784/only-murders-in-the-building-london-season-6-guest-stars-cast-guide/",
-        "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html",
-        "https://www.yahoo.com/entertainment/tv/reviews/articles/hothouse-flowers-only-murders-building-110047587.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRisk4GrUFDoXLLLi2-DAfZeVsw1GaZOuwE2O-jPrQo0J4hj1uZ-ad6BS64Bzk",
-      "image_credit": "Town & Country Magazine",
-      "news": [
-        {
-          "url": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74476784/only-murders-in-the-building-london-season-6-guest-stars-cast-guide/",
-          "title": "A Guide to All of the Guest Stars on ‘Only Murders in London’",
-          "publisher": "Town & Country Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRisk4GrUFDoXLLLi2-DAfZeVsw1GaZOuwE2O-jPrQo0J4hj1uZ-ad6BS64Bzk"
-        },
-        {
-          "url": "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html",
-          "title": "Only Murders in the Building Recap: Planted Evidence",
-          "publisher": "Vulture",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA4YeSXWIC4Ou3WlVECaqJHYlN4X0N0WnWL3B5yLx171CdihJ2wQY-wthXQzo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/hothouse-flowers-only-murders-building-110047587.html",
-          "title": "Hothouse flowers: Only Murders In The Building guest-star power rankings, week 2",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKBXPrj50F_TJ1ybkPjxktIQcI_j0iWl1W9ugyt5Kn01HATAGhtN-Ra80cdMc"
-        }
-      ]
-    },
-    {
-      "query": "new netflix shows high ratings",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:00:00Z",
-      "related_news_urls": [
-        "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584/",
-        "https://www.hercampus.com/school/mcmaster/out-with-the-old-in-with-the-new-representation-the-body/",
-        "https://sojo.net/articles/culture/netflixs-catholic-schoolgirl-horror-rehearsal-revolution"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcNdEQ65g0d6zXZaIWn0wPA6R1x34qwa_Jl7I77cYSRb29rUkZ3VZD_1TFyjM",
-      "image_credit": "WWD",
-      "news": [
-        {
-          "url": "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584/",
-          "title": "How Quinn Shephard Brought Her Teenage Dreams Live With ‘The Body’",
-          "publisher": "WWD",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcNdEQ65g0d6zXZaIWn0wPA6R1x34qwa_Jl7I77cYSRb29rUkZ3VZD_1TFyjM"
-        },
-        {
-          "url": "https://www.hercampus.com/school/mcmaster/out-with-the-old-in-with-the-new-representation-the-body/",
-          "title": "Out With the Old & In With the New: Representation & The Body",
-          "publisher": "Her Campus",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMPhbPY8DNMtZaT5wPGxgAZs3yhLc-9dfN-u0l4BWS-qXzfbz-bHmzHUXt2C0"
-        },
-        {
-          "url": "https://sojo.net/articles/culture/netflixs-catholic-schoolgirl-horror-rehearsal-revolution",
-          "title": "Netflix’s Catholic Schoolgirl Horror Is a Rehearsal for Revolution",
-          "publisher": "Sojourners",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZWNQymduMBaHd33_J3bESUt_71vYT3eddURIOJO1HWiIjX07cP7Gy2HKChQw"
-        }
-      ]
-    },
-    {
-      "query": "tomi lahren",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T01:50:00Z",
-      "related_news_urls": [
-        "https://www.sportskeeda.com/baseball/news-j-p-arencibia-s-wife-tomi-lahren-takes-sides-3-word-reaction-justin-timberlake-vs-britney-spears-controversy"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDtN_BVBT5GiAqSZxOqVLKqAWLmM7GvlpQdJVMPnM1radrxSztyInCU_cMSaw",
-      "image_credit": "Sportskeeda",
-      "news": [
-        {
-          "url": "https://www.sportskeeda.com/baseball/news-j-p-arencibia-s-wife-tomi-lahren-takes-sides-3-word-reaction-justin-timberlake-vs-britney-spears-controversy",
-          "title": "J.P. Arencibia’s wife Tomi Lahren takes sides with 3-word reaction to Justin Timberlake vs. Britney Spears controversy",
-          "publisher": "Sportskeeda",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDtN_BVBT5GiAqSZxOqVLKqAWLmM7GvlpQdJVMPnM1radrxSztyInCU_cMSaw"
-        }
-      ]
-    },
-    {
-      "query": "tx southern vs minnesota",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T01:50:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/minnesota/longformarticle/minnesota-gopher-basketball-game-texas-southern-niko-medved-294465641/",
-        "https://www.foxsports.com/articles/cbk/crockerjohnson-and-minnesota-host-texas-southern",
-        "https://lakesarearadio.net/2026/12/15/gophers-host-texas-southern-fighting-hawks-and-bison-have-home-games-this-week/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdSYjDDHiXXECu7bmGUw-YY9TOn3ZuOYaW63AiYk1ticnSo9Zv4mjmt5pqy1I",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/minnesota/longformarticle/minnesota-gopher-basketball-game-texas-southern-niko-medved-294465641/",
-          "title": "Texas Southern at Minnesota Basketball Preview and Prediction",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdSYjDDHiXXECu7bmGUw-YY9TOn3ZuOYaW63AiYk1ticnSo9Zv4mjmt5pqy1I"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/cbk/crockerjohnson-and-minnesota-host-texas-southern",
-          "title": "Crocker-Johnson and Minnesota host Texas Southern",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
-        },
-        {
-          "url": "https://lakesarearadio.net/2026/12/15/gophers-host-texas-southern-fighting-hawks-and-bison-have-home-games-this-week/",
-          "title": "Gophers host Texas Southern, Fighting Hawks and Bison have home games this week",
-          "publisher": "Lakes Area Radio",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxfZIU85jZF-EQl06q1BFoC_Mj_LuJ0KyAlRnw_MW7UYVaJPlxGYCN1KG6YeE"
-        }
-      ]
-    },
-    {
-      "query": "kelly oubre jr.",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T01:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/massive-mock-trade-gives-lakers-190037258.html",
-        "https://lakeshowlife.com/lakers-pacers-trade-idea-would-bolster-la-multiple-ways",
-        "https://twaslnews1.twaslnews.com/9740867/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRINgCygAhT5RuwHnHke5Oy-AhfS1zylx5nGG6nisQFFRmCSfuqAfKyKYBPSN8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/massive-mock-trade-gives-lakers-190037258.html",
-          "title": "Massive mock trade gives Lakers backup 5 and terrific two-way wing",
+          "url": "https://sports.yahoo.com/nba/articles/kyrie-irving-injury-latest-mavericks-022606913.html",
+          "title": "Kyrie Irving injury update: Latest update on Mavericks star after leaving Mavs-Nets game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRINgCygAhT5RuwHnHke5Oy-AhfS1zylx5nGG6nisQFFRmCSfuqAfKyKYBPSN8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTUZq6upQuteY3QgnWPPn0Rs4WnpgtAeUyvmOnICja7L6wgF72jLguS5ux_Jo"
         },
         {
-          "url": "https://lakeshowlife.com/lakers-pacers-trade-idea-would-bolster-la-multiple-ways",
-          "title": "Lakers-Pacers trade idea would bolster LA in multiple ways",
-          "publisher": "Lake Show Life",
+          "url": "https://www.nba.com/news/kyrie-irving-out-hand-against-bucks",
+          "title": "Kyrie Irving (hand) misses game against Bucks",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUgvwgoOlAXvhfMpGWhC-RNbI7tH5mgOl9yLiZdMa-9DeupgIuYBq1Ta_BZEI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rkCpHmAKl5E5Q6BEnvzn9roEbuwiEemIefETObyuPmMn41LtFowXq5EVzuA"
+        }
+      ]
+    },
+    {
+      "query": "phoenix suns vs detroit pistons",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:40:00Z",
+      "related_news_urls": [
+        "https://www.detroitbadboys.com/detroit-pistons-game-day/51775/pistons-vs-suns-discussion-game-time-tv-odds-and-more",
+        "https://www.actionnetwork.com/nba/nba-predictions-for-pistons-vs-suns-hornets-vs-clippers-more-wednesday-dec-16",
+        "https://www.dimers.com/nba/predictions/2026_58_det_phx"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3idzvYcK4VLccnZa0QgVf6L-m9WkxQ9oglmLCXnfnB2r_me0G4YJPVYcLRMY",
+      "image_credit": "Detroit Bad Boys",
+      "news": [
+        {
+          "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51775/pistons-vs-suns-discussion-game-time-tv-odds-and-more",
+          "title": "Pistons vs. Suns Discussion: Game Time, TV, Odds, and More",
+          "publisher": "Detroit Bad Boys",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3idzvYcK4VLccnZa0QgVf6L-m9WkxQ9oglmLCXnfnB2r_me0G4YJPVYcLRMY"
         },
         {
-          "url": "https://twaslnews1.twaslnews.com/9740867/",
-          "title": "Kelly Oubre Jr.: 13.8 points per game since Tyrese Haliburton returned",
-          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://www.actionnetwork.com/nba/nba-predictions-for-pistons-vs-suns-hornets-vs-clippers-more-wednesday-dec-16",
+          "title": "NBA Predictions for Suns vs Pistons, Clippers vs Hornets, More (Dec. 16)",
+          "publisher": "Action Network",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvcZ7lk-ws2VI_0w0KltXkY4XMVMOz1eT7_hBRsbs05WeKi0YF2Mipc98VYfw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL4n3QLzj7IrGdQT9Memr-aQZrcyt2pWDnmfeFSEIVc3yZ67JOf7tJdD8EPsM"
+        },
+        {
+          "url": "https://www.dimers.com/nba/predictions/2026_58_det_phx",
+          "title": "Suns vs. Pistons Prediction, Picks & Odds [12/16/2026]",
+          "publisher": "Dimers",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT40ygw_Y1939tTqY7X9sUPhjcouFycjbI2rEYVjbwg6-O60dqLZcaXNNNC15Q"
+        }
+      ]
+    },
+    {
+      "query": "celtics score",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
+        "https://nesn.com/boston-celtics/news/celtics-coach-joe-mazzulla-nobody-expected-players/f8dcaaade19731de578b63c0",
+        "https://www.yardbarker.com/nba/articles/celtics_coach_mazzulla_reveals_his_mma_fight_life/s1_17349_44720535"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9H9PVhAQQtLAh7F5PhTCyGIZjKGq6ZzOCEZRh4aVHaeIf3G763IKXmY-IOSE",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
+          "title": "The fight life of Celtics coach Joe Mazzulla",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9H9PVhAQQtLAh7F5PhTCyGIZjKGq6ZzOCEZRh4aVHaeIf3G763IKXmY-IOSE"
+        },
+        {
+          "url": "https://nesn.com/boston-celtics/news/celtics-coach-joe-mazzulla-nobody-expected-players/f8dcaaade19731de578b63c0",
+          "title": "Celtics Coach Joe Mazzulla Did Something Nobody Expected in Front of His Players",
+          "publisher": "NESN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSimmMIRd9fD-OXK1s8zoaP5KPUfZBoJIrc7A4skOsz5pHhjpjEvQr33Ddq4MY"
+        },
+        {
+          "url": "https://www.yardbarker.com/nba/articles/celtics_coach_mazzulla_reveals_his_mma_fight_life/s1_17349_44720535",
+          "title": "Celtics Coach Mazzulla Reveals His MMA Fight Life",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4ts2Ld48NKLjiduxhQZhZP2tN1cn06kV3ftoRuv9saM2cQSAuMvx_mmiogxI"
+        }
+      ]
+    },
+    {
+      "query": "colorado",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T02:40:00Z",
+      "related_news_urls": [
+        "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+        "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+        "https://www.washingtonpost.com/nation/2026/12/16/shrews-you-can-use-first-new-land-mammal-discovered-us-decades/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6JrnqIKB8-FUTEcVPzwGDc9Odk2ZmGMkvFKm6tumpsaMqP_3ykaBQJRzX3hU",
+      "image_credit": "University of Colorado Boulder",
+      "news": [
+        {
+          "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+          "title": "CU scientists discover first new land mammal from the US in 8 decades",
+          "publisher": "University of Colorado Boulder",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6JrnqIKB8-FUTEcVPzwGDc9Odk2ZmGMkvFKm6tumpsaMqP_3ykaBQJRzX3hU"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+          "title": "New Species of Shrew Discovered in Colorado",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmB2Cba9thW_5nI51Z5IqiihKo7dd6UqsP9Xeaj1r31uP0rl5uX9IlVR2TJrE"
+        },
+        {
+          "url": "https://www.washingtonpost.com/nation/2026/12/16/shrews-you-can-use-first-new-land-mammal-discovered-us-decades/",
+          "title": "Shrews you can use: First new land mammal discovered in U.S. in decades",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLfbjrMbONvuDcBWN9FQZdM6XF0bVqKs151rkjjHpL7iKI6KghLZ31A9ZTkT0"
+        }
+      ]
+    },
+    {
+      "query": "anthony edwards",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:40:00Z",
+      "related_news_urls": [
+        "https://bringmethesports.com/anthony-edwards-takes-encouraging-step-toward-return-from-knee-injury",
+        "https://sports.yahoo.com/nba/articles/anthony-edwards-getting-shots-timberwolves-200554189.html",
+        "https://www.rotoballer.com/player-news/anthony-edwards-participates-in-wolves-shootaround-wednesday/2022980"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2I9w86BR-PjvvBN7CF1CiUFa3Iphw3zyJgU5vR3ta0WcbuPFpY954pCDcb0M",
+      "image_credit": "Bring Me the Sports",
+      "news": [
+        {
+          "url": "https://bringmethesports.com/anthony-edwards-takes-encouraging-step-toward-return-from-knee-injury",
+          "title": "Anthony Edwards takes encouraging step toward return from knee injury",
+          "publisher": "Bring Me the Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2I9w86BR-PjvvBN7CF1CiUFa3Iphw3zyJgU5vR3ta0WcbuPFpY954pCDcb0M"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-getting-shots-timberwolves-200554189.html",
+          "title": "Anthony Edwards getting up shots at Timberwolves practice is a nice early Christmas present",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiri-uBAVklrF6LVpG5qcXGT_Ty8FJJ10utrBmLZQLRIyJxGQRADCaeCqIuLA"
+        },
+        {
+          "url": "https://www.rotoballer.com/player-news/anthony-edwards-participates-in-wolves-shootaround-wednesday/2022980",
+          "title": "Anthony Edwards Participates in Shootaround on Wednesday - NBA News | Fantasy Basketball",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7uv9K6eCGxpL1j2jh90Zux3kLqj2p20jP96f1Mdh85syLifkN8qGvslf-lKI"
+        }
+      ]
+    },
+    {
+      "query": "stake",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T02:40:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+        "https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung/",
+        "https://www.yahoo.com/news/politics/articles/howard-lutnick-snaps-over-report-182734344.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDr89bzvp3j5zE-jw273E3eB2l6ogUXzm00mM0F0RsSh0oAa2VRBUsYhLDNUs",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+          "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDr89bzvp3j5zE-jw273E3eB2l6ogUXzm00mM0F0RsSh0oAa2VRBUsYhLDNUs"
+        },
+        {
+          "url": "https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung/",
+          "title": "Lutnick calls on Financial Times to retract Samsung stake story",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM9eYo1uv5Sf-OU_8aXDq3rPZdmcSDan38FLa4GN5qYS1-eQII5NwwOHij8hI"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/howard-lutnick-snaps-over-report-182734344.html",
+          "title": "Howard Lutnick Snaps Over Report Exposing Even More of His Corruption",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGUSN-EOD8g_GsqDdriOnSz33pgV21Jze6UN1tDOtSXcVpZNJUVFE1AULqmyQ"
+        }
+      ]
+    },
+    {
+      "query": "usc women's basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T02:40:00Z",
+      "related_news_urls": [
+        "https://trojanswire.usatoday.com/story/sports/college/trojans/womens-basketball/2026/12/16/usc-womens-basketball-miami-time-tv-score-live-updates--live/93271239007/",
+        "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/16/1284048-miami-vs-usc-live-hurricanes-and-trojans-score-updates-in-women-s-college-basketball.html",
+        "https://sportssd.iheart.com/content/2026-12-16-miami-fl-vs-usc-tv-stream-dec-16/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOu9B7jlMCrZFgQzS9FagOiEz8dSQWgvP83fc_QNPohEYoX6XHZDkAs-At6lc",
+      "image_credit": "Trojans Wire",
+      "news": [
+        {
+          "url": "https://trojanswire.usatoday.com/story/sports/college/trojans/womens-basketball/2026/12/16/usc-womens-basketball-miami-time-tv-score-live-updates--live/93271239007/",
+          "title": "USC women's basketball vs Miami live updates: highlights and analysis",
+          "publisher": "Trojans Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOu9B7jlMCrZFgQzS9FagOiEz8dSQWgvP83fc_QNPohEYoX6XHZDkAs-At6lc"
+        },
+        {
+          "url": "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/16/1284048-miami-vs-usc-live-hurricanes-and-trojans-score-updates-in-women-s-college-basketball.html",
+          "title": "Miami vs USC LIVE, Hurricanes and Trojans Score Updates in Women's College Basketball (3-5)",
+          "publisher": "VAVEL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn3AnmJl0mPeVexJAEqKm-am4N-Qt4fEyhBRGxVYkGLJwk_A_faHAS9WyBAVU"
+        },
+        {
+          "url": "https://sportssd.iheart.com/content/2026-12-16-miami-fl-vs-usc-tv-stream-dec-16/",
+          "title": "Miami (FL) vs. USC TV & Stream – Dec. 16",
+          "publisher": "San Diego Sports 760",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnV6n26Ketcz3HURclKDtgnXBIItSIm-a3h1GlGhTDsq9hoNiWEQFkDCwSc6M"
+        }
+      ]
+    },
+    {
+      "query": "lindsay lohan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T02:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
+        "https://people.com/heidi-klum-former-nanny-speaks-out-nicky-hilton-lobster-salad-12386859",
+        "https://www.sun-sentinel.com/2026/12/16/weekend-top-10-lobster-salad-anyone-death-becomes-her-chelsea-handler-patti-labelle-a-beach-bonfire/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEWtEGopTzEjBVfQ5C7qXPXl76wZw1-0RP9KbkXZut1lLkAQnH0BKKSIQb8n4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
+          "title": "The Nicky Hilton and Lobster Salad Controversy, Explained",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEWtEGopTzEjBVfQ5C7qXPXl76wZw1-0RP9KbkXZut1lLkAQnH0BKKSIQb8n4"
+        },
+        {
+          "url": "https://people.com/heidi-klum-former-nanny-speaks-out-nicky-hilton-lobster-salad-12386859",
+          "title": "Heidi Klum’s Former Nanny Weighs in on Nicky Hilton’s Lobster Salad Controversy",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDAXtOmWoPxl9VVeuv1c1SEeE4T7hDYVGRQSGUVo8mqFckRvxuRIjUKWqS8RE"
+        },
+        {
+          "url": "https://www.sun-sentinel.com/2026/12/16/weekend-top-10-lobster-salad-anyone-death-becomes-her-chelsea-handler-patti-labelle-a-beach-bonfire/",
+          "title": "Weekend Top 10: Lobster salad, anyone? Plus, ‘Death Becomes Her,’ Chelsea Handler & Patti LaBelle",
+          "publisher": "Sun Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3FRPiYlL4nUnKszFR3jkaTIhWe2tBzn0GAoq1Gtbcw_lpladg-HAMqpUpb1g"
+        }
+      ]
+    },
+    {
+      "query": "scottie barnes injury",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
+        "https://www.sportsnet.ca/nba/video/raptors-barnes-leaves-game-after-getting-tangled-with-mclaughlin/",
+        "https://www.thescore.com/nba/news/3686108/raptors-barnes-helped-off-court-with-apparent-knee-injury"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKawL64ASxFv-_eBdeQFoIRe92CNnuFKwQ-T1T431apVk5YR3PyMv2h4479yg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
+          "title": "NBA season live updates: Latest amid Scottie Barnes, Tyrese Haliburton injury concerns, expansion franchises move closer - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKawL64ASxFv-_eBdeQFoIRe92CNnuFKwQ-T1T431apVk5YR3PyMv2h4479yg"
+        },
+        {
+          "url": "https://www.sportsnet.ca/nba/video/raptors-barnes-leaves-game-after-getting-tangled-with-mclaughlin/",
+          "title": "Raptors’ Barnes leaves game after getting tangled with McLaughlin",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm5hCixIbRMfm4hjIBY4aYDlCVakj0QKC9VIbMkrUiajL7wfXlpykzbu8yrKk"
+        },
+        {
+          "url": "https://www.thescore.com/nba/news/3686108/raptors-barnes-helped-off-court-with-apparent-knee-injury",
+          "title": "Raptors' Barnes helped off court with apparent knee injury",
+          "publisher": "theScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnFCHwUEUaf0cyfJCWv4IOw_MKR_E-h_yB1iYQGL7HQVrMz5-I7XHBQi2s6AA"
+        }
+      ]
+    },
+    {
+      "query": "tim allen",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/tim-allen-wants-legendary-marvel-161200771.html",
+        "https://www.movieguide.org/news-articles/tim-allen-wants-this-marvel-star-to-stop-by-shifting-gears.html",
+        "https://people.com/kat-dennings-reunites-2-broke-girls-costar-beth-behrs-shifting-gears-first-look-12353152"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzbjBsYsWRZRTTDWpiMOkV3JSeVNTMvzr0exxuh4P9rYs6qFgW0grfGQbQYZI",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/tim-allen-wants-legendary-marvel-161200771.html",
+          "title": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzbjBsYsWRZRTTDWpiMOkV3JSeVNTMvzr0exxuh4P9rYs6qFgW0grfGQbQYZI"
+        },
+        {
+          "url": "https://www.movieguide.org/news-articles/tim-allen-wants-this-marvel-star-to-stop-by-shifting-gears.html",
+          "title": "Tim Allen Wants This Marvel Star to Stop By SHIFTING GEARS",
+          "publisher": "Movieguide",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkbNAssgZx5aEXLGYE34_7IoatY5fE6oP9WFsoOJg2kEjQpN1lQhMDonn_-mA"
+        },
+        {
+          "url": "https://people.com/kat-dennings-reunites-2-broke-girls-costar-beth-behrs-shifting-gears-first-look-12353152",
+          "title": "Kat Dennings Reunites with 2 Broke Girls Costar Beth Behrs in Shifting Gears First Look 9 Years After Sitcom Ended",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDrmzCn9I9VRZijcRRXToUHtI7GYW1XWNfBzXtKkqj-n9ZOMu6kEpLMesa9AY"
         }
       ]
     }
