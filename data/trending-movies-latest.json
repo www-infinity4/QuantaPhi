@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-17T17:03:32.790153Z",
+  "checked_at": "2026-12-17T17:33:07.636649Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "kzzX7XtCIjA",
+      "title": "Play House",
+      "video_id": "kzzX7XtCIjA",
+      "video_title": "Play House Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-17T16:59:04Z",
+      "source_url": "https://www.youtube.com/watch?v=kzzX7XtCIjA",
+      "poster": "https://i.ytimg.com/vi/kzzX7XtCIjA/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "6rW1h0DgR6s",
@@ -735,18 +747,6 @@
       "published_at": "2026-11-19T18:53:24Z",
       "source_url": "https://www.youtube.com/watch?v=S-SNLzfrUNw",
       "poster": "https://i.ytimg.com/vi/S-SNLzfrUNw/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "wz1mkkDn95U",
-      "title": "Let the energy in. Have you seen the",
-      "video_id": "wz1mkkDn95U",
-      "video_title": "Let the energy in. Have you seen the trailer for #RemainMovie yet? Only in theaters February 5.",
-      "kind": "trailer",
-      "publisher": "Warner Bros. Pictures",
-      "published_at": "2026-11-19T17:30:22Z",
-      "source_url": "https://www.youtube.com/watch?v=wz1mkkDn95U",
-      "poster": "https://i.ytimg.com/vi/wz1mkkDn95U/hqdefault.jpg",
       "google_trending": false
     }
   ]
