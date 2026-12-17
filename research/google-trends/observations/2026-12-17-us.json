@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T08:01:28.108062Z",
+  "checked_at": "2026-12-17T08:31:04.843378Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "荣梓杉",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T08:00:00Z",
+      "related_news_urls": [
+        "https://news.ifeng.com/c/8yvfVXrgoUI",
+        "https://www.sinchew.com.my/news/20261216/entertainment/8201216",
+        "https://www.wenxuecity.com/news/2026/12/16/ent-296767.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYufTB-PMfR6KdnTIu3MY1hHGtzeKK7fsEqH9nfdIh-igtRC_tnHmQSEVU7Yw",
+      "image_credit": "凤凰网",
+      "news": [
+        {
+          "url": "https://news.ifeng.com/c/8yvfVXrgoUI",
+          "title": "荣梓杉待播电影制片人崩溃：被拖累，心里难受",
+          "publisher": "凤凰网",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYufTB-PMfR6KdnTIu3MY1hHGtzeKK7fsEqH9nfdIh-igtRC_tnHmQSEVU7Yw"
+        },
+        {
+          "url": "https://www.sinchew.com.my/news/20261216/entertainment/8201216",
+          "title": "荣姓男星玩多P拍不雅片遭捕 网疯猜是荣梓杉！ - 娱乐 - 国外娱乐 - 中港台",
+          "publisher": "Sin Chew Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqDJ6JxRm33XrwF7nxx_N3WczwyMznVjvv79TiE3ejJ4w7vVGzEXR9YcHB5no"
+        },
+        {
+          "url": "https://www.wenxuecity.com/news/2026/12/16/ent-296767.html",
+          "title": "“朱朝阳”荣梓杉被传刑拘 微博停更一月 3部待播剧未表态",
+          "publisher": "文学城",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ1QZZf48GBeVYep0Uw878GkhHyaUbXS0-cFGR21ON7mBKQCWhnYvw8lte25c"
+        }
+      ]
+    },
     {
       "query": "tobey maguire doomsday",
       "approx_searches": "100+",
@@ -43,7 +78,7 @@
     },
     {
       "query": "spectrum outage",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-17T07:30:00Z",
       "related_news_urls": [
         "https://www.wvlt.tv/2026/12/16/knox-county-libraries-see-major-internet-outage/",
@@ -81,20 +116,13 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-17T07:30:00Z",
       "related_news_urls": [
-        "https://people.com/meghan-markle-prince-harry-not-invited-royals-pre-christmas-lunch-12378678",
         "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/",
-        "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/"
+        "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+        "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8x0ur9SPLgkknHl3fSmc-LjAV9vmAC6Qhp1T2GAx94sv3fz822awjrapxLg",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-98Aa7mZIk_vZD_uEUW2a4Z_dj1qWSwMklArVu9fWBnT4eJxPK8E2wXek21Q",
+      "image_credit": "The Hill",
       "news": [
-        {
-          "url": "https://people.com/meghan-markle-prince-harry-not-invited-royals-pre-christmas-lunch-12378678",
-          "title": "Meghan Markle and Prince Harry Not Invited to King Charles’ Christmas Lunch as Royals Gather at Buckingham Palace",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8x0ur9SPLgkknHl3fSmc-LjAV9vmAC6Qhp1T2GAx94sv3fz822awjrapxLg"
-        },
         {
           "url": "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/",
           "title": "Meghan, Prince Harry weren’t invited to King Charles’ pre-Christmas lunch",
@@ -108,6 +136,13 @@
           "publisher": "Town & Country Magazine",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe92wv74bt9QUteqHbfW8lUbMiUuTtqE2wIKsxyQU-FeaOrgK8aL2a5n59Xx8"
+        },
+        {
+          "url": "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301",
+          "title": "Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko"
         }
       ]
     },
@@ -186,33 +221,33 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-17T07:10:00Z",
       "related_news_urls": [
+        "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
         "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
-        "https://www.thetimes.com/sport/cricket/article/south-africa-england-live-score-first-test-2026-day-one-latest-news-pbkdmfjdz",
-        "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo"
+        "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTttQpFyMFk3CuK1IvamI3bnH40tr_4iHqGaQjgE3xok3Gk0pONMjrCchYcJI",
-      "image_credit": "The Guardian",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRKetvHgVuVfCLcpVrhSUfb4YB1u76-hzHkXvZI09RadUZORnDCGSb7S9IeOE",
+      "image_credit": "BBC",
       "news": [
-        {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
-          "title": "South Africa v England: first men’s cricket Test, day one – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTttQpFyMFk3CuK1IvamI3bnH40tr_4iHqGaQjgE3xok3Gk0pONMjrCchYcJI"
-        },
-        {
-          "url": "https://www.thetimes.com/sport/cricket/article/south-africa-england-live-score-first-test-2026-day-one-latest-news-pbkdmfjdz",
-          "title": "South Africa v England live: scores and updates from first Test day 1",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJP-TkEX5hJLSQ_StBScDQ3UzFfESWWib_doZ69SFfEaigLtUbyXE20qPU1iw"
-        },
         {
           "url": "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
           "title": "South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg",
           "publisher": "BBC",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRKetvHgVuVfCLcpVrhSUfb4YB1u76-hzHkXvZI09RadUZORnDCGSb7S9IeOE"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+          "title": "South Africa v England: first men’s cricket Test, day one – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp36042aBQLUHKCLEUDSBdhl_VBQTCSQBVecD2MdEbDz0ZQFhMq3ZzVZu1i_E"
+        },
+        {
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
+          "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-gSctYaPmseElyW7L95ovYg05AiSpH5NXtHJqO8iq_nR5XKmJ3VQ4ykMD2TE"
         }
       ]
     },
@@ -318,41 +353,6 @@
           "publisher": "BeritaJejaring.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpjhY09__6zPCnbtmHdYnCu4yaupd8LC-qaVc8Tk1yBpgb-ANmxOfORy8Og7s"
-        }
-      ]
-    },
-    {
-      "query": "ms marvel",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T06:50:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
-        "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/",
-        "https://thedirect.com/article/young-avengers-superheroes-doomsday-marvel-studios-hailee-steinfeld-iman-vellani-movie-marketing"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj9VwA5xzmHzdKbeJ7tdXIdMVuMaBtWeU51yDTCYmpcwmr7l9S3igFdu2uY94",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
-          "title": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj9VwA5xzmHzdKbeJ7tdXIdMVuMaBtWeU51yDTCYmpcwmr7l9S3igFdu2uY94"
-        },
-        {
-          "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/",
-          "title": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTELzKF6PXgP6MfbJNAnOgvMSUeHctR5l1u4Wo5XFH4SVMtj6iV2HvIFe1Jg-k"
-        },
-        {
-          "url": "https://thedirect.com/article/young-avengers-superheroes-doomsday-marvel-studios-hailee-steinfeld-iman-vellani-movie-marketing",
-          "title": "Despite 3 Young Avengers Superheroes Now Confirmed For Doomsday, Marvel Studios Has Largely Ignored Hailee Steinfeld & Iman Vellani in the Movie’s Marketing - And I Think I Know Wh",
-          "publisher": "The Direct",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZMMs0YAdtWFjwLYNo03N2VWhpKONORwBEwouLjBilTQznPQfdnkCGhMCpHKY"
         }
       ]
     }
