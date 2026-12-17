@@ -56,15 +56,18 @@ const snapshotRows=[["jma51nq3WMk","“I Missed This Park So Much, Mama!”","20
  ["R1vwLCz1AdU","Kitten Chaos & Nursing in the Sunshine","2026-11-01T13:00:39+00:00"],
  ["RsAc3Khs-Xg","The Kittens Have Everyone Distracted","2026-11-01T00:00:06+00:00"]];
 
-async function savedUploads(channelId,key,status,error){
+async function readUploads(channelId,key){
  try{
   const saved=await globalThis.caches?.default?.match(key);
-  if(saved){
-   const data=await saved.json();
-   if(data.channelId===channelId&&data.videos?.length)
-    return response({...data,stale:true,source:'YouTube public uploads RSS',delivery:'saved'});
-  }
- }catch{}
+  if(!saved)return;
+  const data=await saved.json();
+  if(data.ok===true&&data.channelId===channelId&&data.source==='YouTube public uploads RSS'&&
+   Array.isArray(data.videos)&&data.videos.length&&data.videos.length<=15&&
+   data.videos.every(v=>v.channelId===channelId&&VIDEO.test(v.videoId)))return data;
+ }catch{/* Cache misses must leave the upstream path available. */}
+}
+function savedUploads(channelId,data,status,error){
+ if(data)return response({...data,stale:true,delivery:'saved'});
  if(channelId!==snapshotChannel)return response({ok:false,error},status);
  const videos=snapshotRows.map(([videoId,title,publishedAt])=>({
   videoId,channelId,title,publishedAt,origin:'snapshot',sourceUrl:'https://www.youtube.com/watch?v='+videoId
@@ -77,11 +80,15 @@ export async function creatorUploadsApi(request,fetcher=fetch){
  const url=new URL(request.url),channelId=url.searchParams.get('channel')||'';
  if(!CHANNEL.test(channelId))return response({ok:false,error:'Valid YouTube channel ID required'},400);
  const key='https://quantaphi.org/api/creator-uploads?cache=v1&channel='+channelId;
+ const cached=await readUploads(channelId,key);
+ const age=Date.now()-Date.parse(cached?.checkedAt);
+ if(cached&&!cached.stale&&age>=0&&age<300000)
+  return response({...cached,delivery:'cache'});
  const feed='https://www.youtube.com/feeds/videos.xml?channel_id='+channelId;
  try{
   const upstream=await fetcher(feed,{method:'GET',headers:{Accept:'application/atom+xml'},redirect:'error',
-   signal:AbortSignal.timeout(6500)});
-  if(!upstream.ok)return savedUploads(channelId,key,502,'YouTube uploads feed unavailable');
+   signal:AbortSignal.timeout(2500)});
+  if(!upstream.ok)return savedUploads(channelId,cached,502,'YouTube uploads feed unavailable');
   const length=Number(upstream.headers.get('Content-Length')||0);
   if(length>300000)return response({ok:false,error:'Feed too large'},502);
   const body=await upstream.text();
@@ -99,6 +106,6 @@ export async function creatorUploadsApi(request,fetcher=fetch){
   return response(data);
  }catch(err){
   console.warn('creator feed unavailable',err?.name==='TimeoutError'?'timeout':'request error');
-  return savedUploads(channelId,key,503,'YouTube uploads feed could not be loaded');
+  return savedUploads(channelId,cached,503,'YouTube uploads feed could not be loaded');
  }
 }
