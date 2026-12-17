@@ -3,17 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T07:01:08.461064Z",
+  "checked_at": "2026-12-17T07:30:57.843902Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "sa vs eng",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T07:10:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+        "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
+        "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTttQpFyMFk3CuK1IvamI3bnH40tr_4iHqGaQjgE3xok3Gk0pONMjrCchYcJI",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+          "title": "(2) South Africa v England: first men’s cricket Test, day one – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTttQpFyMFk3CuK1IvamI3bnH40tr_4iHqGaQjgE3xok3Gk0pONMjrCchYcJI"
+        },
+        {
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
+          "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-gSctYaPmseElyW7L95ovYg05AiSpH5NXtHJqO8iq_nR5XKmJ3VQ4ykMD2TE"
+        },
+        {
+          "url": "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
+          "title": "South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRKetvHgVuVfCLcpVrhSUfb4YB1u76-hzHkXvZI09RadUZORnDCGSb7S9IeOE"
+        }
+      ]
+    },
+    {
+      "query": "simu liu",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T06:50:00Z",
+      "related_news_urls": [
+        "https://people.com/simu-liu-pauses-red-carpet-fix-wife-allison-hsu-gown-hem-avengers-doomsday-premiere-12383352",
+        "https://www.insauga.com/blockbuster-movie-starring-mississaugas-simu-liu-opens-across-north-america/",
+        "https://www.facebook.com/deadline/videos/falcon-and-captain-america-team-up-danny-ramirez-and-anthony-mackie-having-some/1735058008346964/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROFsOWIEBiqb40CFcX59kGBNDn8Bs6B67qRbmJWnBgYqQwTRmFtQNX6hiPfYs",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/simu-liu-pauses-red-carpet-fix-wife-allison-hsu-gown-hem-avengers-doomsday-premiere-12383352",
+          "title": "Simu Liu Pauses Red Carpet to Fix Wife Allison Hsu’s Gown Hem at Avengers: Doomsday Premiere",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROFsOWIEBiqb40CFcX59kGBNDn8Bs6B67qRbmJWnBgYqQwTRmFtQNX6hiPfYs"
+        },
+        {
+          "url": "https://www.insauga.com/blockbuster-movie-starring-mississaugas-simu-liu-opens-across-north-america/",
+          "title": "Blockbuster movie starring Mississauga’s Simu Liu opens across North America",
+          "publisher": "insauga.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE6PsPZlz5d6dtbrlksBS_ab7NwWBkytKomhwUbG8e0uz7OQJ4q9lPJEZe0bo"
+        },
+        {
+          "url": "https://www.facebook.com/deadline/videos/falcon-and-captain-america-team-up-danny-ramirez-and-anthony-mackie-having-some/1735058008346964/",
+          "title": "Deadline Hollywood. Trapt · Headstrong. Falcon and Captain America team up! Danny Ramirez and Anthony Mackie having some fun on the #AvengersDoomsday LA premiere carpet",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "abc7",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T06:50:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
+        "https://www.limapagi.id/en/lee-levin-abc7-retirement"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOlO79rCNHMNlpnlmPLML_VFKwlfOriQHox2TfdbiYOxJOuvfCsafLARHrT8",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
+          "title": "ABC7 Chicago director Lee Levin retiring after 34 years",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOlO79rCNHMNlpnlmPLML_VFKwlfOriQHox2TfdbiYOxJOuvfCsafLARHrT8"
+        },
+        {
+          "url": "https://www.limapagi.id/en/lee-levin-abc7-retirement",
+          "title": "ABC7 Chicago Director Lee Levin Retires After 34 Years",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM1LgCgo7xnY3yzkbYgpNvjlm5NasBVuv1OPht5tlMbjzrYCLyg6xb9QnSqFM"
+        }
+      ]
+    },
+    {
+      "query": "gifts for dad",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T06:50:00Z",
+      "related_news_urls": [
+        "https://www.bgr.com/2346588/best-car-gadget-gifts-dad-2026/",
+        "https://twaslnews1.twaslnews.com/9751771/",
+        "https://www.theguardian.com/thefilter-us/2026/dec/11/best-gifts-for-dads"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmg-krJZesVKX4h7OKTtct5Lv2AWF0VKsXrqc0fTnr3JzkjXH6RBGbtveQz3o",
+      "image_credit": "BGR",
+      "news": [
+        {
+          "url": "https://www.bgr.com/2346588/best-car-gadget-gifts-dad-2026/",
+          "title": "The 4 Best Car Gadgets And Gifts For A Dad Who Has Everything",
+          "publisher": "BGR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmg-krJZesVKX4h7OKTtct5Lv2AWF0VKsXrqc0fTnr3JzkjXH6RBGbtveQz3o"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9751771/",
+          "title": "Gifts For Dad: VeoPulse B-PRO 2 and Garmin Dash Cam 57",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKoxBadyJFxYqIXkscAiS0ujbslQUnvT66G0qxnFqH8Y2EHNpmJ4qUF3at05M"
+        },
+        {
+          "url": "https://www.theguardian.com/thefilter-us/2026/dec/11/best-gifts-for-dads",
+          "title": "‘The best razor I’ve ever had’: the 17 best gifts in the US for dads, according to dads | Life and style",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTLL-NqS83sFApWxkezVD9ov4ABkob2qHK1wPG93RN2uX2gYrnT5C6HItDjhE"
+        }
+      ]
+    },
+    {
+      "query": "ms marvel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T06:50:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
+        "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/",
+        "https://thedirect.com/article/young-avengers-superheroes-doomsday-marvel-studios-hailee-steinfeld-iman-vellani-movie-marketing"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj9VwA5xzmHzdKbeJ7tdXIdMVuMaBtWeU51yDTCYmpcwmr7l9S3igFdu2uY94",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
+          "title": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj9VwA5xzmHzdKbeJ7tdXIdMVuMaBtWeU51yDTCYmpcwmr7l9S3igFdu2uY94"
+        },
+        {
+          "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/",
+          "title": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTELzKF6PXgP6MfbJNAnOgvMSUeHctR5l1u4Wo5XFH4SVMtj6iV2HvIFe1Jg-k"
+        },
+        {
+          "url": "https://thedirect.com/article/young-avengers-superheroes-doomsday-marvel-studios-hailee-steinfeld-iman-vellani-movie-marketing",
+          "title": "Despite 3 Young Avengers Superheroes Now Confirmed For Doomsday, Marvel Studios Has Largely Ignored Hailee Steinfeld & Iman Vellani in the Movie’s Marketing - And I Think I Know Wh",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZMMs0YAdtWFjwLYNo03N2VWhpKONORwBEwouLjBilTQznPQfdnkCGhMCpHKY"
+        }
+      ]
+    },
     {
       "query": "spacex",
       "approx_searches": "200+",
       "published_at": "2026-12-17T06:40:00Z",
       "related_news_urls": [
         "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts",
-        "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child",
-        "https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/"
+        "https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/",
+        "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyPkSfyRCJhT1klgS3X4JGa-6HMpNBc5vtRxRSGjtT7UE8sVWo3tGuXTvA9s",
       "image_credit": "Fox Business",
@@ -26,24 +193,24 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyPkSfyRCJhT1klgS3X4JGa-6HMpNBc5vtRxRSGjtT7UE8sVWo3tGuXTvA9s"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child",
-          "title": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmhhTXuCHImBmynXK2wbkiFNqEVqeuimBzGmS85HLIFs4laR0C4FAZDt7UGnY"
-        },
-        {
           "url": "https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/",
           "title": "SpaceX says Musk can gift shares to kids' Trump Accounts after Goldman Sach waiver",
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNbZ4RTFFr-qzU8c-_AFqD8fsw7U7Tuvs6M26pI-y3MnWtdUmK7hdvToDMDBs"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child",
+          "title": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmhhTXuCHImBmynXK2wbkiFNqEVqeuimBzGmS85HLIFs4laR0C4FAZDt7UGnY"
         }
       ]
     },
     {
       "query": "uhaul",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-17T06:30:00Z",
       "related_news_urls": [
         "https://ktla.com/news/local-news/stolen-uhaul-human-remains-torrance/",
@@ -73,6 +240,41 @@
           "publisher": "Los Angeles Times",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZgXf5K7Mj46Nnxsc4PsZWwa0kjt_URlNrLittBCielm7oh98Rp_2LRaTmF0Q"
+        }
+      ]
+    },
+    {
+      "query": "dave killer bread recalled",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T06:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
+        "https://abcnews.com/GMA/Food/daves-killer-bread-brands-recalled-aluminum-concerns/story?id=138949333",
+        "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS_333vHQJm8usvuBFY5Ds2aEzs-x3Ihbp9MjsgPcLOmaWFCVT9wWhuDYaD9A",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
+          "title": "Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS_333vHQJm8usvuBFY5Ds2aEzs-x3Ihbp9MjsgPcLOmaWFCVT9wWhuDYaD9A"
+        },
+        {
+          "url": "https://abcnews.com/GMA/Food/daves-killer-bread-brands-recalled-aluminum-concerns/story?id=138949333",
+          "title": "One of the country's largest producers of packaged baked goods announces recall in 12 states",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQa2e-VGlAQCdKU58gpUy5tmU_Rir1_NPW9UH7HorCCiPHHV-BGM8jB7fqZTJQ"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html",
+          "title": "Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiZJZv5JKAy0Fs2BYzurtywFxAKF3VJ7hO57f2814HFWYTRIx8UtKw4xODSts"
         }
       ]
     },
@@ -112,43 +314,8 @@
       ]
     },
     {
-      "query": "xqc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T06:20:00Z",
-      "related_news_urls": [
-        "https://x.com/i/trending/2132984213984915670",
-        "https://www.aol.com/articles/streamer-xqc-rage-prompting-video-202058000.html",
-        "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5_86v8TnEYeNQqwnSTcIAZemUa2AL8swxLTP0zacvE595phKt1ORDUR99DPI",
-      "image_credit": "X",
-      "news": [
-        {
-          "url": "https://x.com/i/trending/2132984213984915670",
-          "title": "xQc Streams AI 'Vibe Coding' to Build Games and Animations",
-          "publisher": "X",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5_86v8TnEYeNQqwnSTcIAZemUa2AL8swxLTP0zacvE595phKt1ORDUR99DPI"
-        },
-        {
-          "url": "https://www.aol.com/articles/streamer-xqc-rage-prompting-video-202058000.html",
-          "title": "Streamer xQc Is ‘Rage-Prompting’ a Video Game With OpenAI’s Help. He Should Probably Relax",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWWrDsHXtEgslREJveEpvC65y64Y3kOF4fnq4m--nTZMtfvdYjQtCID7ea7TM"
-        },
-        {
-          "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-          "publisher": "Decrypt",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEobaK4xbqY5tt5q0e4fwb_tNgrHQSAUrCArzd2AxA45oAZXXQt-w0HuDC7CA"
-        }
-      ]
-    },
-    {
       "query": "covid test",
-      "approx_searches": "200+",
+      "approx_searches": "100+",
       "published_at": "2026-12-17T06:20:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/16/well/covid-tests.html",
@@ -178,181 +345,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5HeEt1KbSc0CRc_ZD4vMr6-Ccy_so5l9XPNGMbiWqXus7rLwKf1N7SBcolqo"
-        }
-      ]
-    },
-    {
-      "query": "sara duterte impeachment update",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T06:10:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/live/philippines-impeachment-live-vice-president-sara-duterte-could-be-removed-senate-2026-12-17/",
-        "https://newsinfo.inquirer.net/2359025/look-how-senator-judges-voted-on-sara-dutertes-impeachment-case",
-        "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ9orcScK5yaSwmd7HR7rQX5lDoMIsA3hBPr-DkOCwGYUyfLJyntx71jHsoiQ",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/live/philippines-impeachment-live-vice-president-sara-duterte-could-be-removed-senate-2026-12-17/",
-          "title": "Philippines impeachment live: Vice President Sara Duterte could be removed as Senate votes",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ9orcScK5yaSwmd7HR7rQX5lDoMIsA3hBPr-DkOCwGYUyfLJyntx71jHsoiQ"
-        },
-        {
-          "url": "https://newsinfo.inquirer.net/2359025/look-how-senator-judges-voted-on-sara-dutertes-impeachment-case",
-          "title": "LOOK: How senator-judges voted on Sara Duterte’s impeachment case",
-          "publisher": "Inquirer.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN_KgRvTZzwLlhR8PSVIBf5AFt5t-NFSlKdNlgNlvGUnnVHz25-E1Z5GEghPI"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte",
-          "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUtBJHTycUc6ugH56f5PHHCR3f2lrQb62-_1eNvCET-9a8hqPSs1wwhK6JlS4"
-        }
-      ]
-    },
-    {
-      "query": "insurance",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T06:00:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74",
-        "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated",
-        "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv22GNKNbTIvB7ac3A71BZNE3uYrXCyuwCHT10529cf44eawOeuxtyk4QEA9w",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74",
-          "title": "Exclusive | Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv22GNKNbTIvB7ac3A71BZNE3uYrXCyuwCHT10529cf44eawOeuxtyk4QEA9w"
-        },
-        {
-          "url": "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated",
-          "title": "Dodgers owner told two of his companies no longer under investigation",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD_-Wvgtr44vpWIpByr6j8Z-lwtIpkr5K-XtHik2c8sJm6UoUkOhtoCn8Q46M"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
-          "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyke436ARp2h59UUSGQctqKYrDYS0leuDYRbxqqtIIoMYgxNVtRI396tzrnvQ"
-        }
-      ]
-    },
-    {
-      "query": "jonah hill",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T06:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/fans-concerned-jonah-hills-health-154333430.html",
-        "https://www.complex.com/style/a/markelibert/jonah-hill-alex-moss-custom-iced-out-chain",
-        "https://twaslnews1.twaslnews.com/9749803/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeccvb3CrZoFPjcKheof3PMlNd0iU1_uJBdc0frgCpKnhlR5tMhdX5oYhzF4A",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/fans-concerned-jonah-hills-health-154333430.html",
-          "title": "Fans Concerned About Jonah Hill's Health After Recent Photo Shows Dramatic Transformation",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeccvb3CrZoFPjcKheof3PMlNd0iU1_uJBdc0frgCpKnhlR5tMhdX5oYhzF4A"
-        },
-        {
-          "url": "https://www.complex.com/style/a/markelibert/jonah-hill-alex-moss-custom-iced-out-chain",
-          "title": "Jonah Hill Joins Alex Moss' Star-Studded Hip-Hop Client List With Custom Iced-Out Chain",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUOI8h6FCACuG6UQkV7S-DCVi8JfSN8bFbJylGsS5YIAsx2WflBCbAVMml0hw"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/9749803/",
-          "title": "Jonah Hill: photo shows notably thin appearance",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBq9ZiNEX8W-Zi8FK4VF4FffV3h-dfR5R2Gfg_leF553mTbL05V1UnoP3FEZI"
-        }
-      ]
-    },
-    {
-      "query": "portos",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T06:00:00Z",
-      "related_news_urls": [
-        "https://www.bombeiros.pr.gov.br/Galeria-de-Imagens/4o-Workshop-de-Prevencao-e-Salvamento-Aquatico-Operacao-Verao-20262027",
-        "https://www.policiapenal.pr.gov.br/Noticia/Acoes-de-inteligencia-e-revistas-marcam-participacao-do-Parana-na-14a-fase-da-Operacao-Mute",
-        "https://agora-to.com.br/policia-penal-do-tocantins-conclui-14a-fase-da-operacao-mute-com-foco-no-enfrentamento-ao-crime-organizado/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJqKe3x5Oy4TQzUh5vOlhsUiDS5MnVWBNIlKZDyMyNPb73dQuIaHUbDL8uxv8",
-      "image_credit": "Corpo de Bombeiros do Paraná",
-      "news": [
-        {
-          "url": "https://www.bombeiros.pr.gov.br/Galeria-de-Imagens/4o-Workshop-de-Prevencao-e-Salvamento-Aquatico-Operacao-Verao-20262027",
-          "title": "4º Workshop de Prevenção e Salvamento Aquático (Operação Verão 2026/2027)",
-          "publisher": "Corpo de Bombeiros do Paraná",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJqKe3x5Oy4TQzUh5vOlhsUiDS5MnVWBNIlKZDyMyNPb73dQuIaHUbDL8uxv8"
-        },
-        {
-          "url": "https://www.policiapenal.pr.gov.br/Noticia/Acoes-de-inteligencia-e-revistas-marcam-participacao-do-Parana-na-14a-fase-da-Operacao-Mute",
-          "title": "Ações de inteligência e revistas marcam a participação do Paraná na 14ª fase da Operação Mute",
-          "publisher": "Polícia Penal do Paraná",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8p4GwCTQ1_lC_ha_VeP0P5tZ5QxsjZ3KtYXCnXfcR57S3ES-CxUAAzYHznZw"
-        },
-        {
-          "url": "https://agora-to.com.br/policia-penal-do-tocantins-conclui-14a-fase-da-operacao-mute-com-foco-no-enfrentamento-ao-crime-organizado/",
-          "title": "Polícia Penal do Tocantins conclui 14ª fase da Operação Mute com foco no enfrentamento ao crime organizado",
-          "publisher": "Portal Agora Tocantins",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNeRm3V99QvoZ-RfMokBASDrnIQ3O-_p8mDQN3_YJoDux6PPqQ0BfBZipEFQ4"
-        }
-      ]
-    },
-    {
-      "query": "mitch marner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T06:00:00Z",
-      "related_news_urls": [
-        "https://www.newsbreak.com/total-pro-sports-313944020/5073953021508-podcaster-exposes-alleged-toronto-human-trafficking-bust-with-nba-nhl-players-involved-names-2-big-time-superstars-that-have-everyone-in-shock-video",
-        "https://www.yardbarker.com/nba/articles/dj_akademiks_teases_major_scandal_involving_married_top_10_nba_star/s1_17759_44716047",
-        "https://peradaban.id/en/embiid-marner-trafficking-claims"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScxwEI7K7-xKjjdGf-sztNbyL_WIYcTjhEt8hPygGNfgWrgaokCNUJqzBHOfA",
-      "image_credit": "NewsBreak: Local News & Alerts",
-      "news": [
-        {
-          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5073953021508-podcaster-exposes-alleged-toronto-human-trafficking-bust-with-nba-nhl-players-involved-names-2-big-time-superstars-that-have-everyone-in-shock-video",
-          "title": "Podcaster Exposes Alleged Toronto Human Trafficking Bust With NBA & NHL Players Involved, Names 2 Big-Time Superstars That Have Everyone In Shock [VIDEO]",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScxwEI7K7-xKjjdGf-sztNbyL_WIYcTjhEt8hPygGNfgWrgaokCNUJqzBHOfA"
-        },
-        {
-          "url": "https://www.yardbarker.com/nba/articles/dj_akademiks_teases_major_scandal_involving_married_top_10_nba_star/s1_17759_44716047",
-          "title": "DJ Akademiks Teases Major Scandal Involving Married Top-10 NBA Star",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwJu_GrfXSaKDptrW-OgFQKT7CJmzCXYJ3lYug3M0SRCkP3C8WwkVl7RKR1E4"
-        },
-        {
-          "url": "https://peradaban.id/en/embiid-marner-trafficking-claims",
-          "title": "Podcaster Names Embiid and Marner in Unverified Trafficking Claims",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk56alCG4UJNq1cRd0m9J9Qm4lZnK_WjOjUVl6WlE-gFEHfXzzkaTZrfSmTNk"
         }
       ]
     }
