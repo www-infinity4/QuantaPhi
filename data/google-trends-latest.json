@@ -3,87 +3,52 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-16T23:31:03.864625Z",
+  "checked_at": "2026-12-17T00:01:30.024093Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cavaliers vs magic",
+      "query": "david muir",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T23:40:00Z",
+      "related_news_urls": [
+        "https://www.jpmorgan.com/insights/banking/commercial-banking/red-wing-shoe-company-a-century-of-growth-with-jpmorgan",
+        "https://www.yahoo.com/news/videos/made-america-christmas-red-wing-195245691.html",
+        "https://www.goodmorningamerica.com/news/story/made-america-david-muir-visits-red-wing-shoe-138855279"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReAkDCx-ul3rlzRAapN6HqaRbAxfPdYRbHUaN_Tmhm-GyY66zCM9gUiJqOycA",
+      "image_credit": "J.P. Morgan",
+      "news": [
+        {
+          "url": "https://www.jpmorgan.com/insights/banking/commercial-banking/red-wing-shoe-company-a-century-of-growth-with-jpmorgan",
+          "title": "How Red Wing Shoe Company builds footwear for generations",
+          "publisher": "J.P. Morgan",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReAkDCx-ul3rlzRAapN6HqaRbAxfPdYRbHUaN_Tmhm-GyY66zCM9gUiJqOycA"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/made-america-christmas-red-wing-195245691.html",
+          "title": "Made in America Christmas: Red Wing Shoes in Minnesota",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfrFKmb-rbTU48ONMbgZe3uoEhCSdIUpoWLNAOOozsuDJA8yaXSQnLCHmFkM4"
+        },
+        {
+          "url": "https://www.goodmorningamerica.com/news/story/made-america-david-muir-visits-red-wing-shoe-138855279",
+          "title": "Made in America: David Muir visits Red Wing shoe company",
+          "publisher": "Good Morning America",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStio3f3ZpFmsP8eAYBmJE3_1hDUABawFNYwg0IE7c4kD-bqaPHPcJ6QmXwWg8"
+        }
+      ]
+    },
+    {
+      "query": "spurs vs raptors",
       "approx_searches": "10000+",
-      "published_at": "2026-12-16T23:10:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/cavs/2026/12/cavs-at-magic-preview-odds-injury-report-tv.html",
-        "https://sports.yahoo.com/nba/articles/watch-magic-vs-cavaliers-injury-210104209.html",
-        "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/16/cavaliers-at-magic-odds-picks-and-predictions/93263198007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3oTJq_ZJzqkS-P2GnsPJv2GNumQAhQdQVOrwzJmGKyJqsEizJTV2dsW0FSww",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/cavs/2026/12/cavs-at-magic-preview-odds-injury-report-tv.html",
-          "title": "Cavs at Magic: preview, odds, injury report, TV",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3oTJq_ZJzqkS-P2GnsPJv2GNumQAhQdQVOrwzJmGKyJqsEizJTV2dsW0FSww"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/watch-magic-vs-cavaliers-injury-210104209.html",
-          "title": "How to Watch Magic vs Cavaliers, Injury Reports and More",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4xESVssbhtsNh_cy5C8t57oo9nTEQDYjoHJFCZaE9ZMG0g1IK6vHc38wXvlU"
-        },
-        {
-          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/16/cavaliers-at-magic-odds-picks-and-predictions/93263198007/",
-          "title": "Cleveland Cavaliers at Orlando Magic odds, picks and predictions",
-          "publisher": "Sportsbook Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTZhzIdPQf1g8LqLGPOV3IY_uB3z2ZTuJhMreGmAB3GKOkcKZWZyP6RUBOqF4"
-        }
-      ]
-    },
-    {
-      "query": "clippers vs hornets",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T23:10:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/clippers/news/clippers-vs-hornets-preview-2026-12-16",
-        "https://sports.yahoo.com/nba/articles/score-predictions-hornets-vs-clippers-173209919.html",
-        "https://www.si.com/betting/clippers-vs-hornets-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-16-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStjHZM5n_qMNwyxyCW4DiW1U-iYdGHFRVVD8Ee4A_AsYTTY3KMoYOVLcvbxJk",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/clippers/news/clippers-vs-hornets-preview-2026-12-16",
-          "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Hornets",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStjHZM5n_qMNwyxyCW4DiW1U-iYdGHFRVVD8Ee4A_AsYTTY3KMoYOVLcvbxJk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/score-predictions-hornets-vs-clippers-173209919.html",
-          "title": "Score Predictions for Hornets vs. Clippers Rematch",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReo_DQTIvckoFIKbn1kNEVefoxhw_s5lV9Cxkc9h3CtWI0otx_imuFPHZW6p8"
-        },
-        {
-          "url": "https://www.si.com/betting/clippers-vs-hornets-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-16-2026",
-          "title": "Clippers vs. Hornets Prediction, Odds and Best NBA Prop Bets for Wednesday, Dec. 16",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRftKYYPQ21epMwNOAdiEnkeicztx1hy9yR1hCNjey4AQs37Zt0ov5QhRjFm54"
-        }
-      ]
-    },
-    {
-      "query": "is wemby playing tonight",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T23:10:00Z",
+      "published_at": "2026-12-16T23:30:00Z",
       "related_news_urls": [
         "https://www.expressnews.com/sports/spurs/article/spurs-lengthy-injury-report-wednesday-includes-22584212.php",
-        "https://sports.yahoo.com/nba/articles/spurs-hit-victor-wembanyama-injury-214508793.html",
-        "https://www.poundingtherock.com/spurs-game-previews/112059/game-preview-san-antonio-spurs-at-toronto-raptors"
+        "https://www.poundingtherock.com/spurs-game-previews/112059/game-preview-san-antonio-spurs-at-toronto-raptors",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/victor-wembanyama-glute-will-play-against-tor"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLFDbsaXmddkrhNeyXa_VFCHRc-VNMRhBLctAgtMWtJt9muKjGfkmyVP6kxH0",
       "image_credit": "San Antonio Express-News",
@@ -96,263 +61,298 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLFDbsaXmddkrhNeyXa_VFCHRc-VNMRhBLctAgtMWtJt9muKjGfkmyVP6kxH0"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/spurs-hit-victor-wembanyama-injury-214508793.html",
-          "title": "Spurs Hit With Victor Wembanyama Injury News Hours After 39-Point Night",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3bGQyNiszwrRgbey35KIsGtYswTsuML10tYInQ7JOSaTqtWqsnBMazoNGR3Y"
-        },
-        {
           "url": "https://www.poundingtherock.com/spurs-game-previews/112059/game-preview-san-antonio-spurs-at-toronto-raptors",
           "title": "Game Preview: San Antonio Spurs at Toronto Raptors",
           "publisher": "Pounding The Rock",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6iJGR71xanS__llDkFyZcSPJeQMvkbB3WYVR0ZNwbyzOYaUgtnOArCbxRwUY"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/victor-wembanyama-glute-will-play-against-tor",
+          "title": "Victor Wembanyama (glute) will play against TOR",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLblSgBQVviYHo2zbsNleWUizMbwUfU2zPNDqhmLlo8BwyjmUK4AccuLZ2rKo"
         }
       ]
     },
     {
-      "query": "warriors vs pacers",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-16T23:00:00Z",
+      "query": "mavericks vs nets",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T23:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers",
-        "https://sports.yahoo.com/nba/articles/warriors-pacers-watch-stream-lineups-214842653.html",
-        "https://www.indystar.com/picture-gallery/sports/nba/pacers/2026/12/16/indiana-pacers-face-golden-state-warriors-at-gainbridge-fieldhouse/93270062007/"
+        "https://www.netsdaily.com/nets-game-previews/117588/nets-mavericks-how-to-watch-injury-report-preview-mikel-brown-jr-cooper-flagg",
+        "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64554/mavericks-vs-nets-preview-dallas-faces-new-look-brooklyn-minus-michael-porter-jr-cooper-flagg",
+        "https://sports.yahoo.com/nba/articles/mavericks-nets-preview-x-ray-205511604.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTegv4nb5CB1bD_Jn5tF73Ii8Q3dI47keKPPdNiugJmx2xdFZZa4QmPQ74kwfI",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReD5Ut3xIQxD20i99VPGDw7M8nO4B0VktNRWEayB5fws4xd3zBXSM9ho696C8",
+      "image_credit": "NetsDaily",
+      "news": [
+        {
+          "url": "https://www.netsdaily.com/nets-game-previews/117588/nets-mavericks-how-to-watch-injury-report-preview-mikel-brown-jr-cooper-flagg",
+          "title": "Nets vs. Mavericks preview: Brooklyn looks to keep its December momentum going",
+          "publisher": "NetsDaily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReD5Ut3xIQxD20i99VPGDw7M8nO4B0VktNRWEayB5fws4xd3zBXSM9ho696C8"
+        },
+        {
+          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64554/mavericks-vs-nets-preview-dallas-faces-new-look-brooklyn-minus-michael-porter-jr-cooper-flagg",
+          "title": "3 things to watch when the Mavericks travel to Brooklyn to face the new-look Nets",
+          "publisher": "Mavs Moneyball",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2roblFPEQJvi-HK3CuW07-yVDvopzNklVrS0gsKQ9jHk3kAsIOr2t_Vli90A"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/mavericks-nets-preview-x-ray-205511604.html",
+          "title": "Mavericks At Nets Preview, X-Ray Results: Are Kyrie Irving & P.J. Washington Playing?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3i_FOeMuA261vMcpzps41nCNGvvhla8zeBRh8co-HYo3A7c01GWfcWVeC5Ik"
+        }
+      ]
+    },
+    {
+      "query": "rangers vs flyers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-16T23:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nhl/story/_/id/50790133/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+        "https://www.nhl.com/flyers/video/12-16-vs-nyr-tocchet-6409808246112",
+        "https://www.si.com/nhl/rangers/onsi/news/how-to-watch-ny-rangers-vs-philadelphia-flyers-preview-start-time-television"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEl5hSSOq00jfZpJYMOGHlrrOKB-rPWkJcG-QTYJYFSrxZv2e-sCS-gAuxpeI",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers",
-          "title": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "url": "https://www.espn.com/nhl/story/_/id/50790133/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "title": "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTegv4nb5CB1bD_Jn5tF73Ii8Q3dI47keKPPdNiugJmx2xdFZZa4QmPQ74kwfI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEl5hSSOq00jfZpJYMOGHlrrOKB-rPWkJcG-QTYJYFSrxZv2e-sCS-gAuxpeI"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/warriors-pacers-watch-stream-lineups-214842653.html",
-          "title": "Warriors at Pacers: How to watch, stream, lineups, injury report for Wednesday's game",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nhl.com/flyers/video/12-16-vs-nyr-tocchet-6409808246112",
+          "title": "12/16 vs. NYR: Tocchet",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJA4xbbwc2SNI20hMuF0jPnpaBPXa5HoXQxNJBOXNQ8WmkX1DOYZnwk7OfKsM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUlGz7KrrV-oS0NGZk5i4rurxWaTt4Jj2whv4E7q-U_ySHnZYZO2O_8v5m4Y"
         },
         {
-          "url": "https://www.indystar.com/picture-gallery/sports/nba/pacers/2026/12/16/indiana-pacers-face-golden-state-warriors-at-gainbridge-fieldhouse/93270062007/",
-          "title": "See photos from the Indiana Pacers game against the Golden State Warriors",
-          "publisher": "IndyStar",
+          "url": "https://www.si.com/nhl/rangers/onsi/news/how-to-watch-ny-rangers-vs-philadelphia-flyers-preview-start-time-television",
+          "title": "How to Watch: NY Rangers vs. Philadelphia Flyers: Preview, Start Time, Television",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCdfpHlrq3ULICDoZQwCnlNzWcLkCUESLJ6MqeAl3qcDw5bMd_UttdrGwW14M"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5-e0f6cp22TodadqvYFpUgPpkMMIT4mDRpR-Zaaz6ATMwejQDZat8jpqn8aQ"
         }
       ]
     },
     {
-      "query": "suns vs pistons",
+      "query": "nba games tonight",
       "approx_searches": "2000+",
-      "published_at": "2026-12-16T23:00:00Z",
+      "published_at": "2026-12-16T23:30:00Z",
       "related_news_urls": [
-        "https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-detroit-pistons-36437188",
-        "https://sports.yahoo.com/nba/articles/game-preview-suns-face-pistons-200000143.html",
-        "https://www.foxnews.com/outkick-betting/why-suns-point-spread-nba-betting-play-tonight-pistons"
+        "https://www.nba.com/news/kia-rookie-ladder-december-16-2026",
+        "https://www.cbssports.com/college-football/news/polymarket-promo-code-cbssports-earn-25-bonus-south-alabama-fresno-state-wizards-celtics-nba-wednesday/",
+        "https://www.syracuse.com/betting/2026/12/new-polymarket-promo-code-cuse-upgrades-25-referral-promo-in-time-for-knicks-pelicans.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
-      "image_credit": "FanDuel Sportsbook",
-      "news": [
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-detroit-pistons-36437188",
-          "title": "Phoenix Suns @ Detroit Pistons Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/game-preview-suns-face-pistons-200000143.html",
-          "title": "Game Preview: Suns face Pistons as Dejounte Murray prepares for first start",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQe_udMuHZyiKhI99k1kd-91dVzKWgiAGpStudsqsn0O1r4PkHK1xP93Nbcl94"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-betting/why-suns-point-spread-nba-betting-play-tonight-pistons",
-          "title": "Why the Suns plus the point spread is the NBA betting play tonight against the Pistons",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyxg2aGoTa3N9yyotVhV-_gPcL_IXE6yYHp1nUi0XDto-k9kgq6H5w5ESmg74"
-        }
-      ]
-    },
-    {
-      "query": "pluribus season 2",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-16T23:00:00Z",
-      "related_news_urls": [
-        "https://sg.news.yahoo.com/emmy-winner-recalls-wildly-humbling-205348878.html",
-        "https://demokratis.co.id/en/rhea-seehorn-pluribus-season-two",
-        "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHRGKhVkKORyzD3dcLxy6bb0C2xWxLqanqQhO2tLToq623C_tAxaamiQ58DjI",
-      "image_credit": "Yahoo News Singapore",
-      "news": [
-        {
-          "url": "https://sg.news.yahoo.com/emmy-winner-recalls-wildly-humbling-205348878.html",
-          "title": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts",
-          "publisher": "Yahoo News Singapore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHRGKhVkKORyzD3dcLxy6bb0C2xWxLqanqQhO2tLToq623C_tAxaamiQ58DjI"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rhea-seehorn-pluribus-season-two",
-          "title": "Rhea Seehorn Films Pluribus Season 2 in Albuquerque",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdkwyhH86dmSuhqdJTqsUl-ykvEFn_itV7JITFSjMD5OBqOp6Q3fwUZI0_JJ4"
-        },
-        {
-          "url": "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216",
-          "title": "Rhea Seehorn on Shooting PLURIBUS Season 2 and a Red Carpet Mix-Up",
-          "publisher": "BroadwayWorld",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrRfZt87RKLxDWzO4toePmJwa67WDoUglRaGdcAyEWUcYSY2eHGLIU7V69D98"
-        }
-      ]
-    },
-    {
-      "query": "learjet",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T23:00:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/US/ntsb-details-learjets-deadly-50000-feet-minute-nosedive/story?id=138969764",
-        "https://www.local10.com/news/local/2026/12/16/ntsb-report-details-final-moments-of-leerjet-before-palm-beach-county-crash/",
-        "https://www.cnn.com/2026/12/16/us/florida-learjet-crash-ntsb-preliminary-report"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtRMmP2Vd90Xd2EiSrZm3n1BDCxdu8cUgAwejlnvfwPYl9vTefF-dnrJmtCnc",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/US/ntsb-details-learjets-deadly-50000-feet-minute-nosedive/story?id=138969764",
-          "title": "NTSB details Learjet's deadly 50,000 feet per minute nosedive in Florida",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtRMmP2Vd90Xd2EiSrZm3n1BDCxdu8cUgAwejlnvfwPYl9vTefF-dnrJmtCnc"
-        },
-        {
-          "url": "https://www.local10.com/news/local/2026/12/16/ntsb-report-details-final-moments-of-leerjet-before-palm-beach-county-crash/",
-          "title": "NTSB report details final moments of Leerjet before Palm Beach County crash",
-          "publisher": "WPLG Local 10",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQmKSf4A5f9a-E8gk0AXMTINvaE2NC1LqC7bB7c7aFe-dyBkkwGVBiwaum3n4"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/16/us/florida-learjet-crash-ntsb-preliminary-report",
-          "title": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMJpQYGW6YbR_iJmunACvY2uCyRJIkHdjTzx9fw_RhULbXxTtr2C8QXeKQHuY"
-        }
-      ]
-    },
-    {
-      "query": "jimmy kimmel",
-      "approx_searches": "500+",
-      "published_at": "2026-12-16T23:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/jimmy-kimmel-live-renewed-abc-disney-one-year/93268553007/",
-        "https://www.cnn.com/2026/12/16/media/abc-disney-jimmy-kimmel-contract-trump"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4jS2-r7X4fN-aiw4_ApAMRKUijYd8RgTt935uLqaBHzk0BibenlsLGKr9CqE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
-          "title": "Jimmy Kimmel Extends Late-Night Run by a Year",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4jS2-r7X4fN-aiw4_ApAMRKUijYd8RgTt935uLqaBHzk0BibenlsLGKr9CqE"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/jimmy-kimmel-live-renewed-abc-disney-one-year/93268553007/",
-          "title": "'Jimmy Kimmel Live!' renewed by ABC for one more year",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaqVyxCRNyODk3Z9I6ltg60X0CElQujVqwiLkF0pna-203CUT-orBvyEhw-Ls"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/16/media/abc-disney-jimmy-kimmel-contract-trump",
-          "title": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQThonw-veYMOB6hnQBiPSdb2Wt41hs5QZIGjf8Ks0kxHi7nU29iZG9fl-MSN8"
-        }
-      ]
-    },
-    {
-      "query": "2027 football schedule",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-16T23:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
-        "https://sports.yahoo.com/college-football/breaking-news/article/2027-sec-football-schedule-full-week-by-week-schedule-dates-matchups-for-all-16-teams-195519165.html",
-        "https://12thman.com/news/2026/12/16/2027-texas-aandm-football-schedule-announced"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
-          "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/2027-sec-football-schedule-full-week-by-week-schedule-dates-matchups-for-all-16-teams-195519165.html",
-          "title": "2027 SEC football schedule: Full week-by-week schedule, dates, matchups for all 16 teams",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbfNJwlgmn3a3P_CuR0sWeaNd5rqa_miYmKh8ZX6Ig6VJtqyRsDwp2CJ4WTJk"
-        },
-        {
-          "url": "https://12thman.com/news/2026/12/16/2027-texas-aandm-football-schedule-announced",
-          "title": "2027 Texas A&M Football Schedule Announced",
-          "publisher": "Texas A&M Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi-JyPgu9RIn_XANPhz2X5DAnblrxm7wSEErrYdNXW_nuXy__PvYsJ8LTLRAs"
-        }
-      ]
-    },
-    {
-      "query": "nba injury report",
-      "approx_searches": "200+",
-      "published_at": "2026-12-16T23:00:00Z",
-      "related_news_urls": [
-        "https://timberwolves.com/news/joan-beringer-injury-update",
-        "https://www.hoopsrumors.com/2026/12/timberwolves-beringer-to-miss-time-due-to-knee-sprain.html",
-        "https://sports.yahoo.com/nba/articles/mn-timberwolves-big-man-back-195402597.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNziAq2Y8IrJ3UWXkEjGNseMjjEiDK54BHFgAQeFVRbp23MkCaz567Jxqw5XI",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLsAN2SKNrXrNG__9gtwItOJiQSb55WBr-YYJTEQ0FytKgWry1B3Sf9gCiy_s",
       "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://timberwolves.com/news/joan-beringer-injury-update",
-          "title": "Joan Beringer Injury Update | Minnesota Timberwolves",
+          "url": "https://www.nba.com/news/kia-rookie-ladder-december-16-2026",
+          "title": "Kia Rookie Ladder: Top 3 holds steady while 2nd-round picks make noise",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNziAq2Y8IrJ3UWXkEjGNseMjjEiDK54BHFgAQeFVRbp23MkCaz567Jxqw5XI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLsAN2SKNrXrNG__9gtwItOJiQSb55WBr-YYJTEQ0FytKgWry1B3Sf9gCiy_s"
         },
         {
-          "url": "https://www.hoopsrumors.com/2026/12/timberwolves-beringer-to-miss-time-due-to-knee-sprain.html",
-          "title": "Timberwolves’ Beringer To Miss Time Due To Knee Sprain",
-          "publisher": "Hoops Rumors",
+          "url": "https://www.cbssports.com/college-football/news/polymarket-promo-code-cbssports-earn-25-bonus-south-alabama-fresno-state-wizards-celtics-nba-wednesday/",
+          "title": "Polymarket promo code CBSSPORTS: Earn $25 bonus for South Alabama-Fresno State, Wizards-Celtics, NBA Wednesday",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1i8DWtilFTavHnSrmJAY3Tq3VTm9qHkuudkB-TNfiBNbjBORr1tIOWikDx7E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2ZMcIo5nh80ryeNISHlrdi-8G2oyXiZhyKWsHrBwMe7pnt3jvf3VsqlWT7mk"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/mn-timberwolves-big-man-back-195402597.html",
-          "title": "MN Timberwolves Big Man Back on the Shelf",
+          "url": "https://www.syracuse.com/betting/2026/12/new-polymarket-promo-code-cuse-upgrades-25-referral-promo-in-time-for-knicks-pelicans.html",
+          "title": "New Polymarket promo code “CUSE” upgrades $25 referral promo in time for Knicks-Pelicans",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvGCppHP9VzryGmENvaw3TQtcbMDsdfJkwY2w3jeah4IPFXpSE32Rh5Cs7Sks"
+        }
+      ]
+    },
+    {
+      "query": "pluribus",
+      "approx_searches": "500+",
+      "published_at": "2026-12-16T23:30:00Z",
+      "related_news_urls": [
+        "https://www.abqjournal.com/business/lindas-dolci-finds-sweet-success-with-cream-stuffed-dessert-featured-in-pluribus/3178145",
+        "https://www.yahoo.com/entertainment/tv/articles/apple-tvs-9-episode-sci-234112752.html",
+        "https://beritajejaring.co.id/en/pluribus-albuquerque-maritozzi-bakery"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTg78Qp1o28jJnyuZgvVxSytF9ZHw5P9ntu-3yjZttWKFo4fjVMgVuQkM71BgU",
+      "image_credit": "Albuquerque Journal",
+      "news": [
+        {
+          "url": "https://www.abqjournal.com/business/lindas-dolci-finds-sweet-success-with-cream-stuffed-dessert-featured-in-pluribus/3178145",
+          "title": "Linda’s Dolci finds sweet success with cream-stuffed dessert featured in ‘Pluribus’",
+          "publisher": "Albuquerque Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTg78Qp1o28jJnyuZgvVxSytF9ZHw5P9ntu-3yjZttWKFo4fjVMgVuQkM71BgU"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/apple-tvs-9-episode-sci-234112752.html",
+          "title": "Apple TV's 9-Episode Sci-Fi Series Is Still Undefeated in Worldbuilding",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCFXVfq5bVmPVuRkuQpqRQM93lb1tk-8py4v8ojEp_q3VpeOZiBfjzIGEBCCw"
+        },
+        {
+          "url": "https://beritajejaring.co.id/en/pluribus-albuquerque-maritozzi-bakery",
+          "title": "Pluribus Brings Albuquerque Bakery Maritozzi Into the Spotlight",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCoo4DmOoUruCdM5hD_5cAY-YaovrY0TfYVYxhCBN1My8XrP7ilu-UNyarQ08"
+        }
+      ]
+    },
+    {
+      "query": "west georgia vs georgia",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T23:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/georgia/article/georgia-basketball-looks-to-start-winning-streak-against-west-georgia-294461896/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/georgia-hosts-west-georgia-lewless-092302067.html",
+        "https://www.cbssports.com/betting/news/georgia-west-georgia-prediction-odds-time-2026-college-basketball-picks-best-bets-wednesday-december-16/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCSOUs9wKJ1Z08O5LOrG6kTVXy9ac8KCk1Zlljx5cP8dIFO_iwNxIydAivbKs",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/georgia/article/georgia-basketball-looks-to-start-winning-streak-against-west-georgia-294461896/",
+          "title": "Georgia basketball looks to start winning streak against West Georgia",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCSOUs9wKJ1Z08O5LOrG6kTVXy9ac8KCk1Zlljx5cP8dIFO_iwNxIydAivbKs"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/georgia-hosts-west-georgia-lewless-092302067.html",
+          "title": "Georgia hosts West Georgia after Lewless' 23-point outing",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD__soXFQviYNaTGw91ObIZ7gWyh_ysTZFTUgFkqOoSFR-SAmD4lmyJsiUSo0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH96fC13SxGfJipBEFsLYfjSpJylM08GFDEMrIp1z7z_XAIWoB21yVO4qStx0"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/georgia-west-georgia-prediction-odds-time-2026-college-basketball-picks-best-bets-wednesday-december-16/",
+          "title": "Georgia vs. West Georgia prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 16",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmw4Ft7yki68CjOw6ZCAwHM4d9852hNUU26IDNdX8sW8K5cWuaAOzbK0M7NCM"
+        }
+      ]
+    },
+    {
+      "query": "guy fieri",
+      "approx_searches": "200+",
+      "published_at": "2026-12-16T23:30:00Z",
+      "related_news_urls": [
+        "https://www.thetakeout.com/2343225/best-mexican-diners-drive-ins-dives/",
+        "https://943thepoint.com/guy-fieri-nj/",
+        "https://www.newsbreak.com/we-are-new-jersey-341419281/5074366777682-39-nj-restaurants-guy-fieri-visited-ranked-by-the-people-who-eat-there"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeTI2uP97h5kuHRs4jaoeg1S6VYRCTNksAbIqQ_Vvnhhn6GBlaZlh-GB7Ec1o",
+      "image_credit": "The Takeout",
+      "news": [
+        {
+          "url": "https://www.thetakeout.com/2343225/best-mexican-diners-drive-ins-dives/",
+          "title": "12 Best Mexican Spots Guy Fieri Visited On Diners, Drive-Ins, And Dives",
+          "publisher": "The Takeout",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeTI2uP97h5kuHRs4jaoeg1S6VYRCTNksAbIqQ_Vvnhhn6GBlaZlh-GB7Ec1o"
+        },
+        {
+          "url": "https://943thepoint.com/guy-fieri-nj/",
+          "title": "39 NJ Restaurants Guy Fieri Visited, Ranked By The People Who Eat There",
+          "publisher": "94.3 The Point",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJgngPNrtNMZsNgUQtU-O4E74719j9f19pXR_yU1ZU9iXNjhQKjOejAyikhYQ"
+        },
+        {
+          "url": "https://www.newsbreak.com/we-are-new-jersey-341419281/5074366777682-39-nj-restaurants-guy-fieri-visited-ranked-by-the-people-who-eat-there",
+          "title": "39 NJ Restaurants Guy Fieri Visited, Ranked By The People Who Eat There",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJId4LIh87L7n6GjY6ITzS3xSntmrcGzbpKrQtFA7UalzuvwetV9p8sTPq59Y"
+        }
+      ]
+    },
+    {
+      "query": "wizards vs celtics",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-16T23:20:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/16/sports/celtics-wizards-preview-december-16/",
+        "https://sports.yahoo.com/nba/articles/watch-celtics-vs-wizards-free-230000985.html",
+        "https://celtics.com/news/game-recap-keys-20261214-wasbos"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yNVkDzFe2eNugmvQ0NU66MonJEFBZ-A2L_4yok-mQUEFtt7oAhzaz0B1mx8",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/16/sports/celtics-wizards-preview-december-16/",
+          "title": "Wizards at Celtics preview: Boston looks to extend winning streak in rematch with Washington",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yNVkDzFe2eNugmvQ0NU66MonJEFBZ-A2L_4yok-mQUEFtt7oAhzaz0B1mx8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/watch-celtics-vs-wizards-free-230000985.html",
+          "title": "How to watch Celtics vs. Wizards for free: NBA live stream, TV channel, start time",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLjTg1cniiP02KejZI3Q6kbEKvWkRWpHaNWv5ze0f8vkULZcMNsC1AmPA5kbU"
+        },
+        {
+          "url": "https://celtics.com/news/game-recap-keys-20261214-wasbos",
+          "title": "Keys to the Game: Celtics 134, Wizards 103 | Boston Celtics",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKH4ibE35Oue0T7pgh-51f9rVg8fbfbRrLSu4Nhe9EsFxx3lpL-Ds-Up3XCjI"
+        }
+      ]
+    },
+    {
+      "query": "steve burton",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-16T23:20:00Z",
+      "related_news_urls": [
+        "https://people.com/steve-burton-general-hospital-tribute-jane-elliot-12386399",
+        "https://www.yahoo.com/entertainment/celebrity/articles/general-hospital-star-steve-burton-194631782.html",
+        "https://www.soapoperadigest.com/content/general-hospital-steve-burton-pays-tribute-to-legend-jane-elliot/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqVV-ee4bRy2tKUwQJvgflDKN4Y_5x2SgE0z7CrpSvqVlkYSfMYdOSif3GvYE",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/steve-burton-general-hospital-tribute-jane-elliot-12386399",
+          "title": "Steve Burton Shares Which ‘General Hospital’ Icon He Feels ‘Blessed and Grateful’ to Still Act Alongside",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqVV-ee4bRy2tKUwQJvgflDKN4Y_5x2SgE0z7CrpSvqVlkYSfMYdOSif3GvYE"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/general-hospital-star-steve-burton-194631782.html",
+          "title": "‘General Hospital’ Star Steve Burton Shares Heartfelt Message to Jane Elliot",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPaWVeG3N2YacNbIjheM2o6SolCEm8kgpZ1f04O_MibrIl9NHGezR7qvdB3ck"
+        },
+        {
+          "url": "https://www.soapoperadigest.com/content/general-hospital-steve-burton-pays-tribute-to-legend-jane-elliot/",
+          "title": "General Hospital: Steve Burton Pays Tribute to ‘Legend’ Jane Elliot",
+          "publisher": "Soap Opera Digest",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGpnsZl03N5gNfzXozuZy2FiZZKOTypZT7T2rs__l2sBlrC8D4AtJe2qJpCdQ"
         }
       ]
     }
