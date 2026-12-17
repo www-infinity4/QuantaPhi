@@ -3,12 +3,82 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T17:31:08.697938Z",
+  "checked_at": "2026-12-17T18:01:13.545139Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "new braunfels high school",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T17:40:00Z",
+      "related_news_urls": [
+        "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/",
+        "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
+        "https://herald-zeitung.com/news/new-braunfels-police-say-student-report-of-overheard-conversation-prompted-lchs-lockdown/article_34396559-d8f7-4b88-8ee6-98f838761ffb.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStLNQFvmoE2ayTG4OIsxVK9tFgqnKNEnGt6Xs9bRA_ikKSCCzKShQZC7Vtmt8",
+      "image_credit": "KSAT",
+      "news": [
+        {
+          "url": "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/",
+          "title": "New Braunfels High School placed on ‘hold’ protocol over reported threat, district says",
+          "publisher": "KSAT",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStLNQFvmoE2ayTG4OIsxVK9tFgqnKNEnGt6Xs9bRA_ikKSCCzKShQZC7Vtmt8"
+        },
+        {
+          "url": "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
+          "title": "New Braunfels High School evacuated after reported threat, police investigating",
+          "publisher": "WOAI",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmHMkGU10MTD-55wljRFm1rNCDdHfvMg4QKpe9ya0OCfC0NI7N7ZZdCO-rTg"
+        },
+        {
+          "url": "https://herald-zeitung.com/news/new-braunfels-police-say-student-report-of-overheard-conversation-prompted-lchs-lockdown/article_34396559-d8f7-4b88-8ee6-98f838761ffb.html",
+          "title": "New Braunfels police say student report of overheard conversation prompted LCHS lockdown",
+          "publisher": "Herald-Zeitung",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTafGgxqCoRz4Yewiqigc2Xvho_W-42-n0X6n92UZRUc-bPQU0CW-czc7s99w4"
+        }
+      ]
+    },
+    {
+      "query": "wsl",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T17:30:00Z",
+      "related_news_urls": [
+        "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/",
+        "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html",
+        "https://www.hawaiinewsnow.com/2026/12/16/carissa-moore-advances-lexus-pipe-masters-final-oahus-north-shore/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJcmOhhVwHxyXLE14r_2W22PMpZUlWOauxSAiKPdUwA_ZU5kOtmhniTq1Zh0",
+      "image_credit": "The Inertia",
+      "news": [
+        {
+          "url": "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/",
+          "title": "The World Surf League’s New Format Has Produced Exactly What Everyone Wanted",
+          "publisher": "The Inertia",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJcmOhhVwHxyXLE14r_2W22PMpZUlWOauxSAiKPdUwA_ZU5kOtmhniTq1Zh0"
+        },
+        {
+          "url": "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html",
+          "title": "Massive Swell Sets Stage for Pipe Masters Showdown",
+          "publisher": "picketfencemedia.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZFWd50DtPxiY6CQg8v9ia7XDJyG6Ng-FUNGRbLaSOPVUvcDiTshXkmrxke-A"
+        },
+        {
+          "url": "https://www.hawaiinewsnow.com/2026/12/16/carissa-moore-advances-lexus-pipe-masters-final-oahus-north-shore/",
+          "title": "Carissa Moore advances to Lexus Pipe Masters final on Oahu’s North Shore",
+          "publisher": "Hawaii News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmmQSBu-XnqT7dQeapft5gCx3BIJ2RsRtPhGmb7gDuJd-vS1agVMpQRmTKJGw"
+        }
+      ]
+    },
+    {
       "query": "connected vehicle security act 2026",
-      "approx_searches": "1000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-17T17:00:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
@@ -42,48 +112,13 @@
       ]
     },
     {
-      "query": "bears playoff tickets",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T17:00:00Z",
-      "related_news_urls": [
-        "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026",
-        "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/",
-        "https://wgntv.com/sports/bears-potential-home-playoff-games-go-on-sale-thursday/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAxEIj5hmbDInP1Vg3D-aD9cxP12WCfEcbc-BAd6hdt-V0L4S8t1IWTg3vqDk",
-      "image_credit": "Chicago Bears",
-      "news": [
-        {
-          "url": "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026",
-          "title": "Chicago Bears announce ticketing information for potential home playoff games",
-          "publisher": "Chicago Bears",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAxEIj5hmbDInP1Vg3D-aD9cxP12WCfEcbc-BAd6hdt-V0L4S8t1IWTg3vqDk"
-        },
-        {
-          "url": "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/",
-          "title": "Chicago Bears tickets for potential NFL playoff home games on sale Thursday",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
-        },
-        {
-          "url": "https://wgntv.com/sports/bears-potential-home-playoff-games-go-on-sale-thursday/",
-          "title": "Bears: Potential home playoff games go on sale Thursday",
-          "publisher": "WGN-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3j5rlCbZWmdB30xkZot7BMj0QxeZSWsByeROHWmFJ8_j_hT0WLdds6r5hfeg"
-        }
-      ]
-    },
-    {
       "query": "buffalo bills dell pettus signing",
       "approx_searches": "200+",
       "published_at": "2026-12-17T17:00:00Z",
       "related_news_urls": [
         "https://www.syracuse.com/buffalo-bills/2026/12/bills-signing-ex-patriots-s-dell-pettus.html",
         "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-15-26",
-        "https://sports.yahoo.com/nfl/articles/patriots-release-36-game-veteran-034201768.html"
+        "https://sports.yahoo.com/nfl/articles/bills-sign-former-patriots-player-144638346.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjc5Mu_EAlERtbc76EVWzBOZNoPlUz3Ly0Fci4qiGxtYgNmsIzJabRLq27M5A",
       "image_credit": "Syracuse.com",
@@ -103,11 +138,46 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdk-w0cogBzTpWR-00J3b5kGKCEPnljPYaFEQyOferBejGuKo9ZrmgdswFGxo"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/patriots-release-36-game-veteran-034201768.html",
-          "title": "Patriots Release 36-Game Veteran From IR Before Week 15",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-sign-former-patriots-player-144638346.html",
+          "title": "Bills sign former Patriots player ahead of Week 15 matchup vs Bears",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBasFS4vS8a1RfUHSDDlBLZ06X3sVTcmCghRzWw1rZahZCK7oG3uud7xuiAQU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFDN2nBANeqEl6VYR47TVuBXdT6iNddcerYa-2brSfJ10c2pKF_5x14HdiP1A"
+        }
+      ]
+    },
+    {
+      "query": "bears playoff tickets",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T17:00:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/",
+        "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026",
+        "https://wgntv.com/sports/bears-potential-home-playoff-games-go-on-sale-thursday/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/",
+          "title": "Chicago Bears tickets for potential NFL playoff home games on sale Thursday",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
+        },
+        {
+          "url": "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026",
+          "title": "Chicago Bears announce ticketing information for potential home playoff games",
+          "publisher": "Chicago Bears",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7_mSEdqORT1yJPlQyep0P6wQwedtEbMmT-5qh-9Uvo2UrbCbFSNrNACC3gs"
+        },
+        {
+          "url": "https://wgntv.com/sports/bears-potential-home-playoff-games-go-on-sale-thursday/",
+          "title": "Bears: Potential home playoff games go on sale Thursday",
+          "publisher": "WGN-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3j5rlCbZWmdB30xkZot7BMj0QxeZSWsByeROHWmFJ8_j_hT0WLdds6r5hfeg"
         }
       ]
     },
@@ -151,20 +221,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-17T17:00:00Z",
       "related_news_urls": [
-        "https://www.reutersconnect.com/collection/package/pictures-of-the-day-december-17-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDM1BLRzAwMDEwNzc2NQ",
         "https://www.guardonline.com/news/world/aptopix-germany-daily-life/image_df5584f2-6a06-5d0c-8337-55c3b7e2c086.html",
-        "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFTQUlFQw"
+        "https://www.reutersconnect.com/collection/package/pictures-of-the-day-december-17-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDM1BLRzAwMDEwNzc2NQ",
+        "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFIUTA3Vw"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-mkGe_jeofIzADXyXyvi5vL21amBcK3Q5sKGC3hsgfcNnbpwyzVyah5jTK_Y",
-      "image_credit": "Reuters Connect",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhw_slQOSw8BwWI9m6dLAdrvKU3YnGeLhy3ksCfBmt3wakIntgpKVe1OWFCFM",
+      "image_credit": "The Batesville Daily Guard",
       "news": [
-        {
-          "url": "https://www.reutersconnect.com/collection/package/pictures-of-the-day-december-17-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDM1BLRzAwMDEwNzc2NQ",
-          "title": "Pictures of the Day | December 17, 2026",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-mkGe_jeofIzADXyXyvi5vL21amBcK3Q5sKGC3hsgfcNnbpwyzVyah5jTK_Y"
-        },
         {
           "url": "https://www.guardonline.com/news/world/aptopix-germany-daily-life/image_df5584f2-6a06-5d0c-8337-55c3b7e2c086.html",
           "title": "APTOPIX Germany Daily Life",
@@ -173,11 +236,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhw_slQOSw8BwWI9m6dLAdrvKU3YnGeLhy3ksCfBmt3wakIntgpKVe1OWFCFM"
         },
         {
-          "url": "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFTQUlFQw",
+          "url": "https://www.reutersconnect.com/collection/package/pictures-of-the-day-december-17-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDM1BLRzAwMDEwNzc2NQ",
+          "title": "Pictures of the Day | December 17, 2026",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-mkGe_jeofIzADXyXyvi5vL21amBcK3Q5sKGC3hsgfcNnbpwyzVyah5jTK_Y"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFIUTA3Vw",
           "title": "Licensable picture: Actors perform during a Living Nativity Scene at Postojna Cave",
           "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMEeLdF4DKt3vx-CoEhlMqWB9nMJwgOvNKdZeENPcH1xJtL2eOKvT_CrsvCgU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk3uUuIdDfKGllFGsZGo-8MurZDHJV6n8omXcY0PLq_hahgxR6gx8wEE-64FY"
         }
       ]
     },
@@ -188,7 +258,7 @@
       "related_news_urls": [
         "https://fox8.com/news/sen-moreno-demands-answers-from-norfolk-southern-i-team/",
         "https://www.moreno.senate.gov/newsroom/press-releases/moreno-demands-norfolk-southern-restore-quality-service-for-ohio-business/",
-        "https://www.yahoo.com/news/politics/articles/commentary-why-sherrod-brown-extending-083059975.html"
+        "https://www.rollcall.com/2026/12/16/brown-plows-over-bennet-to-grab-ag-gavel"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGAvYndpZerXoWR7VS2QQgDXuNY7CNfZBB7JtXFHKT_n-msVZYq7du6ndTaQQ",
       "image_credit": "FOX 8 News",
@@ -208,11 +278,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzlIlZIzhGPH9KfRG5syA4zSl6K8LMCQpm_9HPA7sTsgldeyC9bAPypz7nXtQ"
         },
         {
-          "url": "https://www.yahoo.com/news/politics/articles/commentary-why-sherrod-brown-extending-083059975.html",
-          "title": "Commentary: Why is Sherrod Brown extending bipartisan courtesy while Moreno flaunts childish partisan trolling?",
-          "publisher": "Yahoo",
+          "url": "https://www.rollcall.com/2026/12/16/brown-plows-over-bennet-to-grab-ag-gavel",
+          "title": "Brown plows over Bennet to grab Ag gavel",
+          "publisher": "Roll Call",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa7YnQRGbBrLGmEAuVMOAE7UwaIl5MaTzlMBqr7W9cBlg0f8U6JB3oenwnkjU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSthFFRzeSQuLe5o2WN8Y_dDqhK80zmAzaMjSWSqE6gsKxolKXK_MY60g72UeI"
         }
       ]
     },
@@ -221,20 +291,13 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-17T16:50:00Z",
       "related_news_urls": [
-        "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9",
         "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
-        "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money"
+        "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money",
+        "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLn1-61_PBd19gZ3v4fMnoqoYwmuYjpEwrUbIyvNaw1U-sYYWyx49xvKan6Ig",
-      "image_credit": "HuffPost",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFn_HjUQNGpuQCN5xXUrF0GrO02l1LscRx05snKf7IMWvn_yPHrhl8QNqaoDE",
+      "image_credit": "Variety",
       "news": [
-        {
-          "url": "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9",
-          "title": "‘South Park’ Creators Troll Trump With A Super Intelligent Name Change",
-          "publisher": "HuffPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLn1-61_PBd19gZ3v4fMnoqoYwmuYjpEwrUbIyvNaw1U-sYYWyx49xvKan6Ig"
-        },
         {
           "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
           "title": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’",
@@ -248,6 +311,13 @@
           "publisher": "Animation World Network",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCOL7Y1QHpWF-V4y1G3IcoVhnq8BmAhg0goM8N7yOSHmW-DC95oHcmOb8Dbuc"
+        },
+        {
+          "url": "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9",
+          "title": "‘South Park’ Creators Troll Trump With A Super Intelligent Name Change",
+          "publisher": "HuffPost",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLn1-61_PBd19gZ3v4fMnoqoYwmuYjpEwrUbIyvNaw1U-sYYWyx49xvKan6Ig"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "X",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRzKryaY0JwbAYX0JvRiQj930YCyJCQmZZSAe94AkCGSECTKK2PbnxPfn-xCU"
-        }
-      ]
-    },
-    {
-      "query": "whoopi goldberg",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T16:40:00Z",
-      "related_news_urls": [
-        "https://www.thewrap.com/creative-content/tv-shows/whoopi-goldberg-employee-disappeared-by-ice/",
-        "https://deadline.com/2026/12/whoopi-goldberg-employee-disappeared-ice-1237250689/",
-        "https://people.com/whoopi-goldberg-tells-the-view-man-who-works-for-her-disappeared-by-ice-12385736"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU9rjCETdNFSk9hsIGsbvBuaKNqNPxCL2x7Bpuv5hwUOVDktaIGu47vZN1viI",
-      "image_credit": "TheWrap",
-      "news": [
-        {
-          "url": "https://www.thewrap.com/creative-content/tv-shows/whoopi-goldberg-employee-disappeared-by-ice/",
-          "title": "‘The View’: Whoopi Reveals One of Her Employees ‘Was Disappeared’ 3 Weeks Ago by ICE",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU9rjCETdNFSk9hsIGsbvBuaKNqNPxCL2x7Bpuv5hwUOVDktaIGu47vZN1viI"
-        },
-        {
-          "url": "https://deadline.com/2026/12/whoopi-goldberg-employee-disappeared-ice-1237250689/",
-          "title": "Whoopi Goldberg Says Legal Employee “Disappeared” After Deportation: “My Guy Was Not A Criminal”",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUlZBpu_1xmKOAzWbQPAY2aLiTYYrMn9pSJFrWgG0As5h5W-IgH2iQ0Z4QzJw"
-        },
-        {
-          "url": "https://people.com/whoopi-goldberg-tells-the-view-man-who-works-for-her-disappeared-by-ice-12385736",
-          "title": "Whoopi Goldberg Tells ‘The View’ that a Man Who Works for Her Was ‘Disappeared’ By ICE",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKkQQY_2xkZ-gOIZHAjp-M53zQCdysh7BoUUOzsceraPTPAug39Rnu9mbCHWw"
-        }
-      ]
-    },
-    {
-      "query": "estados unidos",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T16:10:00Z",
-      "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/17/eeuu/trump-veto-ley-epstein-destruccion-trax",
-        "https://www.univision.com/noticias/politica/la-camara-de-representantes-de-eeuu-vota-por-amplia-mayoria-para-anular-el-veto-de-trump-a-la-ley-de-transparencia-sobre-epstein-ahora-decide-el-senado",
-        "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/la-nueva-medida-sobre-los-archivos-de-epstein-esta-a-punto-de-converti-rcna615094"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqhELZtu5QspSYOp7vcbCkSZOBSHT509j_zEaEjy4KZ_JVivelFyG7qWaNvbY",
-      "image_credit": "CNN en Español",
-      "news": [
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/17/eeuu/trump-veto-ley-epstein-destruccion-trax",
-          "title": "El veto al proyecto de ley sobre Epstein revela la estrategia de confrontación total de Trump",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqhELZtu5QspSYOp7vcbCkSZOBSHT509j_zEaEjy4KZ_JVivelFyG7qWaNvbY"
-        },
-        {
-          "url": "https://www.univision.com/noticias/politica/la-camara-de-representantes-de-eeuu-vota-por-amplia-mayoria-para-anular-el-veto-de-trump-a-la-ley-de-transparencia-sobre-epstein-ahora-decide-el-senado",
-          "title": "La Cámara de Representantes de EEUU vota por amplia mayoría para anular el veto de Trump a la ley de transparencia sobre Epstein; ahora decide el Senado",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo-imYa4fE1If7jHKdVfrjOxSzdzXgWHuNa11hB6CAzL0LiM2Cw-Gf-xHNtsU"
-        },
-        {
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/la-nueva-medida-sobre-los-archivos-de-epstein-esta-a-punto-de-converti-rcna615094",
-          "title": "Trump veta la nueva medida para publicar más archivos de Epstein justo antes de que se convirtiera en ley",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZhgqjziuwEge-gMXcXvFftcYZqJ_U_BBoq0icroz7IaXB7DU4r8BpOl2ALTk"
         }
       ]
     }
