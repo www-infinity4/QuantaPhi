@@ -9,7 +9,8 @@
   // One shared catalog for QuantaPhi, Oracle Octaves, and the full station.
   const CATALOG_URL = '/infinity-radio/oracle-track-feed.json?v=20261102-full-catalog1';
   const CACHE_KEY = 'infinityRadio:quickFullCatalog:v1';
-  const STABLE_CATALOG='https://raw.githubusercontent.com/www-infinity4/Alien-Radio/2a9476cf50fe8c2a2a2f7aa6a4d6ce27ab6aae66/oracle-track-feed.json';
+  // Same-origin copy of the verified 274-track feed (see ticket 1915).
+  const STABLE_CATALOG='/quick-radio-catalog.json';
   const allowedHosts = new Set(['archive.org','www.archive.org','orangefreesounds.com','www.orangefreesounds.com']);
   let tracks = [];
   function validTrack(track) {
