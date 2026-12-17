@@ -342,7 +342,10 @@ async function fixImage(){
   const nextResult=exactText?await renderer.composeExactText(nextRaw,exactText):nextRaw;
   const size=await renderer.validate(nextResult);
   let review=null;
-  try{review=await renderer.review({src:nextResult,description:reviewSubject(description),mode,exactText})}
+  try{
+   const description=reviewSubject(original.artifact.prompt);
+   review=await renderer.review({src:nextResult,description,mode,exactText});
+  }
   catch(_){/* Do not replace a previously graded image without a new grade. */}
   const before=original.artifact.review?.score,after=review?.score;
   if(Number.isFinite(before)&&(!Number.isFinite(after)||after<before)){
