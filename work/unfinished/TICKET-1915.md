@@ -32,3 +32,11 @@ Base 90696ea. Optional shuffle avoids repeats through a complete catalog cycle.
 Timeout covers silent connection failures. The pinned snapshot can start a fresh
 session when the primary feed fails. Synthetic tests passed for 274 tracks.
 The separate entrance video and background Android playback are outside this change.
+
+### 2026-12-17 11:11 UTC · Codex · expanded mobile shelf
+🟡 Review pending, estimated 70% for mobile shelf, one session spent and 1–2 remaining.
+Branch fix/mobile-cards-1915 based on b62919f after #2302 merged with seven workflows passing.
+No coordinator lease issued. Four homepage tests passed and offline Chromium scripts/card-snap.py
+passed at 320, 360 and 393 with production CSS and synthetic cards. Long-card scrolling,
+text focus, reduced motion and returning to the collapsed viewer are covered.
+Next check real phone gestures with dynamic cards and keyboard. Deployment unverified.

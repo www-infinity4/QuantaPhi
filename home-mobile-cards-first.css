@@ -173,3 +173,26 @@ body.oracle-quanta #oracleCardDeck .oracle-card-scroll{margin-top:6px}
 @media (max-width:650px) and (prefers-reduced-motion:reduce){
  html:has(body.oracle-quanta){scroll-snap-type:none}
 }
+
+/* Only the expanded phone shelf pages vertically. Give non-card content
+   resting points too, so search, wallet and footer remain reachable. */
+@media (max-width:650px) and (pointer:coarse) and (prefers-reduced-motion:no-preference){
+ html:has(body.oracle-quanta.oracle-shelf-open){
+  scroll-snap-type:y mandatory;
+  scroll-padding-block:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-bottom))
+ }
+ body.oracle-quanta.oracle-shelf-open main.app>*,body.oracle-quanta.oracle-shelf-open>footer{
+  scroll-snap-align:start
+ }
+ body.oracle-quanta.oracle-shelf-open main.app>section:not([hidden]):not(:empty):not(.qwalletPanel):not(#oracleCardDeck){
+  box-sizing:border-box;max-width:100%;min-width:0;overflow-wrap:anywhere;
+  scroll-snap-stop:always;scroll-margin-block:0
+ }
+ body.oracle-quanta.oracle-shelf-open main.app>section:is(.card,#phiStoryWriter,#phiMediaBuilder,#infiniteBook,#radioClubhouse):not([hidden]):not(:empty){
+  min-height:calc(100dvh - max(12px,env(safe-area-inset-top)) - max(12px,env(safe-area-inset-bottom)))
+ }
+ html:has(body.oracle-quanta :is(input,textarea,select,[contenteditable]):focus),
+ html:has(body.oracle-quanta :is(dialog[open],[aria-modal="true"]:not([hidden]))){
+  scroll-snap-type:none
+ }
+}
