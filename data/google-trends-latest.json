@@ -3,16 +3,191 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T07:30:57.843902Z",
+  "checked_at": "2026-12-17T08:01:28.108062Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "tobey maguire doomsday",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T07:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/1-clue-basically-confirms-spoiler-175628743.html",
+        "https://www.gamesradar.com/entertainment/marvel-movies/the-hero-at-the-beginning-of-avengers-doomsday-might-not-be-the-one-from-their-iconic-film-series-thanks-to-this-set-detail/",
+        "https://karlobag.eu/en/entertainment/tobey-maguire-s-spider-man-in-avengers-doomsday-could-get-a-new-iron-spider-suit-s7w8c/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSjGoAHSUSkCnNdKpGVb6XVl1PXWKwKCMKOsopD5r54n4_QRZe6uMi08RM5iY",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/1-clue-basically-confirms-spoiler-175628743.html",
+          "title": "The 1 Clue That Basically Confirms [Spoiler] Is Dead for Good in Avengers: Doomsday",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSjGoAHSUSkCnNdKpGVb6XVl1PXWKwKCMKOsopD5r54n4_QRZe6uMi08RM5iY"
+        },
+        {
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-hero-at-the-beginning-of-avengers-doomsday-might-not-be-the-one-from-their-iconic-film-series-thanks-to-this-set-detail/",
+          "title": "The hero at the beginning of Avengers: Doomsday might not be the one from their iconic film series, thanks to this set detail",
+          "publisher": "GamesRadar+",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv9Uy1ZNruof7Q0XrrRCozU9RpuasOaGcQWVx7ALW7feVU289XxK2qDlxmNys"
+        },
+        {
+          "url": "https://karlobag.eu/en/entertainment/tobey-maguire-s-spider-man-in-avengers-doomsday-could-get-a-new-iron-spider-suit-s7w8c/",
+          "title": "Tobey Maguire and the Iron Spider Suit in Avengers: Doomsday",
+          "publisher": "KarloBag.eu",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmLld-5_f2XEOEOMo7B1LZHf4qcgfH5Bi4F2kOvQq_FdNaojzBTAFA9DWjePo"
+        }
+      ]
+    },
+    {
+      "query": "spectrum outage",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T07:30:00Z",
+      "related_news_urls": [
+        "https://www.wvlt.tv/2026/12/16/knox-county-libraries-see-major-internet-outage/",
+        "https://www.yahoo.com/news/articles/wi-fi-outage-impacts-operations-231909949.html",
+        "https://cedarnews.net/newstasks/1293845/internet-outage-knox-libraries-see-major/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5MWCVkJ_VBLShHr8PvnBpiPBGCuh8i62zcNHc4_4p9Ih3ACU_ENVQ3xYfId0",
+      "image_credit": "WVLT",
+      "news": [
+        {
+          "url": "https://www.wvlt.tv/2026/12/16/knox-county-libraries-see-major-internet-outage/",
+          "title": "Knox County libraries see ‘major internet outage’",
+          "publisher": "WVLT",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5MWCVkJ_VBLShHr8PvnBpiPBGCuh8i62zcNHc4_4p9Ih3ACU_ENVQ3xYfId0"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/wi-fi-outage-impacts-operations-231909949.html",
+          "title": "Wi-Fi outage impacts operations at McGhee Tyson Airport",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRzzUG97RyKyqcyBJgQxcUznJmhADjdJuoP5raDLc0OKLfP5Xkch1PAt0VC-g"
+        },
+        {
+          "url": "https://cedarnews.net/newstasks/1293845/internet-outage-knox-libraries-see-major/",
+          "title": "Knox County libraries see ‘major internet outage’",
+          "publisher": "cedarnews.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX6TTvKu8pZOnH4LqNE043mq4T5RiqeW1NWi32dn7RZ9ABKShaI5I83pUbZqM"
+        }
+      ]
+    },
+    {
+      "query": "prince",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T07:30:00Z",
+      "related_news_urls": [
+        "https://people.com/meghan-markle-prince-harry-not-invited-royals-pre-christmas-lunch-12378678",
+        "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/",
+        "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8x0ur9SPLgkknHl3fSmc-LjAV9vmAC6Qhp1T2GAx94sv3fz822awjrapxLg",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/meghan-markle-prince-harry-not-invited-royals-pre-christmas-lunch-12378678",
+          "title": "Meghan Markle and Prince Harry Not Invited to King Charles’ Christmas Lunch as Royals Gather at Buckingham Palace",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8x0ur9SPLgkknHl3fSmc-LjAV9vmAC6Qhp1T2GAx94sv3fz822awjrapxLg"
+        },
+        {
+          "url": "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/",
+          "title": "Meghan, Prince Harry weren’t invited to King Charles’ pre-Christmas lunch",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-98Aa7mZIk_vZD_uEUW2a4Z_dj1qWSwMklArVu9fWBnT4eJxPK8E2wXek21Q"
+        },
+        {
+          "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+          "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch",
+          "publisher": "Town & Country Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe92wv74bt9QUteqHbfW8lUbMiUuTtqE2wIKsxyQU-FeaOrgK8aL2a5n59Xx8"
+        }
+      ]
+    },
+    {
+      "query": "black panther",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T07:20:00Z",
+      "related_news_urls": [
+        "https://www.denofgeek.com/movies/black-panther-2-tchalla-best-stories-king-of-the-dead/",
+        "https://www.redcarpet-fashionawards.com/2026/12/15/letitia-wright-saved-her-most-glamorous-prada-look-for-the-avengers-doomsday-world-premiere/",
+        "https://thedirect.com/article/black-panther-wakanda-forever-letitia-wright-skinny-marvel-movie"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKe1WBZamX4NNRbohDmyNJ6EvpCIBzz_3P0EqJu7BZTADdwqagGSZhCstxZZE",
+      "image_credit": "Den of Geek",
+      "news": [
+        {
+          "url": "https://www.denofgeek.com/movies/black-panther-2-tchalla-best-stories-king-of-the-dead/",
+          "title": "Black Panther 2 Would Have Set the Stage for One of T’Challa’s Best Stories",
+          "publisher": "Den of Geek",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKe1WBZamX4NNRbohDmyNJ6EvpCIBzz_3P0EqJu7BZTADdwqagGSZhCstxZZE"
+        },
+        {
+          "url": "https://www.redcarpet-fashionawards.com/2026/12/15/letitia-wright-saved-her-most-glamorous-prada-look-for-the-avengers-doomsday-world-premiere/",
+          "title": "Letitia Wright Saved Her Most Glamorous Prada Look for the ‘Avengers: Doomsday’ World Premiere",
+          "publisher": "Red Carpet Fashion Awards",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsyBH9VzwrDsiJ14_OrcZn5XmV_KmdzahfpLecDzT3sPQMZlHyfev7nlVPaCY"
+        },
+        {
+          "url": "https://thedirect.com/article/black-panther-wakanda-forever-letitia-wright-skinny-marvel-movie",
+          "title": "Letitia Wright Admits The Internet Calling Her 'Too Skinny' In Black Panther: Wakanda Forever Changed How She Prepared For Her Next Marvel Movie",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh571SGeNkEQVlr-Vab3vA1szfVus6lIDj1_cE7oxVbWYMWOOSrQJaDYCWQfE"
+        }
+      ]
+    },
+    {
+      "query": "criminal minds",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T07:20:00Z",
+      "related_news_urls": [
+        "https://www.goodhousekeeping.com/entertainment/tv-shows/a74632767/matthew-gray-gubler-2026-criminal-minds-evolution-canceled-reaction/",
+        "https://adigitalboom.com/culture/criminal-minds-season-20/",
+        "https://twaslnews1.twaslnews.com/9753468/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO1CCEstxAdaeBosfdlz2U3JrsHjkp0ND4PG_QjmaFfFtjRWuzp_eEmxppvxY",
+      "image_credit": "Good Housekeeping",
+      "news": [
+        {
+          "url": "https://www.goodhousekeeping.com/entertainment/tv-shows/a74632767/matthew-gray-gubler-2026-criminal-minds-evolution-canceled-reaction/",
+          "title": "Matthew Gray Gubler Had No Idea 'Criminal Minds' Was Canceled Again—and His Reaction Is Absolutely Priceless",
+          "publisher": "Good Housekeeping",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO1CCEstxAdaeBosfdlz2U3JrsHjkp0ND4PG_QjmaFfFtjRWuzp_eEmxppvxY"
+        },
+        {
+          "url": "https://adigitalboom.com/culture/criminal-minds-season-20/",
+          "title": "Criminal Minds season 20: release window, cast and story",
+          "publisher": "Digital Boom",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUNEeziHs__myCS0FQ3SNn4ZIiLTxHzNB6bIRcFbNl4T2vXGO2sE-iRd8whYc"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9753468/",
+          "title": "Criminal Minds: Gubler learned of cancellation at Kids’ Choice Awards",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSR88fpH_Jz0L3i_EmpmsrkYfSoqdPbb7RL8ZNBkvGV330KdMvC8OT4EC4dgyc"
+        }
+      ]
+    },
     {
       "query": "sa vs eng",
       "approx_searches": "2000+",
       "published_at": "2026-12-17T07:10:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
-        "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
+        "https://www.thetimes.com/sport/cricket/article/south-africa-england-live-score-first-test-2026-day-one-latest-news-pbkdmfjdz",
         "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTttQpFyMFk3CuK1IvamI3bnH40tr_4iHqGaQjgE3xok3Gk0pONMjrCchYcJI",
@@ -20,17 +195,17 @@
       "news": [
         {
           "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
-          "title": "(2) South Africa v England: first men’s cricket Test, day one – live",
+          "title": "South Africa v England: first men’s cricket Test, day one – live",
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTttQpFyMFk3CuK1IvamI3bnH40tr_4iHqGaQjgE3xok3Gk0pONMjrCchYcJI"
         },
         {
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
-          "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
-          "publisher": "Cricinfo",
+          "url": "https://www.thetimes.com/sport/cricket/article/south-africa-england-live-score-first-test-2026-day-one-latest-news-pbkdmfjdz",
+          "title": "South Africa v England live: scores and updates from first Test day 1",
+          "publisher": "The Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-gSctYaPmseElyW7L95ovYg05AiSpH5NXtHJqO8iq_nR5XKmJ3VQ4ykMD2TE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJP-TkEX5hJLSQ_StBScDQ3UzFfESWWib_doZ69SFfEaigLtUbyXE20qPU1iw"
         },
         {
           "url": "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
@@ -77,33 +252,6 @@
       ]
     },
     {
-      "query": "abc7",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T06:50:00Z",
-      "related_news_urls": [
-        "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
-        "https://www.limapagi.id/en/lee-levin-abc7-retirement"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOlO79rCNHMNlpnlmPLML_VFKwlfOriQHox2TfdbiYOxJOuvfCsafLARHrT8",
-      "image_credit": "ABC7 Chicago",
-      "news": [
-        {
-          "url": "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
-          "title": "ABC7 Chicago director Lee Levin retiring after 34 years",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOlO79rCNHMNlpnlmPLML_VFKwlfOriQHox2TfdbiYOxJOuvfCsafLARHrT8"
-        },
-        {
-          "url": "https://www.limapagi.id/en/lee-levin-abc7-retirement",
-          "title": "ABC7 Chicago Director Lee Levin Retires After 34 Years",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM1LgCgo7xnY3yzkbYgpNvjlm5NasBVuv1OPht5tlMbjzrYCLyg6xb9QnSqFM"
-        }
-      ]
-    },
-    {
       "query": "gifts for dad",
       "approx_searches": "100+",
       "published_at": "2026-12-17T06:50:00Z",
@@ -139,6 +287,41 @@
       ]
     },
     {
+      "query": "abc7",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T06:50:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
+        "https://cwibc.co.id/en/lee-levin-abc7-chicago-retirement",
+        "https://beritajejaring.co.id/en/lee-levin-retires-abc7-chicago"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOlO79rCNHMNlpnlmPLML_VFKwlfOriQHox2TfdbiYOxJOuvfCsafLARHrT8",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
+          "title": "ABC7 Chicago director Lee Levin retiring after 34 years",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOlO79rCNHMNlpnlmPLML_VFKwlfOriQHox2TfdbiYOxJOuvfCsafLARHrT8"
+        },
+        {
+          "url": "https://cwibc.co.id/en/lee-levin-abc7-chicago-retirement",
+          "title": "ABC7 Chicago Director Lee Levin Retires After 34 Years",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlyjnUDjjmy0HCryloqceJSQH01QTjo7xCBNWGI3ETGvq_W93YSZKHiUacIU8"
+        },
+        {
+          "url": "https://beritajejaring.co.id/en/lee-levin-retires-abc7-chicago",
+          "title": "ABC7 Chicago Director Lee Levin Retires After 34 Years",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpjhY09__6zPCnbtmHdYnCu4yaupd8LC-qaVc8Tk1yBpgb-ANmxOfORy8Og7s"
+        }
+      ]
+    },
+    {
       "query": "ms marvel",
       "approx_searches": "100+",
       "published_at": "2026-12-17T06:50:00Z",
@@ -170,181 +353,6 @@
           "publisher": "The Direct",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZMMs0YAdtWFjwLYNo03N2VWhpKONORwBEwouLjBilTQznPQfdnkCGhMCpHKY"
-        }
-      ]
-    },
-    {
-      "query": "spacex",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T06:40:00Z",
-      "related_news_urls": [
-        "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts",
-        "https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/",
-        "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyPkSfyRCJhT1klgS3X4JGa-6HMpNBc5vtRxRSGjtT7UE8sVWo3tGuXTvA9s",
-      "image_credit": "Fox Business",
-      "news": [
-        {
-          "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts",
-          "title": "Musk gives update on SpaceX shares for Trump Accounts",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyPkSfyRCJhT1klgS3X4JGa-6HMpNBc5vtRxRSGjtT7UE8sVWo3tGuXTvA9s"
-        },
-        {
-          "url": "https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/",
-          "title": "SpaceX says Musk can gift shares to kids' Trump Accounts after Goldman Sach waiver",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNbZ4RTFFr-qzU8c-_AFqD8fsw7U7Tuvs6M26pI-y3MnWtdUmK7hdvToDMDBs"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child",
-          "title": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmhhTXuCHImBmynXK2wbkiFNqEVqeuimBzGmS85HLIFs4laR0C4FAZDt7UGnY"
-        }
-      ]
-    },
-    {
-      "query": "uhaul",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T06:30:00Z",
-      "related_news_urls": [
-        "https://ktla.com/news/local-news/stolen-uhaul-human-remains-torrance/",
-        "https://abc7.com/story/questions-swirl-28-peoples-remains-found-stolen-haul-torrance-15-bodies-13-cremated/20164129/",
-        "https://www.latimes.com/california/story/2026-12-15/28-sets-of-human-remains-found-inside-u-haul-in-torrance"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtwT48GQZQtH6ejH-kQmR9FgXsiRO_HqhOG2KgbU0bpulF-FHxa0y0NPNg6mo",
-      "image_credit": "KTLA",
-      "news": [
-        {
-          "url": "https://ktla.com/news/local-news/stolen-uhaul-human-remains-torrance/",
-          "title": "15 bodies found inside stolen U-Haul truck in Los Angeles County",
-          "publisher": "KTLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtwT48GQZQtH6ejH-kQmR9FgXsiRO_HqhOG2KgbU0bpulF-FHxa0y0NPNg6mo"
-        },
-        {
-          "url": "https://abc7.com/story/questions-swirl-28-peoples-remains-found-stolen-haul-torrance-15-bodies-13-cremated/20164129/",
-          "title": "Questions swirl after 28 people's remains found in stolen U-Haul in Torrance; 15 bodies, 13 cremated remains",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0ck16GBy3cYZHNFoZPdUSh7rMaVePKSw-OSzympfYn0Fodqmigw8PzJGdjZM"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-12-15/28-sets-of-human-remains-found-inside-u-haul-in-torrance",
-          "title": "28 sets of human remains found inside U-Haul in Torrance, almost double initial estimate",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZgXf5K7Mj46Nnxsc4PsZWwa0kjt_URlNrLittBCielm7oh98Rp_2LRaTmF0Q"
-        }
-      ]
-    },
-    {
-      "query": "dave killer bread recalled",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T06:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
-        "https://abcnews.com/GMA/Food/daves-killer-bread-brands-recalled-aluminum-concerns/story?id=138949333",
-        "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS_333vHQJm8usvuBFY5Ds2aEzs-x3Ihbp9MjsgPcLOmaWFCVT9wWhuDYaD9A",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
-          "title": "Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS_333vHQJm8usvuBFY5Ds2aEzs-x3Ihbp9MjsgPcLOmaWFCVT9wWhuDYaD9A"
-        },
-        {
-          "url": "https://abcnews.com/GMA/Food/daves-killer-bread-brands-recalled-aluminum-concerns/story?id=138949333",
-          "title": "One of the country's largest producers of packaged baked goods announces recall in 12 states",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQa2e-VGlAQCdKU58gpUy5tmU_Rir1_NPW9UH7HorCCiPHHV-BGM8jB7fqZTJQ"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html",
-          "title": "Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiZJZv5JKAy0Fs2BYzurtywFxAKF3VJ7hO57f2814HFWYTRIx8UtKw4xODSts"
-        }
-      ]
-    },
-    {
-      "query": "spacex launch",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T06:20:00Z",
-      "related_news_urls": [
-        "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-        "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
-        "https://www.vcstar.com/story/news/local/california/2026/12/16/spacex-falcon-9-rocket-launch-today-vandenberg/93227379007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC3ZMPBYTPxbHhR_eB7lVkbh9Qyink7kkp77oDuWwp15mUQ6HTLTtxRhLQKnM",
-      "image_credit": "Spaceflight Now",
-      "news": [
-        {
-          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-          "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-          "publisher": "Spaceflight Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC3ZMPBYTPxbHhR_eB7lVkbh9Qyink7kkp77oDuWwp15mUQ6HTLTtxRhLQKnM"
-        },
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
-          "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRojd_n3FcZcmhSdlQK8ivHktM8Y9Dm5l5dhL8wEU-nE3Q4S2hSUPtgjZDCr44"
-        },
-        {
-          "url": "https://www.vcstar.com/story/news/local/california/2026/12/16/spacex-falcon-9-rocket-launch-today-vandenberg/93227379007/",
-          "title": "SpaceX launch today could light up California's dark sky",
-          "publisher": "Ventura County Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmqAkU1YzYyRQnGY-UYa3vsUX9fRTDpT9XV1tTZ7j82nsU4KANknsSEuysee0"
-        }
-      ]
-    },
-    {
-      "query": "covid test",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T06:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/16/well/covid-tests.html",
-        "https://www.cleveland.com/news/2026/12/still-sick-after-a-negative-covid-or-flu-test-heres-when-you-should-test-again.html",
-        "https://www.yahoo.com/news/videos/covid-flu-test-came-back-193948294.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEaLxCSZsvrTi2sC_UucchxhFzv64--21NOguGgFtPb8sXy7tMdK_YASqgNEM",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/16/well/covid-tests.html",
-          "title": "Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEaLxCSZsvrTi2sC_UucchxhFzv64--21NOguGgFtPb8sXy7tMdK_YASqgNEM"
-        },
-        {
-          "url": "https://www.cleveland.com/news/2026/12/still-sick-after-a-negative-covid-or-flu-test-heres-when-you-should-test-again.html",
-          "title": "Still sick after a negative COVID or flu test? Here’s when you should test again",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzzLGktBhaoZPGaryP1MMXHEu_-TqKUCt0FbixpzIFHKF6jYi93ZmqTgDhQ78"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/covid-flu-test-came-back-193948294.html",
-          "title": "Your COVID or Flu Test Came Back Negative. Here’s Why You May Need Another Test",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5HeEt1KbSc0CRc_ZD4vMr6-Ccy_so5l9XPNGMbiWqXus7rLwKf1N7SBcolqo"
         }
       ]
     }
