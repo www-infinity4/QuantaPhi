@@ -193,6 +193,18 @@ final class FloatingOracleWindow {
         LinearLayout page = new LinearLayout(service);
         page.setOrientation(LinearLayout.VERTICAL);
         page.setPadding(dp(6), dp(5), dp(6), dp(6));
+        // The retained overlay has its own window, independent of MainActivity.
+        // Insets are relative to this window, so a resized window gets no extra gap.
+        if (android.os.Build.VERSION.SDK_INT >= 30) {
+            page.setOnApplyWindowInsetsListener((view, insets) -> {
+                int ime = android.view.WindowInsets.Type.ime();
+                int overlap = insets.getInsets(ime).bottom;
+                view.setPadding(dp(6), dp(5), dp(6), dp(6) + overlap);
+                // The WebView must not apply the same keyboard inset twice.
+                return new android.view.WindowInsets.Builder(insets)
+                        .setInsets(ime, android.graphics.Insets.NONE).build();
+            });
+        }
         page.setBackground(shape(LIGHT, 22, LINE));
 
         LinearLayout header = new LinearLayout(service);
