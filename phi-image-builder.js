@@ -14,6 +14,26 @@ let mode='Image',buildType='Image',promptEdited=false,autoPrefill=false,ignoredT
 function state(value){host.dataset.stage=value;host.setAttribute('aria-busy',value==='progress'?'true':'false')}
 function section(title,copy){const box=make('section','pi-section');box.append(make('h3','',title));if(copy)box.append(make('p','pi-sub',copy));return box}
 function letteringMode(){const field=$('#pi-exact-text');const enabled=$('#pi-text-mode').value==='exact';field.disabled=!enabled;field.hidden=!enabled}
+function astronomyGuide(description){
+ if(!/\b(ancient|antiquity|classical|medieval|pre[- ]?telescopic)\b/i.test(description)||
+    !/\b(astronom\w*|stargaz\w*|armillar\w*|celestial|star charts?)\b/i.test(description)||
+    /\b(fantasy|anachronistic|time travel|sci[- ]?fi)\b/i.test(description))return '';
+ return 'Historical astronomy: match place and period. Naked-eye observation only, no telescopes, lenses or modern equipment. Prefer a simple gnomon on a level surface in daylight. If appropriate, armillary rings share one center and a supported polar axis. Use plausible sight lines and grips, anatomically correct hands and cast shadows consistent with the light source.';
+}
+function reviewSubject(description){
+ const guide=astronomyGuide(description);
+ return guide?guide+' Flag any violations. Request: '+description:description;
+}
+function approveExport(){
+ if(!artifact||!result)return false;
+ if(!astronomyGuide(artifact.prompt))return true;
+ const review=artifact.review;
+ if(review?.status!=='good'||review.issues?.length||!Number.isFinite(review.score)||review.score<75){
+  notice('Historical preview needs review. Use Fix image or edit the description before saving or sharing.');
+  return false;
+ }
+ return window.confirm('Approve this preview? Check the period, instruments, hands and shadows before export.');
+}
 function paintReview(review){
  const audit=$('.pi-audit'),title=audit.querySelector('.pi-audit-title'),summary=audit.querySelector('.pi-audit-summary'),issues=audit.querySelector('.pi-audit-issues');
  issues.replaceChildren();
@@ -130,7 +150,8 @@ async function build({retryRender=false}={}){
  if(!typed&&!source&&!contextStory()){notice('Describe the artwork or upload a photo first.');return}
  const description=typed||('Build a distinctive '+mode.toLowerCase()+' based on my uploaded reference or story.');
  const formatGuidance=window.PhiImageSuggestions?.instructions(buildType)||'';
- const directedDescription=formatGuidance?description+'\nSelected visual format: '+buildType+'. '+formatGuidance:description;
+ const guide=astronomyGuide(description);
+ const directedDescription=(guide?guide+'\n':'')+(formatGuidance?description+'\nSelected visual format: '+buildType+'. '+formatGuidance:description);
  const requestId=id(),story=contextStory(),search=contextSearch();
  const canReuse=retryRender&&lastRenderPlan&&lastRenderPlan.description===description&&lastRenderPlan.mode===mode&&lastRenderPlan.buildType===buildType&&lastRenderPlan.source===source&&lastRenderPlan.design===design&&lastRenderPlan.exactText===exactText;
  busy=true;lastInstruction=description;lastExactText=exactText;lastManualText=manualText;lastTextMode=textMode;result=null;rawResult=null;artifact=null;
@@ -152,6 +173,7 @@ async function build({retryRender=false}={}){
    try{prompt=await renderer.direct({description:directedDescription,mode,vision,story,search,hasUpload:Boolean(source),designFile:Boolean(renderDesign),exactText,preferences:[window.PhiImageLearning?.preferences(mode)||'',referencePack?.instructions||''].filter(Boolean).join('\n')})}
    catch(_){prompt=[renderer.modePrompt(mode),directedDescription,story,search].filter(Boolean).join('\n');warning=[warning,'GPT director unavailable; using your instructions.'].filter(Boolean).join(' ')}
    step(phase++,'done');
+   if(guide)prompt=guide+'\n'+prompt;
    lastRenderPlan={description,mode,buildType,source,design,exactText,prompt};
   }
   step(phase,'active','Image renderer in progress');
@@ -164,7 +186,7 @@ async function build({retryRender=false}={}){
   if(exactText)result=await renderer.composeExactText(rawResult,exactText); // Never silently publish artwork missing requested words.
   let size=await renderer.validate(result);
   let review=null,autoRefined=false;
-  try{review=await renderer.review({src:result,description,mode,exactText})}
+  try{review=await renderer.review({src:result,description:reviewSubject(description),mode,exactText})}
   catch(error){warning=[warning,'Visual reviewer unavailable; result not graded.'].filter(Boolean).join(' ')}
   const score=review?.score;
   // Suspend automatic second-generation calls by default while the first
@@ -178,7 +200,7 @@ async function build({retryRender=false}={}){
    // Never manufacture approval scores or bypass a provider rejection.
    notice('The visual reviewer found problems. Improving the image once before finishing…');
    const faults=review.issues.slice(0,4).map(x=>x.fix||x.problem).filter(Boolean).join('; ');
-   const repair=[renderer.modePrompt(mode),
+   const repair=[guide,renderer.modePrompt(mode),
     'QUALITY REPAIR: Keep the same subject and good composition. Correct these observed defects: '+faults,
     review.repairPrompt||'',
     'Absolutely no fabricated letters, fake headlines, pseudo-writing, symbol-like text, labels or word-shaped textures. Any caption is composed by the browser separately. Leave clean blank space where lettering belongs.',
@@ -189,7 +211,7 @@ async function build({retryRender=false}={}){
     const candidateRaw=candidate.src;
     const candidateResult=exactText?await renderer.composeExactText(candidateRaw,exactText):candidateRaw;
     const candidateSize=await renderer.validate(candidateResult);
-    const candidateReview=await renderer.review({src:candidateResult,description,mode,exactText});
+    const candidateReview=await renderer.review({src:candidateResult,description:reviewSubject(description),mode,exactText});
     const firstScore=Number.isFinite(review.score)?review.score:-1;
     const nextScore=Number.isFinite(candidateReview?.score)?candidateReview.score:-1;
     const acceptable=candidateReview&&(
@@ -285,6 +307,7 @@ host.addEventListener('click',event=>{
   return;
  }
 
+ if((action==='download'||action==='share')&&!approveExport())return;
  if(action==='star'||action==='share'||action==='collect'||action==='download')emit('action',{action,artifact,result});
 });
 /* Repair runs against the finished image internally. It must never replace the
@@ -304,6 +327,7 @@ async function fixImage(){
  try{
   const prior=await renderer.asBlob(original.rawResult);
   const repair=[
+   astronomyGuide(original.artifact.prompt),
    'IMAGE REPAIR of the supplied current image, not a new image or a redesign.',
    'Preserve the subject, recognisable objects, perspective, positions, geometry, colors, lighting and all already-correct details.',
    'Correct these Image Grader findings:',...fixes,
@@ -318,7 +342,7 @@ async function fixImage(){
   const nextResult=exactText?await renderer.composeExactText(nextRaw,exactText):nextRaw;
   const size=await renderer.validate(nextResult);
   let review=null;
-  try{review=await renderer.review({src:nextResult,description,mode,exactText})}
+  try{review=await renderer.review({src:nextResult,description:reviewSubject(description),mode,exactText})}
   catch(_){/* Do not replace a previously graded image without a new grade. */}
   const before=original.artifact.review?.score,after=review?.score;
   if(Number.isFinite(before)&&(!Number.isFinite(after)||after<before)){

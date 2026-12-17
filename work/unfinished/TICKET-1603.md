@@ -475,3 +475,9 @@ QuantaPhi fix/story-draft-1603 from 39bed1ac, no coordinator lease issued.
 Offline Chromium editor fixture passed 320/360/393 with mocked Wikipedia and 502.
 Next verify the separate Infinite Book fallback and retry on Android against staging.
 Live worker, CI, independent review, owner approval and release outstanding.
+
+### 2026-12-17 · Historical astronomy preview · Codex
+🟡 Pending review, 70% of this slice, one session spent, 1–2 remaining.
+QuantaPhi fix/astronomy-review-1603 from 9ed6d52 after #2299 merged. No coordinator lease issued.
+Synthetic Chromium scripts/astronomy-review.py passed guidance, failed grades, approval and modern control. No model call.
+Next inspect a real graded preview when authorized. External publication paths and Android remain unverified.
