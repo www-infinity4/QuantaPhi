@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-17T18:32:45.453854Z",
+  "checked_at": "2026-12-17T19:03:12.894170Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "gty4k0h06iY",
+      "title": "The Third Parent Red Band",
+      "video_id": "gty4k0h06iY",
+      "video_title": "The Third Parent Red Band Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-17T18:42:34Z",
+      "source_url": "https://www.youtube.com/watch?v=gty4k0h06iY",
+      "poster": "https://i.ytimg.com/vi/gty4k0h06iY/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "uQguvJaG1B8",
@@ -735,18 +747,6 @@
       "published_at": "2026-11-23T23:35:15Z",
       "source_url": "https://www.youtube.com/watch?v=fefFbhWtk3M",
       "poster": "https://i.ytimg.com/vi/fefFbhWtk3M/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "dotg5b0oOSk",
-      "title": "K-Pop: The Debut",
-      "video_id": "dotg5b0oOSk",
-      "video_title": "K-Pop: The Debut Trailer #1 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-23T18:41:55Z",
-      "source_url": "https://www.youtube.com/watch?v=dotg5b0oOSk",
-      "poster": "https://i.ytimg.com/vi/dotg5b0oOSk/hqdefault.jpg",
       "google_trending": false
     }
   ]
