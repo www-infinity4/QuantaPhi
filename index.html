@@ -2135,5 +2135,42 @@ window.addEventListener('storage',e=>{if(['c13b0_infinity_token_ledger_v3','infi
 <style>#publicCardTrends{border:1px solid #d9c6ee}#publicCardTrends h2{font-size:19px}#publicCardTrends p,.public-card-count{font-size:12px;color:#665574;line-height:1.5}#publicCardTrends li{margin:12px 0}#publicCardTrends a{color:#5f259f;font-weight:800}.public-card-count{padding:8px 12px;border-radius:12px;background:#f4eff9}</style><script defer src="/public-card-trends.js?v=20261013-trends1"></script><link rel="stylesheet" href="/group-story.css?v=20261013-group1"><script defer src="/group-story.js?v=20261013-group1"></script><script type="module" src="/walmart-card.mjs?v=20261024-pizza1"></script>
 <link rel="stylesheet" href="/published-quick-card.css?v=2">
 <script type="module" src="/published-quick-cards-feed.js?v=20261103-creator-batch1"></script>
-<link rel="stylesheet" href="/bubbles-identity-settings-card.css?v=20261101-is1">\n<script type="module" src="/bubbles-identity-settings-card.mjs?v=20261101-is1"></script>\n</body></html>
+<link rel="stylesheet" href="/bubbles-identity-settings-card.css?v=20261101-is1">\n<script type="module" src="/bubbles-identity-settings-card.mjs?v=20261101-is1"></script>\n
+<script>
+/* Infinity Radio: shuffle continual play, resume on return, skip errors */
+(function(){
+  var TRACKS=[
+    {id:'vabnZ9-ex7o',title:'Nirvana - Come As You Are'},
+    {id:'1jOk8dk-qaU',title:'The Offspring - Come Out and Play'},
+    {id:'NUTGr5t3MoY',title:'Green Day - Basket Case'},
+    {id:'i8dh9gDzmz8',title:'Green Day - When I Come Around'},
+    {id:'g7jey7YKYp0',title:'Infinity Radio'}
+  ];
+  var last=-1, player=null, started=false;
+  function pick(){ var i; do{i=Math.floor(Math.random()*TRACKS.length)}while(i===last&&TRACKS.length>1); last=i; return TRACKS[i]; }
+  function frame(){ return document.querySelector('iframe[src*="youtube.com/embed"]'); }
+  function load(track){
+    var f=frame(); if(!f) return;
+    f.src='https://www.youtube.com/embed/'+track.id+'?autoplay=1&controls=1&playsinline=1&enablejsapi=1&rel=0';
+    f.title=track.title;
+  }
+  window.addEventListener('message',function(e){
+    try{ var d=JSON.parse(e.data);
+      if(d.event==='onStateChange'&&d.info===0) load(pick());
+      if(d.event==='onError') load(pick());
+    }catch(_){}
+  });
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden&&started){ var f=frame();
+      if(f) f.contentWindow.postMessage(JSON.stringify({event:'command',func:'playVideo',args:[]}),'*'); }
+  });
+  document.addEventListener('click',function once(){
+    started=true;
+    if('wakeLock' in navigator) navigator.wakeLock.request('screen').catch(function(){});
+    document.removeEventListener('click',once);
+  });
+  load(pick());
+})();
+</script>
+</body></html>
 
