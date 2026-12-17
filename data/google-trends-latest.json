@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T02:01:29.834446Z",
+  "checked_at": "2026-12-17T02:30:31.197205Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "windthorst football",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T01:40:00Z",
-      "related_news_urls": [
-        "https://www.kxan.com/news/texas/how-to-watch-windthorst-vs-bremond-in-2a-division-ii-football-state-championship/",
-        "https://www.texomashomepage.com/sports/local-sports/windthorst-trojans-face-bremond-tigers-in-uil-texas-high-school-football-championships/",
-        "https://wacotrib.com/sports/high-school/football/article_ab94c5f2-0beb-4f3d-9861-581db866754b.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFVKLeFslbqhbRTSW-jwAs8LvPLHKPi2HwcBDhOVLdq9t95i3osqzJdftVDUY",
-      "image_credit": "KXAN Austin",
-      "news": [
-        {
-          "url": "https://www.kxan.com/news/texas/how-to-watch-windthorst-vs-bremond-in-2a-division-ii-football-state-championship/",
-          "title": "How to watch Windthorst vs. Bremond in 2A Division II football state championship",
-          "publisher": "KXAN Austin",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFVKLeFslbqhbRTSW-jwAs8LvPLHKPi2HwcBDhOVLdq9t95i3osqzJdftVDUY"
-        },
-        {
-          "url": "https://www.texomashomepage.com/sports/local-sports/windthorst-trojans-face-bremond-tigers-in-uil-texas-high-school-football-championships/",
-          "title": "Windthorst Trojans face Bremond Tigers in UIL Texas High School Football Championships",
-          "publisher": "Texomashomepage.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlrTJQ4CR47tnvbvaCKbmcMCgJNy6GBfdBCdvSVKLmzo2xs9YunCn5YDbAjE0"
-        },
-        {
-          "url": "https://wacotrib.com/sports/high-school/football/article_ab94c5f2-0beb-4f3d-9861-581db866754b.html",
-          "title": "Bremond's Jeff Kasowski savoring state title run with son Sam",
-          "publisher": "Waco Tribune-Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeh20nIdh5DBi20XYpQ1S7MuJ4FLW2h4xAlrCTrCBRrHlQGp4p_vWMnCEs0h0"
-        }
-      ]
-    },
-    {
-      "query": "final jeopardy",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T01:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/reviews/articles/jeopardy-daily-double-misses-led-003053894.html",
-        "https://www.thejeopardyfan.com/recaps/todays-final-jeopardy-wednesday-december-16-2026/418018",
-        "https://www.fox10tv.com/2026/12/15/university-mobiles-matthew-downs-set-appear-jeopardy/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo7OSH3XQpc-uQ3QIgWB3XJdCl6JyAadO-5Ev8tbfXaX4xgCOeGl5cgLcqcSg",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/jeopardy-daily-double-misses-led-003053894.html",
-          "title": "‘Jeopardy!’: Daily Double Misses Led to Runaway Win For One Contestant",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo7OSH3XQpc-uQ3QIgWB3XJdCl6JyAadO-5Ev8tbfXaX4xgCOeGl5cgLcqcSg"
-        },
-        {
-          "url": "https://www.thejeopardyfan.com/recaps/todays-final-jeopardy-wednesday-december-16-2026/418018",
-          "title": "Today's Final Jeopardy - Wednesday, December 16, 2026",
-          "publisher": "Thejeopardyfan.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTD9lT_54S6Y_1gkrT2XfgOmQ7cyEJDk3jvXAkcnIedynMGAgjJ1uE9yYmfCtg"
-        },
-        {
-          "url": "https://www.fox10tv.com/2026/12/15/university-mobiles-matthew-downs-set-appear-jeopardy/",
-          "title": "University of Mobile’s Matthew Downs set to appear on ‘Jeopardy’",
-          "publisher": "Fox 10 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBodAt_s5j2ySCFnGgQTRUQIW_2hZ-CqHdhr2tXuHB5C7pdkwC7lTXLMslN7k"
-        }
-      ]
-    },
-    {
-      "query": "savannah guthrie",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T01:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html",
-        "https://twaslnews1.twaslnews.com/9734608/",
-        "https://peradaban.id/en/savannah-guthrie-outfit-change-today"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxjgU6Up5g8ofKzfL_I_VgUEumd1dn4RdNHHqzr86KkEzUfSutHzlp4Boa22o",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html",
-          "title": "Savannah Guthrie's mid-show appearance change on TODAY shocks co-stars — watch",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxjgU6Up5g8ofKzfL_I_VgUEumd1dn4RdNHHqzr86KkEzUfSutHzlp4Boa22o"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/9734608/",
-          "title": "What Happened With Savannah Guthrie's Outfit Change On The Today Show: black mini dress",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR05aUAG0vD4jDjW3fRUFI80ibzbrdoxE6DkS4MKzDDLIMseHyj2m75zzKG6ZA"
-        },
-        {
-          "url": "https://peradaban.id/en/savannah-guthrie-outfit-change-today",
-          "title": "Savannah Guthrie Changes Outfits During TODAY Broadcast",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSph0krMq8JcLb4TD7NLsxKngGyPHzNxhXU9xLp_sr2HAiI1Ck6ZjnQ3Ncnz2Q"
-        }
-      ]
-    },
-    {
-      "query": "lovb nebraska roster",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T01:30:00Z",
-      "related_news_urls": [
-        "https://huskers.com/news/2026/12/16/jackson-signs-with-supernovas",
-        "https://www.keloland.com/sports/bergen-reilly-signs-to-play-professional-volleyball/",
-        "https://omaha.com/sports/huskers/volleyball/article_ea6648fd-3d4d-414b-8775-644e26610c27.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEDzT5he-_8pMotHVkKYZXgesvBQtsvlJxJP2_h1JCycjR2zV9aq7PjFQ597g",
-      "image_credit": "huskers.com",
-      "news": [
-        {
-          "url": "https://huskers.com/news/2026/12/16/jackson-signs-with-supernovas",
-          "title": "Jackson Signs With Supernovas - University of Nebraska - Official Athletics Website",
-          "publisher": "huskers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEDzT5he-_8pMotHVkKYZXgesvBQtsvlJxJP2_h1JCycjR2zV9aq7PjFQ597g"
-        },
-        {
-          "url": "https://www.keloland.com/sports/bergen-reilly-signs-to-play-professional-volleyball/",
-          "title": "Bergen Reilly signs to play professional volleyball",
-          "publisher": "KELOLAND.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0GxFKMb3p9q__hJ2Wj5rgWEGpGyFDbuz9xSZpqo7HAEVD7pj1QWYBjEy2P7Y"
-        },
-        {
-          "url": "https://omaha.com/sports/huskers/volleyball/article_ea6648fd-3d4d-414b-8775-644e26610c27.html",
-          "title": "'Incredibly exciting': Omaha Supernovas sign Andi Jackson, who says goodbye to Husker volleyball",
-          "publisher": "Omaha World-Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi90AXStFbMFQMX0O7kD2x39NEtweuRNmfqiGovFg5hv9qGiWrjYFw2YezB_s"
-        }
-      ]
-    },
-    {
-      "query": "clima para amanhã",
+      "query": "sharks vs golden knights",
       "approx_searches": "1000+",
-      "published_at": "2026-12-17T01:30:00Z",
+      "published_at": "2026-12-17T02:10:00Z",
       "related_news_urls": [
-        "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sp-acumula-em-72-horas-chuva-prevista-para-20-dias-e-tem-ao-menos-tres-alertas-da-defesa-civil-no-mesmo-dia-ruas-ficam-alagadas-e-corregos-transbordam.ghtml",
-        "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/16/nunes-diz-que-evitou-um-verdadeiro-caos-em-sao-paulo-oi.htm",
-        "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-forte-alaga-partes-da-marginal-tiete-e-coloca-sao-paulo-em-alerta/"
+        "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-preview-december-16-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-vegas-golden-knights-prediction-odds-2026-12-16/",
+        "https://www.nytimes.com/athletic/7868632/2026/12/16/sharks-vs-golden-knights-stream-how-to-watch-dec-16/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReU1oOaoWK6wNRVgbkEoafjSgIk4j-YtfRDPNEHYdEvWtosSDIsz0pVXdlOyg",
-      "image_credit": "G1",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sp-acumula-em-72-horas-chuva-prevista-para-20-dias-e-tem-ao-menos-tres-alertas-da-defesa-civil-no-mesmo-dia-ruas-ficam-alagadas-e-corregos-transbordam.ghtml",
-          "title": "SP acumula em 72 horas chuva prevista para 20 dias e tem 3 alertas da Defesa Civil no mesmo dia; rio Tietê transbordou",
-          "publisher": "G1",
+          "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-preview-december-16-2026",
+          "title": "Sharks at Golden Knights projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReU1oOaoWK6wNRVgbkEoafjSgIk4j-YtfRDPNEHYdEvWtosSDIsz0pVXdlOyg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/16/nunes-diz-que-evitou-um-verdadeiro-caos-em-sao-paulo-oi.htm",
-          "title": "Leonardo Sakamoto: Nunes diz que evitou verdadeiro caos em São Paulo. Oi?",
-          "publisher": "UOL Notícias",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-vegas-golden-knights-prediction-odds-2026-12-16/",
+          "title": "San Jose Sharks vs Vegas Golden Knights Prediction, Picks & Odds | 16 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7VYJCtLHYf70MabPtdicnPtdhBQA91aDHvmCnCq6a3vJMKVEe8afy0GyZSJE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbCNW9ituFxfK-y6w5ymAiqHftH34a3QUtXcQL0LVH8-bUrqgtYohWTv-gEa4"
         },
         {
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-forte-alaga-partes-da-marginal-tiete-e-coloca-sao-paulo-em-alerta/",
-          "title": "Chuva forte alaga partes da Marginal Tietê em SP; rodízio é suspenso",
-          "publisher": "CNN Brasil",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaAEcQSNRlP0xiuSdiBR_biM_pnHNaOBSXTfEo_1CeJuTf81am34Dsvi7RG0Q"
-        }
-      ]
-    },
-    {
-      "query": "quentin tarantino",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T01:30:00Z",
-      "related_news_urls": [
-        "https://www.indiewire.com/news/box-office/netflix-box-office-test-run-analysis-la-bola-negra-1235235622/",
-        "https://screenrant.com/timothy-olyphant-further-misadventures-of-cliff-booth-box-office-theater-removal-week-3/",
-        "https://variety.com/2026/film/box-office/netflix-box-office-cliff-booth-la-bola-negra-success-1236967858/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG9BfvtsI8U82nJY5tBM4X9ThKLnXuZIrelKUchXNXILK2FiDfV96DJJeehGw",
-      "image_credit": "IndieWire",
-      "news": [
-        {
-          "url": "https://www.indiewire.com/news/box-office/netflix-box-office-test-run-analysis-la-bola-negra-1235235622/",
-          "title": "Netflix’s Box Office Test Run Still Has a Lot to Prove in Its Commitment to Theaters",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG9BfvtsI8U82nJY5tBM4X9ThKLnXuZIrelKUchXNXILK2FiDfV96DJJeehGw"
-        },
-        {
-          "url": "https://screenrant.com/timothy-olyphant-further-misadventures-of-cliff-booth-box-office-theater-removal-week-3/",
-          "title": "Timothy Olyphant’s R-Rated Thriller Loses 187 Theaters In Its Third Weekend",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAUx7cWWhfM9lNh7tx8JY8nEjw4alhEpen1SbjwQsFRhQC6WVpLAd-iHhYaao"
-        },
-        {
-          "url": "https://variety.com/2026/film/box-office/netflix-box-office-cliff-booth-la-bola-negra-success-1236967858/",
-          "title": "As Netflix Reports Box Office for ‘Cliff Booth,’ ‘La Bola Negra’ and More, What Does Success Look Like?",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXyNsGAUsNk5v3LPvBwJ1VilWPUyoAqeIHfHnRY83RGVA1VNWLWhYExR65ui8"
-        }
-      ]
-    },
-    {
-      "query": "se cupp",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T01:30:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/politics/2026/12/16/4-questions-that-will-shape-2028-republican-field/",
-        "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
-        "https://www.baltimoresun.com/2026/12/15/republican-math-problem-2028/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzPX56NGIN_CDkCjiXEj5TxzTatU2ijjKh1tsUMrb-Ejusq1b9137Xmqk_MJc",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/16/4-questions-that-will-shape-2028-republican-field/",
-          "title": "Analysis | 4 questions that will shape the 2028 Republican field",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzPX56NGIN_CDkCjiXEj5TxzTatU2ijjKh1tsUMrb-Ejusq1b9137Xmqk_MJc"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
-          "title": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
+          "url": "https://www.nytimes.com/athletic/7868632/2026/12/16/sharks-vs-golden-knights-stream-how-to-watch-dec-16/",
+          "title": "How to watch Sharks vs. Golden Knights: TV channel and streaming options for December 16",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRF0lGHm4wZJMlvCvw3_y0nuPawo6SJiTGM1tjYZM6tomODi5lm3iJqY4MWxuk"
-        },
-        {
-          "url": "https://www.baltimoresun.com/2026/12/15/republican-math-problem-2028/",
-          "title": "Republicans have a math problem in 2028 | GUEST COMMENTARY",
-          "publisher": "Baltimore Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9upIkCk3DIHZp30sRXWj8Wjvu1Vpf14sh2DG18DyAFxvrg8yKoriGsqVuPgc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNrjrlyrxvEoCvdukexAAOSB5VwO7TSFDpuDif8f6G7WzjUoovs3VKd6YV37g"
         }
       ]
     },
     {
-      "query": "kawhi leonard",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T01:30:00Z",
+      "query": "donovan mitchell",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-17T02:10:00Z",
       "related_news_urls": [
-        "https://www.sportsnet.ca/nba/article/why-raptors-wont-jump-into-trade-market-until-kawhi-leonard-is-healthy/",
-        "https://sports.yahoo.com/nba/articles/raptors-cant-afraid-centre-trade-200003311.html",
-        "https://raptorsrepublic.com/2026/12/16/raptors-reportedly-wont-make-a-move-until-kawhi-is-healthy/"
+        "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+        "https://www.poundingtherock.com/spurs-analysis/112105/what-we-learned-from-the-spurs-win-over-the-cavs",
+        "https://www.nba.com/watch/video/player-of-the-night-victor-wembanyama-december-15"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3rt_6AMK3hpzKLvirIjag6iLWEsLAYyTMuXCvySMNbRx-pPUPE9Ws-yarE8c",
-      "image_credit": "Sportsnet.ca",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcd1Jk9661Kqq55W5eyNNjjzwpkrN17XzVHv6ZUPDckKtasZGendkBCLQZtNU",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.sportsnet.ca/nba/article/why-raptors-wont-jump-into-trade-market-until-kawhi-leonard-is-healthy/",
-          "title": "Why Raptors won't jump into trade market until Kawhi Leonard is healthy",
-          "publisher": "Sportsnet.ca",
+          "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+          "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3rt_6AMK3hpzKLvirIjag6iLWEsLAYyTMuXCvySMNbRx-pPUPE9Ws-yarE8c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcd1Jk9661Kqq55W5eyNNjjzwpkrN17XzVHv6ZUPDckKtasZGendkBCLQZtNU"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/raptors-cant-afraid-centre-trade-200003311.html",
-          "title": "Raptors Can't Be Afraid to Make Centre Trade",
+          "url": "https://www.poundingtherock.com/spurs-analysis/112105/what-we-learned-from-the-spurs-win-over-the-cavs",
+          "title": "What We Learned from the Spurs win over the Cavs",
+          "publisher": "Pounding The Rock",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCjtlJEM7SVqJE7VEVudLeitRQKIhcyFzB7sx1f_pXMoaNh463vJohuZ1VnD0"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/player-of-the-night-victor-wembanyama-december-15",
+          "title": "Player of the Night - Victor Wembanyama - December 15",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBvDhzep_Xgl1TKQQbHoK5eQ27lgX8Wl5NlwiZnlzqbHtWpjk_UItu-cExl-U"
+        }
+      ]
+    },
+    {
+      "query": "liu vs louisville",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:10:00Z",
+      "related_news_urls": [
+        "https://www.cardchronicle.com/basketball/106918/louisville-vs-long-island-preview",
+        "https://247sports.com/college/louisville/article/where-to-watch-louisville-hosts-long-island-tv-game-notes-294458290/",
+        "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/16/louisville-long-island-college-basketball-photos-ncaa-game/93264948007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8UYcTImSFFp3rznvKr1iqFoKqhyB1XHLr4n7nCwUwt845Lul-xcIACj_uQnw",
+      "image_credit": "Card Chronicle",
+      "news": [
+        {
+          "url": "https://www.cardchronicle.com/basketball/106918/louisville-vs-long-island-preview",
+          "title": "Louisville vs. Long Island preview",
+          "publisher": "Card Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8UYcTImSFFp3rznvKr1iqFoKqhyB1XHLr4n7nCwUwt845Lul-xcIACj_uQnw"
+        },
+        {
+          "url": "https://247sports.com/college/louisville/article/where-to-watch-louisville-hosts-long-island-tv-game-notes-294458290/",
+          "title": "Where to Watch Louisville hosts Long Island: TV, game notes",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGAQS3Ab89Wv-NKXj11XRnfYgxD53GC7z1mBeIAtCjtCbbdZf6R9z7iscJaeY"
+        },
+        {
+          "url": "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/16/louisville-long-island-college-basketball-photos-ncaa-game/93264948007/",
+          "title": "Louisville basketball takes on Long Island in game at KFC Yum Center",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzD8V1NTqLAzHT8G11-0uSDuIpK3w56fkmbkzVro7iZ0zJiGxPwQGfjalw9xo"
+        }
+      ]
+    },
+    {
+      "query": "memphis vs texas",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T02:10:00Z",
+      "related_news_urls": [
+        "https://dailymemphian.com/article/69486/memphis-tigers-vs-texas-longhorns-college-basketball-preview",
+        "https://www.burntorangenation.com/texas-longhorns-basketball/108905/texas-longhorns-memphis-tigers-game-time-tv",
+        "https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjmTzvm0rylhwTMRbcNQXXnD-pZF6XWcbZijWcQgw-DLMIkcx00q5tYLmMtEE",
+      "image_credit": "Daily Memphian",
+      "news": [
+        {
+          "url": "https://dailymemphian.com/article/69486/memphis-tigers-vs-texas-longhorns-college-basketball-preview",
+          "title": "Memphis at No. 2 Texas: What to know for Tigers’ tough road game",
+          "publisher": "Daily Memphian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjmTzvm0rylhwTMRbcNQXXnD-pZF6XWcbZijWcQgw-DLMIkcx00q5tYLmMtEE"
+        },
+        {
+          "url": "https://www.burntorangenation.com/texas-longhorns-basketball/108905/texas-longhorns-memphis-tigers-game-time-tv",
+          "title": "No. 2 Texas puts unbeaten start on the line in home tilt against Memphis",
+          "publisher": "Burnt Orange Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxl4VqMAXGUFcdvLTLjr0o2S-uUxgK_2p7Hf65f-gPqxdVomM6macu8u5YtxY"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16",
+          "title": "Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqWfxfTYxVfNYVum9Z_StUPMamoWwRlfDBwkDWdqGJ1MxWH3-F8GKsy8_WZYI"
+        }
+      ]
+    },
+    {
+      "query": "agresión",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:00:00Z",
+      "related_news_urls": [
+        "https://cnnespanol.cnn.com/2026/12/16/eeuu/repartidor-venezolano-disparo-ice-declara-culpable-agresion-ap",
+        "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/el-repartidor-venezolano-que-recibio-un-balazo-de-ice-en-austin-se-dec-rcna615009",
+        "https://elpais.com/us/migracion/2026-12-16/el-inmigrante-venezolano-herido-de-bala-por-el-ice-en-austin-se-declara-culpable-de-agresion-a-un-agente.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoM08tru815IC0rHLKC7rxPB-Jb07eqHC_eJozJQdnRLJ1-6izvoO7Apk_uNs",
+      "image_credit": "CNN en Español",
+      "news": [
+        {
+          "url": "https://cnnespanol.cnn.com/2026/12/16/eeuu/repartidor-venezolano-disparo-ice-declara-culpable-agresion-ap",
+          "title": "Repartidor venezolano baleado por un agente de ICE en Texas se declara culpable de agresión y no recibe más tiempo en prisión",
+          "publisher": "CNN en Español",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoM08tru815IC0rHLKC7rxPB-Jb07eqHC_eJozJQdnRLJ1-6izvoO7Apk_uNs"
+        },
+        {
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/el-repartidor-venezolano-que-recibio-un-balazo-de-ice-en-austin-se-dec-rcna615009",
+          "title": "Un juez sentencia a Wilber Garcés a tiempo cumplido en prisión. Ahora pasará a la custodia de ICE, dice su abogada",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQakUP1bkAdgeDz7BNP2S6r2NrEripCQEVkrG0CM8ySOUYMeC64tzRcW33y2NI"
+        },
+        {
+          "url": "https://elpais.com/us/migracion/2026-12-16/el-inmigrante-venezolano-herido-de-bala-por-el-ice-en-austin-se-declara-culpable-de-agresion-a-un-agente.html",
+          "title": "El inmigrante venezolano herido de bala por el ICE en Austin es sentenciado por agresión a un agente",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-jFgE6C6SI1UiB1b_S3B_ffH4LqR2QvX39coqfPNkP82RiqOW-NkGm47Hhf4"
+        }
+      ]
+    },
+    {
+      "query": "only murders in london",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:00:00Z",
+      "related_news_urls": [
+        "https://www.townandcountrymag.com/leisure/arts-and-culture/a74476784/only-murders-in-the-building-london-season-6-guest-stars-cast-guide/",
+        "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html",
+        "https://www.yahoo.com/entertainment/tv/reviews/articles/hothouse-flowers-only-murders-building-110047587.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRisk4GrUFDoXLLLi2-DAfZeVsw1GaZOuwE2O-jPrQo0J4hj1uZ-ad6BS64Bzk",
+      "image_credit": "Town & Country Magazine",
+      "news": [
+        {
+          "url": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74476784/only-murders-in-the-building-london-season-6-guest-stars-cast-guide/",
+          "title": "A Guide to All of the Guest Stars on ‘Only Murders in London’",
+          "publisher": "Town & Country Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRisk4GrUFDoXLLLi2-DAfZeVsw1GaZOuwE2O-jPrQo0J4hj1uZ-ad6BS64Bzk"
+        },
+        {
+          "url": "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html",
+          "title": "Only Murders in the Building Recap: Planted Evidence",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA4YeSXWIC4Ou3WlVECaqJHYlN4X0N0WnWL3B5yLx171CdihJ2wQY-wthXQzo"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/hothouse-flowers-only-murders-building-110047587.html",
+          "title": "Hothouse flowers: Only Murders In The Building guest-star power rankings, week 2",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKBXPrj50F_TJ1ybkPjxktIQcI_j0iWl1W9ugyt5Kn01HATAGhtN-Ra80cdMc"
+        }
+      ]
+    },
+    {
+      "query": "new netflix shows high ratings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T02:00:00Z",
+      "related_news_urls": [
+        "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584/",
+        "https://www.hercampus.com/school/mcmaster/out-with-the-old-in-with-the-new-representation-the-body/",
+        "https://sojo.net/articles/culture/netflixs-catholic-schoolgirl-horror-rehearsal-revolution"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcNdEQ65g0d6zXZaIWn0wPA6R1x34qwa_Jl7I77cYSRb29rUkZ3VZD_1TFyjM",
+      "image_credit": "WWD",
+      "news": [
+        {
+          "url": "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584/",
+          "title": "How Quinn Shephard Brought Her Teenage Dreams Live With ‘The Body’",
+          "publisher": "WWD",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcNdEQ65g0d6zXZaIWn0wPA6R1x34qwa_Jl7I77cYSRb29rUkZ3VZD_1TFyjM"
+        },
+        {
+          "url": "https://www.hercampus.com/school/mcmaster/out-with-the-old-in-with-the-new-representation-the-body/",
+          "title": "Out With the Old & In With the New: Representation & The Body",
+          "publisher": "Her Campus",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMPhbPY8DNMtZaT5wPGxgAZs3yhLc-9dfN-u0l4BWS-qXzfbz-bHmzHUXt2C0"
+        },
+        {
+          "url": "https://sojo.net/articles/culture/netflixs-catholic-schoolgirl-horror-rehearsal-revolution",
+          "title": "Netflix’s Catholic Schoolgirl Horror Is a Rehearsal for Revolution",
+          "publisher": "Sojourners",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZWNQymduMBaHd33_J3bESUt_71vYT3eddURIOJO1HWiIjX07cP7Gy2HKChQw"
+        }
+      ]
+    },
+    {
+      "query": "tomi lahren",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T01:50:00Z",
+      "related_news_urls": [
+        "https://www.sportskeeda.com/baseball/news-j-p-arencibia-s-wife-tomi-lahren-takes-sides-3-word-reaction-justin-timberlake-vs-britney-spears-controversy"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDtN_BVBT5GiAqSZxOqVLKqAWLmM7GvlpQdJVMPnM1radrxSztyInCU_cMSaw",
+      "image_credit": "Sportskeeda",
+      "news": [
+        {
+          "url": "https://www.sportskeeda.com/baseball/news-j-p-arencibia-s-wife-tomi-lahren-takes-sides-3-word-reaction-justin-timberlake-vs-britney-spears-controversy",
+          "title": "J.P. Arencibia’s wife Tomi Lahren takes sides with 3-word reaction to Justin Timberlake vs. Britney Spears controversy",
+          "publisher": "Sportskeeda",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDtN_BVBT5GiAqSZxOqVLKqAWLmM7GvlpQdJVMPnM1radrxSztyInCU_cMSaw"
+        }
+      ]
+    },
+    {
+      "query": "tx southern vs minnesota",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T01:50:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/minnesota/longformarticle/minnesota-gopher-basketball-game-texas-southern-niko-medved-294465641/",
+        "https://www.foxsports.com/articles/cbk/crockerjohnson-and-minnesota-host-texas-southern",
+        "https://lakesarearadio.net/2026/12/15/gophers-host-texas-southern-fighting-hawks-and-bison-have-home-games-this-week/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdSYjDDHiXXECu7bmGUw-YY9TOn3ZuOYaW63AiYk1ticnSo9Zv4mjmt5pqy1I",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/minnesota/longformarticle/minnesota-gopher-basketball-game-texas-southern-niko-medved-294465641/",
+          "title": "Texas Southern at Minnesota Basketball Preview and Prediction",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdSYjDDHiXXECu7bmGUw-YY9TOn3ZuOYaW63AiYk1ticnSo9Zv4mjmt5pqy1I"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/crockerjohnson-and-minnesota-host-texas-southern",
+          "title": "Crocker-Johnson and Minnesota host Texas Southern",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+        },
+        {
+          "url": "https://lakesarearadio.net/2026/12/15/gophers-host-texas-southern-fighting-hawks-and-bison-have-home-games-this-week/",
+          "title": "Gophers host Texas Southern, Fighting Hawks and Bison have home games this week",
+          "publisher": "Lakes Area Radio",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxfZIU85jZF-EQl06q1BFoC_Mj_LuJ0KyAlRnw_MW7UYVaJPlxGYCN1KG6YeE"
+        }
+      ]
+    },
+    {
+      "query": "kelly oubre jr.",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T01:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/massive-mock-trade-gives-lakers-190037258.html",
+        "https://lakeshowlife.com/lakers-pacers-trade-idea-would-bolster-la-multiple-ways",
+        "https://twaslnews1.twaslnews.com/9740867/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRINgCygAhT5RuwHnHke5Oy-AhfS1zylx5nGG6nisQFFRmCSfuqAfKyKYBPSN8",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/massive-mock-trade-gives-lakers-190037258.html",
+          "title": "Massive mock trade gives Lakers backup 5 and terrific two-way wing",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLCaaWeIP9-sQ76XKXjhL9AkzkbAFGfw_88Z2xQWjwGe-gfzrRNMmqEHmuAv0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRINgCygAhT5RuwHnHke5Oy-AhfS1zylx5nGG6nisQFFRmCSfuqAfKyKYBPSN8"
         },
         {
-          "url": "https://raptorsrepublic.com/2026/12/16/raptors-reportedly-wont-make-a-move-until-kawhi-is-healthy/",
-          "title": "Raptors reportedly won’t make a move until Kawhi is healthy",
-          "publisher": "Raptors Republic",
+          "url": "https://lakeshowlife.com/lakers-pacers-trade-idea-would-bolster-la-multiple-ways",
+          "title": "Lakers-Pacers trade idea would bolster LA in multiple ways",
+          "publisher": "Lake Show Life",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIo-VaN0Na3UWZO7ia3rN9NGXlnWN3C9P8w4GcV1sycN0mhYrlM9hnrTYc3ZQ"
-        }
-      ]
-    },
-    {
-      "query": "um actually canceled",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T01:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/digital/news/um-actually-canceled-dropout-1236977215/",
-        "https://www.polygon.com/dropout-cancels-um-actually-nerdy-trivia-show/",
-        "https://twaslnews1.twaslnews.com/9739360/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOs8YP31MKIMUMJAg25uniR7-sF-QR1qOo4vc_eS-RJFjyxyN4OjxeIEDPWzU",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/digital/news/um-actually-canceled-dropout-1236977215/",
-          "title": "‘Um, Actually’ Canceled by Dropout After 11 Seasons",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOs8YP31MKIMUMJAg25uniR7-sF-QR1qOo4vc_eS-RJFjyxyN4OjxeIEDPWzU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUgvwgoOlAXvhfMpGWhC-RNbI7tH5mgOl9yLiZdMa-9DeupgIuYBq1Ta_BZEI"
         },
         {
-          "url": "https://www.polygon.com/dropout-cancels-um-actually-nerdy-trivia-show/",
-          "title": "Dropout Quietly Cancels One of Its Longest-running Shows",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_Siz_1JUZillMR3ZZF1UczgFP6C0ofGO7XiCtas3SYD_HOAnipmlLdE27BEI"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/9739360/",
-          "title": "Actually Cancelled: Dropout ends Um, Actually after 11 seasons",
+          "url": "https://twaslnews1.twaslnews.com/9740867/",
+          "title": "Kelly Oubre Jr.: 13.8 points per game since Tyrese Haliburton returned",
           "publisher": "شبكة تواصل الإخبارية",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUnxGQlkPt-IgkRT_ABPSJlIB0iF4xY8z-3-FyhfdmF7O4qkeN44oNff7q6RA"
-        }
-      ]
-    },
-    {
-      "query": "terence crawford",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T01:20:00Z",
-      "related_news_urls": [
-        "https://hurrdatsports.com/legends/terence-crawford/",
-        "https://www.boxing247.com/boxing-news/terence-crawford-drops-comeback-hints-as-he-waits-for-a-call-from-zuffa-boxing/311918",
-        "https://boxingnewsonline.net/news/crawford-offerd-old-belt-fight/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoA3c6BuF3lWe7mhjQPiZkX-V-EAQKzieCR2TaOjAR39iYtGSUzS3f8D3F49w",
-      "image_credit": "Hurrdat Sports",
-      "news": [
-        {
-          "url": "https://hurrdatsports.com/legends/terence-crawford/",
-          "title": "Terence “Bud” Crawford",
-          "publisher": "Hurrdat Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoA3c6BuF3lWe7mhjQPiZkX-V-EAQKzieCR2TaOjAR39iYtGSUzS3f8D3F49w"
-        },
-        {
-          "url": "https://www.boxing247.com/boxing-news/terence-crawford-drops-comeback-hints-as-he-waits-for-a-call-from-zuffa-boxing/311918",
-          "title": "Terence Crawford Drops Comeback Hints As He Waits For A Call From Zuffa Boxing",
-          "publisher": "Boxing News 24/7",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPIcfRaNki7R6MYLVMwylsyFhGkujUTOIuu-Azem4jGHVOgI8PHn8xYg8rHEE"
-        },
-        {
-          "url": "https://boxingnewsonline.net/news/crawford-offerd-old-belt-fight/",
-          "title": "Terence Crawford called out for a chance to win his old belt back but warned he'll get 'put down'",
-          "publisher": "Boxing News Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQya1zc3bsgBjR98oM9vdWU0NaRTHAV7aX-3-AJwJ6dwHbnqvr5IjaV2kPKSQ8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvcZ7lk-ws2VI_0w0KltXkY4XMVMOz1eT7_hBRsbs05WeKi0YF2Mipc98VYfw"
         }
       ]
     }
