@@ -3,17 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T15:01:00.442628Z",
+  "checked_at": "2026-12-17T15:31:07.564547Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "al-riyadh vs al-ittihad",
+      "query": "thom tillis",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T15:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony",
+        "https://www.businessinsider.com/howard-lutnick-senate-testimony-smuggling-happens-ai-chips-nvidia-huang-2026-12",
+        "https://www.c-span.org/event/senate-committee/secretary-lutnick-faces-congress/450216"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTokNzzkwAlXryUS0nCiuq7Qbob9axqN7ZgYaufyVjBukl_TTaDiY3dfru2YEg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony",
+          "title": "Watch Live: Lutnick Faces Senators on Nvidia and Jensen Huang",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTokNzzkwAlXryUS0nCiuq7Qbob9axqN7ZgYaufyVjBukl_TTaDiY3dfru2YEg"
+        },
+        {
+          "url": "https://www.businessinsider.com/howard-lutnick-senate-testimony-smuggling-happens-ai-chips-nvidia-huang-2026-12",
+          "title": "Howard Lutnick defends Commerce Department during Senate testimony: 'Look, smuggling happens'",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4WZi1JXgh7uOfP8Cbjv-UxOqUK1begUAyK7A7VU-sjwGoiK4lxk7uhxbSGLg"
+        },
+        {
+          "url": "https://www.c-span.org/event/senate-committee/secretary-lutnick-faces-congress/450216",
+          "title": "Secretary Lutnick Faces Congress",
+          "publisher": "C-SPAN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRI--vd0t4y_WpNsxinDN9wevBlqb2Gi7jFm-e5auHkNqOW28X7T4mp5KbqMIo"
+        }
+      ]
+    },
+    {
+      "query": "taylor swift announcement after birthday",
       "approx_searches": "200+",
+      "published_at": "2026-12-17T15:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/music/new-albums/articles/taylor-swift-announcement-draws-attention-000332739.html",
+        "https://www.billboard.com/music/music-news/taylor-swift-fans-birthday-surprise-announcement-theories-1236403800/",
+        "https://www.thenews.com.pk/latest/1427371-taylor-swift-planning-new-album-release-in-2027-amid-pregnancy-rumors-report-claims"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgyvVvTxMqq7b8CNunOJ-sYnG7wclqF3nkA_95IhMSDb2Lt4B_lSNKsZV9w78",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/taylor-swift-announcement-draws-attention-000332739.html",
+          "title": "Taylor Swift Announcement Draws Attention Days After Birthday Party",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgyvVvTxMqq7b8CNunOJ-sYnG7wclqF3nkA_95IhMSDb2Lt4B_lSNKsZV9w78"
+        },
+        {
+          "url": "https://www.billboard.com/music/music-news/taylor-swift-fans-birthday-surprise-announcement-theories-1236403800/",
+          "title": "Here’s Why Taylor Swift Fans Think a Big Surprise Announcement Is Coming on Her Birthday",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsX2xVtJkOgVQE8ZU-wY_wbDrMNYsMr3JqRNR1Uu_HShBkuRyMwNMvjHodfH0"
+        },
+        {
+          "url": "https://www.thenews.com.pk/latest/1427371-taylor-swift-planning-new-album-release-in-2027-amid-pregnancy-rumors-report-claims",
+          "title": "Taylor Swift planning new album release in 2027 amid pregnancy rumors, report claims",
+          "publisher": "The News International",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRdhUTIomuxsm7XDSWXV2-EjPnQ6U0fUNU39rLcKL8JER2iam4Us8hxv2FDuQ"
+        }
+      ]
+    },
+    {
+      "query": "el chapo isidro",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T15:10:00Z",
+      "related_news_urls": [
+        "https://www.infobae.com/mexico/2026/12/17/conclave-narco-en-sinaloa-mayito-flaco-el-musico-los-cabrera-sarabia-y-los-avendano-se-deslindan-de-la-caida-de-el-chapo-isidro/",
+        "https://riodoce.mx/2026/12/16/conclave-del-narco-en-salvador-alvarado/",
+        "https://latinus.us/mexico/2026/12/16/mas-de-300-afectados-por-captura-de-el-chapo-isidro-buscan-apoyos-tras-perdidas-en-negocios-y-vehiculos-185521.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4W-oyccUc27gEwT5F7PnWTtnlRi0ylKQrSJgccZP8-Z00iEiWY6F82P1fMGM",
+      "image_credit": "Infobae",
+      "news": [
+        {
+          "url": "https://www.infobae.com/mexico/2026/12/17/conclave-narco-en-sinaloa-mayito-flaco-el-musico-los-cabrera-sarabia-y-los-avendano-se-deslindan-de-la-caida-de-el-chapo-isidro/",
+          "title": "Cónclave narco en Sinaloa: Mayito Flaco, El Músico, los Cabrera Sarabia y los Avendaño se deslindan de la caída de El Chapo Isidro",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4W-oyccUc27gEwT5F7PnWTtnlRi0ylKQrSJgccZP8-Z00iEiWY6F82P1fMGM"
+        },
+        {
+          "url": "https://riodoce.mx/2026/12/16/conclave-del-narco-en-salvador-alvarado/",
+          "title": "Cónclave del narco en Salvador Alvarado",
+          "publisher": "Ríodoce",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZkh0np5v6EFpm1D81wUAbKm9g3i1YWMsl3X82ClQSWPILPbeK8gpbymgpLIQ"
+        },
+        {
+          "url": "https://latinus.us/mexico/2026/12/16/mas-de-300-afectados-por-captura-de-el-chapo-isidro-buscan-apoyos-tras-perdidas-en-negocios-y-vehiculos-185521.html",
+          "title": "Más de 300 afectados por captura de “El Chapo Isidro” buscan apoyos tras pérdidas en negocios y vehículos",
+          "publisher": "LatinUS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScBvlem8MNhRi2BvaGqNj8yY43O0qcCRnYidfi5MSB4pC0vfDTVL2bLbBlUgw"
+        }
+      ]
+    },
+    {
+      "query": "mark warner",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T15:00:00Z",
+      "related_news_urls": [
+        "https://www.politico.com/live-updates/2026/12/16/congress/warner-senate-intel-iran-ai-01216322",
+        "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
+        "https://tradersunion.com/news/regulators/show/4726703-senate-intelligence-committee-ai-procurement-oversight/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1caI-7_j3ZdGkYOsbibwZoHhnImn0EUvAJLlrMxwiEchp6AzqNnEDqgS3PM",
+      "image_credit": "Politico",
+      "news": [
+        {
+          "url": "https://www.politico.com/live-updates/2026/12/16/congress/warner-senate-intel-iran-ai-01216322",
+          "title": "Warner plans to challenge Iran war, address AI concerns as Senate Intel chair - Live Updates",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1caI-7_j3ZdGkYOsbibwZoHhnImn0EUvAJLlrMxwiEchp6AzqNnEDqgS3PM"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
+          "title": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSuvorCNcYiUriFf_g84ZXpNW7BXZbI6fDta4CjAfELKxpBFuSNUs2sp5rGqo"
+        },
+        {
+          "url": "https://tradersunion.com/news/regulators/show/4726703-senate-intelligence-committee-ai-procurement-oversight/",
+          "title": "Senate Intelligence Committee to review AI procurement and oversight",
+          "publisher": "Traders Union",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3AV0Be2bfxvI6zHWaYTivY-KY5iX1BP_RmKpG0c5KpFqVMVWcnLL00bBwuM"
+        }
+      ]
+    },
+    {
+      "query": "lsu tigers football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T15:00:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/lsu/article/lsu-tigers-football-hiring-minnesota-special-teams-coordinator-daniel-da-prato-294442745/",
+        "https://www.nola.com/sports/lsu/lsu-football-special-teams-coordinator/article_361b993c-3f43-42a3-87c4-a4eee1f49e43.html",
+        "https://www.thedailygopher.com/minnesota-golden-gophers-football/42232/report-lsu-targets-minnesota-special-teams-coordinator-daniel-da-prato"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqDeSVWRilh_e5C6wfHirEfRlUI4TNodXZn99z36FCN1YnF7udg0yE0rdHT7M",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/lsu/article/lsu-tigers-football-hiring-minnesota-special-teams-coordinator-daniel-da-prato-294442745/",
+          "title": "Lane Kiffin, LSU hire Minnesota’s Daniel Da Prato as new special teams coordinator",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqDeSVWRilh_e5C6wfHirEfRlUI4TNodXZn99z36FCN1YnF7udg0yE0rdHT7M"
+        },
+        {
+          "url": "https://www.nola.com/sports/lsu/lsu-football-special-teams-coordinator/article_361b993c-3f43-42a3-87c4-a4eee1f49e43.html",
+          "title": "Lane Kiffin plucks next LSU special teams coordinator from Big Ten program",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVBBnpsfo_P0r3-q9R6adktZgZPJmHUC-NqE9_CBtR2EIc-vk2Sb9NV7pKzs8"
+        },
+        {
+          "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42232/report-lsu-targets-minnesota-special-teams-coordinator-daniel-da-prato",
+          "title": "Report: LSU targets Minnesota special teams coordinator Daniel Da Prato",
+          "publisher": "The Daily Gopher",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJC-6fpGEPU8DcHwpOGJAu2hVGtzJgU7HF4gm9Jf-wYCNUSp-XT_DjK-Pqi0c"
+        }
+      ]
+    },
+    {
+      "query": "knoxville weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T14:50:00Z",
+      "related_news_urls": [
+        "https://www.wkrn.com/weather-headlines/tn-forecast/december-16-2026/",
+        "https://fox17.com/weather/scattered-snow-showers-possible-tuesday-evening-across-middle-tennessee",
+        "https://www.wsmv.com/2026/12/15/first-alert-forecast-multiple-batches-rain-snow-showers-tennessee/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQIPyMP-dpsE8b_VsBCHaY36ZiNMrRqz7-5Wal_NbGcJs4EE3Ll-cSCNW1JhU",
+      "image_credit": "WKRN News 2",
+      "news": [
+        {
+          "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-16-2026/",
+          "title": "Rain & wintry mix for Thursday commute",
+          "publisher": "WKRN News 2",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQIPyMP-dpsE8b_VsBCHaY36ZiNMrRqz7-5Wal_NbGcJs4EE3Ll-cSCNW1JhU"
+        },
+        {
+          "url": "https://fox17.com/weather/scattered-snow-showers-possible-tuesday-evening-across-middle-tennessee",
+          "title": "Scattered snow Tuesday evening across Middle TN and Southern KY followed by bitter cold",
+          "publisher": "WZTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYczC5qYqlu7ejRTyX1Y1EEW_9_Ukx6a4fenbhWK-_TgJZejVct5r1DdSxcYU"
+        },
+        {
+          "url": "https://www.wsmv.com/2026/12/15/first-alert-forecast-multiple-batches-rain-snow-showers-tennessee/",
+          "title": "First Alert Forecast: Coldest weather this season early Wednesday",
+          "publisher": "WSMV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGAxHpmK58rQzRyL1EpwTP98osYfu9j8bAP0nECk8BxhHqz50E6_i9rdBvA3k"
+        }
+      ]
+    },
+    {
+      "query": "nvidia stock price today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T14:50:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+        "https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136",
+        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQE-jz8Zp60fYC_cblGmApUuH3Ccpoum55qTXOp1K4d21x-DPMDVbihi4osRc",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+          "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQE-jz8Zp60fYC_cblGmApUuH3Ccpoum55qTXOp1K4d21x-DPMDVbihi4osRc"
+        },
+        {
+          "url": "https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136",
+          "title": "Underlying Technology Demand Remains Strong",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtKAedL8fZH87355mjsva2Sy7cvlJpQD2LE1oNZTHubsjFvU4pawh14eprA30"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgwcAHcj-jfGQutgZR6zJOEj2X8l2BjG08kfEfflWhPa7-WFMxAoqQB9HlytM"
+        }
+      ]
+    },
+    {
+      "query": "jack reed",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T14:50:00Z",
+      "related_news_urls": [
+        "https://whatsupnewp.com/2026/12/reed-to-chair-senate-armed-services-committee/",
+        "https://twaslnews1.twaslnews.com/9789758/",
+        "https://www.reed.senate.gov/news/releases/changing-of-the-guard-chairman-reed-to-once-again-wield-sasc-gavel"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBgOBLtxGOuJ8syZda6UxIjQNYfJsu_vVRIBRtkjeV1ZE6nUI-eWwWUcELvYI",
+      "image_credit": "What's Up Newp",
+      "news": [
+        {
+          "url": "https://whatsupnewp.com/2026/12/reed-to-chair-senate-armed-services-committee/",
+          "title": "Reed to chair Senate Armed Services Committee",
+          "publisher": "What's Up Newp",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBgOBLtxGOuJ8syZda6UxIjQNYfJsu_vVRIBRtkjeV1ZE6nUI-eWwWUcELvYI"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9789758/",
+          "title": "Jack Reed: to chair Senate Armed Services Committee",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgmYEwOdzwTZ8wWXhuAyjzY2LGOVdw_jRcHl-KEm-TZ8kpVMyFhOTHyELd1_s"
+        },
+        {
+          "url": "https://www.reed.senate.gov/news/releases/changing-of-the-guard-chairman-reed-to-once-again-wield-sasc-gavel",
+          "title": "Changing of the Guard: Chairman Reed to Once Again Wield SASC Gavel",
+          "publisher": "Reed.Senate.Gov (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd-uEhJS66PJd-504OFKBWbZ7GRUc8RAPf4otoM8HnopE2XlAN23BKJx9615c"
+        }
+      ]
+    },
+    {
+      "query": "al-riyadh vs al-ittihad",
+      "approx_searches": "1000+",
       "published_at": "2026-12-17T14:30:00Z",
       "related_news_urls": [
         "https://www.thestatszone.com/al-riyadh-vs-al-ittihad-preview-prediction-250998",
         "https://www.tufutbolero.com/en/news/richard-rios-eyes-return-from-ankle-injury-at-al-ittihad-9d8690",
-        "https://www.ysscores.com/en/news/14125291/al-ittihad-hold-final-training-session-before-heading-to-al-riyadh"
+        "https://m.dongqiudi.com/en/odds/54533711"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGJU14nlqChudwliAqxZLBEw9KdjnQ0eqPnP-REyNDVsJEzAp6b2gYDBoE-4o",
       "image_credit": "The Stats Zone",
@@ -33,326 +313,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZzzhXVC8CryC1BkJt8bQBDyu2GgdBCr7341rb-k6EgKH2AS-5EqZ8U4P7x4g"
         },
         {
-          "url": "https://www.ysscores.com/en/news/14125291/al-ittihad-hold-final-training-session-before-heading-to-al-riyadh",
-          "title": "Al Ittihad hold final training session before head… | Yalla Shoot",
-          "publisher": "YSscores",
+          "url": "https://m.dongqiudi.com/en/odds/54533711",
+          "title": "Al-Riyadh vs Al-Ittihad Club Odds: 1X2 (4.87 / 4.29 / 1.51), Asian Handicap & Over/Under | Saudi Pro League",
+          "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJdac7g9_foObRpssraq-MA1n1H7CYXUGISDOAdLpGa-WC_okH_fesKvLX7s8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
         }
       ]
     },
     {
-      "query": "troy aikman joe buck feud",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T14:20:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/news/2026/12/troy-aikman-reportedly-feels-betrayed-by-joe-buck-what-happened-behind-the-scenes.html",
-        "https://www.nytimes.com/athletic/7866177/2026/12/16/troy-aikman-joe-buck-tony-romo-sports-media-awards/",
-        "https://frontofficesports.com/article/troy-aikman-joe-buck-break-up-year-in-making/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQDE1D1jzQHr1KLo_FDePvIoyNvwLNL5TmN9v2uIqI6ro3yMk7KrkZ7uXTeic",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/news/2026/12/troy-aikman-reportedly-feels-betrayed-by-joe-buck-what-happened-behind-the-scenes.html",
-          "title": "Troy Aikman reportedly feels betrayed by Joe Buck. What happened behind the scenes?",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQDE1D1jzQHr1KLo_FDePvIoyNvwLNL5TmN9v2uIqI6ro3yMk7KrkZ7uXTeic"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7866177/2026/12/16/troy-aikman-joe-buck-tony-romo-sports-media-awards/",
-          "title": "Troy Aikman, Joe Buck, Mike Tirico win top 2026 sports media award honors",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2i5ul8X4nZOLcNwdQGb5HOwljHKuGuIvPy9u_0ibqtwKu2ZZbz-eSUpuAJmA"
-        },
-        {
-          "url": "https://frontofficesports.com/article/troy-aikman-joe-buck-break-up-year-in-making/",
-          "title": "Troy Aikman and Joe Buck’s Breakup Was a Year in the Making",
-          "publisher": "Front Office Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPJbT0BIOP3JPrCppg8EXP_WS5BLM-QvkuNON8G5MtAd47Pka-6ptwVfCzGv8"
-        }
-      ]
-    },
-    {
-      "query": "hauss hejny",
+      "query": "wolf stock",
       "approx_searches": "200+",
-      "published_at": "2026-12-17T14:10:00Z",
+      "published_at": "2026-12-17T14:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/colorado-state-quarterback-hauss-hejny-134513675.html",
-        "https://www.coloradoan.com/story/sports/csu/football/2026/12/17/quarterback-hauss-hejny-to-transfer-portal-after-jim-mora-is-fired/93043227007/",
-        "https://heavy.com/sports/college-football/lsu-tigers/lsu-lane-kiffin-hauss-hejny-transfer-portal/"
+        "https://www.businesswire.com/news/home/20261217179487/en/Micron-and-Wolfspeed-Announce-%24600-Million-Strategic-Collaboration",
+        "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149",
+        "https://www.syracuse.com/micron/2026/12/micron-plans-25-billion-expansion-at-2nd-site-in-central-new-york-creating-3000-jobs.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMc5RkZPQorBPFbT5ZLBNhLY-T8xdMw0jkikCVxKzMtyAwKpBnrQEVteQuguU",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv5LVyUaYH6lOE8rg96L8uDX5XZ64EkcZ0iXHdT6ur7ghTZ7qhn5UKw3a_r8w",
+      "image_credit": "Business Wire",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/colorado-state-quarterback-hauss-hejny-134513675.html",
-          "title": "Colorado State quarterback Hauss Hejny entering the NCAA transfer portal",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.businesswire.com/news/home/20261217179487/en/Micron-and-Wolfspeed-Announce-%24600-Million-Strategic-Collaboration",
+          "title": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+          "publisher": "Business Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMc5RkZPQorBPFbT5ZLBNhLY-T8xdMw0jkikCVxKzMtyAwKpBnrQEVteQuguU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv5LVyUaYH6lOE8rg96L8uDX5XZ64EkcZ0iXHdT6ur7ghTZ7qhn5UKw3a_r8w"
         },
         {
-          "url": "https://www.coloradoan.com/story/sports/csu/football/2026/12/17/quarterback-hauss-hejny-to-transfer-portal-after-jim-mora-is-fired/93043227007/",
-          "title": "Colorado State QB Hauss Hejny to transfer after Jim Mora's firing",
-          "publisher": "The Coloradoan",
+          "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149",
+          "title": "Micron to Invest $25B in Advanced Packing Site in New York",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbLsgSVKlOUH8rqYwQ7IHkjbcdyU2LuStEDxC02YB_1cIwQ4kBItuvpsgARPY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWPRImA9mhJR95olXppKSHaLBUXkKxsHoYST_bTPC7S9_JmQGX0qjcmwWSsio"
         },
         {
-          "url": "https://heavy.com/sports/college-football/lsu-tigers/lsu-lane-kiffin-hauss-hejny-transfer-portal/",
-          "title": "LSU Could Turn to Former Ole Miss QB Target",
-          "publisher": "Heavy.com",
+          "url": "https://www.syracuse.com/micron/2026/12/micron-plans-25-billion-expansion-at-2nd-site-in-central-new-york-creating-3000-jobs.html",
+          "title": "Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,000 jobs",
+          "publisher": "Syracuse.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMNX4cuI3r9J-NcXsAuTV3jqT1feiW9t9zYSNRmM-7xwQLyjMLm0aXbcih7NA"
-        }
-      ]
-    },
-    {
-      "query": "stratospheric warming forecast january 2027",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T14:00:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/possible-polar-vortex-disruption-janauary-2027",
-        "https://www.severe-weather.eu/long-range-2/stratospheric-warming-watch-january-2027-signal-polar-vortex-weakening-forecast-cold-united-states-canada-europe-fa/",
-        "https://www.usatoday.com/story/graphics/2026/12/14/what-is-a-polar-vortex-earths-powerful-weather-phenomenon/92877088007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlUNjQLmBK3Uu-S1eCC5ZH689dAUpgNEgsrbzSyFRLIBryQTFWpuf-W7QHW2Q",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/possible-polar-vortex-disruption-janauary-2027",
-          "title": "Another polar vortex disruption could challenge Super El Niño’s grip on winter",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlUNjQLmBK3Uu-S1eCC5ZH689dAUpgNEgsrbzSyFRLIBryQTFWpuf-W7QHW2Q"
-        },
-        {
-          "url": "https://www.severe-weather.eu/long-range-2/stratospheric-warming-watch-january-2027-signal-polar-vortex-weakening-forecast-cold-united-states-canada-europe-fa/",
-          "title": "Stratospheric Warming Watch: Polar Vortex Disruption Signal Now Growing for January 2027",
-          "publisher": "Severe Weather Europe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpGqY-GI0X4piDFP5L2kDSsSpum2J-ASZ7x2nkclfZNYKV0PvtdLMMrRzdKlM"
-        },
-        {
-          "url": "https://www.usatoday.com/story/graphics/2026/12/14/what-is-a-polar-vortex-earths-powerful-weather-phenomenon/92877088007/",
-          "title": "Could the Polar Vortex return? What to expect this winter",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh4xS4joeWV_Gk2NSwYBxGHBipYwKCu6xYtdN98AyvDoiXh66-o4leKkxoyVI"
-        }
-      ]
-    },
-    {
-      "query": "tim scott senator",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T14:00:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-15/gop-senator-scott-seeks-to-codify-trump-era-bank-rule-rollback",
-        "https://www.cutoday.info/Fresh-Today/Scott-Unveils-Regulatory-Relief-Bill-Targeting-Banks-Credit-Unions",
-        "https://punchbowl.news/article/vault/senate-gop-capital-formation-bill/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT92ABQAvz3Ru05x6zIJoKS_bZ7LOOg3d2oFU8O4aLESN1wqkI-5L4OUWMVqr8",
-      "image_credit": "Bloomberg",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/gop-senator-scott-seeks-to-codify-trump-era-bank-rule-rollback",
-          "title": "GOP Senator Scott Seeks to Codify Trump-Era Bank Rule Rollback",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT92ABQAvz3Ru05x6zIJoKS_bZ7LOOg3d2oFU8O4aLESN1wqkI-5L4OUWMVqr8"
-        },
-        {
-          "url": "https://www.cutoday.info/Fresh-Today/Scott-Unveils-Regulatory-Relief-Bill-Targeting-Banks-Credit-Unions",
-          "title": "Scott Unveils Regulatory Relief Bill Targeting Banks, Credit Unions",
-          "publisher": "CU Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOLi3wRUonHaEmZ5BxUXBEFJSMGoW6YxCWAgsXD7Iei76MiA5JNJeMfE1j92o"
-        },
-        {
-          "url": "https://punchbowl.news/article/vault/senate-gop-capital-formation-bill/",
-          "title": "Vault: Senate GOP unveils capital formation bill",
-          "publisher": "Punchbowl News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnZUPuP2cVvaeJltSlHhHgR1IQhE9MpJscT81EfuCqMhpoBgoN-F4Ig6eTFD8"
-        }
-      ]
-    },
-    {
-      "query": "jessika ponchet",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T14:00:00Z",
-      "related_news_urls": [
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/7deed54a-323f-4e37-820c-abc10a18455e/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/8d5b138a-4e12-488b-9c18-6a4be2dbbf96/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/90be9aed-7b87-4dd5-99e0-70fb56bc94b3/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwRdcTctMsS9sRBgkhp_xbytuMGrYf8HpUJ2aG7xK1ULlmjLZCROOL8cn_0m4",
-      "image_credit": "Robinhood",
-      "news": [
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/7deed54a-323f-4e37-820c-abc10a18455e/",
-          "title": "December 18, 2026: Jie Cui vs Ognjen Milic Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwRdcTctMsS9sRBgkhp_xbytuMGrYf8HpUJ2aG7xK1ULlmjLZCROOL8cn_0m4"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/8d5b138a-4e12-488b-9c18-6a4be2dbbf96/",
-          "title": "December 15, 2026: Tsz Fu Wong vs Thiago Cigarran Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpeKJzwLS4nK3vutSBin8CHvubJZY0BPbOaL_payviUWxbfjrRm9lnA7l_TJE"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/90be9aed-7b87-4dd5-99e0-70fb56bc94b3/",
-          "title": "December 15, 2026: Franco Ribero vs Tomas Martinez Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZPWFniegMeMtZtyFB6k3R-m54oyBr3BwnPKJ_bEBlzwQ3lTvITRg5DzKHLnQ"
-        }
-      ]
-    },
-    {
-      "query": "cbc kids",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T14:00:00Z",
-      "related_news_urls": [
-        "https://www.christianitytoday.com/2026/12/keep-saint-nick-ditch-the-salesman-commercialism-christmas/",
-        "https://catholicreview.org/question-corner-what-should-i-tell-my-kids-about-santa-claus/",
-        "https://www.patheos.com/blogs/closetohome/2026/12/christian-parents-children-believe-santa/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPkUSVukDPaCGshkxX68pTZb0J46h7p2LewG_c35FnPz4dbCyuQSk-b-b9phI",
-      "image_credit": "Christianity Today",
-      "news": [
-        {
-          "url": "https://www.christianitytoday.com/2026/12/keep-saint-nick-ditch-the-salesman-commercialism-christmas/",
-          "title": "Keep the Saint. Ditch the Salesman.",
-          "publisher": "Christianity Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPkUSVukDPaCGshkxX68pTZb0J46h7p2LewG_c35FnPz4dbCyuQSk-b-b9phI"
-        },
-        {
-          "url": "https://catholicreview.org/question-corner-what-should-i-tell-my-kids-about-santa-claus/",
-          "title": "Question Corner: What should I tell my kids about Santa Claus?",
-          "publisher": "Catholic Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr0Fn_V-UsRbdMuZmLRr1Qhs6H98BWGXRqDqtUY7oSTvqi8jLxu1eT2LK8mJM"
-        },
-        {
-          "url": "https://www.patheos.com/blogs/closetohome/2026/12/christian-parents-children-believe-santa/",
-          "title": "Should Christian Parents Allow Children To Believe In Santa?",
-          "publisher": "Patheos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnZXEZl_AoqhKbTOLTYJCi9JkTaXQgrIC_lCNV4Gn0HkQxBXvq5Qlx8c5Uwcg"
-        }
-      ]
-    },
-    {
-      "query": "ree drummond",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T13:50:00Z",
-      "related_news_urls": [
-        "https://parade.com/celebrities/ree-drummond-proud-grandma-era-sharing-sweetest-reaction-grandson-charlie-latest-milestone",
-        "https://people.com/pioneer-woman-ree-drummond-celebrates-milestone-for-grandson-charlie-12386395",
-        "https://www.thepioneerwoman.com/ree-drummond-life/a74710933/alex-drummond-favorite-stocking-stuffers/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV1owO9RfEPSseHy6iJI8MD7LWLMnICTSaakEAc2qshJJ4L391C0GZ4jvHtA8",
-      "image_credit": "Parade Magazine",
-      "news": [
-        {
-          "url": "https://parade.com/celebrities/ree-drummond-proud-grandma-era-sharing-sweetest-reaction-grandson-charlie-latest-milestone",
-          "title": "Ree Drummond Is in Her Proud Grandma Era, Sharing the Sweetest Reaction to Grandson Charlie’s Latest Milestone",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV1owO9RfEPSseHy6iJI8MD7LWLMnICTSaakEAc2qshJJ4L391C0GZ4jvHtA8"
-        },
-        {
-          "url": "https://people.com/pioneer-woman-ree-drummond-celebrates-milestone-for-grandson-charlie-12386395",
-          "title": "Ree Drummond Celebrates Milestone for Grandson Charlie: ‘The Happiest Little Fella!’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdSXmjkk9MtK3tIiZqY_Vp9k7_ZkpT6WGpRf7XLW48cigjz4W-rLqgyx2AfA0"
-        },
-        {
-          "url": "https://www.thepioneerwoman.com/ree-drummond-life/a74710933/alex-drummond-favorite-stocking-stuffers/",
-          "title": "20 Cute Stocking Stuffers Inspired by Alex Drummond",
-          "publisher": "The Pioneer Woman",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7h4AK8j-_9KVBnaIhttZzzdoQKxIc2bTC0uKgCKzoWsi_MSawBr25ASJCWdc"
-        }
-      ]
-    },
-    {
-      "query": "willem dafoe",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T13:50:00Z",
-      "related_news_urls": [
-        "https://www.today.com/video/willem-dafoe-talks-werwulf-reflects-on-50-year-acting-career-275363397606",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/willem-dafoe-looks-different-person-225512605.html",
-        "https://www.gamesradar.com/entertainment/horror-movies/willem-dafoe-reveals-what-keeps-drawing-him-back-to-disturbing-movies-as-he-and-robert-eggers-break-down-his-morally-corrupt-werwulf-character/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdrH3AiWDHgaZoTeFKM_fzk11JQSnPsdR6t63VLLtRAjmu0_P2ma355cOWuWo",
-      "image_credit": "TODAY.com",
-      "news": [
-        {
-          "url": "https://www.today.com/video/willem-dafoe-talks-werwulf-reflects-on-50-year-acting-career-275363397606",
-          "title": "Willem Dafoe Talks Being in 5 Movies in 2026: ‘I Love to Work’",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdrH3AiWDHgaZoTeFKM_fzk11JQSnPsdR6t63VLLtRAjmu0_P2ma355cOWuWo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/willem-dafoe-looks-different-person-225512605.html",
-          "title": "Willem Dafoe looks like a 'different person' with luscious long blond hairstyle — see the jaw-dropping look",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCAFsD_28kAEIwRPWST39loT4hymQrjRUvZradEoI9dxKOznj8DNuqGvR05Fg"
-        },
-        {
-          "url": "https://www.gamesradar.com/entertainment/horror-movies/willem-dafoe-reveals-what-keeps-drawing-him-back-to-disturbing-movies-as-he-and-robert-eggers-break-down-his-morally-corrupt-werwulf-character/",
-          "title": "Willem Dafoe reveals what keeps drawing him back to disturbing movies as he and Robert Eggers break down his morally corrupt Werwulf character",
-          "publisher": "GamesRadar+",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTNokFc5OH433rLyOIg3p3SyR9_rZ2urCp0MpjsoF_graiyimo_DoINRSVnKY"
-        }
-      ]
-    },
-    {
-      "query": "robert eggers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T13:50:00Z",
-      "related_news_urls": [
-        "https://www.facebook.com/deadline/videos/robert-eggers-shares-an-update-on-romeo-and-juliet-were-working-on-it/2198633464378604/",
-        "https://cwibc.co.id/en/eggers-romeo-juliet-werwulf",
-        "https://www.worldofreel.com/blog/2026/12/16/robert-eggers-romeo-and-juliet-shoots-july-6-and-jarin-blaschke-is-out-leviathan-and-minotaur-dp-mikhail-krichman-replaces-him"
-      ],
-      "image_url": null,
-      "image_credit": "Facebook",
-      "news": [
-        {
-          "url": "https://www.facebook.com/deadline/videos/robert-eggers-shares-an-update-on-romeo-and-juliet-were-working-on-it/2198633464378604/",
-          "title": "Robert Eggers shares an update on ‘Romeo and Juliet’: “We’re working on it”",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://cwibc.co.id/en/eggers-romeo-juliet-werwulf",
-          "title": "Robert Eggers Sets Romeo and Juliet Shoot After Werwulf",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1_qUxpADnWXCIATEutjNonk0dE2xCYfD0NEtkFVinT5BTeKw5u83VOm-GTjg"
-        },
-        {
-          "url": "https://www.worldofreel.com/blog/2026/12/16/robert-eggers-romeo-and-juliet-shoots-july-6-and-jarin-blaschke-is-out-leviathan-and-minotaur-dp-mikhail-krichman-replaces-him",
-          "title": "Robert Eggers' ‘Romeo and Juliet' Shoots July 6, and Jarin Blaschke Is Out — ‘Leviathan’ and ‘Minotaur’ DP Mikhail Krichman Replaces Him",
-          "publisher": "World of Reel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI2mytdj6NkJG4uHZlajytWrOtz7W8wOtaoyx00k564bXKabQywSGx7zkbj8E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGTPxvM3VoxxZtuoBIcNGbS5e_zUR96v9cOAe9GuLy40_nxB82ZMiHwgS4gbw"
         }
       ]
     }
