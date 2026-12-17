@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-17T09:04:17.162502Z",
+  "checked_at": "2026-12-17T09:32:35.322331Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -16,10 +16,10 @@
       "source_url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
       "poster": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
       "google_trending": true,
-      "trend_query": "heidi klum avengers doomsday premiere",
-      "trend_checked_at": "2026-12-15T17:01:33.387431Z",
-      "trend_published_at": "2026-12-15T15:40:00Z",
-      "approx_searches": "500+"
+      "trend_query": "avengers doomsday post credit scene",
+      "trend_checked_at": "2026-12-17T09:30:55.901368Z",
+      "trend_published_at": "2026-12-17T07:40:00Z",
+      "approx_searches": "5000+"
     },
     {
       "id": "9Cw2CDgLW0k",
@@ -32,10 +32,10 @@
       "source_url": "https://www.youtube.com/watch?v=9Cw2CDgLW0k",
       "poster": "https://i.ytimg.com/vi/9Cw2CDgLW0k/hqdefault.jpg",
       "google_trending": true,
-      "trend_query": "heidi klum avengers doomsday premiere",
-      "trend_checked_at": "2026-12-15T17:01:33.387431Z",
-      "trend_published_at": "2026-12-15T15:40:00Z",
-      "approx_searches": "500+"
+      "trend_query": "avengers doomsday post credit scene",
+      "trend_checked_at": "2026-12-17T09:30:55.901368Z",
+      "trend_published_at": "2026-12-17T07:40:00Z",
+      "approx_searches": "5000+"
     },
     {
       "id": "nnliYPIV8PY",
