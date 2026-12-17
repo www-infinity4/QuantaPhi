@@ -468,3 +468,10 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+### 2026-12-17 10:52 UTC · Story Writer recovery · Codex
+🟡 Review pending, estimated 65% of this slice, one session spent and 1–2 remaining.
+QuantaPhi fix/story-draft-1603 from 39bed1ac, no coordinator lease issued.
+Offline Chromium editor fixture passed 320/360/393 with mocked Wikipedia and 502.
+Next verify the separate Infinite Book fallback and retry on Android against staging.
+Live worker, CI, independent review, owner approval and release outstanding.
