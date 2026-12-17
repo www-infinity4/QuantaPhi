@@ -3,41 +3,216 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T12:32:03.795855Z",
+  "checked_at": "2026-12-17T13:01:04.230374Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "house of lords",
+      "query": "ali siddiq",
       "approx_searches": "200+",
-      "published_at": "2026-12-17T12:20:00Z",
+      "published_at": "2026-12-17T12:40:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/live/c6n4e8gd77yrt",
-        "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-        "https://www.nbcnews.com/world/united-kingdom/andy-burnham-unveils-10-year-plan-fix-britain-bring-back-hope-rcna615118"
+        "https://www.essence.com/entertainment/ali-siddiq-is-having-the-last-laugh-on-his-own-terms/",
+        "https://defendernetwork.com/culture/ali-siddiq-houston-comedy-empire/",
+        "https://blackpressusa.com/houston-comedian-ali-siddiq-gets-unfiltered/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-wl8xyD8ZIdEwrBTSXHhTm0wAviVEEZKfoLLdvkf5b-KZ668t0htNC1MNZTQ",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQieel0Ac93syzvBw1ofkmgnw_7ByfiwojHlOhsDglVAbR4iwASbTJJ3rV3wS0",
+      "image_credit": "Essence",
+      "news": [
+        {
+          "url": "https://www.essence.com/entertainment/ali-siddiq-is-having-the-last-laugh-on-his-own-terms/",
+          "title": "Ali Siddiq Is Having The Last Laugh—On His Own Terms",
+          "publisher": "Essence",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQieel0Ac93syzvBw1ofkmgnw_7ByfiwojHlOhsDglVAbR4iwASbTJJ3rV3wS0"
+        },
+        {
+          "url": "https://defendernetwork.com/culture/ali-siddiq-houston-comedy-empire/",
+          "title": "Ali Siddiq builds comedy empire in Houston",
+          "publisher": "The Houston Defender",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ8M-rZZfANxLmiA77U9FVyh-9_MVhPEk7RcLvH0JHXvo6ywJxLGoCqrP_Izg"
+        },
+        {
+          "url": "https://blackpressusa.com/houston-comedian-ali-siddiq-gets-unfiltered/",
+          "title": "Houston comedian Ali Siddiq gets unfiltered",
+          "publisher": "BlackPressUSA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQQ37sl74zLT4RUtSMpzhHFLuNXn_zf0JNhrF80NIkkjHvF4U8X3xJvdwznLQ"
+        }
+      ]
+    },
+    {
+      "query": "umaine",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T12:40:00Z",
+      "related_news_urls": [
+        "https://www.wabi.tv/2026/12/17/bomb-threat-reported-university-maine/",
+        "https://www.wmtw.com/article/umaine-reports-bomb-threat-people-told-to-avoid-campus/74730481",
+        "https://wgme.com/news/local/bomb-threat-prompts-evacuation-at-university-of-maine"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw-u_guLfU_cQZRJi94KMrvs9W5RZDWiDbtHSXJF2zAUT-V9FDV5OQ3TIbo",
+      "image_credit": "WABI",
+      "news": [
+        {
+          "url": "https://www.wabi.tv/2026/12/17/bomb-threat-reported-university-maine/",
+          "title": "Bomb threat reported at University of Maine",
+          "publisher": "WABI",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw-u_guLfU_cQZRJi94KMrvs9W5RZDWiDbtHSXJF2zAUT-V9FDV5OQ3TIbo"
+        },
+        {
+          "url": "https://www.wmtw.com/article/umaine-reports-bomb-threat-people-told-to-avoid-campus/74730481",
+          "title": "UMaine reports bomb threat, people told to avoid campus",
+          "publisher": "WMTW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSylZqBO7o4XwwzTR-N5Ib6J8l_lT5u0Ukp8s2ZsEs_hivsMyYOLsA_VsKRdVQ"
+        },
+        {
+          "url": "https://wgme.com/news/local/bomb-threat-prompts-evacuation-at-university-of-maine",
+          "title": "Bomb threat prompts evacuation at University of Maine",
+          "publisher": "WGME",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkXFBhPzQkpSsPZfeiCBOAud9GEm2gl-VZ0ISH1vTE3-udbMM3dwudvkRlsOo"
+        }
+      ]
+    },
+    {
+      "query": "daniel radcliffe",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T12:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/videos/cqn83d823z4no",
+        "https://people.com/daniel-radcliffe-gave-key-piece-advice-new-harry-potter-dominic-mclaughlin-exclusive-12363048",
+        "https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1OonVxL5ccZAgxEfeo6-1ez5RAZl5DOBNpzVXVOauNwaNpxMN8clOtxI_5MI",
       "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.bbc.com/news/live/c6n4e8gd77yrt",
-          "title": "House of Lords to be scrapped says PM, as he sets out 10-year plan covering transport, housing and AI",
+          "url": "https://www.bbc.com/news/videos/cqn83d823z4no",
+          "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-wl8xyD8ZIdEwrBTSXHhTm0wAviVEEZKfoLLdvkf5b-KZ668t0htNC1MNZTQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1OonVxL5ccZAgxEfeo6-1ez5RAZl5DOBNpzVXVOauNwaNpxMN8clOtxI_5MI"
         },
         {
+          "url": "https://people.com/daniel-radcliffe-gave-key-piece-advice-new-harry-potter-dominic-mclaughlin-exclusive-12363048",
+          "title": "Daniel Radcliffe Gave This One Key Piece of Advice to New Harry Potter Dominic McLaughlin (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoQRDNzk4rmsdaxKxqKwQfd1I7SZCx2PumI2vLbtVd5YvghYAk7Mq02tGWr88"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/",
+          "title": "‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-9XLgwz2VTCbsoQQ22-MGi08aiOp46HT7nxmsCppgS3veX0ZoNXxy1ZLU4YM"
+        }
+      ]
+    },
+    {
+      "query": "elina svitolina",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T12:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/tennis/articles/elina-svitolina-announces-health-problems-194203069.html",
+        "https://www.tennis365.com/tennis-news/elina-svitolina-withdraws-upcoming-event-health-reasons",
+        "https://tennisuptodate.com/wta/elina-svitolinas-turbulent-off-season-takes-another-twist-as-health-reasons-force-exhibition-withdrawal"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNOySJYx0a7Vazs3xWok6hN1CoCnRJNb0IvVxOAING39qj_m0jHBTSb8JlWtU",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/tennis/articles/elina-svitolina-announces-health-problems-194203069.html",
+          "title": "Elina Svitolina Announces Health Problems After Cancelling Plans Outside Europe",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNOySJYx0a7Vazs3xWok6hN1CoCnRJNb0IvVxOAING39qj_m0jHBTSb8JlWtU"
+        },
+        {
+          "url": "https://www.tennis365.com/tennis-news/elina-svitolina-withdraws-upcoming-event-health-reasons",
+          "title": "Elina Svitolina withdraws from upcoming event for ‘health reasons’ after interview backlash",
+          "publisher": "Tennis365",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkMqQuwz4fRUeoDgL9E2divJ0tmunm58Ne3rlh0GC4nXNkfKPJp2DlDwaeg3g"
+        },
+        {
+          "url": "https://tennisuptodate.com/wta/elina-svitolinas-turbulent-off-season-takes-another-twist-as-health-reasons-force-exhibition-withdrawal",
+          "title": "Elina Svitolina's turbulent off-season takes another twist as health reasons force exhibition withdrawal",
+          "publisher": "Tennisuptodate.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbP0qiPbxrOpwzXVYkTzQgwiFVGy9TmsxadKA_mq4V7cea2keofQGLciplpI8"
+        }
+      ]
+    },
+    {
+      "query": "401k",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T12:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/options/articles/earn-more-155-000-401-091804055.html",
+        "https://www.thestreet.com/retirement/aarp-warns-of-sobering-401k-ira-outlook",
+        "https://www.forbes.com/sites/investor-hub/article/maximize-2027-irs-retirement-limits-catch-ups/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9ATs0kAIJUZev6VMQHRB2DBJASAQGsl_8DusXJfzBKXrIE5GbOnwonvo7KDQ",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/options/articles/earn-more-155-000-401-091804055.html",
+          "title": "Earn More Than $155,000 and Your 401(k) Catch-Up Loses Its Tax Deduction in 2027. For Workers 60 to 63, That’s $11,750 the IRS Requires to Go In as Roth",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9ATs0kAIJUZev6VMQHRB2DBJASAQGsl_8DusXJfzBKXrIE5GbOnwonvo7KDQ"
+        },
+        {
+          "url": "https://www.thestreet.com/retirement/aarp-warns-of-sobering-401k-ira-outlook",
+          "title": "AARP warns of sobering 401(k), IRA outlook",
+          "publisher": "TheStreet",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkrzCqGi4FqGjY5ON29cqF-9QAVgIlF6mVjqCf0TBW7u8h3_gP_vjvOQY6Aoc"
+        },
+        {
+          "url": "https://www.forbes.com/sites/investor-hub/article/maximize-2027-irs-retirement-limits-catch-ups/",
+          "title": "How To Maximize The New 2027 IRS Retirement Limits And Catch-Ups",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOEDhbn2RgU0zWR1hHTWObBNOK6GcsD6MQOxdroFLMTsHiR5ROpA0C_MPE7N0"
+        }
+      ]
+    },
+    {
+      "query": "house of lords",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T12:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+        "https://www.bbc.com/news/articles/cry866qv85q1o",
+        "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAMCj7MXvfYBrnTwqP2KE9rL60LUgLVtyCExSO91ZPWnhpYJ0YzbOyK3yyOWY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
           "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-          "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+          "title": "Burnham Vows to Scrap U.K. House of Lords and Replace It With Elected Senate",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAMCj7MXvfYBrnTwqP2KE9rL60LUgLVtyCExSO91ZPWnhpYJ0YzbOyK3yyOWY"
         },
         {
-          "url": "https://www.nbcnews.com/world/united-kingdom/andy-burnham-unveils-10-year-plan-fix-britain-bring-back-hope-rcna615118",
-          "title": "Andy Burnham unveils 10-year plan to fix Britain and bring back ‘hope’",
-          "publisher": "NBC News",
+          "url": "https://www.bbc.com/news/articles/cry866qv85q1o",
+          "title": "At a glance: What's in Andy Burnham's 10-year plan?",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRNSx6nuj3ICziPAKNJvTk3qzRDlrz60512dqtHy6HSscLjzIb88ouQoi2zu4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOLgfP2rcx_qaL6FNomMLoh5eI2lx48lm1tqDWw63o4owBuMBbUm9jQn3OhLY"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
+          "title": "Britain to replace House of Lords with an elected senate, prime minister says",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs"
         }
       ]
     },
@@ -77,13 +252,83 @@
       ]
     },
     {
+      "query": "oil price today",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T12:20:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+        "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c",
+        "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRORx3B5wMifLRYJIDfxjhIeKtdQPuieSlXjAJgJiM3hFaX-QI9k5prTM3RG2U",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+          "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRORx3B5wMifLRYJIDfxjhIeKtdQPuieSlXjAJgJiM3hFaX-QI9k5prTM3RG2U"
+        },
+        {
+          "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c",
+          "title": "Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4h4uO2sBqSualnkvYPQ8mxWdVJ6bgbrd2IiJ9Lbz2TlffRAS1_rKuBPz0jpw"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html",
+          "title": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tO-fgzkHpY_1cqw2WIiPW23iaBbYRxfsjDXbe-MFtUYWBbjPbB8pUQ8wsYI"
+        }
+      ]
+    },
+    {
+      "query": "charlie korsmo",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T12:20:00Z",
+      "related_news_urls": [
+        "https://people.com/child-actor-from-hook-recounts-thoughtful-gesture-from-robin-williams-exclusive-12292795",
+        "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
+        "https://ew.com/hook-child-actor-reveals-advice-he-got-from-very-kind-robin-williams-12386842"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKmqDfy6spSDGmhZ08fyZIGNq2TECEwbdNf1u55cUXGpsjIeZbrrZ4WXCKTY8",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/child-actor-from-hook-recounts-thoughtful-gesture-from-robin-williams-exclusive-12292795",
+          "title": "Child Actor from ‘Hook’ Recounts Thoughtful Gesture from Robin Williams (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKmqDfy6spSDGmhZ08fyZIGNq2TECEwbdNf1u55cUXGpsjIeZbrrZ4WXCKTY8"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
+          "title": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfriHLFyXw-u9yLd18EI_5sfjNA3cWF2bhHHd2pjpQobI5la6oVNWECbWEfpo"
+        },
+        {
+          "url": "https://ew.com/hook-child-actor-reveals-advice-he-got-from-very-kind-robin-williams-12386842",
+          "title": "‘Hook’ child actor reveals the advice he got from ‘very kind’ Robin Williams about surviving Hollywood",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKmqDfy6spSDGmhZ08fyZIGNq2TECEwbdNf1u55cUXGpsjIeZbrrZ4WXCKTY8"
+        }
+      ]
+    },
+    {
       "query": "asa tribe",
       "approx_searches": "200+",
       "published_at": "2026-12-17T12:10:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/story/eng-vs-sa-tests-tribe-called-up-to-test-squad-as-mckinney-heads-home-with-fractured-finger-1567338",
-        "https://www.bbc.com/sport/cricket/articles/c83vggwg2x9ro",
-        "https://www.icc-cricket.com/tournaments/world-test-championship/news/england-reshuffle-squad-on-eve-of-first-south-africa-test"
+        "https://www.bbc.com/sport/cricket/articles/crn4kkjgej1xo",
+        "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates?page=with:block-6b23c3188f0858ed602c28f7"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6DX9Xfa1u3BmQ-uAmyluNNI0w5xpEjwgcPDmLRs-jLSniFeN-XtC8XYd2Jck",
       "image_credit": "Cricinfo",
@@ -96,263 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6DX9Xfa1u3BmQ-uAmyluNNI0w5xpEjwgcPDmLRs-jLSniFeN-XtC8XYd2Jck"
         },
         {
-          "url": "https://www.bbc.com/sport/cricket/articles/c83vggwg2x9ro",
-          "title": "South Africa vs England: Asa Tribe makes Test debut after Jamie Smith ruled out",
+          "url": "https://www.bbc.com/sport/cricket/articles/crn4kkjgej1xo",
+          "title": "Who is England's new batter Asa Tribe?",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ24EzdXDodlMYw-Xstxsu-08abJwQnqaeTq5EejUhl7x7uBColeknrLdpoY7U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNEXmAUaI6-1E68dlnTAdAbohyRXFhqqLfF-FMSS_lBIFKNImScYwsKhYd6xM"
         },
         {
-          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/england-reshuffle-squad-on-eve-of-first-south-africa-test",
-          "title": "England reshuffle squad on eve of first South Africa Test | ICC World Test Championship",
-          "publisher": "ICC",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates?page=with:block-6b23c3188f0858ed602c28f7",
+          "title": "South Africa v England: first men’s cricket Test, day one – live",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFAZKjCi0MUSZKJ4ihcqvNPIqpsWhvKfqNBDjZEwRuZDchLme1LOya78vknC0"
-        }
-      ]
-    },
-    {
-      "query": "delivery protection act",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T12:10:00Z",
-      "related_news_urls": [
-        "https://abc7ny.com/post/nyc-delivery-protection-act-amazon-warns-5-surcharge-ahead-city-council-vote/20171273/",
-        "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-        "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC4odmSBt3uERPcMheRV0-x7_QIbkV0Z3m_RgngZWvXSFeOLudZlJGWVvjgVM",
-      "image_credit": "ABC7 New York",
-      "news": [
-        {
-          "url": "https://abc7ny.com/post/nyc-delivery-protection-act-amazon-warns-5-surcharge-ahead-city-council-vote/20171273/",
-          "title": "NYC Delivery Protection Act: Amazon warns of $5 surcharge ahead of City Council vote",
-          "publisher": "ABC7 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC4odmSBt3uERPcMheRV0-x7_QIbkV0Z3m_RgngZWvXSFeOLudZlJGWVvjgVM"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-          "title": "New York City Council votes on delivery bill Amazon has fought for months",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDkhIzRM1EzMkdgHbrEAVqtQ-HxH2m0ND2R0sNDrsFqzR0AvaWzLN2IhiXmOA"
-        },
-        {
-          "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas",
-          "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHgJZ-bSVZm0yGP0G5_hLCfH8WUs7P8adn2Cby9hgAoe0w_ATdNYKHFfdudNI"
-        }
-      ]
-    },
-    {
-      "query": "mu stock price",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T12:10:00Z",
-      "related_news_urls": [
-        "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0",
-        "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
-        "https://seekingalpha.com/article/4978473-micron-the-investment-case-continues-ahead-of-q1-results"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjiGcHax0T0_T6gk3dsUXPzWG0Gs_8Y3uHEZrOHz4n5YGcpcSSdgLMn3EQMFs",
-      "image_credit": "Barron's",
-      "news": [
-        {
-          "url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0",
-          "title": "Micron Q1 Earnings: AI Memory Fears vs. $35 Billion Buyback",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjiGcHax0T0_T6gk3dsUXPzWG0Gs_8Y3uHEZrOHz4n5YGcpcSSdgLMn3EQMFs"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
-          "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEZ50GAg1eJdEIVsOND0kf27Xib2W7Yqrgmkn-V2It6bWJK14ONuNaZpvG5C0"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4978473-micron-the-investment-case-continues-ahead-of-q1-results",
-          "title": "Micron: The Investment Case Continues Ahead Of Q1 Results (NASDAQ:MU)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRozKgmmQfgfWxe0n2FAQe1K9xPQ0jbERVRxAMOrXsz4gYU8x8FowJeNa3CMAg"
-        }
-      ]
-    },
-    {
-      "query": "moderna stock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T12:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-        "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
-        "https://www.businesswire.com/news/home/20261217796977/en/Merck-and-Moderna-Announce-Phase-2-INTerpath-005-Trial-Evaluating-Intismeran-Autogene-Plus-KEYTRUDA-pembrolizumab-in-Patients-With-Radically-Resected-High-Risk-Muscle-Invasive-Urothelial-Cancer-Met-Criteria-to-Support-Clinical-Program-Expansion"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGZCM2RWOgrC75B-15VeObA5j_N15d1q4xciK931wioB6oVu3WWBSHMeBLTv8",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-          "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGZCM2RWOgrC75B-15VeObA5j_N15d1q4xciK931wioB6oVu3WWBSHMeBLTv8"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
-          "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnPrD8vJy_6bXRrhDdv76M8ZyjwyfaLTDE7woSKYX3f6MB-KPCahOKwZx__cM"
-        },
-        {
-          "url": "https://www.businesswire.com/news/home/20261217796977/en/Merck-and-Moderna-Announce-Phase-2-INTerpath-005-Trial-Evaluating-Intismeran-Autogene-Plus-KEYTRUDA-pembrolizumab-in-Patients-With-Radically-Resected-High-Risk-Muscle-Invasive-Urothelial-Cancer-Met-Criteria-to-Support-Clinical-Program-Expansion",
-          "title": "Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive U",
-          "publisher": "Business Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_pZjtqm47SnnHuNCFdLAxEcyAuEDOEWOzWH7o0-ujd3v11AvCCHSxG0aka3Q"
-        }
-      ]
-    },
-    {
-      "query": "sudan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T12:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cwe899ypnm4qo",
-        "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
-        "https://www.huffpost.com/entry/sudan-tps_n_6b230b08e4b0405441010c7b"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmDisJFXle9ScdBqPcr3nVJIJo3ZFapnGwmOdLkfKs6xz0E1fSD7f6ttLB83k",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cwe899ypnm4qo",
-          "title": "US plans to end deportation protections for Sudanese nationals",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmDisJFXle9ScdBqPcr3nVJIJo3ZFapnGwmOdLkfKs6xz0E1fSD7f6ttLB83k"
-        },
-        {
-          "url": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
-          "title": "DHS to end temporary protected status for Sudan after 29 years",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz_YdAI7p1MdbGlkb2WuIvSTiJpGEaB5szKUW-BFS0Nf6B-32Mlx0KDshq6lY"
-        },
-        {
-          "url": "https://www.huffpost.com/entry/sudan-tps_n_6b230b08e4b0405441010c7b",
-          "title": "Trump Administration Is Ending Temporary Deportation Protections For Sudanese Nationals",
-          "publisher": "HuffPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4I3JcRIc4jNo30BRcVGPhzsix4uAgElxA_SilE9SYFD90kMMSMPUL_Oupn84"
-        }
-      ]
-    },
-    {
-      "query": "stray kids skz-replay 2026 pt.2",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T12:00:00Z",
-      "related_news_urls": [
-        "https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2",
-        "https://biz.chosun.com/en/en-entertainment/2026/12/17/ECUSRLCO4ZDSHKYKXNPLQHOR2U/",
-        "https://en.koreadaily.com/stray-kids-irreplaceable/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJczvvynBSuVahBaJKBLArGyfcK8M_xPMnyUD3OIDwGNeqCMfQPnRnvNQLzSs",
-      "image_credit": "Soompi",
-      "news": [
-        {
-          "url": "https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2",
-          "title": "Watch: Stray Kids Show That Some Bonds Are “Irreplaceable” In Heartwarming New MV",
-          "publisher": "Soompi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJczvvynBSuVahBaJKBLArGyfcK8M_xPMnyUD3OIDwGNeqCMfQPnRnvNQLzSs"
-        },
-        {
-          "url": "https://biz.chosun.com/en/en-entertainment/2026/12/17/ECUSRLCO4ZDSHKYKXNPLQHOR2U/",
-          "title": "Stray Kids release 21-track album SKZ-REPLAY 2026 Pt.2 for STAY",
-          "publisher": "Chosunbiz",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvAMBHh92Til4wXzMDCOzSzWmtwS5MY6x1MI165kChNGsgzP5ZXrufTFOY5Jk"
-        },
-        {
-          "url": "https://en.koreadaily.com/stray-kids-irreplaceable/",
-          "title": "Stray Kids Irreplaceable — Winter Music Video Teaser Released for Upcoming Digital Album",
-          "publisher": "The Korea Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQrNjRM_70YuuLAWs8rL2lWEIn_l1_PEdmn2H13m_lDFw7735hfSe8gbAQMXI"
-        }
-      ]
-    },
-    {
-      "query": "teacher",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T12:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
-        "https://www.newsnationnow.com/us-news/west/olivia-kim-quinn-road-rage/",
-        "https://www.nbcbayarea.com/news/local/san-francisco-deadly-shooting-video-off-duty-federal-officer/4191609/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWcORicrtr51ltnEaek3gFkSBLvrgty1Hk6-aXTTMhFMg7AITDhkWv9JMG4VM",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
-          "title": "‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWcORicrtr51ltnEaek3gFkSBLvrgty1Hk6-aXTTMhFMg7AITDhkWv9JMG4VM"
-        },
-        {
-          "url": "https://www.newsnationnow.com/us-news/west/olivia-kim-quinn-road-rage/",
-          "title": "‘Not held to a higher standard’: DA on off-duty officer’s fatal road rage shooting",
-          "publisher": "NewsNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQPPfTTtEQjp_K2BayYwS9UbOfq9YGDmrUgWBvAkln3ygZs8BAC5ebv7Fe2uU"
-        },
-        {
-          "url": "https://www.nbcbayarea.com/news/local/san-francisco-deadly-shooting-video-off-duty-federal-officer/4191609/",
-          "title": "Off-duty federal officer said he feared for his life before deadly San Francisco shooting",
-          "publisher": "NBC Bay Area",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ymBvDMIKWr0XLupJxq0FTNZqRSCvBJcwyIbq1YkqNmNFdO7VLZZds_d2Kl0"
-        }
-      ]
-    },
-    {
-      "query": "richard glossip",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T12:00:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/us/richard-glossip-sentencing",
-        "https://theintercept.com/2026/12/15/richard-glossip-murder-trial-dna-evidence/",
-        "https://www.oklahoman.com/story/news/crime/2026/12/16/richard-glossip-faces-sentencing-as-dead-man-walking-nun-helen-prejean-pleads-for-freedom/93249768007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8CMeIXH2sNbRnHZnCjJWrceKmTEOHoMi0DKzfBPjJ659_CSC-2vaHaS4PXJc",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/us/richard-glossip-sentencing",
-          "title": "Richard Glossip spent nearly 30 years on death row. Prosecutors want him back in prison",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8CMeIXH2sNbRnHZnCjJWrceKmTEOHoMi0DKzfBPjJ659_CSC-2vaHaS4PXJc"
-        },
-        {
-          "url": "https://theintercept.com/2026/12/15/richard-glossip-murder-trial-dna-evidence/",
-          "title": "The Real Story Behind Richard Glossip’s Conviction Has Never Been Told",
-          "publisher": "The Intercept",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAtJLeSOdiCnM0MepcyGR1qGVKCFpSp5vOb0ubKh4-gBb2b7O_ddI1ViLJYlo"
-        },
-        {
-          "url": "https://www.oklahoman.com/story/news/crime/2026/12/16/richard-glossip-faces-sentencing-as-dead-man-walking-nun-helen-prejean-pleads-for-freedom/93249768007/",
-          "title": "'Dead Man Walking' nun asks judge for mercy for Richard Glossip",
-          "publisher": "The Oklahoman",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc5Pv6k5tnV8Yncm33cBDF8eXXI-O04cRJsIZTOPJ9rHkHNM1nWXk5-Ks1ZNE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJAgem1VkdYekrzjNtZZvnj6cvJKD60T5wUXV8zOECNrGXwEoJjF2uiNCTGTU"
         }
       ]
     }
