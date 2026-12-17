@@ -3,17 +3,141 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T18:30:56.550487Z",
+  "checked_at": "2026-12-17T19:01:12.650295Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "savannah chrisley comments chase baby",
+      "query": "tommy tuberville",
       "approx_searches": "1000+",
+      "published_at": "2026-12-17T18:30:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/news/politics/2026/12/16/tuberville-recognized-family-tears-up-in-farewell-speech/93262224007/",
+        "https://www.wsfa.com/2026/12/17/governor-elect-tommy-tuberville-says-goodbye-washington-dc-one-month-before-becoming-alabamas-55th-governor/",
+        "https://www.al.com/news/2026/12/katie-britt-honors-tommy-tubervilles-time-in-the-senate-thank-you-for-all-youve-done.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTybjKLz4s6X1Ll2uSVsFsMGaA9IjzljpQf_BPYXbx_QqF4KKpeULZ165HmEiM",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/16/tuberville-recognized-family-tears-up-in-farewell-speech/93262224007/",
+          "title": "Tuberville chokes up recognizing family as he gives farewell speech",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTybjKLz4s6X1Ll2uSVsFsMGaA9IjzljpQf_BPYXbx_QqF4KKpeULZ165HmEiM"
+        },
+        {
+          "url": "https://www.wsfa.com/2026/12/17/governor-elect-tommy-tuberville-says-goodbye-washington-dc-one-month-before-becoming-alabamas-55th-governor/",
+          "title": "Governor-elect Tommy Tuberville says ‘goodbye’ to Washington, D.C. one month before becoming Alabama’s 55th governor",
+          "publisher": "WSFA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAJWOOfeyew3FE_AF9Je9qQhq3u9tP4zL7b_EJQd57-qctb8dYhGozsP2BuFo"
+        },
+        {
+          "url": "https://www.al.com/news/2026/12/katie-britt-honors-tommy-tubervilles-time-in-the-senate-thank-you-for-all-youve-done.html",
+          "title": "Katie Britt honors Tommy Tuberville’s time in the Senate: ‘Thank you for all you’ve done’",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCDn9gwQK5Q2EMbiDBeskEkFKqy6ycg2sfWw0sTD09MIhpRndi3Lw0zeCb3lY"
+        }
+      ]
+    },
+    {
+      "query": "oliver stark",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T18:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/foxs-best-chance-replace-9-203019204.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJqi4m5jYN4yAVGxdf_wS4yMh3xwH80g_RKthboyoSQXjmGuAbSi6FSyWRUPI",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/foxs-best-chance-replace-9-203019204.html",
+          "title": "Fox's Best Chance To Replace 9-1-1 Is Just Three Weeks Away",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJqi4m5jYN4yAVGxdf_wS4yMh3xwH80g_RKthboyoSQXjmGuAbSi6FSyWRUPI"
+        }
+      ]
+    },
+    {
+      "query": "tuberville",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T18:30:00Z",
+      "related_news_urls": [
+        "https://yellowhammernews.com/governor-elect-tuberville-names-nick-moore-as-secretary-of-workforce-stays-with-a-problem-until-its-solved/",
+        "https://www.al.com/politics/2026/12/tuberville-names-alabamas-next-workforce-secretary.html",
+        "https://wiregrassdailynews.com/featured-news/2026-12-17/enterprise-native-named-alabama-workforce-secretary/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8x7HgweHaQZqT4HMmEjGA-8SIF0vJt1YOwcmhrBm9V5SKR_sEDOJ2sX5fnMY",
+      "image_credit": "Yellowhammer News",
+      "news": [
+        {
+          "url": "https://yellowhammernews.com/governor-elect-tuberville-names-nick-moore-as-secretary-of-workforce-stays-with-a-problem-until-its-solved/",
+          "title": "Governor-elect Tuberville names Nick Moore as Secretary of Workforce: 'Stays with a problem until it's solved'",
+          "publisher": "Yellowhammer News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8x7HgweHaQZqT4HMmEjGA-8SIF0vJt1YOwcmhrBm9V5SKR_sEDOJ2sX5fnMY"
+        },
+        {
+          "url": "https://www.al.com/politics/2026/12/tuberville-names-alabamas-next-workforce-secretary.html",
+          "title": "Tuberville names Alabama’s next workforce secretary",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSf475JS9kbhVQUXs27WBQ354BZMHw7jLk34l75ufqFYqarokRYO2qcyCiG-EQ"
+        },
+        {
+          "url": "https://wiregrassdailynews.com/featured-news/2026-12-17/enterprise-native-named-alabama-workforce-secretary/",
+          "title": "Enterprise Native Named Alabama Workforce Secretary",
+          "publisher": "Wiregrass Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRW8vaRabaj9Vm0g9gZGvJSsiJbL1E58WTDYd0HsKWF90iv_8fC-JXwP5HddI"
+        }
+      ]
+    },
+    {
+      "query": "michael durrell",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T18:20:00Z",
+      "related_news_urls": [
+        "https://www.tmz.com/2026/12/17/michael-durrell-dead/",
+        "https://people.com/michael-durrell-dead-87-beverly-hills-90210-matlock-12389786",
+        "https://www.hollywoodreporter.com/tv/tv-news/michael-durrell-dead-beverly-hills-90210-matlock-1236779372/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScd-IohhX9_1viQaXJMhrSOYOY7qJxDMTDIXqZAWfROucDxkNealq6EdINqIM",
+      "image_credit": "TMZ",
+      "news": [
+        {
+          "url": "https://www.tmz.com/2026/12/17/michael-durrell-dead/",
+          "title": "'Beverly Hills, 90210' Star Michael Durrell Dead at 87",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScd-IohhX9_1viQaXJMhrSOYOY7qJxDMTDIXqZAWfROucDxkNealq6EdINqIM"
+        },
+        {
+          "url": "https://people.com/michael-durrell-dead-87-beverly-hills-90210-matlock-12389786",
+          "title": "‘Beverly Hills, 90210’ and ‘Matlock’ Actor Michael Durrell Dead at 87",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaj7yhDa-I8NL7GrNOdo4x-26yu8C3axhZgY-1v9KOGiDlIYry7RvZOnCxmfM"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/michael-durrell-dead-beverly-hills-90210-matlock-1236779372/",
+          "title": "Michael Durrell, ‘Beverly Hills, 90210’ Actor, Dies at 87",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeAzFn1ElZNaw2_WuiGab6EDDawn6_N77PaVxIpHQT_qGJaYsZs231RLH3GBE"
+        }
+      ]
+    },
+    {
+      "query": "savannah chrisley comments chase baby",
+      "approx_searches": "2000+",
       "published_at": "2026-12-17T18:10:00Z",
       "related_news_urls": [
         "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/",
-        "https://people.com/chase-chrisley-shares-another-small-glimpse-at-his-newborn-baby-12385445",
-        "https://www.eonline.com/news/1438895/savannah-chrisley-defends-parents-todd-julie-as-brother-chase-shares-baby"
+        "https://people.com/chase-chrisley-welcomes-his-first-baby-after-quietly-tying-the-knot-with-wife-12377807",
+        "https://www.fox5atlanta.com/news/chase-chrisley-reveals-secret-wedding-surprise-newborn"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8wWvB-FMZsZV4Q5oYzNvuNicwobQthgYkrJaqehSTmVocI64ZZU_Lezfx4bM",
       "image_credit": "USA Today",
@@ -26,24 +150,94 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8wWvB-FMZsZV4Q5oYzNvuNicwobQthgYkrJaqehSTmVocI64ZZU_Lezfx4bM"
         },
         {
-          "url": "https://people.com/chase-chrisley-shares-another-small-glimpse-at-his-newborn-baby-12385445",
-          "title": "Chase Chrisley Is Basking In Newborn Bliss as He Shares Another Small Glimpse of His Baby",
+          "url": "https://people.com/chase-chrisley-welcomes-his-first-baby-after-quietly-tying-the-knot-with-wife-12377807",
+          "title": "Chase Chrisley Welcomes His First Baby After Quietly Tying the Knot with Wife Sarah: ‘Grateful and Blessed’",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctgB9awRYjSv8NLJV4Ni-b9AnIXjoonUsEbj2z8uzpHg0d35KRy-iewAXIf8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV-JkyJ740H8reo5cdBuxM9TDzVn_WxkObsdttluTeigP1rGMlKfa2pS0qnvM"
         },
         {
-          "url": "https://www.eonline.com/news/1438895/savannah-chrisley-defends-parents-todd-julie-as-brother-chase-shares-baby",
-          "title": "Savannah Chrisley Defends Parents Todd, Julie as Brother Chase Shares Baby",
-          "publisher": "E! News",
+          "url": "https://www.fox5atlanta.com/news/chase-chrisley-reveals-secret-wedding-surprise-newborn",
+          "title": "Chase Chrisley reveals secret wedding and surprise newborn",
+          "publisher": "FOX 5 Atlanta",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmJblkeu-7BbUqJgeEf9ZRU4_oG_mQOaYBtZwVZ3k9PUa4fmtB9WRweUMa2_o"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL1wAX8CRDf4vJ_4J3rOsODWoBi15ZclmTcYpf2XefsWPLfFzvXbmbY_8x4Hw"
+        }
+      ]
+    },
+    {
+      "query": "al hilal sfc vs abha club standings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T18:10:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en/news/video-an-unusual-moment-did-salem-al-dawsari-cause-watkins-to-miss-a-penalty/blt26929ee74ea80027",
+        "https://www.goal.com/en/news/video-al-hilal-avoid-another-slip-up-and-reclaim-top-spot-with-late-winner/blt74d15d94540a0bab",
+        "https://www.goal.com/en-za/news/video-al-hilal-team-mates-come-to-blows-after-abha-win-in-a-first-for-the-club/blt04585cada2a4a8ea"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3yJmlvsfMAM23f6Nuf9g6OFHIwpKLjjtrtaa_3dJ25I2M9Z85Pb4AeHvFA9s",
+      "image_credit": "Goal.com",
+      "news": [
+        {
+          "url": "https://www.goal.com/en/news/video-an-unusual-moment-did-salem-al-dawsari-cause-watkins-to-miss-a-penalty/blt26929ee74ea80027",
+          "title": "Video: an unusual moment. Did Salem Al-Dawsari cause Watkins to miss a penalty?",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3yJmlvsfMAM23f6Nuf9g6OFHIwpKLjjtrtaa_3dJ25I2M9Z85Pb4AeHvFA9s"
+        },
+        {
+          "url": "https://www.goal.com/en/news/video-al-hilal-avoid-another-slip-up-and-reclaim-top-spot-with-late-winner/blt74d15d94540a0bab",
+          "title": "Video: Al-Hilal avoid another slip-up and reclaim top spot with late win over Abha",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQhI7P5y_k_OH7375C25zFyIzEEfEqSmVlOkxzTi_Hjq6oqong4qfINLeEPGE"
+        },
+        {
+          "url": "https://www.goal.com/en-za/news/video-al-hilal-team-mates-come-to-blows-after-abha-win-in-a-first-for-the-club/blt04585cada2a4a8ea",
+          "title": "Video: Al-Hilal team-mates come to blows after Abha win in a first for the club",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMuvM9CfK7mJjtPYo85zrFai3mpF09xMmU3u6xKtRRhNf6jzYbyGnR_NLv460"
+        }
+      ]
+    },
+    {
+      "query": "cj gardner johnson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T18:10:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25546385-cj-gardner-johnson-hired-dc-new-smyrna-beach-hs-after-bills-release",
+        "https://www.si.com/college/florida/football/two-former-gators-football-defenders-hired-as-high-school-coaches",
+        "https://www.news-journalonline.com/story/sports/high-school/football/2026/12/17/cj-gardner-johnson-retired-coach-new-smyrna-beach-football/93278332007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_csAFNmROQyFXkGdrwJB-3fEq64Zfi6GO725jPq7SXVdIytY1fQQvR5-X2Vk",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25546385-cj-gardner-johnson-hired-dc-new-smyrna-beach-hs-after-bills-release",
+          "title": "C.J. Gardner-Johnson Hired as DC at New Smyrna Beach HS After Bills Release",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_csAFNmROQyFXkGdrwJB-3fEq64Zfi6GO725jPq7SXVdIytY1fQQvR5-X2Vk"
+        },
+        {
+          "url": "https://www.si.com/college/florida/football/two-former-gators-football-defenders-hired-as-high-school-coaches",
+          "title": "Two Former Gators Football Defenders Hired as High School Coaches",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt_5vyAkZ2HVWH-3CJZRbkAtRkr3hYI8psBdt8LLy-TcQzP-CBbfaUzmja3nw"
+        },
+        {
+          "url": "https://www.news-journalonline.com/story/sports/high-school/football/2026/12/17/cj-gardner-johnson-retired-coach-new-smyrna-beach-football/93278332007/",
+          "title": "Super Bowl champ CJ Gardner-Johnson hired as New Smyrna Beach football assistant",
+          "publisher": "Daytona Beach News-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdJ_Nz-Ti5L76g4aEbLdjsixs2j5jz6sp2mfsqrUxJfSBp62Q1dljmOCo71-I"
         }
       ]
     },
     {
       "query": "west indies vs pakistan",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-17T18:00:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report",
@@ -83,7 +277,7 @@
       "related_news_urls": [
         "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/",
         "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
-        "https://cbsaustin.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff"
+        "https://herald-zeitung.com/news/new-braunfels-hs-evacuating-due-to-reported-threat/article_c91c45a4-f975-494b-9e7c-2091c9e9ee83.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStLNQFvmoE2ayTG4OIsxVK9tFgqnKNEnGt6Xs9bRA_ikKSCCzKShQZC7Vtmt8",
       "image_credit": "KSAT",
@@ -97,28 +291,27 @@
         },
         {
           "url": "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
-          "title": "New Braunfels High School evacuated after reported threat, police investigating",
+          "title": "New Braunfels High School students evacuated by bus under police escort after threat",
           "publisher": "WOAI",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmHMkGU10MTD-55wljRFm1rNCDdHfvMg4QKpe9ya0OCfC0NI7N7ZZdCO-rTg"
         },
         {
-          "url": "https://cbsaustin.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
-          "title": "New Braunfels High School students evacuated by bus under police escort after threat",
-          "publisher": "KEYE",
+          "url": "https://herald-zeitung.com/news/new-braunfels-hs-evacuating-due-to-reported-threat/article_c91c45a4-f975-494b-9e7c-2091c9e9ee83.html",
+          "title": "New Braunfels HS evacuating due to reported threat",
+          "publisher": "Herald-Zeitung",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmHMkGU10MTD-55wljRFm1rNCDdHfvMg4QKpe9ya0OCfC0NI7N7ZZdCO-rTg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKjvxmj6ZOHerLlAb6I2GTnFF8PBcMpb-1Oi7nuL1A1b0Zf-92LiZOGBy61nA"
         }
       ]
     },
     {
       "query": "wsl",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-17T17:30:00Z",
       "related_news_urls": [
         "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/",
-        "https://sports.yahoo.com/womens-college-basketball/articles/historic-womens-world-title-race-201108534.html",
-        "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html"
+        "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJcmOhhVwHxyXLE14r_2W22PMpZUlWOauxSAiKPdUwA_ZU5kOtmhniTq1Zh0",
       "image_credit": "The Inertia",
@@ -131,228 +324,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJcmOhhVwHxyXLE14r_2W22PMpZUlWOauxSAiKPdUwA_ZU5kOtmhniTq1Zh0"
         },
         {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/historic-womens-world-title-race-201108534.html",
-          "title": "Historic Women's World Title Race Comes Down To One Heat At Pipeline",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/",
+          "title": "World Surf League Announces 2027 Championship Tour Schedule",
+          "publisher": "Surf News Network",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI2011bPPLIA46PnuMo62iQzekt2Bf_cuoRz2Y5gTXzd_KidscAW5gerH8yic"
-        },
-        {
-          "url": "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html",
-          "title": "Massive Swell Sets Stage for Pipe Masters Showdown",
-          "publisher": "picketfencemedia.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZFWd50DtPxiY6CQg8v9ia7XDJyG6Ng-FUNGRbLaSOPVUvcDiTshXkmrxke-A"
-        }
-      ]
-    },
-    {
-      "query": "connected vehicle security act 2026",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T17:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-        "https://www.freep.com/story/news/politics/2026/12/17/congress-passes-bill-banning-chinese-cars-linked-software/93278629007/",
-        "https://www.bbc.com/news/articles/c6g7llryv48ko"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRlOq-L9G5nfABV3U1i5Sg6yatLAcNytwX8Y7pJSJCiw4dCLHmLiz0bBWYGNI",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRlOq-L9G5nfABV3U1i5Sg6yatLAcNytwX8Y7pJSJCiw4dCLHmLiz0bBWYGNI"
-        },
-        {
-          "url": "https://www.freep.com/story/news/politics/2026/12/17/congress-passes-bill-banning-chinese-cars-linked-software/93278629007/",
-          "title": "Bill banning Chinese cars, auto software goes to Trump for signature",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8Pwegdm00Gco9KnQsb4m19X1OkUcWK_wr2swVApcPCcndDtJNAL2uk9Och_E"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/c6g7llryv48ko",
-          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8RdkE58BjkP0DU5j1yumI9-_G7mycbM6ZAsWqBevXNtHFVOk1ShfYgD-peGY"
-        }
-      ]
-    },
-    {
-      "query": "buffalo bills dell pettus signing",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T17:00:00Z",
-      "related_news_urls": [
-        "https://buffalonews.com/sports/professional/nfl/bills/article_38320605-a23d-4310-a8ab-7e22b5239f9e.html",
-        "https://sports.yahoo.com/nfl/articles/former-patriots-defender-reportedly-signing-180102225.html",
-        "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-15-26"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5W-jHbNk9mp-JgR2o-dCtqaGWTUI5K1I71XN4tB1sjJisB1QNw7GNsbO7lU0",
-      "image_credit": "Buffalo News",
-      "news": [
-        {
-          "url": "https://buffalonews.com/sports/professional/nfl/bills/article_38320605-a23d-4310-a8ab-7e22b5239f9e.html",
-          "title": "Bills add notable special teamer to practice squad before Bears game",
-          "publisher": "Buffalo News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5W-jHbNk9mp-JgR2o-dCtqaGWTUI5K1I71XN4tB1sjJisB1QNw7GNsbO7lU0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/former-patriots-defender-reportedly-signing-180102225.html",
-          "title": "Former Patriots defender reportedly signing with AFC East rival",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQT_yHPsYLt6huQo2a2PGqWmBci8y_XBjHTANOMg1agQHebJjxTTmIA_mtsBUA"
-        },
-        {
-          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-15-26",
-          "title": "Minor NFL Transactions: 12/15/26",
-          "publisher": "NFL Rumors - ProFootballRumors.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdk-w0cogBzTpWR-00J3b5kGKCEPnljPYaFEQyOferBejGuKo9ZrmgdswFGxo"
-        }
-      ]
-    },
-    {
-      "query": "bears playoff tickets",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T17:00:00Z",
-      "related_news_urls": [
-        "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026",
-        "https://www.cbsnews.com/chicago/news/bears-put-tickets-on-sale-potential-playoff-games/",
-        "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7_mSEdqORT1yJPlQyep0P6wQwedtEbMmT-5qh-9Uvo2UrbCbFSNrNACC3gs",
-      "image_credit": "Chicago Bears",
-      "news": [
-        {
-          "url": "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026",
-          "title": "Chicago Bears announce ticketing information for potential home playoff games",
-          "publisher": "Chicago Bears",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7_mSEdqORT1yJPlQyep0P6wQwedtEbMmT-5qh-9Uvo2UrbCbFSNrNACC3gs"
-        },
-        {
-          "url": "https://www.cbsnews.com/chicago/news/bears-put-tickets-on-sale-potential-playoff-games/",
-          "title": "Bears put tickets on sale for potential playoff games",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMDSmUXL8PzYY-pt2-kE9aRZQnBXvey-b21BZ2moFru4B1l0cI_b32q5kqUYM"
-        },
-        {
-          "url": "https://abc7chicago.com/post/chicago-bears-tickets-potential-nfl-playoff-home-games-sale-thursday/20171935/",
-          "title": "Chicago Bears tickets for potential NFL playoff home games on sale Thursday",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
-        }
-      ]
-    },
-    {
-      "query": "camila morrone",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T17:00:00Z",
-      "related_news_urls": [
-        "https://www.justjared.com/2026/12/16/austin-butler-shirtless-abs-miami-vice-85-set-photos/",
-        "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/austin-butler-turns-heads-in-leaked-shirtless-snaps-on-movie-set/news-story/b3d9fb03fb0e0525951317204ef9f7ed",
-        "https://www.vogue.com/article/austin-butler-michael-b-jordan-miami-vice-85"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-eAXXXP57UdqTlf3qwMQ7ZFBJQJfDn1b30FDo3f8Pk8cZ3WFi07ZwxxAyUNo",
-      "image_credit": "Just Jared",
-      "news": [
-        {
-          "url": "https://www.justjared.com/2026/12/16/austin-butler-shirtless-abs-miami-vice-85-set-photos/",
-          "title": "Austin Butler’s Oiled-Up Abs & Ripped Torso Are on Full Display on ‘Miami Vice ’85’ Set (New Photos)",
-          "publisher": "Just Jared",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-eAXXXP57UdqTlf3qwMQ7ZFBJQJfDn1b30FDo3f8Pk8cZ3WFi07ZwxxAyUNo"
-        },
-        {
-          "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/austin-butler-turns-heads-in-leaked-shirtless-snaps-on-movie-set/news-story/b3d9fb03fb0e0525951317204ef9f7ed",
-          "title": "Actor breaks internet as shirtless snaps leak",
-          "publisher": "News.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Rp_e4gRoQbGwztFzEXHpZ67adZpmnOCNlqZGnQDhRK45zXzUq1nccUyqDXI"
-        },
-        {
-          "url": "https://www.vogue.com/article/austin-butler-michael-b-jordan-miami-vice-85",
-          "title": "Austin Butler and Michael B. Jordan Are Already Our 2028 Crushes",
-          "publisher": "Vogue",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc4PTGnozvh14FtxE345gAVxBekLm75t3m3wJr98zuEIfkUmRYAnj6Mifijg4"
-        }
-      ]
-    },
-    {
-      "query": "senator cramer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T17:00:00Z",
-      "related_news_urls": [
-        "https://www.reutersconnect.com/item/israeli-right-wing-supporters-protest-against-new-pm-eisenkots-government-in-jerusalem/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlQ5UEFTWEhQUQ",
-        "https://www.guardonline.com/news/world/aptopix-germany-daily-life/image_df5584f2-6a06-5d0c-8337-55c3b7e2c086.html",
-        "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlA5UEFXVjFMSw"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8U8tUFuVLHrOnzpg0W0ZXzdityJJcy1FjaHH91DJ2ASCFsFWdOPb09kqpbmc",
-      "image_credit": "Reuters Connect",
-      "news": [
-        {
-          "url": "https://www.reutersconnect.com/item/israeli-right-wing-supporters-protest-against-new-pm-eisenkots-government-in-jerusalem/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlQ5UEFTWEhQUQ",
-          "title": "Licensable picture: Israeli right wing supporters protest against new PM Eisenkot's government, in Jerusalem",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8U8tUFuVLHrOnzpg0W0ZXzdityJJcy1FjaHH91DJ2ASCFsFWdOPb09kqpbmc"
-        },
-        {
-          "url": "https://www.guardonline.com/news/world/aptopix-germany-daily-life/image_df5584f2-6a06-5d0c-8337-55c3b7e2c086.html",
-          "title": "APTOPIX Germany Daily Life",
-          "publisher": "The Batesville Daily Guard",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhw_slQOSw8BwWI9m6dLAdrvKU3YnGeLhy3ksCfBmt3wakIntgpKVe1OWFCFM"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/actors-perform-during-a-living-nativity-scene-at-postojna-cave/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlA5UEFXVjFMSw",
-          "title": "Licensable picture: Actors perform during a Living Nativity Scene at Postojna Cave",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU47_NjFztzH5Aap9R2W32zbp79qTe9XCfH3OmJ7nLVb3K-wfxhUBEy7-5h2Y"
-        }
-      ]
-    },
-    {
-      "query": "south park",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T16:50:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
-        "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money",
-        "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFn_HjUQNGpuQCN5xXUrF0GrO02l1LscRx05snKf7IMWvn_yPHrhl8QNqaoDE",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
-          "title": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFn_HjUQNGpuQCN5xXUrF0GrO02l1LscRx05snKf7IMWvn_yPHrhl8QNqaoDE"
-        },
-        {
-          "url": "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money",
-          "title": "'South Park' Lays Off 'America' to Help Skydance Save Money",
-          "publisher": "Animation World Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCOL7Y1QHpWF-V4y1G3IcoVhnq8BmAhg0goM8N7yOSHmW-DC95oHcmOb8Dbuc"
-        },
-        {
-          "url": "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9",
-          "title": "‘South Park’ Creators Troll Trump With A Super Intelligent Name Change",
-          "publisher": "HuffPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLn1-61_PBd19gZ3v4fMnoqoYwmuYjpEwrUbIyvNaw1U-sYYWyx49xvKan6Ig"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB298xi-z4dJl8xjIxuSdBxXe531SrH1eYrGAk9w1ci8LNGS0y2kPo6vnPzcI"
         }
       ]
     }
