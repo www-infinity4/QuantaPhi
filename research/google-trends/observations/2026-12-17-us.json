@@ -3,47 +3,152 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T15:31:07.564547Z",
+  "checked_at": "2026-12-17T16:01:01.557977Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "thom tillis",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T15:10:00Z",
+      "query": "al-hilal vs abha",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T15:40:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony",
-        "https://www.businessinsider.com/howard-lutnick-senate-testimony-smuggling-happens-ai-chips-nvidia-huang-2026-12",
-        "https://www.c-span.org/event/senate-committee/secretary-lutnick-faces-congress/450216"
+        "https://www.bbc.com/sport/football/live/cm868nnlgvnzt",
+        "https://www.goal.com/en/news/second-meeting-inzaghi-takes-on-ben-zekri-ahead-of-al-hilal-v-abha-clash/blt521a664fdce9852a",
+        "https://houseofsaud.com/al-hilal-vs-abha-kick-off-time-december-17-2026/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTokNzzkwAlXryUS0nCiuq7Qbob9axqN7ZgYaufyVjBukl_TTaDiY3dfru2YEg",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony",
-          "title": "Watch Live: Lutnick Faces Senators on Nvidia and Jensen Huang",
-          "publisher": "The New York Times",
+          "url": "https://www.bbc.com/sport/football/live/cm868nnlgvnzt",
+          "title": "Al Hilal vs Abha: Saudi Pro League stats & head-to-head",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTokNzzkwAlXryUS0nCiuq7Qbob9axqN7ZgYaufyVjBukl_TTaDiY3dfru2YEg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
         },
         {
-          "url": "https://www.businessinsider.com/howard-lutnick-senate-testimony-smuggling-happens-ai-chips-nvidia-huang-2026-12",
-          "title": "Howard Lutnick defends Commerce Department during Senate testimony: 'Look, smuggling happens'",
-          "publisher": "Business Insider",
+          "url": "https://www.goal.com/en/news/second-meeting-inzaghi-takes-on-ben-zekri-ahead-of-al-hilal-v-abha-clash/blt521a664fdce9852a",
+          "title": "Second meeting: Inzaghi takes on Ben Zekri ahead of Al-Hilal v Abha clash",
+          "publisher": "Goal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4WZi1JXgh7uOfP8Cbjv-UxOqUK1begUAyK7A7VU-sjwGoiK4lxk7uhxbSGLg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyiZK_ncqvGSMu2D7lDRdlOTvbtakYBS_J5WNCCaeQoFSdroJ84V4eHmI3m4M"
         },
         {
-          "url": "https://www.c-span.org/event/senate-committee/secretary-lutnick-faces-congress/450216",
-          "title": "Secretary Lutnick Faces Congress",
-          "publisher": "C-SPAN",
+          "url": "https://houseofsaud.com/al-hilal-vs-abha-kick-off-time-december-17-2026/",
+          "title": "Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr’s 40 Points",
+          "publisher": "https://houseofsaud.com/",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRI--vd0t4y_WpNsxinDN9wevBlqb2Gi7jFm-e5auHkNqOW28X7T4mp5KbqMIo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrqUI6hV5R-gwIt4gNX0hHdEPv0rGwlMCM9TBS5zWx3D_PiisAzQiRrp2Tlfk"
+        }
+      ]
+    },
+    {
+      "query": "clay higgins",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T15:40:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
+        "https://www.reuters.com/world/us/trump-says-will-look-epstein-bill-has-not-come-his-desk-yet-2026-12-04/",
+        "https://www.foxnews.com/politics/nancy-mace-reveals-killed-political-career-says-would-do-again"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5n7iAJA9mtG3B-M6vmU_Fr1IrJA7Tia48I_-LNv9uc5iBKVTaDsmgYpk8Buk",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
+          "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5n7iAJA9mtG3B-M6vmU_Fr1IrJA7Tia48I_-LNv9uc5iBKVTaDsmgYpk8Buk"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/trump-says-will-look-epstein-bill-has-not-come-his-desk-yet-2026-12-04/",
+          "title": "Trump says will look at Epstein bill, warns of 'very tricky territory'",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwlnK4F1QZEu8walsR5azFOhme0OGgXoiyH5uFwhR1FdiPRT_VZQ1m2BW35IQ"
+        },
+        {
+          "url": "https://www.foxnews.com/politics/nancy-mace-reveals-killed-political-career-says-would-do-again",
+          "title": "Nancy Mace reveals what killed her political career, says she would to do it again",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJLERezsTA2S-QSxNLZSTYZvG58P7vl2sYmEXRygyIkLZeHyGT1TrFByLykD4"
+        }
+      ]
+    },
+    {
+      "query": "tammy bruce",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T15:30:00Z",
+      "related_news_urls": [
+        "https://www.axios.com/2026/12/15/un-deputy-ambassador-trump",
+        "https://www.foxnews.com/politics/top-trump-official-announces-exit-after-months-clashes-mike-waltz-vows-tell-her-story",
+        "https://www.wsj.com/politics/policy/the-bitter-feud-among-top-trump-appointees-that-gripped-mike-waltzs-u-n-outpost-f8eb10ff"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-XNJGAIvo2sJNsvYKvIC2EgCUcME_dSG6igX2KdW4mcPskSyuO-xAP5cksNQ",
+      "image_credit": "Axios",
+      "news": [
+        {
+          "url": "https://www.axios.com/2026/12/15/un-deputy-ambassador-trump",
+          "title": "The deputy UN ambassador giving Trump a \"headache\"",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-XNJGAIvo2sJNsvYKvIC2EgCUcME_dSG6igX2KdW4mcPskSyuO-xAP5cksNQ"
+        },
+        {
+          "url": "https://www.foxnews.com/politics/top-trump-official-announces-exit-after-months-clashes-mike-waltz-vows-tell-her-story",
+          "title": "Top Trump official fired after months of clashes with Mike Waltz, vows to tell her story",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDdMdDRdoZnAMxTONjuxAcNSY2deu8zGTQNbzZvq3-p_nVTBuVo6Ke34gxnmY"
+        },
+        {
+          "url": "https://www.wsj.com/politics/policy/the-bitter-feud-among-top-trump-appointees-that-gripped-mike-waltzs-u-n-outpost-f8eb10ff",
+          "title": "Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz’s U.N. Outpost",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3JiEA0KcB0zky8iL07IDNJm2wqJ1kvzedR4oCfLXqYlNLdupqMIwAMrq8hQE"
+        }
+      ]
+    },
+    {
+      "query": "cortez masto",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T15:30:00Z",
+      "related_news_urls": [
+        "https://nativenewsonline.net/currents/breaking-senator-catherine-cortez-masto-will-chair-the-senate-committee-on-indian-affairs/",
+        "https://www.forth.news/lists/ussen-cortezmasto/Ci5v82xyvgTLCZdBFnm9S",
+        "https://tribalbusinessnews.com/policy-and-law/cortez-masto-will-chair-scia/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXSHXTFtorGfStrPxjYVXYwA9ylYsi24Jfmib4DMA0Cf_GYO2HJXB1_LdyrXY",
+      "image_credit": "Native News Online",
+      "news": [
+        {
+          "url": "https://nativenewsonline.net/currents/breaking-senator-catherine-cortez-masto-will-chair-the-senate-committee-on-indian-affairs/",
+          "title": "BREAKING: Senator Catherine Cortez Masto Will Chair the Senate Committee on Indian Affairs",
+          "publisher": "Native News Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXSHXTFtorGfStrPxjYVXYwA9ylYsi24Jfmib4DMA0Cf_GYO2HJXB1_LdyrXY"
+        },
+        {
+          "url": "https://www.forth.news/lists/ussen-cortezmasto/Ci5v82xyvgTLCZdBFnm9S",
+          "title": "It is a true honor to have been selected to lead the Senate Committee on Indian Affairs in the coming Congress. As Chair, I will make it my mission to combat the crisis of missing ",
+          "publisher": "Forth.News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmfC9XL-2J6gZRZVIr41f8oCfaEuJMakqqr98TUAljX5lBeelGJLPEN-Jzuec"
+        },
+        {
+          "url": "https://tribalbusinessnews.com/policy-and-law/cortez-masto-will-chair-scia/",
+          "title": "Cortez Masto to chair Senate Committee on Indian Affairs",
+          "publisher": "Tribal Business News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgGfd_nm9I7IHkbVVH3ocZBhaA8NbXtCbtpsnYLjTDncGXhAw7-xviAyJ6lQY"
         }
       ]
     },
     {
       "query": "taylor swift announcement after birthday",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-17T15:10:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/music/new-albums/articles/taylor-swift-announcement-draws-attention-000332739.html",
@@ -73,6 +178,41 @@
           "publisher": "The News International",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRdhUTIomuxsm7XDSWXV2-EjPnQ6U0fUNU39rLcKL8JER2iam4Us8hxv2FDuQ"
+        }
+      ]
+    },
+    {
+      "query": "thom tillis",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T15:10:00Z",
+      "related_news_urls": [
+        "https://www.reutersconnect.com/item/us-commerce-secretary-lutnick-testifies-at-a-senate-banking-committee-hearing-on-us-export-controls-in-washington/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFFNVlITw",
+        "https://www.reutersconnect.com/item/us-commerce-secretary-lutnick-testifies-before-a-senate-banking-committee-hearing-on-us-export-controls-in-washington/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlI5UEExUEVBQw",
+        "https://www.reutersconnect.com/item/us-commerce-secretary-lutnick-testifies-before-a-senate-banking-committee-hearing-on-us-export-controls-in-washington/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFaUE41Uw"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0F9GkfhmqsRtukSr2ahXnKikyfArKOz2Y_aAAMrzF408FCnZl2XA_J4ZLG7o",
+      "image_credit": "Reuters Connect",
+      "news": [
+        {
+          "url": "https://www.reutersconnect.com/item/us-commerce-secretary-lutnick-testifies-at-a-senate-banking-committee-hearing-on-us-export-controls-in-washington/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFFNVlITw",
+          "title": "US Commerce Secretary Lutnick testifies at a Senate Banking Committee hearing on US export controls, in Washington",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0F9GkfhmqsRtukSr2ahXnKikyfArKOz2Y_aAAMrzF408FCnZl2XA_J4ZLG7o"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/us-commerce-secretary-lutnick-testifies-before-a-senate-banking-committee-hearing-on-us-export-controls-in-washington/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlI5UEExUEVBQw",
+          "title": "Licensable picture: US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbEcJWHvyQ9sCfTyoRDfvqsmkdttcaHU-MniQ_m-VwK6v7X9qf5VUd4cB6wVM"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/us-commerce-secretary-lutnick-testifies-before-a-senate-banking-committee-hearing-on-us-export-controls-in-washington/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlE5UEFaUE41Uw",
+          "title": "Licensable picture: US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGxFq1cMyXhohDZ14sqRw8pjWfjhNPHbvOJ52-BAO2OIg6kEECq9GWfDYVjUE"
         }
       ]
     },
@@ -148,36 +288,36 @@
     },
     {
       "query": "lsu tigers football",
-      "approx_searches": "200+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-17T15:00:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/lsu/article/lsu-tigers-football-hiring-minnesota-special-teams-coordinator-daniel-da-prato-294442745/",
-        "https://www.nola.com/sports/lsu/lsu-football-special-teams-coordinator/article_361b993c-3f43-42a3-87c4-a4eee1f49e43.html",
-        "https://www.thedailygopher.com/minnesota-golden-gophers-football/42232/report-lsu-targets-minnesota-special-teams-coordinator-daniel-da-prato"
+        "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+        "https://www.al.com/sports/2026/12/casagrande-who-has-tougher-2027-schedule-alabama-or-auburn.html",
+        "https://www.foxnews.com/outkick-sports/lane-kiffin-lsu-tigers-biggest-beneficiaries-2027-sec-schedule"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqDeSVWRilh_e5C6wfHirEfRlUI4TNodXZn99z36FCN1YnF7udg0yE0rdHT7M",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://247sports.com/college/lsu/article/lsu-tigers-football-hiring-minnesota-special-teams-coordinator-daniel-da-prato-294442745/",
-          "title": "Lane Kiffin, LSU hire Minnesota’s Daniel Da Prato as new special teams coordinator",
-          "publisher": "247Sports",
+          "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+          "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqDeSVWRilh_e5C6wfHirEfRlUI4TNodXZn99z36FCN1YnF7udg0yE0rdHT7M"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4"
         },
         {
-          "url": "https://www.nola.com/sports/lsu/lsu-football-special-teams-coordinator/article_361b993c-3f43-42a3-87c4-a4eee1f49e43.html",
-          "title": "Lane Kiffin plucks next LSU special teams coordinator from Big Ten program",
-          "publisher": "NOLA.com",
+          "url": "https://www.al.com/sports/2026/12/casagrande-who-has-tougher-2027-schedule-alabama-or-auburn.html",
+          "title": "Casagrande: Who has tougher 2027 schedule, Alabama or Auburn?",
+          "publisher": "AL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVBBnpsfo_P0r3-q9R6adktZgZPJmHUC-NqE9_CBtR2EIc-vk2Sb9NV7pKzs8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5dp7n4iJO49ygytZZORMvaCqa6HErF_osrtkHIQpe_6gguZOhokdywEJVRgc"
         },
         {
-          "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42232/report-lsu-targets-minnesota-special-teams-coordinator-daniel-da-prato",
-          "title": "Report: LSU targets Minnesota special teams coordinator Daniel Da Prato",
-          "publisher": "The Daily Gopher",
+          "url": "https://www.foxnews.com/outkick-sports/lane-kiffin-lsu-tigers-biggest-beneficiaries-2027-sec-schedule",
+          "title": "Lane Kiffin and the LSU Tigers might be the biggest beneficiaries of 2027 SEC schedule",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJC-6fpGEPU8DcHwpOGJAu2hVGtzJgU7HF4gm9Jf-wYCNUSp-XT_DjK-Pqi0c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw53Ua0JT8aJRnwmV9OgoVfVxdN0N6inQNCN8GFRgXrdXYrvuScWhLDCFQ9iQ"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "WSMV",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGAxHpmK58rQzRyL1EpwTP98osYfu9j8bAP0nECk8BxhHqz50E6_i9rdBvA3k"
-        }
-      ]
-    },
-    {
-      "query": "nvidia stock price today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T14:50:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-        "https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136",
-        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQE-jz8Zp60fYC_cblGmApUuH3Ccpoum55qTXOp1K4d21x-DPMDVbihi4osRc",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-          "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQE-jz8Zp60fYC_cblGmApUuH3Ccpoum55qTXOp1K4d21x-DPMDVbihi4osRc"
-        },
-        {
-          "url": "https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136",
-          "title": "Underlying Technology Demand Remains Strong",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtKAedL8fZH87355mjsva2Sy7cvlJpQD2LE1oNZTHubsjFvU4pawh14eprA30"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgwcAHcj-jfGQutgZR6zJOEj2X8l2BjG08kfEfflWhPa7-WFMxAoqQB9HlytM"
-        }
-      ]
-    },
-    {
-      "query": "jack reed",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T14:50:00Z",
-      "related_news_urls": [
-        "https://whatsupnewp.com/2026/12/reed-to-chair-senate-armed-services-committee/",
-        "https://twaslnews1.twaslnews.com/9789758/",
-        "https://www.reed.senate.gov/news/releases/changing-of-the-guard-chairman-reed-to-once-again-wield-sasc-gavel"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBgOBLtxGOuJ8syZda6UxIjQNYfJsu_vVRIBRtkjeV1ZE6nUI-eWwWUcELvYI",
-      "image_credit": "What's Up Newp",
-      "news": [
-        {
-          "url": "https://whatsupnewp.com/2026/12/reed-to-chair-senate-armed-services-committee/",
-          "title": "Reed to chair Senate Armed Services Committee",
-          "publisher": "What's Up Newp",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBgOBLtxGOuJ8syZda6UxIjQNYfJsu_vVRIBRtkjeV1ZE6nUI-eWwWUcELvYI"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/9789758/",
-          "title": "Jack Reed: to chair Senate Armed Services Committee",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgmYEwOdzwTZ8wWXhuAyjzY2LGOVdw_jRcHl-KEm-TZ8kpVMyFhOTHyELd1_s"
-        },
-        {
-          "url": "https://www.reed.senate.gov/news/releases/changing-of-the-guard-chairman-reed-to-once-again-wield-sasc-gavel",
-          "title": "Changing of the Guard: Chairman Reed to Once Again Wield SASC Gavel",
-          "publisher": "Reed.Senate.Gov (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd-uEhJS66PJd-504OFKBWbZ7GRUc8RAPf4otoM8HnopE2XlAN23BKJx9615c"
-        }
-      ]
-    },
-    {
-      "query": "al-riyadh vs al-ittihad",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T14:30:00Z",
-      "related_news_urls": [
-        "https://www.thestatszone.com/al-riyadh-vs-al-ittihad-preview-prediction-250998",
-        "https://www.tufutbolero.com/en/news/richard-rios-eyes-return-from-ankle-injury-at-al-ittihad-9d8690",
-        "https://m.dongqiudi.com/en/odds/54533711"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGJU14nlqChudwliAqxZLBEw9KdjnQ0eqPnP-REyNDVsJEzAp6b2gYDBoE-4o",
-      "image_credit": "The Stats Zone",
-      "news": [
-        {
-          "url": "https://www.thestatszone.com/al-riyadh-vs-al-ittihad-preview-prediction-250998",
-          "title": "Al Riyadh vs Al Ittihad Preview & Prediction",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGJU14nlqChudwliAqxZLBEw9KdjnQ0eqPnP-REyNDVsJEzAp6b2gYDBoE-4o"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/richard-rios-eyes-return-from-ankle-injury-at-al-ittihad-9d8690",
-          "title": "Richard Ríos eyes return from ankle injury at Al Ittihad",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZzzhXVC8CryC1BkJt8bQBDyu2GgdBCr7341rb-k6EgKH2AS-5EqZ8U4P7x4g"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/odds/54533711",
-          "title": "Al-Riyadh vs Al-Ittihad Club Odds: 1X2 (4.87 / 4.29 / 1.51), Asian Handicap & Over/Under | Saudi Pro League",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
-        }
-      ]
-    },
-    {
-      "query": "wolf stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T14:30:00Z",
-      "related_news_urls": [
-        "https://www.businesswire.com/news/home/20261217179487/en/Micron-and-Wolfspeed-Announce-%24600-Million-Strategic-Collaboration",
-        "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149",
-        "https://www.syracuse.com/micron/2026/12/micron-plans-25-billion-expansion-at-2nd-site-in-central-new-york-creating-3000-jobs.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv5LVyUaYH6lOE8rg96L8uDX5XZ64EkcZ0iXHdT6ur7ghTZ7qhn5UKw3a_r8w",
-      "image_credit": "Business Wire",
-      "news": [
-        {
-          "url": "https://www.businesswire.com/news/home/20261217179487/en/Micron-and-Wolfspeed-Announce-%24600-Million-Strategic-Collaboration",
-          "title": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
-          "publisher": "Business Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv5LVyUaYH6lOE8rg96L8uDX5XZ64EkcZ0iXHdT6ur7ghTZ7qhn5UKw3a_r8w"
-        },
-        {
-          "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149",
-          "title": "Micron to Invest $25B in Advanced Packing Site in New York",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWPRImA9mhJR95olXppKSHaLBUXkKxsHoYST_bTPC7S9_JmQGX0qjcmwWSsio"
-        },
-        {
-          "url": "https://www.syracuse.com/micron/2026/12/micron-plans-25-billion-expansion-at-2nd-site-in-central-new-york-creating-3000-jobs.html",
-          "title": "Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,000 jobs",
-          "publisher": "Syracuse.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGTPxvM3VoxxZtuoBIcNGbS5e_zUR96v9cOAe9GuLy40_nxB82ZMiHwgS4gbw"
         }
       ]
     }
