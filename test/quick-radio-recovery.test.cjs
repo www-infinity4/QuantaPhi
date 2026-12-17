@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 
-function boot(failingTitles=[], delayed=false){
+function boot(failingTitles=[], delayed=false, missingFeed=false){
  const nodes=new Map(),store=new Map();
  const tracks=Array.from({length:274},(_,i)=>({title:'Track '+i,url:'https://archive.org/download/verified-collection/track-'+i+'.mp3'}));
  let release;
@@ -44,6 +44,7 @@ function boot(failingTitles=[], delayed=false){
   },
   clearTimeout(id){timers.delete(id)},
   fetch:async url=>{
+   if(missingFeed && !url.startsWith("https:"))return {ok:false,status:404};
    if(delayed && url.startsWith('https:')){
     await supplemental;
     return {ok:true,json:async()=>({tracks:[...tracks].reverse()})};
@@ -109,4 +110,47 @@ test('repeated buffering preserves recovery deadline',async()=>{
  callback();
  await flush();
  assert.equal(audio.src,app.tracks[1].url);
+});
+
+test('shuffle covers 274 unique tracks and avoids repeating across cycles',async()=>{
+ const app=boot();
+ await flush();
+ const audio=app.anchor.children[0].children.find(x=>x.tagName==='audio');
+ app.nodes.get('irQuickShuffle').dispatch('click');
+ assert.equal(audio.src,'');
+ app.nodes.get('irQuickPlay').dispatch('click');
+ const heard=new Set();
+ for(let i=0;i<274;i++){
+  await flush();
+  assert.ok(!heard.has(audio.src));
+  heard.add(audio.src);
+  const previous=audio.src;
+  audio.dispatch('ended');
+  assert.notEqual(audio.src,previous);
+ }
+ assert.equal(heard.size,274);
+});
+
+test('snapshot recovers a missing primary feed without autoplay',async()=>{
+ const app=boot([],false,true);
+ await flush();
+ const audio=app.anchor.children[0].children.find(x=>x.tagName==='audio');
+ assert.equal(audio.src,'');
+ app.nodes.get('irQuickPlay').dispatch('click');
+ assert.equal(audio.src,app.tracks[0].url);
+});
+
+test('silent connection timeout advances once and pause cancels recovery',async()=>{
+ const app=boot();
+ await flush();
+ const audio=app.anchor.children[0].children.find(x=>x.tagName==='audio');
+ audio.play=()=>new Promise(()=>{});
+ const play=app.nodes.get('irQuickPlay');
+ play.dispatch('click');
+ const [id,expire]=[...app.timers.entries()][0];
+ app.timers.delete(id);
+ expire();
+ assert.equal(audio.src,app.tracks[1].url);
+ play.dispatch('click');
+ assert.equal(app.timers.size,0);
 });
