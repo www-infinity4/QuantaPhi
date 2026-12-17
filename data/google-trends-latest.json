@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T21:01:08.377082Z",
+  "checked_at": "2026-12-17T21:30:50.787926Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "micron earnings",
+      "query": "cybercab",
       "approx_searches": "200+",
-      "published_at": "2026-12-17T20:40:00Z",
+      "published_at": "2026-12-17T21:10:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-        "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
-        "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+        "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/",
+        "https://www.nbcmiami.com/news/local/video-tesla-cybercab-miami-beach-beachwalk/3901439/",
+        "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRevAoCi_wIOW6kJ_0SFbJPjjHusDbJQvgkJus3BGuiXw8hK_E-NAAFrC-RyB8",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzijJvWA05Ja96aKiKPBX1ZKikO_-nsKO8mMfOguyIN4q4nrCdO3wB7o5CEVk",
+      "image_credit": "WSVN",
+      "news": [
+        {
+          "url": "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/",
+          "title": "Bicyclist stops Tesla Cybercab that drove onto busy Miami Beach Beachwalk; no injuries reported",
+          "publisher": "WSVN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzijJvWA05Ja96aKiKPBX1ZKikO_-nsKO8mMfOguyIN4q4nrCdO3wB7o5CEVk"
+        },
+        {
+          "url": "https://www.nbcmiami.com/news/local/video-tesla-cybercab-miami-beach-beachwalk/3901439/",
+          "title": "Caught on video: Tesla Cybercab drives onto Miami Beach Beachwalk",
+          "publisher": "NBC 6 South Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyukc8jyW6U9tggblAlbjFQK_ZBfxelxhEv4wso1SJgp-D1X9Wp3k-3YI1WJk"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html",
+          "title": "‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi3cGxpo0ScE71LWsgdlTeBDr245LeAhRpSMhn6NSIGKiue7CbaxRhUXxls4o"
+        }
+      ]
+    },
+    {
+      "query": "doomsday end credit scenes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T21:10:00Z",
+      "related_news_urls": [
+        "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
+        "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-ticked-disney-confirms-175857866.html",
+        "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr2oj_RNs_Zc90WH-jHZi58_QXxOoaP0M0pG33FErmTFSpQ84eg1qPEySXysc",
+      "image_credit": "BGR",
+      "news": [
+        {
+          "url": "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
+          "title": "How Many Post-Credits Scenes Does Avengers: Doomsday Have? Here's Your Spoiler-Free Answer",
+          "publisher": "BGR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr2oj_RNs_Zc90WH-jHZi58_QXxOoaP0M0pG33FErmTFSpQ84eg1qPEySXysc"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-ticked-disney-confirms-175857866.html",
+          "title": "Marvel Fans Ticked as Disney Confirms ‘Avengers: Doomsday’ Post-Credit Scenes Won’t Play in Every Theater",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6CAkouOfTVQ6XEzmzIv_IhelK1j1kEiNYchOiTovTeZ4e8YjdPim_Zy4sqik"
+        },
+        {
+          "url": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
+          "title": "Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQavf7mBX3QWjOC9goT6CS1BW4BOp0QJTAqebLPJanENQB2qV_BmA3GbH6t1SM"
+        }
+      ]
+    },
+    {
+      "query": "mu stock",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-17T21:00:00Z",
+      "related_news_urls": [
+        "https://www.wktv.com/news/thousands-of-jobs-coming-to-marcy-with-microns-25b-investment/article_6dd0e414-7e7c-4f7b-b757-5afc821cefb1.html",
+        "https://finance.yahoo.com/markets/stocks/article/micron-stock-gains-after-unveiling-25-billion-investment-in-new-york-manufacturing-151919320.html",
+        "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQByjvk72GKIsd5sjlzg7eBfe-NKZCFe4MNZzKb7T8vdnhyCv4BMWQVELjJYgY",
+      "image_credit": "WKTV",
+      "news": [
+        {
+          "url": "https://www.wktv.com/news/thousands-of-jobs-coming-to-marcy-with-microns-25b-investment/article_6dd0e414-7e7c-4f7b-b757-5afc821cefb1.html",
+          "title": "Thousands of Jobs Coming to Marcy With Micron's $25B Investment",
+          "publisher": "WKTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQByjvk72GKIsd5sjlzg7eBfe-NKZCFe4MNZzKb7T8vdnhyCv4BMWQVELjJYgY"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-gains-after-unveiling-25-billion-investment-in-new-york-manufacturing-151919320.html",
+          "title": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvL4LIfhlb8Jo5yutaJeVVT_9qvcpszxghwXBgqr2z-qbW2zL7QIUlRxqHJR4"
+        },
+        {
+          "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149",
+          "title": "Micron to Invest $25 Billion in Advanced Packing Site in New York",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWPRImA9mhJR95olXppKSHaLBUXkKxsHoYST_bTPC7S9_JmQGX0qjcmwWSsio"
+        }
+      ]
+    },
+    {
+      "query": "nike stock",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T21:00:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+        "https://finance.yahoo.com/markets/stocks/article/nike-has-a-china-problem-a-discount-problem-and-a-much-bigger-turnaround-problem-165148119.html",
+        "https://www.forbes.com/sites/jimosman/2026/12/16/nike-stock-could-be-dead-money-until-2029/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVdm-KORf3zhLdO4BGldEVm77aGbZPTbvfpRy5kHRL0irs972cpbZ_omri5Mo",
       "image_credit": "CNBC",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-          "title": "Nvidia options did something interesting during Lutnick's testimony",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+          "title": "Nike is set to report earnings after the bell. Here's what to expect",
           "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRevAoCi_wIOW6kJ_0SFbJPjjHusDbJQvgkJus3BGuiXw8hK_E-NAAFrC-RyB8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVdm-KORf3zhLdO4BGldEVm77aGbZPTbvfpRy5kHRL0irs972cpbZ_omri5Mo"
         },
         {
-          "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
-          "title": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnFo4-CfQEwGKYZl1LdPGlDWHyU0t5gOENFTlDHIhsV18Fb7QovBLGjUOxq7I"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
-          "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nike-has-a-china-problem-a-discount-problem-and-a-much-bigger-turnaround-problem-165148119.html",
+          "title": "Nike has a China problem, a discount problem, and a much bigger turnaround problem",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTByx5t3ACS6QTatjFGJcGV9ac1IsD6ef9aiLYfLhJynfbsPyt5SGQWEnYQ3tg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCYp55aj3mIilPuWxKO7InezuZmtAKcb-Vl39av4jc1f3VtMUoKa70r2AepyM"
+        },
+        {
+          "url": "https://www.forbes.com/sites/jimosman/2026/12/16/nike-stock-could-be-dead-money-until-2029/",
+          "title": "Nike Stock Earnings Outlook Signals More Downside Ahead",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2nL4UiAzy7gfedlkbDCGrndbj5Pgms0odK4HC6BjeYljFimLzDoamuLp9qHw"
         }
       ]
     },
     {
-      "query": "matthew wirgler pastor",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T20:40:00Z",
+      "query": "regal cinemas",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T21:00:00Z",
       "related_news_urls": [
-        "https://abc7.com/post/orange-county-church-leader-arrested-accused-defrauding-members-millions-dollars/20171937/",
-        "https://www.ocregister.com/2026/12/17/huntington-beach-pastor-accused-of-spending-1-9-million-of-congregants-money-on-luxury-lifestyle/",
-        "https://ktla.com/news/california/orange-county-new-age-moses-church-fraud-arrest/"
+        "https://www.forbes.com/sites/monicamercuri/2026/12/17/where-to-get-your-avengers-doomsday-popcorn-buckets-and-collectibles/",
+        "https://collider.com/dune-3-free-collectibles-7pm-imax-70mm-screening-amc/",
+        "https://brobible.com/culture/article/anya-taylor-joy-florence-pugh-dune-popcorn-bucket/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3nh-FCCzlc_BA80CQR7crLwYLldCfjUFUegEd0a3F4QcAZPUpRq9rJ5WtGf4",
-      "image_credit": "ABC7 Los Angeles",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyPjND5uj0LP8r7xnmoN6GiE_2IocjGiYcfxWVDImvwQzN4TSiSZ56t6j094U",
+      "image_credit": "Forbes",
       "news": [
         {
-          "url": "https://abc7.com/post/orange-county-church-leader-arrested-accused-defrauding-members-millions-dollars/20171937/",
-          "title": "Matthew Wirgler: OC church leader arrested, accused of defrauding congregants out of more than $3.3M",
-          "publisher": "ABC7 Los Angeles",
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/17/where-to-get-your-avengers-doomsday-popcorn-buckets-and-collectibles/",
+          "title": "Where To Get Your ‘Avengers: Doomsday’ Popcorn Buckets And Collectibles",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3nh-FCCzlc_BA80CQR7crLwYLldCfjUFUegEd0a3F4QcAZPUpRq9rJ5WtGf4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyPjND5uj0LP8r7xnmoN6GiE_2IocjGiYcfxWVDImvwQzN4TSiSZ56t6j094U"
         },
         {
-          "url": "https://www.ocregister.com/2026/12/17/huntington-beach-pastor-accused-of-spending-1-9-million-of-congregants-money-on-luxury-lifestyle/",
-          "title": "Huntington Beach pastor accused of spending $1.9 million of congregants’ money on luxury lifestyle",
-          "publisher": "Orange County Register",
+          "url": "https://collider.com/dune-3-free-collectibles-7pm-imax-70mm-screening-amc/",
+          "title": "‘Dune: Part 3’ Gets Official Free Collectible Release, But There’s a Catch",
+          "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDcQe2sbGqsgxmctvDowoCAG1yhK3_4CofB2wMZVjPxNovmDt7jEFdznT7R_c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcshowZfhjN3XBPIwia_pdPpEL_CDbQ97dgdXYBcYm6sqDARsbkyC8JBG3Q8M"
         },
         {
-          "url": "https://ktla.com/news/california/orange-county-new-age-moses-church-fraud-arrest/",
-          "title": "Self-proclaimed ‘New Age Moses’ arrested in $3.3 million California church fraud case",
-          "publisher": "KTLA",
+          "url": "https://brobible.com/culture/article/anya-taylor-joy-florence-pugh-dune-popcorn-bucket/",
+          "title": "Anya Taylor-Joy And Florence Pugh Tag-Teamed The Suggestive 'Dune: Part Three' Popcorn Bucket - VIDEO",
+          "publisher": "BroBible",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgr2S7MvRtbZproiQNw2x6vMbUCTExu18a71owHnCLSJgHdebbDFyAYwkXct4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOXrvzXFanRWwPnA8FMfN88c3al6ut8V37VHDnHKMV4IYHGFhxGDr04ifPLI0"
         }
       ]
     },
     {
-      "query": "mark zuckerberg",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T20:30:00Z",
+      "query": "sam dean winchester comic news",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T21:00:00Z",
       "related_news_urls": [
-        "https://people.com/mark-zuckerberg-welcomes-his-fourth-baby-with-wife-priscilla-chan-12390331",
-        "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12",
-        "https://pagesix.com/2026/12/17/parents/mark-zuckerberg-and-wife-priscilla-chan-welcome-baby-no-4/"
+        "https://bleedingcool.com/comics/new-supernatural-series-with-sam-dean-winchester-will-launch-in-2027/",
+        "https://www.comicsbeat.com/supernatural-onward/",
+        "https://www.imdb.com/news/ni66158529/?ref_=int_nwr_3"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX-7qtBzkOTXG6b0a7-2BCN4w2Ub3Kcd7quJc2hkxClBF2Cpgo_5VoRra1qvY",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSKF1CXJymJg3U2sGz06hCKt9dTfQEFmyHDMApjHXNdwDIfW041z9fe5Qy22M",
+      "image_credit": "Bleeding Cool News",
+      "news": [
+        {
+          "url": "https://bleedingcool.com/comics/new-supernatural-series-with-sam-dean-winchester-will-launch-in-2027/",
+          "title": "New Supernatural Series With Sam & Dean Winchester Will Launch In 2027",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSKF1CXJymJg3U2sGz06hCKt9dTfQEFmyHDMApjHXNdwDIfW041z9fe5Qy22M"
+        },
+        {
+          "url": "https://www.comicsbeat.com/supernatural-onward/",
+          "title": "Sam and Dean reunite in SUPERNATURAL: ONWARD",
+          "publisher": "www.comicsbeat.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn5ih8a35TrkMcK5psDkAHvivmEUKoyzaSxrdZ1G3BTsQUnVOawSUf6o9pEBs"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66158529/?ref_=int_nwr_3",
+          "title": "Supernatural Reunites Sam And Dean Winchester For The Franchise’s New Onward Era",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp6C3CI7Gnvdo1Ztq0BmrQlS2iASaEjW1oi_NiHLoXGbkvQX9o8i6bOyw_As8"
+        }
+      ]
+    },
+    {
+      "query": "ari katcher",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T21:00:00Z",
+      "related_news_urls": [
+        "https://people.com/jennette-mccurdy-is-married-to-ari-katcher-12389543",
+        "https://www.tmz.com/2026/12/17/jennette-mccurdy-marries-ari-katcher/",
+        "https://www.thecut.com/article/jennette-mccurdy-is-married.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv-C-GhsN4MPn8Z8mKGJD0MoNvLgtq2XWZk40xjmnorPW8WeqgBQVDBBUV9i4",
       "image_credit": "People.com",
       "news": [
         {
-          "url": "https://people.com/mark-zuckerberg-welcomes-his-fourth-baby-with-wife-priscilla-chan-12390331",
-          "title": "Mark Zuckerberg Welcomes His Fourth Baby, and First Boy, with Wife Priscilla Chan",
+          "url": "https://people.com/jennette-mccurdy-is-married-to-ari-katcher-12389543",
+          "title": "Jennette McCurdy Secretly Marries Longtime Love Ari Katcher",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX-7qtBzkOTXG6b0a7-2BCN4w2Ub3Kcd7quJc2hkxClBF2Cpgo_5VoRra1qvY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv-C-GhsN4MPn8Z8mKGJD0MoNvLgtq2XWZk40xjmnorPW8WeqgBQVDBBUV9i4"
         },
         {
-          "url": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12",
-          "title": "The Zuckerbergs welcome their fourth baby with another Roman-inspired name",
-          "publisher": "Business Insider",
+          "url": "https://www.tmz.com/2026/12/17/jennette-mccurdy-marries-ari-katcher/",
+          "title": "Jennette McCurdy Weds Longtime Boyfriend Ari Katcher",
+          "publisher": "TMZ",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwGUxx0alNhO2nIqMSaJXSlDkNy2ANqUt3_04zV8yh-BnywUrNnuDi9WmKW8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSFx6DUcvcYxpvw4DYdBLG1iH5JjQBfCoiwDmWJ14Z8RuYd2cGHqyLKmz0oek"
         },
         {
-          "url": "https://pagesix.com/2026/12/17/parents/mark-zuckerberg-and-wife-priscilla-chan-welcome-baby-no-4/",
-          "title": "Mark Zuckerberg and wife Priscilla Chan welcome baby No. 4",
-          "publisher": "Page Six",
+          "url": "https://www.thecut.com/article/jennette-mccurdy-is-married.html",
+          "title": "Jennette McCurdy Is Married",
+          "publisher": "The Cut",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB8w7h3ZRlCfaEfxwCX9k9N6VPUI_L201weki47lWr365B4qfeeu7rj78SN8k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRac_1lr1vlv9qMaU_n17dGqO22zOg3uZDi0UQt-VuLhfX3VfA-HrPyF11nOY4"
         }
       ]
     },
     {
-      "query": "ryan seacrest wheel of fortune",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T20:30:00Z",
-      "related_news_urls": [
-        "https://ew.com/ryan-seacrest-didnt-expect-this-part-of-hosting-wheel-of-fortune-12365406",
-        "https://closerweekly.com/ryan-seacrest-reveals-the-strange-thing-wheel-of-fortune-and-american-idol-contestants-both-do-to-him/",
-        "https://www.yahoo.com/entertainment/tv/articles/wheel-fortune-teacher-loses-60-164049188.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB_xy4g3knqr--YF9DCPl6g6AVJB4-Afdi01sq_X0sBPmeFw31lSn3HHi-So8",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/ryan-seacrest-didnt-expect-this-part-of-hosting-wheel-of-fortune-12365406",
-          "title": "Ryan Seacrest explains the part of hosting ‘Wheel of Fortune’ that he didn’t anticipate",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB_xy4g3knqr--YF9DCPl6g6AVJB4-Afdi01sq_X0sBPmeFw31lSn3HHi-So8"
-        },
-        {
-          "url": "https://closerweekly.com/ryan-seacrest-reveals-the-strange-thing-wheel-of-fortune-and-american-idol-contestants-both-do-to-him/",
-          "title": "Ryan Seacrest Reveals the Strange Thing ‘Wheel of Fortune’ and ‘American Idol’ Contestants Both Do to Him",
-          "publisher": "closerweekly.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8ryCpYCw1U9tXcPCc_b56km0ufP73q8tGIaayRafadKXokSS8W9AjsYfWYAg"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/wheel-fortune-teacher-loses-60-164049188.html",
-          "title": "‘Wheel of Fortune’: Teacher Loses $60,000 on Puzzle That Baffled Ryan Seacrest",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROVnM9OjsvbHlNROiAn192iPI-hcR2jlJ0KBSYIu-23rSZzZLkGIPuaAY4l_s"
-        }
-      ]
-    },
-    {
-      "query": "doomsday run time",
+      "query": "illinois",
       "approx_searches": "200+",
-      "published_at": "2026-12-17T20:30:00Z",
+      "published_at": "2026-12-17T21:00:00Z",
       "related_news_urls": [
-        "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-        "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
-        "https://www.forbes.com/sites/markhughes/2026/12/15/avengers-doomsday-tops-500-million-in-advance-ticket-sales/"
+        "https://chicago.suntimes.com/crime/2026/12/16/personal-information-of-63k-illinois-residents-exposed-in-health-insurance-marketplace-cyberattack",
+        "https://www.wsj.com/health/healthcare/tech-outage-disrupts-affordable-care-act-sign-ups-in-nine-states-b0ec0b1e",
+        "https://triblive.com/news/pennsylvania/pennie-extends-deadline-for-insurance-enrollment-amid-security-issue/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU",
-      "image_credit": "Deadline",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHIQG84ueRCYupxj7Keac9GJvJ85sgIRbNa2nHh9Pzxc_DNYJ_a3vZgfzosHw",
+      "image_credit": "Chicago Sun-Times",
       "news": [
         {
-          "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-          "title": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
-          "publisher": "Deadline",
+          "url": "https://chicago.suntimes.com/crime/2026/12/16/personal-information-of-63k-illinois-residents-exposed-in-health-insurance-marketplace-cyberattack",
+          "title": "Personal information of 63K Illinois residents exposed in health insurance marketplace cyberattack",
+          "publisher": "Chicago Sun-Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHIQG84ueRCYupxj7Keac9GJvJ85sgIRbNa2nHh9Pzxc_DNYJ_a3vZgfzosHw"
         },
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
-          "title": "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.wsj.com/health/healthcare/tech-outage-disrupts-affordable-care-act-sign-ups-in-nine-states-b0ec0b1e",
+          "title": "Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdrWTgJ5kFxSoNrWYmzeoGpPdHh3Q6E_Ly1hXAr4ClUBfZXDMKygWZpne0PbA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9XkPdRzGZ1Za6FePKPbC991w5ZC1akNn12KAmZ-XT-heQQTuXOW28ytdEkpA"
         },
         {
-          "url": "https://www.forbes.com/sites/markhughes/2026/12/15/avengers-doomsday-tops-500-million-in-advance-ticket-sales/",
-          "title": "‘Avengers: Doomsday’ Tops $500 Million In Advance Ticket Sales Despite Mixed Reviews",
-          "publisher": "Forbes",
+          "url": "https://triblive.com/news/pennsylvania/pennie-extends-deadline-for-insurance-enrollment-amid-security-issue/",
+          "title": "Pennie extends deadline for insurance enrollment amid security issue",
+          "publisher": "TribLIVE.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmJsf1MkHKOvFtshZAIwXOKPcYBYmZZ4napaqiO-CF9FwDKOJVVW3lw-X6Cjc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHUW_GLrgRuqvKOC4a0Z6023_owYOO0Cfhw_5_7MTL-7iFFh8DzITH7qjVqpA"
         }
       ]
     },
     {
-      "query": "benfica vs tondela",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T20:20:00Z",
-      "related_news_urls": [
-        "https://www.abola.pt/futebol/jogo/benfica-tondela-12365584/liveblog",
-        "https://observador.pt/liveblogs/tondela-benfica-aguias-reencontram-beiroes-no-terceiro-jogo-consecutivo-em-casa/",
-        "https://sapo.pt/artigo/hoje-pode-ver-em-direto-na-tv-6b2388f3fe173f2a74c8020c"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2udMa-B4KsDVe5cMxLQ0esn5ey116apuhGw7Xqv9lnFaIQ1bwdR-TvKXUP8w",
-      "image_credit": "A Bola",
-      "news": [
-        {
-          "url": "https://www.abola.pt/futebol/jogo/benfica-tondela-12365584/liveblog",
-          "title": "Benfica-Tondela: siga aqui em direto",
-          "publisher": "A Bola",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2udMa-B4KsDVe5cMxLQ0esn5ey116apuhGw7Xqv9lnFaIQ1bwdR-TvKXUP8w"
-        },
-        {
-          "url": "https://observador.pt/liveblogs/tondela-benfica-aguias-reencontram-beiroes-no-terceiro-jogo-consecutivo-em-casa/",
-          "title": "Em direto/ Tondela-Benfica. Marco Silva volta à revolução e deixa apenas Circati no onze",
-          "publisher": "Observador",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxAa3UImr6fzBrlIYDkb16jt-nuo9ZrpprUGlTT-nBVQvaeYGsqBwLhfImHpc"
-        },
-        {
-          "url": "https://sapo.pt/artigo/hoje-pode-ver-em-direto-na-tv-6b2388f3fe173f2a74c8020c",
-          "title": "Hoje pode ver em direto na TV…",
-          "publisher": "SAPO",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVRIfY86Bg3SHPKP-GxyVBNoabopatni7tt7F5-c0KicrN4ioz_nTWBM7WetE"
-        }
-      ]
-    },
-    {
-      "query": "anthropic conjectures",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T20:10:00Z",
-      "related_news_urls": [
-        "https://www.anthropic.com/conjectures",
-        "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
-        "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-      ],
-      "image_url": null,
-      "image_credit": "Anthropic",
-      "news": [
-        {
-          "url": "https://www.anthropic.com/conjectures",
-          "title": "Introducing Claude Conjectures",
-          "publisher": "Anthropic",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
-          "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUDMP4ZVbA8NA_p88j1bwTYyAaM8Bvzd5M0Uvib91hoW0Wa0aiVxRbbf--lWM"
-        },
-        {
-          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-          "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-          "publisher": "WIRED",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQphnl2FJgFZp-3Je0rnMppxuU5anie3v5YWRAI5yhcSz_AyrVJbaCd7XCMAZI"
-        }
-      ]
-    },
-    {
-      "query": "ajax",
+      "query": "trabzonspor",
       "approx_searches": "500+",
-      "published_at": "2026-12-17T20:10:00Z",
+      "published_at": "2026-12-17T20:50:00Z",
       "related_news_urls": [
-        "https://www.vi.nl/nieuws/vi-live-conference-league-ontknoping-voor-ajax-en-twente-bekerduel-nec",
-        "https://www.telegraaf.nl/sport/voetbal/live-conference-league-fc-twente-snel-op-voorsprong-tegen-kairat/166338825.html",
-        "https://nos.nl/liveblog/2644382-ajax-met-ter-stegen-tegen-getafe-twente-en-ajax-jagen-op-topachtklassering"
+        "https://www.hurriyet.com.tr/sporarena/canli-anlatim-kizilyildiz-trabzonspor-konferans-ligi-maci-43416912",
+        "https://www.cumhuriyet.com.tr/spor/thomas-reis-tan-kadro-aciklamasi-yarin-ilk-11-de-olmayacak-2565551",
+        "https://www.gunebakis.com.tr/trabzonsporlu-genc-isim-mustafa-kuzey-akcay-kazanip-ilk-8de-bitirmek-istiyoruz/29354269"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS76yYx_ueVqoVBgeCU0aWmK2Ui-GenQmUEuHSZsP82YCv3Hiu_BQvb_5QElg",
-      "image_credit": "Voetbal International",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtQ2033uVwyIK6ATzmSC7P5g8JNXzdViO-lRuKVo0R_Wp5YdD8KGqdavwpDqY",
+      "image_credit": "Hürriyet",
       "news": [
         {
-          "url": "https://www.vi.nl/nieuws/vi-live-conference-league-ontknoping-voor-ajax-en-twente-bekerduel-nec",
-          "title": "VI Live: razendsnel rood voor Tolu, Dumfries trefzeker bij Real",
-          "publisher": "Voetbal International",
+          "url": "https://www.hurriyet.com.tr/sporarena/canli-anlatim-kizilyildiz-trabzonspor-konferans-ligi-maci-43416912",
+          "title": "Canlı Anlatım: Kızılyıldız Trabzonspor (Konferans Ligi maçı)",
+          "publisher": "Hürriyet",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS76yYx_ueVqoVBgeCU0aWmK2Ui-GenQmUEuHSZsP82YCv3Hiu_BQvb_5QElg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtQ2033uVwyIK6ATzmSC7P5g8JNXzdViO-lRuKVo0R_Wp5YdD8KGqdavwpDqY"
         },
         {
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-conference-league-fc-twente-snel-op-voorsprong-tegen-kairat/166338825.html",
-          "title": "LIVE Conference League | FC Twente snel op voorsprong tegen Kairat",
-          "publisher": "De Telegraaf",
+          "url": "https://www.cumhuriyet.com.tr/spor/thomas-reis-tan-kadro-aciklamasi-yarin-ilk-11-de-olmayacak-2565551",
+          "title": "Thomas Reis'tan kadro açıklaması: 'Yarın ilk 11'de olmayacak'",
+          "publisher": "Cumhuriyet",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTpg6udFFVIemJ7MnS0YPAbMDNh_wNm_FwJt-B0-pGNYI3yD0FF5sQ86Axg68"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaBPeImfisuCb5tOOZYfUmaAVwhBLoe3kGfIfOHXkD9bPL4JZbqQF_izU_tL0"
         },
         {
-          "url": "https://nos.nl/liveblog/2644382-ajax-met-ter-stegen-tegen-getafe-twente-en-ajax-jagen-op-topachtklassering",
-          "title": "Ajax met Ter Stegen tegen Getafe • Twente en Ajax jagen op topachtklassering",
-          "publisher": "NOS",
+          "url": "https://www.gunebakis.com.tr/trabzonsporlu-genc-isim-mustafa-kuzey-akcay-kazanip-ilk-8de-bitirmek-istiyoruz/29354269",
+          "title": "Trabzonsporlu Genç İsim Mustafa Kuzey Akçay: \"Kazanıp İlk 8'de Bitirmek İstiyoruz\"",
+          "publisher": "Günebakış Gazetesi Trabzon",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsav6fBneTIqpNHGlrCx_o2NuL702_9sJodsk_XLsZeB7-tjQj-wE6KUI68SI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi2E7c_eFrtq0ELpd0QQeohDBnmQz627jKf7WkMMhAPG2MOd7J4JUiY6VHSJo"
         }
       ]
     },
     {
-      "query": "meghan harry skip king charles",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T20:10:00Z",
+      "query": "micron earnings",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-17T20:40:00Z",
       "related_news_urls": [
-        "https://abcnews.com/GMA/Culture/prince-harry-meghan-markle-absent-king-charles-christmas/story?id=138987779",
-        "https://www.harpersbazaar.com/celebrity/latest/a74732039/prince-harry-meghan-markle-west-end-show-archie-lilibet-photos/",
-        "https://people.com/kate-middleton-prince-william-arrive-luxury-car-buckingham-palace-royal-christmas-lunch-12378671"
+        "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59",
+        "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfrmTzZK64SWblwdjuiRQ2n1yAH4RfR6xVTd7ojaZT_Ganf9wVLBW0Xwyj_uw",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDqb_5wvDW3YTbrt3rntmmEv51zdAO6D6o2wHm2a4HAmJdoTkxjTrVooDRhU",
+      "image_credit": "CNBC",
       "news": [
         {
-          "url": "https://abcnews.com/GMA/Culture/prince-harry-meghan-markle-absent-king-charles-christmas/story?id=138987779",
-          "title": "Prince Harry, Meghan Markle absent from King Charles' Christmas lunch",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "title": "Micron beats on earnings as revenue more than quadruples",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfrmTzZK64SWblwdjuiRQ2n1yAH4RfR6xVTd7ojaZT_Ganf9wVLBW0Xwyj_uw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDqb_5wvDW3YTbrt3rntmmEv51zdAO6D6o2wHm2a4HAmJdoTkxjTrVooDRhU"
         },
         {
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74732039/prince-harry-meghan-markle-west-end-show-archie-lilibet-photos/",
-          "title": "This Is What Harry & Meghan Were Up to as the Royals Got Together at King Charles’s Christmas Lunch",
-          "publisher": "Harper's BAZAAR",
+          "url": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59",
+          "title": "We’re Watching the Wrong Stock Market Target",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSFO2chqHOWV7Qj2cTFC3zycvX3nep8t4_GDiAIZQOUfO6qmHlC9eBdkFp7HQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCcBHjDTb_Wxyul_fu_g-hXBpSaV2AT-o-7Yl4rb_79lIDcc5V6EBMZ76nsaQ"
         },
         {
-          "url": "https://people.com/kate-middleton-prince-william-arrive-luxury-car-buckingham-palace-royal-christmas-lunch-12378671",
-          "title": "Kate Middleton and Prince William Arrive at Buckingham Palace in Style for Royal Family’s Annual Pre-Christmas Lunch",
-          "publisher": "People.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
+          "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2XH-ScB1NrGm1GAziNsXBXwLCA2xDzkDyFTFJtzTTiHTBpla4GXwLsToHmWg"
-        }
-      ]
-    },
-    {
-      "query": "fort lauderdale airport",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T20:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcmiami.com/weather/stories-weather/live-radar-widespread-rain-thursday-miami-broward-south-florida/3901696/",
-        "https://www.miamiherald.com/news/local/community/broward/article318607168.html",
-        "https://wsvn.com/news/local/miami-dade/fort-lauderdale-airport-ground-stop/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnTY38znNsBLrjsY2Fux-cl-nkxgu9FVSqgKUEauNPpoleL3Uwd5Tg-ex2X0U",
-      "image_credit": "NBC 6 South Florida",
-      "news": [
-        {
-          "url": "https://www.nbcmiami.com/weather/stories-weather/live-radar-widespread-rain-thursday-miami-broward-south-florida/3901696/",
-          "title": "Live radar: South Florida flights grounded, flash flood warning in effect",
-          "publisher": "NBC 6 South Florida",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnTY38znNsBLrjsY2Fux-cl-nkxgu9FVSqgKUEauNPpoleL3Uwd5Tg-ex2X0U"
-        },
-        {
-          "url": "https://www.miamiherald.com/news/local/community/broward/article318607168.html",
-          "title": "Weather alert: Flash flood warnings for Broward County as heavy rain falls",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf5eD6LgIA9YffLBDVdwfynMErbZ-xRvpG2kG7uCP1yAVcN5NoEvUW6xzXDlE"
-        },
-        {
-          "url": "https://wsvn.com/news/local/miami-dade/fort-lauderdale-airport-ground-stop/",
-          "title": "FAA: Ground stop issued at FLL due to thunderstorms; flash flood warning issued for parts of Broward",
-          "publisher": "WSVN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJa-AjnFr0lyjUjhXBiQ8lfsHJh-E2uLz_CBdqTTGzelgxmf428oFcsC18Qz4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8dlRnGRsMAroZnqHojWmpbD-k8Rkx-KG4mi4GBbcLBM4rCk3Plp41mF4yWNc"
         }
       ]
     }
