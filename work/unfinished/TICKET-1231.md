@@ -64,3 +64,9 @@ Physical Moto G Pure microphone/speaker quality, Start/Stop/save, provider sign-
 
 ### 2026-12-14 · #1231 · short chat acceptance
 🟡 Codex, fix/chat-delivery from c95e8f2. One session spent, one physical check remaining, estimated 75% for this slice. Preview 0.69.0 responds to standalone greetings locally. Model failures remain in the transcript without duplicating the error above the keyboard. Next verify the short viewport after a simulated 429 and the signed upgrade. Physical Android and general inference remain separate checks. No coordinator lease claimed.
+
+### 2026-12-17 11:03 UTC · Codex · keyboard and repository intent
+🟡 Pending review, 70% estimated for this slice. One session spent, 1–2 remaining.
+QuantaPhi fix/keyboard-resolver-1231 based on 90696ea. No coordinator lease issued.
+Reproduced clipping at 320×260 in nativeOverlay. After limiting status height and reserving composer space, scripts/keyboard-fit.py passed four sizes with unsent text preserved. Added API 30+ overlay IME padding and activity resize. Direct GitHub suite passed 30 checks, including implicit repair verbs and explicit repository names. Server creation validation retained.
+Next confirm Android CI and test the floating keyboard with a physical device. No deployment or device acceptance claimed.

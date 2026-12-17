@@ -1798,6 +1798,11 @@ body .ba-panel :is(button,summary):focus-visible{outline:3px solid #005fcc!impor
  body .ba-panel .ba-composer{flex:0 1 auto!important;min-height:0!important;max-height:43dvh!important;overflow-y:auto!important;padding:6px 8px max(6px,env(safe-area-inset-bottom))!important;gap:5px!important}
  body .ba-panel .ba-composer textarea:not(.ba-connector-code-output textarea){height:52px;min-height:44px;max-height:72px}
  body .ba-panel .ba-header{min-height:48px;padding:4px 10px}
+ html.bubbles-native-overlay body .ba-panel .ba-composer{
+   max-height:min(100%,max(156px,43dvh))!important;
+   grid-auto-rows:max-content;align-content:start}
+ html.bubbles-native-overlay body .ba-panel .ba-composer>.ba-status{
+   max-height:clamp(22px,calc(43dvh - 134px),80px)!important;overflow-y:auto!important;line-height:20px!important;margin:0!important}
 }
 `;
 document.head.append(chatFitStyle);
@@ -3686,14 +3691,18 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  }
  else if(!embedded&&!ownerGithubNonAction&&(directRequest||githubCheck||createRepository||coderRequest||directCoding)){
   const named=request.match(/\bwww-infinity4\/[A-Za-z0-9_.-]+\b/);
-  // Repository names must be explicitly introduced by "named" or "called".
+  // Prefer explicit names over shorthand like "create RecordB repo".
   // Do not mistake the article "a" in "create a repo" for a repository name.
   const repoName=createRepository?(request.match(/\brepo(?:sitory)?\s+(?:(?:to\s+be\s+)?(?:called|named)|with\s+the\s+name)\s+([A-Za-z0-9_.-]+)/i)?.[1]
    ||request.match(/\b(?:called|named)\s+(?:repo(?:sitory)?\s+)?([A-Za-z0-9_.-]+)/i)?.[1]
    ||request.match(/\b(?:create|make|start|build)\s+(?:(?:me|a|new)\s+)*([A-Za-z][\w.-]*)\s+(?:(?:the|github)\s+)*(?:repo|repository)\b/i)?.[1]
    ||request.match(/\b(?:create|make|start|build)\s+(?:me\s+)?(?:(?:a|new|github)\s+)*(?:repo|repository)\s+([A-Za-z][\w.-]*)\b/i)?.[1]
    ||''):'';
-  let repository=named?.[0]||(repoName?'www-infinity4/'+repoName:'');
+  // A generic instruction is not a repository name. Explicit names remain valid.
+  const explicitName=/\b(?:called|named|with the name)\s+/i.test(request);
+  const placeholder=/^(?:a|an|the|new|repo|repository|github|to|for|with|and|fixer|fix|repair|build)$/i.test(repoName);
+  const targetName=repoName.length>=2&&(explicitName||!placeholder)?repoName:'';
+  let repository=named?.[0]||(targetName?'www-infinity4/'+targetName:'');
   let sourceHint=null;
   // Never silently route the owner's instruction to QuantaPhi when a different
   // repository was selected or the project identity is genuinely uncertain.
