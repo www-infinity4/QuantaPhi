@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-16T23:32:39.050058Z",
+  "checked_at": "2026-12-17T00:08:35.695214Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "CIvp3s-a5nM",
+      "title": "Puella Magi Madoka Magica the Movie: Rebellion Re-Release",
+      "video_id": "CIvp3s-a5nM",
+      "video_title": "Puella Magi Madoka Magica the Movie: Rebellion Re-Release Trailer (2027)  | Jan 2, 3 and 6",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-16T23:36:09Z",
+      "source_url": "https://www.youtube.com/watch?v=CIvp3s-a5nM",
+      "poster": "https://i.ytimg.com/vi/CIvp3s-a5nM/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "viLLC6Sp7Zk",
@@ -735,18 +747,6 @@
       "published_at": "2026-11-19T15:14:32Z",
       "source_url": "https://www.youtube.com/watch?v=E4rPY20fHSE",
       "poster": "https://i.ytimg.com/vi/E4rPY20fHSE/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "pGlzSdv95lI",
-      "title": "Artificial",
-      "video_id": "pGlzSdv95lI",
-      "video_title": "Artificial Trailer #1 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-18T18:13:50Z",
-      "source_url": "https://www.youtube.com/watch?v=pGlzSdv95lI",
-      "poster": "https://i.ytimg.com/vi/pGlzSdv95lI/hqdefault.jpg",
       "google_trending": false
     }
   ]
