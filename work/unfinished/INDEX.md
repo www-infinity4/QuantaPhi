@@ -4,6 +4,7 @@ Read [README](README.md) and root [AGENTS.md](../../AGENTS.md) before editing co
 
 | Project | Canonical issue | Linked source | Dot | Progress | Sessions spent / remaining | Next verified action |
 
+| Creator feed | [#2274](https://github.com/www-infinity4/QuantaPhi/issues/2274) | [TICKET-2274](TICKET-2274.md) | 🟠 | 25% estimated | 1 / 2–4 | Verify #2305 checks |
 | Bubbles / Robot Brain research evidence server | [#1489](https://github.com/www-infinity4/QuantaPhi/issues/1489) | [TICKET-1489](TICKET-1489.md) · isolated live D1 / Worker | 🟡 | 55% estimated; 8 curated entries, 11 categories, read API live | 1 / 2–4 estimate | Exact-head CI/review; verify first cron ingest; then wire read-only tool into Bubbles and Robot Brain |
 | --- | --- | --- | --- | --- | --- | --- |
 | Infinity Radio continuity | [#1915](https://github.com/www-infinity4/QuantaPhi/issues/1915) | [TICKET-1915](TICKET-1915.md) | 🟡 | 65% | 1 / 2 | Verify shuffle and pause on Android |
