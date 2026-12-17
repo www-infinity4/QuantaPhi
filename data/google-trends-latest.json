@@ -3,12 +3,327 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T19:01:12.650295Z",
+  "checked_at": "2026-12-17T19:30:45.163093Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "real ávila - real madrid",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T19:10:00Z",
+      "related_news_urls": [
+        "https://www.si.com/soccer/real-avila-vs-real-madrid-predictions-copa-del-rey-12-17-26",
+        "https://www.managingmadrid.com/116827/real-madrid-announce-squad-for-copa-del-rey-match-against-avila",
+        "https://www.sportsmole.co.uk/football/real-madrid/copa-del-rey/preview/real-avila-vs-real-madrid-prediction-team-news-lineups_611231.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQG4dPlhINkCPMP6bsk0dafMpf5ruisAp6vvixcDEuH8S3Dmdr5baSNFr11c0",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/soccer/real-avila-vs-real-madrid-predictions-copa-del-rey-12-17-26",
+          "title": "Real Avila vs. Real Madrid Predictions: Los Blancos Face Down Ultimate Copa del Rey Underdog",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQG4dPlhINkCPMP6bsk0dafMpf5ruisAp6vvixcDEuH8S3Dmdr5baSNFr11c0"
+        },
+        {
+          "url": "https://www.managingmadrid.com/116827/real-madrid-announce-squad-for-copa-del-rey-match-against-avila",
+          "title": "Real Madrid announce squad for Copa del Rey match against Ávila",
+          "publisher": "Managing Madrid",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzgCUnvYCCUO9Mvu9VJsK46LipdTdDOjA-_fV3Drm4n6VTWJPwGa3_2hO-GcU"
+        },
+        {
+          "url": "https://www.sportsmole.co.uk/football/real-madrid/copa-del-rey/preview/real-avila-vs-real-madrid-prediction-team-news-lineups_611231.html",
+          "title": "Preview: Real Avila vs Real Madrid - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTt0sNoXrnEzGQRgxclLtG7Mz9wm5DMrb7jp7HeG2Yt_BVjjGAHoUibUX-OtUA"
+        }
+      ]
+    },
+    {
+      "query": "real ávila vs real madrid",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T19:10:00Z",
+      "related_news_urls": [
+        "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-deja-casa-guardia-pretoriana-mbappe-courtois-konate-cucurella-valverde-bellingham.html",
+        "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/previas/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026",
+        "https://www.elmundo.es/deportes/futbol/2026/12/16/6b22cd1be9cf4a2d508b45ac.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzjS2mNvjdFKfpzFML3rGIztuJXf6et1U5D8Df-rsBb7BNa1sr9p9sLCkg9pw",
+      "image_credit": "MARCA",
+      "news": [
+        {
+          "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-deja-casa-guardia-pretoriana-mbappe-courtois-konate-cucurella-valverde-bellingham.html",
+          "title": "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzjS2mNvjdFKfpzFML3rGIztuJXf6et1U5D8Df-rsBb7BNa1sr9p9sLCkg9pw"
+        },
+        {
+          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/previas/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026",
+          "title": "Ávila-Real Madrid: comienza la Copa del Rey",
+          "publisher": "Real Madrid CF | Web Oficial",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5P7xTubVNGzx1yXrEJAzgoRQz9d7j0dX6n_9oaAOHSrji5d9UB-GRT_MfbR0"
+        },
+        {
+          "url": "https://www.elmundo.es/deportes/futbol/2026/12/16/6b22cd1be9cf4a2d508b45ac.html",
+          "title": "Un monitor de gimnasio, el sueño de varios africanos, duchas a 600 metros y la realidad del Real Ávila: \"Nuestras butacas eran del Madrid\"",
+          "publisher": "El Mundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr6F0FtxVtty7nNzz28li7l3FpNuDcH2g1RH_4XDvAkzZr86JpE0BS1hd2ZAE"
+        }
+      ]
+    },
+    {
+      "query": "fleetwood vs everton",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T19:10:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
+        "https://www.bbc.com/sport/articles/cm93rvwpg4r4o",
+        "https://www.nytimes.com/athletic/7867680/2026/12/17/everton-trophy-stat-carabao-cup-fleetwood/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7FDeDC_s7Jqzu5tjs5zl7EcMgrsLLDpftt2mvVDn6D9n22cjG5_K60COujTw",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
+          "title": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7FDeDC_s7Jqzu5tjs5zl7EcMgrsLLDpftt2mvVDn6D9n22cjG5_K60COujTw"
+        },
+        {
+          "url": "https://www.bbc.com/sport/articles/cm93rvwpg4r4o",
+          "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3-mzbi2lcaA3oJgXOqhqkb6p7P2lBfWmw5FO6oIc2t8r4HjnsDcCMnOnF844"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7867680/2026/12/17/everton-trophy-stat-carabao-cup-fleetwood/",
+          "title": "Everton, a search for success and a staggering stat among England’s 92 league clubs - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReSOxYPhYK57w8IFqgo1rhSDO7NovlXDjx26Oi_XDa0QC5PCsVdgJ9V9VcrfE"
+        }
+      ]
+    },
+    {
+      "query": "dan crenshaw",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T19:10:00Z",
+      "related_news_urls": [
+        "https://thehill.com/homenews/house/6277633-crenshaw-backs-trump-iran-policy/",
+        "https://komonews.com/news/nation-world/texas-rep-crenshaw-says-he-doesnt-care-about-vances-take-on-the-iran-war-gop-iran-nuclear-bomb-midterms-donald-trump-rrt",
+        "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ0CCHywpI-ar2c7uDSgpTmleFCHUjl0XGTk2u4zw8shUzJe8_TrTnt8B0QW8",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/homenews/house/6277633-crenshaw-backs-trump-iran-policy/",
+          "title": "Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ0CCHywpI-ar2c7uDSgpTmleFCHUjl0XGTk2u4zw8shUzJe8_TrTnt8B0QW8"
+        },
+        {
+          "url": "https://komonews.com/news/nation-world/texas-rep-crenshaw-says-he-doesnt-care-about-vances-take-on-the-iran-war-gop-iran-nuclear-bomb-midterms-donald-trump-rrt",
+          "title": "Texas Rep. Crenshaw says he doesn't care about Vance's take on the Iran war",
+          "publisher": "KOMO",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROPkpe_gkY2fNhhFkJC-FH7eriedkAFhCL-KVx2RMH3YGrCg3IW2VQmgn95i0"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/",
+          "title": "Transcript: Rep. Dan Crenshaw on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD4umTXVIPb34tXrjDRaUcWhlYcAXj018Iz7IBjq79KVkoQoFkH3m6W2iWmEs"
+        }
+      ]
+    },
+    {
+      "query": "ajax - getafe",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T19:10:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
+        "https://www.goal.com/en/news/michel-rings-the-changes-and-makes-ter-stegen-decision/bltb4097f5b670949f2",
+        "https://m.dongqiudi.com/en/news/444872"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWOrxk1bxkpEdMHi2JDhp7exytYDTJLjGt2ViyO28Mn3vqN2_LFxvzmQberLY",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
+          "title": "Preview: Ajax vs Getafe - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWOrxk1bxkpEdMHi2JDhp7exytYDTJLjGt2ViyO28Mn3vqN2_LFxvzmQberLY"
+        },
+        {
+          "url": "https://www.goal.com/en/news/michel-rings-the-changes-and-makes-ter-stegen-decision/bltb4097f5b670949f2",
+          "title": "Míchel rings the changes and makes Ter Stegen decision",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRg2tR8i4TbwHotNYHwnwdfcNK5J3Qmqz2OrE-FtCPTuovBH_6OLdtpEc6yK0U"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/444872",
+          "title": "Ajax welcome back five players for Getafe Conference League clash",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWK33PHMx2IRGm04WpNlTH43hx3HYr3_FOb1goM3-m_zBQQ98oMG3wX3lx3Sw"
+        }
+      ]
+    },
+    {
+      "query": "amc theatres",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T19:10:00Z",
+      "related_news_urls": [
+        "https://www.kmbc.com/article/dunesday-box-office-records-weekend/74709422",
+        "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+        "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5_V26ZhAXkWL_OexNkdWKmUE7ruaGH6Z3f2U4wgIhvBmAMBJySKTK9y_6SpM",
+      "image_credit": "KMBC",
+      "news": [
+        {
+          "url": "https://www.kmbc.com/article/dunesday-box-office-records-weekend/74709422",
+          "title": "'Avengers: Doomsday' could drive a record box office weekend",
+          "publisher": "KMBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5_V26ZhAXkWL_OexNkdWKmUE7ruaGH6Z3f2U4wgIhvBmAMBJySKTK9y_6SpM"
+        },
+        {
+          "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+          "title": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+          "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeM4Rf3YSfXNpaI1KXC2B8_CRN_4AMWn7_6PyuaXqEIWkdpLYEQPCU5-gFFxk"
+        }
+      ]
+    },
+    {
+      "query": "pittsburgh steelers sign browns rb",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T19:00:00Z",
+      "related_news_urls": [
+        "https://www.steelers.com/news/steelers-make-roster-moves-x9608",
+        "https://sports.yahoo.com/nfl/articles/steelers-sign-lightning-fast-veteran-185114623.html",
+        "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179654/steelers-sign-former-browns-running-back"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY",
+      "image_credit": "Steelers.com",
+      "news": [
+        {
+          "url": "https://www.steelers.com/news/steelers-make-roster-moves-x9608",
+          "title": "Steelers make roster moves",
+          "publisher": "Steelers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-sign-lightning-fast-veteran-185114623.html",
+          "title": "Steelers Sign Lightning-Fast Veteran Running Back",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjHax85fpjgUFxsGYBo1CXB8Akoi30dHBi8nrlx8mBqR1blMUSDujlc3Wh09I"
+        },
+        {
+          "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179654/steelers-sign-former-browns-running-back",
+          "title": "Steelers sign former Browns running back",
+          "publisher": "Behind the Steel Curtain",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNGhdxnGajxcXVbozxEPNT4fq6ELTFYJ9DEsxnQkBbO0upBa0PNZ1oJzyoJL0"
+        }
+      ]
+    },
+    {
+      "query": "all star fan vote",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T18:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7868969/2026/12/16/nhl-2027-all-star-game-skills-competition/",
+        "https://sports.yahoo.com/nhl/articles/eight-minnesota-wild-players-feature-180241879.html",
+        "https://www.nhl.com/predators/news/josi-stamkos-forsberg-saros-annunen-all-named-to-nhl-all-star-fan-vote-ballot-2026-12-17"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxZ8rFJC2avmC_U6fxn-fyPF-ZKxRL8EPfOW282lG5Hia-cKOR6TghDdtspb8",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7868969/2026/12/16/nhl-2027-all-star-game-skills-competition/",
+          "title": "NHL announces 2027 All-Star format: U25 skills competition, 3-on-3 international tournament - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxZ8rFJC2avmC_U6fxn-fyPF-ZKxRL8EPfOW282lG5Hia-cKOR6TghDdtspb8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/eight-minnesota-wild-players-feature-180241879.html",
+          "title": "Eight Minnesota Wild Players Feature On 2027 NHL All-Star Game Ballots",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSETlrfxLNAuEcMbWd5hpQ-piSMUc9vSlTZyYToCFUv7PFdJq1P7W6dyiodA0"
+        },
+        {
+          "url": "https://www.nhl.com/predators/news/josi-stamkos-forsberg-saros-annunen-all-named-to-nhl-all-star-fan-vote-ballot-2026-12-17",
+          "title": "Josi, Stamkos, Forsberg, Saros, Annunen All Named to NHL All-Star Fan Vote Ballot",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwQxzrbkvE3g16HpwqMTG27YvacCc3v3klACteyKozLZ9716d2jnDKaPVVGUY"
+        }
+      ]
+    },
+    {
+      "query": "anna archive",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T18:50:00Z",
+      "related_news_urls": [
+        "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/",
+        "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
+        "https://adigitalboom.com/guides/annas-archive-alternatives/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPR3ncB79V7kXqT5jfvF1DHfyqc7EfglLdp6m9fvK0046BYrCSW48ZGdDsNRk",
+      "image_credit": "CyberInsider",
+      "news": [
+        {
+          "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/",
+          "title": "Anna’s Archive shuts down following suspected enforcement action",
+          "publisher": "CyberInsider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPR3ncB79V7kXqT5jfvF1DHfyqc7EfglLdp6m9fvK0046BYrCSW48ZGdDsNRk"
+        },
+        {
+          "url": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
+          "title": "‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action — Anna’s Archive backed up by volunteers, exploring options for long-term preser",
+          "publisher": "Tom's Hardware",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlV8bR3fnyZ-paI5kVsc6XkNnuA_N1Hjt8id44DuGaW0UkHSDD9YU_mcsZ0VI"
+        },
+        {
+          "url": "https://adigitalboom.com/guides/annas-archive-alternatives/",
+          "title": "Anna’s Archive Alternatives: 7 Free, Legal Sites and the Catch With Each",
+          "publisher": "Digital Boom",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1N3kGqohYH3ZC0Oh6dy86Oc9Mjg5-dA8GcwfnUq-blpSJlKtJA0clCKLUY_M"
+        }
+      ]
+    },
+    {
       "query": "tommy tuberville",
-      "approx_searches": "1000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-17T18:30:00Z",
       "related_news_urls": [
         "https://www.usatoday.com/story/news/politics/2026/12/16/tuberville-recognized-family-tears-up-in-farewell-speech/93262224007/",
@@ -38,297 +353,6 @@
           "publisher": "AL.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCDn9gwQK5Q2EMbiDBeskEkFKqy6ycg2sfWw0sTD09MIhpRndi3Lw0zeCb3lY"
-        }
-      ]
-    },
-    {
-      "query": "oliver stark",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T18:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/foxs-best-chance-replace-9-203019204.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJqi4m5jYN4yAVGxdf_wS4yMh3xwH80g_RKthboyoSQXjmGuAbSi6FSyWRUPI",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/foxs-best-chance-replace-9-203019204.html",
-          "title": "Fox's Best Chance To Replace 9-1-1 Is Just Three Weeks Away",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJqi4m5jYN4yAVGxdf_wS4yMh3xwH80g_RKthboyoSQXjmGuAbSi6FSyWRUPI"
-        }
-      ]
-    },
-    {
-      "query": "tuberville",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T18:30:00Z",
-      "related_news_urls": [
-        "https://yellowhammernews.com/governor-elect-tuberville-names-nick-moore-as-secretary-of-workforce-stays-with-a-problem-until-its-solved/",
-        "https://www.al.com/politics/2026/12/tuberville-names-alabamas-next-workforce-secretary.html",
-        "https://wiregrassdailynews.com/featured-news/2026-12-17/enterprise-native-named-alabama-workforce-secretary/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8x7HgweHaQZqT4HMmEjGA-8SIF0vJt1YOwcmhrBm9V5SKR_sEDOJ2sX5fnMY",
-      "image_credit": "Yellowhammer News",
-      "news": [
-        {
-          "url": "https://yellowhammernews.com/governor-elect-tuberville-names-nick-moore-as-secretary-of-workforce-stays-with-a-problem-until-its-solved/",
-          "title": "Governor-elect Tuberville names Nick Moore as Secretary of Workforce: 'Stays with a problem until it's solved'",
-          "publisher": "Yellowhammer News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8x7HgweHaQZqT4HMmEjGA-8SIF0vJt1YOwcmhrBm9V5SKR_sEDOJ2sX5fnMY"
-        },
-        {
-          "url": "https://www.al.com/politics/2026/12/tuberville-names-alabamas-next-workforce-secretary.html",
-          "title": "Tuberville names Alabama’s next workforce secretary",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSf475JS9kbhVQUXs27WBQ354BZMHw7jLk34l75ufqFYqarokRYO2qcyCiG-EQ"
-        },
-        {
-          "url": "https://wiregrassdailynews.com/featured-news/2026-12-17/enterprise-native-named-alabama-workforce-secretary/",
-          "title": "Enterprise Native Named Alabama Workforce Secretary",
-          "publisher": "Wiregrass Daily News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRW8vaRabaj9Vm0g9gZGvJSsiJbL1E58WTDYd0HsKWF90iv_8fC-JXwP5HddI"
-        }
-      ]
-    },
-    {
-      "query": "michael durrell",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T18:20:00Z",
-      "related_news_urls": [
-        "https://www.tmz.com/2026/12/17/michael-durrell-dead/",
-        "https://people.com/michael-durrell-dead-87-beverly-hills-90210-matlock-12389786",
-        "https://www.hollywoodreporter.com/tv/tv-news/michael-durrell-dead-beverly-hills-90210-matlock-1236779372/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScd-IohhX9_1viQaXJMhrSOYOY7qJxDMTDIXqZAWfROucDxkNealq6EdINqIM",
-      "image_credit": "TMZ",
-      "news": [
-        {
-          "url": "https://www.tmz.com/2026/12/17/michael-durrell-dead/",
-          "title": "'Beverly Hills, 90210' Star Michael Durrell Dead at 87",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScd-IohhX9_1viQaXJMhrSOYOY7qJxDMTDIXqZAWfROucDxkNealq6EdINqIM"
-        },
-        {
-          "url": "https://people.com/michael-durrell-dead-87-beverly-hills-90210-matlock-12389786",
-          "title": "‘Beverly Hills, 90210’ and ‘Matlock’ Actor Michael Durrell Dead at 87",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaj7yhDa-I8NL7GrNOdo4x-26yu8C3axhZgY-1v9KOGiDlIYry7RvZOnCxmfM"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/michael-durrell-dead-beverly-hills-90210-matlock-1236779372/",
-          "title": "Michael Durrell, ‘Beverly Hills, 90210’ Actor, Dies at 87",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeAzFn1ElZNaw2_WuiGab6EDDawn6_N77PaVxIpHQT_qGJaYsZs231RLH3GBE"
-        }
-      ]
-    },
-    {
-      "query": "savannah chrisley comments chase baby",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T18:10:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/",
-        "https://people.com/chase-chrisley-welcomes-his-first-baby-after-quietly-tying-the-knot-with-wife-12377807",
-        "https://www.fox5atlanta.com/news/chase-chrisley-reveals-secret-wedding-surprise-newborn"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8wWvB-FMZsZV4Q5oYzNvuNicwobQthgYkrJaqehSTmVocI64ZZU_Lezfx4bM",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/",
-          "title": "Savannah Chrisley addresses parents' silence following brother's baby news",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8wWvB-FMZsZV4Q5oYzNvuNicwobQthgYkrJaqehSTmVocI64ZZU_Lezfx4bM"
-        },
-        {
-          "url": "https://people.com/chase-chrisley-welcomes-his-first-baby-after-quietly-tying-the-knot-with-wife-12377807",
-          "title": "Chase Chrisley Welcomes His First Baby After Quietly Tying the Knot with Wife Sarah: ‘Grateful and Blessed’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTV-JkyJ740H8reo5cdBuxM9TDzVn_WxkObsdttluTeigP1rGMlKfa2pS0qnvM"
-        },
-        {
-          "url": "https://www.fox5atlanta.com/news/chase-chrisley-reveals-secret-wedding-surprise-newborn",
-          "title": "Chase Chrisley reveals secret wedding and surprise newborn",
-          "publisher": "FOX 5 Atlanta",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL1wAX8CRDf4vJ_4J3rOsODWoBi15ZclmTcYpf2XefsWPLfFzvXbmbY_8x4Hw"
-        }
-      ]
-    },
-    {
-      "query": "al hilal sfc vs abha club standings",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T18:10:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en/news/video-an-unusual-moment-did-salem-al-dawsari-cause-watkins-to-miss-a-penalty/blt26929ee74ea80027",
-        "https://www.goal.com/en/news/video-al-hilal-avoid-another-slip-up-and-reclaim-top-spot-with-late-winner/blt74d15d94540a0bab",
-        "https://www.goal.com/en-za/news/video-al-hilal-team-mates-come-to-blows-after-abha-win-in-a-first-for-the-club/blt04585cada2a4a8ea"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3yJmlvsfMAM23f6Nuf9g6OFHIwpKLjjtrtaa_3dJ25I2M9Z85Pb4AeHvFA9s",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en/news/video-an-unusual-moment-did-salem-al-dawsari-cause-watkins-to-miss-a-penalty/blt26929ee74ea80027",
-          "title": "Video: an unusual moment. Did Salem Al-Dawsari cause Watkins to miss a penalty?",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3yJmlvsfMAM23f6Nuf9g6OFHIwpKLjjtrtaa_3dJ25I2M9Z85Pb4AeHvFA9s"
-        },
-        {
-          "url": "https://www.goal.com/en/news/video-al-hilal-avoid-another-slip-up-and-reclaim-top-spot-with-late-winner/blt74d15d94540a0bab",
-          "title": "Video: Al-Hilal avoid another slip-up and reclaim top spot with late win over Abha",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQhI7P5y_k_OH7375C25zFyIzEEfEqSmVlOkxzTi_Hjq6oqong4qfINLeEPGE"
-        },
-        {
-          "url": "https://www.goal.com/en-za/news/video-al-hilal-team-mates-come-to-blows-after-abha-win-in-a-first-for-the-club/blt04585cada2a4a8ea",
-          "title": "Video: Al-Hilal team-mates come to blows after Abha win in a first for the club",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMuvM9CfK7mJjtPYo85zrFai3mpF09xMmU3u6xKtRRhNf6jzYbyGnR_NLv460"
-        }
-      ]
-    },
-    {
-      "query": "cj gardner johnson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T18:10:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25546385-cj-gardner-johnson-hired-dc-new-smyrna-beach-hs-after-bills-release",
-        "https://www.si.com/college/florida/football/two-former-gators-football-defenders-hired-as-high-school-coaches",
-        "https://www.news-journalonline.com/story/sports/high-school/football/2026/12/17/cj-gardner-johnson-retired-coach-new-smyrna-beach-football/93278332007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_csAFNmROQyFXkGdrwJB-3fEq64Zfi6GO725jPq7SXVdIytY1fQQvR5-X2Vk",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25546385-cj-gardner-johnson-hired-dc-new-smyrna-beach-hs-after-bills-release",
-          "title": "C.J. Gardner-Johnson Hired as DC at New Smyrna Beach HS After Bills Release",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_csAFNmROQyFXkGdrwJB-3fEq64Zfi6GO725jPq7SXVdIytY1fQQvR5-X2Vk"
-        },
-        {
-          "url": "https://www.si.com/college/florida/football/two-former-gators-football-defenders-hired-as-high-school-coaches",
-          "title": "Two Former Gators Football Defenders Hired as High School Coaches",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt_5vyAkZ2HVWH-3CJZRbkAtRkr3hYI8psBdt8LLy-TcQzP-CBbfaUzmja3nw"
-        },
-        {
-          "url": "https://www.news-journalonline.com/story/sports/high-school/football/2026/12/17/cj-gardner-johnson-retired-coach-new-smyrna-beach-football/93278332007/",
-          "title": "Super Bowl champ CJ Gardner-Johnson hired as New Smyrna Beach football assistant",
-          "publisher": "Daytona Beach News-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdJ_Nz-Ti5L76g4aEbLdjsixs2j5jz6sp2mfsqrUxJfSBp62Q1dljmOCo71-I"
-        }
-      ]
-    },
-    {
-      "query": "west indies vs pakistan",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T18:00:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report",
-        "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html",
-        "https://trinidadexpress.com/sports/local/wi-let-it-slip/article_fc6404fb-5ea4-4be4-9bfa-0714b316c467.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxwqftbSVMsDZVATZMvFMEnGdlVztp14ndGtSb5qN9QaZRRgmP23iL5n8Hw5o",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report",
-          "title": "Fatima Sana does it with ball and bat as Pakistan go 1-0 up against West Indies",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxwqftbSVMsDZVATZMvFMEnGdlVztp14ndGtSb5qN9QaZRRgmP23iL5n8Hw5o"
-        },
-        {
-          "url": "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html",
-          "title": "Fatima Sana leads from front with 3-47 and 77* as Pakistan begin ODI series on winning note",
-          "publisher": "Pakistan Cricket Board (PCB)",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPmEwt36K8T8tTdmPz1ubG1Dvym0sVZ8LAzNVLqiYzE399HqDC60apgI4ZdRA"
-        },
-        {
-          "url": "https://trinidadexpress.com/sports/local/wi-let-it-slip/article_fc6404fb-5ea4-4be4-9bfa-0714b316c467.html",
-          "title": "WI LET IT SLIP",
-          "publisher": "Trinidad Express Newspapers",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuD4Y-d6l58c_SAGrYRIvx76boGLKV2-ZrDckFbfc_uEfFy93A8k6F-qGbCUQ"
-        }
-      ]
-    },
-    {
-      "query": "new braunfels high school",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T17:40:00Z",
-      "related_news_urls": [
-        "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/",
-        "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
-        "https://herald-zeitung.com/news/new-braunfels-hs-evacuating-due-to-reported-threat/article_c91c45a4-f975-494b-9e7c-2091c9e9ee83.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStLNQFvmoE2ayTG4OIsxVK9tFgqnKNEnGt6Xs9bRA_ikKSCCzKShQZC7Vtmt8",
-      "image_credit": "KSAT",
-      "news": [
-        {
-          "url": "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/",
-          "title": "New Braunfels High School placed on ‘hold’ protocol over reported threat, district says",
-          "publisher": "KSAT",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStLNQFvmoE2ayTG4OIsxVK9tFgqnKNEnGt6Xs9bRA_ikKSCCzKShQZC7Vtmt8"
-        },
-        {
-          "url": "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff",
-          "title": "New Braunfels High School students evacuated by bus under police escort after threat",
-          "publisher": "WOAI",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmHMkGU10MTD-55wljRFm1rNCDdHfvMg4QKpe9ya0OCfC0NI7N7ZZdCO-rTg"
-        },
-        {
-          "url": "https://herald-zeitung.com/news/new-braunfels-hs-evacuating-due-to-reported-threat/article_c91c45a4-f975-494b-9e7c-2091c9e9ee83.html",
-          "title": "New Braunfels HS evacuating due to reported threat",
-          "publisher": "Herald-Zeitung",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKjvxmj6ZOHerLlAb6I2GTnFF8PBcMpb-1Oi7nuL1A1b0Zf-92LiZOGBy61nA"
-        }
-      ]
-    },
-    {
-      "query": "wsl",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T17:30:00Z",
-      "related_news_urls": [
-        "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/",
-        "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJcmOhhVwHxyXLE14r_2W22PMpZUlWOauxSAiKPdUwA_ZU5kOtmhniTq1Zh0",
-      "image_credit": "The Inertia",
-      "news": [
-        {
-          "url": "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/",
-          "title": "The World Surf League’s New Format Has Produced Exactly What Everyone Wanted",
-          "publisher": "The Inertia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQJcmOhhVwHxyXLE14r_2W22PMpZUlWOauxSAiKPdUwA_ZU5kOtmhniTq1Zh0"
-        },
-        {
-          "url": "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/",
-          "title": "World Surf League Announces 2027 Championship Tour Schedule",
-          "publisher": "Surf News Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB298xi-z4dJl8xjIxuSdBxXe531SrH1eYrGAk9w1ci8LNGS0y2kPo6vnPzcI"
         }
       ]
     }
