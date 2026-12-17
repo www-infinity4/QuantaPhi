@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T08:31:04.843378Z",
+  "checked_at": "2026-12-17T09:00:53.098979Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "india national cricket team vs sri lanka national cricket team",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-17T08:40:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-report",
+        "https://sports.yahoo.com/cricket/articles/first-team-ever-international-cricket-070100126.html",
+        "https://www.cricbuzz.com/cricket-news/141322/rohits-179-takes-india-to-series-levelling-win-despite-late-wellalage-fight"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQueunXp1nk8lwJpaA9kdTDzd8Nck8mIbKKtF1XQ9p1jDbXPHhZ_k95ODdaY1A",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-report",
+          "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQueunXp1nk8lwJpaA9kdTDzd8Nck8mIbKKtF1XQ9p1jDbXPHhZ_k95ODdaY1A"
+        },
+        {
+          "url": "https://sports.yahoo.com/cricket/articles/first-team-ever-international-cricket-070100126.html",
+          "title": "First team ever in international cricket! India create history with 96-run win over Sri Lanka",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShw7jSEs-2xv2_ksNb248lquyMi27rQqQiB38oH4zz_UNM7UYcw6tez4UilG0"
+        },
+        {
+          "url": "https://www.cricbuzz.com/cricket-news/141322/rohits-179-takes-india-to-series-levelling-win-despite-late-wellalage-fight",
+          "title": "Rohit's 179 takes India to series-levelling win despite late Wellalage fight",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj0ZCwwXR-RX59dl3eG5tK69ThfC19OcYm52zZ9T_0-2K2aQT_VoYiK5H-dyc"
+        }
+      ]
+    },
+    {
+      "query": "keke palmer",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T08:30:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
+        "https://apnews.com/article/actor-awards-keke-palmer-11230628e4714267787722e686c04793",
+        "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSSLvh6STfLUQJubOEqiRxjzl1NkmECyOeBCXxvc6Ho57y3Chq1FYTP3TjVe8",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
+          "title": "Keke Palmer to Host SAG-AFTRA's Actor Awards on Feb. 28",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSSLvh6STfLUQJubOEqiRxjzl1NkmECyOeBCXxvc6Ho57y3Chq1FYTP3TjVe8"
+        },
+        {
+          "url": "https://apnews.com/article/actor-awards-keke-palmer-11230628e4714267787722e686c04793",
+          "title": "Keke Palmer to host 2027 Actor Awards, formerly known as the SAG Awards",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuzg4m--DNAO1xt6jdT8_b2bL5tb229iO9a7hScOXe011fhFvcCXCklAbDl0g"
+        },
+        {
+          "url": "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/",
+          "title": "Keke Palmer Tapped To Host SAG-AFTRA’s Actor Awards Ceremony On Netflix",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSslaPsJLgbDo0B_0CJUyHnQbQJMOyMrcLYQkH4FSjWXkinzcE1WiqUFb5J3I"
+        }
+      ]
+    },
+    {
+      "query": "chipotle",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T08:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+        "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+        "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStXLRD0FkYxnPJXQm78PY1DFnvVF-m04BehD-y4RfJNVAKfhRyaWcjKUTW294",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+          "title": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStXLRD0FkYxnPJXQm78PY1DFnvVF-m04BehD-y4RfJNVAKfhRyaWcjKUTW294"
+        },
+        {
+          "url": "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+          "title": "Dual-Sided Plancha Grill FAQ",
+          "publisher": "Chipotle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpNe545B_tiOHe97hmAa66PA6qKYdTdY31BD_Ssj4ZEmWVTC4XP8xgPkoL59c"
+        },
+        {
+          "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+          "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+          "publisher": "WIRED",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtIsNGTQsyWYT4RQ3_Cr78yPFSWcGo_oD-MC-fljW2qBvf36-kQ72nWglHPgI"
+        }
+      ]
+    },
+    {
+      "query": "mexican",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T08:00:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/world/video/2026/dec/16/mexicos-claudia-sheinbaum-responds-to-trump-calling-her-a-great-ballet-dancer-video",
+        "https://people.com/mexican-president-corrects-trump-after-he-refers-to-her-as-great-ballet-dancer-12386678",
+        "https://www.ms.now/on-the-line/watch/president-of-mexico-sheinbaum-reminds-trump-she-has-a-phd-in-energy-engineering-2524204611829"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFv8y8RFQOAFtx_ZbwDDC_ZVaWyx8On9zQdgZLAJEJ7lPlPLttcou5TcsIC5A",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/world/video/2026/dec/16/mexicos-claudia-sheinbaum-responds-to-trump-calling-her-a-great-ballet-dancer-video",
+          "title": "Mexico’s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer' - video",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFv8y8RFQOAFtx_ZbwDDC_ZVaWyx8On9zQdgZLAJEJ7lPlPLttcou5TcsIC5A"
+        },
+        {
+          "url": "https://people.com/mexican-president-corrects-trump-after-he-refers-to-her-as-great-ballet-dancer-12386678",
+          "title": "Mexican President Corrects Trump After He Refers to Her as ‘A Great Ballet Dancer’: ‘I Studied for a Doctorate’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMG2myOaWKBssLA8KnzTuik08pvuW6FqF72121muw3m4xXQL9OqgKM4tTZuV0"
+        },
+        {
+          "url": "https://www.ms.now/on-the-line/watch/president-of-mexico-sheinbaum-reminds-trump-she-has-a-phd-in-energy-engineering-2524204611829",
+          "title": "Mexican President Sheinbaum reminds Trump she has a PhD in energy engineering",
+          "publisher": "MS NOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRok_ac1BJyCLmYLsV5YqQ4JmS1P95ADeV1yvfnR8WKiBuuDevP44ZEfogd-8U"
+        }
+      ]
+    },
     {
       "query": "荣梓杉",
       "approx_searches": "100+",
       "published_at": "2026-12-17T08:00:00Z",
       "related_news_urls": [
         "https://news.ifeng.com/c/8yvfVXrgoUI",
-        "https://www.sinchew.com.my/news/20261216/entertainment/8201216",
-        "https://www.wenxuecity.com/news/2026/12/16/ent-296767.html"
+        "https://www.wenxuecity.com/news/2026/12/16/126868707.html",
+        "https://www.epochtimes.com/gb/26/12/16/n14908408.htm"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYufTB-PMfR6KdnTIu3MY1hHGtzeKK7fsEqH9nfdIh-igtRC_tnHmQSEVU7Yw",
       "image_credit": "凤凰网",
@@ -26,18 +166,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYufTB-PMfR6KdnTIu3MY1hHGtzeKK7fsEqH9nfdIh-igtRC_tnHmQSEVU7Yw"
         },
         {
-          "url": "https://www.sinchew.com.my/news/20261216/entertainment/8201216",
-          "title": "荣姓男星玩多P拍不雅片遭捕 网疯猜是荣梓杉！ - 娱乐 - 国外娱乐 - 中港台",
-          "publisher": "Sin Chew Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqDJ6JxRm33XrwF7nxx_N3WczwyMznVjvv79TiE3ejJ4w7vVGzEXR9YcHB5no"
-        },
-        {
-          "url": "https://www.wenxuecity.com/news/2026/12/16/ent-296767.html",
-          "title": "“朱朝阳”荣梓杉被传刑拘 微博停更一月 3部待播剧未表态",
+          "url": "https://www.wenxuecity.com/news/2026/12/16/126868707.html",
+          "title": "“荣姓影星涉嫌聚众淫乱被刑拘”登上中国热搜",
           "publisher": "文学城",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ1QZZf48GBeVYep0Uw878GkhHyaUbXS0-cFGR21ON7mBKQCWhnYvw8lte25c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpyj5bla4P4Gy5FrNJmK86BDzzHy2pt_IR9V6IabWNSr1VrTNBbt5kPT_-d4g"
+        },
+        {
+          "url": "https://www.epochtimes.com/gb/26/12/16/n14908408.htm",
+          "title": "男星榮梓杉捲入刑拘傳聞 多個相關話題登熱搜",
+          "publisher": "大紀元",
+          "description": "",
+          "image_url": null
         }
       ]
     },
@@ -47,7 +187,7 @@
       "published_at": "2026-12-17T07:40:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/movies/articles/1-clue-basically-confirms-spoiler-175628743.html",
-        "https://www.gamesradar.com/entertainment/marvel-movies/the-hero-at-the-beginning-of-avengers-doomsday-might-not-be-the-one-from-their-iconic-film-series-thanks-to-this-set-detail/",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-spider-man-suit-alex-ross/",
         "https://karlobag.eu/en/entertainment/tobey-maguire-s-spider-man-in-avengers-doomsday-could-get-a-new-iron-spider-suit-s7w8c/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSjGoAHSUSkCnNdKpGVb6XVl1PXWKwKCMKOsopD5r54n4_QRZe6uMi08RM5iY",
@@ -61,11 +201,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSjGoAHSUSkCnNdKpGVb6XVl1PXWKwKCMKOsopD5r54n4_QRZe6uMi08RM5iY"
         },
         {
-          "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-hero-at-the-beginning-of-avengers-doomsday-might-not-be-the-one-from-their-iconic-film-series-thanks-to-this-set-detail/",
-          "title": "The hero at the beginning of Avengers: Doomsday might not be the one from their iconic film series, thanks to this set detail",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-spider-man-suit-alex-ross/",
+          "title": "The [SPOILER] suit from Avengers: Doomsday's opening is a concept idea 25 years in the making",
           "publisher": "GamesRadar+",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv9Uy1ZNruof7Q0XrrRCozU9RpuasOaGcQWVx7ALW7feVU289XxK2qDlxmNys"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzvHxABgw2RrAtwMk5tFOBa5W97fgJTjtsrWHU8ROvXE3FvbBLJSKeZbIMKzk"
         },
         {
           "url": "https://karlobag.eu/en/entertainment/tobey-maguire-s-spider-man-in-avengers-doomsday-could-get-a-new-iron-spider-suit-s7w8c/",
@@ -81,33 +221,33 @@
       "approx_searches": "500+",
       "published_at": "2026-12-17T07:30:00Z",
       "related_news_urls": [
-        "https://www.wvlt.tv/2026/12/16/knox-county-libraries-see-major-internet-outage/",
-        "https://www.yahoo.com/news/articles/wi-fi-outage-impacts-operations-231909949.html",
-        "https://cedarnews.net/newstasks/1293845/internet-outage-knox-libraries-see-major/"
+        "https://www.dailymail.com/sciencetech/article-16369133/internet-shutdown-warning-skynet-social-media.html",
+        "https://www.yahoo.com/news/science/articles/internet-shut-down-viral-skynet-140541941.html",
+        "https://www.orissapost.com/digital-nightmare/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5MWCVkJ_VBLShHr8PvnBpiPBGCuh8i62zcNHc4_4p9Ih3ACU_ENVQ3xYfId0",
-      "image_credit": "WVLT",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSy8UQymmcTnirfoZNFqIJm8el9etU6Sw8eZzm95vzYA_34oznOdaPV0mXVKE",
+      "image_credit": "Daily Mail",
       "news": [
         {
-          "url": "https://www.wvlt.tv/2026/12/16/knox-county-libraries-see-major-internet-outage/",
-          "title": "Knox County libraries see ‘major internet outage’",
-          "publisher": "WVLT",
+          "url": "https://www.dailymail.com/sciencetech/article-16369133/internet-shutdown-warning-skynet-social-media.html",
+          "title": "Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
+          "publisher": "Daily Mail",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5MWCVkJ_VBLShHr8PvnBpiPBGCuh8i62zcNHc4_4p9Ih3ACU_ENVQ3xYfId0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSy8UQymmcTnirfoZNFqIJm8el9etU6Sw8eZzm95vzYA_34oznOdaPV0mXVKE"
         },
         {
-          "url": "https://www.yahoo.com/news/articles/wi-fi-outage-impacts-operations-231909949.html",
-          "title": "Wi-Fi outage impacts operations at McGhee Tyson Airport",
+          "url": "https://www.yahoo.com/news/science/articles/internet-shut-down-viral-skynet-140541941.html",
+          "title": "'The Internet Will Shut Down': Viral Skynet Warning Draws 22 Million Views",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRzzUG97RyKyqcyBJgQxcUznJmhADjdJuoP5raDLc0OKLfP5Xkch1PAt0VC-g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9wBL95ZVHjrxBIMylYT_ha2BcZnSE92q0vzdZofFYmHrxhVb_Vxz3Ka4BlKw"
         },
         {
-          "url": "https://cedarnews.net/newstasks/1293845/internet-outage-knox-libraries-see-major/",
-          "title": "Knox County libraries see ‘major internet outage’",
-          "publisher": "cedarnews.net",
+          "url": "https://www.orissapost.com/digital-nightmare/",
+          "title": "Digital Nightmare",
+          "publisher": "OrissaPOST",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX6TTvKu8pZOnH4LqNE043mq4T5RiqeW1NWi32dn7RZ9ABKShaI5I83pUbZqM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNe24raP77DUL0kpuaKhORQTn-F9derbexnbUyNAk66EpZEWF5_j_mmSPzkRI"
         }
       ]
     },
@@ -116,19 +256,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-17T07:30:00Z",
       "related_news_urls": [
-        "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/",
+        "https://people.com/meghan-markle-prince-harry-not-invited-royals-pre-christmas-lunch-12378678",
         "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
-        "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301"
+        "https://www.marieclaire.com/celebrity/royals/princess-kate-blue-velvet-blazer-christmas-lunch-palace/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-98Aa7mZIk_vZD_uEUW2a4Z_dj1qWSwMklArVu9fWBnT4eJxPK8E2wXek21Q",
-      "image_credit": "The Hill",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8x0ur9SPLgkknHl3fSmc-LjAV9vmAC6Qhp1T2GAx94sv3fz822awjrapxLg",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/",
-          "title": "Meghan, Prince Harry weren’t invited to King Charles’ pre-Christmas lunch",
-          "publisher": "The Hill",
+          "url": "https://people.com/meghan-markle-prince-harry-not-invited-royals-pre-christmas-lunch-12378678",
+          "title": "Meghan Markle and Prince Harry Not Invited to King Charles’ Christmas Lunch as Royals Gather at Buckingham Palace",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-98Aa7mZIk_vZD_uEUW2a4Z_dj1qWSwMklArVu9fWBnT4eJxPK8E2wXek21Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8x0ur9SPLgkknHl3fSmc-LjAV9vmAC6Qhp1T2GAx94sv3fz822awjrapxLg"
         },
         {
           "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
@@ -138,22 +278,22 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe92wv74bt9QUteqHbfW8lUbMiUuTtqE2wIKsxyQU-FeaOrgK8aL2a5n59Xx8"
         },
         {
-          "url": "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301",
-          "title": "Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away",
-          "publisher": "People.com",
+          "url": "https://www.marieclaire.com/celebrity/royals/princess-kate-blue-velvet-blazer-christmas-lunch-palace/",
+          "title": "Princess Kate Goes for Blue Velvet and Pearls at a Palace Christmas Lunch",
+          "publisher": "Marie Claire",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVfFeQJjIAv36Kh917CNzCwuy6hxX8-AeI3SF5L02EiUIwc9Hjq_hdUxq6JYU"
         }
       ]
     },
     {
       "query": "black panther",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-17T07:20:00Z",
       "related_news_urls": [
         "https://www.denofgeek.com/movies/black-panther-2-tchalla-best-stories-king-of-the-dead/",
         "https://www.redcarpet-fashionawards.com/2026/12/15/letitia-wright-saved-her-most-glamorous-prada-look-for-the-avengers-doomsday-world-premiere/",
-        "https://thedirect.com/article/black-panther-wakanda-forever-letitia-wright-skinny-marvel-movie"
+        "https://apnews.com/video/letitia-wright-carries-chadwick-boseman-with-her-2cb554e218334893860773487ecada68"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKe1WBZamX4NNRbohDmyNJ6EvpCIBzz_3P0EqJu7BZTADdwqagGSZhCstxZZE",
       "image_credit": "Den of Geek",
@@ -173,11 +313,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsyBH9VzwrDsiJ14_OrcZn5XmV_KmdzahfpLecDzT3sPQMZlHyfev7nlVPaCY"
         },
         {
-          "url": "https://thedirect.com/article/black-panther-wakanda-forever-letitia-wright-skinny-marvel-movie",
-          "title": "Letitia Wright Admits The Internet Calling Her 'Too Skinny' In Black Panther: Wakanda Forever Changed How She Prepared For Her Next Marvel Movie",
-          "publisher": "The Direct",
+          "url": "https://apnews.com/video/letitia-wright-carries-chadwick-boseman-with-her-2cb554e218334893860773487ecada68",
+          "title": "Letitia Wright carries Chadwick Boseman with her",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh571SGeNkEQVlr-Vab3vA1szfVus6lIDj1_cE7oxVbWYMWOOSrQJaDYCWQfE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEr3-pV_hfON8f92l9WP6G4K9mkOeiZF1c4NKSAmxp8tjIRzQkpmQHnxvbpRc"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "شبكة تواصل الإخبارية",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSR88fpH_Jz0L3i_EmpmsrkYfSoqdPbb7RL8ZNBkvGV330KdMvC8OT4EC4dgyc"
-        }
-      ]
-    },
-    {
-      "query": "sa vs eng",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T07:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
-        "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
-        "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRKetvHgVuVfCLcpVrhSUfb4YB1u76-hzHkXvZI09RadUZORnDCGSb7S9IeOE",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
-          "title": "South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRKetvHgVuVfCLcpVrhSUfb4YB1u76-hzHkXvZI09RadUZORnDCGSb7S9IeOE"
-        },
-        {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
-          "title": "South Africa v England: first men’s cricket Test, day one – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp36042aBQLUHKCLEUDSBdhl_VBQTCSQBVecD2MdEbDz0ZQFhMq3ZzVZu1i_E"
-        },
-        {
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
-          "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-gSctYaPmseElyW7L95ovYg05AiSpH5NXtHJqO8iq_nR5XKmJ3VQ4ykMD2TE"
-        }
-      ]
-    },
-    {
-      "query": "simu liu",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T06:50:00Z",
-      "related_news_urls": [
-        "https://people.com/simu-liu-pauses-red-carpet-fix-wife-allison-hsu-gown-hem-avengers-doomsday-premiere-12383352",
-        "https://www.insauga.com/blockbuster-movie-starring-mississaugas-simu-liu-opens-across-north-america/",
-        "https://www.facebook.com/deadline/videos/falcon-and-captain-america-team-up-danny-ramirez-and-anthony-mackie-having-some/1735058008346964/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROFsOWIEBiqb40CFcX59kGBNDn8Bs6B67qRbmJWnBgYqQwTRmFtQNX6hiPfYs",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/simu-liu-pauses-red-carpet-fix-wife-allison-hsu-gown-hem-avengers-doomsday-premiere-12383352",
-          "title": "Simu Liu Pauses Red Carpet to Fix Wife Allison Hsu’s Gown Hem at Avengers: Doomsday Premiere",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROFsOWIEBiqb40CFcX59kGBNDn8Bs6B67qRbmJWnBgYqQwTRmFtQNX6hiPfYs"
-        },
-        {
-          "url": "https://www.insauga.com/blockbuster-movie-starring-mississaugas-simu-liu-opens-across-north-america/",
-          "title": "Blockbuster movie starring Mississauga’s Simu Liu opens across North America",
-          "publisher": "insauga.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE6PsPZlz5d6dtbrlksBS_ab7NwWBkytKomhwUbG8e0uz7OQJ4q9lPJEZe0bo"
-        },
-        {
-          "url": "https://www.facebook.com/deadline/videos/falcon-and-captain-america-team-up-danny-ramirez-and-anthony-mackie-having-some/1735058008346964/",
-          "title": "Deadline Hollywood. Trapt · Headstrong. Falcon and Captain America team up! Danny Ramirez and Anthony Mackie having some fun on the #AvengersDoomsday LA premiere carpet",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "gifts for dad",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T06:50:00Z",
-      "related_news_urls": [
-        "https://www.bgr.com/2346588/best-car-gadget-gifts-dad-2026/",
-        "https://twaslnews1.twaslnews.com/9751771/",
-        "https://www.theguardian.com/thefilter-us/2026/dec/11/best-gifts-for-dads"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmg-krJZesVKX4h7OKTtct5Lv2AWF0VKsXrqc0fTnr3JzkjXH6RBGbtveQz3o",
-      "image_credit": "BGR",
-      "news": [
-        {
-          "url": "https://www.bgr.com/2346588/best-car-gadget-gifts-dad-2026/",
-          "title": "The 4 Best Car Gadgets And Gifts For A Dad Who Has Everything",
-          "publisher": "BGR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmg-krJZesVKX4h7OKTtct5Lv2AWF0VKsXrqc0fTnr3JzkjXH6RBGbtveQz3o"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/9751771/",
-          "title": "Gifts For Dad: VeoPulse B-PRO 2 and Garmin Dash Cam 57",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKoxBadyJFxYqIXkscAiS0ujbslQUnvT66G0qxnFqH8Y2EHNpmJ4qUF3at05M"
-        },
-        {
-          "url": "https://www.theguardian.com/thefilter-us/2026/dec/11/best-gifts-for-dads",
-          "title": "‘The best razor I’ve ever had’: the 17 best gifts in the US for dads, according to dads | Life and style",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTLL-NqS83sFApWxkezVD9ov4ABkob2qHK1wPG93RN2uX2gYrnT5C6HItDjhE"
-        }
-      ]
-    },
-    {
-      "query": "abc7",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T06:50:00Z",
-      "related_news_urls": [
-        "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
-        "https://cwibc.co.id/en/lee-levin-abc7-chicago-retirement",
-        "https://beritajejaring.co.id/en/lee-levin-retires-abc7-chicago"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOlO79rCNHMNlpnlmPLML_VFKwlfOriQHox2TfdbiYOxJOuvfCsafLARHrT8",
-      "image_credit": "ABC7 Chicago",
-      "news": [
-        {
-          "url": "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
-          "title": "ABC7 Chicago director Lee Levin retiring after 34 years",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGOlO79rCNHMNlpnlmPLML_VFKwlfOriQHox2TfdbiYOxJOuvfCsafLARHrT8"
-        },
-        {
-          "url": "https://cwibc.co.id/en/lee-levin-abc7-chicago-retirement",
-          "title": "ABC7 Chicago Director Lee Levin Retires After 34 Years",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlyjnUDjjmy0HCryloqceJSQH01QTjo7xCBNWGI3ETGvq_W93YSZKHiUacIU8"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/lee-levin-retires-abc7-chicago",
-          "title": "ABC7 Chicago Director Lee Levin Retires After 34 Years",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpjhY09__6zPCnbtmHdYnCu4yaupd8LC-qaVc8Tk1yBpgb-ANmxOfORy8Og7s"
         }
       ]
     }
