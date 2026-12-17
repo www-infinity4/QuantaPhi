@@ -3,301 +3,63 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T03:01:14.241469Z",
+  "checked_at": "2026-12-17T03:31:03.128601Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "kyrie irving",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T02:40:00Z",
+      "query": "aaron gordon",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T03:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
-        "https://sports.yahoo.com/nba/articles/kyrie-irving-injury-latest-mavericks-022606913.html",
-        "https://www.nba.com/news/kyrie-irving-out-hand-against-bucks"
+        "https://www.hoopsrumors.com/2026/12/nuggets-hornets-have-discussed-gordon-reid-swap.html",
+        "https://bleacherreport.com/articles/25546161-nuggets-reportedly-very-active-trade-talks-surrounding-aaron-gordon-more-amid-jokic-angst",
+        "https://sports.yahoo.com/nba/articles/sources-nuggets-actively-engaged-trade-022111388.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpVGgTzPVLKkX_BQgGADifomAo1VQRklJZYlbCaPDZLHUFKvb3E6SyOP71i7I",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJRgXtHutbmFnevRIAfzQBdfiXIv7AVVrYt7hVJisH811KOuRrkfhvLUAkt0k",
+      "image_credit": "Hoops Rumors",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
-          "title": "Mavericks' Kyrie Irving exits return with left knee soreness",
-          "publisher": "ESPN",
+          "url": "https://www.hoopsrumors.com/2026/12/nuggets-hornets-have-discussed-gordon-reid-swap.html",
+          "title": "Nuggets, Hornets Have Discussed Gordon, Reid Swap",
+          "publisher": "Hoops Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpVGgTzPVLKkX_BQgGADifomAo1VQRklJZYlbCaPDZLHUFKvb3E6SyOP71i7I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJRgXtHutbmFnevRIAfzQBdfiXIv7AVVrYt7hVJisH811KOuRrkfhvLUAkt0k"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/kyrie-irving-injury-latest-mavericks-022606913.html",
-          "title": "Kyrie Irving injury update: Latest update on Mavericks star after leaving Mavs-Nets game",
+          "url": "https://bleacherreport.com/articles/25546161-nuggets-reportedly-very-active-trade-talks-surrounding-aaron-gordon-more-amid-jokic-angst",
+          "title": "Nuggets Reportedly 'Very Active' in Trade Talks Surrounding Aaron Gordon, More amid Jokic 'Angst'",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaCgBewxKYaMb5sun8QAZPMWTzUjXXe71VYD1F_EGHE-Tf61O87BEL13TNF5I"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/sources-nuggets-actively-engaged-trade-022111388.html",
+          "title": "Sources: Nuggets actively engaged in trade talks surrounding Aaron Gordon",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTUZq6upQuteY3QgnWPPn0Rs4WnpgtAeUyvmOnICja7L6wgF72jLguS5ux_Jo"
-        },
-        {
-          "url": "https://www.nba.com/news/kyrie-irving-out-hand-against-bucks",
-          "title": "Kyrie Irving (hand) misses game against Bucks",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rkCpHmAKl5E5Q6BEnvzn9roEbuwiEemIefETObyuPmMn41LtFowXq5EVzuA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfRxl1VQX3xUzZbdZsHXPSHHnjzfVapusrgUYK6-SUcUzmfP0ejY4ofZEyCmY"
         }
       ]
     },
     {
-      "query": "phoenix suns vs detroit pistons",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:40:00Z",
+      "query": "scottie barnes",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T03:10:00Z",
       "related_news_urls": [
-        "https://www.detroitbadboys.com/detroit-pistons-game-day/51775/pistons-vs-suns-discussion-game-time-tv-odds-and-more",
-        "https://www.actionnetwork.com/nba/nba-predictions-for-pistons-vs-suns-hornets-vs-clippers-more-wednesday-dec-16",
-        "https://www.dimers.com/nba/predictions/2026_58_det_phx"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3idzvYcK4VLccnZa0QgVf6L-m9WkxQ9oglmLCXnfnB2r_me0G4YJPVYcLRMY",
-      "image_credit": "Detroit Bad Boys",
-      "news": [
-        {
-          "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51775/pistons-vs-suns-discussion-game-time-tv-odds-and-more",
-          "title": "Pistons vs. Suns Discussion: Game Time, TV, Odds, and More",
-          "publisher": "Detroit Bad Boys",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3idzvYcK4VLccnZa0QgVf6L-m9WkxQ9oglmLCXnfnB2r_me0G4YJPVYcLRMY"
-        },
-        {
-          "url": "https://www.actionnetwork.com/nba/nba-predictions-for-pistons-vs-suns-hornets-vs-clippers-more-wednesday-dec-16",
-          "title": "NBA Predictions for Suns vs Pistons, Clippers vs Hornets, More (Dec. 16)",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL4n3QLzj7IrGdQT9Memr-aQZrcyt2pWDnmfeFSEIVc3yZ67JOf7tJdD8EPsM"
-        },
-        {
-          "url": "https://www.dimers.com/nba/predictions/2026_58_det_phx",
-          "title": "Suns vs. Pistons Prediction, Picks & Odds [12/16/2026]",
-          "publisher": "Dimers",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT40ygw_Y1939tTqY7X9sUPhjcouFycjbI2rEYVjbwg6-O60dqLZcaXNNNC15Q"
-        }
-      ]
-    },
-    {
-      "query": "celtics score",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
-        "https://nesn.com/boston-celtics/news/celtics-coach-joe-mazzulla-nobody-expected-players/f8dcaaade19731de578b63c0",
-        "https://www.yardbarker.com/nba/articles/celtics_coach_mazzulla_reveals_his_mma_fight_life/s1_17349_44720535"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9H9PVhAQQtLAh7F5PhTCyGIZjKGq6ZzOCEZRh4aVHaeIf3G763IKXmY-IOSE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
-          "title": "The fight life of Celtics coach Joe Mazzulla",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9H9PVhAQQtLAh7F5PhTCyGIZjKGq6ZzOCEZRh4aVHaeIf3G763IKXmY-IOSE"
-        },
-        {
-          "url": "https://nesn.com/boston-celtics/news/celtics-coach-joe-mazzulla-nobody-expected-players/f8dcaaade19731de578b63c0",
-          "title": "Celtics Coach Joe Mazzulla Did Something Nobody Expected in Front of His Players",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSimmMIRd9fD-OXK1s8zoaP5KPUfZBoJIrc7A4skOsz5pHhjpjEvQr33Ddq4MY"
-        },
-        {
-          "url": "https://www.yardbarker.com/nba/articles/celtics_coach_mazzulla_reveals_his_mma_fight_life/s1_17349_44720535",
-          "title": "Celtics Coach Mazzulla Reveals His MMA Fight Life",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4ts2Ld48NKLjiduxhQZhZP2tN1cn06kV3ftoRuv9saM2cQSAuMvx_mmiogxI"
-        }
-      ]
-    },
-    {
-      "query": "colorado",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-17T02:40:00Z",
-      "related_news_urls": [
-        "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-        "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
-        "https://www.washingtonpost.com/nation/2026/12/16/shrews-you-can-use-first-new-land-mammal-discovered-us-decades/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6JrnqIKB8-FUTEcVPzwGDc9Odk2ZmGMkvFKm6tumpsaMqP_3ykaBQJRzX3hU",
-      "image_credit": "University of Colorado Boulder",
-      "news": [
-        {
-          "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-          "title": "CU scientists discover first new land mammal from the US in 8 decades",
-          "publisher": "University of Colorado Boulder",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6JrnqIKB8-FUTEcVPzwGDc9Odk2ZmGMkvFKm6tumpsaMqP_3ykaBQJRzX3hU"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
-          "title": "New Species of Shrew Discovered in Colorado",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmB2Cba9thW_5nI51Z5IqiihKo7dd6UqsP9Xeaj1r31uP0rl5uX9IlVR2TJrE"
-        },
-        {
-          "url": "https://www.washingtonpost.com/nation/2026/12/16/shrews-you-can-use-first-new-land-mammal-discovered-us-decades/",
-          "title": "Shrews you can use: First new land mammal discovered in U.S. in decades",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLfbjrMbONvuDcBWN9FQZdM6XF0bVqKs151rkjjHpL7iKI6KghLZ31A9ZTkT0"
-        }
-      ]
-    },
-    {
-      "query": "anthony edwards",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:40:00Z",
-      "related_news_urls": [
-        "https://bringmethesports.com/anthony-edwards-takes-encouraging-step-toward-return-from-knee-injury",
-        "https://sports.yahoo.com/nba/articles/anthony-edwards-getting-shots-timberwolves-200554189.html",
-        "https://www.rotoballer.com/player-news/anthony-edwards-participates-in-wolves-shootaround-wednesday/2022980"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2I9w86BR-PjvvBN7CF1CiUFa3Iphw3zyJgU5vR3ta0WcbuPFpY954pCDcb0M",
-      "image_credit": "Bring Me the Sports",
-      "news": [
-        {
-          "url": "https://bringmethesports.com/anthony-edwards-takes-encouraging-step-toward-return-from-knee-injury",
-          "title": "Anthony Edwards takes encouraging step toward return from knee injury",
-          "publisher": "Bring Me the Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2I9w86BR-PjvvBN7CF1CiUFa3Iphw3zyJgU5vR3ta0WcbuPFpY954pCDcb0M"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-getting-shots-timberwolves-200554189.html",
-          "title": "Anthony Edwards getting up shots at Timberwolves practice is a nice early Christmas present",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiri-uBAVklrF6LVpG5qcXGT_Ty8FJJ10utrBmLZQLRIyJxGQRADCaeCqIuLA"
-        },
-        {
-          "url": "https://www.rotoballer.com/player-news/anthony-edwards-participates-in-wolves-shootaround-wednesday/2022980",
-          "title": "Anthony Edwards Participates in Shootaround on Wednesday - NBA News | Fantasy Basketball",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7uv9K6eCGxpL1j2jh90Zux3kLqj2p20jP96f1Mdh85syLifkN8qGvslf-lKI"
-        }
-      ]
-    },
-    {
-      "query": "stake",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T02:40:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-        "https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung/",
-        "https://www.yahoo.com/news/politics/articles/howard-lutnick-snaps-over-report-182734344.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDr89bzvp3j5zE-jw273E3eB2l6ogUXzm00mM0F0RsSh0oAa2VRBUsYhLDNUs",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-          "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDr89bzvp3j5zE-jw273E3eB2l6ogUXzm00mM0F0RsSh0oAa2VRBUsYhLDNUs"
-        },
-        {
-          "url": "https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung/",
-          "title": "Lutnick calls on Financial Times to retract Samsung stake story",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM9eYo1uv5Sf-OU_8aXDq3rPZdmcSDan38FLa4GN5qYS1-eQII5NwwOHij8hI"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/howard-lutnick-snaps-over-report-182734344.html",
-          "title": "Howard Lutnick Snaps Over Report Exposing Even More of His Corruption",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGUSN-EOD8g_GsqDdriOnSz33pgV21Jze6UN1tDOtSXcVpZNJUVFE1AULqmyQ"
-        }
-      ]
-    },
-    {
-      "query": "usc women's basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T02:40:00Z",
-      "related_news_urls": [
-        "https://trojanswire.usatoday.com/story/sports/college/trojans/womens-basketball/2026/12/16/usc-womens-basketball-miami-time-tv-score-live-updates--live/93271239007/",
-        "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/16/1284048-miami-vs-usc-live-hurricanes-and-trojans-score-updates-in-women-s-college-basketball.html",
-        "https://sportssd.iheart.com/content/2026-12-16-miami-fl-vs-usc-tv-stream-dec-16/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOu9B7jlMCrZFgQzS9FagOiEz8dSQWgvP83fc_QNPohEYoX6XHZDkAs-At6lc",
-      "image_credit": "Trojans Wire",
-      "news": [
-        {
-          "url": "https://trojanswire.usatoday.com/story/sports/college/trojans/womens-basketball/2026/12/16/usc-womens-basketball-miami-time-tv-score-live-updates--live/93271239007/",
-          "title": "USC women's basketball vs Miami live updates: highlights and analysis",
-          "publisher": "Trojans Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOu9B7jlMCrZFgQzS9FagOiEz8dSQWgvP83fc_QNPohEYoX6XHZDkAs-At6lc"
-        },
-        {
-          "url": "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/16/1284048-miami-vs-usc-live-hurricanes-and-trojans-score-updates-in-women-s-college-basketball.html",
-          "title": "Miami vs USC LIVE, Hurricanes and Trojans Score Updates in Women's College Basketball (3-5)",
-          "publisher": "VAVEL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn3AnmJl0mPeVexJAEqKm-am4N-Qt4fEyhBRGxVYkGLJwk_A_faHAS9WyBAVU"
-        },
-        {
-          "url": "https://sportssd.iheart.com/content/2026-12-16-miami-fl-vs-usc-tv-stream-dec-16/",
-          "title": "Miami (FL) vs. USC TV & Stream – Dec. 16",
-          "publisher": "San Diego Sports 760",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnV6n26Ketcz3HURclKDtgnXBIItSIm-a3h1GlGhTDsq9hoNiWEQFkDCwSc6M"
-        }
-      ]
-    },
-    {
-      "query": "lindsay lohan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T02:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
-        "https://people.com/heidi-klum-former-nanny-speaks-out-nicky-hilton-lobster-salad-12386859",
-        "https://www.sun-sentinel.com/2026/12/16/weekend-top-10-lobster-salad-anyone-death-becomes-her-chelsea-handler-patti-labelle-a-beach-bonfire/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEWtEGopTzEjBVfQ5C7qXPXl76wZw1-0RP9KbkXZut1lLkAQnH0BKKSIQb8n4",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
-          "title": "The Nicky Hilton and Lobster Salad Controversy, Explained",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEWtEGopTzEjBVfQ5C7qXPXl76wZw1-0RP9KbkXZut1lLkAQnH0BKKSIQb8n4"
-        },
-        {
-          "url": "https://people.com/heidi-klum-former-nanny-speaks-out-nicky-hilton-lobster-salad-12386859",
-          "title": "Heidi Klum’s Former Nanny Weighs in on Nicky Hilton’s Lobster Salad Controversy",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDAXtOmWoPxl9VVeuv1c1SEeE4T7hDYVGRQSGUVo8mqFckRvxuRIjUKWqS8RE"
-        },
-        {
-          "url": "https://www.sun-sentinel.com/2026/12/16/weekend-top-10-lobster-salad-anyone-death-becomes-her-chelsea-handler-patti-labelle-a-beach-bonfire/",
-          "title": "Weekend Top 10: Lobster salad, anyone? Plus, ‘Death Becomes Her,’ Chelsea Handler & Patti LaBelle",
-          "publisher": "Sun Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3FRPiYlL4nUnKszFR3jkaTIhWe2tBzn0GAoq1Gtbcw_lpladg-HAMqpUpb1g"
-        }
-      ]
-    },
-    {
-      "query": "scottie barnes injury",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:30:00Z",
-      "related_news_urls": [
+        "https://www.espn.com/nba/recap?gameId=401910123",
         "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
-        "https://www.sportsnet.ca/nba/video/raptors-barnes-leaves-game-after-getting-tangled-with-mclaughlin/",
-        "https://www.thescore.com/nba/news/3686108/raptors-barnes-helped-off-court-with-apparent-knee-injury"
+        "https://www.thescore.com/nba/news/3686108/raptors-barnes-helped-off-court-with-knee-injury"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKawL64ASxFv-_eBdeQFoIRe92CNnuFKwQ-T1T431apVk5YR3PyMv2h4479yg",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb-5meCfDZlLD5WAHl66vnLtU04OBbNBKPaGyPucNfAK8EE19WIS3zg5Nqv8w",
+      "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/nba/recap?gameId=401910123",
+          "title": "Spurs 106-93 Raptors (Dec 16, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb-5meCfDZlLD5WAHl66vnLtU04OBbNBKPaGyPucNfAK8EE19WIS3zg5Nqv8w"
+        },
         {
           "url": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
           "title": "NBA season live updates: Latest amid Scottie Barnes, Tyrese Haliburton injury concerns, expansion franchises move closer - The Athletic",
@@ -306,15 +68,8 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKawL64ASxFv-_eBdeQFoIRe92CNnuFKwQ-T1T431apVk5YR3PyMv2h4479yg"
         },
         {
-          "url": "https://www.sportsnet.ca/nba/video/raptors-barnes-leaves-game-after-getting-tangled-with-mclaughlin/",
-          "title": "Raptors’ Barnes leaves game after getting tangled with McLaughlin",
-          "publisher": "Sportsnet.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm5hCixIbRMfm4hjIBY4aYDlCVakj0QKC9VIbMkrUiajL7wfXlpykzbu8yrKk"
-        },
-        {
-          "url": "https://www.thescore.com/nba/news/3686108/raptors-barnes-helped-off-court-with-apparent-knee-injury",
-          "title": "Raptors' Barnes helped off court with apparent knee injury",
+          "url": "https://www.thescore.com/nba/news/3686108/raptors-barnes-helped-off-court-with-knee-injury",
+          "title": "Raptors' Barnes helped off court with knee injury",
           "publisher": "theScore",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnFCHwUEUaf0cyfJCWv4IOw_MKR_E-h_yB1iYQGL7HQVrMz5-I7XHBQi2s6AA"
@@ -322,37 +77,282 @@
       ]
     },
     {
-      "query": "tim allen",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T02:30:00Z",
+      "query": "rui hachimura",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T03:10:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/tim-allen-wants-legendary-marvel-161200771.html",
-        "https://www.movieguide.org/news-articles/tim-allen-wants-this-marvel-star-to-stop-by-shifting-gears.html",
-        "https://people.com/kat-dennings-reunites-2-broke-girls-costar-beth-behrs-shifting-gears-first-look-12353152"
+        "https://www.espn.com/fantasy/basketball/story/_/id/50800095/fantasy-basketball-tips-nba-betting-picks-today",
+        "https://www.sportsline.com/insiders/nba-dfs-2026-top-fanduel-draftkings-picks-lineups-advice-for-wednesday-dec-16/",
+        "https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzbjBsYsWRZRTTDWpiMOkV3JSeVNTMvzr0exxuh4P9rYs6qFgW0grfGQbQYZI",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsjAsGCGHqGju3DAqfyysOVzPBZwGDALp08mzu-N481AATHaGASuZqcdPGED0",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/tim-allen-wants-legendary-marvel-161200771.html",
-          "title": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears",
-          "publisher": "Yahoo",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50800095/fantasy-basketball-tips-nba-betting-picks-today",
+          "title": "Fantasy adds, NBA bets to make for Wednesday: Hyland, Brown locked in as scorers",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzbjBsYsWRZRTTDWpiMOkV3JSeVNTMvzr0exxuh4P9rYs6qFgW0grfGQbQYZI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsjAsGCGHqGju3DAqfyysOVzPBZwGDALp08mzu-N481AATHaGASuZqcdPGED0"
         },
         {
-          "url": "https://www.movieguide.org/news-articles/tim-allen-wants-this-marvel-star-to-stop-by-shifting-gears.html",
-          "title": "Tim Allen Wants This Marvel Star to Stop By SHIFTING GEARS",
-          "publisher": "Movieguide",
+          "url": "https://www.sportsline.com/insiders/nba-dfs-2026-top-fanduel-draftkings-picks-lineups-advice-for-wednesday-dec-16/",
+          "title": "NBA DFS, 2026: Top FanDuel, DraftKings picks, lineups, advice for Wednesday, Dec. 16",
+          "publisher": "SportsLine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkbNAssgZx5aEXLGYE34_7IoatY5fE6oP9WFsoOJg2kEjQpN1lQhMDonn_-mA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0R1Y_iTvy1FFwlxmwWylRsp74Ha1agn4FEvoYpA1SzApcvtbYYLXxwUvWVzs"
         },
         {
-          "url": "https://people.com/kat-dennings-reunites-2-broke-girls-costar-beth-behrs-shifting-gears-first-look-12353152",
-          "title": "Kat Dennings Reunites with 2 Broke Girls Costar Beth Behrs in Shifting Gears First Look 9 Years After Sitcom Ended",
+          "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16",
+          "title": "NBA Best Bets for Wizards vs Celtics, Warriors vs Pacers, More (Dec. 16)",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXTb_Gw0M29TRITa1K7c8PPro6ozuZFYskK37EMtfRhk_bM0rmwQwlgl_yr_w"
+        }
+      ]
+    },
+    {
+      "query": "derrick jones jr",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T03:10:00Z",
+      "related_news_urls": [
+        "https://www.hoopsrumors.com/2026/12/clippers-taking-calls-on-veterans-have-engaged-with-nuggets.html",
+        "https://sports.yahoo.com/nba/articles/nuggets-rumors-denver-conducted-background-234635759.html",
+        "https://www.si.com/nba/nuggets/onsi/what-the-rumored-nuggets-clippers-trade-might-look-like"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaowMFfTKwQOVUbGvIkz0AsI0HZVJk7y2PFKKpdDHsmswwnGjUZyyMTC0nVcM",
+      "image_credit": "Hoops Rumors",
+      "news": [
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/clippers-taking-calls-on-veterans-have-engaged-with-nuggets.html",
+          "title": "Clippers Taking Calls On Veterans, Have Engaged With Nuggets",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaowMFfTKwQOVUbGvIkz0AsI0HZVJk7y2PFKKpdDHsmswwnGjUZyyMTC0nVcM"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/nuggets-rumors-denver-conducted-background-234635759.html",
+          "title": "Nuggets rumors: Denver has ‘conducted background work’ on Derrick Jones Jr. amid trade speculation",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJtJqZndKCzwlPMlpyE_lPPoqWiMl0fvvNCj4GiyylR46h6nGrf-WVySmrcSk"
+        },
+        {
+          "url": "https://www.si.com/nba/nuggets/onsi/what-the-rumored-nuggets-clippers-trade-might-look-like",
+          "title": "What the Rumored Nuggets-Clippers Trade Might Look Like",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQC_CMm56IVZCQbDjPWaWY4rwoLb4wmDa7zCOFT9FMioCfsipHWhYzIFg_NaE"
+        }
+      ]
+    },
+    {
+      "query": "knicks score",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T03:10:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/game/det-vs-ind-0022600351/box-score",
+        "https://www.nba.com/game/was-vs-bos-0022600358/box-score",
+        "https://www.nba.com/game/nyk-vs-hou-0022600362/play-by-play"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTmSfmQG7ylPWKEVu3JJsPLY0t7Z4AYy9Sfd0vT7NDTZrUOYtTVuM5e7hwO3k",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/game/det-vs-ind-0022600351/box-score",
+          "title": "Detroit Pistons vs Indiana Pacers Dec 13, 2026 Box Scores",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTmSfmQG7ylPWKEVu3JJsPLY0t7Z4AYy9Sfd0vT7NDTZrUOYtTVuM5e7hwO3k"
+        },
+        {
+          "url": "https://www.nba.com/game/was-vs-bos-0022600358/box-score",
+          "title": "Washington Wizards vs Boston Celtics Dec 14, 2026 Box Scores",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_zos4IkrHEoOanMNNlp05uKYp_kidKJ_1ApFP8aq6DkkBskgNhtBtUn_62es"
+        },
+        {
+          "url": "https://www.nba.com/game/nyk-vs-hou-0022600362/play-by-play",
+          "title": "New York Knicks vs Houston Rockets Dec 14, 2026 Play-by-Play",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTXWvdCe4HVJjarwOIOxO_bi4q4FqIYVlYeIhKmdx9jKY-ToMMyH0UailD1kU"
+        }
+      ]
+    },
+    {
+      "query": "rita moreno",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T03:10:00Z",
+      "related_news_urls": [
+        "https://people.com/west-side-story-stars-russ-tamblyn-rita-moreno-and-george-chakiris-reunite-65-years-later-12386040",
+        "https://www.yahoo.com/entertainment/celebrity/articles/shirley-maclaine-92-makes-rare-020301946.html",
+        "https://www.goldderby.com/film/2026/rita-moreno-debbie-allen-west-side-story-dance-hall-of-fame-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkc64BaKI5JIPZg8pPsffHSX3Bu37fuKzthdXUt1ajr2LDk7cZmR0dOmejWMQ",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/west-side-story-stars-russ-tamblyn-rita-moreno-and-george-chakiris-reunite-65-years-later-12386040",
+          "title": "‘West Side Story’ Stars Russ Tamblyn, Rita Moreno and George Chakiris Share Sweet Reunion 65 Years Later",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDrmzCn9I9VRZijcRRXToUHtI7GYW1XWNfBzXtKkqj-n9ZOMu6kEpLMesa9AY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkc64BaKI5JIPZg8pPsffHSX3Bu37fuKzthdXUt1ajr2LDk7cZmR0dOmejWMQ"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/shirley-maclaine-92-makes-rare-020301946.html",
+          "title": "Shirley MacLaine, 92, Makes Rare Public Appearance to Honor Fellow Hollywood Legend in Emotional Ceremony",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjktW4U9tncPfP-qeTM-RQzqFzlvRONjx60wMUHun8XmQbNj2GgWXO_AcyuSA"
+        },
+        {
+          "url": "https://www.goldderby.com/film/2026/rita-moreno-debbie-allen-west-side-story-dance-hall-of-fame-2026/",
+          "title": "Rita Moreno, ‘West Side Story’ legends, and Debbie Allen honored at Dance Hall of Fame",
+          "publisher": "Gold Derby",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmuTHtoV_qTmaDJCgkPqa5vDLD8jQLJgjks-uVa2s5mKBasax4sWYAbV7N4f4"
+        }
+      ]
+    },
+    {
+      "query": "abeto",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T03:10:00Z",
+      "related_news_urls": [
+        "https://es.euronews.com/video/2026/12/16/en-navidad-en-molise-la-ndocciata-de-agnone-revive-los-ritos-del-solsticio-de-invierno",
+        "https://www.larazon.es/actualidad/mil-antorchas-gigantes-abeto-mas-20000-espectadores-asi-ndocciata-agnone-rito-fuego-que-ilumina-navidad-italia-b51m_202612166b22b97a13cce313d612d66e.html",
+        "https://es.euronews.com/2026/12/16/en-navidad-en-molise-la-ndocciata-de-agnone-revive-los-ritos-del-solsticio-de-invierno"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcIcD471LfpL7jM4JBck3p757PgL0GZwZ5BeW6jerdXn7Kg3A3x9rwFhIQO7I",
+      "image_credit": "Euronews.com",
+      "news": [
+        {
+          "url": "https://es.euronews.com/video/2026/12/16/en-navidad-en-molise-la-ndocciata-de-agnone-revive-los-ritos-del-solsticio-de-invierno",
+          "title": "Vídeo. Qué es la 'Ndocciata, el festival de fuego del Molise italiano",
+          "publisher": "Euronews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcIcD471LfpL7jM4JBck3p757PgL0GZwZ5BeW6jerdXn7Kg3A3x9rwFhIQO7I"
+        },
+        {
+          "url": "https://www.larazon.es/actualidad/mil-antorchas-gigantes-abeto-mas-20000-espectadores-asi-ndocciata-agnone-rito-fuego-que-ilumina-navidad-italia-b51m_202612166b22b97a13cce313d612d66e.html",
+          "title": "Mil antorchas gigantes de abeto y más de 20.000 espectadores: así es la \"Ndocciata de Agnone, el rito del fuego que ilumina la Navidad en Italia",
+          "publisher": "La Razón",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3uZx-HnPkVkyFVsHsvHNbhZTy_wWC5bwHxH3oiOiPbEvQ1a4w3ue-QB-KuQM"
+        },
+        {
+          "url": "https://es.euronews.com/2026/12/16/en-navidad-en-molise-la-ndocciata-de-agnone-revive-los-ritos-del-solsticio-de-invierno",
+          "title": "Qué es la 'Ndocciata, el festival de fuego del Molise italiano",
+          "publisher": "Euronews",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcIcD471LfpL7jM4JBck3p757PgL0GZwZ5BeW6jerdXn7Kg3A3x9rwFhIQO7I"
+        }
+      ]
+    },
+    {
+      "query": "lakers game today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T03:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/breaking-news/article/lakers-regional-tv-partner-spectrum-sportsnet-plans-to-pull-out-of-200m-annual-deal-as-125b-franchise-sale-remains-pending-021448973.html",
+        "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract",
+        "https://www.latimes.com/entertainment-arts/business/story/2026-12-14/spectrum-to-end-lakers-tv-channel"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlNhmr1NzlNH25T9VF2HExeEgQFj1osZ1_28T-6dU8gUPXyt3OGcf3rpIerQA",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/lakers-regional-tv-partner-spectrum-sportsnet-plans-to-pull-out-of-200m-annual-deal-as-125b-franchise-sale-remains-pending-021448973.html",
+          "title": "Lakers' regional TV partner, Spectrum SportsNet, plans to pull out of $200M annual deal as $12.5B franchise sale remains pending",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlNhmr1NzlNH25T9VF2HExeEgQFj1osZ1_28T-6dU8gUPXyt3OGcf3rpIerQA"
+        },
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract",
+          "title": "Lakers say they intend to hold Charter Communications to contract",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2O1d5ME9A32DJpXztw5YCN8PMQVIOiGms29jM77eIkAlAvpJe32jyiRrn12M"
+        },
+        {
+          "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-14/spectrum-to-end-lakers-tv-channel",
+          "title": "Lakers blast Spectrum over decision to pull the plug on Lakers TV channel",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScHHU4Q_GUxw3RwngCaiCBRa6_ib4Px1pGnlUGi-69USneYs3a3t4yRHFVn0k"
+        }
+      ]
+    },
+    {
+      "query": "celtics",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-17T03:00:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/watch/video/boston-celtics-vs-washington-wizards-1st-half-highlights-3?plsrc=nba&collection=jayson-tatum",
+        "https://www.espn.com/nba/recap/_/gameId/401910107",
+        "https://sports.yahoo.com/nba/articles/wizards-celtics-discussion-223000296.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJYaVNWHSdgui0Ls1GodsnBzfYRBkUzIsHCphL0TVbCSALqtPiFBk65YEAF-o",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/watch/video/boston-celtics-vs-washington-wizards-1st-half-highlights-3?plsrc=nba&collection=jayson-tatum",
+          "title": "Boston Celtics vs. Washington Wizards - 1st Half Highlights",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJYaVNWHSdgui0Ls1GodsnBzfYRBkUzIsHCphL0TVbCSALqtPiFBk65YEAF-o"
+        },
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910107",
+          "title": "Celtics 134-103 Wizards (Dec 14, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuIjQu2jW5aDW9YnjGS1bL37BbSv7U30ZaZ7X7A523cjh8i3KoB62aXqTuyFg"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/wizards-celtics-discussion-223000296.html",
+          "title": "Wizards at Celtics Discussion",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJpMz6r9QoMduwRrAlSsFO9MuNxXMmOZW7qO0p37q8fg5mDGK7BieqfSxZDkg"
+        }
+      ]
+    },
+    {
+      "query": "luka doncic",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-17T03:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50804058/lakers-upgrade-luka-doncic-available-2-game-absence",
+        "https://sports.yahoo.com/fantasy/article/fantasy-basketball-nerves-starting-to-kick-in-over-luka-doncics-latest-calf-ailment-and-more-injury-notes-for-every-nba-team-174035081.html",
+        "https://www.hoopsrumors.com/2026/12/injury-notes-luka-mccollum-gillespie-knicks.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROKrRadlYm2a6IQKgS_XRoxnC2M9Q83O3oXqW8C4N94mXFPkJ1YuG-yBV8cCw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50804058/lakers-upgrade-luka-doncic-available-2-game-absence",
+          "title": "Lakers upgrade Luka Doncic to available vs. Timberwolves",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROKrRadlYm2a6IQKgS_XRoxnC2M9Q83O3oXqW8C4N94mXFPkJ1YuG-yBV8cCw"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-nerves-starting-to-kick-in-over-luka-doncics-latest-calf-ailment-and-more-injury-notes-for-every-nba-team-174035081.html",
+          "title": "Fantasy Basketball: Nerves starting to kick in over Luka Dončić's latest calf ailment, and more injury notes for every NBA team",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDSx1P58NXRSX0t-JzM4D47W6agB-kyh7q1NGcwZ-3aV9B0CgSBZhbuCmVLV4"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-luka-mccollum-gillespie-knicks.html",
+          "title": "Injury Notes: Luka, McCollum, Gillespie, Knicks",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkTfWFUpDXBy-bKy3FcFtuq_mszhREdt41bfl0s3xDAKjInJFlfrmyQawzL-A"
         }
       ]
     }
