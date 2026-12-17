@@ -3,9 +3,106 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-17T10:01:02.647863Z",
+  "checked_at": "2026-12-17T10:31:06.437514Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "joel embiid mavericks 76ers trade",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T10:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
+        "https://sports.yahoo.com/nba/article/anthony-davis-trade-destinations-which-teams-are-likeliest-to-pull-off-a-deal-for-the-wizards-star-154851187.html",
+        "https://www.nytimes.com/athletic/7868473/2026/12/16/nick-nurse-joel-embiid-trade-rumors-sixers/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYE_GfgmB24VVASwYM7hVs4zZUb2yV1r5qvxljKmDK489j1GKXmh8eHkIdNj4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
+          "title": "Agent touts Joel Embiid's impact for 76ers, says it'll continue as rumors swirl",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYE_GfgmB24VVASwYM7hVs4zZUb2yV1r5qvxljKmDK489j1GKXmh8eHkIdNj4"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-destinations-which-teams-are-likeliest-to-pull-off-a-deal-for-the-wizards-star-154851187.html",
+          "title": "Anthony Davis trade destinations: Which teams are likeliest to pull off a deal for the Wizards star?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsHi3TO1eCxhfS5jIW-SaIvsItdLy-TmA5TNKMo6XyiKNbLM-0ABGt3tToEJ8"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7868473/2026/12/16/nick-nurse-joel-embiid-trade-rumors-sixers/",
+          "title": "Sixers’ coach Nick Nurse addresses Joel Embiid trade rumors: ‘We can’t react to it’ - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_40uTFbug-hZdhsmw-TUpz0_kR-CbKwUDrd08zVCEbYoUHkQdW_-mMpa5Fqs"
+        }
+      ]
+    },
+    {
+      "query": "ny islanders",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T10:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7869524/2026/12/17/semyon-varlamov-ejection-nazem-kadri-islanders-goalie/",
+        "https://www.sportsnet.ca/nhl/article/islanders-varlamov-ejected-after-slashing-avalanches-kadri/",
+        "https://www.nhl.com/islanders/news/takeaways-islanders-avalanche-dec-16-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUHkOxpzKBbmoOOFeNg0dow5qatCQt1VCkYpgE9xbHFPhny3ZXXkWf_K6uyhA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7869524/2026/12/17/semyon-varlamov-ejection-nazem-kadri-islanders-goalie/",
+          "title": "An NHL goalie ejection? Islanders’ Semyon Varlamov tossed for slashing Nazem Kadri",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUHkOxpzKBbmoOOFeNg0dow5qatCQt1VCkYpgE9xbHFPhny3ZXXkWf_K6uyhA"
+        },
+        {
+          "url": "https://www.sportsnet.ca/nhl/article/islanders-varlamov-ejected-after-slashing-avalanches-kadri/",
+          "title": "Islanders' Varlamov ejected after slashing Avalanche's Kadri",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThkizif-O1yDLWrHVl6q0XaqgoJ6OfolJwe12cyrCXjfBt9vp7j8Rw7y0ySKM"
+        },
+        {
+          "url": "https://www.nhl.com/islanders/news/takeaways-islanders-avalanche-dec-16-2026",
+          "title": "Takeaways: Isles 11-Game Road Point Streak Ends In 5-3 Loss To Colorado | New York Islanders",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtNq75AIid9292eJvEdxl407nZ-TT-WuGE86-5DxI_UgTw8gAKIkE7bCCHkeY"
+        }
+      ]
+    },
+    {
+      "query": "joanna garland",
+      "approx_searches": "100+",
+      "published_at": "2026-12-17T10:00:00Z",
+      "related_news_urls": [
+        "https://decrypt.co/predict/limoges-joanna-garland-vs-ekaterine-gorgodze--pxk6i",
+        "https://www.sportytrader.com/us/picks/joanna-garland-ekaterine-gorgodze-395085/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYsfMYZUZb2ks7wCueZ8nVb0WFTkJpE8EtHFlHn7Tei_cG-K0R4KPkZUprE0",
+      "image_credit": "Decrypt",
+      "news": [
+        {
+          "url": "https://decrypt.co/predict/limoges-joanna-garland-vs-ekaterine-gorgodze--pxk6i",
+          "title": "Limoges: Joanna Garland vs Ekaterine Gorgodze",
+          "publisher": "Decrypt",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYsfMYZUZb2ks7wCueZ8nVb0WFTkJpE8EtHFlHn7Tei_cG-K0R4KPkZUprE0"
+        },
+        {
+          "url": "https://www.sportytrader.com/us/picks/joanna-garland-ekaterine-gorgodze-395085/",
+          "title": "Joanna Garland vs Ekaterine Gorgodze Prediction & Picks - Limoges, France",
+          "publisher": "SportyTrader",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEAWmTg5v3voB-3cRKd6NOF1qp7JZivbPALLAf9kpV_-VinOE2oDdGd2vKth4"
+        }
+      ]
+    },
     {
       "query": "on",
       "approx_searches": "100+",
@@ -77,41 +174,6 @@
       ]
     },
     {
-      "query": "muse",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T08:50:00Z",
-      "related_news_urls": [
-        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-        "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
-        "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV4pnJLfJSWp5bCE4usKHb-ZzLGeLzV6nFLMMcg8NhCaZErZdGlTMui0Yd3pc",
-      "image_credit": "Facebook",
-      "news": [
-        {
-          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-          "title": "Tell Your Story With New Muse Image and Video Features",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV4pnJLfJSWp5bCE4usKHb-ZzLGeLzV6nFLMMcg8NhCaZErZdGlTMui0Yd3pc"
-        },
-        {
-          "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
-          "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
-          "publisher": "VentureBeat",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy2TM0lYee86SjhaB4LTOlRpFmv3AH2CGYK6hjV6SQmeWja6ZAjOIBiObbuHA"
-        },
-        {
-          "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
-          "title": "Muse Can Now Create And Edit Longer Videos",
-          "publisher": "Engadget",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ75IrvgyAZ-iZj2rP8GuNcl0K6AYvmOhimEb_xOMNpk6LYDEDQCclVQs81gwA"
-        }
-      ]
-    },
-    {
       "query": "from season 5",
       "approx_searches": "100+",
       "published_at": "2026-12-17T08:50:00Z",
@@ -148,12 +210,12 @@
     },
     {
       "query": "india national cricket team vs sri lanka national cricket team",
-      "approx_searches": "5000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-17T08:40:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/cricket/articles/enjoying-since-lost-captaincy-rohit-082000916.html",
-        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-report",
-        "https://www.cricbuzz.com/cricket-news/141322/rohits-179-takes-india-to-series-levelling-win-despite-late-wellalage-fight"
+        "https://sports.yahoo.com/cricket/articles/rohit-sharma-rewrites-script-india-093300808.html",
+        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-report"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBfg6OZ3RbgeUjOfjCjSp5PedcCAAStaLA14kzEQRDkqAU_aNYrOvF15uA4MM",
       "image_credit": "Yahoo Sports",
@@ -166,18 +228,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBfg6OZ3RbgeUjOfjCjSp5PedcCAAStaLA14kzEQRDkqAU_aNYrOvF15uA4MM"
         },
         {
+          "url": "https://sports.yahoo.com/cricket/articles/rohit-sharma-rewrites-script-india-093300808.html",
+          "title": "Rohit Sharma rewrites the script as India complete a century of ODI wins over Sri Lanka",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC5kceCSwZ0WaXySxdex75Q4u6pm3ZEz3UC2-LMIsZ0W0csq5PaCiRh7mYbNU"
+        },
+        {
           "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-report",
           "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
           "publisher": "Cricinfo",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQueunXp1nk8lwJpaA9kdTDzd8Nck8mIbKKtF1XQ9p1jDbXPHhZ_k95ODdaY1A"
-        },
-        {
-          "url": "https://www.cricbuzz.com/cricket-news/141322/rohits-179-takes-india-to-series-levelling-win-despite-late-wellalage-fight",
-          "title": "Rohit's 179 takes India to series-levelling win despite late Wellalage fight",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj0ZCwwXR-RX59dl3eG5tK69ThfC19OcYm52zZ9T_0-2K2aQT_VoYiK5H-dyc"
         }
       ]
     },
@@ -188,7 +250,7 @@
       "related_news_urls": [
         "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/492788/pic-cain-velasquez-reveals-physique-at-44-just-eight-weeks-out-from-combat-sports-comeback",
         "https://talksport.com/mma/4765976/cain-velasquez-real-american-freestyle-raf-ciryl-gane-ufc/",
-        "https://mmasucka.com/news/josh-hokit-could-make-his-return-to-the-wrestling-mat-at-raf-18-in-fresno/"
+        "https://cwibc.co.id/en/raf-18-fresno-wrestling-hokit"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXA6dE7p4obvy8aImzau4LFKgSN3kaUaMwQv-UDYEn1ADZmu40nEYSVm51A4g",
       "image_credit": "MMA Mania",
@@ -208,11 +270,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVYmCMr8mhbq1KlBwx5Ue5O-_4_Xn3Sd4x-1HRQ2s2fhSdppROmR_izGPINBI"
         },
         {
-          "url": "https://mmasucka.com/news/josh-hokit-could-make-his-return-to-the-wrestling-mat-at-raf-18-in-fresno/",
-          "title": "Josh Hokit Could Make His Return to the Wrestling Mat at RAF 18 in Fresno",
-          "publisher": "MMA Sucka",
+          "url": "https://cwibc.co.id/en/raf-18-fresno-wrestling-hokit",
+          "title": "RAF 18 Targets Josh Hokit for Fresno Wrestling Event",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTthP9xeRy33dNMX8vMmEKIzY63d1Zr508CftP6UT_dJHOh40ZQ7HN0NLnalug"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz8UV6Nuqbu3Fqcqra7pDl3V6_6-45jniEnyGdy99mHiKUz62tJbPD0_8X0H0"
         }
       ]
     },
@@ -223,7 +285,7 @@
       "related_news_urls": [
         "https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
         "https://apnews.com/article/actor-awards-keke-palmer-11230628e4714267787722e686c04793",
-        "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/"
+        "https://www.justjared.com/2026/12/15/the-voice-co-stars-keke-palmer-queen-latifah-both-set-to-host-awards-shows-in-2027/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSSLvh6STfLUQJubOEqiRxjzl1NkmECyOeBCXxvc6Ho57y3Chq1FYTP3TjVe8",
       "image_credit": "Variety",
@@ -243,11 +305,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuzg4m--DNAO1xt6jdT8_b2bL5tb229iO9a7hScOXe011fhFvcCXCklAbDl0g"
         },
         {
-          "url": "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/",
-          "title": "Keke Palmer Tapped To Host SAG-AFTRA’s Actor Awards Ceremony On Netflix",
-          "publisher": "Deadline",
+          "url": "https://www.justjared.com/2026/12/15/the-voice-co-stars-keke-palmer-queen-latifah-both-set-to-host-awards-shows-in-2027/",
+          "title": "‘The Voice’ Co-Stars Keke Palmer & Queen Latifah Both Set to Host Awards Shows in 2027",
+          "publisher": "Just Jared",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSslaPsJLgbDo0B_0CJUyHnQbQJMOyMrcLYQkH4FSjWXkinzcE1WiqUFb5J3I"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbMYuvKEaoxU7IZCb5speiN_cu4OYMpsceKkUo9eFU-FfbpPVVD8oqYXZ_Kc8"
         }
       ]
     },
@@ -283,76 +345,6 @@
           "publisher": "WIRED",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtIsNGTQsyWYT4RQ3_Cr78yPFSWcGo_oD-MC-fljW2qBvf36-kQ72nWglHPgI"
-        }
-      ]
-    },
-    {
-      "query": "halle berry",
-      "approx_searches": "100+",
-      "published_at": "2026-12-17T08:20:00Z",
-      "related_news_urls": [
-        "https://people.com/halle-berry-denies-ex-olivier-martinez-accusation-she-tried-to-bully-son-over-thanksgiving-as-custody-battle-continues-12366266",
-        "https://www.tmz.com/2026/12/11/halle-berry-denies-bullying-son-thanksgiving-dinner/",
-        "https://pagesix.com/2026/12/07/celebrity-news/olivier-martinez-accuses-halle-berry-of-pitting-kids-against-each-other-demands-court-bar-actress-from-being-with-son-alone/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSng8Ci8-Zr2IPr3TLBjhUP9PuCrWkJF7miM1rvQlJUhbEl-lKkTyS26DYTV5k",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/halle-berry-denies-ex-olivier-martinez-accusation-she-tried-to-bully-son-over-thanksgiving-as-custody-battle-continues-12366266",
-          "title": "Halle Berry Denies Olivier Martinez’s Accusation She Tried to ‘Bully’ Son",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSng8Ci8-Zr2IPr3TLBjhUP9PuCrWkJF7miM1rvQlJUhbEl-lKkTyS26DYTV5k"
-        },
-        {
-          "url": "https://www.tmz.com/2026/12/11/halle-berry-denies-bullying-son-thanksgiving-dinner/",
-          "title": "Halle Berry Denies Bullying Son Maceo During Thanksgiving Dinner in Custody Fight",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2pY2ngyh4sYh5dMf-kwejp6P7vHfRhDew3C_nf9ZNwfSt3DQHpOuxdrB4XFw"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/07/celebrity-news/olivier-martinez-accuses-halle-berry-of-pitting-kids-against-each-other-demands-court-bar-actress-from-being-with-son-alone/",
-          "title": "Olivier Martinez accuses Halle Berry of ‘pitting’ kids against each other, demands court bar actress from being with son alone",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9U_5lJASu6a_xUCcgsxzshiMCOi7PzRUnesOmIhnzuPLI0N67yfNiHS0EXaM"
-        }
-      ]
-    },
-    {
-      "query": "荣梓杉",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T08:00:00Z",
-      "related_news_urls": [
-        "https://news.ifeng.com/c/8yuS2ZaQ4n4",
-        "https://www.sina.cn/news/detail/5377161910551074.html",
-        "https://www.sinchew.com.my/news/20261216/entertainment/8201216"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpyj5bla4P4Gy5FrNJmK86BDzzHy2pt_IR9V6IabWNSr1VrTNBbt5kPT_-d4g",
-      "image_credit": "凤凰网",
-      "news": [
-        {
-          "url": "https://news.ifeng.com/c/8yuS2ZaQ4n4",
-          "title": "“曝荣姓影星涉嫌聚众淫乱被刑拘”登上热搜，荣梓杉经纪人：合作已终止",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpyj5bla4P4Gy5FrNJmK86BDzzHy2pt_IR9V6IabWNSr1VrTNBbt5kPT_-d4g"
-        },
-        {
-          "url": "https://www.sina.cn/news/detail/5377161910551074.html",
-          "title": "新浪网·",
-          "publisher": "手机新浪网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6H2Ri5ZsNlRoBTx12vc2Va4oVtZ73dT--GSipyiW0O2cTykt2FfLkbn2G4tg"
-        },
-        {
-          "url": "https://www.sinchew.com.my/news/20261216/entertainment/8201216",
-          "title": "荣姓男星玩多P拍不雅片遭捕 网疯猜是荣梓杉！ - 娱乐 - 国外娱乐 - 中港台",
-          "publisher": "Sin Chew Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqDJ6JxRm33XrwF7nxx_N3WczwyMznVjvv79TiE3ejJ4w7vVGzEXR9YcHB5no"
         }
       ]
     }
