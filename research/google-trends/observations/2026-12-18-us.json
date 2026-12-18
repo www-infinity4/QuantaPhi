@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-18T00:01:40.596605Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "maple leafs vs devils",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-17T23:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+        "https://sports.yahoo.com/nhl/articles/watch-maple-leafs-vs-devils-233000304.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/toronto-maple-leafs-vs-new-jersey-devils-prediction-odds-2026-12-17/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4mhecIQOt3mnq5AIWpB_Xsc5PQDyTL5jLGPwr_wF8hWVHtebWtCyTW9Catg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "title": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4mhecIQOt3mnq5AIWpB_Xsc5PQDyTL5jLGPwr_wF8hWVHtebWtCyTW9Catg"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/watch-maple-leafs-vs-devils-233000304.html",
+          "title": "How to watch Maple Leafs vs. Devils: Live stream NHL, start time, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU1KMk4hva146oNr14hpBQLttWIrbM6CiYSaciyoOVw_8CWx9BysQmiG6tJ_Q"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/toronto-maple-leafs-vs-new-jersey-devils-prediction-odds-2026-12-17/",
+          "title": "Toronto Maple Leafs vs New Jersey Devils Prediction, Picks & Odds | 17 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv7NiIIVCKw8iLx9Hk6GKpyYjZ5tHHqA1_fCAwl-hrLzLKQBwjRtkk9dnSmNU"
+        }
+      ]
+    },
+    {
+      "query": "veterans act",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+        "https://www.govexec.com/pay-benefits/2026/12/congress-passes-va-overhaul-bill-boost-combat-wounded-vets/417850/",
+        "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS39R5-G_NHcY6bTdBTuBIBX6GhQPfJivexoyt3HUW9xZpNhPReTcgKx-aUluM",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+          "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS39R5-G_NHcY6bTdBTuBIBX6GhQPfJivexoyt3HUW9xZpNhPReTcgKx-aUluM"
+        },
+        {
+          "url": "https://www.govexec.com/pay-benefits/2026/12/congress-passes-va-overhaul-bill-boost-combat-wounded-vets/417850/",
+          "title": "Congress passes VA overhaul bill with boost for combat-wounded vets",
+          "publisher": "GovExec.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0r4qV0Na4p1biWuOVKDDpzyjIkBFi-oXNhs3THcBS2bjYFgdLJTcrp2LO0Co"
+        },
+        {
+          "url": "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
+          "title": "House passes veteran benefit bill that previously divided veterans groups",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP2IRNltRTF2JeqidUSW4gEFY7tXvfSQyWbGJiUhTV83_vjPSc6YP-sLvqB3s"
+        }
+      ]
+    },
+    {
+      "query": "mavericks - 76ers",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-17T23:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
+        "https://sports.yahoo.com/nba/articles/mavericks-announce-kyrie-irving-decision-215719963.html",
+        "https://bleacherreport.com/articles/25546316-kyrie-irving-suffers-new-injury-latest-mavs-star-after-win-vs-nets-amid-nba-trade-rumors"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpVGgTzPVLKkX_BQgGADifomAo1VQRklJZYlbCaPDZLHUFKvb3E6SyOP71i7I",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
+          "title": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpVGgTzPVLKkX_BQgGADifomAo1VQRklJZYlbCaPDZLHUFKvb3E6SyOP71i7I"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/mavericks-announce-kyrie-irving-decision-215719963.html",
+          "title": "Mavericks Announce Kyrie Irving Decision After Dusty May’s Concerning Admission",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJi9zEw_5AubpqEngAAjjdpMTZqEuhy4wTraWeW-2we8IvwO6CpuDC8vBUMAA"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25546316-kyrie-irving-suffers-new-injury-latest-mavs-star-after-win-vs-nets-amid-nba-trade-rumors",
+          "title": "Kyrie Irving Suffers New Injury, Latest on Mavs Star After Win vs. Nets amid NBA Trade Rumors",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9CodgePZgs0QgvvwvN_neVjmenbPl3O9AV2WVqJ-V4OqPQiJpb1oJ37zO7xo"
+        }
+      ]
+    },
+    {
+      "query": "fda new weight loss medication",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T23:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
+        "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+        "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR62DjPSNpJfFLEWgA70FYwA598EnUlVexLzj4_954TEHzO9ELcXzbD-4-ocso",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
+          "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR62DjPSNpJfFLEWgA70FYwA598EnUlVexLzj4_954TEHzO9ELcXzbD-4-ocso"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+          "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2xFcSTnU9vWPhcNxQtJKk7Beo7k1YTb5ePVoS8G1iA3AN6cHk5eC1FDM2kcY"
+        },
+        {
+          "url": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209",
+          "title": "FDA approves new combination weight loss drug from Novo Nordisk",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKNsb-RvzASoPSgvwrhZhbnrU3vGCL-GpYWAICnE6rq5vEvQqbYFCCLHtGEfU"
+        }
+      ]
+    },
+    {
+      "query": "doomsday cast",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-17T23:20:00Z",
+      "related_news_urls": [
+        "https://www.vulture.com/article/avengers-doomsday-character-guide-mcu-catchup-heroes-background-theories.html",
+        "https://www.marvel.com/articles/movies/avengers-doomsday-chris-hemsworth-pedro-pascal-chris-evans-interview",
+        "https://abc7.com/videoClip/20172581/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScrkfDEw4cE5vD3gYt7js5zERPDxgAqeCVzdW-8ENNtPohwWUwCD0UZAGguWg",
+      "image_credit": "Vulture",
+      "news": [
+        {
+          "url": "https://www.vulture.com/article/avengers-doomsday-character-guide-mcu-catchup-heroes-background-theories.html",
+          "title": "Who’s Who (and Where) Heading Into Avengers: Doomsday?",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScrkfDEw4cE5vD3gYt7js5zERPDxgAqeCVzdW-8ENNtPohwWUwCD0UZAGguWg"
+        },
+        {
+          "url": "https://www.marvel.com/articles/movies/avengers-doomsday-chris-hemsworth-pedro-pascal-chris-evans-interview",
+          "title": "Chris Hemsworth, Pedro Pascal, and Chris Evans Hammer Away About ‘Avengers: Doomsday’",
+          "publisher": "Marvel.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaoHga7Q5jkUqsHxvCmg2u3Vkd17eYK-kqATULYPPvzOh2x4-arsYxyTTVbks"
+        },
+        {
+          "url": "https://abc7.com/videoClip/20172581/",
+          "title": "Inside 'Doomsday' with Robert Downey Jr. and the all-star cast",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU7vuLV9w3GkItnVhz438J5iGl-MT3WoOqX-r8RLcdUSmM_PQbalilIKAgazc"
+        }
+      ]
+    },
+    {
+      "query": "philip rivers 2.3 million house",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T23:20:00Z",
+      "related_news_urls": [
+        "https://www.bizjournals.com/charlotte/news/2026/12/16/philip-rivers-buys-raleigh-home-nc-state-football.html",
+        "https://sports.yahoo.com/college-football/articles/fans-poke-fun-philip-rivers-183549098.html",
+        "https://www.bizjournals.com/triangle/news/2026/12/15/philip-rivers-buys-raleigh-home-ncstate-football.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLSzsWsTbPxIm9yn9aO4SCk7ZsLO6Ue2CUM92EEehVXb16ZLgmxBM6CpA1qCI",
+      "image_credit": "The Business Journals",
+      "news": [
+        {
+          "url": "https://www.bizjournals.com/charlotte/news/2026/12/16/philip-rivers-buys-raleigh-home-nc-state-football.html",
+          "title": "New NC State football coach Philip Rivers buys multimillion-dollar Raleigh home",
+          "publisher": "The Business Journals",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLSzsWsTbPxIm9yn9aO4SCk7ZsLO6Ue2CUM92EEehVXb16ZLgmxBM6CpA1qCI"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/fans-poke-fun-philip-rivers-183549098.html",
+          "title": "Fans Poke Fun at Philip Rivers’ Family After NC State Head Coach’s $2.3M Personal Milestone Comes to Light",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdhz0aNgt0LriUel96fstNV6HlVpAlq4neSlPkx741haEyt9HecNXog2wPmKU"
+        },
+        {
+          "url": "https://www.bizjournals.com/triangle/news/2026/12/15/philip-rivers-buys-raleigh-home-ncstate-football.html",
+          "title": "New NC State football coach Philip Rivers buys multimillion-dollar Raleigh home ITB",
+          "publisher": "The Business Journals",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLSzsWsTbPxIm9yn9aO4SCk7ZsLO6Ue2CUM92EEehVXb16ZLgmxBM6CpA1qCI"
+        }
+      ]
+    },
+    {
+      "query": "heather brown morning news departure",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T23:20:00Z",
+      "related_news_urls": [
+        "https://www.startribune.com/wcco-cbs-minneapolis-heather-brown-frank-vascellaro-amelia-santaniello-mike-augustyniak-skydance/601946354",
+        "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
+        "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ67oBXqcsBSu0hVITv1HbKlrFXGwbRodfM7L3TJZfLQtrXe-2NSAv5E6PFyc",
+      "image_credit": "Star Tribune",
+      "news": [
+        {
+          "url": "https://www.startribune.com/wcco-cbs-minneapolis-heather-brown-frank-vascellaro-amelia-santaniello-mike-augustyniak-skydance/601946354",
+          "title": "Heather Brown had some sleepless nights before deciding to leave WCCO",
+          "publisher": "Star Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ67oBXqcsBSu0hVITv1HbKlrFXGwbRodfM7L3TJZfLQtrXe-2NSAv5E6PFyc"
+        },
+        {
+          "url": "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
+          "title": "Longtime WCCO anchors Amelia Santaniello and Frank Vascellaro retiring",
+          "publisher": "MPR News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIRuL2yMRqgU2tg1u9AZRz6hCPToEy-gJrF_fjQJ1rJYQhEwEFt7DCF82ldOo"
+        },
+        {
+          "url": "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858",
+          "title": "Husband and Wife Co-Anchors Announce They’ll Retire Together After Over 20 Years on the Air",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtmVu_xrKMBhpNuWno-YY6UzwpaZoxlTGIdUuWihH6Qj-kmZu_2MqAQkegbuU"
+        }
+      ]
+    },
+    {
+      "query": "doomsday trailer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T23:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fumbles-key-thor-170513142.html",
+        "https://www.yahoo.com/entertainment/tv/articles/spider-man-gets-10-hour-181601864.html",
+        "https://www.imdb.com/news/ni66158268/?ref_=ttnw_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTep5x1SiflPGxT072-nsPnSM_RfaMboevgKtJNxwmuWx0uUMTxG5B77gI_huE",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fumbles-key-thor-170513142.html",
+          "title": "Avengers: Doomsday Fumbles a Key Thor Moment From the Trailer & Fans Are Mad",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTep5x1SiflPGxT072-nsPnSM_RfaMboevgKtJNxwmuWx0uUMTxG5B77gI_huE"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/spider-man-gets-10-hour-181601864.html",
+          "title": "Spider-Man Gets a 10-Hour New Release Today, But It’s Not Avengers: Doomsday Related",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqDKntEd8awk6pUmQ9ebrdJqFVjxldurpEto_7CqEXxI8zkqDHnR3y-8h-TYk"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66158268/?ref_=ttnw_art_perm",
+          "title": "Marvel's New Spider-Man Trailer Confirms Return Just 1 Month After 'Doomsday'",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRhCRp8UvscBUh5u1_elWT3r9lr0YhuEAnia0eMJ4rZhLrznf1g64so8AWygQ"
+        }
+      ]
+    },
+    {
+      "query": "avengers movies in order",
+      "approx_searches": "500+",
+      "published_at": "2026-12-17T23:20:00Z",
+      "related_news_urls": [
+        "https://www.gq.com/story/marvel-movies-definitively-ranked",
+        "https://movieweb.com/avengers-movies-ranked/",
+        "https://www.forbes.com/sites/entertainment/article/highest-grossing-marvel-movies/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeniWVwsFU7sUci4lpwlBPhZja6R-v99C_vZUlLScRRwX6m6u48g8sorilgKo",
+      "image_credit": "GQ",
+      "news": [
+        {
+          "url": "https://www.gq.com/story/marvel-movies-definitively-ranked",
+          "title": "The 10 Greatest Marvel Movies, Definitively Ranked",
+          "publisher": "GQ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeniWVwsFU7sUci4lpwlBPhZja6R-v99C_vZUlLScRRwX6m6u48g8sorilgKo"
+        },
+        {
+          "url": "https://movieweb.com/avengers-movies-ranked/",
+          "title": "All 5 Avengers Movies, Ranked (Including ‘Doomsday’)",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6GfTqnqhhp-yDiud34w4x1d3P3kgdvv88zLoafJTCiKdrgOAzC3eItKjndfU"
+        },
+        {
+          "url": "https://www.forbes.com/sites/entertainment/article/highest-grossing-marvel-movies/",
+          "title": "The Highest-Grossing Marvel Movies And The Records They Broke",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG6Pv-ugWfLT3LLJMKnMJ1VtCAGNxbbY37bslruL9MaeDKuu7FBAjSXVXY6KI"
+        }
+      ]
+    },
+    {
+      "query": "unaccustomed earth netflix",
+      "approx_searches": "200+",
+      "published_at": "2026-12-17T23:20:00Z",
+      "related_news_urls": [
+        "https://www.seattletimes.com/entertainment/tv/unaccustomed-earth-review-netflix-series-lacks-source-materials-impact/",
+        "https://www.bostonglobe.com/2026/12/17/arts/unaccustomed-earth-review-jhumpa-lahiri/",
+        "https://www.vulture.com/article/unaccustomed-earth-netflix-jhumpa-lahiri-review.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX68LcnW9aFyD0GvA7_FcvgJRgksF73FB_tS2KswXqNZs5z_4dLLskz7s5HOA",
+      "image_credit": "The Seattle Times",
+      "news": [
+        {
+          "url": "https://www.seattletimes.com/entertainment/tv/unaccustomed-earth-review-netflix-series-lacks-source-materials-impact/",
+          "title": "‘Unaccustomed Earth’ review: Netflix series lacks source material’s impact",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX68LcnW9aFyD0GvA7_FcvgJRgksF73FB_tS2KswXqNZs5z_4dLLskz7s5HOA"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/17/arts/unaccustomed-earth-review-jhumpa-lahiri/",
+          "title": "Netflix’s ‘Unaccustomed Earth’ tells a tale of Indian diaspora and illicit love in Cambridge",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCDE0jEDLFwfJBJ-ypFh00v8ChMkKeJD6PsGjCmnDcDQtd3ixQYArbfPlJX4A"
+        },
+        {
+          "url": "https://www.vulture.com/article/unaccustomed-earth-netflix-jhumpa-lahiri-review.html",
+          "title": "This Is Not the Unaccustomed Earth Jhumpa Lahiri Fans Were Waiting For",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTh6Log6XspoOs-aQEl0-fogHTLaNPpvr2u5IY1x4S4J0DZNQ4JcoERYoGtnZA"
+        }
+      ]
+    }
+  ]
+}
