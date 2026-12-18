@@ -3,76 +3,95 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T06:36:26.123272Z",
+  "checked_at": "2026-12-18T07:01:12.712157Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "james marsden",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T06:20:00Z",
+      "query": "kathryn newton",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T06:40:00Z",
       "related_news_urls": [
-        "https://people.com/james-marsden-makes-rare-appearance-with-his-kids-at-avengers-doomsday-premiere-12382584",
-        "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
-        "https://cwibc.co.id/en/x-men-reboot-cast-actors"
+        "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
+        "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
+        "https://www.the-sun.com/entertainment/17447387/kathryn-newton-backless-see-through-dress-avengers-premiere/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiEyZis8Dn8vQQ1wxPrQtDhIUVyZq5TLwlps3mc5jQg8Mc1X3WMdXw-YP1WY",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
       "image_credit": "People.com",
       "news": [
         {
-          "url": "https://people.com/james-marsden-makes-rare-appearance-with-his-kids-at-avengers-doomsday-premiere-12382584",
-          "title": "James Marsden’s Kids Make a Rare Red Carpet Appearance at Avengers: Doomsday Premiere in Los Angeles",
+          "url": "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
+          "title": "Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive)",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiEyZis8Dn8vQQ1wxPrQtDhIUVyZq5TLwlps3mc5jQg8Mc1X3WMdXw-YP1WY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM"
         },
         {
-          "url": "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
-          "title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men",
-          "publisher": "Den of Geek",
+          "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
+          "title": "Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’",
+          "publisher": "TODAY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHhUiPheSsUnDI8Uu-yJxgZI6-LTpWuoNU5qJ-a2SAT-3yBUxaQ57TIsUCVE0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYzBlMKZmJhM91Zwj3O62lD7G9_7bkQhYfdcejY3WANxJl8_rRi6YueIJMoZU"
         },
         {
-          "url": "https://cwibc.co.id/en/x-men-reboot-cast-actors",
-          "title": "X-Men Reboot Gains Stars as Actors Discuss Their Roles",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.the-sun.com/entertainment/17447387/kathryn-newton-backless-see-through-dress-avengers-premiere/",
+          "title": "Kathryn Newton storms the Avengers red carpet in totally backless, see-through dress for world premiere in LA",
+          "publisher": "The Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOtlY0bDS1f5VIKr3p6r-s1mO_3qzciURHCtkc-Sr_FTOORx3xtPWVkjlz2QI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRReiUy_TzQYdXvyGhEQJnqqk4dH-cVwfMGMLQIbQTzDCa4QtdkOzWDMkPr1A"
+        }
+      ]
+    },
+    {
+      "query": "trisha paytas",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T06:30:00Z",
+      "related_news_urls": [
+        "https://www.ladbible.com/entertainment/music/trisha-paytas-eminem-music-video-241154-20261217"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz24tNrkKJFGXfBl_wzPX3O_qxMJMUXSVx0UHsMZygjtq-F5EKWWUFbJem7lo",
+      "image_credit": "LADbible",
+      "news": [
+        {
+          "url": "https://www.ladbible.com/entertainment/music/trisha-paytas-eminem-music-video-241154-20261217",
+          "title": "Trisha Paytas reveals what appearing in Eminem video as 'fat Jessica Simpson' was like",
+          "publisher": "LADbible",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz24tNrkKJFGXfBl_wzPX3O_qxMJMUXSVx0UHsMZygjtq-F5EKWWUFbJem7lo"
         }
       ]
     },
     {
       "query": "lluvia",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-18T06:10:00Z",
       "related_news_urls": [
-        "https://www.moncloa.com/2026/12/17/temporal-lluvias-sevilla-huelva-carreteras-3488753/",
-        "https://www.abc.es/sevilla/provincia/lluvia-inunda-varias-viviendas-tunel-autovia-coria-20261217165324-nts.html",
-        "https://www.lavozdealcala.com/noticias/147195-un-accidente-de-madrugada-corta-un-carril-de-la-a-92-en-alcala/"
+        "https://www.elconfidencial.com/el-tiempo/2026-12-18/el-tiempo-en-sevilla-viernes_4487097/",
+        "https://www.diariodesevilla.es/andalucia/tiempo-andalucia-fin-semana-18-diciembre_0_2008766151.html",
+        "https://www.elfaromotril.es/el-tiempo-la-borrasca-llega-con-cielos-muy-nubosos-lluvias-y-tormentas-en-la-provincia-de-granada"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMGb5hsYR_IeQMX6mIfJZ4jMxXRSzj2H5NFkjGsVy553JsH2JWcerpwXAxkBg",
-      "image_credit": "MONCLOA.COM",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_eIgniHZGJWh6Bk8SGZUeZK6acjsWYk0n64u7BxHluE23V0ypLiuI1rrGeOE",
+      "image_credit": "El Confidencial",
       "news": [
         {
-          "url": "https://www.moncloa.com/2026/12/17/temporal-lluvias-sevilla-huelva-carreteras-3488753/",
-          "title": "El temporal de lluvias deja 40 incidencias y dos carreteras cortadas en Sevilla y Huelva con hasta 48 litros",
-          "publisher": "MONCLOA.COM",
+          "url": "https://www.elconfidencial.com/el-tiempo/2026-12-18/el-tiempo-en-sevilla-viernes_4487097/",
+          "title": "Prepárate antes de salir: conoce el pronóstico del tiempo en Sevilla",
+          "publisher": "El Confidencial",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMGb5hsYR_IeQMX6mIfJZ4jMxXRSzj2H5NFkjGsVy553JsH2JWcerpwXAxkBg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_eIgniHZGJWh6Bk8SGZUeZK6acjsWYk0n64u7BxHluE23V0ypLiuI1rrGeOE"
         },
         {
-          "url": "https://www.abc.es/sevilla/provincia/lluvia-inunda-varias-viviendas-tunel-autovia-coria-20261217165324-nts.html",
-          "title": "La lluvia inunda varias viviendas y el túnel de la autovía de Coria y deja dos acciones de tráfico en la A-49 y la A-92",
-          "publisher": "ABC",
+          "url": "https://www.diariodesevilla.es/andalucia/tiempo-andalucia-fin-semana-18-diciembre_0_2008766151.html",
+          "title": "Fin de semana de lluvias y bajada de temperaturas en Andalucía: Los lugares con avisos amarillo y naranja por el temporal",
+          "publisher": "Diario de Sevilla",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtZsQeRuiNOBU-gPgkh3h1ZvPMejXYrI-zifa0fjztgSKnM_XB-2JLpUvGSok"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNqoGBBASQQZRnZICj0qnPhaIjl1k8gKlU5A99zQcPtudFRSzZwyGS2iPObU0"
         },
         {
-          "url": "https://www.lavozdealcala.com/noticias/147195-un-accidente-de-madrugada-corta-un-carril-de-la-a-92-en-alcala/",
-          "title": "Un accidente de madrugada corta un carril de la A-92 en Alcalá",
-          "publisher": "La Voz de Alcalá",
+          "url": "https://www.elfaromotril.es/el-tiempo-la-borrasca-llega-con-cielos-muy-nubosos-lluvias-y-tormentas-en-la-provincia-de-granada",
+          "title": "EL TIEMPO: La borrasca llega con cielos muy nubosos, lluvias y tormentas en la provincia de Granada",
+          "publisher": "El Faro Motril",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSp0QmQbcw_GQ2Z6QK7-EhrDYv6KxQVk-Ud_vYI7eH3SQjQLGIeqUBcnRVvho"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHt7v-Fa-4cyoWTh4bq0EYsRvjX5GXJZioUm0cyHnU_yWE40FYSrqqAxsc4_k"
         }
       ]
     },
@@ -187,8 +206,8 @@
       "published_at": "2026-12-18T05:50:00Z",
       "related_news_urls": [
         "https://www.rediff.com/sports/report/is-she-gukeshs-girlfriend/20261218.htm",
-        "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html",
-        "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771"
+        "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
+        "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk_5J3s16EXgHUvlp9aM575vj-c2wlHuPahFplspQ5WBOBaJwpcsZrbUyysqY",
       "image_credit": "Rediff.com",
@@ -201,18 +220,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk_5J3s16EXgHUvlp9aM575vj-c2wlHuPahFplspQ5WBOBaJwpcsZrbUyysqY"
         },
         {
-          "url": "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html",
-          "title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi | Hindustan Times",
-          "publisher": "Hindustan Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5ZITCB5S5lnqE6UAG5h_EuSWMjkc9uYgcmRKOb2rL-OZgERwFNJNdqFei3jo"
-        },
-        {
           "url": "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
           "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet",
           "publisher": "NDTV Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzEsM-WdxW0jBwxUq9c9aNDj1cqVuG7ODdL1Rj0r6XGN2oMu6myl2ogV0sYNI"
+        },
+        {
+          "url": "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html",
+          "title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi | Hindustan Times",
+          "publisher": "Hindustan Times",
+          "description": "",
+          "image_url": null
         }
       ]
     },
@@ -253,7 +272,7 @@
     },
     {
       "query": "tom hiddleston",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T05:30:00Z",
       "related_news_urls": [
         "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
@@ -318,41 +337,6 @@
           "publisher": "The News International",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqiBZoChn2ifgsVo6SzObUTInY0Uoy61B2SioqKHT2hnAS493UuLldBpPYfHk"
-        }
-      ]
-    },
-    {
-      "query": "next marvel movie after doomsday",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T05:10:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
-        "https://www.augustman.com/my/entertainment/film-tv/upcoming-mcu-movies-and-tv-shows-releasing-in-2027-avengers-spider-man/",
-        "https://www.imdb.com/news/ni66158906/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
-          "title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU"
-        },
-        {
-          "url": "https://www.augustman.com/my/entertainment/film-tv/upcoming-mcu-movies-and-tv-shows-releasing-in-2027-avengers-spider-man/",
-          "title": "‘Avengers: Secret Wars’ Headlines The Upcoming MCU Movies And TV Shows Releasing In 2027",
-          "publisher": "AugustMan Singapore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOD2SPgsnth7AV6U0Mkv19u9AfIRzPrWnuPe-f3lbNIPOqAeebIFOlL4uBxqI"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66158906/?ref_=nwc_art_perm",
-          "title": "Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTC8KhpiOxz4DQx4jwxLNef4LzVlALHZUKKYyiCWaqinYV6g9NWxzCu9fH2C2E"
         }
       ]
     }
