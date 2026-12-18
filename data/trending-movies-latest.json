@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-18T17:03:38.720615Z",
+  "checked_at": "2026-12-18T17:32:42.730980Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -100,6 +100,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "sruhEr_-d-w",
+      "title": "Spaceballs: The New One",
+      "video_id": "sruhEr_-d-w",
+      "video_title": "Spaceballs: The New One Teaser - The Format Awakens (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-18T16:53:11Z",
+      "source_url": "https://www.youtube.com/watch?v=sruhEr_-d-w",
+      "poster": "https://i.ytimg.com/vi/sruhEr_-d-w/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "gty4k0h06iY",
@@ -735,18 +747,6 @@
       "published_at": "2026-11-24T21:17:04Z",
       "source_url": "https://www.youtube.com/watch?v=3OGpbg-_HQU",
       "poster": "https://i.ytimg.com/vi/3OGpbg-_HQU/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "fefFbhWtk3M",
-      "title": "The Trust",
-      "video_id": "fefFbhWtk3M",
-      "video_title": "The Trust Trailer #1 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-23T23:35:15Z",
-      "source_url": "https://www.youtube.com/watch?v=fefFbhWtk3M",
-      "poster": "https://i.ytimg.com/vi/fefFbhWtk3M/hqdefault.jpg",
       "google_trending": false
     }
   ]
