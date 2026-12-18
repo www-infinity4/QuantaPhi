@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T00:01:40.596605Z",
+  "checked_at": "2026-12-18T00:41:15.812091Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "maple leafs vs devils",
+      "query": "dune 3",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-18T00:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+        "https://slate.com/culture/2026/12/dune-part-3-movie-reviews-zendaya-timothee-chalamet-florence-pugh.html",
+        "https://petapixel.com/2026/12/17/why-dune-part-three-was-shot-on-65mm-film-instead-of-digital/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+          "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs"
+        },
+        {
+          "url": "https://slate.com/culture/2026/12/dune-part-3-movie-reviews-zendaya-timothee-chalamet-florence-pugh.html",
+          "title": "Dune: Part Three Is an Astonishing Spectacle That Forgets Something Crucial",
+          "publisher": "Slate",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdJH1j80Gcu_lOvqiWjoQBKOzGe26dGe7tbjy3c3LLdMDNl9nZL2_wNzX_Kv0"
+        },
+        {
+          "url": "https://petapixel.com/2026/12/17/why-dune-part-three-was-shot-on-65mm-film-instead-of-digital/",
+          "title": "Why ‘Dune: Part Three’ Was Shot on 65mm Film Instead of Digital",
+          "publisher": "PetaPixel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQNxmZfEqdteGpGgDaPYIXUQ2BxHaDK3mkoNjV6BhidewDFc1dZIlN9_7N_Xg"
+        }
+      ]
+    },
+    {
+      "query": "x men",
       "approx_searches": "1000+",
-      "published_at": "2026-12-17T23:40:00Z",
+      "published_at": "2026-12-18T00:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-        "https://sports.yahoo.com/nhl/articles/watch-maple-leafs-vs-devils-233000304.html",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/toronto-maple-leafs-vs-new-jersey-devils-prediction-odds-2026-12-17/"
+        "https://www.slashfilm.com/2347238/patrick-stewart-x-men-line-greatest-superhero-movie-quote/",
+        "https://www.imdb.com/news/ni66157958/?ref_=nm_nwr_1",
+        "https://aiptcomics.com/2026/12/17/exclusive-marvel-preview-x-men-42/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4mhecIQOt3mnq5AIWpB_Xsc5PQDyTL5jLGPwr_wF8hWVHtebWtCyTW9Catg",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGLHW6jOu6_38je74czojs3J6deKaBSrCa27_VhlnTAprbyGg1s1f9IphB9YQ",
+      "image_credit": "SlashFilm",
       "news": [
         {
-          "url": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-          "title": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
-          "publisher": "ESPN",
+          "url": "https://www.slashfilm.com/2347238/patrick-stewart-x-men-line-greatest-superhero-movie-quote/",
+          "title": "12 Years Later, Patrick Stewart's X-Men Line Is Still The Greatest Superhero Movie Quote Ever",
+          "publisher": "SlashFilm",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4mhecIQOt3mnq5AIWpB_Xsc5PQDyTL5jLGPwr_wF8hWVHtebWtCyTW9Catg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGLHW6jOu6_38je74czojs3J6deKaBSrCa27_VhlnTAprbyGg1s1f9IphB9YQ"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/watch-maple-leafs-vs-devils-233000304.html",
-          "title": "How to watch Maple Leafs vs. Devils: Live stream NHL, start time, TV channel",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU1KMk4hva146oNr14hpBQLttWIrbM6CiYSaciyoOVw_8CWx9BysQmiG6tJ_Q"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/toronto-maple-leafs-vs-new-jersey-devils-prediction-odds-2026-12-17/",
-          "title": "Toronto Maple Leafs vs New Jersey Devils Prediction, Picks & Odds | 17 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv7NiIIVCKw8iLx9Hk6GKpyYjZ5tHHqA1_fCAwl-hrLzLKQBwjRtkk9dnSmNU"
-        }
-      ]
-    },
-    {
-      "query": "veterans act",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T23:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-        "https://www.govexec.com/pay-benefits/2026/12/congress-passes-va-overhaul-bill-boost-combat-wounded-vets/417850/",
-        "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS39R5-G_NHcY6bTdBTuBIBX6GhQPfJivexoyt3HUW9xZpNhPReTcgKx-aUluM",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-          "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS39R5-G_NHcY6bTdBTuBIBX6GhQPfJivexoyt3HUW9xZpNhPReTcgKx-aUluM"
-        },
-        {
-          "url": "https://www.govexec.com/pay-benefits/2026/12/congress-passes-va-overhaul-bill-boost-combat-wounded-vets/417850/",
-          "title": "Congress passes VA overhaul bill with boost for combat-wounded vets",
-          "publisher": "GovExec.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0r4qV0Na4p1biWuOVKDDpzyjIkBFi-oXNhs3THcBS2bjYFgdLJTcrp2LO0Co"
-        },
-        {
-          "url": "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
-          "title": "House passes veteran benefit bill that previously divided veterans groups",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP2IRNltRTF2JeqidUSW4gEFY7tXvfSQyWbGJiUhTV83_vjPSc6YP-sLvqB3s"
-        }
-      ]
-    },
-    {
-      "query": "mavericks - 76ers",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-17T23:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
-        "https://sports.yahoo.com/nba/articles/mavericks-announce-kyrie-irving-decision-215719963.html",
-        "https://bleacherreport.com/articles/25546316-kyrie-irving-suffers-new-injury-latest-mavs-star-after-win-vs-nets-amid-nba-trade-rumors"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpVGgTzPVLKkX_BQgGADifomAo1VQRklJZYlbCaPDZLHUFKvb3E6SyOP71i7I",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
-          "title": "Mavericks' Kyrie Irving exits return with left knee soreness",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpVGgTzPVLKkX_BQgGADifomAo1VQRklJZYlbCaPDZLHUFKvb3E6SyOP71i7I"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/mavericks-announce-kyrie-irving-decision-215719963.html",
-          "title": "Mavericks Announce Kyrie Irving Decision After Dusty May’s Concerning Admission",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJi9zEw_5AubpqEngAAjjdpMTZqEuhy4wTraWeW-2we8IvwO6CpuDC8vBUMAA"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25546316-kyrie-irving-suffers-new-injury-latest-mavs-star-after-win-vs-nets-amid-nba-trade-rumors",
-          "title": "Kyrie Irving Suffers New Injury, Latest on Mavs Star After Win vs. Nets amid NBA Trade Rumors",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9CodgePZgs0QgvvwvN_neVjmenbPl3O9AV2WVqJ-V4OqPQiJpb1oJ37zO7xo"
-        }
-      ]
-    },
-    {
-      "query": "fda new weight loss medication",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T23:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
-        "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-        "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR62DjPSNpJfFLEWgA70FYwA598EnUlVexLzj4_954TEHzO9ELcXzbD-4-ocso",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
-          "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR62DjPSNpJfFLEWgA70FYwA598EnUlVexLzj4_954TEHzO9ELcXzbD-4-ocso"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-          "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2xFcSTnU9vWPhcNxQtJKk7Beo7k1YTb5ePVoS8G1iA3AN6cHk5eC1FDM2kcY"
-        },
-        {
-          "url": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209",
-          "title": "FDA approves new combination weight loss drug from Novo Nordisk",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKNsb-RvzASoPSgvwrhZhbnrU3vGCL-GpYWAICnE6rq5vEvQqbYFCCLHtGEfU"
-        }
-      ]
-    },
-    {
-      "query": "doomsday cast",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-17T23:20:00Z",
-      "related_news_urls": [
-        "https://www.vulture.com/article/avengers-doomsday-character-guide-mcu-catchup-heroes-background-theories.html",
-        "https://www.marvel.com/articles/movies/avengers-doomsday-chris-hemsworth-pedro-pascal-chris-evans-interview",
-        "https://abc7.com/videoClip/20172581/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScrkfDEw4cE5vD3gYt7js5zERPDxgAqeCVzdW-8ENNtPohwWUwCD0UZAGguWg",
-      "image_credit": "Vulture",
-      "news": [
-        {
-          "url": "https://www.vulture.com/article/avengers-doomsday-character-guide-mcu-catchup-heroes-background-theories.html",
-          "title": "Who’s Who (and Where) Heading Into Avengers: Doomsday?",
-          "publisher": "Vulture",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScrkfDEw4cE5vD3gYt7js5zERPDxgAqeCVzdW-8ENNtPohwWUwCD0UZAGguWg"
-        },
-        {
-          "url": "https://www.marvel.com/articles/movies/avengers-doomsday-chris-hemsworth-pedro-pascal-chris-evans-interview",
-          "title": "Chris Hemsworth, Pedro Pascal, and Chris Evans Hammer Away About ‘Avengers: Doomsday’",
-          "publisher": "Marvel.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaoHga7Q5jkUqsHxvCmg2u3Vkd17eYK-kqATULYPPvzOh2x4-arsYxyTTVbks"
-        },
-        {
-          "url": "https://abc7.com/videoClip/20172581/",
-          "title": "Inside 'Doomsday' with Robert Downey Jr. and the all-star cast",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU7vuLV9w3GkItnVhz438J5iGl-MT3WoOqX-r8RLcdUSmM_PQbalilIKAgazc"
-        }
-      ]
-    },
-    {
-      "query": "philip rivers 2.3 million house",
-      "approx_searches": "500+",
-      "published_at": "2026-12-17T23:20:00Z",
-      "related_news_urls": [
-        "https://www.bizjournals.com/charlotte/news/2026/12/16/philip-rivers-buys-raleigh-home-nc-state-football.html",
-        "https://sports.yahoo.com/college-football/articles/fans-poke-fun-philip-rivers-183549098.html",
-        "https://www.bizjournals.com/triangle/news/2026/12/15/philip-rivers-buys-raleigh-home-ncstate-football.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLSzsWsTbPxIm9yn9aO4SCk7ZsLO6Ue2CUM92EEehVXb16ZLgmxBM6CpA1qCI",
-      "image_credit": "The Business Journals",
-      "news": [
-        {
-          "url": "https://www.bizjournals.com/charlotte/news/2026/12/16/philip-rivers-buys-raleigh-home-nc-state-football.html",
-          "title": "New NC State football coach Philip Rivers buys multimillion-dollar Raleigh home",
-          "publisher": "The Business Journals",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLSzsWsTbPxIm9yn9aO4SCk7ZsLO6Ue2CUM92EEehVXb16ZLgmxBM6CpA1qCI"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/fans-poke-fun-philip-rivers-183549098.html",
-          "title": "Fans Poke Fun at Philip Rivers’ Family After NC State Head Coach’s $2.3M Personal Milestone Comes to Light",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdhz0aNgt0LriUel96fstNV6HlVpAlq4neSlPkx741haEyt9HecNXog2wPmKU"
-        },
-        {
-          "url": "https://www.bizjournals.com/triangle/news/2026/12/15/philip-rivers-buys-raleigh-home-ncstate-football.html",
-          "title": "New NC State football coach Philip Rivers buys multimillion-dollar Raleigh home ITB",
-          "publisher": "The Business Journals",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLSzsWsTbPxIm9yn9aO4SCk7ZsLO6Ue2CUM92EEehVXb16ZLgmxBM6CpA1qCI"
-        }
-      ]
-    },
-    {
-      "query": "heather brown morning news departure",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T23:20:00Z",
-      "related_news_urls": [
-        "https://www.startribune.com/wcco-cbs-minneapolis-heather-brown-frank-vascellaro-amelia-santaniello-mike-augustyniak-skydance/601946354",
-        "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
-        "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ67oBXqcsBSu0hVITv1HbKlrFXGwbRodfM7L3TJZfLQtrXe-2NSAv5E6PFyc",
-      "image_credit": "Star Tribune",
-      "news": [
-        {
-          "url": "https://www.startribune.com/wcco-cbs-minneapolis-heather-brown-frank-vascellaro-amelia-santaniello-mike-augustyniak-skydance/601946354",
-          "title": "Heather Brown had some sleepless nights before deciding to leave WCCO",
-          "publisher": "Star Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ67oBXqcsBSu0hVITv1HbKlrFXGwbRodfM7L3TJZfLQtrXe-2NSAv5E6PFyc"
-        },
-        {
-          "url": "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
-          "title": "Longtime WCCO anchors Amelia Santaniello and Frank Vascellaro retiring",
-          "publisher": "MPR News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIRuL2yMRqgU2tg1u9AZRz6hCPToEy-gJrF_fjQJ1rJYQhEwEFt7DCF82ldOo"
-        },
-        {
-          "url": "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858",
-          "title": "Husband and Wife Co-Anchors Announce They’ll Retire Together After Over 20 Years on the Air",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtmVu_xrKMBhpNuWno-YY6UzwpaZoxlTGIdUuWihH6Qj-kmZu_2MqAQkegbuU"
-        }
-      ]
-    },
-    {
-      "query": "doomsday trailer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-17T23:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fumbles-key-thor-170513142.html",
-        "https://www.yahoo.com/entertainment/tv/articles/spider-man-gets-10-hour-181601864.html",
-        "https://www.imdb.com/news/ni66158268/?ref_=ttnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTep5x1SiflPGxT072-nsPnSM_RfaMboevgKtJNxwmuWx0uUMTxG5B77gI_huE",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fumbles-key-thor-170513142.html",
-          "title": "Avengers: Doomsday Fumbles a Key Thor Moment From the Trailer & Fans Are Mad",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTep5x1SiflPGxT072-nsPnSM_RfaMboevgKtJNxwmuWx0uUMTxG5B77gI_huE"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/spider-man-gets-10-hour-181601864.html",
-          "title": "Spider-Man Gets a 10-Hour New Release Today, But It’s Not Avengers: Doomsday Related",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqDKntEd8awk6pUmQ9ebrdJqFVjxldurpEto_7CqEXxI8zkqDHnR3y-8h-TYk"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66158268/?ref_=ttnw_art_perm",
-          "title": "Marvel's New Spider-Man Trailer Confirms Return Just 1 Month After 'Doomsday'",
+          "url": "https://www.imdb.com/news/ni66157958/?ref_=nm_nwr_1",
+          "title": "12 Years Later, Patrick Stewart's X-Men Line Is Still The Greatest Superhero Movie Quote Ever",
           "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRhCRp8UvscBUh5u1_elWT3r9lr0YhuEAnia0eMJ4rZhLrznf1g64so8AWygQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUYe5NB4kgsCTyTDLilbAgpCCNiic4mAcuta47xQEQQy59ODb31ZGkd53VlEE"
+        },
+        {
+          "url": "https://aiptcomics.com/2026/12/17/exclusive-marvel-preview-x-men-42/",
+          "title": "EXCLUSIVE Marvel Preview: X-Men #42",
+          "publisher": "AIPT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRZpngEfyFemEAlPDiSRr3p4VqDZywCkv0vs74vPN-2IUFwytTGTo-w8lAKdQ"
         }
       ]
     },
     {
-      "query": "avengers movies in order",
+      "query": "fred warner",
       "approx_searches": "500+",
-      "published_at": "2026-12-17T23:20:00Z",
+      "published_at": "2026-12-18T00:20:00Z",
       "related_news_urls": [
-        "https://www.gq.com/story/marvel-movies-definitively-ranked",
-        "https://movieweb.com/avengers-movies-ranked/",
-        "https://www.forbes.com/sites/entertainment/article/highest-grossing-marvel-movies/"
+        "https://www.sportsline.com/insiders/nfl-coach-of-the-year-odds-picks-best-bets-who-has-the-edge-between-kyle-shanahan-todd-monken-and-ben-johnson/",
+        "https://sports.yahoo.com/betting/articles/49ers-odds-favorites-reach-key-193621212.html",
+        "https://www.cbssports.com/watch/nfl/video/fred-warner-leading-top-ranked-49ers-defense"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeniWVwsFU7sUci4lpwlBPhZja6R-v99C_vZUlLScRRwX6m6u48g8sorilgKo",
-      "image_credit": "GQ",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53TerqnOU5DPlUnYeaXYInuiN6KswQUeWnP6Cw0XSsJNQQowYufXA6NK5W6Q",
+      "image_credit": "SportsLine",
       "news": [
         {
-          "url": "https://www.gq.com/story/marvel-movies-definitively-ranked",
-          "title": "The 10 Greatest Marvel Movies, Definitively Ranked",
-          "publisher": "GQ",
+          "url": "https://www.sportsline.com/insiders/nfl-coach-of-the-year-odds-picks-best-bets-who-has-the-edge-between-kyle-shanahan-todd-monken-and-ben-johnson/",
+          "title": "NFL Coach of the Year odds, picks, best bets: Who has the edge between Kyle Shanahan, Todd Monken and Ben Johnson?",
+          "publisher": "SportsLine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeniWVwsFU7sUci4lpwlBPhZja6R-v99C_vZUlLScRRwX6m6u48g8sorilgKo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53TerqnOU5DPlUnYeaXYInuiN6KswQUeWnP6Cw0XSsJNQQowYufXA6NK5W6Q"
         },
         {
-          "url": "https://movieweb.com/avengers-movies-ranked/",
-          "title": "All 5 Avengers Movies, Ranked (Including ‘Doomsday’)",
-          "publisher": "MovieWeb",
+          "url": "https://sports.yahoo.com/betting/articles/49ers-odds-favorites-reach-key-193621212.html",
+          "title": "49ers are odds on favorites to reach key feat for 1st time since 1994",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6GfTqnqhhp-yDiud34w4x1d3P3kgdvv88zLoafJTCiKdrgOAzC3eItKjndfU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKVBWQq2mB236z4VOIWmivXo_tseU2wwqWuepSBWUM8CZONmrNqVEXsVd3sNc"
         },
         {
-          "url": "https://www.forbes.com/sites/entertainment/article/highest-grossing-marvel-movies/",
-          "title": "The Highest-Grossing Marvel Movies And The Records They Broke",
-          "publisher": "Forbes",
+          "url": "https://www.cbssports.com/watch/nfl/video/fred-warner-leading-top-ranked-49ers-defense",
+          "title": "Fred Warner Leading Top-Ranked 49ers Defense",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG6Pv-ugWfLT3LLJMKnMJ1VtCAGNxbbY37bslruL9MaeDKuu7FBAjSXVXY6KI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHsx7EDloPY5_SJ1U0DwAjagB3J7IGIa0CSqLmwz37fElRaXplv97v_KIRIPk"
         }
       ]
     },
     {
-      "query": "unaccustomed earth netflix",
+      "query": "steve young",
       "approx_searches": "200+",
-      "published_at": "2026-12-17T23:20:00Z",
+      "published_at": "2026-12-18T00:20:00Z",
       "related_news_urls": [
-        "https://www.seattletimes.com/entertainment/tv/unaccustomed-earth-review-netflix-series-lacks-source-materials-impact/",
-        "https://www.bostonglobe.com/2026/12/17/arts/unaccustomed-earth-review-jhumpa-lahiri/",
-        "https://www.vulture.com/article/unaccustomed-earth-netflix-jhumpa-lahiri-review.html"
+        "https://sfstandard.com/2026/12/15/flag-football-steve-young-49ers/",
+        "https://nypost.com/2026/12/15/sports/49ers-legend-steve-young-launches-girls-flag-football-league/",
+        "https://sports.yahoo.com/nfl/articles/steve-young-reveals-jerry-rice-180422903.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX68LcnW9aFyD0GvA7_FcvgJRgksF73FB_tS2KswXqNZs5z_4dLLskz7s5HOA",
-      "image_credit": "The Seattle Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTablqh4bOJKi_elG6gVn9ge2XhsoFHe5mTSkCwUPRo5NJNPihl4aYPtFGXjEM",
+      "image_credit": "The San Francisco Standard",
       "news": [
         {
-          "url": "https://www.seattletimes.com/entertainment/tv/unaccustomed-earth-review-netflix-series-lacks-source-materials-impact/",
-          "title": "‘Unaccustomed Earth’ review: Netflix series lacks source material’s impact",
-          "publisher": "The Seattle Times",
+          "url": "https://sfstandard.com/2026/12/15/flag-football-steve-young-49ers/",
+          "title": "How Steve Young plans to turn the Bay Area into a girls’ flag football hotbed",
+          "publisher": "The San Francisco Standard",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX68LcnW9aFyD0GvA7_FcvgJRgksF73FB_tS2KswXqNZs5z_4dLLskz7s5HOA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTablqh4bOJKi_elG6gVn9ge2XhsoFHe5mTSkCwUPRo5NJNPihl4aYPtFGXjEM"
         },
         {
-          "url": "https://www.bostonglobe.com/2026/12/17/arts/unaccustomed-earth-review-jhumpa-lahiri/",
-          "title": "Netflix’s ‘Unaccustomed Earth’ tells a tale of Indian diaspora and illicit love in Cambridge",
-          "publisher": "The Boston Globe",
+          "url": "https://nypost.com/2026/12/15/sports/49ers-legend-steve-young-launches-girls-flag-football-league/",
+          "title": "Steve Young’s passion for girls flag football turns into something much bigger",
+          "publisher": "New York Post",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCDE0jEDLFwfJBJ-ypFh00v8ChMkKeJD6PsGjCmnDcDQtd3ixQYArbfPlJX4A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdTQqDPOBAHDRGwjo6YQjMXXkG-KzQJh6LHeRPElGZ9jFQFbeUBTRsWcL7Xnw"
         },
         {
-          "url": "https://www.vulture.com/article/unaccustomed-earth-netflix-jhumpa-lahiri-review.html",
-          "title": "This Is Not the Unaccustomed Earth Jhumpa Lahiri Fans Were Waiting For",
-          "publisher": "Vulture",
+          "url": "https://sports.yahoo.com/nfl/articles/steve-young-reveals-jerry-rice-180422903.html",
+          "title": "Steve Young Reveals Jerry Rice’s Blunt Quote After 49ers Win NFC West",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTh6Log6XspoOs-aQEl0-fogHTLaNPpvr2u5IY1x4S4J0DZNQ4JcoERYoGtnZA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAzmiIXMdI_IKRcbiNOO6qgstoa7s1Ss52Hxj_VkijwyfV2bjGM6sqMZD5e_U"
+        }
+      ]
+    },
+    {
+      "query": "badger volleyball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T00:20:00Z",
+      "related_news_urls": [
+        "https://www.jsonline.com/story/sports/college/uw/2026/12/16/wisconsin-badgers-volleyball-pittsburgh-final-four-challenge-confidence/93259859007/",
+        "https://uwbadgers.com/news/2026/12/14/volleyball-no-7-badgers-take-on-ncaa-national-semifinals-for-eighth-time-in-program-history",
+        "https://www.channel3000.com/sports/kids-versus-grandmas-badgers-pit-against-experience-laden-panthers/article_7805684d-3369-4df8-97f5-41647385a5cf.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN-M8loTN3oYZyp2xu13RTREnrcMN-rDXsGC-TMR1z1XhY-HMrcPSIE5D9UFE",
+      "image_credit": "Milwaukee Journal Sentinel",
+      "news": [
+        {
+          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/16/wisconsin-badgers-volleyball-pittsburgh-final-four-challenge-confidence/93259859007/",
+          "title": "Wisconsin goes into daunting Final Four volleyball match with confidence",
+          "publisher": "Milwaukee Journal Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN-M8loTN3oYZyp2xu13RTREnrcMN-rDXsGC-TMR1z1XhY-HMrcPSIE5D9UFE"
+        },
+        {
+          "url": "https://uwbadgers.com/news/2026/12/14/volleyball-no-7-badgers-take-on-ncaa-national-semifinals-for-eighth-time-in-program-history",
+          "title": "No. 7 Badgers take on NCAA National Semifinals for eighth time in program history",
+          "publisher": "Wisconsin Badgers",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTCqpWutIshuYxMAkJnRPqGU4aZ929NdguZ9p4A5j2oSWlYiSGDp0oXeVZJOk"
+        },
+        {
+          "url": "https://www.channel3000.com/sports/kids-versus-grandmas-badgers-pit-against-experience-laden-panthers/article_7805684d-3369-4df8-97f5-41647385a5cf.html",
+          "title": "\"Kids versus grandmas,\" Badgers pit against experience laden Panthers",
+          "publisher": "Channel 3000",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZCYOFpC7bX3H4AMei77SfESa3oo7ii1qZ2sTcr6NZUpAZ0OP5dJVdoJCS8Kc"
+        }
+      ]
+    },
+    {
+      "query": "holy cross basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T00:20:00Z",
+      "related_news_urls": [
+        "https://pickdawgz.com/college-basketball-picks/holy-cross-vs-texas-am-prediction-12-17-2026-todays-college-basketball-picks/",
+        "https://www.dimers.com/news/best-bets-12-17-2026-ac",
+        "https://12thman.com/news/2026/12/16/mens-and-womens-hoops-gear-up-for-thursday-doubleheader"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9aL8RcdoOWy3RH_me0hvQEtmz0xs43wx9AGeg5BkK64dSN7Q10dfY9E6mWJo",
+      "image_credit": "PickDawgz",
+      "news": [
+        {
+          "url": "https://pickdawgz.com/college-basketball-picks/holy-cross-vs-texas-am-prediction-12-17-2026-todays-college-basketball-picks/",
+          "title": "Holy Cross vs Texas A&M Prediction 12/17/2026 Today’s College Basketball Picks",
+          "publisher": "PickDawgz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9aL8RcdoOWy3RH_me0hvQEtmz0xs43wx9AGeg5BkK64dSN7Q10dfY9E6mWJo"
+        },
+        {
+          "url": "https://www.dimers.com/news/best-bets-12-17-2026-ac",
+          "title": "Best bets today for all sports: Thursday's picks include Holy Cross vs. Texas A&M men's college basketball play [12/17/2026]",
+          "publisher": "Dimers",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJjIawsTMSykOpgzBWowRZ6KL9qcDJ1iUymRGJBcaCNQ8Jta9R5MHp_ahVixA"
+        },
+        {
+          "url": "https://12thman.com/news/2026/12/16/mens-and-womens-hoops-gear-up-for-thursday-doubleheader",
+          "title": "Men’s & Women’s Hoops Gear Up for Thursday Doubleheader - Texas A&M Aggies - Official Athletics Website",
+          "publisher": "Texas A&M Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFNB3K3kaCD0fcre9GDOgnEce1ltnjFG1iO0QZl0_mOTGTgMFsU9GFny41SQA"
+        }
+      ]
+    },
+    {
+      "query": "49ers schedule",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T00:10:00Z",
+      "related_news_urls": [
+        "https://www.buffalobills.com/news/buffalo-bills-vs-green-bay-packers-where-to-watch-stream-and-listen-snf-week-14",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-goes-for-first-win-and-first-points-at-lambeau-field",
+        "https://www.buffalorumblings.com/buffalo-bills-analysis/147426/5-buffalo-bills-to-watch-at-the-green-bay-packers"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmdK0na55qpJb_aU9i7aI_lS65_yfGuYLpqhdTUg6MykGN5vgAcLqbgr4bqnU",
+      "image_credit": "Buffalo Bills",
+      "news": [
+        {
+          "url": "https://www.buffalobills.com/news/buffalo-bills-vs-green-bay-packers-where-to-watch-stream-and-listen-snf-week-14",
+          "title": "Buffalo Bills vs. Green Bay Packers | Where to watch, stream and listen | SNF Week 14",
+          "publisher": "Buffalo Bills",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmdK0na55qpJb_aU9i7aI_lS65_yfGuYLpqhdTUg6MykGN5vgAcLqbgr4bqnU"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-goes-for-first-win-and-first-points-at-lambeau-field",
+          "title": "Josh Allen goes for first win — and first points — at Lambeau Field",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8hW3hGRYKuernX2PdUM3YCK_6zUceNufcsirgiDVYhMVhbkQv2gOvG2vC5rE"
+        },
+        {
+          "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147426/5-buffalo-bills-to-watch-at-the-green-bay-packers",
+          "title": "5 Bills to watch at Packers",
+          "publisher": "Buffalo Rumblings",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvV6cko8sMnV8n9xfHk4PtfPpCImX7_g3WkxcBUTFnvUo1VFyVecvjKPV-RFo"
+        }
+      ]
+    },
+    {
+      "query": "stars vs oilers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T00:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/stars/news/game-day-guide-stars-at-oilers-121726",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/dallas-stars-vs-edmonton-oilers-prediction-odds-2026-12-17/",
+        "https://www.covers.com/nhl/stars-vs-oilers-prediction-picks-dec-17-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvHxwjX1_PGpdNkZb7tYHoc-gtlaJnlgx8EMFRhBltfL2u0d_Qa7S7aV23nCQ",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/stars/news/game-day-guide-stars-at-oilers-121726",
+          "title": "Game Day Guide: Stars at Oilers",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvHxwjX1_PGpdNkZb7tYHoc-gtlaJnlgx8EMFRhBltfL2u0d_Qa7S7aV23nCQ"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/dallas-stars-vs-edmonton-oilers-prediction-odds-2026-12-17/",
+          "title": "Dallas Stars vs Edmonton Oilers Prediction, Picks & Odds | 17 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc_qkI_OX-BWf_xO8dcX8yIDIGWh-kERCo_29rP9Bbq7MPY1QUQltyw51kmZg"
+        },
+        {
+          "url": "https://www.covers.com/nhl/stars-vs-oilers-prediction-picks-dec-17-2026",
+          "title": "Stars vs Oilers Prediction, Picks & Odds for Tonight’s NHL Game",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeeYmZ6JqoVTPtBflu3yuHzTXjzac_ruLciUxgHBaOawBbsS1seY7GYFpqRa0"
+        }
+      ]
+    },
+    {
+      "query": "digital disruption checklist canada",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T00:10:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/17/americas/canada-digital-disruption-checklist-ai-cyberattacks-latam-intl",
+        "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks",
+        "https://www.cbc.ca/news/world/cyberattacks-cash-canada-government-emergency-9.7463787"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxXue_kmcesBUivFgDWO9P7UnSNdZiEpMmq4MAjNWUO9cWhnZoxB1ZGGU5YPs",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/17/americas/canada-digital-disruption-checklist-ai-cyberattacks-latam-intl",
+          "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxXue_kmcesBUivFgDWO9P7UnSNdZiEpMmq4MAjNWUO9cWhnZoxB1ZGGU5YPs"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks",
+          "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHlLEFpMKImbTPxGFNXpg_zPTY7FAwRm6tTzGdVfZysjfABiQm13otQhkNbis"
+        },
+        {
+          "url": "https://www.cbc.ca/news/world/cyberattacks-cash-canada-government-emergency-9.7463787",
+          "title": "How much cash should you keep on hand in case of a major cyberattack? Here's what some suggest",
+          "publisher": "CBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzXrUDMPiQKPIzRaZxiYWGWAT3zKEwVQe1yP5AbVAx7Z_3r_MuoHdPSDj31AM"
+        }
+      ]
+    },
+    {
+      "query": "penn state volleyball roster",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T00:10:00Z",
+      "related_news_urls": [
+        "https://www.blackshoediaries.com/nitt-picks/93794/penn-state-nittany-lions-volleyball-kennedy-martin-whitney-lauenstein-ncaa-tournament-nebraska-upset-lincoln",
+        "https://www.wyomingnews.com/newsletters/intro/laramie-alumna-alexis-stucky-named-all-american-ahead-of-ncaa-volleyball-semis/article_29a6c6a3-8296-47c1-a417-fca50d460466.html",
+        "https://victorybellrings.com/penn-state-nittany-lions-news-postseason-recognition-last-chances-and-more-gadowsky-misa-martin-lauenstein-collins-zayas-"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRy4l-zclANTkkucfMg_IwEObVZH4zjvki6Vbmq7YDBBkgQNxvy7ZLZxdZQfA4",
+      "image_credit": "Black Shoe Diaries",
+      "news": [
+        {
+          "url": "https://www.blackshoediaries.com/nitt-picks/93794/penn-state-nittany-lions-volleyball-kennedy-martin-whitney-lauenstein-ncaa-tournament-nebraska-upset-lincoln",
+          "title": "This Week In Happy Valley: Final Four Bound",
+          "publisher": "Black Shoe Diaries",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRy4l-zclANTkkucfMg_IwEObVZH4zjvki6Vbmq7YDBBkgQNxvy7ZLZxdZQfA4"
+        },
+        {
+          "url": "https://www.wyomingnews.com/newsletters/intro/laramie-alumna-alexis-stucky-named-all-american-ahead-of-ncaa-volleyball-semis/article_29a6c6a3-8296-47c1-a417-fca50d460466.html",
+          "title": "Laramie alumna Alexis Stucky named All-American ahead of NCAA volleyball semis",
+          "publisher": "WyomingNews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuIdZ6_DgfJu7a79Aur0tSgpGdlYeNZhMKGWYgbuC0HBc7HGNJMhWnYXzBdVc"
+        },
+        {
+          "url": "https://victorybellrings.com/penn-state-nittany-lions-news-postseason-recognition-last-chances-and-more-gadowsky-misa-martin-lauenstein-collins-zayas-",
+          "title": "Penn State Nittany Lions news: Postseason recognition, last chances, and more",
+          "publisher": "Victory Bell Rings",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRN0aaf_aS031jhBXqax7yHENBHj8gGuJsRhJ_cKd4TUSVDtiU1ZarC2Qc6HWk"
         }
       ]
     }
