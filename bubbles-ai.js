@@ -449,8 +449,8 @@ async function currentOwnerContext(query){
     Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),
     new Promise(resolve=>{timer=setTimeout(resolve,5500)})
    ]);
-  }catch{}finally{clearTimeout(timer)}
-  if(ownerHeaders!==headers||activeThread!==thread||!ownerReady||currentSubmittedMessage!==submitted)return empty;
+  }catch{}finally{if(timer!==undefined&&typeof clearTimeout==="function")clearTimeout(timer)}
+  if(ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
   const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},6500);
   const result=await response.json();
   if(!response.ok||!result.ok||ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
