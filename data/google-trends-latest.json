@@ -3,17 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T18:31:03.937756Z",
+  "checked_at": "2026-12-18T19:01:12.314619Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "bayern vs werder",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T18:40:00Z",
+      "related_news_urls": [
+        "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
+        "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
+        "https://www.sueddeutsche.de/sport/fc-bayern-kompany-bundesliga-bremen-lewandowski-li.3597647"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMZwRImLe6DpHBO_ns5rMuI3ybbr_rRnjkDIB4XRalc9Qsk15I7zF1EzwnzQ",
+      "image_credit": "Kicker",
+      "news": [
+        {
+          "url": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
+          "title": "Nächster Bayern-Ausfall: Pavlovic fehlt gegen Bremen",
+          "publisher": "Kicker",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMZwRImLe6DpHBO_ns5rMuI3ybbr_rRnjkDIB4XRalc9Qsk15I7zF1EzwnzQ"
+        },
+        {
+          "url": "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
+          "title": "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
+          "publisher": "BILD",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtSDDZvORsOeAfmT39HdDCFNYEy-eVRTaKPdA-av5cx1i_xIrC3ntjzGf-FH4"
+        },
+        {
+          "url": "https://www.sueddeutsche.de/sport/fc-bayern-kompany-bundesliga-bremen-lewandowski-li.3597647",
+          "title": "FC Bayern vor dem Spiel gegen Werder Bremen: Kompany trotzt den Besserwissern - Sport - SZ.de",
+          "publisher": "SZ.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0SuLRx5KiM-b2O3I_P2gR4KPWrCgwe8q8rQRU3glqVK8_oGeXBAJb8FFPgno"
+        }
+      ]
+    },
+    {
+      "query": "cincinnati vs alabama",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-18T18:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/alabama/video/gasparilla-bowl-preview-alabama-looks-to-finish-strong-and-bounce-back-next-season-14929431",
+        "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-cincinnati-alabama-byu-indiana-college-football-predictions/",
+        "https://sports.yahoo.com/college-football/articles/alabama-football-returns-action-unusual-170708117.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXNZf9D7qK3FF5qSczifeUzntm45qFBpIBxZwiFwc8EY6zdNxHCoThAw5Dp7k",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/alabama/video/gasparilla-bowl-preview-alabama-looks-to-finish-strong-and-bounce-back-next-season-14929431",
+          "title": "Gasparilla Bowl Preview: Alabama Looks To Finish Strong and Bounce Back Next Season",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXNZf9D7qK3FF5qSczifeUzntm45qFBpIBxZwiFwc8EY6zdNxHCoThAw5Dp7k"
+        },
+        {
+          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-cincinnati-alabama-byu-indiana-college-football-predictions/",
+          "title": "Novig promo code CBSSPORTS: Claim $50 bonus for Alabama-Cincinnati, BYU-Indiana, college football predictions",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWa9RJIyE_P3GCoWs913i7bE5Cnq_BSgMk53jbJazAIr5U0FxXW-Q1ZP3YRlU"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/alabama-football-returns-action-unusual-170708117.html",
+          "title": "Alabama Football Returns To Action At Unusual Time Friday: How To Watch",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSFaI2FLo7n3oHF6aM1czKjRSy8KhCdHuzVpC1efGkIUIQ_5abVvptU8Hk-N4"
+        }
+      ]
+    },
+    {
+      "query": "madison brooks",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T18:20:00Z",
+      "related_news_urls": [
+        "https://www.wafb.com/2026/12/17/judge-deliver-verdict-friday-casen-carvers-trial-madison-brooks-case/",
+        "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
+        "https://www.wbrz.com/news/this-case-is-about-rape-not-race-defense-clashes-with-da-as-arguments-wrap-in-casen-carver-trial/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThAUsgEXKAMS0nCHEzT9lHhOUQ7gZ1hIzDkSyOr5HvhsYqkILdrhQI96NYv8M",
+      "image_credit": "WAFB",
+      "news": [
+        {
+          "url": "https://www.wafb.com/2026/12/17/judge-deliver-verdict-friday-casen-carvers-trial-madison-brooks-case/",
+          "title": "LIVE: Casen Carver acquitted of rape charges, convicted of video voyeurism in Madison Brooks case",
+          "publisher": "WAFB",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThAUsgEXKAMS0nCHEzT9lHhOUQ7gZ1hIzDkSyOr5HvhsYqkILdrhQI96NYv8M"
+        },
+        {
+          "url": "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
+          "title": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTf40bDxhsqHKJaX3E5kXj6g4bBUXmHIVN1sT--pkzCulidCXNcjzdqP3Uvwkc"
+        },
+        {
+          "url": "https://www.wbrz.com/news/this-case-is-about-rape-not-race-defense-clashes-with-da-as-arguments-wrap-in-casen-carver-trial/",
+          "title": "'This case is about rape, not race': Defense clashes with DA as arguments wrap in Casen Carver trial",
+          "publisher": "WBRZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTowUcfi7uRqjqVFeAv0M4VzFAgAQwOzuDuWYLxg_qggID2D5JQdP6aW9h8ARw"
+        }
+      ]
+    },
     {
       "query": "wsl",
       "approx_searches": "500+",
       "published_at": "2026-12-18T18:10:00Z",
       "related_news_urls": [
         "https://www.espn.com/soccer/story/_/id/50816524/arsenal-wsl-nick-cushing-head-coach",
-        "https://www.reuters.com/sports/soccer/arsenal-women-appoint-former-man-city-boss-cushing-new-coach-2026-12-18/",
-        "https://hoodline.com/2026/12/arsenal-agrees-to-pay-1-1-million-to-pry-nick-cushing-from-denver-summit/"
+        "https://www.aol.com/articles/arsenal-women-hire-coach-nick-183504000.html",
+        "https://www.reuters.com/sports/soccer/arsenal-women-appoint-former-man-city-boss-cushing-new-coach-2026-12-18/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEPMxxuKgjA5gbGcFNPuZH3uabekoYskflkOjbFESkl76Z3v6333FWsj14PiI",
       "image_credit": "ESPN",
@@ -26,18 +131,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEPMxxuKgjA5gbGcFNPuZH3uabekoYskflkOjbFESkl76Z3v6333FWsj14PiI"
         },
         {
+          "url": "https://www.aol.com/articles/arsenal-women-hire-coach-nick-183504000.html",
+          "title": "Arsenal women hire coach Nick Cushing from NWSL's Denver Summit",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC8FGNeiRkZoJwF81ro8H0408mNDt3747WWvoMrRE9zb5IyKwL59I3pLNa3N4"
+        },
+        {
           "url": "https://www.reuters.com/sports/soccer/arsenal-women-appoint-former-man-city-boss-cushing-new-coach-2026-12-18/",
           "title": "Arsenal Women appoint former Man City boss Cushing as new coach",
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREwJJs9t5FFXAPFfu9M8HpQE6oABfCyvnzFpjT_8mK2VM5LUn1xjuBcwkpbMg"
-        },
-        {
-          "url": "https://hoodline.com/2026/12/arsenal-agrees-to-pay-1-1-million-to-pry-nick-cushing-from-denver-summit/",
-          "title": "Arsenal, Denver Summit Agree Deal for Coach Nick Cushing",
-          "publisher": "Hoodline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREzsZSEqZhpPUEK5hn7aTMuQfUY0AfPuxDGCJ63JDJUl_38sBvwQRRyQ1gzqs"
         }
       ]
     },
@@ -46,26 +151,19 @@
       "approx_searches": "200+",
       "published_at": "2026-12-18T17:50:00Z",
       "related_news_urls": [
-        "https://cw39.com/sports/h-town-high-school-sports/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
-        "https://www.dallasnews.com/high-school-sports/football/article/live-coverage-mansfield-timberview-crawford-22584588.php",
-        "https://www.fox4news.com/video/fmc-xj5b7grh335xs3lj"
+        "https://www.kxan.com/news/texas/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
+        "https://www.fox4news.com/video/fmc-xj5b7grh335xs3lj",
+        "https://sports.yahoo.com/high-school-sports/articles/timberview-unheralded-qb-steven-hall-120000599.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThDGeV4LnJs2chhY6tmzrDd23EJYTCXz9qaeXsWVTFnGJJ9kQPaPh9pvBiZY8",
-      "image_credit": "CW39 Houston",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFVKLeFslbqhbRTSW-jwAs8LvPLHKPi2HwcBDhOVLdq9t95i3osqzJdftVDUY",
+      "image_credit": "KXAN Austin",
       "news": [
         {
-          "url": "https://cw39.com/sports/h-town-high-school-sports/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
-          "title": "How to watch Mansfield Timberview vs. Fort Bend Crawford in 5A Division II football state championship",
-          "publisher": "CW39 Houston",
+          "url": "https://www.kxan.com/news/texas/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
+          "title": "Watch live: Mansfield Timberview vs. Fort Bend Crawford in 5A Division II football state championship",
+          "publisher": "KXAN Austin",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThDGeV4LnJs2chhY6tmzrDd23EJYTCXz9qaeXsWVTFnGJJ9kQPaPh9pvBiZY8"
-        },
-        {
-          "url": "https://www.dallasnews.com/high-school-sports/football/article/live-coverage-mansfield-timberview-crawford-22584588.php",
-          "title": "LIVE: Mansfield Timberview takes on Fort Bend Crawford in the 5A Div. II state championship",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSe54bfq2_TqK9HABs8Z8qhP_ZhsSiRG1g_GyJ_cgrEZD8Ubx3VS_yyDkGVF0E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFVKLeFslbqhbRTSW-jwAs8LvPLHKPi2HwcBDhOVLdq9t95i3osqzJdftVDUY"
         },
         {
           "url": "https://www.fox4news.com/video/fmc-xj5b7grh335xs3lj",
@@ -73,6 +171,13 @@
           "publisher": "FOX 4 News Dallas-Fort Worth",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQJFWm4Gb7GNAGTIgOMQot5WRx9Un-CZH2cDnUcjOV_FUh1clG25Eak8Qarik"
+        },
+        {
+          "url": "https://sports.yahoo.com/high-school-sports/articles/timberview-unheralded-qb-steven-hall-120000599.html",
+          "title": "Timberview’s unheralded QB Steven Hall looks to stand out at star-studded UIL state weekend",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTp2zUDubx78sjU6-vdAMwHW_EKoZjd9CvooWNtYdDx92APIPvd_LTUMpGZ5U"
         }
       ]
     },
@@ -112,13 +217,48 @@
       ]
     },
     {
+      "query": "raising the cannons",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T17:30:00Z",
+      "related_news_urls": [
+        "https://people.com/mariah-carey-cameo-ex-husband-nick-cannon-reality-show-life-partner-raising-the-cannons-12382696",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/nick-cannon-netflix-raising-the-cannons-fatherhood-mariah-carey/93158813007/",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/nick-cannon-teenage-daughter-calls-111119678.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDF954uN9Kom9gEiSl4PUzG4mAOndOuXyo4_pWNFhATKgOHv6KExGdpFD7opA",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/mariah-carey-cameo-ex-husband-nick-cannon-reality-show-life-partner-raising-the-cannons-12382696",
+          "title": "Mariah Carey Makes Cameo on Ex-Husband Nick Cannon’s Reality Show as He Calls Her His ‘Life Partner’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDF954uN9Kom9gEiSl4PUzG4mAOndOuXyo4_pWNFhATKgOHv6KExGdpFD7opA"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/nick-cannon-netflix-raising-the-cannons-fatherhood-mariah-carey/93158813007/",
+          "title": "Nick Cannon is anti-marriage after Mariah Carey, won't 'say no' to more kids",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHA0v7iaULZJghISZ50O44RRc2A8lUi9y_6BIDbLIWSak53Kfi2o693-ZUqS4"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/nick-cannon-teenage-daughter-calls-111119678.html",
+          "title": "Nick Cannon’s Teenage Daughter Calls Him Out for Taking Hours to Answer Her Texts, Highlighting the Challenges of Giving 12 Children Individual Attention",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeO-uOtw73POzvBzYBu6ymWcQqn_ZWZomCZSeRdT0xE2XEMFnoe7FjSKO-I10"
+        }
+      ]
+    },
+    {
       "query": "prince william",
       "approx_searches": "5000+",
       "published_at": "2026-12-18T17:20:00Z",
       "related_news_urls": [
         "https://people.com/prince-william-quietly-attends-memorial-service-childhood-nanny-jessie-webb-without-prince-harry-12392535",
-        "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-pays-respects-nanny-171016396.html",
-        "https://www.hellomagazine.com/royalty/941830/prince-william-secretly-attends-memorial-service-former-nanny-jessie-webb-exclusive/"
+        "https://www.instyle.com/prince-william-memorial-service-nanny-without-prince-harry-12392727",
+        "https://www.aol.co.uk/articles/prince-william-joins-mourners-royal-180500000.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrOH_AOAQwDuQ_S-PwBWj0P6Jg0LV10o7BiK-WMiGdtuhxC-rHcxV6DKUKJs",
       "image_credit": "People.com",
@@ -131,18 +271,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrOH_AOAQwDuQ_S-PwBWj0P6Jg0LV10o7BiK-WMiGdtuhxC-rHcxV6DKUKJs"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-pays-respects-nanny-171016396.html",
-          "title": "Prince William Pays Respects to Late Nanny as Prince Harry Skips Memorial Amid Return to California",
-          "publisher": "Yahoo",
+          "url": "https://www.instyle.com/prince-william-memorial-service-nanny-without-prince-harry-12392727",
+          "title": "Prince William Attends Memorial Service of Beloved Person From Childhood Without Prince Harry",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_gowcdj8D0zjSxoyw-_uNP4aH68VfFeNLlFwnZKKCGjZ588MMW3Tkm7LcgmI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaJhMdyJR8ry2-5ntbzvbJZU0DX0JtDQFzKKgVpa1tS_Oar2ozNZiyibKvIPk"
         },
         {
-          "url": "https://www.hellomagazine.com/royalty/941830/prince-william-secretly-attends-memorial-service-former-nanny-jessie-webb-exclusive/",
-          "title": "Prince William secretly attends memorial service for beloved former nanny – without Prince Harry",
-          "publisher": "HELLO!",
+          "url": "https://www.aol.co.uk/articles/prince-william-joins-mourners-royal-180500000.html",
+          "title": "Prince William joins mourners as Royal Family says goodbye to much loved member",
+          "publisher": "AOL.co.uk",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZuLvlobenO47VV--wRV5kZ5CPujSbkVqPBkb3Mvg4xojESJgun__jYAIA7bM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL9th9IISVAayWkhlEIldspHeeNoP8tfzw729cm-XOomrbAbAMQbjNYeCEC2c"
+        }
+      ]
+    },
+    {
+      "query": "guggenheim",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T17:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html",
+        "https://www.bloomberg.com/news/articles/2026-12-17/the-guggenheim-abu-dhabi-opening-reveals-art-by-warhol-basquiat-kusama",
+        "https://www.archdaily.com/1190425/guggenheim-abu-dhabi-opens-and-prix-versailles-announces-2026-worlds-most-beautiful-projects-this-weeks-review"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKX9NKDnKeDdyXHOmxE1kM1Q6oA18v8K1ZP41CJUL1rtfPbUbY-_2PH04XdlE",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html",
+          "title": "Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKX9NKDnKeDdyXHOmxE1kM1Q6oA18v8K1ZP41CJUL1rtfPbUbY-_2PH04XdlE"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/the-guggenheim-abu-dhabi-opening-reveals-art-by-warhol-basquiat-kusama",
+          "title": "The New Guggenheim Abu Dhabi Is Filled With Trophies",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4J1H9YRkkKtZVLBR80s4JyNy_9Yw8g4XdCp8-F6EOfcutDQWoUbyafLMeYXA"
+        },
+        {
+          "url": "https://www.archdaily.com/1190425/guggenheim-abu-dhabi-opens-and-prix-versailles-announces-2026-worlds-most-beautiful-projects-this-weeks-review",
+          "title": "Guggenheim Abu Dhabi Opens and Prix Versailles Announces 2026 World’s Most Beautiful Projects: This Week’s Review",
+          "publisher": "ArchDaily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5dlhwJc9uWW735VaXenyCO4N9lPc8qPJJSPWRRR03Nr9idIDc9z-cNWB-lnY"
         }
       ]
     },
@@ -151,208 +326,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-18T17:20:00Z",
       "related_news_urls": [
-        "https://www.mlb.com/video/pat-murphy-on-meeting-bruce-springsteen",
-        "https://cwibc.co.id/en/murphy-springsteen-brewers-world-series",
-        "https://demokratis.co.id/en/murphy-springsteen-brewers-title"
+        "https://www.audacy.com/thefanmilwaukee/sports/milwaukee-brewers/pat-murphy-is-coming-to-miller-high-life-theatre",
+        "https://aktualita.co/en/mlb/pat-murphy-brewers-wisconsin-tour",
+        "https://www.mlb.com/video/pat-murphy-on-meeting-bruce-springsteen"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF7QDz7gI-QY03sblCN3VsKajp11JYXWtg73DWgYVep-z0OS_F_k-3HUPcFXo",
-      "image_credit": "MLB.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUo2wbkqO480TmqR30ZawsK0wb1r6ZQ6bFYkQ64yJxhMcM0XoPE517KNoHljs",
+      "image_credit": "Audacy",
       "news": [
+        {
+          "url": "https://www.audacy.com/thefanmilwaukee/sports/milwaukee-brewers/pat-murphy-is-coming-to-miller-high-life-theatre",
+          "title": "Pat Murphy is coming to Miller High Life Theatre",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUo2wbkqO480TmqR30ZawsK0wb1r6ZQ6bFYkQ64yJxhMcM0XoPE517KNoHljs"
+        },
+        {
+          "url": "https://aktualita.co/en/mlb/pat-murphy-brewers-wisconsin-tour",
+          "title": "Pat Murphy Plans 13-City Wisconsin Tour After Brewers’ Historic World Series Win",
+          "publisher": "Aktualita.co",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCHiEKXGcF9uy8uKeCCvbqhm5u4PeaazBljHPXTWln1sKmLWe3pLTBOMwbNYo"
+        },
         {
           "url": "https://www.mlb.com/video/pat-murphy-on-meeting-bruce-springsteen",
           "title": "Pat Murphy on meeting Bruce Springsteen",
           "publisher": "MLB.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF7QDz7gI-QY03sblCN3VsKajp11JYXWtg73DWgYVep-z0OS_F_k-3HUPcFXo"
-        },
-        {
-          "url": "https://cwibc.co.id/en/murphy-springsteen-brewers-world-series",
-          "title": "Pat Murphy Shares Springsteen Stories After Brewers Win World Series",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzG4zdGF_er1Eiz-5IcS0VHzcmtWXr6X3SJZLv7FcbOPhoXRhZntRbh4IMfOQ"
-        },
-        {
-          "url": "https://demokratis.co.id/en/murphy-springsteen-brewers-title",
-          "title": "Pat Murphy Shares Springsteen Stories After Brewers Title",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaa915vhkX0JCTk1aAdappl16QqJY6eAeKY77tNJQeDwc5j1NC8EwWSh8LiEo"
-        }
-      ]
-    },
-    {
-      "query": "blackhawks vs senators",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T17:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/",
-        "https://sports.yahoo.com/nhl/articles/line-combinations-senators-blackhawks-align-170127670.html",
-        "https://www.nhl.com/news/gary-bettman-marty-walsh-praise-dusseldorf-as-nhl-global-series-host"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxpjGYxwQpRFiC9acoPoCjrT93IfxX5jynFk6FhsSxl1DNIWxwfzi7aceWyUs",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/",
-          "title": "Tim Stützle is the toast of Germany, Ottawa and the NHL: ‘He can really do it all’",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxpjGYxwQpRFiC9acoPoCjrT93IfxX5jynFk6FhsSxl1DNIWxwfzi7aceWyUs"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/line-combinations-senators-blackhawks-align-170127670.html",
-          "title": "Line Combinations: Senators And Blackhawks Align Their Chess Pieces For Battle In Germany",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRILMVVFSIAvwbG8Ne32VQdZeXKr1FXl-WIQ5NNAdhXjS_2Dhbr1XOQchnqk5I"
-        },
-        {
-          "url": "https://www.nhl.com/news/gary-bettman-marty-walsh-praise-dusseldorf-as-nhl-global-series-host",
-          "title": "Bettman, Walsh of NHLPA, praise Dusseldorf’s hosting of Global Series",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM9ZCfVnVtBhbXITSqpm34foj7J_TvOC8XBrwWx20diM_bs497OrUmMQUMEOc"
-        }
-      ]
-    },
-    {
-      "query": "cártel de jalisco nueva generación",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T17:10:00Z",
-      "related_news_urls": [
-        "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
-        "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/",
-        "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2ZIilsdFXYUJU1FN7KZiLP2KHHxYwul4Q-C6qhAEAnb4L4LEHPqXCc6obOJo",
-      "image_credit": "Aristegui Noticias",
-      "news": [
-        {
-          "url": "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
-          "title": "EEUU desarticula red de lavado y tráfico de drogas encabezada por mexicano",
-          "publisher": "Aristegui Noticias",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2ZIilsdFXYUJU1FN7KZiLP2KHHxYwul4Q-C6qhAEAnb4L4LEHPqXCc6obOJo"
-        },
-        {
-          "url": "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/",
-          "title": "Decomisan 116 kilos de cocaína a Cártel Jalisco Nueva Generación",
-          "publisher": "Qué Pasa",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4lsZz2yOX33PGNsFX9gckuXAfV_D7jrpZL10CV3q-P5y0GGZPo_UB76B-3Ic"
-        },
-        {
-          "url": "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/",
-          "title": "Así operaba la red de tráfico de cocaína y fentanilo liderada por un mexicano en EEUU",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzzpVeO2Qh4d0bQPryfgQf-gLCeJEGO2i8zYk_aUzBD6K2l9oSMM0a5-yQ-qU"
-        }
-      ]
-    },
-    {
-      "query": "playstation plus",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T17:10:00Z",
-      "related_news_urls": [
-        "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
-        "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/",
-        "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzZp2r7N7gYHw56_OGYhUDnxDZLpMRGRFfcErbfO2_agE-4HqX3mnKA8jI1ts",
-      "image_credit": "PlayStation.Blog",
-      "news": [
-        {
-          "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
-          "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
-          "publisher": "PlayStation.Blog",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzZp2r7N7gYHw56_OGYhUDnxDZLpMRGRFfcErbfO2_agE-4HqX3mnKA8jI1ts"
-        },
-        {
-          "url": "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/",
-          "title": "PlayStation Plus Officially Adds 10/10 Space RPG Masterpiece for Free",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5_yz9g9PFfXDjDaVWwpm2B4KrtrrihUBNY5BbmwPSZMWzD7PFTzvCVy-CyKw"
-        },
-        {
-          "url": "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers",
-          "title": "'We Can't Wait to Show You What's Coming to PS Plus in 2027': Sony Hypes Big Year for PS5 Subscribers",
-          "publisher": "Push Square",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH7D6sgVP7RIRHdDk_ZjawPA-zNxdxbOttJHU9mnuX-YiUwt6pcR-tI8IlOqM"
-        }
-      ]
-    },
-    {
-      "query": "sinkhole brooklyn",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T17:10:00Z",
-      "related_news_urls": [
-        "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
-        "https://www.cbsnews.com/newyork/news/sink-hole-building-evacuated-sunset-park-brooklyn/",
-        "https://pix11.com/news/water-main-break-leads-to-massive-sinkhole-in-brooklyn-no-injuries/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSrgxEaC8EridwFJZze0yTbXHsTk5g1oKjgp2Tjjz19Xda2ghuEbTVi3KjkZ8",
-      "image_credit": "Gothamist",
-      "news": [
-        {
-          "url": "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
-          "title": "Brooklyn sinkhole slows subway lines and forces water shutoffs",
-          "publisher": "Gothamist",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSrgxEaC8EridwFJZze0yTbXHsTk5g1oKjgp2Tjjz19Xda2ghuEbTVi3KjkZ8"
-        },
-        {
-          "url": "https://www.cbsnews.com/newyork/news/sink-hole-building-evacuated-sunset-park-brooklyn/",
-          "title": "Massive sinkhole opens, building evacuated after water main break in Brooklyn, city officials say",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPHJjiMFVO2O5nob1enQgXNkSE6Y70Dc6cdcDnX1QNzxiEpnEtZVcQ6hLrReI"
-        },
-        {
-          "url": "https://pix11.com/news/water-main-break-leads-to-massive-sinkhole-in-brooklyn-no-injuries/",
-          "title": "Water main break leads to massive sinkhole in Brooklyn; no injuries",
-          "publisher": "PIX11",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2NIRaDLlYXL9I5xdF3EtzZg9JCH6yNDGm1ANVhZmZjVhc-Pc5zayzA_joT_I"
-        }
-      ]
-    },
-    {
-      "query": "security clearance scheme",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-18T17:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
-        "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
-        "https://www.washingtonpost.com/national-security/2026/12/17/massive-scheme-sold-access-us-government-secrets-justice-dept-alleges/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSix46CmXbcskxJZtCAq9l2-lLJlkz_AR3Dgp9p_N6AOmrmHFHYqV36DYmKvlY",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
-          "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSix46CmXbcskxJZtCAq9l2-lLJlkz_AR3Dgp9p_N6AOmrmHFHYqV36DYmKvlY"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
-          "title": "Navy Employees Are Charged With Selling Top-Secret Security Clearances",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTXHSQVscd-ypsbVwv-FbkmjkCL7JCFkG9AsPVtXhNNqkRfcffcfy1JP_vExM"
-        },
-        {
-          "url": "https://www.washingtonpost.com/national-security/2026/12/17/massive-scheme-sold-access-us-government-secrets-justice-dept-alleges/",
-          "title": "Massive pay-to-play scheme sold access to U.S. government secrets, feds allege",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSankuj4uPdb3VzFNEedJk8F_z84Y3nXF1lJqRsMwzZAt7qQecs3-JSrhE5zms"
         }
       ]
     }
