@@ -3,41 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T17:31:02.552428Z",
+  "checked_at": "2026-12-18T18:01:25.743525Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "prince william",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-18T17:20:00Z",
+      "related_news_urls": [
+        "https://www.vanityfair.com/story/harry-meghan-king-charles-christmas-dinner",
+        "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+        "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtz2kLbSiI-9hZek9OiRiMBZZ_HS7AXczEKTuV1GoIpglf9OPt4RNQedg5Dbo",
+      "image_credit": "Vanity Fair",
+      "news": [
+        {
+          "url": "https://www.vanityfair.com/story/harry-meghan-king-charles-christmas-dinner",
+          "title": "Harry and Meghan Didn’t Attend Christmas Lunch With King Charles at Buckingham Palace",
+          "publisher": "Vanity Fair",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtz2kLbSiI-9hZek9OiRiMBZZ_HS7AXczEKTuV1GoIpglf9OPt4RNQedg5Dbo"
+        },
+        {
+          "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+          "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch",
+          "publisher": "Town & Country Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe92wv74bt9QUteqHbfW8lUbMiUuTtqE2wIKsxyQU-FeaOrgK8aL2a5n59Xx8"
+        },
+        {
+          "url": "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301",
+          "title": "Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko"
+        }
+      ]
+    },
+    {
+      "query": "pat murphy",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T17:20:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/video/pat-murphy-on-meeting-bruce-springsteen",
+        "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
+        "https://arizonasports.com/nba/phoenix-suns/steve-nash-pat-murphy-in-arizona-sports-hall-of-fame"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_PiVsm9bMVTlODR9Ce3Dd3nwdS0zYSjdhKXezq8aHjtj8PAmI3XqmSKVhKdw",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/video/pat-murphy-on-meeting-bruce-springsteen",
+          "title": "Pat Murphy on meeting Bruce Springsteen",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_PiVsm9bMVTlODR9Ce3Dd3nwdS0zYSjdhKXezq8aHjtj8PAmI3XqmSKVhKdw"
+        },
+        {
+          "url": "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
+          "title": "Murphy discusses all things Springsteen on E Street Radio",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoOZH3o2wlZkXPCP26tnlKWqa6qXENLnT_2R6pzaJFxv6eHNPj8QbJylzFvlM"
+        },
+        {
+          "url": "https://arizonasports.com/nba/phoenix-suns/steve-nash-pat-murphy-in-arizona-sports-hall-of-fame",
+          "title": "Steve Nash, Bob Brenly among Arizona Sports Hall of Fame’s newest class",
+          "publisher": "Arizona Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjxkDKBy0Ed8Ql6VvS9Dh1CvNCKuOEk_DJfvZiy1nEO_Jjkr8nFvkm0gNZs28"
+        }
+      ]
+    },
+    {
       "query": "blackhawks vs senators",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-18T17:10:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-preview-december-18-2026",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/chicago-blackhawks-vs-ottawa-senators-prediction-odds-2026-12-18/",
-        "https://sports.yahoo.com/nhl/articles/blackhawks-vs-senators-global-series-114924079.html"
+        "https://www.nhl.com/news/byram-kane-out-for-blackhawks-in-global-opener",
+        "https://sports.yahoo.com/general/videos/thn-green-154932781.html",
+        "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2-iDMiW5wvaE2516-vnf6gLnNte5CH5NkyN3USejSzrXA-OqZ35N44QjNRrI",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-preview-december-18-2026",
-          "title": "Blackhawks vs. Senators projected lineups",
+          "url": "https://www.nhl.com/news/byram-kane-out-for-blackhawks-in-global-opener",
+          "title": "Byram, Kane out for Blackhawks in Global Series Germany opener vs. Senators",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2-iDMiW5wvaE2516-vnf6gLnNte5CH5NkyN3USejSzrXA-OqZ35N44QjNRrI"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/chicago-blackhawks-vs-ottawa-senators-prediction-odds-2026-12-18/",
-          "title": "Chicago Blackhawks vs Ottawa Senators Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSL1rRx95plrYwDavpAqVjkei-FYr7e_HbAwf7u7C0ZHy3BA1ap3hNyZRgb_6U"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/blackhawks-vs-senators-global-series-114924079.html",
-          "title": "Blackhawks vs. Senators: Global Series Opener, Preview, Lineups, & Watch Game 35",
+          "url": "https://sports.yahoo.com/general/videos/thn-green-154932781.html",
+          "title": "thn green",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA8QuqAzxpDqSVlQb1gXgxiqWxUiNB7XnFcJDMIa83KgO0scD0FvehU5ds5uc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_ezaOG33bqup7Zt8llkRYUe1rUViATTr_S05JTXziPUlWGtx1ZC8gsLCaWNY"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/",
+          "title": "Tim Stützle is the toast of Germany, Ottawa and the NHL: ‘He can really do it all’",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxpjGYxwQpRFiC9acoPoCjrT93IfxX5jynFk6FhsSxl1DNIWxwfzi7aceWyUs"
+        }
+      ]
+    },
+    {
+      "query": "cártel de jalisco nueva generación",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T17:10:00Z",
+      "related_news_urls": [
+        "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
+        "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/",
+        "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2ZIilsdFXYUJU1FN7KZiLP2KHHxYwul4Q-C6qhAEAnb4L4LEHPqXCc6obOJo",
+      "image_credit": "Aristegui Noticias",
+      "news": [
+        {
+          "url": "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
+          "title": "EEUU desarticula red de lavado y tráfico de drogas encabezada por mexicano",
+          "publisher": "Aristegui Noticias",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2ZIilsdFXYUJU1FN7KZiLP2KHHxYwul4Q-C6qhAEAnb4L4LEHPqXCc6obOJo"
+        },
+        {
+          "url": "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/",
+          "title": "Decomisan 116 kilos de cocaína a Cártel Jalisco Nueva Generación",
+          "publisher": "Qué Pasa",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4lsZz2yOX33PGNsFX9gckuXAfV_D7jrpZL10CV3q-P5y0GGZPo_UB76B-3Ic"
+        },
+        {
+          "url": "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/",
+          "title": "Así operaba la red de tráfico de cocaína y fentanilo liderada por un mexicano en EEUU",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzzpVeO2Qh4d0bQPryfgQf-gLCeJEGO2i8zYk_aUzBD6K2l9oSMM0a5-yQ-qU"
         }
       ]
     },
@@ -81,19 +186,26 @@
       "approx_searches": "200+",
       "published_at": "2026-12-18T17:10:00Z",
       "related_news_urls": [
-        "https://abc7ny.com/post/water-main-break-floods-fourth-avenue-sunset-park-brooklyn/20174568/",
-        "https://pix11.com/news/water-main-break-leads-to-massive-sinkhole-in-brooklyn-no-injuries/",
-        "https://www.cbsnews.com/newyork/video/massive-sinkhole-opens-building-evacuated-in-sunset-park-brooklyn/"
+        "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
+        "https://www.cbsnews.com/newyork/news/sink-hole-building-evacuated-sunset-park-brooklyn/",
+        "https://pix11.com/news/water-main-break-leads-to-massive-sinkhole-in-brooklyn-no-injuries/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbEtXv5CB6zPKBFLwnQyddIeYcihfVyj3-w-Iq9Hce4OVfZvjelXOSsPQ2h0c",
-      "image_credit": "ABC7 New York",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSrgxEaC8EridwFJZze0yTbXHsTk5g1oKjgp2Tjjz19Xda2ghuEbTVi3KjkZ8",
+      "image_credit": "Gothamist",
       "news": [
         {
-          "url": "https://abc7ny.com/post/water-main-break-floods-fourth-avenue-sunset-park-brooklyn/20174568/",
-          "title": "Water main break opens sinkhole in Sunset Park, Brooklyn",
-          "publisher": "ABC7 New York",
+          "url": "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
+          "title": "Brooklyn sinkhole slows subway lines and forces water shutoffs",
+          "publisher": "Gothamist",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbEtXv5CB6zPKBFLwnQyddIeYcihfVyj3-w-Iq9Hce4OVfZvjelXOSsPQ2h0c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSrgxEaC8EridwFJZze0yTbXHsTk5g1oKjgp2Tjjz19Xda2ghuEbTVi3KjkZ8"
+        },
+        {
+          "url": "https://www.cbsnews.com/newyork/news/sink-hole-building-evacuated-sunset-park-brooklyn/",
+          "title": "Massive sinkhole opens, building evacuated after water main break in Brooklyn, city officials say",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPHJjiMFVO2O5nob1enQgXNkSE6Y70Dc6cdcDnX1QNzxiEpnEtZVcQ6hLrReI"
         },
         {
           "url": "https://pix11.com/news/water-main-break-leads-to-massive-sinkhole-in-brooklyn-no-injuries/",
@@ -101,13 +213,6 @@
           "publisher": "PIX11",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2NIRaDLlYXL9I5xdF3EtzZg9JCH6yNDGm1ANVhZmZjVhc-Pc5zayzA_joT_I"
-        },
-        {
-          "url": "https://www.cbsnews.com/newyork/video/massive-sinkhole-opens-building-evacuated-in-sunset-park-brooklyn/",
-          "title": "Massive sinkhole opens, building evacuated in Sunset Park, Brooklyn",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsP4cV5TKtWFB4w8vHbxnJLUyqgB1JyT9zuWT2tjmrDIU8IEasTNsvE5dn3JI"
         }
       ]
     },
@@ -117,10 +222,10 @@
       "published_at": "2026-12-18T17:10:00Z",
       "related_news_urls": [
         "https://www.sportsgambler.com/betting-tips/basketball/charlotte-49ers-vs-uic-flames-prediction-odds-2026-12-18/",
-        "https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18",
-        "https://sports.yahoo.com/mens-college-basketball/articles/uic-hosts-tillery-charlotte-092228995.html"
+        "https://sports.yahoo.com/ncaab/charlotte-49ers-uic-flames-202612180268/",
+        "https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w",
       "image_credit": "Sportsgambler",
       "news": [
         {
@@ -128,7 +233,14 @@
           "title": "Charlotte vs UIC Prediction, Picks & Odds | 18 Dec 2026",
           "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
+        },
+        {
+          "url": "https://sports.yahoo.com/ncaab/charlotte-49ers-uic-flames-202612180268/",
+          "title": "Charlotte 49ers 0 - UIC Flames 1: 1st 19:31",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1uklyRI2lNihfjwp1N2WqoWEkYisEOGtwFWedusauJsFRLCjzhuOijDLJE0o"
         },
         {
           "url": "https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18",
@@ -136,69 +248,62 @@
           "publisher": "Action Network",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDePxueDH1BDcPpUgfiKDDIZXJBFY3XQhsZcRGm_bODfJjPHc63t7YPAk281c"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/uic-hosts-tillery-charlotte-092228995.html",
-          "title": "UIC hosts Tillery and Charlotte",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuvMgIoQeoPK2WJMaBnd5uH8BQoTtt2_lQ5Xo4nX6QbbLyf8JaXd8s-HBp2E0"
         }
       ]
     },
     {
-      "query": "cártel de jalisco nueva generación",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T17:10:00Z",
+      "query": "security clearance scheme",
+      "approx_searches": "50000+",
+      "published_at": "2026-12-18T17:00:00Z",
       "related_news_urls": [
-        "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
-        "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/",
-        "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/"
+        "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
+        "https://www.washingtonpost.com/national-security/2026/12/17/massive-scheme-sold-access-us-government-secrets-justice-dept-alleges/",
+        "https://wjla.com/news/local/washington-pirro-secret-service-clearance-scheme-sell-illegal-fraud-jobs-justice-treasury-interior-fda-civilian-eligibility-dc-nation-fbi"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2ZIilsdFXYUJU1FN7KZiLP2KHHxYwul4Q-C6qhAEAnb4L4LEHPqXCc6obOJo",
-      "image_credit": "Aristegui Noticias",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTXHSQVscd-ypsbVwv-FbkmjkCL7JCFkG9AsPVtXhNNqkRfcffcfy1JP_vExM",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
-          "title": "EEUU desarticula red de lavado y tráfico de drogas encabezada por mexicano",
-          "publisher": "Aristegui Noticias",
+          "url": "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
+          "title": "Navy Employees Are Charged With Selling Top-Secret Security Clearances",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2ZIilsdFXYUJU1FN7KZiLP2KHHxYwul4Q-C6qhAEAnb4L4LEHPqXCc6obOJo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTXHSQVscd-ypsbVwv-FbkmjkCL7JCFkG9AsPVtXhNNqkRfcffcfy1JP_vExM"
         },
         {
-          "url": "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/",
-          "title": "Decomisan 116 kilos de cocaína a Cártel Jalisco Nueva Generación",
-          "publisher": "Qué Pasa",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/17/massive-scheme-sold-access-us-government-secrets-justice-dept-alleges/",
+          "title": "Massive pay-to-play scheme sold access to U.S. government secrets, feds allege",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4lsZz2yOX33PGNsFX9gckuXAfV_D7jrpZL10CV3q-P5y0GGZPo_UB76B-3Ic"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSankuj4uPdb3VzFNEedJk8F_z84Y3nXF1lJqRsMwzZAt7qQecs3-JSrhE5zms"
         },
         {
-          "url": "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/",
-          "title": "Así operaba la red de tráfico de cocaína y fentanilo liderada por un mexicano en EEUU",
-          "publisher": "Infobae",
+          "url": "https://wjla.com/news/local/washington-pirro-secret-service-clearance-scheme-sell-illegal-fraud-jobs-justice-treasury-interior-fda-civilian-eligibility-dc-nation-fbi",
+          "title": "5 Arrested in 'cash-for-clearance' scheme to sell Secret, Top Secret security access",
+          "publisher": "WJLA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzzpVeO2Qh4d0bQPryfgQf-gLCeJEGO2i8zYk_aUzBD6K2l9oSMM0a5-yQ-qU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSckPQMAg9cHY7oH4_-MhX14jBk2xozfVCCXZm4Vw3O6fx1ijBi2dViW7DY3Ck"
         }
       ]
     },
     {
       "query": "frosinone - lazio",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-18T17:00:00Z",
       "related_news_urls": [
-        "https://www.gazzetta.it/calcio/fantanews/18-12-2026/frosinone-lazio-formazioni-ufficiali-tutti-titolari.shtml",
+        "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml",
         "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
-        "https://www.tunews24.it/2026/12/18/calo-frosinone-lazio/"
+        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkzKd7ra_UD8x6rzO2fiJcSI-lFBJRvFA0-47SRJzV5vl-OaMhVRQ41HFVwgc",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLy6CLLDRWRau9mLeMRYoN_KUn59YKEhRLpGy5TORmxFj3daWwPRHwcE2kgB8",
       "image_credit": "La Gazzetta dello Sport",
       "news": [
         {
-          "url": "https://www.gazzetta.it/calcio/fantanews/18-12-2026/frosinone-lazio-formazioni-ufficiali-tutti-titolari.shtml",
-          "title": "Frosinone-Lazio, le formazioni ufficiali: Alvini con Kvernadze, Gattuso punta su Rovella",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "title": "LIVE Frosinone-Lazio 0-0: ci Calò prova il destro, attento Mandas",
           "publisher": "La Gazzetta dello Sport",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkzKd7ra_UD8x6rzO2fiJcSI-lFBJRvFA0-47SRJzV5vl-OaMhVRQ41HFVwgc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLy6CLLDRWRau9mLeMRYoN_KUn59YKEhRLpGy5TORmxFj3daWwPRHwcE2kgB8"
         },
         {
           "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
@@ -208,11 +313,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlrIcTnPkv8vgLMygG0j2cslhe7om5kE3lg_AGjEPGS1Lupg9LDtrdWkNWonc"
         },
         {
-          "url": "https://www.tunews24.it/2026/12/18/calo-frosinone-lazio/",
-          "title": "Frosinone-Lazio, ciociari a caccia dell'impresa. Calò carica lo Stirpe: \"Giocheremo a viso aperto\"",
-          "publisher": "Tu News 24",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
+          "title": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
+          "publisher": "ANSA",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiJnpU10wyLjdzxFtvi0Qts1d_3KxmL6BVK23ImceFXQ-NqYbkb6S3_-G0ktQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY3VIslnU3ncPE8eEkP1Cw-7x32rAFo_VsfbfT6GHwX4zp8HezVSjoOhhauK4"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "TV Insider",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0usBLaEQ-ZDUu2R49boLA15pyM4_pl0Epb6xjoFnB5iNJ-w3VZnwrbsHsRCc"
-        }
-      ]
-    },
-    {
-      "query": "frosinone vs lazio",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T16:50:00Z",
-      "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
-        "https://www.goal.com/en/originals/former-shoe-salesman-massimiliano-alvini-turned-fearless-frosinone-most-exciting-serie-a/bltd356acec2606898c",
-        "https://rg.org/news/soccer/roma-vs-juventus-atalanta-vs-napoli-serie-a-matchweek-16-odds"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3_hFRMP95Qo-o1v14xqUxoAfRmqrlnvpmWK2GmqYj0j2E_46srrnxvL1GMJE",
-      "image_credit": "Sports Mole",
-      "news": [
-        {
-          "url": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
-          "title": "Preview: Frosinone vs Lazio - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3_hFRMP95Qo-o1v14xqUxoAfRmqrlnvpmWK2GmqYj0j2E_46srrnxvL1GMJE"
-        },
-        {
-          "url": "https://www.goal.com/en/originals/former-shoe-salesman-massimiliano-alvini-turned-fearless-frosinone-most-exciting-serie-a/bltd356acec2606898c",
-          "title": "How former shoe salesman Massimiliano Alvini turned fearless Frosinone into the most exciting side in Serie A",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-37UiCp9sQ8OL_PkxZc2FEGgd2n7a66_3USi5zuKjYFh81GLX3oihueiw70Q"
-        },
-        {
-          "url": "https://rg.org/news/soccer/roma-vs-juventus-atalanta-vs-napoli-serie-a-matchweek-16-odds",
-          "title": "Serie A Matchweek 16 Odds: Roma Vs Juventus Best Bets",
-          "publisher": "RG.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5vP-rwvf5cAy0wopPxRhrmerVo4q04gTN6geT7rNBuds3CS9yvvBWBBvYAcw"
-        }
-      ]
-    },
-    {
-      "query": "scarlett johansson netflix sci-fi movie",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T16:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
-        "https://movieweb.com/ray-gunn-scarlett-johansson-rotten-tomatoes-audience-score/",
-        "https://www.economist.com/the-world-in-brief/2026/12/17/e50ef014-a65a-4c8b-a549-a8483b75c12a"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqhFqGPAFAuVaXfbz-hBGUhvKg36vo5aiQTmGTWVsMrNk6jLXNwAXGbon4gcs",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
-          "title": "‘Ray Gunn’ Review: Welcome to the Future",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqhFqGPAFAuVaXfbz-hBGUhvKg36vo5aiQTmGTWVsMrNk6jLXNwAXGbon4gcs"
-        },
-        {
-          "url": "https://movieweb.com/ray-gunn-scarlett-johansson-rotten-tomatoes-audience-score/",
-          "title": "Scarlett Johansson's New Netflix Sci-Fi Action Movie Is Near-Perfect on Rotten Tomatoes",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwqYe4ggT5mccrblF9xuTDw89012S0lVZY4qjXXeTSyDrcmS55OTma0czfc_M"
-        },
-        {
-          "url": "https://www.economist.com/the-world-in-brief/2026/12/17/e50ef014-a65a-4c8b-a549-a8483b75c12a",
-          "title": "A film noir of the future",
-          "publisher": "The Economist",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuUWh7jSVWH1Yo3XvliDAMYvOEFu3P6-miqlGl1kbj6ID8sJrYugzQEk3-JpU"
-        }
-      ]
-    },
-    {
-      "query": "cook islands",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T16:40:00Z",
-      "related_news_urls": [
-        "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-        "https://www.rnz.co.nz/news/pacific/3266084/cook-islands-pm-mark-brown-cites-merit-as-te-hani-is-youngest-cabinet-minister",
-        "https://pmn.co.nz/read/pacific-region/never-limit-yourself-cook-islands-minister-urges-young-pacific-women-into-leadership"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2-3JPcKS3IAf1kNgBKeSY7VPU6qJQ5-B1zCEEa99F8kc8XXqpEAZxS1r74jw",
-      "image_credit": "RNZ",
-      "news": [
-        {
-          "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-          "title": "Former Fiji sprinter focused on building Cook Islands' next generation of athletes",
-          "publisher": "RNZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2-3JPcKS3IAf1kNgBKeSY7VPU6qJQ5-B1zCEEa99F8kc8XXqpEAZxS1r74jw"
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/pacific/3266084/cook-islands-pm-mark-brown-cites-merit-as-te-hani-is-youngest-cabinet-minister",
-          "title": "Cook Islands PM Mark Brown cites merit as Te-Hani is youngest cabinet minister",
-          "publisher": "RNZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNBfR5Zy-jM-D_YT9ls2Us7bjNM3zfOxyWvhVdcVcSRXQbRgW1SMTlTsHJsao"
-        },
-        {
-          "url": "https://pmn.co.nz/read/pacific-region/never-limit-yourself-cook-islands-minister-urges-young-pacific-women-into-leadership",
-          "title": "‘Never limit yourself’: Cook Islands minister urges young Pacific women into leadership",
-          "publisher": "Pacific Media Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS38ojRhnCSKln-LOzloqK3jrLPBUosCxDIM2wNPQT7OZaa0p9TSuIcGZVaN4c"
         }
       ]
     }
