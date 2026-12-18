@@ -3,340 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T07:01:12.712157Z",
+  "checked_at": "2026-12-18T07:32:08.942705Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "kathryn newton",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T06:40:00Z",
-      "related_news_urls": [
-        "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
-        "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
-        "https://www.the-sun.com/entertainment/17447387/kathryn-newton-backless-see-through-dress-avengers-premiere/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
-          "title": "Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM"
-        },
-        {
-          "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
-          "title": "Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYzBlMKZmJhM91Zwj3O62lD7G9_7bkQhYfdcejY3WANxJl8_rRi6YueIJMoZU"
-        },
-        {
-          "url": "https://www.the-sun.com/entertainment/17447387/kathryn-newton-backless-see-through-dress-avengers-premiere/",
-          "title": "Kathryn Newton storms the Avengers red carpet in totally backless, see-through dress for world premiere in LA",
-          "publisher": "The Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRReiUy_TzQYdXvyGhEQJnqqk4dH-cVwfMGMLQIbQTzDCa4QtdkOzWDMkPr1A"
-        }
-      ]
-    },
-    {
-      "query": "trisha paytas",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T06:30:00Z",
-      "related_news_urls": [
-        "https://www.ladbible.com/entertainment/music/trisha-paytas-eminem-music-video-241154-20261217"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz24tNrkKJFGXfBl_wzPX3O_qxMJMUXSVx0UHsMZygjtq-F5EKWWUFbJem7lo",
-      "image_credit": "LADbible",
-      "news": [
-        {
-          "url": "https://www.ladbible.com/entertainment/music/trisha-paytas-eminem-music-video-241154-20261217",
-          "title": "Trisha Paytas reveals what appearing in Eminem video as 'fat Jessica Simpson' was like",
-          "publisher": "LADbible",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz24tNrkKJFGXfBl_wzPX3O_qxMJMUXSVx0UHsMZygjtq-F5EKWWUFbJem7lo"
-        }
-      ]
-    },
-    {
-      "query": "lluvia",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T06:10:00Z",
-      "related_news_urls": [
-        "https://www.elconfidencial.com/el-tiempo/2026-12-18/el-tiempo-en-sevilla-viernes_4487097/",
-        "https://www.diariodesevilla.es/andalucia/tiempo-andalucia-fin-semana-18-diciembre_0_2008766151.html",
-        "https://www.elfaromotril.es/el-tiempo-la-borrasca-llega-con-cielos-muy-nubosos-lluvias-y-tormentas-en-la-provincia-de-granada"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_eIgniHZGJWh6Bk8SGZUeZK6acjsWYk0n64u7BxHluE23V0ypLiuI1rrGeOE",
-      "image_credit": "El Confidencial",
-      "news": [
-        {
-          "url": "https://www.elconfidencial.com/el-tiempo/2026-12-18/el-tiempo-en-sevilla-viernes_4487097/",
-          "title": "Prepárate antes de salir: conoce el pronóstico del tiempo en Sevilla",
-          "publisher": "El Confidencial",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_eIgniHZGJWh6Bk8SGZUeZK6acjsWYk0n64u7BxHluE23V0ypLiuI1rrGeOE"
-        },
-        {
-          "url": "https://www.diariodesevilla.es/andalucia/tiempo-andalucia-fin-semana-18-diciembre_0_2008766151.html",
-          "title": "Fin de semana de lluvias y bajada de temperaturas en Andalucía: Los lugares con avisos amarillo y naranja por el temporal",
-          "publisher": "Diario de Sevilla",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNqoGBBASQQZRnZICj0qnPhaIjl1k8gKlU5A99zQcPtudFRSzZwyGS2iPObU0"
-        },
-        {
-          "url": "https://www.elfaromotril.es/el-tiempo-la-borrasca-llega-con-cielos-muy-nubosos-lluvias-y-tormentas-en-la-provincia-de-granada",
-          "title": "EL TIEMPO: La borrasca llega con cielos muy nubosos, lluvias y tormentas en la provincia de Granada",
-          "publisher": "El Faro Motril",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHt7v-Fa-4cyoWTh4bq0EYsRvjX5GXJZioUm0cyHnU_yWE40FYSrqqAxsc4_k"
-        }
-      ]
-    },
-    {
-      "query": "anthropic ceo frontier ai risks",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T06:10:00Z",
-      "related_news_urls": [
-        "https://www.fastcompany.com/91659411/hugging-faces-ceo-raises-a-disturbing-question-about-anthropic-and-safety",
-        "https://tech.yahoo.com/ai/claude/articles/forget-terminator-anthropic-ceo-warns-163841495.html",
-        "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5rOPp9Od9WffPu2llDA7KZD2wZlTV7ZIvbX2CBC3LEICbFWG-rH_89rPi-Zs",
-      "image_credit": "Fast Company",
-      "news": [
-        {
-          "url": "https://www.fastcompany.com/91659411/hugging-faces-ceo-raises-a-disturbing-question-about-anthropic-and-safety",
-          "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety",
-          "publisher": "Fast Company",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5rOPp9Od9WffPu2llDA7KZD2wZlTV7ZIvbX2CBC3LEICbFWG-rH_89rPi-Zs"
-        },
-        {
-          "url": "https://tech.yahoo.com/ai/claude/articles/forget-terminator-anthropic-ceo-warns-163841495.html",
-          "title": "Forget the Terminator — Anthropic’s CEO warns that AI could become so persuasive that we voluntarily hand over control",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4EP7fWK2TKi5XnN8Bu9DNsb31UTXbZvHq6y6Rb7Occ3Uhw-OcWB8TGezLlF8"
-        },
-        {
-          "url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc",
-          "title": "Opinion | Anthropic’s End of the Beginning",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6ZQ_C9vGj0l4auj1QYUvRDPPXL9GJSz153-aODT02aVBqY0O8igZ4NVDUhvI"
-        }
-      ]
-    },
-    {
-      "query": "end game",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T06:00:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/avengers-doomsday-chris-evans-pitch/",
-        "https://www.denofgeek.com/movies/russo-brothers-steve-rogers-key-coming-back-avengers-doomsday-story/",
-        "https://thedirect.com/article/steve-rogers-multiverse-collapse-doomsday"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMveaATV_zrXI1HJkxZz8L5gBiJtDZAOT8hr0arTwCuREgLQdEXx1xfSX3TAY",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/avengers-doomsday-chris-evans-pitch/",
-          "title": "'Avengers: Doomsday' Directors Reveal the Pitch That Convinced Chris Evans to Return [Exclusive]",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMveaATV_zrXI1HJkxZz8L5gBiJtDZAOT8hr0arTwCuREgLQdEXx1xfSX3TAY"
-        },
-        {
-          "url": "https://www.denofgeek.com/movies/russo-brothers-steve-rogers-key-coming-back-avengers-doomsday-story/",
-          "title": "Russo Brothers Reveal Steve Rogers Was the Key to Coming Back for Avengers: Doomsday",
-          "publisher": "Den of Geek",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI6ocdA44MZt94c6WTs6cT08jV5DDnGiCmMJ9tItJJUNboL9gC1xt-UxTpr9I"
-        },
-        {
-          "url": "https://thedirect.com/article/steve-rogers-multiverse-collapse-doomsday",
-          "title": "Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain",
-          "publisher": "The Direct",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_LtqVx2JAJVqPY7YOSkPJ9JZI3ssiuwNR7Ubmubf2qZM-uIxLfJLKYWVRrjc"
-        }
-      ]
-    },
-    {
-      "query": "seth meyers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T05:50:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
-        "https://mashable.com/entertainment/seth-meyers-trump-g20-summit-recap",
-        "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqdEdSOGX5FHT9cvInYpPK_LPSraJpWfZJVJ_hPMwoM52c7S1AUJ3KiTLTd4",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
-          "title": "Seth Meyers on Mar-a-Lago G20: ‘The corruption of Trumpism was on full display’",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqdEdSOGX5FHT9cvInYpPK_LPSraJpWfZJVJ_hPMwoM52c7S1AUJ3KiTLTd4"
-        },
-        {
-          "url": "https://mashable.com/entertainment/seth-meyers-trump-g20-summit-recap",
-          "title": "Seth Meyers recaps Trump's G20 summit including constant napping, Trump merch, and $3 tap water",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmscMYosqE-nLbxqSCgjoa808FhFWEhyhKAzBxEZaKPQFCe6sN1TWxlK5jTUM"
-        },
-        {
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami",
-          "title": "From Trump’s logos to US$4,000 dress, things you may have missed from G20",
-          "publisher": "South China Morning Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Y0vlzOIxZ9xlULmIgQTr76fYuHqKOWI_MrlFPl7M_2AWQf1zU6salPI0mV8"
-        }
-      ]
-    },
-    {
-      "query": "gukesh",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T05:50:00Z",
-      "related_news_urls": [
-        "https://www.rediff.com/sports/report/is-she-gukeshs-girlfriend/20261218.htm",
-        "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
-        "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk_5J3s16EXgHUvlp9aM575vj-c2wlHuPahFplspQ5WBOBaJwpcsZrbUyysqY",
-      "image_credit": "Rediff.com",
-      "news": [
-        {
-          "url": "https://www.rediff.com/sports/report/is-she-gukeshs-girlfriend/20261218.htm",
-          "title": "Is She Gukesh's Girlfriend?",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk_5J3s16EXgHUvlp9aM575vj-c2wlHuPahFplspQ5WBOBaJwpcsZrbUyysqY"
-        },
-        {
-          "url": "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
-          "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet",
-          "publisher": "NDTV Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzEsM-WdxW0jBwxUq9c9aNDj1cqVuG7ODdL1Rj0r6XGN2oMu6myl2ogV0sYNI"
-        },
-        {
-          "url": "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html",
-          "title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi | Hindustan Times",
-          "publisher": "Hindustan Times",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "dexter resurrection season 2 episode 8",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T05:40:00Z",
-      "related_news_urls": [
-        "https://www.vulture.com/article/dexter-resurrection-recap-season-10-episode-7-showtime.html",
-        "https://www.pajiba.com/tv_reviews/briefly-a-flaw-in-dexters-plan-and-a-theory-about-fbk.php",
-        "https://www.mcgoo.com.au/dexter-resurrection-theory-shock-quinn-is-not-hunting-dexter-he-is-testing-his-loyalty-so-what-closure-is-he-really-after/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHcp6BKIpXaAMpp1CvXQz0u-mMA_4topmjMfpqmx0VEHqSPs9fU_qciGN_wuE",
-      "image_credit": "Vulture",
-      "news": [
-        {
-          "url": "https://www.vulture.com/article/dexter-resurrection-recap-season-10-episode-7-showtime.html",
-          "title": "Dexter: Resurrection Recap: Good Cop, Bad Cop",
-          "publisher": "Vulture",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHcp6BKIpXaAMpp1CvXQz0u-mMA_4topmjMfpqmx0VEHqSPs9fU_qciGN_wuE"
-        },
-        {
-          "url": "https://www.pajiba.com/tv_reviews/briefly-a-flaw-in-dexters-plan-and-a-theory-about-fbk.php",
-          "title": "Briefly, a Flaw in Dexter's Plan and a Theory about FBK",
-          "publisher": "Pajiba",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8X2rc6900V-hF0mf727cp20GMURCRzud1agO3Bppb8hMsGAZ8F0pwRi1ODLI"
-        },
-        {
-          "url": "https://www.mcgoo.com.au/dexter-resurrection-theory-shock-quinn-is-not-hunting-dexter-he-is-testing-his-loyalty-so-what-closure-is-he-really-after/",
-          "title": "Dexter Resurrection Theory Shock: Quinn Is Not Hunting Dexter, He Is Testing His Loyalty — So What Closure Is He Really After?",
-          "publisher": "www.mcgoo.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjj_e0iG1ygp0bxxPWI0W6F93znm2K3qkPTElWVnhzdbC_VRT_N1fn5uDt5rU"
-        }
-      ]
-    },
-    {
-      "query": "tom hiddleston",
+      "query": "chris hemsworth",
       "approx_searches": "500+",
-      "published_at": "2026-12-18T05:30:00Z",
+      "published_at": "2026-12-18T07:10:00Z",
       "related_news_urls": [
-        "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
-        "https://www.cosmopolitan.com/entertainment/celebs/a74736040/are-tom-hiddleston-and-zawe-ashton-married/",
-        "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children"
+        "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
+        "https://www.dailymail.com/tvshowbiz/article-16376845/Elsa-Pataky-poses-nude-snake-coiled-body-covers-Harpers-Bazaar-Spain-amid-ongoing-Chris-Hemsworth-split-rumours.html",
+        "https://parade.com/news/elsa-pataky-50-shows-off-a-sultry-side-in-sheer-embellished-outfit-that-leaves-little-to-the-imagination-as-chris-hemsworth-marriage-rumors-swirl"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
-      "image_credit": "The Root",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA",
+      "image_credit": "News.com.au",
       "news": [
         {
-          "url": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
-          "title": "All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story",
-          "publisher": "The Root",
+          "url": "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
+          "title": "Star poses nude amid split rumours",
+          "publisher": "News.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA"
         },
         {
-          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74736040/are-tom-hiddleston-and-zawe-ashton-married/",
-          "title": "Are Zawe Ashton and Tom Hiddleston Married? Clearing Up Their Relationship Status for Anyone Confused",
-          "publisher": "Cosmopolitan",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16376845/Elsa-Pataky-poses-nude-snake-coiled-body-covers-Harpers-Bazaar-Spain-amid-ongoing-Chris-Hemsworth-split-rumours.html",
+          "title": "Elsa Pataky poses nude with a snake coiled around her body",
+          "publisher": "Daily Mail",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd42k5Mo5CHYrhHuEFAtXMYsz29s_WDBLJTwR2ijmoSH2IFBf4JKALwPm-bfc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeJOja-OcBti6rk4ykINOOw5DPwCT03dEKAc864bGhH4Um51IvCIreQj0PiF0"
         },
         {
-          "url": "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children",
-          "title": "Hiddleston and Ashton Maintain Engagement While Raising Two Children",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEVReG-Ri2HJFJuOBvb47M5keakVb9zgwwakrVC7XNk8MHOFUJmUPa0gW-JQU"
-        }
-      ]
-    },
-    {
-      "query": "kendall jenner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T05:30:00Z",
-      "related_news_urls": [
-        "https://www.tmz.com/2026/12/17/kendall-jenner-jacob-elordi-aspen-ski-date/",
-        "https://parade.com/news/kendall-jenner-and-jacob-elordi-look-cozy-and-in-love-on-romantic-winter-getaway",
-        "https://www.thenews.com.pk/latest/1428090-jacob-elordi-goes-the-extra-mile-for-kendall-jenner-in-aspen"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSOyMaw3tIHucrE8yiXR1azQd0rQjSP1pFqkkWwlT80CnXeOXd644RqY4UDM4",
-      "image_credit": "TMZ",
-      "news": [
-        {
-          "url": "https://www.tmz.com/2026/12/17/kendall-jenner-jacob-elordi-aspen-ski-date/",
-          "title": "Kendall Jenner and Jacob Elordi Enjoy Ski Date in Aspen",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSOyMaw3tIHucrE8yiXR1azQd0rQjSP1pFqkkWwlT80CnXeOXd644RqY4UDM4"
-        },
-        {
-          "url": "https://parade.com/news/kendall-jenner-and-jacob-elordi-look-cozy-and-in-love-on-romantic-winter-getaway",
-          "title": "Kendall Jenner and Jacob Elordi Look Cozy and in Love on Romantic Winter Getaway",
+          "url": "https://parade.com/news/elsa-pataky-50-shows-off-a-sultry-side-in-sheer-embellished-outfit-that-leaves-little-to-the-imagination-as-chris-hemsworth-marriage-rumors-swirl",
+          "title": "Elsa Pataky, 50, Shows Off a Sultry Side in Sheer Embellished Outfit as Chris Hemsworth Marriage Rumors Swirl",
           "publisher": "Parade Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7o58meFo_Vomb_qm0rU3kSStiBNQIPe0bhU7YEe82wyglH2AJ2uGg6h7OJyI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi97qI0Xd7lNrDxcZjLl3iioN8i2dyqOGbgdYTxeHpIvUJjStpmjTb5S1ELvw"
+        }
+      ]
+    },
+    {
+      "query": "michael b jordan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T07:10:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/michael-b-jordan-thomas-crown-affair-1237253348/",
+        "https://www.yahoo.com/entertainment/movies/articles/next-movie-imax-70mm-release-213508305.html",
+        "https://screenrant.com/michael-b-jordan-the-thomas-crown-affair-imax-release/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRme2kqtVYdMKtGu2UXSug2xi51YKvlodLIBSKW6zyOOPQEO8VmOEozCZhS0A4",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/michael-b-jordan-thomas-crown-affair-1237253348/",
+          "title": "Michael B. Jordan’s ‘The Thomas Crown Affair’ Getting Imax 70MM Release",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRme2kqtVYdMKtGu2UXSug2xi51YKvlodLIBSKW6zyOOPQEO8VmOEozCZhS0A4"
         },
         {
-          "url": "https://www.thenews.com.pk/latest/1428090-jacob-elordi-goes-the-extra-mile-for-kendall-jenner-in-aspen",
-          "title": "Jacob Elordi goes the extra mile for Kendall Jenner in Aspen",
-          "publisher": "The News International",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/next-movie-imax-70mm-release-213508305.html",
+          "title": "Next Movie to Get IMAX 70mm Release After Dune 3 & The Odyssey Isn’t What You’re Expecting",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqiBZoChn2ifgsVo6SzObUTInY0Uoy61B2SioqKHT2hnAS493UuLldBpPYfHk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmI_byJAUf8_Cf7b1iV2fJihTor2qI-7c2j-hoFISvvPPlm0rq0Q_mSFT2emU"
+        },
+        {
+          "url": "https://screenrant.com/michael-b-jordan-the-thomas-crown-affair-imax-release/",
+          "title": "Michael B. Jordan’s New Crime Thriller Remake Sets Major IMAX Release Date",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM-zQYjgC7eDiOn101l3pZQ7w48kJeX_Zq7Pr6T24XVXk5L6sITkSE3Z-awIw"
+        }
+      ]
+    },
+    {
+      "query": "rivals",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T07:10:00Z",
+      "related_news_urls": [
+        "https://www.investing.com/news/stock-market-news/nikes-china-problem-which-local-rivals-stand-to-benefit-93CH-5094339",
+        "https://www.deseret.com/sports/2026/12/17/high-school-realignment-who-is-board-of-trustees/",
+        "https://www.cachevalleydaily.com/news/final-uhsaa-realignment-splits-northern-utah-rivals/article_303ae769-2da1-4e8c-a96e-4e06314cdbde.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vwIu0M-fhOjKQ5m_pyr1v71YyRFdmoig7WBRaSQsEQH3gyNTjirVv8d2sok",
+      "image_credit": "Investing.com",
+      "news": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/nikes-china-problem-which-local-rivals-stand-to-benefit-93CH-5094339",
+          "title": "Nike’s China problem: Which local rivals stand to benefit?",
+          "publisher": "Investing.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vwIu0M-fhOjKQ5m_pyr1v71YyRFdmoig7WBRaSQsEQH3gyNTjirVv8d2sok"
+        },
+        {
+          "url": "https://www.deseret.com/sports/2026/12/17/high-school-realignment-who-is-board-of-trustees/",
+          "title": "A closer look at the decision makers in today’s final UHSAA Board of Trustees realignment meeting",
+          "publisher": "Deseret News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj9kqegbDErx3LX9IcEO4aWhncpjWLu2dAVaFT4TDDO3-uqk3KZdlEQ_easW8"
+        },
+        {
+          "url": "https://www.cachevalleydaily.com/news/final-uhsaa-realignment-splits-northern-utah-rivals/article_303ae769-2da1-4e8c-a96e-4e06314cdbde.html",
+          "title": "Final UHSAA realignment splits Northern Utah rivals",
+          "publisher": "Cache Valley Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeWFOXE1_a6DTUsJisVQF3XNIr_nB5MvLjoQ5lN-6vjTQh8Mp_GljxUzQF4C0"
+        }
+      ]
+    },
+    {
+      "query": "trump approval rating",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T07:10:00Z",
+      "related_news_urls": [
+        "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
+        "https://www.newsweek.com/every-pollster-showing-donald-trumps-approval-rating-at-a-record-low-12831639",
+        "https://www.reuters.com/world/us/trump-approval-holds-near-career-low-americans-see-divided-nation-reutersipsos-2026-12-14/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmBt2JrXEHQJCbz2l6Yg8XylDMzigvad7PQBKiXGOP8ju1KLaqyI8Cm-ZAhPQ",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
+          "title": "Trump approval drops to all-time low in new poll",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmBt2JrXEHQJCbz2l6Yg8XylDMzigvad7PQBKiXGOP8ju1KLaqyI8Cm-ZAhPQ"
+        },
+        {
+          "url": "https://www.newsweek.com/every-pollster-showing-donald-trumps-approval-rating-at-a-record-low-12831639",
+          "title": "Every Pollster Showing Donald Trump’s Approval Rating at a Record Low",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqj8pX4DpmVVzGVWwOmDopk5zr9u1_Y6Woq0E1r7OcWlfbbo06WJIL3NLxavQ"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/trump-approval-holds-near-career-low-americans-see-divided-nation-reutersipsos-2026-12-14/",
+          "title": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlmxXqUAWdctAY0b1OSClSo8ERCU8uWtMeYSm-LrLTFaLK0PDH4Muv-bzjpWs"
+        }
+      ]
+    },
+    {
+      "query": "peter thiel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T07:10:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-16/saudi-firm-backed-by-peter-thiel-fund-draws-new-money-during-war",
+        "https://legaldesire.com/latham-advises-mnzil-on-us61-4-million-series-b/",
+        "https://entarabi.com/en/2026/12/manzel-raises-61-4-million-in-series-b-funding-round-led-by-beco-capital/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTot0Q3eOx98FHKA2Zuxd9fS8royXix-QFfPOcrUqSTWvRPJDAIWBAg9XKE_JQ",
+      "image_credit": "Bloomberg",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-firm-backed-by-peter-thiel-fund-draws-new-money-during-war",
+          "title": "Saudi Firm Backed by Peter Thiel Fund Draws New Money During War",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTot0Q3eOx98FHKA2Zuxd9fS8royXix-QFfPOcrUqSTWvRPJDAIWBAg9XKE_JQ"
+        },
+        {
+          "url": "https://legaldesire.com/latham-advises-mnzil-on-us61-4-million-series-b/",
+          "title": "Latham Advises Mnzil on US$61.4 Million Series B",
+          "publisher": "Legal Desire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFY51K-Zr97gcJD5aeSUG7C56EHXxgRk_7Ih2OkYhDSk0znxh9KkHWPAwNqRI"
+        },
+        {
+          "url": "https://entarabi.com/en/2026/12/manzel-raises-61-4-million-in-series-b-funding-round-led-by-beco-capital/",
+          "title": "Manzel Raises $61.4 Million in Series B Funding Round Led by BECO Capital",
+          "publisher": "entARABI",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK6STahSxw4xDPo1ojEzeuHS-l6gj3sW18DnAccDUC6J4u6JLLzS5q4swgcnU"
+        }
+      ]
+    },
+    {
+      "query": "荣梓杉",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T07:00:00Z",
+      "related_news_urls": [
+        "https://news.ifeng.com/c/8yx2rZ1otMx",
+        "https://www.zaobao.com.sg/news/china/story20261217-10170078",
+        "https://www.thepaper.cn/newsDetail_forward_34723876"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAH_ZqrM4rwRuATwyifcbuPEn5i22CHSK5JtKhe-i97X7nNrYVOSsUootvDgk",
+      "image_credit": "凤凰网",
+      "news": [
+        {
+          "url": "https://news.ifeng.com/c/8yx2rZ1otMx",
+          "title": "中戏已删除演员荣梓杉新生发言内容，爱奇艺尚未下架《隐秘的角落》",
+          "publisher": "凤凰网",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAH_ZqrM4rwRuATwyifcbuPEn5i22CHSK5JtKhe-i97X7nNrYVOSsUootvDgk"
+        },
+        {
+          "url": "https://www.zaobao.com.sg/news/china/story20261217-10170078",
+          "title": "聚众淫乱传闻引爆热搜 20岁中国男星荣梓杉涉强奸被抓",
+          "publisher": "联合早报",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0iyfqsyQ7PXW3kBnzMsESdmgY5pEHSPJcTpWsIFZ8Gujo4R-iGAisPxJ6hbA"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34723876",
+          "title": "马上评｜荣梓杉留给文艺界的教训：法不可违，艺不失德",
+          "publisher": "ThePaper.cn",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY17oNvbt6KDGACk_VHrO0qM0oL7YdK9NschJajhd44aD1faUckvgMvnt2140"
+        }
+      ]
+    },
+    {
+      "query": "skydive chatgpt price",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T06:50:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/",
+        "https://www.axios.com/2026/12/15/openai-skydive-online-attention-digital-marketing",
+        "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzx9zofR4FfJ5WH3yGmsU5NZvAxsifk1jppjMvi2jeU9AnkoibpF-fcyENujE",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/",
+          "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzx9zofR4FfJ5WH3yGmsU5NZvAxsifk1jppjMvi2jeU9AnkoibpF-fcyENujE"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/15/openai-skydive-online-attention-digital-marketing",
+          "title": "OpenAI Skydive further upends digital attention economy",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsvSKipC9iJE-S5DK7-xMWqXz748CzenZ4WsODc66W_NngMW3uw-XFiDjm5GA"
+        },
+        {
+          "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
+          "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+          "publisher": "Financial Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdE3mJEKxj07MeyfWf_U0eRThXNuJj1dwmGlKKxETLFN7g1Tw1y50e5_djrqw"
+        }
+      ]
+    },
+    {
+      "query": "why does doom look like tony stark",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T06:50:00Z",
+      "related_news_urls": [
+        "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
+        "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-brings-back-major-013000696.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOUkIbGlu4Dcrdy64ZovL2bLjF4HM9Ag9ZpJP3w_cLg6jjjvVLSTpYhr8u5PI",
+      "image_credit": "BGR",
+      "news": [
+        {
+          "url": "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
+          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday",
+          "publisher": "BGR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOUkIbGlu4Dcrdy64ZovL2bLjF4HM9Ag9ZpJP3w_cLg6jjjvVLSTpYhr8u5PI"
+        },
+        {
+          "url": "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
+          "title": "How SPOILER! Returns in AVENGERS: DOOMSDAY",
+          "publisher": "Nerdist",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUzAcutV4NzpkOSIezpim6x-B9XUFpoprEB-3wfdATvNYLp3oejAP8NBROtA"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-brings-back-major-013000696.html",
+          "title": "Avengers: Doomsday Brings Back A Major Marvel Character – But Which Version?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB7YjWy2-lqq6ETq5vA6GfTKDyAJ47v1Qo9F5xu__JIAdQvlXvZYjTeHkIcvI"
+        }
+      ]
+    },
+    {
+      "query": "ynw melly",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T06:50:00Z",
+      "related_news_urls": [
+        "https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/",
+        "https://www.billboard.com/pro/ynw-melly-no-longer-facing-death-penalty-murder-trial/",
+        "https://www.hotnewhiphop.com/1018496-young-thug-ynw-melly-pre-trial-hearing"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqr9vBEn9wjkjyJBwT77fiEvBo_kFynw_NLgcDd8UnyyhsE1b0B8Xr3EW0OEc",
+      "image_credit": "Rolling Stone",
+      "news": [
+        {
+          "url": "https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/",
+          "title": "YNW Melly 'Greatly Relieved' as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial",
+          "publisher": "Rolling Stone",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqr9vBEn9wjkjyJBwT77fiEvBo_kFynw_NLgcDd8UnyyhsE1b0B8Xr3EW0OEc"
+        },
+        {
+          "url": "https://www.billboard.com/pro/ynw-melly-no-longer-facing-death-penalty-murder-trial/",
+          "title": "YNW Melly No Longer Facing Death Penalty as Second Murder Trial Approaches",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVmTrhuAh_-xR1bLs3YBNIQpdP3l2kSB2dfwUU1bkBxKZMjkp6lneVZzKg3RE"
+        },
+        {
+          "url": "https://www.hotnewhiphop.com/1018496-young-thug-ynw-melly-pre-trial-hearing",
+          "title": "Young Thug Shows Love To YNW Melly By Attending Pre-Trial Hearing",
+          "publisher": "HotNewHipHop",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_kCzFa5IqGbDAhlSSMn0Hwdi7-L92DWklw-hn4pMO3QtU204JS-25Yho4kWU"
+        }
+      ]
+    },
+    {
+      "query": "azerbaijan",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T06:50:00Z",
+      "related_news_urls": [
+        "https://www.dw.com/en/what-trumps-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835",
+        "https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389",
+        "https://www.bloomberg.com/news/videos/2026-12-15/trump-hails-trump-route-as-canada-mexico-pivot-away-video"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7HjymgjR_4pof6X8m-nRL2i8blncFcxWzpY35Mtk0s2G8LGQRAh015SqHvO0",
+      "image_credit": "DW.com",
+      "news": [
+        {
+          "url": "https://www.dw.com/en/what-trumps-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835",
+          "title": "The US-backed transport corridor could boost Turkey's influence at Russia and Iran's expense",
+          "publisher": "DW.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7HjymgjR_4pof6X8m-nRL2i8blncFcxWzpY35Mtk0s2G8LGQRAh015SqHvO0"
+        },
+        {
+          "url": "https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389",
+          "title": "Opinion | Trump’s Big Move in Central Asia",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfP9xdCZArmNLGVR2_jt9zXg0RS8_Lut_S-6Ch7wgV-oWX5P9ijr5NwDmWmV0"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-hails-trump-route-as-canada-mexico-pivot-away-video",
+          "title": "Watch Trump Hails 'Trump Route' as Canada, Mexico Pivot Away",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1AjvpImc2MQ3Es147dks23kYrDYMqucQmmlbd0H_Di5NqlJj4Bg2vyKdnpPc"
         }
       ]
     }
