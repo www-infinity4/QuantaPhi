@@ -3,17 +3,227 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T15:31:05.901863Z",
+  "checked_at": "2026-12-18T16:01:08.335862Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "quinn ewers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T15:40:00Z",
+      "related_news_urls": [
+        "https://www.jaguars.com/news/o-zone-dry-days",
+        "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars",
+        "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUjksYmS5QrVi9nlW8mctOybTv4pPCe_e_Jtp7rZAoan9PK4tK-RrtTr9FkSM",
+      "image_credit": "Jacksonville Jaguars",
+      "news": [
+        {
+          "url": "https://www.jaguars.com/news/o-zone-dry-days",
+          "title": "O-Zone: Dry Days",
+          "publisher": "Jacksonville Jaguars",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUjksYmS5QrVi9nlW8mctOybTv4pPCe_e_Jtp7rZAoan9PK4tK-RrtTr9FkSM"
+        },
+        {
+          "url": "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars",
+          "title": "Trevor Lawrence (concussion) out vs. Texans; Quinn Ewers to start for Jaguars",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtMZ2mI25antz6qXzEJQKNOA5bxoX6O-eqzitxaCZ6HRxO9KpktFu7RjueyGc"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+          "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmUMlACvCrptCicfuAdjExX9N2s6xDEU7Q2OsQMhRwDL4Ih4cr5gPHfXwJDPQ"
+        }
+      ]
+    },
+    {
+      "query": "cory mills",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T15:40:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/18/politics/mills-ethics-report-doj-house",
+        "https://apnews.com/article/cory-mills-ethics-criminal-investigation-cash-deposits-a6396b18abe9ffe3e58b34632cdd8b6f",
+        "https://www.ms.now/news/cory-mills-house-ethics-report-doj"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvygZTsXuWlAOhYTZarc0XduyGSzTGDTW8F9OTkBjT2LU0JsjTKuAE-nxxIUY",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/18/politics/mills-ethics-report-doj-house",
+          "title": "House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvygZTsXuWlAOhYTZarc0XduyGSzTGDTW8F9OTkBjT2LU0JsjTKuAE-nxxIUY"
+        },
+        {
+          "url": "https://apnews.com/article/cory-mills-ethics-criminal-investigation-cash-deposits-a6396b18abe9ffe3e58b34632cdd8b6f",
+          "title": "House Ethics Committee refers Cory Mills for criminal probe over $450,000 in cash deposits",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr8ovSbaLCCGhzfUDmV2QoVjIEb_BZa0yDqsT_IWGXk30sF0gGawa6XKCL9DA"
+        },
+        {
+          "url": "https://www.ms.now/news/cory-mills-house-ethics-report-doj",
+          "title": "House ethics panel refers Rep. Cory Mills to DOJ after misconduct probe",
+          "publisher": "MS NOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQklGzTa4-vZE83Mfj4HHpVzZMvxLPbIAvnKXxACEouxgMwvYqEpICgJKs89_w"
+        }
+      ]
+    },
+    {
+      "query": "cruz blocks schiff valkyries resolution",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T15:40:00Z",
+      "related_news_urls": [
+        "https://thehill.com/homenews/senate/6290251-cruz-blocks-schiffs-resolution-celebrating-wnba-champions/",
+        "https://sports.yahoo.com/wnba/article/ted-cruz-objects-to-resolution-honoring-valkyries-wnba-championship-for-language-advancing-dei-005631397.html",
+        "https://www.hitc.com/i-agree-ted-cruz-brings-sophie-cunninghams-trans-comments-to-senate-floor/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-_ZwNnbpY7j0BuLSO_ingwYZwtnvfQC8v8TBvV_evFtjflcor4YK-HlIyLjs",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/homenews/senate/6290251-cruz-blocks-schiffs-resolution-celebrating-wnba-champions/",
+          "title": "Cruz blocks Schiff’s resolution celebrating WNBA champions",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-_ZwNnbpY7j0BuLSO_ingwYZwtnvfQC8v8TBvV_evFtjflcor4YK-HlIyLjs"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/article/ted-cruz-objects-to-resolution-honoring-valkyries-wnba-championship-for-language-advancing-dei-005631397.html",
+          "title": "Ted Cruz objects to resolution honoring Valkyries' WNBA championship for 'language advancing DEI'",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXbUxtrGtG6ngNjNA_xYqMorNeKLW6LPMjbZ9vNVu4JN5oEZP432BUOG5VfFg"
+        },
+        {
+          "url": "https://www.hitc.com/i-agree-ted-cruz-brings-sophie-cunninghams-trans-comments-to-senate-floor/",
+          "title": "‘I agree’ – Ted Cruz brings Sophie Cunningham’s trans comments to Senate floor",
+          "publisher": "HITC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk1qRvBZaU0LpPEYmYJSiITs6h5XqsV5bVz3MPrt2DGLXkIHJRY9hR2u_15rY"
+        }
+      ]
+    },
+    {
+      "query": "donnie wahlberg blue bloods",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-18T15:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/",
+        "https://people.com/donnie-wahlberg-mourns-blue-bloods-makeup-artist-who-died-after-breast-cancer-12390295",
+        "https://www.usmagazine.com/celebrity-news/news/nicole-cerro-dead-at-37-celeb-makeup-artist-battled-cancer/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLiHM4G0qbt0iFzvzt4g9EaoEAw_McS55Ug8W0AZ8ArzyxrobWKrdps7Zkgwk",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/",
+          "title": "Donnie Wahlberg Mourns Death Of ‘Blue Bloods’ Makeup Artist Nicole Cerro: “Truly A Special Person”",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLiHM4G0qbt0iFzvzt4g9EaoEAw_McS55Ug8W0AZ8ArzyxrobWKrdps7Zkgwk"
+        },
+        {
+          "url": "https://people.com/donnie-wahlberg-mourns-blue-bloods-makeup-artist-who-died-after-breast-cancer-12390295",
+          "title": "Donnie Wahlberg Mourns ‘Blue Bloods’ Makeup Artist Who Died After Breast Cancer",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo1LH2UoT-0gbPXaLD0YrMLCEoVOeB9T-d9OvpfR2NsU-K95hk4diXf56FEVA"
+        },
+        {
+          "url": "https://www.usmagazine.com/celebrity-news/news/nicole-cerro-dead-at-37-celeb-makeup-artist-battled-cancer/",
+          "title": "Donnie Wahlberg and More Stars Mourn Death of Makeup Artist Nicole Cerro After Breast Cancer at 37",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR94dlQlZNUoBCxmpPxbjyVcnzgA8YYAW9fmWMppwH72E6I4cChP0RWY-DrGDI"
+        }
+      ]
+    },
+    {
+      "query": "panw stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T15:30:00Z",
+      "related_news_urls": [
+        "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+        "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+        "https://simplywall.st/stocks/us/software/nasdaq-panw/palo-alto-networks/news/why-is-palo-alto-networks-panw-buying-into-ai-identity-and-t"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZtp5h_H1JO7ohnBiq1YILw2xNaDhw1rd8ZWHqjynB8peLH3nNuV6ETht2TDo",
+      "image_credit": "CTech",
+      "news": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+          "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
+          "publisher": "CTech",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZtp5h_H1JO7ohnBiq1YILw2xNaDhw1rd8ZWHqjynB8peLH3nNuV6ETht2TDo"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+          "publisher": "PR Newswire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQibPlfNDsqycis_kGLhPdrpymXzufnxpOERxAFCrkyrc0Vya_XbkqmyvG0Ues"
+        },
+        {
+          "url": "https://simplywall.st/stocks/us/software/nasdaq-panw/palo-alto-networks/news/why-is-palo-alto-networks-panw-buying-into-ai-identity-and-t",
+          "title": "Why Is Palo Alto Networks (PANW) Buying Into AI Identity And Tracking Ransomware?",
+          "publisher": "Simply Wall St",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYnOK0f-DLuPq8mkk41YISqK4TAMBtcwxGTSmz1cMAYlHt_xXrmX-SgJmBKMU"
+        }
+      ]
+    },
+    {
+      "query": "roberto martinez",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-18T15:10:00Z",
+      "related_news_urls": [
+        "https://www.foxsports.com/stories/soccer/usmnt-roberto-martinez-portugal-uefa-manager-mauricio-pochettino",
+        "https://www.nytimes.com/athletic/7873060/2026/12/18/roberto-martinez-usmnt-coach-hire-us-soccer/",
+        "https://bleacherreport.com/articles/25546652-roberto-martinez-reportedly-set-replace-mauricio-pochettino-usmnt-head-coach"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1uzNZgdHuIuogNqBOyl6l4kP7cDFvaVg88KfG4_F-NX6_xdFJorghR0VDijg",
+      "image_credit": "FOX Sports",
+      "news": [
+        {
+          "url": "https://www.foxsports.com/stories/soccer/usmnt-roberto-martinez-portugal-uefa-manager-mauricio-pochettino",
+          "title": "Sources: U.S. Soccer To Hire Roberto Martínez As Men's National Team Coach",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1uzNZgdHuIuogNqBOyl6l4kP7cDFvaVg88KfG4_F-NX6_xdFJorghR0VDijg"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7873060/2026/12/18/roberto-martinez-usmnt-coach-hire-us-soccer/",
+          "title": "USMNT finalizing deal to hire Roberto Martinez as next head coach, sources confirm",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS1cjF5i4Ov057P8ziqfNtKumGupMTLdqvjx1D-JzM_Crw8Jm9midggptPCbk"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25546652-roberto-martinez-reportedly-set-replace-mauricio-pochettino-usmnt-head-coach",
+          "title": "Roberto Martinez Reportedly Set to Replace Mauricio Pochettino as USMNT Head Coach",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzoZkjoR1ZG1sCdYKUa99H-JpjECWTkxqpxRVe091F9IOjHDiNyoCavHf8Ko4"
+        }
+      ]
+    },
     {
       "query": "uconn vs fl atlantic",
       "approx_searches": "5000+",
       "published_at": "2026-12-18T15:10:00Z",
       "related_news_urls": [
         "https://www.courant.com/2026/12/18/without-the-chaos-uconn-faces-fau-in-programs-latest-bowl-adventure-what-to-know-how-to-watch/",
-        "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html",
-        "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18"
+        "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18",
+        "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNIKvnjbEW3PjB1cmcnqSw085kIHSNWGNlUXlZ4fSOJkFLHNK3IYqMjdhiC4",
       "image_credit": "Hartford Courant",
@@ -26,18 +236,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNIKvnjbEW3PjB1cmcnqSw085kIHSNWGNlUXlZ4fSOJkFLHNK3IYqMjdhiC4"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html",
-          "title": "UConn vs. Florida Atlantic Prediction: Can the Owls Overcome Coaching Changes To Win the Boca Raton Bowl?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNZcC5_VR7qxQnWR9PEBy6bnKhjYWtfervp8hnU1d1_f7DCXAMQ4QIK2h5htY"
-        },
-        {
           "url": "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18",
           "title": "UConn vs FAU Prediction, Odds, Time: Expert Picks for 2026 Boca Raton Bowl",
           "publisher": "Action Network",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbYHImIOgSyv9kS8NzSPGwnTMNYnKRwg0xBQsexnsifChBGcEa5cLl_cEtVE"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html",
+          "title": "UConn vs. Florida Atlantic Prediction: Can the Owls Overcome Coaching Changes To Win the Boca Raton Bowl?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNZcC5_VR7qxQnWR9PEBy6bnKhjYWtfervp8hnU1d1_f7DCXAMQ4QIK2h5htY"
+        }
+      ]
+    },
+    {
+      "query": "pennsylvania",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T15:10:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/us-news/2026/dec/17/pennsylvania-measles-deaths",
+        "https://people.com/u-s-measles-death-toll-reaches-20-12390276",
+        "https://lancasteronline.com/news/health/pa-s-measles-outbreak-explored-in-frontline-documentary-takeaways-and-how-to-watch/article_2ab28bb6-70d9-4131-8c8d-6cc5035daf10.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1tNgV-3x_TdLZAGMM8PNnqIN5wE4AcgzpH9hDM_YOCcqfwbFiHExauxtD-C4",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/pennsylvania-measles-deaths",
+          "title": "Pennsylvania records two more measles deaths as outbreak worsens",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1tNgV-3x_TdLZAGMM8PNnqIN5wE4AcgzpH9hDM_YOCcqfwbFiHExauxtD-C4"
+        },
+        {
+          "url": "https://people.com/u-s-measles-death-toll-reaches-20-12390276",
+          "title": "U.S. Measles Death Toll Reaches 20 as Pennsylvania Confirms 11th Fatality",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQP1uybUCbFmnhS3LlYTGEM9Y6VCmKx6Cseh2HXD3RDuiDHxY-xwl9AXmY0Q4"
+        },
+        {
+          "url": "https://lancasteronline.com/news/health/pa-s-measles-outbreak-explored-in-frontline-documentary-takeaways-and-how-to-watch/article_2ab28bb6-70d9-4131-8c8d-6cc5035daf10.html",
+          "title": "Pa.’s measles outbreak explored in Frontline documentary: takeaways and how to watch",
+          "publisher": "LancasterOnline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuPfUitFm9fOvMK0s0ia622LpA3ckkX71dCJAoftcWB1HvTbTYfQZqaS264fE"
         }
       ]
     },
@@ -47,8 +292,8 @@
       "published_at": "2026-12-18T15:10:00Z",
       "related_news_urls": [
         "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
-        "https://www.barrons.com/articles/blackberry-earnings-stock-price-d4aa0995",
-        "https://finance.yahoo.com/markets/stocks/articles/blackberry-shares-fall-3-5-111231869.html"
+        "https://finance.yahoo.com/markets/stocks/articles/blackberry-q3-revenue-climbs-15-140600583.html",
+        "https://www.barrons.com/articles/blackberry-earnings-stock-price-d4aa0995"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwakauyW8a7yiMnE9R_yuL62y59xDNNHy-MNFhwkLvV7BvGCEeWRyb1mv3kJM",
       "image_credit": "WSJ",
@@ -61,18 +306,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwakauyW8a7yiMnE9R_yuL62y59xDNNHy-MNFhwkLvV7BvGCEeWRyb1mv3kJM"
         },
         {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-q3-revenue-climbs-15-140600583.html",
+          "title": "BlackBerry Q3 revenue climbs 15% on record QNX sales",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqVGLnHr0b6Mzvhh9mpneI5nIYujHd0Hfavj0FbMCCntd4GY0Fx8VTIIk9K30"
+        },
+        {
           "url": "https://www.barrons.com/articles/blackberry-earnings-stock-price-d4aa0995",
           "title": "Cars Are Like Phones, Which Is Bringing BlackBerry Back",
           "publisher": "Barron's",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiiBJQtSBE5makBVwWms7A6hg305rzVru7FoVkFBbgHlbLKodwGLQJ4N5vPmc"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-shares-fall-3-5-111231869.html",
-          "title": "BlackBerry Shares Fall 3.5% as Fourth-Quarter Revenue Guidance Misses Estimates Despite Q3 Earnings Beat",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPT-77jlXmtWSCoH-lnc2OcB4PzAHk-XEp9Ids7MrpeXuGnnPApFQCJgcUbnE"
         }
       ]
     },
@@ -108,251 +353,6 @@
           "publisher": "KTLO",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4fSgMEz8gE5j3m6ScG6jrD0_1Du2s_jC9IIwmMD6UeZz1RJgdEA7T1vpmDNI"
-        }
-      ]
-    },
-    {
-      "query": "pltr",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T14:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/pltr-stock-rises-overnight-alex-083745314.html",
-        "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html",
-        "https://www.barchart.com/story/news/9314870/michael-burry-says-anthropic-is-eating-palantirs-lunch-alex-karp-just-made-the-case-against-anthropic-what-it-means-for-pltr-stock"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4xWqya_VdZhj7zVf9Tmc3-c-OgMS3XIazxOsI4l1c1dbElTdSTK5d-MjEt9s",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pltr-stock-rises-overnight-alex-083745314.html",
-          "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4xWqya_VdZhj7zVf9Tmc3-c-OgMS3XIazxOsI4l1c1dbElTdSTK5d-MjEt9s"
-        },
-        {
-          "url": "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html",
-          "title": "Inside Palantir’s sovereign AI ‘revolution’",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwhsWGj1HKB_DsHH6Or3TfjXfdXirEXq1eLg-DTpv4RADHoatVveJOvHru0D0"
-        },
-        {
-          "url": "https://www.barchart.com/story/news/9314870/michael-burry-says-anthropic-is-eating-palantirs-lunch-alex-karp-just-made-the-case-against-anthropic-what-it-means-for-pltr-stock",
-          "title": "Michael Burry Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for PLTR Stock.",
-          "publisher": "Barchart.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxK-ItsY_McOVuMkmEGwgkgd2WgD79RwMSZq56pxqr2Qc6moReqKCXVxFmhOM"
-        }
-      ]
-    },
-    {
-      "query": "egot",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T14:50:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/GMA/Culture/taylor-swift-noah-kahan-lady-gaga-make-oscar-shortlist/story?id=138950688",
-        "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
-        "https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ9NT6QDPCBq_DktirjSGtv1GVwt7wRfUnfJc03gd5Crr1KTNPF8H-C6tMMOI",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/GMA/Culture/taylor-swift-noah-kahan-lady-gaga-make-oscar-shortlist/story?id=138950688",
-          "title": "Taylor Swift, Noah Kahan, Lady Gaga make Oscar shortlist for best original song",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ9NT6QDPCBq_DktirjSGtv1GVwt7wRfUnfJc03gd5Crr1KTNPF8H-C6tMMOI"
-        },
-        {
-          "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
-          "title": "Charli XCX Shortlisted for 2027 Oscars",
-          "publisher": "Pitchfork",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI3hyy6taoxFlZbeZy9r-lFXuThlImE1nS46_MTuystnsOMbjiCEORJUeycQQ"
-        },
-        {
-          "url": "https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/",
-          "title": "2027 Oscar Shortlists Revealed for Best Original Song & Score: Full Lists",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUkUaI-jawWdznbV2ACXZQJjjGGQM8eMAzEHi_BLK6ZtSrjg1owPM808ko6og"
-        }
-      ]
-    },
-    {
-      "query": "sydney sweeney",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T14:50:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/sydney-sweeney-gundam-reboot-universal-century-timeline/",
-        "https://www.yahoo.com/entertainment/movies/articles/sydney-sweeneys-space-opera-perfect-200016351.html",
-        "https://www.yahoo.com/entertainment/tv/reviews/articles/sydney-sweeneys-8-episode-hbo-041518952.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLJkRj0ZXYK3ytUzN-5JZAWEvpn88qtuHjxr4aHQFjNRl1kHmERcSg0iAZh0c",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/sydney-sweeney-gundam-reboot-universal-century-timeline/",
-          "title": "Sydney Sweeney's Gundam Reboot Is Pulling the Plug on the Franchise's Only 10/10 Timeline",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLJkRj0ZXYK3ytUzN-5JZAWEvpn88qtuHjxr4aHQFjNRl1kHmERcSg0iAZh0c"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/sydney-sweeneys-space-opera-perfect-200016351.html",
-          "title": "Sydney Sweeney's New Space Opera Is the Perfect Transformers Replacement For the 2020s",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggqMGAU5T5Rm6oih9nsqhEyVrtKHKiyhvpmyJ4e0uJFuRvS1yt-WP8FGL_Xw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/sydney-sweeneys-8-episode-hbo-041518952.html",
-          "title": "Sydney Sweeney's 8-Episode HBO Thriller Deserves Its Masterpiece Status",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjMxgg2_e8jIvoNop37Dy8F5V0-46Vo_c7X_Oi7htBLbfq6CGfONetTX_oKus"
-        }
-      ]
-    },
-    {
-      "query": "30th celebration etb deal",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T14:40:00Z",
-      "related_news_urls": [
-        "https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
-        "https://www.josephwriteranderson.com/blog/get-the-30th-celebration-mewtwo-figure-collection-from-amazon-by-christmas",
-        "https://peradaban.id/en/pokemon-30th-celebration-holiday-deals"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmhAk3uiewgdhiMMKiCjEYSQPnf6nVywmeWBISnRLyZPAZtSIbPy1GPYD71GM",
-      "image_credit": "Mashable",
-      "news": [
-        {
-          "url": "https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
-          "title": "Best Pokémon TCG deal: 30th Celebration ETB is almost $60 off at Walmart",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmhAk3uiewgdhiMMKiCjEYSQPnf6nVywmeWBISnRLyZPAZtSIbPy1GPYD71GM"
-        },
-        {
-          "url": "https://www.josephwriteranderson.com/blog/get-the-30th-celebration-mewtwo-figure-collection-from-amazon-by-christmas",
-          "title": "Pokémon 30th Celebration Mewtwo Figure Collection Hits Amazon Before Christmas",
-          "publisher": "Joseph Writer Anderson",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgvSEadRnFVa5X0dlc4JBhv32TIp3hn9GLWF2dbY4GDFMDkTtKrktp50LqBVU"
-        },
-        {
-          "url": "https://peradaban.id/en/pokemon-30th-celebration-holiday-deals",
-          "title": "Pokémon 30th Celebration Boxes Reach Holiday Deals at Walmart",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh1NvdBGIbAPRFC4eI0a9qjuKdw38pvcUUXMN6JicbiU3rVtsVNZpNNnr7QnI"
-        }
-      ]
-    },
-    {
-      "query": "richard allen",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T14:30:00Z",
-      "related_news_urls": [
-        "https://www.wthr.com/article/news/crime/delphi-girls-murdered/richard-allen-convictions-overturned-by-state-appeals-court-delphi-murders-case/531-470becdd-1b4e-42ae-99ee-c95f558aab83",
-        "https://fox59.com/news/indycrime/indiana-court-of-appeals-overturns-richard-allen-conviction-says-allen-is-entitled-to-new-trial/",
-        "https://abc7chicago.com/post/richard-allen-case-indiana-court-overturns-mans-conviction-murder-2-teens-delphi/20175089/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQreph6MfVN-D4ZXsQRhy_UcJ_fkQcsBz8y03X-MTqP1O1RSDw7-mMTCHnTGkU",
-      "image_credit": "WTHR",
-      "news": [
-        {
-          "url": "https://www.wthr.com/article/news/crime/delphi-girls-murdered/richard-allen-convictions-overturned-by-state-appeals-court-delphi-murders-case/531-470becdd-1b4e-42ae-99ee-c95f558aab83",
-          "title": "Richard Allen's convictions overturned by state appeals court in Delphi murders case",
-          "publisher": "WTHR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQreph6MfVN-D4ZXsQRhy_UcJ_fkQcsBz8y03X-MTqP1O1RSDw7-mMTCHnTGkU"
-        },
-        {
-          "url": "https://fox59.com/news/indycrime/indiana-court-of-appeals-overturns-richard-allen-conviction-says-allen-is-entitled-to-new-trial/",
-          "title": "Indiana Court of Appeals overturns Richard Allen conviction, says Allen is ‘entitled to’ new trial",
-          "publisher": "Fox 59",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiRZeMkmbAOMI09InDeXRdh1P19bSUjKDZt4naKnR_eFcZm5m0NoQBIV5JoWo"
-        },
-        {
-          "url": "https://abc7chicago.com/post/richard-allen-case-indiana-court-overturns-mans-conviction-murder-2-teens-delphi/20175089/",
-          "title": "Richard Allen case: Indiana court overturns man's conviction in murder of 2 teens in Delphi, Indiana",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
-        }
-      ]
-    },
-    {
-      "query": "nick cannon",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T14:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/article/nick-cannon-has-shared-12-children-with-6-women-meet-the-mothers-of-his-kids-105839734.html",
-        "https://www.thecut.com/article/raising-the-cannons-netflix-review.html",
-        "https://www.today.com/parents/dads/nick-cannon-song-remember-names-12-kids-rcna613886"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrHIxJrj2YZN26vowrHuVu8Nv8i5fM7NWE0GVvQo89tQAqNxFrGdnLD6e7sd0",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/article/nick-cannon-has-shared-12-children-with-6-women-meet-the-mothers-of-his-kids-105839734.html",
-          "title": "Nick Cannon has shared 12 children with 6 women. Meet the mothers of his kids.",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrHIxJrj2YZN26vowrHuVu8Nv8i5fM7NWE0GVvQo89tQAqNxFrGdnLD6e7sd0"
-        },
-        {
-          "url": "https://www.thecut.com/article/raising-the-cannons-netflix-review.html",
-          "title": "Nick Cannon’s Girlfriends Could Have Done This Without Him",
-          "publisher": "The Cut",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkdv1XZRc-fA8V1Amaz1pI3huD5WJ41MieMVQACryoTCKkoKxM0GeDjqYxvhY"
-        },
-        {
-          "url": "https://www.today.com/parents/dads/nick-cannon-song-remember-names-12-kids-rcna613886",
-          "title": "Nick Cannon Shares the Jingle That Helps Him Remember All His 12 Kids’ Names",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfDDrXgSBz6Af4ltElvUUJ1_d4xq12PW2GNFhiesnsvW1CJsyROMMbNbfrrL0"
-        }
-      ]
-    },
-    {
-      "query": "apple settlement",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T14:30:00Z",
-      "related_news_urls": [
-        "https://tech.yahoo.com/phones/breaking-news/article/iphone-owners-have-until-monday-to-claim-up-to-95-in-the-apple-smartphone-settlement-203619641.html",
-        "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html",
-        "https://www.newsnationnow.com/business/tech/apple-iphone-user-settlement-payout-deadline/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn_YNUheqdzYrnvBFGAcWd2VHGiqrVveoLFVpnqM0eTEm0uDPlu_ProCSsNss",
-      "image_credit": "Yahoo Tech",
-      "news": [
-        {
-          "url": "https://tech.yahoo.com/phones/breaking-news/article/iphone-owners-have-until-monday-to-claim-up-to-95-in-the-apple-smartphone-settlement-203619641.html",
-          "title": "iPhone owners have until Monday to claim up to $95 in the Apple smartphone settlement",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn_YNUheqdzYrnvBFGAcWd2VHGiqrVveoLFVpnqM0eTEm0uDPlu_ProCSsNss"
-        },
-        {
-          "url": "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html",
-          "title": "Apple customers could get $95, but should act fast",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXMhCj1LTLeU0BzCtAaZujHXo6Neirf3zdDggm0KZ_aHLE-ac75_yyRdQDunI"
-        },
-        {
-          "url": "https://www.newsnationnow.com/business/tech/apple-iphone-user-settlement-payout-deadline/",
-          "title": "Deadline approaches to file a claim for Apple’s $250M settlement",
-          "publisher": "NewsNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ20OoKbouBwUjREk_etlBheae7GPIe3Se6WGUd3yBMXdSHpVoNN1XkCIQwWnQ"
         }
       ]
     }
