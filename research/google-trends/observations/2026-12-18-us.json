@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T23:01:24.674423Z",
+  "checked_at": "2026-12-18T23:31:02.297586Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "lawsuit",
+      "query": "warriors vs raptors",
       "approx_searches": "5000+",
-      "published_at": "2026-12-18T22:40:00Z",
+      "published_at": "2026-12-18T23:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
-        "https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/",
-        "https://www.washingtonpost.com/politics/2026/12/17/trumps-11th-hour-veto-gives-his-biggest-republican-foe-last-laugh/"
+        "https://sports.yahoo.com/nba/articles/golden-state-blues-raptors-play-130000793.html",
+        "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-toronto-raptors-prediction-odds-6019941/",
+        "https://www.si.com/nba/warriors/onsi/steph-curry-dray-kawhi-barnes-lead-loaded-warriors-raptors-injury-report-01ma31v7g6je"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2jMZXDp9yPDiNqV5oxS8EDoWmvCVajgWm0kcimcQnLFqtr8dz51wPGQuHrj4",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaI0RUyEgTO2rJ55rEavejzNFsLY0Gxt1UXOtgiHDmEDPwWvzuD5gbe61PteA",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
-          "title": "Epstein files bill becomes law after Congress overrides Trump veto",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2jMZXDp9yPDiNqV5oxS8EDoWmvCVajgWm0kcimcQnLFqtr8dz51wPGQuHrj4"
-        },
-        {
-          "url": "https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/",
-          "title": "Trump says lawmakers called him to apologize for overriding veto on Epstein bill",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ-pjaV6_NO2tqIzyCY-CUnew7xajRqoC-rFZ86KTSRKZ8Ni-5yhvo8DnYDt0"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/17/trumps-11th-hour-veto-gives-his-biggest-republican-foe-last-laugh/",
-          "title": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKtfOpZMdLk2XEkDxe8a2Ec-KE6Hczcx5174BI2aOQmBMj4UszRcUkGfAI0CQ"
-        }
-      ]
-    },
-    {
-      "query": "cfp playoff schedule",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T22:40:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
-        "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/what-college-football-bowl-games-are-today-dec-18/93267232007/",
-        "https://www.actionnetwork.com/ncaaf/college-football-picks-best-bets-predictions-ncaaf-friday-dec-18"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl6hU5-drxC2Ni-WtjsvrbdAfC7OmDk4c3JKtea-ZIKFAz82_tcAccp56vz8Q",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
-          "title": "2026-27 College Football Playoff schedule, dates, TV channel, sites",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl6hU5-drxC2Ni-WtjsvrbdAfC7OmDk4c3JKtea-ZIKFAz82_tcAccp56vz8Q"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/what-college-football-bowl-games-are-today-dec-18/93267232007/",
-          "title": "What bowl games are today? Previewing the CFP and two college football bowls on Dec. 18",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu76zSEvWP3rXQlHXaOQGU4nnk5ZBUu0VtxRHeanWZVFhtXEsvJw6QN6YC2Og"
-        },
-        {
-          "url": "https://www.actionnetwork.com/ncaaf/college-football-picks-best-bets-predictions-ncaaf-friday-dec-18",
-          "title": "College Football Picks, Best Bets: Our Top 4 Predictions for Friday, Dec. 18",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNIOswYsyzjRRnrre5gSMp1Yv-YgfeDzbggq0a0lrIUB7naw-udMw6aAvvnJw"
-        }
-      ]
-    },
-    {
-      "query": "maría elvira salazar",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T22:40:00Z",
-      "related_news_urls": [
-        "https://www.telemundo51.com/video/noticiero-t51/cada-dia-ponen-un-impedimento-mas-cubanos-con-peticiones-aprobadas-exigen-reunificacion-familiar/2860235/",
-        "https://www.cibercuba.com/noticias/2026-12-13-u1-e43231-s27061-nid348033-yordenis-ugas-critica-apatia-miami-hacia-presos",
-        "https://www.telemundo49.com/video/noticias/cuba/cubanos-se-manifiestran-en-tampa-en-el-dia-internacional-de-los-derechos-humanos/2425286/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBH2CFFByKR9iRy-2zeqRjNQ_vg70PE38tb6jHzkGwyAHG1KXD-oR8eVh3z74",
-      "image_credit": "Telemundo Miami (51)",
-      "news": [
-        {
-          "url": "https://www.telemundo51.com/video/noticiero-t51/cada-dia-ponen-un-impedimento-mas-cubanos-con-peticiones-aprobadas-exigen-reunificacion-familiar/2860235/",
-          "title": "“Cada día ponen un impedimento más”: cubanos con peticiones aprobadas exigen reunificación familiar",
-          "publisher": "Telemundo Miami (51)",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBH2CFFByKR9iRy-2zeqRjNQ_vg70PE38tb6jHzkGwyAHG1KXD-oR8eVh3z74"
-        },
-        {
-          "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e43231-s27061-nid348033-yordenis-ugas-critica-apatia-miami-hacia-presos",
-          "title": "Yordenis Ugás critica apatía en Miami hacia los presos políticos en Cuba: «El exilio otra vez lo veo más...",
-          "publisher": "CiberCuba",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2ZStF5q2DqCwIWmrvkNbZh5RNp9Hbm1_euvv6U-CGMEjM3Qm1WRsA5dr1RK4"
-        },
-        {
-          "url": "https://www.telemundo49.com/video/noticias/cuba/cubanos-se-manifiestran-en-tampa-en-el-dia-internacional-de-los-derechos-humanos/2425286/",
-          "title": "Cubanos se manifiestan en Tampa en el Día Internacional de los Derechos Humanos",
-          "publisher": "Telemundo Tampa (49)",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSus8ePYDVT6Aj-OWfXJQafpx9JY7c9DCXKQjv8yuE8f420QXPmv7YwnwFpoM0"
-        }
-      ]
-    },
-    {
-      "query": "vanderbilt basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T22:40:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/college-basketball/news/undefeated-no-8-vanderbilt-chases-12-0-start-vs-southern-indiana/",
-        "https://www.sportsgambler.com/betting-tips/basketball/southern-indiana-screaming-eagles-vs-vanderbilt-commodores-prediction-odds-2026-12-18/",
-        "https://sports.yahoo.com/college-sports/articles/game-12-southern-indiana-screamin-215650493.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_7mgvYR6saKBe2nfNFAD2cc3Y7qEsde1iF366Uy3Y2kC7S1QoB3HwdEl7WIg",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/college-basketball/news/undefeated-no-8-vanderbilt-chases-12-0-start-vs-southern-indiana/",
-          "title": "Undefeated No. 8 Vanderbilt chases 12-0 start vs. Southern Indiana",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_7mgvYR6saKBe2nfNFAD2cc3Y7qEsde1iF366Uy3Y2kC7S1QoB3HwdEl7WIg"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/southern-indiana-screaming-eagles-vs-vanderbilt-commodores-prediction-odds-2026-12-18/",
-          "title": "Southern Indiana vs Vanderbilt Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-sports/articles/game-12-southern-indiana-screamin-215650493.html",
-          "title": "Game 12: Southern Indiana Screamin’ Eagles at Vanderbilt Commodores – Open Game Thread",
+          "url": "https://sports.yahoo.com/nba/articles/golden-state-blues-raptors-play-130000793.html",
+          "title": "Golden State Blues: The Raptors play their first game since the Kawhi Leonard news",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc7mQmP-hd2qDr_NEyOqwnFryD2MbuobWSCnqJV8rMSA3jdjaTzTuMxAd8pl0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaI0RUyEgTO2rJ55rEavejzNFsLY0Gxt1UXOtgiHDmEDPwWvzuD5gbe61PteA"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-toronto-raptors-prediction-odds-6019941/",
+          "title": "Golden State Warriors vs Toronto Raptors Prediction, Picks & Odds | NBA Friday",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXuRi3Ib-MEBlLwnqmu1vQ5v94tIKRi2_LWMdpxzdS3k9HsfxB7cguYvfAvwg"
+        },
+        {
+          "url": "https://www.si.com/nba/warriors/onsi/steph-curry-dray-kawhi-barnes-lead-loaded-warriors-raptors-injury-report-01ma31v7g6je",
+          "title": "Steph Curry, Dray, Kawhi, Barnes Lead Loaded Warriors-Raptors Injury Report",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbJiBUEDtdAGIR5TeCC8XM5JyUdjWhPl2WJsV2-jNHkgrqHgxKKz9gE2v1EJM"
         }
       ]
     },
     {
-      "query": "missouri vs indiana",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T22:30:00Z",
+      "query": "thunder vs hornets",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T23:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/missouri/article/mizzou-basketball-tiger-tip-off-preview-indiana-294538908/",
-        "https://www.insidethehall.com/2026/12/18/open-thread-discuss-iu-basketballs-matchup-against-missouri/",
-        "https://www.rockmnation.com/missouri-tigers-basketball/167768/mbb-preview-mizzou-travels-to-face-formidable-hoosiers-squad"
+        "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/18/thunder-hornets-channel-tonight-nba-games-live-time-tv-schedule-streaming/93291024007/",
+        "https://sports.yahoo.com/nba/articles/hornets-big-decision-coby-white-183353993.html",
+        "https://www.si.com/nba/thunder/onsi/okc-thunder-can-t-let-3-point-volume-swing-matchup-in-charlotte"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6T6K6ktsCF_wAR8YDYBevJukpgoiXg6hfeboqq8DCx79kIgyT0_F6WavYySI",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuyrlsVF8kSPJ43LDv3fWhKfaT76CE7hxAtcQep99zoAWlWu8ht3o1uCBRYo8",
+      "image_credit": "The Oklahoman",
       "news": [
         {
-          "url": "https://247sports.com/college/missouri/article/mizzou-basketball-tiger-tip-off-preview-indiana-294538908/",
-          "title": "Tiger Tip-Off Preview: Indiana",
-          "publisher": "247Sports",
+          "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/18/thunder-hornets-channel-tonight-nba-games-live-time-tv-schedule-streaming/93291024007/",
+          "title": "What channel is Thunder vs Hornets on TV tonight? Time, NBA schedule, injury report",
+          "publisher": "The Oklahoman",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6T6K6ktsCF_wAR8YDYBevJukpgoiXg6hfeboqq8DCx79kIgyT0_F6WavYySI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuyrlsVF8kSPJ43LDv3fWhKfaT76CE7hxAtcQep99zoAWlWu8ht3o1uCBRYo8"
         },
         {
-          "url": "https://www.insidethehall.com/2026/12/18/open-thread-discuss-iu-basketballs-matchup-against-missouri/",
-          "title": "Open Thread: Discuss IU basketball’s matchup against Missouri",
-          "publisher": "Inside the Hall",
+          "url": "https://sports.yahoo.com/nba/articles/hornets-big-decision-coby-white-183353993.html",
+          "title": "Hornets Have a Big Decision to Make With Coby White and Kon Knueppel Out",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwgsj6_cm7dinJCp0cNhUO7edf-2-Y3Qfao-Aa13DUxiyEul8ik_Y5shmxuvo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMBa2IJFtjr4vayrFocmm1_C79kDWhTBBGgrFJsQlIee8OF8OqcZqnRE_67B0"
         },
         {
-          "url": "https://www.rockmnation.com/missouri-tigers-basketball/167768/mbb-preview-mizzou-travels-to-face-formidable-hoosiers-squad",
-          "title": "MBB Preview: Mizzou Travels to Face Formidable Hoosiers Squad",
-          "publisher": "Rock M Nation",
+          "url": "https://www.si.com/nba/thunder/onsi/okc-thunder-can-t-let-3-point-volume-swing-matchup-in-charlotte",
+          "title": "OKC Thunder Can't Let 3-Point Volume Swing Matchup in Charlotte",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOXxfOO59PRkQe5vkUI7O4K25OxaYfMhHTjZGKiWpqnSNPydnOkQ6qk55-74k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdd2FYc3288DVKVPlc-s4oM5KXLzNIS-b-quGYZAr2DDQxlzxx-23IPVWb4-Y"
         }
       ]
     },
     {
-      "query": "a'ja wilson caitlin clark wnba",
+      "query": "red wings vs flyers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T23:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nhl/articles/flyers-game-preview-vs-red-224248452.html",
+        "https://www.nhl.com/redwings/news/preview-detroit-finishes-fathers-and-mentors-trip-in-philadelphia-can-push-point-streak-to-five-straight-on-friday",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/detroit-red-wings-vs-philadelphia-flyers-prediction-odds-2026-12-18/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwk2BGDeDJ07Zih1NNhBy20p34Bav8FBJbYe7Jytw8gGuBdT1DoUFY0ghoc4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/flyers-game-preview-vs-red-224248452.html",
+          "title": "Flyers Game Preview vs. Red Wings: Elusive 4-Game Streak Within Reach",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwk2BGDeDJ07Zih1NNhBy20p34Bav8FBJbYe7Jytw8gGuBdT1DoUFY0ghoc4"
+        },
+        {
+          "url": "https://www.nhl.com/redwings/news/preview-detroit-finishes-fathers-and-mentors-trip-in-philadelphia-can-push-point-streak-to-five-straight-on-friday",
+          "title": "PREVIEW: Detroit finishes Fathers and Mentors trip in Philadelphia, can push point streak to five straight on Friday",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWKGC6_w-noL8-wSe9z1Y0pObwG7441nSh3TTeofQtaxk5roo67DiaHtVHbKc"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/detroit-red-wings-vs-philadelphia-flyers-prediction-odds-2026-12-18/",
+          "title": "Detroit Red Wings vs Philadelphia Flyers Prediction, Picks & Odds | 18 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6VpzIAKiIZ7TG0wKL7lbsWxZ9f1zV25YOjX0z1zgkd3aD5qTgm1wli_fCcDg"
+        }
+      ]
+    },
+    {
+      "query": "predators vs rangers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T23:10:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-new-york-rangers-prediction-odds-2026-12-18/",
+        "https://www.nhl.com/predators/video/game-preview-predators-at-rangers-6409907359112",
+        "https://www.covers.com/nhl/predators-vs-rangers-prediction-picks-dec-18-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF9CohVz3WZ1eDnyahzOT5jUgYlJeeVqv_d93QDYx-LgvgvCh63w8-5qEGdiU",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-new-york-rangers-prediction-odds-2026-12-18/",
+          "title": "Nashville Predators vs New York Rangers Prediction, Picks & Odds | 18 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF9CohVz3WZ1eDnyahzOT5jUgYlJeeVqv_d93QDYx-LgvgvCh63w8-5qEGdiU"
+        },
+        {
+          "url": "https://www.nhl.com/predators/video/game-preview-predators-at-rangers-6409907359112",
+          "title": "Game Preview | Predators at Rangers",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuP28xQlrvtoBOEbjusCPEN2qBq1MyhuRfqV_NGRshxW2Cno3h4reknreLkHw"
+        },
+        {
+          "url": "https://www.covers.com/nhl/predators-vs-rangers-prediction-picks-dec-18-2026",
+          "title": "Predators vs Rangers Prediction, Picks & Odds for Tonight’s NHL Game",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiGsoB4FtFNWC6rPhLQGt469kBVHytIlnEUsSdS_r1-Oo_4Pw-ezpd2XMv9b4"
+        }
+      ]
+    },
+    {
+      "query": "kraken vs penguins",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/penguins/news/game-preview-12-18-26-vs-seattle-kraken",
+        "https://sports.yahoo.com/nhl/articles/penguins-game-36-shoooot-lines-230125062.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-pittsburgh-penguins-prediction-odds-2026-12-18/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl3ommOg_VW4XRca_8yBSOA09PFH3E9mkfm8zsLhJwHtjKKEQZIrOWFiRVxC0",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/penguins/news/game-preview-12-18-26-vs-seattle-kraken",
+          "title": "Game Preview: 12.18.26 vs. Seattle Kraken",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl3ommOg_VW4XRca_8yBSOA09PFH3E9mkfm8zsLhJwHtjKKEQZIrOWFiRVxC0"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/penguins-game-36-shoooot-lines-230125062.html",
+          "title": "Penguins Game 36, shoooot!: Lines, notes, & how to watch vs. Kraken",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4t0TrDedXw-sLzp5V5jq9lOCbacj3eshdbA18SUxOJhnqnmoBg65MQjfrNPM"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-pittsburgh-penguins-prediction-odds-2026-12-18/",
+          "title": "Seattle Kraken vs Pittsburgh Penguins Prediction, Picks & Odds | 18 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT90XOCBhkKlev94Cnmr9qi7xRvtTO2AYKrUK1cYSHS64yToccvHCJhOw0IeYc"
+        }
+      ]
+    },
+    {
+      "query": "high point basketball",
       "approx_searches": "200+",
-      "published_at": "2026-12-18T22:30:00Z",
+      "published_at": "2026-12-18T23:10:00Z",
       "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/aja-wilson-gets-right-asked-irks-hear-caitlin-clark-called-face-wnba",
-        "https://www.usatoday.com/story/sports/wnba/2026/12/17/aja-wilson-caitlin-clark-face-of-wnba-questions/93286698007/",
-        "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/17/caitlin-clark-popularity-does-not-bother-aja-wilson-a-wnba-mvp/93283166007/"
+        "https://lsusports.net/news/2026/12/17/battle-of-unbeatens-in-mens-basketball-comes-to-pmac-lsu-vs-high-point-friday",
+        "https://www.nola.com/sports/lsu/lsu-basketball-preview-high-point-skyy-clark-will-wade/article_47546eb1-b6ac-46a4-a74d-74b199459251.html",
+        "https://www.usatoday.com/story/sports/ncaab/2026/12/18/high-point-undefeated-lsu-showdown-flynn-clayman/93283512007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzVVAO8mQkbcezEFPo_A5Vb7CJ2D5Nh9yzwnRwd6TWTUhZDjHmoRY1ikLNuQU",
-      "image_credit": "Fox News",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnSszNdxeJke6oIugmdPKwoxqQMvKg3cK0TBpM-VoyVd5ejMpkdhQ2SAOCIqI",
+      "image_credit": "LSUsports.net",
       "news": [
         {
-          "url": "https://www.foxnews.com/outkick-sports/aja-wilson-gets-right-asked-irks-hear-caitlin-clark-called-face-wnba",
-          "title": "A'ja Wilson gets it right when asked if it irks her to hear Caitlin Clark called the face of the WNBA",
-          "publisher": "Fox News",
+          "url": "https://lsusports.net/news/2026/12/17/battle-of-unbeatens-in-mens-basketball-comes-to-pmac-lsu-vs-high-point-friday",
+          "title": "Battle of Unbeatens in Men's Basketball Come to PMAC; LSU vs. High Point on Friday",
+          "publisher": "LSUsports.net",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzVVAO8mQkbcezEFPo_A5Vb7CJ2D5Nh9yzwnRwd6TWTUhZDjHmoRY1ikLNuQU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnSszNdxeJke6oIugmdPKwoxqQMvKg3cK0TBpM-VoyVd5ejMpkdhQ2SAOCIqI"
         },
         {
-          "url": "https://www.usatoday.com/story/sports/wnba/2026/12/17/aja-wilson-caitlin-clark-face-of-wnba-questions/93286698007/",
-          "title": "WNBA MVP A'ja Wilson unbothered by repeated Caitlin Clark questions",
+          "url": "https://www.nola.com/sports/lsu/lsu-basketball-preview-high-point-skyy-clark-will-wade/article_47546eb1-b6ac-46a4-a74d-74b199459251.html",
+          "title": "How LSU can overcome the loss of Skyy Clark when it faces undefeated High Point",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoHeFwNFMmbcYI8ZOzbJ3O5MyYgh853IAYJRFJOFKiD7M0Yo1LHUWTc2iY8RM"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaab/2026/12/18/high-point-undefeated-lsu-showdown-flynn-clayman/93283512007/",
+          "title": "High Point was Cinderella. LSU game brings chance to prove it is mid-major power",
           "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkDUUbXJo3_PDF-2lzxw4Fm6hIEovk_tOfBOc07kUQPjbyFwUdlFcRYRD1IHc"
-        },
-        {
-          "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/17/caitlin-clark-popularity-does-not-bother-aja-wilson-a-wnba-mvp/93283166007/",
-          "title": "WNBA MVP A'ja Wilson on her relationship with Caitlin Clark: 'It has no reason to irk me'",
-          "publisher": "IndyStar",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5LRldglHzvf8VelZBIiFnjDIu88O4eQjqF--mVEhuXV8krRLpT2r1XT7hDgg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZQz_1kYJzJ3yybsyPDeLHpR0sjv7YseI19ywDalqG72bui61e2w8k1zy4kEQ"
         }
       ]
     },
     {
-      "query": "cboe volatility index",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T22:30:00Z",
+      "query": "knicks vs wizards",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-18T23:00:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html",
-        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/wall-street-s-fear-gauge-is-falling-as-s-p-500-extends-recovery-ps45vvmsbaqyycxNPwWH",
-        "https://kalkine.com.au/news/general-news/why-has-the-cboe-volatility-index-eased-1426-to-2038-despite-a-3632-climb-this-year"
+        "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-washington-wizards-prediction-odds-6019978/",
+        "https://www.bulletsforever.com/washington-wizards-preview/74871/washington-wizards-new-york-knicks-nba-game-preview",
+        "https://sports.yahoo.com/nba/articles/knicks-revenge-against-anthony-davis-155426606.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQttSsFWbo2RkUja3Ffj5vYJMEMNBplsZ2I5T9p1bI4uF_xqANt8U5lwyFldqk",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBQ2t4Rld-pTm8a-vGNSK2Vy3GeyGcMYbqU_cWL4Z5chpvqCzB_R-ylCqXMsQ",
+      "image_credit": "Sportsgambler",
       "news": [
         {
-          "url": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html",
-          "title": "What the latest VIX spike may be trying to tell investors",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-washington-wizards-prediction-odds-6019978/",
+          "title": "New York Knicks vs Washington Wizards Prediction, Picks & Odds | NBA Friday",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQttSsFWbo2RkUja3Ffj5vYJMEMNBplsZ2I5T9p1bI4uF_xqANt8U5lwyFldqk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBQ2t4Rld-pTm8a-vGNSK2Vy3GeyGcMYbqU_cWL4Z5chpvqCzB_R-ylCqXMsQ"
         },
         {
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/wall-street-s-fear-gauge-is-falling-as-s-p-500-extends-recovery-ps45vvmsbaqyycxNPwWH",
-          "title": "Wall Street’s ‘fear gauge’ is falling as S&P 500 extends recovery",
-          "publisher": "MarketWatch",
+          "url": "https://www.bulletsforever.com/washington-wizards-preview/74871/washington-wizards-new-york-knicks-nba-game-preview",
+          "title": "Preview: Wizards host Knicks on Friday",
+          "publisher": "Bullets Forever",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReAGfg4aJThySexSQByy8yV8abg_sV6lqlqN1Fv4Qc6UWSt2TEwN2MJXFKzNA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVE2w32L3CzQ3eJmhGcKWCZWrPhF-j5cQjEPsY4JcTGAcZyu5wh9LoWFqJgIQ"
         },
         {
-          "url": "https://kalkine.com.au/news/general-news/why-has-the-cboe-volatility-index-eased-1426-to-2038-despite-a-3632-climb-this-year",
-          "title": "Why Has the Cboe Volatility Index Eased 14.26% to 20.38 Despite a 36.32% Climb This Year?",
-          "publisher": "Kalkine",
+          "url": "https://sports.yahoo.com/nba/articles/knicks-revenge-against-anthony-davis-155426606.html",
+          "title": "Knicks Out For Revenge Against Anthony Davis And The Wizards: Injury Report, X-Factors And Prediction",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4IlPJhG9qeD3WwRkS_BfojUl1mu9ow2B4vpV9ORGXCcSCfjWtJpGWwtkMpVs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8FMfaP6FM_LoB6peqv7J3pR2ywv06Q6ahfq81Ocu05IYJMNtpJPHPTBTPAug"
         }
       ]
     },
     {
-      "query": "chi mcbride hawaii five-0 actor",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T22:20:00Z",
+      "query": "college football today",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-18T23:00:00Z",
       "related_news_urls": [
-        "https://people.com/chi-mcbride-cause-of-death-revealed-12300392",
-        "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
-        "https://pagesix.com/2026/12/18/celebrity-news/hawaii-five-0-actor-chi-mcbrides-cause-of-death-revealed/"
+        "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+        "https://www.baltimoresun.com/2026/12/18/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay/",
+        "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVJdSu9WIMtP_zkuR3uJZN8jxSUN0jgPuLP-xIMimdi5iZlgskRB2wpOxdf9Q",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://people.com/chi-mcbride-cause-of-death-revealed-12300392",
-          "title": "‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+          "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVJdSu9WIMtP_zkuR3uJZN8jxSUN0jgPuLP-xIMimdi5iZlgskRB2wpOxdf9Q"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs"
         },
         {
-          "url": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
-          "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
-          "publisher": "Variety",
+          "url": "https://www.baltimoresun.com/2026/12/18/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay/",
+          "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
+          "publisher": "Baltimore Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqA7CaJbOxL82RlHwuuYHG0JMZ9mcRckWSbs3YDnTDAaoJDP14t8JQ6oabcXA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxbdOhKYODU8CrcX6aO09OKZ549LsFHJy12-RpSCgzqk5Q9ghr04eCIp9mrZ0"
         },
         {
-          "url": "https://pagesix.com/2026/12/18/celebrity-news/hawaii-five-0-actor-chi-mcbrides-cause-of-death-revealed/",
-          "title": "‘Hawaii Five-0’ actor Chi McBride’s cause of death revealed",
-          "publisher": "Page Six",
+          "url": "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility",
+          "title": "CFP Issues Update on Student-Athlete Eligibility",
+          "publisher": "College Football Playoff",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0zRfC3pn709wfozSVfyk1npM16z-sPqor-Uo0_hG_jpKYNMefbIZ7jzGNfOM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfQsiX3dz3ao37yLB22oSiX8FVGK8j3yR8HHn98CLI0pDW8CpUl6W3SQ7P8PM"
         }
       ]
     },
     {
-      "query": "derek carr",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T22:20:00Z",
+      "query": "mizzou basketball",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T23:00:00Z",
       "related_news_urls": [
-        "https://abc30.com/post/derek-carr-named-new-head-coach-clovis-north-football-brother-david-join-staff-sources/20175697/",
-        "https://247sports.com/college/fresno-state/article/derek-carr-accepts-head-coaching-job-at-clovis-north-high-school-football-fresno-state-bulldogs-las-vegas-raiders-david-carr-offensive-coordinator-294563229/",
-        "https://talksport.com/nfl/4772973/derek-carr-career-raiders-saints-clovis-north-high-school/"
+        "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
+        "https://ca.sports.yahoo.com/news/missouri-guard-mark-mitchell-granted-temporary-restraining-order-making-him-eligible-to-play-181329964.html",
+        "https://247sports.com/college/missouri/article/mark-mitchell-regains-eligibility-for-mizzou-294549213/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAN1hlOC7sBIo_JOuAqQDaNhOBd26HMPy5Kw_JyekVNlP6pNd7urE8IKPN7fQ",
-      "image_credit": "ABC30 Fresno",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3HAPGdL5F9uVnnICYVpXSaE4iO0fcfli3vK4I9OANNNklL5MTQU52EIBKsNk",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://abc30.com/post/derek-carr-named-new-head-coach-clovis-north-football-brother-david-join-staff-sources/20175697/",
-          "title": "Derek Carr named new head coach of Clovis North football, brother David to join staff: Sources",
-          "publisher": "ABC30 Fresno",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
+          "title": "Missouri's Mark Mitchell (ankle) out vs. Indiana after eligibility restored",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAN1hlOC7sBIo_JOuAqQDaNhOBd26HMPy5Kw_JyekVNlP6pNd7urE8IKPN7fQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3HAPGdL5F9uVnnICYVpXSaE4iO0fcfli3vK4I9OANNNklL5MTQU52EIBKsNk"
         },
         {
-          "url": "https://247sports.com/college/fresno-state/article/derek-carr-accepts-head-coaching-job-at-clovis-north-high-school-football-fresno-state-bulldogs-las-vegas-raiders-david-carr-offensive-coordinator-294563229/",
-          "title": "Derek Carr accepts head coaching job at Clovis North High School",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbL5JvOvrMdCFxr9MNMrQbz78C0yVG8wHUSTknxQxaeqm2F-Z3bq6PNMaKkh8"
-        },
-        {
-          "url": "https://talksport.com/nfl/4772973/derek-carr-career-raiders-saints-clovis-north-high-school/",
-          "title": "Derek Carr's new career confirmed as $205m QB takes first step towards reaching ultimate NFL goal",
-          "publisher": "talkSPORT",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSobyJPcIqr3Qw3wFxYmaCFkuUa7yjF2ex6FBdwQPCeSYLSkIqx2MHI8zSKUPE"
-        }
-      ]
-    },
-    {
-      "query": "natalee holloway",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T22:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/us/natalee-holloway-death-new-investigation-dutch-authorities-build-case-joran-van-der-sloot",
-        "https://www.yahoo.com/news/videos/beth-holloway-details-fbi-sting-160258846.html",
-        "https://www.fox.com/watch/clip/6409821938112/natalee-holloway-s-mom-opens-up-on-the-agonizing-search-for-her-daughter"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjF3nJT62h5ctgMCfVfKI-hr3wUCLbuwuswKD-RFjKHL08vSP6fzA5TkwvYX4",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/us/natalee-holloway-death-new-investigation-dutch-authorities-build-case-joran-van-der-sloot",
-          "title": "Natalee Holloway’s death under new investigation as Dutch authorities build case against Joran van der Sloot",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjF3nJT62h5ctgMCfVfKI-hr3wUCLbuwuswKD-RFjKHL08vSP6fzA5TkwvYX4"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/beth-holloway-details-fbi-sting-160258846.html",
-          "title": "Beth Holloway details FBI sting after Joran van der Sloot demanded $250k for remains",
+          "url": "https://ca.sports.yahoo.com/news/missouri-guard-mark-mitchell-granted-temporary-restraining-order-making-him-eligible-to-play-181329964.html",
+          "title": "Missouri forward Mark Mitchell ruled out after being granted a temporary restraining order",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThoeqTnBNTL6tlNL8fKMy8hQvP8eS1zK3AGujA8ysPprKrBwwYThOx5a_WdY0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVp8jwJzuMn7cA0cHgmmOupcF_8omrXeAxLce0torF-yuIz_DP9BjK2uZrTUY"
         },
         {
-          "url": "https://www.fox.com/watch/clip/6409821938112/natalee-holloway-s-mom-opens-up-on-the-agonizing-search-for-her-daughter",
-          "title": "Watch Natalee Holloway’s mom opens up on the agonizing search for her daughter - FNC",
-          "publisher": "FOX One",
+          "url": "https://247sports.com/college/missouri/article/mark-mitchell-regains-eligibility-for-mizzou-294549213/",
+          "title": "Mark Mitchell regains eligibility for Mizzou",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZvjYu30i7FoKeABKlGTKzK-6zMfpPAo68VXqg_MQmfwAOTiAd-ZIiPlMnlPo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReHuklEtcBLtRtxn1RUqZlTo6zS_GWbFZQC9lTUoMrglORC2N8QJ4Q0xxYBG8"
+        }
+      ]
+    },
+    {
+      "query": "florida basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T23:00:00Z",
+      "related_news_urls": [
+        "https://floridagators.com/news/2026/12/17/mens-basketball-florida-vs-grand-canyon-dec-18-2026",
+        "https://www.gainesville.com/story/sports/college/basketball/2026/12/18/what-channel-is-florida-basketball-vs-grand-canyon-on-today-time-tv-channel-streaming/93190925007/",
+        "https://247sports.com/college/florida/article/florida-basketball-preview-todd-golden-transcript-gators-grand-canyon-university-jacksonville--294517022/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRMn5DoGHQXVd6duuN_pRR-YmXUnJ-1mCIZDqCs0yXyu1MvpEodP1bk-czwa4",
+      "image_credit": "Florida Gators",
+      "news": [
+        {
+          "url": "https://floridagators.com/news/2026/12/17/mens-basketball-florida-vs-grand-canyon-dec-18-2026",
+          "title": "No. 7 Florida vs Grand Canyon (Friday, 6 pm)",
+          "publisher": "Florida Gators",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRMn5DoGHQXVd6duuN_pRR-YmXUnJ-1mCIZDqCs0yXyu1MvpEodP1bk-czwa4"
+        },
+        {
+          "url": "https://www.gainesville.com/story/sports/college/basketball/2026/12/18/what-channel-is-florida-basketball-vs-grand-canyon-on-today-time-tv-channel-streaming/93190925007/",
+          "title": "How to watch Florida basketball vs Grand Canyon | TV channel, streaming",
+          "publisher": "Gainesville Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrbbxZnl9fvpF2qAA7JXSg7eiPHNTiT6yinmv4CVz7TWq0gZ97mYwgEAFqODk"
+        },
+        {
+          "url": "https://247sports.com/college/florida/article/florida-basketball-preview-todd-golden-transcript-gators-grand-canyon-university-jacksonville--294517022/",
+          "title": "Everything Todd Golden said ahead of Friday matchup vs. Grand Canyon University: 'A great challenge for us'",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDaapUpuRRa7h8TxYu95buBdKlJkWLX5CHuoQH6uquEmSUHYoPGSGjItXno7k"
         }
       ]
     }
