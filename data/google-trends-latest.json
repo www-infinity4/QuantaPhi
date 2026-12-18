@@ -3,27 +3,221 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T16:01:08.335862Z",
+  "checked_at": "2026-12-18T16:31:14.751102Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "quinn ewers",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T15:40:00Z",
+      "query": "cj bailey",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T16:10:00Z",
       "related_news_urls": [
-        "https://www.jaguars.com/news/o-zone-dry-days",
-        "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars",
-        "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win"
+        "https://www.nytimes.com/athletic/7831178/2026/12/18/cj-bailey-nc-state-transfer-portal-philip-rivers/",
+        "https://sports.yahoo.com/college-football/articles/nc-state-quarterback-cj-bailey-155913964.html",
+        "https://heavy.com/sports/college-football/nc-state-transfer-update-cj-bailey/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUjksYmS5QrVi9nlW8mctOybTv4pPCe_e_Jtp7rZAoan9PK4tK-RrtTr9FkSM",
-      "image_credit": "Jacksonville Jaguars",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgqFatC1cWytaYPqKW1eu1GJvA1oRPy7J0kPScUc3wYZkIa7ID1xBHoCQ7D4s",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.jaguars.com/news/o-zone-dry-days",
-          "title": "O-Zone: Dry Days",
-          "publisher": "Jacksonville Jaguars",
+          "url": "https://www.nytimes.com/athletic/7831178/2026/12/18/cj-bailey-nc-state-transfer-portal-philip-rivers/",
+          "title": "CJ Bailey to transfer from NC State. Will Philip Rivers’ son play as a freshman?",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUjksYmS5QrVi9nlW8mctOybTv4pPCe_e_Jtp7rZAoan9PK4tK-RrtTr9FkSM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgqFatC1cWytaYPqKW1eu1GJvA1oRPy7J0kPScUc3wYZkIa7ID1xBHoCQ7D4s"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/nc-state-quarterback-cj-bailey-155913964.html",
+          "title": "NC State quarterback CJ Bailey plans to enter NCAA transfer portal",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvSvCl7kHYfLqphSeRcs8YtnDiD-g-VPeuk4Pq0AVAt1B8JKoPlpyKgBbRAec"
+        },
+        {
+          "url": "https://heavy.com/sports/college-football/nc-state-transfer-update-cj-bailey/",
+          "title": "NC State Transfer Update Arrives for CJ Bailey",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSS_0OVt8V6rAJ4Pob9NuOpX5t_bh51Fy1cqANMAV7vXFARUPBPxhSRWP838_0"
+        }
+      ]
+    },
+    {
+      "query": "the view",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T16:10:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/",
+        "https://ew.com/joy-behar-the-view-stepping-back-shoulder-injury-12389735",
+        "https://www.foxnews.com/media/joy-behar-scale-back-view-appearances-physical-therapy-fall-continues"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnCwfBHKGNGI7sCR1esDbbCgpnxYKu31wfS7Rag4AHdY6o19dYal7lAqrL4k4",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/",
+          "title": "Joy Behar reveals plan to step down from full-time 'The View' role",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnCwfBHKGNGI7sCR1esDbbCgpnxYKu31wfS7Rag4AHdY6o19dYal7lAqrL4k4"
+        },
+        {
+          "url": "https://ew.com/joy-behar-the-view-stepping-back-shoulder-injury-12389735",
+          "title": "Joy Behar to step back from full-time role at The View amid ongoing recovery from serious injury: ‘I can’t do it’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlZBKrD3LQQJLZambY-bgUBWljCJ4NQLGJXqvjYwcz_OapFW6DCCgD77xaGoE"
+        },
+        {
+          "url": "https://www.foxnews.com/media/joy-behar-scale-back-view-appearances-physical-therapy-fall-continues",
+          "title": "Joy Behar to scale back 'The View' appearances as physical therapy for fall continues",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsBFSUpHT_885Sti38wplMxSUM3DL9Ha_2weoS5dGqhSJ-7yGMwsLJC-RovH4"
+        }
+      ]
+    },
+    {
+      "query": "easton messer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T16:10:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/easton-messer-florida-atlantic-nfl-931fc11e77013ddfe17e5d49f94a3fea"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHXEJng4xJoHpVvwNZB2ztQb6oZudMiAoxgkQ2IQXI2CfOCVz7NlxrSo98les",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/easton-messer-florida-atlantic-nfl-931fc11e77013ddfe17e5d49f94a3fea",
+          "title": "Florida Atlantic’s Easton Messer closes in on 300 collegiate catches, eyes NFL shot",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHXEJng4xJoHpVvwNZB2ztQb6oZudMiAoxgkQ2IQXI2CfOCVz7NlxrSo98les"
+        }
+      ]
+    },
+    {
+      "query": "gemini helium",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T15:50:00Z",
+      "related_news_urls": [
+        "https://9to5google.com/2026/12/18/gemini-helium/",
+        "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+        "https://runtimewire.com/article/gemini-helium-surfaces-in-google-cloud-billing-data-ahead-of-public-pricing"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZm_6luc1KHmszxSN8QQvs4tsazz5hpt5ayOk04hBXntDjKO9EB1rkN7tqshI",
+      "image_credit": "9to5Google",
+      "news": [
+        {
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+          "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+          "publisher": "9to5Google",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZm_6luc1KHmszxSN8QQvs4tsazz5hpt5ayOk04hBXntDjKO9EB1rkN7tqshI"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U"
+        },
+        {
+          "url": "https://runtimewire.com/article/gemini-helium-surfaces-in-google-cloud-billing-data-ahead-of-public-pricing",
+          "title": "Gemini Helium surfaces in Google Cloud billing data ahead of public pricing",
+          "publisher": "RuntimeWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6amH-BA3bUPIvPuWuV_Oska40LJAJAyCTS0h3lTogqOXTIi4x95_tVBvfuPA"
+        }
+      ]
+    },
+    {
+      "query": "farm bill",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T15:50:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/business/2026/12/18/farmers-get-relief-farm-bill-passes/",
+        "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
+        "https://www.politico.com/live-updates/2026/12/18/congress/senate-passes-farm-bill-01219423"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKn3HTc4Lx3wWNdgV4cYlwR2KESUCCMYkuKSqETO-MF_YiZ8YiQKBMpoSC3wA",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/business/2026/12/18/farmers-get-relief-farm-bill-passes/",
+          "title": "Farmers poised for some relief as Congress passes first new farm bill in 8 years",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKn3HTc4Lx3wWNdgV4cYlwR2KESUCCMYkuKSqETO-MF_YiZ8YiQKBMpoSC3wA"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
+          "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQFfpRblHFAmSH8P0qr5RvSwagcLCnum6ds8QzpQHZ2QiWPrkzAV8nc8kt9lE"
+        },
+        {
+          "url": "https://www.politico.com/live-updates/2026/12/18/congress/senate-passes-farm-bill-01219423",
+          "title": "Farm bill headed to Trump after overwhelming Senate approval",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBsXePh6UYma84Djl-LkI4fNuM1pGhKbcnrRsfan6hUDXaK3V_vV1efW442LA"
+        }
+      ]
+    },
+    {
+      "query": "detective",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T15:50:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/post/antonio-spraggs-says-former-chicago-police-department-detective-reynaldo-guevara-framed-shooting-carjacking/20174927/",
+        "https://www.yahoo.com/news/videos/spent-23-years-jail-hes-135721978.html",
+        "https://www.yoursun.com/ap/national/wrongfully-convicted-chicago-police/image_18bc216b-4774-5b71-ba75-42db5b79d8ed.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqr-okLv506OQVwD9tSWiv_5Uyz1zjaSUSuJOoEhE8TBg-WAiXNAYzZPQ5v0c",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/post/antonio-spraggs-says-former-chicago-police-department-detective-reynaldo-guevara-framed-shooting-carjacking/20174927/",
+          "title": "Antonio Spraggs says former Chicago Police Department Detective Reynaldo Guevara framed him for Chicago shooting and carjacking",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqr-okLv506OQVwD9tSWiv_5Uyz1zjaSUSuJOoEhE8TBg-WAiXNAYzZPQ5v0c"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/spent-23-years-jail-hes-135721978.html",
+          "title": "He spent 23 years in jail. He's one of dozens who say a Chicago police detective framed them",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIbWXuElu2EvJcfEy3qEP5aqLDac9QDx_tLbPWkPu4ZmOKuiCjQqZYrJqqxZA"
+        },
+        {
+          "url": "https://www.yoursun.com/ap/national/wrongfully-convicted-chicago-police/image_18bc216b-4774-5b71-ba75-42db5b79d8ed.html",
+          "title": "Wrongfully Convicted Chicago Police",
+          "publisher": "yoursun.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEO87kdr2uQs9WgSYT9-H_WPev_M1Bbs8gu6F4xT_Jnsd4pYbQo28vC2Jx11k"
+        }
+      ]
+    },
+    {
+      "query": "quinn ewers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T15:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+        "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars",
+        "https://www.jaguars.com/news/o-zone-dry-days"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5iCtGJVVOUlEUXjksTBFbWSN7l3frZEb1oOCfsWm5XN7o3mW0o1qaliXxftc",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+          "title": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5iCtGJVVOUlEUXjksTBFbWSN7l3frZEb1oOCfsWm5XN7o3mW0o1qaliXxftc"
         },
         {
           "url": "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars",
@@ -33,22 +227,57 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtMZ2mI25antz6qXzEJQKNOA5bxoX6O-eqzitxaCZ6HRxO9KpktFu7RjueyGc"
         },
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
-          "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
-          "publisher": "ESPN",
+          "url": "https://www.jaguars.com/news/o-zone-dry-days",
+          "title": "O-Zone: Dry Days",
+          "publisher": "Jacksonville Jaguars",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmUMlACvCrptCicfuAdjExX9N2s6xDEU7Q2OsQMhRwDL4Ih4cr5gPHfXwJDPQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUjksYmS5QrVi9nlW8mctOybTv4pPCe_e_Jtp7rZAoan9PK4tK-RrtTr9FkSM"
+        }
+      ]
+    },
+    {
+      "query": "weather forecast snow storm",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-18T15:40:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+        "https://www.fox.com/watch/clip/fmc-o51jjfzajky11i0c/christmas-week-storm-brings-severe-weather-threat-to-the-south",
+        "https://www.usatoday.com/story/news/weather/2026/12/17/christmas-weather-forecast-storms/93277429007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+          "title": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI"
+        },
+        {
+          "url": "https://www.fox.com/watch/clip/fmc-o51jjfzajky11i0c/christmas-week-storm-brings-severe-weather-threat-to-the-south",
+          "title": "Watch Christmas week storm brings severe weather threat to the South - Weather Command",
+          "publisher": "FOX One",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgLQSlBD3q68JghXLjkY4bRWaMKhitmx7yciH9IWD7ox2Xw3XYXWziPCmeJ3A"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/weather/2026/12/17/christmas-weather-forecast-storms/93277429007/",
+          "title": "'Significant' Christmas week storm to hit huge swath of US",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJWhg_624m1Bo3AS9FNKpFBO93chaV0O-qYcsiY00alot-yA1N5lAl061_LLU"
         }
       ]
     },
     {
       "query": "cory mills",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T15:40:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/18/politics/mills-ethics-report-doj-house",
-        "https://apnews.com/article/cory-mills-ethics-criminal-investigation-cash-deposits-a6396b18abe9ffe3e58b34632cdd8b6f",
-        "https://www.ms.now/news/cory-mills-house-ethics-report-doj"
+        "https://www.politico.com/live-updates/2026/12/18/congress/cory-mills-ethics-investigation-referral-01220526",
+        "https://apnews.com/article/cory-mills-ethics-criminal-investigation-cash-deposits-a6396b18abe9ffe3e58b34632cdd8b6f"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvygZTsXuWlAOhYTZarc0XduyGSzTGDTW8F9OTkBjT2LU0JsjTKuAE-nxxIUY",
       "image_credit": "CNN",
@@ -61,18 +290,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvygZTsXuWlAOhYTZarc0XduyGSzTGDTW8F9OTkBjT2LU0JsjTKuAE-nxxIUY"
         },
         {
+          "url": "https://www.politico.com/live-updates/2026/12/18/congress/cory-mills-ethics-investigation-referral-01220526",
+          "title": "Cory Mills referred to DOJ over alleged suspicious cash payments",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF73BVnbfVOhgwlnyOiQLaNLZ0rGVehKQx7y4DtUc939liwt-KLOTbHy_0G3Y"
+        },
+        {
           "url": "https://apnews.com/article/cory-mills-ethics-criminal-investigation-cash-deposits-a6396b18abe9ffe3e58b34632cdd8b6f",
           "title": "House Ethics Committee refers Cory Mills for criminal probe over $450,000 in cash deposits",
           "publisher": "AP News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr8ovSbaLCCGhzfUDmV2QoVjIEb_BZa0yDqsT_IWGXk30sF0gGawa6XKCL9DA"
-        },
-        {
-          "url": "https://www.ms.now/news/cory-mills-house-ethics-report-doj",
-          "title": "House ethics panel refers Rep. Cory Mills to DOJ after misconduct probe",
-          "publisher": "MS NOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQklGzTa4-vZE83Mfj4HHpVzZMvxLPbIAvnKXxACEouxgMwvYqEpICgJKs89_w"
         }
       ]
     },
@@ -108,251 +337,6 @@
           "publisher": "HITC",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk1qRvBZaU0LpPEYmYJSiITs6h5XqsV5bVz3MPrt2DGLXkIHJRY9hR2u_15rY"
-        }
-      ]
-    },
-    {
-      "query": "donnie wahlberg blue bloods",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T15:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/",
-        "https://people.com/donnie-wahlberg-mourns-blue-bloods-makeup-artist-who-died-after-breast-cancer-12390295",
-        "https://www.usmagazine.com/celebrity-news/news/nicole-cerro-dead-at-37-celeb-makeup-artist-battled-cancer/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLiHM4G0qbt0iFzvzt4g9EaoEAw_McS55Ug8W0AZ8ArzyxrobWKrdps7Zkgwk",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/",
-          "title": "Donnie Wahlberg Mourns Death Of ‘Blue Bloods’ Makeup Artist Nicole Cerro: “Truly A Special Person”",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLiHM4G0qbt0iFzvzt4g9EaoEAw_McS55Ug8W0AZ8ArzyxrobWKrdps7Zkgwk"
-        },
-        {
-          "url": "https://people.com/donnie-wahlberg-mourns-blue-bloods-makeup-artist-who-died-after-breast-cancer-12390295",
-          "title": "Donnie Wahlberg Mourns ‘Blue Bloods’ Makeup Artist Who Died After Breast Cancer",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo1LH2UoT-0gbPXaLD0YrMLCEoVOeB9T-d9OvpfR2NsU-K95hk4diXf56FEVA"
-        },
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/nicole-cerro-dead-at-37-celeb-makeup-artist-battled-cancer/",
-          "title": "Donnie Wahlberg and More Stars Mourn Death of Makeup Artist Nicole Cerro After Breast Cancer at 37",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR94dlQlZNUoBCxmpPxbjyVcnzgA8YYAW9fmWMppwH72E6I4cChP0RWY-DrGDI"
-        }
-      ]
-    },
-    {
-      "query": "panw stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T15:30:00Z",
-      "related_news_urls": [
-        "https://www.calcalistech.com/ctechnews/article/46krmv61s",
-        "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
-        "https://simplywall.st/stocks/us/software/nasdaq-panw/palo-alto-networks/news/why-is-palo-alto-networks-panw-buying-into-ai-identity-and-t"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZtp5h_H1JO7ohnBiq1YILw2xNaDhw1rd8ZWHqjynB8peLH3nNuV6ETht2TDo",
-      "image_credit": "CTech",
-      "news": [
-        {
-          "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
-          "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
-          "publisher": "CTech",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZtp5h_H1JO7ohnBiq1YILw2xNaDhw1rd8ZWHqjynB8peLH3nNuV6ETht2TDo"
-        },
-        {
-          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
-          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-          "publisher": "PR Newswire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQibPlfNDsqycis_kGLhPdrpymXzufnxpOERxAFCrkyrc0Vya_XbkqmyvG0Ues"
-        },
-        {
-          "url": "https://simplywall.st/stocks/us/software/nasdaq-panw/palo-alto-networks/news/why-is-palo-alto-networks-panw-buying-into-ai-identity-and-t",
-          "title": "Why Is Palo Alto Networks (PANW) Buying Into AI Identity And Tracking Ransomware?",
-          "publisher": "Simply Wall St",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYnOK0f-DLuPq8mkk41YISqK4TAMBtcwxGTSmz1cMAYlHt_xXrmX-SgJmBKMU"
-        }
-      ]
-    },
-    {
-      "query": "roberto martinez",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T15:10:00Z",
-      "related_news_urls": [
-        "https://www.foxsports.com/stories/soccer/usmnt-roberto-martinez-portugal-uefa-manager-mauricio-pochettino",
-        "https://www.nytimes.com/athletic/7873060/2026/12/18/roberto-martinez-usmnt-coach-hire-us-soccer/",
-        "https://bleacherreport.com/articles/25546652-roberto-martinez-reportedly-set-replace-mauricio-pochettino-usmnt-head-coach"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1uzNZgdHuIuogNqBOyl6l4kP7cDFvaVg88KfG4_F-NX6_xdFJorghR0VDijg",
-      "image_credit": "FOX Sports",
-      "news": [
-        {
-          "url": "https://www.foxsports.com/stories/soccer/usmnt-roberto-martinez-portugal-uefa-manager-mauricio-pochettino",
-          "title": "Sources: U.S. Soccer To Hire Roberto Martínez As Men's National Team Coach",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1uzNZgdHuIuogNqBOyl6l4kP7cDFvaVg88KfG4_F-NX6_xdFJorghR0VDijg"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7873060/2026/12/18/roberto-martinez-usmnt-coach-hire-us-soccer/",
-          "title": "USMNT finalizing deal to hire Roberto Martinez as next head coach, sources confirm",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS1cjF5i4Ov057P8ziqfNtKumGupMTLdqvjx1D-JzM_Crw8Jm9midggptPCbk"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25546652-roberto-martinez-reportedly-set-replace-mauricio-pochettino-usmnt-head-coach",
-          "title": "Roberto Martinez Reportedly Set to Replace Mauricio Pochettino as USMNT Head Coach",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzoZkjoR1ZG1sCdYKUa99H-JpjECWTkxqpxRVe091F9IOjHDiNyoCavHf8Ko4"
-        }
-      ]
-    },
-    {
-      "query": "uconn vs fl atlantic",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T15:10:00Z",
-      "related_news_urls": [
-        "https://www.courant.com/2026/12/18/without-the-chaos-uconn-faces-fau-in-programs-latest-bowl-adventure-what-to-know-how-to-watch/",
-        "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18",
-        "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNIKvnjbEW3PjB1cmcnqSw085kIHSNWGNlUXlZ4fSOJkFLHNK3IYqMjdhiC4",
-      "image_credit": "Hartford Courant",
-      "news": [
-        {
-          "url": "https://www.courant.com/2026/12/18/without-the-chaos-uconn-faces-fau-in-programs-latest-bowl-adventure-what-to-know-how-to-watch/",
-          "title": "Without the chaos, UConn faces FAU in program’s latest bowl adventure: What to know, how to watch",
-          "publisher": "Hartford Courant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNIKvnjbEW3PjB1cmcnqSw085kIHSNWGNlUXlZ4fSOJkFLHNK3IYqMjdhiC4"
-        },
-        {
-          "url": "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18",
-          "title": "UConn vs FAU Prediction, Odds, Time: Expert Picks for 2026 Boca Raton Bowl",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbYHImIOgSyv9kS8NzSPGwnTMNYnKRwg0xBQsexnsifChBGcEa5cLl_cEtVE"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html",
-          "title": "UConn vs. Florida Atlantic Prediction: Can the Owls Overcome Coaching Changes To Win the Boca Raton Bowl?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNZcC5_VR7qxQnWR9PEBy6bnKhjYWtfervp8hnU1d1_f7DCXAMQ4QIK2h5htY"
-        }
-      ]
-    },
-    {
-      "query": "pennsylvania",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T15:10:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/us-news/2026/dec/17/pennsylvania-measles-deaths",
-        "https://people.com/u-s-measles-death-toll-reaches-20-12390276",
-        "https://lancasteronline.com/news/health/pa-s-measles-outbreak-explored-in-frontline-documentary-takeaways-and-how-to-watch/article_2ab28bb6-70d9-4131-8c8d-6cc5035daf10.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1tNgV-3x_TdLZAGMM8PNnqIN5wE4AcgzpH9hDM_YOCcqfwbFiHExauxtD-C4",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/pennsylvania-measles-deaths",
-          "title": "Pennsylvania records two more measles deaths as outbreak worsens",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1tNgV-3x_TdLZAGMM8PNnqIN5wE4AcgzpH9hDM_YOCcqfwbFiHExauxtD-C4"
-        },
-        {
-          "url": "https://people.com/u-s-measles-death-toll-reaches-20-12390276",
-          "title": "U.S. Measles Death Toll Reaches 20 as Pennsylvania Confirms 11th Fatality",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQP1uybUCbFmnhS3LlYTGEM9Y6VCmKx6Cseh2HXD3RDuiDHxY-xwl9AXmY0Q4"
-        },
-        {
-          "url": "https://lancasteronline.com/news/health/pa-s-measles-outbreak-explored-in-frontline-documentary-takeaways-and-how-to-watch/article_2ab28bb6-70d9-4131-8c8d-6cc5035daf10.html",
-          "title": "Pa.’s measles outbreak explored in Frontline documentary: takeaways and how to watch",
-          "publisher": "LancasterOnline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuPfUitFm9fOvMK0s0ia622LpA3ckkX71dCJAoftcWB1HvTbTYfQZqaS264fE"
-        }
-      ]
-    },
-    {
-      "query": "bb stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T15:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
-        "https://finance.yahoo.com/markets/stocks/articles/blackberry-q3-revenue-climbs-15-140600583.html",
-        "https://www.barrons.com/articles/blackberry-earnings-stock-price-d4aa0995"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwakauyW8a7yiMnE9R_yuL62y59xDNNHy-MNFhwkLvV7BvGCEeWRyb1mv3kJM",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
-          "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwakauyW8a7yiMnE9R_yuL62y59xDNNHy-MNFhwkLvV7BvGCEeWRyb1mv3kJM"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-q3-revenue-climbs-15-140600583.html",
-          "title": "BlackBerry Q3 revenue climbs 15% on record QNX sales",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqVGLnHr0b6Mzvhh9mpneI5nIYujHd0Hfavj0FbMCCntd4GY0Fx8VTIIk9K30"
-        },
-        {
-          "url": "https://www.barrons.com/articles/blackberry-earnings-stock-price-d4aa0995",
-          "title": "Cars Are Like Phones, Which Is Bringing BlackBerry Back",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiiBJQtSBE5makBVwWms7A6hg305rzVru7FoVkFBbgHlbLKodwGLQJ4N5vPmc"
-        }
-      ]
-    },
-    {
-      "query": "basketball games",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T15:00:00Z",
-      "related_news_urls": [
-        "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/18/battle-creek-area-boysgirls-basketball-top-games-for-dec-18-22/93189144007/",
-        "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/11/battle-creek-area-boysgirls-basketball-top-games-for-dec-11-15/93083347007/",
-        "https://www.ktlo.com/2026/12/18/busy-friday-basketball-schedule-has-tournament-conference-games/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRin7f80g94wUw4nZ0FtwWTz3EGm7up-VFJMS-VdLZ4HbYHJXIWmEWjyXUiBFE",
-      "image_credit": "Battle Creek Enquirer",
-      "news": [
-        {
-          "url": "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/18/battle-creek-area-boysgirls-basketball-top-games-for-dec-18-22/93189144007/",
-          "title": "City high school hoops teams get in final games before holiday break",
-          "publisher": "Battle Creek Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRin7f80g94wUw4nZ0FtwWTz3EGm7up-VFJMS-VdLZ4HbYHJXIWmEWjyXUiBFE"
-        },
-        {
-          "url": "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/11/battle-creek-area-boysgirls-basketball-top-games-for-dec-11-15/93083347007/",
-          "title": "Road games dominate city schedule this week in boys basketball action",
-          "publisher": "Battle Creek Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4lTDGTKoRh5Pvrv0zRl4W4hoxUEWGESxhURLd2wyiepG2TWEld9m-4qMkXUA"
-        },
-        {
-          "url": "https://www.ktlo.com/2026/12/18/busy-friday-basketball-schedule-has-tournament-conference-games/",
-          "title": "Busy Friday basketball schedule has tournament, conference games",
-          "publisher": "KTLO",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4fSgMEz8gE5j3m6ScG6jrD0_1Du2s_jC9IIwmMD6UeZz1RJgdEA7T1vpmDNI"
         }
       ]
     }
