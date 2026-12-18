@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T06:01:09.989212Z",
+  "checked_at": "2026-12-18T06:36:26.123272Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "james marsden",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T06:20:00Z",
+      "related_news_urls": [
+        "https://people.com/james-marsden-makes-rare-appearance-with-his-kids-at-avengers-doomsday-premiere-12382584",
+        "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
+        "https://cwibc.co.id/en/x-men-reboot-cast-actors"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiEyZis8Dn8vQQ1wxPrQtDhIUVyZq5TLwlps3mc5jQg8Mc1X3WMdXw-YP1WY",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/james-marsden-makes-rare-appearance-with-his-kids-at-avengers-doomsday-premiere-12382584",
+          "title": "James Marsden’s Kids Make a Rare Red Carpet Appearance at Avengers: Doomsday Premiere in Los Angeles",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiEyZis8Dn8vQQ1wxPrQtDhIUVyZq5TLwlps3mc5jQg8Mc1X3WMdXw-YP1WY"
+        },
+        {
+          "url": "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
+          "title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men",
+          "publisher": "Den of Geek",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHhUiPheSsUnDI8Uu-yJxgZI6-LTpWuoNU5qJ-a2SAT-3yBUxaQ57TIsUCVE0"
+        },
+        {
+          "url": "https://cwibc.co.id/en/x-men-reboot-cast-actors",
+          "title": "X-Men Reboot Gains Stars as Actors Discuss Their Roles",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOtlY0bDS1f5VIKr3p6r-s1mO_3qzciURHCtkc-Sr_FTOORx3xtPWVkjlz2QI"
+        }
+      ]
+    },
+    {
+      "query": "lluvia",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T06:10:00Z",
+      "related_news_urls": [
+        "https://www.moncloa.com/2026/12/17/temporal-lluvias-sevilla-huelva-carreteras-3488753/",
+        "https://www.abc.es/sevilla/provincia/lluvia-inunda-varias-viviendas-tunel-autovia-coria-20261217165324-nts.html",
+        "https://www.lavozdealcala.com/noticias/147195-un-accidente-de-madrugada-corta-un-carril-de-la-a-92-en-alcala/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMGb5hsYR_IeQMX6mIfJZ4jMxXRSzj2H5NFkjGsVy553JsH2JWcerpwXAxkBg",
+      "image_credit": "MONCLOA.COM",
+      "news": [
+        {
+          "url": "https://www.moncloa.com/2026/12/17/temporal-lluvias-sevilla-huelva-carreteras-3488753/",
+          "title": "El temporal de lluvias deja 40 incidencias y dos carreteras cortadas en Sevilla y Huelva con hasta 48 litros",
+          "publisher": "MONCLOA.COM",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMGb5hsYR_IeQMX6mIfJZ4jMxXRSzj2H5NFkjGsVy553JsH2JWcerpwXAxkBg"
+        },
+        {
+          "url": "https://www.abc.es/sevilla/provincia/lluvia-inunda-varias-viviendas-tunel-autovia-coria-20261217165324-nts.html",
+          "title": "La lluvia inunda varias viviendas y el túnel de la autovía de Coria y deja dos acciones de tráfico en la A-49 y la A-92",
+          "publisher": "ABC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtZsQeRuiNOBU-gPgkh3h1ZvPMejXYrI-zifa0fjztgSKnM_XB-2JLpUvGSok"
+        },
+        {
+          "url": "https://www.lavozdealcala.com/noticias/147195-un-accidente-de-madrugada-corta-un-carril-de-la-a-92-en-alcala/",
+          "title": "Un accidente de madrugada corta un carril de la A-92 en Alcalá",
+          "publisher": "La Voz de Alcalá",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSp0QmQbcw_GQ2Z6QK7-EhrDYv6KxQVk-Ud_vYI7eH3SQjQLGIeqUBcnRVvho"
+        }
+      ]
+    },
+    {
+      "query": "anthropic ceo frontier ai risks",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T06:10:00Z",
+      "related_news_urls": [
+        "https://www.fastcompany.com/91659411/hugging-faces-ceo-raises-a-disturbing-question-about-anthropic-and-safety",
+        "https://tech.yahoo.com/ai/claude/articles/forget-terminator-anthropic-ceo-warns-163841495.html",
+        "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5rOPp9Od9WffPu2llDA7KZD2wZlTV7ZIvbX2CBC3LEICbFWG-rH_89rPi-Zs",
+      "image_credit": "Fast Company",
+      "news": [
+        {
+          "url": "https://www.fastcompany.com/91659411/hugging-faces-ceo-raises-a-disturbing-question-about-anthropic-and-safety",
+          "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety",
+          "publisher": "Fast Company",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5rOPp9Od9WffPu2llDA7KZD2wZlTV7ZIvbX2CBC3LEICbFWG-rH_89rPi-Zs"
+        },
+        {
+          "url": "https://tech.yahoo.com/ai/claude/articles/forget-terminator-anthropic-ceo-warns-163841495.html",
+          "title": "Forget the Terminator — Anthropic’s CEO warns that AI could become so persuasive that we voluntarily hand over control",
+          "publisher": "Yahoo Tech",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4EP7fWK2TKi5XnN8Bu9DNsb31UTXbZvHq6y6Rb7Occ3Uhw-OcWB8TGezLlF8"
+        },
+        {
+          "url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc",
+          "title": "Opinion | Anthropic’s End of the Beginning",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6ZQ_C9vGj0l4auj1QYUvRDPPXL9GJSz153-aODT02aVBqY0O8igZ4NVDUhvI"
+        }
+      ]
+    },
+    {
+      "query": "end game",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T06:00:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/avengers-doomsday-chris-evans-pitch/",
+        "https://www.denofgeek.com/movies/russo-brothers-steve-rogers-key-coming-back-avengers-doomsday-story/",
+        "https://thedirect.com/article/steve-rogers-multiverse-collapse-doomsday"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMveaATV_zrXI1HJkxZz8L5gBiJtDZAOT8hr0arTwCuREgLQdEXx1xfSX3TAY",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/avengers-doomsday-chris-evans-pitch/",
+          "title": "'Avengers: Doomsday' Directors Reveal the Pitch That Convinced Chris Evans to Return [Exclusive]",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMveaATV_zrXI1HJkxZz8L5gBiJtDZAOT8hr0arTwCuREgLQdEXx1xfSX3TAY"
+        },
+        {
+          "url": "https://www.denofgeek.com/movies/russo-brothers-steve-rogers-key-coming-back-avengers-doomsday-story/",
+          "title": "Russo Brothers Reveal Steve Rogers Was the Key to Coming Back for Avengers: Doomsday",
+          "publisher": "Den of Geek",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI6ocdA44MZt94c6WTs6cT08jV5DDnGiCmMJ9tItJJUNboL9gC1xt-UxTpr9I"
+        },
+        {
+          "url": "https://thedirect.com/article/steve-rogers-multiverse-collapse-doomsday",
+          "title": "Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_LtqVx2JAJVqPY7YOSkPJ9JZI3ssiuwNR7Ubmubf2qZM-uIxLfJLKYWVRrjc"
+        }
+      ]
+    },
+    {
+      "query": "seth meyers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T05:50:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
+        "https://mashable.com/entertainment/seth-meyers-trump-g20-summit-recap",
+        "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqdEdSOGX5FHT9cvInYpPK_LPSraJpWfZJVJ_hPMwoM52c7S1AUJ3KiTLTd4",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
+          "title": "Seth Meyers on Mar-a-Lago G20: ‘The corruption of Trumpism was on full display’",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqdEdSOGX5FHT9cvInYpPK_LPSraJpWfZJVJ_hPMwoM52c7S1AUJ3KiTLTd4"
+        },
+        {
+          "url": "https://mashable.com/entertainment/seth-meyers-trump-g20-summit-recap",
+          "title": "Seth Meyers recaps Trump's G20 summit including constant napping, Trump merch, and $3 tap water",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmscMYosqE-nLbxqSCgjoa808FhFWEhyhKAzBxEZaKPQFCe6sN1TWxlK5jTUM"
+        },
+        {
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami",
+          "title": "From Trump’s logos to US$4,000 dress, things you may have missed from G20",
+          "publisher": "South China Morning Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Y0vlzOIxZ9xlULmIgQTr76fYuHqKOWI_MrlFPl7M_2AWQf1zU6salPI0mV8"
+        }
+      ]
+    },
+    {
+      "query": "gukesh",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T05:50:00Z",
+      "related_news_urls": [
+        "https://www.rediff.com/sports/report/is-she-gukeshs-girlfriend/20261218.htm",
+        "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html",
+        "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk_5J3s16EXgHUvlp9aM575vj-c2wlHuPahFplspQ5WBOBaJwpcsZrbUyysqY",
+      "image_credit": "Rediff.com",
+      "news": [
+        {
+          "url": "https://www.rediff.com/sports/report/is-she-gukeshs-girlfriend/20261218.htm",
+          "title": "Is She Gukesh's Girlfriend?",
+          "publisher": "Rediff.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk_5J3s16EXgHUvlp9aM575vj-c2wlHuPahFplspQ5WBOBaJwpcsZrbUyysqY"
+        },
+        {
+          "url": "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html",
+          "title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi | Hindustan Times",
+          "publisher": "Hindustan Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5ZITCB5S5lnqE6UAG5h_EuSWMjkc9uYgcmRKOb2rL-OZgERwFNJNdqFei3jo"
+        },
+        {
+          "url": "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
+          "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet",
+          "publisher": "NDTV Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzEsM-WdxW0jBwxUq9c9aNDj1cqVuG7ODdL1Rj0r6XGN2oMu6myl2ogV0sYNI"
+        }
+      ]
+    },
     {
       "query": "dexter resurrection season 2 episode 8",
       "approx_searches": "200+",
@@ -48,7 +258,7 @@
       "related_news_urls": [
         "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
         "https://www.cosmopolitan.com/entertainment/celebs/a74736040/are-tom-hiddleston-and-zawe-ashton-married/",
-        "https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway"
+        "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
       "image_credit": "The Root",
@@ -68,11 +278,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd42k5Mo5CHYrhHuEFAtXMYsz29s_WDBLJTwR2ijmoSH2IFBf4JKALwPm-bfc"
         },
         {
-          "url": "https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway",
-          "title": "“Much Ado” on the Dance Floor",
-          "publisher": "The New Yorker",
+          "url": "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children",
+          "title": "Hiddleston and Ashton Maintain Engagement While Raising Two Children",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZffiXdZcFxj6AZYWKXWujCrBb4jIZqUXEITYclBUW-HZgK81ipjhqlQvrwZ8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEVReG-Ri2HJFJuOBvb47M5keakVb9zgwwakrVC7XNk8MHOFUJmUPa0gW-JQU"
         }
       ]
     },
@@ -112,247 +322,37 @@
       ]
     },
     {
-      "query": "loki",
+      "query": "next marvel movie after doomsday",
       "approx_searches": "500+",
       "published_at": "2026-12-18T05:10:00Z",
       "related_news_urls": [
-        "https://www.slashfilm.com/2347185/avengers-doomsday-marvel-timeline-explained/",
-        "https://nerdist.com/article/avengers-doomsday-what-led-to-doctor-doom-rise-not-time-heist-steve-rogers-loki/",
-        "https://screenrant.com/avengers-doomsday-movie-mcu-timeline-set-when/"
+        "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
+        "https://www.augustman.com/my/entertainment/film-tv/upcoming-mcu-movies-and-tv-shows-releasing-in-2027-avengers-spider-man/",
+        "https://www.imdb.com/news/ni66158906/?ref_=nwc_art_perm"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRg6wkB-46t-63KyK80-fY0TEMwuYJEtXuy8f_1dWb6zNdPKo2qAQeYEVXBniU",
-      "image_credit": "SlashFilm",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
+      "image_credit": "MovieWeb",
       "news": [
         {
-          "url": "https://www.slashfilm.com/2347185/avengers-doomsday-marvel-timeline-explained/",
-          "title": "Avengers: Doomsday Timeline Explained – When Does The Marvel Movie Take Place?",
-          "publisher": "SlashFilm",
+          "url": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
+          "title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
+          "publisher": "MovieWeb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRg6wkB-46t-63KyK80-fY0TEMwuYJEtXuy8f_1dWb6zNdPKo2qAQeYEVXBniU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU"
         },
         {
-          "url": "https://nerdist.com/article/avengers-doomsday-what-led-to-doctor-doom-rise-not-time-heist-steve-rogers-loki/",
-          "title": "Did the Time Heist Lead to AVENGERS: DOOMSDAY?",
-          "publisher": "Nerdist",
+          "url": "https://www.augustman.com/my/entertainment/film-tv/upcoming-mcu-movies-and-tv-shows-releasing-in-2027-avengers-spider-man/",
+          "title": "‘Avengers: Secret Wars’ Headlines The Upcoming MCU Movies And TV Shows Releasing In 2027",
+          "publisher": "AugustMan Singapore",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtyg8CWa5CN77so-AfHrAlrUpofGRTAN8L73tw-oqLMzbOImHAhM8riOU6DmM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOD2SPgsnth7AV6U0Mkv19u9AfIRzPrWnuPe-f3lbNIPOqAeebIFOlL4uBxqI"
         },
         {
-          "url": "https://screenrant.com/avengers-doomsday-movie-mcu-timeline-set-when/",
-          "title": "When Avengers: Doomsday Takes Place In The MCU Timeline & How Long After Endgame It's Set",
-          "publisher": "ScreenRant",
+          "url": "https://www.imdb.com/news/ni66158906/?ref_=nwc_art_perm",
+          "title": "Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoj64E9Z7ZFpufygQ618_vgjDWe6E6El9nz-Kx36-6D9PyS8l6zwBbPiwFc_k"
-        }
-      ]
-    },
-    {
-      "query": "green card social media requirement",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T05:00:00Z",
-      "related_news_urls": [
-        "https://www.newsweek.com/green-card-holders-new-citizenship-application-change-social-media-12837660",
-        "https://immigration-analytics.com/2026/12/17/n-400-social-media-handles/",
-        "https://en.dailyinqilab.com/social-media-handles-required-to-get-us-visa/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-t6RdQ-oVMMpGN0lsz3h2qF_XmPsT9z50mpdLEK_d8--EiJHGOAzmuck4DUw",
-      "image_credit": "Newsweek",
-      "news": [
-        {
-          "url": "https://www.newsweek.com/green-card-holders-new-citizenship-application-change-social-media-12837660",
-          "title": "Green Card Holders Face New Citizenship Application Change from Trump Admin",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-t6RdQ-oVMMpGN0lsz3h2qF_XmPsT9z50mpdLEK_d8--EiJHGOAzmuck4DUw"
-        },
-        {
-          "url": "https://immigration-analytics.com/2026/12/17/n-400-social-media-handles/",
-          "title": "N-400 Social Media Handles: USCIS Adds Five-Year Question",
-          "publisher": "immigration-analytics.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHTeJCgaS1Ewshl5cKwSiFk4t1DSfmTiqNM5wzhZHh886hxQhGb1-0EP1PQs0"
-        },
-        {
-          "url": "https://en.dailyinqilab.com/social-media-handles-required-to-get-us-visa/",
-          "title": "Social Media Handles Required to Get US Visa",
-          "publisher": "The Daily Inqilab",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkThbd_SDqGXU6rh2C-CDpHZzAOrEMnX38Y9aHo1PC2U7l-tWe0LpJ6cDG7mk"
-        }
-      ]
-    },
-    {
-      "query": "vanessa kirby",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T05:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vanessa-kirby-reveals-strange-reality-183452797.html",
-        "https://screenrant.com/avengers-doomsday-fantastic-four-vanessa-kirby-mcu-future/",
-        "https://www.superherohype.com/movies/716623-vanessa-kirby-malice-comments-evil-sue-storm-avengers-doomsday"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxg2EeuWKEajGwiAXR76Jz-1Rzk_UA8HdmPXSDkVQYM6yqo34ZdU9LnqHJ6W4",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vanessa-kirby-reveals-strange-reality-183452797.html",
-          "title": "Vanessa Kirby Reveals the Strange Reality of Filming Avengers: Doomsday While Pregnant",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxg2EeuWKEajGwiAXR76Jz-1Rzk_UA8HdmPXSDkVQYM6yqo34ZdU9LnqHJ6W4"
-        },
-        {
-          "url": "https://screenrant.com/avengers-doomsday-fantastic-four-vanessa-kirby-mcu-future/",
-          "title": "Fantastic Four Star Looks Ahead To Their MCU Future Beyond Avengers: Doomsday",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLy_qBLGf-6ADvXfpazc_CDrIUzwtr3HhnclPsUBhdjSX4qFOkBE88RtITIbQ"
-        },
-        {
-          "url": "https://www.superherohype.com/movies/716623-vanessa-kirby-malice-comments-evil-sue-storm-avengers-doomsday",
-          "title": "Vanessa Kirby’s New Malice Comments Have Fans Begging for Evil Sue Storm’s Avengers Debut",
-          "publisher": "SuperHeroHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg5bmf_VviBKbcWhp8aDwsmKCniGVtAAbaVpStpAmV-UqOqDGytKRmc_2yKuc"
-        }
-      ]
-    },
-    {
-      "query": "rich eisen",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T05:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/general/articles/rich-eisen-anchor-edition-sportscenter-185532703.html",
-        "https://www.laughingplace.com/disney-entertainment/rich-eisen-espn-sportcenter-return-december-2026/",
-        "https://nypost.com/2026/12/14/sports/rich-eisen-talks-about-being-avatar-for-espn-sportscenter-past-ahead-of-return/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHQDPY2hrFZ-kOdFZyqOuvROjR6wZdNptN0ZlyEV-M9l_V8PuI6lJ4HB22oh4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/general/articles/rich-eisen-anchor-edition-sportscenter-185532703.html",
-          "title": "Rich Eisen to Anchor Late Edition of SportsCenter Thursday",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHQDPY2hrFZ-kOdFZyqOuvROjR6wZdNptN0ZlyEV-M9l_V8PuI6lJ4HB22oh4"
-        },
-        {
-          "url": "https://www.laughingplace.com/disney-entertainment/rich-eisen-espn-sportcenter-return-december-2026/",
-          "title": "Rich Eisen Returns to the SportsCenter Desk Thursday Night",
-          "publisher": "LaughingPlace.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhO6K38N2lCwJ6vBr3QxagS_AxGivjK-e8btv5pw8iXPZrfbFyoBo7UtTT800"
-        },
-        {
-          "url": "https://nypost.com/2026/12/14/sports/rich-eisen-talks-about-being-avatar-for-espn-sportscenter-past-ahead-of-return/",
-          "title": "Rich Eisen gets candid with The Post about being ‘avatar’ for ESPN ‘SportsCenter’ past ahead of return",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhDTh5P3--r9kilphg8dHXxp7xuFW03HC_0nGEw6NJkTdC9BvmxtzDBcDUSco"
-        }
-      ]
-    },
-    {
-      "query": "byu vs indiana",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T05:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/article/college-football-playoff-viewers-guide-everything-you-need-to-know-ahead-of-the-first-round-games-152241965.html",
-        "https://www.cbssports.com/college-football/news/college-football-playoff-2026-picks-predictions-odds-first-round-betting-guide/",
-        "https://www.nbcsports.com/college-football/news/nbc-sports-experts-predict-the-college-football-playoff"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxWcAf9Enu_cLe2uBgXIii2qXw_3Sx0qfuaGVxOHtjj094oif3dmmxeFOC6Gg",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/article/college-football-playoff-viewers-guide-everything-you-need-to-know-ahead-of-the-first-round-games-152241965.html",
-          "title": "College Football Playoff viewer's guide: Everything you need to know ahead of the first-round games",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxWcAf9Enu_cLe2uBgXIii2qXw_3Sx0qfuaGVxOHtjj094oif3dmmxeFOC6Gg"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-picks-predictions-odds-first-round-betting-guide/",
-          "title": "Tom Fornelli's College Football Playoff betting guide: First-round picks for Indiana-BYU, Texas Tech-Miami",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVbNAEcsGMfUhkIr3QuvQjYzKrUmfAVLpDNmrVGQSKkK9e7_j1rBi5WIl0-4k"
-        },
-        {
-          "url": "https://www.nbcsports.com/college-football/news/nbc-sports-experts-predict-the-college-football-playoff",
-          "title": "College Football Playoff Predictions: NBC Sports experts share championship picks",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKcufGh4Zy8U4yCihpPQtwzEw8zwWBj7Ty52Kauv8lZmsPkWL64UQdYjRjV5g"
-        }
-      ]
-    },
-    {
-      "query": "viola davis",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T04:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/viola-davis-smiles-she-makes-181020641.html",
-        "https://www.usatoday.com/story/entertainment/movies/2026/12/15/viola-davis-daughter-genesis-tennon-red-carpet/93255503007/",
-        "https://www.instyle.com/viola-davis-coordinates-daughter-genesis-rare-red-carpet-appearance-avengers-premiere-12383050"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlC8vYD8sY6kUHLuMhWsvLfhEC99fYuwsAK1af0-YgwRobEXWizPdgaUA6bWQ",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/viola-davis-smiles-she-makes-181020641.html",
-          "title": "Viola Davis Is All Smiles as She Makes Rare Red Carpet Appearance with Daughter Genesis, 16, at “Avengers: Doomsday ”Premiere",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlC8vYD8sY6kUHLuMhWsvLfhEC99fYuwsAK1af0-YgwRobEXWizPdgaUA6bWQ"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/15/viola-davis-daughter-genesis-tennon-red-carpet/93255503007/",
-          "title": "Viola Davis' teen daughter makes rare red carpet outing for 'Avengers: Doomsday'",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJAbu-KLuJ287WYLz93JbyGWuICZTeHzYKSSF_dK4hl37v81u-xLG7C2dplE0"
-        },
-        {
-          "url": "https://www.instyle.com/viola-davis-coordinates-daughter-genesis-rare-red-carpet-appearance-avengers-premiere-12383050",
-          "title": "Viola Davis, 61, Coordinates With Daughter Genesis, 16, for Rare Red-Carpet Outing",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEzMMVUL-lI3aEJOfcTqZqbOzhkJcRloTUywGKthEC5g8330WY_LzbgGM8EgA"
-        }
-      ]
-    },
-    {
-      "query": "anya taylor-joy",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T04:50:00Z",
-      "related_news_urls": [
-        "https://www.wmagazine.com/fashion/anya-taylor-joy-mugler-cutout-dress-dune-part-3",
-        "https://www.elle.com/culture/celebrities/a74734057/anya-taylor-joy-mugler-underboob-outfit-december-2026-photos/",
-        "https://www.instyle.com/anya-taylor-joy-naked-top-made-nothing-strings-jewels-dune-12374911"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLZ9vwhcil5Rx8MSPFDhONRGVPlC6hBNbtBbzNJhfb5Il5nX1vNnLgeyoTjgM",
-      "image_credit": "W Magazine",
-      "news": [
-        {
-          "url": "https://www.wmagazine.com/fashion/anya-taylor-joy-mugler-cutout-dress-dune-part-3",
-          "title": "Anya Taylor-Joy Puts the Underboob Crop Top to Work",
-          "publisher": "W Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLZ9vwhcil5Rx8MSPFDhONRGVPlC6hBNbtBbzNJhfb5Il5nX1vNnLgeyoTjgM"
-        },
-        {
-          "url": "https://www.elle.com/culture/celebrities/a74734057/anya-taylor-joy-mugler-underboob-outfit-december-2026-photos/",
-          "title": "Anya Taylor-Joy Makes the Case for Winter Underboob in a Black Mugler Two-Piece",
-          "publisher": "ELLE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbIJfy_BKGzkeFQJiVYzPi4hPc8_nGSs9g1RHL0T56s3nIvPDekyk31P_bPcM"
-        },
-        {
-          "url": "https://www.instyle.com/anya-taylor-joy-naked-top-made-nothing-strings-jewels-dune-12374911",
-          "title": "Anya Taylor-Joy’s Naked Top Is Made of Nothing but Strings of Jewels",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8VpjZcSiaIqLdlgThKIXglZbWbjktFXhYJWngeoi9R1FiEMy675oCKJNsAW8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTC8KhpiOxz4DQx4jwxLNef4LzVlALHZUKKYyiCWaqinYV6g9NWxzCu9fH2C2E"
         }
       ]
     }
