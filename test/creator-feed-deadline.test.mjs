@@ -21,7 +21,7 @@ test('expired cache checks upstream once then marks saved on 504',async t=>{
  let calls=0;
  const r=await creatorUploadsApi(request,async()=>{calls++;return new Response(null,{status:504})});
  assert.equal(calls,1);
- assert.equal((await r.json()).stale,true);
+ const data=await r.json();assert.equal(data.stale,true);assert.equal(data.reason,'upstream-504');
 });
 test('wrong channel never supplies saved results',async t=>{
  cache(t,{...saved,channelId:'other'});
@@ -30,9 +30,9 @@ test('wrong channel never supplies saved results',async t=>{
 });
 test('timeout uses shorter deadline and preserves snapshot',async t=>{
  let ms;
- t.mock.method(AbortSignal,'timeout',n=>{ms=n;return AbortSignal.abort()});
+ t.mock.method(AbortSignal,'timeout',n=>{ms=n;return AbortSignal.abort(new DOMException('Timed out','TimeoutError'))});
  const r=await creatorUploadsApi(request,async (_,opts)=>{opts.signal.throwIfAborted()});
- assert.equal((await r.json()).stale,true);
+ const data=await r.json();assert.equal(data.stale,true);assert.equal(data.reason,'timeout');
  assert.ok(ms<=2500);
 });
 test('offline unknown channel has no invented feed',async()=>{
@@ -45,5 +45,20 @@ test('valid fresh Atom data is parsed and reused on the next request',async t=>{
  globalThis.caches.default={match:async()=>data?.clone(),put:async(_,r)=>{data=r}};
  const get=async()=>{calls++;return new Response('<feed><yt:channelId>'+id+'</yt:channelId><entry><yt:videoId>Hgnky3ALB4Y</yt:videoId><title>Sample</title></entry></feed>')};
  for(let i=0;i<2;i++)assert.equal((await (await creatorUploadsApi(request,get)).json()).videos[0].title,'Sample');
+ assert.equal(calls,1);
+});
+test('one slow publisher read fills cache after the response deadline',async t=>{
+ cache(t,{});
+ let stored,finish,work,calls=0;
+ globalThis.caches.default={match:async()=>stored?.clone(),put:async(_,r)=>{stored=r}};
+ const get=async()=>{calls++;return new Promise(resolve=>{finish=resolve})};
+ const first=await creatorUploadsApi(request,get,{waitUntil:p=>{work=p}});
+ assert.equal(first.headers.get('Cache-Control'),'no-store');
+ assert.equal((await first.json()).reason,'deadline');
+ finish(new Response('<feed><yt:channelId>'+id+'</yt:channelId><entry><yt:channelId>'+id+'</yt:channelId><yt:videoId>jma51nq3WMk</yt:videoId><title>Slow</title><published>2026-12-15T00:00:00Z</published></entry></feed>'));
+ await work;
+ const next=await (await creatorUploadsApi(request,get)).json();
+ assert.equal(next.delivery,'cache');
+ assert.equal(next.videos[0].title,'Slow');
  assert.equal(calls,1);
 });

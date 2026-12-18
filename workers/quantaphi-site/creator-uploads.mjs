@@ -35,7 +35,7 @@ export function parseCreatorUploads(xml,channelId){
  return found;
 }
 const response=(data,status=200)=>Response.json(data,{status,headers:{
- 'Cache-Control':status===200?'public, max-age=300':'no-store',
+ 'Cache-Control':status===200&&!data.stale?'public, max-age=300':'no-store',
  'X-Content-Type-Options':'nosniff'
 }});
 // Public Atom snapshot, 2026-12-14. Never label these entries as fresh.
@@ -66,16 +66,19 @@ async function readUploads(channelId,key){
    data.videos.every(v=>v.channelId===channelId&&VIDEO.test(v.videoId)))return data;
  }catch{/* Cache misses must leave the upstream path available. */}
 }
-function savedUploads(channelId,data,status,error){
- if(data)return response({...data,stale:true,delivery:'saved'});
- if(channelId!==snapshotChannel)return response({ok:false,error},status);
+function savedUploads(channelId,data,status,error,reason){
+ if(data)return response({...data,stale:true,delivery:'saved',reason});
+ if(channelId!==snapshotChannel)return response({ok:false,error,reason},status);
  const videos=snapshotRows.map(([videoId,title,publishedAt])=>({
   videoId,channelId,title,publishedAt,origin:'snapshot',sourceUrl:'https://www.youtube.com/watch?v='+videoId
  }));
- return response({ok:true,complete:false,stale:true,channelId,source:'YouTube public uploads RSS',delivery:'saved',
+ return response({ok:true,complete:false,stale:true,channelId,source:'YouTube public uploads RSS',delivery:'saved',reason,
   checkedAt:'2026-12-14T11:41:00Z',videos});
 }
-export async function creatorUploadsApi(request,fetcher=fetch){
+// Only known public channels may finish one slow read after the response.
+const publishers=new Set([snapshotChannel,'UCFsg41h5GN7TAxFUK3Sl00w','UCt_P3xPrrnOkYT5UQQ4vUIg',
+ 'UCQU1zvNELO2AatGXMRQ2bSw','UCjht-pbc_924v1ovsKHZd9Q','UC4ZlERGU2sUoBP_ssCagn5g']);
+export async function creatorUploadsApi(request,fetcher=fetch,ctx){
  if(request.method!=='GET')return response({ok:false,error:'Method not allowed'},405);
  const url=new URL(request.url),channelId=url.searchParams.get('channel')||'';
  if(!CHANNEL.test(channelId))return response({ok:false,error:'Valid YouTube channel ID required'},400);
@@ -84,11 +87,23 @@ export async function creatorUploadsApi(request,fetcher=fetch){
  const age=Date.now()-Date.parse(cached?.checkedAt);
  if(cached&&!cached.stale&&age>=0&&age<300000)
   return response({...cached,delivery:'cache'});
+ const background=publishers.has(channelId)&&typeof ctx?.waitUntil==='function'&&globalThis.caches?.default?.put;
+ if(!background)return refresh(channelId,key,cached,fetcher,2500);
+ const pending=refresh(channelId,key,cached,fetcher,10000);
+ ctx.waitUntil(pending.then(()=>undefined));
+ let timer;
+ try{
+  return await Promise.race([pending,new Promise(resolve=>{
+   timer=setTimeout(()=>resolve(savedUploads(channelId,cached,503,'Refresh pending','deadline')),2500);
+  })]);
+ }finally{clearTimeout(timer)}
+}
+async function refresh(channelId,key,cached,fetcher,deadline){
  const feed='https://www.youtube.com/feeds/videos.xml?channel_id='+channelId;
  try{
   const upstream=await fetcher(feed,{method:'GET',headers:{Accept:'application/atom+xml'},redirect:'error',
-   signal:AbortSignal.timeout(2500)});
-  if(!upstream.ok)return savedUploads(channelId,cached,502,'YouTube uploads feed unavailable');
+   signal:AbortSignal.timeout(deadline)});
+  if(!upstream.ok)return savedUploads(channelId,cached,502,'YouTube uploads feed unavailable','upstream-'+upstream.status);
   const length=Number(upstream.headers.get('Content-Length')||0);
   if(length>300000)return response({ok:false,error:'Feed too large'},502);
   const body=await upstream.text();
@@ -106,6 +121,6 @@ export async function creatorUploadsApi(request,fetcher=fetch){
   return response(data);
  }catch(err){
   console.warn('creator feed unavailable',err?.name==='TimeoutError'?'timeout':'request error');
-  return savedUploads(channelId,cached,503,'YouTube uploads feed could not be loaded');
+  return savedUploads(channelId,cached,503,'YouTube uploads feed could not be loaded',err?.name==='TimeoutError'?'timeout':'network');
  }
 }

@@ -54,9 +54,15 @@ if(area){
   ask.id='zeusAskBuilder';ask.type='button';
   const info=make('small','Uses the existing Bubbles AI service; it does not connect to live member rooms or share private drafts.');info.className='fineprint';
   let loading=false,installed=false;
+  const retry=()=>{
+   loading=false;installed=false;ask.disabled=false;
+   ask.textContent='Retry Zeus builder';
+   info.setAttribute('role','status');
+   info.textContent='Zeus could not open. Your local draft stays here. Check your connection and retry.';
+  };
   ask.addEventListener('click',()=>{
    const open=()=>{const orb=document.querySelector('.quantaphi-bubbles-embed-launcher');if(orb){orb.click();return true}return false};
-   if(installed){if(!open())window.location.assign('/bubbles.html');return}
+   if(installed){if(!open())retry();return}
    if(loading)return;loading=true;ask.disabled=true;ask.textContent='Opening assistant…';
    const script=document.createElement('script');
    script.src='/bubbles-embed.js?v=20261028-coliseum1';
@@ -64,8 +70,8 @@ if(area){
    script.dataset.bubbleRole='builder';
    script.dataset.bubbleName='Zeus Builder';
    script.dataset.bubbleInstructions='You are the independent Bubbles AI builder for Infinity Coliseum Zeus 6.2. Help visitors refine ideas, ask evidence-based questions, and propose practical build steps. Do not claim to be a newly trained OpenAI model or publish their private drafts without permission.';
-   script.onload=()=>{installed=true;loading=false;ask.disabled=false;ask.textContent='Open Zeus builder (Bubbles AI)';if(!open())window.location.assign('/bubbles.html')};
-   script.onerror=()=>{loading=false;ask.disabled=false;ask.textContent='Open Zeus builder';window.location.assign('/bubbles.html')};
+   script.onload=()=>{info.textContent='Zeus uses Bubbles AI. Local group drafts stay private.';installed=true;loading=false;ask.disabled=false;ask.textContent='Open Zeus builder (Bubbles AI)';if(!open())retry()};
+   script.onerror=()=>{script.remove();retry()};
    document.body.append(script);
   });
   heroButtons.append(ask);
