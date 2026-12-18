@@ -57,6 +57,7 @@ final class FloatingOracleWindow {
     private WebView website;
     private boolean websiteReady = false;
     private boolean robotOwnerConnected = false;
+    private long ownerVoiceConfirmedAt;
     private long lastRobotStatusAt = 0L;
     private String lastCaptureSnapshot = "";
     private long lastPhonePollAt;
@@ -344,7 +345,8 @@ final class FloatingOracleWindow {
     }
 
     boolean ownerReadyForVoice() {
-        return websiteReady && trustedChat(website) && robotOwnerConnected;
+        return websiteReady && trustedChat(website) && robotOwnerConnected
+            && android.os.SystemClock.elapsedRealtime() - ownerVoiceConfirmedAt < 5000L;
     }
 
     private void createWebsite(LinearLayout page) {
@@ -889,8 +891,14 @@ final class FloatingOracleWindow {
         long now = android.os.SystemClock.elapsedRealtime();
         if (now - lastRobotStatusAt > 2000L) {
             lastRobotStatusAt = now;
+            final int ownerGeneration = loadGeneration;
             website.evaluateJavascript("Boolean(window.QuantaBubbles && window.QuantaBubbles.ownerToolConnected())",
-                value -> robotOwnerConnected = "true".equals(value));
+                value -> {
+                    if (ownerGeneration != loadGeneration || lastRobotStatusAt != now
+                            || !websiteReady || !trustedChat(website)) return;
+                    robotOwnerConnected = "true".equals(value);
+                    ownerVoiceConfirmedAt = now;
+                });
         }
         website.evaluateJavascript("window.QuantaBubbles && window.QuantaBubbles.setNativeGPTAvailable("
                 + (ChatGPTSignIn.hasPlan(service) ? "true" : "false") + ")", null);

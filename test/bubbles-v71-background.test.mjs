@@ -13,3 +13,8 @@ test('owner gate rechecked after asynchronous engine startup',()=>{
  assert.match(java('BubblesVoicePicker'),/!BubblesService.canChooseOwnerVoice\(\) \|\| !NeuralSpeechEngine.useEngine/);
  assert.match(java('BubblesService'),/offsetByCodePoints\(0, 179\)/);
 });
+test('a previous page or delayed owner poll cannot grant voice access',()=>{
+ const panel=java('FloatingOracleWindow');
+ assert.match(panel,/ownerGeneration != loadGeneration \|\| lastRobotStatusAt != now/);
+ assert.match(panel,/elapsedRealtime\(\) - ownerVoiceConfirmedAt < 5000L/);
+});
