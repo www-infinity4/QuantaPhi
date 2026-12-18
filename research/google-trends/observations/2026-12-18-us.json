@@ -3,12 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T21:01:02.750367Z",
+  "checked_at": "2026-12-18T21:30:56.983937Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "palworld fortnite",
+      "query": "daniela amodei net worth",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T21:10:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+        "https://fortune.com/2026/12/18/anthropic-cofounder-daniela-amodei-richest-self-made-woman-in-america-billionaire-career-built-on-impact/",
+        "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJsEApAEXBfJC-s5STTDgP53ao3cAir_kWEkcWZE9j5gHWtysxl6BARBjp-E",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+          "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJsEApAEXBfJC-s5STTDgP53ao3cAir_kWEkcWZE9j5gHWtysxl6BARBjp-E"
+        },
+        {
+          "url": "https://fortune.com/2026/12/18/anthropic-cofounder-daniela-amodei-richest-self-made-woman-in-america-billionaire-career-built-on-impact/",
+          "title": "With a $33 billion net worth, Anthropic president Daniela Amodei is America's richest self-made woman",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmMgNXsduPDOPv2-Hq3tRzbzeY1MhFRPK1RNX8N6xLktE95dee7h6-dMcdD1k"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/",
+          "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu_qqd7oZPHDwmK7Nxrnz8v0CvOhTPyeaIK7hPerwznnFCO_0UARWLdL6nocI"
+        }
+      ]
+    },
+    {
+      "query": "johnny depp new netflix project",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T20:50:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/johnny-depp-netflix-doc-series-1236777193/",
+        "https://ew.com/christina-ricci-reacts-johnny-depp-netflix-docuseries-12390865",
+        "https://www.yahoo.com/entertainment/celebrity/articles/christina-ricci-takes-aim-former-163045541.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlKC2-ATOk7bGgka853d9zTUHdhuM_wphkJ05FTdTApS72ybmNrCL_OsM2p1w",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/johnny-depp-netflix-doc-series-1236777193/",
+          "title": "Johnny Depp to Sit for 4-Part Netflix Doc Series (Exclusive)",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlKC2-ATOk7bGgka853d9zTUHdhuM_wphkJ05FTdTApS72ybmNrCL_OsM2p1w"
+        },
+        {
+          "url": "https://ew.com/christina-ricci-reacts-johnny-depp-netflix-docuseries-12390865",
+          "title": "Christina Ricci reacts to Netflix’s upcoming docuseries about her frequent former costar Johnny Depp",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbJ6zgKnKtI3CAFFvESP9d-OMzosNyvCRh0fm4CVtb3aBqVSvtUFxax2-jOMk"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/christina-ricci-takes-aim-former-163045541.html",
+          "title": "Christina Ricci Takes Aim at Former Costar Johnny Depp’s Upcoming Netflix Documentary",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK-Hkii6qQohLSigjitWOElJUYYpE1jQ_0Y2WoR2SIryxxGA_ODwleEEiuG3I"
+        }
+      ]
+    },
+    {
+      "query": "trae'shawn brown",
       "approx_searches": "200+",
+      "published_at": "2026-12-18T20:50:00Z",
+      "related_news_urls": [
+        "https://www.al.com/alabamafootball/2026/12/alabama-re-signs-offensive-star-for-2027.html",
+        "https://tdalabamamag.com/2026/12/16/alabama-football-rushing-leader-provides-latest-on-pending-decision/",
+        "https://247sports.com/college/alabama/article/five-star-alabama-freshman-running-back-ej-crowell-returning-to-crimson-tide-for-2027-season-294412758/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl6kUHZL4DMbjN3-a_dAWq80We3wXERBsfPIoMQ0THNDMEOlJZbVVucN9UghQ",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/alabamafootball/2026/12/alabama-re-signs-offensive-star-for-2027.html",
+          "title": "Alabama re-signs offensive star for 2027",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl6kUHZL4DMbjN3-a_dAWq80We3wXERBsfPIoMQ0THNDMEOlJZbVVucN9UghQ"
+        },
+        {
+          "url": "https://tdalabamamag.com/2026/12/16/alabama-football-rushing-leader-provides-latest-on-pending-decision/",
+          "title": "Alabama football rushing leader provides latest on pending decision",
+          "publisher": "Touchdown Alabama",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMw1MAZDiUcCKZdSYuNHXcLN198E8ZDowoHC3uI-L5ogKgxME3cXAE19v5gjw"
+        },
+        {
+          "url": "https://247sports.com/college/alabama/article/five-star-alabama-freshman-running-back-ej-crowell-returning-to-crimson-tide-for-2027-season-294412758/",
+          "title": "Five-star Alabama freshman running back EJ Crowell returning to Crimson Tide for 2027 season",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNuX5eOIxc3j1bTvUIN7PI9XwGBSH3Du9g98EXo_LBsFOETkK4qIP09XDs7cY"
+        }
+      ]
+    },
+    {
+      "query": "palworld fortnite",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T20:40:00Z",
       "related_news_urls": [
         "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
@@ -38,6 +143,41 @@
           "publisher": "MMORPG.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXz8zfdRMJXYcbxL0k2chvN98-YdFBvgEGH5SggF4tiEe4IJWsCGAcbf8OZM0"
+        }
+      ]
+    },
+    {
+      "query": "lanisha cole",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T20:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-lanisha-cole-relationship-140057209.html",
+        "https://graziadaily.co.uk/life/tv-and-film/lanisha-cole-age-career-relationship/",
+        "https://www.usmagazine.com/celebrity-news/news/nick-cannon-and-lanisha-coles-relationship-timeline/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRhq__mNt69tYl_n7OI7ylT3380ZwWDj99S8OD1er5FjcyGp8NsQzcyBbbDiA",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-lanisha-cole-relationship-140057209.html",
+          "title": "Nick Cannon and LaNisha Cole’s Relationship Timeline: From Dating to Coparenting Daughter Onyx",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRhq__mNt69tYl_n7OI7ylT3380ZwWDj99S8OD1er5FjcyGp8NsQzcyBbbDiA"
+        },
+        {
+          "url": "https://graziadaily.co.uk/life/tv-and-film/lanisha-cole-age-career-relationship/",
+          "title": "Meet Raising the Cannons' LaNisha Cole, including her new relationship...",
+          "publisher": "Grazia Daily UK",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3BBBphKj1aIPV2MMG-a9_tJXzsA_Hc4uc_UZh1L6M_fCP1HPPcJ5Q0mGlaTw"
+        },
+        {
+          "url": "https://www.usmagazine.com/celebrity-news/news/nick-cannon-and-lanisha-coles-relationship-timeline/",
+          "title": "Nick Cannon and LaNisha Cole’s Relationship Timeline: From Dating to Coparenting Daughter Onyx",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOLrq_gjDMmkNmOXi6_1vtf3q4vRzYN2-kYI8RkwUE9lDIyxE-BQObVGwsd7s"
         }
       ]
     },
@@ -113,12 +253,12 @@
     },
     {
       "query": "eric weinberg",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T20:20:00Z",
       "related_news_urls": [
         "https://abc7.com/post/deadlocked-jury-is-told-resume-deliberations-trial-eric-weinberg-scrubs-producer-charged-rape/20175892/",
-        "https://deadline.com/2026/12/scrubs-producer-rape-trial-verdict-1237248641/",
-        "https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334/"
+        "https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334/",
+        "https://www.latimes.com/california/story/2026-12-18/sex-crimes-trial-scrubs-producer-verdict"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFyC3lQVy8ItXr3p64rWeQIlma9QkO9PMqOhIe6UX79frtD0vfmQmRVMJNzY",
       "image_credit": "ABC7 Los Angeles",
@@ -131,24 +271,59 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFyC3lQVy8ItXr3p64rWeQIlma9QkO9PMqOhIe6UX79frtD0vfmQmRVMJNzY"
         },
         {
-          "url": "https://deadline.com/2026/12/scrubs-producer-rape-trial-verdict-1237248641/",
-          "title": "‘Scrubs’ Producer Found Guilty Of Rape; Eric Weinberg Faces Life Behind Bars",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkSy0VbyalL3gdPXntkffpALHXtU6PqS7FbV86_O3XOSQZHSgV8HzznFlY-Do"
-        },
-        {
           "url": "https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334/",
           "title": "‘Scrubs’ Writer Eric Weinberg Convicted on 11 Felony Counts of Rape and Sex Assault",
           "publisher": "Variety",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa-mENuwrnHSGVybBg8z0slQFG2aLHEuADUS8eS54_qzvFGuWy6p8z913UcRc"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-18/sex-crimes-trial-scrubs-producer-verdict",
+          "title": "Former ‘Scrubs’ producer convicted of sexually assaulting women he lured to his home",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOTCww03c5knln-_gvmy8mZs1roI1TQMN4KSX2-odackJA3DzOZrFQKkACBxg"
+        }
+      ]
+    },
+    {
+      "query": "brittany mahomes faux bob",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T20:00:00Z",
+      "related_news_urls": [
+        "https://people.com/brittany-mahomes-debuts-fresh-blonde-bob-hairstyle-at-chiefs-holiday-party-12393121",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/brittany-mahomes-goes-wild-micro-115148698.html",
+        "https://www.thefashionspot.com/fashion-news/995418-brittany-mahomes-bow-micro-minidress-carolina-herrera"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnGP69VONU_bxqM8RcZk_FiuPrvWAYxWreC2LZMFgN3n6jfmRSUBDMKB2KFSU",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/brittany-mahomes-debuts-fresh-blonde-bob-hairstyle-at-chiefs-holiday-party-12393121",
+          "title": "Brittany Mahomes Debuts ‘Fresh Blonde Bob’ Hairstyle at Chiefs WAGs Holiday Party",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnGP69VONU_bxqM8RcZk_FiuPrvWAYxWreC2LZMFgN3n6jfmRSUBDMKB2KFSU"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/brittany-mahomes-goes-wild-micro-115148698.html",
+          "title": "Brittany Mahomes Goes Wild in a Micro Minidress for Chiefs Christmas Party",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSr8T6Qum89R6WmbZzQzOce7f_3LPFFray-pWSG0QHVTo_CqmYCqDPhYvd6IyA"
+        },
+        {
+          "url": "https://www.thefashionspot.com/fashion-news/995418-brittany-mahomes-bow-micro-minidress-carolina-herrera",
+          "title": "Brittany Mahomes’ Carolina Herrera Micro Minidress Comes Wrapped in Bows",
+          "publisher": "theFashionSpot",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzwJgbjJwCpMz58bexEwYWzQn2nfeHQgvXti1CF0RRXrz7HG0rzL9nF2OEgYY"
         }
       ]
     },
     {
       "query": "west brom vs sheffield united",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T20:00:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cm3vg4dzl163t",
@@ -178,181 +353,6 @@
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFyrcr0YnTPQXk4lZGn7x9zcCibCbbj47JLlnYz-sdmgQrX1CQwtLE0u4mn_g"
-        }
-      ]
-    },
-    {
-      "query": "bayern munich",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T19:50:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6vg2y8v72vyt",
-        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14",
-        "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/295680/breaking-aleksandar-pavlovic-out-for-bayern-munich-vs-werder-bremen"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPk7-3xx2Z91LmVHI2Xn-2GQL9vllzu570WwYT_AEIC66TqMtLamMQwpprh-0",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6vg2y8v72vyt",
-          "title": "Bayern Munich vs Werder Bremen: LIVE: German Bundesliga's BBC TV coverage, live clips & text updates & match stats",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPk7-3xx2Z91LmVHI2Xn-2GQL9vllzu570WwYT_AEIC66TqMtLamMQwpprh-0"
-        },
-        {
-          "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14",
-          "title": "Preview: FC Bayern vs. Werder Bremen, Bundesliga",
-          "publisher": "FC Bayern",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQupMqKkJcWffo2hHyV1Ny_GFEMFQNtKLzbljrgCPcv-VxXfEysdEG99k3QjM8"
-        },
-        {
-          "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/295680/breaking-aleksandar-pavlovic-out-for-bayern-munich-vs-werder-bremen",
-          "title": "Aleksandar Pavlović out for Bayern Munich vs. Werder Bremen",
-          "publisher": "Bavarian Football Works",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBGmvGWL-s0NWOabpc0o3u2J3xidITnSqMtTGLNvXfC1jWPU8z1SBHxZt6pb0"
-        }
-      ]
-    },
-    {
-      "query": "keelon russell",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T19:50:00Z",
-      "related_news_urls": [
-        "https://www.al.com/alabamafootball/2026/12/how-good-can-alabamas-keelon-russell-be-in-2027.html",
-        "https://247sports.com/college/alabama/article/no-thought-about-it-alabama-qb-keelon-russell-talks-re-signing-excitement-around-new-oc-charlier-weis-jr-294446113/",
-        "https://www.cbssports.com/watch/college-football/video/keelon-russells-2027-heisman-campaign-begins-today"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMKmtkpul93vP--zUx0mqKQK6AMj9rpKzvt9ltXEekdt_MRJl7ubefoZ34dE8",
-      "image_credit": "AL.com",
-      "news": [
-        {
-          "url": "https://www.al.com/alabamafootball/2026/12/how-good-can-alabamas-keelon-russell-be-in-2027.html",
-          "title": "How good can Alabama’s Keelon Russell be in 2027?",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMKmtkpul93vP--zUx0mqKQK6AMj9rpKzvt9ltXEekdt_MRJl7ubefoZ34dE8"
-        },
-        {
-          "url": "https://247sports.com/college/alabama/article/no-thought-about-it-alabama-qb-keelon-russell-talks-re-signing-excitement-around-new-oc-charlier-weis-jr-294446113/",
-          "title": "'No thought about it': Alabama QB Keelon Russell talks re-signing, excitement around new OC Charlie Weis Jr.",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ21qDrR8lSDWQW6WNjONWOtdXLXDj43IpCUnCpcrRRnngJJBpifvq28ZqmiiQ"
-        },
-        {
-          "url": "https://www.cbssports.com/watch/college-football/video/keelon-russells-2027-heisman-campaign-begins-today",
-          "title": "Keelon Russell's 2027 Heisman Campaign Begins Today",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMShxDq6m287yIYpQrP3wwJwS7I8hCE1hKKOPt4sK98eAFAmF0hji1z-WPKWo"
-        }
-      ]
-    },
-    {
-      "query": "cfb playoffs",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T19:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
-        "https://www.billboard.com/culture/product-recommendations/college-football-playoff-2026-2027-watch-live-online-free-1236408350/",
-        "https://www.nytimes.com/athletic/7870671/2026/12/18/college-football-playoff-bracket-predictions-georgia/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCG-0YIiJ4VR2rooy922LAgzYixpjbHlUyditVrZCBWAGXRtMXOdP5z7EYDcI",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
-          "title": "Connelly: Breaking down all four CFP first-round games",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCG-0YIiJ4VR2rooy922LAgzYixpjbHlUyditVrZCBWAGXRtMXOdP5z7EYDcI"
-        },
-        {
-          "url": "https://www.billboard.com/culture/product-recommendations/college-football-playoff-2026-2027-watch-live-online-free-1236408350/",
-          "title": "College Football Playoff 2026-27: Here’s Where to Watch Games Live Online for Free",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJKxPCcdY6kz-yk-SfsZfjg5R0WI0KzO39tW2xl2_wZZIK-SjZBlm8vHlOf6A"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7870671/2026/12/18/college-football-playoff-bracket-predictions-georgia/",
-          "title": "College Football Playoff predictions: The Athletic’s staff and readers fill out brackets",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbR63QSjHGAO8JuqoWTN3dnrQ7BopLG0KuWPuH1vflIG9s32oTOjbQJDXuhF0"
-        }
-      ]
-    },
-    {
-      "query": "jon scheyer",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T19:20:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/duke/article/duke-freshman-center-maxime-meyer-out-for-the-season-following-hip-surgery-294528034/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/duke-loses-another-player-injury-193046675.html",
-        "https://www.dukebasketballreport.com/main/98976/what-scheyer-said-after-the-grambling-game"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcGF9ej91LV3_3lsEIA8m1cSoVCzCwZW-rpBRiZxYF1o6yLq_Pw8vTYMHjlVc",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/duke/article/duke-freshman-center-maxime-meyer-out-for-the-season-following-hip-surgery-294528034/",
-          "title": "Duke freshman center Maxime Meyer out for the season following hip surgery",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcGF9ej91LV3_3lsEIA8m1cSoVCzCwZW-rpBRiZxYF1o6yLq_Pw8vTYMHjlVc"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/duke-loses-another-player-injury-193046675.html",
-          "title": "Duke loses another player as injury woes deplete frontcourt depth",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUilA2kXQp5WI4uSTj4AqRYT93ABshJg2rkso2yp3I6jpy48spFHEQbRxMYF0"
-        },
-        {
-          "url": "https://www.dukebasketballreport.com/main/98976/what-scheyer-said-after-the-grambling-game",
-          "title": "What Scheyer Said After The Grambling Game",
-          "publisher": "Duke Basketball Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxo4kJx8acjSfJMy4qGXke9cC1yRgrt1UNWFfl5jA-hYJad8Xbr_QMhylOC4g"
-        }
-      ]
-    },
-    {
-      "query": "genevieve bujold",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T19:10:00Z",
-      "related_news_urls": [
-        "https://www.cbc.ca/news/canada/montreal/montreal-actor-genevieve-bujold-dies-9.7467580",
-        "https://people.com/genevieve-bujold-dead-at-84-8635824",
-        "https://www.hollywoodreporter.com/movies/movie-news/genevieve-bujold-dead-anne-of-thousand-days-obsession-coma-1236780191/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPh7sttwm7-Yx8XrJFUOgVfaNONdx648y_a-do1x1TBBPN-D385ejJ3u66ucA",
-      "image_credit": "CBC",
-      "news": [
-        {
-          "url": "https://www.cbc.ca/news/canada/montreal/montreal-actor-genevieve-bujold-dies-9.7467580",
-          "title": "Acclaimed Montreal-born actress Geneviève Bujold dies at 84",
-          "publisher": "CBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPh7sttwm7-Yx8XrJFUOgVfaNONdx648y_a-do1x1TBBPN-D385ejJ3u66ucA"
-        },
-        {
-          "url": "https://people.com/genevieve-bujold-dead-at-84-8635824",
-          "title": "Geneviève Bujold, Oscar-Nominated Actress Known for Playing Anne Boleyn, Dies at 84",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5eBuDJdyxeVmMqDM96ToK-Z4MkSy2Aeb5JfcktmZrPOKyDApsc5nH15ZEFb0"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/genevieve-bujold-dead-anne-of-thousand-days-obsession-coma-1236780191/",
-          "title": "Geneviève Bujold, Star of ‘Anne of the Thousand Days,’ ‘Obsession’ and ‘Coma,’ Dies at 84",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxjWRmeo7FoBn1seVK2sV8jLVHEpmP5lBxA9xnHJ79TjcJb66dIdBMk_lnE4M"
         }
       ]
     }
