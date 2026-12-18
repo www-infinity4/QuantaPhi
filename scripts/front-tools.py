@@ -20,9 +20,9 @@ with sync_playwright() as pw:
             else:
                 route.abort()
         p.route('**/*',serve)
-        for slug in ['front-sitemap','view-master']:
+        for slug in ['front-sitemap','view-master','shopping-mall','mine-sweeper','cloud-record']:
             p.goto('https://fixture.test/?card='+slug)
-            p.wait_for_selector('#oracleCardStage a[href="/'+slug+'.html"]')
+            p.wait_for_selector('#oracleCardStage a[href="/'+slug+('.html' if slug in ['front-sitemap','view-master'] else '/')+'"]')
             assert p.locator('#frontGuide a[href="/avatarai/"]').is_visible()
             assert p.locator('#frontGuide').bounding_box()['width']<=width
         p.click('#frontGuide a[href="/front-sitemap.html"]')

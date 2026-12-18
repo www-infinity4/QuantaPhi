@@ -6,6 +6,7 @@ Read [README](README.md) and root [AGENTS.md](../../AGENTS.md) before editing co
 
 | Creator feed | [#2274](https://github.com/www-infinity4/QuantaPhi/issues/2274) | [TICKET-2274](TICKET-2274.md) | 🟠 | 25% estimated | 1 / 2–4 | Verify #2305 checks |
 | Bubbles / Robot Brain research evidence server | [#1489](https://github.com/www-infinity4/QuantaPhi/issues/1489) | [TICKET-1489](TICKET-1489.md) · isolated live D1 / Worker | 🟡 | 55% estimated; 8 curated entries, 11 categories, read API live | 1 / 2–4 estimate | Exact-head CI/review; verify first cron ingest; then wire read-only tool into Bubbles and Robot Brain |
+| Digital Mall | [#993](https://github.com/www-infinity4/QuantaPhi/issues/993) | [TICKET-993](TICKET-993.md) | 🟡 | 50% | 1 / unknown | Verify merchant checkout integration |
 | --- | --- | --- | --- | --- | --- | --- |
 | Infinity Radio continuity | [#1915](https://github.com/www-infinity4/QuantaPhi/issues/1915) | [TICKET-1915](TICKET-1915.md) | 🟡 | 65% | 1 / 2 | Verify shuffle and pause on Android |
 | Stripe Business Quick Cards · GPT-guided coins/services seller and Infinity Cash receipt gates | [#1843](https://github.com/www-infinity4/QuantaPhi/issues/1843) | [TICKET-1843](TICKET-1843.md) · [draft PR #1844](https://github.com/www-infinity4/QuantaPhi/pull/1844) · seller studio and cash safety | 🔴 | 36% estimated source/Node; Android + provider pending | 1 / unknown | Verify exact-head Android CI, review, then authorized Stripe Connect/custodial provider backend |

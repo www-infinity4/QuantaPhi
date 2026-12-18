@@ -20,6 +20,9 @@ let selectedDepartment='all',departmentApi=null;
 const now=document.getElementById('oracleCardNow'),status=document.getElementById('oracleCardStatus'),
  next=document.getElementById('oracleCardNext'),prev=document.getElementById('oracleCardPrevious'),scroll=document.getElementById('oracleCardScroll');
 const choices=[
+ ['mallQuick','Shopping Mall'],
+ ['photoReviewQuick','Mine-Sweeper'],
+ ['recordTimelineQuick','Cloud Record'],
  ['viewMasterQuick','View Master'],
  ['frontSitemapQuick','Front sitemap'],
  ['fredSpacesRadio','Media Star · Fred’s Spaces · Play show'],
@@ -102,6 +105,9 @@ const CARD_DIRECTIONS={
  bubblesIdentitySettingsCard:['bubbles-identity-settings','Account settings','Open private identity planning, SSI letters and document checklist'],
  disabilityHousingCard:['disability-housing','Housing','Prepare a housing intake with disability benefit income'],
  scienceQuickCards:['nasa-science','Science','Study current science and research'],
+ mallQuick:['shopping-mall','Discovery','Compare merchant products and review your list'],
+ photoReviewQuick:['mine-sweeper','Discovery','Review a photo before choosing whether to send it'],
+ recordTimelineQuick:['cloud-record','Discovery','Find recordings and make encrypted backups'],
  viewMasterQuick:['view-master','Media','Browse photos and tools'],
  frontSitemapQuick:['front-sitemap','Discovery','Find pages and tools'],
  pixieStoryCard:['pixie-stories','Stories','Read an original Pixie story'],
