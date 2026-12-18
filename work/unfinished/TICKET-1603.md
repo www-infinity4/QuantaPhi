@@ -481,3 +481,12 @@ Live worker, CI, independent review, owner approval and release outstanding.
 QuantaPhi fix/astronomy-review-1603 from 9ed6d52 after #2299 merged. No coordinator lease issued.
 Synthetic Chromium scripts/astronomy-review.py passed guidance, failed grades, approval and modern control. No model call.
 Next inspect a real graded preview when authorized. External publication paths and Android remain unverified.
+
+### 2026-12-18 05:44 UTC · Codex · public tool discovery
+🟡 Review pending, estimated 80% of this slice, one session spent and one remaining.
+QuantaPhi feat/view-master-sitemap from fa7c150, no coordinator lease issued.
+Added a visible front guide, two Quick Cards, local image gallery and a searchable
+sitemap with direct Avatar AI, Bubbles and creator links. Four homepage regressions
+passed. Offline Chromium scripts/front-tools.py passed 320/360/393/1024 widths
+with production markup and selected scripts. Next verify both public links after merge.
+Owner reported keyboard repair complete separately. No new device test claimed.

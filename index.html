@@ -277,6 +277,7 @@ body.oracle-quanta .qcp-builder-shortcut{display:none!important}
 <script type="module" src="/quanta-home-search-assist.mjs?v=20261111-1913"></script>
 
 <link rel="stylesheet" href="/live-tv-cards.css?v=20261102-player1">
+<link rel="stylesheet" href="/front-tools.css">
 </head>
 <body class="oracle-surface oracle-quanta oracle-octaves-home"><script>document.body.classList.add('oracle-card-deck-active');</script><main class="app">
 <div class="qtop"><button class="qmenuBtn" id="qmenuBtn" type="button" aria-label="Open menu" aria-controls="qmenu" aria-expanded="false">☰</button><h1>Quantaφ</h1><button class="qnewSearch" id="qNewSearch" type="button" aria-label="Start a new search">＋ New Search</button>
@@ -302,6 +303,17 @@ body.oracle-quanta .qcp-builder-shortcut{display:none!important}
 <div class="qrefine" id="qrefineWrap" hidden><input id="qrefine" autocomplete="off" placeholder="Refine this entity…"><button id="qrefineBtn" type="button">Refine</button></div>
 <div id="status" role="status" aria-live="polite"></div>
 <section id="quickCardSearchResults" aria-label="Matching website Quick Cards" hidden></section>
+<nav class="qp-guide" id="frontGuide" aria-label="Front sitemap">
+<header><strong>Quick tools</strong><a href="/front-sitemap.html">Front sitemap →</a></header>
+<div class="tiles">
+<a href="/view-master.html">View Master<small>Browse tools and local photos</small></a>
+<a href="/avatarai/">Avatar AI<small>Prepare a project brief</small></a>
+<a href="/bubbles.html">Bubbles<small>Get help with a project</small></a>
+</div></nav>
+<div hidden data-oracle-widget-bank="true">
+<article id="viewMasterQuick" class="qp-guide"><h2>View Master</h2><p>Swipe through featured tools or browse your photos privately on this device.</p><a class="go" href="/view-master.html">Open View Master</a></article>
+<article id="frontSitemapQuick" class="qp-guide"><h2>Front sitemap</h2><p>Find pages by name or by what you want to do.</p><a class="go" href="/front-sitemap.html">Browse all pages</a><div class="tiles"><a href="/avatarai/">Avatar AI</a><a href="/view-master.html">View Master</a></div></article>
+</div>
 <section id="oracleCardDeck" class="oracle-card-deck" aria-label="Interactive Oracle widget viewer">
 
   <div class="oracle-direction-tabs" role="tablist" aria-label="Choose card direction">
