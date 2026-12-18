@@ -3,9 +3,141 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T14:01:13.600743Z",
+  "checked_at": "2026-12-18T14:31:02.172439Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "earthquake today",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T14:10:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
+        "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
+        "https://www.accuweather.com/en/weather-news/magnitude-7-1-earthquake-strikes-near-russias-kuril-islands-triggering-tsunami-threat/1976327"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdOZTxj6jIteFG_a7RNZvPGxIjwB_hoaSPdMEZ_7LzEoVBE5Ywx9-0YxFY3rc",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
+          "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdOZTxj6jIteFG_a7RNZvPGxIjwB_hoaSPdMEZ_7LzEoVBE5Ywx9-0YxFY3rc"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
+          "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBV4gl99qtVNuF2R0AzJWkhjyQUfxI-IPiKcnFHymnxcxhj48mQfIb-edijU0"
+        },
+        {
+          "url": "https://www.accuweather.com/en/weather-news/magnitude-7-1-earthquake-strikes-near-russias-kuril-islands-triggering-tsunami-threat/1976327",
+          "title": "Magnitude 7.1 earthquake strikes near Russia's Kuril Islands, triggering tsunami threat",
+          "publisher": "AccuWeather",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSussdxd_HDLKu-ZmNFSeUP5pjkUyhzawDLLG_8YHCygPsyPUffHFUS2ocrylc"
+        }
+      ]
+    },
+    {
+      "query": "japan earthquake",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T13:50:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
+        "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+        "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLVItqyBMxluayD1hvvWPLYNnV_psebyjY1ruBscSayEG_t3ZJ958hpG41CfY",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
+          "title": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLVItqyBMxluayD1hvvWPLYNnV_psebyjY1ruBscSayEG_t3ZJ958hpG41CfY"
+        },
+        {
+          "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+          "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnAXuNjFpZC1-r3b4tjIgOqXdrgCSTTew6u5rc3xoVkPvrQ-uxkBhne9UckDs"
+        },
+        {
+          "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+          "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyxytuQ4aGf2BOxfux9vnLUnsxmXV6_4vU1gfZLf7dr_vdaPit7PYKHCUsALk"
+        }
+      ]
+    },
+    {
+      "query": "cbc kids",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T13:50:00Z",
+      "related_news_urls": [
+        "https://www.cbc.ca/kidsnews/post/your-answers-are-you-a-firework-fan-or-critic",
+        "https://www.cbc.ca/kidsnews/post/watch-where-is-winter-heres-why-its-been-so-mild-across-canada",
+        "https://thehighlander.ca/2026/12/16/nice-weather-eh/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTtlIQX5K3k9oNSUshOtPO3Oj1vPYm3caobro8_YA1Gfisib4oh3i6K9ZhYYY",
+      "image_credit": "CBC",
+      "news": [
+        {
+          "url": "https://www.cbc.ca/kidsnews/post/your-answers-are-you-a-firework-fan-or-critic",
+          "title": "Your answers: Are you a firework fan or critic? | story | Kids News",
+          "publisher": "CBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTtlIQX5K3k9oNSUshOtPO3Oj1vPYm3caobro8_YA1Gfisib4oh3i6K9ZhYYY"
+        },
+        {
+          "url": "https://www.cbc.ca/kidsnews/post/watch-where-is-winter-heres-why-its-been-so-mild-across-canada",
+          "title": "WATCH — Where is winter? Here’s why it’s been so mild across Canada | videoclip | Kids News",
+          "publisher": "CBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4KPypmcKWyaGAOkC3v38jy_qzJbm8_NdJrH8uCGkZTRSDuHr0m2hOwh7fleI"
+        },
+        {
+          "url": "https://thehighlander.ca/2026/12/16/nice-weather-eh/",
+          "title": "Nice weather, eh!",
+          "publisher": "thehighlander.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxtiTvfM1_OwNaJ-D-qTnamPDmwZMCcn4CrCqZuJ78JQDy040kqpXqLyXN3K8"
+        }
+      ]
+    },
+    {
+      "query": "the handmaid's tale",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T13:50:00Z",
+      "related_news_urls": [
+        "https://collider.com/under-the-banner-of-heaven-mare-of-easttown-meets-handmaids-tale-hulu-thriller/",
+        "https://www.yahoo.com/entertainment/tv/articles/yvonne-strahovski-unpacks-surprise-handmaid-204500243.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwrVTXzCiGilxcU5PkEEgWNerKzveZoEq7FgjpIMOw5epv9UQWxPpZh7-lCh0",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/under-the-banner-of-heaven-mare-of-easttown-meets-handmaids-tale-hulu-thriller/",
+          "title": "'Mare of Easttown' Meets 'The Handmaid's Tale' in Hulu's 7-Part Thriller Miniseries",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwrVTXzCiGilxcU5PkEEgWNerKzveZoEq7FgjpIMOw5epv9UQWxPpZh7-lCh0"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/yvonne-strahovski-unpacks-surprise-handmaid-204500243.html",
+          "title": "Yvonne Strahovski unpacks surprise ‘Handmaid’s Tale’ reunion in ‘Bad Monkey’ Season 2",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Mz65zzsUVA6A9La9TXizdNuy2V2wFOjGNzFWJkndyumqRm1YzjaibwJlrlk"
+        }
+      ]
+    },
     {
       "query": "world chess",
       "approx_searches": "200+",
@@ -13,7 +145,7 @@
       "related_news_urls": [
         "https://uk.finance.yahoo.com/news/world-chess-signs-exclusive-chess-073300665.html",
         "https://www.intergameonline.com/sports-betting/news/betby-signs-mou-to-bring-more-chess-events-to-sportsbooks",
-        "https://www.gamingintelligence.com/sectors/betting/240077-betby-agrees-deal-to-bring-chess-events-to-bookmakers/"
+        "https://demokratis.co.id/en/world-chess-betby-partnership"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyqZ9uX7Sk0fXjkHe3uOCUUgCTxCesC6EJOn0ZzpqeRvDD0qsIayI-gKHxRLw",
       "image_credit": "Yahoo Finance UK",
@@ -33,39 +165,39 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJkDx5gGEh3V1VSakRVuRE71j_qZA428OjCLVCbk6C1JcdekyE3F8Jxgp9iu8"
         },
         {
-          "url": "https://www.gamingintelligence.com/sectors/betting/240077-betby-agrees-deal-to-bring-chess-events-to-bookmakers/",
-          "title": "Betby agrees deal to bring chess events to bookmakers",
-          "publisher": "Gaming Intelligence",
+          "url": "https://demokratis.co.id/en/world-chess-betby-partnership",
+          "title": "World Chess Signs Exclusive Partnership Memorandum With BETBY",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-qVd6d87ejtCKzpH_JibVgIVmZeJplLcD3hRH_iEEZLHhyUAVMbJtP7IdgRk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_uDGMGY7Un98PKmdd8XAwJmj31GjCU1_w6RbqILEXUiHROjLa5HYqiXtnus"
         }
       ]
     },
     {
       "query": "netflix",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-18T13:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
         "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
+        "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
         "https://www.bbc.com/sport/football/articles/cmy9771elvwjo"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQCVxKw4O2hAYpkN5CX17uStXbhBDzlWHU4Nkm649oBsufMOghgKAy_klqZuc",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqz4hr7dH0oiJMvmtLPJwEIKmIoV8YEfU90Y-hlOHB4pJPxJLfbVE8OR0xDHc",
+      "image_credit": "The New York Times",
       "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-          "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQCVxKw4O2hAYpkN5CX17uStXbhBDzlWHU4Nkm649oBsufMOghgKAy_klqZuc"
-        },
         {
           "url": "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
           "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqz4hr7dH0oiJMvmtLPJwEIKmIoV8YEfU90Y-hlOHB4pJPxJLfbVE8OR0xDHc"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+          "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgWgk2-lrGkKcBfunuIhFfp7BIRRxDp9quXy9N-g1T7XfIn6FNgsWBlTVtOVw"
         },
         {
           "url": "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
@@ -77,8 +209,43 @@
       ]
     },
     {
+      "query": "ncaa volleyball championships",
+      "approx_searches": "50000+",
+      "published_at": "2026-12-18T13:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-sports/story/_/id/50814336/louisville-sweeps-penn-state-reaches-3rd-ncaa-women-volleyball-final",
+        "https://www.wlky.com/article/uofl-advances-to-national-championship-volleyball/74738092",
+        "https://gocards.com/news/2026/12/16/womens-volleyball-louisville-heads-south-to-face-penn-state-in-national-semifinal"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTftzMeNNaZvKkK3zDU6AuShncVqGYYD0PAjPfQAtUkGqJEnXfWWzurBvyOHcA",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-sports/story/_/id/50814336/louisville-sweeps-penn-state-reaches-3rd-ncaa-women-volleyball-final",
+          "title": "Louisville sweeps Penn State, reaches 3rd NCAA women's volleyball final",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTftzMeNNaZvKkK3zDU6AuShncVqGYYD0PAjPfQAtUkGqJEnXfWWzurBvyOHcA"
+        },
+        {
+          "url": "https://www.wlky.com/article/uofl-advances-to-national-championship-volleyball/74738092",
+          "title": "UofL advances to National Championship",
+          "publisher": "WLKY",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTft44N9IaoJZzlTaCQ0ikq-R6oIFzccwbyRnL7WnAAdbWsHpoLC2tdwCPEHyg"
+        },
+        {
+          "url": "https://gocards.com/news/2026/12/16/womens-volleyball-louisville-heads-south-to-face-penn-state-in-national-semifinal",
+          "title": "Louisville Heads South to Face Penn State in National Semifinal",
+          "publisher": "gocards.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjrvsXpPoozXszRWuiFZng1Cg0OOXwvJtTXLPVk3UBKEuDEsIcfudrwbggRMI"
+        }
+      ]
+    },
+    {
       "query": "hbomax",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T13:30:00Z",
       "related_news_urls": [
         "https://www.bgr.com/2348078/batman-knightfall-part-1-r-rated-movie-streaming-hbo-max/",
@@ -113,23 +280,16 @@
     },
     {
       "query": "stranger things",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T13:20:00Z",
       "related_news_urls": [
-        "https://demokratis.co.id/en/stranger-things-fantasy-expansion",
         "https://www.yahoo.com/entertainment/tv/articles/stranger-things-meets-welcome-derry-020017293.html",
-        "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/"
+        "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/",
+        "https://aktualita.co/en/entertainment/stranger-things-season-6-netflix-spinoff"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5CReGYf4xd64Lc3nk_JD1ybp8pK6IM73bqDg2IGxAOyAnoGPT59mVSyjZXOw",
-      "image_credit": "Demokratis.co.id",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNtEmxQcDG7Q8sTzRkS7gfz6ju15I7IRPh-g8OH17L7LYITG8-knqUjLRtdtA",
+      "image_credit": "Yahoo",
       "news": [
-        {
-          "url": "https://demokratis.co.id/en/stranger-things-fantasy-expansion",
-          "title": "Stranger Things Ends as Derry and Magic Expand Fantasy Entertainment",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5CReGYf4xd64Lc3nk_JD1ybp8pK6IM73bqDg2IGxAOyAnoGPT59mVSyjZXOw"
-        },
         {
           "url": "https://www.yahoo.com/entertainment/tv/articles/stranger-things-meets-welcome-derry-020017293.html",
           "title": "Stranger Things Meets It: Welcome To Derry In Netflix’s 26-Part Sci-Fi Masterpiece",
@@ -143,216 +303,48 @@
           "publisher": "ScreenRant",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnzfQJ8wR_6PB-e6Lp9V5d3HPoiDeOOL2Va1PHD6e0Jv_-nY6ekO67o_SfwLY"
+        },
+        {
+          "url": "https://aktualita.co/en/entertainment/stranger-things-season-6-netflix-spinoff",
+          "title": "Stranger Things Season 6: Netflix Reveals What's Next for the Franchise After the Finale",
+          "publisher": "Aktualita.co",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6CvZs1ZH8UaPS5i_PqtDMadf5qev4YSv78xN-KjnJC1LLRz_QuYRucgqwa-w"
         }
       ]
     },
     {
-      "query": "sam altman",
+      "query": "denny hamlin",
       "approx_searches": "200+",
       "published_at": "2026-12-18T13:20:00Z",
       "related_news_urls": [
-        "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
-        "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-        "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html"
+        "https://www.nascar.com/news-media/2026/12/15/denny-hamlin-2026-season-in-review/",
+        "https://www.autosport.com/general/news/autosport-top-50-of-2026-8-denny-hamlin/10883292/",
+        "https://heavy.com/sports/nascar/denny-hamlin-chase-briscoe-rehash-indianapolis-controversy/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC9CpKsS6iQhnMW124dXmJA4t0s8CHE6J88cuKY6oEieftgyqGPU2CQevsR6k",
-      "image_credit": "TheWrap",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDUd0wPCParN5FOxX37vFK4VJPcdNnOMYckWU2vBSPIFZJ3z1Chnsk-XvHcm4",
+      "image_credit": "NASCAR.com",
       "news": [
         {
-          "url": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
-          "title": "Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI",
-          "publisher": "TheWrap",
+          "url": "https://www.nascar.com/news-media/2026/12/15/denny-hamlin-2026-season-in-review/",
+          "title": "Denny Hamlin 2026 season in review",
+          "publisher": "NASCAR.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC9CpKsS6iQhnMW124dXmJA4t0s8CHE6J88cuKY6oEieftgyqGPU2CQevsR6k"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDUd0wPCParN5FOxX37vFK4VJPcdNnOMYckWU2vBSPIFZJ3z1Chnsk-XvHcm4"
         },
         {
-          "url": "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-          "title": "Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder",
-          "publisher": "People.com",
+          "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-8-denny-hamlin/10883292/",
+          "title": "Autosport Top 50 of 2026: #8 Denny Hamlin",
+          "publisher": "Autosport",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-SscSAeP7yhOFgNQkQZGAYdC0MZohr5lMS2FCxMvP7gofeYF-050gp2RRcXQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTG5YLi9CoLPThjJJRh1L-CQw90CV3PvyeZFskZhbRH_Wbcr2WfH51yp5vEDd8"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html",
-          "title": "Andrew Garfield Says Playing Sam Altman Was Harder Than Role In The Social Network",
-          "publisher": "Yahoo",
+          "url": "https://heavy.com/sports/nascar/denny-hamlin-chase-briscoe-rehash-indianapolis-controversy/",
+          "title": "Denny Hamlin, Chase Briscoe Rehash Indianapolis Controversy",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgg2Ta3Ai7kqiEMNb23dDIc3-u4rV0M6FihaY85MxMFSGkXHW1t-j6NltImj4"
-        }
-      ]
-    },
-    {
-      "query": "cilia flores",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T13:10:00Z",
-      "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/17/eeuu/maduro-flores-defensa-corte-nueva-york-orix",
-        "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
-        "https://www.univision.com/noticias/juicio-nicolas-maduro-y-cilia-flores-se-presenta-el-rechazo-a-inmunidad-ante-jueza-en-nueva-york-video"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTHNoUd_5tU52zgqZ92IY5mBudebaXUz3dU9n64tyMbVcNyfRH4VrTOxb4ZTo",
-      "image_credit": "CNN en Español",
-      "news": [
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/17/eeuu/maduro-flores-defensa-corte-nueva-york-orix",
-          "title": "Así lucieron Maduro y Flores en su última audiencia ante la corte en Nueva York, a la cual accedió CNN",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTHNoUd_5tU52zgqZ92IY5mBudebaXUz3dU9n64tyMbVcNyfRH4VrTOxb4ZTo"
-        },
-        {
-          "url": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
-          "title": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9k1v8ARwx4Pyeokxu14jqN9PUgzNY66eWWkex3R3YfmkW14sSDuoiSOxgLms"
-        },
-        {
-          "url": "https://www.univision.com/noticias/juicio-nicolas-maduro-y-cilia-flores-se-presenta-el-rechazo-a-inmunidad-ante-jueza-en-nueva-york-video",
-          "title": "Juicio Nicolás Maduro y Cilia Flores: se presenta el rechazo a inmunidad ante jueza en Nueva York",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQi7gE4lknmNlZuOim-2kYTxByRHQSztHxEwz4YL5R8SfuyHRnGIoAS5ZMchdU"
-        }
-      ]
-    },
-    {
-      "query": "jeremiah smith reacts teammate exit",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T13:00:00Z",
-      "related_news_urls": [
-        "https://www.yardbarker.com/college_football/articles/jeremiah_smith_responds_after_ohio_state_wr_announces_departure/s1_17615_44729994",
-        "https://athlonsports.com/college-football/jeremiah-smith-responds-after-ohio-state-wr-announces-departure",
-        "https://sports.yahoo.com/college-football/articles/ohio-state-qb-luke-fahey-150500227.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2jOqVQ2q6De_-8g-s8cdr4dO1pcpvAohV7a6wOjh6JHU4hnTS0ihcOSXUL3E",
-      "image_credit": "Yardbarker",
-      "news": [
-        {
-          "url": "https://www.yardbarker.com/college_football/articles/jeremiah_smith_responds_after_ohio_state_wr_announces_departure/s1_17615_44729994",
-          "title": "Jeremiah Smith Responds After Ohio State WR Announces Departure",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2jOqVQ2q6De_-8g-s8cdr4dO1pcpvAohV7a6wOjh6JHU4hnTS0ihcOSXUL3E"
-        },
-        {
-          "url": "https://athlonsports.com/college-football/jeremiah-smith-responds-after-ohio-state-wr-announces-departure",
-          "title": "Jeremiah Smith Responds After Ohio State WR Announces Departure",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIreO5NiBGG7NgkQ6YNS8yTHhxdM88-H426SzeiMhZKxgq_M8eRY7I8dV2uRI"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-luke-fahey-150500227.html",
-          "title": "Ohio State QB Luke Fahey Responds After Jermaine Mathews’ Career Announcement",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqKBpLfE8r_8qFsUaWcNXHPY86H4PWfYxLeVEmUMtuELFny13IccfYSrynREQ"
-        }
-      ]
-    },
-    {
-      "query": "wisconsin measles amish outbreak",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T13:00:00Z",
-      "related_news_urls": [
-        "https://www.cidrap.umn.edu/measles/wisconsin-eclipses-pennsylvania-most-measles-cases-us",
-        "https://captimes.com/news/health/wisconsin-leads-the-nation-in-measles-cases-are-you-immune/article_51fb9966-5f1d-48bb-b068-b7f10a9550a3.html",
-        "https://www.nbcnews.com/news/us-news/gaining-access-heart-wisconsins-measles-outbreak-rcna615216"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt-gDMNKGNOMGn12G9caTKQ-PbIVxmmMw2l9a2kG65C5qYTrkni6SSGr0cR_0",
-      "image_credit": "CIDRAP",
-      "news": [
-        {
-          "url": "https://www.cidrap.umn.edu/measles/wisconsin-eclipses-pennsylvania-most-measles-cases-us",
-          "title": "Wisconsin eclipses Pennsylvania with most measles cases in US",
-          "publisher": "CIDRAP",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt-gDMNKGNOMGn12G9caTKQ-PbIVxmmMw2l9a2kG65C5qYTrkni6SSGr0cR_0"
-        },
-        {
-          "url": "https://captimes.com/news/health/wisconsin-leads-the-nation-in-measles-cases-are-you-immune/article_51fb9966-5f1d-48bb-b068-b7f10a9550a3.html",
-          "title": "Wisconsin leads the nation in measles cases. Are you immune?",
-          "publisher": "The Capital Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbOGoBPCLkYFpR_OF9HETe5V5t3vL_IiOh1N0pR2bziCbEJVFqRo9LfUFWr_8"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/gaining-access-heart-wisconsins-measles-outbreak-rcna615216",
-          "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ363wBbZEi8ga_zu86iScR4fCrAca2_0ghggEcjvVLLYjT3yAhGc8GPcgBP4"
-        }
-      ]
-    },
-    {
-      "query": "bryson dechambeau",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T13:00:00Z",
-      "related_news_urls": [
-        "https://www.golfmagic.com/tour/open-championship/ryan-fox-blasts-bryson-dechambeaus-open-meltdown-it-just-didnt-need-happen",
-        "https://www.skysports.com/golf/news/13624194/bryson-dechambeau-brought-golf-into-disrepute-with-antics-after-penalty-at-the-open-says-2026-champion-ryan-fox",
-        "https://cwibc.co.id/en/fox-condemns-dechambeau-open-conduct"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYlSQY4EZJSEFGZuO8-HY503G6qifydMqbMIIBG0F9FguJNi4lBzoxyxalGAQ",
-      "image_credit": "Golfmagic",
-      "news": [
-        {
-          "url": "https://www.golfmagic.com/tour/open-championship/ryan-fox-blasts-bryson-dechambeaus-open-meltdown-it-just-didnt-need-happen",
-          "title": "Ryan Fox criticises Bryson DeChambeau's Open meltdown: \"It just didn't need to happen\"",
-          "publisher": "Golfmagic",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYlSQY4EZJSEFGZuO8-HY503G6qifydMqbMIIBG0F9FguJNi4lBzoxyxalGAQ"
-        },
-        {
-          "url": "https://www.skysports.com/golf/news/13624194/bryson-dechambeau-brought-golf-into-disrepute-with-antics-after-penalty-at-the-open-says-2026-champion-ryan-fox",
-          "title": "Bryson DeChambeau brought golf 'into disrepute' with antics after penalty at The Open, says 2026 champion Ryan Fox",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj25ZWTP6sXNInNqMFfcb_hHmju4tD9evKXFmV7sqRFydxlFszsS0WcLksCtU"
-        },
-        {
-          "url": "https://cwibc.co.id/en/fox-condemns-dechambeau-open-conduct",
-          "title": "Ryan Fox Condemns DeChambeau Over Open Championship Conduct",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROIFyDiXFBSWJ3zY3pje6K8PCrvsmzON5v1F915e5wYsdiQfOhFp4SYdlr6hQ"
-        }
-      ]
-    },
-    {
-      "query": "christmas music",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T12:50:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
-        "https://eia.media/en/article/world/spanish-city-murcia-christmas-music-edict",
-        "https://www.magzter.com/stories/newspaper/The-Guardian/JINGLE-BELL-RUCK-SPANISH-CITY-SPLIT-OVER-CHRISTMAS-MUSIC"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfjxpqClkZ9wBH7OLoPLSxmpuRxgN1LI5mxOqNCyEv7p3PM4FDxe_KJdCMIfs",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
-          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfjxpqClkZ9wBH7OLoPLSxmpuRxgN1LI5mxOqNCyEv7p3PM4FDxe_KJdCMIfs"
-        },
-        {
-          "url": "https://eia.media/en/article/world/spanish-city-murcia-christmas-music-edict",
-          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-          "publisher": "eia.media",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLcleG2hmmh8bY39aqE12UdFDDWB03pavC5TM2ZiOLP5OILly-0SOCLq5r1OA"
-        },
-        {
-          "url": "https://www.magzter.com/stories/newspaper/The-Guardian/JINGLE-BELL-RUCK-SPANISH-CITY-SPLIT-OVER-CHRISTMAS-MUSIC",
-          "title": "Jingle bell ruck Spanish city split over Christmas music | The Guardian - newspaper",
-          "publisher": "Magzter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQORJid3eD9PFpVKtv6CmYjqykEc2clvAuvDDkCPlFk00B5cjaKwFRQPO2H49E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7tIZRe6pfcp2JTPsJyyy7Tozy7DFyAGVgUtKTt-5d6XnC2KllszYEorC6XWA"
         }
       ]
     }
