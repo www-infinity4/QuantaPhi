@@ -3,17 +3,227 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T12:33:19.036018Z",
+  "checked_at": "2026-12-18T13:01:14.366191Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "cfp games",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-18T12:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+        "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8",
+        "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtx1fK-p_GP-2A3Mr1ATV9CmaRrVFPXObZfRSSIfc9CNQhH7rgnrFiCgekEak",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+          "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtx1fK-p_GP-2A3Mr1ATV9CmaRrVFPXObZfRSSIfc9CNQhH7rgnrFiCgekEak"
+        },
+        {
+          "url": "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8",
+          "title": "He Was Barred From College Football on Tuesday. Now He’ll Play on Saturday.",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT2I3Gm1VwblybieoooWgB31W6StgL3DbdK_hDHGq7WOxO5RIs9I8cgUKHibg"
+        },
+        {
+          "url": "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility",
+          "title": "CFP Issues Update on Student-Athlete Eligibility",
+          "publisher": "College Football Playoff",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfQsiX3dz3ao37yLB22oSiX8FVGK8j3yR8HHn98CLI0pDW8CpUl6W3SQ7P8PM"
+        }
+      ]
+    },
+    {
+      "query": "elissa slotkin",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T12:30:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/",
+        "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+        "https://www.bbc.com/news/articles/c6g7llryv48ko"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfCKYx9naN4b9ylphWlAR-u9I_zCRKMcepKR0RxCe2Txu4PT-gYrpuuVY4h-k",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/",
+          "title": "Ban on Chinese cars makes US auto market envy of the world",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfCKYx9naN4b9ylphWlAR-u9I_zCRKMcepKR0RxCe2Txu4PT-gYrpuuVY4h-k"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRlOq-L9G5nfABV3U1i5Sg6yatLAcNytwX8Y7pJSJCiw4dCLHmLiz0bBWYGNI"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c6g7llryv48ko",
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8RdkE58BjkP0DU5j1yumI9-_G7mycbM6ZAsWqBevXNtHFVOk1ShfYgD-peGY"
+        }
+      ]
+    },
+    {
+      "query": "joanna garland",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T12:30:00Z",
+      "related_news_urls": [
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/faed0f1c-5392-49f3-9a4d-e86fe87c4878/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/76a81b39-7f43-4a5c-bc79-451795d93082/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/4e571555-3dd1-4e0b-aa75-353c49710749/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfAQoiJHPdi-QLWMXJoP6G9BpJcjv_ZhuzrnynMgcUdVwPFc-QUmn_gokETMs",
+      "image_credit": "Robinhood",
+      "news": [
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/faed0f1c-5392-49f3-9a4d-e86fe87c4878/",
+          "title": "December 18, 2026: Hiroki Moriya vs Ognjen Milic Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfAQoiJHPdi-QLWMXJoP6G9BpJcjv_ZhuzrnynMgcUdVwPFc-QUmn_gokETMs"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/76a81b39-7f43-4a5c-bc79-451795d93082/",
+          "title": "December 16, 2026: Max Purcell vs Hayato Matsuoka Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsas-7TpFAbKnbjBqeOq2CXgAiwO_eak0ep7n8iPs1FDpKmEXodBZcjTLDiA0"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/4e571555-3dd1-4e0b-aa75-353c49710749/",
+          "title": "December 16, 2026: Buvaysar Gadamauri vs Benjamin Willwerth Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBhqJBy-CiFqIcTGQX99EuDlHo6dBBMjlnn7BFNeFdsJAaRS2BexsIzE8kMhs"
+        }
+      ]
+    },
+    {
+      "query": "flamengo",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T12:30:00Z",
+      "related_news_urls": [
+        "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/bastidores-mulher-de-jorginho-testemunha-em-julgamento-com-decisao-unanime.ghtml",
+        "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/17/por-que-diureticos-sao-proibidos-no-futebol-entenda-o-caso-jorginho.ghtm",
+        "https://radio93.com.br/noticias/esporte/esporte-93-edicao-17-de-dezembro-3/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7HGiuK_Y3St9psFt6suF06Luo224uX6sHCdNwR125WiISFJ9YxNHeybI10LU",
+      "image_credit": "ge",
+      "news": [
+        {
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/bastidores-mulher-de-jorginho-testemunha-em-julgamento-com-decisao-unanime.ghtml",
+          "title": "Bastidores: mulher de Jorginho, do Flamengo, testemunha em julgamento com decisão unânime",
+          "publisher": "ge",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7HGiuK_Y3St9psFt6suF06Luo224uX6sHCdNwR125WiISFJ9YxNHeybI10LU"
+        },
+        {
+          "url": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/17/por-que-diureticos-sao-proibidos-no-futebol-entenda-o-caso-jorginho.ghtm",
+          "title": "Por que diuréticos são proibidos no futebol? Entenda o caso Jorginho",
+          "publisher": "UOL",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsQnGCfM_xr_Ey1r_K_ObLC97CQ0uTonlmU66BcvBXupYQwX1DuoeFe6JJ2TE"
+        },
+        {
+          "url": "https://radio93.com.br/noticias/esporte/esporte-93-edicao-17-de-dezembro-3/",
+          "title": "Esporte 93 – edição 17 de dezembro",
+          "publisher": "Rádio 93 FM",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx4e3JmP7cSr6W_ePvI1RoVfFHdsxaQXas2vYprBC1sqlsQchS7cdgnaw2qwo"
+        }
+      ]
+    },
+    {
+      "query": "vasco da gama",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T12:30:00Z",
+      "related_news_urls": [
+        "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/17/vasco-retira-lyncon-do-acordo-com-goias-por-lucas-rodrigues.ghtml",
+        "https://jornalmetropolitan.com.br/convocacao-lucas-rodrigues-convocado-selecao-sub-20-goias-vasco/",
+        "https://esporte.ig.com.br/parceiros/jogada10/2026-12-17/zagueiro-volta-de-emprestimo-e-sera-integrado-no-elenco-do-vasco.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW68IgP8Tso0SoChVxG5PtenhFBycga8eukk-gT0WyCteuFs-g4lXtQ0dIlXg",
+      "image_credit": "ge",
+      "news": [
+        {
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/17/vasco-retira-lyncon-do-acordo-com-goias-por-lucas-rodrigues.ghtml",
+          "title": "Vasco retira Lyncon do acordo com Goiás por Lucas Rodrigues",
+          "publisher": "ge",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW68IgP8Tso0SoChVxG5PtenhFBycga8eukk-gT0WyCteuFs-g4lXtQ0dIlXg"
+        },
+        {
+          "url": "https://jornalmetropolitan.com.br/convocacao-lucas-rodrigues-convocado-selecao-sub-20-goias-vasco/",
+          "title": "Volante Lucas Rodrigues recebe nova convocação para a Seleção sub-20 durante tratativas com o Vasco",
+          "publisher": "Jornal Metropolitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb6oa9gSYwI-UnGbuypbKEU6LaGIxN34OYdJTW5qzjFSzGNSz47O2WzH7yTAA"
+        },
+        {
+          "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-17/zagueiro-volta-de-emprestimo-e-sera-integrado-no-elenco-do-vasco.html",
+          "title": "Zagueiro volta de empréstimo e será integrado no elenco do Vasco",
+          "publisher": "iG Esportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX-vyr9f5yvd9caW89xH9oNoSpn9nP7XwpH3K80AAaw4TISr0MNPJgFBqzYmA"
+        }
+      ]
+    },
+    {
+      "query": "elizabeth holmes documentary",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T12:30:00Z",
+      "related_news_urls": [
+        "https://www.thenation.com/article/culture/nathan-fielder-lance-oppenheim-you-can-see-everything-theranos/",
+        "https://consequence.net/2026/12/you-can-see-everything-oscars-documentary-shortlist/",
+        "https://www.vulture.com/article/academy-award-shortlists-2027.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbmh-2LJaArhrXikP-4Qu4fFtsn-R7R-K-zOlVzdogwJPMI-uCsDb_NgFMnBg",
+      "image_credit": "The Nation",
+      "news": [
+        {
+          "url": "https://www.thenation.com/article/culture/nathan-fielder-lance-oppenheim-you-can-see-everything-theranos/",
+          "title": "The Illusions of Nathan Fielder and Lance Oppenheim’s “You Can See Everything”",
+          "publisher": "The Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbmh-2LJaArhrXikP-4Qu4fFtsn-R7R-K-zOlVzdogwJPMI-uCsDb_NgFMnBg"
+        },
+        {
+          "url": "https://consequence.net/2026/12/you-can-see-everything-oscars-documentary-shortlist/",
+          "title": "Nathan Fielder’s You Can See Everything Makes Oscars Documentary Shortlist",
+          "publisher": "Consequence of Sound",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxGRvIJqDzEvetMXcoToSPqssKEhI9PXsdf-I-yfHpLcEWSGz3gE-U2DuXK6Q"
+        },
+        {
+          "url": "https://www.vulture.com/article/academy-award-shortlists-2027.html",
+          "title": "The Documentary Branch Could Still Embrace You Can See Everything",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6QJt_tCxfBPwdGurBgUTRfBE5IlQyx_bIBbHq1lfg0bxxZ3KN0CXtLEvN2N8"
+        }
+      ]
+    },
     {
       "query": "tulsa king episode 10",
       "approx_searches": "200+",
       "published_at": "2026-12-18T12:20:00Z",
       "related_news_urls": [
         "https://www.mensjournal.com/entertainment/tulsa-king-season-4-finale-preview-streaming-time-release-date",
-        "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html",
-        "https://wjla.com/good-morning-washington/garrett-hedlund-previews-tulsa-king-season-4-finale"
+        "https://parade.com/entertainment/tulsa-king-season-4-ending-explained-who-betrays-dwight-is-dwight-the-new-mafia-boss",
+        "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTAhR11x0wN-fv3MdgRYDNMxlQ2mtNRVLIIWd9mjx0ydKNoeVxGPX-oH1FSL8",
       "image_credit": "Men's Journal",
@@ -26,18 +236,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTAhR11x0wN-fv3MdgRYDNMxlQ2mtNRVLIIWd9mjx0ydKNoeVxGPX-oH1FSL8"
         },
         {
+          "url": "https://parade.com/entertainment/tulsa-king-season-4-ending-explained-who-betrays-dwight-is-dwight-the-new-mafia-boss",
+          "title": "‘Tulsa King’ Season 4 Ending Explained: Who Betrays Dwight? Is Dwight the New Mafia Boss?",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTG1ZX-ogHCu8jTFXxIeEJIO2LVJOPsvWNvfXeAo63r1v9Y63AmNK6KOa8NJJY"
+        },
+        {
           "url": "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html",
           "title": "'Tulsa King' Showrunner Teases Season 5's Move To New York Ahead Of Season 4 Finale",
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT43XrRX-5lbzu3YHiqwqrm_OImvVX1BpedSAxkn6tGHZAQZGKSHzaHDJw9oZE"
+        }
+      ]
+    },
+    {
+      "query": "qatar",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T12:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+        "https://www.nytimes.com/athletic/7870289/2026/12/17/nba-qatar-preseason-game-europe-league/",
+        "https://www.eurohoops.net/en/nba-news/2051309/nba-announces-a-multiyear-collaboration-with-qatar-sports-investments/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKtKUlE_MmqgVmlbfZU4kxH3LLTzz4YsAMEAz9FEod-CIjTyVtiO8Dd93PXw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+          "title": "NBA to hold preseason games in Doha amid Europe league ambitions",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKtKUlE_MmqgVmlbfZU4kxH3LLTzz4YsAMEAz9FEod-CIjTyVtiO8Dd93PXw"
         },
         {
-          "url": "https://wjla.com/good-morning-washington/garrett-hedlund-previews-tulsa-king-season-4-finale",
-          "title": "Garrett Hedlund previews Tulsa King Season 4 finale",
-          "publisher": "WJLA",
+          "url": "https://www.nytimes.com/athletic/7870289/2026/12/17/nba-qatar-preseason-game-europe-league/",
+          "title": "NBA, Qatar investment fund announce plans for preseason game amid NBA Europe negotiations",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFsfwHfUUiGmqObX2PqxBjv1HvjGKjPXKYZpnTueCa8s7GOsV65pCv1iwH3fM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSL0y-HBMwRePZbkbV-RVEWa_SKOg5qbYke5Ria3UAdRMddKU-MHWXPVboMyeE"
+        },
+        {
+          "url": "https://www.eurohoops.net/en/nba-news/2051309/nba-announces-a-multiyear-collaboration-with-qatar-sports-investments/",
+          "title": "NBA announces a multiyear collaboration with Qatar Sports Investments",
+          "publisher": "Eurohoops",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjsBxnzfuyZj-v85nqKQy07rCa6YEbpYcRgSya_kRhZ8s7pl3He3_03bPV2MI"
         }
       ]
     },
@@ -77,282 +322,37 @@
       ]
     },
     {
-      "query": "qatar",
+      "query": "fencing",
       "approx_searches": "100+",
       "published_at": "2026-12-18T12:20:00Z",
       "related_news_urls": [
-        "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events",
-        "https://news.am/en/news/1082192",
-        "https://www.marketscreener.com/news/ahli-bank-q-p-s-c-ahlibank-celebrates-qatar-national-day-honouring-qatara-s-heritage-and-national-ce7850ddda8dfe25"
+        "https://blog.rallyfuel.com/college-fencing-explained-foil-epee-sabre-and-the-2027-ncaa-championships/",
+        "https://upnorthlive.com/sports/hometown-highlights/traverse-city-teen-comes-up-big-at-national-fencing-competition",
+        "https://in.eventfaqs.com/2026/12/18/chennai-to-host-asian-cadet-cup-2026-bringing-together-300-fencers-from-10-countries/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDr7gh3Tl20XhHSc2NqrduFxdoIZT8n3lQL08PujfqVJ3BzPDGVnqrrgqhk-k",
-      "image_credit": "Al Jazeera",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_ms7jBCWC6k9cBVvRwLa_tCXzEd4OtA6J-UWtE2qrUEIR9aEO8srPRz-O21E",
+      "image_credit": "RallyFuel",
       "news": [
         {
-          "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events",
-          "title": "Photos: Qatar marks National Day with patriotic pride and public events",
-          "publisher": "Al Jazeera",
+          "url": "https://blog.rallyfuel.com/college-fencing-explained-foil-epee-sabre-and-the-2027-ncaa-championships/",
+          "title": "College Fencing Explained: Foil, Épée, Sabre and the 2027 NCAA Championships",
+          "publisher": "RallyFuel",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDr7gh3Tl20XhHSc2NqrduFxdoIZT8n3lQL08PujfqVJ3BzPDGVnqrrgqhk-k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_ms7jBCWC6k9cBVvRwLa_tCXzEd4OtA6J-UWtE2qrUEIR9aEO8srPRz-O21E"
         },
         {
-          "url": "https://news.am/en/news/1082192",
-          "title": "Armenia premier to Qatar’s emir: I note with satisfaction the growing dynamics of cooperation between the two countries",
-          "publisher": "NEWS.am",
+          "url": "https://upnorthlive.com/sports/hometown-highlights/traverse-city-teen-comes-up-big-at-national-fencing-competition",
+          "title": "Traverse City teen comes up big at national fencing competition",
+          "publisher": "WPBN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy4u61396PRmAa17VfMbAVgnlRV130xQqajqDhLxRVrwHEUKanRBPDK1INMHE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3QSQ6Tct8SdyvrcGIAVp75IlZiVEyGN6c3OCDvNX-PVP2__qjellrzVM7Kj0"
         },
         {
-          "url": "https://www.marketscreener.com/news/ahli-bank-q-p-s-c-ahlibank-celebrates-qatar-national-day-honouring-qatara-s-heritage-and-national-ce7850ddda8dfe25",
-          "title": "Ahli Bank Q P S C : Ahlibank Celebrates Qatar National Day Honouring Qatar’s Heritage and National Identity",
-          "publisher": "www.marketscreener.com",
+          "url": "https://in.eventfaqs.com/2026/12/18/chennai-to-host-asian-cadet-cup-2026-bringing-together-300-fencers-from-10-countries/",
+          "title": "Chennai to Host Asian Cadet Cup 2026, Bringing Together 300+ Fencers from 10+ Countries",
+          "publisher": "EventFAQs",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmYzgiuRJh_WDfIuy8ec963NlCEMmGpR4sGsYzWAggNHs1Nh1jGdAuij6FRjE"
-        }
-      ]
-    },
-    {
-      "query": "mta",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T12:20:00Z",
-      "related_news_urls": [
-        "https://ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/16/some-mta-board-members-question-fare-increase-amid-affordability-concerns",
-        "https://www.bloomberg.com/news/articles/2026-12-16/nyc-transit-gets-pushback-on-planned-4-fare-toll-boost-in-2027",
-        "https://www.amny.com/news/mta-board-approves-budget-concerns-fare-hike/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd-yjPcJ4gm1p4ncqaToopkYkE2j5jrZ_Yoor2nJ1jPpS6qgIQtsIfbDzx7wc",
-      "image_credit": "Spectrum News NY1",
-      "news": [
-        {
-          "url": "https://ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/16/some-mta-board-members-question-fare-increase-amid-affordability-concerns",
-          "title": "Some MTA board members question fare increase amid affordability concerns",
-          "publisher": "Spectrum News NY1",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd-yjPcJ4gm1p4ncqaToopkYkE2j5jrZ_Yoor2nJ1jPpS6qgIQtsIfbDzx7wc"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/nyc-transit-gets-pushback-on-planned-4-fare-toll-boost-in-2027",
-          "title": "NYC Transit Gets Pushback on Planned 4% Fare, Toll Boost in 2027",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF2OlIGt3S94-6RhLRxy1RY2VWhTN9PS4yCoZ8xCbkmb3qHoDJOS4HxxHMysk"
-        },
-        {
-          "url": "https://www.amny.com/news/mta-board-approves-budget-concerns-fare-hike/",
-          "title": "MTA board approves $23 billion budget, despite concerns the plan is balanced on expected fare hike | amNewYork",
-          "publisher": "amNewYork",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwIMj1prercO86tvoK92AwVPlTdCsuoUyg59olOd1ON-od3klA-CalLiX_ZdU"
-        }
-      ]
-    },
-    {
-      "query": "mcgavock high school",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T12:10:00Z",
-      "related_news_urls": [
-        "https://www.wsmv.com/2026/12/18/nashville-high-school-teacher-paid-leave-district-investigates-assignment/",
-        "https://fox17.com/news/local/mnps-teacher-on-leave-over-assignment-containing-sexual-innuendo-religious-jokes",
-        "https://cedarnews.net/newstasks/1299255/nashville-tennessee-high-school-teacher-paid-leave/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwa1CjrFaVEYlLzAVD3RGoF66lNgtYOBVesYVkEhVp2YaI_MOXIV732kIRkDc",
-      "image_credit": "WSMV",
-      "news": [
-        {
-          "url": "https://www.wsmv.com/2026/12/18/nashville-high-school-teacher-paid-leave-district-investigates-assignment/",
-          "title": "Nashville high school teacher on paid leave as district investigates assignment",
-          "publisher": "WSMV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwa1CjrFaVEYlLzAVD3RGoF66lNgtYOBVesYVkEhVp2YaI_MOXIV732kIRkDc"
-        },
-        {
-          "url": "https://fox17.com/news/local/mnps-teacher-on-leave-over-assignment-containing-sexual-innuendo-religious-jokes",
-          "title": "MNPS teacher on leave over assignment containing sexual innuendo, religious jokes",
-          "publisher": "WZTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkppj2OemmUIm5NTbS0meUtheME3XOKBe22e9d_dzCFREP6amE8zx8Fa4UIlM"
-        },
-        {
-          "url": "https://cedarnews.net/newstasks/1299255/nashville-tennessee-high-school-teacher-paid-leave/",
-          "title": "Nashville, Tennessee high school teacher on paid leave as district investigates assignment",
-          "publisher": "cedarnews.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSErb7pTdfYAWJMGxDVsPkT6dfLIyt9W1VlwhiW9f-rFvOxqI4hk4qkH2tMJuU"
-        }
-      ]
-    },
-    {
-      "query": "luigi mangione",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T12:10:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
-        "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-        "https://www.wcax.com/2026/12/18/luigi-mangiones-parents-expected-sentencing-their-first-time-court/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTISo-GnYmlf1q_ZqM2mT3BIzaMX5ooA_QEigzegyoACLWIJXtX265RksqSwiE",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
-          "title": "Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTISo-GnYmlf1q_ZqM2mT3BIzaMX5ooA_QEigzegyoACLWIJXtX265RksqSwiE"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-          "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ-vGXk6tb4OVFAFK7DPbUe-6nA0tEX_vTl0UXdPDEOby42xwKEUcG-24OAjY"
-        },
-        {
-          "url": "https://www.wcax.com/2026/12/18/luigi-mangiones-parents-expected-sentencing-their-first-time-court/",
-          "title": "Luigi Mangione’s parents expected at sentencing, their first time in court",
-          "publisher": "WCAX",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXxBeiTNaTf2ujXrjNzCWN3OCtNMYcAW8IjWI_I5Ny8XN-mg8ZwutvJO2AZVY"
-        }
-      ]
-    },
-    {
-      "query": "indiana vs byu prediction",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T12:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-result-score/",
-        "https://sports.yahoo.com/college-football/articles/watch-no-9-byu-football-115600389.html",
-        "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyODLA920D2RDFKobBIkLpgaH30srpe0CXMv2EecqpARIECmGsQVfH25fcQW0",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-result-score/",
-          "title": "Indiana-BYU score predictions: Will Curt Cignetti get his comeuppance? - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyODLA920D2RDFKobBIkLpgaH30srpe0CXMv2EecqpARIECmGsQVfH25fcQW0"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/watch-no-9-byu-football-115600389.html",
-          "title": "How to watch no. 9 BYU Football vs. no. 8 Indiana in the CFP Playoff",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9_1DuSw4iuVzkWk0bap7HlpUdMqNo0VNmKM6qQ7mJju7ZTbEU3BH5dRdmLMs"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp",
-          "title": "'BYU took it to him': Indiana QB Josh Hoover has a chance for redemption",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3xqbpmyv08wu7rtConjyD5FfweyFXuWWswswSDzNwI8UOe_s2NzBgXdSvLCc"
-        }
-      ]
-    },
-    {
-      "query": "buffalo weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T12:00:00Z",
-      "related_news_urls": [
-        "https://www.wkbw.com/weather/autumns-forecast-rain-snow-and-a-record-buffalos-friday-forecast-could-make-history",
-        "https://wyrk.com/western-new-york-measurable-snow-forecast/",
-        "https://www.newsbreak.com/the-new-96-1-520637/5068742396288-our-nice-weather-in-western-new-york-has-come-to-an-end"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOJHcoH6JdSsi_aCh4d6MlL6fFZRnSXnFyjNLcvwQiFiQ-pr1UCmKcr2cY6XQ",
-      "image_credit": "WKBW",
-      "news": [
-        {
-          "url": "https://www.wkbw.com/weather/autumns-forecast-rain-snow-and-a-record-buffalos-friday-forecast-could-make-history",
-          "title": "Autumn's Forecast: Rain, Snow and a Record: Buffalo's Friday Forecast Could Make History",
-          "publisher": "WKBW",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOJHcoH6JdSsi_aCh4d6MlL6fFZRnSXnFyjNLcvwQiFiQ-pr1UCmKcr2cY6XQ"
-        },
-        {
-          "url": "https://wyrk.com/western-new-york-measurable-snow-forecast/",
-          "title": "The First Measurable Snow Is Heading To Western New York State",
-          "publisher": "Country 106.5 WYRK",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT96rbLB_ivIFnx4qZHX1vbDqZ0PiOE0gRg0W2rGZD2Y1bwq3YFKKaJxkRe1yk"
-        },
-        {
-          "url": "https://www.newsbreak.com/the-new-96-1-520637/5068742396288-our-nice-weather-in-western-new-york-has-come-to-an-end",
-          "title": "Our nice weather in Western New York Has Come To An End",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVuMa4PljvAd5QWKLBQHmg97MwWGQX7oATHDtLT6ClcwBDFv6FmHf0nbxxjhE"
-        }
-      ]
-    },
-    {
-      "query": "blake hebert",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T11:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/notre-dame-dealt-unfortunate-qb-205159054.html",
-        "https://slapthesign.com/notre-dame-football-blake-hebert-transfer-portal-quarterback-cj-carr",
-        "https://www.si.com/college/notredame/football/notre-dame-football-offseason-roster-transfer-coaching-tracker"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTosP0s1D6fLc_8w7l0yL1PhQkNEdEtZpPvVoNIHBQRsVCACfLwY_aF-CYytOM",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/notre-dame-dealt-unfortunate-qb-205159054.html",
-          "title": "Notre Dame Dealt Unfortunate QB News Before College Football Playoff",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTosP0s1D6fLc_8w7l0yL1PhQkNEdEtZpPvVoNIHBQRsVCACfLwY_aF-CYytOM"
-        },
-        {
-          "url": "https://slapthesign.com/notre-dame-football-blake-hebert-transfer-portal-quarterback-cj-carr",
-          "title": "Blake Hebert's exit adds fuel to Notre Dame's looming quarterback portal dilemma",
-          "publisher": "Slap the Sign",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjUlCOd9H5CmWYoHegcOS62EPkHRe_okWzR8IHgZJSj7EhdYv_WIhTG-hWv7k"
-        },
-        {
-          "url": "https://www.si.com/college/notredame/football/notre-dame-football-offseason-roster-transfer-coaching-tracker",
-          "title": "Notre Dame Football Offseason Tracker: Roster, Transfers and Coaching Changes",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnqJiIL95lquzRAec2qQ7rAyDDtcycnixt_w-9AwQjLPGqw26o4xbaZ1XWm5U"
-        }
-      ]
-    },
-    {
-      "query": "celine dion",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T11:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/sweetest-photos-c-line-dion-120200042.html",
-        "https://people.com/look-back-at-celine-dion-and-rene-angelil-marriage-photos-12386030",
-        "https://pagesix.com/2026/12/17/parents/celine-dion-shares-rare-photo-with-her-3-sons-as-she-hints-at-new-chapter-in-her-life/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNNQU2fw20MCL14ujoye1WKp4pNwNGA-fQD-phR5g8tha-hWc1NFBpqJcp4Kg",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/sweetest-photos-c-line-dion-120200042.html",
-          "title": "The Sweetest Photos of Céline Dion and Her 3 Sons René-Charles, and Twins Nelson and Eddy",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNNQU2fw20MCL14ujoye1WKp4pNwNGA-fQD-phR5g8tha-hWc1NFBpqJcp4Kg"
-        },
-        {
-          "url": "https://people.com/look-back-at-celine-dion-and-rene-angelil-marriage-photos-12386030",
-          "title": "Look Back at Céline Dion and René Angélil’s Love Story in Photos on What Would Have Been Their 32nd Anniversary",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwubz2SDYLJIQaiW4M1Ft-nMLQa-En6ZFhMfpqXkTnPm7uM62VUKfdKWEC50Q"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/17/parents/celine-dion-shares-rare-photo-with-her-3-sons-as-she-hints-at-new-chapter-in-her-life/",
-          "title": "Celine Dion shares rare photo with her 3 sons as she hints at ‘new chapter’ in her life",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfG0oj_L3Bcr6hwM_cognz3N3-khE9ERU4mHZjW6Kyw3x_VWxDyXZaFOWfprw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQchc3NwMmp2BJ53r0HBFMlbrI1QOACvHQkm7S0RUC_7j8cAIa38ex84FvXutg"
         }
       ]
     }
