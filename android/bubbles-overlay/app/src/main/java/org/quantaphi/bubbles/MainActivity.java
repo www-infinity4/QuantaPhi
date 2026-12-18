@@ -282,7 +282,26 @@ public final class MainActivity extends Activity {
         layout.addView(naturalVoice);
         Button neuralVoice = new Button(this);
         neuralVoice.setText("Enable free neural voice");
-        neuralVoice.setOnClickListener(v -> BubblesVoicePicker.enableFreeNeural(this, state::setText));
+        neuralVoice.setOnClickListener(v -> {
+            if (!BubblesService.canChooseOwnerVoice()) {
+                state.setText("Connect the owner account in Bubbles chat first.");
+                return;
+            }
+            new android.app.AlertDialog.Builder(this)
+                .setTitle("Short offline voice")
+                .setMessage("Use HayaiTTS for spoken replies up to 180 characters? Full replies stay in chat. This does not enable Room Notes.")
+                .setPositiveButton("Enable", (dialog, which) ->
+                    BubblesVoicePicker.enableFreeNeural(this, state::setText))
+                .setNeutralButton("Restore default", (dialog, which) -> {
+                    if (!BubblesService.canChooseOwnerVoice()) return;
+                    getSharedPreferences(BubblesVoicePicker.PREFS, MODE_PRIVATE).edit()
+                        .remove(BubblesVoicePicker.ENGINE).remove("short_voice").apply();
+                    startService(new android.content.Intent(this, BubblesService.class)
+                        .setAction(BubblesService.ACTION_REFRESH_VOICE));
+                    state.setText("Default voice restored.");
+                })
+                .setNegativeButton("Cancel", null).show();
+        });
         layout.addView(neuralVoice);
         TextView voiceNotice = new TextView(this);
         voiceNotice.setText("Bubbles can speak through a free offline neural engine without changing Android's default voice. Install HayaiTTS if prompted; Bubbles keeps its original voice if unavailable.");

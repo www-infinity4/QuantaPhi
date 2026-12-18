@@ -23,7 +23,7 @@ test('hideaway only collapses native panel and never stops microphone service or
  assert.doesNotMatch(service.slice(service.indexOf('private boolean panelCommand'),service.indexOf('private void heard(String raw)')),
    /stopSelf\(|stopRecognition\(|stopService\(/);
 });
-test('a large top-right X Hide remains outside the website and restores on wake',()=>{
+test('a large bottom X Hide remains outside the website and restores on wake',()=>{
  assert.match(panel,/Button close = button\("✕", false\)/);
  assert.match(panel,/close\.setMinWidth\(dp\(46\)\)/);
  assert.match(panel,/close\.setMinHeight\(dp\(48\)\)/);
@@ -32,7 +32,8 @@ test('a large top-right X Hide remains outside the website and restores on wake'
  assert.match(panel,/final boolean reopened = root\.getVisibility\(\) != View\.VISIBLE/);
  assert.match(panel,/if \(reopened && websiteReady && trustedChat\(website\)/);
  assert.match(panel,/startFreshOnReopen\(\)/);
- assert.match(panel,/header\.addView\(close\);\s*page\.addView\(header\)/);
+ assert.ok(panel.includes("page.addView(close, new LinearLayout.LayoutParams(-1, dp(48)))"));
+ assert.ok(panel.includes("page.addView(website, page.getChildCount() - 1,"));
 });
 
 test('visible Start or resume control can restart a previously muted foreground voice session',()=>{

@@ -70,3 +70,6 @@ Physical Moto G Pure microphone/speaker quality, Start/Stop/save, provider sign-
 QuantaPhi fix/keyboard-resolver-1231 based on 90696ea. No coordinator lease issued.
 Reproduced clipping at 320×260 in nativeOverlay. After limiting status height and reserving composer space, scripts/keyboard-fit.py passed four sizes with unsent text preserved. Added API 30+ overlay IME padding and activity resize. Direct GitHub suite passed 30 checks, including implicit repair verbs and explicit repository names. Server creation validation retained.
 Next confirm Android CI and test the floating keyboard with a physical device. No deployment or device acceptance claimed.
+
+## 2026-12-18 09:36 UTC · staging/apk71 · a26005d
+Yellow 60%, one session spent, one estimated remaining. #kivxg2. Footer, ambient guard and consent source checks passed. Next verify Android build and phone with owner connected, hidden wake, revoke and playback. No lease or release.
