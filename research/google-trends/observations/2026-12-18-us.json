@@ -3,7 +3,7 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T08:31:02.747650Z",
+  "checked_at": "2026-12-18T09:01:14.341142Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
@@ -69,41 +69,6 @@
       ]
     },
     {
-      "query": "owen wilson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T07:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
-        "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
-        "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
-          "title": "'Stick' Renewed For Season 3 At Apple TV; Owen Wilson Golf Comedy",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA"
-        },
-        {
-          "url": "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
-          "title": "Apple TV’s beloved sports comedy “Stick” scores another round on the green with a season three renewal",
-          "publisher": "Apple",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx4xLOONeWuR8qt57Z6ufAJDyNE9Bb4Rl6-9ItJuseV-qYeF8TpU4QIlq2bA0"
-        },
-        {
-          "url": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
-          "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9dj-98vACM0t3IbFVLnMXnlWOysQCRR9NCohdBDZbxRoeiv1BM1lUwRnc7ws"
-        }
-      ]
-    },
-    {
       "query": "andrew garfield",
       "approx_searches": "100+",
       "published_at": "2026-12-18T07:50:00Z",
@@ -139,13 +104,48 @@
       ]
     },
     {
+      "query": "owen wilson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T07:50:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
+        "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
+        "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
+          "title": "'Stick' Renewed For Season 3 At Apple TV; Owen Wilson Golf Comedy",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA"
+        },
+        {
+          "url": "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
+          "title": "Apple TV’s beloved sports comedy “Stick” scores another round on the green with a season three renewal",
+          "publisher": "Apple",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx4xLOONeWuR8qt57Z6ufAJDyNE9Bb4Rl6-9ItJuseV-qYeF8TpU4QIlq2bA0"
+        },
+        {
+          "url": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
+          "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9dj-98vACM0t3IbFVLnMXnlWOysQCRR9NCohdBDZbxRoeiv1BM1lUwRnc7ws"
+        }
+      ]
+    },
+    {
       "query": "cillian murphy",
       "approx_searches": "100+",
       "published_at": "2026-12-18T07:50:00Z",
       "related_news_urls": [
         "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-finally-settles-cillian-010000804.html",
-        "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543"
+        "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
+        "https://www.theunionstar.com/calling-it-now-rdj-is-just-a-puppet-fans-theorise-original-doctor-doom-joseph-culps-premiere-arrival-hints-at-the-real-villain-twist/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2ldnwOFLhAjP4xzeBadqSpmaxeJY1VPq5XOxWr8oSZ94bkgZYJkumecgXnM",
       "image_credit": "Collider",
@@ -158,18 +158,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2ldnwOFLhAjP4xzeBadqSpmaxeJY1VPq5XOxWr8oSZ94bkgZYJkumecgXnM"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-finally-settles-cillian-010000804.html",
-          "title": "Avengers: Doomsday Finally Settles Cillian Murphy Rumors With Doctor Doom Detail",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD52lV6Geu7L0yOBtgFKFVFVUMF4-3qPqUnxIKM4EQymh_eg6nXinYfNuVwG8"
-        },
-        {
           "url": "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
           "title": "EXCLUSIVE: Avengers Doomsday directors address Cillian Murphy rumours, tease Colin Farrell team-up",
           "publisher": "JOE.ie",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1vMfyFjaMMF7wBC3rhCt1Qc6c-GYv_zpnZT4UlnaCS_Sci58V4SwUHK16Xfg"
+        },
+        {
+          "url": "https://www.theunionstar.com/calling-it-now-rdj-is-just-a-puppet-fans-theorise-original-doctor-doom-joseph-culps-premiere-arrival-hints-at-the-real-villain-twist/",
+          "title": "“Calling It Now RDJ Is Just a Puppet”: Fans Theorise Original Doctor Doom Joseph Culp’s Premiere Arrival Hints at the Real Villain Twist",
+          "publisher": "The Union Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiTASFV7s3psyErFSiOw7iq0Ur0829G7idLNPy82Sl4yrMHipJKXM0OhoNVgo"
         }
       ]
     },
@@ -213,39 +213,39 @@
       "approx_searches": "100+",
       "published_at": "2026-12-18T07:50:00Z",
       "related_news_urls": [
-        "https://www.wlwt.com/article/cohen-slusher-cause-of-death-blue-ash/74735667",
-        "https://www.fox19.com/2026/12/17/autopsy-report-reveals-more-about-11-year-old-found-dead-blue-ash/",
-        "https://www.wcpo.com/news/local-news/hamilton-county/blue-ash/coroners-report-sheds-new-light-on-death-of-11-year-old-blue-ash-boy"
+        "https://www.reuters.com/legal/litigation/airbaltic-wins-more-time-secure-rescue-funding-under-chapter-11-2026-12-18/",
+        "https://www.intellinews.com/latvian-parliament-speaker-urges-lithuania-to-invest-in-airbaltic-amid-e175mn-rescue/",
+        "https://www.flightglobal.com/airlines/2026/12/latvian-prime-minister-floats-rebranding-of-air-baltic-after-restructuring/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV8IaHnFMR8-s5r3pDEst4Zi6Cl8hkAJdJzToD-QFefDOVeQms98QnZsAZKm0",
-      "image_credit": "WLWT",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1sme9_HUORZcVjToYDoqvGnQhHEYLUqsejhXE6r-0dM5Yi7asCYoEglBPO68",
+      "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://www.wlwt.com/article/cohen-slusher-cause-of-death-blue-ash/74735667",
-          "title": "Coroner releases autopsy findings in death of 11-year-old boy in Blue Ash",
-          "publisher": "WLWT",
+          "url": "https://www.reuters.com/legal/litigation/airbaltic-wins-more-time-secure-rescue-funding-under-chapter-11-2026-12-18/",
+          "title": "AirBaltic wins more time to secure rescue funding under Chapter 11",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV8IaHnFMR8-s5r3pDEst4Zi6Cl8hkAJdJzToD-QFefDOVeQms98QnZsAZKm0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1sme9_HUORZcVjToYDoqvGnQhHEYLUqsejhXE6r-0dM5Yi7asCYoEglBPO68"
         },
         {
-          "url": "https://www.fox19.com/2026/12/17/autopsy-report-reveals-more-about-11-year-old-found-dead-blue-ash/",
-          "title": "11-year-old found dead in Blue Ash home died of natural causes, coroner says",
-          "publisher": "FOX19 | Cincinnati",
+          "url": "https://www.intellinews.com/latvian-parliament-speaker-urges-lithuania-to-invest-in-airbaltic-amid-e175mn-rescue/",
+          "title": "Latvian parliament speaker urges Lithuania to invest in airBaltic amid €175mn rescue",
+          "publisher": "IntelliNews",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns1eVWJ9Tm1uWcKh7LaxlNqPc09pXlfLLvuzCQjCcjqN41gwd0Or9LyVqWpY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3OkoXnjyIaUIhsYEteMy4jgtYRCZYzwpn56j7QYznYoSmpPQdtLpKb0Oo42M"
         },
         {
-          "url": "https://www.wcpo.com/news/local-news/hamilton-county/blue-ash/coroners-report-sheds-new-light-on-death-of-11-year-old-blue-ash-boy",
-          "title": "Autopsy reveals cause of death for 11-year-old Blue Ash boy as family questions findings",
-          "publisher": "WCPO 9 News",
+          "url": "https://www.flightglobal.com/airlines/2026/12/latvian-prime-minister-floats-rebranding-of-air-baltic-after-restructuring/",
+          "title": "Latvian prime minister floats rebranding of Air Baltic after restructuring",
+          "publisher": "FlightGlobal",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS674JFxZW46XkH_4QCwBFx-JHLdPzA8gc1pKXP75SZ2bqNLAgWOKVcIAHouvw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbXkfCBFohmJRrdrKz4uUotzPfPZYZvcKyJ1O7ksP6bAJL5UBmc-cp8mYNzcI"
         }
       ]
     },
     {
       "query": "florence pugh",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-18T07:30:00Z",
       "related_news_urls": [
         "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
@@ -315,7 +315,7 @@
     },
     {
       "query": "guardians of the galaxy",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-18T07:20:00Z",
       "related_news_urls": [
         "https://www.avclub.com/chris-pratt-idea-guardians-of-the-galaxy-vol-marvel-studios",
