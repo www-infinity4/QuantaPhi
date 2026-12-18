@@ -44,3 +44,6 @@ binding = "PUBLIC_TEXT"
 service = "infinity-rogers"
 environment = "production"
 entrypoint = "BubblesText"
+
+[otlp]
+binding = "OTLP"

@@ -1,3 +1,4 @@
+import {traceAgent} from './tracing.mjs';
 import {freeText} from './free-text.mjs';
 import {selectOwnerInference} from './owner-inference.mjs';
 import {hasUnverifiedContextVerification} from '../../bubbles-evidence-provenance.mjs';
@@ -949,7 +950,7 @@ async function runChatModel(env,model,options){
   throw Error('empty_gpt_response');
  };
  try{
-  const first=usable(await env.AI.run(model,options));
+  const first=usable(await traceAgent(env,{model,messages:options.messages,run:()=>env.AI.run(model,options)}));
   return {...first,verifiedModel:model};
  }catch(error){
   if(isAiQuotaError(error)||isAiRateLimitError(error)||
