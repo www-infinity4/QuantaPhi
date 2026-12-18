@@ -441,8 +441,16 @@ async function currentOwnerContext(query){
  try{
   const submitted=typeof keepChat!=='undefined'&&keepChat?{id:crypto.randomUUID(),role:'user',text:String(query).slice(0,6000),at:Date.now(),sessionId:thread}:null;
   currentSubmittedMessage=submitted;
-  let walletToken;
-  try{if(submitted)walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);}catch{}
+  let walletToken,timer;
+  try{
+   // Device recovery can require a five-second ledger lookup. Bound the
+   // wait without substituting another account or inventing a recipient.
+   if(submitted)walletToken=await Promise.race([
+    Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),
+    new Promise(resolve=>{timer=setTimeout(resolve,5500)})
+   ]);
+  }catch{}finally{clearTimeout(timer)}
+  if(ownerHeaders!==headers||activeThread!==thread||!ownerReady||currentSubmittedMessage!==submitted)return empty;
   const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},6500);
   const result=await response.json();
   if(!response.ok||!result.ok||ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
