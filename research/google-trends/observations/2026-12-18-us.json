@@ -3,118 +3,13 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T21:30:56.983937Z",
+  "checked_at": "2026-12-18T22:01:18.653442Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "daniela amodei net worth",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T21:10:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-        "https://fortune.com/2026/12/18/anthropic-cofounder-daniela-amodei-richest-self-made-woman-in-america-billionaire-career-built-on-impact/",
-        "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJsEApAEXBfJC-s5STTDgP53ao3cAir_kWEkcWZE9j5gHWtysxl6BARBjp-E",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-          "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJsEApAEXBfJC-s5STTDgP53ao3cAir_kWEkcWZE9j5gHWtysxl6BARBjp-E"
-        },
-        {
-          "url": "https://fortune.com/2026/12/18/anthropic-cofounder-daniela-amodei-richest-self-made-woman-in-america-billionaire-career-built-on-impact/",
-          "title": "With a $33 billion net worth, Anthropic president Daniela Amodei is America's richest self-made woman",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmMgNXsduPDOPv2-Hq3tRzbzeY1MhFRPK1RNX8N6xLktE95dee7h6-dMcdD1k"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/",
-          "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu_qqd7oZPHDwmK7Nxrnz8v0CvOhTPyeaIK7hPerwznnFCO_0UARWLdL6nocI"
-        }
-      ]
-    },
-    {
-      "query": "johnny depp new netflix project",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T20:50:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/johnny-depp-netflix-doc-series-1236777193/",
-        "https://ew.com/christina-ricci-reacts-johnny-depp-netflix-docuseries-12390865",
-        "https://www.yahoo.com/entertainment/celebrity/articles/christina-ricci-takes-aim-former-163045541.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlKC2-ATOk7bGgka853d9zTUHdhuM_wphkJ05FTdTApS72ybmNrCL_OsM2p1w",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/johnny-depp-netflix-doc-series-1236777193/",
-          "title": "Johnny Depp to Sit for 4-Part Netflix Doc Series (Exclusive)",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlKC2-ATOk7bGgka853d9zTUHdhuM_wphkJ05FTdTApS72ybmNrCL_OsM2p1w"
-        },
-        {
-          "url": "https://ew.com/christina-ricci-reacts-johnny-depp-netflix-docuseries-12390865",
-          "title": "Christina Ricci reacts to Netflix’s upcoming docuseries about her frequent former costar Johnny Depp",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbJ6zgKnKtI3CAFFvESP9d-OMzosNyvCRh0fm4CVtb3aBqVSvtUFxax2-jOMk"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/christina-ricci-takes-aim-former-163045541.html",
-          "title": "Christina Ricci Takes Aim at Former Costar Johnny Depp’s Upcoming Netflix Documentary",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK-Hkii6qQohLSigjitWOElJUYYpE1jQ_0Y2WoR2SIryxxGA_ODwleEEiuG3I"
-        }
-      ]
-    },
-    {
-      "query": "trae'shawn brown",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T20:50:00Z",
-      "related_news_urls": [
-        "https://www.al.com/alabamafootball/2026/12/alabama-re-signs-offensive-star-for-2027.html",
-        "https://tdalabamamag.com/2026/12/16/alabama-football-rushing-leader-provides-latest-on-pending-decision/",
-        "https://247sports.com/college/alabama/article/five-star-alabama-freshman-running-back-ej-crowell-returning-to-crimson-tide-for-2027-season-294412758/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl6kUHZL4DMbjN3-a_dAWq80We3wXERBsfPIoMQ0THNDMEOlJZbVVucN9UghQ",
-      "image_credit": "AL.com",
-      "news": [
-        {
-          "url": "https://www.al.com/alabamafootball/2026/12/alabama-re-signs-offensive-star-for-2027.html",
-          "title": "Alabama re-signs offensive star for 2027",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl6kUHZL4DMbjN3-a_dAWq80We3wXERBsfPIoMQ0THNDMEOlJZbVVucN9UghQ"
-        },
-        {
-          "url": "https://tdalabamamag.com/2026/12/16/alabama-football-rushing-leader-provides-latest-on-pending-decision/",
-          "title": "Alabama football rushing leader provides latest on pending decision",
-          "publisher": "Touchdown Alabama",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMw1MAZDiUcCKZdSYuNHXcLN198E8ZDowoHC3uI-L5ogKgxME3cXAE19v5gjw"
-        },
-        {
-          "url": "https://247sports.com/college/alabama/article/five-star-alabama-freshman-running-back-ej-crowell-returning-to-crimson-tide-for-2027-season-294412758/",
-          "title": "Five-star Alabama freshman running back EJ Crowell returning to Crimson Tide for 2027 season",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNuX5eOIxc3j1bTvUIN7PI9XwGBSH3Du9g98EXo_LBsFOETkK4qIP09XDs7cY"
-        }
-      ]
-    },
-    {
-      "query": "palworld fortnite",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T20:40:00Z",
+      "query": "palworld removed epic games store",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T21:40:00Z",
       "related_news_urls": [
         "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
         "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
@@ -147,212 +42,309 @@
       ]
     },
     {
-      "query": "lanisha cole",
+      "query": "nevada basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T21:40:00Z",
+      "related_news_urls": [
+        "https://nevadasportsnet.com/news/reporters/nevada-basketball-versus-colorado-state-three-keys-to-victory-and-a-prediction",
+        "https://www.sportsgambler.com/betting-tips/basketball/colorado-state-rams-vs-nevada-wolf-pack-prediction-odds-2026-12-18/",
+        "https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9lLZx3TMeP2n3rEEu4YEqjSQZb7MWzdrINNdgtlqs579rQlk75_Xxzp2cR-A",
+      "image_credit": "Nevada Sports Net",
+      "news": [
+        {
+          "url": "https://nevadasportsnet.com/news/reporters/nevada-basketball-versus-colorado-state-three-keys-to-victory-and-a-prediction",
+          "title": "Nevada basketball versus Colorado State: Three keys to victory and a prediction",
+          "publisher": "Nevada Sports Net",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9lLZx3TMeP2n3rEEu4YEqjSQZb7MWzdrINNdgtlqs579rQlk75_Xxzp2cR-A"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/colorado-state-rams-vs-nevada-wolf-pack-prediction-odds-2026-12-18/",
+          "title": "Colorado State vs Nevada Prediction, Picks & Odds | 18 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18",
+          "title": "Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKLZBnbKulnX3QKF8S4nicnfvazuoX5SZHqOcbZMELEl9Eo7ZLyQ9xt_vaQnY"
+        }
+      ]
+    },
+    {
+      "query": "economic sanctions",
       "approx_searches": "200+",
-      "published_at": "2026-12-18T20:40:00Z",
+      "published_at": "2026-12-18T21:40:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-lanisha-cole-relationship-140057209.html",
-        "https://graziadaily.co.uk/life/tv-and-film/lanisha-cole-age-career-relationship/",
-        "https://www.usmagazine.com/celebrity-news/news/nick-cannon-and-lanisha-coles-relationship-timeline/"
+        "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+        "https://www.iranintl.com/en/202612170713",
+        "https://nypost.com/2026/12/17/world-news/iran-is-moving-billions-in-gold-to-stay-afloat-under-us-sanctions-report/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRhq__mNt69tYl_n7OI7ylT3380ZwWDj99S8OD1er5FjcyGp8NsQzcyBbbDiA",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSlYK1-SoNg_FzzamB9INjwciwmlFs8y7lLcLYBycRuOo9IzD3FIfttOrbtnE",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-lanisha-cole-relationship-140057209.html",
-          "title": "Nick Cannon and LaNisha Cole’s Relationship Timeline: From Dating to Coparenting Daughter Onyx",
-          "publisher": "Yahoo",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+          "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRhq__mNt69tYl_n7OI7ylT3380ZwWDj99S8OD1er5FjcyGp8NsQzcyBbbDiA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSlYK1-SoNg_FzzamB9INjwciwmlFs8y7lLcLYBycRuOo9IzD3FIfttOrbtnE"
         },
         {
-          "url": "https://graziadaily.co.uk/life/tv-and-film/lanisha-cole-age-career-relationship/",
-          "title": "Meet Raising the Cannons' LaNisha Cole, including her new relationship...",
-          "publisher": "Grazia Daily UK",
+          "url": "https://www.iranintl.com/en/202612170713",
+          "title": "Iran turns to gold to evade US sanctions - NYT",
+          "publisher": "Iran International",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3BBBphKj1aIPV2MMG-a9_tJXzsA_Hc4uc_UZh1L6M_fCP1HPPcJ5Q0mGlaTw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfXmpJLqf7uuos2PoHsNWDPtxRZ7tLDwzDvCAaikM9pyJHXVNCb--WS-7Af-w"
         },
         {
-          "url": "https://www.usmagazine.com/celebrity-news/news/nick-cannon-and-lanisha-coles-relationship-timeline/",
-          "title": "Nick Cannon and LaNisha Cole’s Relationship Timeline: From Dating to Coparenting Daughter Onyx",
-          "publisher": "Us Weekly",
+          "url": "https://nypost.com/2026/12/17/world-news/iran-is-moving-billions-in-gold-to-stay-afloat-under-us-sanctions-report/",
+          "title": "Iran is moving billions in gold to stay afloat under US sanctions, blockade: report",
+          "publisher": "New York Post",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOLrq_gjDMmkNmOXi6_1vtf3q4vRzYN2-kYI8RkwUE9lDIyxE-BQObVGwsd7s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGXvr6v2nmMIwkD5uAD-b7HwaCINYIDDqxM5LIBYmwVtWQuZRVAKtNYE1rDYk"
         }
       ]
     },
     {
-      "query": "jay hill",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T20:30:00Z",
+      "query": "student loans",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T21:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/rapid-fire-cincinnati-questions-uc-180713215.html",
-        "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/18/cincinnati-football-gasparilla-bowl-coach-nic-cardwell-jay-hill/93249749007/",
-        "https://gobearcats.com/news/2026/12/09/cincinnati-announces-cardwell-grant-and-palazeti-to-return-in-2027"
+        "https://www.nbcnews.com/news/education/trump-student-loan-overhaul-save-borrowers-higher-bills-grim-choices-rcna613377",
+        "https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse/",
+        "https://www.11alive.com/video/news/education/student-loans-costing-hundred-more-a-month/85-8390aa01-f761-420f-9fe6-5fdbf13b5eb3"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTi9_tChuiceB92wTBgt8tdkWIo72pep8A8vl5qd40vNgQrgy1SvIMzvtedAqc",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEfCZaoeRC1CWDkcbo6UE_bqmewZNVoU16_tYK6z1WPUU93oMuew2amfBHXDc",
+      "image_credit": "NBC News",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/rapid-fire-cincinnati-questions-uc-180713215.html",
-          "title": "Rapid fire Cincinnati questions with new UC Bearcats football coach",
+          "url": "https://www.nbcnews.com/news/education/trump-student-loan-overhaul-save-borrowers-higher-bills-grim-choices-rcna613377",
+          "title": "Trump’s student loan overhaul leaves borrowers with higher bills and grim choices",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEfCZaoeRC1CWDkcbo6UE_bqmewZNVoU16_tYK6z1WPUU93oMuew2amfBHXDc"
+        },
+        {
+          "url": "https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse/",
+          "title": "The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse",
+          "publisher": "The Hechinger Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF2I9v7aOTUUTE1TUdHeNpwiDEsL9JMzS5h9PvGRRFO4h7vxCo5X7mipoe4Ro"
+        },
+        {
+          "url": "https://www.11alive.com/video/news/education/student-loans-costing-hundred-more-a-month/85-8390aa01-f761-420f-9fe6-5fdbf13b5eb3",
+          "title": "Student loans costing hundred more a month",
+          "publisher": "11Alive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAApfA-TTaK5FtxmYPLSUuh7cXT9dYD2wMwIdt-6y_g5jgV-8NeYARCCeJ_SI"
+        }
+      ]
+    },
+    {
+      "query": "mls cup final",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T21:20:00Z",
+      "related_news_urls": [
+        "https://www.mlssoccer.com/playoffs/2026/news/mls-cup-2026-vancouver-whitecaps-new-england-revolution-go-for-glory",
+        "https://www.revolutionsoccer.net/news/mls-cup-2026-presented-by-audi-preview-revs-aim-to-take-home-first-mls-cup-title-against-vancouver",
+        "https://sports.yahoo.com/soccer/article/mls-cup-clint-dempsey-hopes-revolution-can-shed-buffalo-bills-label-vs-whitecaps-195431741.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR08DAjNy7qtzQaXRnS0tROBWObQiKwpyUi08yfrxdhcGWk7NbzT60oOUg20Jc",
+      "image_credit": "MLSsoccer.com",
+      "news": [
+        {
+          "url": "https://www.mlssoccer.com/playoffs/2026/news/mls-cup-2026-vancouver-whitecaps-new-england-revolution-go-for-glory",
+          "title": "MLS Cup 2026: Vancouver Whitecaps & New England Revolution go for glory",
+          "publisher": "MLSsoccer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR08DAjNy7qtzQaXRnS0tROBWObQiKwpyUi08yfrxdhcGWk7NbzT60oOUg20Jc"
+        },
+        {
+          "url": "https://www.revolutionsoccer.net/news/mls-cup-2026-presented-by-audi-preview-revs-aim-to-take-home-first-mls-cup-title-against-vancouver",
+          "title": "MLS Cup 2026 presented by Audi Preview | Revs aim to take home first MLS Cup title against Whitecaps",
+          "publisher": "revolutionsoccer.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwL7lskbeKwTjngDzSaNY64swFa4zMdLCf-ajf2jdL1tyA90Uoti2wZ2dtdLs"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/article/mls-cup-clint-dempsey-hopes-revolution-can-shed-buffalo-bills-label-vs-whitecaps-195431741.html",
+          "title": "MLS Cup: Clint Dempsey hopes Revolution can shed 'Buffalo Bills' label vs. Whitecaps",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTi9_tChuiceB92wTBgt8tdkWIo72pep8A8vl5qd40vNgQrgy1SvIMzvtedAqc"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/18/cincinnati-football-gasparilla-bowl-coach-nic-cardwell-jay-hill/93249749007/",
-          "title": "Is Jay Hill coaching in Gasparilla Bowl? Who is coaching Cincinnati vs Alabama?",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHWFZh0C76sF7Nf6fjSFnomqlfZuK4YeelJbKqia3mBqlqKLvopBlGsy6IeEI"
-        },
-        {
-          "url": "https://gobearcats.com/news/2026/12/09/cincinnati-announces-cardwell-grant-and-palazeti-to-return-in-2027",
-          "title": "Cincinnati Announces Cardwell, Grant and Palazeti to Return in 2027",
-          "publisher": "University of Cincinnati Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQePJ_ddFkGZlsYqCbwY24HwwHlWljc7N-9Vggdb_34lEIG9M8KxNKADuHmcvs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRshs-wDzlAcMH0uk8hD-Qtw-eN_ofFXAW8Q71x4eNIoHQUSx9k9NAZQ0l5Klw"
         }
       ]
     },
     {
-      "query": "meghan lilibet coordinated christmas look",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T20:20:00Z",
+      "query": "chipper jones",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T21:20:00Z",
       "related_news_urls": [
-        "https://people.com/meghan-markle-prince-harry-family-christmas-photo-echoes-princess-diana-snap-sons-12389248",
-        "https://www.cnn.com/2026/12/16/uk/harry-meghan-2026-christmas-card-scli-intl",
-        "https://www.elle.com/culture/celebrities/a74713242/meghan-markle-archie-lilibet-christmas-family-portrait-2026/"
+        "https://timesofindia.indiatimes.com/sports/nfl/news/chipper-jones-makes-bold-claim-about-modern-mlb-fastballs-but-reveals-the-one-pitch-that-still-gives-him-nightmares/articleshow/136862874.cms",
+        "https://www.sportskeeda.com/baseball/news-i-don-t-care-hard-throw-chipper-jones-clarifies-joey-votto-s-important-question-modern-pitching-style"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4d8DL8_eQkmZI1QQTBUz_Nz-1npBh_yUkUaOSxfrJgfhEzu3M94y0WnRRRxQ",
+      "image_credit": "The Times of India",
       "news": [
         {
-          "url": "https://people.com/meghan-markle-prince-harry-family-christmas-photo-echoes-princess-diana-snap-sons-12389248",
-          "title": "Meghan Markle and Prince Harry’s Family Christmas Photo Echoes Princess Diana Snap with Sons",
-          "publisher": "People.com",
+          "url": "https://timesofindia.indiatimes.com/sports/nfl/news/chipper-jones-makes-bold-claim-about-modern-mlb-fastballs-but-reveals-the-one-pitch-that-still-gives-him-nightmares/articleshow/136862874.cms",
+          "title": "Chipper Jones makes bold claim about modern MLB fastballs but reveals the one pitch that still gives him",
+          "publisher": "The Times of India",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4d8DL8_eQkmZI1QQTBUz_Nz-1npBh_yUkUaOSxfrJgfhEzu3M94y0WnRRRxQ"
         },
         {
-          "url": "https://www.cnn.com/2026/12/16/uk/harry-meghan-2026-christmas-card-scli-intl",
-          "title": "Harry and Meghan’s Christmas card offers glimpse of UK home life",
-          "publisher": "CNN",
+          "url": "https://www.sportskeeda.com/baseball/news-i-don-t-care-hard-throw-chipper-jones-clarifies-joey-votto-s-important-question-modern-pitching-style",
+          "title": "“I don’t care how hard you throw” - Chipper Jones clarifies Joey Votto’s important question about modern pitching style",
+          "publisher": "Sportskeeda",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvUpvi_erfVz8iG77-aCIWN_KKnF4-6PeOyZcpielLbS2HNpuKu9McRD2v3IQ"
-        },
-        {
-          "url": "https://www.elle.com/culture/celebrities/a74713242/meghan-markle-archie-lilibet-christmas-family-portrait-2026/",
-          "title": "Meghan Markle Shares a Rare Look at Archie and Lilibet in Her Christmas Family Portrait",
-          "publisher": "ELLE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRoUlb2u8IUASesMTLV28-Cb6tQqTbwWgQVQLwE06vZeZiiWs7nW6qwwYZ7Ls"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkZd8rcf3qTz0DO_5R6QpupPycmn61XlXXfSE-shoqCssY9k2Yi93U5a_y6eU"
         }
       ]
     },
     {
-      "query": "eric weinberg",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T20:20:00Z",
+      "query": "college playoff schedule",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T21:20:00Z",
       "related_news_urls": [
-        "https://abc7.com/post/deadlocked-jury-is-told-resume-deliberations-trial-eric-weinberg-scrubs-producer-charged-rape/20175892/",
-        "https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334/",
-        "https://www.latimes.com/california/story/2026-12-18/sex-crimes-trial-scrubs-producer-verdict"
+        "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
+        "https://sports.yahoo.com/college-football/articles/college-football-bowl-games-tv-181658046.html",
+        "https://www.actionnetwork.com/ncaaf/college-football-picks-best-bets-predictions-ncaaf-friday-dec-18"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFyC3lQVy8ItXr3p64rWeQIlma9QkO9PMqOhIe6UX79frtD0vfmQmRVMJNzY",
-      "image_credit": "ABC7 Los Angeles",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl6hU5-drxC2Ni-WtjsvrbdAfC7OmDk4c3JKtea-ZIKFAz82_tcAccp56vz8Q",
+      "image_credit": "NCAA.com",
       "news": [
         {
-          "url": "https://abc7.com/post/deadlocked-jury-is-told-resume-deliberations-trial-eric-weinberg-scrubs-producer-charged-rape/20175892/",
-          "title": "Former 'Scrubs' producer Eric Weinberg convicted by LA County jury on multiple counts of rape and sexual assault",
-          "publisher": "ABC7 Los Angeles",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
+          "title": "2026-27 College Football Playoff schedule, dates, TV channel, sites",
+          "publisher": "NCAA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFyC3lQVy8ItXr3p64rWeQIlma9QkO9PMqOhIe6UX79frtD0vfmQmRVMJNzY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl6hU5-drxC2Ni-WtjsvrbdAfC7OmDk4c3JKtea-ZIKFAz82_tcAccp56vz8Q"
         },
         {
-          "url": "https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334/",
-          "title": "‘Scrubs’ Writer Eric Weinberg Convicted on 11 Felony Counts of Rape and Sex Assault",
-          "publisher": "Variety",
+          "url": "https://sports.yahoo.com/college-football/articles/college-football-bowl-games-tv-181658046.html",
+          "title": "College Football Bowl Games on TV Today: Full CFB Schedule for Friday, Dec. 18",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa-mENuwrnHSGVybBg8z0slQFG2aLHEuADUS8eS54_qzvFGuWy6p8z913UcRc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLdkrXHieS13giIZ-j5VBC831-_bq6JJmzfOcIjL_JhIkOJzHe9haCtFIJD78"
         },
         {
-          "url": "https://www.latimes.com/california/story/2026-12-18/sex-crimes-trial-scrubs-producer-verdict",
-          "title": "Former ‘Scrubs’ producer convicted of sexually assaulting women he lured to his home",
-          "publisher": "Los Angeles Times",
+          "url": "https://www.actionnetwork.com/ncaaf/college-football-picks-best-bets-predictions-ncaaf-friday-dec-18",
+          "title": "College Football Picks, Best Bets: Our Top 4 Predictions for Friday, Dec. 18",
+          "publisher": "Action Network",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOTCww03c5knln-_gvmy8mZs1roI1TQMN4KSX2-odackJA3DzOZrFQKkACBxg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNIOswYsyzjRRnrre5gSMp1Yv-YgfeDzbggq0a0lrIUB7naw-udMw6aAvvnJw"
         }
       ]
     },
     {
-      "query": "brittany mahomes faux bob",
+      "query": "military draft",
       "approx_searches": "1000+",
-      "published_at": "2026-12-18T20:00:00Z",
+      "published_at": "2026-12-18T21:20:00Z",
       "related_news_urls": [
-        "https://people.com/brittany-mahomes-debuts-fresh-blonde-bob-hairstyle-at-chiefs-holiday-party-12393121",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/brittany-mahomes-goes-wild-micro-115148698.html",
-        "https://www.thefashionspot.com/fashion-news/995418-brittany-mahomes-bow-micro-minidress-carolina-herrera"
+        "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
+        "https://www.rd.com/article/automatically-register-military-draft-database/",
+        "https://www.wafb.com/2026/12/17/american-men-ages-18-25-will-soon-be-automatically-registered-potential-draft/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnGP69VONU_bxqM8RcZk_FiuPrvWAYxWreC2LZMFgN3n6jfmRSUBDMKB2KFSU",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX5ofVbPtyMpG-W1LmcyUm4eDrpaaUS7X7kTFg9ZnSmSGZTXIAbEeCCeKe1V8",
+      "image_credit": "The Hill",
       "news": [
         {
-          "url": "https://people.com/brittany-mahomes-debuts-fresh-blonde-bob-hairstyle-at-chiefs-holiday-party-12393121",
-          "title": "Brittany Mahomes Debuts ‘Fresh Blonde Bob’ Hairstyle at Chiefs WAGs Holiday Party",
-          "publisher": "People.com",
+          "url": "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
+          "title": "Automatic draft registration to start Friday with no plan in place",
+          "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnGP69VONU_bxqM8RcZk_FiuPrvWAYxWreC2LZMFgN3n6jfmRSUBDMKB2KFSU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX5ofVbPtyMpG-W1LmcyUm4eDrpaaUS7X7kTFg9ZnSmSGZTXIAbEeCCeKe1V8"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/brittany-mahomes-goes-wild-micro-115148698.html",
-          "title": "Brittany Mahomes Goes Wild in a Micro Minidress for Chiefs Christmas Party",
-          "publisher": "Yahoo",
+          "url": "https://www.rd.com/article/automatically-register-military-draft-database/",
+          "title": "The U.S. Will Automatically Register All Young Men in the Military Draft Database Starting Soon—Here’s What to Know",
+          "publisher": "Reader's Digest",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSr8T6Qum89R6WmbZzQzOce7f_3LPFFray-pWSG0QHVTo_CqmYCqDPhYvd6IyA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnTZZXRrqyK8pl8kMJd2i2TI2ihHmaRrrvTvmnhxOrpsEzTFYFGRjcUi2kXWA"
         },
         {
-          "url": "https://www.thefashionspot.com/fashion-news/995418-brittany-mahomes-bow-micro-minidress-carolina-herrera",
-          "title": "Brittany Mahomes’ Carolina Herrera Micro Minidress Comes Wrapped in Bows",
-          "publisher": "theFashionSpot",
+          "url": "https://www.wafb.com/2026/12/17/american-men-ages-18-25-will-soon-be-automatically-registered-potential-draft/",
+          "title": "American men ages 18 to 25 will soon be automatically registered for potential draft",
+          "publisher": "WAFB",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzwJgbjJwCpMz58bexEwYWzQn2nfeHQgvXti1CF0RRXrz7HG0rzL9nF2OEgYY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxp05jPwqdPa_Xp7ZF3ebWqv9sG5EtTqeAdvovM8SOIqMB1axf5mSmuWPJED4"
         }
       ]
     },
     {
-      "query": "west brom vs sheffield united",
+      "query": "beyonce",
       "approx_searches": "500+",
-      "published_at": "2026-12-18T20:00:00Z",
+      "published_at": "2026-12-18T21:20:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm3vg4dzl163t",
-        "https://www.skysports.com/football/live-blog/13623716/west-brom-vs-sheffield-united-live-championship-match-updates-score-stream-and-free-highlights",
-        "https://ca.sports.yahoo.com/news/townsend-month-ankle-injury-115607952.html"
+        "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+        "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/",
+        "https://ktla.com/entertainment/beyonce-to-join-jay-z-during-sb-lxi-halftime-performance-report/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSqzHhk3l6fg7hHdmqnXjyBU0NhpgUo2DdDc0hfWiQ-yLJGl1g_BKe5Mwdnho",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxPiH8fMlEheveY9wqtNCEswAZOJrhMtUz2YZxhiopDzTzE5ZQl7xB094AQKw",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cm3vg4dzl163t",
-          "title": "West Bromwich Albion vs Sheffield United: Championship stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+          "title": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSqzHhk3l6fg7hHdmqnXjyBU0NhpgUo2DdDc0hfWiQ-yLJGl1g_BKe5Mwdnho"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxPiH8fMlEheveY9wqtNCEswAZOJrhMtUz2YZxhiopDzTzE5ZQl7xB094AQKw"
         },
         {
-          "url": "https://www.skysports.com/football/live-blog/13623716/west-brom-vs-sheffield-united-live-championship-match-updates-score-stream-and-free-highlights",
-          "title": "West Brom vs Sheffield United LIVE! Championship match updates, score, stream and free highlights",
-          "publisher": "Sky Sports",
+          "url": "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/",
+          "title": "Beyonce will reportedly join Jay-Z for the 2027 halftime show performance",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrt1-AF-suC_BeeRKFSKoby3-tqIrMvaL6NT0qQcOmroCjUs1zXhhNExvqazo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdRmxaAnICci7UxNjb0abkz1--9q0TpE16EmZvv5PGI_HHMeUyRav2Xg5I5V8"
         },
         {
-          "url": "https://ca.sports.yahoo.com/news/townsend-month-ankle-injury-115607952.html",
-          "title": "Townsend out for up to a month with ankle injury",
-          "publisher": "Yahoo Sports",
+          "url": "https://ktla.com/entertainment/beyonce-to-join-jay-z-during-sb-lxi-halftime-performance-report/",
+          "title": "Beyoncé to join Jay-Z during SB LXI halftime performance: report",
+          "publisher": "KTLA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFyrcr0YnTPQXk4lZGn7x9zcCibCbbj47JLlnYz-sdmgQrX1CQwtLE0u4mn_g"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7ZianNCUdR1BLOaBApF2fxn8xGvzSnoWxus4MQ1geB28FnYyHoiDGOnL-eSM"
+        }
+      ]
+    },
+    {
+      "query": "texas high school football state championship 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T21:10:00Z",
+      "related_news_urls": [
+        "https://www.fox44news.com/sports/high-school-sports/how-to-watch-the-2026-uil-texas-high-school-football-state-championships/",
+        "https://cw33.com/sports/how-to-watch-the-texas-high-school-football-state-championship-games/",
+        "https://www.fox4news.com/news/10-north-texas-football-teams-playing-uil-state-championships"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmRqVo8w3V2IGl_b3hq0BmCHd9NZMZaYrckGlYW_D6tBNTvv28pgwhK05GOsc",
+      "image_credit": "KWKT - FOX 44",
+      "news": [
+        {
+          "url": "https://www.fox44news.com/sports/high-school-sports/how-to-watch-the-2026-uil-texas-high-school-football-state-championships/",
+          "title": "How To Watch the 2026 UIL Texas High School Football State Championships",
+          "publisher": "KWKT - FOX 44",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmRqVo8w3V2IGl_b3hq0BmCHd9NZMZaYrckGlYW_D6tBNTvv28pgwhK05GOsc"
+        },
+        {
+          "url": "https://cw33.com/sports/how-to-watch-the-texas-high-school-football-state-championship-games/",
+          "title": "How to watch the Texas High School Football State Championship games",
+          "publisher": "CW33.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlChFoooS5aoBjeZ99SUUoZxmFI-xDROsTs5tm-M5W6Ht6Ypa34DyJ7TOtUmM"
+        },
+        {
+          "url": "https://www.fox4news.com/news/10-north-texas-football-teams-playing-uil-state-championships",
+          "title": "10 North Texas football teams are playing for UIL state championships",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-uVqTbYQ6PcbjwXOiRtd8qgkM-BHmFuKoe0eixhhB9VeTPiltyuUvQ0-JOO4"
         }
       ]
     }
