@@ -3,12 +3,327 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T17:01:21.227585Z",
+  "checked_at": "2026-12-18T17:31:02.552428Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cook islands",
+      "query": "blackhawks vs senators",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T17:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-preview-december-18-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/chicago-blackhawks-vs-ottawa-senators-prediction-odds-2026-12-18/",
+        "https://sports.yahoo.com/nhl/articles/blackhawks-vs-senators-global-series-114924079.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-preview-december-18-2026",
+          "title": "Blackhawks vs. Senators projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/chicago-blackhawks-vs-ottawa-senators-prediction-odds-2026-12-18/",
+          "title": "Chicago Blackhawks vs Ottawa Senators Prediction, Picks & Odds | 18 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSL1rRx95plrYwDavpAqVjkei-FYr7e_HbAwf7u7C0ZHy3BA1ap3hNyZRgb_6U"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/blackhawks-vs-senators-global-series-114924079.html",
+          "title": "Blackhawks vs. Senators: Global Series Opener, Preview, Lineups, & Watch Game 35",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA8QuqAzxpDqSVlQb1gXgxiqWxUiNB7XnFcJDMIa83KgO0scD0FvehU5ds5uc"
+        }
+      ]
+    },
+    {
+      "query": "playstation plus",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T17:10:00Z",
+      "related_news_urls": [
+        "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
+        "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/",
+        "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzZp2r7N7gYHw56_OGYhUDnxDZLpMRGRFfcErbfO2_agE-4HqX3mnKA8jI1ts",
+      "image_credit": "PlayStation.Blog",
+      "news": [
+        {
+          "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
+          "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
+          "publisher": "PlayStation.Blog",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzZp2r7N7gYHw56_OGYhUDnxDZLpMRGRFfcErbfO2_agE-4HqX3mnKA8jI1ts"
+        },
+        {
+          "url": "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/",
+          "title": "PlayStation Plus Officially Adds 10/10 Space RPG Masterpiece for Free",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5_yz9g9PFfXDjDaVWwpm2B4KrtrrihUBNY5BbmwPSZMWzD7PFTzvCVy-CyKw"
+        },
+        {
+          "url": "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers",
+          "title": "'We Can't Wait to Show You What's Coming to PS Plus in 2027': Sony Hypes Big Year for PS5 Subscribers",
+          "publisher": "Push Square",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH7D6sgVP7RIRHdDk_ZjawPA-zNxdxbOttJHU9mnuX-YiUwt6pcR-tI8IlOqM"
+        }
+      ]
+    },
+    {
+      "query": "sinkhole brooklyn",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T17:10:00Z",
+      "related_news_urls": [
+        "https://abc7ny.com/post/water-main-break-floods-fourth-avenue-sunset-park-brooklyn/20174568/",
+        "https://pix11.com/news/water-main-break-leads-to-massive-sinkhole-in-brooklyn-no-injuries/",
+        "https://www.cbsnews.com/newyork/video/massive-sinkhole-opens-building-evacuated-in-sunset-park-brooklyn/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbEtXv5CB6zPKBFLwnQyddIeYcihfVyj3-w-Iq9Hce4OVfZvjelXOSsPQ2h0c",
+      "image_credit": "ABC7 New York",
+      "news": [
+        {
+          "url": "https://abc7ny.com/post/water-main-break-floods-fourth-avenue-sunset-park-brooklyn/20174568/",
+          "title": "Water main break opens sinkhole in Sunset Park, Brooklyn",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbEtXv5CB6zPKBFLwnQyddIeYcihfVyj3-w-Iq9Hce4OVfZvjelXOSsPQ2h0c"
+        },
+        {
+          "url": "https://pix11.com/news/water-main-break-leads-to-massive-sinkhole-in-brooklyn-no-injuries/",
+          "title": "Water main break leads to massive sinkhole in Brooklyn; no injuries",
+          "publisher": "PIX11",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2NIRaDLlYXL9I5xdF3EtzZg9JCH6yNDGm1ANVhZmZjVhc-Pc5zayzA_joT_I"
+        },
+        {
+          "url": "https://www.cbsnews.com/newyork/video/massive-sinkhole-opens-building-evacuated-in-sunset-park-brooklyn/",
+          "title": "Massive sinkhole opens, building evacuated in Sunset Park, Brooklyn",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsP4cV5TKtWFB4w8vHbxnJLUyqgB1JyT9zuWT2tjmrDIU8IEasTNsvE5dn3JI"
+        }
+      ]
+    },
+    {
+      "query": "uic basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T17:10:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/charlotte-49ers-vs-uic-flames-prediction-odds-2026-12-18/",
+        "https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18",
+        "https://sports.yahoo.com/mens-college-basketball/articles/uic-hosts-tillery-charlotte-092228995.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/charlotte-49ers-vs-uic-flames-prediction-odds-2026-12-18/",
+          "title": "Charlotte vs UIC Prediction, Picks & Odds | 18 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18",
+          "title": "Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDePxueDH1BDcPpUgfiKDDIZXJBFY3XQhsZcRGm_bODfJjPHc63t7YPAk281c"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/uic-hosts-tillery-charlotte-092228995.html",
+          "title": "UIC hosts Tillery and Charlotte",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuvMgIoQeoPK2WJMaBnd5uH8BQoTtt2_lQ5Xo4nX6QbbLyf8JaXd8s-HBp2E0"
+        }
+      ]
+    },
+    {
+      "query": "cártel de jalisco nueva generación",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T17:10:00Z",
+      "related_news_urls": [
+        "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
+        "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/",
+        "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2ZIilsdFXYUJU1FN7KZiLP2KHHxYwul4Q-C6qhAEAnb4L4LEHPqXCc6obOJo",
+      "image_credit": "Aristegui Noticias",
+      "news": [
+        {
+          "url": "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
+          "title": "EEUU desarticula red de lavado y tráfico de drogas encabezada por mexicano",
+          "publisher": "Aristegui Noticias",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2ZIilsdFXYUJU1FN7KZiLP2KHHxYwul4Q-C6qhAEAnb4L4LEHPqXCc6obOJo"
+        },
+        {
+          "url": "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/",
+          "title": "Decomisan 116 kilos de cocaína a Cártel Jalisco Nueva Generación",
+          "publisher": "Qué Pasa",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4lsZz2yOX33PGNsFX9gckuXAfV_D7jrpZL10CV3q-P5y0GGZPo_UB76B-3Ic"
+        },
+        {
+          "url": "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/",
+          "title": "Así operaba la red de tráfico de cocaína y fentanilo liderada por un mexicano en EEUU",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzzpVeO2Qh4d0bQPryfgQf-gLCeJEGO2i8zYk_aUzBD6K2l9oSMM0a5-yQ-qU"
+        }
+      ]
+    },
+    {
+      "query": "frosinone - lazio",
       "approx_searches": "500+",
+      "published_at": "2026-12-18T17:00:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/calcio/fantanews/18-12-2026/frosinone-lazio-formazioni-ufficiali-tutti-titolari.shtml",
+        "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
+        "https://www.tunews24.it/2026/12/18/calo-frosinone-lazio/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkzKd7ra_UD8x6rzO2fiJcSI-lFBJRvFA0-47SRJzV5vl-OaMhVRQ41HFVwgc",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/calcio/fantanews/18-12-2026/frosinone-lazio-formazioni-ufficiali-tutti-titolari.shtml",
+          "title": "Frosinone-Lazio, le formazioni ufficiali: Alvini con Kvernadze, Gattuso punta su Rovella",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkzKd7ra_UD8x6rzO2fiJcSI-lFBJRvFA0-47SRJzV5vl-OaMhVRQ41HFVwgc"
+        },
+        {
+          "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
+          "title": "Perché Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlrIcTnPkv8vgLMygG0j2cslhe7om5kE3lg_AGjEPGS1Lupg9LDtrdWkNWonc"
+        },
+        {
+          "url": "https://www.tunews24.it/2026/12/18/calo-frosinone-lazio/",
+          "title": "Frosinone-Lazio, ciociari a caccia dell'impresa. Calò carica lo Stirpe: \"Giocheremo a viso aperto\"",
+          "publisher": "Tu News 24",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiJnpU10wyLjdzxFtvi0Qts1d_3KxmL6BVK23ImceFXQ-NqYbkb6S3_-G0ktQ"
+        }
+      ]
+    },
+    {
+      "query": "ming tsai",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T17:00:00Z",
+      "related_news_urls": [
+        "https://people.com/chef-ming-tsai-announces-wife-polly-has-died-12390526",
+        "https://www.imdb.com/news/ni66159553/?ref_=nwc_art_perm",
+        "https://www.tvinsider.com/1344348/food-network-ming-tsai-mourns-death-of-wife-polly/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYlRzkKu2lW0q5GXPKcvVYJ_FSXZ4ckytFigl7gogwuwLMLiCW8j5_UFXBWog",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/chef-ming-tsai-announces-wife-polly-has-died-12390526",
+          "title": "Chef Ming Tsai Announces Wife Polly Has Died 9 Years After Lung Cancer Diagnosis",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYlRzkKu2lW0q5GXPKcvVYJ_FSXZ4ckytFigl7gogwuwLMLiCW8j5_UFXBWog"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66159553/?ref_=nwc_art_perm",
+          "title": "Food Network’s Ming Tsai Mourns Death of Wife After Longtime Cancer Battle",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHI9drJVVPE28JgJx3kbZPoPhdMmyLEUW3cv2a6kASBBJjqadqn0cGQUrxJ44"
+        },
+        {
+          "url": "https://www.tvinsider.com/1344348/food-network-ming-tsai-mourns-death-of-wife-polly/",
+          "title": "Former Food Network Star Ming Tsai Mourns Death of Wife Polly",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0usBLaEQ-ZDUu2R49boLA15pyM4_pl0Epb6xjoFnB5iNJ-w3VZnwrbsHsRCc"
+        }
+      ]
+    },
+    {
+      "query": "frosinone vs lazio",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T16:50:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
+        "https://www.goal.com/en/originals/former-shoe-salesman-massimiliano-alvini-turned-fearless-frosinone-most-exciting-serie-a/bltd356acec2606898c",
+        "https://rg.org/news/soccer/roma-vs-juventus-atalanta-vs-napoli-serie-a-matchweek-16-odds"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3_hFRMP95Qo-o1v14xqUxoAfRmqrlnvpmWK2GmqYj0j2E_46srrnxvL1GMJE",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
+          "title": "Preview: Frosinone vs Lazio - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3_hFRMP95Qo-o1v14xqUxoAfRmqrlnvpmWK2GmqYj0j2E_46srrnxvL1GMJE"
+        },
+        {
+          "url": "https://www.goal.com/en/originals/former-shoe-salesman-massimiliano-alvini-turned-fearless-frosinone-most-exciting-serie-a/bltd356acec2606898c",
+          "title": "How former shoe salesman Massimiliano Alvini turned fearless Frosinone into the most exciting side in Serie A",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-37UiCp9sQ8OL_PkxZc2FEGgd2n7a66_3USi5zuKjYFh81GLX3oihueiw70Q"
+        },
+        {
+          "url": "https://rg.org/news/soccer/roma-vs-juventus-atalanta-vs-napoli-serie-a-matchweek-16-odds",
+          "title": "Serie A Matchweek 16 Odds: Roma Vs Juventus Best Bets",
+          "publisher": "RG.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5vP-rwvf5cAy0wopPxRhrmerVo4q04gTN6geT7rNBuds3CS9yvvBWBBvYAcw"
+        }
+      ]
+    },
+    {
+      "query": "scarlett johansson netflix sci-fi movie",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T16:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
+        "https://movieweb.com/ray-gunn-scarlett-johansson-rotten-tomatoes-audience-score/",
+        "https://www.economist.com/the-world-in-brief/2026/12/17/e50ef014-a65a-4c8b-a549-a8483b75c12a"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqhFqGPAFAuVaXfbz-hBGUhvKg36vo5aiQTmGTWVsMrNk6jLXNwAXGbon4gcs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
+          "title": "‘Ray Gunn’ Review: Welcome to the Future",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqhFqGPAFAuVaXfbz-hBGUhvKg36vo5aiQTmGTWVsMrNk6jLXNwAXGbon4gcs"
+        },
+        {
+          "url": "https://movieweb.com/ray-gunn-scarlett-johansson-rotten-tomatoes-audience-score/",
+          "title": "Scarlett Johansson's New Netflix Sci-Fi Action Movie Is Near-Perfect on Rotten Tomatoes",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwqYe4ggT5mccrblF9xuTDw89012S0lVZY4qjXXeTSyDrcmS55OTma0czfc_M"
+        },
+        {
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/17/e50ef014-a65a-4c8b-a549-a8483b75c12a",
+          "title": "A film noir of the future",
+          "publisher": "The Economist",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuUWh7jSVWH1Yo3XvliDAMYvOEFu3P6-miqlGl1kbj6ID8sJrYugzQEk3-JpU"
+        }
+      ]
+    },
+    {
+      "query": "cook islands",
+      "approx_searches": "2000+",
       "published_at": "2026-12-18T16:40:00Z",
       "related_news_urls": [
         "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
@@ -38,321 +353,6 @@
           "publisher": "Pacific Media Network",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS38ojRhnCSKln-LOzloqK3jrLPBUosCxDIM2wNPQT7OZaa0p9TSuIcGZVaN4c"
-        }
-      ]
-    },
-    {
-      "query": "nice vs toulouse",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T16:40:00Z",
-      "related_news_urls": [
-        "https://www.lequipe.fr/Football/actu-en-direct/coupe-de-france-live/22747",
-        "https://www.lesviolets.com/actu/ogc-nice-le-tfc-est-vraiment-rafraichissant-vous-navez-pas-ete-payes-en-termes-de-points,85630.html",
-        "https://www.ici.fr/emissions/la-minute-rouge-et-noir/la-minute-rouge-et-noir-o-toulouse-pour-bien-finir-2026-2539652"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBrykRq3CKG2PCOAUkIbCE_WVILj9w-0SUzl_tNiMIFTTkq1SNilXRWr4H0Jc",
-      "image_credit": "L'Équipe",
-      "news": [
-        {
-          "url": "https://www.lequipe.fr/Football/actu-en-direct/coupe-de-france-live/22747",
-          "title": "Coupe de France : les 32es de finale en direct : un choc Nice-Toulouse pour commencer",
-          "publisher": "L'Équipe",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBrykRq3CKG2PCOAUkIbCE_WVILj9w-0SUzl_tNiMIFTTkq1SNilXRWr4H0Jc"
-        },
-        {
-          "url": "https://www.lesviolets.com/actu/ogc-nice-le-tfc-est-vraiment-rafraichissant-vous-navez-pas-ete-payes-en-termes-de-points,85630.html",
-          "title": "OGC Nice : « Le TFC est vraiment rafraîchissant, vous n’avez pas été payés en termes de points",
-          "publisher": "LesViolets.Com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXb7c5Yf26BPLkyrMiOJkSQDVJvDJHIXWdMzpPeyMGTsOKsn01EV75ph3gIdg"
-        },
-        {
-          "url": "https://www.ici.fr/emissions/la-minute-rouge-et-noir/la-minute-rouge-et-noir-o-toulouse-pour-bien-finir-2026-2539652",
-          "title": "La minute Rouge et Noir : ô Toulouse pour bien finir 2026",
-          "publisher": "ici.fr",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUjTUJwy2cM61glCm5Ekjd7Ro6m0Hn2AiuyrioBBL0LXtAzqH_8Khhudz0bxo"
-        }
-      ]
-    },
-    {
-      "query": "fy 2026 ndaa draft registration",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T16:30:00Z",
-      "related_news_urls": [
-        "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
-        "https://www.ksat.com/news/local/2026/12/18/men-ages-18-26-will-automatically-be-registered-for-us-military-draft-starting-dec-18/",
-        "https://www.rd.com/article/automatically-register-military-draft-database/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX5ofVbPtyMpG-W1LmcyUm4eDrpaaUS7X7kTFg9ZnSmSGZTXIAbEeCCeKe1V8",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
-          "title": "Automatic draft registration to start Friday with no plan in place",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX5ofVbPtyMpG-W1LmcyUm4eDrpaaUS7X7kTFg9ZnSmSGZTXIAbEeCCeKe1V8"
-        },
-        {
-          "url": "https://www.ksat.com/news/local/2026/12/18/men-ages-18-26-will-automatically-be-registered-for-us-military-draft-starting-dec-18/",
-          "title": "Men ages 18-26 will automatically be registered for U.S. military draft starting Dec. 18",
-          "publisher": "KSAT",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFKugEYpnBqulZX5-TeCxTjIB1R2cM_oKcVtfkfOHUtyZpstveXWEydty3E1k"
-        },
-        {
-          "url": "https://www.rd.com/article/automatically-register-military-draft-database/",
-          "title": "The U.S. Will Automatically Register All Young Men in the Military Draft Database Starting Soon—Here’s What to Know",
-          "publisher": "Reader's Digest",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnTZZXRrqyK8pl8kMJd2i2TI2ihHmaRrrvTvmnhxOrpsEzTFYFGRjcUi2kXWA"
-        }
-      ]
-    },
-    {
-      "query": "nvidia share price outlook 2031",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T16:30:00Z",
-      "related_news_urls": [
-        "https://www.fool.com/investing/2026/12/17/prediction-a-usd5-000-investment-in-nvidia-now-will-be-worth-this-much-by-the-end-of-2027/",
-        "https://www.barrons.com/articles/nvidia-stock-lutnick-chips-ai-e5ff0754",
-        "https://www.businessinsider.com/nvidia-ceo-jensen-huang-net-worth-plunged-in-few-weeks-2026-12"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAlliAtlnybxZ0Lz1O_R_bKrKwaJL_l3NBHqUQmeKaYQjNHjM9dENnmeuzp2E",
-      "image_credit": "The Motley Fool",
-      "news": [
-        {
-          "url": "https://www.fool.com/investing/2026/12/17/prediction-a-usd5-000-investment-in-nvidia-now-will-be-worth-this-much-by-the-end-of-2027/",
-          "title": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAlliAtlnybxZ0Lz1O_R_bKrKwaJL_l3NBHqUQmeKaYQjNHjM9dENnmeuzp2E"
-        },
-        {
-          "url": "https://www.barrons.com/articles/nvidia-stock-lutnick-chips-ai-e5ff0754",
-          "title": "3 Forces Are Driving Nvidia’s Rollercoaster Stock Moves— the Key One Is the Scariest",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRheulPp6JXiyZKXeKy_Dkpybh391yhOxsYstnS_RQZEPUKe_yYVhfKU3crVmI"
-        },
-        {
-          "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-net-worth-plunged-in-few-weeks-2026-12",
-          "title": "Jensen Huang's Net Worth Has Taken a Walloping",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmiPwIwQXFK-d66CmgWzKFwMmswipPOtdLI3F8FkD3Vqch1eS_iP0CV4hO3Co"
-        }
-      ]
-    },
-    {
-      "query": "katie holmes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T16:30:00Z",
-      "related_news_urls": [
-        "https://people.com/katie-holmes-boyfriend-shares-rare-photos-and-videos-for-her-48th-birthday-12392604",
-        "https://www.yahoo.com/entertainment/celebrity/articles/katie-holmes-48-inside-her-144643204.html",
-        "https://www.harpersbazaar.com/celebrity/latest/a74743650/jason-bard-yarmosky-birthday-instagram-post-katie-holmes-photos-videos/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaP-Y0vF_GaP8L1ps26t2x72h1ERN8eQRAyhM0KEEnHa30Pyj62o4Uu9OHGuo",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/katie-holmes-boyfriend-shares-rare-photos-and-videos-for-her-48th-birthday-12392604",
-          "title": "Katie Holmes’ Boyfriend Celebrates Her 48th Birthday with Rare Photos and Videos of Their Life Together",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaP-Y0vF_GaP8L1ps26t2x72h1ERN8eQRAyhM0KEEnHa30Pyj62o4Uu9OHGuo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/katie-holmes-48-inside-her-144643204.html",
-          "title": "Katie Holmes at 48: Inside her and Suri's bold new chapter after a life-changing year",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKFhf2-7Ia0Olu1nOaukrPWQo9JJ0jCEBdU0UF1IYMsgM-p1IiKG3hd57RHsg"
-        },
-        {
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74743650/jason-bard-yarmosky-birthday-instagram-post-katie-holmes-photos-videos/",
-          "title": "Jason Yarmosky’s Birthday Tribute for Katie Holmes Is the Most Romantic Thing You’ll See Today",
-          "publisher": "Harper's BAZAAR",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcAPIRg_DDdMbmpBG532Cmhg03vNuuUG2lnWArrnaflPFYDmL4vuSDBIBHW60"
-        }
-      ]
-    },
-    {
-      "query": "iphone settlement",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T16:30:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/personal-finance/banking/article/apples-iphone-settlement-deadline-is-monday-heres-how-to-claim-up-to-95-154906038.html",
-        "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html",
-        "https://www.newsnationnow.com/business/tech/apple-iphone-user-settlement-payout-deadline/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_gKaRuy7royDn7fgVBtreXj5zDvEd0wGUjaO4wHRXkeImkmFSaH1mLWUioQ",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/personal-finance/banking/article/apples-iphone-settlement-deadline-is-monday-heres-how-to-claim-up-to-95-154906038.html",
-          "title": "Apple’s iPhone settlement deadline is Monday. Here’s how to claim up to $95.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_gKaRuy7royDn7fgVBtreXj5zDvEd0wGUjaO4wHRXkeImkmFSaH1mLWUioQ"
-        },
-        {
-          "url": "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html",
-          "title": "Apple customers could get $95, but should act fast",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXMhCj1LTLeU0BzCtAaZujHXo6Neirf3zdDggm0KZ_aHLE-ac75_yyRdQDunI"
-        },
-        {
-          "url": "https://www.newsnationnow.com/business/tech/apple-iphone-user-settlement-payout-deadline/",
-          "title": "Deadline approaches to file a claim for Apple’s $250M settlement",
-          "publisher": "NewsNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ20OoKbouBwUjREk_etlBheae7GPIe3Se6WGUd3yBMXdSHpVoNN1XkCIQwWnQ"
-        }
-      ]
-    },
-    {
-      "query": "dave bautista",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T16:30:00Z",
-      "related_news_urls": [
-        "https://thespun.com/wrestling/wwe-legend-dave-bautista-calling-for-president-trump-to-be-investigated",
-        "https://www.f4wonline.com/news/wwe/dusty-rhodes-wanted-to-keep-former-wwe-star-away-from-vince-mcmahon-to-avoid-premature-main-roster-call-up/",
-        "https://www.newsbreak.com/f4wonline-360490534/5071247142001-former-nexus-member-feels-triple-h-s-nxt-leadership-among-other-factors-derailed-world-championship-ambitions"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQd_FqSUjSUOwWqBZRIzJioggyR8nF1AKoFt33niT0u53nuoukUovZpDyhTcFg",
-      "image_credit": "The Spun",
-      "news": [
-        {
-          "url": "https://thespun.com/wrestling/wwe-legend-dave-bautista-calling-for-president-trump-to-be-investigated",
-          "title": "WWE Legend Dave Bautista Calling For President Trump To Be Investigated",
-          "publisher": "The Spun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQd_FqSUjSUOwWqBZRIzJioggyR8nF1AKoFt33niT0u53nuoukUovZpDyhTcFg"
-        },
-        {
-          "url": "https://www.f4wonline.com/news/wwe/dusty-rhodes-wanted-to-keep-former-wwe-star-away-from-vince-mcmahon-to-avoid-premature-main-roster-call-up/",
-          "title": "Dusty Rhodes wanted to keep former WWE star away from Vince McMahon to avoid premature main roster call-up",
-          "publisher": "F4W/WON",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBlapAlEZKXticMxAd0B9ALhvLWrSEjK5FFlN8e41CyPnY5RkgdkME9E0eRYQ"
-        },
-        {
-          "url": "https://www.newsbreak.com/f4wonline-360490534/5071247142001-former-nexus-member-feels-triple-h-s-nxt-leadership-among-other-factors-derailed-world-championship-ambitions",
-          "title": "Former Nexus member feels Triple H’s NXT leadership among other factors derailed World Championship ambitions",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXdleUKNbsqWAHEi3cPEq4ElAwrHGCe2139b_ubd3neogOy3xfVvEDzLvdEwA"
-        }
-      ]
-    },
-    {
-      "query": "shaq",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T16:30:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/shaq-recalls-hulk-hogan-slamming-andre-giant-pinch-me-moment-wwe-legends-aew-revolution",
-        "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance/",
-        "https://www.cagesideseats.com/aew/492558/shaquille-oneal-teases-return-aew-revolution-sofi-stadium-vs-wrestlemania-43-saudi-arabia-wwe"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROLF8fNN0PMayqPuyFzdQ-q4hB92clrjx0mbooakPn0NEld8hKiajdnqPO5BA",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/shaq-recalls-hulk-hogan-slamming-andre-giant-pinch-me-moment-wwe-legends-aew-revolution",
-          "title": "Shaq recalls Hulk Hogan slamming Andre the Giant, pinch-me moment with WWE legends and AEW Revolution",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROLF8fNN0PMayqPuyFzdQ-q4hB92clrjx0mbooakPn0NEld8hKiajdnqPO5BA"
-        },
-        {
-          "url": "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance/",
-          "title": "Shaquille O’Neal Comments On Potential AEW Revolution Appearance",
-          "publisher": "Fightful",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6wTcxkUHCszBDkSpdWbSXS0HnQCyChzGibvUQDO5OCl3Bon13izQNw4VKhfk"
-        },
-        {
-          "url": "https://www.cagesideseats.com/aew/492558/shaquille-oneal-teases-return-aew-revolution-sofi-stadium-vs-wrestlemania-43-saudi-arabia-wwe",
-          "title": "Shaq might get back in the ring to help AEW Revolution go up against WrestleMania",
-          "publisher": "Cageside Seats",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNcKN3-YnAP8MnLULRYGVFz10SBC7TFKuXrV8qjzZmyPqnqsWc7SuxXCqg4hI"
-        }
-      ]
-    },
-    {
-      "query": "tormenta",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T16:20:00Z",
-      "related_news_urls": [
-        "https://www.cadena3.com/noticia/clima/clima-en-cordoba-como-seguira-el-tiempo-este-viernes-18-de-diciembre_623019",
-        "https://www.identidadcorrentina.com.ar/noticia/49415_crdoba-bajo-alerta-por-tormentas-fuertes-y-posible-granizo.htm",
-        "https://suquia.ar/viernes-con-lluvias-y-una-maxima-de-24-grados-en-cordoba/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPjdbaIm9cWRwjFoH3XWxV2u1yuyQVFR7el8MYO2GVOauUBCS4v1kiEckYp3E",
-      "image_credit": "Cadena 3 Argentina",
-      "news": [
-        {
-          "url": "https://www.cadena3.com/noticia/clima/clima-en-cordoba-como-seguira-el-tiempo-este-viernes-18-de-diciembre_623019",
-          "title": "Clima en Córdoba: cómo seguirá el tiempo este viernes 18 de diciembre",
-          "publisher": "Cadena 3 Argentina",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPjdbaIm9cWRwjFoH3XWxV2u1yuyQVFR7el8MYO2GVOauUBCS4v1kiEckYp3E"
-        },
-        {
-          "url": "https://www.identidadcorrentina.com.ar/noticia/49415_crdoba-bajo-alerta-por-tormentas-fuertes-y-posible-granizo.htm",
-          "title": "Córdoba bajo alerta por tormentas fuertes y posible granizo",
-          "publisher": "Identidad Correntina",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk7TQqjCJmkSRnP2n84iuWLt1ynqUBa64BVpp8VqyluwaiVF4zvURWM4djwvs"
-        },
-        {
-          "url": "https://suquia.ar/viernes-con-lluvias-y-una-maxima-de-24-grados-en-cordoba/",
-          "title": "Viernes con lluvias y una máxima de 24 grados en Córdoba",
-          "publisher": "Suquia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSykmR9B74tTLj6gUN9ctu4R7fGD0m2i01I59dPZ0ZmDASLDUJkL9FEgwymWxs"
-        }
-      ]
-    },
-    {
-      "query": "kasımpaşa vs fenerbahçe",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T16:20:00Z",
-      "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/kasimpasa/preview/kasimpasa-vs-fenerbahce-prediction-team-news-lineups_611288.html",
-        "https://www.bbc.com/sport/football/live/c65y170edwq4t",
-        "https://robinhood.com/us/en/prediction-markets/soccer/events/kasimpasa-vs-fenerbahce-dec-18-2026/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt9bQEG_46Kuv6CuuZGoQiIFCeeQoI17h_T4WWgSYW4C66eoJ2xfhISoQkCE4",
-      "image_credit": "Sports Mole",
-      "news": [
-        {
-          "url": "https://www.sportsmole.co.uk/football/kasimpasa/preview/kasimpasa-vs-fenerbahce-prediction-team-news-lineups_611288.html",
-          "title": "Preview: Kasimpasa vs Fenerbahce - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt9bQEG_46Kuv6CuuZGoQiIFCeeQoI17h_T4WWgSYW4C66eoJ2xfhISoQkCE4"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/c65y170edwq4t",
-          "title": "Kasımpaşa vs Fenerbahçe: Turkish Süper Lig stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/kasimpasa-vs-fenerbahce-dec-18-2026/",
-          "title": "December 18, 2026: Kasimpasa vs Fenerbahce Soccer Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYi0kA_49xiJLG8SF6gBVkA49fyraBQx8JaVLojVEsnOnC0hmLl7t4dFuULCU"
         }
       ]
     }
