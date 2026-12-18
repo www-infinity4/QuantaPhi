@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T22:01:18.653442Z",
+  "checked_at": "2026-12-18T22:31:03.371828Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "brock football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T22:10:00Z",
+      "related_news_urls": [
+        "https://www.kxan.com/news/texas/how-to-watch-brock-vs-robinson-in-4a-division-ii-football-state-championship/",
+        "https://www.si.com/high-school/texas/brock-vs-robinson-texas-high-school-football-class-4a-division-2-live-score-update-01ma54fmb7g1",
+        "https://www.kwtx.com/2026/12/18/several-robinson-rockets-returning-play-att-stadium/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIQYNHAU1CEwhTtE0ULO4OnpoXAzB1lx3UaWM-kLPnqAIF7uPmiqYqmOovFe0",
+      "image_credit": "KXAN Austin",
+      "news": [
+        {
+          "url": "https://www.kxan.com/news/texas/how-to-watch-brock-vs-robinson-in-4a-division-ii-football-state-championship/",
+          "title": "How to watch Brock vs. Robinson in 4A Division II football state championship",
+          "publisher": "KXAN Austin",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIQYNHAU1CEwhTtE0ULO4OnpoXAzB1lx3UaWM-kLPnqAIF7uPmiqYqmOovFe0"
+        },
+        {
+          "url": "https://www.si.com/high-school/texas/brock-vs-robinson-texas-high-school-football-class-4a-division-2-live-score-update-01ma54fmb7g1",
+          "title": "Brock vs. Robinson: Texas High School Football Class 4A Division 2 Live Score Update",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfVrcvYF1xXfZiSAU9PqUDVURTAunv2DfW158KM2iGZhjvEZGttVB-SkgOMqk"
+        },
+        {
+          "url": "https://www.kwtx.com/2026/12/18/several-robinson-rockets-returning-play-att-stadium/",
+          "title": "Several Robinson Rockets returning to play at AT&T Stadium",
+          "publisher": "KWTX",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFpIgMbrZFeacHjTPsu91AIFYT_XmfAXver1kymuTa4MIOb7Q81VNy2tZQpps"
+        }
+      ]
+    },
+    {
+      "query": "ted scott",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T22:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/golf/breaking-news/article/scottie-scheffler-wins-pga-tours-player-of-the-year-award-for-a-fifth-straight-time-matching-tiger-woods-record-203959820.html",
+        "https://www.pgatour.com/article/news/latest/2026/12/16/scottie-scheffler-named-2026-pga-tour-player-of-the-year,--kristoffer-reitan-voted-rookie-of-the-year",
+        "https://nypost.com/2026/12/16/sports/scottie-scheffler-credits-wife-meredith-for-pga-tour-success/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvn0fLI-BwmBI91FmmnGtFjso4bxgU8yOr5mgkZLTt5XDp2y8bme0zKdOv6HU",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/golf/breaking-news/article/scottie-scheffler-wins-pga-tours-player-of-the-year-award-for-a-fifth-straight-time-matching-tiger-woods-record-203959820.html",
+          "title": "Scottie Scheffler wins PGA Tour's Player of the Year award for a fifth straight time, matching Tiger Woods' record",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvn0fLI-BwmBI91FmmnGtFjso4bxgU8yOr5mgkZLTt5XDp2y8bme0zKdOv6HU"
+        },
+        {
+          "url": "https://www.pgatour.com/article/news/latest/2026/12/16/scottie-scheffler-named-2026-pga-tour-player-of-the-year,--kristoffer-reitan-voted-rookie-of-the-year",
+          "title": "Scottie Scheffler named 2026 PGA Tour Player of the Year, Kristoffer Reitan voted Rookie of the Year",
+          "publisher": "PGA Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR3rlDTiy9i2lJNHStwMRYxXGBCKNhkMhKkeE5icqylB8OeNuaEJUQeLIhRss"
+        },
+        {
+          "url": "https://nypost.com/2026/12/16/sports/scottie-scheffler-credits-wife-meredith-for-pga-tour-success/",
+          "title": "Scottie Scheffler praises wife’s sacrifice after fifth straight PGA Tour honor",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3by1aX5g3mZvCVU6d_yG9MDJSwhrCKBJB4iDbOj72HQr5IuXplTBW8iPH6FA"
+        }
+      ]
+    },
+    {
+      "query": "bayern munich vs sv werder bremen standings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T22:00:00Z",
+      "related_news_urls": [
+        "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/liveticker",
+        "https://www.tufutbolero.com/en/news/zadrazil-and-bayern-s-women-break-the-men-s-unbeaten-record-a30bc6",
+        "https://www.bluewin.ch/en/sport/football/womens-football/bavaria-s-women-s-team-tops-the-men-s-incredible-record-li.3708419"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnu5tN_EqSAeSD5JLAyHt6pLCccaU1maa2LHoffF7wePDiLV6xhjikHPlkz_Q",
+      "image_credit": "FC Bayern",
+      "news": [
+        {
+          "url": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/liveticker",
+          "title": "Live ticker: FC Bayern vs. Bremen - Bundesliga 26/27",
+          "publisher": "FC Bayern",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnu5tN_EqSAeSD5JLAyHt6pLCccaU1maa2LHoffF7wePDiLV6xhjikHPlkz_Q"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/zadrazil-and-bayern-s-women-break-the-men-s-unbeaten-record-a30bc6",
+          "title": "Zadrazil and Bayern's women break the men's unbeaten record",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdP3GfmY8U2szWknVzNGLwH9tQp03zpSYQvFwpy1HBzr_Nm944oyETCID6z5o"
+        },
+        {
+          "url": "https://www.bluewin.ch/en/sport/football/womens-football/bavaria-s-women-s-team-tops-the-men-s-incredible-record-li.3708419",
+          "title": "Bavaria's women's team tops the men's incredible record",
+          "publisher": "blue News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ecwlMKL1anOhACnB_v85lRNMcyQMWxKkJzKIeALoSC0OxRiIXhT2IE-WTGQ"
+        }
+      ]
+    },
+    {
+      "query": "jahmyr gibbs injury update",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T21:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
+        "https://www.prideofdetroit.com/detroit-lions-injuries/185702/dan-campbell-delivers-good-bad-news-about-detroit-lions-rbs",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-will-be-back-in-the-lions-backfield-sunday-night"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlPt_moWbdMKvM6tUGNxlxLn6yxhBlMQlVZo7cI11yZ3SN34-mXHaKs--JJr8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
+          "title": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlPt_moWbdMKvM6tUGNxlxLn6yxhBlMQlVZo7cI11yZ3SN34-mXHaKs--JJr8"
+        },
+        {
+          "url": "https://www.prideofdetroit.com/detroit-lions-injuries/185702/dan-campbell-delivers-good-bad-news-about-detroit-lions-rbs",
+          "title": "Dan Campbell delivers good, bad news about Detroit Lions RBs",
+          "publisher": "Pride Of Detroit",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6EvmP4HJP-jk3LXDzlCA-CjeON9t3Z2ksZEKHKAQ2UnmtNAIWH__pHuNfWFM"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-will-be-back-in-the-lions-backfield-sunday-night",
+          "title": "Jahmyr Gibbs will be back in the Lions’ backfield Sunday night",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXj2NlQeV_5YBx6qlayuIuhYv2QECWp3QBEZbI8ATWTF2LFonlFqW2M-dqTZ0"
+        }
+      ]
+    },
     {
       "query": "palworld removed epic games store",
       "approx_searches": "1000+",
@@ -13,7 +153,7 @@
       "related_news_urls": [
         "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
         "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
-        "https://www.mmorpg.com/news/palworld-pulled-from-epic-games-store-days-after-launch-epic-cannot-deliver-promised-fortnite-collab-2000139528"
+        "https://www.cbr.com/palworld-officially-delisted-epic-games-store-launch/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3HlONJ7Jpd2wSASp0QFxcOfJ8z9P3mmrQu5rczNDrTsI5qI7DX9qwwhziUtM",
       "image_credit": "PC Gamer",
@@ -33,17 +173,17 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgsh1SGUIp96DqTycZxAlcSD_W3nUgQJDdALN0MvjHM3CWCOQxUYu3tX0Fi5c"
         },
         {
-          "url": "https://www.mmorpg.com/news/palworld-pulled-from-epic-games-store-days-after-launch-epic-cannot-deliver-promised-fortnite-collab-2000139528",
-          "title": "Palworld Pulled From Epic Games Store Days After Launch, Epic 'Cannot Deliver' Promised Fortnite Collab",
-          "publisher": "MMORPG.com",
+          "url": "https://www.cbr.com/palworld-officially-delisted-epic-games-store-launch/",
+          "title": "Palworld Officially Delisted Just 3 Days After Launch on Epic Games Store",
+          "publisher": "Comic Book Resources",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXz8zfdRMJXYcbxL0k2chvN98-YdFBvgEGH5SggF4tiEe4IJWsCGAcbf8OZM0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLeF55ELHj-ILe66wRNmXNhsXlvcn5bDVFNEp4ywxog6lekE1D-uvaDip2fMI"
         }
       ]
     },
     {
       "query": "nevada basketball",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-18T21:40:00Z",
       "related_news_urls": [
         "https://nevadasportsnet.com/news/reporters/nevada-basketball-versus-colorado-state-three-keys-to-victory-and-a-prediction",
@@ -113,42 +253,42 @@
     },
     {
       "query": "student loans",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T21:30:00Z",
       "related_news_urls": [
-        "https://www.nbcnews.com/news/education/trump-student-loan-overhaul-save-borrowers-higher-bills-grim-choices-rcna613377",
-        "https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse/",
-        "https://www.11alive.com/video/news/education/student-loans-costing-hundred-more-a-month/85-8390aa01-f761-420f-9fe6-5fdbf13b5eb3"
+        "https://www.theguardian.com/money/2026/dec/18/student-debt-callout",
+        "https://www.forbes.com/sites/adamminsky/2026/12/16/education-department-confirms-some-student-loan-forgiveness-credit-may-be-lost-after-pslf-updates/",
+        "https://www.newsweek.com/student-loan-update-trump-admin-says-some-forgiveness-credits-will-be-lost-12837619"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEfCZaoeRC1CWDkcbo6UE_bqmewZNVoU16_tYK6z1WPUU93oMuew2amfBHXDc",
-      "image_credit": "NBC News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZVPibV24qQd-39mShcqUxej1PsICkeNV-xFRvAA2A3KGi9gr-UtqhZueahv8",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://www.nbcnews.com/news/education/trump-student-loan-overhaul-save-borrowers-higher-bills-grim-choices-rcna613377",
-          "title": "Trump’s student loan overhaul leaves borrowers with higher bills and grim choices",
-          "publisher": "NBC News",
+          "url": "https://www.theguardian.com/money/2026/dec/18/student-debt-callout",
+          "title": "People in the US: do you have student debt despite qualifying for loan forgiveness?",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEfCZaoeRC1CWDkcbo6UE_bqmewZNVoU16_tYK6z1WPUU93oMuew2amfBHXDc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZVPibV24qQd-39mShcqUxej1PsICkeNV-xFRvAA2A3KGi9gr-UtqhZueahv8"
         },
         {
-          "url": "https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse/",
-          "title": "The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse",
-          "publisher": "The Hechinger Report",
+          "url": "https://www.forbes.com/sites/adamminsky/2026/12/16/education-department-confirms-some-student-loan-forgiveness-credit-may-be-lost-after-pslf-updates/",
+          "title": "Education Department Confirms Some Student Loan Forgiveness Credit May Be Lost After PSLF Updates",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF2I9v7aOTUUTE1TUdHeNpwiDEsL9JMzS5h9PvGRRFO4h7vxCo5X7mipoe4Ro"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTP4vcShrKq323FQgaarJG7ohN9SCU7Aa1e_xilkKkuBF4mAMoYkouY_3lR_E"
         },
         {
-          "url": "https://www.11alive.com/video/news/education/student-loans-costing-hundred-more-a-month/85-8390aa01-f761-420f-9fe6-5fdbf13b5eb3",
-          "title": "Student loans costing hundred more a month",
-          "publisher": "11Alive.com",
+          "url": "https://www.newsweek.com/student-loan-update-trump-admin-says-some-forgiveness-credits-will-be-lost-12837619",
+          "title": "Student Loan Update: Trump Admin Says Some Forgiveness Credits Will Be Lost",
+          "publisher": "Newsweek",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAApfA-TTaK5FtxmYPLSUuh7cXT9dYD2wMwIdt-6y_g5jgV-8NeYARCCeJ_SI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT03NVF4OYgmtNJPsn2eqBhzxzHfhYOzKIozXAJyM7uJlPGtpI4q9V80q9ALUA"
         }
       ]
     },
     {
       "query": "mls cup final",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-18T21:20:00Z",
       "related_news_urls": [
         "https://www.mlssoccer.com/playoffs/2026/news/mls-cup-2026-vancouver-whitecaps-new-england-revolution-go-for-glory",
@@ -186,12 +326,20 @@
       "approx_searches": "200+",
       "published_at": "2026-12-18T21:20:00Z",
       "related_news_urls": [
+        "https://cwibc.co.id/en/chipper-jones-modern-pitching",
         "https://timesofindia.indiatimes.com/sports/nfl/news/chipper-jones-makes-bold-claim-about-modern-mlb-fastballs-but-reveals-the-one-pitch-that-still-gives-him-nightmares/articleshow/136862874.cms",
         "https://www.sportskeeda.com/baseball/news-i-don-t-care-hard-throw-chipper-jones-clarifies-joey-votto-s-important-question-modern-pitching-style"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4d8DL8_eQkmZI1QQTBUz_Nz-1npBh_yUkUaOSxfrJgfhEzu3M94y0WnRRRxQ",
-      "image_credit": "The Times of India",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLEsthy7_PKJuhJ9GTkiwJXKPSROQQVXlvMuu3WBjB4n5lcuI8kVI5luPRUnM",
+      "image_credit": "cwibc.co.id",
       "news": [
+        {
+          "url": "https://cwibc.co.id/en/chipper-jones-modern-pitching",
+          "title": "Chipper Jones Explains How He Would Face Modern Pitching",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLEsthy7_PKJuhJ9GTkiwJXKPSROQQVXlvMuu3WBjB4n5lcuI8kVI5luPRUnM"
+        },
         {
           "url": "https://timesofindia.indiatimes.com/sports/nfl/news/chipper-jones-makes-bold-claim-about-modern-mlb-fastballs-but-reveals-the-one-pitch-that-still-gives-him-nightmares/articleshow/136862874.cms",
           "title": "Chipper Jones makes bold claim about modern MLB fastballs but reveals the one pitch that still gives him",
@@ -205,146 +353,6 @@
           "publisher": "Sportskeeda",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkZd8rcf3qTz0DO_5R6QpupPycmn61XlXXfSE-shoqCssY9k2Yi93U5a_y6eU"
-        }
-      ]
-    },
-    {
-      "query": "college playoff schedule",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T21:20:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
-        "https://sports.yahoo.com/college-football/articles/college-football-bowl-games-tv-181658046.html",
-        "https://www.actionnetwork.com/ncaaf/college-football-picks-best-bets-predictions-ncaaf-friday-dec-18"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl6hU5-drxC2Ni-WtjsvrbdAfC7OmDk4c3JKtea-ZIKFAz82_tcAccp56vz8Q",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
-          "title": "2026-27 College Football Playoff schedule, dates, TV channel, sites",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl6hU5-drxC2Ni-WtjsvrbdAfC7OmDk4c3JKtea-ZIKFAz82_tcAccp56vz8Q"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/college-football-bowl-games-tv-181658046.html",
-          "title": "College Football Bowl Games on TV Today: Full CFB Schedule for Friday, Dec. 18",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLdkrXHieS13giIZ-j5VBC831-_bq6JJmzfOcIjL_JhIkOJzHe9haCtFIJD78"
-        },
-        {
-          "url": "https://www.actionnetwork.com/ncaaf/college-football-picks-best-bets-predictions-ncaaf-friday-dec-18",
-          "title": "College Football Picks, Best Bets: Our Top 4 Predictions for Friday, Dec. 18",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNIOswYsyzjRRnrre5gSMp1Yv-YgfeDzbggq0a0lrIUB7naw-udMw6aAvvnJw"
-        }
-      ]
-    },
-    {
-      "query": "military draft",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T21:20:00Z",
-      "related_news_urls": [
-        "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
-        "https://www.rd.com/article/automatically-register-military-draft-database/",
-        "https://www.wafb.com/2026/12/17/american-men-ages-18-25-will-soon-be-automatically-registered-potential-draft/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX5ofVbPtyMpG-W1LmcyUm4eDrpaaUS7X7kTFg9ZnSmSGZTXIAbEeCCeKe1V8",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
-          "title": "Automatic draft registration to start Friday with no plan in place",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX5ofVbPtyMpG-W1LmcyUm4eDrpaaUS7X7kTFg9ZnSmSGZTXIAbEeCCeKe1V8"
-        },
-        {
-          "url": "https://www.rd.com/article/automatically-register-military-draft-database/",
-          "title": "The U.S. Will Automatically Register All Young Men in the Military Draft Database Starting Soon—Here’s What to Know",
-          "publisher": "Reader's Digest",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnTZZXRrqyK8pl8kMJd2i2TI2ihHmaRrrvTvmnhxOrpsEzTFYFGRjcUi2kXWA"
-        },
-        {
-          "url": "https://www.wafb.com/2026/12/17/american-men-ages-18-25-will-soon-be-automatically-registered-potential-draft/",
-          "title": "American men ages 18 to 25 will soon be automatically registered for potential draft",
-          "publisher": "WAFB",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxp05jPwqdPa_Xp7ZF3ebWqv9sG5EtTqeAdvovM8SOIqMB1axf5mSmuWPJED4"
-        }
-      ]
-    },
-    {
-      "query": "beyonce",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T21:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
-        "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/",
-        "https://ktla.com/entertainment/beyonce-to-join-jay-z-during-sb-lxi-halftime-performance-report/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxPiH8fMlEheveY9wqtNCEswAZOJrhMtUz2YZxhiopDzTzE5ZQl7xB094AQKw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
-          "title": "Jay-Z's Super Bowl halftime debut could be a family affair",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxPiH8fMlEheveY9wqtNCEswAZOJrhMtUz2YZxhiopDzTzE5ZQl7xB094AQKw"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/",
-          "title": "Beyonce will reportedly join Jay-Z for the 2027 halftime show performance",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdRmxaAnICci7UxNjb0abkz1--9q0TpE16EmZvv5PGI_HHMeUyRav2Xg5I5V8"
-        },
-        {
-          "url": "https://ktla.com/entertainment/beyonce-to-join-jay-z-during-sb-lxi-halftime-performance-report/",
-          "title": "Beyoncé to join Jay-Z during SB LXI halftime performance: report",
-          "publisher": "KTLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7ZianNCUdR1BLOaBApF2fxn8xGvzSnoWxus4MQ1geB28FnYyHoiDGOnL-eSM"
-        }
-      ]
-    },
-    {
-      "query": "texas high school football state championship 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T21:10:00Z",
-      "related_news_urls": [
-        "https://www.fox44news.com/sports/high-school-sports/how-to-watch-the-2026-uil-texas-high-school-football-state-championships/",
-        "https://cw33.com/sports/how-to-watch-the-texas-high-school-football-state-championship-games/",
-        "https://www.fox4news.com/news/10-north-texas-football-teams-playing-uil-state-championships"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmRqVo8w3V2IGl_b3hq0BmCHd9NZMZaYrckGlYW_D6tBNTvv28pgwhK05GOsc",
-      "image_credit": "KWKT - FOX 44",
-      "news": [
-        {
-          "url": "https://www.fox44news.com/sports/high-school-sports/how-to-watch-the-2026-uil-texas-high-school-football-state-championships/",
-          "title": "How To Watch the 2026 UIL Texas High School Football State Championships",
-          "publisher": "KWKT - FOX 44",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmRqVo8w3V2IGl_b3hq0BmCHd9NZMZaYrckGlYW_D6tBNTvv28pgwhK05GOsc"
-        },
-        {
-          "url": "https://cw33.com/sports/how-to-watch-the-texas-high-school-football-state-championship-games/",
-          "title": "How to watch the Texas High School Football State Championship games",
-          "publisher": "CW33.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlChFoooS5aoBjeZ99SUUoZxmFI-xDROsTs5tm-M5W6Ht6Ypa34DyJ7TOtUmM"
-        },
-        {
-          "url": "https://www.fox4news.com/news/10-north-texas-football-teams-playing-uil-state-championships",
-          "title": "10 North Texas football teams are playing for UIL state championships",
-          "publisher": "FOX 4 News Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-uVqTbYQ6PcbjwXOiRtd8qgkM-BHmFuKoe0eixhhB9VeTPiltyuUvQ0-JOO4"
         }
       ]
     }
