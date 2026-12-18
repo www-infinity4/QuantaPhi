@@ -3,17 +3,262 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T15:01:13.967982Z",
+  "checked_at": "2026-12-18T15:31:05.901863Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "richard allen",
+      "query": "uconn vs fl atlantic",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-18T15:10:00Z",
+      "related_news_urls": [
+        "https://www.courant.com/2026/12/18/without-the-chaos-uconn-faces-fau-in-programs-latest-bowl-adventure-what-to-know-how-to-watch/",
+        "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html",
+        "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNIKvnjbEW3PjB1cmcnqSw085kIHSNWGNlUXlZ4fSOJkFLHNK3IYqMjdhiC4",
+      "image_credit": "Hartford Courant",
+      "news": [
+        {
+          "url": "https://www.courant.com/2026/12/18/without-the-chaos-uconn-faces-fau-in-programs-latest-bowl-adventure-what-to-know-how-to-watch/",
+          "title": "Without the chaos, UConn faces FAU in program’s latest bowl adventure: What to know, how to watch",
+          "publisher": "Hartford Courant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNIKvnjbEW3PjB1cmcnqSw085kIHSNWGNlUXlZ4fSOJkFLHNK3IYqMjdhiC4"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html",
+          "title": "UConn vs. Florida Atlantic Prediction: Can the Owls Overcome Coaching Changes To Win the Boca Raton Bowl?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNZcC5_VR7qxQnWR9PEBy6bnKhjYWtfervp8hnU1d1_f7DCXAMQ4QIK2h5htY"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18",
+          "title": "UConn vs FAU Prediction, Odds, Time: Expert Picks for 2026 Boca Raton Bowl",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbYHImIOgSyv9kS8NzSPGwnTMNYnKRwg0xBQsexnsifChBGcEa5cLl_cEtVE"
+        }
+      ]
+    },
+    {
+      "query": "bb stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T15:10:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
+        "https://www.barrons.com/articles/blackberry-earnings-stock-price-d4aa0995",
+        "https://finance.yahoo.com/markets/stocks/articles/blackberry-shares-fall-3-5-111231869.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwakauyW8a7yiMnE9R_yuL62y59xDNNHy-MNFhwkLvV7BvGCEeWRyb1mv3kJM",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15",
+          "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwakauyW8a7yiMnE9R_yuL62y59xDNNHy-MNFhwkLvV7BvGCEeWRyb1mv3kJM"
+        },
+        {
+          "url": "https://www.barrons.com/articles/blackberry-earnings-stock-price-d4aa0995",
+          "title": "Cars Are Like Phones, Which Is Bringing BlackBerry Back",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiiBJQtSBE5makBVwWms7A6hg305rzVru7FoVkFBbgHlbLKodwGLQJ4N5vPmc"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-shares-fall-3-5-111231869.html",
+          "title": "BlackBerry Shares Fall 3.5% as Fourth-Quarter Revenue Guidance Misses Estimates Despite Q3 Earnings Beat",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPT-77jlXmtWSCoH-lnc2OcB4PzAHk-XEp9Ids7MrpeXuGnnPApFQCJgcUbnE"
+        }
+      ]
+    },
+    {
+      "query": "basketball games",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T15:00:00Z",
+      "related_news_urls": [
+        "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/18/battle-creek-area-boysgirls-basketball-top-games-for-dec-18-22/93189144007/",
+        "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/11/battle-creek-area-boysgirls-basketball-top-games-for-dec-11-15/93083347007/",
+        "https://www.ktlo.com/2026/12/18/busy-friday-basketball-schedule-has-tournament-conference-games/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRin7f80g94wUw4nZ0FtwWTz3EGm7up-VFJMS-VdLZ4HbYHJXIWmEWjyXUiBFE",
+      "image_credit": "Battle Creek Enquirer",
+      "news": [
+        {
+          "url": "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/18/battle-creek-area-boysgirls-basketball-top-games-for-dec-18-22/93189144007/",
+          "title": "City high school hoops teams get in final games before holiday break",
+          "publisher": "Battle Creek Enquirer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRin7f80g94wUw4nZ0FtwWTz3EGm7up-VFJMS-VdLZ4HbYHJXIWmEWjyXUiBFE"
+        },
+        {
+          "url": "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/11/battle-creek-area-boysgirls-basketball-top-games-for-dec-11-15/93083347007/",
+          "title": "Road games dominate city schedule this week in boys basketball action",
+          "publisher": "Battle Creek Enquirer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4lTDGTKoRh5Pvrv0zRl4W4hoxUEWGESxhURLd2wyiepG2TWEld9m-4qMkXUA"
+        },
+        {
+          "url": "https://www.ktlo.com/2026/12/18/busy-friday-basketball-schedule-has-tournament-conference-games/",
+          "title": "Busy Friday basketball schedule has tournament, conference games",
+          "publisher": "KTLO",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4fSgMEz8gE5j3m6ScG6jrD0_1Du2s_jC9IIwmMD6UeZz1RJgdEA7T1vpmDNI"
+        }
+      ]
+    },
+    {
+      "query": "pltr",
       "approx_searches": "1000+",
+      "published_at": "2026-12-18T14:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/pltr-stock-rises-overnight-alex-083745314.html",
+        "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html",
+        "https://www.barchart.com/story/news/9314870/michael-burry-says-anthropic-is-eating-palantirs-lunch-alex-karp-just-made-the-case-against-anthropic-what-it-means-for-pltr-stock"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4xWqya_VdZhj7zVf9Tmc3-c-OgMS3XIazxOsI4l1c1dbElTdSTK5d-MjEt9s",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pltr-stock-rises-overnight-alex-083745314.html",
+          "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4xWqya_VdZhj7zVf9Tmc3-c-OgMS3XIazxOsI4l1c1dbElTdSTK5d-MjEt9s"
+        },
+        {
+          "url": "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html",
+          "title": "Inside Palantir’s sovereign AI ‘revolution’",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwhsWGj1HKB_DsHH6Or3TfjXfdXirEXq1eLg-DTpv4RADHoatVveJOvHru0D0"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/9314870/michael-burry-says-anthropic-is-eating-palantirs-lunch-alex-karp-just-made-the-case-against-anthropic-what-it-means-for-pltr-stock",
+          "title": "Michael Burry Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for PLTR Stock.",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxK-ItsY_McOVuMkmEGwgkgd2WgD79RwMSZq56pxqr2Qc6moReqKCXVxFmhOM"
+        }
+      ]
+    },
+    {
+      "query": "egot",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T14:50:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/GMA/Culture/taylor-swift-noah-kahan-lady-gaga-make-oscar-shortlist/story?id=138950688",
+        "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
+        "https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ9NT6QDPCBq_DktirjSGtv1GVwt7wRfUnfJc03gd5Crr1KTNPF8H-C6tMMOI",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/GMA/Culture/taylor-swift-noah-kahan-lady-gaga-make-oscar-shortlist/story?id=138950688",
+          "title": "Taylor Swift, Noah Kahan, Lady Gaga make Oscar shortlist for best original song",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ9NT6QDPCBq_DktirjSGtv1GVwt7wRfUnfJc03gd5Crr1KTNPF8H-C6tMMOI"
+        },
+        {
+          "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
+          "title": "Charli XCX Shortlisted for 2027 Oscars",
+          "publisher": "Pitchfork",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI3hyy6taoxFlZbeZy9r-lFXuThlImE1nS46_MTuystnsOMbjiCEORJUeycQQ"
+        },
+        {
+          "url": "https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/",
+          "title": "2027 Oscar Shortlists Revealed for Best Original Song & Score: Full Lists",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUkUaI-jawWdznbV2ACXZQJjjGGQM8eMAzEHi_BLK6ZtSrjg1owPM808ko6og"
+        }
+      ]
+    },
+    {
+      "query": "sydney sweeney",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T14:50:00Z",
+      "related_news_urls": [
+        "https://www.cbr.com/sydney-sweeney-gundam-reboot-universal-century-timeline/",
+        "https://www.yahoo.com/entertainment/movies/articles/sydney-sweeneys-space-opera-perfect-200016351.html",
+        "https://www.yahoo.com/entertainment/tv/reviews/articles/sydney-sweeneys-8-episode-hbo-041518952.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLJkRj0ZXYK3ytUzN-5JZAWEvpn88qtuHjxr4aHQFjNRl1kHmERcSg0iAZh0c",
+      "image_credit": "Comic Book Resources",
+      "news": [
+        {
+          "url": "https://www.cbr.com/sydney-sweeney-gundam-reboot-universal-century-timeline/",
+          "title": "Sydney Sweeney's Gundam Reboot Is Pulling the Plug on the Franchise's Only 10/10 Timeline",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLJkRj0ZXYK3ytUzN-5JZAWEvpn88qtuHjxr4aHQFjNRl1kHmERcSg0iAZh0c"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/sydney-sweeneys-space-opera-perfect-200016351.html",
+          "title": "Sydney Sweeney's New Space Opera Is the Perfect Transformers Replacement For the 2020s",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggqMGAU5T5Rm6oih9nsqhEyVrtKHKiyhvpmyJ4e0uJFuRvS1yt-WP8FGL_Xw"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/sydney-sweeneys-8-episode-hbo-041518952.html",
+          "title": "Sydney Sweeney's 8-Episode HBO Thriller Deserves Its Masterpiece Status",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjMxgg2_e8jIvoNop37Dy8F5V0-46Vo_c7X_Oi7htBLbfq6CGfONetTX_oKus"
+        }
+      ]
+    },
+    {
+      "query": "30th celebration etb deal",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T14:40:00Z",
+      "related_news_urls": [
+        "https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
+        "https://www.josephwriteranderson.com/blog/get-the-30th-celebration-mewtwo-figure-collection-from-amazon-by-christmas",
+        "https://peradaban.id/en/pokemon-30th-celebration-holiday-deals"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmhAk3uiewgdhiMMKiCjEYSQPnf6nVywmeWBISnRLyZPAZtSIbPy1GPYD71GM",
+      "image_credit": "Mashable",
+      "news": [
+        {
+          "url": "https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
+          "title": "Best Pokémon TCG deal: 30th Celebration ETB is almost $60 off at Walmart",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmhAk3uiewgdhiMMKiCjEYSQPnf6nVywmeWBISnRLyZPAZtSIbPy1GPYD71GM"
+        },
+        {
+          "url": "https://www.josephwriteranderson.com/blog/get-the-30th-celebration-mewtwo-figure-collection-from-amazon-by-christmas",
+          "title": "Pokémon 30th Celebration Mewtwo Figure Collection Hits Amazon Before Christmas",
+          "publisher": "Joseph Writer Anderson",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgvSEadRnFVa5X0dlc4JBhv32TIp3hn9GLWF2dbY4GDFMDkTtKrktp50LqBVU"
+        },
+        {
+          "url": "https://peradaban.id/en/pokemon-30th-celebration-holiday-deals",
+          "title": "Pokémon 30th Celebration Boxes Reach Holiday Deals at Walmart",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh1NvdBGIbAPRFC4eI0a9qjuKdw38pvcUUXMN6JicbiU3rVtsVNZpNNnr7QnI"
+        }
+      ]
+    },
+    {
+      "query": "richard allen",
+      "approx_searches": "2000+",
       "published_at": "2026-12-18T14:30:00Z",
       "related_news_urls": [
         "https://www.wthr.com/article/news/crime/delphi-girls-murdered/richard-allen-convictions-overturned-by-state-appeals-court-delphi-murders-case/531-470becdd-1b4e-42ae-99ee-c95f558aab83",
-        "https://www.wishtv.com/news/crime-watch-8/richard-allen-conviction-overturned-appeals-court/",
-        "https://wibc.com/905747/richard-allens-murder-conviction-in-delphi-murders-overturned/"
+        "https://fox59.com/news/indycrime/indiana-court-of-appeals-overturns-richard-allen-conviction-says-allen-is-entitled-to-new-trial/",
+        "https://abc7chicago.com/post/richard-allen-case-indiana-court-overturns-mans-conviction-murder-2-teens-delphi/20175089/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQreph6MfVN-D4ZXsQRhy_UcJ_fkQcsBz8y03X-MTqP1O1RSDw7-mMTCHnTGkU",
       "image_credit": "WTHR",
@@ -26,28 +271,28 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQreph6MfVN-D4ZXsQRhy_UcJ_fkQcsBz8y03X-MTqP1O1RSDw7-mMTCHnTGkU"
         },
         {
-          "url": "https://www.wishtv.com/news/crime-watch-8/richard-allen-conviction-overturned-appeals-court/",
-          "title": "Richard Allen’s conviction overturned in 2017 Delphi Murders case",
-          "publisher": "WISH-TV",
+          "url": "https://fox59.com/news/indycrime/indiana-court-of-appeals-overturns-richard-allen-conviction-says-allen-is-entitled-to-new-trial/",
+          "title": "Indiana Court of Appeals overturns Richard Allen conviction, says Allen is ‘entitled to’ new trial",
+          "publisher": "Fox 59",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnQIWRDueCywKmPtmEH8KtX5mm9joeyAuCPpnTkAAvtBKeRu0yt2rNDC03fX0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiRZeMkmbAOMI09InDeXRdh1P19bSUjKDZt4naKnR_eFcZm5m0NoQBIV5JoWo"
         },
         {
-          "url": "https://wibc.com/905747/richard-allens-murder-conviction-in-delphi-murders-overturned/",
-          "title": "Richard Allen’s Murder Conviction in Delphi Murders Overturned",
-          "publisher": "WIBC 93.1 FM",
+          "url": "https://abc7chicago.com/post/richard-allen-case-indiana-court-overturns-mans-conviction-murder-2-teens-delphi/20175089/",
+          "title": "Richard Allen case: Indiana court overturns man's conviction in murder of 2 teens in Delphi, Indiana",
+          "publisher": "ABC7 Chicago",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpNyD_7vPC74BQzM65jdODoF5OEPB63MKVlaCijABMkhWx30KAtCw6sLlqNM8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
         }
       ]
     },
     {
       "query": "nick cannon",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-18T14:30:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/tv/article/nick-cannon-has-shared-12-children-with-6-women-meet-the-mothers-of-his-kids-105839734.html",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/nick-cannon-netflix-raising-the-cannons-fatherhood-mariah-carey/93158813007/",
+        "https://www.thecut.com/article/raising-the-cannons-netflix-review.html",
         "https://www.today.com/parents/dads/nick-cannon-song-remember-names-12-kids-rcna613886"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrHIxJrj2YZN26vowrHuVu8Nv8i5fM7NWE0GVvQo89tQAqNxFrGdnLD6e7sd0",
@@ -61,11 +306,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrHIxJrj2YZN26vowrHuVu8Nv8i5fM7NWE0GVvQo89tQAqNxFrGdnLD6e7sd0"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/nick-cannon-netflix-raising-the-cannons-fatherhood-mariah-carey/93158813007/",
-          "title": "Nick Cannon has 12 kids. Why he's 'not gonna say no' to having more",
-          "publisher": "USA Today",
+          "url": "https://www.thecut.com/article/raising-the-cannons-netflix-review.html",
+          "title": "Nick Cannon’s Girlfriends Could Have Done This Without Him",
+          "publisher": "The Cut",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHA0v7iaULZJghISZ50O44RRc2A8lUi9y_6BIDbLIWSak53Kfi2o693-ZUqS4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkdv1XZRc-fA8V1Amaz1pI3huD5WJ41MieMVQACryoTCKkoKxM0GeDjqYxvhY"
         },
         {
           "url": "https://www.today.com/parents/dads/nick-cannon-song-remember-names-12-kids-rcna613886",
@@ -77,36 +322,9 @@
       ]
     },
     {
-      "query": "marlo thomas moves after phil donahue",
+      "query": "apple settlement",
       "approx_searches": "500+",
-      "published_at": "2026-12-18T14:20:00Z",
-      "related_news_urls": [
-        "https://people.com/marlo-thomas-moved-out-apartment-phil-donahue-exclusive-12389871",
-        "https://parade.com/celebrities/marlo-thomas-reveals-the-emotional-decision-that-helped-her-start-a-new-chapter-after-phil-donahues-death"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7tW_OI1M7_d5N5mbF0V3ZjCxfAXDG456Hu6hFbTCO00BfqkI27Jnn5llqahQ",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/marlo-thomas-moved-out-apartment-phil-donahue-exclusive-12389871",
-          "title": "Marlo Thomas Moved Out of Apartment She Shared with Phil Donahue (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7tW_OI1M7_d5N5mbF0V3ZjCxfAXDG456Hu6hFbTCO00BfqkI27Jnn5llqahQ"
-        },
-        {
-          "url": "https://parade.com/celebrities/marlo-thomas-reveals-the-emotional-decision-that-helped-her-start-a-new-chapter-after-phil-donahues-death",
-          "title": "Marlo Thomas Reveals the Emotional Decision That Helped Her Start a New Chapter After Phil Donahue's Death",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGxk3qnvNrWnpuEMR93AD61q2jJRKzhj6U6I4TvCllYBwHUC0rvDHlKGY3xII"
-        }
-      ]
-    },
-    {
-      "query": "apple settlement claim",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T14:10:00Z",
+      "published_at": "2026-12-18T14:30:00Z",
       "related_news_urls": [
         "https://tech.yahoo.com/phones/breaking-news/article/iphone-owners-have-until-monday-to-claim-up-to-95-in-the-apple-smartphone-settlement-203619641.html",
         "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html",
@@ -135,216 +353,6 @@
           "publisher": "NewsNation",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ20OoKbouBwUjREk_etlBheae7GPIe3Se6WGUd3yBMXdSHpVoNN1XkCIQwWnQ"
-        }
-      ]
-    },
-    {
-      "query": "today show",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T14:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html",
-        "https://www.hellomagazine.com/us/940879/savannah-guthrie-questions-bold-outfit-choice/",
-        "https://demokratis.co.id/en/savannah-guthrie-switches-outfits-during-today-broadcast"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxjgU6Up5g8ofKzfL_I_VgUEumd1dn4RdNHHqzr86KkEzUfSutHzlp4Boa22o",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-guthries-mid-show-appearance-205638318.html",
-          "title": "Savannah Guthrie's mid-show appearance change on TODAY shocks co-stars — watch",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxjgU6Up5g8ofKzfL_I_VgUEumd1dn4RdNHHqzr86KkEzUfSutHzlp4Boa22o"
-        },
-        {
-          "url": "https://www.hellomagazine.com/us/940879/savannah-guthrie-questions-bold-outfit-choice/",
-          "title": "Savannah Guthrie questions her own outfit choice as she steps out in bold leopard look on TODAY",
-          "publisher": "HELLO!",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJsnDcYuSsdI0q4QSdbZKElv57LyM-tZ9yfRwrw5E5Jgn_mwjfZf5QLsFxkIE"
-        },
-        {
-          "url": "https://demokratis.co.id/en/savannah-guthrie-switches-outfits-during-today-broadcast",
-          "title": "Savannah Guthrie Switches Outfits During TODAY Broadcast",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP7LAo3r4uTWar0yVZsIoMpbroX7W6B3hoNi72dGIlUitiU3u19Eghr2nCTrA"
-        }
-      ]
-    },
-    {
-      "query": "japan earthquake",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T13:50:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
-        "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-        "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBV4gl99qtVNuF2R0AzJWkhjyQUfxI-IPiKcnFHymnxcxhj48mQfIb-edijU0",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
-          "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBV4gl99qtVNuF2R0AzJWkhjyQUfxI-IPiKcnFHymnxcxhj48mQfIb-edijU0"
-        },
-        {
-          "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-          "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnAXuNjFpZC1-r3b4tjIgOqXdrgCSTTew6u5rc3xoVkPvrQ-uxkBhne9UckDs"
-        },
-        {
-          "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
-          "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdOZTxj6jIteFG_a7RNZvPGxIjwB_hoaSPdMEZ_7LzEoVBE5Ywx9-0YxFY3rc"
-        }
-      ]
-    },
-    {
-      "query": "the handmaid's tale",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T13:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/yvonne-strahovski-unpacks-surprise-handmaid-204500243.html",
-        "https://beritajejaring.co.id/en/handmaids-tale-thriller-cast-reunion",
-        "https://collider.com/under-the-banner-of-heaven-mare-of-easttown-meets-handmaids-tale-hulu-thriller/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Mz65zzsUVA6A9La9TXizdNuy2V2wFOjGNzFWJkndyumqRm1YzjaibwJlrlk",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/yvonne-strahovski-unpacks-surprise-handmaid-204500243.html",
-          "title": "Yvonne Strahovski unpacks surprise ‘Handmaid’s Tale’ reunion in ‘Bad Monkey’ Season 2",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Mz65zzsUVA6A9La9TXizdNuy2V2wFOjGNzFWJkndyumqRm1YzjaibwJlrlk"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/handmaids-tale-thriller-cast-reunion",
-          "title": "Hulu Thriller Draws Handmaids Tale Comparisons as Bad Monkey Reunites Cast",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiM9gvc7Q9u-72xu64rYcWJ6i_tD9BBs5q2qBPwvy-jr7AV8wBMqtt7rpAv9k"
-        },
-        {
-          "url": "https://collider.com/under-the-banner-of-heaven-mare-of-easttown-meets-handmaids-tale-hulu-thriller/",
-          "title": "'Mare of Easttown' Meets 'The Handmaid's Tale' in Hulu's 7-Part Thriller Miniseries",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwrVTXzCiGilxcU5PkEEgWNerKzveZoEq7FgjpIMOw5epv9UQWxPpZh7-lCh0"
-        }
-      ]
-    },
-    {
-      "query": "cbc kids",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T13:50:00Z",
-      "related_news_urls": [
-        "https://www.cbc.ca/kidsnews/post/your-answers-are-you-a-firework-fan-or-critic",
-        "https://www.cbc.ca/kidsnews/post/watch-where-is-winter-heres-why-its-been-so-mild-across-canada",
-        "https://thehighlander.ca/2026/12/16/nice-weather-eh/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTtlIQX5K3k9oNSUshOtPO3Oj1vPYm3caobro8_YA1Gfisib4oh3i6K9ZhYYY",
-      "image_credit": "CBC",
-      "news": [
-        {
-          "url": "https://www.cbc.ca/kidsnews/post/your-answers-are-you-a-firework-fan-or-critic",
-          "title": "Your answers: Are you a firework fan or critic? | story | Kids News",
-          "publisher": "CBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTtlIQX5K3k9oNSUshOtPO3Oj1vPYm3caobro8_YA1Gfisib4oh3i6K9ZhYYY"
-        },
-        {
-          "url": "https://www.cbc.ca/kidsnews/post/watch-where-is-winter-heres-why-its-been-so-mild-across-canada",
-          "title": "WATCH — Where is winter? Here’s why it’s been so mild across Canada | videoclip | Kids News",
-          "publisher": "CBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4KPypmcKWyaGAOkC3v38jy_qzJbm8_NdJrH8uCGkZTRSDuHr0m2hOwh7fleI"
-        },
-        {
-          "url": "https://thehighlander.ca/2026/12/16/nice-weather-eh/",
-          "title": "Nice weather, eh!",
-          "publisher": "thehighlander.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxtiTvfM1_OwNaJ-D-qTnamPDmwZMCcn4CrCqZuJ78JQDy040kqpXqLyXN3K8"
-        }
-      ]
-    },
-    {
-      "query": "world chess",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T13:40:00Z",
-      "related_news_urls": [
-        "https://uk.finance.yahoo.com/news/world-chess-signs-exclusive-chess-073300665.html",
-        "https://www.limapagi.id/en/world-chess-exclusive-partnership",
-        "https://www.intergameonline.com/sports-betting/news/betby-signs-mou-to-bring-more-chess-events-to-sportsbooks"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyqZ9uX7Sk0fXjkHe3uOCUUgCTxCesC6EJOn0ZzpqeRvDD0qsIayI-gKHxRLw",
-      "image_credit": "Yahoo Finance UK",
-      "news": [
-        {
-          "url": "https://uk.finance.yahoo.com/news/world-chess-signs-exclusive-chess-073300665.html",
-          "title": "World Chess signs exclusive chess betting memorandum with BETBY",
-          "publisher": "Yahoo Finance UK",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyqZ9uX7Sk0fXjkHe3uOCUUgCTxCesC6EJOn0ZzpqeRvDD0qsIayI-gKHxRLw"
-        },
-        {
-          "url": "https://www.limapagi.id/en/world-chess-exclusive-partnership",
-          "title": "World Chess Signs Exclusive Three Year Partnership Agreement",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVyMjhTRPCmA8CNneGNMcBtG3vLb6riSckURgIp1gPjT66Gl8tkpAguI8igEY"
-        },
-        {
-          "url": "https://www.intergameonline.com/sports-betting/news/betby-signs-mou-to-bring-more-chess-events-to-sportsbooks",
-          "title": "Betby signs MoU to bring more chess events to sportsbooks",
-          "publisher": "InterGame Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJkDx5gGEh3V1VSakRVuRE71j_qZA428OjCLVCbk6C1JcdekyE3F8Jxgp9iu8"
-        }
-      ]
-    },
-    {
-      "query": "netflix",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-18T13:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-        "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
-        "https://www.bloomberg.com/news/articles/2026-12-17/netflix-s-world-cup-deal-includes-free-streams-for-watch-parties"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgWgk2-lrGkKcBfunuIhFfp7BIRRxDp9quXy9N-g1T7XfIn6FNgsWBlTVtOVw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-          "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgWgk2-lrGkKcBfunuIhFfp7BIRRxDp9quXy9N-g1T7XfIn6FNgsWBlTVtOVw"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
-          "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZEm1mre4nZFE-BAy1TUynCFpAAoL89zr-azbh5zzfEFvRWdIWUL2qTFvTm64"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/netflix-s-world-cup-deal-includes-free-streams-for-watch-parties",
-          "title": "Netflix’s World Cup Deal Includes Free Streams for Watch Parties",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcyOE86sKr88YvFnQm5w5U05S0yaORp-6nVARLch0BhZwA-bWKuT5kGhtFGaM"
         }
       ]
     }
