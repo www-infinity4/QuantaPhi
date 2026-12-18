@@ -3,34 +3,139 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T19:01:12.314619Z",
+  "checked_at": "2026-12-18T19:31:11.967888Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "bayern vs werder",
+      "query": "lecce vs inter",
       "approx_searches": "1000+",
-      "published_at": "2026-12-18T18:40:00Z",
+      "published_at": "2026-12-18T19:00:00Z",
       "related_news_urls": [
-        "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
-        "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
-        "https://www.sueddeutsche.de/sport/fc-bayern-kompany-bundesliga-bremen-lewandowski-li.3597647"
+        "https://www.bbc.com/sport/football/live/cqx2xz4rn868t",
+        "https://www.sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html",
+        "https://www.goal.com/en/news/we-have-to-win-the-league-again-chivu-sets-inter-s-target-despite-setbacks/blt35ba4c93b8fb9488"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMZwRImLe6DpHBO_ns5rMuI3ybbr_rRnjkDIB4XRalc9Qsk15I7zF1EzwnzQ",
-      "image_credit": "Kicker",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
-          "title": "Nächster Bayern-Ausfall: Pavlovic fehlt gegen Bremen",
-          "publisher": "Kicker",
+          "url": "https://www.bbc.com/sport/football/live/cqx2xz4rn868t",
+          "title": "Lecce vs Inter Milan: Italian Serie A stats & head-to-head",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMZwRImLe6DpHBO_ns5rMuI3ybbr_rRnjkDIB4XRalc9Qsk15I7zF1EzwnzQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
         },
+        {
+          "url": "https://www.sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html",
+          "title": "Preview: Lecce vs Inter Milan - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRSzqxuVvEbx208bKwKXyU3PrYsPQ4bSZNmSV75oJXsbb5hemqwdfxoGk68Ec"
+        },
+        {
+          "url": "https://www.goal.com/en/news/we-have-to-win-the-league-again-chivu-sets-inter-s-target-despite-setbacks/blt35ba4c93b8fb9488",
+          "title": "\"We have to win the league again\": Chivu sets Inter's target despite setbacks",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrW_NRyXitEywQqlAFyVcDaUo8VuI3YJTUbo8gsBjY_F6QSDcbF1AlxChx7cg"
+        }
+      ]
+    },
+    {
+      "query": "lecce - inter",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T19:00:00Z",
+      "related_news_urls": [
+        "https://video.gazzetta.it/video-lecce-inter-le-probabili-formazioni-torna-bisseck-ma-chivu-cambia-a-centrocampo/23d392cb-f3e8-4c05-92c2-c4bfc6b69xlk",
+        "https://www.startupbusiness.it/serie-a-oggi-lecce-inter-diretta/227437/",
+        "https://www.sosfanta.com/squadra/inter/lecce-inter-le-formazioni-ufficiali-la-scelta-su-thuram-provedel-t-gabriel-bastoni-sucic-gaspar-e-stones/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIwKv68Th_c63CxQzxIMSfxvQ8iDyLvmvUNuIcu2s6WuGVoQhWKqfLRqjeKW8",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://video.gazzetta.it/video-lecce-inter-le-probabili-formazioni-torna-bisseck-ma-chivu-cambia-a-centrocampo/23d392cb-f3e8-4c05-92c2-c4bfc6b69xlk",
+          "title": "Lecce-Inter, le probabili formazioni: torna Bisseck, ma Chivu cambia a centrocampo",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIwKv68Th_c63CxQzxIMSfxvQ8iDyLvmvUNuIcu2s6WuGVoQhWKqfLRqjeKW8"
+        },
+        {
+          "url": "https://www.startupbusiness.it/serie-a-oggi-lecce-inter-diretta/227437/",
+          "title": "Serie A, oggi Lecce-Inter – Diretta",
+          "publisher": "Startupbusiness.it",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMcwbvyXebU-aLaw_Jkm9KUKHgNlzQ0xJ-UsGV72y0cg7T26yWTlf-fB9HW_o"
+        },
+        {
+          "url": "https://www.sosfanta.com/squadra/inter/lecce-inter-le-formazioni-ufficiali-la-scelta-su-thuram-provedel-t-gabriel-bastoni-sucic-gaspar-e-stones/",
+          "title": "Lecce-Inter, le formazioni ufficiali: la scelta su Thuram, Provedel, T. Gabriel, Bastoni, Sucic, Gaspar e Stones",
+          "publisher": "SOS Fanta",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyRRNmslA2MkN9CIXwpz7mOYgetv746SLNTl0hoTXT5mb1UUK0PEQi8kjxA9c"
+        }
+      ]
+    },
+    {
+      "query": "astartes 2",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T19:00:00Z",
+      "related_news_urls": [
+        "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/",
+        "https://www.warhammer-community.com/en-gb/videos/p88et8ju/astartes-ii-coming-next-week-official-trailer/",
+        "https://www.bubbleblabber.com/2026/12/astartes-ii-final-trailer-drops-ahead-of-december-18-warhammer-premiere/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSejPSH4qRnYbaeQPuiik7Xyl1oeCH0g_ZqjJylh7B2PWWvuLr4Zcc0lEbrtA",
+      "image_credit": "Warhammer Community",
+      "news": [
+        {
+          "url": "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/",
+          "title": "Watch Astartes II on Warhammer TV right now",
+          "publisher": "Warhammer Community",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSejPSH4qRnYbaeQPuiik7Xyl1oeCH0g_ZqjJylh7B2PWWvuLr4Zcc0lEbrtA"
+        },
+        {
+          "url": "https://www.warhammer-community.com/en-gb/videos/p88et8ju/astartes-ii-coming-next-week-official-trailer/",
+          "title": "Astartes II Final Trailer",
+          "publisher": "Warhammer Community",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuh-PXQuXOqTo1nItFAmcY9fKgjNUIZAxvRityrWptHqF09uZEYFbyn2TSxh0"
+        },
+        {
+          "url": "https://www.bubbleblabber.com/2026/12/astartes-ii-final-trailer-drops-ahead-of-december-18-warhammer-premiere/",
+          "title": "Astartes II Final Trailer Drops Ahead of December 18 Warhammer+ Premiere",
+          "publisher": "Bubbleblabber",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS4rt5Bjv3Va4kjUkr7v2iCJh1TyOrbp39HzRqGc-HF4nAS16H_WHyJn6UETI"
+        }
+      ]
+    },
+    {
+      "query": "bayern vs werder",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-18T18:40:00Z",
+      "related_news_urls": [
+        "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
+        "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
+        "https://www.sueddeutsche.de/sport/fc-bayern-kompany-bundesliga-bremen-lewandowski-li.3597647"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtSDDZvORsOeAfmT39HdDCFNYEy-eVRTaKPdA-av5cx1i_xIrC3ntjzGf-FH4",
+      "image_credit": "BILD",
+      "news": [
         {
           "url": "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
           "title": "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
           "publisher": "BILD",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtSDDZvORsOeAfmT39HdDCFNYEy-eVRTaKPdA-av5cx1i_xIrC3ntjzGf-FH4"
+        },
+        {
+          "url": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
+          "title": "Nächster Bayern-Ausfall: Pavlovic fehlt gegen Bremen",
+          "publisher": "Kicker",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGMZwRImLe6DpHBO_ns5rMuI3ybbr_rRnjkDIB4XRalc9Qsk15I7zF1EzwnzQ"
         },
         {
           "url": "https://www.sueddeutsche.de/sport/fc-bayern-kompany-bundesliga-bremen-lewandowski-li.3597647",
@@ -42,30 +147,128 @@
       ]
     },
     {
+      "query": "blackhawks",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T18:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/senators-stutzle-look-for-home-ice-edge-against-blackhawks-in-nhl-global-series-germany-opener",
+        "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/",
+        "https://sports.yahoo.com/general/videos/thn-green-154932781.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmL7pwNdfW4Dn_MCqIMIeF-SZoJH_KwpPrwoO-z5YY2pdSN8rnhQQAfsX2Zks",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/senators-stutzle-look-for-home-ice-edge-against-blackhawks-in-nhl-global-series-germany-opener",
+          "title": "Stutzle, Senators seek home-ice edge vs. Blackhawks in Global Series opener",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmL7pwNdfW4Dn_MCqIMIeF-SZoJH_KwpPrwoO-z5YY2pdSN8rnhQQAfsX2Zks"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/",
+          "title": "Tim Stützle is the toast of Germany, Ottawa and the NHL: ‘He can really do it all’",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxpjGYxwQpRFiC9acoPoCjrT93IfxX5jynFk6FhsSxl1DNIWxwfzi7aceWyUs"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/thn-green-154932781.html",
+          "title": "thn green",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_ezaOG33bqup7Zt8llkRYUe1rUViATTr_S05JTXziPUlWGtx1ZC8gsLCaWNY"
+        }
+      ]
+    },
+    {
+      "query": "trey hendrickson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T18:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-hendrickson-heads-to-ir-with-elbow-injury-ending-his-season",
+        "https://www.baltimoreravens.com/news/trey-hendrickson-injured-reserve-ravens-elbow-injury-ending-season",
+        "https://sports.yahoo.com/nfl/articles/disappointing-season-now-over-ravens-190748871.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUfFm3uvHeZbZ8vZwBOgGyLIpHeQaMKOrXzIX1AnUAizWKSvr152aFGAP4z4o",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-hendrickson-heads-to-ir-with-elbow-injury-ending-his-season",
+          "title": "Trey Hendrickson heads to IR with elbow injury, ending his season",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUfFm3uvHeZbZ8vZwBOgGyLIpHeQaMKOrXzIX1AnUAizWKSvr152aFGAP4z4o"
+        },
+        {
+          "url": "https://www.baltimoreravens.com/news/trey-hendrickson-injured-reserve-ravens-elbow-injury-ending-season",
+          "title": "Ravens Place Trey Hendrickson on Injured Reserve, Ending His Season",
+          "publisher": "Baltimore Ravens",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5pyRj_gVKj_qX656TXa0wrBWjKZkZpq0dvdf1lQUViNJbnrYTjA1-PeFGTQg"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/disappointing-season-now-over-ravens-190748871.html",
+          "title": "Disappointing season now over for DE Ravens signed over Maxx Crosby trade",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeFXtRPk7s7CcI0zDiNE-oGfW3w_wwBVtIhLPqcsxAmlU1HfBxwWzf2aGPzGM"
+        }
+      ]
+    },
+    {
+      "query": "bear alexander",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T18:40:00Z",
+      "related_news_urls": [
+        "https://www.dawgnation.com/football/bear-alexander-regrets-leaving-georgia-shares-how-kirby-smart-still-helped-him/IPKHWDLPPBFAJINTPNZJRX46DE/",
+        "https://sports.yahoo.com/college-football/articles/oregon-dl-bear-alexander-makes-183851234.html",
+        "https://www.si.com/college/georgia/football/former-georgia-football-player-gets-honest-about-his-bulldog-career-i-regret-leaving-01ma55e4v9sv"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKL66MYCt6t4g-d_5P4M1pac-TVEc3JsDl-NRvydUidDmh7EKNpgc_NVn_Tkw",
+      "image_credit": "DawgNation",
+      "news": [
+        {
+          "url": "https://www.dawgnation.com/football/bear-alexander-regrets-leaving-georgia-shares-how-kirby-smart-still-helped-him/IPKHWDLPPBFAJINTPNZJRX46DE/",
+          "title": "Former transfer DT Bear Alexander: ‘I never should’ve left Georgia’",
+          "publisher": "DawgNation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKL66MYCt6t4g-d_5P4M1pac-TVEc3JsDl-NRvydUidDmh7EKNpgc_NVn_Tkw"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/oregon-dl-bear-alexander-makes-183851234.html",
+          "title": "Oregon DL Bear Alexander makes surprising admission: 'I should have never left Georgia'",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpatoCZoQmQhKeMyMcu6IAwL-9WZbuTYLeUqLBKuQ14gdkAsu8N0lN73uWHmg"
+        },
+        {
+          "url": "https://www.si.com/college/georgia/football/former-georgia-football-player-gets-honest-about-his-bulldog-career-i-regret-leaving-01ma55e4v9sv",
+          "title": "Former Georgia Football Player Gets Honest About His Bulldog Career: \"I Regret Leaving\"",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWVsiUzX9b7-wMzDS504Mt40olQXo8S9ljCbymQrBB7izq-fvo3xGBodQtbyw"
+        }
+      ]
+    },
+    {
       "query": "cincinnati vs alabama",
-      "approx_searches": "20000+",
+      "approx_searches": "50000+",
       "published_at": "2026-12-18T18:30:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/alabama/video/gasparilla-bowl-preview-alabama-looks-to-finish-strong-and-bounce-back-next-season-14929431",
-        "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-cincinnati-alabama-byu-indiana-college-football-predictions/",
-        "https://sports.yahoo.com/college-football/articles/alabama-football-returns-action-unusual-170708117.html"
+        "https://247sports.com/college/alabama/article/alabama-roster-for-gasparilla-bowl-who-is-expected-to-play-against-cincinnati-294471097/",
+        "https://sports.yahoo.com/college-football/articles/alabama-football-returns-action-unusual-170708117.html",
+        "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-cincinnati-alabama-byu-indiana-college-football-predictions/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXNZf9D7qK3FF5qSczifeUzntm45qFBpIBxZwiFwc8EY6zdNxHCoThAw5Dp7k",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsIo4A5YR8xKHgdwv6pq1NsIZbUalIvbWJW2lw10bp6MROum9Rvi5iegUlxpM",
       "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://247sports.com/college/alabama/video/gasparilla-bowl-preview-alabama-looks-to-finish-strong-and-bounce-back-next-season-14929431",
-          "title": "Gasparilla Bowl Preview: Alabama Looks To Finish Strong and Bounce Back Next Season",
+          "url": "https://247sports.com/college/alabama/article/alabama-roster-for-gasparilla-bowl-who-is-expected-to-play-against-cincinnati-294471097/",
+          "title": "Alabama roster for Gasparilla Bowl: Who is expected to play against Cincinnati?",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXNZf9D7qK3FF5qSczifeUzntm45qFBpIBxZwiFwc8EY6zdNxHCoThAw5Dp7k"
-        },
-        {
-          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-cincinnati-alabama-byu-indiana-college-football-predictions/",
-          "title": "Novig promo code CBSSPORTS: Claim $50 bonus for Alabama-Cincinnati, BYU-Indiana, college football predictions",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWa9RJIyE_P3GCoWs913i7bE5Cnq_BSgMk53jbJazAIr5U0FxXW-Q1ZP3YRlU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsIo4A5YR8xKHgdwv6pq1NsIZbUalIvbWJW2lw10bp6MROum9Rvi5iegUlxpM"
         },
         {
           "url": "https://sports.yahoo.com/college-football/articles/alabama-football-returns-action-unusual-170708117.html",
@@ -73,16 +276,23 @@
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSFaI2FLo7n3oHF6aM1czKjRSy8KhCdHuzVpC1efGkIUIQ_5abVvptU8Hk-N4"
+        },
+        {
+          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-cincinnati-alabama-byu-indiana-college-football-predictions/",
+          "title": "Novig promo code CBSSPORTS: Claim $50 bonus for Alabama-Cincinnati, BYU-Indiana, college football predictions",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWa9RJIyE_P3GCoWs913i7bE5Cnq_BSgMk53jbJazAIr5U0FxXW-Q1ZP3YRlU"
         }
       ]
     },
     {
       "query": "madison brooks",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T18:20:00Z",
       "related_news_urls": [
         "https://www.wafb.com/2026/12/17/judge-deliver-verdict-friday-casen-carvers-trial-madison-brooks-case/",
-        "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
+        "https://www.theadvocate.com/baton_rouge/news/madison-brooks-rape-not-guilty/article_c5f7411d-b575-43f8-bbc7-ebe3184ba932.html",
         "https://www.wbrz.com/news/this-case-is-about-rape-not-race-defense-clashes-with-da-as-arguments-wrap-in-casen-carver-trial/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThAUsgEXKAMS0nCHEzT9lHhOUQ7gZ1hIzDkSyOr5HvhsYqkILdrhQI96NYv8M",
@@ -96,11 +306,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThAUsgEXKAMS0nCHEzT9lHhOUQ7gZ1hIzDkSyOr5HvhsYqkILdrhQI96NYv8M"
         },
         {
-          "url": "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
-          "title": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
-          "publisher": "Fox News",
+          "url": "https://www.theadvocate.com/baton_rouge/news/madison-brooks-rape-not-guilty/article_c5f7411d-b575-43f8-bbc7-ebe3184ba932.html",
+          "title": "Judge finds driver not guilty of rape charges in Madison Brooks case as first trial wraps up",
+          "publisher": "The Advocate",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTf40bDxhsqHKJaX3E5kXj6g4bBUXmHIVN1sT--pkzCulidCXNcjzdqP3Uvwkc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiiPEMC-fPFrL_BSfJgqsS2fOXlQjWFd9K0OMfhHnmWGVaTtJK36LXcCnkrAQ"
         },
         {
           "url": "https://www.wbrz.com/news/this-case-is-about-rape-not-race-defense-clashes-with-da-as-arguments-wrap-in-casen-carver-trial/",
@@ -143,216 +353,6 @@
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREwJJs9t5FFXAPFfu9M8HpQE6oABfCyvnzFpjT_8mK2VM5LUn1xjuBcwkpbMg"
-        }
-      ]
-    },
-    {
-      "query": "fort bend crawford football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T17:50:00Z",
-      "related_news_urls": [
-        "https://www.kxan.com/news/texas/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
-        "https://www.fox4news.com/video/fmc-xj5b7grh335xs3lj",
-        "https://sports.yahoo.com/high-school-sports/articles/timberview-unheralded-qb-steven-hall-120000599.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFVKLeFslbqhbRTSW-jwAs8LvPLHKPi2HwcBDhOVLdq9t95i3osqzJdftVDUY",
-      "image_credit": "KXAN Austin",
-      "news": [
-        {
-          "url": "https://www.kxan.com/news/texas/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
-          "title": "Watch live: Mansfield Timberview vs. Fort Bend Crawford in 5A Division II football state championship",
-          "publisher": "KXAN Austin",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFVKLeFslbqhbRTSW-jwAs8LvPLHKPi2HwcBDhOVLdq9t95i3osqzJdftVDUY"
-        },
-        {
-          "url": "https://www.fox4news.com/video/fmc-xj5b7grh335xs3lj",
-          "title": "Timberview Wolves head to 5A State Title Game with big morning sendoff",
-          "publisher": "FOX 4 News Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQJFWm4Gb7GNAGTIgOMQot5WRx9Un-CZH2cDnUcjOV_FUh1clG25Eak8Qarik"
-        },
-        {
-          "url": "https://sports.yahoo.com/high-school-sports/articles/timberview-unheralded-qb-steven-hall-120000599.html",
-          "title": "Timberview’s unheralded QB Steven Hall looks to stand out at star-studded UIL state weekend",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTp2zUDubx78sjU6-vdAMwHW_EKoZjd9CvooWNtYdDx92APIPvd_LTUMpGZ5U"
-        }
-      ]
-    },
-    {
-      "query": "syrup breakfast restaurant",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T17:30:00Z",
-      "related_news_urls": [
-        "https://people.com/syrup-breakfast-chain-to-close-after-16-years-12389347",
-        "https://www.9news.com/article/life/food/popular-local-breakfast-restaurant-closing-all-locations-in-denver-metro-area/73-5a8abc08-1b39-450a-9d37-9fb04ebb60e6",
-        "https://rollingout.com/2026/12/18/syrup-denver-closes-all-restaurants-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKoz5OGoceNoSosQsw0-tIBKTDKTCtiHxjZFMSn31OSUyiiJI6wS79WzK4wdg",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/syrup-breakfast-chain-to-close-after-16-years-12389347",
-          "title": "Popular Breakfast Restaurant Chain Closes After 16 Years, Months After Shutting Down Original Location to ‘Focus on the Future’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKoz5OGoceNoSosQsw0-tIBKTDKTCtiHxjZFMSn31OSUyiiJI6wS79WzK4wdg"
-        },
-        {
-          "url": "https://www.9news.com/article/life/food/popular-local-breakfast-restaurant-closing-all-locations-in-denver-metro-area/73-5a8abc08-1b39-450a-9d37-9fb04ebb60e6",
-          "title": "Popular local breakfast restaurant closing all locations in Denver metro area",
-          "publisher": "9News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZD0CYDsyY9BMzxaVyucHRNzjaokWNKZgSX8oI-Dff-O89xxNjruc6c8lUjHQ"
-        },
-        {
-          "url": "https://rollingout.com/2026/12/18/syrup-denver-closes-all-restaurants-2026/",
-          "title": "Syrup’s pancake run ends Sunday. Here’s which one returns",
-          "publisher": "Rolling Out",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzLGrYxondeIbmxuQvWbXDtKtgRyrxXGp8Y_3aM7TeMEbYYozvCU7P44nwoS4"
-        }
-      ]
-    },
-    {
-      "query": "raising the cannons",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T17:30:00Z",
-      "related_news_urls": [
-        "https://people.com/mariah-carey-cameo-ex-husband-nick-cannon-reality-show-life-partner-raising-the-cannons-12382696",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/nick-cannon-netflix-raising-the-cannons-fatherhood-mariah-carey/93158813007/",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/nick-cannon-teenage-daughter-calls-111119678.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDF954uN9Kom9gEiSl4PUzG4mAOndOuXyo4_pWNFhATKgOHv6KExGdpFD7opA",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/mariah-carey-cameo-ex-husband-nick-cannon-reality-show-life-partner-raising-the-cannons-12382696",
-          "title": "Mariah Carey Makes Cameo on Ex-Husband Nick Cannon’s Reality Show as He Calls Her His ‘Life Partner’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDF954uN9Kom9gEiSl4PUzG4mAOndOuXyo4_pWNFhATKgOHv6KExGdpFD7opA"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/nick-cannon-netflix-raising-the-cannons-fatherhood-mariah-carey/93158813007/",
-          "title": "Nick Cannon is anti-marriage after Mariah Carey, won't 'say no' to more kids",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHA0v7iaULZJghISZ50O44RRc2A8lUi9y_6BIDbLIWSak53Kfi2o693-ZUqS4"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/nick-cannon-teenage-daughter-calls-111119678.html",
-          "title": "Nick Cannon’s Teenage Daughter Calls Him Out for Taking Hours to Answer Her Texts, Highlighting the Challenges of Giving 12 Children Individual Attention",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeO-uOtw73POzvBzYBu6ymWcQqn_ZWZomCZSeRdT0xE2XEMFnoe7FjSKO-I10"
-        }
-      ]
-    },
-    {
-      "query": "prince william",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T17:20:00Z",
-      "related_news_urls": [
-        "https://people.com/prince-william-quietly-attends-memorial-service-childhood-nanny-jessie-webb-without-prince-harry-12392535",
-        "https://www.instyle.com/prince-william-memorial-service-nanny-without-prince-harry-12392727",
-        "https://www.aol.co.uk/articles/prince-william-joins-mourners-royal-180500000.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrOH_AOAQwDuQ_S-PwBWj0P6Jg0LV10o7BiK-WMiGdtuhxC-rHcxV6DKUKJs",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/prince-william-quietly-attends-memorial-service-childhood-nanny-jessie-webb-without-prince-harry-12392535",
-          "title": "Prince William Quietly Attends Memorial for Childhood Nanny Without Prince Harry",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrOH_AOAQwDuQ_S-PwBWj0P6Jg0LV10o7BiK-WMiGdtuhxC-rHcxV6DKUKJs"
-        },
-        {
-          "url": "https://www.instyle.com/prince-william-memorial-service-nanny-without-prince-harry-12392727",
-          "title": "Prince William Attends Memorial Service of Beloved Person From Childhood Without Prince Harry",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaJhMdyJR8ry2-5ntbzvbJZU0DX0JtDQFzKKgVpa1tS_Oar2ozNZiyibKvIPk"
-        },
-        {
-          "url": "https://www.aol.co.uk/articles/prince-william-joins-mourners-royal-180500000.html",
-          "title": "Prince William joins mourners as Royal Family says goodbye to much loved member",
-          "publisher": "AOL.co.uk",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL9th9IISVAayWkhlEIldspHeeNoP8tfzw729cm-XOomrbAbAMQbjNYeCEC2c"
-        }
-      ]
-    },
-    {
-      "query": "guggenheim",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T17:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html",
-        "https://www.bloomberg.com/news/articles/2026-12-17/the-guggenheim-abu-dhabi-opening-reveals-art-by-warhol-basquiat-kusama",
-        "https://www.archdaily.com/1190425/guggenheim-abu-dhabi-opens-and-prix-versailles-announces-2026-worlds-most-beautiful-projects-this-weeks-review"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKX9NKDnKeDdyXHOmxE1kM1Q6oA18v8K1ZP41CJUL1rtfPbUbY-_2PH04XdlE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html",
-          "title": "Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKX9NKDnKeDdyXHOmxE1kM1Q6oA18v8K1ZP41CJUL1rtfPbUbY-_2PH04XdlE"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/the-guggenheim-abu-dhabi-opening-reveals-art-by-warhol-basquiat-kusama",
-          "title": "The New Guggenheim Abu Dhabi Is Filled With Trophies",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4J1H9YRkkKtZVLBR80s4JyNy_9Yw8g4XdCp8-F6EOfcutDQWoUbyafLMeYXA"
-        },
-        {
-          "url": "https://www.archdaily.com/1190425/guggenheim-abu-dhabi-opens-and-prix-versailles-announces-2026-worlds-most-beautiful-projects-this-weeks-review",
-          "title": "Guggenheim Abu Dhabi Opens and Prix Versailles Announces 2026 World’s Most Beautiful Projects: This Week’s Review",
-          "publisher": "ArchDaily",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5dlhwJc9uWW735VaXenyCO4N9lPc8qPJJSPWRRR03Nr9idIDc9z-cNWB-lnY"
-        }
-      ]
-    },
-    {
-      "query": "pat murphy",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T17:20:00Z",
-      "related_news_urls": [
-        "https://www.audacy.com/thefanmilwaukee/sports/milwaukee-brewers/pat-murphy-is-coming-to-miller-high-life-theatre",
-        "https://aktualita.co/en/mlb/pat-murphy-brewers-wisconsin-tour",
-        "https://www.mlb.com/video/pat-murphy-on-meeting-bruce-springsteen"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUo2wbkqO480TmqR30ZawsK0wb1r6ZQ6bFYkQ64yJxhMcM0XoPE517KNoHljs",
-      "image_credit": "Audacy",
-      "news": [
-        {
-          "url": "https://www.audacy.com/thefanmilwaukee/sports/milwaukee-brewers/pat-murphy-is-coming-to-miller-high-life-theatre",
-          "title": "Pat Murphy is coming to Miller High Life Theatre",
-          "publisher": "Audacy",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUo2wbkqO480TmqR30ZawsK0wb1r6ZQ6bFYkQ64yJxhMcM0XoPE517KNoHljs"
-        },
-        {
-          "url": "https://aktualita.co/en/mlb/pat-murphy-brewers-wisconsin-tour",
-          "title": "Pat Murphy Plans 13-City Wisconsin Tour After Brewers’ Historic World Series Win",
-          "publisher": "Aktualita.co",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCHiEKXGcF9uy8uKeCCvbqhm5u4PeaazBljHPXTWln1sKmLWe3pLTBOMwbNYo"
-        },
-        {
-          "url": "https://www.mlb.com/video/pat-murphy-on-meeting-bruce-springsteen",
-          "title": "Pat Murphy on meeting Bruce Springsteen",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF7QDz7gI-QY03sblCN3VsKajp11JYXWtg73DWgYVep-z0OS_F_k-3HUPcFXo"
         }
       ]
     }
