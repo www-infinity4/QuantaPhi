@@ -27,5 +27,5 @@ next_action: "Verify deployed product links and confirm the first merchant sandb
 
 # Digital Mall
 
-[Issue #993](https://github.com/www-infinity4/QuantaPhi/issues/993). Source images for 13 products and brand icon endpoints responded with image content. One blocked catalog image omitted. No claims of live prices or stock. Merchant sites handle orders. See #1773 and #1607 for the unresolved checkout dependency.
+[Issue #993](https://github.com/www-infinity4/QuantaPhi/issues/993). Source images for 13 products and brand icon endpoints responded with image content. One blocked photo, one 404 item and one unconfirmed 403 listing omitted, leaving 11 product links returning HTTP 200. No claims of live prices or stock. Merchant sites handle orders. See #1773 and #1607 for the unresolved checkout dependency.
 Offline Chromium list persistence, search and merchant links passed at 320, 360 and 393 widths.

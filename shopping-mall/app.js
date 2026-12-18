@@ -1,10 +1,12 @@
 import {BRAND_PRODUCT_CARDS,validBrandProduct} from '/brand-product-cards.mjs';
 import {WALMART_PRODUCTS} from '/walmart-card.mjs';
 const $=id=>document.getElementById(id);
-const products=[...BRAND_PRODUCT_CARDS.filter(p=>validBrandProduct(p)&&p.id!=='pepe-brooke'),
+// December 18 checks: unavailable photo, retired SKU, and unconfirmed listing.
+const unavailable=new Set(['pepe-brooke','levis-501-dark','carhartt-dearborn-black']);
+const products=[...BRAND_PRODUCT_CARDS.filter(p=>validBrandProduct(p)&&!unavailable.has(p.id)),
  ...WALMART_PRODUCTS.map(p=>({...p,title:p.name,brand:'Walmart',region:'US'}))];
 const icon=url=>'https://www.google.com/s2/favicons?sz=128&domain='+encodeURIComponent(new URL(url).hostname);
-for(const [name,url] of [['Shop LC','https://www.shoplc.com/'],['Maurices','https://www.maurices.com/'],['RadioShack','https://www.radioshack.com/'],["Spencer’s",'https://www.spencersonline.com/']]){
+for(const [name,url] of [['Carhartt','https://www.carhartt.com/'],['Shop LC','https://www.shoplc.com/'],['Maurices','https://www.maurices.com/'],['RadioShack','https://www.radioshack.com/'],["Spencer’s",'https://www.spencersonline.com/']]){
  const a=document.createElement('a'),img=new Image();
  a.href=url;a.target='_blank';a.rel='noopener noreferrer';
  img.alt='';img.src=icon(url);img.onerror=()=>img.remove();
