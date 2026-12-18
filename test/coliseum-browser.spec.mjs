@@ -29,7 +29,7 @@ test('Zeus is one original card in the Oracle carousel with a single action bar'
  await page.goto(base+'/?card=zeus',{waitUntil:'domcontentloaded'});
  await expect(page.locator('#oracleCardStage #coliseumZeusCard')).toBeVisible({timeout:20000});
  const card=page.locator('#oracleCardStage #coliseumZeusCard');
- await expect(card.getByRole('link',{name:/Enter the Coliseum/})).toHaveAttribute('href','/coliseum/');
+ await expect(card.getByRole('link',{name:/Open Zeus builder/})).toHaveAttribute('href','/coliseum/index.html#arena');
  await expect(card.locator('#coliseumZeusActions .qca-toolbar')).toHaveCount(1);
  await expect(page.locator('#oracleCardStage .oracle-card-actions')).toHaveCount(0);
  await expect(page.locator('#oracleCardPrevious')).toBeVisible();
