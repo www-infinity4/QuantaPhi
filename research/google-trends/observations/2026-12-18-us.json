@@ -3,111 +3,181 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T10:01:06.505655Z",
+  "checked_at": "2026-12-18T10:31:17.092220Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "dolton mayor tiffany henyard",
+      "query": "england vs south africa",
       "approx_searches": "200+",
+      "published_at": "2026-12-18T10:00:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495",
+        "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates?page=with:block-6b2502548f08f9c1db720374",
+        "https://www.bbc.com/sport/cricket/articles/ckd6112259v1o"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhp993u6eOn28rIWbf494PTkNZaKCUxfUsH1qSvjXwrvAbBPHasS3f5qJaYRM",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495",
+          "title": "Snorting Nortje lets his 'snor' do the talking, as six-for singes England",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhp993u6eOn28rIWbf494PTkNZaKCUxfUsH1qSvjXwrvAbBPHasS3f5qJaYRM"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates?page=with:block-6b2502548f08f9c1db720374",
+          "title": "South Africa v England: first men’s cricket Test, day two – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1rN_CoyMaVJjVfqqtvkCro3VpduZUTQuVdQhdZRIetXSymIlYxGPfMMJzTC4"
+        },
+        {
+          "url": "https://www.bbc.com/sport/cricket/articles/ckd6112259v1o",
+          "title": "South Africa vs England: Anrich Nortje and Bazball errors derail start to Stephen Fleming era",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnjk7qAw8yLOVmFD2GD3nNkXB9rVoRfa8n9Lr4rq_qN5I9oDskgMAeaZG2F_8"
+        }
+      ]
+    },
+    {
+      "query": "333",
+      "approx_searches": "100+",
       "published_at": "2026-12-18T09:40:00Z",
       "related_news_urls": [
-        "https://abc7chicago.com/post/former-dolton-mayor-tiffany-henyard-bond-federal-indictments-reveal-new-details-alleged-corruption/20173388/",
-        "https://www.usatoday.com/story/news/crime/2026/12/16/former-super-mayor-tiffany-henyard-indicted/93261709007/",
-        "https://wgntv.com/news/wgn-investigates/1-more-question/1-more-question-what-took-so-long-to-indict-tiffany-henyard/"
+        "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa",
+        "https://apnews.com/article/congress-fisa-surveillance-70b1586899796140280ffae0a35e3f73",
+        "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYo2trnGtq9WtqZtyGbBEamK5M9et9M0POoDN_ygSpOMZNJNIiaS6sLWSQ56U",
-      "image_credit": "ABC7 Chicago",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC-BjE6Rth9sbtXyOhZuiIbtiCmjsloWxy4NH2DzVSdWNB4qvvM_xb8FxF6wg",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://abc7chicago.com/post/former-dolton-mayor-tiffany-henyard-bond-federal-indictments-reveal-new-details-alleged-corruption/20173388/",
-          "title": "Former Dolton Mayor Tiffany Henyard out on bond as federal indictments reveal new details of alleged corruption",
-          "publisher": "ABC7 Chicago",
+          "url": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa",
+          "title": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYo2trnGtq9WtqZtyGbBEamK5M9et9M0POoDN_ygSpOMZNJNIiaS6sLWSQ56U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC-BjE6Rth9sbtXyOhZuiIbtiCmjsloWxy4NH2DzVSdWNB4qvvM_xb8FxF6wg"
         },
         {
-          "url": "https://www.usatoday.com/story/news/crime/2026/12/16/former-super-mayor-tiffany-henyard-indicted/93261709007/",
-          "title": "Former 'Super Mayor' indicted in embezzlement, 'glam squad' case",
+          "url": "https://apnews.com/article/congress-fisa-surveillance-70b1586899796140280ffae0a35e3f73",
+          "title": "House approves short-term extension of divisive national security surveillance measure",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMsbR2j8V4dheVVoPlFNgLMUlWGQSVyjnle7yzrSnUT3koWXwgtsX0_MIs8ao"
+        },
+        {
+          "url": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
+          "title": "House leadership strikes bipartisan deal on FISA 702 spy powers",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmQxz_C3C-Ej7E15cPGQUXR2AxqhJR3nvkUJK2BkO0ibZJgthJUMrD2lR-5J8"
+        }
+      ]
+    },
+    {
+      "query": "dunkin tote bag",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T09:30:00Z",
+      "related_news_urls": [
+        "https://news.dunkindonuts.com/blog/sweet-holiday-gift-ideas-from-dunkin-2026",
+        "https://www.usatoday.com/story/money/2026/12/17/free-dunkin-tote-friday-dec-18/93282656007/",
+        "https://mashable.com/life/dunkin-free-holiday-tote-bag-giveaway-how-to-claim"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQDCVH5rW4hatOQIb2lTqh1hDxI4xx4otZbbMNn0AojQCD7Gl-dJ8uc4B54S8",
+      "image_credit": "Dunkin' Donuts",
+      "news": [
+        {
+          "url": "https://news.dunkindonuts.com/blog/sweet-holiday-gift-ideas-from-dunkin-2026",
+          "title": "Sweet Holiday Gift Ideas from Dunkin’®",
+          "publisher": "Dunkin' Donuts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQDCVH5rW4hatOQIb2lTqh1hDxI4xx4otZbbMNn0AojQCD7Gl-dJ8uc4B54S8"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/2026/12/17/free-dunkin-tote-friday-dec-18/93282656007/",
+          "title": "Dunkin' is giving out free totes tomorrow, as long as you buy this",
           "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwAkWPOb7uBKHItvjHP9-JkSMbZMbqz0nph61x1FlMWwU_VCwPWwoLc2mJdp4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRDDSjvQ_EI6jDuFfVuM3ivCsyJRyYIEYhEaSAdS4zUbPGvlk3hJJy-rXKTZU"
         },
         {
-          "url": "https://wgntv.com/news/wgn-investigates/1-more-question/1-more-question-what-took-so-long-to-indict-tiffany-henyard/",
-          "title": "1 More Question: What took so long to indict Tiffany Henyard?",
-          "publisher": "WGN-TV",
+          "url": "https://mashable.com/life/dunkin-free-holiday-tote-bag-giveaway-how-to-claim",
+          "title": "Dunkin’ is giving away free limited-edition tote bags on Dec. 18: How to claim",
+          "publisher": "Mashable",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwoPc0Qtu7kb1zZTCl773kfXUZ9vDY30xqWuor69G-M19paTV8vTSVrhBv14"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbdboDA6JmDeX3xajIj4wnfcT69bUVUor8ULEen5CU523jt8Zb7nSZZSknhqA"
         }
       ]
     },
     {
-      "query": "4",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T09:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-        "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
-        "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzy3YJR3vEKBHLOorcZE6CfWCIGk1Xc4QG4GEECRpInnS1Oxk7BxGNwClA8ZU",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-          "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzy3YJR3vEKBHLOorcZE6CfWCIGk1Xc4QG4GEECRpInnS1Oxk7BxGNwClA8ZU"
-        },
-        {
-          "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
-          "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSub_-yHhjOpiZ4pr2D0asoA9Ri-Aw-AEjKFDvKMuf0zJygIE2VRNaOz-rE3qQ"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-          "title": "Nvidia options did something interesting during Lutnick's testimony",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRevAoCi_wIOW6kJ_0SFbJPjjHusDbJQvgkJus3BGuiXw8hK_E-NAAFrC-RyB8"
-        }
-      ]
-    },
-    {
-      "query": "madeleine frank reeves",
-      "approx_searches": "200+",
+      "query": "daniela amodei",
+      "approx_searches": "100+",
       "published_at": "2026-12-18T09:00:00Z",
       "related_news_urls": [
-        "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/",
-        "https://ew.com/chris-noth-responds-to-cheating-allegations-from-former-harvard-student-12386728",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/chris-noth-denies-affair-madeleine-frank-harvard/93276954007/"
+        "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+        "https://substack.com/@opinionai/note/c-415827921",
+        "https://www.barchart.com/story/news/9339315/ant-stock-alert-daniela-amodei-just-became-the-richest-self-made-woman-in-america-10-things-to-know-about-anthropics-co-founder"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRwzaQdFnKO-0YCTYgRtkZjyrrysEhUnrFz5px1c3C61AM7weUSAFVOqQIPUI",
-      "image_credit": "Page Six",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJsEApAEXBfJC-s5STTDgP53ao3cAir_kWEkcWZE9j5gHWtysxl6BARBjp-E",
+      "image_credit": "CNBC",
       "news": [
         {
-          "url": "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/",
-          "title": "Exclusive | Chris Noth responds to 'deeply offensive' cheating allegations by former Harvard student",
-          "publisher": "Page Six",
+          "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+          "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRwzaQdFnKO-0YCTYgRtkZjyrrysEhUnrFz5px1c3C61AM7weUSAFVOqQIPUI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJsEApAEXBfJC-s5STTDgP53ao3cAir_kWEkcWZE9j5gHWtysxl6BARBjp-E"
         },
         {
-          "url": "https://ew.com/chris-noth-responds-to-cheating-allegations-from-former-harvard-student-12386728",
-          "title": "Chris Noth responds to cheating allegations from former Harvard student who met him in NYC",
-          "publisher": "Entertainment Weekly",
+          "url": "https://substack.com/@opinionai/note/c-415827921",
+          "title": "Opinion AI (@opinionai)",
+          "publisher": "Substack",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8lMZfTf6BtwNQpHvDqB-UvuapbKwyD38Fhh34Bps-PQLztS4nomprwOzJzWI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTweQn8xikZ8V85FJRqs6Fm7JZ5DWLD9cpx8jOeArwswq1phxo_aRXEtuebadw"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/chris-noth-denies-affair-madeleine-frank-harvard/93276954007/",
-          "title": "Chris Noth reacts to ex-Harvard student alleging affair months into marriage",
-          "publisher": "USA Today",
+          "url": "https://www.barchart.com/story/news/9339315/ant-stock-alert-daniela-amodei-just-became-the-richest-self-made-woman-in-america-10-things-to-know-about-anthropics-co-founder",
+          "title": "ANT Stock Alert: Daniela Amodei Just Became the Richest Self-Made Woman in America. 10 Things to Know About Anthropic’s Co-Founder",
+          "publisher": "Barchart.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_BIQUn1pIRZs5ahHG6FPGBATz1ZY33tqVVEdtNIyCBbfYteVUUHxWVwsQ3KE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI2olWHeaXsWCEfV-FwcmdY35QBNLNK1irtVk4OH9tiwKmrYP1PT7gynESMmk"
+        }
+      ]
+    },
+    {
+      "query": "uconn vs florida atlantic prediction",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T09:00:00Z",
+      "related_news_urls": [
+        "https://www.ctinsider.com/sports/uconn-football/article/uconn-florida-atlantic-fau-boca-raton-bowl-huskies-22583123.php",
+        "https://bocanewsnow.com/2026/12/16/boca-raton-bowl-parking-traffic-pep-rally-details-for-uconn-vs-fau/",
+        "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKisNs7n5_enwLnge4H3LB6eBrAXiiN32PuQ2m9_Vtcfx-lHSuk-bH_gObSeU",
+      "image_credit": "CT Insider",
+      "news": [
+        {
+          "url": "https://www.ctinsider.com/sports/uconn-football/article/uconn-florida-atlantic-fau-boca-raton-bowl-huskies-22583123.php",
+          "title": "How to watch UConn vs. FAU in Boca Raton Bowl: Time, TV, and more",
+          "publisher": "CT Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKisNs7n5_enwLnge4H3LB6eBrAXiiN32PuQ2m9_Vtcfx-lHSuk-bH_gObSeU"
+        },
+        {
+          "url": "https://bocanewsnow.com/2026/12/16/boca-raton-bowl-parking-traffic-pep-rally-details-for-uconn-vs-fau/",
+          "title": "Boca Raton Bowl: Parking, Traffic, Pep Rally Details For UConn vs. FAU",
+          "publisher": "BocaNewsNow.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEslAtPIcPinWhlAXsV4QWmIVCmLY-tQpOw0tlXVQxFMZh-t_11tvKciuc5po"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18",
+          "title": "UConn vs FAU Prediction, Pick, Boca Raton Bowl Odds for Friday, December 18",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbYHImIOgSyv9kS8NzSPGwnTMNYnKRwg0xBQsexnsifChBGcEa5cLl_cEtVE"
         }
       ]
     },
@@ -116,13 +186,20 @@
       "approx_searches": "100+",
       "published_at": "2026-12-18T08:10:00Z",
       "related_news_urls": [
+        "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
         "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
-        "https://www.superherohype.com/news/718029-channing-tatum-manifestation-gambit-dream",
-        "https://www.limapagi.id/en/channing-tatum-gambit-mcu-role"
+        "https://peradaban.id/en/tatum-explains-gambit-missing-eyes"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdAh6k7sPuqgo2njJGh3U74mP-nbnS3nxHh_5uXjRmvDEV-gJPkahhLA5aToU",
-      "image_credit": "Bustle",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsYpnbtPtafstAiA5g0q1VdnquvUY76Az6faS7XeIjhlM8emSrhOC54QDrQLw",
+      "image_credit": "IMDb",
       "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
+          "title": "Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsYpnbtPtafstAiA5g0q1VdnquvUY76Az6faS7XeIjhlM8emSrhOC54QDrQLw"
+        },
         {
           "url": "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
           "title": "Channing Tatum Addresses Gambit’s Cajun Dialect Ahead Of Avengers: Doomsday",
@@ -131,18 +208,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdAh6k7sPuqgo2njJGh3U74mP-nbnS3nxHh_5uXjRmvDEV-gJPkahhLA5aToU"
         },
         {
-          "url": "https://www.superherohype.com/news/718029-channing-tatum-manifestation-gambit-dream",
-          "title": "Channing Tatum Started Preparing for Gambit MCU Role Way Earlier Than X-Men Fans Realize",
-          "publisher": "SuperHeroHype",
+          "url": "https://peradaban.id/en/tatum-explains-gambit-missing-eyes",
+          "title": "Channing Tatum Explains Gambits Missing Comic Book Eyes",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyyLbrRIaH3NUj8wKg_pRtykBiYUQObg0U2HG-uQtJOx86FRLrR_EjLskqJvg"
-        },
-        {
-          "url": "https://www.limapagi.id/en/channing-tatum-gambit-mcu-role",
-          "title": "Channing Tatum Explains Gambit’s Missing Comic Accurate Eyes",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQexIQza26ZI8-yCIkreNlcVVlU0-STeLUnrpiYUiXDIq7uAxI9rW-DW-axSlY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtZuMvV1FoYRFr2XJBgr5zZnSafnrLnE3rJqadjiVpTGzRkOcOigFKqLaR1vs"
         }
       ]
     },
@@ -153,7 +223,7 @@
       "related_news_urls": [
         "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
         "https://x.com/i/trending/2131792954289422681",
-        "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick/"
+        "https://cwibc.co.id/en/streamers-ai-game-development"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjMZOhRusOlCee07kQvY-ZEi1bZBB9rz0cXLJ_NKjEvp8545G9R3xpboFBnpI",
       "image_credit": "Yahoo Tech",
@@ -173,11 +243,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U"
         },
         {
-          "url": "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick/",
-          "title": "The Worst People You’ve Heard Of Are Giving Themselves AI Psychosis Live On Twitch",
-          "publisher": "Aftermath",
+          "url": "https://cwibc.co.id/en/streamers-ai-game-development",
+          "title": "Streamers Use AI Tools to Build Games on Twitch",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCDSFsogSj6vDMFb8JFaR1_HThRJDkW3IVBXgKTfmQOQuyt1FKbC0Z79WLa0c"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcF3lL9lrjCff3lGyDOvlDMs4GBrOEmVOK8FGUVD7ScOogReKB-RE3W8vwjcg"
         }
       ]
     },
@@ -275,76 +345,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgg2Ta3Ai7kqiEMNb23dDIc3-u4rV0M6FihaY85MxMFSGkXHW1t-j6NltImj4"
-        }
-      ]
-    },
-    {
-      "query": "cillian murphy",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T07:50:00Z",
-      "related_news_urls": [
-        "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
-        "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
-        "https://www.theunionstar.com/calling-it-now-rdj-is-just-a-puppet-fans-theorise-original-doctor-doom-joseph-culps-premiere-arrival-hints-at-the-real-villain-twist/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2ldnwOFLhAjP4xzeBadqSpmaxeJY1VPq5XOxWr8oSZ94bkgZYJkumecgXnM",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
-          "title": "'Avengers: Doomsday’ Reinforces a Major Doom Fan Theory With This Important Reveal",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2ldnwOFLhAjP4xzeBadqSpmaxeJY1VPq5XOxWr8oSZ94bkgZYJkumecgXnM"
-        },
-        {
-          "url": "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
-          "title": "EXCLUSIVE: Avengers Doomsday directors address Cillian Murphy rumours, tease Colin Farrell team-up",
-          "publisher": "JOE.ie",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1vMfyFjaMMF7wBC3rhCt1Qc6c-GYv_zpnZT4UlnaCS_Sci58V4SwUHK16Xfg"
-        },
-        {
-          "url": "https://www.theunionstar.com/calling-it-now-rdj-is-just-a-puppet-fans-theorise-original-doctor-doom-joseph-culps-premiere-arrival-hints-at-the-real-villain-twist/",
-          "title": "“Calling It Now RDJ Is Just a Puppet”: Fans Theorise Original Doctor Doom Joseph Culp’s Premiere Arrival Hints at the Real Villain Twist",
-          "publisher": "The Union Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiTASFV7s3psyErFSiOw7iq0Ur0829G7idLNPy82Sl4yrMHipJKXM0OhoNVgo"
-        }
-      ]
-    },
-    {
-      "query": "hugh jackman",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T07:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
-        "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
-        "https://movieweb.com/treasure-island-hugh-jackman-ridley-scott-cast-update/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYSWp2lrLdEkCgmEfsdj5O_Bgy3WDbFB7cnj3L8wOhdO59XpzFUEVR8Isz2n4",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
-          "title": "Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYSWp2lrLdEkCgmEfsdj5O_Bgy3WDbFB7cnj3L8wOhdO59XpzFUEVR8Isz2n4"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
-          "title": "Owen Cooper Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_9qtPgKKrgzbZGjMHbwZWojVN7x-OzuXykgBZaE2AwJvcX5XStGE4o8coUwE"
-        },
-        {
-          "url": "https://movieweb.com/treasure-island-hugh-jackman-ridley-scott-cast-update/",
-          "title": "Hugh Jackman & Ridley Scott's Adaptation of 143-Year-Old Classic Adds 3 TV Stars",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRj4FlnJP0jRFh98cz5aAcwGUz64qV7mNlgYiJW1hUy80dBuAqZ9m9hGJrA14"
         }
       ]
     }
