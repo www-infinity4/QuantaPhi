@@ -3,9 +3,246 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T08:01:13.278427Z",
+  "checked_at": "2026-12-18T08:31:02.747650Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "olivia munn",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T08:00:00Z",
+      "related_news_urls": [
+        "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
+        "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRextpKy4vrkWaOsagez5EvsrNrVgMRZmcHAEWt-R1vjZpx_smDHKvjtxwyj2c",
+      "image_credit": "Us Weekly",
+      "news": [
+        {
+          "url": "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
+          "title": "Olivia Munn, Carson Daly and More Stars Reveal the Deeply Personal Reasons They Give Back",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRextpKy4vrkWaOsagez5EvsrNrVgMRZmcHAEWt-R1vjZpx_smDHKvjtxwyj2c"
+        },
+        {
+          "url": "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/",
+          "title": "Olivia Munn Is 'Much More Easy' on Herself After Cancer Diagnosis: 'My Focus Has Changed'",
+          "publisher": "OK! Magazine USA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeex30bKEDryTbim4GBwKf3C6uT8qZgdaM9jSGkPUjV6ykKLvZ_7joMGGNNYc"
+        }
+      ]
+    },
+    {
+      "query": "xqc",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T08:00:00Z",
+      "related_news_urls": [
+        "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
+        "https://x.com/i/trending/2131792954289422681",
+        "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjMZOhRusOlCee07kQvY-ZEi1bZBB9rz0cXLJ_NKjEvp8545G9R3xpboFBnpI",
+      "image_credit": "Yahoo Tech",
+      "news": [
+        {
+          "url": "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
+          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+          "publisher": "Yahoo Tech",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjMZOhRusOlCee07kQvY-ZEi1bZBB9rz0cXLJ_NKjEvp8545G9R3xpboFBnpI"
+        },
+        {
+          "url": "https://x.com/i/trending/2131792954289422681",
+          "title": "xQc Builds Game with AI Swarms and Zero Code",
+          "publisher": "X",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE"
+        },
+        {
+          "url": "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick/",
+          "title": "The Worst People You’ve Heard Of Are Giving Themselves AI Psychosis Live On Twitch",
+          "publisher": "Aftermath",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCDSFsogSj6vDMFb8JFaR1_HThRJDkW3IVBXgKTfmQOQuyt1FKbC0Z79WLa0c"
+        }
+      ]
+    },
+    {
+      "query": "owen wilson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T07:50:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
+        "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
+        "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
+          "title": "'Stick' Renewed For Season 3 At Apple TV; Owen Wilson Golf Comedy",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA"
+        },
+        {
+          "url": "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
+          "title": "Apple TV’s beloved sports comedy “Stick” scores another round on the green with a season three renewal",
+          "publisher": "Apple",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx4xLOONeWuR8qt57Z6ufAJDyNE9Bb4Rl6-9ItJuseV-qYeF8TpU4QIlq2bA0"
+        },
+        {
+          "url": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
+          "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9dj-98vACM0t3IbFVLnMXnlWOysQCRR9NCohdBDZbxRoeiv1BM1lUwRnc7ws"
+        }
+      ]
+    },
+    {
+      "query": "andrew garfield",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T07:50:00Z",
+      "related_news_urls": [
+        "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
+        "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
+        "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTzSBdA5xxcsWmzyqelwJgShoYHqsOgHcuDwRVh7zsURNbs68J-XoxUcYMbNs",
+      "image_credit": "TheWrap",
+      "news": [
+        {
+          "url": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
+          "title": "Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTzSBdA5xxcsWmzyqelwJgShoYHqsOgHcuDwRVh7zsURNbs68J-XoxUcYMbNs"
+        },
+        {
+          "url": "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
+          "title": "Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-SscSAeP7yhOFgNQkQZGAYdC0MZohr5lMS2FCxMvP7gofeYF-050gp2RRcXQ"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html",
+          "title": "Andrew Garfield Says Playing Sam Altman Was Harder Than Role In The Social Network",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgg2Ta3Ai7kqiEMNb23dDIc3-u4rV0M6FihaY85MxMFSGkXHW1t-j6NltImj4"
+        }
+      ]
+    },
+    {
+      "query": "cillian murphy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T07:50:00Z",
+      "related_news_urls": [
+        "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-finally-settles-cillian-010000804.html",
+        "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2ldnwOFLhAjP4xzeBadqSpmaxeJY1VPq5XOxWr8oSZ94bkgZYJkumecgXnM",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
+          "title": "'Avengers: Doomsday’ Reinforces a Major Doom Fan Theory With This Important Reveal",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2ldnwOFLhAjP4xzeBadqSpmaxeJY1VPq5XOxWr8oSZ94bkgZYJkumecgXnM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-finally-settles-cillian-010000804.html",
+          "title": "Avengers: Doomsday Finally Settles Cillian Murphy Rumors With Doctor Doom Detail",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD52lV6Geu7L0yOBtgFKFVFVUMF4-3qPqUnxIKM4EQymh_eg6nXinYfNuVwG8"
+        },
+        {
+          "url": "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
+          "title": "EXCLUSIVE: Avengers Doomsday directors address Cillian Murphy rumours, tease Colin Farrell team-up",
+          "publisher": "JOE.ie",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1vMfyFjaMMF7wBC3rhCt1Qc6c-GYv_zpnZT4UlnaCS_Sci58V4SwUHK16Xfg"
+        }
+      ]
+    },
+    {
+      "query": "hugh jackman",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T07:50:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
+        "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
+        "https://movieweb.com/treasure-island-hugh-jackman-ridley-scott-cast-update/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYSWp2lrLdEkCgmEfsdj5O_Bgy3WDbFB7cnj3L8wOhdO59XpzFUEVR8Isz2n4",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
+          "title": "Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYSWp2lrLdEkCgmEfsdj5O_Bgy3WDbFB7cnj3L8wOhdO59XpzFUEVR8Isz2n4"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
+          "title": "Owen Cooper Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_9qtPgKKrgzbZGjMHbwZWojVN7x-OzuXykgBZaE2AwJvcX5XStGE4o8coUwE"
+        },
+        {
+          "url": "https://movieweb.com/treasure-island-hugh-jackman-ridley-scott-cast-update/",
+          "title": "Hugh Jackman & Ridley Scott's Adaptation of 143-Year-Old Classic Adds 3 TV Stars",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRj4FlnJP0jRFh98cz5aAcwGUz64qV7mNlgYiJW1hUy80dBuAqZ9m9hGJrA14"
+        }
+      ]
+    },
+    {
+      "query": "11",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T07:50:00Z",
+      "related_news_urls": [
+        "https://www.wlwt.com/article/cohen-slusher-cause-of-death-blue-ash/74735667",
+        "https://www.fox19.com/2026/12/17/autopsy-report-reveals-more-about-11-year-old-found-dead-blue-ash/",
+        "https://www.wcpo.com/news/local-news/hamilton-county/blue-ash/coroners-report-sheds-new-light-on-death-of-11-year-old-blue-ash-boy"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV8IaHnFMR8-s5r3pDEst4Zi6Cl8hkAJdJzToD-QFefDOVeQms98QnZsAZKm0",
+      "image_credit": "WLWT",
+      "news": [
+        {
+          "url": "https://www.wlwt.com/article/cohen-slusher-cause-of-death-blue-ash/74735667",
+          "title": "Coroner releases autopsy findings in death of 11-year-old boy in Blue Ash",
+          "publisher": "WLWT",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV8IaHnFMR8-s5r3pDEst4Zi6Cl8hkAJdJzToD-QFefDOVeQms98QnZsAZKm0"
+        },
+        {
+          "url": "https://www.fox19.com/2026/12/17/autopsy-report-reveals-more-about-11-year-old-found-dead-blue-ash/",
+          "title": "11-year-old found dead in Blue Ash home died of natural causes, coroner says",
+          "publisher": "FOX19 | Cincinnati",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns1eVWJ9Tm1uWcKh7LaxlNqPc09pXlfLLvuzCQjCcjqN41gwd0Or9LyVqWpY"
+        },
+        {
+          "url": "https://www.wcpo.com/news/local-news/hamilton-county/blue-ash/coroners-report-sheds-new-light-on-death-of-11-year-old-blue-ash-boy",
+          "title": "Autopsy reveals cause of death for 11-year-old Blue Ash boy as family questions findings",
+          "publisher": "WCPO 9 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS674JFxZW46XkH_4QCwBFx-JHLdPzA8gc1pKXP75SZ2bqNLAgWOKVcIAHouvw"
+        }
+      ]
+    },
     {
       "query": "florence pugh",
       "approx_searches": "500+",
@@ -13,7 +250,7 @@
       "related_news_urls": [
         "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
         "https://cwibc.co.id/en/black-widow-florence-pugh-marvel",
-        "https://beritajejaring.co.id/en/black-widow-florence-pugh-action"
+        "https://bsinews.id/en/black-widow-florence-pugh-marvel"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHzCOTeSKuY2Zm7lP20nFs1c3k52G1p3fjds9_lGClFQGZk06ymU3ZCrvuxzc",
       "image_credit": "Collider",
@@ -33,11 +270,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMNEyrDSUxtcIIpw4W1al31lD4lX0TbeOmxzrIIk0ur4KVYCt3ekI9XWHssNI"
         },
         {
-          "url": "https://beritajejaring.co.id/en/black-widow-florence-pugh-action",
-          "title": "Black Widow Showcases Florence Pugh in MCU Action Thriller",
-          "publisher": "BeritaJejaring.co.id",
+          "url": "https://bsinews.id/en/black-widow-florence-pugh-marvel",
+          "title": "Black Widow Establishes Florence Pughs Role in Marvels Future",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI3EkXeKYi3NkK7Iuy7sg7lWqesQQXPDqlHl96cdZiRG0ETjH0M4F7OJuzVbY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMNEyrDSUxtcIIpw4W1al31lD4lX0TbeOmxzrIIk0ur4KVYCt3ekI9XWHssNI"
         }
       ]
     },
@@ -108,251 +345,6 @@
           "publisher": "ComicBook.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRX1uy6Jm-_8qqEdO_w15rxhkRDCPLr79sVh7a9yPtVB6tlWcuKkvYX0zjGQQ"
-        }
-      ]
-    },
-    {
-      "query": "trump approval rating",
-      "approx_searches": "500+",
-      "published_at": "2026-12-18T07:10:00Z",
-      "related_news_urls": [
-        "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
-        "https://www.newsweek.com/every-pollster-showing-donald-trumps-approval-rating-at-a-record-low-12831639",
-        "https://www.reuters.com/world/us/trump-approval-holds-near-career-low-americans-see-divided-nation-reutersipsos-2026-12-14/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmBt2JrXEHQJCbz2l6Yg8XylDMzigvad7PQBKiXGOP8ju1KLaqyI8Cm-ZAhPQ",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
-          "title": "Trump approval drops to all-time low in new poll",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmBt2JrXEHQJCbz2l6Yg8XylDMzigvad7PQBKiXGOP8ju1KLaqyI8Cm-ZAhPQ"
-        },
-        {
-          "url": "https://www.newsweek.com/every-pollster-showing-donald-trumps-approval-rating-at-a-record-low-12831639",
-          "title": "Every Pollster Showing Donald Trump’s Approval Rating at a Record Low",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqj8pX4DpmVVzGVWwOmDopk5zr9u1_Y6Woq0E1r7OcWlfbbo06WJIL3NLxavQ"
-        },
-        {
-          "url": "https://www.reuters.com/world/us/trump-approval-holds-near-career-low-americans-see-divided-nation-reutersipsos-2026-12-14/",
-          "title": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlmxXqUAWdctAY0b1OSClSo8ERCU8uWtMeYSm-LrLTFaLK0PDH4Muv-bzjpWs"
-        }
-      ]
-    },
-    {
-      "query": "rivals",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T07:10:00Z",
-      "related_news_urls": [
-        "https://www.investing.com/news/stock-market-news/nikes-china-problem-which-local-rivals-stand-to-benefit-93CH-5094339",
-        "https://www.deseret.com/sports/2026/12/17/high-school-realignment-who-is-board-of-trustees/",
-        "https://www.cachevalleydaily.com/news/final-uhsaa-realignment-splits-northern-utah-rivals/article_303ae769-2da1-4e8c-a96e-4e06314cdbde.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vwIu0M-fhOjKQ5m_pyr1v71YyRFdmoig7WBRaSQsEQH3gyNTjirVv8d2sok",
-      "image_credit": "Investing.com",
-      "news": [
-        {
-          "url": "https://www.investing.com/news/stock-market-news/nikes-china-problem-which-local-rivals-stand-to-benefit-93CH-5094339",
-          "title": "Nike’s China problem: Which local rivals stand to benefit?",
-          "publisher": "Investing.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vwIu0M-fhOjKQ5m_pyr1v71YyRFdmoig7WBRaSQsEQH3gyNTjirVv8d2sok"
-        },
-        {
-          "url": "https://www.deseret.com/sports/2026/12/17/high-school-realignment-who-is-board-of-trustees/",
-          "title": "A closer look at the decision makers in today’s final UHSAA Board of Trustees realignment meeting",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj9kqegbDErx3LX9IcEO4aWhncpjWLu2dAVaFT4TDDO3-uqk3KZdlEQ_easW8"
-        },
-        {
-          "url": "https://www.cachevalleydaily.com/news/final-uhsaa-realignment-splits-northern-utah-rivals/article_303ae769-2da1-4e8c-a96e-4e06314cdbde.html",
-          "title": "Final UHSAA realignment splits Northern Utah rivals",
-          "publisher": "Cache Valley Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeWFOXE1_a6DTUsJisVQF3XNIr_nB5MvLjoQ5lN-6vjTQh8Mp_GljxUzQF4C0"
-        }
-      ]
-    },
-    {
-      "query": "peter thiel",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T07:10:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-16/saudi-firm-backed-by-peter-thiel-fund-draws-new-money-during-war",
-        "https://legaldesire.com/latham-advises-mnzil-on-us61-4-million-series-b/",
-        "https://entarabi.com/en/2026/12/manzel-raises-61-4-million-in-series-b-funding-round-led-by-beco-capital/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTot0Q3eOx98FHKA2Zuxd9fS8royXix-QFfPOcrUqSTWvRPJDAIWBAg9XKE_JQ",
-      "image_credit": "Bloomberg",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-firm-backed-by-peter-thiel-fund-draws-new-money-during-war",
-          "title": "Saudi Firm Backed by Peter Thiel Fund Draws New Money During War",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTot0Q3eOx98FHKA2Zuxd9fS8royXix-QFfPOcrUqSTWvRPJDAIWBAg9XKE_JQ"
-        },
-        {
-          "url": "https://legaldesire.com/latham-advises-mnzil-on-us61-4-million-series-b/",
-          "title": "Latham Advises Mnzil on US$61.4 Million Series B",
-          "publisher": "Legal Desire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFY51K-Zr97gcJD5aeSUG7C56EHXxgRk_7Ih2OkYhDSk0znxh9KkHWPAwNqRI"
-        },
-        {
-          "url": "https://entarabi.com/en/2026/12/manzel-raises-61-4-million-in-series-b-funding-round-led-by-beco-capital/",
-          "title": "Manzel Raises $61.4 Million in Series B Funding Round Led by BECO Capital",
-          "publisher": "entARABI",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK6STahSxw4xDPo1ojEzeuHS-l6gj3sW18DnAccDUC6J4u6JLLzS5q4swgcnU"
-        }
-      ]
-    },
-    {
-      "query": "michael b jordan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T07:10:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/michael-b-jordan-thomas-crown-affair-1237253348/",
-        "https://screenrant.com/michael-b-jordan-the-thomas-crown-affair-imax-release/",
-        "https://www.yahoo.com/entertainment/movies/articles/next-movie-imax-70mm-release-213508305.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRme2kqtVYdMKtGu2UXSug2xi51YKvlodLIBSKW6zyOOPQEO8VmOEozCZhS0A4",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/michael-b-jordan-thomas-crown-affair-1237253348/",
-          "title": "Michael B. Jordan’s ‘The Thomas Crown Affair’ Getting Imax 70MM Release",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRme2kqtVYdMKtGu2UXSug2xi51YKvlodLIBSKW6zyOOPQEO8VmOEozCZhS0A4"
-        },
-        {
-          "url": "https://screenrant.com/michael-b-jordan-the-thomas-crown-affair-imax-release/",
-          "title": "Michael B. Jordan’s New Crime Thriller Remake Sets Major IMAX Release Date",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM-zQYjgC7eDiOn101l3pZQ7w48kJeX_Zq7Pr6T24XVXk5L6sITkSE3Z-awIw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/next-movie-imax-70mm-release-213508305.html",
-          "title": "Next Movie to Get IMAX 70mm Release After Dune 3 & The Odyssey Isn’t What You’re Expecting",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmI_byJAUf8_Cf7b1iV2fJihTor2qI-7c2j-hoFISvvPPlm0rq0Q_mSFT2emU"
-        }
-      ]
-    },
-    {
-      "query": "荣梓杉",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T07:00:00Z",
-      "related_news_urls": [
-        "https://www.zaobao.com.sg/news/china/story20261217-10170078",
-        "https://news.ifeng.com/c/8ywsmQXSeLZ",
-        "https://www.thepaper.cn/newsDetail_forward_34723876"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0iyfqsyQ7PXW3kBnzMsESdmgY5pEHSPJcTpWsIFZ8Gujo4R-iGAisPxJ6hbA",
-      "image_credit": "联合早报",
-      "news": [
-        {
-          "url": "https://www.zaobao.com.sg/news/china/story20261217-10170078",
-          "title": "聚众淫乱传闻引爆热搜 20岁中国男星荣梓杉涉强奸被抓",
-          "publisher": "联合早报",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0iyfqsyQ7PXW3kBnzMsESdmgY5pEHSPJcTpWsIFZ8Gujo4R-iGAisPxJ6hbA"
-        },
-        {
-          "url": "https://news.ifeng.com/c/8ywsmQXSeLZ",
-          "title": "荣梓杉的成长轨迹给家长们上了一课",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkV4sZ1EWjexbH2SQyvqFFqL52Bte0Ccy4Qe11YFlYE3gCj98_eP5P13lfViU"
-        },
-        {
-          "url": "https://www.thepaper.cn/newsDetail_forward_34723876",
-          "title": "马上评｜荣梓杉留给文艺界的教训：法不可违，艺不失德",
-          "publisher": "ThePaper.cn",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdLoqScUJ8RTmvd-XuChtZegOaO0jyq8eEUrd23bUbtZjxCr_z5I0gkeeaYRI"
-        }
-      ]
-    },
-    {
-      "query": "skydive chatgpt price",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T06:50:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/",
-        "https://www.axios.com/2026/12/15/openai-skydive-online-attention-digital-marketing",
-        "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzx9zofR4FfJ5WH3yGmsU5NZvAxsifk1jppjMvi2jeU9AnkoibpF-fcyENujE",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/",
-          "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzx9zofR4FfJ5WH3yGmsU5NZvAxsifk1jppjMvi2jeU9AnkoibpF-fcyENujE"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/15/openai-skydive-online-attention-digital-marketing",
-          "title": "OpenAI Skydive further upends digital attention economy",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsvSKipC9iJE-S5DK7-xMWqXz748CzenZ4WsODc66W_NngMW3uw-XFiDjm5GA"
-        },
-        {
-          "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
-          "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
-          "publisher": "Financial Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdE3mJEKxj07MeyfWf_U0eRThXNuJj1dwmGlKKxETLFN7g1Tw1y50e5_djrqw"
-        }
-      ]
-    },
-    {
-      "query": "why does doom look like tony stark",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T06:50:00Z",
-      "related_news_urls": [
-        "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
-        "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-brings-back-major-013000696.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOUkIbGlu4Dcrdy64ZovL2bLjF4HM9Ag9ZpJP3w_cLg6jjjvVLSTpYhr8u5PI",
-      "image_credit": "BGR",
-      "news": [
-        {
-          "url": "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
-          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday",
-          "publisher": "BGR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOUkIbGlu4Dcrdy64ZovL2bLjF4HM9Ag9ZpJP3w_cLg6jjjvVLSTpYhr8u5PI"
-        },
-        {
-          "url": "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
-          "title": "How SPOILER! Returns in AVENGERS: DOOMSDAY",
-          "publisher": "Nerdist",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUzAcutV4NzpkOSIezpim6x-B9XUFpoprEB-3wfdATvNYLp3oejAP8NBROtA"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-brings-back-major-013000696.html",
-          "title": "Avengers: Doomsday Brings Back A Major Marvel Character – But Which Version?",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB7YjWy2-lqq6ETq5vA6GfTKDyAJ47v1Qo9F5xu__JIAdQvlXvZYjTeHkIcvI"
         }
       ]
     }
