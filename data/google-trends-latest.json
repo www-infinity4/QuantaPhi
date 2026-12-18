@@ -3,113 +3,34 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T12:01:19.315655Z",
+  "checked_at": "2026-12-18T12:33:19.036018Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "lucas mirtl",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T11:40:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
-    },
-    {
-      "query": "jake dickert wife",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T11:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
-        "https://www.cbssports.com/watch/general/video/tmi-michigan-presser-hc-jake-dickert-talks-his-vision-for-michigan-football",
-        "https://sports.yahoo.com/college-football/articles/jake-dickert-wife-candice-steals-234150857.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCKWmrHz4zkkOoylj2gWNbbKC7nAMjRCN9NyoKPU3GLL3MGCTtltIWnJ03r9g",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
-          "title": "Michigan's Jake Dickert hopes he's last coach to leave team during season",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCKWmrHz4zkkOoylj2gWNbbKC7nAMjRCN9NyoKPU3GLL3MGCTtltIWnJ03r9g"
-        },
-        {
-          "url": "https://www.cbssports.com/watch/general/video/tmi-michigan-presser-hc-jake-dickert-talks-his-vision-for-michigan-football",
-          "title": "TMI - Michigan Presser - HC Jake Dickert talks his vision for Michigan Football",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTAUtdo3wxEeb4U74tXov7IuN-eDEG9cJHKQgelrrgBi-q77p944mSE1cq3QY"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/jake-dickert-wife-candice-steals-234150857.html",
-          "title": "Jake Dickert’s wife Candice steals spotlight at Michigan press conference",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg8H68wvUQTv9c1UtB3UvblSZ8LSTngtQvGdGNbHWJ2_oZBhSP4Rv-HCh4qFI"
-        }
-      ]
-    },
-    {
-      "query": "horoscope today",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T11:30:00Z",
-      "related_news_urls": [
-        "https://www.oregonlive.com/advice/2026/12/todays-horoscope-taurus-staying-active-gives-extra-insight-dec-18-2026.html",
-        "https://www.baltimoresun.com/2026/12/18/your-daily-horoscope-december-18-2026/",
-        "https://www.usatoday.com/story/life/horoscopes/2026/12/18/horoscopes-today/93291598007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA8LfnxhH3q8OxQvWB4VUIQzvj3EHOvISJBa3smzWVypHv0eZsPKFjaPdirrs",
-      "image_credit": "OregonLive.com",
-      "news": [
-        {
-          "url": "https://www.oregonlive.com/advice/2026/12/todays-horoscope-taurus-staying-active-gives-extra-insight-dec-18-2026.html",
-          "title": "Today’s horoscope: Taurus - Staying active gives extra insight (Dec. 18, 2026)",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA8LfnxhH3q8OxQvWB4VUIQzvj3EHOvISJBa3smzWVypHv0eZsPKFjaPdirrs"
-        },
-        {
-          "url": "https://www.baltimoresun.com/2026/12/18/your-daily-horoscope-december-18-2026/",
-          "title": "Your Daily Horoscope: December 18, 2026",
-          "publisher": "Baltimore Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb_FFvpCGLiqZ9vXjaeyX9Eq5qczjJIwgJNz6kZQJS0lLirZBU_E2PQ5fWUvA"
-        },
-        {
-          "url": "https://www.usatoday.com/story/life/horoscopes/2026/12/18/horoscopes-today/93291598007/",
-          "title": "Horoscopes Today, December 18, 2026",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOydvico0icwKf-5VG0S7vrsT8i_AvQKkdvavh0FKeQeoh71_3_oft_lXd1e4"
-        }
-      ]
-    },
-    {
-      "query": "tulsa king season 5",
+      "query": "tulsa king episode 10",
       "approx_searches": "200+",
-      "published_at": "2026-12-18T11:30:00Z",
+      "published_at": "2026-12-18T12:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html",
         "https://www.mensjournal.com/entertainment/tulsa-king-season-4-finale-preview-streaming-time-release-date",
+        "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html",
         "https://wjla.com/good-morning-washington/garrett-hedlund-previews-tulsa-king-season-4-finale"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT43XrRX-5lbzu3YHiqwqrm_OImvVX1BpedSAxkn6tGHZAQZGKSHzaHDJw9oZE",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTAhR11x0wN-fv3MdgRYDNMxlQ2mtNRVLIIWd9mjx0ydKNoeVxGPX-oH1FSL8",
+      "image_credit": "Men's Journal",
       "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html",
-          "title": "'Tulsa King' Showrunner Teases Season 5's Move To New York Ahead Of Season 4 Finale",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT43XrRX-5lbzu3YHiqwqrm_OImvVX1BpedSAxkn6tGHZAQZGKSHzaHDJw9oZE"
-        },
         {
           "url": "https://www.mensjournal.com/entertainment/tulsa-king-season-4-finale-preview-streaming-time-release-date",
           "title": "‘Tulsa King’ Season 4 Finale Is a Can’t-Miss Showdown Before NYC Switch",
           "publisher": "Men's Journal",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTAhR11x0wN-fv3MdgRYDNMxlQ2mtNRVLIIWd9mjx0ydKNoeVxGPX-oH1FSL8"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html",
+          "title": "'Tulsa King' Showrunner Teases Season 5's Move To New York Ahead Of Season 4 Finale",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT43XrRX-5lbzu3YHiqwqrm_OImvVX1BpedSAxkn6tGHZAQZGKSHzaHDJw9oZE"
         },
         {
           "url": "https://wjla.com/good-morning-washington/garrett-hedlund-previews-tulsa-king-season-4-finale",
@@ -121,212 +42,317 @@
       ]
     },
     {
-      "query": "wnba",
+      "query": "snoop dogg oh christmas trees",
       "approx_searches": "100+",
-      "published_at": "2026-12-18T11:20:00Z",
+      "published_at": "2026-12-18T12:20:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/17/politics/ted-cruz-blocks-golden-state-valkyries-resolution-adam-schiff",
-        "https://sfstandard.com/2026/12/17/ted-cruz-valkyrires-resolution-adam-schiff-blocked/",
-        "https://www.kron4.com/news/bay-area/golden-state-valkyries-honor-fails-in-u-s-congress-after-one-objection/"
+        "https://www.wordplaymagazine.com/blog-1/2026/12/18/snoop-dogg-oh-christmas-trees-ep",
+        "https://www.clashmusic.com/news/snoop-dogg-shares-festival-release-oh-christmas-trees/",
+        "https://themusicuniverse.com/snoop-dogg-releases-christmas-ep/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWtfIZ-UbIqE9Z9_Q-CGTMQwatvjWxTkbR6GMImGv-DIlHWd5VsHjJQ9lAKAg",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWxLC3q4T0NQSOKDIqUdlqtN5Ztf2fvHypuSwD4knbRYvRNMPahsY9pFieE48",
+      "image_credit": "Wordplay Magazine",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/17/politics/ted-cruz-blocks-golden-state-valkyries-resolution-adam-schiff",
-          "title": "Ted Cruz blocks WNBA championship team resolution in unusual move to jab at Adam Schiff",
-          "publisher": "CNN",
+          "url": "https://www.wordplaymagazine.com/blog-1/2026/12/18/snoop-dogg-oh-christmas-trees-ep",
+          "title": "Snoop Dogg - Oh Christmas Trees! (EP)",
+          "publisher": "Wordplay Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWtfIZ-UbIqE9Z9_Q-CGTMQwatvjWxTkbR6GMImGv-DIlHWd5VsHjJQ9lAKAg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWxLC3q4T0NQSOKDIqUdlqtN5Ztf2fvHypuSwD4knbRYvRNMPahsY9pFieE48"
         },
         {
-          "url": "https://sfstandard.com/2026/12/17/ted-cruz-valkyrires-resolution-adam-schiff-blocked/",
-          "title": "Ted Cruz blocks Senate celebration of Valkyries’ championship",
-          "publisher": "The San Francisco Standard",
+          "url": "https://www.clashmusic.com/news/snoop-dogg-shares-festival-release-oh-christmas-trees/",
+          "title": "Snoop Dogg Shares Festival Release ‘Oh Christmas Trees’",
+          "publisher": "Clash Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhAXY8UMr733y5E0wNLEa1GOlApssTFAQRsvW2AuD2-eTNWT-0DRc-JqUkg-A"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSofrFIeA2qaOvffKaRk5zy00xa8Xl2ONJ7DG1n_XnrWTUDOiWAsNfdJ-WawjI"
         },
         {
-          "url": "https://www.kron4.com/news/bay-area/golden-state-valkyries-honor-fails-in-u-s-congress-after-one-objection/",
-          "title": "Golden State Valkyries honor fails in U.S. Congress after one objection",
-          "publisher": "KRON4",
+          "url": "https://themusicuniverse.com/snoop-dogg-releases-christmas-ep/",
+          "title": "Snoop Dogg releases Christmas EP",
+          "publisher": "The Music Universe",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsgiD7DZ8RVpyCdyhro9zF2_5mM2Rl55Yh1YcIaiPVnKUtUaytXIzEijDWggA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiq7yshnqaCe2Pd7ZvuThLYYfz325Kvz2hNls9zla4cMaVjxpsOjq4TwrMOME"
         }
       ]
     },
     {
-      "query": "ap",
+      "query": "qatar",
       "approx_searches": "100+",
-      "published_at": "2026-12-18T11:20:00Z",
+      "published_at": "2026-12-18T12:20:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/trump-red-cross-washington-library-5fe7e5dc27281db0c45c6fd4a8b7400e",
-        "https://www.usatoday.com/story/news/politics/2026/12/16/trump-red-cross-headquarters-presidential-library/93272967007/",
-        "https://thehill.com/homenews/administration/6287034-donald-trump-american-red-cross-dc-headquarters-library-museum/"
+        "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events",
+        "https://news.am/en/news/1082192",
+        "https://www.marketscreener.com/news/ahli-bank-q-p-s-c-ahlibank-celebrates-qatar-national-day-honouring-qatara-s-heritage-and-national-ce7850ddda8dfe25"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhKI7JuomJrqHjCvRY_SP1tOt3woZSVeQKBI3wN5-tenThuPGGsfIgSPGgWr8",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDr7gh3Tl20XhHSc2NqrduFxdoIZT8n3lQL08PujfqVJ3BzPDGVnqrrgqhk-k",
+      "image_credit": "Al Jazeera",
       "news": [
         {
-          "url": "https://apnews.com/article/trump-red-cross-washington-library-5fe7e5dc27281db0c45c6fd4a8b7400e",
-          "title": "Trump weighs turning Red Cross building in DC into a presidential library museum bearing his name",
-          "publisher": "AP News",
+          "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events",
+          "title": "Photos: Qatar marks National Day with patriotic pride and public events",
+          "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhKI7JuomJrqHjCvRY_SP1tOt3woZSVeQKBI3wN5-tenThuPGGsfIgSPGgWr8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDr7gh3Tl20XhHSc2NqrduFxdoIZT8n3lQL08PujfqVJ3BzPDGVnqrrgqhk-k"
         },
         {
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/16/trump-red-cross-headquarters-presidential-library/93272967007/",
-          "title": "Trump considers turning Red Cross headquarters into presidential library museum",
-          "publisher": "USA Today",
+          "url": "https://news.am/en/news/1082192",
+          "title": "Armenia premier to Qatar’s emir: I note with satisfaction the growing dynamics of cooperation between the two countries",
+          "publisher": "NEWS.am",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT68HWnt1tR0k6rJAxVvNwe8jGMoi7KdmCo2Nxld0ZELv92Lyiw6dTLFqAxSAs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy4u61396PRmAa17VfMbAVgnlRV130xQqajqDhLxRVrwHEUKanRBPDK1INMHE"
         },
         {
-          "url": "https://thehill.com/homenews/administration/6287034-donald-trump-american-red-cross-dc-headquarters-library-museum/",
-          "title": "Trump: Historic Red Cross headquarters under consideration for ‘library museum’",
-          "publisher": "The Hill",
+          "url": "https://www.marketscreener.com/news/ahli-bank-q-p-s-c-ahlibank-celebrates-qatar-national-day-honouring-qatara-s-heritage-and-national-ce7850ddda8dfe25",
+          "title": "Ahli Bank Q P S C : Ahlibank Celebrates Qatar National Day Honouring Qatar’s Heritage and National Identity",
+          "publisher": "www.marketscreener.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQae2hRjTVSDkeXkgnbhGN9DWw8OlOF2F2RFjM_ZHBSAzkpbdCq2ipYl9VSCNA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmYzgiuRJh_WDfIuy8ec963NlCEMmGpR4sGsYzWAggNHs1Nh1jGdAuij6FRjE"
         }
       ]
     },
     {
-      "query": "cory booker",
+      "query": "mta",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T12:20:00Z",
+      "related_news_urls": [
+        "https://ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/16/some-mta-board-members-question-fare-increase-amid-affordability-concerns",
+        "https://www.bloomberg.com/news/articles/2026-12-16/nyc-transit-gets-pushback-on-planned-4-fare-toll-boost-in-2027",
+        "https://www.amny.com/news/mta-board-approves-budget-concerns-fare-hike/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd-yjPcJ4gm1p4ncqaToopkYkE2j5jrZ_Yoor2nJ1jPpS6qgIQtsIfbDzx7wc",
+      "image_credit": "Spectrum News NY1",
+      "news": [
+        {
+          "url": "https://ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/16/some-mta-board-members-question-fare-increase-amid-affordability-concerns",
+          "title": "Some MTA board members question fare increase amid affordability concerns",
+          "publisher": "Spectrum News NY1",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd-yjPcJ4gm1p4ncqaToopkYkE2j5jrZ_Yoor2nJ1jPpS6qgIQtsIfbDzx7wc"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/nyc-transit-gets-pushback-on-planned-4-fare-toll-boost-in-2027",
+          "title": "NYC Transit Gets Pushback on Planned 4% Fare, Toll Boost in 2027",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF2OlIGt3S94-6RhLRxy1RY2VWhTN9PS4yCoZ8xCbkmb3qHoDJOS4HxxHMysk"
+        },
+        {
+          "url": "https://www.amny.com/news/mta-board-approves-budget-concerns-fare-hike/",
+          "title": "MTA board approves $23 billion budget, despite concerns the plan is balanced on expected fare hike | amNewYork",
+          "publisher": "amNewYork",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwIMj1prercO86tvoK92AwVPlTdCsuoUyg59olOd1ON-od3klA-CalLiX_ZdU"
+        }
+      ]
+    },
+    {
+      "query": "mcgavock high school",
       "approx_searches": "200+",
-      "published_at": "2026-12-18T11:10:00Z",
+      "published_at": "2026-12-18T12:10:00Z",
       "related_news_urls": [
-        "https://www.politico.com/live-updates/2026/12/08/congress/cory-booker-new-aide-2028-01196942",
-        "https://www.agri-pulse.com/articles/25685-booker-delays-farm-bill-to-decry-trump-nominee-food-system",
-        "https://www.primetimer.com/news/we-must-use-every-tool-and-power-we-have-cory-booker-speaks-on-senate-floor-to-challenge-republicans"
+        "https://www.wsmv.com/2026/12/18/nashville-high-school-teacher-paid-leave-district-investigates-assignment/",
+        "https://fox17.com/news/local/mnps-teacher-on-leave-over-assignment-containing-sexual-innuendo-religious-jokes",
+        "https://cedarnews.net/newstasks/1299255/nashville-tennessee-high-school-teacher-paid-leave/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKMqY5yWst0TMvSx-WpMZWR2fsQDf9iUMo_m-j2QoSjx1mcw25X7y38mdcAU8",
-      "image_credit": "Politico",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwa1CjrFaVEYlLzAVD3RGoF66lNgtYOBVesYVkEhVp2YaI_MOXIV732kIRkDc",
+      "image_credit": "WSMV",
       "news": [
         {
-          "url": "https://www.politico.com/live-updates/2026/12/08/congress/cory-booker-new-aide-2028-01196942",
-          "title": "Booker taps new senior political aide as he weighs 2028 White House run",
-          "publisher": "Politico",
+          "url": "https://www.wsmv.com/2026/12/18/nashville-high-school-teacher-paid-leave-district-investigates-assignment/",
+          "title": "Nashville high school teacher on paid leave as district investigates assignment",
+          "publisher": "WSMV",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKMqY5yWst0TMvSx-WpMZWR2fsQDf9iUMo_m-j2QoSjx1mcw25X7y38mdcAU8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwa1CjrFaVEYlLzAVD3RGoF66lNgtYOBVesYVkEhVp2YaI_MOXIV732kIRkDc"
         },
         {
-          "url": "https://www.agri-pulse.com/articles/25685-booker-delays-farm-bill-to-decry-trump-nominee-food-system",
-          "title": "Booker delays farm bill to decry Trump nominee, food system",
-          "publisher": "Agri-Pulse Communications, Inc.",
+          "url": "https://fox17.com/news/local/mnps-teacher-on-leave-over-assignment-containing-sexual-innuendo-religious-jokes",
+          "title": "MNPS teacher on leave over assignment containing sexual innuendo, religious jokes",
+          "publisher": "WZTV",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQnKWHQYPoAjoNoTHu17pmjwQBJkedKhU1SNKjDE4D44ugssAB7AdWO7W7ldA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkppj2OemmUIm5NTbS0meUtheME3XOKBe22e9d_dzCFREP6amE8zx8Fa4UIlM"
         },
         {
-          "url": "https://www.primetimer.com/news/we-must-use-every-tool-and-power-we-have-cory-booker-speaks-on-senate-floor-to-challenge-republicans",
-          "title": "“We must use every tool and power we have”: Cory Booker speaks on Senate floor to challenge Republicans",
-          "publisher": "primetimer.com",
+          "url": "https://cedarnews.net/newstasks/1299255/nashville-tennessee-high-school-teacher-paid-leave/",
+          "title": "Nashville, Tennessee high school teacher on paid leave as district investigates assignment",
+          "publisher": "cedarnews.net",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZZFYSg4gf4-2krdL70fUAvTjoBp70MZtjZNIh9u1UrMV-1kQNmL17JRzIB5s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSErb7pTdfYAWJMGxDVsPkT6dfLIyt9W1VlwhiW9f-rFvOxqI4hk4qkH2tMJuU"
         }
       ]
     },
     {
-      "query": "school closings ky",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T11:10:00Z",
-      "related_news_urls": [
-        "https://www.wlwt.com/article/greater-cincinnati-snow-showers-school-delay-list/74718348",
-        "https://www.fox19.com/2026/12/16/list-school-closings-delays/",
-        "https://www.wbir.com/article/weather/closings/school-closings-and-delays-in-east-tennessee-and-kentucky/51-d86c037f-6e41-4b5d-b840-44c4b33c6718"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtlHlLVcDZd9jsqgSEzBShJL45LVlZxguN8anEb4KzqYtdPgA5wBfnyoq4cM",
-      "image_credit": "WLWT",
-      "news": [
-        {
-          "url": "https://www.wlwt.com/article/greater-cincinnati-snow-showers-school-delay-list/74718348",
-          "title": "CLOSINGS & DELAYS: Several districts delaying start due to early morning snow showers",
-          "publisher": "WLWT",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtlHlLVcDZd9jsqgSEzBShJL45LVlZxguN8anEb4KzqYtdPgA5wBfnyoq4cM"
-        },
-        {
-          "url": "https://www.fox19.com/2026/12/16/list-school-closings-delays/",
-          "title": "LIST: School Closings & Delays",
-          "publisher": "FOX19 | Cincinnati",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvDdaYlGDa1WF47EjtYZ1bium31UjdmlYj0am9oPt0fbqVnWVIZKP3IBeT520"
-        },
-        {
-          "url": "https://www.wbir.com/article/weather/closings/school-closings-and-delays-in-east-tennessee-and-kentucky/51-d86c037f-6e41-4b5d-b840-44c4b33c6718",
-          "title": "List: School closings and delays in East Tennessee and Kentucky",
-          "publisher": "WBIR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTxNNT8sTl88X4OKbq8N20delnhWeHiJFp6aFZhJbFqWof1LAdIlawHAofd2s"
-        }
-      ]
-    },
-    {
-      "query": "pick 4",
+      "query": "luigi mangione",
       "approx_searches": "500+",
-      "published_at": "2026-12-18T11:10:00Z",
+      "published_at": "2026-12-18T12:10:00Z",
       "related_news_urls": [
-        "https://www.mcgoo.com.au/check-your-ticket-now-illinois-lottery-winning-numbers-for-december-17-2026-pick-3-6-0-1-did-your-ticket-win/",
-        "https://gadget.qoo10.co.id/en/news/illinois-lottery-dec-17-pick-3-pick-4-lotto-results-2/",
-        "https://www.pjstar.com/story/news/local/2026/12/17/illinois-lottery-results-thursday-december-17-2026/93290492007/"
+        "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+        "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+        "https://www.wcax.com/2026/12/18/luigi-mangiones-parents-expected-sentencing-their-first-time-court/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn1EKHuY4RgF1ysNSJrXYfGZIpwKPyHJ0frtOtVHCK9o9x13bKzc_W9furr8c",
-      "image_credit": "www.mcgoo.com.au",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTISo-GnYmlf1q_ZqM2mT3BIzaMX5ooA_QEigzegyoACLWIJXtX265RksqSwiE",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
       "news": [
         {
-          "url": "https://www.mcgoo.com.au/check-your-ticket-now-illinois-lottery-winning-numbers-for-december-17-2026-pick-3-6-0-1-did-your-ticket-win/",
-          "title": "Check Your Ticket Now — Illinois Lottery Winning Numbers for December 17, 2026: Pick 3 6-0-1 — Did Your Ticket Win?",
-          "publisher": "www.mcgoo.com.au",
+          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+          "title": "Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn1EKHuY4RgF1ysNSJrXYfGZIpwKPyHJ0frtOtVHCK9o9x13bKzc_W9furr8c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTISo-GnYmlf1q_ZqM2mT3BIzaMX5ooA_QEigzegyoACLWIJXtX265RksqSwiE"
         },
         {
-          "url": "https://gadget.qoo10.co.id/en/news/illinois-lottery-dec-17-pick-3-pick-4-lotto-results-2/",
-          "title": "Illinois Lottery Posts Dec. 17 Pick 3, Pick 4 and Lotto Winning Numbers",
-          "publisher": "gadget.qoo10.co.id",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+          "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
+          "publisher": "NPR",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMzWlwmVG-xJhPbtzqKNGAQ-5Pd-4XwxuHt7p9Laxpt4NR0xwxvkfnZKTjMmU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ-vGXk6tb4OVFAFK7DPbUe-6nA0tEX_vTl0UXdPDEOby42xwKEUcG-24OAjY"
         },
         {
-          "url": "https://www.pjstar.com/story/news/local/2026/12/17/illinois-lottery-results-thursday-december-17-2026/93290492007/",
-          "title": "Illinois Lottery Pick 3, Pick 4 results for Dec. 17, 2026",
-          "publisher": "Peoria Journal Star",
+          "url": "https://www.wcax.com/2026/12/18/luigi-mangiones-parents-expected-sentencing-their-first-time-court/",
+          "title": "Luigi Mangione’s parents expected at sentencing, their first time in court",
+          "publisher": "WCAX",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXxBeiTNaTf2ujXrjNzCWN3OCtNMYcAW8IjWI_I5Ny8XN-mg8ZwutvJO2AZVY"
         }
       ]
     },
     {
-      "query": "google play store",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T11:10:00Z",
+      "query": "indiana vs byu prediction",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T12:10:00Z",
       "related_news_urls": [
-        "https://www.androidauthority.com/best-android-file-manager-not-on-play-store-3745857/",
-        "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps/",
-        "https://adigitalboom.com/guides/google-play-biometric-purchases/"
+        "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-result-score/",
+        "https://sports.yahoo.com/college-football/articles/watch-no-9-byu-football-115600389.html",
+        "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmwGcmF7wo0rXCpiQ_qNwkh-UNSEo_P7q3Hjvsw0u7vqj_wFgHTAWY-ySbMQQ",
-      "image_credit": "Android Authority",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyODLA920D2RDFKobBIkLpgaH30srpe0CXMv2EecqpARIECmGsQVfH25fcQW0",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.androidauthority.com/best-android-file-manager-not-on-play-store-3745857/",
-          "title": "The best Android file manager isn’t on the Play Store. Here’s how to install it",
-          "publisher": "Android Authority",
+          "url": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-result-score/",
+          "title": "Indiana-BYU score predictions: Will Curt Cignetti get his comeuppance? - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmwGcmF7wo0rXCpiQ_qNwkh-UNSEo_P7q3Hjvsw0u7vqj_wFgHTAWY-ySbMQQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyODLA920D2RDFKobBIkLpgaH30srpe0CXMv2EecqpARIECmGsQVfH25fcQW0"
         },
         {
-          "url": "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps/",
-          "title": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
-          "publisher": "CNET",
+          "url": "https://sports.yahoo.com/college-football/articles/watch-no-9-byu-football-115600389.html",
+          "title": "How to watch no. 9 BYU Football vs. no. 8 Indiana in the CFP Playoff",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-wQsXh-QHv4m56wBiSsqiG6GQguWtu8nWin6d1TmCp_WbtKUcdJujKRSBzOs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9_1DuSw4iuVzkWk0bap7HlpUdMqNo0VNmKM6qQ7mJju7ZTbEU3BH5dRdmLMs"
         },
         {
-          "url": "https://adigitalboom.com/guides/google-play-biometric-purchases/",
-          "title": "Google Play Biometric Verification: How to Turn It Off",
-          "publisher": "Digital Boom",
+          "url": "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp",
+          "title": "'BYU took it to him': Indiana QB Josh Hoover has a chance for redemption",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3LWrZ028Qn3A9Q3UtvfD_mVcfzXyCinrqsgjxRiXVyDcU8VwINdupYYxq4Ls"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3xqbpmyv08wu7rtConjyD5FfweyFXuWWswswSDzNwI8UOe_s2NzBgXdSvLCc"
+        }
+      ]
+    },
+    {
+      "query": "buffalo weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T12:00:00Z",
+      "related_news_urls": [
+        "https://www.wkbw.com/weather/autumns-forecast-rain-snow-and-a-record-buffalos-friday-forecast-could-make-history",
+        "https://wyrk.com/western-new-york-measurable-snow-forecast/",
+        "https://www.newsbreak.com/the-new-96-1-520637/5068742396288-our-nice-weather-in-western-new-york-has-come-to-an-end"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOJHcoH6JdSsi_aCh4d6MlL6fFZRnSXnFyjNLcvwQiFiQ-pr1UCmKcr2cY6XQ",
+      "image_credit": "WKBW",
+      "news": [
+        {
+          "url": "https://www.wkbw.com/weather/autumns-forecast-rain-snow-and-a-record-buffalos-friday-forecast-could-make-history",
+          "title": "Autumn's Forecast: Rain, Snow and a Record: Buffalo's Friday Forecast Could Make History",
+          "publisher": "WKBW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOJHcoH6JdSsi_aCh4d6MlL6fFZRnSXnFyjNLcvwQiFiQ-pr1UCmKcr2cY6XQ"
+        },
+        {
+          "url": "https://wyrk.com/western-new-york-measurable-snow-forecast/",
+          "title": "The First Measurable Snow Is Heading To Western New York State",
+          "publisher": "Country 106.5 WYRK",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT96rbLB_ivIFnx4qZHX1vbDqZ0PiOE0gRg0W2rGZD2Y1bwq3YFKKaJxkRe1yk"
+        },
+        {
+          "url": "https://www.newsbreak.com/the-new-96-1-520637/5068742396288-our-nice-weather-in-western-new-york-has-come-to-an-end",
+          "title": "Our nice weather in Western New York Has Come To An End",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVuMa4PljvAd5QWKLBQHmg97MwWGQX7oATHDtLT6ClcwBDFv6FmHf0nbxxjhE"
+        }
+      ]
+    },
+    {
+      "query": "blake hebert",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T11:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/notre-dame-dealt-unfortunate-qb-205159054.html",
+        "https://slapthesign.com/notre-dame-football-blake-hebert-transfer-portal-quarterback-cj-carr",
+        "https://www.si.com/college/notredame/football/notre-dame-football-offseason-roster-transfer-coaching-tracker"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTosP0s1D6fLc_8w7l0yL1PhQkNEdEtZpPvVoNIHBQRsVCACfLwY_aF-CYytOM",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/notre-dame-dealt-unfortunate-qb-205159054.html",
+          "title": "Notre Dame Dealt Unfortunate QB News Before College Football Playoff",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTosP0s1D6fLc_8w7l0yL1PhQkNEdEtZpPvVoNIHBQRsVCACfLwY_aF-CYytOM"
+        },
+        {
+          "url": "https://slapthesign.com/notre-dame-football-blake-hebert-transfer-portal-quarterback-cj-carr",
+          "title": "Blake Hebert's exit adds fuel to Notre Dame's looming quarterback portal dilemma",
+          "publisher": "Slap the Sign",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjUlCOd9H5CmWYoHegcOS62EPkHRe_okWzR8IHgZJSj7EhdYv_WIhTG-hWv7k"
+        },
+        {
+          "url": "https://www.si.com/college/notredame/football/notre-dame-football-offseason-roster-transfer-coaching-tracker",
+          "title": "Notre Dame Football Offseason Tracker: Roster, Transfers and Coaching Changes",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnqJiIL95lquzRAec2qQ7rAyDDtcycnixt_w-9AwQjLPGqw26o4xbaZ1XWm5U"
+        }
+      ]
+    },
+    {
+      "query": "celine dion",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T11:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/sweetest-photos-c-line-dion-120200042.html",
+        "https://people.com/look-back-at-celine-dion-and-rene-angelil-marriage-photos-12386030",
+        "https://pagesix.com/2026/12/17/parents/celine-dion-shares-rare-photo-with-her-3-sons-as-she-hints-at-new-chapter-in-her-life/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNNQU2fw20MCL14ujoye1WKp4pNwNGA-fQD-phR5g8tha-hWc1NFBpqJcp4Kg",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/sweetest-photos-c-line-dion-120200042.html",
+          "title": "The Sweetest Photos of Céline Dion and Her 3 Sons René-Charles, and Twins Nelson and Eddy",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNNQU2fw20MCL14ujoye1WKp4pNwNGA-fQD-phR5g8tha-hWc1NFBpqJcp4Kg"
+        },
+        {
+          "url": "https://people.com/look-back-at-celine-dion-and-rene-angelil-marriage-photos-12386030",
+          "title": "Look Back at Céline Dion and René Angélil’s Love Story in Photos on What Would Have Been Their 32nd Anniversary",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwubz2SDYLJIQaiW4M1Ft-nMLQa-En6ZFhMfpqXkTnPm7uM62VUKfdKWEC50Q"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/17/parents/celine-dion-shares-rare-photo-with-her-3-sons-as-she-hints-at-new-chapter-in-her-life/",
+          "title": "Celine Dion shares rare photo with her 3 sons as she hints at ‘new chapter’ in her life",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfG0oj_L3Bcr6hwM_cognz3N3-khE9ERU4mHZjW6Kyw3x_VWxDyXZaFOWfprw"
         }
       ]
     }
