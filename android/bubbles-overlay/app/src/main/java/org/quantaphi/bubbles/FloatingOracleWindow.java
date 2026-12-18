@@ -292,7 +292,7 @@ final class FloatingOracleWindow {
         close.setMinHeight(dp(48));
         close.setContentDescription("Hide Bubbles chat and keep voice listening");
         close.setOnClickListener(v -> hide());
-        header.addView(close);
+
         page.addView(header);
 
         status = text("● Listening", 13, Color.rgb(51, 112, 85));
@@ -311,11 +311,12 @@ final class FloatingOracleWindow {
             }
         });
         page.addView(retryButton);
+        page.addView(close, new LinearLayout.LayoutParams(-1, dp(48)));
         // The website owns the only composer and conversation. Never substitute
         // a second local chat when loading, offline, or owner sync is unavailable.
         createWebsite(page);
 
-        // The shared Chats menu opens history. Hide stays in the header.
+        // The shared Chats menu opens history. Hide stays below the website.
         int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(24), dp(550));
         int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .86f), dp(780));
         WindowManager.LayoutParams params = new WindowManager.LayoutParams(
@@ -338,6 +339,14 @@ final class FloatingOracleWindow {
     /** The website remains the only chat UI. Reuse this setup after a
      * renderer crash without resetting queued speech, typed messages or IDs.
      * A remote page update does not confer new native Android permissions. */
+    boolean isChatVisible() {
+        return root != null && root.isShown();
+    }
+
+    boolean ownerReadyForVoice() {
+        return websiteReady && trustedChat(website) && robotOwnerConnected;
+    }
+
     private void createWebsite(LinearLayout page) {
         try {
             website = new WebView(service);
@@ -554,7 +563,7 @@ final class FloatingOracleWindow {
                     return true;
                 }
             });
-            page.addView(website, new LinearLayout.LayoutParams(-1, 0, 1));
+            page.addView(website, page.getChildCount() - 1, new LinearLayout.LayoutParams(-1, 0, 1));
             website.loadUrl(SITE_URL);
         } catch (RuntimeException error) {
             // Keep the failure visible; never open a different assistant.
