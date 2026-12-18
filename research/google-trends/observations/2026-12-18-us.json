@@ -3,21 +3,230 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T10:31:17.092220Z",
+  "checked_at": "2026-12-18T11:01:19.815427Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "england vs south africa",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T10:00:00Z",
+      "query": "sydney fc",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T10:30:00Z",
       "related_news_urls": [
-        "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495",
-        "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates?page=with:block-6b2502548f08f9c1db720374",
-        "https://www.bbc.com/sport/cricket/articles/ckd6112259v1o"
+        "https://news.bet365.com/en-gb/article/football-sydney-fc-perth-glory-prediction-and-tips/2026121614244410930",
+        "https://perthglory.com.au/news/alw-match-preview-fully-focused-glory-ready-to-shore-up-top-spot-by-downing-wanderers/",
+        "https://10.com.au/sport/a-league/video/tpv261206rskxb"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhp993u6eOn28rIWbf494PTkNZaKCUxfUsH1qSvjXwrvAbBPHasS3f5qJaYRM",
-      "image_credit": "Cricinfo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBI9Va2_WxMYX9wAvKq3ERVM0uVHnFShTWk5BfN5J_rRX2j4mvbm3792IEAz4",
+      "image_credit": "news.bet365.com",
       "news": [
+        {
+          "url": "https://news.bet365.com/en-gb/article/football-sydney-fc-perth-glory-prediction-and-tips/2026121614244410930",
+          "title": "Sydney FC v Perth Glory Prediction: 3.00 Sky Blues to send Perth packing",
+          "publisher": "news.bet365.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBI9Va2_WxMYX9wAvKq3ERVM0uVHnFShTWk5BfN5J_rRX2j4mvbm3792IEAz4"
+        },
+        {
+          "url": "https://perthglory.com.au/news/alw-match-preview-fully-focused-glory-ready-to-shore-up-top-spot-by-downing-wanderers/",
+          "title": "ALW Match Preview: Fully focused Glory ready to shore up top spot by downing Wanderers",
+          "publisher": "Perth Glory",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZZYbQzufjNp9DB3Rt3iMaayACbHZdk7c26XRawQqK3x1MIfWVpZb_81_2sR8"
+        },
+        {
+          "url": "https://10.com.au/sport/a-league/video/tpv261206rskxb",
+          "title": "A-League | Highlights: Western Sydney Wanderers V Perth Glory",
+          "publisher": "10 News First",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLxCisxi6XJNlhzynhw9tMC-2vct0_C74pTlOVu6k5Mho-pTE7QLYAnHU-Zbo"
+        }
+      ]
+    },
+    {
+      "query": "icc cwc qualifiers playoff",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T10:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/cricket/articles/c34gnnre8rpzo",
+        "https://dailysports.net/predictions/2026-icc-cricket-world-cup-qualifier-play-off-italy-vs-kuwait-match-preview-odds-predictions/",
+        "https://english.ratopati.com/story/91304/icc-world-cup-qualifiers-playoffs-canada-stunned-by-jersey"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ-OM88nkPNc23m94X_KQNldYsIFN-_lVM-8mmm0pfoXfEoWktK_IOGoPdxEY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/cricket/articles/c34gnnre8rpzo",
+          "title": "Jersey impress in 47-run World Cup qualifying win over Canada",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ-OM88nkPNc23m94X_KQNldYsIFN-_lVM-8mmm0pfoXfEoWktK_IOGoPdxEY"
+        },
+        {
+          "url": "https://dailysports.net/predictions/2026-icc-cricket-world-cup-qualifier-play-off-italy-vs-kuwait-match-preview-odds-predictions/",
+          "title": "Italy vs Kuwait prediction and betting tips 17 December 2026",
+          "publisher": "Dailysports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAxoBa7zvaVWtWc5UC-lPYpadxiNaS2k6VqvB8DbW_ftOtsy_I3oQGMsMoE3E"
+        },
+        {
+          "url": "https://english.ratopati.com/story/91304/icc-world-cup-qualifiers-playoffs-canada-stunned-by-jersey",
+          "title": "Jersey Defeats Canada by 47 Runs in ICC Cricket World Cup Qualifier Playoff",
+          "publisher": "Ratopati",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_ho_T1hrFh3bzKJ_uvXN76jocOdjlsKh5wQlorNLCMSxPdleQNwypy2_89wE"
+        }
+      ]
+    },
+    {
+      "query": "florida lottery",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T10:30:00Z",
+      "related_news_urls": [
+        "https://www.floridatoday.com/story/news/local/2026/12/17/florida-lottery-results-thursday-december-17-2026/93290496007/",
+        "https://www.miamiherald.com/news/lottery/article318602725.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIXAyf6feTK_h7MS5Tz1fHs6NA5IzuOuP3E-EqRqYz_TA6qNM2DLvf7o9xPWE",
+      "image_credit": "Florida Today",
+      "news": [
+        {
+          "url": "https://www.floridatoday.com/story/news/local/2026/12/17/florida-lottery-results-thursday-december-17-2026/93290496007/",
+          "title": "Florida Lottery Fantasy 5, Cash Pop results for Dec. 17, 2026",
+          "publisher": "Florida Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIXAyf6feTK_h7MS5Tz1fHs6NA5IzuOuP3E-EqRqYz_TA6qNM2DLvf7o9xPWE"
+        },
+        {
+          "url": "https://www.miamiherald.com/news/lottery/article318602725.html",
+          "title": "Wednesday lottery draw winners: $250,000, $100,000 and a Miami-Dade jackpot hit",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4Y9B51ap0IpPm09NX9SQycaDxu0_XtsCsVEJXDIDkqLhHvMfVTbxMn5WyST8"
+        }
+      ]
+    },
+    {
+      "query": "desean jackson",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T10:30:00Z",
+      "related_news_urls": [
+        "https://hbcugameday.com/2026/12/14/desean-jackson-michael-vick-hbcu-rematch-2027/",
+        "https://bcuathletics.com/news/2026/12/12/bethune-cookman-football-announces-2027-schedule.aspx",
+        "https://sports.yahoo.com/college-football/articles/michael-vick-desean-jackson-set-214727882.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdaZw7Rd2XRooTOmEXfgvMxf0cSpEH3sjERt-ZSCPL8HWCSveJXcZTlxRwT9E",
+      "image_credit": "HBCU Gameday",
+      "news": [
+        {
+          "url": "https://hbcugameday.com/2026/12/14/desean-jackson-michael-vick-hbcu-rematch-2027/",
+          "title": "DeSean Jackson’s first schedule at new HBCU sets up Michael Vick rematch",
+          "publisher": "HBCU Gameday",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdaZw7Rd2XRooTOmEXfgvMxf0cSpEH3sjERt-ZSCPL8HWCSveJXcZTlxRwT9E"
+        },
+        {
+          "url": "https://bcuathletics.com/news/2026/12/12/bethune-cookman-football-announces-2027-schedule.aspx",
+          "title": "Bethune-Cookman Football Announces 2027 Schedule",
+          "publisher": "Bethune-Cookman University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStsIXKSktzFQmEn2IwqJiGpXV_ETdZ16-Qq74YBnX5kQHa159Z54MXHFUNnbs"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/michael-vick-desean-jackson-set-214727882.html",
+          "title": "Michael Vick, DeSean Jackson set coaching clash for 2027",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfisqH0is6ejvccaTckQwzHKDfecTUERWBQn4Si2alHJud9N8-q3gQqYtF8w4"
+        }
+      ]
+    },
+    {
+      "query": "chris noth",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T10:30:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/",
+        "https://people.com/chris-noth-denies-deeply-offensive-allegations-cheating-wife-substack-essay-12389484",
+        "https://www.syracuse.com/entertainment/2026/12/actor-accused-of-having-affair-with-20-year-old-months-after-saying-i-do.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRwzaQdFnKO-0YCTYgRtkZjyrrysEhUnrFz5px1c3C61AM7weUSAFVOqQIPUI",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/",
+          "title": "Exclusive | Chris Noth responds to 'deeply offensive' cheating allegations by former Harvard student",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRwzaQdFnKO-0YCTYgRtkZjyrrysEhUnrFz5px1c3C61AM7weUSAFVOqQIPUI"
+        },
+        {
+          "url": "https://people.com/chris-noth-denies-deeply-offensive-allegations-cheating-wife-substack-essay-12389484",
+          "title": "Chris Noth Confirms He’s Unnamed Actor Accused of Cheating on His Wife in Essay",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR88dZHTItC3lb-m1kdfwoAGnkkN3xunt8EGLSexMcXufnpCmz9BcS3QxH1dBQ"
+        },
+        {
+          "url": "https://www.syracuse.com/entertainment/2026/12/actor-accused-of-having-affair-with-20-year-old-months-after-saying-i-do.html",
+          "title": "Actor accused of having affair with 20-year-old months after saying ‘I do’",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMsPmA-OWgZtcMRvxOPAh2tPr4Ym4KB4wRGU1G1JN_cmb3lXe5bDE7e3ztH7Q"
+        }
+      ]
+    },
+    {
+      "query": "brad pitt",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T10:20:00Z",
+      "related_news_urls": [
+        "https://www.latimes.com/entertainment-arts/story/2026-12-17/angelina-jolie-brad-pitt-daughter-shiloh-requests-privacy",
+        "https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/",
+        "https://www.nydailynews.com/2026/12/16/brad-pitt-angelina-jolie-daughter-shiloh-instagram/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfu3L9Elvww1Ihj0Y7gteSlQFWrW8M_PWyrW-DVicuPQeoi5H6ObHWkbku1Q4",
+      "image_credit": "Los Angeles Times",
+      "news": [
+        {
+          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-17/angelina-jolie-brad-pitt-daughter-shiloh-requests-privacy",
+          "title": "Angelina Jolie and Brad Pitt’s daughter Shiloh Jolie requests privacy in rare public comment",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfu3L9Elvww1Ihj0Y7gteSlQFWrW8M_PWyrW-DVicuPQeoi5H6ObHWkbku1Q4"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/",
+          "title": "Brad Pitt and Angelina Jolie's Daughter Shiloh Makes First Public Statement",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7L9pm5cOmIU7T98PurC4trW0RPkaNEdBTH7WKfF8ps0c_1ATc0qGte9RcmTc"
+        },
+        {
+          "url": "https://www.nydailynews.com/2026/12/16/brad-pitt-angelina-jolie-daughter-shiloh-instagram/",
+          "title": "Brad Pitt and Angelina Jolie’s daughter Shiloh, 20, makes Instagram debut",
+          "publisher": "New York Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhfB7c619C6g9EF9F-O0HzXcNbQIZDdYARRy8MfSBJglPNyD8s5GZvQ3sMjPY"
+        }
+      ]
+    },
+    {
+      "query": "eng vs sa",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T10:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/cricket/live/cj9gd3wznvet",
+        "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495",
+        "https://www.nytimes.com/athletic/7870374/2026/12/17/anrich-nortje-south-africa-england/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPCGQJjqlU_TcyI5EgV-D690_Yc63QbEoV_4xSzHtsyS1F7W50HI8FZ9GS3JY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/cricket/live/cj9gd3wznvet",
+          "title": "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPCGQJjqlU_TcyI5EgV-D690_Yc63QbEoV_4xSzHtsyS1F7W50HI8FZ9GS3JY"
+        },
         {
           "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495",
           "title": "Snorting Nortje lets his 'snor' do the talking, as six-for singes England",
@@ -26,18 +235,46 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhp993u6eOn28rIWbf494PTkNZaKCUxfUsH1qSvjXwrvAbBPHasS3f5qJaYRM"
         },
         {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates?page=with:block-6b2502548f08f9c1db720374",
-          "title": "South Africa v England: first men’s cricket Test, day two – live",
-          "publisher": "The Guardian",
+          "url": "https://www.nytimes.com/athletic/7870374/2026/12/17/anrich-nortje-south-africa-england/",
+          "title": "Meet Anrich Nortje, the South African whose moustache is as scary as his 90mph bowling",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1rN_CoyMaVJjVfqqtvkCro3VpduZUTQuVdQhdZRIetXSymIlYxGPfMMJzTC4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQj-tcX-PMmPJcKA80P3GmUP-7pRK1HFg_DV9eFQg_XOrlFlLDbfYrp7DaIeU"
+        }
+      ]
+    },
+    {
+      "query": "melissa mccarthy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T10:20:00Z",
+      "related_news_urls": [
+        "https://people.com/melissa-mccarthy-brian-falcone-daughters-make-rare-red-carpet-appearance-12391682",
+        "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/",
+        "https://wwd.com/fashion-news/fashion-scoops/gallery/golden-globes-2027-golden-eve-red-carpet-style-photos-1239504101/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrx5eHaNpObAqai9ya7TR7rfitlrZ-v_Ygdc2btHHe0E-E6y22qpP3h_eVp8Q",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/melissa-mccarthy-brian-falcone-daughters-make-rare-red-carpet-appearance-12391682",
+          "title": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrx5eHaNpObAqai9ya7TR7rfitlrZ-v_Ygdc2btHHe0E-E6y22qpP3h_eVp8Q"
         },
         {
-          "url": "https://www.bbc.com/sport/cricket/articles/ckd6112259v1o",
-          "title": "South Africa vs England: Anrich Nortje and Bazball errors derail start to Stephen Fleming era",
-          "publisher": "BBC",
+          "url": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/",
+          "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnjk7qAw8yLOVmFD2GD3nNkXB9rVoRfa8n9Lr4rq_qN5I9oDskgMAeaZG2F_8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Wsk66Vbv-W8gb6GFlEcaYI8DPjvIISi3edlIIxWya8h0cRHeakY7rqtLZeg"
+        },
+        {
+          "url": "https://wwd.com/fashion-news/fashion-scoops/gallery/golden-globes-2027-golden-eve-red-carpet-style-photos-1239504101/",
+          "title": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More",
+          "publisher": "WWD",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgyFREuoOUxqInEgIM1AVhmurHMOaMZJGujSUqEfQzsk5qtwK8XIXi5C9ZyGw"
         }
       ]
     },
@@ -65,7 +302,7 @@
           "title": "House approves short-term extension of divisive national security surveillance measure",
           "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMsbR2j8V4dheVVoPlFNgLMUlWGQSVyjnle7yzrSnUT3koWXwgtsX0_MIs8ao"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY8K1jaPNRD78_QY6M0PrevZRLVmAkG7d1CnCduwtqCVXf-9SocL6CcVDIzKw"
         },
         {
           "url": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
@@ -78,7 +315,7 @@
     },
     {
       "query": "dunkin tote bag",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-18T09:30:00Z",
       "related_news_urls": [
         "https://news.dunkindonuts.com/blog/sweet-holiday-gift-ideas-from-dunkin-2026",
@@ -108,243 +345,6 @@
           "publisher": "Mashable",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbdboDA6JmDeX3xajIj4wnfcT69bUVUor8ULEen5CU523jt8Zb7nSZZSknhqA"
-        }
-      ]
-    },
-    {
-      "query": "daniela amodei",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T09:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-        "https://substack.com/@opinionai/note/c-415827921",
-        "https://www.barchart.com/story/news/9339315/ant-stock-alert-daniela-amodei-just-became-the-richest-self-made-woman-in-america-10-things-to-know-about-anthropics-co-founder"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJsEApAEXBfJC-s5STTDgP53ao3cAir_kWEkcWZE9j5gHWtysxl6BARBjp-E",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-          "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJsEApAEXBfJC-s5STTDgP53ao3cAir_kWEkcWZE9j5gHWtysxl6BARBjp-E"
-        },
-        {
-          "url": "https://substack.com/@opinionai/note/c-415827921",
-          "title": "Opinion AI (@opinionai)",
-          "publisher": "Substack",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTweQn8xikZ8V85FJRqs6Fm7JZ5DWLD9cpx8jOeArwswq1phxo_aRXEtuebadw"
-        },
-        {
-          "url": "https://www.barchart.com/story/news/9339315/ant-stock-alert-daniela-amodei-just-became-the-richest-self-made-woman-in-america-10-things-to-know-about-anthropics-co-founder",
-          "title": "ANT Stock Alert: Daniela Amodei Just Became the Richest Self-Made Woman in America. 10 Things to Know About Anthropic’s Co-Founder",
-          "publisher": "Barchart.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI2olWHeaXsWCEfV-FwcmdY35QBNLNK1irtVk4OH9tiwKmrYP1PT7gynESMmk"
-        }
-      ]
-    },
-    {
-      "query": "uconn vs florida atlantic prediction",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T09:00:00Z",
-      "related_news_urls": [
-        "https://www.ctinsider.com/sports/uconn-football/article/uconn-florida-atlantic-fau-boca-raton-bowl-huskies-22583123.php",
-        "https://bocanewsnow.com/2026/12/16/boca-raton-bowl-parking-traffic-pep-rally-details-for-uconn-vs-fau/",
-        "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKisNs7n5_enwLnge4H3LB6eBrAXiiN32PuQ2m9_Vtcfx-lHSuk-bH_gObSeU",
-      "image_credit": "CT Insider",
-      "news": [
-        {
-          "url": "https://www.ctinsider.com/sports/uconn-football/article/uconn-florida-atlantic-fau-boca-raton-bowl-huskies-22583123.php",
-          "title": "How to watch UConn vs. FAU in Boca Raton Bowl: Time, TV, and more",
-          "publisher": "CT Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKisNs7n5_enwLnge4H3LB6eBrAXiiN32PuQ2m9_Vtcfx-lHSuk-bH_gObSeU"
-        },
-        {
-          "url": "https://bocanewsnow.com/2026/12/16/boca-raton-bowl-parking-traffic-pep-rally-details-for-uconn-vs-fau/",
-          "title": "Boca Raton Bowl: Parking, Traffic, Pep Rally Details For UConn vs. FAU",
-          "publisher": "BocaNewsNow.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEslAtPIcPinWhlAXsV4QWmIVCmLY-tQpOw0tlXVQxFMZh-t_11tvKciuc5po"
-        },
-        {
-          "url": "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18",
-          "title": "UConn vs FAU Prediction, Pick, Boca Raton Bowl Odds for Friday, December 18",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbYHImIOgSyv9kS8NzSPGwnTMNYnKRwg0xBQsexnsifChBGcEa5cLl_cEtVE"
-        }
-      ]
-    },
-    {
-      "query": "gambit doomsday",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T08:10:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
-        "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
-        "https://peradaban.id/en/tatum-explains-gambit-missing-eyes"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsYpnbtPtafstAiA5g0q1VdnquvUY76Az6faS7XeIjhlM8emSrhOC54QDrQLw",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
-          "title": "Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsYpnbtPtafstAiA5g0q1VdnquvUY76Az6faS7XeIjhlM8emSrhOC54QDrQLw"
-        },
-        {
-          "url": "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
-          "title": "Channing Tatum Addresses Gambit’s Cajun Dialect Ahead Of Avengers: Doomsday",
-          "publisher": "Bustle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdAh6k7sPuqgo2njJGh3U74mP-nbnS3nxHh_5uXjRmvDEV-gJPkahhLA5aToU"
-        },
-        {
-          "url": "https://peradaban.id/en/tatum-explains-gambit-missing-eyes",
-          "title": "Channing Tatum Explains Gambits Missing Comic Book Eyes",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtZuMvV1FoYRFr2XJBgr5zZnSafnrLnE3rJqadjiVpTGzRkOcOigFKqLaR1vs"
-        }
-      ]
-    },
-    {
-      "query": "xqc",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T08:00:00Z",
-      "related_news_urls": [
-        "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
-        "https://x.com/i/trending/2131792954289422681",
-        "https://cwibc.co.id/en/streamers-ai-game-development"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjMZOhRusOlCee07kQvY-ZEi1bZBB9rz0cXLJ_NKjEvp8545G9R3xpboFBnpI",
-      "image_credit": "Yahoo Tech",
-      "news": [
-        {
-          "url": "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
-          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjMZOhRusOlCee07kQvY-ZEi1bZBB9rz0cXLJ_NKjEvp8545G9R3xpboFBnpI"
-        },
-        {
-          "url": "https://x.com/i/trending/2131792954289422681",
-          "title": "xQc Builds Game with AI Swarms and Zero Code",
-          "publisher": "X",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U"
-        },
-        {
-          "url": "https://cwibc.co.id/en/streamers-ai-game-development",
-          "title": "Streamers Use AI Tools to Build Games on Twitch",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcF3lL9lrjCff3lGyDOvlDMs4GBrOEmVOK8FGUVD7ScOogReKB-RE3W8vwjcg"
-        }
-      ]
-    },
-    {
-      "query": "olivia munn",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T08:00:00Z",
-      "related_news_urls": [
-        "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
-        "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRextpKy4vrkWaOsagez5EvsrNrVgMRZmcHAEWt-R1vjZpx_smDHKvjtxwyj2c",
-      "image_credit": "Us Weekly",
-      "news": [
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
-          "title": "Olivia Munn, Carson Daly and More Stars Reveal the Deeply Personal Reasons They Give Back",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRextpKy4vrkWaOsagez5EvsrNrVgMRZmcHAEWt-R1vjZpx_smDHKvjtxwyj2c"
-        },
-        {
-          "url": "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/",
-          "title": "Olivia Munn Is 'Much More Easy' on Herself After Cancer Diagnosis: 'My Focus Has Changed'",
-          "publisher": "OK! Magazine USA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeex30bKEDryTbim4GBwKf3C6uT8qZgdaM9jSGkPUjV6ykKLvZ_7joMGGNNYc"
-        }
-      ]
-    },
-    {
-      "query": "owen wilson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T07:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
-        "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
-        "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
-          "title": "'Stick' Renewed For Season 3 At Apple TV; Owen Wilson Golf Comedy",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY7ZmHxyPBV8szQ3sFjnrQJUJFqtZ7efsTgvCyURU6utn905QPjTOhxO0XSEA"
-        },
-        {
-          "url": "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
-          "title": "Apple TV’s beloved sports comedy “Stick” scores another round on the green with a season three renewal",
-          "publisher": "Apple",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx4xLOONeWuR8qt57Z6ufAJDyNE9Bb4Rl6-9ItJuseV-qYeF8TpU4QIlq2bA0"
-        },
-        {
-          "url": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
-          "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9dj-98vACM0t3IbFVLnMXnlWOysQCRR9NCohdBDZbxRoeiv1BM1lUwRnc7ws"
-        }
-      ]
-    },
-    {
-      "query": "andrew garfield",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T07:50:00Z",
-      "related_news_urls": [
-        "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
-        "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-        "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTzSBdA5xxcsWmzyqelwJgShoYHqsOgHcuDwRVh7zsURNbs68J-XoxUcYMbNs",
-      "image_credit": "TheWrap",
-      "news": [
-        {
-          "url": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
-          "title": "Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTzSBdA5xxcsWmzyqelwJgShoYHqsOgHcuDwRVh7zsURNbs68J-XoxUcYMbNs"
-        },
-        {
-          "url": "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-          "title": "Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-SscSAeP7yhOFgNQkQZGAYdC0MZohr5lMS2FCxMvP7gofeYF-050gp2RRcXQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html",
-          "title": "Andrew Garfield Says Playing Sam Altman Was Harder Than Role In The Social Network",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgg2Ta3Ai7kqiEMNb23dDIc3-u4rV0M6FihaY85MxMFSGkXHW1t-j6NltImj4"
         }
       ]
     }
