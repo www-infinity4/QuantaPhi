@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T04:31:13.123143Z",
+  "checked_at": "2026-12-18T05:01:13.562873Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mac jones",
+      "query": "appletv",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T04:40:00Z",
+      "related_news_urls": [
+        "https://appleinsider.com/articles/26/12/16/some-apple-tv-4k-models-have-an-earc-breaking-hardware-defect",
+        "https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/",
+        "https://tech.yahoo.com/home-entertainment/tvs/articles/apple-tv-snoopy-screensaver-just-104718707.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS86jdJNT7a6_ZXBsjCxudt-52zV9cPBXkzShklOdzy8mOcICoPAw6Cj6MDDss",
+      "image_credit": "AppleInsider",
+      "news": [
+        {
+          "url": "https://appleinsider.com/articles/26/12/16/some-apple-tv-4k-models-have-an-earc-breaking-hardware-defect",
+          "title": "Some Apple TV 4K models have an eARC-breaking hardware defect",
+          "publisher": "AppleInsider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS86jdJNT7a6_ZXBsjCxudt-52zV9cPBXkzShklOdzy8mOcICoPAw6Cj6MDDss"
+        },
+        {
+          "url": "https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/",
+          "title": "The best change tvOS 27.3 brought to your Apple TV 4K",
+          "publisher": "Engadget",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4FEPYAsCGPdKUYqPl_yXXjDP_xcW2EFQUxUPnIAOqLSb6b2y95hqYgBede9E"
+        },
+        {
+          "url": "https://tech.yahoo.com/home-entertainment/tvs/articles/apple-tv-snoopy-screensaver-just-104718707.html",
+          "title": "Apple TV’s Snoopy screensaver just got even more delightful — and just in time for the holidays",
+          "publisher": "Yahoo Tech",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIdt2_Cy_3cUCCKBmCHHcpOrcR4UtyKcvjqzQVo_GodaHgrjm-AECw9R29vck"
+        }
+      ]
+    },
+    {
+      "query": "chargers nfl standings",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-18T04:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/how-chargers-interim-oc-shane-day-got-justin-herbert-back-on-track-in-3-td-outing-vs-raiders",
+        "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
+        "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148942/raiders-chargers-justin-herbert-rob-leonard-3rd-down"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRasl7LUGCK6JVG5jQYTRU02AE7bvdW7GAZFxPB_n0ketDqEWZXMYpjxDSgHiI",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/how-chargers-interim-oc-shane-day-got-justin-herbert-back-on-track-in-3-td-outing-vs-raiders",
+          "title": "How Chargers interim OC Shane Day got Justin Herbert back on track in 3-TD outing vs. Raiders",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRasl7LUGCK6JVG5jQYTRU02AE7bvdW7GAZFxPB_n0ketDqEWZXMYpjxDSgHiI"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
+          "title": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGMFEoTsKZlRlLIzaTSVyFBZV87y23nRyHvc2x6vKIVLtJsNgsTouPSoACPAs"
+        },
+        {
+          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148942/raiders-chargers-justin-herbert-rob-leonard-3rd-down",
+          "title": "Raiders: How Justin Herbert picked apart Rob Leonard’s 3rd down defense",
+          "publisher": "Silver And Black Pride",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThjrIJGconcZpAUGyeBZY51XtIQICqc7nj9Fqn1BbmUtqvR7B0keALCOVJxWg"
+        }
+      ]
+    },
+    {
+      "query": "adele de los santos",
       "approx_searches": "500+",
-      "published_at": "2026-12-18T04:10:00Z",
+      "published_at": "2026-12-18T04:30:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7866296/2026/12/16/kirk-cousins-free-agency-minnesota-vikings/",
-        "https://sports.yahoo.com/nfl/articles/vikings-strong-insider-message-qb-010627717.html",
-        "https://thevikingage.com/kirk-cousins-minnesota-vikings-future-clearer-dante-moore-news"
+        "https://www.ksat.com/news/local/2026/12/18/amber-alert-issued-for-2-san-antonio-teens-last-seen-on-far-west-side/",
+        "https://news4sanantonio.com/news/local/missing-14-year-old-last-seen-tuesday-on-the-northwest-side-she-has-brown-hair-brown-eyes-call-sheriffs-office-with-information",
+        "https://www.kens5.com/article/news/local/san-antonio-texas-satx-bexar-county-sheriffs-office-bcso-missing-teen-chloe-olvera-search-december-2026/273-6856e6f0-0a62-42a5-932a-be85c65cfd31"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuEESScntlDcln_Q_2gBONE7GkGDH2nj5Ilk0eUj1thut9QkuQn1r0VrU14TI",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmnTF-nO7Yrx__bDmpW36F1WYteIm53fxJmZwubKREAWdNdfyPgU66DkjYaA4",
+      "image_credit": "KSAT",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7866296/2026/12/16/kirk-cousins-free-agency-minnesota-vikings/",
-          "title": "Kirk Cousins, Drew Lock or Mac Jones? Inside the Vikings’ quarterback options for 2027 - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://www.ksat.com/news/local/2026/12/18/amber-alert-issued-for-2-san-antonio-teens-last-seen-on-far-west-side/",
+          "title": "AMBER Alert issued for 2 San Antonio teens last seen on Far West Side",
+          "publisher": "KSAT",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuEESScntlDcln_Q_2gBONE7GkGDH2nj5Ilk0eUj1thut9QkuQn1r0VrU14TI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmnTF-nO7Yrx__bDmpW36F1WYteIm53fxJmZwubKREAWdNdfyPgU66DkjYaA4"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/vikings-strong-insider-message-qb-010627717.html",
-          "title": "Vikings Get Strong Insider Message About QB Position for 2027 Season",
-          "publisher": "Yahoo Sports",
+          "url": "https://news4sanantonio.com/news/local/missing-14-year-old-last-seen-tuesday-on-the-northwest-side-she-has-brown-hair-brown-eyes-call-sheriffs-office-with-information",
+          "title": "MISSING: 14-year-old last seen Tuesday on the Northwest Side",
+          "publisher": "WOAI",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaOl9Xw6AmolY-WbZxbBHNMnYBd39VKZaFrhZ9ftZB4352Z4GUVcXvhxbSSvQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtUx3Rq8ibGBV2FpvlagAT8SKKN5SmLmWjMF0-IrMNORCo3Bb3SXI65xX3UEQ"
         },
         {
-          "url": "https://thevikingage.com/kirk-cousins-minnesota-vikings-future-clearer-dante-moore-news",
-          "title": "Kirk Cousins' Vikings future just got clearer after Dante Moore news",
-          "publisher": "The Viking Age",
+          "url": "https://www.kens5.com/article/news/local/san-antonio-texas-satx-bexar-county-sheriffs-office-bcso-missing-teen-chloe-olvera-search-december-2026/273-6856e6f0-0a62-42a5-932a-be85c65cfd31",
+          "title": "Bexar County Sheriff's Office searching for missing 14-year-old girl last seen on far west side",
+          "publisher": "kens5.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTIE5-kWRpJiYJCSL9VDxA58V6ytCaJUOxscSXgZwaFhXO45uJN0UjAymYX60"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq9bPQrS25Aa78GxLxz5PmKiB_vtspKuWmXYqTAZHks5hm_u4I1wm1v4THnkk"
         }
       ]
     },
     {
-      "query": "deadpool and wolverine",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T04:10:00Z",
+      "query": "patrick stewart",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T04:30:00Z",
       "related_news_urls": [
-        "https://www.cbr.com/deadpool-and-wolverine-action-disney-plus-success-december-2026/",
-        "https://cuatower.com/2026/12/deadpool-and-wolverine-remains-an-incredibly-fun-buddy-comedy/",
-        "https://www.limapagi.id/en/deadpool-wolverine-marvel-nostalgia"
+        "https://www.cnn.com/2026/12/17/entertainment/patrick-stewart-professor-x-avengers-doomsday",
+        "https://www.yahoo.com/entertainment/movies/articles/patrick-stewart-avengers-doomsday-role-235540964.html",
+        "https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6T5fmADrJgfMJoE9FAxx--0WI8UwyVkQRa5OhCGcVb1_vPRf11h-wrL75URA",
-      "image_credit": "Comic Book Resources",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0CUX7BxvQu9U2uscVlnneEpUH-wzjBJSsQ-ZaD0GC_TrgwqDQU-J8wmNiFUc",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://www.cbr.com/deadpool-and-wolverine-action-disney-plus-success-december-2026/",
-          "title": "Ryan Reynolds' 128-Minute Action Crossover Is a Global Streaming Hit 2 Days Before Franchise Return",
-          "publisher": "Comic Book Resources",
+          "url": "https://www.cnn.com/2026/12/17/entertainment/patrick-stewart-professor-x-avengers-doomsday",
+          "title": "Before the superhero movie boom, Patrick Stewart made Professor X one of a kind",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6T5fmADrJgfMJoE9FAxx--0WI8UwyVkQRa5OhCGcVb1_vPRf11h-wrL75URA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0CUX7BxvQu9U2uscVlnneEpUH-wzjBJSsQ-ZaD0GC_TrgwqDQU-J8wmNiFUc"
         },
         {
-          "url": "https://cuatower.com/2026/12/deadpool-and-wolverine-remains-an-incredibly-fun-buddy-comedy/",
-          "title": "Deadpool and Wolverine Remains an Incredibly Fun Buddy Comedy -",
-          "publisher": "Catholic University of America The Tower",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/patrick-stewart-avengers-doomsday-role-235540964.html",
+          "title": "Patrick Stewart’s Avengers: Doomsday Role Has Marvel Fans Asking Questions",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6Ixawe3DfOkrvrBheLFKUNxvC_2LtRAXAA5cEVbPfYSsy42euJvnH8YsnBy8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOHGsFQ5jRRKBsIB62QBo9cUePWbPnfm_Sb1RBvNAzF9J2kpp2mGloW0p0o18"
         },
         {
-          "url": "https://www.limapagi.id/en/deadpool-wolverine-marvel-nostalgia",
-          "title": "Deadpool and Wolverine Revive Marvel Nostalgia Ahead of Doomsday",
-          "publisher": "Limapagi",
+          "url": "https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/",
+          "title": "Marvel Shares Patrick Stewart Tribute at \"Avengers: Doomsday\" Premiere",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTOANvhY01W7RmEZ0w7xwk79bVIjDT537Ajp_-mBzZpbv_fAGjJBvrWaXPeKE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5PYQ0pudYtGivZ7umJzyigDHOAT3T0e9xX0nELhJykRKxglHoQO6MIpIZdZc"
         }
       ]
     },
     {
-      "query": "pitt volleyball coach",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T04:10:00Z",
+      "query": "super bowl 2027",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T04:30:00Z",
       "related_news_urls": [
-        "https://triblive.com/sports/pitt-volleyballs-dan-fisher-named-national-coach-of-the-year-ahead-of-final-4-matchup/",
-        "https://gopsusports.com/news/2026/12/14/martin-named-avca-national-player-of-the-year-finalist",
-        "https://www.on3.com/teams/kentucky-wildcats/news/brooklyn-deleye-one-four-national-player-year-semifinalists/"
+        "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+        "https://bleacherreport.com/articles/25546088-beyonce-reportedly-perform-jay-z-nfls-super-bowl-61-halftime-show",
+        "https://ktla.com/entertainment/beyonce-to-join-jay-z-during-sb-lxi-halftime-performance-report/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4oQJCs4Ync-MfWopUgVnX2BwXj8LTtxJ2IG8T8g-OEY3XbdcxBj9OMjI2r-E",
-      "image_credit": "TribLIVE.com",
-      "news": [
-        {
-          "url": "https://triblive.com/sports/pitt-volleyballs-dan-fisher-named-national-coach-of-the-year-ahead-of-final-4-matchup/",
-          "title": "Pitt volleyball’s Dan Fisher named national coach of the year ahead of Final 4 matchup",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4oQJCs4Ync-MfWopUgVnX2BwXj8LTtxJ2IG8T8g-OEY3XbdcxBj9OMjI2r-E"
-        },
-        {
-          "url": "https://gopsusports.com/news/2026/12/14/martin-named-avca-national-player-of-the-year-finalist",
-          "title": "Martin Named AVCA National Player of the Year Finalist",
-          "publisher": "gopsusports.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtMshRb7gf_4T4LHLZQ7FJ-1W8E4w_Dy2Ie8u2Ga0SdGH0Be4I1LMoGY8x7oI"
-        },
-        {
-          "url": "https://www.on3.com/teams/kentucky-wildcats/news/brooklyn-deleye-one-four-national-player-year-semifinalists/",
-          "title": "Brooklyn DeLeye is one of four National Player of the Year semifinalists",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUBRnXkza3nj0chtrYHHKAqBhRbqth7zSy0peDRL2JMjWZKeW7g8IAKmofPf4"
-        }
-      ]
-    },
-    {
-      "query": "nuggets",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-18T04:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-        "https://www.theringer.com/2026/12/17/nba/aaron-gordon-trade-denver-nuggets-nikola-jokic-los-angeles-clippers",
-        "https://sports.yahoo.com/nba/article/nuggets-clippers-trade-grades-breaking-down-the-aaron-gordon-deal-172521767.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSntkJF2puCpfJz7fL3tTjScRb8aNyCE15WerkYd7CR_-nIcViROuVzvZRxGXE",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxPiH8fMlEheveY9wqtNCEswAZOJrhMtUz2YZxhiopDzTzE5ZQl7xB094AQKw",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-          "title": "Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+          "title": "Jay-Z's Super Bowl halftime debut could be a family affair",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSntkJF2puCpfJz7fL3tTjScRb8aNyCE15WerkYd7CR_-nIcViROuVzvZRxGXE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxPiH8fMlEheveY9wqtNCEswAZOJrhMtUz2YZxhiopDzTzE5ZQl7xB094AQKw"
         },
         {
-          "url": "https://www.theringer.com/2026/12/17/nba/aaron-gordon-trade-denver-nuggets-nikola-jokic-los-angeles-clippers",
-          "title": "The Nuggets Made the Trade Nikola Jokic Needed",
-          "publisher": "The Ringer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSyi_VzZPOv2lrRDSTQGV_DVOC1IuJNLaOktdT-zuzmM5e-KPQdMTFsZT2xI0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/article/nuggets-clippers-trade-grades-breaking-down-the-aaron-gordon-deal-172521767.html",
-          "title": "Nuggets-Clippers trade grades: Breaking down the Aaron Gordon deal",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYNRio7ruNV1a1-_0SYl1p9L4DPmnVKnd24oszpbpsiYxWmu_C_2qs-gwPoh0"
-        }
-      ]
-    },
-    {
-      "query": "aaron wiggins",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T04:00:00Z",
-      "related_news_urls": [
-        "https://dknetwork.draftkings.com/2026/12/17/what-happened-to-aaron-wiggins-live-injury-updates-for-hawks-vs-nuggets-on-thursday-12-17-26/",
-        "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-posts-first-career-triple-double-at-age-19-but-mavericks-fall-to-sixers-in-jaylen-browns-return-022916691.html",
-        "https://bleacherreport.com/liveblogs/25546484-dallas-mavericks-vs-philadelphia-76ers-live-nba-updates-scores-and-highlights"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDA6-cenkKPq0_K7wxlv76Pg-DGUXDNP927RE7Gm_9helocPzgYywzRQ3fTKM",
-      "image_credit": "DraftKings Network",
-      "news": [
-        {
-          "url": "https://dknetwork.draftkings.com/2026/12/17/what-happened-to-aaron-wiggins-live-injury-updates-for-hawks-vs-nuggets-on-thursday-12-17-26/",
-          "title": "What happened to Aaron Wiggins? Live injury updates for Hawks vs. Nuggets on Thursday 12/17/26",
-          "publisher": "DraftKings Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDA6-cenkKPq0_K7wxlv76Pg-DGUXDNP927RE7Gm_9helocPzgYywzRQ3fTKM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-posts-first-career-triple-double-at-age-19-but-mavericks-fall-to-sixers-in-jaylen-browns-return-022916691.html",
-          "title": "Cooper Flagg posts first career triple-double at age 19, but Mavericks fall to Sixers in Jaylen Brown's return",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1Jv6ebI-xUzcDjFfQwUo3ylUf9vva58EcoCugdNCU9A_YDB7yBAXLWhY8E2k"
-        },
-        {
-          "url": "https://bleacherreport.com/liveblogs/25546484-dallas-mavericks-vs-philadelphia-76ers-live-nba-updates-scores-and-highlights",
-          "title": "Dallas Mavericks vs. Philadelphia 76ers Live NBA Updates, Scores and Highlights",
+          "url": "https://bleacherreport.com/articles/25546088-beyonce-reportedly-perform-jay-z-nfls-super-bowl-61-halftime-show",
+          "title": "Beyonce Reportedly to Perform with Jay-Z at NFL's Super Bowl 61 Halftime Show",
           "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHs26sdVADioArgLiUom1y2Q0PoAamIzsjOP18tpm3W5jv4ljAo21jN1hjI7Q"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWSlEHy7Ds1-5WBwKddBTo7U9fizemnbfxH1be1RLzbwS_SWSt4t_UBXEg2rE"
+        },
+        {
+          "url": "https://ktla.com/entertainment/beyonce-to-join-jay-z-during-sb-lxi-halftime-performance-report/",
+          "title": "Beyoncé to join Jay-Z during SB LXI halftime performance: report",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7ZianNCUdR1BLOaBApF2fxn8xGvzSnoWxus4MQ1geB28FnYyHoiDGOnL-eSM"
         }
       ]
     },
     {
-      "query": "demar derozan",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T04:00:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/news/demar-derozan-no-15-all-time-scoring-list",
-        "https://www.si.com/nba/nuggets/onsi/one-of-the-nuggets-biggest-weaknesses-is-becoming-a-strength",
-        "https://www.newsbreak.com/ball-exclusives-359366719/5072992699995-watch-demar-derozan-scores-17-off-the-bench-in-one-half-for-denver"
-      ],
-      "image_url": null,
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/news/demar-derozan-no-15-all-time-scoring-list",
-          "title": "DeMar DeRozan moves to No. 15 on all-time scoring list",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.si.com/nba/nuggets/onsi/one-of-the-nuggets-biggest-weaknesses-is-becoming-a-strength",
-          "title": "One of the Nuggets' Biggest Weaknesses Is Becoming a Strength",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy8C4_2MAzNEW3AWqE5kkB_7e3tjCj-PC9GLYOfN2Lq4F3v37qNQloRYXuack"
-        },
-        {
-          "url": "https://www.newsbreak.com/ball-exclusives-359366719/5072992699995-watch-demar-derozan-scores-17-off-the-bench-in-one-half-for-denver",
-          "title": "WATCH: DeMar DeRozan scores 17 off the bench in one half for Denver",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS5DYAVgHPhAju-4pi7wADyz1iOx4jZ8FXnSNxpqG7PHvJDnaae8yR_chMhe8"
-        }
-      ]
-    },
-    {
-      "query": "twitch ceo",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T04:00:00Z",
-      "related_news_urls": [
-        "https://sports.ndtv.com/us/us-streamers/incoming-twitch-ceo-stephen-gillett-admits-he-is-a-streaming-noob-after-not-knowing-about-gifted-subs-12478888",
-        "https://kotaku.com/new-twitch-ceo-is-already-getting-pestered-about-banning-certain-streamers-2001010380",
-        "https://www.primetimer.com/features/twitch-ceo-stephen-gillett-gets-an-unexpected-streaming-lesson-from-lacy-during-his-first-raid"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0vulJikf46L8favGU_k3zP9z7J0b2hFr0U61vdTDPPZI2cKFjXyHOBEjeT9s",
-      "image_credit": "NDTV Sports",
-      "news": [
-        {
-          "url": "https://sports.ndtv.com/us/us-streamers/incoming-twitch-ceo-stephen-gillett-admits-he-is-a-streaming-noob-after-not-knowing-about-gifted-subs-12478888",
-          "title": "Incoming Twitch CEO Stephen Gillett Admits He Is A Streaming 'Noob' After Not Knowing About Gifted Subs",
-          "publisher": "NDTV Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0vulJikf46L8favGU_k3zP9z7J0b2hFr0U61vdTDPPZI2cKFjXyHOBEjeT9s"
-        },
-        {
-          "url": "https://kotaku.com/new-twitch-ceo-is-already-getting-pestered-about-banning-certain-streamers-2001010380",
-          "title": "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
-          "publisher": "Kotaku",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRkda6U2F3RHzYa3NWCCoW2SkytRE59IBiQVFCjRjRsJsnDI5MKVgFjQg8iz0"
-        },
-        {
-          "url": "https://www.primetimer.com/features/twitch-ceo-stephen-gillett-gets-an-unexpected-streaming-lesson-from-lacy-during-his-first-raid",
-          "title": "Twitch CEO Stephen Gillett gets an unexpected streaming lesson from Lacy during his first raid",
-          "publisher": "primetimer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG_2F_68pG5sv__i3d6-X6FsoKeujpSRCSCS464BrgAc6eK9HjybHS23t9rzU"
-        }
-      ]
-    },
-    {
-      "query": "alexa musser",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T04:00:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/colorado/news/3-cu-boulder-students-6-killed-crash-nevada-highway/",
-        "https://www.sanjoseinside.com/news/three-former-los-gatos-high-school-students-killed-in-nevada-vehicle-accident/",
-        "https://www.nbcbayarea.com/news/local/los-gatos-high-graduates-die-crash-nevada/4190893/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxTu86rFANdw16MeyoZ2Fc558e2ksBPe-NXEKjzzUVbCPTwhAT4O2FuXvzDEw",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/colorado/news/3-cu-boulder-students-6-killed-crash-nevada-highway/",
-          "title": "3 CU Boulder students among 6 killed in crash on Nevada highway",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxTu86rFANdw16MeyoZ2Fc558e2ksBPe-NXEKjzzUVbCPTwhAT4O2FuXvzDEw"
-        },
-        {
-          "url": "https://www.sanjoseinside.com/news/three-former-los-gatos-high-school-students-killed-in-nevada-vehicle-accident/",
-          "title": "Three Former Los Gatos High School Students Killed in Nevada Vehicle Accident",
-          "publisher": "San Jose Inside",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5P22PFT_KCVyWsJyLfrg126C3MRHaVUhmuXSI8_CSKJh2MwZ_9Ik4SlQA49g"
-        },
-        {
-          "url": "https://www.nbcbayarea.com/news/local/los-gatos-high-graduates-die-crash-nevada/4190893/",
-          "title": "3 Los Gatos High School graduates killed in Nevada crash while driving home for winter break",
-          "publisher": "NBC Bay Area",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWc9roX44fjYf-BOOGKxBNBoW7eoSBnp-xP3YdeAXGxBUGEILEEbHqQYGt49A"
-        }
-      ]
-    },
-    {
-      "query": "courtland guillory",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T04:00:00Z",
-      "related_news_urls": [
-        "https://www.news9.com/sports/university-of-oklahoma/ou-football-courtland-guillory-norman-crash-dui-warrant",
-        "https://www.espn.com/college-football/story/_/id/50801218/oklahoma-cb-guillory-suspected-dui-single-car-crash",
-        "https://kfor.com/news/local/oklahoma-sophomore-cornerback-courtland-guillory-involved-in-norman-single-vehicle-crash/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo-5kceSXNik9uy7xw3x2SUDBQ4MNFlsgvVFcOBCBddrhEh5Mf4nJIlfKlmVs",
-      "image_credit": "News 9",
-      "news": [
-        {
-          "url": "https://www.news9.com/sports/university-of-oklahoma/ou-football-courtland-guillory-norman-crash-dui-warrant",
-          "title": "OU football player Courtland Guillory involved in Norman crash",
-          "publisher": "News 9",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo-5kceSXNik9uy7xw3x2SUDBQ4MNFlsgvVFcOBCBddrhEh5Mf4nJIlfKlmVs"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50801218/oklahoma-cb-guillory-suspected-dui-single-car-crash",
-          "title": "Oklahoma CB Guillory suspected of DUI in single-car crash",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmJ267kHDEb9O-RmA4dmPkmdqOjID-kSmBiFCfgeU9U-qfV87KJqIzibpEIG0"
-        },
-        {
-          "url": "https://kfor.com/news/local/oklahoma-sophomore-cornerback-courtland-guillory-involved-in-norman-single-vehicle-crash/",
-          "title": "Oklahoma sophomore cornerback Courtland Guillory involved in Norman single-vehicle crash",
-          "publisher": "KFOR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbqQjTi5yGXYroEysU1rgZY6JGjKotKE1SNGu51zZMizSpLjaRzeI__1NrSdo"
-        }
-      ]
-    },
-    {
-      "query": "jordan watkins",
+      "query": "hurricanes",
       "approx_searches": "500+",
-      "published_at": "2026-12-18T03:50:00Z",
+      "published_at": "2026-12-18T04:30:00Z",
       "related_news_urls": [
-        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deebo-samuel-mike-evans-keenan-allen/1988007/",
-        "https://ninernoise.com/jordan-watkins-new-role-49ers-more-writing-on-wall-deebo-samuel",
-        "https://www.fantasypros.com/nfl/news/626403/deebo-samuel-sr-leads-49ers-receiving-week-14.php"
+        "https://www.sportsnet.ca/nhl/article/hurricanes-jarvis-ejected-for-boarding-mammoths-peeke/",
+        "https://heavy.com/sports/nhl/carolina-hurricanes/seth-jarvis-ejected-from-hurricanes-mammoth-game-for-major-penalty/",
+        "https://www.markerzone.com/news/index.php?no=629059"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs5vyAnyKQ6v2wJoTXg2USn3xvIYl7cist5EmO0GeEoJprgXwiF0mgaJPIJws",
-      "image_credit": "NBC Sports Bay Area & California",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREfSpraZu9ou36RI02auhCFKnmWLnOrHjJMpugByoeLtl_BvJIp147EihXPb0",
+      "image_credit": "Sportsnet.ca",
       "news": [
         {
-          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deebo-samuel-mike-evans-keenan-allen/1988007/",
-          "title": "Deebo Samuel states morale of 49ers' wide receiver room is ‘best' he's been in",
-          "publisher": "NBC Sports Bay Area & California",
+          "url": "https://www.sportsnet.ca/nhl/article/hurricanes-jarvis-ejected-for-boarding-mammoths-peeke/",
+          "title": "Hurricanes' Jarvis ejected for boarding Mammoth's Peeke",
+          "publisher": "Sportsnet.ca",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs5vyAnyKQ6v2wJoTXg2USn3xvIYl7cist5EmO0GeEoJprgXwiF0mgaJPIJws"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREfSpraZu9ou36RI02auhCFKnmWLnOrHjJMpugByoeLtl_BvJIp147EihXPb0"
         },
         {
-          "url": "https://ninernoise.com/jordan-watkins-new-role-49ers-more-writing-on-wall-deebo-samuel",
-          "title": "Jordan Watkins' new role with 49ers is more writing on the wall for Deebo Samuel",
-          "publisher": "Niner Noise",
+          "url": "https://heavy.com/sports/nhl/carolina-hurricanes/seth-jarvis-ejected-from-hurricanes-mammoth-game-for-major-penalty/",
+          "title": "Seth Jarvis Ejected from Hurricanes-Mammoth Game for Major Penalty",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFPIXMeyaOOe7n4e4fOLHMtZgQ223TJAJpZwAih1GNXrZOeD2c-G1jAPblVpw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5oKy-ekTGeK8JSEblcpwAXdYJHn6wW64vuUs2YRjvr1JiwD9rjUMaS7YmRV4"
         },
         {
-          "url": "https://www.fantasypros.com/nfl/news/626403/deebo-samuel-sr-leads-49ers-receiving-week-14.php",
-          "title": "Deebo Samuel Sr. leads 49ers in receiving in Week 14",
-          "publisher": "FantasyPros",
+          "url": "https://www.markerzone.com/news/index.php?no=629059",
+          "title": "Andrew Peeke leaves the ice bloodied after a hit from behind by Seth Jarvis",
+          "publisher": "Markerzone.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvQ1AUxhDPFpmcbbErIRxR_NniXIswB40l8qAvzG1deLptpsv4Gjd96Wm4S9E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4MJx0vslTchX1g477FiYvjAdpEVZy-ZLrtMNpkt-TDQUCSTJUxqnRDUfx9Ug"
+        }
+      ]
+    },
+    {
+      "query": "arabella stanton",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T04:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/gallery/harry-potter-and-the-philosophers-stone-red-carpet-premiere-photos-hbo/",
+        "https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-protestors-harry-potter-world-premiere-1236778185/",
+        "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-stars-gather-premiere-transgender-rights-activists-rcna615105"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm-2mTXWVb_cEfiVzsX-i5Moz5nQHmEjEkHNr2DNNYnswFDh7b0D2xNaU_yMA",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/gallery/harry-potter-and-the-philosophers-stone-red-carpet-premiere-photos-hbo/",
+          "title": "‘Harry Potter And The Philosopher’s Stone’ Red Carpet Premiere Photos",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm-2mTXWVb_cEfiVzsX-i5Moz5nQHmEjEkHNr2DNNYnswFDh7b0D2xNaU_yMA"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-protestors-harry-potter-world-premiere-1236778185/",
+          "title": "Trans Rights Protesters Crash ‘Harry Potter’ World Premiere",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQArc-0F0s7fxduz4t3lbooSDNiPNYvV7ijhleTZ2shkt_u5TFf8sOEFIhIzOc"
+        },
+        {
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-stars-gather-premiere-transgender-rights-activists-rcna615105",
+          "title": "‘Harry Potter’ stars gather for premiere as transgender rights activists protest",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3fnsiJLxFTGaK404qACjw3utb_hoc7ZHa348XElhFWNCN1-oWCdlo6K9s7ko"
+        }
+      ]
+    },
+    {
+      "query": "justin bieber",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T04:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/hailey-justin-bieber-son-jack-104207080.html",
+        "https://www.instyle.com/hailey-bieber-jack-blues-new-talent-shuffleboard-12382218",
+        "https://www.elle.com/culture/celebrities/a74708738/hailey-bieber-jack-shuffleboard-video/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhZbFmW78lo2S2bA9HZpqjmBeH6jUvEdPJjaplhS0xwvklxl7vVVqOba00Wq4",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/hailey-justin-bieber-son-jack-104207080.html",
+          "title": "Hailey and Justin Bieber’s Son Jack Blues, 2, Shows off Impressive Shuffleboard Skills in Cute Video",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhZbFmW78lo2S2bA9HZpqjmBeH6jUvEdPJjaplhS0xwvklxl7vVVqOba00Wq4"
+        },
+        {
+          "url": "https://www.instyle.com/hailey-bieber-jack-blues-new-talent-shuffleboard-12382218",
+          "title": "Hailey Bieber Reveals Her Son Jack Blues, 2, Is Mastering This New Talent in Sweet Video",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs_HdEZjGPVHQwdyCfeqDafW_Ah78KVHLMrnwlWV9YIWMYEZJc3sXjVQjt_H8"
+        },
+        {
+          "url": "https://www.elle.com/culture/celebrities/a74708738/hailey-bieber-jack-shuffleboard-video/",
+          "title": "Hailey Bieber Shares a Cute New Video of Jack—and Reveals His Unusual Hobby",
+          "publisher": "ELLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8d01tgSpl56uXT0WoSPp0EasmOaSsOnWmvmwFtrPm5WKHMg8v_psIEKbGJrc"
+        }
+      ]
+    },
+    {
+      "query": "bethune-cookman wildcats men's basketball vs iowa hawkeyes men's basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T04:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/iowa/article/iowa-basketball-bethune-cookman-game-thread--294519017/",
+        "https://www.cbssports.com/college-basketball/news/iowa-holds-off-bethune-cookman-rally-behind-trevin-jirak/",
+        "https://www.hawkcentral.com/story/sports/college/iowa/basketball-men/2026/12/17/iowa-basketball-bethune-cookman-how-to-watch-stream-tv-channel/93222581007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrhnS5aFsmi3uVuC0FQdtrc21DZPTMyLp2t5j5isj_vxq8w8a5YZWA-ZAkDXY",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/iowa/article/iowa-basketball-bethune-cookman-game-thread--294519017/",
+          "title": "Game Thread: Iowa vs. Bethune-Cookman",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrhnS5aFsmi3uVuC0FQdtrc21DZPTMyLp2t5j5isj_vxq8w8a5YZWA-ZAkDXY"
+        },
+        {
+          "url": "https://www.cbssports.com/college-basketball/news/iowa-holds-off-bethune-cookman-rally-behind-trevin-jirak/",
+          "title": "Iowa holds off Bethune-Cookman rally behind Trevin Jirak",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqAFIJGp7_sVnhtiXWksujrPLHyhn5tWqgCJ4vQup8uvHR7rKdR3xx50wAkMY"
+        },
+        {
+          "url": "https://www.hawkcentral.com/story/sports/college/iowa/basketball-men/2026/12/17/iowa-basketball-bethune-cookman-how-to-watch-stream-tv-channel/93222581007/",
+          "title": "How to watch Iowa men's basketball vs Bethune-Cookman on Thursday",
+          "publisher": "Hawk Central",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8veq4Z81b2MxFW-mv1iDLGEaqc92wu5TuDnboMpnkrEGXaxhifm7r5khn1qY"
+        }
+      ]
+    },
+    {
+      "query": "jensen ackles",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T04:20:00Z",
+      "related_news_urls": [
+        "https://www.geo.tv/latest/695483-jensen-ackles-says-its-time-to-dad-after-intense-year-maybe-sleep",
+        "https://fandomwire.com/jensen-ackles-rules-of-prey-2027-release/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2SaX3FEHQCx2ESPB4nEXEfb_s2IgJh4MEh2H6Agfv6FtOPKVH5m73pwGo6C8",
+      "image_credit": "Geo News",
+      "news": [
+        {
+          "url": "https://www.geo.tv/latest/695483-jensen-ackles-says-its-time-to-dad-after-intense-year-maybe-sleep",
+          "title": "Jensen Ackles says 'it's time to Dad' after 'intense' year: 'Maybe sleep'",
+          "publisher": "Geo News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2SaX3FEHQCx2ESPB4nEXEfb_s2IgJh4MEh2H6Agfv6FtOPKVH5m73pwGo6C8"
+        },
+        {
+          "url": "https://fandomwire.com/jensen-ackles-rules-of-prey-2027-release/",
+          "title": "Jensen Ackles’ Hannibal Rival Thriller Officially Sets 2027 Release After Major Update",
+          "publisher": "FandomWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLf5lG0iU84WOtUsZPczKeZo3F-cC-6lcMO46l71KrXVStms80HuoxlCfiGZo"
         }
       ]
     }
