@@ -1,0 +1,51 @@
+A hash is a digital fingerprint calculated from a file, image, document, piece of code, or other data. It allows you to identify data and verify whether it has changed.
+
+### Hash of your screenshot
+
+I calculated these directly from the uploaded image.
+
+SHA-256 — 256-bit fingerprint
+
+9011046c5b92373dbccff340329f209aa267461e1cb411250409eb71395c6fe0
+
+ Copy SHA-256
+
+SHA-1 — 160-bit fingerprint
+
+8c9b00b745b590ca7866377c514d185aa8f01a3f
+
+ Copy SHA-1
+
+### How to find hashes using Termux
+
+Find the hash of an individual file:
+
+```bash
+sha256sum filename.png
+```
+
+Find hashes of every file in your Downloads folder:
+
+```bash
+find ~/storage/downloads -type f -exec sha256sum {} \;
+```
+
+Find your current GitHub commit hash:
+
+```bash
+git rev-parse HEAD
+```
+
+### Different types of hashes
+
+| Hash             | Common purpose                      |
+| ---------------- | ----------------------------------- |
+| SHA-256          | File integrity and security         |
+| SHA-1            | Older systems and Git commits       |
+| MD5              | Legacy file identification          |
+| pHash            | Finding visually similar images     |
+| Transaction hash | Identifying blockchain transactions |
+
+For BubblesOS, SHA-256 is particularly useful for verifying your databases, backups, software, and memory journal.
+
+The hash I calculated above identifies the uploaded screenshot's exact file contents. It does not identify the original news article, its author, or who transmitted it.
