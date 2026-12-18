@@ -3,33 +3,41 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T09:01:14.341142Z",
+  "checked_at": "2026-12-18T09:31:16.500227Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "olivia munn",
+      "query": "madeleine frank reeves",
       "approx_searches": "200+",
-      "published_at": "2026-12-18T08:00:00Z",
+      "published_at": "2026-12-18T09:00:00Z",
       "related_news_urls": [
-        "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
-        "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/"
+        "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/",
+        "https://ew.com/chris-noth-responds-to-cheating-allegations-from-former-harvard-student-12386728",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/chris-noth-denies-affair-madeleine-frank-harvard/93276954007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRextpKy4vrkWaOsagez5EvsrNrVgMRZmcHAEWt-R1vjZpx_smDHKvjtxwyj2c",
-      "image_credit": "Us Weekly",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRwzaQdFnKO-0YCTYgRtkZjyrrysEhUnrFz5px1c3C61AM7weUSAFVOqQIPUI",
+      "image_credit": "Page Six",
       "news": [
         {
-          "url": "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
-          "title": "Olivia Munn, Carson Daly and More Stars Reveal the Deeply Personal Reasons They Give Back",
-          "publisher": "Us Weekly",
+          "url": "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/",
+          "title": "Exclusive | Chris Noth responds to 'deeply offensive' cheating allegations by former Harvard student",
+          "publisher": "Page Six",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRextpKy4vrkWaOsagez5EvsrNrVgMRZmcHAEWt-R1vjZpx_smDHKvjtxwyj2c"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRwzaQdFnKO-0YCTYgRtkZjyrrysEhUnrFz5px1c3C61AM7weUSAFVOqQIPUI"
         },
         {
-          "url": "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/",
-          "title": "Olivia Munn Is 'Much More Easy' on Herself After Cancer Diagnosis: 'My Focus Has Changed'",
-          "publisher": "OK! Magazine USA",
+          "url": "https://ew.com/chris-noth-responds-to-cheating-allegations-from-former-harvard-student-12386728",
+          "title": "Chris Noth responds to cheating allegations from former Harvard student who met him in NYC",
+          "publisher": "Entertainment Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeex30bKEDryTbim4GBwKf3C6uT8qZgdaM9jSGkPUjV6ykKLvZ_7joMGGNNYc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8lMZfTf6BtwNQpHvDqB-UvuapbKwyD38Fhh34Bps-PQLztS4nomprwOzJzWI"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/chris-noth-denies-affair-madeleine-frank-harvard/93276954007/",
+          "title": "Chris Noth reacts to ex-Harvard student alleging affair months into marriage",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_BIQUn1pIRZs5ahHG6FPGBATz1ZY33tqVVEdtNIyCBbfYteVUUHxWVwsQ3KE"
         }
       ]
     },
@@ -69,37 +77,29 @@
       ]
     },
     {
-      "query": "andrew garfield",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T07:50:00Z",
+      "query": "olivia munn",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T08:00:00Z",
       "related_news_urls": [
-        "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
-        "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-        "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html"
+        "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
+        "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTzSBdA5xxcsWmzyqelwJgShoYHqsOgHcuDwRVh7zsURNbs68J-XoxUcYMbNs",
-      "image_credit": "TheWrap",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRextpKy4vrkWaOsagez5EvsrNrVgMRZmcHAEWt-R1vjZpx_smDHKvjtxwyj2c",
+      "image_credit": "Us Weekly",
       "news": [
         {
-          "url": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
-          "title": "Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI",
-          "publisher": "TheWrap",
+          "url": "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
+          "title": "Olivia Munn, Carson Daly and More Stars Reveal the Deeply Personal Reasons They Give Back",
+          "publisher": "Us Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTzSBdA5xxcsWmzyqelwJgShoYHqsOgHcuDwRVh7zsURNbs68J-XoxUcYMbNs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRextpKy4vrkWaOsagez5EvsrNrVgMRZmcHAEWt-R1vjZpx_smDHKvjtxwyj2c"
         },
         {
-          "url": "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
-          "title": "Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder",
-          "publisher": "People.com",
+          "url": "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/",
+          "title": "Olivia Munn Is 'Much More Easy' on Herself After Cancer Diagnosis: 'My Focus Has Changed'",
+          "publisher": "OK! Magazine USA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-SscSAeP7yhOFgNQkQZGAYdC0MZohr5lMS2FCxMvP7gofeYF-050gp2RRcXQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html",
-          "title": "Andrew Garfield Says Playing Sam Altman Was Harder Than Role In The Social Network",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgg2Ta3Ai7kqiEMNb23dDIc3-u4rV0M6FihaY85MxMFSGkXHW1t-j6NltImj4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeex30bKEDryTbim4GBwKf3C6uT8qZgdaM9jSGkPUjV6ykKLvZ_7joMGGNNYc"
         }
       ]
     },
@@ -135,6 +135,41 @@
           "publisher": "Collider",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9dj-98vACM0t3IbFVLnMXnlWOysQCRR9NCohdBDZbxRoeiv1BM1lUwRnc7ws"
+        }
+      ]
+    },
+    {
+      "query": "andrew garfield",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T07:50:00Z",
+      "related_news_urls": [
+        "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
+        "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
+        "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTzSBdA5xxcsWmzyqelwJgShoYHqsOgHcuDwRVh7zsURNbs68J-XoxUcYMbNs",
+      "image_credit": "TheWrap",
+      "news": [
+        {
+          "url": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
+          "title": "Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTzSBdA5xxcsWmzyqelwJgShoYHqsOgHcuDwRVh7zsURNbs68J-XoxUcYMbNs"
+        },
+        {
+          "url": "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
+          "title": "Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-SscSAeP7yhOFgNQkQZGAYdC0MZohr5lMS2FCxMvP7gofeYF-050gp2RRcXQ"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html",
+          "title": "Andrew Garfield Says Playing Sam Altman Was Harder Than Role In The Social Network",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgg2Ta3Ai7kqiEMNb23dDIc3-u4rV0M6FihaY85MxMFSGkXHW1t-j6NltImj4"
         }
       ]
     },
@@ -310,41 +345,6 @@
           "publisher": "Puente Libre",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3kK89uYVATmW2NrNnZAn-EqxUrC9FGGVa_ltOJsJ3J6Re-KxC-YvAWVdm-aM"
-        }
-      ]
-    },
-    {
-      "query": "guardians of the galaxy",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T07:20:00Z",
-      "related_news_urls": [
-        "https://www.avclub.com/chris-pratt-idea-guardians-of-the-galaxy-vol-marvel-studios",
-        "https://geektyrant.com/news/chris-pratt-talks-about-what-he-thinks-peter-quillstar-lord-is-up-to-now-and-pitches-an-idea-for-the-characters-solo-movie",
-        "https://comicbook.com/movies/news/star-lord-mcu-return-chris-pratt-fish-out-of-water-guardians-of-the-galaxy-vol-3/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqH2fAR1Sb4W4JEu57ZDicWxgs7Zbyec3KwFiOGCY3rWpMQU-WzscPTf3KNrQ",
-      "image_credit": "A.V. Club",
-      "news": [
-        {
-          "url": "https://www.avclub.com/chris-pratt-idea-guardians-of-the-galaxy-vol-marvel-studios",
-          "title": "Chris Pratt has an idea for Guardians Of The Galaxy Vol. 4 , in case you were wondering",
-          "publisher": "A.V. Club",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqH2fAR1Sb4W4JEu57ZDicWxgs7Zbyec3KwFiOGCY3rWpMQU-WzscPTf3KNrQ"
-        },
-        {
-          "url": "https://geektyrant.com/news/chris-pratt-talks-about-what-he-thinks-peter-quillstar-lord-is-up-to-now-and-pitches-an-idea-for-the-characters-solo-movie",
-          "title": "Chris Pratt Talks About What He Thinks Peter Quill/Star-Lord Is Up to Now and Pitches an Idea for the Character's Solo Movie",
-          "publisher": "GeekTyrant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhpirNK-tkiBbtHtx23wDiOGOBNk5pnGWcbA-qDnLDLA1XEUTIHcoSkRMcoxQ"
-        },
-        {
-          "url": "https://comicbook.com/movies/news/star-lord-mcu-return-chris-pratt-fish-out-of-water-guardians-of-the-galaxy-vol-3/",
-          "title": "Chris Pratt’s Star-Lord Solo Movie Idea Is Exactly What the Marvel Superhero Needs Next",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRX1uy6Jm-_8qqEdO_w15rxhkRDCPLr79sVh7a9yPtVB6tlWcuKkvYX0zjGQQ"
         }
       ]
     }
