@@ -3,41 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T18:01:25.743525Z",
+  "checked_at": "2026-12-18T18:31:03.937756Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "wsl",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T18:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50816524/arsenal-wsl-nick-cushing-head-coach",
+        "https://www.reuters.com/sports/soccer/arsenal-women-appoint-former-man-city-boss-cushing-new-coach-2026-12-18/",
+        "https://hoodline.com/2026/12/arsenal-agrees-to-pay-1-1-million-to-pry-nick-cushing-from-denver-summit/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEPMxxuKgjA5gbGcFNPuZH3uabekoYskflkOjbFESkl76Z3v6333FWsj14PiI",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50816524/arsenal-wsl-nick-cushing-head-coach",
+          "title": "Arsenal appoint WSL-winner Nick Cushing as head coach",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEPMxxuKgjA5gbGcFNPuZH3uabekoYskflkOjbFESkl76Z3v6333FWsj14PiI"
+        },
+        {
+          "url": "https://www.reuters.com/sports/soccer/arsenal-women-appoint-former-man-city-boss-cushing-new-coach-2026-12-18/",
+          "title": "Arsenal Women appoint former Man City boss Cushing as new coach",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREwJJs9t5FFXAPFfu9M8HpQE6oABfCyvnzFpjT_8mK2VM5LUn1xjuBcwkpbMg"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/arsenal-agrees-to-pay-1-1-million-to-pry-nick-cushing-from-denver-summit/",
+          "title": "Arsenal, Denver Summit Agree Deal for Coach Nick Cushing",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREzsZSEqZhpPUEK5hn7aTMuQfUY0AfPuxDGCJ63JDJUl_38sBvwQRRyQ1gzqs"
+        }
+      ]
+    },
+    {
+      "query": "fort bend crawford football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T17:50:00Z",
+      "related_news_urls": [
+        "https://cw39.com/sports/h-town-high-school-sports/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
+        "https://www.dallasnews.com/high-school-sports/football/article/live-coverage-mansfield-timberview-crawford-22584588.php",
+        "https://www.fox4news.com/video/fmc-xj5b7grh335xs3lj"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThDGeV4LnJs2chhY6tmzrDd23EJYTCXz9qaeXsWVTFnGJJ9kQPaPh9pvBiZY8",
+      "image_credit": "CW39 Houston",
+      "news": [
+        {
+          "url": "https://cw39.com/sports/h-town-high-school-sports/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
+          "title": "How to watch Mansfield Timberview vs. Fort Bend Crawford in 5A Division II football state championship",
+          "publisher": "CW39 Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThDGeV4LnJs2chhY6tmzrDd23EJYTCXz9qaeXsWVTFnGJJ9kQPaPh9pvBiZY8"
+        },
+        {
+          "url": "https://www.dallasnews.com/high-school-sports/football/article/live-coverage-mansfield-timberview-crawford-22584588.php",
+          "title": "LIVE: Mansfield Timberview takes on Fort Bend Crawford in the 5A Div. II state championship",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSe54bfq2_TqK9HABs8Z8qhP_ZhsSiRG1g_GyJ_cgrEZD8Ubx3VS_yyDkGVF0E"
+        },
+        {
+          "url": "https://www.fox4news.com/video/fmc-xj5b7grh335xs3lj",
+          "title": "Timberview Wolves head to 5A State Title Game with big morning sendoff",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQJFWm4Gb7GNAGTIgOMQot5WRx9Un-CZH2cDnUcjOV_FUh1clG25Eak8Qarik"
+        }
+      ]
+    },
+    {
+      "query": "syrup breakfast restaurant",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T17:30:00Z",
+      "related_news_urls": [
+        "https://people.com/syrup-breakfast-chain-to-close-after-16-years-12389347",
+        "https://www.9news.com/article/life/food/popular-local-breakfast-restaurant-closing-all-locations-in-denver-metro-area/73-5a8abc08-1b39-450a-9d37-9fb04ebb60e6",
+        "https://rollingout.com/2026/12/18/syrup-denver-closes-all-restaurants-2026/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKoz5OGoceNoSosQsw0-tIBKTDKTCtiHxjZFMSn31OSUyiiJI6wS79WzK4wdg",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/syrup-breakfast-chain-to-close-after-16-years-12389347",
+          "title": "Popular Breakfast Restaurant Chain Closes After 16 Years, Months After Shutting Down Original Location to ‘Focus on the Future’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKoz5OGoceNoSosQsw0-tIBKTDKTCtiHxjZFMSn31OSUyiiJI6wS79WzK4wdg"
+        },
+        {
+          "url": "https://www.9news.com/article/life/food/popular-local-breakfast-restaurant-closing-all-locations-in-denver-metro-area/73-5a8abc08-1b39-450a-9d37-9fb04ebb60e6",
+          "title": "Popular local breakfast restaurant closing all locations in Denver metro area",
+          "publisher": "9News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZD0CYDsyY9BMzxaVyucHRNzjaokWNKZgSX8oI-Dff-O89xxNjruc6c8lUjHQ"
+        },
+        {
+          "url": "https://rollingout.com/2026/12/18/syrup-denver-closes-all-restaurants-2026/",
+          "title": "Syrup’s pancake run ends Sunday. Here’s which one returns",
+          "publisher": "Rolling Out",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzLGrYxondeIbmxuQvWbXDtKtgRyrxXGp8Y_3aM7TeMEbYYozvCU7P44nwoS4"
+        }
+      ]
+    },
     {
       "query": "prince william",
       "approx_searches": "5000+",
       "published_at": "2026-12-18T17:20:00Z",
       "related_news_urls": [
-        "https://www.vanityfair.com/story/harry-meghan-king-charles-christmas-dinner",
-        "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
-        "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301"
+        "https://people.com/prince-william-quietly-attends-memorial-service-childhood-nanny-jessie-webb-without-prince-harry-12392535",
+        "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-pays-respects-nanny-171016396.html",
+        "https://www.hellomagazine.com/royalty/941830/prince-william-secretly-attends-memorial-service-former-nanny-jessie-webb-exclusive/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtz2kLbSiI-9hZek9OiRiMBZZ_HS7AXczEKTuV1GoIpglf9OPt4RNQedg5Dbo",
-      "image_credit": "Vanity Fair",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrOH_AOAQwDuQ_S-PwBWj0P6Jg0LV10o7BiK-WMiGdtuhxC-rHcxV6DKUKJs",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.vanityfair.com/story/harry-meghan-king-charles-christmas-dinner",
-          "title": "Harry and Meghan Didn’t Attend Christmas Lunch With King Charles at Buckingham Palace",
-          "publisher": "Vanity Fair",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtz2kLbSiI-9hZek9OiRiMBZZ_HS7AXczEKTuV1GoIpglf9OPt4RNQedg5Dbo"
-        },
-        {
-          "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
-          "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch",
-          "publisher": "Town & Country Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe92wv74bt9QUteqHbfW8lUbMiUuTtqE2wIKsxyQU-FeaOrgK8aL2a5n59Xx8"
-        },
-        {
-          "url": "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301",
-          "title": "Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away",
+          "url": "https://people.com/prince-william-quietly-attends-memorial-service-childhood-nanny-jessie-webb-without-prince-harry-12392535",
+          "title": "Prince William Quietly Attends Memorial for Childhood Nanny Without Prince Harry",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNerAUtm-1tnovtn9D7AloNaiS6gJVo4BjRqqoOspwhO3uzxzLaaLVUuJu5ko"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrOH_AOAQwDuQ_S-PwBWj0P6Jg0LV10o7BiK-WMiGdtuhxC-rHcxV6DKUKJs"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-pays-respects-nanny-171016396.html",
+          "title": "Prince William Pays Respects to Late Nanny as Prince Harry Skips Memorial Amid Return to California",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_gowcdj8D0zjSxoyw-_uNP4aH68VfFeNLlFwnZKKCGjZ588MMW3Tkm7LcgmI"
+        },
+        {
+          "url": "https://www.hellomagazine.com/royalty/941830/prince-william-secretly-attends-memorial-service-former-nanny-jessie-webb-exclusive/",
+          "title": "Prince William secretly attends memorial service for beloved former nanny – without Prince Harry",
+          "publisher": "HELLO!",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZuLvlobenO47VV--wRV5kZ5CPujSbkVqPBkb3Mvg4xojESJgun__jYAIA7bM"
         }
       ]
     },
@@ -47,10 +152,10 @@
       "published_at": "2026-12-18T17:20:00Z",
       "related_news_urls": [
         "https://www.mlb.com/video/pat-murphy-on-meeting-bruce-springsteen",
-        "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
-        "https://arizonasports.com/nba/phoenix-suns/steve-nash-pat-murphy-in-arizona-sports-hall-of-fame"
+        "https://cwibc.co.id/en/murphy-springsteen-brewers-world-series",
+        "https://demokratis.co.id/en/murphy-springsteen-brewers-title"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_PiVsm9bMVTlODR9Ce3Dd3nwdS0zYSjdhKXezq8aHjtj8PAmI3XqmSKVhKdw",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF7QDz7gI-QY03sblCN3VsKajp11JYXWtg73DWgYVep-z0OS_F_k-3HUPcFXo",
       "image_credit": "MLB.com",
       "news": [
         {
@@ -58,62 +163,62 @@
           "title": "Pat Murphy on meeting Bruce Springsteen",
           "publisher": "MLB.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_PiVsm9bMVTlODR9Ce3Dd3nwdS0zYSjdhKXezq8aHjtj8PAmI3XqmSKVhKdw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF7QDz7gI-QY03sblCN3VsKajp11JYXWtg73DWgYVep-z0OS_F_k-3HUPcFXo"
         },
         {
-          "url": "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
-          "title": "Murphy discusses all things Springsteen on E Street Radio",
-          "publisher": "MLB.com",
+          "url": "https://cwibc.co.id/en/murphy-springsteen-brewers-world-series",
+          "title": "Pat Murphy Shares Springsteen Stories After Brewers Win World Series",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoOZH3o2wlZkXPCP26tnlKWqa6qXENLnT_2R6pzaJFxv6eHNPj8QbJylzFvlM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzG4zdGF_er1Eiz-5IcS0VHzcmtWXr6X3SJZLv7FcbOPhoXRhZntRbh4IMfOQ"
         },
         {
-          "url": "https://arizonasports.com/nba/phoenix-suns/steve-nash-pat-murphy-in-arizona-sports-hall-of-fame",
-          "title": "Steve Nash, Bob Brenly among Arizona Sports Hall of Fame’s newest class",
-          "publisher": "Arizona Sports",
+          "url": "https://demokratis.co.id/en/murphy-springsteen-brewers-title",
+          "title": "Pat Murphy Shares Springsteen Stories After Brewers Title",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjxkDKBy0Ed8Ql6VvS9Dh1CvNCKuOEk_DJfvZiy1nEO_Jjkr8nFvkm0gNZs28"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaa915vhkX0JCTk1aAdappl16QqJY6eAeKY77tNJQeDwc5j1NC8EwWSh8LiEo"
         }
       ]
     },
     {
       "query": "blackhawks vs senators",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-18T17:10:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/byram-kane-out-for-blackhawks-in-global-opener",
-        "https://sports.yahoo.com/general/videos/thn-green-154932781.html",
-        "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/"
+        "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/",
+        "https://sports.yahoo.com/nhl/articles/line-combinations-senators-blackhawks-align-170127670.html",
+        "https://www.nhl.com/news/gary-bettman-marty-walsh-praise-dusseldorf-as-nhl-global-series-host"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2-iDMiW5wvaE2516-vnf6gLnNte5CH5NkyN3USejSzrXA-OqZ35N44QjNRrI",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxpjGYxwQpRFiC9acoPoCjrT93IfxX5jynFk6FhsSxl1DNIWxwfzi7aceWyUs",
+      "image_credit": "The New York Times",
       "news": [
-        {
-          "url": "https://www.nhl.com/news/byram-kane-out-for-blackhawks-in-global-opener",
-          "title": "Byram, Kane out for Blackhawks in Global Series Germany opener vs. Senators",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2-iDMiW5wvaE2516-vnf6gLnNte5CH5NkyN3USejSzrXA-OqZ35N44QjNRrI"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/thn-green-154932781.html",
-          "title": "thn green",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_ezaOG33bqup7Zt8llkRYUe1rUViATTr_S05JTXziPUlWGtx1ZC8gsLCaWNY"
-        },
         {
           "url": "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/",
           "title": "Tim Stützle is the toast of Germany, Ottawa and the NHL: ‘He can really do it all’",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxpjGYxwQpRFiC9acoPoCjrT93IfxX5jynFk6FhsSxl1DNIWxwfzi7aceWyUs"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/line-combinations-senators-blackhawks-align-170127670.html",
+          "title": "Line Combinations: Senators And Blackhawks Align Their Chess Pieces For Battle In Germany",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRILMVVFSIAvwbG8Ne32VQdZeXKr1FXl-WIQ5NNAdhXjS_2Dhbr1XOQchnqk5I"
+        },
+        {
+          "url": "https://www.nhl.com/news/gary-bettman-marty-walsh-praise-dusseldorf-as-nhl-global-series-host",
+          "title": "Bettman, Walsh of NHLPA, praise Dusseldorf’s hosting of Global Series",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM9ZCfVnVtBhbXITSqpm34foj7J_TvOC8XBrwWx20diM_bs497OrUmMQUMEOc"
         }
       ]
     },
     {
       "query": "cártel de jalisco nueva generación",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-18T17:10:00Z",
       "related_news_urls": [
         "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/",
@@ -148,7 +253,7 @@
     },
     {
       "query": "playstation plus",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-18T17:10:00Z",
       "related_news_urls": [
         "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
@@ -183,7 +288,7 @@
     },
     {
       "query": "sinkhole brooklyn",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-18T17:10:00Z",
       "related_news_urls": [
         "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
@@ -217,52 +322,24 @@
       ]
     },
     {
-      "query": "uic basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T17:10:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/charlotte-49ers-vs-uic-flames-prediction-odds-2026-12-18/",
-        "https://sports.yahoo.com/ncaab/charlotte-49ers-uic-flames-202612180268/",
-        "https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/charlotte-49ers-vs-uic-flames-prediction-odds-2026-12-18/",
-          "title": "Charlotte vs UIC Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
-        },
-        {
-          "url": "https://sports.yahoo.com/ncaab/charlotte-49ers-uic-flames-202612180268/",
-          "title": "Charlotte 49ers 0 - UIC Flames 1: 1st 19:31",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1uklyRI2lNihfjwp1N2WqoWEkYisEOGtwFWedusauJsFRLCjzhuOijDLJE0o"
-        },
-        {
-          "url": "https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18",
-          "title": "Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDePxueDH1BDcPpUgfiKDDIZXJBFY3XQhsZcRGm_bODfJjPHc63t7YPAk281c"
-        }
-      ]
-    },
-    {
       "query": "security clearance scheme",
       "approx_searches": "50000+",
       "published_at": "2026-12-18T17:00:00Z",
       "related_news_urls": [
+        "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
         "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
-        "https://www.washingtonpost.com/national-security/2026/12/17/massive-scheme-sold-access-us-government-secrets-justice-dept-alleges/",
-        "https://wjla.com/news/local/washington-pirro-secret-service-clearance-scheme-sell-illegal-fraud-jobs-justice-treasury-interior-fda-civilian-eligibility-dc-nation-fbi"
+        "https://www.washingtonpost.com/national-security/2026/12/17/massive-scheme-sold-access-us-government-secrets-justice-dept-alleges/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTXHSQVscd-ypsbVwv-FbkmjkCL7JCFkG9AsPVtXhNNqkRfcffcfy1JP_vExM",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSix46CmXbcskxJZtCAq9l2-lLJlkz_AR3Dgp9p_N6AOmrmHFHYqV36DYmKvlY",
+      "image_credit": "NBC News",
       "news": [
+        {
+          "url": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
+          "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSix46CmXbcskxJZtCAq9l2-lLJlkz_AR3Dgp9p_N6AOmrmHFHYqV36DYmKvlY"
+        },
         {
           "url": "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
           "title": "Navy Employees Are Charged With Selling Top-Secret Security Clearances",
@@ -276,83 +353,6 @@
           "publisher": "The Washington Post",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSankuj4uPdb3VzFNEedJk8F_z84Y3nXF1lJqRsMwzZAt7qQecs3-JSrhE5zms"
-        },
-        {
-          "url": "https://wjla.com/news/local/washington-pirro-secret-service-clearance-scheme-sell-illegal-fraud-jobs-justice-treasury-interior-fda-civilian-eligibility-dc-nation-fbi",
-          "title": "5 Arrested in 'cash-for-clearance' scheme to sell Secret, Top Secret security access",
-          "publisher": "WJLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSckPQMAg9cHY7oH4_-MhX14jBk2xozfVCCXZm4Vw3O6fx1ijBi2dViW7DY3Ck"
-        }
-      ]
-    },
-    {
-      "query": "frosinone - lazio",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T17:00:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml",
-        "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
-        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLy6CLLDRWRau9mLeMRYoN_KUn59YKEhRLpGy5TORmxFj3daWwPRHwcE2kgB8",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "title": "LIVE Frosinone-Lazio 0-0: ci Calò prova il destro, attento Mandas",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLy6CLLDRWRau9mLeMRYoN_KUn59YKEhRLpGy5TORmxFj3daWwPRHwcE2kgB8"
-        },
-        {
-          "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
-          "title": "Perché Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlrIcTnPkv8vgLMygG0j2cslhe7om5kE3lg_AGjEPGS1Lupg9LDtrdWkNWonc"
-        },
-        {
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
-          "title": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
-          "publisher": "ANSA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY3VIslnU3ncPE8eEkP1Cw-7x32rAFo_VsfbfT6GHwX4zp8HezVSjoOhhauK4"
-        }
-      ]
-    },
-    {
-      "query": "ming tsai",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T17:00:00Z",
-      "related_news_urls": [
-        "https://people.com/chef-ming-tsai-announces-wife-polly-has-died-12390526",
-        "https://www.imdb.com/news/ni66159553/?ref_=nwc_art_perm",
-        "https://www.tvinsider.com/1344348/food-network-ming-tsai-mourns-death-of-wife-polly/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYlRzkKu2lW0q5GXPKcvVYJ_FSXZ4ckytFigl7gogwuwLMLiCW8j5_UFXBWog",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/chef-ming-tsai-announces-wife-polly-has-died-12390526",
-          "title": "Chef Ming Tsai Announces Wife Polly Has Died 9 Years After Lung Cancer Diagnosis",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYlRzkKu2lW0q5GXPKcvVYJ_FSXZ4ckytFigl7gogwuwLMLiCW8j5_UFXBWog"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66159553/?ref_=nwc_art_perm",
-          "title": "Food Network’s Ming Tsai Mourns Death of Wife After Longtime Cancer Battle",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHI9drJVVPE28JgJx3kbZPoPhdMmyLEUW3cv2a6kASBBJjqadqn0cGQUrxJ44"
-        },
-        {
-          "url": "https://www.tvinsider.com/1344348/food-network-ming-tsai-mourns-death-of-wife-polly/",
-          "title": "Former Food Network Star Ming Tsai Mourns Death of Wife Polly",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0usBLaEQ-ZDUu2R49boLA15pyM4_pl0Epb6xjoFnB5iNJ-w3VZnwrbsHsRCc"
         }
       ]
     }
