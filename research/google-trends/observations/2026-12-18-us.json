@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T09:31:16.500227Z",
+  "checked_at": "2026-12-18T10:01:06.505655Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "dolton mayor tiffany henyard",
+      "approx_searches": "200+",
+      "published_at": "2026-12-18T09:40:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/post/former-dolton-mayor-tiffany-henyard-bond-federal-indictments-reveal-new-details-alleged-corruption/20173388/",
+        "https://www.usatoday.com/story/news/crime/2026/12/16/former-super-mayor-tiffany-henyard-indicted/93261709007/",
+        "https://wgntv.com/news/wgn-investigates/1-more-question/1-more-question-what-took-so-long-to-indict-tiffany-henyard/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYo2trnGtq9WtqZtyGbBEamK5M9et9M0POoDN_ygSpOMZNJNIiaS6sLWSQ56U",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/post/former-dolton-mayor-tiffany-henyard-bond-federal-indictments-reveal-new-details-alleged-corruption/20173388/",
+          "title": "Former Dolton Mayor Tiffany Henyard out on bond as federal indictments reveal new details of alleged corruption",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYo2trnGtq9WtqZtyGbBEamK5M9et9M0POoDN_ygSpOMZNJNIiaS6sLWSQ56U"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/crime/2026/12/16/former-super-mayor-tiffany-henyard-indicted/93261709007/",
+          "title": "Former 'Super Mayor' indicted in embezzlement, 'glam squad' case",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwAkWPOb7uBKHItvjHP9-JkSMbZMbqz0nph61x1FlMWwU_VCwPWwoLc2mJdp4"
+        },
+        {
+          "url": "https://wgntv.com/news/wgn-investigates/1-more-question/1-more-question-what-took-so-long-to-indict-tiffany-henyard/",
+          "title": "1 More Question: What took so long to indict Tiffany Henyard?",
+          "publisher": "WGN-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwoPc0Qtu7kb1zZTCl773kfXUZ9vDY30xqWuor69G-M19paTV8vTSVrhBv14"
+        }
+      ]
+    },
+    {
+      "query": "4",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T09:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+        "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+        "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzy3YJR3vEKBHLOorcZE6CfWCIGk1Xc4QG4GEECRpInnS1Oxk7BxGNwClA8ZU",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzy3YJR3vEKBHLOorcZE6CfWCIGk1Xc4QG4GEECRpInnS1Oxk7BxGNwClA8ZU"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+          "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSub_-yHhjOpiZ4pr2D0asoA9Ri-Aw-AEjKFDvKMuf0zJygIE2VRNaOz-rE3qQ"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+          "title": "Nvidia options did something interesting during Lutnick's testimony",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRevAoCi_wIOW6kJ_0SFbJPjjHusDbJQvgkJus3BGuiXw8hK_E-NAAFrC-RyB8"
+        }
+      ]
+    },
     {
       "query": "madeleine frank reeves",
       "approx_searches": "200+",
@@ -42,6 +112,41 @@
       ]
     },
     {
+      "query": "gambit doomsday",
+      "approx_searches": "100+",
+      "published_at": "2026-12-18T08:10:00Z",
+      "related_news_urls": [
+        "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
+        "https://www.superherohype.com/news/718029-channing-tatum-manifestation-gambit-dream",
+        "https://www.limapagi.id/en/channing-tatum-gambit-mcu-role"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdAh6k7sPuqgo2njJGh3U74mP-nbnS3nxHh_5uXjRmvDEV-gJPkahhLA5aToU",
+      "image_credit": "Bustle",
+      "news": [
+        {
+          "url": "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
+          "title": "Channing Tatum Addresses Gambit’s Cajun Dialect Ahead Of Avengers: Doomsday",
+          "publisher": "Bustle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdAh6k7sPuqgo2njJGh3U74mP-nbnS3nxHh_5uXjRmvDEV-gJPkahhLA5aToU"
+        },
+        {
+          "url": "https://www.superherohype.com/news/718029-channing-tatum-manifestation-gambit-dream",
+          "title": "Channing Tatum Started Preparing for Gambit MCU Role Way Earlier Than X-Men Fans Realize",
+          "publisher": "SuperHeroHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyyLbrRIaH3NUj8wKg_pRtykBiYUQObg0U2HG-uQtJOx86FRLrR_EjLskqJvg"
+        },
+        {
+          "url": "https://www.limapagi.id/en/channing-tatum-gambit-mcu-role",
+          "title": "Channing Tatum Explains Gambit’s Missing Comic Accurate Eyes",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQexIQza26ZI8-yCIkreNlcVVlU0-STeLUnrpiYUiXDIq7uAxI9rW-DW-axSlY"
+        }
+      ]
+    },
+    {
       "query": "xqc",
       "approx_searches": "100+",
       "published_at": "2026-12-18T08:00:00Z",
@@ -65,7 +170,7 @@
           "title": "xQc Builds Game with AI Swarms and Zero Code",
           "publisher": "X",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzybPer6VIc0T70TiGfDIFUu-ZB2GeahCYpKO9Ov0KtIUPSc96KgE0KbLyGAE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U"
         },
         {
           "url": "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick/",
@@ -240,111 +345,6 @@
           "publisher": "MovieWeb",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRj4FlnJP0jRFh98cz5aAcwGUz64qV7mNlgYiJW1hUy80dBuAqZ9m9hGJrA14"
-        }
-      ]
-    },
-    {
-      "query": "11",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T07:50:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/legal/litigation/airbaltic-wins-more-time-secure-rescue-funding-under-chapter-11-2026-12-18/",
-        "https://www.intellinews.com/latvian-parliament-speaker-urges-lithuania-to-invest-in-airbaltic-amid-e175mn-rescue/",
-        "https://www.flightglobal.com/airlines/2026/12/latvian-prime-minister-floats-rebranding-of-air-baltic-after-restructuring/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1sme9_HUORZcVjToYDoqvGnQhHEYLUqsejhXE6r-0dM5Yi7asCYoEglBPO68",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/legal/litigation/airbaltic-wins-more-time-secure-rescue-funding-under-chapter-11-2026-12-18/",
-          "title": "AirBaltic wins more time to secure rescue funding under Chapter 11",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1sme9_HUORZcVjToYDoqvGnQhHEYLUqsejhXE6r-0dM5Yi7asCYoEglBPO68"
-        },
-        {
-          "url": "https://www.intellinews.com/latvian-parliament-speaker-urges-lithuania-to-invest-in-airbaltic-amid-e175mn-rescue/",
-          "title": "Latvian parliament speaker urges Lithuania to invest in airBaltic amid €175mn rescue",
-          "publisher": "IntelliNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3OkoXnjyIaUIhsYEteMy4jgtYRCZYzwpn56j7QYznYoSmpPQdtLpKb0Oo42M"
-        },
-        {
-          "url": "https://www.flightglobal.com/airlines/2026/12/latvian-prime-minister-floats-rebranding-of-air-baltic-after-restructuring/",
-          "title": "Latvian prime minister floats rebranding of Air Baltic after restructuring",
-          "publisher": "FlightGlobal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbXkfCBFohmJRrdrKz4uUotzPfPZYZvcKyJ1O7ksP6bAJL5UBmc-cp8mYNzcI"
-        }
-      ]
-    },
-    {
-      "query": "florence pugh",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T07:30:00Z",
-      "related_news_urls": [
-        "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
-        "https://cwibc.co.id/en/black-widow-florence-pugh-marvel",
-        "https://bsinews.id/en/black-widow-florence-pugh-marvel"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHzCOTeSKuY2Zm7lP20nFs1c3k52G1p3fjds9_lGClFQGZk06ymU3ZCrvuxzc",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
-          "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHzCOTeSKuY2Zm7lP20nFs1c3k52G1p3fjds9_lGClFQGZk06ymU3ZCrvuxzc"
-        },
-        {
-          "url": "https://cwibc.co.id/en/black-widow-florence-pugh-marvel",
-          "title": "Black Widow Showcases Florence Pugh in Marvel Spy Action",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMNEyrDSUxtcIIpw4W1al31lD4lX0TbeOmxzrIIk0ur4KVYCt3ekI9XWHssNI"
-        },
-        {
-          "url": "https://bsinews.id/en/black-widow-florence-pugh-marvel",
-          "title": "Black Widow Establishes Florence Pughs Role in Marvels Future",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMNEyrDSUxtcIIpw4W1al31lD4lX0TbeOmxzrIIk0ur4KVYCt3ekI9XWHssNI"
-        }
-      ]
-    },
-    {
-      "query": "sicario",
-      "approx_searches": "100+",
-      "published_at": "2026-12-18T07:30:00Z",
-      "related_news_urls": [
-        "https://diario.mx/juarez/2026/dec/17/asesinan-a-hombre-y-lesionan-a-mujer-en-estacionamiento-1153609.html",
-        "https://www.nmas.com.mx/chihuahua/seguridad/balaceras/sujetos-armados-atacan-a-pareja-en-plaza-comercial-de-ciudad-juarez-hay-un-muerto/",
-        "https://puentelibre.mx/local/ciudadjuarez-sspm-homicidio-plaza-comercial-17-diciembre-2026/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUjhJK6lMVg_DwH7HyHog3cNjrR9basU5I2MI3YI1oX2TY7lrWzggiZYxEKvs",
-      "image_credit": "El Diario",
-      "news": [
-        {
-          "url": "https://diario.mx/juarez/2026/dec/17/asesinan-a-hombre-y-lesionan-a-mujer-en-estacionamiento-1153609.html",
-          "title": "Asesinan a hombre y lesionan a mujer en estacionamiento",
-          "publisher": "El Diario",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUjhJK6lMVg_DwH7HyHog3cNjrR9basU5I2MI3YI1oX2TY7lrWzggiZYxEKvs"
-        },
-        {
-          "url": "https://www.nmas.com.mx/chihuahua/seguridad/balaceras/sujetos-armados-atacan-a-pareja-en-plaza-comercial-de-ciudad-juarez-hay-un-muerto/",
-          "title": "Sujetos Armados Atacan a Pareja en Plaza Comercial de Ciudad Juárez; Hay un Muerto",
-          "publisher": "N+",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-0xzdJBTfq9WNVjEKQdQ9DEEoOZPOvpz4nCCVDq_J1l9opK202mXy7NQB1CY"
-        },
-        {
-          "url": "https://puentelibre.mx/local/ciudadjuarez-sspm-homicidio-plaza-comercial-17-diciembre-2026/",
-          "title": "Lo asesinan en estacionamiento de Plaza Juárez Mall🎦",
-          "publisher": "Puente Libre",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3kK89uYVATmW2NrNnZAn-EqxUrC9FGGVa_ltOJsJ3J6Re-KxC-YvAWVdm-aM"
         }
       ]
     }
