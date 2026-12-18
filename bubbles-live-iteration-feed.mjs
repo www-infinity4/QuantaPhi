@@ -2,7 +2,7 @@
  * skill-like action with optional user criteria and evidence. Display ONLY:
  * browser observations are not wallet settlement or server proof of a write.
  */
-import {newBitSession,applyBitObservation} from './bubbles-bit-session.mjs?v=20261104-credit1';
+import {newBitSession,applyBitObservation,gitsSummary} from './bubbles-bit-session.mjs?v=gits2';
 const TOOL_NAMES=Object.freeze({
  'web.search':['Web','searching sources','search results received'],
  'web.read_page':['Web','reading source page','source page read'],
@@ -211,7 +211,7 @@ export function mountLiveView(doc=typeof document!=='undefined'?document:null){
   }
   footer.hidden=Boolean(ticketId);
   footer.textContent=state.credits+' Bubble Bits confirmed · '+Math.max(0,state.candidates-state.credits)+
-   ' receipt candidates pending; no unverified wallet credit.';
+   ' receipt candidates pending'+gitsSummary(state.bitState);
   if(!ticketId||!state.running)small.textContent=state.live;
  };
  return {begin,reset,show};
