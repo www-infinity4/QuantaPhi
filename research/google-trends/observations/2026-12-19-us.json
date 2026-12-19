@@ -3,258 +3,118 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T22:30:48.412318Z",
+  "checked_at": "2026-12-19T23:01:08.742200Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "trail blazers vs hornets",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T22:10:00Z",
+      "query": "ozark",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T22:40:00Z",
       "related_news_urls": [
-        "https://sportsbook.fanduel.com/basketball/nba/portland-trail-blazers-@-charlotte-hornets-36446937",
-        "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-charlotte-hornets-prediction-odds-6019939/",
-        "https://sports.yahoo.com/nba/articles/trail-blazers-vs-hornets-injury-183910672.html"
+        "https://collider.com/umthetho-netflix-crime-thriller-breaking-bad-meets-prison-break/",
+        "https://www.yahoo.com/entertainment/tv/articles/breaking-bad-meets-sopranos-netflix-013912859.html",
+        "https://movieweb.com/ozark-mobland-comparison/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
-      "image_credit": "FanDuel Sportsbook",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJycZlj4_mxc59jhU3wYSSGXH4LIkmh9m05Bb_FyNCn5qi7cwpaDkkSzhN-6Q",
+      "image_credit": "Collider",
       "news": [
         {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/portland-trail-blazers-@-charlotte-hornets-36446937",
-          "title": "Portland Trail Blazers @ Charlotte Hornets Odds",
-          "publisher": "FanDuel Sportsbook",
+          "url": "https://collider.com/umthetho-netflix-crime-thriller-breaking-bad-meets-prison-break/",
+          "title": "'Ozark' Meets 'Prison Break' in Netflix’s 7-Part Crime Thriller",
+          "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJycZlj4_mxc59jhU3wYSSGXH4LIkmh9m05Bb_FyNCn5qi7cwpaDkkSzhN-6Q"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-charlotte-hornets-prediction-odds-6019939/",
-          "title": "Portland Trail Blazers vs Charlotte Hornets Prediction, Picks & Odds | NBA Saturday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrDCeFjp_aB5dwN-0F1FSwWycQB9egXeZYcbS0NBs94SBXo2_rf7YDRi05fgk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/trail-blazers-vs-hornets-injury-183910672.html",
-          "title": "Trail Blazers vs. Hornets Injury Report: 4 Players Ruled Out",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbenTH6XEt3EyKIYuQ7hCxsNEeOMWAUxE_bJWGrIwdsrBQUHVIu4991SSwgOc"
-        }
-      ]
-    },
-    {
-      "query": "fc barcelona vs real sociedad standings",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T22:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
-        "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-real-sociedad_mtc21891313/live-commentary.shtml",
-        "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTawlUNPIptvKTPG0TuqmeMn_9BxnWF37-WfcQszLGBVpkFwMNrIODH7zN7s3o",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
-          "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTawlUNPIptvKTPG0TuqmeMn_9BxnWF37-WfcQszLGBVpkFwMNrIODH7zN7s3o"
-        },
-        {
-          "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-real-sociedad_mtc21891313/live-commentary.shtml",
-          "title": "Barcelona 2 -0 Real Sociedad LIVE - La Liga updates as Raphinha scores twice in first five minutes, but Barca down to ten men",
-          "publisher": "TNT Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUzLXqmJ1-VWJQkeiNzYE69EIbQcuTQ4VHVBCLrwJAjKpqN4caZ6b8BpPwAYo"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/",
-          "title": "Why Barcelona inviting Catalonia’s separatist ex-president is a big deal in Spain - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThgf5GEKvuk0FbRgtpyA26VKNV8QijRVy4lOTmLURIZZDK-toqaTWjqLO8uwc"
-        }
-      ]
-    },
-    {
-      "query": "tro",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T22:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-        "https://www.washingtonpost.com/sports/2026/12/19/college-football-playoffs-havent-started-are-already-cynical-mess/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-          "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs"
-        },
-        {
-          "url": "https://www.washingtonpost.com/sports/2026/12/19/college-football-playoffs-havent-started-are-already-cynical-mess/",
-          "title": "Column | Billionaires! Injunctions! Threats! Welcome to the College Football Playoff.",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqT-t48RgZQtBqzqKIohujDV8E6FrTkmEmfgf0-zXaq9Jlq3AvtRRIu9fhToE"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling",
-          "title": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiDKMcwNam4cNwbCOPsbKYEQAVOqzy7-4vsgf5LVWGmznUtB4bvRZgmJwRYmE"
-        }
-      ]
-    },
-    {
-      "query": "fox one",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T22:00:00Z",
-      "related_news_urls": [
-        "https://www.testudotimes.com/maryland-terps-basketball/97192/maryland-mens-basketball-falls-short-in-75-66-loss-to-south-carolina",
-        "https://gamecocksonline.com/news/2026/12/18/south-carolina-faces-maryland-in-battle-in-baltimore/",
-        "https://www.foxnews.com/video/6409938234112"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3r0Zp6AxVrbhjZhNsS5vfXAsc_G9MMKWlan_0yVXm3mrUPTGgblF3zo8-EH8",
-      "image_credit": "Testudo Times",
-      "news": [
-        {
-          "url": "https://www.testudotimes.com/maryland-terps-basketball/97192/maryland-mens-basketball-falls-short-in-75-66-loss-to-south-carolina",
-          "title": "Maryland men’s basketball falls short in 75-66 loss to South Carolina",
-          "publisher": "Testudo Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3r0Zp6AxVrbhjZhNsS5vfXAsc_G9MMKWlan_0yVXm3mrUPTGgblF3zo8-EH8"
-        },
-        {
-          "url": "https://gamecocksonline.com/news/2026/12/18/south-carolina-faces-maryland-in-battle-in-baltimore/",
-          "title": "South Carolina Faces Maryland in Battle in Baltimore",
-          "publisher": "University of South Carolina Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNO6k9PCyNyVB3t0spl5MsssANQEdD7drkdViXj34A7hOzncLjddI4GXZjmus"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409938234112",
-          "title": "Marcus Johnson makes driving layup extending South Carolina's lead over Maryland",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY0eyw6EQD9mMcJifbQkCnEiw1lhJpB0YpyGyaQn1-VjgNgBy2VqUqp4mspuQ"
-        }
-      ]
-    },
-    {
-      "query": "eli stowers",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T22:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/rookie-eli-stowers-challenge-growth-learning-vanderbilt-blocking/774822/",
-        "https://www.inquirer.com/eagles/tight-end-eli-stowers-weakness-blocking-nfl-week-15-seahawks-20261216.html",
-        "https://sports.yahoo.com/nfl/articles/eagles-wise-decision-23-old-160031099.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHXK_AvoouD5aXtNMEkrDW_8rCoC3idbrVUucmja2vQOnVWe_RtdLuF88YXBE",
-      "image_credit": "NBC Sports Philadelphia",
-      "news": [
-        {
-          "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/rookie-eli-stowers-challenge-growth-learning-vanderbilt-blocking/774822/",
-          "title": "Rookie Eli Stowers embracing challenge of becoming all-around TE",
-          "publisher": "NBC Sports Philadelphia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHXK_AvoouD5aXtNMEkrDW_8rCoC3idbrVUucmja2vQOnVWe_RtdLuF88YXBE"
-        },
-        {
-          "url": "https://www.inquirer.com/eagles/tight-end-eli-stowers-weakness-blocking-nfl-week-15-seahawks-20261216.html",
-          "title": "Eagles tight end Eli Stowers worked to fix his biggest weakness. The results are starting to show",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW5t1mYQc2Sc4fjubvHksK1BwgwZzXzqWN2SYsxDEDAF0R1-qR9qgapNNQq8g"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/eagles-wise-decision-23-old-160031099.html",
-          "title": "Eagles Make Wise Decision With 23-Year-Old Rookie vs Colts",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1T7jao2t1pDtXFoimXpAMK6Z5zWpIVhcfXAiMzihGnyclJXok9YsNbX9OztI"
-        }
-      ]
-    },
-    {
-      "query": "why is there nfl games today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T22:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/nfl-saturday-football-open-thread-220000671.html",
-        "https://www.mensjournal.com/news/there-are-2-nfl-games-today-heres-the-schedule-why-nfl-plays-on-saturday",
-        "https://www.npr.org/transcripts/nx-s1-6081473"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhLAJmdn6Tg5SjPAzh3FHQuZ48mq8UkEeLCWx52ZcUDZ2MZKV5939swnRfP5Y",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-saturday-football-open-thread-220000671.html",
-          "title": "NFL Saturday Football Open Thread",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhLAJmdn6Tg5SjPAzh3FHQuZ48mq8UkEeLCWx52ZcUDZ2MZKV5939swnRfP5Y"
-        },
-        {
-          "url": "https://www.mensjournal.com/news/there-are-2-nfl-games-today-heres-the-schedule-why-nfl-plays-on-saturday",
-          "title": "There Are 2 NFL Games Today: Here’s the Schedule, Why NFL Plays on Saturday",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYLA-mxuhVmhJw9mVjG5RaKdP2ShG9n2bIwn209InBFo_epUHZclT_Kg__0eQ"
-        },
-        {
-          "url": "https://www.npr.org/transcripts/nx-s1-6081473",
-          "title": "Saturday Sports: College Football Playoff kickoff; NBA expands to Seattle, Las Vegas",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "erin andrews",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T22:00:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/erin-andrews-ivf-journey-second-baby/93275799007/",
-        "https://www.usmagazine.com/celebrity-news/news/erin-andrews-talks-ivf-heartbreak-cancer-and-giving-back/",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/erin-andrews-48-shares-heartbreaking-172143650.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_8fhdZcGGt9r0ILD8bM46imX9nnLpOvE7vXHG97S4T1Pp-bEe7PqG3pm39kE",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/erin-andrews-ivf-journey-second-baby/93275799007/",
-          "title": "Erin Andrews, 48, says she's 'not having any luck' having baby No. 2",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_8fhdZcGGt9r0ILD8bM46imX9nnLpOvE7vXHG97S4T1Pp-bEe7PqG3pm39kE"
-        },
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/erin-andrews-talks-ivf-heartbreak-cancer-and-giving-back/",
-          "title": "Erin Andrews on Her Grueling IVF Journey, Life as a Working Mom and the Power of Giving Back",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtJ7iWwzNfD-_tDhrB-B_hJ55gTb8Oo0u1DDGwP8IONyrWI5sRhjlEEQlyRvc"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/erin-andrews-48-shares-heartbreaking-172143650.html",
-          "title": "Erin Andrews, 48, shares heartbreaking update on journey to baby No. 2: ‘I’m mad at my body’",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/breaking-bad-meets-sopranos-netflix-013912859.html",
+          "title": "‘Breaking Bad’ Meets ‘The Sopranos’ in Netflix’s Perfect 4-Part Crime Series",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM0VKFgCWdLIcSquXUo6kgiTwIo3nRGUjfRGU-c7cPfWzcpoG4DQdrJAxEWvI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDdmbxVrsNpTYTwYTcFyTNK4amJasZLG0HwWVNvSvY3HRiKiehq9aREotKLVk"
+        },
+        {
+          "url": "https://movieweb.com/ozark-mobland-comparison/",
+          "title": "Forget ‘MobLand,’ Jason Bateman’s 4-Part Netflix Thriller Tells a Better Crime Story",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3E7HhePR301QSXnLQp73wdbtUHjYl69PYzsH7IyOU2r0mBALcaeTTKb_d5do"
         }
       ]
     },
     {
-      "query": "eagles qb",
+      "query": "seattle seahawks game today",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T22:40:00Z",
+      "related_news_urls": [
+        "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-is-active-for-seahawks-eagles",
+        "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH_mjkrOyE93qSNsm3ZH6Mgiu5W_4CDhEjPJBwFDKcQNuCRh6jpw7j6VKD0wc",
+      "image_credit": "Seattle Seahawks",
+      "news": [
+        {
+          "url": "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia",
+          "title": "Zach Charbonnet & Jarran Reed Active For Seahawks’ Week 15 Game at Philadelphia",
+          "publisher": "Seattle Seahawks",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH_mjkrOyE93qSNsm3ZH6Mgiu5W_4CDhEjPJBwFDKcQNuCRh6jpw7j6VKD0wc"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-is-active-for-seahawks-eagles",
+          "title": "Zach Charbonnet is active for Seahawks-Eagles",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWOepvt7jxwnqumtX1vKfCf3xdPqZiXWxoz77qLZ36QIXrcKqdJSopl2yYF4E"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles",
+          "title": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMAzHVoWhCHYcnj_hnj2-p_acUwhizpI9caHVU86GOHsb_zl4g1QIaJ9cf910"
+        }
+      ]
+    },
+    {
+      "query": "river vs belgrano",
       "approx_searches": "200+",
-      "published_at": "2026-12-19T22:00:00Z",
+      "published_at": "2026-12-19T22:40:00Z",
+      "related_news_urls": [
+        "https://www.tycsports.com/competencias-y-deportes/argentina-trofeo-de-campeones-2026-belgrano-vs-river-plate-final-id775731.html",
+        "https://www.ole.com.ar/river-plate/reunion-arquerazos-olave-barovero-beltran-juntos-previa-trofeo-campeones_3_TrSQt94kro.html",
+        "https://www.infobae.com/deportes/2026/12/19/river-plate-y-belgrano-disputaran-la-final-del-trofeo-de-campeones-en-cordoba-hora-tv-posibles-formaciones-y-lo-que-hay-que-saber/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRJeX4Pfl88z3ihdRYaTxKqilE3HYE6NsDY6WId9mjL1g35zbKtiVB_CBG-RM",
+      "image_credit": "TyC Sports",
+      "news": [
+        {
+          "url": "https://www.tycsports.com/competencias-y-deportes/argentina-trofeo-de-campeones-2026-belgrano-vs-river-plate-final-id775731.html",
+          "title": "◉ River vs. Belgrano, por el Trofeo de Campeones: seguilo EN VIVO",
+          "publisher": "TyC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRJeX4Pfl88z3ihdRYaTxKqilE3HYE6NsDY6WId9mjL1g35zbKtiVB_CBG-RM"
+        },
+        {
+          "url": "https://www.ole.com.ar/river-plate/reunion-arquerazos-olave-barovero-beltran-juntos-previa-trofeo-campeones_3_TrSQt94kro.html",
+          "title": "¡Reunion de arquerazos! Olave, Barovero y Beltrán juntos en la previa al trofeo de campeones",
+          "publisher": "Olé",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTS1Oj2AImvqFTdIbDb78rh7CfUEIHdj7axWG63LqHCvnjkrgT-P0gfkQ9Or4Q"
+        },
+        {
+          "url": "https://www.infobae.com/deportes/2026/12/19/river-plate-y-belgrano-disputaran-la-final-del-trofeo-de-campeones-en-cordoba-hora-tv-posibles-formaciones-y-lo-que-hay-que-saber/",
+          "title": "River Plate iguala 0-0 con Belgrano en la final del Trofeo de Campeones en Córdoba",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBhHP7XJTODZ-0wOD2kcLHFmu1trlM2HgLDV6uJbiUnFjGPOO879zIB6VDJW8"
+        }
+      ]
+    },
+    {
+      "query": "jalen hurts",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T22:30:00Z",
       "related_news_urls": [
         "https://bleacherreport.com/articles/25546437-jalen-hurts-reportedly-begins-light-workouts-after-returning-eagles-amid-blood-clot-recovery",
         "https://www.wthr.com/video/sports/locked-on/lo-national/locked-on-nfl/qb-chaos-jalen-hurts-is-done-with-philadelphia-eagles-dak-prescott-trade-talks-for-dallas-cowboys/535-5dfeefa7-85f6-489c-b981-0c211dd007af",
@@ -287,72 +147,212 @@
       ]
     },
     {
-      "query": "aew worlds end 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T22:00:00Z",
+      "query": "smu basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T22:30:00Z",
       "related_news_urls": [
-        "https://www.allelitewrestling.com/news/watch-the-aew-worlds-end-buy-in-live-on-watchaew-this-saturday",
-        "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more/",
-        "https://bleacherreport.com/articles/25546638-updated-2026-aew-worlds-end-card-and-predictions-match-order"
+        "https://sports.yahoo.com/mens-college-basketball/articles/smu-vs-unlv-mustangs-chase-181047346.html",
+        "https://pickdawgz.com/college-basketball-picks/smu-vs-unlv-prediction-12-19-2026-todays-college-basketball-picks/",
+        "https://www.reviewjournal.com/sports/unlv/unlv-basketball/rebels-look-to-snap-2-game-slide-against-smu-in-phoenix-3928959/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5jcJuKJXUz4LilhZPHIN58aEkr61l7GU1UfJK5Kn2o07iYrwH_AZG0bIRlXY",
-      "image_credit": "AEW",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC_6Ipf_bDghA628LnNmt8fz8DWYi3anYTUDy3-PDx0BAWWQH_JAN-zfgE3ms",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.allelitewrestling.com/news/watch-the-aew-worlds-end-buy-in-live-on-watchaew-this-saturday",
-          "title": "Catch the AEW Worlds End Buy-In LIVE on WatchAEW This Saturday!",
-          "publisher": "AEW",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/smu-vs-unlv-mustangs-chase-181047346.html",
+          "title": "SMU vs. UNLV: Mustangs Chase Fifth Straight Win In Phoenix",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5jcJuKJXUz4LilhZPHIN58aEkr61l7GU1UfJK5Kn2o07iYrwH_AZG0bIRlXY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC_6Ipf_bDghA628LnNmt8fz8DWYi3anYTUDy3-PDx0BAWWQH_JAN-zfgE3ms"
         },
         {
-          "url": "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more/",
-          "title": "AEW Worlds End Results (12/19/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
-          "publisher": "Fightful",
+          "url": "https://pickdawgz.com/college-basketball-picks/smu-vs-unlv-prediction-12-19-2026-todays-college-basketball-picks/",
+          "title": "SMU vs UNLV Prediction 12/19/2026 Today’s College Basketball Picks",
+          "publisher": "PickDawgz",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqbtNIVZ3wq6wCRAuA-fn2-GJipSeCAAaEv--i11eQRu3R6upt5FYPO0idTJs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhUu0AILq-YEkN61Obp5biCsg-eDBrFNNd8ExNgNUec1UgI-KSXm4x08w7mAU"
         },
         {
-          "url": "https://bleacherreport.com/articles/25546638-updated-2026-aew-worlds-end-card-and-predictions-match-order",
-          "title": "Updated 2026 AEW Worlds End Card and Predictions for Match Order",
-          "publisher": "Bleacher Report",
+          "url": "https://www.reviewjournal.com/sports/unlv/unlv-basketball/rebels-look-to-snap-2-game-slide-against-smu-in-phoenix-3928959/",
+          "title": "Rebels look to snap 2-game slide against SMU in Phoenix",
+          "publisher": "Las Vegas Review-Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAQriKaotAfDKm6xRrgAyNYhJPvRjQzglYK437bgz8beaxi1iePFuzb4MvGGc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXmUV2ivCfuhXLZyaCZ68a6Wq6fOtCysiVMznuc6h5gTIrJ3L6rNVgEjHwLhU"
         }
       ]
     },
     {
-      "query": "winter storm",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T21:50:00Z",
+      "query": "can the eagles still make the playoffs",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T22:30:00Z",
       "related_news_urls": [
-        "https://weather.com/2026/12/19/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
-        "https://www.oregonlive.com/weather/2026/12/atmospheric-river-will-bring-weekend-of-relentless-rain.html",
-        "https://www.kptv.com/2026/12/19/first-alert-strong-storm-bring-heavy-rain-mountain-snow-sunday/"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-eagles-christmas-eve-could-be-a-rare-prime-time-game-with-no-playoff-implications",
+        "https://og.com/learn/texans-at-eagles-prediction-dec-24-2026",
+        "https://defirate.com/odds/nfl/houston-vs-philadelphia-12-24-2026/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOdEfFMb4q79bpZyXri7s1cfnNv-nI8dxrwWFM5mX-ryh9sjKnvRFPZ1hWv10",
-      "image_credit": "The Weather Channel",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgsxvYdVhO_LrVFsamn5qtTuRcv3p-fxnNDNEwbaUv65guR_uozfc42QP51to",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://weather.com/2026/12/19/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
-          "title": "Heavy rain, snow to hit Pacific Northwest this weekend",
-          "publisher": "The Weather Channel",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-eagles-christmas-eve-could-be-a-rare-prime-time-game-with-no-playoff-implications",
+          "title": "Texans-Eagles Christmas Eve could be a rare prime time game with no playoff implications",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOdEfFMb4q79bpZyXri7s1cfnNv-nI8dxrwWFM5mX-ryh9sjKnvRFPZ1hWv10"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgsxvYdVhO_LrVFsamn5qtTuRcv3p-fxnNDNEwbaUv65guR_uozfc42QP51to"
         },
         {
-          "url": "https://www.oregonlive.com/weather/2026/12/atmospheric-river-will-bring-weekend-of-relentless-rain.html",
-          "title": "Atmospheric river to drench western Oregon this weekend",
-          "publisher": "OregonLive.com",
+          "url": "https://og.com/learn/texans-at-eagles-prediction-dec-24-2026",
+          "title": "Texans vs Eagles Prediction & Odds (Dec. 24, 2026)",
+          "publisher": "OG Prediction Markets",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-2kOU5R-VSnOFrIOok0jSOSsOvJeoAaC9MHlE3tNOtIg3lSBuns_Nd11ysg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKqQ6vtVK9fEavXyXG3KW2HtzJuQDWWatc_X4L2Mh2cXUhCAJw0g_CHx4dd3Y"
         },
         {
-          "url": "https://www.kptv.com/2026/12/19/first-alert-strong-storm-bring-heavy-rain-mountain-snow-sunday/",
-          "title": "FIRST ALERT: Strong storm to bring heavy rain and mountain snow Sunday",
-          "publisher": "KPTV",
+          "url": "https://defirate.com/odds/nfl/houston-vs-philadelphia-12-24-2026/",
+          "title": "Texans vs Eagles: Predictions, Picks and Odds (Dec. 24)",
+          "publisher": "DeFi Rate",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9cKAN8sR9zODpPGpO9r281R87cz6LGgsdt0jS6lsFA-XwauMVyos0rCdvsJQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2ZVvo9cvIxASlnmdxVkJWtFozo4UNKOLVVWGtwQa8NL-Gsrl-2ZtUF2y0hew"
+        }
+      ]
+    },
+    {
+      "query": "bill hader movie pulled theaters",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T22:30:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66161174/?ref_=tt_nwr_1",
+        "https://collider.com/cat-in-the-hat-removed-from-3500-theaters/",
+        "https://www.yahoo.com/entertainment/movies/box-office-results/articles/warner-bros-86-million-fantasy-010012383.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSTw6VbH1o_L5xDB0NFtiDa3bxuligGS52bWNVWafOkGN27YHY356tD_RvAR4",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66161174/?ref_=tt_nwr_1",
+          "title": "Warner Bros’ First Post-Merger Flop Removed From 772 Theaters After Dropping Off Top 10 Chart",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSTw6VbH1o_L5xDB0NFtiDa3bxuligGS52bWNVWafOkGN27YHY356tD_RvAR4"
+        },
+        {
+          "url": "https://collider.com/cat-in-the-hat-removed-from-3500-theaters/",
+          "title": "Bill Hader’s New Fantasy Remake Removed From Over 3,500 Theaters",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOuiJe0r0-BR6kN9Nz2sI75yP513_OtFuQbmB3K4MBvG_Q7Hx6Xt2Xqqut0Aw"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/warner-bros-86-million-fantasy-010012383.html",
+          "title": "Warner Bros.' $86 Million Fantasy Flop Gets an Unexpected Box Office Boost",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2nfKlwJ_PIXYqXjuntkHw9vLi3ys9PFGNR_K62z7nNAXuSKslCNzO_2grZSQ"
+        }
+      ]
+    },
+    {
+      "query": "nfl games today",
+      "approx_searches": "50000+",
+      "published_at": "2026-12-19T22:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+        "https://sports.yahoo.com/nfl/articles/nfl-saturday-football-open-thread-220000671.html",
+        "https://www.nfl.com/news/nfl-picks-week-15-2026-nfl-season"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmWf02tUmIvhoD0WgXwQaeUTCDudOlj6B3-2fQlwqVIMKokL0tVCjW32ibt1M",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+          "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmWf02tUmIvhoD0WgXwQaeUTCDudOlj6B3-2fQlwqVIMKokL0tVCjW32ibt1M"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-saturday-football-open-thread-220000671.html",
+          "title": "NFL Saturday Football Open Thread",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhLAJmdn6Tg5SjPAzh3FHQuZ48mq8UkEeLCWx52ZcUDZ2MZKV5939swnRfP5Y"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-picks-week-15-2026-nfl-season",
+          "title": "NFL Week 15 picks: Upset and score predictions, matchup breakdowns for every game",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXQPjcEftaGX9WO04P_4wRVDlPSEBvrTXN5Uj9aQPKyCT49172yNrilH3SGTA"
+        }
+      ]
+    },
+    {
+      "query": "iowa state vs kansas state",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T22:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/womens-college-basketball/articles/cyclones-head-manhattan-open-big-210852813.html",
+        "https://cyclonefanatic.com/2026/12/arianna-jackson-returns-to-isus-lineup-for-big-12-season-opener-at-k-state/",
+        "https://iowastatedaily.com/350553/sports/tornabane-iowa-state-is-outmatched-for-successful-big-12-play/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7BzqqdsBgTTCQ9RJeIiZZJ89R_CIN4m4FGmS8TM5Xe00JRXLX1fJeJhQAGRg",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/cyclones-head-manhattan-open-big-210852813.html",
+          "title": "Cyclones head to Manhattan to open Big 12 play",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7BzqqdsBgTTCQ9RJeIiZZJ89R_CIN4m4FGmS8TM5Xe00JRXLX1fJeJhQAGRg"
+        },
+        {
+          "url": "https://cyclonefanatic.com/2026/12/arianna-jackson-returns-to-isus-lineup-for-big-12-season-opener-at-k-state/",
+          "title": "Arianna Jackson returns to ISU’s lineup for Big 12 season opener at K-State",
+          "publisher": "Cyclone Fanatic",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3yMchcsvxEL9YUGQoTBBICevg7dpjWL-f1qNx8MVe5WY6MWhRhyA4wRheYrE"
+        },
+        {
+          "url": "https://iowastatedaily.com/350553/sports/tornabane-iowa-state-is-outmatched-for-successful-big-12-play/",
+          "title": "Tornabane: Iowa State is outmatched for successful Big 12 play.",
+          "publisher": "Iowa State Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCg0vdRiexp63c_FMgRbjsdM57719cm8xcOW_4Fg3hL3fVg6mY1pqVrd1NvM4"
+        }
+      ]
+    },
+    {
+      "query": "thomas müller comments on mls",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-19T22:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps",
+        "https://www.nytimes.com/athletic/7874795/2026/12/19/thomas-muller-vancouver-whitecaps-mls-work-rate-comments/",
+        "https://awfulannouncing.com/soccer/thomas-muller-has-harsh-truth-for-mls-after-winning-mls-cup.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLdWBQjHoNUxhp_RQkLHZ6TkymNb_jk0d233-efojZwOUZo_4GahpHuHrx1YM",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps",
+          "title": "Thomas Müller says some MLS players 'wouldn't play here' if they worked harder",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLdWBQjHoNUxhp_RQkLHZ6TkymNb_jk0d233-efojZwOUZo_4GahpHuHrx1YM"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7874795/2026/12/19/thomas-muller-vancouver-whitecaps-mls-work-rate-comments/",
+          "title": "Thomas Muller questions work rate of some MLS players: ‘They just don’t care’ - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyiC5jbX_CblJvZ8rQKvFX01YPJXy2UlMaAWOT91J-2s8v6iHbje4PNFCol7w"
+        },
+        {
+          "url": "https://awfulannouncing.com/soccer/thomas-muller-has-harsh-truth-for-mls-after-winning-mls-cup.html",
+          "title": "Thomas Müller has harsh truth for MLS after winning MLS Cup",
+          "publisher": "Awful Announcing",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbyKT_8n3ossOegcoGdfDodRRUjOI172acx_3fdm_NXbQxDvzioHfwMeDVKf8"
         }
       ]
     }
