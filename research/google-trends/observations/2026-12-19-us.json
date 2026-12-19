@@ -3,191 +3,296 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T01:31:07.713656Z",
+  "checked_at": "2026-12-19T02:01:03.926735Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "turbo richard",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T01:10:00Z",
+      "query": "flyers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T01:40:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/indiana/longformarticle/indiana-hoosiers-football-college-football-playoff-rb-turbo-richard-qa--294480200/",
-        "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp",
-        "https://sports.yahoo.com/college-football/live/indiana-vs-byu-live-updates-score-follow-college-football-playoff-first-round-opener-between-hoosiers-and-cougars-235616197.html"
+        "https://www.detroitnews.com/picture-gallery/sports/nhl/red-wings/2026/12/18/red-wings-at-philadelphia-flyers/93303402007/",
+        "https://www.freep.com/picture-gallery/sports/nhl/red-wings/2026/12/18/detroit-red-wings-photos-philadelphia-flyers/93303417007/",
+        "https://sports.yahoo.com/nhl/articles/flyers-game-preview-vs-red-224248452.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR3qrvfpzEeF0pnf7oOt3OYO9XfncIA3pfX1Z1NzKSkyc7xByXtbsd9WzsdDU",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMlXLx6zRLo4DINoJXUsb691ZXPGOZigjVWd58l1Z7lhZXXjDLDurH__omqhU",
+      "image_credit": "The Detroit News",
       "news": [
         {
-          "url": "https://247sports.com/college/indiana/longformarticle/indiana-hoosiers-football-college-football-playoff-rb-turbo-richard-qa--294480200/",
-          "title": "College Football Playoff: Indiana RB Turbo Richard Q&A",
-          "publisher": "247Sports",
+          "url": "https://www.detroitnews.com/picture-gallery/sports/nhl/red-wings/2026/12/18/red-wings-at-philadelphia-flyers/93303402007/",
+          "title": "Red Wings at Philadelphia Flyers",
+          "publisher": "The Detroit News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR3qrvfpzEeF0pnf7oOt3OYO9XfncIA3pfX1Z1NzKSkyc7xByXtbsd9WzsdDU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMlXLx6zRLo4DINoJXUsb691ZXPGOZigjVWd58l1Z7lhZXXjDLDurH__omqhU"
         },
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp",
-          "title": "'BYU took it to him': Indiana QB Josh Hoover has a chance for redemption",
-          "publisher": "ESPN",
+          "url": "https://www.freep.com/picture-gallery/sports/nhl/red-wings/2026/12/18/detroit-red-wings-photos-philadelphia-flyers/93303417007/",
+          "title": "Detroit Red Wings wrap up back-to-back vs Philadelphia Flyers",
+          "publisher": "Detroit Free Press",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3xqbpmyv08wu7rtConjyD5FfweyFXuWWswswSDzNwI8UOe_s2NzBgXdSvLCc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbrr_MzL4jnrbajNP5kUvCwQHo-mhEAfJKlqWIw-dC30XHYL9XFSe4cX4g3SY"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/live/indiana-vs-byu-live-updates-score-follow-college-football-playoff-first-round-opener-between-hoosiers-and-cougars-235616197.html",
-          "title": "Indiana vs. BYU live updates, score: Follow College Football Playoff first-round opener between Hoosiers and Cougars",
+          "url": "https://sports.yahoo.com/nhl/articles/flyers-game-preview-vs-red-224248452.html",
+          "title": "Flyers Game Preview vs. Red Wings: Elusive 4-Game Streak Within Reach",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2E5zKF4u2rsYmgFHcdVumHfqzkZwM6IHhIzez9cSpqHh_gQM1dyjAyv8Uhx0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwk2BGDeDJ07Zih1NNhBy20p34Bav8FBJbYe7Jytw8gGuBdT1DoUFY0ghoc4"
         }
       ]
     },
     {
-      "query": "hurricanes vs avalanche",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T01:10:00Z",
-      "related_news_urls": [
-        "https://www.canescountry.com/general/54905/carolina-hurricanes-colorado-avalanche-preview-how-to-watch-and-game-thread",
-        "https://www.nhl.com/hurricanes/news/projected-lineup-december-18-at-colorado",
-        "https://www.milehighhockey.com/colorado-avalanche-game-coverage/68628/preview-winter-storm-warning"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPgEHahfle2A_V1K4nLoZF22kTV8YENlofKT_PS6ynsFX8qGw4E2CckVjHZxM",
-      "image_credit": "Canes Country",
-      "news": [
-        {
-          "url": "https://www.canescountry.com/general/54905/carolina-hurricanes-colorado-avalanche-preview-how-to-watch-and-game-thread",
-          "title": "Hurricanes @ Avalanche: Preview, How to Watch and Game Thread",
-          "publisher": "Canes Country",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPgEHahfle2A_V1K4nLoZF22kTV8YENlofKT_PS6ynsFX8qGw4E2CckVjHZxM"
-        },
-        {
-          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-december-18-at-colorado",
-          "title": "Projected Lineup: December 18 at Colorado",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-0lKtHbtlxpViibZkYj65zmy9JrHTK0exk-bkPY7a0Pxt9e32bu5DtWtWX7c"
-        },
-        {
-          "url": "https://www.milehighhockey.com/colorado-avalanche-game-coverage/68628/preview-winter-storm-warning",
-          "title": "Preview: Winter Storm Warning",
-          "publisher": "Mile High Hockey",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6d3KnwJLjrkG3ySzCe5wXiywsO6cz5zqTLPuZ0MwQjbzRGRg3zVh2zNbrzV0"
-        }
-      ]
-    },
-    {
-      "query": "north crowley football",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T01:10:00Z",
-      "related_news_urls": [
-        "https://www.fox44news.com/sports/high-school-sports/how-to-watch-the-2026-uil-texas-high-school-football-state-championships/",
-        "https://cw33.com/sports/how-to-watch-the-texas-high-school-football-state-championship-games/",
-        "https://www.nbcdfw.com/news/sports/hs-sports/six-dfw-teams-headed-to-2026-texas-hs-football-state-championships-this-week-in-arlington/4118025/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmRqVo8w3V2IGl_b3hq0BmCHd9NZMZaYrckGlYW_D6tBNTvv28pgwhK05GOsc",
-      "image_credit": "KWKT - FOX 44",
-      "news": [
-        {
-          "url": "https://www.fox44news.com/sports/high-school-sports/how-to-watch-the-2026-uil-texas-high-school-football-state-championships/",
-          "title": "How To Watch the 2026 UIL Texas High School Football State Championships",
-          "publisher": "KWKT - FOX 44",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmRqVo8w3V2IGl_b3hq0BmCHd9NZMZaYrckGlYW_D6tBNTvv28pgwhK05GOsc"
-        },
-        {
-          "url": "https://cw33.com/sports/how-to-watch-the-texas-high-school-football-state-championship-games/",
-          "title": "How to watch the Texas High School Football State Championship games",
-          "publisher": "CW33.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlChFoooS5aoBjeZ99SUUoZxmFI-xDROsTs5tm-M5W6Ht6Ypa34DyJ7TOtUmM"
-        },
-        {
-          "url": "https://www.nbcdfw.com/news/sports/hs-sports/six-dfw-teams-headed-to-2026-texas-hs-football-state-championships-this-week-in-arlington/4118025/",
-          "title": "Gordon, Muenster win titles, Timberview drops heartbreaker; Brock, North Crowley play Friday",
-          "publisher": "NBC 5 Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsl2J3J-35UoHBwB2AWuYyCW6SB4R2ZakrFGMeijNfp-hnXbKHPlFy1sUtX3E"
-        }
-      ]
-    },
-    {
-      "query": "nz vs aus",
+      "query": "jennifer garner",
       "approx_searches": "500+",
-      "published_at": "2026-12-19T01:10:00Z",
+      "published_at": "2026-12-19T01:40:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
-        "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
-        "https://www.cricket.com.au/news/4625563/match-report-australia-v-new-zealand-day-two-second-test-test-series-stats-highlights-latest-news-travis-head-steve-smith-classic-catch-latham-drop"
+        "https://people.com/jennifer-garner-reflects-pregnancies-announces-new-partnership-help-moms-in-need-exclusive-12393860",
+        "https://www.savethechildren.org/us/about-us/media-and-news/2026-press-releases/healthy-moms-babies-america-grant-arkansas",
+        "https://pagesix.com/2026/12/14/celebrity-news/inside-ben-affleck-and-jennifer-garners-private-reunion-as-child-fin-follows-in-their-footsteps/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzxRblFtQCiRw5pXN27A76tLnCCUQ5Kewugv8OQpyyTKQhwnwZBk0_R4dgBok",
-      "image_credit": "The Guardian",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdzLYbMp3AFUzIZfYssvR-dml8o5_WzMbD_PC2QUT6Rn07QyrJ_Fes1iw2b4",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
-          "title": "Australia v New Zealand: second men’s Test, day three – live",
-          "publisher": "The Guardian",
+          "url": "https://people.com/jennifer-garner-reflects-pregnancies-announces-new-partnership-help-moms-in-need-exclusive-12393860",
+          "title": "Jennifer Garner Reflects on Her 3 Pregnancies as She Announces New Partnership to Help Moms in Need (Exclusive)",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzxRblFtQCiRw5pXN27A76tLnCCUQ5Kewugv8OQpyyTKQhwnwZBk0_R4dgBok"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdzLYbMp3AFUzIZfYssvR-dml8o5_WzMbD_PC2QUT6Rn07QyrJ_Fes1iw2b4"
         },
         {
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
-          "title": "Nathan Smith and Travis Head leave Adelaide Test evenly poised",
-          "publisher": "Cricinfo",
+          "url": "https://www.savethechildren.org/us/about-us/media-and-news/2026-press-releases/healthy-moms-babies-america-grant-arkansas",
+          "title": "Healthy Moms, Healthy Babies America Announce Grant in Arkansas",
+          "publisher": "Save the Children charity",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHMCy-gHfQ4mynaqhShsbYTbtKNxABKDjUDjXczTuFlb7lNu1ZVCl2IKVi-zk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR6EyT4X7VUJBUdG6rwDfxfOIfB13kXdvqEUNSNb8G_A_WThnLemifM55jXfc"
         },
         {
-          "url": "https://www.cricket.com.au/news/4625563/match-report-australia-v-new-zealand-day-two-second-test-test-series-stats-highlights-latest-news-travis-head-steve-smith-classic-catch-latham-drop",
-          "title": "Head, Smith scrap to lay perfect foundation for Aussies",
-          "publisher": "cricket.com.au",
+          "url": "https://pagesix.com/2026/12/14/celebrity-news/inside-ben-affleck-and-jennifer-garners-private-reunion-as-child-fin-follows-in-their-footsteps/",
+          "title": "Exclusive | Inside Ben Affleck and Jennifer Garner’s private reunion as child Fin follows in their footsteps",
+          "publisher": "Page Six",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-QI-i0afe2Ndb3ySE8neiSIJ0yegkXFAudpUSaCO32KDQjDziYjp4Daq0cJw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG8DuwTkEyFeBDGj6WiUAEMHfVIAUk1AebISes4ng9YpTqU1tUZA894xDIENQ"
         }
       ]
     },
     {
-      "query": "magic",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T01:10:00Z",
+      "query": "detención",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T01:40:00Z",
       "related_news_urls": [
-        "https://www.npr.org/2026/12/18/nx-s1-6045872/the-intangibles-a-memoir-that-captures-the-magic-of-beer-league-hockey",
-        "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/",
-        "https://www.slashfilm.com/2349065/harry-potter-hbo-tv-series-first-reactions/"
+        "https://cnnespanol.cnn.com/2026/12/18/eeuu/jueza-anula-trump-inmigrantes-ice-guantanamo-trax",
+        "https://www.telemundo51.com/noticias/inmigracion/prohiben-gobierno-eeuu-guantanamo-detener-migrantes-deportacion/2862255/",
+        "https://elpais.com/us/2026-12-18/un-juez-federal-prohibe-retener-a-inmigrantes-en-guantanamo-mientras-esperan-ser-deportados.html"
       ],
-      "image_url": null,
-      "image_credit": "NPR",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUg8Kb4iVUpbBYi-yYwlz4uqrEXR27Tf4tRsmynWVeZ0HT5UpdPUXIYB8Mndw",
+      "image_credit": "CNN en Español",
       "news": [
         {
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6045872/the-intangibles-a-memoir-that-captures-the-magic-of-beer-league-hockey",
-          "title": "'The Intangibles': A memoir that captures the magic of beer league hockey",
-          "publisher": "NPR",
+          "url": "https://cnnespanol.cnn.com/2026/12/18/eeuu/jueza-anula-trump-inmigrantes-ice-guantanamo-trax",
+          "title": "Una jueza anula la política de Trump de mantener a detenidos del ICE en Guantánamo",
+          "publisher": "CNN en Español",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUg8Kb4iVUpbBYi-yYwlz4uqrEXR27Tf4tRsmynWVeZ0HT5UpdPUXIYB8Mndw"
         },
         {
-          "url": "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/",
-          "title": "‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls",
-          "publisher": "Variety",
+          "url": "https://www.telemundo51.com/noticias/inmigracion/prohiben-gobierno-eeuu-guantanamo-detener-migrantes-deportacion/2862255/",
+          "title": "Jueza prohíbe a gobierno de Trump usar Guantánamo para detener a migrantes que aguardan deportación",
+          "publisher": "Telemundo Miami (51)",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeKlSbuX6iLMpj9WGa9DUrAQj0rqophZami-2wI0SD10j7w4gQD_q7Fkr5z0M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8Z1OD1yQKItUhfJSWjaM97CC0VlxVuOv7LSqMflnSmMvBHv-ETJ1rlOMfLas"
         },
         {
-          "url": "https://www.slashfilm.com/2349065/harry-potter-hbo-tv-series-first-reactions/",
-          "title": "First Reactions To HBO's Harry Potter TV Series Have Critics And Fans United",
-          "publisher": "SlashFilm",
+          "url": "https://elpais.com/us/2026-12-18/un-juez-federal-prohibe-retener-a-inmigrantes-en-guantanamo-mientras-esperan-ser-deportados.html",
+          "title": "Un juez federal prohíbe retener a inmigrantes en Guantánamo mientras esperan ser deportados",
+          "publisher": "EL PAÍS",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO5fHbNXWUopChFjCMk42sWztMLsax6qzSUzk7zzQZ9HJ288FOQPfoDP95K80"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS89WeMoByP-lOoCUIhvTJteRSbNLcnN2N0xDMX0KtAcAAJ3KK3IhNr2gsSI9k"
         }
       ]
     },
     {
-      "query": "skyy clark",
+      "query": "nfl mock draft",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T01:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+        "https://sports.yahoo.com/nfl/articles/could-miami-dolphins-no-1-223358692.html",
+        "https://www.si.com/nfl/dolphins/onsi/why-the-dolphins-should-prioritize-quarterback-over-any-other-position-or-player-01ma59vvgk3h"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR83CwfOcQ141gkCSODTOvLwRUSclCBsZ4UKWPzrbBryTS25aXeU0RdAEu0NIY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+          "title": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR83CwfOcQ141gkCSODTOvLwRUSclCBsZ4UKWPzrbBryTS25aXeU0RdAEu0NIY"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/could-miami-dolphins-no-1-223358692.html",
+          "title": "What Could the Miami Dolphins Get for the No. 1 Pick in the NFL Draft?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVgkwT8BQW3rv2pnJynqRzo_10ZjDzn4-WxdhE3LZCzzgfpn-kGMhetNz74Yc"
+        },
+        {
+          "url": "https://www.si.com/nfl/dolphins/onsi/why-the-dolphins-should-prioritize-quarterback-over-any-other-position-or-player-01ma59vvgk3h",
+          "title": "Why the Dolphins Should Prioritize Quarterback Over Any Other Position (or Player)",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8lUNPFy1ZuBYU5GMh5ynj5P2ErMJLlKkrAmQjd6xz3Mhsoai55thx-Y2k4XM"
+        }
+      ]
+    },
+    {
+      "query": "bill murray",
       "approx_searches": "200+",
-      "published_at": "2026-12-19T01:10:00Z",
+      "published_at": "2026-12-19T01:40:00Z",
+      "related_news_urls": [
+        "https://faroutmagazine.co.uk/caddyshack-ii-the-ill-fated-sequel-bill-murray-wanted-nothing-to-do-with/",
+        "https://pix11.com/new-york-living/comedy-legends-ring-in-2027/",
+        "https://www.showbiz411.com/2026/12/15/christmas-at-the-carlyle-bill-murray-joined-by-maya-rudolph-paul-shaffer-steve-jordan-and-more-for-unexpected-holiday-show-videos-pix"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi1kPXs7DjbNLH7UmWEV1qYBHjLRltDKvJ-xZ2ZWjFJUPIfeY9O-AfQ7JdRLI",
+      "image_credit": "Far Out Magazine",
+      "news": [
+        {
+          "url": "https://faroutmagazine.co.uk/caddyshack-ii-the-ill-fated-sequel-bill-murray-wanted-nothing-to-do-with/",
+          "title": "‘Caddyshack II’: The ill-fated sequel Bill Murray wanted nothing to do with",
+          "publisher": "Far Out Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi1kPXs7DjbNLH7UmWEV1qYBHjLRltDKvJ-xZ2ZWjFJUPIfeY9O-AfQ7JdRLI"
+        },
+        {
+          "url": "https://pix11.com/new-york-living/comedy-legends-ring-in-2027/",
+          "title": "Comedy legends ring in 2027",
+          "publisher": "PIX11",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxWGIrfiyoAPhKzunLZ3dXBzvqqY-nKrYawVv4_QWk--Fm5X3kkh3KMtiuQ3M"
+        },
+        {
+          "url": "https://www.showbiz411.com/2026/12/15/christmas-at-the-carlyle-bill-murray-joined-by-maya-rudolph-paul-shaffer-steve-jordan-and-more-for-unexpected-holiday-show-videos-pix",
+          "title": "Christmas at the Carlyle: Bill Murray Joined by Maya Rudolph, Paul Shaffer, Steve Jordan, and More for Unexpected Holiday Show (Videos, Pix)",
+          "publisher": "Showbiz411",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMb21D8r0X5vYxG880OqD9puxzh6sKst51EhdY5L3McQ7mX32sJFes4BSuneA"
+        }
+      ]
+    },
+    {
+      "query": "justice department comey indictment failure",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T01:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
+        "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
+        "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYU6VZ-HbUYMdbMvHZQvCau9__xPYnO7KtX61VKb6otj9xcEWiSvYORGmWM_Q",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
+          "title": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYU6VZ-HbUYMdbMvHZQvCau9__xPYnO7KtX61VKb6otj9xcEWiSvYORGmWM_Q"
+        },
+        {
+          "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
+          "title": "Judge bristles at DOJ explanation for Comey grand jury ‘irregularities’",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW8AwEc-Ls9K1AUbnJVRb8U3IWcSSjF2JPapOXaxfJ3qgsE1tF1QVc0fEPce0"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/",
+          "title": "Judge chides prosecutor for delay in reporting rejection of Comey indictment",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5-WgsykgTwc7DT_K7Z6R9BFTf5mUr8Znl2C2D-5LJ1Lltf1uYBWL6ofyOUI"
+        }
+      ]
+    },
+    {
+      "query": "brandon miller",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T01:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/hornets-must-answer-brandon-miller-223754503.html",
+        "https://www.nba.com/hornets/videos/hornets-postgame-brandon-miller-12-16-26",
+        "https://www.espn.com/video/clip/_/id/50766135/brandon-miller-drains-3-vs-washington-wizards"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVpYuOQ-3GpunafKqMMHnWpkvN9Ij_mBPWsVtpCazmrYMURpXBEWsppp-jd1Y",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/hornets-must-answer-brandon-miller-223754503.html",
+          "title": "The Hornets Must Find an Answer to Brandon Miller’s Growing Concerns",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVpYuOQ-3GpunafKqMMHnWpkvN9Ij_mBPWsVtpCazmrYMURpXBEWsppp-jd1Y"
+        },
+        {
+          "url": "https://www.nba.com/hornets/videos/hornets-postgame-brandon-miller-12-16-26",
+          "title": "Hornets Postgame | Brandon Miller - 12/16/26 | Charlotte Hornets",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLtCguwWbJ_VPewB8-wyrpeXlb_QXNgLWCJJnsU1IgnCNcp2ydWH4jO8LGs3w"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50766135/brandon-miller-drains-3-vs-washington-wizards",
+          "title": "Brandon Miller drains 3 vs. Washington Wizards",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsCIh4KNEoCl4KFQlT4BMrUGJKS4PcD93ZrsIWi_GEo6v8Aie723ZZ33rQOjA"
+        }
+      ]
+    },
+    {
+      "query": "youtube tv",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-19T01:20:00Z",
+      "related_news_urls": [
+        "https://cordcuttersnews.com/youtube-tv-adds-2-new-channels-3/",
+        "https://www.cabletv.com/news/youtube-tv-sony-movies",
+        "https://thedesk.net/2026/12/youtube-tv-sony-expand-network-distribution-deal/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5ykUtVya7oP3eFhJH0wAzWkpBele8BvlYbEL7Y7Vfx7BwFrsc5REpICvxsXg",
+      "image_credit": "| Cord Cutters News",
+      "news": [
+        {
+          "url": "https://cordcuttersnews.com/youtube-tv-adds-2-new-channels-3/",
+          "title": "YouTube TV Adds 2 New Channels",
+          "publisher": "| Cord Cutters News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5ykUtVya7oP3eFhJH0wAzWkpBele8BvlYbEL7Y7Vfx7BwFrsc5REpICvxsXg"
+        },
+        {
+          "url": "https://www.cabletv.com/news/youtube-tv-sony-movies",
+          "title": "YouTube TV Sony Movies and Cinevault Westerns Are Now Live",
+          "publisher": "CableTV.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmoNGZtY8M45U2QC3iBQ7bd_Jyn-Okmdy_4O-_Km4QF5FrPm6ewi1oPiP_Ay4"
+        },
+        {
+          "url": "https://thedesk.net/2026/12/youtube-tv-sony-expand-network-distribution-deal/",
+          "title": "YouTube TV adds new content streams from Sony",
+          "publisher": "TheDesk.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2Y1DHXPvJibbkgR6cT_7TOS3JJQdYKGcvU8V-x4hSnECxdjMhbVXluIH-1fY"
+        }
+      ]
+    },
+    {
+      "query": "lsu basketball",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T01:20:00Z",
       "related_news_urls": [
         "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
-        "https://247sports.com/college/louisville/article/ncaa-opposes-louisville-athletes-request-for-emergency-relief-in-kentucky-supreme-court-294561720/",
+        "https://www.louisianasports.net/2026/12/18/louisiana-judge-grants-tro-restoring-lsu-guard-skyy-clarks-eligibility/lsu-sports/",
         "https://www.nytimes.com/athletic/7868770/2026/12/17/mens-college-basketball-top-25-illinois-lsu-kansas/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQewjiNJRCWPNz4igg5uYaB8itfpvHjG20ExJA0B5am_SWMFq1oacTFsrJAS2o",
@@ -201,11 +306,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQewjiNJRCWPNz4igg5uYaB8itfpvHjG20ExJA0B5am_SWMFq1oacTFsrJAS2o"
         },
         {
-          "url": "https://247sports.com/college/louisville/article/ncaa-opposes-louisville-athletes-request-for-emergency-relief-in-kentucky-supreme-court-294561720/",
-          "title": "NCAA opposes Louisville athletes' request for emergency relief in Kentucky Supreme Court",
-          "publisher": "247Sports",
+          "url": "https://www.louisianasports.net/2026/12/18/louisiana-judge-grants-tro-restoring-lsu-guard-skyy-clarks-eligibility/lsu-sports/",
+          "title": "Louisiana judge grants TRO restoring LSU guard Skyy Clark’s eligibility",
+          "publisher": "LouisianaSports.Net",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXI8DA1_CKGTht-LurGHGV3qBZuXeF0OdpiaKEDMxfKRlqmpN1t3X5IV4QRnk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6pWsAKEGSshG9DBfR0YdRB-JoBXYy9V6CXZS2qlw6CL4j4TCybwp-vUZqC5I"
         },
         {
           "url": "https://www.nytimes.com/athletic/7868770/2026/12/17/mens-college-basketball-top-25-illinois-lsu-kansas/",
@@ -217,142 +322,37 @@
       ]
     },
     {
-      "query": "steven spielberg",
+      "query": "faletau satuala",
       "approx_searches": "500+",
-      "published_at": "2026-12-19T01:10:00Z",
+      "published_at": "2026-12-19T01:20:00Z",
       "related_news_urls": [
-        "https://www.mentalfloss.com/quizzes/movies-tv/match-steven-spielberg-character-movie",
-        "https://www.cincinnati.com/picture-gallery/entertainment/2026/12/18/steven-spielbergs-top-25-movies-of-all-time-ranked/92828454007/",
-        "https://www.yahoo.com/entertainment/movies/articles/steven-spielberg-announces-first-western-125200517.html"
+        "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/byu-pick-6-josh-hoover-satuala-cfp-score-indiana/93303662007/",
+        "https://clutchpoints.com/other-sports/indiana-football-news-referee-somehow-trips-hoosiers-player-100-yard-byu-pick-6",
+        "https://heavy.com/sports/college-football/indiana-hoosiers/referee-under-fire-for-actions-toward-josh-hoover-on-byu-interception-return/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_UlqTa51eAOD_6O40DMDrcrmkP9SUqoFbewWtR7-jdGsnQtyRwLTgHecS6AI",
-      "image_credit": "Mental Floss",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGCoi2nUBffuAAdsab7q5i3R_LiqIndQ_-CuspL1d7ArFlAc2P6VKN212iIx4",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://www.mentalfloss.com/quizzes/movies-tv/match-steven-spielberg-character-movie",
-          "title": "Quiz: Can You Match These Steven Spielberg Characters to Their Movies?",
-          "publisher": "Mental Floss",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/byu-pick-6-josh-hoover-satuala-cfp-score-indiana/93303662007/",
+          "title": "BYU opens CFP scoring with stunning 99-yard pick-6 from Faletau Satuala",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_UlqTa51eAOD_6O40DMDrcrmkP9SUqoFbewWtR7-jdGsnQtyRwLTgHecS6AI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGCoi2nUBffuAAdsab7q5i3R_LiqIndQ_-CuspL1d7ArFlAc2P6VKN212iIx4"
         },
         {
-          "url": "https://www.cincinnati.com/picture-gallery/entertainment/2026/12/18/steven-spielbergs-top-25-movies-of-all-time-ranked/92828454007/",
-          "title": "Steven Spielberg's top 25 movies of all time (ranked!)",
-          "publisher": "Cincinnati Enquirer",
+          "url": "https://clutchpoints.com/other-sports/indiana-football-news-referee-somehow-trips-hoosiers-player-100-yard-byu-pick-6",
+          "title": "Indiana football news: Referee somehow trips Hoosiers player on 100-yard BYU pick-6",
+          "publisher": "ClutchPoints",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI7NX4EqEKPWNR3NOslrnAHKpca_0olakZnDag7BvE2_ntKZjRMfQb5zK7mH0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9lgdRdb2rGEM9LRkwG__k8Ff2u4D83Ylt8TPpWIPi58h1AQkvrs6bISFPc8w"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/steven-spielberg-announces-first-western-125200517.html",
-          "title": "Steven Spielberg Announces His First Western Film, 'The Heart in Winter,' at 80",
-          "publisher": "Yahoo",
+          "url": "https://heavy.com/sports/college-football/indiana-hoosiers/referee-under-fire-for-actions-toward-josh-hoover-on-byu-interception-return/",
+          "title": "Referee Under Fire For Actions Toward Josh Hoover on BYU Interception Return",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1JK3BHyP9JZuKf172emLTHXSfAaMY7-2Ad9gKDom-e88q9Quofufkd6AGjpo"
-        }
-      ]
-    },
-    {
-      "query": "ajay mitchell",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T01:00:00Z",
-      "related_news_urls": [
-        "https://thunderousintentions.com/okc-thunder-ajay-mitchell-fearlessness-both-admirable-and-self-destructive",
-        "https://www.lmtonline.com/sports/article/gilgeous-alexander-scores-25-thunder-return-to-22575698.php",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/ajay-mitchell-has-25-points-in-win-over-suns"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8Y81h16VXrhAmy2WzXodnqoeJ7s1Rb1koyIs_3GWmPpUp60A2L5CRsCc0SL4",
-      "image_credit": "Thunderous Intentions",
-      "news": [
-        {
-          "url": "https://thunderousintentions.com/okc-thunder-ajay-mitchell-fearlessness-both-admirable-and-self-destructive",
-          "title": "Ajay Mitchell's fearlessness is both admirable and self destructive",
-          "publisher": "Thunderous Intentions",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8Y81h16VXrhAmy2WzXodnqoeJ7s1Rb1koyIs_3GWmPpUp60A2L5CRsCc0SL4"
-        },
-        {
-          "url": "https://www.lmtonline.com/sports/article/gilgeous-alexander-scores-25-thunder-return-to-22575698.php",
-          "title": "Gilgeous-Alexander scores 25, Thunder return to .500 with 123-104 rout of Suns",
-          "publisher": "Laredo Morning Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLjQEhvkhUTYlknd8NQq565CVDM6mGnv0SO_uHnQpkPWqTNin51y7jK7k6-1g"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/ajay-mitchell-has-25-points-in-win-over-suns",
-          "title": "Ajay Mitchell has 25 points in win over Suns",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeiOu-ggr8UvOf5oHJNlEi1Fa0L1p03tea0pXyBK092OcrS0t8gXCaCSVuR2c"
-        }
-      ]
-    },
-    {
-      "query": "top 5 news",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T01:00:00Z",
-      "related_news_urls": [
-        "https://www.tdworld.com/utility-business/article/55426022/2026-in-focus-the-top-5-news-stories-from-td-world",
-        "https://marcellusdrilling.com/2026/12/mdns-energy-stories-of-interest-thu-dec-17-2026/",
-        "https://energyathaas.wordpress.com/2026/12/14/most-read-energy-institute-blog-posts-of-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1IqaHg7cgQQq4Yw3II1BIwUT9X9QRxXIDMjXqk2BIMQ4DepOzsfz37785osc",
-      "image_credit": "TD World",
-      "news": [
-        {
-          "url": "https://www.tdworld.com/utility-business/article/55426022/2026-in-focus-the-top-5-news-stories-from-td-world",
-          "title": "2026 In Focus: The Top 5 News Stories from T&D World",
-          "publisher": "TD World",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1IqaHg7cgQQq4Yw3II1BIwUT9X9QRxXIDMjXqk2BIMQ4DepOzsfz37785osc"
-        },
-        {
-          "url": "https://marcellusdrilling.com/2026/12/mdns-energy-stories-of-interest-thu-dec-17-2026/",
-          "title": "MDN’s Energy Stories of Interest: Thu, Dec 17, 2026",
-          "publisher": "Marcellus Drilling News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQFJMAygPqit9IW3NWSAEGmB7Mgke3rFEAhihIXQ2W8d9v_A5TFRyzxPU4jms"
-        },
-        {
-          "url": "https://energyathaas.wordpress.com/2026/12/14/most-read-energy-institute-blog-posts-of-2026/",
-          "title": "Most Read Energy Policy Blog Posts of 2026",
-          "publisher": "Energy Institute Blog",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGpe6s77QGKBtVJ2DYARw30IhC0T_vCRIf28XtlkGcZbF3NnzW14hpvE_4vQI"
-        }
-      ]
-    },
-    {
-      "query": "greg mcelroy",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T01:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7870080/2026/12/18/iowa-tennessee-defense-college-football-playoff/",
-        "https://247sports.com/college/tennessee/longformarticle/tennessee-recruiting-targets-predict-how-vols-will-fare-against-iowa-in-college-football-playoff-294569343/",
-        "https://utsports.com/news/2026/12/17/football-unprecedented-wall-to-wall-tv-coverage-decends-on-neyland-stadium-for-cfp-first-round-showdown"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN9GCVISpLmUE2e5Fxw2OzMf4eFw8m_vjepSyony_CqY9wikYqLiZH0xmkukA",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7870080/2026/12/18/iowa-tennessee-defense-college-football-playoff/",
-          "title": "Embrace the beauty of an Iowa-Tennessee slugfest: ‘This has got a chance to be pretty violent’ - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN9GCVISpLmUE2e5Fxw2OzMf4eFw8m_vjepSyony_CqY9wikYqLiZH0xmkukA"
-        },
-        {
-          "url": "https://247sports.com/college/tennessee/longformarticle/tennessee-recruiting-targets-predict-how-vols-will-fare-against-iowa-in-college-football-playoff-294569343/",
-          "title": "Recruits predict how Vols will fare against Iowa, in College Football Playoff",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5qpgdrFE9qcoYTJuKNMmuVlh8hxzONtp1FnuEklr08pDdVfmLEllNTbHl6ro"
-        },
-        {
-          "url": "https://utsports.com/news/2026/12/17/football-unprecedented-wall-to-wall-tv-coverage-decends-on-neyland-stadium-for-cfp-first-round-showdown",
-          "title": "Unprecedented TV Coverage Descends On Neyland Stadium for CFP First Round Showdown",
-          "publisher": "University of Tennessee Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0VpXF1XJtwJSEvVeLBVOCB3AYjx64b_XPZQ6p0RdvTB-u4Aq3HpgyTQ1e4V8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2SoY63VAwtaMcYU-mVfii7vi5KhkxNH_OYsEvxGmqtx364bApTAbot5p3GfA"
         }
       ]
     }
