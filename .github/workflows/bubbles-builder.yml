@@ -43,7 +43,7 @@ jobs:
         run: npm install --prefix "$RUNNER_TEMP/tools" --ignore-scripts --no-fund --no-audit esbuild@0.25.12 prettier@3.6.2
       - name: Compile, test, format and verify
         run: bash scripts/bubbles-builder/build.sh "$RUNNER_TEMP/tools/node_modules/.bin" "$RUNNER_TEMP/package"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: bubbles-builder
           path: ${{ runner.temp }}/package
