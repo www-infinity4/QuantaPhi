@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T09:30:56.051319Z",
+  "checked_at": "2026-12-19T10:01:01.087112Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "saturday night live timothee chalamet / charli xcx",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T09:40:00Z",
+      "related_news_urls": [
+        "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-19-christmas-episode",
+        "https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/",
+        "https://www.tvline.com/2350613/what-to-watch-december-19-2026-tv-shows-movies-streaming/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUJbXr6VaZu73ME2tM7fiOCv_NvVlvQktFOdf384VaNhBn1d0LavjrnIuH_RU",
+      "image_credit": "NBC TV",
+      "news": [
+        {
+          "url": "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-19-christmas-episode",
+          "title": "Who Is SNL’s Host This Week on December 19? It's His Fourth Time in Studio 8H",
+          "publisher": "NBC TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUJbXr6VaZu73ME2tM7fiOCv_NvVlvQktFOdf384VaNhBn1d0LavjrnIuH_RU"
+        },
+        {
+          "url": "https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/",
+          "title": "‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK6ksodzjxu7oCBGEEyF1WSgBxfEuq9429MKud2S61lbcLIsUWY5hddril1fA"
+        },
+        {
+          "url": "https://www.tvline.com/2350613/what-to-watch-december-19-2026-tv-shows-movies-streaming/",
+          "title": "What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More",
+          "publisher": "TVLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRNWoUMV25efucPSCyeASeQcpDouzkFfTO_6N2nroPDY3hW0a-zTNg97H1bj0"
+        }
+      ]
+    },
+    {
+      "query": "stranger things",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T09:40:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/",
+        "https://cwibc.co.id/en/welcome-derry-stranger-things-horror",
+        "https://demokratis.co.id/en/stranger-things-fantasy-expansion"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnzfQJ8wR_6PB-e6Lp9V5d3HPoiDeOOL2Va1PHD6e0Jv_-nY6ekO67o_SfwLY",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/",
+          "title": "HBO’s Best Stephen King Adaptation Highlights What Stranger Things Was Missing",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnzfQJ8wR_6PB-e6Lp9V5d3HPoiDeOOL2Va1PHD6e0Jv_-nY6ekO67o_SfwLY"
+        },
+        {
+          "url": "https://cwibc.co.id/en/welcome-derry-stranger-things-horror",
+          "title": "Welcome to Derry Embraces Horror Stranger Things Avoided",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5CReGYf4xd64Lc3nk_JD1ybp8pK6IM73bqDg2IGxAOyAnoGPT59mVSyjZXOw"
+        },
+        {
+          "url": "https://demokratis.co.id/en/stranger-things-fantasy-expansion",
+          "title": "Stranger Things Ends as Derry and Magic Expand Fantasy Entertainment",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5CReGYf4xd64Lc3nk_JD1ybp8pK6IM73bqDg2IGxAOyAnoGPT59mVSyjZXOw"
+        }
+      ]
+    },
     {
       "query": "rocket launch today",
       "approx_searches": "500+",
@@ -112,72 +182,72 @@
       ]
     },
     {
-      "query": "scarlett johansson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T08:40:00Z",
+      "query": "rattle",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T08:30:00Z",
       "related_news_urls": [
-        "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
-        "https://people.com/scarlett-johansson-talks-ray-gunn-songs-12382780",
-        "https://www.upi.com/Entertainment_News/Movies/2026/12/18/scarlett-johansson-ray-gunn-netflix-interview/6341796336567/"
+        "https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs",
+        "https://explainx.ai/blog/anthropic-rattle-verified-rust-like-language-antt-proof-checker-x86-model-research-preview-december-2026",
+        "https://mlq.ai/news/anthropic-open-sources-rattle-a-rust-like-language-for-verified-code/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnxP9o7taiQyQjlZvlWnPq-CckfcO_sZQ3gH9vcNNUAyNUrCJoYi3eZReOXhs",
-      "image_credit": "Variety",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_24wax-byy9aFKVE1x9Wyc1duLzoSKci4PI56Jjzv3EjEQJRZBs2oIt2ONgM",
+      "image_credit": "The Defiant",
       "news": [
         {
-          "url": "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
-          "title": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
-          "publisher": "Variety",
+          "url": "https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs",
+          "title": "Anthropic Previews Rattle, a Language Built for Proofs",
+          "publisher": "The Defiant",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnxP9o7taiQyQjlZvlWnPq-CckfcO_sZQ3gH9vcNNUAyNUrCJoYi3eZReOXhs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_24wax-byy9aFKVE1x9Wyc1duLzoSKci4PI56Jjzv3EjEQJRZBs2oIt2ONgM"
         },
         {
-          "url": "https://people.com/scarlett-johansson-talks-ray-gunn-songs-12382780",
-          "title": "Scarlett Johansson Reveals the Most Challenging Song She Recorded for Ray Gunn : ‘A Pain in the Ass’ (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://explainx.ai/blog/anthropic-rattle-verified-rust-like-language-antt-proof-checker-x86-model-research-preview-december-2026",
+          "title": "Anthropic Rattle: A Verified Rust-Like Language, AnTT and an x86 Model",
+          "publisher": "explainx.ai",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD153qZ3X_SeWFbMpHRYByPxNXLtZJ_aUJxM7qtw0cVUdYu7nRdoGn_JmCGAE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn662nDKsiXM_6W-HH9oFFw6MlWcH7klsbp8IX0nVsCmIQT4I04e-FvP4GfFQ"
         },
         {
-          "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/18/scarlett-johansson-ray-gunn-netflix-interview/6341796336567/",
-          "title": "Scarlett Johansson: Recording 'Ray Gunn' songs was 'exposing'",
-          "publisher": "upi",
+          "url": "https://mlq.ai/news/anthropic-open-sources-rattle-a-rust-like-language-for-verified-code/",
+          "title": "Anthropic's Rattle passes 10,000 stars as a developer finds parser gaps",
+          "publisher": "MLQ.ai",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMxdrDZZqE-u5J2GCaUHGAZoinrR0s7zi5O0oJOM2qbJ41rMJ86bED_rFGP3c"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR_Grfqu9S9od8CjmXQyXFWc3UHfsCxzjun-jnZUL3O7C97dMr1BO0iinaF4k"
         }
       ]
     },
     {
-      "query": "sri lanka national cricket team vs india national cricket team match scorecard",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T08:20:00Z",
+      "query": "end game",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T08:30:00Z",
       "related_news_urls": [
-        "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/rohit-sharma-on-verge-of-huge-record-can-become-1st-india-to-achieve-this-feat-12484729",
-        "https://www.aninews.in/news/sports/cricket/ind-vs-sl-3rd-odi-rohit-eyes-21000-intl-runs-virat-aims-to-end-year-on-high20261219090207/",
-        "https://www.outlookindia.com/sports/cricket/rohit-sharma-400-odi-sixes-record-india-vs-sri-lanka-3rd-odi"
+        "https://ew.com/samuel-l-jackson-confused-lack-of-nick-fury-avengers-films-12365329",
+        "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
+        "https://people.com/samuel-l-jackson-calls-out-nick-fury-absence-from-avengers-movies-12393899"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVB10MMTFF_krH2M-US9HGoN5QXuUDogMg6b2QouSQKTQAdNx1pBSbeTbzCHQ",
-      "image_credit": "NDTV Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn3jyCOUpIXhcrNl5mJ5mJV3z3pnRMcjDGmcatPVB0ezd3A39KBtemfd2Og84",
+      "image_credit": "Entertainment Weekly",
       "news": [
         {
-          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/rohit-sharma-on-verge-of-huge-record-can-become-1st-india-to-achieve-this-feat-12484729",
-          "title": "Rohit Sharma On Verge Of Huge Record, Can Become 1st India To Achieve This Feat",
-          "publisher": "NDTV Sports",
+          "url": "https://ew.com/samuel-l-jackson-confused-lack-of-nick-fury-avengers-films-12365329",
+          "title": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’",
+          "publisher": "Entertainment Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVB10MMTFF_krH2M-US9HGoN5QXuUDogMg6b2QouSQKTQAdNx1pBSbeTbzCHQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn3jyCOUpIXhcrNl5mJ5mJV3z3pnRMcjDGmcatPVB0ezd3A39KBtemfd2Og84"
         },
         {
-          "url": "https://www.aninews.in/news/sports/cricket/ind-vs-sl-3rd-odi-rohit-eyes-21000-intl-runs-virat-aims-to-end-year-on-high20261219090207/",
-          "title": "IND vs SL, 3rd ODI: Rohit eyes 21,000 int'l runs; Virat aims to end year on high",
-          "publisher": "ANI News",
+          "url": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
+          "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSY_f1F36YnzMcO9PDp7ckesBZsq6AG2Q4rFDJSXx_i9y4BdWzTeQbvTd-LW5o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQlbXIDbj4LEbVjWm1TUEp6kVyzSv0L4wXkIZZHMt_XowrV0owciBQjiJoaIU"
         },
         {
-          "url": "https://www.outlookindia.com/sports/cricket/rohit-sharma-400-odi-sixes-record-india-vs-sri-lanka-3rd-odi",
-          "title": "Rohit Sharma 400 Sixes Record: How Many Maximums Does The Hitman Need Ahead Of IND Vs SL 3rd ODI?",
-          "publisher": "Outlook India",
+          "url": "https://people.com/samuel-l-jackson-calls-out-nick-fury-absence-from-avengers-movies-12393899",
+          "title": "Samuel L. Jackson Calls Out Marvel Over Lack of Nick Fury in Avengers Movies: ‘They Know How I Feel About It’",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8VP7RdN2mYyUKDwT92U0xFL-kU3C93oRRD0hqUMoqPB2Uw88wtcYLycedlAw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXIwcFYfdPCEL08JFTr-FVE9EjUtci9q-WL-uHwbB1MpZuKWVTYfdYRjeKmSc"
         }
       ]
     },
@@ -221,19 +291,19 @@
       "approx_searches": "10000+",
       "published_at": "2026-12-19T08:10:00Z",
       "related_news_urls": [
-        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
+        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/live-match-blog",
         "https://www.foxsports.com/articles/soccer/india-wins-the-toss-and-will-bowl-against-sri-lanka-in-deciding-cricket-odi-match",
         "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHKZRBsq60ArIGgthmOedrEFyysCKjM1ACmlSRGCDQQQ66LbPeU35LXXihrA",
       "image_credit": "Cricinfo",
       "news": [
         {
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
-          "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/live-match-blog",
+          "title": "Ind vs SL 3rd ODI LIVE - Which way will the series go?",
           "publisher": "Cricinfo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHKZRBsq60ArIGgthmOedrEFyysCKjM1ACmlSRGCDQQQ66LbPeU35LXXihrA"
         },
         {
           "url": "https://www.foxsports.com/articles/soccer/india-wins-the-toss-and-will-bowl-against-sri-lanka-in-deciding-cricket-odi-match",
@@ -283,76 +353,6 @@
           "publisher": "The Washington Post",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKcp8EptvTFb55AnSdmuMqUSKnpdiqdxyE6K4Nj0qpxi_o61HJKnBDE6JNjRQ"
-        }
-      ]
-    },
-    {
-      "query": "moon phase today",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T08:10:00Z",
-      "related_news_urls": [
-        "https://mashable.com/science/moon-phase-today-dec-14-2026",
-        "https://www.theunionstar.com/moon-phase-today-december-14-2026-waxing-crescent-28-illuminated/",
-        "https://www.muscatdaily.com/2026/12/17/moon-reaches-first-quarter-phase-today-showcasing-lunar-craters/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmu9Xb1LxzH_UYv8t8Z7O5rZfWkv7bjILnWwX2urbRf3ewrD1K0UjTfkSEJQ8",
-      "image_credit": "Mashable",
-      "news": [
-        {
-          "url": "https://mashable.com/science/moon-phase-today-dec-14-2026",
-          "title": "Moon phase today: What the Moon will look like on December 14, 2026",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmu9Xb1LxzH_UYv8t8Z7O5rZfWkv7bjILnWwX2urbRf3ewrD1K0UjTfkSEJQ8"
-        },
-        {
-          "url": "https://www.theunionstar.com/moon-phase-today-december-14-2026-waxing-crescent-28-illuminated/",
-          "title": "Moon Phase Today (December 14, 2026): Waxing Crescent — 28% Illuminated",
-          "publisher": "The Union Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ScMheJh1XWezyj9PG6ys5nECEJ1Iqmf3CV7i33-x6feFV1f5DqPMFF69itc"
-        },
-        {
-          "url": "https://www.muscatdaily.com/2026/12/17/moon-reaches-first-quarter-phase-today-showcasing-lunar-craters/",
-          "title": "Moon reaches first-quarter phase today, showcasing lunar craters",
-          "publisher": "Muscat Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5VF3GkAODe3ddmjnW3bEB2jD1OxTm-iF_G_CCEbou2rtAfHOlDi1oroESSXk"
-        }
-      ]
-    },
-    {
-      "query": "pedro pascal",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T08:10:00Z",
-      "related_news_urls": [
-        "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
-        "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table",
-        "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ0ogyGCsSUBVSRnMWS97yD7hxMIe3nwKhD8sHR0lkDP5vUWMbC6Icp1Valb8",
-      "image_credit": "Get Your Comic On",
-      "news": [
-        {
-          "url": "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
-          "title": "\"Super Cupids\": The Fantastic Four and Robert Downey Jr. on Joining the Doomsday Family",
-          "publisher": "Get Your Comic On",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ0ogyGCsSUBVSRnMWS97yD7hxMIe3nwKhD8sHR0lkDP5vUWMbC6Icp1Valb8"
-        },
-        {
-          "url": "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table",
-          "title": "Pedro Pascal Jokes He Made It to Marvel’s “Adults’ Table”",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmOhcCIdgMcUHor0zWHl-ncllrAtxZ_Ghgl8O65LbkRaP7BwCw1q_cG8QlmRo"
-        },
-        {
-          "url": "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/",
-          "title": "Reed Richards actor Pedro Pascal says Marvel would be \"crazy\" not to play off the Mister Fantastic and Doctor Doom comics dynamic in Avengers: Doomsday",
-          "publisher": "GamesRadar+",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNuwy4kYAAlYbAkkHOwi1Z-7M2WShDo365XH_AJSRFAca9AIXk7U2wYXCR8MA"
         }
       ]
     }
