@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T18:30:49.592808Z",
+  "checked_at": "2026-12-19T19:01:02.418448Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "malik willis",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T18:40:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/dolphins-activate-qb-malik-willis-injured-reserve-packers",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-questionable-to-play-in-green-bay",
+        "https://bleacherreport.com/articles/25546964-malik-willis-set-injury-return-latest-nfl-rumors-dolphins-qb1-vs-packers"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSmEkBw3Zisih0yR3beMyIMmK-2gqzKHYuRheo535DLOmmpaBihtfxu1vllFA",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/dolphins-activate-qb-malik-willis-injured-reserve-packers",
+          "title": "NFL Network: Dolphins activate QB Malik Willis from injured reserve ahead of Packers game",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSmEkBw3Zisih0yR3beMyIMmK-2gqzKHYuRheo535DLOmmpaBihtfxu1vllFA"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-questionable-to-play-in-green-bay",
+          "title": "Malik Willis questionable to play in Green Bay",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjfPFrZmNLzaaM423hlxGENF9gRgzC38EdrDNVFOQWn4QiFWa4sOfRr6oVyks"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25546964-malik-willis-set-injury-return-latest-nfl-rumors-dolphins-qb1-vs-packers",
+          "title": "Malik Willis Set for Injury Return, Latest NFL Rumors on Dolphins' QB1 vs. Packers",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5-YuC5cYiSz41SI0jUcryKTckfqpAkI2Qo5czATB0rcdgUlcAuv9NVTmDfYk"
+        }
+      ]
+    },
+    {
+      "query": "strait of hormuz",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T18:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+        "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+        "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVGxwopLpZY0J_1JSteSmw2Rz6uiMY6D4sPoZFrd1YdY9MtUv3V9nS3i-XfJI",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+          "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVGxwopLpZY0J_1JSteSmw2Rz6uiMY6D4sPoZFrd1YdY9MtUv3V9nS3i-XfJI"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+          "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDcG6kEo74CHxp9NlSXDvu329eGKEYB23uHgulcs0DizL6Za-qBsC6XueOe9E"
+        },
+        {
+          "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b",
+          "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfYYyO5oXxKI_Gad84_l8EqONEYqiuOM9UkfaoHWKZwY9S2Qabq9zLyDcN5vs"
+        }
+      ]
+    },
+    {
+      "query": "kiyan anthony",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T18:20:00Z",
+      "related_news_urls": [
+        "https://www.syracuse.com/orangebasketball/2026/12/overheard-after-syracuse-basketballs-clubbing-of-canisius-no-selfishness-on-this-team.html",
+        "https://www.localsyr.com/orange-nation/cuse-crushes-canisius-inside-the-dome/",
+        "https://dailyorange.com/2026/12/syracuse-mens-basketball-mcnamara-likens-white-to-warrick/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlyZc3p6s_q_uG3k7feYZBYBd3hCGqOHnuYCyTShveZLHFGAlC7jLZVXo4b2c",
+      "image_credit": "Syracuse.com",
+      "news": [
+        {
+          "url": "https://www.syracuse.com/orangebasketball/2026/12/overheard-after-syracuse-basketballs-clubbing-of-canisius-no-selfishness-on-this-team.html",
+          "title": "Overheard after Syracuse basketball’s clubbing of Canisius: ‘No selfishness on this team’",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlyZc3p6s_q_uG3k7feYZBYBd3hCGqOHnuYCyTShveZLHFGAlC7jLZVXo4b2c"
+        },
+        {
+          "url": "https://www.localsyr.com/orange-nation/cuse-crushes-canisius-inside-the-dome/",
+          "title": "‘Cuse crushes Canisius inside the Dome",
+          "publisher": "WSYR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnF5n-XviVgsMPjidVywHB5Bl_M85BZRAWjLS2deTpcUB5cBLnIIOScPWmV-U"
+        },
+        {
+          "url": "https://dailyorange.com/2026/12/syracuse-mens-basketball-mcnamara-likens-white-to-warrick/",
+          "title": "McNamara sees shades of Hakim Warrick in Sadiq White Jr. amid Canisius rout",
+          "publisher": "The Daily Orange",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCvOuX0MOeeJVLwVlvRuJZI3C2cAwMitpKD0Udv3yihhQlh8u_-adZOOgCrQ8"
+        }
+      ]
+    },
+    {
+      "query": "iowa coach",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T18:20:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/news/urban-meyer-puts-long-time-iowa-coach-kirk-ferentz-in-the-nick-saban-category/",
+        "https://thespun.com/college-football/urban-meyer-put-1-current-college-football-coach-in-nick-saban-category",
+        "https://awfulannouncing.com/college-football/urban-meyer-kirk-ferentz-nick-saban-category.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr_ddQoCiefwAYyMLK245hU8fSpY6wJ8IELxPHiKQZdQM-j599TQVdIUfKsyY",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/news/urban-meyer-puts-long-time-iowa-coach-kirk-ferentz-in-the-nick-saban-category/",
+          "title": "Urban Meyer puts long-time Iowa coach Kirk Ferentz 'in the Saban category'",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr_ddQoCiefwAYyMLK245hU8fSpY6wJ8IELxPHiKQZdQM-j599TQVdIUfKsyY"
+        },
+        {
+          "url": "https://thespun.com/college-football/urban-meyer-put-1-current-college-football-coach-in-nick-saban-category",
+          "title": "Urban Meyer Put 1 Current College Football Coach In ‘Nick Saban Category’",
+          "publisher": "The Spun",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzWZbmdbznPjZbCvuvxkPO1BjrWxDAfTA2f8ziVQi4LsPnRlQRKtfSi7mCYyo"
+        },
+        {
+          "url": "https://awfulannouncing.com/college-football/urban-meyer-kirk-ferentz-nick-saban-category.html",
+          "title": "Urban Meyer places Kirk Ferentz in ‘the Saban category’ of college coaches",
+          "publisher": "Awful Announcing",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSxsyVN39BNRlk66u8C8UPWW0TKAMw0AjJRX4nUTlpMNti28PmGNs1v5OV4qw"
+        }
+      ]
+    },
     {
       "query": "mr irrelevant",
       "approx_searches": "2000+",
@@ -42,48 +182,153 @@
       ]
     },
     {
-      "query": "cody gakpo",
+      "query": "amber alert florida",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T18:10:00Z",
+      "related_news_urls": [
+        "https://cbs12.com/news/local/missing-11-year-old-port-st-lucie-girl-brittney-ariel-miller-st-lucie-county-sheriffs-office-search-aerial-support-k9-unit-treasure-coast-florida-news-december-19-2026",
+        "https://www.wptv.com/news/local-news/our-community/port-st-lucie/search-underway-for-missing-11-year-old-port-st-lucie-girl-last-seen-in-pajamas",
+        "https://wsvn.com/uncategorized/port-st-lucie-amber-alert/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYGd4OQvCo2-XEPxfOIQhfYVBghVUKftHbuRKCA4aZp7iS1nrR1vNzYd_ngaU",
+      "image_credit": "WPEC",
+      "news": [
+        {
+          "url": "https://cbs12.com/news/local/missing-11-year-old-port-st-lucie-girl-brittney-ariel-miller-st-lucie-county-sheriffs-office-search-aerial-support-k9-unit-treasure-coast-florida-news-december-19-2026",
+          "title": "Deputies deploy aerial support, K-9 unit in search for missing Port St. Lucie girl",
+          "publisher": "WPEC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYGd4OQvCo2-XEPxfOIQhfYVBghVUKftHbuRKCA4aZp7iS1nrR1vNzYd_ngaU"
+        },
+        {
+          "url": "https://www.wptv.com/news/local-news/our-community/port-st-lucie/search-underway-for-missing-11-year-old-port-st-lucie-girl-last-seen-in-pajamas",
+          "title": "Search underway for missing 11-year-old Port St. Lucie girl last seen in pajamas",
+          "publisher": "WPTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-j4hwspoczxQxYim3SrpyFuN5iI_75DdLLFiJdKUiPniXNMrkCGbk7pY5ibs"
+        },
+        {
+          "url": "https://wsvn.com/uncategorized/port-st-lucie-amber-alert/",
+          "title": "Amber Alert issued for 11-year-old girl reported missing out of Port St. Lucie",
+          "publisher": "WSVN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS30W3zWecDN2SQ-MPfvuNFkUZjSnKrTaX0_L95K3QSIjPQcIgOy0-DCl0oWFA"
+        }
+      ]
+    },
+    {
+      "query": "montana tech football game",
       "approx_searches": "200+",
       "published_at": "2026-12-19T18:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7872950/2026/12/18/tottenham-team-news-van-hecke-tonali/",
-        "https://www.tottenhamhotspur.com/news/1271131/de-zerbi-explains-tonali-and-van-heckes-absence",
-        "https://www.football.london/tottenham-hotspur-fc/news/tottenham-press-conference-live-de-35073540"
+        "https://www.krtv.com/college/how-to-watch-the-montana-state-and-montana-tech-football-games-on-saturday-dec-19",
+        "https://www.montanasports.com/college/how-to-watch-the-montana-state-and-montana-tech-playoff-football-games",
+        "https://www.naia.org/news/football/know-before-you-go-2026-naia-football-national-championship-game-in-fort-worth/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7C4Q_K85lYV1p4-LOyhwBB4OW5KNlhwajzR1TRgSO185Et8D9XCYSK2f8owo",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUYEWBuT236eM3I9pDFm504CrMJZI-qbb0wuDmp7_rhjQfXAzhZ0x2OBN80w",
+      "image_credit": "KRTV",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7872950/2026/12/18/tottenham-team-news-van-hecke-tonali/",
-          "title": "Tottenham’s Sandro Tonali, Jan Paul van Hecke to return vs Liverpool, Luca Williams-Barnett rested",
-          "publisher": "The New York Times",
+          "url": "https://www.krtv.com/college/how-to-watch-the-montana-state-and-montana-tech-football-games-on-saturday-dec-19",
+          "title": "How to watch the Montana State and Montana Tech football games on Saturday, Dec. 19",
+          "publisher": "KRTV",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7C4Q_K85lYV1p4-LOyhwBB4OW5KNlhwajzR1TRgSO185Et8D9XCYSK2f8owo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUYEWBuT236eM3I9pDFm504CrMJZI-qbb0wuDmp7_rhjQfXAzhZ0x2OBN80w"
         },
         {
-          "url": "https://www.tottenhamhotspur.com/news/1271131/de-zerbi-explains-tonali-and-van-heckes-absence",
-          "title": "De Zerbi explains Tonali and Van Hecke’s absence against Hull",
-          "publisher": "Tottenham Hotspur",
+          "url": "https://www.montanasports.com/college/how-to-watch-the-montana-state-and-montana-tech-playoff-football-games",
+          "title": "How to watch the Montana State and Montana Tech playoff football games",
+          "publisher": "MontanaSports.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBQDBi0AHsi3PPtQFl_lq6GbkEO3XxkfWitDkV4J9tJHzSzySMOV2mY2RmUys"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmQ7Gwvqz9JcaaKWsBrWPPdtGerzyMgrnPqmsayKvArwYT2eBKRtsj-psyYXA"
         },
         {
-          "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-press-conference-live-de-35073540",
-          "title": "Tottenham press conference LIVE - De Zerbi on Maddison fitness, injury news and transfers",
-          "publisher": "Football London",
+          "url": "https://www.naia.org/news/football/know-before-you-go-2026-naia-football-national-championship-game-in-fort-worth/",
+          "title": "Know Before You Go: 2026 NAIA Football National Championship Game in Fort Worth",
+          "publisher": "NAIA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmeeK3nWw0OOVzYMx0WEW9x09gA07jqzQhbkjAiZsyG5dVp6ZgXuE82mD-BZc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH3GdmjqrTAUcdDT-VRYXJEq1WC8_VB0wI3PiZB40P556xNhlt_rS_t6YviMw"
+        }
+      ]
+    },
+    {
+      "query": "myron gardner",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T18:10:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/watch/video/game-recap-heat-117-clippers-106-dec-18",
+        "https://www.miamiherald.com/sports/nba/miami-heat/article318605817.html",
+        "https://www.sun-sentinel.com/2026/12/18/heat-giannis-bounce-back-with-home-win-streak-at-11-with-117-106-decision-over-clippers/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJ4UCxAb9MpTjdXg8uc_p9Z9jY_LOpp1iCjQ0Q1rkCIiM-ke9_g6Zhh8_BWpE",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/watch/video/game-recap-heat-117-clippers-106-dec-18",
+          "title": "Game Recap: Heat 117, Clippers 106 (Dec. 18)",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJ4UCxAb9MpTjdXg8uc_p9Z9jY_LOpp1iCjQ0Q1rkCIiM-ke9_g6Zhh8_BWpE"
+        },
+        {
+          "url": "https://www.miamiherald.com/sports/nba/miami-heat/article318605817.html",
+          "title": "Heat blows past Clippers to win 11th straight at home. Takeaways and details",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXkHXjSBOg0PwOZhhpzNGy0jU7p7XRlNds6hruZ612ORvVOH4_zsEietSjv_4"
+        },
+        {
+          "url": "https://www.sun-sentinel.com/2026/12/18/heat-giannis-bounce-back-with-home-win-streak-at-11-with-117-106-decision-over-clippers/",
+          "title": "Heat, Giannis bounce back, with home win streak at 11 with 117-106 decision over Clippers",
+          "publisher": "Sun Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxaLaR7VADAXARGaiuxnEu0b999-JYv63rjvzczAOCJC5_7Zle-nkXh1UPWXA"
+        }
+      ]
+    },
+    {
+      "query": "smithson valley football score",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T18:10:00Z",
+      "related_news_urls": [
+        "https://www.kxan.com/news/texas/how-to-watch-lone-star-vs-smithson-valley-in-5a-division-i-football-state-championship/",
+        "https://www.dallasnews.com/high-school-sports/football/article/watch-why-legendary-football-coach-returned-22588765.php",
+        "https://www.ksat.com/sports/big-game-coverage/2026/12/18/smithson-valley-seeks-third-straight-state-football-championship/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCjDXvUL0ZTRZXlvGlPAlI8viJ2gtzNt0Td7OUGdMnsFghzW7SLHjH3mY7rVE",
+      "image_credit": "KXAN Austin",
+      "news": [
+        {
+          "url": "https://www.kxan.com/news/texas/how-to-watch-lone-star-vs-smithson-valley-in-5a-division-i-football-state-championship/",
+          "title": "Watch live: Lone Star vs. Smithson Valley in 5A Division I football state championship",
+          "publisher": "KXAN Austin",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCjDXvUL0ZTRZXlvGlPAlI8viJ2gtzNt0Td7OUGdMnsFghzW7SLHjH3mY7rVE"
+        },
+        {
+          "url": "https://www.dallasnews.com/high-school-sports/football/article/watch-why-legendary-football-coach-returned-22588765.php",
+          "title": "Video: Can Frisco Lone Star avenge last year's state title loss?",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpfiuiF0wTz07i0Rk-i1qbBGN1IIBNSwM--38oO-x6iW39W6POqD9mKd_HTWI"
+        },
+        {
+          "url": "https://www.ksat.com/sports/big-game-coverage/2026/12/18/smithson-valley-seeks-third-straight-state-football-championship/",
+          "title": "Smithson Valley seeks third straight state football championship",
+          "publisher": "KSAT",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8JtnL3emMkcynk7TapgPQNJJea0Fzm2Hw_DhJKB0S-txnLDJw_m4nXB3Se9I"
         }
       ]
     },
     {
       "query": "south carolina vs maryland",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-19T18:00:00Z",
       "related_news_urls": [
         "https://247sports.com/college/south-carolina/article/preview-south-carolina-gamecocks-basketball-maryland-terrapins-294585394/",
-        "https://gamecocksonline.com/news/2026/12/18/south-carolina-faces-maryland-in-battle-in-baltimore/",
-        "https://www.testudotimes.com/maryland-terps-basketball/97168/maryland-mens-basketball-vs-south-carolina-preview"
+        "https://www.testudotimes.com/maryland-terps-basketball/97185/maryland-mens-basketball-vs-south-carolina-game-thread-updates-highlights-more",
+        "https://gamecocksonline.com/news/2026/12/18/south-carolina-faces-maryland-in-battle-in-baltimore/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREutVZxuYvVyqmx4cFA0UdM_azY8fiP4PUCiNxv5m6leSWkjZDspe9zvXrank",
       "image_credit": "247Sports",
@@ -96,263 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREutVZxuYvVyqmx4cFA0UdM_azY8fiP4PUCiNxv5m6leSWkjZDspe9zvXrank"
         },
         {
+          "url": "https://www.testudotimes.com/maryland-terps-basketball/97185/maryland-mens-basketball-vs-south-carolina-game-thread-updates-highlights-more",
+          "title": "Maryland men’s basketball vs. South Carolina game thread: updates, highlights & more",
+          "publisher": "Testudo Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOU8hZIQQblSNIls8M6cF3DhrirRbLVZVZQ6_a55-FKlJe9PDaArQ3xZDsmyU"
+        },
+        {
           "url": "https://gamecocksonline.com/news/2026/12/18/south-carolina-faces-maryland-in-battle-in-baltimore/",
           "title": "South Carolina Faces Maryland in Battle in Baltimore",
           "publisher": "University of South Carolina Athletics",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNO6k9PCyNyVB3t0spl5MsssANQEdD7drkdViXj34A7hOzncLjddI4GXZjmus"
-        },
-        {
-          "url": "https://www.testudotimes.com/maryland-terps-basketball/97168/maryland-mens-basketball-vs-south-carolina-preview",
-          "title": "Maryland men’s basketball vs. South Carolina preview",
-          "publisher": "Testudo Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk0UNnuIx4t0gc7YnX0ZnNQb8LtLTM13FLP27-5ZEsHm2ln4NXbC8MIKyePa8"
-        }
-      ]
-    },
-    {
-      "query": "montana tech football",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T17:50:00Z",
-      "related_news_urls": [
-        "https://www.naia.org/news/football/know-before-you-go-2026-naia-football-national-championship-game-in-fort-worth/",
-        "https://apnews.com/article/naia-allamerica-team-5df58101ad90707949efbb7cec8ea48e",
-        "https://www.kpax.com/college/how-to-watch-the-montana-state-and-montana-tech-football-games-on-saturday-dec-19"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH3GdmjqrTAUcdDT-VRYXJEq1WC8_VB0wI3PiZB40P556xNhlt_rS_t6YviMw",
-      "image_credit": "NAIA",
-      "news": [
-        {
-          "url": "https://www.naia.org/news/football/know-before-you-go-2026-naia-football-national-championship-game-in-fort-worth/",
-          "title": "Know Before You Go: 2026 NAIA Football National Championship Game in Fort Worth",
-          "publisher": "NAIA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH3GdmjqrTAUcdDT-VRYXJEq1WC8_VB0wI3PiZB40P556xNhlt_rS_t6YviMw"
-        },
-        {
-          "url": "https://apnews.com/article/naia-allamerica-team-5df58101ad90707949efbb7cec8ea48e",
-          "title": "Indiana Wesleyan, Montana Tech enter title game with 3 players each on AP NAIA All-America 1st team",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOi3FOuG-7Ui6C_ojxq9nLuR8Z4ESZ37WRAYcdNeAI0ikd3UJ573-7XpL2e0o"
-        },
-        {
-          "url": "https://www.kpax.com/college/how-to-watch-the-montana-state-and-montana-tech-football-games-on-saturday-dec-19",
-          "title": "How to watch the Montana State and Montana Tech football games on Saturday, Dec. 19",
-          "publisher": "KPAX News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUYEWBuT236eM3I9pDFm504CrMJZI-qbb0wuDmp7_rhjQfXAzhZ0x2OBN80w"
-        }
-      ]
-    },
-    {
-      "query": "virgil van dijk",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T17:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7872892/2026/12/18/van-dijk-injury-liverpool-tottenham-gravenberch/",
-        "https://sports.yahoo.com/soccer/articles/iraola-tottenham-test-van-dijk-143323389.html",
-        "https://www.aol.com/articles/iraola-injuries-nyoni-spurs-143308000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7cDiycNTFY4mSTxAwF-JLGL4ynIrs4JM5ACVl-OVMgrjgGRB01GBrwm_QWnk",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7872892/2026/12/18/van-dijk-injury-liverpool-tottenham-gravenberch/",
-          "title": "Virgil van Dijk unlikely to make Liverpool injury return against Tottenham, says Andoni Iraola",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7cDiycNTFY4mSTxAwF-JLGL4ynIrs4JM5ACVl-OVMgrjgGRB01GBrwm_QWnk"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/iraola-tottenham-test-van-dijk-143323389.html",
-          "title": "Iraola on Tottenham Test, Van Dijk & Gravenberch Fitness and January Transfers",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqzEQfZEZ2STNrTOwogJQ3EKCfOylUJTJF23Olez3Ne3VR1TiMc0K92Rb2hvo"
-        },
-        {
-          "url": "https://www.aol.com/articles/iraola-injuries-nyoni-spurs-143308000.html",
-          "title": "Iraola on injuries, Nyoni and Spurs",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlZcV250VBXT42AoZHbf7QMby-om3tctibdNcX07BwM9Pwk-iJiYaHhgfbHbU"
-        }
-      ]
-    },
-    {
-      "query": "christian pulisic",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T17:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
-        "https://www.marca.com/en/soccer/serie-a/milan-como/2026/12/19/01_0107_20261219_120_1065-live.html",
-        "https://sports.yahoo.com/soccer/articles/pulisic-rises-occasion-again-against-180200437.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPBcoL1srQpMP5lqK0wZkMFN1VsLy3s4erSbu3F3dZgq10-k-5ZnNz2gzsMqM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
-          "title": "USMNT star Christian Pulisic scores 50th goal for AC Milan against Como",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPBcoL1srQpMP5lqK0wZkMFN1VsLy3s4erSbu3F3dZgq10-k-5ZnNz2gzsMqM"
-        },
-        {
-          "url": "https://www.marca.com/en/soccer/serie-a/milan-como/2026/12/19/01_0107_20261219_120_1065-live.html",
-          "title": "Milan - Como LIVE. Serie A latest updates",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/pulisic-rises-occasion-again-against-180200437.html",
-          "title": "🇺🇸 Pulisic rises to occasion again against top competition",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROSpK4FY61JrSOarJbrn4YuI4LI7SD4I1Yt56fcBbeM_fpNTAb4r4u2OJW7Vs"
-        }
-      ]
-    },
-    {
-      "query": "flames vs panthers",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T17:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/news/calgary-flames-florida-panthers-game-preview-december-19-2026",
-        "https://sports.yahoo.com/nhl/articles/matthew-tkachuk-brad-marchand-return-175027579.html",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-florida-panthers-prediction-odds-2026-12-19/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/calgary-flames-florida-panthers-game-preview-december-19-2026",
-          "title": "Flames at Panthers projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/matthew-tkachuk-brad-marchand-return-175027579.html",
-          "title": "Matthew Tkachuk, Brad Marchand Return To Panthers Lineup Against Calgary",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMLXSrVBHEMCpTO2-jPx32XuxexKOyOnUyystIglEpcG0HLKVY93vs8UyZUeQ"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-florida-panthers-prediction-odds-2026-12-19/",
-          "title": "Calgary Flames vs Florida Panthers Prediction, Picks & Odds | 19 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAwQZkjE87ApqJpcinTi7W2IdqlxNudnkPDWIWvHzoiZK6gcuRCwnUYUZyUGg"
-        }
-      ]
-    },
-    {
-      "query": "taylor sheridan new streaming show",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T17:40:00Z",
-      "related_news_urls": [
-        "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html",
-        "https://www.wsj.com/arts-culture/television/frisco-king-review-samuel-l-jackson-comes-to-texas-b9074445",
-        "https://people.com/meet-the-frisco-king-cast-12368617"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoi9yapRwQmDeX4Vr_6dlwUbxLN-_-xpHWydEZ0Qea707u_DOQSYtj3Y77hsg",
-      "image_credit": "Slate",
-      "news": [
-        {
-          "url": "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html",
-          "title": "He’s One of the Biggest Names in TV. His Shows Are a Hit With One Demographic in Particular. I Think I Know Why.",
-          "publisher": "Slate",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoi9yapRwQmDeX4Vr_6dlwUbxLN-_-xpHWydEZ0Qea707u_DOQSYtj3Y77hsg"
-        },
-        {
-          "url": "https://www.wsj.com/arts-culture/television/frisco-king-review-samuel-l-jackson-comes-to-texas-b9074445",
-          "title": "‘Frisco King’ Review: Samuel L. Jackson Comes to Texas",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQad4epma8PUL6rmo4msLpxvIAX76NwmHmUnoid5RQa_MtnSkuO42A1FatSM-g"
-        },
-        {
-          "url": "https://people.com/meet-the-frisco-king-cast-12368617",
-          "title": "Meet the Cast of Taylor Sheridan’s Newest Spinoff, ‘Frisco King’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh-i6Z_jyMD-XuiJOfanLdZ3nnu0qUssFI61c5OG5_sht60rsVqrATH00K_gk"
-        }
-      ]
-    },
-    {
-      "query": "wsl",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T17:40:00Z",
-      "related_news_urls": [
-        "https://www.surfer.com/news/olympic-gold-medalist-kauli-vaast-2026-wsl-rookie-of-the-year",
-        "https://www.khon2.com/sports/world-surf-league-announces-2027-championship-tour-schedule-ending-at-pipeline/",
-        "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB-s4CibjDyz0kxPZRSjulUgDNPRpPOvupqzc72AbvDnwUmzR1cL86uf7US80",
-      "image_credit": "SURFER Magazine",
-      "news": [
-        {
-          "url": "https://www.surfer.com/news/olympic-gold-medalist-kauli-vaast-2026-wsl-rookie-of-the-year",
-          "title": "Olympic Gold Medalist Earns 2026 WSL Rookie of the Year",
-          "publisher": "SURFER Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB-s4CibjDyz0kxPZRSjulUgDNPRpPOvupqzc72AbvDnwUmzR1cL86uf7US80"
-        },
-        {
-          "url": "https://www.khon2.com/sports/world-surf-league-announces-2027-championship-tour-schedule-ending-at-pipeline/",
-          "title": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline",
-          "publisher": "KHON2",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv2KlAfcsp8Z-qFrWgl1l5qNShwWbqb1E98isuVKGNe_-hsGDUVF0InA8wrZ4"
-        },
-        {
-          "url": "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/",
-          "title": "World Surf League Announces 2027 Championship Tour Schedule",
-          "publisher": "Surf News Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB298xi-z4dJl8xjIxuSdBxXe531SrH1eYrGAk9w1ci8LNGS0y2kPo6vnPzcI"
-        }
-      ]
-    },
-    {
-      "query": "ferris state football game today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T17:40:00Z",
-      "related_news_urls": [
-        "https://www.detroitnews.com/story/sports/college/2026/12/18/ferris-state-detroit-jarvis-windom-division-2-national-championship-game-harding/93291019007/",
-        "https://www.ncaa.com/news/football/article/2026-12-12/how-ferris-state-harding-set-rematch-dii-football-championship",
-        "https://www.mlive.com/sports/2026/12/planes-buses-and-bulldog-pride-ferris-state-superfans-head-to-texas-for-title-game.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWMMWzCi-ADFrKjyG4zE0oYQU6ThaTDbO7bBR7UAwiHKFXvbJTUVC7Jfk3bZc",
-      "image_credit": "The Detroit News",
-      "news": [
-        {
-          "url": "https://www.detroitnews.com/story/sports/college/2026/12/18/ferris-state-detroit-jarvis-windom-division-2-national-championship-game-harding/93291019007/",
-          "title": "Detroit Cass Tech alum front and center as Ferris State goes for fifth title",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWMMWzCi-ADFrKjyG4zE0oYQU6ThaTDbO7bBR7UAwiHKFXvbJTUVC7Jfk3bZc"
-        },
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-12/how-ferris-state-harding-set-rematch-dii-football-championship",
-          "title": "How Ferris State, Harding set up a rematch for the DII football championship",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8OKHDa5aDDC2Qx1xJvtZwg7g3_KSWdu5XzAgyquJG2fCXek6Bye9tFd-kUGo"
-        },
-        {
-          "url": "https://www.mlive.com/sports/2026/12/planes-buses-and-bulldog-pride-ferris-state-superfans-head-to-texas-for-title-game.html",
-          "title": "Planes, buses and Bulldog pride: Ferris State superfans head to Texas for title game",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsnUBHsQUquBqPJhp9WM_DWXNUOZ7oLLfLHYdeK7zrTncjhBpgiMgI23Dh4qc"
         }
       ]
     }
