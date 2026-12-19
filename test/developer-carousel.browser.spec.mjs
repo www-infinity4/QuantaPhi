@@ -78,3 +78,24 @@ test('developer navigation keeps current card immediately next to arrows on phon
  const gap=await stage.evaluate(el=>el.getBoundingClientRect().top-document.querySelector('#developerCarousel .developer-controls').getBoundingClientRect().bottom);
  expect(gap).toBeLessThan(100);
 });
+
+
+test('mobile homepage section directory reaches original developer and Crusher surfaces without long scrolling',async({page})=>{
+ await page.setViewportSize({width:360,height:800});
+ await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+ const directory=page.locator('#homeSectionDirectory');
+ await expect(directory).toBeVisible();
+ const bounds=await directory.boundingBox();
+ expect(bounds.x).toBeGreaterThanOrEqual(0);
+ expect(bounds.x+bounds.width).toBeLessThanOrEqual(361);
+ await expect(directory.locator('[data-oracle-spotlight="phiChannelCards"]')).toBeVisible();
+ await expect(directory.locator('[data-oracle-spotlight="xSpacesQuickCard"]')).toBeVisible();
+ await directory.getByRole('link',{name:/Developer carousel/}).click();
+ await expect(page.locator('#developerCardStage')).toBeVisible();
+ await directory.getByRole('button',{name:'Bitcoin Crusher'}).click();
+ await expect(page.locator('#quantaCrusherInline')).toBeVisible();
+ await expect(page.locator('#quantaCrusherFrame')).toHaveAttribute('src',/bitcoin-crusher/);
+ await expect(directory.getByRole('button',{name:'Bitcoin Crusher'})).toHaveAttribute('aria-expanded','true');
+ await page.locator('#closeInlineCrusher').click();
+ await expect(directory.getByRole('button',{name:'Bitcoin Crusher'})).toHaveAttribute('aria-expanded','false');
+});
