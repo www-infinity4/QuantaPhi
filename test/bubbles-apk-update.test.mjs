@@ -142,3 +142,18 @@ test('server-only read planner and signed bridge validate but cannot publish an 
     assert.equal(apkVerificationMode([...paths, extra]), 'release');
   }
 });
+
+test('remote tool guidance builds Android without claiming an APK release', () => {
+  const paths = [
+    'workers/bubbles-tools/capability-directory.mjs',
+    'test/bubbles-native-tool-guidance.test.mjs',
+    'work/unfinished/TICKET-1231-GUIDANCE.md',
+    '.github/scripts/verify-bubbles-apk-update.mjs',
+    'test/bubbles-apk-update.test.mjs',
+  ];
+  assert.equal(apkVerificationMode(paths), 'build-only');
+  for (const extra of ['bubbles-ai.js', 'android/bubbles-overlay/app/build.gradle',
+    'workers/bubbles-tools/unknown.mjs', 'work/unfinished/unknown.md']) {
+    assert.equal(apkVerificationMode([...paths, extra]), 'release');
+  }
+});
