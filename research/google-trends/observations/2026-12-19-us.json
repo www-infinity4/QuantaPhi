@@ -3,41 +3,286 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T16:01:19.735305Z",
+  "checked_at": "2026-12-19T16:31:05.421885Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "xbox game pass games",
+      "query": "antonee robinson",
       "approx_searches": "200+",
-      "published_at": "2026-12-19T15:40:00Z",
+      "published_at": "2026-12-19T16:10:00Z",
       "related_news_urls": [
-        "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-        "https://www.purexbox.com/news/2026/12/six-bethesda-dlcs-are-now-available-on-xbox-game-pass",
-        "https://www.notebookcheck.net/Xbox-Game-Pass-just-added-six-DLC-packs-for-Bethesda-games-including-Starfield-DOOM-Eternal-and-more.1481918.0.html"
+        "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+        "https://www.si.com/soccer/1-1-sometimes-10-mauricio-pochettino-numbers-add-up-man-utd",
+        "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrJJqY7rhd98LuhQKCY1DL3lzY3ibJq1EZBPZpVgzsSCozCThBqn0HZN8UJzI",
-      "image_credit": "XBOX Wire",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc74UMOorjex4-cmo48NFXbR0c1tIcPcEu7q7eK7S9UkrPO8nqasgMW0EN0xE",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-          "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
-          "publisher": "XBOX Wire",
+          "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+          "title": "Pochettino: Transfers not 'the only way' to save Man United",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrJJqY7rhd98LuhQKCY1DL3lzY3ibJq1EZBPZpVgzsSCozCThBqn0HZN8UJzI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc74UMOorjex4-cmo48NFXbR0c1tIcPcEu7q7eK7S9UkrPO8nqasgMW0EN0xE"
         },
         {
-          "url": "https://www.purexbox.com/news/2026/12/six-bethesda-dlcs-are-now-available-on-xbox-game-pass",
-          "title": "Six Bethesda DLCs Are Now Available On Xbox Game Pass",
-          "publisher": "Pure Xbox",
+          "url": "https://www.si.com/soccer/1-1-sometimes-10-mauricio-pochettino-numbers-add-up-man-utd",
+          "title": "‘1+1 Is Sometimes 10’—Do Mauricio Pochettino’s Numbers Add Up for Man Utd?",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQEfkAztvQ9wyw2uwH3dgF7QR0dwyc-19kJfOjHb1YKd8c65um0vqRgIlPpXw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRThWjnpRHM_lg_pWBnOjS2ZkjB90LChImjpMJDRayhK_vh-VtbivSmKW_R1RA"
         },
         {
-          "url": "https://www.notebookcheck.net/Xbox-Game-Pass-just-added-six-DLC-packs-for-Bethesda-games-including-Starfield-DOOM-Eternal-and-more.1481918.0.html",
-          "title": "Xbox Game Pass just added six DLC packs for Bethesda games, including Starfield, DOOM Eternal, and more",
-          "publisher": "Notebookcheck",
+          "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+          "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVUIoM9OMSmuxbhZGWwHt0rEgIpz3OCIkl-2T7rnysxz7CgzHk1XNDzrcNxqw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf1vqlah8IzQZHpM5BdhJM8Q3qxLzwDFlylbOo3m6B8Nf4LAg9q96Qf0S1xI4"
+        }
+      ]
+    },
+    {
+      "query": "bruins vs devils",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T16:00:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/bruins/news/need-to-know-bruins-at-devils-x5187",
+        "https://sports.yahoo.com/nhl/articles/bruins-face-nhl-superstar-nearly-151429205.html",
+        "https://www.docsports.com/free-picks/nhl-hockey/2026/boston-bruins-vs-new-jersey-devils-prediction-12-19-2026-nhl-picks-best-bets-odds.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtZGTxPiucoG5Ft4lB9U0qOw_4WUuOI6JveFRKo-bMADCsFG8un07L0b0Z5o0",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-at-devils-x5187",
+          "title": "Need to Know: Bruins at Devils",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtZGTxPiucoG5Ft4lB9U0qOw_4WUuOI6JveFRKo-bMADCsFG8un07L0b0Z5o0"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/bruins-face-nhl-superstar-nearly-151429205.html",
+          "title": "Bruins Face NHL Superstar Who Has Been Nearly Unbeatable Since Trade",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTYhbGq1b56KSyM6otVlfGUxTngeHqKiuR4FFlV5PSgSD2D-tC_vOuvngCYcg"
+        },
+        {
+          "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/boston-bruins-vs-new-jersey-devils-prediction-12-19-2026-nhl-picks-best-bets-odds.html",
+          "title": "Boston Bruins vs New Jersey Devils Prediction, 12/19/2026 NHL Picks, Best Bets & Odds",
+          "publisher": "Doc's Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWiZ9YKrCIcz0MNlDqgDAOEAEW-pRTpuHrCN12U0-kH5U5XeLQXPzsxcSJKB4"
+        }
+      ]
+    },
+    {
+      "query": "candace parker",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T16:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/wnba/articles/former-sparks-teammate-candace-parker-150039359.html",
+        "https://www.hitc.com/becky-bonner-expected-to-follow-recent-wnba-trend-with-fever-head-coach-move/",
+        "https://lindyssports.com/wnba/linda-cohn-aliyah-boston-becky-bonner-fever-gm"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_-tEo7zsCxXaV4B2eI3evhOWa35mcefexrB1r_V3vocqH18LhPS5HKwx4c6g",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/former-sparks-teammate-candace-parker-150039359.html",
+          "title": "Former Sparks Teammate Candace Parker Makes Personal Admission About Lisa Leslie",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_-tEo7zsCxXaV4B2eI3evhOWa35mcefexrB1r_V3vocqH18LhPS5HKwx4c6g"
+        },
+        {
+          "url": "https://www.hitc.com/becky-bonner-expected-to-follow-recent-wnba-trend-with-fever-head-coach-move/",
+          "title": "Becky Bonner expected to follow recent WNBA trend with Fever head coach move",
+          "publisher": "HITC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1nHgo-GdX88DtmhJhvucv9YVdYQeOCDbufKDhKhJuDAOtbeZgw-zIe-YX5PY"
+        },
+        {
+          "url": "https://lindyssports.com/wnba/linda-cohn-aliyah-boston-becky-bonner-fever-gm",
+          "title": "Aliyah Boston’s cryptic remark on Fever GM sparks Linda Cohn reaction",
+          "publisher": "Lyndy's Sports Annuals",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4j9iiIlMikAuOTEst4cpQOjSoxTaW7-6mj7gOQJ0cla7pkDZSLcgjAsTNRpk"
+        }
+      ]
+    },
+    {
+      "query": "aja wilson",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T16:00:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-sports/aja-wilson-gets-right-asked-irks-hear-caitlin-clark-called-face-wnba",
+        "https://www.cnbc.com/video/2026/12/17/wnba-superstar-aja-wilson-on-the-leagues-future-her-three-dogs-and-caitlin-clark.html",
+        "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/17/caitlin-clark-popularity-does-not-bother-aja-wilson-a-wnba-mvp/93283166007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzVVAO8mQkbcezEFPo_A5Vb7CJ2D5Nh9yzwnRwd6TWTUhZDjHmoRY1ikLNuQU",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-sports/aja-wilson-gets-right-asked-irks-hear-caitlin-clark-called-face-wnba",
+          "title": "A'ja Wilson gets it right when asked if it irks her to hear Caitlin Clark called the face of the WNBA",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzVVAO8mQkbcezEFPo_A5Vb7CJ2D5Nh9yzwnRwd6TWTUhZDjHmoRY1ikLNuQU"
+        },
+        {
+          "url": "https://www.cnbc.com/video/2026/12/17/wnba-superstar-aja-wilson-on-the-leagues-future-her-three-dogs-and-caitlin-clark.html",
+          "title": "WNBA Superstar A'ja Wilson on the league's future, her three dogs, and Caitlin Clark",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeVT-li2D8Ky_lKf6dFtj3U-PjJ5CrSl6T6JgrMqkDwc4hbujbV3TtgAmV0TM"
+        },
+        {
+          "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/17/caitlin-clark-popularity-does-not-bother-aja-wilson-a-wnba-mvp/93283166007/",
+          "title": "WNBA MVP A'ja Wilson on her relationship with Caitlin Clark: 'It has no reason to irk me'",
+          "publisher": "IndyStar",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5LRldglHzvf8VelZBIiFnjDIu88O4eQjqF--mVEhuXV8krRLpT2r1XT7hDgg"
+        }
+      ]
+    },
+    {
+      "query": "george macintyre",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T16:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/qb-matchup-tennessee-vs-iowa-113449230.html",
+        "https://247sports.com/college/tennessee/article/george-macintyre-tennessee-football-ive-never-seen-him-so-locked-in-qb-shows-growth-through-season-of-change-ready-for-cfp-294465497/",
+        "https://atozsports.com/nashville/volunteers/vols-fans-david-sanders-george-macintyre-tennessee-playoff-game-iowa/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDoxM10SKGO_nDHR-B69bKWAhpp5Mv_D4u0x7-vwk8uOB0ixjzBw6b5yxeuMo",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/qb-matchup-tennessee-vs-iowa-113449230.html",
+          "title": "The QB Matchup for Tennessee vs. Iowa is rooted in Middle Tennessee",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDoxM10SKGO_nDHR-B69bKWAhpp5Mv_D4u0x7-vwk8uOB0ixjzBw6b5yxeuMo"
+        },
+        {
+          "url": "https://247sports.com/college/tennessee/article/george-macintyre-tennessee-football-ive-never-seen-him-so-locked-in-qb-shows-growth-through-season-of-change-ready-for-cfp-294465497/",
+          "title": "‘I’ve never seen him so locked in’: MacIntyre shows growth through season of change, ready for CFP",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx81H5wNB4Ee4jfcyuhgt2IfIQRd3rViXqK2xXBUlVH809McB5EieuL6RpIMc"
+        },
+        {
+          "url": "https://atozsports.com/nashville/volunteers/vols-fans-david-sanders-george-macintyre-tennessee-playoff-game-iowa/",
+          "title": "Vols fans are feeling some kind of way after hearing what left tackle David Sanders said about George MacIntyre ahead of Tennessee's playoff game against Iowa",
+          "publisher": "A to Z Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStreDXbjk7yWF-QN5_1sh6lp3CD_KXBHzQhfV43NjN74O6b3vgiJzfJQc9jVw"
+        }
+      ]
+    },
+    {
+      "query": "erling haaland",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T16:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7865516/2026/12/16/manchester-city-what-should-punishment-be/",
+        "https://www.bbc.com/sport/football/articles/c804www9gqpwo",
+        "https://www.si.com/soccer/erling-haaland-sanction-threat-impact-man-city-january-transfer-window"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuMEPtJ_UWhOnf-l3qWc0Uadp_PrbTCeu0SQUdHO168T4VRNq2-DsZCHVP-IY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7865516/2026/12/16/manchester-city-what-should-punishment-be/",
+          "title": "If Manchester City’s appeal fails, what should their punishment be? - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuMEPtJ_UWhOnf-l3qWc0Uadp_PrbTCeu0SQUdHO168T4VRNq2-DsZCHVP-IY"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/articles/c804www9gqpwo",
+          "title": "Man City: Enzo Maresca says players will be 'very happy' to join in January",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrmQNf4WFTrNtbZAGHwaNGmC7Jc4z5zcedETukLwSVQ2cArW37H3_adoAn2-c"
+        },
+        {
+          "url": "https://www.si.com/soccer/erling-haaland-sanction-threat-impact-man-city-january-transfer-window",
+          "title": "How Erling Haaland, Sanction Threat Will Impact Man City’s January Transfer Window",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-UxgXEcyh1gs6ih1d7BH4zm7G5SVBACEHwLACjQRvcvoJGuSqc9ZieZMJQ_Q"
+        }
+      ]
+    },
+    {
+      "query": "tennessee football schedule",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T15:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+        "https://247sports.com/college/tennessee/article/govols247-podcast-what-weve-learned-about-iowa-tennessee-this-week-vols-release-2027-schedule-josh-heupel-kirk-ferentz-294491051/",
+        "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+          "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4"
+        },
+        {
+          "url": "https://247sports.com/college/tennessee/article/govols247-podcast-what-weve-learned-about-iowa-tennessee-this-week-vols-release-2027-schedule-josh-heupel-kirk-ferentz-294491051/",
+          "title": "GoVols247 Podcast: What we've learned about Iowa-Tennessee this week, Vols release 2027 schedule",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbgBysGGnVzAyoJAkZ8iXlHWtdL2e44KTiUCtv8xYjwMlcKx2FSS2-dCg67bw"
+        },
+        {
+          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule",
+          "title": "SEC releases 2027 football schedule",
+          "publisher": "Southeastern Conference",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6gaLoTnJjyKRYhmqCPt_qUKaEZeDXUq9LdlRbB4lUStVrQU-pbmvsTqFIlE4"
+        }
+      ]
+    },
+    {
+      "query": "knoxville tn weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:50:00Z",
+      "related_news_urls": [
+        "https://www.wate.com/news/knox-county-news/kcso-truck-drives-into-knox-county-where-two-were-sleeping-inside/",
+        "https://www.newsbreak.com/wate-1589965/5079075636057-kcso-truck-drives-into-knox-county-home-where-two-were-sleeping-inside",
+        "https://hoodline.com/2026/12/truck-plows-into-knox-county-home-wall-collapses-onto-sleeping-couple/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREDRMKooA3P2jafVnvkBzNlH7vJXESzObAvBhTwIJq9Bf6q4joS6g_BYNj6LU",
+      "image_credit": "WATE 6 On Your Side",
+      "news": [
+        {
+          "url": "https://www.wate.com/news/knox-county-news/kcso-truck-drives-into-knox-county-where-two-were-sleeping-inside/",
+          "title": "KCSO: Truck drives into Knox County home where two were sleeping inside",
+          "publisher": "WATE 6 On Your Side",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREDRMKooA3P2jafVnvkBzNlH7vJXESzObAvBhTwIJq9Bf6q4joS6g_BYNj6LU"
+        },
+        {
+          "url": "https://www.newsbreak.com/wate-1589965/5079075636057-kcso-truck-drives-into-knox-county-home-where-two-were-sleeping-inside",
+          "title": "KCSO: Truck drives into Knox County home where two were sleeping inside",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBYO0BSrSCq3YzkFauaQaT5YHWc7m4dgBgzzarHkPKhD31SYPVsLoWJCrRi84"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/truck-plows-into-knox-county-home-wall-collapses-onto-sleeping-couple/",
+          "title": "Truck Plows Into Knox County Home, Wall Collapses Onto Sleeping Couple",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRVtZi843d_h8BLsswxaaomTaWnd-EbGwBFW3uGuI6PtTIHdG6wz0sYqm31Uo"
         }
       ]
     },
@@ -77,282 +322,37 @@
       ]
     },
     {
-      "query": "al qadsiah vs al-ahli",
+      "query": "hull city",
       "approx_searches": "500+",
-      "published_at": "2026-12-19T15:30:00Z",
+      "published_at": "2026-12-19T15:40:00Z",
       "related_news_urls": [
-        "https://www.goal.com/en/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
-        "https://www.yardbarker.com/soccer/articles/medical_report_to_decide_al_ahli_players_fate_before_kuwait_trip/s1_17790_44720861",
-        "https://www.goal.com/en/news/from-pitch-to-hospital-shock-blow-for-bosic-s-al-ahli-ahead-of-saudi-super-cup/blt1ead102a4e7d7dcf"
+        "https://www.cumhuriyet.com.tr/spor/premier-lig-de-hull-city-firtinasi-ingiliz-basinindan-manchester-city-ye-uyari-2566053",
+        "https://www.milligazete.com.tr/hull-city-afc-hangi-ulkenin-takimi-hangi-sehirde-kuruldu-kurulus-yili-ve-kulup-renkleri",
+        "https://www.ensondakika.com.tr/manchester-city-hull-city-macinda-gol-enzo-fernandez-42-dakika/765908/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbzgR9pNVN0SN4VW-Mt_0kJqnVr8tdxMTP1YETT-VHMiVvfCToqRZ6tG7J_UU",
-      "image_credit": "Goal.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSoiyWpMEtphdgaG5E90aRibvQSTYPKAIKP_KUrQDfGiR9vMNgEnICxLjCY7I",
+      "image_credit": "Cumhuriyet",
       "news": [
         {
-          "url": "https://www.goal.com/en/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
-          "title": "A sacrifice that cost him the Super Cup: injury rules Edouard Mendy out of Al-Ahli's clash with Al-Qadsiah",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbzgR9pNVN0SN4VW-Mt_0kJqnVr8tdxMTP1YETT-VHMiVvfCToqRZ6tG7J_UU"
-        },
-        {
-          "url": "https://www.yardbarker.com/soccer/articles/medical_report_to_decide_al_ahli_players_fate_before_kuwait_trip/s1_17790_44720861",
-          "title": "Medical report to decide Al-Ahli player's fate before Kuwait trip",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTal91Cjvzms2B8iNggBW3nJPAxIrfYWJ_2qFf2ReDh9KGHuR_wBf2-RdkgGn4"
-        },
-        {
-          "url": "https://www.goal.com/en/news/from-pitch-to-hospital-shock-blow-for-bosic-s-al-ahli-ahead-of-saudi-super-cup/blt1ead102a4e7d7dcf",
-          "title": "From pitch to hospital: shock blow for Bosic's Al-Ahli ahead of Saudi Super Cup",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Fn_BBydg466YIshZPF97m9cGXZiBzTX7xJD9Lm0v3czjVVB8aBemEgGc2rE"
-        }
-      ]
-    },
-    {
-      "query": "galatasaray - alanyaspor",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T15:30:00Z",
-      "related_news_urls": [
-        "https://www.sporx.com/galatasaray-alanyaspor-11-ler-SXHBQ1187169SXQ",
-        "https://www.cumhuriyet.com.tr/spor/okan-buruk-tan-sakatlik-aciklamasi-bu-nedenle-bugun-kadromuzda-yer-almiyor-2566382",
-        "https://www.ntv.com.tr/sporskor/osimhensiz-galatasaray-alanya-karsisinda-11de-surpriz-1756227"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiZYAlEBqO55kyeg1E1Gw-HPqF7uelc18BUxhwgvYl61H1Ru-Auk1IFbpjz14",
-      "image_credit": "Sporx.com",
-      "news": [
-        {
-          "url": "https://www.sporx.com/galatasaray-alanyaspor-11-ler-SXHBQ1187169SXQ",
-          "title": "Galatasaray - Alanyaspor: 11'ler",
-          "publisher": "Sporx.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiZYAlEBqO55kyeg1E1Gw-HPqF7uelc18BUxhwgvYl61H1Ru-Auk1IFbpjz14"
-        },
-        {
-          "url": "https://www.cumhuriyet.com.tr/spor/okan-buruk-tan-sakatlik-aciklamasi-bu-nedenle-bugun-kadromuzda-yer-almiyor-2566382",
-          "title": "Okan Buruk'tan sakatlık açıklaması: 'Bu nedenle bugün kadromuzda yer almıyor'",
+          "url": "https://www.cumhuriyet.com.tr/spor/premier-lig-de-hull-city-firtinasi-ingiliz-basinindan-manchester-city-ye-uyari-2566053",
+          "title": "Premier Lig'de Hull City fırtınası: İngiliz basınından Manchester City'ye uyarı",
           "publisher": "Cumhuriyet",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5CAedvFa2BROdyMunnF0ZmMPEgc6w3BO_4swt1wbkRGrtOdOi1DCbLjxMshA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSoiyWpMEtphdgaG5E90aRibvQSTYPKAIKP_KUrQDfGiR9vMNgEnICxLjCY7I"
         },
         {
-          "url": "https://www.ntv.com.tr/sporskor/osimhensiz-galatasaray-alanya-karsisinda-11de-surpriz-1756227",
-          "title": "Osimhen'siz Galatasaray, Alanya karşısında. 11'de sürpriz",
-          "publisher": "NTV Haber",
+          "url": "https://www.milligazete.com.tr/hull-city-afc-hangi-ulkenin-takimi-hangi-sehirde-kuruldu-kurulus-yili-ve-kulup-renkleri",
+          "title": "Hull City AFC hangi ülkenin takımı, hangi şehirde kuruldu? Kuruluş yılı ve kulüp renkleri",
+          "publisher": "Milli Gazete",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS06X0RVxBFMrwZW9VZT6RG1aGdq98EPsgWCJeBCGaTIDkZ5UddWblxzMMIDCw"
-        }
-      ]
-    },
-    {
-      "query": "al qadisiya - al-ahli saudi",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T15:30:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
-        "https://www.arabtimesonline.com/news/kuwait-braces-for-saudi-super-cup-spectacle/",
-        "https://www.yardbarker.com/soccer/articles/more_than_barcelona_an_exceptional_record_puts_al_ahli_top_of_the_worlds_clubs/s1_17790_44734251"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbzgR9pNVN0SN4VW-Mt_0kJqnVr8tdxMTP1YETT-VHMiVvfCToqRZ6tG7J_UU",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
-          "title": "A sacrifice that cost him the Super Cup: injury rules Edouard Mendy out of Al-Ahli's clash with Al-Qadsiah",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbzgR9pNVN0SN4VW-Mt_0kJqnVr8tdxMTP1YETT-VHMiVvfCToqRZ6tG7J_UU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT81cGJuxtEDI8z5ST7CKNOiNHnnEIe7qsHTSnMcjxC1AoFtQ_P9M-wAsSY7TQ"
         },
         {
-          "url": "https://www.arabtimesonline.com/news/kuwait-braces-for-saudi-super-cup-spectacle/",
-          "title": "Kuwait braces for Saudi Super Cup spectacle",
-          "publisher": "Arab Times Kuwait News",
+          "url": "https://www.ensondakika.com.tr/manchester-city-hull-city-macinda-gol-enzo-fernandez-42-dakika/765908/",
+          "title": "Manchester City - Hull City Maçında Gol: Enzo Fernandez (42. dakika)",
+          "publisher": "www.ensondakika.com.tr",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-O17T4FFr4KM8gLxqSUSN-HN5bqARIrt8oTVXBqLzThG0GWwb3KnLykITZ6Y"
-        },
-        {
-          "url": "https://www.yardbarker.com/soccer/articles/more_than_barcelona_an_exceptional_record_puts_al_ahli_top_of_the_worlds_clubs/s1_17790_44734251",
-          "title": "More than Barcelona: an exceptional record puts Al-Ahli top of the world's clubs",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE7PQCIyQ2tXrIwAtirwLWMPv1S7MYGRBx0Hptj_mjfQTV1aLHUgFw0RiVtxg"
-        }
-      ]
-    },
-    {
-      "query": "ro khanna",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T15:30:00Z",
-      "related_news_urls": [
-        "https://www.newyorker.com/news/the-new-yorker-interview/ro-khanna-promises-to-be-a-traitor-to-his-silicon-valley-class",
-        "https://www.washingtonpost.com/politics/2026/12/15/ro-khanna-picks-former-biden-aide-ron-klain-chair-likely-2028-campaign/",
-        "https://washingtonmonthly.com/2026/12/18/2028-democratic-primary-khanna-beshear/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbq90LA6qAXwYyLGYgQSr46bn6-JQm73VYtbtDh_O8whMBJUbmlwW6hKHtcI",
-      "image_credit": "The New Yorker",
-      "news": [
-        {
-          "url": "https://www.newyorker.com/news/the-new-yorker-interview/ro-khanna-promises-to-be-a-traitor-to-his-silicon-valley-class",
-          "title": "Ro Khanna Promises to Be a “Traitor” to His Silicon Valley Class",
-          "publisher": "The New Yorker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbq90LA6qAXwYyLGYgQSr46bn6-JQm73VYtbtDh_O8whMBJUbmlwW6hKHtcI"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/15/ro-khanna-picks-former-biden-aide-ron-klain-chair-likely-2028-campaign/",
-          "title": "Ro Khanna picks Biden White House chief of staff to chair likely presidential campaign",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8ItivXfiju0OWegm8QB_Y29Zoqx2p0SsQMLjhI89k3uDVDAxjUz6atTejlKQ"
-        },
-        {
-          "url": "https://washingtonmonthly.com/2026/12/18/2028-democratic-primary-khanna-beshear/",
-          "title": "The 2028 Democratic Presidential Primary Won’t Be About Electability. Or Ideology",
-          "publisher": "Washington Monthly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMDb5IMaRitx5x3O20kDRKkFSkIZfyJWaQ_e6jStZ9kGWGFBbbKCD2ZrnXLzU"
-        }
-      ]
-    },
-    {
-      "query": "kirk ferentz",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T15:20:00Z",
-      "related_news_urls": [
-        "https://www.on3.com/news/urban-meyer-puts-long-time-iowa-coach-kirk-ferentz-in-the-nick-saban-category/",
-        "https://thespun.com/college-football/urban-meyer-put-1-current-college-football-coach-in-nick-saban-category",
-        "https://awfulannouncing.com/college-football/urban-meyer-kirk-ferentz-nick-saban-category.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr_ddQoCiefwAYyMLK245hU8fSpY6wJ8IELxPHiKQZdQM-j599TQVdIUfKsyY",
-      "image_credit": "On3",
-      "news": [
-        {
-          "url": "https://www.on3.com/news/urban-meyer-puts-long-time-iowa-coach-kirk-ferentz-in-the-nick-saban-category/",
-          "title": "Urban Meyer puts long-time Iowa coach Kirk Ferentz 'in the Saban category'",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr_ddQoCiefwAYyMLK245hU8fSpY6wJ8IELxPHiKQZdQM-j599TQVdIUfKsyY"
-        },
-        {
-          "url": "https://thespun.com/college-football/urban-meyer-put-1-current-college-football-coach-in-nick-saban-category",
-          "title": "Urban Meyer Put 1 Current College Football Coach In ‘Nick Saban Category’",
-          "publisher": "The Spun",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzWZbmdbznPjZbCvuvxkPO1BjrWxDAfTA2f8ziVQi4LsPnRlQRKtfSi7mCYyo"
-        },
-        {
-          "url": "https://awfulannouncing.com/college-football/urban-meyer-kirk-ferentz-nick-saban-category.html",
-          "title": "Urban Meyer places Kirk Ferentz in ‘the Saban category’ of college coaches",
-          "publisher": "Awful Announcing",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSxsyVN39BNRlk66u8C8UPWW0TKAMw0AjJRX4nUTlpMNti28PmGNs1v5OV4qw"
-        }
-      ]
-    },
-    {
-      "query": "ron howard",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T15:20:00Z",
-      "related_news_urls": [
-        "https://people.com/henry-winkler-shares-the-nickname-he-had-for-friend-group-with-ron-howard-and-john-ritter-12389101",
-        "https://people.com/in-1985-ron-howard-left-l-a-to-raise-his-4-children-on-a-32-acre-farm-in-connecticut-12378449",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ron-howard-left-hollywood-raise-231400983.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8juWZAXtwgejJ9p4e1xwBh9Xhg_lv4kyVt3sM0lStRqqdbEUotQ1drSZ6wAY",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/henry-winkler-shares-the-nickname-he-had-for-friend-group-with-ron-howard-and-john-ritter-12389101",
-          "title": "Henry Winkler Shares the Nickname He Had for Tight-Knit Friend Group with Ron Howard and John Ritter",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8juWZAXtwgejJ9p4e1xwBh9Xhg_lv4kyVt3sM0lStRqqdbEUotQ1drSZ6wAY"
-        },
-        {
-          "url": "https://people.com/in-1985-ron-howard-left-l-a-to-raise-his-4-children-on-a-32-acre-farm-in-connecticut-12378449",
-          "title": "In 1985, Ron Howard Left L.A. to Raise His 4 Children, Then Bought a 32-Acre Farm in Connecticut",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZxyvMPnbYNKdw9kHaKJNPWjDW97nvLx5xulPKv8p7JhL1Ce9-XgQ0URR4Ekg"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ron-howard-left-hollywood-raise-231400983.html",
-          "title": "Ron Howard Left Hollywood to Raise His Four Children Away From Fame; Then Came a Connecticut Childhood Outside The Spotlight",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO5HAn4sVjSot0yaU4LzO0WsfyKZb48a_t_tbySXzEx5BFn317DFxqi8l5vZw"
-        }
-      ]
-    },
-    {
-      "query": "middlesbrough vs portsmouth",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T15:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cjr4gvgvywlqt",
-        "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-portsmouth-prediction-team-news-lineups_611399.html",
-        "https://decrypt.co/predict/sbv-excelsior-vs-az--pxkmg"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbHfMo3sL_k3DahViVlZwjOlNv6NtqUmLhjtETW3wgrhdIgQ7fE1vfOtzIBfo",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cjr4gvgvywlqt",
-          "title": "Middlesbrough v Portsmouth: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbHfMo3sL_k3DahViVlZwjOlNv6NtqUmLhjtETW3wgrhdIgQ7fE1vfOtzIBfo"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-portsmouth-prediction-team-news-lineups_611399.html",
-          "title": "Preview: Middlesbrough vs Portsmouth - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSairDRsixz6NOCtaghxUr_uxisCGS1HgNE615q-DrVPD5aQxeLLb5qFwr1VLM"
-        },
-        {
-          "url": "https://decrypt.co/predict/sbv-excelsior-vs-az--pxkmg",
-          "title": "SBV Excelsior vs. AZ",
-          "publisher": "Decrypt",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMKQlFKTu1qZHexBvSwpy2ri8q_ecCwF5RU4gUOMuObU0IxwTnOlX7hAuJnBg"
-        }
-      ]
-    },
-    {
-      "query": "us population",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T15:10:00Z",
-      "related_news_urls": [
-        "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
-        "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
-        "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr5sgMTJMjnRbf-ov6MboA9nY2rOY8brZOLtfYI9Sq94LiFcsE2Kdz9e1V4Ec",
-      "image_credit": "Axios",
-      "news": [
-        {
-          "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
-          "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr5sgMTJMjnRbf-ov6MboA9nY2rOY8brZOLtfYI9Sq94LiFcsE2Kdz9e1V4Ec"
-        },
-        {
-          "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
-          "title": "Nation's Net International Migration Hits Historic Low",
-          "publisher": "Census.gov",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjTsvrGG9NCk_lZDn2j7I-PZHnA0r-oEVAHoCZklJ19jkXu5TY7prhzfvCHJ0"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html",
-          "title": "Opinion | America’s Population Is Shrinking. What Happens Next?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7d4R4uMNjKjvhQlMgYPaj0xhv4K81HDy5KXVTUI30J8NScwhGJa9nMCBdrSg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFq-bcvMkGSZ5g7SLv2GmV2px5gNVB6e3ou_DMid-ID4YFzlDbd8f_KiuakbE"
         }
       ]
     }
