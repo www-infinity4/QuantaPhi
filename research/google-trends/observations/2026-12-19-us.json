@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T16:31:05.421885Z",
+  "checked_at": "2026-12-19T17:00:54.733412Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "liverpool vs spurs",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T16:40:00Z",
+      "related_news_urls": [
+        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
+        "https://www.skysports.com/football/live-blog/13610649/liverpool-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-stream-and-watch",
+        "https://www.si.com/soccer/liverpool-vs-tottenham-predictions-premier-league-12-19-26"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQTV6OnWlIdUxCl-FyJE1dQ3tMY8oIfT8x_KWVmOAft-qb3kCu71J4UfKI8do",
+      "image_credit": "Liverpool FC",
+      "news": [
+        {
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
+          "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQTV6OnWlIdUxCl-FyJE1dQ3tMY8oIfT8x_KWVmOAft-qb3kCu71J4UfKI8do"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610649/liverpool-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-stream-and-watch",
+          "title": "Liverpool vs Tottenham LIVE! Premier League match updates, news, score and how to stream and watch",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-vT66wXhFw_3N3IdfHPwpeNDYKnO35DKZYpnJUPwcSu6j_Ld981Hrun_I5hg"
+        },
+        {
+          "url": "https://www.si.com/soccer/liverpool-vs-tottenham-predictions-premier-league-12-19-26",
+          "title": "Liverpool vs. Tottenham Predictions: Spurs Target Rare Anfield Win",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuOdctthcZhs40KkCXIhGgDA-QPb-aEPL1bxGOQyZpcjKudVCRtNIki9MjKVc"
+        }
+      ]
+    },
+    {
+      "query": "peyton manning",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T16:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50820801/morgan-wallen-ashton-kutcher-wager-iowa-tennessee",
+        "https://www.foxnews.com/outkick-sports/morgan-wallen-ashton-kutcher-peyton-manning-turn-ugly-tennessee-iowa-feud-450000-sick-children",
+        "https://www.kcrg.com/2026/12/18/morgan-wallen-ashton-kutcher-pledge-350000-childrens-hospitals-ahead-tennessee-iowa-playoff-game/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFlDo5saOXJQTeAZuUyoQJTpVCNHaOqzEJzfyCTU-UcyhvzxRTyDCi4XkoIok",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50820801/morgan-wallen-ashton-kutcher-wager-iowa-tennessee",
+          "title": "Morgan Wallen, Ashton Kutcher set charity wager for Iowa-Tennessee",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFlDo5saOXJQTeAZuUyoQJTpVCNHaOqzEJzfyCTU-UcyhvzxRTyDCi4XkoIok"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/morgan-wallen-ashton-kutcher-peyton-manning-turn-ugly-tennessee-iowa-feud-450000-sick-children",
+          "title": "Morgan Wallen, Ashton Kutcher and Peyton Manning turn ugly Tennessee-Iowa feud into $450,000 for sick children",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFmcGfNZhprfJFFKna76NK0cCRfUgT6USkl4plBxT15ctOY9UHMtPvN-w2tq8"
+        },
+        {
+          "url": "https://www.kcrg.com/2026/12/18/morgan-wallen-ashton-kutcher-pledge-350000-childrens-hospitals-ahead-tennessee-iowa-playoff-game/",
+          "title": "Morgan Wallen, Ashton Kutcher pledge $350,000 to children’s hospitals ahead of Tennessee-Iowa playoff game",
+          "publisher": "KCRG",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRICv9_6_2qak_97mje-7QDV_Tk8qByYWKTz6hGrdFa1S0dIwShx9zgKydNB-0"
+        }
+      ]
+    },
+    {
+      "query": "seton hall basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T16:40:00Z",
+      "related_news_urls": [
+        "https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-19",
+        "https://www.covers.com/sport/basketball/ncaab/matchup/393424/picks",
+        "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-vs-seton-132625836.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm0itPmLzohnLeEvDUn7a1gWHjcIkaLq2NLY-tE9bTf2es-aWDXyl3OeOLH7w",
+      "image_credit": "Action Network",
+      "news": [
+        {
+          "url": "https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-19",
+          "title": "Seton Hall vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 19",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm0itPmLzohnLeEvDUn7a1gWHjcIkaLq2NLY-tE9bTf2es-aWDXyl3OeOLH7w"
+        },
+        {
+          "url": "https://www.covers.com/sport/basketball/ncaab/matchup/393424/picks",
+          "title": "Seton Hall Pirates vs Georgetown Hoyas Picks, Prop Bets For December 19, 2026 - NCAAB Predictions",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0BSi1X3hSdsDVohZG24r2rKBgnLERc0eOZoGPgD00xA23G3aRdnTb7w4rwL0"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-vs-seton-132625836.html",
+          "title": "GAME THREAD: Georgetown vs Seton Hall",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhprzM_ZR499QhDyiD3iQm4qUsc-C6Y2uoO9HIzvhRQFaVWfZSI5oLC1pCbyc"
+        }
+      ]
+    },
+    {
+      "query": "milan - como",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T16:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/serie-liveblog-roma-juventus-milan-130300365.html",
+        "https://www.newsbreak.com/cbs-sports-1740733/5077988589482-how-to-watch-serie-a-on-paramount-ac-milan-vs-como-as-roma-vs-juventus-and-more",
+        "https://sports.yahoo.com/soccer/articles/ac-milan-vs-como-official-154300223.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXVR9uhnF8kNk19Cb_y02knJolHPxHoGIv8i2YSJ0_O65HyekZW5EKsjROjo0",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/serie-liveblog-roma-juventus-milan-130300365.html",
+          "title": "Serie A Liveblog: Roma-Juventus, Milan-Como, Sassuolo-Parma",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXVR9uhnF8kNk19Cb_y02knJolHPxHoGIv8i2YSJ0_O65HyekZW5EKsjROjo0"
+        },
+        {
+          "url": "https://www.newsbreak.com/cbs-sports-1740733/5077988589482-how-to-watch-serie-a-on-paramount-ac-milan-vs-como-as-roma-vs-juventus-and-more",
+          "title": "How to watch Serie A on Paramount+: AC Milan vs. Como, AS Roma vs. Juventus and more",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXWQFUN4WwaJF6sXvgI2rpg52vB8LsoKg2R1aus40cTicJNJxADqJxccZLMSo"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/ac-milan-vs-como-official-154300223.html",
+          "title": "AC MILAN vs. COMO: OFFICIAL LINEUPS",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmJXIs_9wP1YD3Vt82yBvyDmYiVoFnYDnz4RF01L0rmmXGtD9VjeArdNdJkiE"
+        }
+      ]
+    },
+    {
+      "query": "white house vietnam trade agreement",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T16:30:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027",
+        "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+        "https://thehill.com/opinion/international/6285945-trump-vietnam-trade-deal/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVlAE73rX8hmPHSnYbvTA5H3Z6DhIlErV_3dHRr7NtuNvpuReh02qmvhwX7Ts",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027",
+          "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVlAE73rX8hmPHSnYbvTA5H3Z6DhIlErV_3dHRr7NtuNvpuReh02qmvhwX7Ts"
+        },
+        {
+          "url": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+          "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
+          "publisher": "The White House (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRyUF9Rni9DZZPYAMgZYB4h0Urb10ylB0ikBnu02FloQZ47_m7rAgeLrNTc8I"
+        },
+        {
+          "url": "https://thehill.com/opinion/international/6285945-trump-vietnam-trade-deal/",
+          "title": "Trump is using a trade weapon to get a trade deal with Vietnam",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThfXD9Jfmq9R2oE3OM7L-ViQYhEzJy0IY-hp-bFBNC3w99ufeJKwqSkY8kbKo"
+        }
+      ]
+    },
+    {
+      "query": "desean bishop",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T16:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50827088/tennessee-rb-desean-bishop-return-vs-iowa-cfp",
+        "https://www.saturdaydownsouth.com/news/college-football/cfb-insider-reveals-desean-bishops-availability-for-tennessee-vs-iowa/",
+        "https://atozsports.com/nashville/volunteers/espn-tennessee-vols-running-back-desean-bishop-selected-2027-nfl-draft/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjp1GBuxr3-_dM3d8XkKBZYSJsBAr-fqXCzRhBcl7BovUs-OdQkyV2V-wcchw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50827088/tennessee-rb-desean-bishop-return-vs-iowa-cfp",
+          "title": "Tennessee RB DeSean Bishop to return vs. Iowa in CFP",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjp1GBuxr3-_dM3d8XkKBZYSJsBAr-fqXCzRhBcl7BovUs-OdQkyV2V-wcchw"
+        },
+        {
+          "url": "https://www.saturdaydownsouth.com/news/college-football/cfb-insider-reveals-desean-bishops-availability-for-tennessee-vs-iowa/",
+          "title": "CFB insider reveals DeSean Bishop’s availability for Tennessee vs. Iowa",
+          "publisher": "Saturday Down South",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5qbz2-CZlDMArYfDLDecFRsK5pv-lHd1uM_VH_n92Nu7D1X_HXL2lyfrEQ3Y"
+        },
+        {
+          "url": "https://atozsports.com/nashville/volunteers/espn-tennessee-vols-running-back-desean-bishop-selected-2027-nfl-draft/",
+          "title": "ESPN analyst details where Tennessee Vols running back DeSean Bishop would be selected in the 2027 NFL Draft",
+          "publisher": "A to Z Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoGmNE8MssPo6zLHQmCVubxCyah32HsFDwzm_50DQf71LhQQ77hTnVBTJUuwU"
+        }
+      ]
+    },
+    {
+      "query": "kansas vs ohio state prediction",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T16:20:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kansas-tyran-stokes-cbs-sports-classic-top-25-and-1/",
+        "https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-saturday-december-19",
+        "https://sports.yahoo.com/mens-college-basketball/articles/college-basketball-legend-predicts-buckeyes-160035162.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT3-i3REE6JIjjzy-cbqkspVE2T1YtF_-v8JmYz_7aGjDI0kTEAqkl4XWtFuk",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kansas-tyran-stokes-cbs-sports-classic-top-25-and-1/",
+          "title": "College basketball rankings: Kansas' Tyran Stokes takes center stage as the CBS Sports Classic tips off",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT3-i3REE6JIjjzy-cbqkspVE2T1YtF_-v8JmYz_7aGjDI0kTEAqkl4XWtFuk"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-saturday-december-19",
+          "title": "Kansas vs Ohio State Prediction, Pick, College Basketball Odds for Saturday, Dec. 19",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC1UtOu0NddrWgNxZiPfTpZvCzepuoKgdY8Gq8rnF8ScshLqH_yz23Ckq9B6I"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/college-basketball-legend-predicts-buckeyes-160035162.html",
+          "title": "College Basketball Legend Predicts a Buckeyes' Upset over Kansas",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqqMM8zzIqIveM-dZOg5TZGBrlFGIHBijIvLLmpAAYVJo7SS4shXgzL1qOUQQ"
+        }
+      ]
+    },
+    {
+      "query": "milan vs como",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T16:10:00Z",
+      "related_news_urls": [
+        "https://www.mediotiempo.com/futbol/serie-a/milan-vs-como-a-que-hora-y-donde-ver-juego-en-vivo-serie-a-2026-hoy",
+        "https://es-us.noticias.yahoo.com/deportes/nico-paz-m%C3%A1ximo-perrone-titulares-161800193.html",
+        "https://www.tufutbolero.com/novedades/cesc-fabregas-cita-a-24-jugadores-para-el-milan-como-del-sab-5e4b1e"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_RkSvv7Se_K2l0sALUjmZFOoCRfsSWE_kc1qqG-4BdalCowVQtsARv2X-pQU",
+      "image_credit": "Mediotiempo",
+      "news": [
+        {
+          "url": "https://www.mediotiempo.com/futbol/serie-a/milan-vs-como-a-que-hora-y-donde-ver-juego-en-vivo-serie-a-2026-hoy",
+          "title": "Milan vs. Como: ¿A qué hora y dónde ver EN VIVO partido J16 de Serie A HOY?",
+          "publisher": "Mediotiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_RkSvv7Se_K2l0sALUjmZFOoCRfsSWE_kc1qqG-4BdalCowVQtsARv2X-pQU"
+        },
+        {
+          "url": "https://es-us.noticias.yahoo.com/deportes/nico-paz-m%C3%A1ximo-perrone-titulares-161800193.html",
+          "title": "Nico Paz y Máximo Perrone, titulares en Como en el partidazo ante Milan",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx8CE4SRJorEw3mGB1IRa_0o8FSMnVZYH2p_8yjqFUaRXwe9riHHWGRFR41kw"
+        },
+        {
+          "url": "https://www.tufutbolero.com/novedades/cesc-fabregas-cita-a-24-jugadores-para-el-milan-como-del-sab-5e4b1e",
+          "title": "Cesc Fabregas cita a 24 jugadores para el Milan-Como del sábado",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZSGQodBhoSGn5MRLcj450UMcxLqba_5HP9HdGKCw1NMQxWKTQHqnx6EmTAb8"
+        }
+      ]
+    },
+    {
+      "query": "pfl",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T16:10:00Z",
+      "related_news_urls": [
+        "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
+        "https://www.mmafighting.com/pfl/527009/pfl-lyon-results-lapilus-vs-mckee",
+        "https://www.centraloregondaily.com/sports/pfl-lyon-three-unanimous-picks-two-down-middle-in-france/article_6c0c5e54-8074-54a0-903f-2528907c78ca.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWfeth9879LqF4kVFHamPUY7sL-FAhtOgCRgEe2tU0THBYv8oJZmBpMdRe7Lk",
+      "image_credit": "Sherdog",
+      "news": [
+        {
+          "url": "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
+          "title": "Live Now! PFL Lyon ‘Lapilus vs. McKee’ play-by-play, results & round scoring",
+          "publisher": "Sherdog",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWfeth9879LqF4kVFHamPUY7sL-FAhtOgCRgEe2tU0THBYv8oJZmBpMdRe7Lk"
+        },
+        {
+          "url": "https://www.mmafighting.com/pfl/527009/pfl-lyon-results-lapilus-vs-mckee",
+          "title": "PFL Lyon Results: Lapilus vs. McKee",
+          "publisher": "MMA Fighting",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQShjexvVDVcnP5WaKAgzDD_-3P-vTk1kh01oiM9ukGC1sMBvyz_ja6e9ovbFE"
+        },
+        {
+          "url": "https://www.centraloregondaily.com/sports/pfl-lyon-three-unanimous-picks-two-down-middle-in-france/article_6c0c5e54-8074-54a0-903f-2528907c78ca.html",
+          "title": "PFL Lyon: Three unanimous picks, two down middle in France",
+          "publisher": "Central Oregon Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbfvJ8ub-h9h1R9HKK_mrM7tTHXzVnTDdoH3I5Mgz6hcmdEmugS6IbutoG04c"
+        }
+      ]
+    },
     {
       "query": "antonee robinson",
       "approx_searches": "200+",
@@ -38,321 +353,6 @@
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf1vqlah8IzQZHpM5BdhJM8Q3qxLzwDFlylbOo3m6B8Nf4LAg9q96Qf0S1xI4"
-        }
-      ]
-    },
-    {
-      "query": "bruins vs devils",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T16:00:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/bruins/news/need-to-know-bruins-at-devils-x5187",
-        "https://sports.yahoo.com/nhl/articles/bruins-face-nhl-superstar-nearly-151429205.html",
-        "https://www.docsports.com/free-picks/nhl-hockey/2026/boston-bruins-vs-new-jersey-devils-prediction-12-19-2026-nhl-picks-best-bets-odds.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtZGTxPiucoG5Ft4lB9U0qOw_4WUuOI6JveFRKo-bMADCsFG8un07L0b0Z5o0",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-at-devils-x5187",
-          "title": "Need to Know: Bruins at Devils",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtZGTxPiucoG5Ft4lB9U0qOw_4WUuOI6JveFRKo-bMADCsFG8un07L0b0Z5o0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/bruins-face-nhl-superstar-nearly-151429205.html",
-          "title": "Bruins Face NHL Superstar Who Has Been Nearly Unbeatable Since Trade",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTYhbGq1b56KSyM6otVlfGUxTngeHqKiuR4FFlV5PSgSD2D-tC_vOuvngCYcg"
-        },
-        {
-          "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/boston-bruins-vs-new-jersey-devils-prediction-12-19-2026-nhl-picks-best-bets-odds.html",
-          "title": "Boston Bruins vs New Jersey Devils Prediction, 12/19/2026 NHL Picks, Best Bets & Odds",
-          "publisher": "Doc's Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWiZ9YKrCIcz0MNlDqgDAOEAEW-pRTpuHrCN12U0-kH5U5XeLQXPzsxcSJKB4"
-        }
-      ]
-    },
-    {
-      "query": "candace parker",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T16:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/wnba/articles/former-sparks-teammate-candace-parker-150039359.html",
-        "https://www.hitc.com/becky-bonner-expected-to-follow-recent-wnba-trend-with-fever-head-coach-move/",
-        "https://lindyssports.com/wnba/linda-cohn-aliyah-boston-becky-bonner-fever-gm"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_-tEo7zsCxXaV4B2eI3evhOWa35mcefexrB1r_V3vocqH18LhPS5HKwx4c6g",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/wnba/articles/former-sparks-teammate-candace-parker-150039359.html",
-          "title": "Former Sparks Teammate Candace Parker Makes Personal Admission About Lisa Leslie",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_-tEo7zsCxXaV4B2eI3evhOWa35mcefexrB1r_V3vocqH18LhPS5HKwx4c6g"
-        },
-        {
-          "url": "https://www.hitc.com/becky-bonner-expected-to-follow-recent-wnba-trend-with-fever-head-coach-move/",
-          "title": "Becky Bonner expected to follow recent WNBA trend with Fever head coach move",
-          "publisher": "HITC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1nHgo-GdX88DtmhJhvucv9YVdYQeOCDbufKDhKhJuDAOtbeZgw-zIe-YX5PY"
-        },
-        {
-          "url": "https://lindyssports.com/wnba/linda-cohn-aliyah-boston-becky-bonner-fever-gm",
-          "title": "Aliyah Boston’s cryptic remark on Fever GM sparks Linda Cohn reaction",
-          "publisher": "Lyndy's Sports Annuals",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4j9iiIlMikAuOTEst4cpQOjSoxTaW7-6mj7gOQJ0cla7pkDZSLcgjAsTNRpk"
-        }
-      ]
-    },
-    {
-      "query": "aja wilson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T16:00:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/aja-wilson-gets-right-asked-irks-hear-caitlin-clark-called-face-wnba",
-        "https://www.cnbc.com/video/2026/12/17/wnba-superstar-aja-wilson-on-the-leagues-future-her-three-dogs-and-caitlin-clark.html",
-        "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/17/caitlin-clark-popularity-does-not-bother-aja-wilson-a-wnba-mvp/93283166007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzVVAO8mQkbcezEFPo_A5Vb7CJ2D5Nh9yzwnRwd6TWTUhZDjHmoRY1ikLNuQU",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/aja-wilson-gets-right-asked-irks-hear-caitlin-clark-called-face-wnba",
-          "title": "A'ja Wilson gets it right when asked if it irks her to hear Caitlin Clark called the face of the WNBA",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzVVAO8mQkbcezEFPo_A5Vb7CJ2D5Nh9yzwnRwd6TWTUhZDjHmoRY1ikLNuQU"
-        },
-        {
-          "url": "https://www.cnbc.com/video/2026/12/17/wnba-superstar-aja-wilson-on-the-leagues-future-her-three-dogs-and-caitlin-clark.html",
-          "title": "WNBA Superstar A'ja Wilson on the league's future, her three dogs, and Caitlin Clark",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeVT-li2D8Ky_lKf6dFtj3U-PjJ5CrSl6T6JgrMqkDwc4hbujbV3TtgAmV0TM"
-        },
-        {
-          "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/17/caitlin-clark-popularity-does-not-bother-aja-wilson-a-wnba-mvp/93283166007/",
-          "title": "WNBA MVP A'ja Wilson on her relationship with Caitlin Clark: 'It has no reason to irk me'",
-          "publisher": "IndyStar",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5LRldglHzvf8VelZBIiFnjDIu88O4eQjqF--mVEhuXV8krRLpT2r1XT7hDgg"
-        }
-      ]
-    },
-    {
-      "query": "george macintyre",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T16:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/qb-matchup-tennessee-vs-iowa-113449230.html",
-        "https://247sports.com/college/tennessee/article/george-macintyre-tennessee-football-ive-never-seen-him-so-locked-in-qb-shows-growth-through-season-of-change-ready-for-cfp-294465497/",
-        "https://atozsports.com/nashville/volunteers/vols-fans-david-sanders-george-macintyre-tennessee-playoff-game-iowa/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDoxM10SKGO_nDHR-B69bKWAhpp5Mv_D4u0x7-vwk8uOB0ixjzBw6b5yxeuMo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/qb-matchup-tennessee-vs-iowa-113449230.html",
-          "title": "The QB Matchup for Tennessee vs. Iowa is rooted in Middle Tennessee",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDoxM10SKGO_nDHR-B69bKWAhpp5Mv_D4u0x7-vwk8uOB0ixjzBw6b5yxeuMo"
-        },
-        {
-          "url": "https://247sports.com/college/tennessee/article/george-macintyre-tennessee-football-ive-never-seen-him-so-locked-in-qb-shows-growth-through-season-of-change-ready-for-cfp-294465497/",
-          "title": "‘I’ve never seen him so locked in’: MacIntyre shows growth through season of change, ready for CFP",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx81H5wNB4Ee4jfcyuhgt2IfIQRd3rViXqK2xXBUlVH809McB5EieuL6RpIMc"
-        },
-        {
-          "url": "https://atozsports.com/nashville/volunteers/vols-fans-david-sanders-george-macintyre-tennessee-playoff-game-iowa/",
-          "title": "Vols fans are feeling some kind of way after hearing what left tackle David Sanders said about George MacIntyre ahead of Tennessee's playoff game against Iowa",
-          "publisher": "A to Z Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStreDXbjk7yWF-QN5_1sh6lp3CD_KXBHzQhfV43NjN74O6b3vgiJzfJQc9jVw"
-        }
-      ]
-    },
-    {
-      "query": "erling haaland",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T16:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7865516/2026/12/16/manchester-city-what-should-punishment-be/",
-        "https://www.bbc.com/sport/football/articles/c804www9gqpwo",
-        "https://www.si.com/soccer/erling-haaland-sanction-threat-impact-man-city-january-transfer-window"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuMEPtJ_UWhOnf-l3qWc0Uadp_PrbTCeu0SQUdHO168T4VRNq2-DsZCHVP-IY",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7865516/2026/12/16/manchester-city-what-should-punishment-be/",
-          "title": "If Manchester City’s appeal fails, what should their punishment be? - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuMEPtJ_UWhOnf-l3qWc0Uadp_PrbTCeu0SQUdHO168T4VRNq2-DsZCHVP-IY"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/articles/c804www9gqpwo",
-          "title": "Man City: Enzo Maresca says players will be 'very happy' to join in January",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrmQNf4WFTrNtbZAGHwaNGmC7Jc4z5zcedETukLwSVQ2cArW37H3_adoAn2-c"
-        },
-        {
-          "url": "https://www.si.com/soccer/erling-haaland-sanction-threat-impact-man-city-january-transfer-window",
-          "title": "How Erling Haaland, Sanction Threat Will Impact Man City’s January Transfer Window",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-UxgXEcyh1gs6ih1d7BH4zm7G5SVBACEHwLACjQRvcvoJGuSqc9ZieZMJQ_Q"
-        }
-      ]
-    },
-    {
-      "query": "tennessee football schedule",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T15:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
-        "https://247sports.com/college/tennessee/article/govols247-podcast-what-weve-learned-about-iowa-tennessee-this-week-vols-release-2027-schedule-josh-heupel-kirk-ferentz-294491051/",
-        "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
-          "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4"
-        },
-        {
-          "url": "https://247sports.com/college/tennessee/article/govols247-podcast-what-weve-learned-about-iowa-tennessee-this-week-vols-release-2027-schedule-josh-heupel-kirk-ferentz-294491051/",
-          "title": "GoVols247 Podcast: What we've learned about Iowa-Tennessee this week, Vols release 2027 schedule",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbgBysGGnVzAyoJAkZ8iXlHWtdL2e44KTiUCtv8xYjwMlcKx2FSS2-dCg67bw"
-        },
-        {
-          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule",
-          "title": "SEC releases 2027 football schedule",
-          "publisher": "Southeastern Conference",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6gaLoTnJjyKRYhmqCPt_qUKaEZeDXUq9LdlRbB4lUStVrQU-pbmvsTqFIlE4"
-        }
-      ]
-    },
-    {
-      "query": "knoxville tn weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T15:50:00Z",
-      "related_news_urls": [
-        "https://www.wate.com/news/knox-county-news/kcso-truck-drives-into-knox-county-where-two-were-sleeping-inside/",
-        "https://www.newsbreak.com/wate-1589965/5079075636057-kcso-truck-drives-into-knox-county-home-where-two-were-sleeping-inside",
-        "https://hoodline.com/2026/12/truck-plows-into-knox-county-home-wall-collapses-onto-sleeping-couple/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREDRMKooA3P2jafVnvkBzNlH7vJXESzObAvBhTwIJq9Bf6q4joS6g_BYNj6LU",
-      "image_credit": "WATE 6 On Your Side",
-      "news": [
-        {
-          "url": "https://www.wate.com/news/knox-county-news/kcso-truck-drives-into-knox-county-where-two-were-sleeping-inside/",
-          "title": "KCSO: Truck drives into Knox County home where two were sleeping inside",
-          "publisher": "WATE 6 On Your Side",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREDRMKooA3P2jafVnvkBzNlH7vJXESzObAvBhTwIJq9Bf6q4joS6g_BYNj6LU"
-        },
-        {
-          "url": "https://www.newsbreak.com/wate-1589965/5079075636057-kcso-truck-drives-into-knox-county-home-where-two-were-sleeping-inside",
-          "title": "KCSO: Truck drives into Knox County home where two were sleeping inside",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBYO0BSrSCq3YzkFauaQaT5YHWc7m4dgBgzzarHkPKhD31SYPVsLoWJCrRi84"
-        },
-        {
-          "url": "https://hoodline.com/2026/12/truck-plows-into-knox-county-home-wall-collapses-onto-sleeping-couple/",
-          "title": "Truck Plows Into Knox County Home, Wall Collapses Onto Sleeping Couple",
-          "publisher": "Hoodline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRVtZi843d_h8BLsswxaaomTaWnd-EbGwBFW3uGuI6PtTIHdG6wz0sYqm31Uo"
-        }
-      ]
-    },
-    {
-      "query": "landman season 3 cast changes",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T15:40:00Z",
-      "related_news_urls": [
-        "https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/",
-        "https://www.yahoo.com/entertainment/tv/articles/landman-teases-replaces-billy-bob-113119008.html",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/landman-s3-billy-bob-thornton-michael-kelly-demi-moore/93263452007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_t_XvNuHCsQIeiGbZdzH8Vsx4lGKPW35RuStUPB2628RmXrYXwyO6oNcyqHM",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/",
-          "title": "‘Landman’ Season 3 Officially Confirms Changes to Its Star-Studded Cast",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_t_XvNuHCsQIeiGbZdzH8Vsx4lGKPW35RuStUPB2628RmXrYXwyO6oNcyqHM"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/landman-teases-replaces-billy-bob-113119008.html",
-          "title": "Landman Teases Who Replaces Billy Bob Thornton’s Tommy In Season 3",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRk1gPRqHJDoDqIIMsDJ3yjQ7Qf18NkhdPjrMt3IBgr1ZoE1f7QJMmeke1tzk"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/landman-s3-billy-bob-thornton-michael-kelly-demi-moore/93263452007/",
-          "title": "'Landman' S3 has Tommy Norris flying high, facing new rival Michael Kelly",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDLeDhRTlOwrc7S3zBwDjW6mAvYi8iwJyL5UgO3PcAacedMdUVRhrwTtwUUcw"
-        }
-      ]
-    },
-    {
-      "query": "hull city",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T15:40:00Z",
-      "related_news_urls": [
-        "https://www.cumhuriyet.com.tr/spor/premier-lig-de-hull-city-firtinasi-ingiliz-basinindan-manchester-city-ye-uyari-2566053",
-        "https://www.milligazete.com.tr/hull-city-afc-hangi-ulkenin-takimi-hangi-sehirde-kuruldu-kurulus-yili-ve-kulup-renkleri",
-        "https://www.ensondakika.com.tr/manchester-city-hull-city-macinda-gol-enzo-fernandez-42-dakika/765908/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSoiyWpMEtphdgaG5E90aRibvQSTYPKAIKP_KUrQDfGiR9vMNgEnICxLjCY7I",
-      "image_credit": "Cumhuriyet",
-      "news": [
-        {
-          "url": "https://www.cumhuriyet.com.tr/spor/premier-lig-de-hull-city-firtinasi-ingiliz-basinindan-manchester-city-ye-uyari-2566053",
-          "title": "Premier Lig'de Hull City fırtınası: İngiliz basınından Manchester City'ye uyarı",
-          "publisher": "Cumhuriyet",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSoiyWpMEtphdgaG5E90aRibvQSTYPKAIKP_KUrQDfGiR9vMNgEnICxLjCY7I"
-        },
-        {
-          "url": "https://www.milligazete.com.tr/hull-city-afc-hangi-ulkenin-takimi-hangi-sehirde-kuruldu-kurulus-yili-ve-kulup-renkleri",
-          "title": "Hull City AFC hangi ülkenin takımı, hangi şehirde kuruldu? Kuruluş yılı ve kulüp renkleri",
-          "publisher": "Milli Gazete",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT81cGJuxtEDI8z5ST7CKNOiNHnnEIe7qsHTSnMcjxC1AoFtQ_P9M-wAsSY7TQ"
-        },
-        {
-          "url": "https://www.ensondakika.com.tr/manchester-city-hull-city-macinda-gol-enzo-fernandez-42-dakika/765908/",
-          "title": "Manchester City - Hull City Maçında Gol: Enzo Fernandez (42. dakika)",
-          "publisher": "www.ensondakika.com.tr",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFq-bcvMkGSZ5g7SLv2GmV2px5gNVB6e3ou_DMid-ID4YFzlDbd8f_KiuakbE"
         }
       ]
     }
