@@ -66,14 +66,25 @@ async function readUploads(channelId,key){
    data.videos.every(v=>v.channelId===channelId&&VIDEO.test(v.videoId)))return data;
  }catch{/* Cache misses must leave the upstream path available. */}
 }
-function savedUploads(channelId,data,status,error){
- if(data)return response({...data,stale:true,delivery:'saved'});
- if(channelId!==snapshotChannel)return response({ok:false,error},status);
- const videos=snapshotRows.map(([videoId,title,publishedAt])=>({
+// Public YouTube Atom snapshots, checked 2026-12-19 UTC. Only IDs and dates.
+const savedChannels=new Map([
+ ["UC4ZlERGU2sUoBP_ssCagn5g", [["1yMH9eexq7w", "2026-12-19T10:44:51+00:00"], ["Iea1oSHC8YA", "2026-12-18T19:04:05+00:00"], ["q7Gmi9mv-ZU", "2026-12-18T15:22:19+00:00"], ["fTVb70rWQJI", "2026-12-18T13:50:35+00:00"], ["TCwGpVe8Cd4", "2026-12-18T09:55:49+00:00"], ["O2_hJzA8SPo", "2026-12-17T20:57:12+00:00"]]],
+ ["UCFsg41h5GN7TAxFUK3Sl00w", [["-hfOTwJRwOk", "2026-12-19T03:11:58+00:00"], ["GDVAXcw8Ke4", "2026-12-18T12:35:43+00:00"], ["8gVq2sLofKo", "2026-12-18T11:21:22+00:00"], ["tdyl83__QzY", "2026-12-17T02:32:36+00:00"], ["z0Qh8ex0SUg", "2026-12-16T17:59:20+00:00"], ["Fl6IR-hAtTY", "2026-12-16T01:38:20+00:00"]]],
+ ["UCQU1zvNELO2AatGXMRQ2bSw", [["2TIeq9HEDjA", "2026-12-11T18:00:20+00:00"], ["R0MjDYMes34", "2026-12-02T23:58:31+00:00"], ["dG-O5iI3G-c", "2026-11-19T23:19:23+00:00"], ["ZXcfl1rNQP0", "2026-11-05T20:00:07+00:00"], ["MuZXaYXfPXs", "2026-11-03T21:00:32+00:00"], ["9YtPCLTaa_E", "2026-10-23T00:26:25+00:00"]]],
+ ["UCjht-pbc_924v1ovsKHZd9Q", [["VnDurY3dysA", "2023-11-16T21:14:40+00:00"], ["5vkwoZXc6Vg", "2023-11-06T23:15:56+00:00"], ["GzTixQ8PVvY", "2023-10-25T15:31:30+00:00"], ["ZqXrplTyGg0", "2023-10-16T21:20:43+00:00"], ["MNcG0UM9t4c", "2023-10-10T21:43:32+00:00"], ["97l1heMfoiE", "2023-09-21T16:14:24+00:00"]]],
+ ["UCt_P3xPrrnOkYT5UQQ4vUIg", [["VHqCwPA0XAk", "2026-12-17T12:00:17+00:00"], ["kLI_ZdficQY", "2026-12-14T12:00:20+00:00"], ["2W5_cyRQ6sE", "2026-12-04T12:00:08+00:00"], ["-BCkW8tVlOk", "2026-11-29T12:00:36+00:00"], ["7XCny2YF-Yc", "2026-11-28T12:00:26+00:00"], ["3pGb6ajyBIQ", "2026-11-27T16:00:32+00:00"]]],
+]);
+function savedUploads(channelId,data,status,error,failure){
+
+ if(data)return response({...data,failure,stale:true,delivery:'saved'});
+ const extra=savedChannels.get(channelId);
+ if(channelId!==snapshotChannel&&!extra)return response({ok:false,error,failure},status);
+ const rows=extra?extra.map(([id,date])=>[id,'Saved YouTube upload · '+date.slice(0,10)+' · '+id,date]):snapshotRows;
+ const videos=rows.map(([videoId,title,publishedAt])=>({
   videoId,channelId,title,publishedAt,origin:'snapshot',sourceUrl:'https://www.youtube.com/watch?v='+videoId
  }));
  return response({ok:true,complete:false,stale:true,channelId,source:'YouTube public uploads RSS',delivery:'saved',
-  checkedAt:'2026-12-14T11:41:00Z',videos});
+  failure,checkedAt:extra?'2026-12-19T14:18:00Z':'2026-12-14T11:41:00Z',videos});
 }
 export async function creatorUploadsApi(request,fetcher=fetch){
  if(request.method!=='GET')return response({ok:false,error:'Method not allowed'},405);
@@ -85,10 +96,12 @@ export async function creatorUploadsApi(request,fetcher=fetch){
  if(cached&&!cached.stale&&age>=0&&age<300000)
   return response({...cached,delivery:'cache'});
  const feed='https://www.youtube.com/feeds/videos.xml?channel_id='+channelId;
+ let deadline;
  try{
+  deadline=AbortSignal.timeout(2500);
   const upstream=await fetcher(feed,{method:'GET',headers:{Accept:'application/atom+xml'},redirect:'error',
-   signal:AbortSignal.timeout(2500)});
-  if(!upstream.ok)return savedUploads(channelId,cached,502,'YouTube uploads feed unavailable');
+   signal:deadline});
+  if(!upstream.ok)return savedUploads(channelId,cached,502,'YouTube uploads feed unavailable','upstream_http');
   const length=Number(upstream.headers.get('Content-Length')||0);
   if(length>300000)return response({ok:false,error:'Feed too large'},502);
   const body=await upstream.text();
@@ -105,7 +118,8 @@ export async function creatorUploadsApi(request,fetcher=fetch){
   }
   return response(data);
  }catch(err){
-  console.warn('creator feed unavailable',err?.name==='TimeoutError'?'timeout':'request error');
-  return savedUploads(channelId,cached,503,'YouTube uploads feed could not be loaded');
+  const failure=deadline?.aborted||err?.name==='TimeoutError'?'timeout':'fetch_error';
+  console.warn('creator feed unavailable',failure);
+  return savedUploads(channelId,cached,503,'YouTube uploads feed could not be loaded',failure);
  }
 }
