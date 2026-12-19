@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T05:01:04.566493Z",
+  "checked_at": "2026-12-19T05:30:30.541760Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "simu liu",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T05:10:00Z",
+      "related_news_urls": [
+        "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
+        "https://ew.com/simu-liu-addresses-anthony-mackie-comment-hating-avengers-doomsday-costar-12389639",
+        "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_7Rokj_uCiNYH4w73P_wL4ts-8Vpc88He2gZgtCABTa3CfaPp2i2-r3JhV1E",
+      "image_credit": "IGN",
+      "news": [
+        {
+          "url": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
+          "title": "'This Unfortunately Went on for a Really Long Time' — Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_7Rokj_uCiNYH4w73P_wL4ts-8Vpc88He2gZgtCABTa3CfaPp2i2-r3JhV1E"
+        },
+        {
+          "url": "https://ew.com/simu-liu-addresses-anthony-mackie-comment-hating-avengers-doomsday-costar-12389639",
+          "title": "Simu Liu addresses Anthony Mackie’s comment about hating an Avengers: Doomsday costar",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTpMTgFDAdKRIRscwunCLPXT4bR0gh7DOTnEat0WrBZIdZPO-3YIxYcbguWf0"
+        },
+        {
+          "url": "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299",
+          "title": "Anthony Mackie Jokes He and Simu Liu Bonded Over Hating an Actor on ‘Doomsday’ Set",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYqSjpac_vCEy470m3OCiYDEtHGs5XRQDl2wYjlzFXxFCAgHhcmSnutS8SZE4"
+        }
+      ]
+    },
+    {
+      "query": "who won?",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T05:10:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+        "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+        "https://apnews.com/article/soldier-charged-polymarket-maduro-raid-2071cd2d261b5b1d790d81de5e8c370d"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOrR5bOdkJmQkaAo3mQlaaoWOgYRjrIWOUXMhPUQWOv7iXs-EI4lIdJUq-gRM",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+          "title": "U.S. soldier who won over $400K betting on Maduro's capture found guilty of wire fraud, acquitted on other charges",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOrR5bOdkJmQkaAo3mQlaaoWOgYRjrIWOUXMhPUQWOv7iXs-EI4lIdJUq-gRM"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSMf1ePZz4KSUCJDsaTbJBtJgMaEgCwpn0QU6rPcu7grEmsYNHtUTcV0eTR3c"
+        },
+        {
+          "url": "https://apnews.com/article/soldier-charged-polymarket-maduro-raid-2071cd2d261b5b1d790d81de5e8c370d",
+          "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGwY8Bs29l1dFrhMLa8MuAp8azYOX4LnfOLShMazIzOE5HDv2PzNR6lg_PFv0"
+        }
+      ]
+    },
+    {
+      "query": "내일 날씨",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T05:00:00Z",
+      "related_news_urls": [
+        "https://biz.chosun.com/topics/topics_social/2026/12/19/VW4XBAXBDNGEBAZZYGYKCMUB6I/",
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900444",
+        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743263"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjHsoGymn-_Sgv2cmN92nlP2W0oxuaTK_xSUTWME4zngMxjTNlueYCSk_2biw",
+      "image_credit": "Chosunbiz",
+      "news": [
+        {
+          "url": "https://biz.chosun.com/topics/topics_social/2026/12/19/VW4XBAXBDNGEBAZZYGYKCMUB6I/",
+          "title": "주말 내내 강추위 이어져…일요일 강원·제주 폭설 가능성↑",
+          "publisher": "Chosunbiz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjHsoGymn-_Sgv2cmN92nlP2W0oxuaTK_xSUTWME4zngMxjTNlueYCSk_2biw"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900444",
+          "title": "오늘 전국 대체로 흐림…북서쪽 찬 공기에 아침 기온 뚝 ↓",
+          "publisher": "SBS 뉴스",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVcTxQgVDn_C8DZ3z_4YsQD3QUQEFWwjlBfmFumQUM4mtcSGY_jJKmQiuW3AU"
+        },
+        {
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743263",
+          "title": "당분간 영하의 추위…내일 대부분 비·눈 [12시 날씨]",
+          "publisher": "KBS 뉴스",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHVZYEsR61vpAfweECqeD7xuMr7QKrIud4bAetGvZXebrjycp3ZI1_F9ytUlU"
+        }
+      ]
+    },
+    {
+      "query": "marvel secret wars release date",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T05:00:00Z",
+      "related_news_urls": [
+        "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
+        "https://collider.com/marvel-avengers-secret-wars-production-update/",
+        "https://www.imdb.com/news/ni66157254/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk",
+      "image_credit": "Hypebeast",
+      "news": [
+        {
+          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
+          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk"
+        },
+        {
+          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
+          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVNDre_RpdBjde_rBJhWnjhWYLc1EX-x7Cx_GPYJjnOBLU0WMrIbdPpVRuBc"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66157254/?ref_=nwc_art_perm",
+          "title": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHpsN9eSAmjUg-TX6cENG6l6SeB_HeQvehf_mAC6NJW7rnr8-LCYW7XlOGrE"
+        }
+      ]
+    },
+    {
+      "query": "matt weiner",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T04:50:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/",
+        "https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/",
+        "https://www.yahoo.com/entertainment/tv/articles/eddie-murphy-starring-first-tv-173547383.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtfpvrZi4Bj2wXxe9YPBwp8RbTyHLGQcUFHN_CIQt0jMEwK2CMFgjZEpWPdKM",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/",
+          "title": "Eddie Murphy Drama ‘The Chairman’ a Go at Peacock With New Showrunners, Guy Ritchie Directing",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtfpvrZi4Bj2wXxe9YPBwp8RbTyHLGQcUFHN_CIQt0jMEwK2CMFgjZEpWPdKM"
+        },
+        {
+          "url": "https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/",
+          "title": "Eddie Murphy's The Chairman Gets New Showrunners, Welcomes Guy Ritchie",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZQtcjZ8iLZxqAOzsVkzI0pRpk9sqxmre7P5jSBiLc3sK9TuZRnOp_dXikNJ0"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/eddie-murphy-starring-first-tv-173547383.html",
+          "title": "Eddie Murphy is starring in his first TV series since leaving 'SNL' more than 40 years ago.",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxtijMADFUUJOM-oV1gU6gW1Zyhbq55_K4MTTVrT-mBanOaG_F2x1E2ykamoc"
+        }
+      ]
+    },
+    {
+      "query": "kagurabachi",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T04:50:00Z",
+      "related_news_urls": [
+        "https://www.prnewswire.com/news-releases/the-anime-kagurabachi--premieres-in-japan-on-april-3-2027-302972132.html",
+        "https://screenrant.com/forget-demon-slayer-2027s-most-hyped-dark-fantasy-just-got-a-new-trailer-and-release-date/",
+        "https://essential-japan.com/news/kagurabachi-anime-reveals-official-april-2027-release-date-as-jujutsu-kaisens-sukuna-voice-actor-joins-the-cast/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIKFmO4sglwfpY5O0Pp3cCblr_TbxjzOhbDbU3wcBzN1mKRcI1qxUW-PaiX58",
+      "image_credit": "PR Newswire",
+      "news": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/the-anime-kagurabachi--premieres-in-japan-on-april-3-2027-302972132.html",
+          "title": "The Anime \"KAGURABACHI\" Premieres in Japan on April 3, 2027!",
+          "publisher": "PR Newswire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIKFmO4sglwfpY5O0Pp3cCblr_TbxjzOhbDbU3wcBzN1mKRcI1qxUW-PaiX58"
+        },
+        {
+          "url": "https://screenrant.com/forget-demon-slayer-2027s-most-hyped-dark-fantasy-just-got-a-new-trailer-and-release-date/",
+          "title": "Forget Demon Slayer, 2027’s Most Hyped Dark Fantasy Just Got A New Trailer And Release Date",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIvCpFEsAzT5bO_usC4VQwIICYlL4AR56hNS1HTxhZhxsmd97N5yss2lJjWJE"
+        },
+        {
+          "url": "https://essential-japan.com/news/kagurabachi-anime-reveals-official-april-2027-release-date-as-jujutsu-kaisens-sukuna-voice-actor-joins-the-cast/",
+          "title": "Kagurabachi Anime Confirms April 2027 Release Date as Jujutsu Kaisen’s Sukuna Voice Actor Joins Cast",
+          "publisher": "Essential Japan",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWIJY8UsQqVUgYOs9KStLicoui47h3by-VrmWx2yCHJQKER_G7GpAp3pJCCvU"
+        }
+      ]
+    },
     {
       "query": "ryan gauld",
       "approx_searches": "200+",
@@ -42,13 +252,48 @@
       ]
     },
     {
+      "query": "the middle",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T04:40:00Z",
+      "related_news_urls": [
+        "https://thegarnettereport.com/art/music/the-chainsmokers-crankdat-meet-iin-the-middle/",
+        "https://stupiddope.com/2026/12/the-chainsmokers-release-the-middle-official-lyric-video-with-crankdat-on-december-18-2026/",
+        "https://ratingsgamemusic.com/2026/12/17/the-chainsmokers-crankdats-new-track-is-stuck-in-the-middle/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTamBBsD732VMt9ZfodEGAbjvuFAVGKYlKn9LGQekV68mNSLFNgO7SRde9scOc",
+      "image_credit": "The Garnette Report",
+      "news": [
+        {
+          "url": "https://thegarnettereport.com/art/music/the-chainsmokers-crankdat-meet-iin-the-middle/",
+          "title": "The Chainsmokers & Crankdat Meet Iin “The Middle”",
+          "publisher": "The Garnette Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTamBBsD732VMt9ZfodEGAbjvuFAVGKYlKn9LGQekV68mNSLFNgO7SRde9scOc"
+        },
+        {
+          "url": "https://stupiddope.com/2026/12/the-chainsmokers-release-the-middle-official-lyric-video-with-crankdat-on-december-18-2026/",
+          "title": "The Chainsmokers Release ‘The Middle’ Official Lyric Video With Crankdat on December 18, 2026",
+          "publisher": "stupidDOPE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl1A4OGq6ZI-DGLcwqoLtAeJq3gFK8bRI8GJSkh8L-QUQY6lNUgdmmk53sEt4"
+        },
+        {
+          "url": "https://ratingsgamemusic.com/2026/12/17/the-chainsmokers-crankdats-new-track-is-stuck-in-the-middle/",
+          "title": "The Chainsmokers & Crankdat’s New Track Is Stuck in \"The Middle\"",
+          "publisher": "Ratings Game Music",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAgrcDZtK1fCMD4vncwf6apsJt3umxa31sCVa5S4QCHjq73ZvZ_PhYbP1h4_M"
+        }
+      ]
+    },
+    {
       "query": "johnny manziel",
       "approx_searches": "200+",
       "published_at": "2026-12-19T04:40:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/golf/articles/allows-free-ex-browns-qb-040147019.html",
-        "https://sports.yahoo.com/college-football/articles/took-21-old-robert-griffin-162028122.html",
-        "https://awfulannouncing.com/college-football/van-lathan-lazy-heisman-era-jeremiah-smith.html"
+        "https://peradaban.id/en/manziel-finds-purpose-golf",
+        "https://cwibc.co.id/en/manziel-finds-relief-through-golf"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9_ERXrUO8PXZUj6J6mOVbqK0fmbS_34blg6c_GCJh-1veY1FUL1ctfN3u3ec",
       "image_credit": "Yahoo Sports",
@@ -61,53 +306,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9_ERXrUO8PXZUj6J6mOVbqK0fmbS_34blg6c_GCJh-1veY1FUL1ctfN3u3ec"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/took-21-old-robert-griffin-162028122.html",
-          "title": "“It Took a 21-Year-Old”: Robert Griffin III Calls Out Desmond Howard After Jeremiah Smith’s “Class” Post-Heisman Gesture",
-          "publisher": "Yahoo Sports",
+          "url": "https://peradaban.id/en/manziel-finds-purpose-golf",
+          "title": "Johnny Manziel Finds Purpose in Golf After NFL Career",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8zrR74uvWa0E63lsqNNcYcsRvWmVVp4K8QOgEfnIiKWCCiKQOgmSzPfqIUS0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNuhfLBYdEsPswj7-ijj9Wf7Uu92mY-FyP9RPAG6hO1xD_qoJh0_jwl8RWKis"
         },
         {
-          "url": "https://awfulannouncing.com/college-football/van-lathan-lazy-heisman-era-jeremiah-smith.html",
-          "title": "Van Lathan decries ‘lazy Heisman era’ in college football after Jeremiah Smith win",
-          "publisher": "Awful Announcing",
+          "url": "https://cwibc.co.id/en/manziel-finds-relief-through-golf",
+          "title": "Johnny Manziel Finds Mental Relief Through Golf After NFL Exit",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPQ3M4s1VuPyQ-OlAMBaf45xH-gq9qWEHvxX59Lk3VKd6Zb4Rf1AHRyUBak1U"
-        }
-      ]
-    },
-    {
-      "query": "did sentry die in doomsday",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T04:30:00Z",
-      "related_news_urls": [
-        "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
-        "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-        "https://www.forbes.com/sites/monicamercuri/2026/12/18/who-dies-in-avengers-doomsday-every-death-disappearance-and-survivor-explained/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab3AfMv3Xi8nMVoW7q6l1nlCljjjdcbckWpMauW0aoy3YmLPjLmAHGTdEOs",
-      "image_credit": "Time Magazine",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
-          "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab3AfMv3Xi8nMVoW7q6l1nlCljjjdcbckWpMauW0aoy3YmLPjLmAHGTdEOs"
-        },
-        {
-          "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-          "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSEPTXXsc9DtfIoBTVMQF2XuSQ-0gsuk8feKdpcMgtUgb8jilUqfyCZKMs9co"
-        },
-        {
-          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/18/who-dies-in-avengers-doomsday-every-death-disappearance-and-survivor-explained/",
-          "title": "Who Dies In ‘Avengers: Doomsday’? Every Death, Disappearance And Survivor Explained",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeKgwIoZpBVRklZXjfPt4WwVS3F7I2senHGL5s1dHpKBshTpSazrEWLVXU2DM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNuhfLBYdEsPswj7-ijj9Wf7Uu92mY-FyP9RPAG6hO1xD_qoJh0_jwl8RWKis"
         }
       ]
     },
@@ -117,8 +327,8 @@
       "published_at": "2026-12-19T04:30:00Z",
       "related_news_urls": [
         "https://247sports.com/college/boise-state/article/boise-state-offense-preview-cfp-294459010/",
-        "https://www.nytimes.com/athletic/interactive/college-football-playoff-nil-spending-budgets-bracket/",
-        "https://www.idahostatesman.com/sports/college/mountain-west/boise-state-university/boise-state-football/article318614329.html"
+        "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
+        "https://www.ktvb.com/article/sports/ncaa/ncaaf/boise-state-football/bronco-roundup-gameday-watch-live-boise-state-texas-college-football-playoff/277-a3ee4616-e275-45f6-85f3-3a86a817b4af"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6PaMR5f4wHoKDF1lVk_OwT9gfvuwqCWR2d0Kmb_dBYvag6ljSfD_5-2LjB4Q",
       "image_credit": "247Sports",
@@ -131,228 +341,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6PaMR5f4wHoKDF1lVk_OwT9gfvuwqCWR2d0Kmb_dBYvag6ljSfD_5-2LjB4Q"
         },
         {
-          "url": "https://www.nytimes.com/athletic/interactive/college-football-playoff-nil-spending-budgets-bracket/",
-          "title": "How much do roster budgets matter in the College Football Playoff?",
+          "url": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
+          "title": "Texas-Boise State score predictions: Can Arch Manning and the Longhorns deliver?",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm6UFWMGEx8GcQd0UMwv63h18Ju8HZus4e2YfKtjU6gxtkLEvRZ-5eq2mX6oA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm2dd80X9xTIz6JT1sVE-jybmZFb2OepEzWWledhxdYtY7jqT4SYGwY85AfLU"
         },
         {
-          "url": "https://www.idahostatesman.com/sports/college/mountain-west/boise-state-university/boise-state-football/article318614329.html",
-          "title": "How QB Maddux Madsen overcame dark moments for shining success at Boise State",
-          "publisher": "Idaho Statesman",
+          "url": "https://www.ktvb.com/article/sports/ncaa/ncaaf/boise-state-football/bronco-roundup-gameday-watch-live-boise-state-texas-college-football-playoff/277-a3ee4616-e275-45f6-85f3-3a86a817b4af",
+          "title": "Bronco Roundup Gameday: Watch live before Boise State battles Texas in CFP",
+          "publisher": "KTVB",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn5oK4723WHHdlK_PPPOuBIg_itiPkCJgV8pT0Y8mDvOeCOTvoALRezYlX7f8"
-        }
-      ]
-    },
-    {
-      "query": "tennessee vs iowa",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T04:20:00Z",
-      "related_news_urls": [
-        "https://www.wate.com/news/knoxville-playoff-hotel-rentals-demand/",
-        "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/18/iowa-tennessee-heather-dinich-cfp-picks-espn/93305787007/",
-        "https://collegefootballplayoff.com/sports/2026/12/12/R1-iowa-at-tenn"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGyQ6vJS91a-QS4N7LtX2QyT35kvHbr9U_n6LJEcwPV1s6hemNO7R35_oAXUE",
-      "image_credit": "WATE 6 On Your Side",
-      "news": [
-        {
-          "url": "https://www.wate.com/news/knoxville-playoff-hotel-rentals-demand/",
-          "title": "College Football Playoff driving up demand for Knoxville hotels, rental properties",
-          "publisher": "WATE 6 On Your Side",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGyQ6vJS91a-QS4N7LtX2QyT35kvHbr9U_n6LJEcwPV1s6hemNO7R35_oAXUE"
-        },
-        {
-          "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/18/iowa-tennessee-heather-dinich-cfp-picks-espn/93305787007/",
-          "title": "ESPN's Heather Dinich picks Iowa to upset Tennessee in CFP",
-          "publisher": "Knoxville News Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZBU2dkBT4mvzylQZNzAGi9TMIezWTY5qZEpVVDCd1LOacS9ly2RISdOrWybU"
-        },
-        {
-          "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-iowa-at-tenn",
-          "title": "CFP First Round Preview: No. 11 Iowa at No. 6 Tennessee",
-          "publisher": "College Football Playoff",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlecyv2Xe3VRpAOjtQON8O9JZOLZLTNBnYKT_S21fqvRBZfDJ0ZqJ6ajd1fAE"
-        }
-      ]
-    },
-    {
-      "query": "scott van pelt",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T04:20:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/the-steelers-had-three-chances-to-beat-a-playoff-team-on-the-road-they-struck-out",
-        "https://establishtherun.com/thursday-night-football-live-show-49ers-at-chargers/",
-        "https://www.steelers.com/news/labriola-on-the-loss-to-the-jaguars-x3702"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rG8ts2eGuUIifQEQUFAgv2JVlmcIjIMpodd6MJshUzt3KOqUclDgMpL4Cnc",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/the-steelers-had-three-chances-to-beat-a-playoff-team-on-the-road-they-struck-out",
-          "title": "The Steelers had three chances to beat a playoff team on the road. They struck out",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rG8ts2eGuUIifQEQUFAgv2JVlmcIjIMpodd6MJshUzt3KOqUclDgMpL4Cnc"
-        },
-        {
-          "url": "https://establishtherun.com/thursday-night-football-live-show-49ers-at-chargers/",
-          "title": "Thursday Night Football Live Show: 49ers at Chargers",
-          "publisher": "Establish The Run",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0kZXhjS-k-92KJx3yvQYKDavMGwwn3bRvMORYWga9Gqx4GmYwhxBDo98z10Q"
-        },
-        {
-          "url": "https://www.steelers.com/news/labriola-on-the-loss-to-the-jaguars-x3702",
-          "title": "Labriola on the loss to the Jaguars",
-          "publisher": "Steelers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYiM44D9vGv2QpP05EG1TxCFdhSFR3i2jPNKElezuBe3tm2u_GH-ogNL12fYs"
-        }
-      ]
-    },
-    {
-      "query": "anthony mackie",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T04:20:00Z",
-      "related_news_urls": [
-        "https://ew.com/simu-liu-addresses-anthony-mackie-comment-hating-avengers-doomsday-costar-12389639",
-        "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299",
-        "https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-set-villain-1235675984/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTpMTgFDAdKRIRscwunCLPXT4bR0gh7DOTnEat0WrBZIdZPO-3YIxYcbguWf0",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/simu-liu-addresses-anthony-mackie-comment-hating-avengers-doomsday-costar-12389639",
-          "title": "Simu Liu addresses Anthony Mackie’s comment about hating an Avengers: Doomsday costar",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTpMTgFDAdKRIRscwunCLPXT4bR0gh7DOTnEat0WrBZIdZPO-3YIxYcbguWf0"
-        },
-        {
-          "url": "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299",
-          "title": "Anthony Mackie Jokes He and Simu Liu Bonded Over Hating an Actor on ‘Doomsday’ Set",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYqSjpac_vCEy470m3OCiYDEtHGs5XRQDl2wYjlzFXxFCAgHhcmSnutS8SZE4"
-        },
-        {
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-set-villain-1235675984/",
-          "title": "Who’s the Villain of the ‘Avengers: Doomsday’ Set?",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaLD8EGkcnE6R01GpDbGwFp7_rT0nq_Z2OJX2D5KhT0bIYbBh2UdUufS5a4_A"
-        }
-      ]
-    },
-    {
-      "query": "deadpool and wolverine",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T04:20:00Z",
-      "related_news_urls": [
-        "https://www.superherohype.com/movies/718157-avengers-doomsday-ryan-reynolds-deadpool-appearance",
-        "https://www.yahoo.com/entertainment/movies/articles/ryan-reynolds-latest-superhero-film-020011008.html",
-        "https://cuatower.com/2026/12/deadpool-and-wolverine-remains-an-incredibly-fun-buddy-comedy/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt-hFvMDWyiApuZX8SWqALXdnr1dyh4pVaEfS2Y63gUo5Q1PQ2vpfiuBoBd-U",
-      "image_credit": "SuperHeroHype",
-      "news": [
-        {
-          "url": "https://www.superherohype.com/movies/718157-avengers-doomsday-ryan-reynolds-deadpool-appearance",
-          "title": "Avengers: Doomsday Finally Reveals If Ryan Reynolds’ Deadpool Is in the Movie",
-          "publisher": "SuperHeroHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt-hFvMDWyiApuZX8SWqALXdnr1dyh4pVaEfS2Y63gUo5Q1PQ2vpfiuBoBd-U"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/ryan-reynolds-latest-superhero-film-020011008.html",
-          "title": "Ryan Reynolds' Latest Superhero Film Is a Global Streaming Hit 2 Days Before Franchise Return",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ89O4yDFDCLI9xlYC8IXt-pKhUoD7bPYzZHXN3EcMp_IAnnSmmP-vwKwqhMgM"
-        },
-        {
-          "url": "https://cuatower.com/2026/12/deadpool-and-wolverine-remains-an-incredibly-fun-buddy-comedy/",
-          "title": "Deadpool and Wolverine Remains an Incredibly Fun Buddy Comedy -",
-          "publisher": "Catholic University of America The Tower",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6Ixawe3DfOkrvrBheLFKUNxvC_2LtRAXAA5cEVbPfYSsy42euJvnH8YsnBy8"
-        }
-      ]
-    },
-    {
-      "query": "drew barrymore",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T04:20:00Z",
-      "related_news_urls": [
-        "https://parade.com/shopping/walmart-beautiful-by-drew-barrymore-stoneware-9-inch-pie-dish",
-        "https://ew.com/breckin-meyer-lied-drew-barrymore-first-kiss-12364545",
-        "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-drew-barrymore-i-dont-want-to-be-vain-or-fearful-from-my-perspective-theres-no-reason-to-be-afraid-of-aging-because-the-actor-on-why-growing-older-is-a-privilege-and-not-something-to-fear/articleshow/136756550.cms"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZwDSoEVWOYORd5TvzdAxIDmpWmDjUx9__sWdhYJi9-jdGGI8pKyN2Xijw7Tw",
-      "image_credit": "Parade Magazine",
-      "news": [
-        {
-          "url": "https://parade.com/shopping/walmart-beautiful-by-drew-barrymore-stoneware-9-inch-pie-dish",
-          "title": "Drew Barrymore’s $10 Stoneware Pie Plate Makes Christmas Baking Even More Joyful",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZwDSoEVWOYORd5TvzdAxIDmpWmDjUx9__sWdhYJi9-jdGGI8pKyN2Xijw7Tw"
-        },
-        {
-          "url": "https://ew.com/breckin-meyer-lied-drew-barrymore-first-kiss-12364545",
-          "title": "Breckin Meyer reveals the reason why he denied his childhood romance with Drew Barrymore",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvsXYdMLUH5leOEH-WsfYOryQuuCX3Pa6gYYYSvjQ2fLDcpTdqnaIqUZS5rpo"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-drew-barrymore-i-dont-want-to-be-vain-or-fearful-from-my-perspective-theres-no-reason-to-be-afraid-of-aging-because-the-actor-on-why-growing-older-is-a-privilege-and-not-something-to-fear/articleshow/136756550.cms",
-          "title": "Quote of the day by Drew Barrymore: 'I don't want to be vain or fearful… From my perspective, there's no",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdeudt3TWav9eGgKzjKuYASYABPQLVm0rtxMxfpD_8mQQCsW1tOaqLleWOD30"
-        }
-      ]
-    },
-    {
-      "query": "joseph quinn",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T04:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-features-beatles-joke-230000908.html",
-        "https://thedirect.com/article/avengers-doomsdays-multiversal-cannons-power-source",
-        "https://www.looper.com/2348749/avengers-doomsday-doctor-doom-connection-fantastic-four-explained/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWk6XC4Ibz8_3Hed-qJbC2UCfhmmXNoQPmLUSlfil9Xf6aCCHJn6_96OIexPs",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-features-beatles-joke-230000908.html",
-          "title": "‘Avengers: Doomsday’ Features Beatles Joke Ahead of Joseph Quinn’s George Harrison Role",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWk6XC4Ibz8_3Hed-qJbC2UCfhmmXNoQPmLUSlfil9Xf6aCCHJn6_96OIexPs"
-        },
-        {
-          "url": "https://thedirect.com/article/avengers-doomsdays-multiversal-cannons-power-source",
-          "title": "Avengers: Doomsday's Multiversal Cannons & Power Sources Finally Unite The Fantastic Four With The X-Men, Wakandans, and Avengers",
-          "publisher": "The Direct",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTd0lH2NhUPabfXgqTM_GeKGk9JBF7ZKbRYEYTYE_nZDRhgPCye2USzCcHrvt4"
-        },
-        {
-          "url": "https://www.looper.com/2348749/avengers-doomsday-doctor-doom-connection-fantastic-four-explained/",
-          "title": "Avengers: Doomsday: Doctor Doom's Connection To The Fantastic Four Explained",
-          "publisher": "Looper",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkYjOnxi69gkL3Cgj57vbVctCAWasHVokzkwYSgNPYyysaRrI90rG3e_8yC1M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8k8Nl6VpCzcIE2zbL0VLcUQOwcXzbIP2T96t5YcrvTzQj1PJdyU3ywHTTLd0"
         }
       ]
     }
