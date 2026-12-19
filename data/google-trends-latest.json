@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T00:40:49.103803Z",
+  "checked_at": "2026-12-19T01:01:27.242482Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "indiana football schedule",
+      "query": "steve young",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T00:40:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/week-15-nfl-mvp-tracker-brock-purdy-s-award-to-lose-heading-into-final-month-of-2026-season",
+        "https://www.nytimes.com/athletic/7863261/2026/12/16/brock-purdy-college-mvp-belief/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-experience-from-2023-helps-me-stay-focused-amid-mvp-talk"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHpmehMufOD3RbeltAyszUNwWrHjRPFCz0QsjBpAnFetQoTPUZQdIh3iO0hp4",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/week-15-nfl-mvp-tracker-brock-purdy-s-award-to-lose-heading-into-final-month-of-2026-season",
+          "title": "Week 15 NFL MVP tracker: Brock Purdy's award to lose heading into final month of 2026 season",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHpmehMufOD3RbeltAyszUNwWrHjRPFCz0QsjBpAnFetQoTPUZQdIh3iO0hp4"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7863261/2026/12/16/brock-purdy-college-mvp-belief/",
+          "title": "I played with Brock Purdy in college. One halftime moment shows why he’s the MVP favorite - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5yZRglZPdRsOB7CvNVmCdaOQnuJxM2CXh3KRSmFzsyo8cvXf4K9yUgUsRf5k"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-experience-from-2023-helps-me-stay-focused-amid-mvp-talk",
+          "title": "Brock Purdy: Experience from 2023 helps me stay focused amid MVP talk",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzI22C5GtjOIdkVmmMqmuk6CJdXYCY3JIEFqh-m5tcbNqQ-b6JAiZ-DU2JHFc"
+        }
+      ]
+    },
+    {
+      "query": "charlie becker",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T00:40:00Z",
+      "related_news_urls": [
+        "https://www.yardbarker.com/college_football/articles/indiana_wr_charlie_beckers_gpa_surfaced_before_byu_game/s1_17615_44732675",
+        "https://athlonsports.com/college-football/indiana-wr-charlie-becker-high-school-gpa-surfaced-in-2024",
+        "https://sports.yahoo.com/college-football/articles/nfl-draft-prospects-bills-watch-225841068.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTka9pcJGCVkeXfyoRs0ezU2U8D3xvcfdXSSgrWG6FX0qej9TQbKsQFtdZ_BjI",
+      "image_credit": "Yardbarker",
+      "news": [
+        {
+          "url": "https://www.yardbarker.com/college_football/articles/indiana_wr_charlie_beckers_gpa_surfaced_before_byu_game/s1_17615_44732675",
+          "title": "Indiana WR Charlie Becker's GPA Surfaced Before BYU Game",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTka9pcJGCVkeXfyoRs0ezU2U8D3xvcfdXSSgrWG6FX0qej9TQbKsQFtdZ_BjI"
+        },
+        {
+          "url": "https://athlonsports.com/college-football/indiana-wr-charlie-becker-high-school-gpa-surfaced-in-2024",
+          "title": "Indiana WR Charlie Becker's GPA Surfaced Before BYU Game",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6n8lqoM-GTbyHrJm0nUOwhIsEbnR9d_OzfFwWqm2Y-d3IQBf-fAT6BL_oUQQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/nfl-draft-prospects-bills-watch-225841068.html",
+          "title": "NFL Draft Prospects for Bills to Watch in Indiana-BYU CFP Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ31Vz2nAiyZgsi8WVIcbmHaHH02-EyR5ZWISZTymgSwdDqDO9el03Rur4Vr5o"
+        }
+      ]
+    },
+    {
+      "query": "aday mara",
       "approx_searches": "200+",
+      "published_at": "2026-12-19T00:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/luke-kennard-back-downgraded-to-out-friday",
+        "https://sports.yahoo.com/nba/articles/thunder-veteran-delivers-aday-mara-211502369.html",
+        "https://thunderousintentions.com/okc-thunder-aday-mara-making-sure-chet-holmgren-never-plays-center-again"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZtcM-u1Vbxsi-smzLqX0GbBaf9UPgqePtkX73jArjRurAXhIkMf8mHIFKOU8",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/luke-kennard-back-downgraded-to-out-friday",
+          "title": "Luke Kennard (back) downgraded to out Friday",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZtcM-u1Vbxsi-smzLqX0GbBaf9UPgqePtkX73jArjRurAXhIkMf8mHIFKOU8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/thunder-veteran-delivers-aday-mara-211502369.html",
+          "title": "Thunder veteran delivers Aday Mara assessment 21 games into 2026-27",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxnxXMCtzsHjo7igZpBCm1-ZLzMqZtXFq3qLX6QnhUvS1SQShREc0-Wl3Mi8c"
+        },
+        {
+          "url": "https://thunderousintentions.com/okc-thunder-aday-mara-making-sure-chet-holmgren-never-plays-center-again",
+          "title": "Aday Mara is making sure Chet Holmgren never plays center for Thunder again",
+          "publisher": "Thunderous Intentions",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7wa5lqgxzQv4o45G4R_Ez3ObZaHhtfJt11D8ZjqmzbIeB667i_fYGW_7w3q0"
+        }
+      ]
+    },
+    {
+      "query": "charles iii",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T00:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+        "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+        "https://thehill.com/video-clips/british-prime-minister-andy-burnham-to-abolish-700-year-old-house-of-lords-agcvq8rnwdq/mlite/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjkgg4rOoJwiX8H-4tiMTKaExWn7t1T6tW8r2URHaeoJ6vcbzn-olOVqzO2EE",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+          "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjkgg4rOoJwiX8H-4tiMTKaExWn7t1T6tW8r2URHaeoJ6vcbzn-olOVqzO2EE"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBH1wXl8SqfuqGEGj68hYWs9hItV5zG04o3LKeB0l9DgqjBM8A6lQyrfnwFEQ"
+        },
+        {
+          "url": "https://thehill.com/video-clips/british-prime-minister-andy-burnham-to-abolish-700-year-old-house-of-lords-agcvq8rnwdq/mlite/",
+          "title": "British Prime Minister Andy Burnham to abolish 700-year-old House of Lords",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3HIT911wKAwXVBjhznOgG4MBHcSqvMQHN4ztxOMXGBfXxxDoslKoISUxXsf4"
+        }
+      ]
+    },
+    {
+      "query": "nba league pass",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T00:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/recap/_/gameId/401910114",
+        "https://www.latimes.com/sports/lakers/story/2026-12-14/lakers-luka-doncic-injury-new-orleans-pelicans",
+        "https://www.silverscreenandroll.com/lakers-analysis/130160/player-grades-lakers-pelicans-stats-box-score-recap-austin-reaves-jake-laravia-quentin-grimes"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQInVvn8HWCrNH4dTTeTGPzD82QxjcXGbaET3Xuy43P8rrFT7KxqYJOGjBdEj0",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910114",
+          "title": "Lakers 111-103 Pelicans (Dec 14, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQInVvn8HWCrNH4dTTeTGPzD82QxjcXGbaET3Xuy43P8rrFT7KxqYJOGjBdEj0"
+        },
+        {
+          "url": "https://www.latimes.com/sports/lakers/story/2026-12-14/lakers-luka-doncic-injury-new-orleans-pelicans",
+          "title": "Austin Reaves scores 31 as Lakers overcome more late struggles to beat Pelicans",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_5iz-R0N71d0DAeYRcipGum-6u_nm76IB1XE_1RgOBfc2klx1yKoXgZZlsb8"
+        },
+        {
+          "url": "https://www.silverscreenandroll.com/lakers-analysis/130160/player-grades-lakers-pelicans-stats-box-score-recap-austin-reaves-jake-laravia-quentin-grimes",
+          "title": "Lakers vs. Pelicans Player Grades: Jake LaRavia saves the day",
+          "publisher": "Silver Screen and Roll",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJ5ii9RWyo944URLHrh0USfW5i0uyaSwEGo_eUkREQKVcMZMRHm9rnXK4D2e0"
+        }
+      ]
+    },
+    {
+      "query": "made in america david muir tonight",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T00:30:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/video/139022350/",
+        "https://www.yahoo.com/lifestyle/food-drink/articles/door-county-shop-featured-david-195826419.html",
+        "https://abcnews.com/video/138957593/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf6VaW1QGAbGcIYwWlkpHJav3WC9O2ooZH1OtPKWyPiEFncZibN-gn8NcMSZo",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/video/139022350/",
+          "title": "Video Made in America: Businesses create jobs across the U.S.",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf6VaW1QGAbGcIYwWlkpHJav3WC9O2ooZH1OtPKWyPiEFncZibN-gn8NcMSZo"
+        },
+        {
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/door-county-shop-featured-david-195826419.html",
+          "title": "Door County shop featured on David Muir's 'Made in America' on ABC News",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqIR5WvYcXGzsOKxAOm68IpCt9MLsf-4SECjTn-eEvk0r5s2Q6zIFFSy1MYrM"
+        },
+        {
+          "url": "https://abcnews.com/video/138957593/",
+          "title": "Video Made in America Christmas: Minnesota shoe company Red Wing",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsz5qu8VHM4wyzSNEX95AL-_WvcPVqYebynlslsz1ayc29gYPLcbxtOPuKPYY"
+        }
+      ]
+    },
+    {
+      "query": "richmond basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T00:30:00Z",
+      "related_news_urls": [
+        "https://pickdawgz.com/college-basketball-picks/william-mary-vs-richmond-prediction-12-18-2026-todays-college-basketball-picks/",
+        "https://www.foxsports.com/articles/cbk/william-mary-visits-richmond-on-3game-road-skid",
+        "https://richmondspiders.com/news/2026/12/17/mens-basketball-preview-spider-brews-red-panda-halftime-show-add-to-friday-nights-mbb-game"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP_TFkuwwWo-ajfSSakeoReqok2vmantMjD7jayY7Z0MhstHqztM_sHlbIpxo",
+      "image_credit": "PickDawgz",
+      "news": [
+        {
+          "url": "https://pickdawgz.com/college-basketball-picks/william-mary-vs-richmond-prediction-12-18-2026-todays-college-basketball-picks/",
+          "title": "William & Mary vs Richmond Prediction 12/18/2026 Today’s College Basketball Picks",
+          "publisher": "PickDawgz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP_TFkuwwWo-ajfSSakeoReqok2vmantMjD7jayY7Z0MhstHqztM_sHlbIpxo"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/william-mary-visits-richmond-on-3game-road-skid",
+          "title": "William & Mary visits Richmond on 3-game road skid",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        },
+        {
+          "url": "https://richmondspiders.com/news/2026/12/17/mens-basketball-preview-spider-brews-red-panda-halftime-show-add-to-friday-nights-mbb-game",
+          "title": "Preview: Spider Brews, Red Panda Halftime Show Featured as Part of Friday Night's Men's Basketball Game - University of Richmond Athletics",
+          "publisher": "University of Richmond Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhrgSCXXiDwnShYpkPKh6VNIQusSiZXeTUiCT956xrU1dNaFK5DcEQBNeMm0Q"
+        }
+      ]
+    },
+    {
+      "query": "indiana football schedule",
+      "approx_searches": "500+",
       "published_at": "2026-12-19T00:20:00Z",
       "related_news_urls": [
         "https://247sports.com/college/indiana/article/peegscom-sources-indiana-is-working-to-add-fellow-powerhouse-texas-tech-to-its-non-conference-football-schedule-294470623/",
@@ -42,317 +287,72 @@
       ]
     },
     {
-      "query": "georgia state vs pittsburgh",
+      "query": "lidom",
       "approx_searches": "200+",
+      "published_at": "2026-12-19T00:20:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/es/video/lidom-live-estrellas-vs-escogido-251769",
+        "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
+        "https://acento.com.do/deportes/lidom-hoy-resultados-del-16-de-diciembre-tabla-de-posiciones-y-proximos-partidos-9810142.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsWrjA0sf6RYqem-_brHtVoVwJ6Ao3CRd4UBdZ8-ZrfivlqQs-lsw-ky0JLPw",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-escogido-251769",
+          "title": "EN VIVO: Estrellas Orientales vs. Leones del Escogido",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsWrjA0sf6RYqem-_brHtVoVwJ6Ao3CRd4UBdZ8-ZrfivlqQs-lsw-ky0JLPw"
+        },
+        {
+          "url": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
+          "title": "¿Quién tiene la ventaja?",
+          "publisher": "Listín Diario",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ9mFRQn7zqKdytmj_H_xE993XwAFJmFVVCZRFNu8DyT2GWyRNRUgpbOXWJxg"
+        },
+        {
+          "url": "https://acento.com.do/deportes/lidom-hoy-resultados-del-16-de-diciembre-tabla-de-posiciones-y-proximos-partidos-9810142.html",
+          "title": "Lidom hoy: resultados del 16 de diciembre, tabla de posiciones y próximos partidos",
+          "publisher": "Acento",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjpcQ8sz3MzTBFq713ImBjKyNRm9YJ1D51Df_3jqzuHJlnJfLxE1qikE8oO28"
+        }
+      ]
+    },
+    {
+      "query": "cfp",
+      "approx_searches": "10000+",
       "published_at": "2026-12-19T00:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/pittsburgh/article/pitt-basketball-georgia-state-preview-staff-picks-jeff-capel-jalil-bethea-294549079/",
-        "https://www.sportsgambler.com/betting-tips/basketball/georgia-state-panthers-vs-pittsburgh-panthers-prediction-odds-2026-12-18/",
-        "https://www.foxsports.com/articles/cbk/pittsburgh-takes-on-georgia-state-after-ndongos-28point-game"
+        "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling",
+        "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDPGmLnanyQRnX1HgI_ujeJrOaaP4R2OZp_L8J503jwdHlk9Z88SXjQ9jWWd8",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://247sports.com/college/pittsburgh/article/pitt-basketball-georgia-state-preview-staff-picks-jeff-capel-jalil-bethea-294549079/",
-          "title": "Staff Picks: Can Pitt handle business against Georgia State and improve to 12-1?",
-          "publisher": "247Sports",
+          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+          "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDPGmLnanyQRnX1HgI_ujeJrOaaP4R2OZp_L8J503jwdHlk9Z88SXjQ9jWWd8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/georgia-state-panthers-vs-pittsburgh-panthers-prediction-odds-2026-12-18/",
-          "title": "Georgia State vs Pittsburgh Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/cbk/pittsburgh-takes-on-georgia-state-after-ndongos-28point-game",
-          "title": "Pittsburgh takes on Georgia State after Ndongo's 28-point game",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
-        }
-      ]
-    },
-    {
-      "query": "bulls vs spurs",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-19T00:00:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-san-antonio-spurs-prediction-odds-6019945/",
-        "https://www.poundingtherock.com/spurs-game-previews/112251/game-preview-san-antonio-spurs-vs-chicago-bulls",
-        "https://www.si.com/nba/bulls/onsi/bulls-at-spurs-7-00-pm-ct-stats-comparison-starting-lineups-prediction-more-01ma5gy5y7qv"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMidV-f1fCJn6fpnMQ1cdcTMZLOPV_ueyq5zeihNyIzOnJpQCso85UYzpHlGk",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-san-antonio-spurs-prediction-odds-6019945/",
-          "title": "Chicago Bulls vs San Antonio Spurs Prediction, Picks & Odds | NBA Friday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMidV-f1fCJn6fpnMQ1cdcTMZLOPV_ueyq5zeihNyIzOnJpQCso85UYzpHlGk"
-        },
-        {
-          "url": "https://www.poundingtherock.com/spurs-game-previews/112251/game-preview-san-antonio-spurs-vs-chicago-bulls",
-          "title": "Game Preview: San Antonio Spurs vs. Chicago Bulls",
-          "publisher": "Pounding The Rock",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgqK736wZwIN7lrSRQ0ZMYFx4nQbP6KRdibvXnHeY9-7IoZfnTsmuW2tPaRRo"
-        },
-        {
-          "url": "https://www.si.com/nba/bulls/onsi/bulls-at-spurs-7-00-pm-ct-stats-comparison-starting-lineups-prediction-more-01ma5gy5y7qv",
-          "title": "Bulls at Spurs (7:00 PM CT): Stats Comparison, Starting Lineups, Prediction, More",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdGVjb1KtlipvcQC9RoAaJWViQnsQ6CcOuHxa66r3T_PtEhfgv0vqMYNY-3pI"
-        }
-      ]
-    },
-    {
-      "query": "rockets vs grizzlies",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T00:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/grizzlies-vs-rockets-score-updates-220111511.html",
-        "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/18/rockets-at-grizzlies-odds-picks-and-predictions/93281896007/",
-        "https://pickdawgz.com/nba-picks/rockets-vs-grizzlies-prediction-12-18-2026-nba-picks-today/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP8N8H-abdN0A9ybzEcAbdnOE579-r3G1fNczw6oACu-KKGHjiYD5pRaIMEB4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/grizzlies-vs-rockets-score-updates-220111511.html",
-          "title": "Grizzlies vs Rockets score updates, Kevin Durant, Cedric Coward highlights",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP8N8H-abdN0A9ybzEcAbdnOE579-r3G1fNczw6oACu-KKGHjiYD5pRaIMEB4"
-        },
-        {
-          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/18/rockets-at-grizzlies-odds-picks-and-predictions/93281896007/",
-          "title": "Houston Rockets at Memphis Grizzlies odds, picks and predictions",
-          "publisher": "Sportsbook Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRaQ-lFOF91Wo5pgI9DV0VJnXIAi6GmbdA6txwhCWV1-NYFkM8CsxMfXDu4u4"
-        },
-        {
-          "url": "https://pickdawgz.com/nba-picks/rockets-vs-grizzlies-prediction-12-18-2026-nba-picks-today/",
-          "title": "Rockets vs Grizzlies Prediction 12/18/2026 NBA Picks Today",
-          "publisher": "PickDawgz",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdg3I3oMwYtDp-p8p266Aejpg30DJmsp9qdosVJj_zQstJT_YFl8XkpjxD0tg"
-        }
-      ]
-    },
-    {
-      "query": "clippers vs heat",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T00:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-poses-major-test-190334121.html",
-        "https://www.actionnetwork.com/nba/los-angeles-clippers-vs-miami-heat-prediction-pick-odds-nba-friday-december-18",
-        "https://www.si.com/nba/heat/onsi/mitchell-larsson-gordon-status-ahead-of-heat-clippers-injuries-odds-starters-how-to-watch-01ma5pxpsk7k"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4U5nMStDh4GZUPAXhMPMHSp3QorV4wx2bdSNAY8SWAWxhPaN33DuzbPPiIcQ",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-poses-major-test-190334121.html",
-          "title": "Giannis Antetokounmpo Poses A Major Test For New-Look Clippers: Injury Report, X-Factors And Prediction",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4U5nMStDh4GZUPAXhMPMHSp3QorV4wx2bdSNAY8SWAWxhPaN33DuzbPPiIcQ"
-        },
-        {
-          "url": "https://www.actionnetwork.com/nba/los-angeles-clippers-vs-miami-heat-prediction-pick-odds-nba-friday-december-18",
-          "title": "Los Angeles Clippers vs Miami Heat Prediction, Pick, NBA Odds -- Friday, December 18",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-7QrqOHoXR2OijKdy_5M3x7Z5pUkl2Gza1TR0QL7yhfohC-URkH4iOdgFEFY"
-        },
-        {
-          "url": "https://www.si.com/nba/heat/onsi/mitchell-larsson-gordon-status-ahead-of-heat-clippers-injuries-odds-starters-how-to-watch-01ma5pxpsk7k",
-          "title": "Mitchell, Larsson & Gordon' status ahead of Heat-Clippers: Injuries, Odds, Starters & How to Watch",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3ELmCgK1jLFtEaMJrv_0XrSh9zT8xfYhmOjpRf97BVjIYnD1j9_MruHgXZIE"
-        }
-      ]
-    },
-    {
-      "query": "suns vs bucks",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T00:00:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/phoenix-suns-vs-milwaukee-bucks-prediction-odds-6019944/",
-        "https://www.brightsideofthesun.com/suns-game-previews/116159/milwaukee-bucks-game-preview-devin-booker-dillon-brooks-dejounte-murray-winning-streak",
-        "https://www.brewhoop.com/bucks-game-previews/84401/milwaukee-vs-phoenix-suns-game-preview-discussion-start-time-tv-schedule-injury-report"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Vu2kymBgp5UIQJc2jE3Vau3W9WjG0KMY7lLqhRMyXsUFuY6SwnJyAw-uu_c",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/phoenix-suns-vs-milwaukee-bucks-prediction-odds-6019944/",
-          "title": "Phoenix Suns vs Milwaukee Bucks Prediction, Picks & Odds | NBA Friday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Vu2kymBgp5UIQJc2jE3Vau3W9WjG0KMY7lLqhRMyXsUFuY6SwnJyAw-uu_c"
-        },
-        {
-          "url": "https://www.brightsideofthesun.com/suns-game-previews/116159/milwaukee-bucks-game-preview-devin-booker-dillon-brooks-dejounte-murray-winning-streak",
-          "title": "Game Preview: Can the killer DBs keep it rolling in Milwaukee?",
-          "publisher": "Bright Side Of The Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_x8dfFI6cvgHzYvnW16lMHa-KrqkwKh0Voi6eNVOlm_nU2vl0DmLlCpPzEOA"
-        },
-        {
-          "url": "https://www.brewhoop.com/bucks-game-previews/84401/milwaukee-vs-phoenix-suns-game-preview-discussion-start-time-tv-schedule-injury-report",
-          "title": "Milwaukee Bucks vs. Phoenix Suns Preview & Game Thread: Two once-revered teams cross paths",
-          "publisher": "Brew Hoop",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcS5m9ETDHNz-OxX9xZbJJ5a92iUq-CP-NfpGftsN5mVUr072cALVel5fmQfQ"
-        }
-      ]
-    },
-    {
-      "query": "ducks vs wild",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T00:00:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/wild/news/game-preview-ducks-vs-wild-121826",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-minnesota-wild-prediction-odds-2026-12-18/",
-        "https://sports.yahoo.com/nhl/articles/wild-filip-gustavsson-set-intriguing-194733280.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNQadEvTWGT1tgSi773J1wyM5CVlWGWFUC9WZn8IhLx9Dc34KY0cdjIg4800",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/wild/news/game-preview-ducks-vs-wild-121826",
-          "title": "Game Preview: Ducks vs Wild",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNQadEvTWGT1tgSi773J1wyM5CVlWGWFUC9WZn8IhLx9Dc34KY0cdjIg4800"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-minnesota-wild-prediction-odds-2026-12-18/",
-          "title": "Anaheim Ducks vs Minnesota Wild Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6mc1zC7Rr65U43oXLH6WyeEAU1sd_Pw-swdPRjYQqgkpVH_bwkweAe_bvkv4"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/wild-filip-gustavsson-set-intriguing-194733280.html",
-          "title": "Wild’s Filip Gustavsson Set For Intriguing Goaltending Matchup Against Ducks",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoohJyEFaMVGquK6LbgQmyHStJMkwYYXzx5Y9-XtXK_0t1GObPoLcRW_cK-Yk"
-        }
-      ]
-    },
-    {
-      "query": "kings vs pelicans",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T00:00:00Z",
-      "related_news_urls": [
-        "https://www.actionnetwork.com/nba/sacramento-kings-vs-new-orleans-pelicans-prediction-pick-odds-nba-friday-december-18",
-        "https://sports.yahoo.com/betting/articles/kings-look-snap-losing-streak-202741936.html",
-        "https://pickdawgz.com/nba-picks/kings-vs-pelicans-prediction-12-18-2026-nba-picks-today/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQq3pwCy5sqKWagdYMQZIeoWsbFNXHi9rN-FR-waFdRN8oE2RvCPO67biBifwE",
-      "image_credit": "Action Network",
-      "news": [
-        {
-          "url": "https://www.actionnetwork.com/nba/sacramento-kings-vs-new-orleans-pelicans-prediction-pick-odds-nba-friday-december-18",
-          "title": "Sacramento Kings vs New Orleans Pelicans Prediction, Pick, NBA Odds -- Friday, December 18",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQq3pwCy5sqKWagdYMQZIeoWsbFNXHi9rN-FR-waFdRN8oE2RvCPO67biBifwE"
-        },
-        {
-          "url": "https://sports.yahoo.com/betting/articles/kings-look-snap-losing-streak-202741936.html",
-          "title": "Kings Look to Snap Losing Streak Against Pelicans",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhRPC9TwjQtMTFeYSgSKIZm73CltEwcO-NqrAm-jXgJBKu3_ON1R-rgEl__js"
-        },
-        {
-          "url": "https://pickdawgz.com/nba-picks/kings-vs-pelicans-prediction-12-18-2026-nba-picks-today/",
-          "title": "Kings vs Pelicans Prediction 12/18/2026 NBA Picks Today",
-          "publisher": "PickDawgz",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_MTeQ-jtpe4kbjr9ceNlxh2GvmBShgsRRlMJjf-x5b8aull3YK2K1lMn4hF4"
-        }
-      ]
-    },
-    {
-      "query": "bill zonnon",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T00:00:00Z",
-      "related_news_urls": [
-        "https://www.pensburgh.com/general/84668/penguins-place-rakell-lizotte-on-ir-call-bill-zonnon-up-from-ahl",
-        "https://www.prohockeyrumors.com/2026/12/penguins-announce-several-roster-moves.html",
-        "https://www.dkpittsburghsports.com/team/penguins/feed/topic/penguins-rickard-rakell-update-blake-lizotte-bill-zonnon-recall-tlh"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvfZy1Qb2E3PxvpoQDUHOevY9fyZs3CjBDejwUpiyEY-op4KcGymqrckpqEpk",
-      "image_credit": "PensBurgh",
-      "news": [
-        {
-          "url": "https://www.pensburgh.com/general/84668/penguins-place-rakell-lizotte-on-ir-call-bill-zonnon-up-from-ahl",
-          "title": "Penguins place Rakell, Lizotte on IR, call Bill Zonnon up from AHL",
-          "publisher": "PensBurgh",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvfZy1Qb2E3PxvpoQDUHOevY9fyZs3CjBDejwUpiyEY-op4KcGymqrckpqEpk"
-        },
-        {
-          "url": "https://www.prohockeyrumors.com/2026/12/penguins-announce-several-roster-moves.html",
-          "title": "Penguins Announce Several Roster Moves",
-          "publisher": "Pro Hockey Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb305h_dA1xIGfu0FPHOYsJFlKjp_y8vU7GhoqCVNpTbgPABCquH1DuumAwiw"
-        },
-        {
-          "url": "https://www.dkpittsburghsports.com/team/penguins/feed/topic/penguins-rickard-rakell-update-blake-lizotte-bill-zonnon-recall-tlh",
-          "title": "Rickard Rakell, Blake Lizotte 'week-to-week,' Bill Zonnon recalled by Penguins",
-          "publisher": "DK Pittsburgh Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO_hVEpbbCzDqkNNYinOXUKtP8TBHDi-hw0RAolMEH9LFmduY4D-f2_VJ2B0k"
-        }
-      ]
-    },
-    {
-      "query": "college football bowl games",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T00:00:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
-        "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-picks-best-bets-for-every-bowl-game-151106582.html",
-        "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-tv-channels-and-streaming-info-for-december-18"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl6hU5-drxC2Ni-WtjsvrbdAfC7OmDk4c3JKtea-ZIKFAz82_tcAccp56vz8Q",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
-          "title": "2026-27 College Football Playoff schedule, dates, TV channel, sites",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl6hU5-drxC2Ni-WtjsvrbdAfC7OmDk4c3JKtea-ZIKFAz82_tcAccp56vz8Q"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-picks-best-bets-for-every-bowl-game-151106582.html",
-          "title": "2026-27 College football bowl schedule, odds, picks: Best bets for every bowl game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR21ahE4YTTccO1WZsIUFnuy_K_Kfdc0CvjMI3K8RcPFn6OnqEx0Ozw5T7SgGc"
-        },
-        {
-          "url": "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-tv-channels-and-streaming-info-for-december-18",
-          "title": "What college football bowl games are on today? Full schedule, TV channels and streaming info for December 18",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling",
+          "title": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx7GMXHKPXp5ZqdihHbEAwSHb9j4TfbSzc4GF7FNDOU9RRcQrZ5Wm6heorecE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiDKMcwNam4cNwbCOPsbKYEQAVOqzy7-4vsgf5LVWGmznUtB4bvRZgmJwRYmE"
+        },
+        {
+          "url": "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility",
+          "title": "CFP Issues Update on Student-Athlete Eligibility",
+          "publisher": "College Football Playoff",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfQsiX3dz3ao37yLB22oSiX8FVGK8j3yR8HHn98CLI0pDW8CpUl6W3SQ7P8PM"
         }
       ]
     }
