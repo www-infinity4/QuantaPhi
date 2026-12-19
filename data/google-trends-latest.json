@@ -3,13 +3,223 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-18T23:31:02.297586Z",
+  "checked_at": "2026-12-19T00:01:33.361071Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "warriors vs raptors",
+      "query": "jazz vs celtics",
       "approx_searches": "5000+",
-      "published_at": "2026-12-18T23:10:00Z",
+      "published_at": "2026-12-18T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/jazz/news/preview-utah-jazz-continue-road-trip-against-boston-celtics",
+        "https://www.celticsblog.com/boston-celtics-game-previews/152697/utah-jazz-7-21-at-boston-celtics-19-8-game-28-12-18-26",
+        "https://www.actionnetwork.com/nba/nba-predictions-for-celtics-vs-jazz-grizzlies-vs-rockets-more-friday-dec-18"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZjPAVdVFbmkKpB5XHoGPW8p1-rk1a5VNeKfkXmLAxUQiMYFTVBAX6buR9_GU",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/jazz/news/preview-utah-jazz-continue-road-trip-against-boston-celtics",
+          "title": "Preview: Utah Jazz Continue Road Trip Against Boston Celtics",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZjPAVdVFbmkKpB5XHoGPW8p1-rk1a5VNeKfkXmLAxUQiMYFTVBAX6buR9_GU"
+        },
+        {
+          "url": "https://www.celticsblog.com/boston-celtics-game-previews/152697/utah-jazz-7-21-at-boston-celtics-19-8-game-28-12-18-26",
+          "title": "Utah Jazz (7-21) at Boston Celtics (19-8) Game #28 12/18/26",
+          "publisher": "CelticsBlog",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMcc1mB3VMUvXSML-i2hV3WLhFyH8Rvfb0nmb6a8VtJXLbFKQ8VQgWB5Lnmi4"
+        },
+        {
+          "url": "https://www.actionnetwork.com/nba/nba-predictions-for-celtics-vs-jazz-grizzlies-vs-rockets-more-friday-dec-18",
+          "title": "NBA Predictions for Celtics vs Jazz, Grizzlies vs Rockets, More (Friday, Dec. 18)",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGlpvMJsvjfEa0MPjZ52C1z3vsqhQlKlWePzgeI5FiCREsvcamUZI5OpkhiIA"
+        }
+      ]
+    },
+    {
+      "query": "cavaliers vs pistons",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-18T23:40:00Z",
+      "related_news_urls": [
+        "https://www.fearthesword.com/cavs-injury-report/55625/cavs-at-pistons-preview-how-to-watch-odds-and-injury-report",
+        "https://pistonpowered.com/cavaliers-showing-detroit-pistons-exactly-what-they-never-want-to-be",
+        "https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-detroit-pistons-prediction-pick-odds-nba-friday-december-18"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDKFVKS6Jno4bjgX1rZTJL4P2CtGo7uCS6bqBEoJvi59YCrBNiCuVh5exw9LM",
+      "image_credit": "Fear The Sword",
+      "news": [
+        {
+          "url": "https://www.fearthesword.com/cavs-injury-report/55625/cavs-at-pistons-preview-how-to-watch-odds-and-injury-report",
+          "title": "Cavs at Pistons: Preview, how to watch, odds, and injury report",
+          "publisher": "Fear The Sword",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDKFVKS6Jno4bjgX1rZTJL4P2CtGo7uCS6bqBEoJvi59YCrBNiCuVh5exw9LM"
+        },
+        {
+          "url": "https://pistonpowered.com/cavaliers-showing-detroit-pistons-exactly-what-they-never-want-to-be",
+          "title": "Cavaliers have become the team the Pistons never want to be",
+          "publisher": "PistonPowered",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThy4QrhbIVF54ihfGWpGyMllddzw6vwYt9Mo0eZHYfUR-Seagkkfi6YxMUPXE"
+        },
+        {
+          "url": "https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-detroit-pistons-prediction-pick-odds-nba-friday-december-18",
+          "title": "Cavaliers vs Pistons Predictions, Odds, Picks: Cleveland Is Free Falling With No Parachute",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT73nyC4_tbCEmaA2JzHvFXaRcvsFuO5L11EU552JPx8Oh2E8X6921eLbJhATs"
+        }
+      ]
+    },
+    {
+      "query": "magic vs nets",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T23:40:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-brooklyn-nets-prediction-odds-6019943/",
+        "https://www.netsdaily.com/nets-game-previews/117699/nets-magic-preview-can-brooklyn-turn-home-luck-around-vs-depleted-magic",
+        "https://www.si.com/nba/magic/onsi/how-desmond-bane-magic-can-get-past-the-new-look-nets-01ma59dmq6c0"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknhJcsMdl2hZmLnJ3-YOj6z0_rS53KqeJZdxI1oQ4X_j9BmqTqNWwVBpLEt8",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-brooklyn-nets-prediction-odds-6019943/",
+          "title": "Orlando Magic vs Brooklyn Nets Prediction, Picks & Odds | NBA Friday",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknhJcsMdl2hZmLnJ3-YOj6z0_rS53KqeJZdxI1oQ4X_j9BmqTqNWwVBpLEt8"
+        },
+        {
+          "url": "https://www.netsdaily.com/nets-game-previews/117699/nets-magic-preview-can-brooklyn-turn-home-luck-around-vs-depleted-magic",
+          "title": "Nets-Magic preview: Can Brooklyn turn home luck around vs. depleted Magic?",
+          "publisher": "NetsDaily",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5WVW667JKwQ3hV6dqydoZghl3bx7Q0-_ajwM9Z04ZbihjpnK_MDBXKgAfbKE"
+        },
+        {
+          "url": "https://www.si.com/nba/magic/onsi/how-desmond-bane-magic-can-get-past-the-new-look-nets-01ma59dmq6c0",
+          "title": "How Desmond Bane, Magic Can Get A Different Outcome Against The Brooklyn Nets",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFTQlcKpXM5PfWkspziVyFGWapMMxKAyQOkPSlR6VH0XDlcPuthhma3kUoIVM"
+        }
+      ]
+    },
+    {
+      "query": "canadiens vs sabres",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-18-2026",
+        "https://www.sportsnet.ca/nhl/article/defenceman-david-reinbacher-in-lineup-for-canadiens-against-sabres/",
+        "https://www.espn.com/nhl/story/_/id/50810183/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYjI9by2UXndLNn7LwfSDN3JBb5i8M-RwOXabTZFyGy2qyVr9SaAlhyBWD_5I",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-18-2026",
+          "title": "NHL On Tap: Dahlin eyes point in fifth straight for Sabres vs. Canadiens",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYjI9by2UXndLNn7LwfSDN3JBb5i8M-RwOXabTZFyGy2qyVr9SaAlhyBWD_5I"
+        },
+        {
+          "url": "https://www.sportsnet.ca/nhl/article/defenceman-david-reinbacher-in-lineup-for-canadiens-against-sabres/",
+          "title": "Defenceman David Reinbacher in lineup for Canadiens against Sabres",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbsUo-vc9HxmDq565m60btq05VBz1oTiJpWBoEfGedVmW5pNrw2YfjEVSOkro"
+        },
+        {
+          "url": "https://www.espn.com/nhl/story/_/id/50810183/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "title": "NHL Tonight: Hurricanes-Avalanche highlights Friday's eight-game schedule",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk6whmhI7Wgx9hzDETmE23MBZ6tolxhEh_aIsoXFTyYZGE6Nal8roLSC8bSYg"
+        }
+      ]
+    },
+    {
+      "query": "cfb games today",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T23:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+        "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+        "https://www.nytimes.com/athletic/7834290/2026/12/06/college-football-bowl-full-schedule-cfp-times/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUgPW_-0ZVU5KBGizyf7q9m35C24eZ5Kd5DD2qKNU5cDF9kearmPtoOkQlFQw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+          "title": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUgPW_-0ZVU5KBGizyf7q9m35C24eZ5Kd5DD2qKNU5cDF9kearmPtoOkQlFQw"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+          "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr11_Moap4yFri0-0z5nqlo6TZbL5pJ334TVh9CfOxx0Bko3OTOU4JYvSAKJk"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7834290/2026/12/06/college-football-bowl-full-schedule-cfp-times/",
+          "title": "College football bowl schedule revealed: A look at the full 49-game slate with CFP bracket - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRef_SzozewwDLetp34rwqux2xOqVRF5hcyHCAmJJIR3EbfAxzyLNxcoH5qEMI"
+        }
+      ]
+    },
+    {
+      "query": "people",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-18T23:30:00Z",
+      "related_news_urls": [
+        "https://people.com/ex-marine-violently-raped-teen-walks-free-with-probation-judge-12394012",
+        "https://www.bostonglobe.com/2026/12/17/metro/ira-gant-kingston-judge-sentence/",
+        "https://www.wcvb.com/article/kingston-police-chief-slams-judge-after-convicted-rapist-sentenced-to-probation-1797540553/74735975"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhugK3Cx0cAMxrFjckm3RKePPNHLgL99gS7h_vx0B8J9MhipNFUUfKu327sIA",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/ex-marine-violently-raped-teen-walks-free-with-probation-judge-12394012",
+          "title": "Ex-Marine Who ‘Violently’ Raped Teen Walks Free with Probation",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhugK3Cx0cAMxrFjckm3RKePPNHLgL99gS7h_vx0B8J9MhipNFUUfKu327sIA"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/17/metro/ira-gant-kingston-judge-sentence/",
+          "title": "‘It’s devastating’: Victim speaks out on judge sentencing her rapist to probation, no jail time",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVNyhbyaB-zzaAOsRVSMkhIvyN7L7xsDLCsqAzPp8sWF7yXy8VVOUUbd4rJOo"
+        },
+        {
+          "url": "https://www.wcvb.com/article/kingston-police-chief-slams-judge-after-convicted-rapist-sentenced-to-probation-1797540553/74735975",
+          "title": "Kingston police chief, DA slam judge after convicted rapist sentenced to probation",
+          "publisher": "WCVB",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSk8cpR6RCAtN5oWenCJHCabEk1TPL05gwn6Fba8-_lY0wtiyjhYCbnWaqWi_4"
+        }
+      ]
+    },
+    {
+      "query": "warriors - raptors",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T23:20:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/nba/articles/golden-state-blues-raptors-play-130000793.html",
         "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-toronto-raptors-prediction-odds-6019941/",
@@ -42,188 +252,83 @@
       ]
     },
     {
-      "query": "thunder vs hornets",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T23:10:00Z",
+      "query": "chip lindsey",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T23:20:00Z",
       "related_news_urls": [
-        "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/18/thunder-hornets-channel-tonight-nba-games-live-time-tv-schedule-streaming/93291024007/",
-        "https://sports.yahoo.com/nba/articles/hornets-big-decision-coby-white-183353993.html",
-        "https://www.si.com/nba/thunder/onsi/okc-thunder-can-t-let-3-point-volume-swing-matchup-in-charlotte"
+        "https://www.footballscoop.com/2026/12/18/ulm-reportedly-working-to-hire-missouri-offensive-coordinator-chip-lindsey-as-new-head-coach",
+        "https://www.al.com/sports/2026/12/former-troy-head-coach-auburn-assistant-hired-at-louisiana-monroe.html",
+        "https://sports.yahoo.com/college-football/articles/report-louisiana-monroe-hire-mizzou-230124526.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuyrlsVF8kSPJ43LDv3fWhKfaT76CE7hxAtcQep99zoAWlWu8ht3o1uCBRYo8",
-      "image_credit": "The Oklahoman",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-7pgaIaGxdrNRVugoUVGX8KLM_OCRbt3cEa-jQVNV3BWFyijfg1OR_FCLT1E",
+      "image_credit": "FootballScoop.com",
       "news": [
         {
-          "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/18/thunder-hornets-channel-tonight-nba-games-live-time-tv-schedule-streaming/93291024007/",
-          "title": "What channel is Thunder vs Hornets on TV tonight? Time, NBA schedule, injury report",
-          "publisher": "The Oklahoman",
+          "url": "https://www.footballscoop.com/2026/12/18/ulm-reportedly-working-to-hire-missouri-offensive-coordinator-chip-lindsey-as-new-head-coach",
+          "title": "ULM reportedly working to hire Missouri offensive coordinator Chip Lindsey as new head coach",
+          "publisher": "FootballScoop.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuyrlsVF8kSPJ43LDv3fWhKfaT76CE7hxAtcQep99zoAWlWu8ht3o1uCBRYo8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-7pgaIaGxdrNRVugoUVGX8KLM_OCRbt3cEa-jQVNV3BWFyijfg1OR_FCLT1E"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/hornets-big-decision-coby-white-183353993.html",
-          "title": "Hornets Have a Big Decision to Make With Coby White and Kon Knueppel Out",
+          "url": "https://www.al.com/sports/2026/12/former-troy-head-coach-auburn-assistant-hired-at-louisiana-monroe.html",
+          "title": "Chip Lindsey, former Troy head coach, Auburn assistant hired at Louisiana-Monroe",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLAjJxdgk2FBZ1QczsLXnKOA1IcTYOVR4xueA-IFaK8N4hNq-3ncOp9nNE17w"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/report-louisiana-monroe-hire-mizzou-230124526.html",
+          "title": "Report: Louisiana Monroe to hire Mizzou OC Chip Lindsey as next head coach",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMBa2IJFtjr4vayrFocmm1_C79kDWhTBBGgrFJsQlIee8OF8OqcZqnRE_67B0"
-        },
-        {
-          "url": "https://www.si.com/nba/thunder/onsi/okc-thunder-can-t-let-3-point-volume-swing-matchup-in-charlotte",
-          "title": "OKC Thunder Can't Let 3-Point Volume Swing Matchup in Charlotte",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdd2FYc3288DVKVPlc-s4oM5KXLzNIS-b-quGYZAr2DDQxlzxx-23IPVWb4-Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReRxqoTdhcLf8dOmWH1rG37m2g6JEvcI1YvuwwTW9j4oV1tlTqyvqTSlF9HIQ"
         }
       ]
     },
     {
-      "query": "red wings vs flyers",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T23:10:00Z",
+      "query": "is luka playing tonight",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T23:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nhl/articles/flyers-game-preview-vs-red-224248452.html",
-        "https://www.nhl.com/redwings/news/preview-detroit-finishes-fathers-and-mentors-trip-in-philadelphia-can-push-point-streak-to-five-straight-on-friday",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/detroit-red-wings-vs-philadelphia-flyers-prediction-odds-2026-12-18/"
+        "https://sports.yahoo.com/nba/articles/lakers-announce-change-luka-doncic-213640248.html",
+        "https://clutchpoints.com/nba/nba-stories/lakers-vs-timberwolves-injury-report-luka-doncic-among-4-players-questionable-rematch",
+        "https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwk2BGDeDJ07Zih1NNhBy20p34Bav8FBJbYe7Jytw8gGuBdT1DoUFY0ghoc4",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd-ynwYdZ-XDzICkXZQGggnZJaCiNn3vpon5WXwSIwfMBFHpzWlkpv1Ai0pwE",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nhl/articles/flyers-game-preview-vs-red-224248452.html",
-          "title": "Flyers Game Preview vs. Red Wings: Elusive 4-Game Streak Within Reach",
+          "url": "https://sports.yahoo.com/nba/articles/lakers-announce-change-luka-doncic-213640248.html",
+          "title": "Lakers Announce Change to Luka Doncic’s Playing Status Before Timberwolves Game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwk2BGDeDJ07Zih1NNhBy20p34Bav8FBJbYe7Jytw8gGuBdT1DoUFY0ghoc4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd-ynwYdZ-XDzICkXZQGggnZJaCiNn3vpon5WXwSIwfMBFHpzWlkpv1Ai0pwE"
         },
         {
-          "url": "https://www.nhl.com/redwings/news/preview-detroit-finishes-fathers-and-mentors-trip-in-philadelphia-can-push-point-streak-to-five-straight-on-friday",
-          "title": "PREVIEW: Detroit finishes Fathers and Mentors trip in Philadelphia, can push point streak to five straight on Friday",
-          "publisher": "NHL.com",
+          "url": "https://clutchpoints.com/nba/nba-stories/lakers-vs-timberwolves-injury-report-luka-doncic-among-4-players-questionable-rematch",
+          "title": "Lakers vs. Timberwolves injury report: Luka Doncic among 4 key players questionable for rematch",
+          "publisher": "ClutchPoints",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWKGC6_w-noL8-wSe9z1Y0pObwG7441nSh3TTeofQtaxk5roo67DiaHtVHbKc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS55UH0RqyyHKkKF0oCnYYVNUJkc767DvwUUsH40jGjC_HeXPVFeb4xwGnKN7M"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/detroit-red-wings-vs-philadelphia-flyers-prediction-odds-2026-12-18/",
-          "title": "Detroit Red Wings vs Philadelphia Flyers Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://www.nba.com/news/nba-fantasy-injury-notes-on-all-30-teams",
+          "title": "NBA Fantasy: Injury notes on all 30 teams",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6VpzIAKiIZ7TG0wKL7lbsWxZ9f1zV25YOjX0z1zgkd3aD5qTgm1wli_fCcDg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTV85PPJ639QG0exq3qNDArAMG-DgVLoCJdiGNIJGrMdmn1ZXPLvc2m8rEV8E"
         }
       ]
     },
     {
-      "query": "predators vs rangers",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T23:10:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-new-york-rangers-prediction-odds-2026-12-18/",
-        "https://www.nhl.com/predators/video/game-preview-predators-at-rangers-6409907359112",
-        "https://www.covers.com/nhl/predators-vs-rangers-prediction-picks-dec-18-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF9CohVz3WZ1eDnyahzOT5jUgYlJeeVqv_d93QDYx-LgvgvCh63w8-5qEGdiU",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-new-york-rangers-prediction-odds-2026-12-18/",
-          "title": "Nashville Predators vs New York Rangers Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF9CohVz3WZ1eDnyahzOT5jUgYlJeeVqv_d93QDYx-LgvgvCh63w8-5qEGdiU"
-        },
-        {
-          "url": "https://www.nhl.com/predators/video/game-preview-predators-at-rangers-6409907359112",
-          "title": "Game Preview | Predators at Rangers",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuP28xQlrvtoBOEbjusCPEN2qBq1MyhuRfqV_NGRshxW2Cno3h4reknreLkHw"
-        },
-        {
-          "url": "https://www.covers.com/nhl/predators-vs-rangers-prediction-picks-dec-18-2026",
-          "title": "Predators vs Rangers Prediction, Picks & Odds for Tonight’s NHL Game",
-          "publisher": "Covers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiGsoB4FtFNWC6rPhLQGt469kBVHytIlnEUsSdS_r1-Oo_4Pw-ezpd2XMv9b4"
-        }
-      ]
-    },
-    {
-      "query": "kraken vs penguins",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T23:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/penguins/news/game-preview-12-18-26-vs-seattle-kraken",
-        "https://sports.yahoo.com/nhl/articles/penguins-game-36-shoooot-lines-230125062.html",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-pittsburgh-penguins-prediction-odds-2026-12-18/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl3ommOg_VW4XRca_8yBSOA09PFH3E9mkfm8zsLhJwHtjKKEQZIrOWFiRVxC0",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/penguins/news/game-preview-12-18-26-vs-seattle-kraken",
-          "title": "Game Preview: 12.18.26 vs. Seattle Kraken",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl3ommOg_VW4XRca_8yBSOA09PFH3E9mkfm8zsLhJwHtjKKEQZIrOWFiRVxC0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/penguins-game-36-shoooot-lines-230125062.html",
-          "title": "Penguins Game 36, shoooot!: Lines, notes, & how to watch vs. Kraken",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4t0TrDedXw-sLzp5V5jq9lOCbacj3eshdbA18SUxOJhnqnmoBg65MQjfrNPM"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-pittsburgh-penguins-prediction-odds-2026-12-18/",
-          "title": "Seattle Kraken vs Pittsburgh Penguins Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT90XOCBhkKlev94Cnmr9qi7xRvtTO2AYKrUK1cYSHS64yToccvHCJhOw0IeYc"
-        }
-      ]
-    },
-    {
-      "query": "high point basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-18T23:10:00Z",
-      "related_news_urls": [
-        "https://lsusports.net/news/2026/12/17/battle-of-unbeatens-in-mens-basketball-comes-to-pmac-lsu-vs-high-point-friday",
-        "https://www.nola.com/sports/lsu/lsu-basketball-preview-high-point-skyy-clark-will-wade/article_47546eb1-b6ac-46a4-a74d-74b199459251.html",
-        "https://www.usatoday.com/story/sports/ncaab/2026/12/18/high-point-undefeated-lsu-showdown-flynn-clayman/93283512007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnSszNdxeJke6oIugmdPKwoxqQMvKg3cK0TBpM-VoyVd5ejMpkdhQ2SAOCIqI",
-      "image_credit": "LSUsports.net",
-      "news": [
-        {
-          "url": "https://lsusports.net/news/2026/12/17/battle-of-unbeatens-in-mens-basketball-comes-to-pmac-lsu-vs-high-point-friday",
-          "title": "Battle of Unbeatens in Men's Basketball Come to PMAC; LSU vs. High Point on Friday",
-          "publisher": "LSUsports.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnSszNdxeJke6oIugmdPKwoxqQMvKg3cK0TBpM-VoyVd5ejMpkdhQ2SAOCIqI"
-        },
-        {
-          "url": "https://www.nola.com/sports/lsu/lsu-basketball-preview-high-point-skyy-clark-will-wade/article_47546eb1-b6ac-46a4-a74d-74b199459251.html",
-          "title": "How LSU can overcome the loss of Skyy Clark when it faces undefeated High Point",
-          "publisher": "NOLA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoHeFwNFMmbcYI8ZOzbJ3O5MyYgh853IAYJRFJOFKiD7M0Yo1LHUWTc2iY8RM"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/ncaab/2026/12/18/high-point-undefeated-lsu-showdown-flynn-clayman/93283512007/",
-          "title": "High Point was Cinderella. LSU game brings chance to prove it is mid-major power",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZQz_1kYJzJ3yybsyPDeLHpR0sjv7YseI19ywDalqG72bui61e2w8k1zy4kEQ"
-        }
-      ]
-    },
-    {
-      "query": "knicks vs wizards",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-18T23:00:00Z",
+      "query": "knicks - wizards",
+      "approx_searches": "500+",
+      "published_at": "2026-12-18T23:20:00Z",
       "related_news_urls": [
         "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-washington-wizards-prediction-odds-6019978/",
-        "https://www.bulletsforever.com/washington-wizards-preview/74871/washington-wizards-new-york-knicks-nba-game-preview",
-        "https://sports.yahoo.com/nba/articles/knicks-revenge-against-anthony-davis-155426606.html"
+        "https://sports.yahoo.com/nba/articles/knicks-revenge-against-anthony-davis-155426606.html",
+        "https://www.si.com/nba/wizards/onsi/three-numbers-to-note-wizards-look-to-wipe-nightmarish-celtics-series-with-knicks-rerun-01ma4zyk9mwg"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBQ2t4Rld-pTm8a-vGNSK2Vy3GeyGcMYbqU_cWL4Z5chpvqCzB_R-ylCqXMsQ",
       "image_credit": "Sportsgambler",
@@ -236,123 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBQ2t4Rld-pTm8a-vGNSK2Vy3GeyGcMYbqU_cWL4Z5chpvqCzB_R-ylCqXMsQ"
         },
         {
-          "url": "https://www.bulletsforever.com/washington-wizards-preview/74871/washington-wizards-new-york-knicks-nba-game-preview",
-          "title": "Preview: Wizards host Knicks on Friday",
-          "publisher": "Bullets Forever",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVE2w32L3CzQ3eJmhGcKWCZWrPhF-j5cQjEPsY4JcTGAcZyu5wh9LoWFqJgIQ"
-        },
-        {
           "url": "https://sports.yahoo.com/nba/articles/knicks-revenge-against-anthony-davis-155426606.html",
           "title": "Knicks Out For Revenge Against Anthony Davis And The Wizards: Injury Report, X-Factors And Prediction",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8FMfaP6FM_LoB6peqv7J3pR2ywv06Q6ahfq81Ocu05IYJMNtpJPHPTBTPAug"
-        }
-      ]
-    },
-    {
-      "query": "college football today",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-18T23:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-        "https://www.baltimoresun.com/2026/12/18/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay/",
-        "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-          "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs"
         },
         {
-          "url": "https://www.baltimoresun.com/2026/12/18/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay/",
-          "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
-          "publisher": "Baltimore Sun",
+          "url": "https://www.si.com/nba/wizards/onsi/three-numbers-to-note-wizards-look-to-wipe-nightmarish-celtics-series-with-knicks-rerun-01ma4zyk9mwg",
+          "title": "Three Numbers to Note: Wizards Look to Wipe Nightmarish Celtics Series with Knicks Rerun",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxbdOhKYODU8CrcX6aO09OKZ549LsFHJy12-RpSCgzqk5Q9ghr04eCIp9mrZ0"
-        },
-        {
-          "url": "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility",
-          "title": "CFP Issues Update on Student-Athlete Eligibility",
-          "publisher": "College Football Playoff",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfQsiX3dz3ao37yLB22oSiX8FVGK8j3yR8HHn98CLI0pDW8CpUl6W3SQ7P8PM"
-        }
-      ]
-    },
-    {
-      "query": "mizzou basketball",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-18T23:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
-        "https://ca.sports.yahoo.com/news/missouri-guard-mark-mitchell-granted-temporary-restraining-order-making-him-eligible-to-play-181329964.html",
-        "https://247sports.com/college/missouri/article/mark-mitchell-regains-eligibility-for-mizzou-294549213/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3HAPGdL5F9uVnnICYVpXSaE4iO0fcfli3vK4I9OANNNklL5MTQU52EIBKsNk",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
-          "title": "Missouri's Mark Mitchell (ankle) out vs. Indiana after eligibility restored",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3HAPGdL5F9uVnnICYVpXSaE4iO0fcfli3vK4I9OANNNklL5MTQU52EIBKsNk"
-        },
-        {
-          "url": "https://ca.sports.yahoo.com/news/missouri-guard-mark-mitchell-granted-temporary-restraining-order-making-him-eligible-to-play-181329964.html",
-          "title": "Missouri forward Mark Mitchell ruled out after being granted a temporary restraining order",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVp8jwJzuMn7cA0cHgmmOupcF_8omrXeAxLce0torF-yuIz_DP9BjK2uZrTUY"
-        },
-        {
-          "url": "https://247sports.com/college/missouri/article/mark-mitchell-regains-eligibility-for-mizzou-294549213/",
-          "title": "Mark Mitchell regains eligibility for Mizzou",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReHuklEtcBLtRtxn1RUqZlTo6zS_GWbFZQC9lTUoMrglORC2N8QJ4Q0xxYBG8"
-        }
-      ]
-    },
-    {
-      "query": "florida basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-18T23:00:00Z",
-      "related_news_urls": [
-        "https://floridagators.com/news/2026/12/17/mens-basketball-florida-vs-grand-canyon-dec-18-2026",
-        "https://www.gainesville.com/story/sports/college/basketball/2026/12/18/what-channel-is-florida-basketball-vs-grand-canyon-on-today-time-tv-channel-streaming/93190925007/",
-        "https://247sports.com/college/florida/article/florida-basketball-preview-todd-golden-transcript-gators-grand-canyon-university-jacksonville--294517022/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRMn5DoGHQXVd6duuN_pRR-YmXUnJ-1mCIZDqCs0yXyu1MvpEodP1bk-czwa4",
-      "image_credit": "Florida Gators",
-      "news": [
-        {
-          "url": "https://floridagators.com/news/2026/12/17/mens-basketball-florida-vs-grand-canyon-dec-18-2026",
-          "title": "No. 7 Florida vs Grand Canyon (Friday, 6 pm)",
-          "publisher": "Florida Gators",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRMn5DoGHQXVd6duuN_pRR-YmXUnJ-1mCIZDqCs0yXyu1MvpEodP1bk-czwa4"
-        },
-        {
-          "url": "https://www.gainesville.com/story/sports/college/basketball/2026/12/18/what-channel-is-florida-basketball-vs-grand-canyon-on-today-time-tv-channel-streaming/93190925007/",
-          "title": "How to watch Florida basketball vs Grand Canyon | TV channel, streaming",
-          "publisher": "Gainesville Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrbbxZnl9fvpF2qAA7JXSg7eiPHNTiT6yinmv4CVz7TWq0gZ97mYwgEAFqODk"
-        },
-        {
-          "url": "https://247sports.com/college/florida/article/florida-basketball-preview-todd-golden-transcript-gators-grand-canyon-university-jacksonville--294517022/",
-          "title": "Everything Todd Golden said ahead of Friday matchup vs. Grand Canyon University: 'A great challenge for us'",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDaapUpuRRa7h8TxYu95buBdKlJkWLX5CHuoQH6uquEmSUHYoPGSGjItXno7k"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxEcSEHGk0E1rt6olEgFtmP9j-Nyioteqz2x-2sx3ziRTzKNnLI3nwjbsaYYY"
         }
       ]
     }
