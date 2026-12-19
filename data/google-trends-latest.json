@@ -3,9 +3,254 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T05:30:30.541760Z",
+  "checked_at": "2026-12-19T06:01:21.257309Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "the marvels",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T05:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
+        "https://www.imdb.com/news/ni66158120/?ref_=ttnw_art_perm",
+        "https://thedirect.com/article/dark-reason-beast-hiding-avengers-doomsday-marketing"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmCBeWPE-2yim9rCvwn739h7TpH1Ov-jub4dFgoZTVXOIsfhChi_w3F0sEi44",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
+          "title": "Marvel Fans Aren’t Happy About One Major Avengers: Doomsday Omission",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmCBeWPE-2yim9rCvwn739h7TpH1Ov-jub4dFgoZTVXOIsfhChi_w3F0sEi44"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66158120/?ref_=ttnw_art_perm",
+          "title": "Marvel Boss Officially Confirms One Fan-Favorite Hero Is Missing From Avengers: Doomsday",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5jfq0Iw_5k8BChTxyoK6pQD6DSBHziFGNdyQ57pLZShq0-FPEHVLIsBC_oTY"
+        },
+        {
+          "url": "https://thedirect.com/article/dark-reason-beast-hiding-avengers-doomsday-marketing",
+          "title": "I Know The Dark Reason Why Beast Has Been Buried In The Avengers: Doomsday Marketing",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4WnLL0QjOskP29N048pfE3JomH3w6t1EU0-SrEM8NRdVpCzbch24jkBCLdCs"
+        }
+      ]
+    },
+    {
+      "query": "ezra frech",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T05:30:00Z",
+      "related_news_urls": [
+        "https://www.glamour.com/story/dwts-daniella-ezra-cover-story-2026",
+        "https://www.bostonglobe.com/2026/12/17/arts/dance-2026-dancing-with-the-stars/",
+        "https://www.michigandaily.com/arts/tv/dancing-with-the-stars-doesnt-want-dancers/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7QrpKmf67jfpcQRSRD4GF6-pDvJL6LExSu_k8iOkbgLrEkUIkvX_s6477Hi0",
+      "image_credit": "Glamour",
+      "news": [
+        {
+          "url": "https://www.glamour.com/story/dwts-daniella-ezra-cover-story-2026",
+          "title": "Daniella Karagach and Ezra Frech: The Chemistry of Champions",
+          "publisher": "Glamour",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7QrpKmf67jfpcQRSRD4GF6-pDvJL6LExSu_k8iOkbgLrEkUIkvX_s6477Hi0"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/17/arts/dance-2026-dancing-with-the-stars/",
+          "title": "Dance had a moment in 2026 — and we were watching",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq4EGOaisVCROBWE5aNe88oj-Z3BqmPZPBaYO2lMlKPWqYI7S21JWL3GJdJxQ"
+        },
+        {
+          "url": "https://www.michigandaily.com/arts/tv/dancing-with-the-stars-doesnt-want-dancers/",
+          "title": "“Dancing with the Stars” Doesn’t Want Dancers",
+          "publisher": "The Michigan Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU8BxQy4ngXLlqCfTvnnksoIXGYJDF01ZmNa4mZABaTB5FTLWf3eR1MU6s2Ks"
+        }
+      ]
+    },
+    {
+      "query": "quinn finley",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T05:20:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/islanders/video/nyi-vgk-finley-scores-ppg-against-carter-hart-6409923576112",
+        "https://sports.yahoo.com/nhl/articles/watch-quinn-finley-registers-first-042002949.html",
+        "https://nypost.com/2026/12/14/sports/quinn-finley-studying-for-college-finals-in-first-week-with-islanders/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5pqroBpzpIVOhfom60rxv4I_86NjPGw85QD3c50eH1XVuDsfiXwrNWNEeHog",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/islanders/video/nyi-vgk-finley-scores-ppg-against-carter-hart-6409923576112",
+          "title": "NYI@VGK: Finley scores PPG against Carter Hart",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5pqroBpzpIVOhfom60rxv4I_86NjPGw85QD3c50eH1XVuDsfiXwrNWNEeHog"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/watch-quinn-finley-registers-first-042002949.html",
+          "title": "WATCH: Quinn Finley Registers First NHL Point",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTkI13ufdWWUqfJ_EBTpdDG2lovPx5_fWxQ7mYp9kC52jBme3SIEg4D8ZlWoI"
+        },
+        {
+          "url": "https://nypost.com/2026/12/14/sports/quinn-finley-studying-for-college-finals-in-first-week-with-islanders/",
+          "title": "Quinn Finley still studying for college finals — in his first week with Islanders",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkW6Zt7HpK2qhImGziRzLiViXcSrzvBnbclQHssEiZwvqqHnO8fknJeAI5IOk"
+        }
+      ]
+    },
+    {
+      "query": "emma stone",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T05:20:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/",
+        "https://collider.com/emma-stone-the-catch-removed-from-universal-release-schedule-2027/",
+        "https://www.newsday.com/sports/baseball/mets/juan-soto-emma-stone-the-catch-lxo5otp2"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbD4E1LZriTsJEnGIgt5XmwUTGBKOJfdbcM-9bVQo8HaONsFy4iUrNljecNI",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/",
+          "title": "‘How To Train Your Dragon 2’ To Fly Earlier In Summer; Emma Stone & Chris Pine Rom-Com ‘The Catch’ Undated",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbD4E1LZriTsJEnGIgt5XmwUTGBKOJfdbcM-9bVQo8HaONsFy4iUrNljecNI"
+        },
+        {
+          "url": "https://collider.com/emma-stone-the-catch-removed-from-universal-release-schedule-2027/",
+          "title": "Emma Stone’s New Rom-Com Officially Removed From 2027 Release Date",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVCqMsd9G2mVMQbF4MLez6QBPVV46n035a1IkWRMVu0bPRfBnBL6HIMgLnSRw"
+        },
+        {
+          "url": "https://www.newsday.com/sports/baseball/mets/juan-soto-emma-stone-the-catch-lxo5otp2",
+          "title": "Juan Soto's movie debut on hold as 'The Catch' with Emma Stone and Chris Pine is shelved",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStWKwyn6xbaV9eZJQqMh1m4MITsJ8-N91HUjckNjZtFGFg1orGqvwYOQNv2Y8"
+        }
+      ]
+    },
+    {
+      "query": "southern university basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T05:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401926136",
+        "https://www.onthebanks.com/rutgers-basketball/59439/rutgers-mens-basketball-shoots-36-free-throws-beats-saint-peters-85-67",
+        "https://www.on3.com/sites/the-knight-report/news/how-to-watch-rutgers-saint-peters-pregame-info-and-gameday-central/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHz-Kiu5-3p2YT2cCpQitrPBshOkFFxQofNuVzU_x6a-st-Nu7vYyP3RBwhDQ",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401926136",
+          "title": "Rutgers 85-67 Saint Peter's (Dec 16, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHz-Kiu5-3p2YT2cCpQitrPBshOkFFxQofNuVzU_x6a-st-Nu7vYyP3RBwhDQ"
+        },
+        {
+          "url": "https://www.onthebanks.com/rutgers-basketball/59439/rutgers-mens-basketball-shoots-36-free-throws-beats-saint-peters-85-67",
+          "title": "Rutgers Men’s Basketball Shoots 36 Free Throws, Beats Saint Peter’s 85-67",
+          "publisher": "On the Banks",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr14zleOnxChXZIY6NE-Q1O6C8ySNRWOeS-yvxpk-8JusO3MumQukOnMqFYYE"
+        },
+        {
+          "url": "https://www.on3.com/sites/the-knight-report/news/how-to-watch-rutgers-saint-peters-pregame-info-and-gameday-central/",
+          "title": "How to watch Rutgers / Saint Peter's; Pregame Info and Gameday Central",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaMDJgyyA4U2MLX3oFBs02ts9jDDWWi-Wev6tpGI1jW_XvgHl3Fz2DF88d2dQ"
+        }
+      ]
+    },
+    {
+      "query": "lindsay lohan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T05:20:00Z",
+      "related_news_urls": [
+        "https://people.com/lindsay-lohan-shares-throwback-photo-says-only-she-knew-lessons-shed-learn-12390888",
+        "https://entertainmentnow.com/celebrity/lindsay-lohan-throwback-childhood-lessons/",
+        "https://minutemirror.com.pk/lindsay-lohan-gets-emotional-looking-back-at-childhood-675787/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRzPKsT8udcLsad1_Cy29U38r6bEprZ4uC26-SoREqlKBObMjY9BpuGV_Gj1o",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/lindsay-lohan-shares-throwback-photo-says-only-she-knew-lessons-shed-learn-12390888",
+          "title": "Lindsay Lohan Shares Throwback Photo of Herself, Says ‘If Only She Knew’ the ‘Lessons She’d Learn’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRzPKsT8udcLsad1_Cy29U38r6bEprZ4uC26-SoREqlKBObMjY9BpuGV_Gj1o"
+        },
+        {
+          "url": "https://entertainmentnow.com/celebrity/lindsay-lohan-throwback-childhood-lessons/",
+          "title": "Lindsay Lohan Shares Throwback From Her Childhood as She Reflects on the Lessons She’s Learned",
+          "publisher": "EntertainmentNow",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNg2L0LJ1PvtcuPOmJ2k5trSKpbaodrfWnaQ_HDHUKJNIO__skw75Ms4-Ujlw"
+        },
+        {
+          "url": "https://minutemirror.com.pk/lindsay-lohan-gets-emotional-looking-back-at-childhood-675787/",
+          "title": "Lindsay Lohan gets emotional looking back at childhood",
+          "publisher": "Minute Mirror",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT685gbRu8PwfQADttQlS_y-kJnck6sPHsRHLWfn2Rc8K_uyPwjjA-mbOSfMo"
+        }
+      ]
+    },
+    {
+      "query": "who won?",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T05:10:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+        "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522",
+        "https://www.bbc.com/news/articles/cwkgrrjdgek1o"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOrR5bOdkJmQkaAo3mQlaaoWOgYRjrIWOUXMhPUQWOv7iXs-EI4lIdJUq-gRM",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+          "title": "U.S. soldier who won over $400K betting on Maduro's capture found guilty of wire fraud, acquitted on other charges",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOrR5bOdkJmQkaAo3mQlaaoWOgYRjrIWOUXMhPUQWOv7iXs-EI4lIdJUq-gRM"
+        },
+        {
+          "url": "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522",
+          "title": "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud",
+          "publisher": "Gizmodo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR6cFZR2lDR2HEW7yNujBXPTt6J_L4pPdrfOB2kQLiCF9T7_Rl21Qu08wumCs"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5xLofHBkecSZTCmIKlMM73d4mRSjnMzZNStEMvayoaMUD8ztBt7iZ8VAMcuM"
+        }
+      ]
+    },
     {
       "query": "simu liu",
       "approx_searches": "500+",
@@ -38,41 +283,6 @@
           "publisher": "People.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYqSjpac_vCEy470m3OCiYDEtHGs5XRQDl2wYjlzFXxFCAgHhcmSnutS8SZE4"
-        }
-      ]
-    },
-    {
-      "query": "who won?",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T05:10:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
-        "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-        "https://apnews.com/article/soldier-charged-polymarket-maduro-raid-2071cd2d261b5b1d790d81de5e8c370d"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOrR5bOdkJmQkaAo3mQlaaoWOgYRjrIWOUXMhPUQWOv7iXs-EI4lIdJUq-gRM",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
-          "title": "U.S. soldier who won over $400K betting on Maduro's capture found guilty of wire fraud, acquitted on other charges",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOrR5bOdkJmQkaAo3mQlaaoWOgYRjrIWOUXMhPUQWOv7iXs-EI4lIdJUq-gRM"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSMf1ePZz4KSUCJDsaTbJBtJgMaEgCwpn0QU6rPcu7grEmsYNHtUTcV0eTR3c"
-        },
-        {
-          "url": "https://apnews.com/article/soldier-charged-polymarket-maduro-raid-2071cd2d261b5b1d790d81de5e8c370d",
-          "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGwY8Bs29l1dFrhMLa8MuAp8azYOX4LnfOLShMazIzOE5HDv2PzNR6lg_PFv0"
         }
       ]
     },
@@ -143,216 +353,6 @@
           "publisher": "IMDb",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHpsN9eSAmjUg-TX6cENG6l6SeB_HeQvehf_mAC6NJW7rnr8-LCYW7XlOGrE"
-        }
-      ]
-    },
-    {
-      "query": "matt weiner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T04:50:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/",
-        "https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/",
-        "https://www.yahoo.com/entertainment/tv/articles/eddie-murphy-starring-first-tv-173547383.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtfpvrZi4Bj2wXxe9YPBwp8RbTyHLGQcUFHN_CIQt0jMEwK2CMFgjZEpWPdKM",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/",
-          "title": "Eddie Murphy Drama ‘The Chairman’ a Go at Peacock With New Showrunners, Guy Ritchie Directing",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtfpvrZi4Bj2wXxe9YPBwp8RbTyHLGQcUFHN_CIQt0jMEwK2CMFgjZEpWPdKM"
-        },
-        {
-          "url": "https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/",
-          "title": "Eddie Murphy's The Chairman Gets New Showrunners, Welcomes Guy Ritchie",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZQtcjZ8iLZxqAOzsVkzI0pRpk9sqxmre7P5jSBiLc3sK9TuZRnOp_dXikNJ0"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/eddie-murphy-starring-first-tv-173547383.html",
-          "title": "Eddie Murphy is starring in his first TV series since leaving 'SNL' more than 40 years ago.",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxtijMADFUUJOM-oV1gU6gW1Zyhbq55_K4MTTVrT-mBanOaG_F2x1E2ykamoc"
-        }
-      ]
-    },
-    {
-      "query": "kagurabachi",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T04:50:00Z",
-      "related_news_urls": [
-        "https://www.prnewswire.com/news-releases/the-anime-kagurabachi--premieres-in-japan-on-april-3-2027-302972132.html",
-        "https://screenrant.com/forget-demon-slayer-2027s-most-hyped-dark-fantasy-just-got-a-new-trailer-and-release-date/",
-        "https://essential-japan.com/news/kagurabachi-anime-reveals-official-april-2027-release-date-as-jujutsu-kaisens-sukuna-voice-actor-joins-the-cast/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIKFmO4sglwfpY5O0Pp3cCblr_TbxjzOhbDbU3wcBzN1mKRcI1qxUW-PaiX58",
-      "image_credit": "PR Newswire",
-      "news": [
-        {
-          "url": "https://www.prnewswire.com/news-releases/the-anime-kagurabachi--premieres-in-japan-on-april-3-2027-302972132.html",
-          "title": "The Anime \"KAGURABACHI\" Premieres in Japan on April 3, 2027!",
-          "publisher": "PR Newswire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIKFmO4sglwfpY5O0Pp3cCblr_TbxjzOhbDbU3wcBzN1mKRcI1qxUW-PaiX58"
-        },
-        {
-          "url": "https://screenrant.com/forget-demon-slayer-2027s-most-hyped-dark-fantasy-just-got-a-new-trailer-and-release-date/",
-          "title": "Forget Demon Slayer, 2027’s Most Hyped Dark Fantasy Just Got A New Trailer And Release Date",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIvCpFEsAzT5bO_usC4VQwIICYlL4AR56hNS1HTxhZhxsmd97N5yss2lJjWJE"
-        },
-        {
-          "url": "https://essential-japan.com/news/kagurabachi-anime-reveals-official-april-2027-release-date-as-jujutsu-kaisens-sukuna-voice-actor-joins-the-cast/",
-          "title": "Kagurabachi Anime Confirms April 2027 Release Date as Jujutsu Kaisen’s Sukuna Voice Actor Joins Cast",
-          "publisher": "Essential Japan",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWIJY8UsQqVUgYOs9KStLicoui47h3by-VrmWx2yCHJQKER_G7GpAp3pJCCvU"
-        }
-      ]
-    },
-    {
-      "query": "ryan gauld",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T04:40:00Z",
-      "related_news_urls": [
-        "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-ryan-gauld-relishes-mls-cup-opportunity-after-injury-battle",
-        "https://www.tsn.ca/soccer/video/2026/12/17/the-comeback-ryan-gauld-sits-down-with-steven-caldwell/",
-        "https://www.theguardian.com/football/2026/dec/11/ryan-gauld-it-would-be-terrible-to-imagine-vancouver-without-an-mls-team"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ__2G13qVz-X7VyVOpArqt_RrCBgj2pNozqJ5240n7g33L42Ev7gHHj0yXUJk",
-      "image_credit": "MLSsoccer.com",
-      "news": [
-        {
-          "url": "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-ryan-gauld-relishes-mls-cup-opportunity-after-injury-battle",
-          "title": "Ryan Gauld relishes MLS Cup moment after injury battle",
-          "publisher": "MLSsoccer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ__2G13qVz-X7VyVOpArqt_RrCBgj2pNozqJ5240n7g33L42Ev7gHHj0yXUJk"
-        },
-        {
-          "url": "https://www.tsn.ca/soccer/video/2026/12/17/the-comeback-ryan-gauld-sits-down-with-steven-caldwell/",
-          "title": "The Comeback: Ryan Gauld sits down with Steven Caldwell",
-          "publisher": "TSN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXyGGFCyEkPAdVPUF3VMrNCwZtvRTAIvp1_f1jqeKC3CYGfS82WvLhyWSgenU"
-        },
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/11/ryan-gauld-it-would-be-terrible-to-imagine-vancouver-without-an-mls-team",
-          "title": "Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdj_VE8a0mIKezYmpmy7apGvhRtvc3YISSnWTQQqlMLPZzsqYzywMODuxoZsA"
-        }
-      ]
-    },
-    {
-      "query": "the middle",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T04:40:00Z",
-      "related_news_urls": [
-        "https://thegarnettereport.com/art/music/the-chainsmokers-crankdat-meet-iin-the-middle/",
-        "https://stupiddope.com/2026/12/the-chainsmokers-release-the-middle-official-lyric-video-with-crankdat-on-december-18-2026/",
-        "https://ratingsgamemusic.com/2026/12/17/the-chainsmokers-crankdats-new-track-is-stuck-in-the-middle/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTamBBsD732VMt9ZfodEGAbjvuFAVGKYlKn9LGQekV68mNSLFNgO7SRde9scOc",
-      "image_credit": "The Garnette Report",
-      "news": [
-        {
-          "url": "https://thegarnettereport.com/art/music/the-chainsmokers-crankdat-meet-iin-the-middle/",
-          "title": "The Chainsmokers & Crankdat Meet Iin “The Middle”",
-          "publisher": "The Garnette Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTamBBsD732VMt9ZfodEGAbjvuFAVGKYlKn9LGQekV68mNSLFNgO7SRde9scOc"
-        },
-        {
-          "url": "https://stupiddope.com/2026/12/the-chainsmokers-release-the-middle-official-lyric-video-with-crankdat-on-december-18-2026/",
-          "title": "The Chainsmokers Release ‘The Middle’ Official Lyric Video With Crankdat on December 18, 2026",
-          "publisher": "stupidDOPE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl1A4OGq6ZI-DGLcwqoLtAeJq3gFK8bRI8GJSkh8L-QUQY6lNUgdmmk53sEt4"
-        },
-        {
-          "url": "https://ratingsgamemusic.com/2026/12/17/the-chainsmokers-crankdats-new-track-is-stuck-in-the-middle/",
-          "title": "The Chainsmokers & Crankdat’s New Track Is Stuck in \"The Middle\"",
-          "publisher": "Ratings Game Music",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAgrcDZtK1fCMD4vncwf6apsJt3umxa31sCVa5S4QCHjq73ZvZ_PhYbP1h4_M"
-        }
-      ]
-    },
-    {
-      "query": "johnny manziel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T04:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/golf/articles/allows-free-ex-browns-qb-040147019.html",
-        "https://peradaban.id/en/manziel-finds-purpose-golf",
-        "https://cwibc.co.id/en/manziel-finds-relief-through-golf"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9_ERXrUO8PXZUj6J6mOVbqK0fmbS_34blg6c_GCJh-1veY1FUL1ctfN3u3ec",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/golf/articles/allows-free-ex-browns-qb-040147019.html",
-          "title": "\"Allows Me to Be Free\": Ex-Browns QB Johnny Manziel Opens Up on Mental Health After Finding Solace in Golf Following Unsuccessful NFL Career",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9_ERXrUO8PXZUj6J6mOVbqK0fmbS_34blg6c_GCJh-1veY1FUL1ctfN3u3ec"
-        },
-        {
-          "url": "https://peradaban.id/en/manziel-finds-purpose-golf",
-          "title": "Johnny Manziel Finds Purpose in Golf After NFL Career",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNuhfLBYdEsPswj7-ijj9Wf7Uu92mY-FyP9RPAG6hO1xD_qoJh0_jwl8RWKis"
-        },
-        {
-          "url": "https://cwibc.co.id/en/manziel-finds-relief-through-golf",
-          "title": "Johnny Manziel Finds Mental Relief Through Golf After NFL Exit",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNuhfLBYdEsPswj7-ijj9Wf7Uu92mY-FyP9RPAG6hO1xD_qoJh0_jwl8RWKis"
-        }
-      ]
-    },
-    {
-      "query": "boise state vs texas",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T04:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/boise-state/article/boise-state-offense-preview-cfp-294459010/",
-        "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
-        "https://www.ktvb.com/article/sports/ncaa/ncaaf/boise-state-football/bronco-roundup-gameday-watch-live-boise-state-texas-college-football-playoff/277-a3ee4616-e275-45f6-85f3-3a86a817b4af"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6PaMR5f4wHoKDF1lVk_OwT9gfvuwqCWR2d0Kmb_dBYvag6ljSfD_5-2LjB4Q",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/boise-state/article/boise-state-offense-preview-cfp-294459010/",
-          "title": "Can Maddux Madsen and the Broncos offense solve this Texas defense?",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6PaMR5f4wHoKDF1lVk_OwT9gfvuwqCWR2d0Kmb_dBYvag6ljSfD_5-2LjB4Q"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
-          "title": "Texas-Boise State score predictions: Can Arch Manning and the Longhorns deliver?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm2dd80X9xTIz6JT1sVE-jybmZFb2OepEzWWledhxdYtY7jqT4SYGwY85AfLU"
-        },
-        {
-          "url": "https://www.ktvb.com/article/sports/ncaa/ncaaf/boise-state-football/bronco-roundup-gameday-watch-live-boise-state-texas-college-football-playoff/277-a3ee4616-e275-45f6-85f3-3a86a817b4af",
-          "title": "Bronco Roundup Gameday: Watch live before Boise State battles Texas in CFP",
-          "publisher": "KTVB",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8k8Nl6VpCzcIE2zbL0VLcUQOwcXzbIP2T96t5YcrvTzQj1PJdyU3ywHTTLd0"
         }
       ]
     }
