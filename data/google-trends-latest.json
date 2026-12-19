@@ -3,47 +3,249 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T20:01:06.416427Z",
+  "checked_at": "2026-12-19T20:30:47.881880Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "unc basketball",
+      "query": "raphinha",
       "approx_searches": "2000+",
-      "published_at": "2026-12-19T19:40:00Z",
+      "published_at": "2026-12-19T20:10:00Z",
       "related_news_urls": [
-        "https://ukathletics.com/news/2026/12/18/big-blue-preview-kentucky-vs-north-carolina-3/",
-        "https://www.on3.com/teams/north-carolina-tar-heels/news/two-shades-of-blue-take-center-stage-madison-square-garden-unc-kentucky/",
-        "https://chapelboro.com/sports/chanskys-notebook-the-blue-bloods"
+        "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-19-december-100000664.html",
+        "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/",
+        "https://www.cnet.com/tech/services-and-software/barcelona-vs-real-sociedad-how-to-livestream-la-liga-soccer/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmvwrJt3SSvYiKDGlI7qViREjOomEZ_a64a8SbFA9_hAcgPytu2F9t2GZKybY",
-      "image_credit": "UKAthletics",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCpaYSUDzRnXtPphfg6K13pX78ioI6hUEt-MvEBQuq6TxIoZMcVwPjQCqcwas",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://ukathletics.com/news/2026/12/18/big-blue-preview-kentucky-vs-north-carolina-3/",
-          "title": "Big Blue Preview: Kentucky vs. North Carolina",
-          "publisher": "UKAthletics",
+          "url": "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-19-december-100000664.html",
+          "title": "FC Barcelona News: 19 December 2026",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmvwrJt3SSvYiKDGlI7qViREjOomEZ_a64a8SbFA9_hAcgPytu2F9t2GZKybY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCpaYSUDzRnXtPphfg6K13pX78ioI6hUEt-MvEBQuq6TxIoZMcVwPjQCqcwas"
         },
         {
-          "url": "https://www.on3.com/teams/north-carolina-tar-heels/news/two-shades-of-blue-take-center-stage-madison-square-garden-unc-kentucky/",
-          "title": "Two Shades of Blue 'Playing Their Best Ball' Take Center Stage at the Garden",
-          "publisher": "On3",
+          "url": "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/",
+          "title": "Why Barcelona inviting Catalonia’s separatist ex-president is a big deal in Spain - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf6HkPPscnK6SrmpVPIvsnvqbMcNed5IjQr9CqZaQd0fxOl5VvBX1erI8WRY4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThgf5GEKvuk0FbRgtpyA26VKNV8QijRVy4lOTmLURIZZDK-toqaTWjqLO8uwc"
         },
         {
-          "url": "https://chapelboro.com/sports/chanskys-notebook-the-blue-bloods",
-          "title": "Chansky’s Notebook: The Blue Bloods",
-          "publisher": "Chapelboro.com",
+          "url": "https://www.cnet.com/tech/services-and-software/barcelona-vs-real-sociedad-how-to-livestream-la-liga-soccer/",
+          "title": "Barcelona vs. Real Sociedad: How to Livestream La Liga Soccer",
+          "publisher": "CNET",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQusg04UA6E6fQMTcH7gtinSflynnfg6uoCc0jydfp63bMMqr_Tm_4248jE1cw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyJYyWtmsWU7zO3oMNkWxbUP_k8ISHMO6aiqSYp4sUM0od6Ttv6VDe-rACIK0"
+        }
+      ]
+    },
+    {
+      "query": "south dakota vs sd state",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T20:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50811570/fcs-football-semifinals-preview",
+        "https://www.keloland.com/news/local-news/state-u-semifinal-one-of-the-biggest-games-ever-in-sd/",
+        "https://www.argusleader.com/story/sports/college/2026/12/19/south-dakota-state-vs-south-dakota-time-tv-score-live-updates--live/93311626007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-D5gQuZXYPYrCXF1UYeLfGyYmny51j2KugYPXjn9PJSKWRJduMQ60Q5y72eQ",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50811570/fcs-football-semifinals-preview",
+          "title": "What's ahead in a powerhouse-packed FCS semifinals",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-D5gQuZXYPYrCXF1UYeLfGyYmny51j2KugYPXjn9PJSKWRJduMQ60Q5y72eQ"
+        },
+        {
+          "url": "https://www.keloland.com/news/local-news/state-u-semifinal-one-of-the-biggest-games-ever-in-sd/",
+          "title": "State-U semifinal: ‘One of the biggest’ games ever in SD",
+          "publisher": "KELOLAND.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4n6hM_xJd7akO2c9zucD7c834r97abXPY5qlzfPghpTl8tK7rq5VvKhe-lMI"
+        },
+        {
+          "url": "https://www.argusleader.com/story/sports/college/2026/12/19/south-dakota-state-vs-south-dakota-time-tv-score-live-updates--live/93311626007/",
+          "title": "South Dakota State vs South Dakota live updates, score, highlights",
+          "publisher": "Argus Leader",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-IC4XeYvaehfZygYilwXvGr25qrxSwElXYUyb2WMmiHvz4GtyEontNT1gtyk"
+        }
+      ]
+    },
+    {
+      "query": "braylon staley",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T20:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/im-not-one-those-guys-140905740.html",
+        "https://atozsports.com/nashville/volunteers/tennessee-wr-braylon-staley-vols-playing-iowa-noon-night-college-football-playoff/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfrebzdDZTDXKBNoazFvG605l1EUd3TBU7OcZHuig67eez4co71uz160N124c",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/im-not-one-those-guys-140905740.html",
+          "title": "‘I'm not one of those guys' – Tennessee WR Braylon Staley reveals how he feels about the Vols playing Iowa at noon instead of at night in the College Football Playoff",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfrebzdDZTDXKBNoazFvG605l1EUd3TBU7OcZHuig67eez4co71uz160N124c"
+        },
+        {
+          "url": "https://atozsports.com/nashville/volunteers/tennessee-wr-braylon-staley-vols-playing-iowa-noon-night-college-football-playoff/",
+          "title": "'I'm not one of those guys' - Tennessee WR Braylon Staley reveals how he feels about the Vols playing Iowa at noon instead of at night in the College Football Playoff",
+          "publisher": "A to Z Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzZGAiZMmjERlffN5-Zn_MzLxLdc6aKXOPusQliluT27nlFTXXGe0dZtv9CA"
+        }
+      ]
+    },
+    {
+      "query": "jameson williams",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T20:10:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/sports/nfl/2026/12/19/lawyer-says-jameson-williams-sex-tape-was-part-of-extortion-plot/93251258007/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameson-williams-avoided-assault-charge-with-evidence-of-extortion",
+        "https://www.mlive.com/lions/2026/12/lions-jameson-williams-targeted-in-alleged-extortion-attempt.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDG3oq-jAFdWOFZnYovuQ7-vn0QwWBjM6PmIUM0fIceouZtkM5EyQzMDhGi7k",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/sports/nfl/2026/12/19/lawyer-says-jameson-williams-sex-tape-was-part-of-extortion-plot/93251258007/",
+          "title": "Lawyer says Detroit Lions WR Jameson Williams was victim of sextortion",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDG3oq-jAFdWOFZnYovuQ7-vn0QwWBjM6PmIUM0fIceouZtkM5EyQzMDhGi7k"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameson-williams-avoided-assault-charge-with-evidence-of-extortion",
+          "title": "Jameson Williams avoided assault charge with evidence of extortion",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvN3B0vNjbceM6XdxzEry12oYLUjmrF26TjmTLaXw9h6832bQ4J64WbWiGIkM"
+        },
+        {
+          "url": "https://www.mlive.com/lions/2026/12/lions-jameson-williams-targeted-in-alleged-extortion-attempt.html",
+          "title": "Lawyer of Lions’ Jameson Williams alleges extortion amid assault investigation",
+          "publisher": "MLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpsqKAFa6NTUFBfWRgfYARfjI5zYWwicg81y6FZt616TGjp4ZAR2CNw0LjBhc"
+        }
+      ]
+    },
+    {
+      "query": "charlie sheen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T20:00:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/entertainment/charlie-sheen-eyes-escape-california-rampant-crime-soaring-taxes",
+        "https://www.wwbl.com/2026/12/19/charlie-sheen-eyes-escape-from-california-over-rampant-crime-and-soaring-taxes/",
+        "https://ew.com/martin-sheen-praises-son-charlie-healing-and-sobriety-12385563"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQdwQW-t5kttDwAvA5jbNrBJBLfeqBtUXbfYrHwsA8ICHMthVZeAvcw3Y9FEY",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/entertainment/charlie-sheen-eyes-escape-california-rampant-crime-soaring-taxes",
+          "title": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQdwQW-t5kttDwAvA5jbNrBJBLfeqBtUXbfYrHwsA8ICHMthVZeAvcw3Y9FEY"
+        },
+        {
+          "url": "https://www.wwbl.com/2026/12/19/charlie-sheen-eyes-escape-from-california-over-rampant-crime-and-soaring-taxes/",
+          "title": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
+          "publisher": "www.wwbl.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO1VqBwAll7rrDCjcNwZCMBUwYv-KK9xO1gbw8FUB0-6FyzZmJ7HEKSvWqwEY"
+        },
+        {
+          "url": "https://ew.com/martin-sheen-praises-son-charlie-healing-and-sobriety-12385563",
+          "title": "Martin Sheen praises son Charlie Sheen’s healing and sobriety: ‘You’ve become your true self now more than ever’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGjrnu4qJNNF2oN4KD1Jd6PKlwfowX1RBqDq2lfRX8VN4UolLlUNvx6ZWne78"
+        }
+      ]
+    },
+    {
+      "query": "héctor fort",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T19:50:00Z",
+      "related_news_urls": [
+        "https://www.sport.es/es/noticias/barca/hector-fort-da-paso-frente-137149171",
+        "https://es.ara.cat/deportes/fc-barcelona/nueva-vida-hector-fort-san-sebastian_1_5948448.html",
+        "https://www.futbolfantasy.com/laliga/noticias/157738-a-hector-fort-le-salen-las-cuentas-para-volver-a-casa"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfRTQm0wEVjGElHWixaldV7_-FQj5sNEXcK41ELFGea0CZOqCHzN-zn-Vw4So",
+      "image_credit": "SPORT",
+      "news": [
+        {
+          "url": "https://www.sport.es/es/noticias/barca/hector-fort-da-paso-frente-137149171",
+          "title": "Héctor Fort da un paso al frente en la Real Sociedad",
+          "publisher": "SPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfRTQm0wEVjGElHWixaldV7_-FQj5sNEXcK41ELFGea0CZOqCHzN-zn-Vw4So"
+        },
+        {
+          "url": "https://es.ara.cat/deportes/fc-barcelona/nueva-vida-hector-fort-san-sebastian_1_5948448.html",
+          "title": "La nueva vida de Héctor Fort en San Sebastián",
+          "publisher": "Diari ARA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNpLkY2y_qhYLeg-sRmK2WpfcEWwn7akc9oTMVPqjHjXHmC94VvktCKVsE8CA"
+        },
+        {
+          "url": "https://www.futbolfantasy.com/laliga/noticias/157738-a-hector-fort-le-salen-las-cuentas-para-volver-a-casa",
+          "title": "Las rotaciones motivan el cierre del año de Héctor Fort",
+          "publisher": "FútbolFantasy",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTNjI_Y0-vcuX5vtwO4fCeCugXThfW_ZlngNy1Xz-pgpNxPRKx5-S3CjrL1s4"
+        }
+      ]
+    },
+    {
+      "query": "ben affleck",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T19:50:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
+        "https://www.pajiba.com/news/matt-damon-says-netflix-math-proves-hes-a-better-actor-than-ben-affleck.php",
+        "https://www.usatoday.com/story/entertainment/movies/2026/12/18/matt-damon-ben-affleck-movies-better-actor-netflix-data/93296354007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNfOHVgQPoL-4cJ3g1IJMWM2T1K6-M0TTR0fJj4ogxNhwc5L5JWkneZOhj6sE",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
+          "title": "Matt Damon Says He's a Better Actor Than Ben Affleck Per Netflix Data",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNfOHVgQPoL-4cJ3g1IJMWM2T1K6-M0TTR0fJj4ogxNhwc5L5JWkneZOhj6sE"
+        },
+        {
+          "url": "https://www.pajiba.com/news/matt-damon-says-netflix-math-proves-hes-a-better-actor-than-ben-affleck.php",
+          "title": "Matt Damon Says Netflix Math Proves He’s a Better Actor Than Ben Affleck",
+          "publisher": "Pajiba",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS1N_KwZMFJIEpp5pDyXPEUB9JLdJG2mT3fFIjQvW2bkBRvUGMbU2vu6kAgKo"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/18/matt-damon-ben-affleck-movies-better-actor-netflix-data/93296354007/",
+          "title": "Matt Damon says data shows he is a better actor than Ben Affleck",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRv3lqEGEW5Grgkk9tS40V0g06Q7feArfHxJ_iwBTJJT2GeLZdSAOvhnXxanE"
         }
       ]
     },
     {
       "query": "mammoth vs oilers",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-19T19:40:00Z",
       "related_news_urls": [
         "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
@@ -78,22 +280,22 @@
     },
     {
       "query": "rb leipzig vs borussia dortmund standings",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-19T19:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/bvb-defender-goes-hero-zero-182000045.html",
+        "https://sports.yahoo.com/soccer/articles/dortmund-loss-leaves-leverkusen-top-194717487.html",
         "https://www.goal.com/en-us/news/how-to-watch-rb-leipzig-vs-borussia-dortmund-live-today-tv-channel-and-stream/bltc662a937dfa9cdd7",
         "https://www.sportsbettingdime.com/news/soccer/leipzig-vs-dortmund-expert-picks-goalscorer-predictions-december-19-2026/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlog9HR-tnDq8YIOKrDTFW-F39McSINLGLQmtV5iOmCcIOPrEo5IKm1rMEdNU",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL8H24rH5tOYWhDiRr_9bz0CsQGP5mgQuQmyT91NelGICw4qEO29VlPJNEUBg",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/soccer/articles/bvb-defender-goes-hero-zero-182000045.html",
-          "title": "BVB defender goes from hero to zero in title race decider 🟥",
+          "url": "https://sports.yahoo.com/soccer/articles/dortmund-loss-leaves-leverkusen-top-194717487.html",
+          "title": "Dortmund loss leaves Leverkusen top going into 2027",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlog9HR-tnDq8YIOKrDTFW-F39McSINLGLQmtV5iOmCcIOPrEo5IKm1rMEdNU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL8H24rH5tOYWhDiRr_9bz0CsQGP5mgQuQmyT91NelGICw4qEO29VlPJNEUBg"
         },
         {
           "url": "https://www.goal.com/en-us/news/how-to-watch-rb-leipzig-vs-borussia-dortmund-live-today-tv-channel-and-stream/bltc662a937dfa9cdd7",
@@ -113,12 +315,12 @@
     },
     {
       "query": "ac milan vs como 1907",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-19T19:40:00Z",
       "related_news_urls": [
         "https://es-us.noticias.yahoo.com/deportes/1-1-pulisic-golpea-nico-193102857.html",
         "https://www.mediotiempo.com/futbol/serie-a/milan-vs-como-a-que-hora-y-donde-ver-juego-en-vivo-serie-a-2026-hoy",
-        "https://www.directvsports.com/futbol/en-vivo-milan-se-lleva-la-victoria-parcial-1-0-sobre-como-1907-al-finalizar-el-primer-tiempo-20261216-0007.html"
+        "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0tCrbY6o0BS4e1n8MJrP9ydmReHibtbVyZQogQA5KJoevsD8kRPiolGaEZQA",
       "image_credit": "Yahoo",
@@ -138,221 +340,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_RkSvv7Se_K2l0sALUjmZFOoCRfsSWE_kc1qqG-4BdalCowVQtsARv2X-pQU"
         },
         {
-          "url": "https://www.directvsports.com/futbol/en-vivo-milan-se-lleva-la-victoria-parcial-1-0-sobre-como-1907-al-finalizar-el-primer-tiempo-20261216-0007.html",
-          "title": "EN VIVO: Milan se lleva la victoria parcial 1-0 sobre Como 1907 al finalizar el primer tiempo",
-          "publisher": "DSports",
+          "url": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/",
+          "title": "Nico Paz silencia San Siro y preocupa Mario Gila",
+          "publisher": "Diario AS",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8Rx48cIsyQETMr5AyzNbfexMx8af-n1mb0pU2EQ959coyvBfd5buADgIbJ-Y"
-        }
-      ]
-    },
-    {
-      "query": "evening news ratings december 7",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T19:30:00Z",
-      "related_news_urls": [
-        "https://www.tvinsider.com/1344671/nbc-abc-cbs-evening-news-ratings-december-7-week/",
-        "https://www.detpress.com/abcnews/pressrelease/the-1-newscast-on-broadcast-and-cable-is-abc-world-news-tonight-with-david-muir-winning-total-viewers-adults-25-54-and-adults-18-49-and-leading-nbc-by-1-5-million-viewers/",
-        "https://www.adweek.com/tvnewser/week-of-dec-1-2026-evening-news-ratings/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHc0AktzK8zBZbqaRINXIlf6r0b5DTI9PwKnTV0otMzfU53KrR94V72spKxc4",
-      "image_credit": "TV Insider",
-      "news": [
-        {
-          "url": "https://www.tvinsider.com/1344671/nbc-abc-cbs-evening-news-ratings-december-7-week/",
-          "title": "ABC, NBC & CBS Evening News Ratings Gap Widens in Week of December 7",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHc0AktzK8zBZbqaRINXIlf6r0b5DTI9PwKnTV0otMzfU53KrR94V72spKxc4"
-        },
-        {
-          "url": "https://www.detpress.com/abcnews/pressrelease/the-1-newscast-on-broadcast-and-cable-is-abc-world-news-tonight-with-david-muir-winning-total-viewers-adults-25-54-and-adults-18-49-and-leading-nbc-by-1-5-million-viewers/",
-          "title": "THE #1 NEWSCAST IS ‘ABC WORLD NEWS TONIGHT WITH DAVID MUIR,’ WINNING ACROSS THE BOARD IN TOTAL VIEWERS, ADULTS 25-54 AND ADULTS 18-49 — LEADING NBC BY 1.5 MILLION VIEWERS AND CBS B",
-          "publisher": "detpress.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW5Rqho60rIwNLEiSqLiyebXKrMFp88bZ0FrET_0MX6BIWSKXNiCfv9p3Acr4"
-        },
-        {
-          "url": "https://www.adweek.com/tvnewser/week-of-dec-1-2026-evening-news-ratings/",
-          "title": "Week of Dec. 1 Evening News Ratings: Nightly News Sole Broadcast with Gains",
-          "publisher": "ADWEEK",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9yEn886FT383hVeFrk863OXYX2tBgse7ImyXt2PoC4IZe2K0K7Pmreyqh78E"
-        }
-      ]
-    },
-    {
-      "query": "hbo max",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T19:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/forget-dark-knight-hbo-maxs-050812511.html",
-        "https://www.polygon.com/batman-knightquest-review/",
-        "https://www.ign.com/articles/batman-knightfall-part-2-knightquest-review"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThxqJM1ObDYWlBsqnzs7ebzjY7z4JQFTMKaW78nhMGbBeUvJofBfvfB6v9WxE",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/forget-dark-knight-hbo-maxs-050812511.html",
-          "title": "Forget 'The Dark Knight,' HBO Max's Near-Perfect Thriller Is the Perfect Replacement",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThxqJM1ObDYWlBsqnzs7ebzjY7z4JQFTMKaW78nhMGbBeUvJofBfvfB6v9WxE"
-        },
-        {
-          "url": "https://www.polygon.com/batman-knightquest-review/",
-          "title": "Unwatchable R-Rated Batman Movie Makes The Dark Knight Rises Look Like a Masterpiece",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc1Iq9_tkeMnWxSHC3XmvynB64Y_EKbhGlwBostEV7c9IViT4XBnUv7Jf3cdc"
-        },
-        {
-          "url": "https://www.ign.com/articles/batman-knightfall-part-2-knightquest-review",
-          "title": "After a Terrific First Movie, Batman: Knightfall Part 2 - Knightquest Fails to Keep the Animated Trilogy's Momentum Going",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSVVqwSW6flMMLRneSrZ1FZ7bD-IrdPV69kO1qnBI1FjZZQ0K7yQsleGFqgkE"
-        }
-      ]
-    },
-    {
-      "query": "original x-men avengers doomsday farewell",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T19:30:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66159788/?ref_=int_nwr_5",
-        "https://www.cbr.com/original-x-men-star-says-goodbye-to-marvel-after-avengers-doomsday/",
-        "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66159788/?ref_=int_nwr_5",
-          "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM"
-        },
-        {
-          "url": "https://www.cbr.com/original-x-men-star-says-goodbye-to-marvel-after-avengers-doomsday/",
-          "title": "Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5YiXRHYGczJsXJ9zLZl8iQ2d1ganKzxHDTppBE8Wk_j-sCEGotiXMXS-bqO8"
-        },
-        {
-          "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
-          "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj8A0k3acJewFQUV7r07TbnOy5QRJ5TAEPaVkhxjocW4IkXmRZ3tXU0v4ELrI"
-        }
-      ]
-    },
-    {
-      "query": "unc basketball schedule",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T19:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/miami/article/north-carolina-tar-heels-basketball-coach-michael-malone-294480823/",
-        "https://goheels.com/news/2026/12/16/mens-basketball-chuck-martin-on-michael-malone-coming-to-carolina-terrrence-brown-more",
-        "https://www.nytimes.com/athletic/7867325/2026/12/16/unc-coach-michael-malone-back-college/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtSFGmkIBPSJB6p_xmJ0fwSxdewu4uAKEXvuam2hI1RGfzROz6bIi3zX3xy_M",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/miami/article/north-carolina-tar-heels-basketball-coach-michael-malone-294480823/",
-          "title": "The Tar Heels' Numbers, Rankings & Metrics",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtSFGmkIBPSJB6p_xmJ0fwSxdewu4uAKEXvuam2hI1RGfzROz6bIi3zX3xy_M"
-        },
-        {
-          "url": "https://goheels.com/news/2026/12/16/mens-basketball-chuck-martin-on-michael-malone-coming-to-carolina-terrrence-brown-more",
-          "title": "Chuck Martin On Michael Malone, Coming To Carolina, Terrence Brown & More",
-          "publisher": "University of North Carolina Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSc4-LLB7doiblSEwrAM-Q5KZd-usD_EbNnuahDjr2Yt0evwnQoryc8HFlDpHo"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7867325/2026/12/16/unc-coach-michael-malone-back-college/",
-          "title": "UNC coach Michael Malone’s back-to-school experiment is taking shape, 1 semester in",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7z3JhfkYLZ-nuQhjZqCiQ_65vt-knCLtC-so2NrQ6bvVGMgXij0kk141Gr6g"
-        }
-      ]
-    },
-    {
-      "query": "gonzaga vs mi state",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T19:30:00Z",
-      "related_news_urls": [
-        "https://msuspartans.com/news/2026/12/18/mens-basketball-no-4-michigan-state-plays-gonzaga-on-saturday-in-the-acrisure-classic-in-palm-springs",
-        "https://247sports.com/college/michigan-state/article/where-to-watch-michigan-state-basketball-gonzaga-game-tv-channel-stream-radio-294555016/",
-        "https://www.cbssports.com/college-basketball/news/michigan-state-gonzaga-prediction-pick-odds-spread-acrisure/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW77WVg8HznMCqk-luxBLjn2pS99rFGVdO93tx2DaRQyrjaIpUWEMGMoRWniE",
-      "image_credit": "Michigan State University Athletics",
-      "news": [
-        {
-          "url": "https://msuspartans.com/news/2026/12/18/mens-basketball-no-4-michigan-state-plays-gonzaga-on-saturday-in-the-acrisure-classic-in-palm-springs",
-          "title": "No. 4 Michigan State Plays Gonzaga on Saturday in the Acrisure Classic in Palm Springs",
-          "publisher": "Michigan State University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW77WVg8HznMCqk-luxBLjn2pS99rFGVdO93tx2DaRQyrjaIpUWEMGMoRWniE"
-        },
-        {
-          "url": "https://247sports.com/college/michigan-state/article/where-to-watch-michigan-state-basketball-gonzaga-game-tv-channel-stream-radio-294555016/",
-          "title": "Where to watch Michigan State basketball vs. Gonzaga: TV channel, stream, radio",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMR09RJMDWjv8VGBJcvhZNni5ikMHt7kQMmpVduDac_Qn2-vH1ym_8aP6_Zkc"
-        },
-        {
-          "url": "https://www.cbssports.com/college-basketball/news/michigan-state-gonzaga-prediction-pick-odds-spread-acrisure/",
-          "title": "Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRv8JZMaiQSTOpz_irvBNM08cZPnwdqiDrfgqw7dJ79BMd4JtRLaVVmei7rYZw"
-        }
-      ]
-    },
-    {
-      "query": "todd bates",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T19:20:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/oklahoma/article/brent-venables-discusses-todd-bates-importance-to-oklahoma-potential-job-opportunities-294525817/",
-        "https://www.si.com/college/oklahoma/football/oklahoma-s-brent-venables-on-defensive-coaching-stability-things-can-t-stay-together-forever-01ma31fz24df",
-        "https://www.on3.com/teams/oklahoma-sooners/news/will-brent-venables-give-up-defensive-playcalling/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjn00_kBJSNchP64vfRECmjoLilhcZTbqJjFW7uBl25hkHXo8y00uLY6vWVpg",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/oklahoma/article/brent-venables-discusses-todd-bates-importance-to-oklahoma-potential-job-opportunities-294525817/",
-          "title": "Brent Venables discusses opportunities for OU assistants, including coveted DT coach Todd Bates",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjn00_kBJSNchP64vfRECmjoLilhcZTbqJjFW7uBl25hkHXo8y00uLY6vWVpg"
-        },
-        {
-          "url": "https://www.si.com/college/oklahoma/football/oklahoma-s-brent-venables-on-defensive-coaching-stability-things-can-t-stay-together-forever-01ma31fz24df",
-          "title": "Oklahoma's Brent Venables on Defensive Coaching Stability: 'Things Can't Stay Together Forever'",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-5eCl2C8PDifDDhJbx34khSyGOyoje3QQUeY_oouEdmKdCgDMi4mdRXfQHvY"
-        },
-        {
-          "url": "https://www.on3.com/teams/oklahoma-sooners/news/will-brent-venables-give-up-defensive-playcalling/",
-          "title": "Could Brent Venables hand off OU's defensive playcalling in 2027?",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE97N9zxgdqnI0ls8DansI7gLpUd5754rmrcw3sSrPmglsBjc1j9Y7vIhMoAo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoYIR7nYcJ47Tt-ybY__aKDqN539X3hMPz86M8flMnhWHLEBH75nm4nNXCdtE"
         }
       ]
     }
