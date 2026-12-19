@@ -94,12 +94,10 @@ export async function deliverBitCredit(env,iteration){
    body:JSON.stringify(iteration.credit),signal:AbortSignal.timeout(10000)});
   const proof=await r.json();
   if(!r.ok||!proof.ok||proof.asset!=='BUBBLE_BIT'||proof.receiptId!==iteration.receipt.id||proof.creditId!==iteration.receipt.id||proof.amount!==1)return pending;
-  return {status:'credited',asset:'BUBBLE_BIT',receiptId:proof.receiptId,creditId:proof.creditId,amount:1,
-   ...(iteration.credit.tool==='github.commit'&&
-    (proof.gitsPending===true||
-     proof.gits?.ok!==true||
-     proof.gits?.asset!=='GITS')
-    ?{gitsPending:true}:{})};
+  const bit={status:'credited',asset:'BUBBLE_BIT',receiptId:proof.receiptId,creditId:proof.creditId,amount:1};
+  if(iteration.credit.tool!=='github.commit')return bit;
+  const confirmed=proof.gitsPending!==true&&proof.gits?.ok===true&&proof.gits.asset==='GITS';
+  return confirmed?{...bit,gitsConfirmed:true}:{...bit,gitsPending:true};
  }catch{return pending}
 }
 

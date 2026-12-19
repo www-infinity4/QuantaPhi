@@ -14,8 +14,9 @@ test('native Android WebView never paints the owner desktop widget on top of cha
   assert.match(nativeCss, /\.ba-thread/);
 });
 test('single-line native overlay header leaves screen space for the full site chat', () => {
-  assert.match(window, /TextView title = text\("Bubbles", 21, INK\)/);
+  assert.match(window, /TextView title = text\("Bubbles", 16, INK\)/);
   assert.match(window, /title\.setSingleLine\(true\)/);
+  assert.match(window, /title\.setAutoSizeTextTypeUniformWithConfiguration/);
 });
 test('authorized Android screenshot can run even without an accessibility text root', () => {
   const inspect = accessibility.slice(accessibility.indexOf('private void inspect('), accessibility.indexOf('static String performRequestedAction'));

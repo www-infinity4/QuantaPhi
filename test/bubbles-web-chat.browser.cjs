@@ -15,10 +15,11 @@ test('website chat scrolls without hiding composer and pairing requests bypass A
  try{
   browser=await chromium.launch({headless:true});
   const page=await browser.newPage({viewport:{width:360,height:640},isMobile:true,hasTouch:true});
-  let aiCalls=0,pairCalls=0;
+  let aiCalls=0,pairCalls=0,reads=0;
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.route('https://**/*',route=>{
    const url=route.request().url();
+   if(url.endsWith('/work/tickets/list')){reads++;return route.fulfill({json:{ok:true,tickets:[]}});}
    if(url.includes('/v1/assist'))aiCalls++;
    if(url.endsWith('/owner/pair/create')){pairCalls++;return route.fulfill({json:{ok:true,code:'a'.repeat(64)}});}
    return route.fulfill({json:{ok:true,messages:[],capabilities:[]}});
@@ -46,6 +47,11 @@ test('website chat scrolls without hiding composer and pairing requests bypass A
    await receipt;
    await page.waitForFunction(()=>!document.querySelector('.ba-send').disabled);
   }
+  const before=reads;
+  await field.fill('Bubbles, are you ready to go?');
+  await page.getByRole('button',{name:'Send',exact:true}).click();
+  await page.getByText(/Yes, I’m ready. I can read your Robot Brain tickets/).first().waitFor({timeout:5000});
+  assert.ok(reads>before);
   assert.equal(aiCalls,0);
   assert.equal(pairCalls,3);
   assert.deepEqual(errors,[]);

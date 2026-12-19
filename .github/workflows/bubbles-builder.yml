@@ -1,0 +1,51 @@
+name: Bubbles builder
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: &inputs
+      - 'avatar-ai-*'
+      - 'avatar-esp32-*'
+      - 'bubbles-ai.js'
+      - 'bubbles-complete-me*'
+      - 'continuity/owner/**'
+      - 'workers/bubbles-tools/**'
+      - 'workers/infinity-brain-clock/**'
+      - 'workers/infinity-rogers/**'
+      - 'scripts/bubbles-builder/**'
+      - 'test/avatar-*.mjs'
+      - 'test/bubbles-complete-me*.mjs'
+      - 'test/bubbles-owner-inference.test.mjs'
+      - 'test/rogers-watson-text.test.mjs'
+      - 'test/brain-owner-work-bridge.test.mjs'
+      - 'test/continuity-*.test.mjs'
+      - 'test/nuance-discovery.test.mjs'
+      - '.github/workflows/bubbles-builder.yml'
+  push:
+    branches: [main]
+    paths: *inputs
+permissions:
+  contents: read
+concurrency:
+  group: bubbles-builder-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Prepare isolated build tools
+        run: npm install --prefix "$RUNNER_TEMP/tools" --ignore-scripts --no-fund --no-audit esbuild@0.25.12 prettier@3.6.2
+      - name: Compile, test, format and verify
+        run: bash scripts/bubbles-builder/build.sh "$RUNNER_TEMP/tools/node_modules/.bin" "$RUNNER_TEMP/package"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bubbles-builder
+          path: ${{ runner.temp }}/package
+          if-no-files-found: error
+          retention-days: 14

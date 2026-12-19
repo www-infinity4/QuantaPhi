@@ -468,3 +468,25 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+### 2026-12-17 10:52 UTC · Story Writer recovery · Codex
+🟡 Review pending, estimated 65% of this slice, one session spent and 1–2 remaining.
+QuantaPhi fix/story-draft-1603 from 39bed1ac, no coordinator lease issued.
+Offline Chromium editor fixture passed 320/360/393 with mocked Wikipedia and 502.
+Next verify the separate Infinite Book fallback and retry on Android against staging.
+Live worker, CI, independent review, owner approval and release outstanding.
+
+### 2026-12-17 · Historical astronomy preview · Codex
+🟡 Pending review, 70% of this slice, one session spent, 1–2 remaining.
+QuantaPhi fix/astronomy-review-1603 from 9ed6d52 after #2299 merged. No coordinator lease issued.
+Synthetic Chromium scripts/astronomy-review.py passed guidance, failed grades, approval and modern control. No model call.
+Next inspect a real graded preview when authorized. External publication paths and Android remain unverified.
+
+### 2026-12-18 05:44 UTC · Codex · public tool discovery
+🟡 Review pending, estimated 80% of this slice, one session spent and one remaining.
+QuantaPhi feat/view-master-sitemap from fa7c150, no coordinator lease issued.
+Added a visible front guide, two Quick Cards, local image gallery and a searchable
+sitemap with direct Avatar AI, Bubbles and creator links. Four homepage regressions
+passed. Offline Chromium scripts/front-tools.py passed 320/360/393/1024 widths
+with production markup and selected scripts. Next verify both public links after merge.
+Owner reported keyboard repair complete separately. No new device test claimed.
