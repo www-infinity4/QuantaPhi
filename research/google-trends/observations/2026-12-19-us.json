@@ -3,9 +3,211 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T07:30:35.598048Z",
+  "checked_at": "2026-12-19T08:01:13.906468Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "jjk season 4 release date",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T07:40:00Z",
+      "related_news_urls": [
+        "https://www.cbr.com/jujutsu-kaisen-season-4-release-trailer/",
+        "https://screenrant.com/jujutsu-kaisen-season-4-release-date-new-trailer/",
+        "https://animecorner.me/jujutsu-kaisen-season-4-trailer-october-2027-premiere-revealed/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjgjNRyALXI1nGi3yNC2j49sdSx3NmeLHfPuLcL_wln2pJtwgkgkA_obBoB4g",
+      "image_credit": "Comic Book Resources",
+      "news": [
+        {
+          "url": "https://www.cbr.com/jujutsu-kaisen-season-4-release-trailer/",
+          "title": "Jujutsu Kaisen Season 4 Officially Confirms October 2027 Release With First Trailer",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjgjNRyALXI1nGi3yNC2j49sdSx3NmeLHfPuLcL_wln2pJtwgkgkA_obBoB4g"
+        },
+        {
+          "url": "https://screenrant.com/jujutsu-kaisen-season-4-release-date-new-trailer/",
+          "title": "Jujutsu Kaisen Season 4 Drops Official Release Date And First Major Look",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOVieUjJy8WKGCB-pcLuSkH4Y1_XtAxf7bdKRRxJm7DztLdAuh7KSL9ga5r7Q"
+        },
+        {
+          "url": "https://animecorner.me/jujutsu-kaisen-season-4-trailer-october-2027-premiere-revealed/",
+          "title": "Jujutsu Kaisen Season 4 Trailer, October 2027 Premiere Revealed",
+          "publisher": "Anime Corner",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwTOQbOfC4Rd45lq6_PjoB4I2Q28c2S3Gm7gvw0MU7_zf3_6VjJyuSX7nnGlQ"
+        }
+      ]
+    },
+    {
+      "query": "mardi gras 2027",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T07:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/lifestyle/food-drink/articles/2027-mobile-mask-guide-gulf-024941415.html",
+        "https://www.fox10tv.com/2026/12/17/mardi-gras-2027-parade-schedule-mobile-alabama-baldwin-county/",
+        "https://www.journal-topics.com/articles/mobile-an-alabama-getaway/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROjNFZ0oKKd8Mc5vSlLJ44S8eoU2KgOL23myx22ioRZUziKaRgWJJ6UhdO-xI",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/2027-mobile-mask-guide-gulf-024941415.html",
+          "title": "2027 Mobile Mask: Guide to Gulf Coast Mardi Gras now available",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROjNFZ0oKKd8Mc5vSlLJ44S8eoU2KgOL23myx22ioRZUziKaRgWJJ6UhdO-xI"
+        },
+        {
+          "url": "https://www.fox10tv.com/2026/12/17/mardi-gras-2027-parade-schedule-mobile-alabama-baldwin-county/",
+          "title": "Mardi Gras 2027 parade schedule for Mobile Alabama and Baldwin County",
+          "publisher": "FOX10 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa4oP7wQdqoq4BCGcJIX6jzT570PC-iTQ0TMHEiyfemnTMHDDgeG48FU3ELCI"
+        },
+        {
+          "url": "https://www.journal-topics.com/articles/mobile-an-alabama-getaway/",
+          "title": "Mobile: An Alabama Getaway",
+          "publisher": "Journal & Topics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzW0XTvI4MdjPnqfvCVP2AcxFeks_xNwZEqrs1t3dgM9S3KK1d8MK55mSra48"
+        }
+      ]
+    },
+    {
+      "query": "jenna ortega",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T07:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jenna-ortega-r-rated-crime-171715909.html",
+        "https://hyperallergic.com/the-gallerist-is-a-parody-of-itself/",
+        "https://collider.com/jenna-ortega-the-gallerist-removed-from-490-theaters-box-office/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPx8eEHAn1XmtLQAlwFxA2Age0EQXipYzGk8H4Y7WX9VkBhsdCaq-xKvY_FzY",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jenna-ortega-r-rated-crime-171715909.html",
+          "title": "Jenna Ortega’s New R-Rated Crime Thriller Removed From 490 Theaters",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPx8eEHAn1XmtLQAlwFxA2Age0EQXipYzGk8H4Y7WX9VkBhsdCaq-xKvY_FzY"
+        },
+        {
+          "url": "https://hyperallergic.com/the-gallerist-is-a-parody-of-itself/",
+          "title": "\"The Gallerist\" Is a Parody of Itself",
+          "publisher": "Hyperallergic",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdfaJV6O5LYCohgE6wBC05gOibRVY0d5LI3LxTyIPIcFdS43PkrKz8vldMtsY"
+        },
+        {
+          "url": "https://collider.com/jenna-ortega-the-gallerist-removed-from-490-theaters-box-office/",
+          "title": "Jenna Ortega’s New Movie Officially Removed From 490 Theaters in Just 1 Week",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUE544jCYGPR-LtB5swoNPGlhxDPlmNDjGaG38S7P9IpNZLY9f7Yv1XW8lC3M"
+        }
+      ]
+    },
+    {
+      "query": "blake lively",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T07:30:00Z",
+      "related_news_urls": [
+        "https://www.newsnationnow.com/entertainment-news/blake-lively-hairstylist-movie-star-behavior/",
+        "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/blake-lively-hairstylist-claims",
+        "https://www.aol.com/articles/exclusive-anne-hathaway-treated-servant-204511000.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC6egjPoK06v2QMB2BXaqbW0-KAo_iVTSt7v2Ta45oqLz190F-aBmTvLKcd5E",
+      "image_credit": "NewsNation",
+      "news": [
+        {
+          "url": "https://www.newsnationnow.com/entertainment-news/blake-lively-hairstylist-movie-star-behavior/",
+          "title": "Hairstylist says Blake Lively treated him like he was invisible",
+          "publisher": "NewsNation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC6egjPoK06v2QMB2BXaqbW0-KAo_iVTSt7v2Ta45oqLz190F-aBmTvLKcd5E"
+        },
+        {
+          "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/blake-lively-hairstylist-claims",
+          "title": "Blake Lively's Former Hairstylist Rips Her Alleged Diva Behavior: 'She Orbits Around Herself'",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-tm_y3tTMzGIreBLbXN-ribsgUEPLwuZCFankkRQVRHTQhbXnHS4DYK-FtTg"
+        },
+        {
+          "url": "https://www.aol.com/articles/exclusive-anne-hathaway-treated-servant-204511000.html",
+          "title": "Exclusive: Anne Hathaway treated me ‘like a servant’ for five months: Hairstylist",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRolHElNrU3rpKnPdQF6lMfl21dvsVBDErSriryT1Obw8JMGLtqfQFFxvfvwfY"
+        }
+      ]
+    },
+    {
+      "query": "la",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T07:20:00Z",
+      "related_news_urls": [
+        "https://ktla.com/weather/cold-storm-to-bring-rain-snow-to-southern-california-during-christmas-week/",
+        "https://abc7.com/post/snow-ice-threaten-disrupt-christmas-travel-grapevine/20174947/",
+        "https://www.vvng.com/cold-storm-to-bring-light-rain-mountain-snow-and-strong-winds-to-the-high-desert-monday/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSC4TN2DIfUDXxGQNZT1qnzuvuQ2MPeTPt2IBKJgdxOCpFQyD6FAaZ7k16yjsA",
+      "image_credit": "KTLA",
+      "news": [
+        {
+          "url": "https://ktla.com/weather/cold-storm-to-bring-rain-snow-to-southern-california-during-christmas-week/",
+          "title": "Cold storm to bring rain, snow to Southern California during Christmas week",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSC4TN2DIfUDXxGQNZT1qnzuvuQ2MPeTPt2IBKJgdxOCpFQyD6FAaZ7k16yjsA"
+        },
+        {
+          "url": "https://abc7.com/post/snow-ice-threaten-disrupt-christmas-travel-grapevine/20174947/",
+          "title": "Snow, ice threaten to disrupt busy holiday travel through the Grapevine, other SoCal mountain passes",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSQex49MoZpOp1R56Pj3QZ6v4C6E-jj9HXibMeS8TurikdXeDw0mrQpULjtts"
+        },
+        {
+          "url": "https://www.vvng.com/cold-storm-to-bring-light-rain-mountain-snow-and-strong-winds-to-the-high-desert-monday/",
+          "title": "Cold Storm To Bring Light Rain, Mountain Snow And Strong Winds To The High Desert Monday",
+          "publisher": "VVNG",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2m73ammQlA5D4krFi_KOcCe_OQPmcuRPAo3tL1wmFOlCPkuyKjJcuAo9LQAk"
+        }
+      ]
+    },
+    {
+      "query": "jessica alba",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T07:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/jessica-alba-daughter-haven-15-234145522.html",
+        "https://www.aol.com/articles/jessica-alba-relaxes-bathtub-packed-181519000.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkoe2eYhbWlU9cJBoTSRhxpjO9eFfVB9nVgZlGgG3qZqABr7I-3jp8yA9y2os",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jessica-alba-daughter-haven-15-234145522.html",
+          "title": "Jessica Alba’s Daughter Haven, 15, Towers Over Her in Festive Family Portrait",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkoe2eYhbWlU9cJBoTSRhxpjO9eFfVB9nVgZlGgG3qZqABr7I-3jp8yA9y2os"
+        },
+        {
+          "url": "https://www.aol.com/articles/jessica-alba-relaxes-bathtub-packed-181519000.html",
+          "title": "Jessica Alba Relaxes in the Bathtub After 'Packed' Weekend: Photo",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcXxOLaVw0mTlWYPq1i88nmCmpIajYBw6v5PFmwQv2uoJChTMZTS-iWh-jjAU"
+        }
+      ]
+    },
     {
       "query": "indiana fever fire stephanie white",
       "approx_searches": "200+",
@@ -47,7 +249,7 @@
       "published_at": "2026-12-19T07:10:00Z",
       "related_news_urls": [
         "https://www.eonline.com/news/1438948/marvel-actors-paychecks-how-much-money-robert-downey-jr-chris-evans-made",
-        "https://www.yahoo.com/entertainment/movies/articles/m-shock-russo-brothers-massive-123310904.html",
+        "https://www.imdb.com/news/ni66157151/?ref_=nwc_art_perm",
         "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnzdD6Rm53E2oQbGOz7eIzqQFmLdc32_ZRFNklM8wZ54FtGLxffB7HGBfg1g",
@@ -61,11 +263,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnzdD6Rm53E2oQbGOz7eIzqQFmLdc32_ZRFNklM8wZ54FtGLxffB7HGBfg1g"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/m-shock-russo-brothers-massive-123310904.html",
-          "title": "I’m in Shock at the Russo Brothers’ Massive Payday for ‘Avengers: Doomsday’",
-          "publisher": "Yahoo",
+          "url": "https://www.imdb.com/news/ni66157151/?ref_=nwc_art_perm",
+          "title": "Avengers: Doomsday's Budget Makes It One Of Marvel's Most Expensive Movies Ever",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRux9o5XWkCCjGp7K-VFyejn99oQKGs2qe2An530hQm6L6dZML9k5eODgudNRc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT--ht312Jk3kvr0o0iMFu5u0twkHycAI9RGtzE4TtFvvAy2AKUfXpEGpsUDNc"
         },
         {
           "url": "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/",
@@ -77,282 +279,72 @@
       ]
     },
     {
-      "query": "peter thiel",
+      "query": "bryce harper",
       "approx_searches": "100+",
-      "published_at": "2026-12-19T07:00:00Z",
+      "published_at": "2026-12-19T07:10:00Z",
       "related_news_urls": [
-        "https://robbreport.com/shelter/celebrity-homes/lists/peter-thiel-property-portfolio-1238900650/",
-        "https://247wallst.com/personal-finance/2026/12/17/peter-thiel-turned-a-roth-ira-worth-less-than-2000-into-5-billion-according-to-propublica-a-retiree-who-converts-beaten-down-shares-is-using-the-same-rule-on-a-smaller-scale/",
-        "https://www.limapagi.id/en/peter-thiel-wealth-political-influence"
+        "https://demokratis.co.id/en/harper-2027-salary-mlb-lockout",
+        "https://athlonsports.com/mlb/philadelphia-phillies/bryce-harper-phillies-contract-salary-mlb-lockout-2027",
+        "https://www.aol.com/articles/bryce-harpers-330-million-contract-233000000.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyOMgAWGeZVQUiLboz8bBISl1TyEGimybvYBzmcUQEZ_wf5_AQ-V5hXAFGrec",
-      "image_credit": "Robb Report",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw1Mkp2EYK53W4MSjizqWg0d_bqc4DyeMrvi1AK3B5gdESsgL3SrOvtzhtKGo",
+      "image_credit": "Demokratis.co.id",
       "news": [
         {
-          "url": "https://robbreport.com/shelter/celebrity-homes/lists/peter-thiel-property-portfolio-1238900650/",
-          "title": "Inside Peter Thiel’s $225 Million-Plus Property Portfolio",
-          "publisher": "Robb Report",
+          "url": "https://demokratis.co.id/en/harper-2027-salary-mlb-lockout",
+          "title": "Harper Faces Unprotected 2027 Salary During MLB Lockout",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyOMgAWGeZVQUiLboz8bBISl1TyEGimybvYBzmcUQEZ_wf5_AQ-V5hXAFGrec"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw1Mkp2EYK53W4MSjizqWg0d_bqc4DyeMrvi1AK3B5gdESsgL3SrOvtzhtKGo"
         },
         {
-          "url": "https://247wallst.com/personal-finance/2026/12/17/peter-thiel-turned-a-roth-ira-worth-less-than-2000-into-5-billion-according-to-propublica-a-retiree-who-converts-beaten-down-shares-is-using-the-same-rule-on-a-smaller-scale/",
-          "title": "Peter Thiel Turned a Roth IRA Worth Less Than $2,000 Into $5 Billion, According to ProPublica. A Retiree Who Converts Beaten-Down Shares Is Using the Same Rule on a Smaller Scale",
-          "publisher": "24/7 Wall St.",
+          "url": "https://athlonsports.com/mlb/philadelphia-phillies/bryce-harper-phillies-contract-salary-mlb-lockout-2027",
+          "title": "Bryce Harper Facing Loss After Career Decision",
+          "publisher": "Athlon Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9wZR6RnQ0kQDNIbEObU3ZR1ljkKqcsLKGIQuRvjahfIapg3w4TdKAcUPrktk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFBHL0PVySUG6ZuBEbHc1uKPp_QSrlbVUJzb_WFYURwi9FK4V4eeqKdrL0l3w"
         },
         {
-          "url": "https://www.limapagi.id/en/peter-thiel-wealth-political-influence",
-          "title": "Peter Thiel Draws Attention Over Wealth and Political Influence",
-          "publisher": "Limapagi",
+          "url": "https://www.aol.com/articles/bryce-harpers-330-million-contract-233000000.html",
+          "title": "Bryce Harper's $330 Million Contract Protects None of His 2027 Pay if Lockout Cancels Games",
+          "publisher": "AOL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSS5Oaq5H5SQ3Xdk5KtOz1JJHDcFU_8cIojKjFror-DDLtPzTwnZKoXEchieGo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNU7KEkhr_EjQ8swIxpTuHvGfJ4IxtiFP11MGnU3i8jwuu0XwHwf_VHffYnFk"
         }
       ]
     },
     {
-      "query": "kit connor",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T06:50:00Z",
+      "query": "chris hemsworth wife",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T07:10:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66159788/?ref_=int_nwr_5",
-        "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
-        "https://screenrant.com/xmen-reboot-movie-kit-connors-cyclops-james-marsden-response/"
+        "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
+        "https://parade.com/news/elsa-pataky-50-shows-off-a-sultry-side-in-sheer-embellished-outfit-that-leaves-little-to-the-imagination-as-chris-hemsworth-marriage-rumors-swirl",
+        "https://www.hellomagazine.com/us/941904/elsa-pataky-poses-nude-in-striking-new-photos/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM",
-      "image_credit": "IMDb",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA",
+      "image_credit": "News.com.au",
       "news": [
         {
-          "url": "https://www.imdb.com/news/ni66159788/?ref_=int_nwr_5",
-          "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
-          "publisher": "IMDb",
+          "url": "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
+          "title": "Star poses nude amid split rumours",
+          "publisher": "News.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA"
         },
         {
-          "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
-          "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
-          "publisher": "People.com",
+          "url": "https://parade.com/news/elsa-pataky-50-shows-off-a-sultry-side-in-sheer-embellished-outfit-that-leaves-little-to-the-imagination-as-chris-hemsworth-marriage-rumors-swirl",
+          "title": "Elsa Pataky, 50, Shows Off a Sultry Side in Sheer Embellished Outfit as Chris Hemsworth Marriage Rumors Swirl",
+          "publisher": "Parade Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj8A0k3acJewFQUV7r07TbnOy5QRJ5TAEPaVkhxjocW4IkXmRZ3tXU0v4ELrI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi97qI0Xd7lNrDxcZjLl3iioN8i2dyqOGbgdYTxeHpIvUJjStpmjTb5S1ELvw"
         },
         {
-          "url": "https://screenrant.com/xmen-reboot-movie-kit-connors-cyclops-james-marsden-response/",
-          "title": "James Marsden Reacts To New Cyclops Casting For MCU’s X-Men Reboot",
-          "publisher": "ScreenRant",
+          "url": "https://www.hellomagazine.com/us/941904/elsa-pataky-poses-nude-in-striking-new-photos/",
+          "title": "Elsa Pataky poses with a snake in new photos",
+          "publisher": "HELLO!",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpTa_TdKwbT7KgP9-rFYvI3gc7SUyi5i58B71qI6fOL4tmaHw8pmzNCJsKmmo"
-        }
-      ]
-    },
-    {
-      "query": "stark solutions doomsday",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T06:40:00Z",
-      "related_news_urls": [
-        "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
-        "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUzAcutV4NzpkOSIezpim6x-B9XUFpoprEB-3wfdATvNYLp3oejAP8NBROtA",
-      "image_credit": "Nerdist",
-      "news": [
-        {
-          "url": "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
-          "title": "How SPOILER! Returns in AVENGERS: DOOMSDAY",
-          "publisher": "Nerdist",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUzAcutV4NzpkOSIezpim6x-B9XUFpoprEB-3wfdATvNYLp3oejAP8NBROtA"
-        },
-        {
-          "url": "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
-          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday",
-          "publisher": "BGR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOUkIbGlu4Dcrdy64ZovL2bLjF4HM9Ag9ZpJP3w_cLg6jjjvVLSTpYhr8u5PI"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html",
-          "title": "Avengers: Secret Wars Fans Think Movie Will Introduce an RDJ Who’s More Evil Than Doctor Doom",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkeClb_IJcL8kvy_GOsG6ljQs-ZK8qGRVrA-7d4gRPjmTReLFFgga6Z5Ex37g"
-        }
-      ]
-    },
-    {
-      "query": "next marvel movie after doomsday",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T06:40:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
-        "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-officially-confirms-marvel-132710033.html",
-        "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
-          "title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-officially-confirms-marvel-132710033.html",
-          "title": "Kevin Feige Officially Confirms Marvel’s Next Saga Ahead Of The MCU Reset",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLcrQ2A8CXl895VXlcpWBAAqpw0E8JV2DJMPvdGN4jfhbiZ8mk8bP0JH5z12A"
-        },
-        {
-          "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
-          "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
-          "publisher": "The Playlist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA"
-        }
-      ]
-    },
-    {
-      "query": "jump festa 2027",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T06:40:00Z",
-      "related_news_urls": [
-        "https://animecorner.me/jump-festa-2027-all-announcements-and-highlights/",
-        "https://www.soapcentral.com/anime/jump-festa-2027-full-schedule-date-time-watch-expect",
-        "https://cwibc.co.id/en/jump-festa-anime-announcements"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE_g0LrTfcLKUovnBYBoKrtQN_B77qKA9m7Zjp5X_cvH_oWoB31a1kyGsbTfE",
-      "image_credit": "Anime Corner",
-      "news": [
-        {
-          "url": "https://animecorner.me/jump-festa-2027-all-announcements-and-highlights/",
-          "title": "🔴LIVE Jump Festa 2027: All Announcements and Highlights",
-          "publisher": "Anime Corner",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE_g0LrTfcLKUovnBYBoKrtQN_B77qKA9m7Zjp5X_cvH_oWoB31a1kyGsbTfE"
-        },
-        {
-          "url": "https://www.soapcentral.com/anime/jump-festa-2027-full-schedule-date-time-watch-expect",
-          "title": "Jump Festa 2027 full schedule, date & time, where to watch, and what to expect",
-          "publisher": "Soap Central",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmBryXhDaiP2YdWt0n6ghnr9aFrNezK4mUaWpdev9ta89xHSs_Kr-8uhpYQVE"
-        },
-        {
-          "url": "https://cwibc.co.id/en/jump-festa-anime-announcements",
-          "title": "Jump Festa 2027 Reveals Anime Trailers and Release Dates",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrbjMuIPkJ6ijb1il6_figN4xYM1oz__g2qNOkVjnL2XuGXVWJy8Ul-KXO4M4"
-        }
-      ]
-    },
-    {
-      "query": "beyonder",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T06:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/beyonder-vs-one-above-marvels-220012092.html",
-        "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html",
-        "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDtQ0TefXpuRmVgTUJYo87ln1wF7j4kSi6i7UtqhYF93t31ffjpBOKACgs1c",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/beyonder-vs-one-above-marvels-220012092.html",
-          "title": "The Beyonder Vs. The One-Above-All: Who Is Marvel's Supreme Being?",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDtQ0TefXpuRmVgTUJYo87ln1wF7j4kSi6i7UtqhYF93t31ffjpBOKACgs1c"
-        },
-        {
-          "url": "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html",
-          "title": "What’s Doom’s Deal in Avengers: Doomsday?",
-          "publisher": "Vulture",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIKdOaj6SQ-aSnn0qfBJLmwGsJowho2Kuq98Oo2vb9SnzP63VQJYH8hTnEOYw"
-        },
-        {
-          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld",
-          "title": "'Avengers: Doomsday': What is Battleworld?",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkRS3UUYnzlVSuYy6pfRGGF7RHOhyVmwaQYwy-Z715GkOXkbyxmDuAicxYeo8"
-        }
-      ]
-    },
-    {
-      "query": "patrick stewart",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T06:30:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/17/entertainment/patrick-stewart-professor-x-avengers-doomsday",
-        "https://www.latimes.com/entertainment-arts/movies/story/2026-12-18/patrick-stewart-final-performance-avengers-doomsday-complete-details",
-        "https://people.com/how-avengers-doomsday-pays-tribute-late-patrick-stewart-12393392"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0CUX7BxvQu9U2uscVlnneEpUH-wzjBJSsQ-ZaD0GC_TrgwqDQU-J8wmNiFUc",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/17/entertainment/patrick-stewart-professor-x-avengers-doomsday",
-          "title": "Before the superhero movie boom, Patrick Stewart made Professor X one of a kind",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0CUX7BxvQu9U2uscVlnneEpUH-wzjBJSsQ-ZaD0GC_TrgwqDQU-J8wmNiFUc"
-        },
-        {
-          "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-18/patrick-stewart-final-performance-avengers-doomsday-complete-details",
-          "title": "Everything you need to know about Patrick Stewart’s final performance in ‘Doomsday’",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzCbqJ56idal1b18nm437ojgn19xNECJRrgYFn0LaNlXQG7FFlkwGw_Y2qgcU"
-        },
-        {
-          "url": "https://people.com/how-avengers-doomsday-pays-tribute-late-patrick-stewart-12393392",
-          "title": "How ‘Avengers: Doomsday’ Pays Special Tribute to Late Star Patrick Stewart",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGTo3ZWyleS-qWB-ZujcpoAYGBEvJsI6WnlgtrtvXANlFf45Q6qxKgAfm4Srs"
-        }
-      ]
-    },
-    {
-      "query": "ynw melly",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T06:30:00Z",
-      "related_news_urls": [
-        "https://www.hotnewhiphop.com/1018496-young-thug-ynw-melly-pre-trial-hearing",
-        "https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/",
-        "https://www.tmz.com/2026/12/14/ynw-melly-not-facing-death-penalty/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_kCzFa5IqGbDAhlSSMn0Hwdi7-L92DWklw-hn4pMO3QtU204JS-25Yho4kWU",
-      "image_credit": "HotNewHipHop",
-      "news": [
-        {
-          "url": "https://www.hotnewhiphop.com/1018496-young-thug-ynw-melly-pre-trial-hearing",
-          "title": "Young Thug Shows Love To YNW Melly By Attending Pre-Trial Hearing",
-          "publisher": "HotNewHipHop",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_kCzFa5IqGbDAhlSSMn0Hwdi7-L92DWklw-hn4pMO3QtU204JS-25Yho4kWU"
-        },
-        {
-          "url": "https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/",
-          "title": "YNW Melly 'Greatly Relieved' as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqr9vBEn9wjkjyJBwT77fiEvBo_kFynw_NLgcDd8UnyyhsE1b0B8Xr3EW0OEc"
-        },
-        {
-          "url": "https://www.tmz.com/2026/12/14/ynw-melly-not-facing-death-penalty/",
-          "title": "YNW Melly Won't Face Death Penalty at Murder Trial",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgiKv-kIrje4328Zg0-gJpnJQC2HFvJxYe-5YzMm0hT4kzgWztLrpLwhyABBw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs7Ca-I31lfhwp9N-wPfttX9IWdj0ejgkk3gAIJO9JjfviDJKW_wjq4AT-U8E"
         }
       ]
     }
