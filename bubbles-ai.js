@@ -1590,6 +1590,13 @@ if(embedded){
  const program=create('details','ba-program');program.append(create('summary','','Program this bubble'),edit);
  panel.insertBefore(program,composer);
 }
+if(!embedded){
+ for(const [name,path] of [['Mine-Sweeper · review a photo','/mine-sweeper/'],['Cloud Record · recordings','/cloud-record/']]){
+  const link=create('a','ba-control',name);
+  link.href=path;link.target='_blank';link.rel='noopener noreferrer';
+  tools.append(link);
+ }
+}
 // The RecordB project owns the reusable recorder-card source. This first-party
 // QuantaPhi bundle gives the Android WebView actual device commands and status.
 // Do not mount a nonfunctional recorder button in ordinary website browsers.

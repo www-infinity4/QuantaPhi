@@ -1,4 +1,8 @@
 const pages=[
+ ['Shopping Mall','Compare products and review your shopping list.','/shopping-mall/'],
+ ['Mine-Sweeper','Review photos, remove metadata and save notes.','/mine-sweeper/'],
+ ['Cloud Record','Index recordings and find a moment by date or time.','/cloud-record/'],
+
  ['View Master','Browse a visual gallery or open local photos from this device.','/view-master.html'],
  ['Avatar AI','Turn a project idea into a prompt or a Complete Me brief.','/avatarai/','avatar-ai.png'],
  ['Story Writer','Draft, revise and organize scenes.','/?card=story-writer#oracleCardDeck','phi-scholastic-reader.webp'],
