@@ -3,16 +3,156 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T07:01:06.111329Z",
+  "checked_at": "2026-12-19T07:30:35.598048Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "indiana fever fire stephanie white",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T07:10:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-sports/sophie-cunningham-brutally-honest-fever-coach-stephanie-white-firing",
+        "https://bleacherreport.com/articles/25546065-5-indiana-fever-coaching-candidates-move-forward-caitlin-clark",
+        "https://www.usatoday.com/story/sports/wnba/2026/12/17/sophie-cunningham-says-she-wasnt-surprised-by-stephanie-white-firing/93286024007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBGXBEh92HsHE68JA0NkeJvIybLPHHMR_uf1BE9TSJBkOkQG7tDbkvLv1cLWY",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-sports/sophie-cunningham-brutally-honest-fever-coach-stephanie-white-firing",
+          "title": "Sophie Cunningham gets brutally honest about Fever coach Stephanie White after recent firing",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBGXBEh92HsHE68JA0NkeJvIybLPHHMR_uf1BE9TSJBkOkQG7tDbkvLv1cLWY"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25546065-5-indiana-fever-coaching-candidates-move-forward-caitlin-clark",
+          "title": "5 Indiana Fever Coaching Candidates to Move Forward with Caitlin Clark",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyp6jrNXYMtiNQHJYFg27_AJorjYhDVy4O2FD4wHxSA3vIHulWlnXCKWvmykY"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/wnba/2026/12/17/sophie-cunningham-says-she-wasnt-surprised-by-stephanie-white-firing/93286024007/",
+          "title": "Sophie Cunningham reacts to Indiana Fever GM, coaching change",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO8mt3QxkFg7NjzqYEzuWSHulkw5GespVkJ8GfGwcJ-cX0Ww3WcFJe7gmG_XY"
+        }
+      ]
+    },
+    {
+      "query": "rdj",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T07:10:00Z",
+      "related_news_urls": [
+        "https://www.eonline.com/news/1438948/marvel-actors-paychecks-how-much-money-robert-downey-jr-chris-evans-made",
+        "https://www.yahoo.com/entertainment/movies/articles/m-shock-russo-brothers-massive-123310904.html",
+        "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnzdD6Rm53E2oQbGOz7eIzqQFmLdc32_ZRFNklM8wZ54FtGLxffB7HGBfg1g",
+      "image_credit": "E! News",
+      "news": [
+        {
+          "url": "https://www.eonline.com/news/1438948/marvel-actors-paychecks-how-much-money-robert-downey-jr-chris-evans-made",
+          "title": "Robert Downey Jr., Chris Evans and More Marvel Stars’ Paychecks Revealed",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnzdD6Rm53E2oQbGOz7eIzqQFmLdc32_ZRFNklM8wZ54FtGLxffB7HGBfg1g"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/m-shock-russo-brothers-massive-123310904.html",
+          "title": "I’m in Shock at the Russo Brothers’ Massive Payday for ‘Avengers: Doomsday’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRux9o5XWkCCjGp7K-VFyejn99oQKGs2qe2An530hQm6L6dZML9k5eODgudNRc"
+        },
+        {
+          "url": "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/",
+          "title": "Marvel Actor Salaries Revealed, Including 2 Stars With Reported Nine-Figure Paydays!",
+          "publisher": "Just Jared",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyIxe3bP5D6Qw8h_wna6NfIUjs5-wD1l5QlbZ4U3m057Ty-UpE8r6TosnrG8U"
+        }
+      ]
+    },
+    {
+      "query": "peter thiel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T07:00:00Z",
+      "related_news_urls": [
+        "https://robbreport.com/shelter/celebrity-homes/lists/peter-thiel-property-portfolio-1238900650/",
+        "https://247wallst.com/personal-finance/2026/12/17/peter-thiel-turned-a-roth-ira-worth-less-than-2000-into-5-billion-according-to-propublica-a-retiree-who-converts-beaten-down-shares-is-using-the-same-rule-on-a-smaller-scale/",
+        "https://www.limapagi.id/en/peter-thiel-wealth-political-influence"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyOMgAWGeZVQUiLboz8bBISl1TyEGimybvYBzmcUQEZ_wf5_AQ-V5hXAFGrec",
+      "image_credit": "Robb Report",
+      "news": [
+        {
+          "url": "https://robbreport.com/shelter/celebrity-homes/lists/peter-thiel-property-portfolio-1238900650/",
+          "title": "Inside Peter Thiel’s $225 Million-Plus Property Portfolio",
+          "publisher": "Robb Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyOMgAWGeZVQUiLboz8bBISl1TyEGimybvYBzmcUQEZ_wf5_AQ-V5hXAFGrec"
+        },
+        {
+          "url": "https://247wallst.com/personal-finance/2026/12/17/peter-thiel-turned-a-roth-ira-worth-less-than-2000-into-5-billion-according-to-propublica-a-retiree-who-converts-beaten-down-shares-is-using-the-same-rule-on-a-smaller-scale/",
+          "title": "Peter Thiel Turned a Roth IRA Worth Less Than $2,000 Into $5 Billion, According to ProPublica. A Retiree Who Converts Beaten-Down Shares Is Using the Same Rule on a Smaller Scale",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9wZR6RnQ0kQDNIbEObU3ZR1ljkKqcsLKGIQuRvjahfIapg3w4TdKAcUPrktk"
+        },
+        {
+          "url": "https://www.limapagi.id/en/peter-thiel-wealth-political-influence",
+          "title": "Peter Thiel Draws Attention Over Wealth and Political Influence",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSS5Oaq5H5SQ3Xdk5KtOz1JJHDcFU_8cIojKjFror-DDLtPzTwnZKoXEchieGo"
+        }
+      ]
+    },
+    {
+      "query": "kit connor",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T06:50:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66159788/?ref_=int_nwr_5",
+        "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
+        "https://screenrant.com/xmen-reboot-movie-kit-connors-cyclops-james-marsden-response/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66159788/?ref_=int_nwr_5",
+          "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM"
+        },
+        {
+          "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
+          "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj8A0k3acJewFQUV7r07TbnOy5QRJ5TAEPaVkhxjocW4IkXmRZ3tXU0v4ELrI"
+        },
+        {
+          "url": "https://screenrant.com/xmen-reboot-movie-kit-connors-cyclops-james-marsden-response/",
+          "title": "James Marsden Reacts To New Cyclops Casting For MCU’s X-Men Reboot",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpTa_TdKwbT7KgP9-rFYvI3gc7SUyi5i58B71qI6fOL4tmaHw8pmzNCJsKmmo"
+        }
+      ]
+    },
     {
       "query": "stark solutions doomsday",
       "approx_searches": "500+",
       "published_at": "2026-12-19T06:40:00Z",
       "related_news_urls": [
         "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
-        "https://www.slashfilm.com/2349644/avengers-doomsday-doctor-doom-look-like-tony-stark-explained/",
+        "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
         "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUzAcutV4NzpkOSIezpim6x-B9XUFpoprEB-3wfdATvNYLp3oejAP8NBROtA",
@@ -26,11 +166,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUzAcutV4NzpkOSIezpim6x-B9XUFpoprEB-3wfdATvNYLp3oejAP8NBROtA"
         },
         {
-          "url": "https://www.slashfilm.com/2349644/avengers-doomsday-doctor-doom-look-like-tony-stark-explained/",
-          "title": "Does Avengers: Doomsday Explain Why Doctor Doom Looks Like Tony Stark?",
-          "publisher": "SlashFilm",
+          "url": "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
+          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday",
+          "publisher": "BGR",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-9KSEUwe5AqTpDlMlyLGY5qhlgRhqCu6A-68DFOPApHA-G-an93JQM4LYySY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOUkIbGlu4Dcrdy64ZovL2bLjF4HM9Ag9ZpJP3w_cLg6jjjvVLSTpYhr8u5PI"
         },
         {
           "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html",
@@ -42,17 +182,59 @@
       ]
     },
     {
+      "query": "next marvel movie after doomsday",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T06:40:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
+        "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-officially-confirms-marvel-132710033.html",
+        "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
+          "title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-officially-confirms-marvel-132710033.html",
+          "title": "Kevin Feige Officially Confirms Marvel’s Next Saga Ahead Of The MCU Reset",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLcrQ2A8CXl895VXlcpWBAAqpw0E8JV2DJMPvdGN4jfhbiZ8mk8bP0JH5z12A"
+        },
+        {
+          "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
+          "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
+          "publisher": "The Playlist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA"
+        }
+      ]
+    },
+    {
       "query": "jump festa 2027",
       "approx_searches": "100+",
       "published_at": "2026-12-19T06:40:00Z",
       "related_news_urls": [
+        "https://animecorner.me/jump-festa-2027-all-announcements-and-highlights/",
         "https://www.soapcentral.com/anime/jump-festa-2027-full-schedule-date-time-watch-expect",
-        "https://finalweapon.net/2026/12/18/jump-festa-2027-stage-schedule-featured-anime-watch-livestreams/",
-        "https://animemojo.com/conventions/jump-festa-2027-super-stage-schedule-in-et-every-panel-from-kagurabachi-to-one-piece-a21332"
+        "https://cwibc.co.id/en/jump-festa-anime-announcements"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmBryXhDaiP2YdWt0n6ghnr9aFrNezK4mUaWpdev9ta89xHSs_Kr-8uhpYQVE",
-      "image_credit": "Soap Central",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE_g0LrTfcLKUovnBYBoKrtQN_B77qKA9m7Zjp5X_cvH_oWoB31a1kyGsbTfE",
+      "image_credit": "Anime Corner",
       "news": [
+        {
+          "url": "https://animecorner.me/jump-festa-2027-all-announcements-and-highlights/",
+          "title": "🔴LIVE Jump Festa 2027: All Announcements and Highlights",
+          "publisher": "Anime Corner",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE_g0LrTfcLKUovnBYBoKrtQN_B77qKA9m7Zjp5X_cvH_oWoB31a1kyGsbTfE"
+        },
         {
           "url": "https://www.soapcentral.com/anime/jump-festa-2027-full-schedule-date-time-watch-expect",
           "title": "Jump Festa 2027 full schedule, date & time, where to watch, and what to expect",
@@ -61,18 +243,46 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmBryXhDaiP2YdWt0n6ghnr9aFrNezK4mUaWpdev9ta89xHSs_Kr-8uhpYQVE"
         },
         {
-          "url": "https://finalweapon.net/2026/12/18/jump-festa-2027-stage-schedule-featured-anime-watch-livestreams/",
-          "title": "Jump Festa 2027 Stage Schedule, Featured Anime and Where to Watch Livestreams",
-          "publisher": "Final Weapon",
+          "url": "https://cwibc.co.id/en/jump-festa-anime-announcements",
+          "title": "Jump Festa 2027 Reveals Anime Trailers and Release Dates",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCkoE0ibX47weQvvhnGTXr2Z_o9DP-ivxzVkOcdhTVMSa1SMh_oSdMvKbBBjQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrbjMuIPkJ6ijb1il6_figN4xYM1oz__g2qNOkVjnL2XuGXVWJy8Ul-KXO4M4"
+        }
+      ]
+    },
+    {
+      "query": "beyonder",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T06:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/beyonder-vs-one-above-marvels-220012092.html",
+        "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html",
+        "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDtQ0TefXpuRmVgTUJYo87ln1wF7j4kSi6i7UtqhYF93t31ffjpBOKACgs1c",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/beyonder-vs-one-above-marvels-220012092.html",
+          "title": "The Beyonder Vs. The One-Above-All: Who Is Marvel's Supreme Being?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIDtQ0TefXpuRmVgTUJYo87ln1wF7j4kSi6i7UtqhYF93t31ffjpBOKACgs1c"
         },
         {
-          "url": "https://animemojo.com/conventions/jump-festa-2027-super-stage-schedule-in-et-every-panel-from-kagurabachi-to-one-piece-a21332",
-          "title": "Jump Festa 2027 Super Stage Schedule In ET: Every Panel From Kagurabachi To One Piece",
-          "publisher": "AnimeMojo.com",
+          "url": "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html",
+          "title": "What’s Doom’s Deal in Avengers: Doomsday?",
+          "publisher": "Vulture",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDP74uyVUaNxqCfPwNIwI7rJbrbqBQqbn8ij684IZ7SWqp94W55q_baowp1qM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIKdOaj6SQ-aSnn0qfBJLmwGsJowho2Kuq98Oo2vb9SnzP63VQJYH8hTnEOYw"
+        },
+        {
+          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld",
+          "title": "'Avengers: Doomsday': What is Battleworld?",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkRS3UUYnzlVSuYy6pfRGGF7RHOhyVmwaQYwy-Z715GkOXkbyxmDuAicxYeo8"
         }
       ]
     },
@@ -112,111 +322,6 @@
       ]
     },
     {
-      "query": "avengers secret wars release date",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T06:30:00Z",
-      "related_news_urls": [
-        "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
-        "https://collider.com/marvel-avengers-secret-wars-production-update/",
-        "https://www.imdb.com/news/ni66157254/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk",
-      "image_credit": "Hypebeast",
-      "news": [
-        {
-          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
-          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
-          "publisher": "Hypebeast",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk"
-        },
-        {
-          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
-          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVNDre_RpdBjde_rBJhWnjhWYLc1EX-x7Cx_GPYJjnOBLU0WMrIbdPpVRuBc"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66157254/?ref_=nwc_art_perm",
-          "title": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHpsN9eSAmjUg-TX6cENG6l6SeB_HeQvehf_mAC6NJW7rnr8-LCYW7XlOGrE"
-        }
-      ]
-    },
-    {
-      "query": "marvel movies coming out in 2027",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T06:30:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
-        "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-officially-confirms-marvel-132710033.html",
-        "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
-          "title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-officially-confirms-marvel-132710033.html",
-          "title": "Kevin Feige Officially Confirms Marvel’s Next Saga Ahead Of The MCU Reset",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLcrQ2A8CXl895VXlcpWBAAqpw0E8JV2DJMPvdGN4jfhbiZ8mk8bP0JH5z12A"
-        },
-        {
-          "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
-          "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
-          "publisher": "The Playlist",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA"
-        }
-      ]
-    },
-    {
-      "query": "jake gyllenhaal",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T06:30:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/donnie-darko-filmmaker-new-book-1236779632/",
-        "https://www.cbr.com/donnie-darko-sequel-update-richard-kelly/",
-        "https://www.imdb.com/news/ni66159961/?ref_=nm_nwr_1"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT12MrcxsbwgUoFtLesm4HPL41tB3KohlAB3GFVLd7H-oVnUCs-AB2RWSVd7gQ",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/donnie-darko-filmmaker-new-book-1236779632/",
-          "title": "‘Donnie Darko’ Filmmaker Traveled Back to the Year 2000 — and This Is What He Found",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT12MrcxsbwgUoFtLesm4HPL41tB3KohlAB3GFVLd7H-oVnUCs-AB2RWSVd7gQ"
-        },
-        {
-          "url": "https://www.cbr.com/donnie-darko-sequel-update-richard-kelly/",
-          "title": "Donnie Darko Sequel Plans With Jake Gyllenhaal's Return Revealed by Original Director",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh1MsBw1pVsGDy5zTSMQdpi6ffeHvVislfhV5GIrEPyw01XD3R_l9wwgeqNJU"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66159961/?ref_=nm_nwr_1",
-          "title": "‘Donnie Darko’ Filmmaker Traveled Back to the Year 2000 — and This Is What He Found",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBVrDlsc_X9p3kiuD309r2xZTWBedeCKbw3QJMnA-ljayvCMbOhs3Q8CrdfKg"
-        }
-      ]
-    },
-    {
       "query": "ynw melly",
       "approx_searches": "100+",
       "published_at": "2026-12-19T06:30:00Z",
@@ -248,111 +353,6 @@
           "publisher": "TMZ",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgiKv-kIrje4328Zg0-gJpnJQC2HFvJxYe-5YzMm0hT4kzgWztLrpLwhyABBw"
-        }
-      ]
-    },
-    {
-      "query": "cillian murphy",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T06:30:00Z",
-      "related_news_urls": [
-        "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
-        "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
-        "https://www.slashfilm.com/2345756/avengers-doomsday-directors-cillian-murphy-doctor-doom/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2ldnwOFLhAjP4xzeBadqSpmaxeJY1VPq5XOxWr8oSZ94bkgZYJkumecgXnM",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
-          "title": "'Avengers: Doomsday’ Reinforces a Major Doom Fan Theory With This Important Reveal",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2ldnwOFLhAjP4xzeBadqSpmaxeJY1VPq5XOxWr8oSZ94bkgZYJkumecgXnM"
-        },
-        {
-          "url": "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
-          "title": "EXCLUSIVE: Avengers Doomsday directors address Cillian Murphy rumours, tease Colin Farrell team-up",
-          "publisher": "JOE.ie",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1vMfyFjaMMF7wBC3rhCt1Qc6c-GYv_zpnZT4UlnaCS_Sci58V4SwUHK16Xfg"
-        },
-        {
-          "url": "https://www.slashfilm.com/2345756/avengers-doomsday-directors-cillian-murphy-doctor-doom/",
-          "title": "Avengers: Doomsday Directors Officially Confirm Whether Cillian Murphy Is Doctor Doom",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgW9CazNLQSVFXXp1vVxbnlWAKaxnCORA7LT0Xyc-G8etEbsb0a-KlxX1Bmzk"
-        }
-      ]
-    },
-    {
-      "query": "christian bale",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T06:20:00Z",
-      "related_news_urls": [
-        "https://wng.org/articles/madden-1797609667",
-        "https://peradaban.id/en/madden-family-cost-nfl-coaching",
-        "https://www.yahoo.com/entertainment/movies/articles/prime-videos-madden-already-most-041511670.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtMmELl97FAmmv7e8iKgcyKd9Aq4Ev3yxmEVtm6WBcEVFPjtPzU0Ii8EQPFXc",
-      "image_credit": "wng.org",
-      "news": [
-        {
-          "url": "https://wng.org/articles/madden-1797609667",
-          "title": "“Madden” review: The collateral damage of coaching professional…",
-          "publisher": "wng.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtMmELl97FAmmv7e8iKgcyKd9Aq4Ev3yxmEVtm6WBcEVFPjtPzU0Ii8EQPFXc"
-        },
-        {
-          "url": "https://peradaban.id/en/madden-family-cost-nfl-coaching",
-          "title": "Madden Reveals the Family Cost of NFL Coaching",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4VfIB8Ftygran1GdvlMIOsvudwx_7NGSbAIKsHA-DwZMoIr0QXFo7Tq7kBF8"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/prime-videos-madden-already-most-041511670.html",
-          "title": "Prime Video's Madden Is Already the Most Unwatchable Movie of 2026",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNvf7uNe3Ro7ltISs8K7rT4MIXH9jXo_cH--iJW_lWndGH8sXHJ8EAbXhpCtY"
-        }
-      ]
-    },
-    {
-      "query": "chris hemsworth",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T06:10:00Z",
-      "related_news_urls": [
-        "https://parade.com/movies/chris-hemsworth-thor-avengers-secret-wars-return",
-        "https://thedirect.com/article/thor-avengers-doomsday-end-secret-wars-corps",
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fans-questioning-still-182253769.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStOWeb4opYGyuQAelfb4FzxcUvaFdN0Y4uzF-ireuvhsY4zTlL4iQk9sr4jUI",
-      "image_credit": "Parade Magazine",
-      "news": [
-        {
-          "url": "https://parade.com/movies/chris-hemsworth-thor-avengers-secret-wars-return",
-          "title": "Is Chris Hemsworth Returning as Thor in ‘Avengers: Secret Wars’?",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStOWeb4opYGyuQAelfb4FzxcUvaFdN0Y4uzF-ireuvhsY4zTlL4iQk9sr4jUI"
-        },
-        {
-          "url": "https://thedirect.com/article/thor-avengers-doomsday-end-secret-wars-corps",
-          "title": "Thor's Avengers: Doomsday End Paves The Way For His Secret Wars Return Leading The Thor Corps.",
-          "publisher": "The Direct",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWG4GzkZxtdHSUyoHufw3Xp0QHxhAicadxH1R5h9C0zbNBEV7fTC42Vcl2Ruw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fans-questioning-still-182253769.html",
-          "title": "Avengers: Doomsday Fans Are Questioning if We’re Still Getting the Thor Corps in Secret Wars",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDSBmEQzEELQLvZlTWTU5s4olyC2iuXJneMyPftx_K_wyfZx8OrIuGVBDvPjM"
         }
       ]
     }
