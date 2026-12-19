@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Bubbles Sensor Data Pilot</title>
+<style>
+body{font:1rem/1.5 system-ui,sans-serif;max-width:38rem;margin:1rem auto;padding:0 1rem}
+button,input{font:inherit;max-width:100%;margin:.35rem 0}button{min-height:44px}
+pre,output{white-space:pre-wrap;overflow-wrap:anywhere}output{display:block;border:1px solid;padding:1rem;margin-block:1rem}
+</style>
+</head>
+<body><main>
+<h1>Bubbles Sensor Data Pilot</h1>
+<p>Read an authorized observation export or a synthetic sample. Nothing is uploaded or saved automatically. This is not a gas detector, brain reader, or safety alarm.</p>
+<button id="sample" type="button">Load synthetic example</button>
+<p><label>Open a local JSON export<br><input id="file" type="file" accept=".json,application/json"></label></p>
+<details><summary>JSON export format</summary><pre>{
+  "source": "Lab export name",
+  "metric": "Temperature",
+  "unit": "°C",
+  "readings": [
+    {"at": "2026-01-01T12:00:00Z", "value": 20},
+    {"at": "2026-01-01T12:01:00Z", "value": 21}
+  ]
+}</pre><p>One metric per file. Keep the source, units and UTC timestamps from the export.</p></details>
+<output id="view" aria-live="polite">Choose a file or load the example.</output>
+<button id="pulse" type="button" disabled>Feel the change</button>
+<button id="export" type="button" disabled>Save Bubbles Brain JSON</button>
+<p id="notice" role="status"></p>
+<p>One pulse: rising. Two: falling. None: unchanged. The text gives the same information if vibration is unavailable.</p>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const example={source:"Synthetic fixture",metric:"Temperature",unit:"°C",readings:[
+  {at:"2026-01-01T12:01:00Z",value:21},{at:"2026-01-01T12:00:00Z",value:20}
+]};
+let generation=0, snapshot=null;
+function label(s,max){
+  if(typeof s!=="string"||!s.trim()||s.length>max||/[\x00-\x1f\x7f]/.test(s))
+    throw Error("Invalid source, metric or unit.");
+  return s.trim();
+}
+function timestamp(s){
+  if(typeof s!=="string"||!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(s))
+    throw Error("Use ISO UTC timestamps ending in Z.");
+  const n=Date.parse(s);
+  if(!Number.isFinite(n)||new Date(n).toISOString()!==(s.length===20?s.replace("Z",".000Z"):s))
+    throw Error("Invalid calendar time.");
+  return n;
+}
+function normalize(d,synthetic){
+  if(!d||!Array.isArray(d.readings)||d.readings.length<2||d.readings.length>1000)
+    throw Error("Provide 2–1000 readings for one metric.");
+  const source=label(d.source,100),metric=label(d.metric,80),unit=label(d.unit,24);
+  const seen=new Set();
+  const rows=d.readings.map(r=>{
+    const t=timestamp(r?.at);
+    if(typeof r.value!=="number"||!Number.isFinite(r.value)||seen.has(t))
+      throw Error("Readings must be finite numbers with unique timestamps.");
+    seen.add(t);return {at:new Date(t).toISOString(),value:r.value};
+  }).sort((a,b)=>b.at.localeCompare(a.at));
+  const [latest,previous]=rows,delta=latest.value-previous.value;
+  if(!Number.isFinite(delta))throw Error("Change is outside the supported numeric range.");
+  return {schema:"bubbles.sensor-summary.v1",provenance:synthetic?"synthetic":"local-import-unverified",
+    source,metric,unit,latest,previous,delta,direction:delta>0?"rising":delta<0?"falling":"unchanged"};
+}
+function clear(msg){
+  snapshot=null;$("view").textContent=msg;$("notice").textContent="";
+  $("pulse").disabled=$("export").disabled=true;
+}
+function show(d,synthetic){
+  const x=normalize(d,synthetic);snapshot=x;
+  $("view").textContent=[
+    synthetic?"SYNTHETIC EXAMPLE":"LOCAL IMPORT — SOURCE NOT VERIFIED",
+    "Source: "+x.source,
+    x.metric+": "+x.latest.value+" "+x.unit+" at "+x.latest.at,
+    "Previous: "+x.previous.value+" "+x.unit+" at "+x.previous.at,
+    "Change: "+x.direction+" ("+(x.delta>0?"+":"")+Number(x.delta.toPrecision(8))+" "+x.unit+")"
+  ].join("\n");
+  $("pulse").disabled=$("export").disabled=false;
+}
+$("sample").onclick=()=>{generation++;$("file").value="";clear("");show(example,true)};
+$("file").onchange=async()=>{
+  const id=++generation,f=$("file").files[0];$("file").value="";
+  clear(f?"Reading local file…":"No file selected.");
+  if(!f)return;
+  try{
+    if(f.size>256*1024)throw Error("Use a file no larger than 256 KiB.");
+    const raw=await f.text();
+    if(id===generation)show(JSON.parse(raw),false);
+  }catch(e){if(id===generation)clear("Import failed. "+(e instanceof SyntaxError?"Invalid JSON.":e.message))}
+};
+$("pulse").onclick=()=>{
+  if(!snapshot)return;
+  const {direction}=snapshot;
+  if(direction==="unchanged"){$("notice").textContent="Unchanged; no pulse.";return}
+  let accepted=false;
+  try{accepted=typeof navigator.vibrate==="function"&&navigator.vibrate(direction==="rising"?70:[45,55,45])}catch{}
+  $("notice").textContent=accepted?"Vibration requested: "+direction:"Vibration unavailable. Change: "+direction;
+};
+$("export").onclick=()=>{
+  if(!snapshot)return;
+  const url=URL.createObjectURL(new Blob([JSON.stringify(snapshot,null,2)+"\n"],{type:"application/json"}));
+  const link=document.createElement("a");link.href=url;link.download="bubbles-sensor-summary.json";
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+</script>
+</body>
+</html>
