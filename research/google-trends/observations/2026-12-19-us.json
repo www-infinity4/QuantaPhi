@@ -3,47 +3,327 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T15:30:50.720280Z",
+  "checked_at": "2026-12-19T16:01:19.735305Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "robert pattinson",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T15:10:00Z",
+      "query": "xbox game pass games",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:40:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
-        "https://gizmodo.com/denis-villeneuve-reveals-his-favorite-james-bond-movies-2000854268",
-        "https://www.yahoo.com/entertainment/movies/articles/james-bond-director-reveals-why-020012556.html"
+        "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+        "https://www.purexbox.com/news/2026/12/six-bethesda-dlcs-are-now-available-on-xbox-game-pass",
+        "https://www.notebookcheck.net/Xbox-Game-Pass-just-added-six-DLC-packs-for-Bethesda-games-including-Starfield-DOOM-Eternal-and-more.1481918.0.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6y7_dWK_FWavM1lQ29NS5qrKgwyjpu8pYYIFOeeXiX2rxZJs0CHD8AZYasfg",
-      "image_credit": "The Guardian",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrJJqY7rhd98LuhQKCY1DL3lzY3ibJq1EZBPZpVgzsSCozCThBqn0HZN8UJzI",
+      "image_credit": "XBOX Wire",
       "news": [
         {
-          "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
-          "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
-          "publisher": "The Guardian",
+          "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+          "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
+          "publisher": "XBOX Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6y7_dWK_FWavM1lQ29NS5qrKgwyjpu8pYYIFOeeXiX2rxZJs0CHD8AZYasfg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrJJqY7rhd98LuhQKCY1DL3lzY3ibJq1EZBPZpVgzsSCozCThBqn0HZN8UJzI"
         },
         {
-          "url": "https://gizmodo.com/denis-villeneuve-reveals-his-favorite-james-bond-movies-2000854268",
-          "title": "Denis Villeneuve Reveals His Favorite James Bond Movies",
-          "publisher": "Gizmodo",
+          "url": "https://www.purexbox.com/news/2026/12/six-bethesda-dlcs-are-now-available-on-xbox-game-pass",
+          "title": "Six Bethesda DLCs Are Now Available On Xbox Game Pass",
+          "publisher": "Pure Xbox",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRYLuo5-9HUtJcqgaH2tiGCPM6EFc8zui7Ghr7uBHBtAltHYJJsSx2Q_On_cE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQEfkAztvQ9wyw2uwH3dgF7QR0dwyc-19kJfOjHb1YKd8c65um0vqRgIlPpXw"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/james-bond-director-reveals-why-020012556.html",
-          "title": "James Bond Director Reveals Why Robert Pattinson’s 007 Will Be a “Rock Star”",
+          "url": "https://www.notebookcheck.net/Xbox-Game-Pass-just-added-six-DLC-packs-for-Bethesda-games-including-Starfield-DOOM-Eternal-and-more.1481918.0.html",
+          "title": "Xbox Game Pass just added six DLC packs for Bethesda games, including Starfield, DOOM Eternal, and more",
+          "publisher": "Notebookcheck",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVUIoM9OMSmuxbhZGWwHt0rEgIpz3OCIkl-2T7rnysxz7CgzHk1XNDzrcNxqw"
+        }
+      ]
+    },
+    {
+      "query": "landman season 3 cast changes",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T15:40:00Z",
+      "related_news_urls": [
+        "https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/",
+        "https://www.yahoo.com/entertainment/tv/articles/landman-teases-replaces-billy-bob-113119008.html",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/landman-s3-billy-bob-thornton-michael-kelly-demi-moore/93263452007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_t_XvNuHCsQIeiGbZdzH8Vsx4lGKPW35RuStUPB2628RmXrYXwyO6oNcyqHM",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/",
+          "title": "‘Landman’ Season 3 Officially Confirms Changes to Its Star-Studded Cast",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_t_XvNuHCsQIeiGbZdzH8Vsx4lGKPW35RuStUPB2628RmXrYXwyO6oNcyqHM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/landman-teases-replaces-billy-bob-113119008.html",
+          "title": "Landman Teases Who Replaces Billy Bob Thornton’s Tommy In Season 3",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXK97DjQ0h0SWMmYKqAw5qctJAc8o1CwyrdPQc8WRtv_wsMB96rn5QpT8SEv8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRk1gPRqHJDoDqIIMsDJ3yjQ7Qf18NkhdPjrMt3IBgr1ZoE1f7QJMmeke1tzk"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/landman-s3-billy-bob-thornton-michael-kelly-demi-moore/93263452007/",
+          "title": "'Landman' S3 has Tommy Norris flying high, facing new rival Michael Kelly",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDLeDhRTlOwrc7S3zBwDjW6mAvYi8iwJyL5UgO3PcAacedMdUVRhrwTtwUUcw"
+        }
+      ]
+    },
+    {
+      "query": "al qadsiah vs al-ahli",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T15:30:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
+        "https://www.yardbarker.com/soccer/articles/medical_report_to_decide_al_ahli_players_fate_before_kuwait_trip/s1_17790_44720861",
+        "https://www.goal.com/en/news/from-pitch-to-hospital-shock-blow-for-bosic-s-al-ahli-ahead-of-saudi-super-cup/blt1ead102a4e7d7dcf"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbzgR9pNVN0SN4VW-Mt_0kJqnVr8tdxMTP1YETT-VHMiVvfCToqRZ6tG7J_UU",
+      "image_credit": "Goal.com",
+      "news": [
+        {
+          "url": "https://www.goal.com/en/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
+          "title": "A sacrifice that cost him the Super Cup: injury rules Edouard Mendy out of Al-Ahli's clash with Al-Qadsiah",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbzgR9pNVN0SN4VW-Mt_0kJqnVr8tdxMTP1YETT-VHMiVvfCToqRZ6tG7J_UU"
+        },
+        {
+          "url": "https://www.yardbarker.com/soccer/articles/medical_report_to_decide_al_ahli_players_fate_before_kuwait_trip/s1_17790_44720861",
+          "title": "Medical report to decide Al-Ahli player's fate before Kuwait trip",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTal91Cjvzms2B8iNggBW3nJPAxIrfYWJ_2qFf2ReDh9KGHuR_wBf2-RdkgGn4"
+        },
+        {
+          "url": "https://www.goal.com/en/news/from-pitch-to-hospital-shock-blow-for-bosic-s-al-ahli-ahead-of-saudi-super-cup/blt1ead102a4e7d7dcf",
+          "title": "From pitch to hospital: shock blow for Bosic's Al-Ahli ahead of Saudi Super Cup",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Fn_BBydg466YIshZPF97m9cGXZiBzTX7xJD9Lm0v3czjVVB8aBemEgGc2rE"
+        }
+      ]
+    },
+    {
+      "query": "galatasaray - alanyaspor",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T15:30:00Z",
+      "related_news_urls": [
+        "https://www.sporx.com/galatasaray-alanyaspor-11-ler-SXHBQ1187169SXQ",
+        "https://www.cumhuriyet.com.tr/spor/okan-buruk-tan-sakatlik-aciklamasi-bu-nedenle-bugun-kadromuzda-yer-almiyor-2566382",
+        "https://www.ntv.com.tr/sporskor/osimhensiz-galatasaray-alanya-karsisinda-11de-surpriz-1756227"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiZYAlEBqO55kyeg1E1Gw-HPqF7uelc18BUxhwgvYl61H1Ru-Auk1IFbpjz14",
+      "image_credit": "Sporx.com",
+      "news": [
+        {
+          "url": "https://www.sporx.com/galatasaray-alanyaspor-11-ler-SXHBQ1187169SXQ",
+          "title": "Galatasaray - Alanyaspor: 11'ler",
+          "publisher": "Sporx.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiZYAlEBqO55kyeg1E1Gw-HPqF7uelc18BUxhwgvYl61H1Ru-Auk1IFbpjz14"
+        },
+        {
+          "url": "https://www.cumhuriyet.com.tr/spor/okan-buruk-tan-sakatlik-aciklamasi-bu-nedenle-bugun-kadromuzda-yer-almiyor-2566382",
+          "title": "Okan Buruk'tan sakatlık açıklaması: 'Bu nedenle bugün kadromuzda yer almıyor'",
+          "publisher": "Cumhuriyet",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5CAedvFa2BROdyMunnF0ZmMPEgc6w3BO_4swt1wbkRGrtOdOi1DCbLjxMshA"
+        },
+        {
+          "url": "https://www.ntv.com.tr/sporskor/osimhensiz-galatasaray-alanya-karsisinda-11de-surpriz-1756227",
+          "title": "Osimhen'siz Galatasaray, Alanya karşısında. 11'de sürpriz",
+          "publisher": "NTV Haber",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS06X0RVxBFMrwZW9VZT6RG1aGdq98EPsgWCJeBCGaTIDkZ5UddWblxzMMIDCw"
+        }
+      ]
+    },
+    {
+      "query": "al qadisiya - al-ahli saudi",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:30:00Z",
+      "related_news_urls": [
+        "https://www.goal.com/en/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
+        "https://www.arabtimesonline.com/news/kuwait-braces-for-saudi-super-cup-spectacle/",
+        "https://www.yardbarker.com/soccer/articles/more_than_barcelona_an_exceptional_record_puts_al_ahli_top_of_the_worlds_clubs/s1_17790_44734251"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbzgR9pNVN0SN4VW-Mt_0kJqnVr8tdxMTP1YETT-VHMiVvfCToqRZ6tG7J_UU",
+      "image_credit": "Goal.com",
+      "news": [
+        {
+          "url": "https://www.goal.com/en/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
+          "title": "A sacrifice that cost him the Super Cup: injury rules Edouard Mendy out of Al-Ahli's clash with Al-Qadsiah",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbzgR9pNVN0SN4VW-Mt_0kJqnVr8tdxMTP1YETT-VHMiVvfCToqRZ6tG7J_UU"
+        },
+        {
+          "url": "https://www.arabtimesonline.com/news/kuwait-braces-for-saudi-super-cup-spectacle/",
+          "title": "Kuwait braces for Saudi Super Cup spectacle",
+          "publisher": "Arab Times Kuwait News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-O17T4FFr4KM8gLxqSUSN-HN5bqARIrt8oTVXBqLzThG0GWwb3KnLykITZ6Y"
+        },
+        {
+          "url": "https://www.yardbarker.com/soccer/articles/more_than_barcelona_an_exceptional_record_puts_al_ahli_top_of_the_worlds_clubs/s1_17790_44734251",
+          "title": "More than Barcelona: an exceptional record puts Al-Ahli top of the world's clubs",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE7PQCIyQ2tXrIwAtirwLWMPv1S7MYGRBx0Hptj_mjfQTV1aLHUgFw0RiVtxg"
+        }
+      ]
+    },
+    {
+      "query": "ro khanna",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:30:00Z",
+      "related_news_urls": [
+        "https://www.newyorker.com/news/the-new-yorker-interview/ro-khanna-promises-to-be-a-traitor-to-his-silicon-valley-class",
+        "https://www.washingtonpost.com/politics/2026/12/15/ro-khanna-picks-former-biden-aide-ron-klain-chair-likely-2028-campaign/",
+        "https://washingtonmonthly.com/2026/12/18/2028-democratic-primary-khanna-beshear/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbq90LA6qAXwYyLGYgQSr46bn6-JQm73VYtbtDh_O8whMBJUbmlwW6hKHtcI",
+      "image_credit": "The New Yorker",
+      "news": [
+        {
+          "url": "https://www.newyorker.com/news/the-new-yorker-interview/ro-khanna-promises-to-be-a-traitor-to-his-silicon-valley-class",
+          "title": "Ro Khanna Promises to Be a “Traitor” to His Silicon Valley Class",
+          "publisher": "The New Yorker",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbq90LA6qAXwYyLGYgQSr46bn6-JQm73VYtbtDh_O8whMBJUbmlwW6hKHtcI"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/15/ro-khanna-picks-former-biden-aide-ron-klain-chair-likely-2028-campaign/",
+          "title": "Ro Khanna picks Biden White House chief of staff to chair likely presidential campaign",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8ItivXfiju0OWegm8QB_Y29Zoqx2p0SsQMLjhI89k3uDVDAxjUz6atTejlKQ"
+        },
+        {
+          "url": "https://washingtonmonthly.com/2026/12/18/2028-democratic-primary-khanna-beshear/",
+          "title": "The 2028 Democratic Presidential Primary Won’t Be About Electability. Or Ideology",
+          "publisher": "Washington Monthly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMDb5IMaRitx5x3O20kDRKkFSkIZfyJWaQ_e6jStZ9kGWGFBbbKCD2ZrnXLzU"
+        }
+      ]
+    },
+    {
+      "query": "kirk ferentz",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T15:20:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/news/urban-meyer-puts-long-time-iowa-coach-kirk-ferentz-in-the-nick-saban-category/",
+        "https://thespun.com/college-football/urban-meyer-put-1-current-college-football-coach-in-nick-saban-category",
+        "https://awfulannouncing.com/college-football/urban-meyer-kirk-ferentz-nick-saban-category.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr_ddQoCiefwAYyMLK245hU8fSpY6wJ8IELxPHiKQZdQM-j599TQVdIUfKsyY",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/news/urban-meyer-puts-long-time-iowa-coach-kirk-ferentz-in-the-nick-saban-category/",
+          "title": "Urban Meyer puts long-time Iowa coach Kirk Ferentz 'in the Saban category'",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr_ddQoCiefwAYyMLK245hU8fSpY6wJ8IELxPHiKQZdQM-j599TQVdIUfKsyY"
+        },
+        {
+          "url": "https://thespun.com/college-football/urban-meyer-put-1-current-college-football-coach-in-nick-saban-category",
+          "title": "Urban Meyer Put 1 Current College Football Coach In ‘Nick Saban Category’",
+          "publisher": "The Spun",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzWZbmdbznPjZbCvuvxkPO1BjrWxDAfTA2f8ziVQi4LsPnRlQRKtfSi7mCYyo"
+        },
+        {
+          "url": "https://awfulannouncing.com/college-football/urban-meyer-kirk-ferentz-nick-saban-category.html",
+          "title": "Urban Meyer places Kirk Ferentz in ‘the Saban category’ of college coaches",
+          "publisher": "Awful Announcing",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSxsyVN39BNRlk66u8C8UPWW0TKAMw0AjJRX4nUTlpMNti28PmGNs1v5OV4qw"
+        }
+      ]
+    },
+    {
+      "query": "ron howard",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T15:20:00Z",
+      "related_news_urls": [
+        "https://people.com/henry-winkler-shares-the-nickname-he-had-for-friend-group-with-ron-howard-and-john-ritter-12389101",
+        "https://people.com/in-1985-ron-howard-left-l-a-to-raise-his-4-children-on-a-32-acre-farm-in-connecticut-12378449",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ron-howard-left-hollywood-raise-231400983.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8juWZAXtwgejJ9p4e1xwBh9Xhg_lv4kyVt3sM0lStRqqdbEUotQ1drSZ6wAY",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/henry-winkler-shares-the-nickname-he-had-for-friend-group-with-ron-howard-and-john-ritter-12389101",
+          "title": "Henry Winkler Shares the Nickname He Had for Tight-Knit Friend Group with Ron Howard and John Ritter",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8juWZAXtwgejJ9p4e1xwBh9Xhg_lv4kyVt3sM0lStRqqdbEUotQ1drSZ6wAY"
+        },
+        {
+          "url": "https://people.com/in-1985-ron-howard-left-l-a-to-raise-his-4-children-on-a-32-acre-farm-in-connecticut-12378449",
+          "title": "In 1985, Ron Howard Left L.A. to Raise His 4 Children, Then Bought a 32-Acre Farm in Connecticut",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZxyvMPnbYNKdw9kHaKJNPWjDW97nvLx5xulPKv8p7JhL1Ce9-XgQ0URR4Ekg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ron-howard-left-hollywood-raise-231400983.html",
+          "title": "Ron Howard Left Hollywood to Raise His Four Children Away From Fame; Then Came a Connecticut Childhood Outside The Spotlight",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO5HAn4sVjSot0yaU4LzO0WsfyKZb48a_t_tbySXzEx5BFn317DFxqi8l5vZw"
+        }
+      ]
+    },
+    {
+      "query": "middlesbrough vs portsmouth",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cjr4gvgvywlqt",
+        "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-portsmouth-prediction-team-news-lineups_611399.html",
+        "https://decrypt.co/predict/sbv-excelsior-vs-az--pxkmg"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbHfMo3sL_k3DahViVlZwjOlNv6NtqUmLhjtETW3wgrhdIgQ7fE1vfOtzIBfo",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cjr4gvgvywlqt",
+          "title": "Middlesbrough v Portsmouth: Championship stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbHfMo3sL_k3DahViVlZwjOlNv6NtqUmLhjtETW3wgrhdIgQ7fE1vfOtzIBfo"
+        },
+        {
+          "url": "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-portsmouth-prediction-team-news-lineups_611399.html",
+          "title": "Preview: Middlesbrough vs Portsmouth - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSairDRsixz6NOCtaghxUr_uxisCGS1HgNE615q-DrVPD5aQxeLLb5qFwr1VLM"
+        },
+        {
+          "url": "https://decrypt.co/predict/sbv-excelsior-vs-az--pxkmg",
+          "title": "SBV Excelsior vs. AZ",
+          "publisher": "Decrypt",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMKQlFKTu1qZHexBvSwpy2ri8q_ecCwF5RU4gUOMuObU0IxwTnOlX7hAuJnBg"
         }
       ]
     },
     {
       "query": "us population",
-      "approx_searches": "200+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-19T15:10:00Z",
       "related_news_urls": [
         "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
@@ -73,286 +353,6 @@
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7d4R4uMNjKjvhQlMgYPaj0xhv4K81HDy5KXVTUI30J8NScwhGJa9nMCBdrSg"
-        }
-      ]
-    },
-    {
-      "query": "southampton vs blackburn rovers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T15:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm9d7w7wz6qnt",
-        "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-blackburn-prediction-team-news-lineups_611346.html",
-        "https://www.tufutbolero.com/en/news/southampton-blackburn-saturday-blackburn-without-l-miller-66e527"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG48mZ0-A7O2mxrLuEIYSoW_HXyRRsUk898pjwkFfy2dMapuI6UXD1lqshoRI",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cm9d7w7wz6qnt",
-          "title": "Southampton v Blackburn Rovers: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG48mZ0-A7O2mxrLuEIYSoW_HXyRRsUk898pjwkFfy2dMapuI6UXD1lqshoRI"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-blackburn-prediction-team-news-lineups_611346.html",
-          "title": "Preview: Southampton vs Blackburn Rovers - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgOXFAuPO8olBOI1GIxj1Bc03FxN06z06e6uDGj5cMsxDSDgbCwKwhAUMviEI"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/southampton-blackburn-saturday-blackburn-without-l-miller-66e527",
-          "title": "Southampton-Blackburn, Saturday: Blackburn without L. Miller",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjMSB7hcRJN_RnESRsD6PH3m4c3qnJVLb2EM5iaarm5lW5xVpNGjQFaqerG18"
-        }
-      ]
-    },
-    {
-      "query": "steiner comments vasseur hamilton deal",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T15:10:00Z",
-      "related_news_urls": [
-        "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/",
-        "https://www.f1oversteer.com/news/f1-fans-leap-to-lewis-hamiltons-defence-after-guenther-steiners-latest-jab-at-the-ferrari-driver/",
-        "https://cwibc.co.id/en/steiner-hamilton-ferrari-signing"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmjY9_CdduA-NZU5SHJbpyDVe_yE8vukBtn_k5PU6RJVP_yz-c2MJvY4tumOc",
-      "image_credit": "Motorsport.com",
-      "news": [
-        {
-          "url": "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/",
-          "title": "Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison",
-          "publisher": "Motorsport.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmjY9_CdduA-NZU5SHJbpyDVe_yE8vukBtn_k5PU6RJVP_yz-c2MJvY4tumOc"
-        },
-        {
-          "url": "https://www.f1oversteer.com/news/f1-fans-leap-to-lewis-hamiltons-defence-after-guenther-steiners-latest-jab-at-the-ferrari-driver/",
-          "title": "F1 fans leap to Lewis Hamilton’s defence after Guenther Steiner’s latest jab at the Ferrari driver",
-          "publisher": "F1 Oversteer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuLJk_tdrlatJnzoTBHt_saHZXiBgO6AeUV_5E-un_qZao1rKwE3RCckUVfbY"
-        },
-        {
-          "url": "https://cwibc.co.id/en/steiner-hamilton-ferrari-signing",
-          "title": "Steiner Questions Hamilton Signing After Vasseur Leaves Ferrari",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMPb7fEEu70N9SpdlZ5acIFVMXC4gwh2ALechsdV3NYQSuy4OmLMofRGCEvpY"
-        }
-      ]
-    },
-    {
-      "query": "elon musk spacex broadband offer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T15:00:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/technology/articles/elon-musk-spacex-offers-connect-024348839.html",
-        "https://www.reuters.com/world/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-2026-12-17/",
-        "https://www.benzinga.com/news/politics/26/12/64281620/trump-admin-howard-lutnick-under-fire-over-spacexs-738-million-broadband-deal-that-waived-financial-audits-penalties"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWo9zg9zuysAHaXqEpQRZkzrQ98PHHjnB2HZf6KfnZZtZJRPgBtN00ULFEy30",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/technology/articles/elon-musk-spacex-offers-connect-024348839.html",
-          "title": "Elon Musk’s SpaceX Offers To Connect Hundreds Of Thousands Of US Homes To Internet Through Starlink Without Federal Subsidies",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWo9zg9zuysAHaXqEpQRZkzrQ98PHHjnB2HZf6KfnZZtZJRPgBtN00ULFEy30"
-        },
-        {
-          "url": "https://www.reuters.com/world/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-2026-12-17/",
-          "title": "Senate Democrats say Trump broadband access program unfairly favors SpaceX",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq108sQHXqT_DeFT1Jin3jQqzSS-aU07gmz2Je_Hq307OYCpEzc8UEInaDhC8"
-        },
-        {
-          "url": "https://www.benzinga.com/news/politics/26/12/64281620/trump-admin-howard-lutnick-under-fire-over-spacexs-738-million-broadband-deal-that-waived-financial-audits-penalties",
-          "title": "Trump Admin, Howard Lutnick Under Fire Over SpaceX’s $738 Million Broadband Deal That Waived Financial Au",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQNsSOe__MEesUrQ6VkyPKayPdSaUM5HXX5h8ENh8in4ZJSjqZN-PbgpaoXYo"
-        }
-      ]
-    },
-    {
-      "query": "josh heupel",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T14:50:00Z",
-      "related_news_urls": [
-        "https://athlonsports.com/college-football/average-gpa-of-tennessee-players-under-josh-heupel-in-spring-2025-released-last-year",
-        "https://www.wate.com/news/knoxville-playoff-hotel-rentals-demand/",
-        "https://www.nytimes.com/athletic/live-blogs/iowa-vs-tennessee-live-updates-college-football-playoff-score-result/TGtcmfbwM8fN/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShnbucYcIqmntmG_cYBWuh6_Qg4anG1-N1_XdQwJT4dNsNoUmv0WGy_iN-icg",
-      "image_credit": "Athlon Sports",
-      "news": [
-        {
-          "url": "https://athlonsports.com/college-football/average-gpa-of-tennessee-players-under-josh-heupel-in-spring-2025-released-last-year",
-          "title": "Average GPA of Tennessee Players Under Josh Heupel Released Before College Football Playoff",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShnbucYcIqmntmG_cYBWuh6_Qg4anG1-N1_XdQwJT4dNsNoUmv0WGy_iN-icg"
-        },
-        {
-          "url": "https://www.wate.com/news/knoxville-playoff-hotel-rentals-demand/",
-          "title": "College Football Playoff driving up demand for Knoxville hotels, rental properties",
-          "publisher": "WATE 6 On Your Side",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfzGzuHGRFQRDAkQkt3NbJ--IKcVfUY9e05adI0NkfhhCbNbb_-ELy5RTgM-k"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/live-blogs/iowa-vs-tennessee-live-updates-college-football-playoff-score-result/TGtcmfbwM8fN/",
-          "title": "Iowa vs. Tennessee live updates: College Football Playoff game score, predictions, odds and latest - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3rIcjJ2v2ko6cBmZZFJxhB8rxOBHCOtOjMOfk7yaHaQYZvyc0Gkqcku_NAP8"
-        }
-      ]
-    },
-    {
-      "query": "augsburg vs paderborn",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T14:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/fc-augsburg-vs-sc-paderborn-163300821.html",
-        "https://onefootball.com/de/video/big-match-preview-augsburg-vs-paderborn-43976398",
-        "https://www.goal.com/en-us/news/augsburg-vs-paderborn-live-today-how-to-watch-on-tv-and-online/blt953f25b89bf7131b"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQoyXSbA3jmpd-EuWUBVAhzDMY6ELdQ7wjuhWOdai5oE7xYHJWwU9VZgvtD-g",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/fc-augsburg-vs-sc-paderborn-163300821.html",
-          "title": "FC Augsburg vs. SC Paderborn preview: Gouweleeuw set for emotional farewell as hosts target another win",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQoyXSbA3jmpd-EuWUBVAhzDMY6ELdQ7wjuhWOdai5oE7xYHJWwU9VZgvtD-g"
-        },
-        {
-          "url": "https://onefootball.com/de/video/big-match-preview-augsburg-vs-paderborn-43976398",
-          "title": "Big Match Preview: Augsburg vs. Paderborn",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCfFa4YtbgE4oiy8OCctQVuIfy4J0B7QHRU2sh4RXrv-TtTb2JrQtzqEK5WwE"
-        },
-        {
-          "url": "https://www.goal.com/en-us/news/augsburg-vs-paderborn-live-today-how-to-watch-on-tv-and-online/blt953f25b89bf7131b",
-          "title": "Augsburg vs Paderborn live today: How to watch on TV and online",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwuL7Ge8JhFZxnnfqZgXsQjRDOd1sMiXQ7h5ssi3oKC4z6iAAr16oSbW3U9DU"
-        }
-      ]
-    },
-    {
-      "query": "providence basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T14:50:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-providence-294576962/",
-        "https://www.localsyr.com/orange-nation/where-to-watch-su-vs-providence/",
-        "https://www.syracuse.com/orangebasketball/2026/12/syracuses-blowout-wins-pay-off-providence-lets-it-fly-from-3-nothing-but-numbers.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_W4Bv7MA9TiFpTIm9500diOd0qExT-6D5DxdkU3-t7m6c1w_uOZ-e3_cJypU",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-providence-294576962/",
-          "title": "Where to watch Syracuse vs Providence",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_W4Bv7MA9TiFpTIm9500diOd0qExT-6D5DxdkU3-t7m6c1w_uOZ-e3_cJypU"
-        },
-        {
-          "url": "https://www.localsyr.com/orange-nation/where-to-watch-su-vs-providence/",
-          "title": "Where to watch: SU vs. Providence",
-          "publisher": "WSYR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMRc2aZYlzZQWt19xx581qMmwVDiu-RZmBwFJrSkwFGYUTOiG9ECVoq7sfUZ0"
-        },
-        {
-          "url": "https://www.syracuse.com/orangebasketball/2026/12/syracuses-blowout-wins-pay-off-providence-lets-it-fly-from-3-nothing-but-numbers.html",
-          "title": "Syracuse’s blowout wins pay off; Providence lets it fly from 3 | Nothing but Numbers",
-          "publisher": "Syracuse.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRndIGcLvCRJANAQppIC9EJQNwBcsc_uZrNPAxSDlwf5bhvmLGvRieCkqfniNA"
-        }
-      ]
-    },
-    {
-      "query": "free weekend games december 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T14:50:00Z",
-      "related_news_urls": [
-        "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
-        "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-        "https://www.t3.com/tech/gaming/all-xbox-owners-get-six-free-games-to-play-no-xbox-game-pass-required-but-be-quick-they-wont-be-there-forever"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTexyxGiQ-ZQjl-lg9lUyR7byCQX5tJ2tmrlNWlbGfmzkflUPs7qUCjVoYUSx8",
-      "image_credit": "XBOX Wire",
-      "news": [
-        {
-          "url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
-          "title": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
-          "publisher": "XBOX Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTexyxGiQ-ZQjl-lg9lUyR7byCQX5tJ2tmrlNWlbGfmzkflUPs7qUCjVoYUSx8"
-        },
-        {
-          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-          "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
-          "publisher": "Nintendo Life",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3TAVImlaJXkPiW6Nsj7n1E9fo_LNZbn5jpCYVFvXfjkslYEK2zYRql6Hzfcw"
-        },
-        {
-          "url": "https://www.t3.com/tech/gaming/all-xbox-owners-get-six-free-games-to-play-no-xbox-game-pass-required-but-be-quick-they-wont-be-there-forever",
-          "title": "All Xbox owners get six free games to play, no Xbox Game Pass required – but be quick, they won't be there forever",
-          "publisher": "T3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3QUFrh3-mtSAEd_JGiw1IFhH8_6e2OqJD3S8idXapDm-ic0ffpdsUqpIhkk"
-        }
-      ]
-    },
-    {
-      "query": "judge",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T14:40:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/trump-washington-commission-ncpc-meeting-009c804df81b7bf6e686968e2cb132ee",
-        "https://www.washingtonpost.com/politics/2026/12/18/judge-demands-doj-explain-special-dec-31-meeting-trumps-projects/",
-        "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAvBpA-qiazq1kzXDzx3rxVfYim2mx1qt0P5UDkCT9zsDfybso9alVEZovIH8",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/trump-washington-commission-ncpc-meeting-009c804df81b7bf6e686968e2cb132ee",
-          "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAvBpA-qiazq1kzXDzx3rxVfYim2mx1qt0P5UDkCT9zsDfybso9alVEZovIH8"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/18/judge-demands-doj-explain-special-dec-31-meeting-trumps-projects/",
-          "title": "Judge demands DOJ explain special Dec. 31 meeting on Trump’s projects",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_ks26Ezs252QuJ1pC0d7OdWA4lyWmBbMMlD3au77Ddn1oWDsGvaXomqwpiiY"
-        },
-        {
-          "url": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
-          "title": "DC sues to block commission's 'unprecedented' New Year's Eve vote on Trump development projects",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrXTFHwXaDBX7er_KUuzadWD3rDwwdjHcNZvqaA08Rv_8cTCryTP8VuEMbygA"
         }
       ]
     }
