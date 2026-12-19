@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T02:01:03.926735Z",
+  "checked_at": "2026-12-19T02:30:58.853589Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "flyers",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T01:40:00Z",
-      "related_news_urls": [
-        "https://www.detroitnews.com/picture-gallery/sports/nhl/red-wings/2026/12/18/red-wings-at-philadelphia-flyers/93303402007/",
-        "https://www.freep.com/picture-gallery/sports/nhl/red-wings/2026/12/18/detroit-red-wings-photos-philadelphia-flyers/93303417007/",
-        "https://sports.yahoo.com/nhl/articles/flyers-game-preview-vs-red-224248452.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMlXLx6zRLo4DINoJXUsb691ZXPGOZigjVWd58l1Z7lhZXXjDLDurH__omqhU",
-      "image_credit": "The Detroit News",
-      "news": [
-        {
-          "url": "https://www.detroitnews.com/picture-gallery/sports/nhl/red-wings/2026/12/18/red-wings-at-philadelphia-flyers/93303402007/",
-          "title": "Red Wings at Philadelphia Flyers",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMlXLx6zRLo4DINoJXUsb691ZXPGOZigjVWd58l1Z7lhZXXjDLDurH__omqhU"
-        },
-        {
-          "url": "https://www.freep.com/picture-gallery/sports/nhl/red-wings/2026/12/18/detroit-red-wings-photos-philadelphia-flyers/93303417007/",
-          "title": "Detroit Red Wings wrap up back-to-back vs Philadelphia Flyers",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbrr_MzL4jnrbajNP5kUvCwQHo-mhEAfJKlqWIw-dC30XHYL9XFSe4cX4g3SY"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/flyers-game-preview-vs-red-224248452.html",
-          "title": "Flyers Game Preview vs. Red Wings: Elusive 4-Game Streak Within Reach",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwk2BGDeDJ07Zih1NNhBy20p34Bav8FBJbYe7Jytw8gGuBdT1DoUFY0ghoc4"
-        }
-      ]
-    },
-    {
-      "query": "jennifer garner",
+      "query": "islanders vs golden knights",
       "approx_searches": "500+",
-      "published_at": "2026-12-19T01:40:00Z",
+      "published_at": "2026-12-19T02:10:00Z",
       "related_news_urls": [
-        "https://people.com/jennifer-garner-reflects-pregnancies-announces-new-partnership-help-moms-in-need-exclusive-12393860",
-        "https://www.savethechildren.org/us/about-us/media-and-news/2026-press-releases/healthy-moms-babies-america-grant-arkansas",
-        "https://pagesix.com/2026/12/14/celebrity-news/inside-ben-affleck-and-jennifer-garners-private-reunion-as-child-fin-follows-in-their-footsteps/"
+        "https://www.nhl.com/islanders/news/game-preview-islanders-at-golden-knights-dec-18-2026",
+        "https://www.lighthousehockey.com/islanders-news-headlines/45740/islanders-gameday-vegas-knights-road-trip",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-islanders-vs-vegas-golden-knights-prediction-odds-2026-12-18/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdzLYbMp3AFUzIZfYssvR-dml8o5_WzMbD_PC2QUT6Rn07QyrJ_Fes1iw2b4",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShjdXxgQClyU_JQtocuSNum6FjlKWDPKaOnCaZ896mBhqvA0JEjYtXGCKuOiA",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://people.com/jennifer-garner-reflects-pregnancies-announces-new-partnership-help-moms-in-need-exclusive-12393860",
-          "title": "Jennifer Garner Reflects on Her 3 Pregnancies as She Announces New Partnership to Help Moms in Need (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-at-golden-knights-dec-18-2026",
+          "title": "Game Preview: Islanders at Golden Knights | New York Islanders",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdzLYbMp3AFUzIZfYssvR-dml8o5_WzMbD_PC2QUT6Rn07QyrJ_Fes1iw2b4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShjdXxgQClyU_JQtocuSNum6FjlKWDPKaOnCaZ896mBhqvA0JEjYtXGCKuOiA"
         },
         {
-          "url": "https://www.savethechildren.org/us/about-us/media-and-news/2026-press-releases/healthy-moms-babies-america-grant-arkansas",
-          "title": "Healthy Moms, Healthy Babies America Announce Grant in Arkansas",
-          "publisher": "Save the Children charity",
+          "url": "https://www.lighthousehockey.com/islanders-news-headlines/45740/islanders-gameday-vegas-knights-road-trip",
+          "title": "Islanders Gameday: Finishing up in Vegas; chatting with Asham",
+          "publisher": "Lighthouse Hockey",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR6EyT4X7VUJBUdG6rwDfxfOIfB13kXdvqEUNSNb8G_A_WThnLemifM55jXfc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUOzVchOsb68UD3ovFccF0-xGddOjEGbMMU4wuwZV5_YirahALj-v_s8CdObo"
         },
         {
-          "url": "https://pagesix.com/2026/12/14/celebrity-news/inside-ben-affleck-and-jennifer-garners-private-reunion-as-child-fin-follows-in-their-footsteps/",
-          "title": "Exclusive | Inside Ben Affleck and Jennifer Garner’s private reunion as child Fin follows in their footsteps",
-          "publisher": "Page Six",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-islanders-vs-vegas-golden-knights-prediction-odds-2026-12-18/",
+          "title": "New York Islanders vs Vegas Golden Knights Prediction, Picks & Odds | 18 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG8DuwTkEyFeBDGj6WiUAEMHfVIAUk1AebISes4ng9YpTqU1tUZA894xDIENQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbCNW9ituFxfK-y6w5ymAiqHftH34a3QUtXcQL0LVH8-bUrqgtYohWTv-gEa4"
         }
       ]
     },
     {
-      "query": "detención",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T01:40:00Z",
+      "query": "shai gilgeous-alexander",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T02:10:00Z",
       "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/18/eeuu/jueza-anula-trump-inmigrantes-ice-guantanamo-trax",
-        "https://www.telemundo51.com/noticias/inmigracion/prohiben-gobierno-eeuu-guantanamo-detener-migrantes-deportacion/2862255/",
-        "https://elpais.com/us/2026-12-18/un-juez-federal-prohibe-retener-a-inmigrantes-en-guantanamo-mientras-esperan-ser-deportados.html"
+        "https://sports.yahoo.com/high-school-sports/articles/shai-gilgeous-alexander-hosts-holiday-030102279.html",
+        "https://www.oklahoman.com/picture-gallery/sports/nba/thunder/2026/12/18/okc-thunder-star-shai-gilgeous-alexander-hosts-camp/93282869007/",
+        "https://www.news9.com/thunder-page-community-stories/shai-gilgeous-alexander-basketball-camp-holiday-gifts-oklahoma-city-students"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUg8Kb4iVUpbBYi-yYwlz4uqrEXR27Tf4tRsmynWVeZ0HT5UpdPUXIYB8Mndw",
-      "image_credit": "CNN en Español",
-      "news": [
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/18/eeuu/jueza-anula-trump-inmigrantes-ice-guantanamo-trax",
-          "title": "Una jueza anula la política de Trump de mantener a detenidos del ICE en Guantánamo",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUg8Kb4iVUpbBYi-yYwlz4uqrEXR27Tf4tRsmynWVeZ0HT5UpdPUXIYB8Mndw"
-        },
-        {
-          "url": "https://www.telemundo51.com/noticias/inmigracion/prohiben-gobierno-eeuu-guantanamo-detener-migrantes-deportacion/2862255/",
-          "title": "Jueza prohíbe a gobierno de Trump usar Guantánamo para detener a migrantes que aguardan deportación",
-          "publisher": "Telemundo Miami (51)",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8Z1OD1yQKItUhfJSWjaM97CC0VlxVuOv7LSqMflnSmMvBHv-ETJ1rlOMfLas"
-        },
-        {
-          "url": "https://elpais.com/us/2026-12-18/un-juez-federal-prohibe-retener-a-inmigrantes-en-guantanamo-mientras-esperan-ser-deportados.html",
-          "title": "Un juez federal prohíbe retener a inmigrantes en Guantánamo mientras esperan ser deportados",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS89WeMoByP-lOoCUIhvTJteRSbNLcnN2N0xDMX0KtAcAAJ3KK3IhNr2gsSI9k"
-        }
-      ]
-    },
-    {
-      "query": "nfl mock draft",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T01:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
-        "https://sports.yahoo.com/nfl/articles/could-miami-dolphins-no-1-223358692.html",
-        "https://www.si.com/nfl/dolphins/onsi/why-the-dolphins-should-prioritize-quarterback-over-any-other-position-or-player-01ma59vvgk3h"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR83CwfOcQ141gkCSODTOvLwRUSclCBsZ4UKWPzrbBryTS25aXeU0RdAEu0NIY",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
-          "title": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR83CwfOcQ141gkCSODTOvLwRUSclCBsZ4UKWPzrbBryTS25aXeU0RdAEu0NIY"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/could-miami-dolphins-no-1-223358692.html",
-          "title": "What Could the Miami Dolphins Get for the No. 1 Pick in the NFL Draft?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVgkwT8BQW3rv2pnJynqRzo_10ZjDzn4-WxdhE3LZCzzgfpn-kGMhetNz74Yc"
-        },
-        {
-          "url": "https://www.si.com/nfl/dolphins/onsi/why-the-dolphins-should-prioritize-quarterback-over-any-other-position-or-player-01ma59vvgk3h",
-          "title": "Why the Dolphins Should Prioritize Quarterback Over Any Other Position (or Player)",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8lUNPFy1ZuBYU5GMh5ynj5P2ErMJLlKkrAmQjd6xz3Mhsoai55thx-Y2k4XM"
-        }
-      ]
-    },
-    {
-      "query": "bill murray",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T01:40:00Z",
-      "related_news_urls": [
-        "https://faroutmagazine.co.uk/caddyshack-ii-the-ill-fated-sequel-bill-murray-wanted-nothing-to-do-with/",
-        "https://pix11.com/new-york-living/comedy-legends-ring-in-2027/",
-        "https://www.showbiz411.com/2026/12/15/christmas-at-the-carlyle-bill-murray-joined-by-maya-rudolph-paul-shaffer-steve-jordan-and-more-for-unexpected-holiday-show-videos-pix"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi1kPXs7DjbNLH7UmWEV1qYBHjLRltDKvJ-xZ2ZWjFJUPIfeY9O-AfQ7JdRLI",
-      "image_credit": "Far Out Magazine",
-      "news": [
-        {
-          "url": "https://faroutmagazine.co.uk/caddyshack-ii-the-ill-fated-sequel-bill-murray-wanted-nothing-to-do-with/",
-          "title": "‘Caddyshack II’: The ill-fated sequel Bill Murray wanted nothing to do with",
-          "publisher": "Far Out Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi1kPXs7DjbNLH7UmWEV1qYBHjLRltDKvJ-xZ2ZWjFJUPIfeY9O-AfQ7JdRLI"
-        },
-        {
-          "url": "https://pix11.com/new-york-living/comedy-legends-ring-in-2027/",
-          "title": "Comedy legends ring in 2027",
-          "publisher": "PIX11",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxWGIrfiyoAPhKzunLZ3dXBzvqqY-nKrYawVv4_QWk--Fm5X3kkh3KMtiuQ3M"
-        },
-        {
-          "url": "https://www.showbiz411.com/2026/12/15/christmas-at-the-carlyle-bill-murray-joined-by-maya-rudolph-paul-shaffer-steve-jordan-and-more-for-unexpected-holiday-show-videos-pix",
-          "title": "Christmas at the Carlyle: Bill Murray Joined by Maya Rudolph, Paul Shaffer, Steve Jordan, and More for Unexpected Holiday Show (Videos, Pix)",
-          "publisher": "Showbiz411",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMb21D8r0X5vYxG880OqD9puxzh6sKst51EhdY5L3McQ7mX32sJFes4BSuneA"
-        }
-      ]
-    },
-    {
-      "query": "justice department comey indictment failure",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T01:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
-        "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
-        "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYU6VZ-HbUYMdbMvHZQvCau9__xPYnO7KtX61VKb6otj9xcEWiSvYORGmWM_Q",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
-          "title": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYU6VZ-HbUYMdbMvHZQvCau9__xPYnO7KtX61VKb6otj9xcEWiSvYORGmWM_Q"
-        },
-        {
-          "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
-          "title": "Judge bristles at DOJ explanation for Comey grand jury ‘irregularities’",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW8AwEc-Ls9K1AUbnJVRb8U3IWcSSjF2JPapOXaxfJ3qgsE1tF1QVc0fEPce0"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/",
-          "title": "Judge chides prosecutor for delay in reporting rejection of Comey indictment",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5-WgsykgTwc7DT_K7Z6R9BFTf5mUr8Znl2C2D-5LJ1Lltf1uYBWL6ofyOUI"
-        }
-      ]
-    },
-    {
-      "query": "brandon miller",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T01:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/hornets-must-answer-brandon-miller-223754503.html",
-        "https://www.nba.com/hornets/videos/hornets-postgame-brandon-miller-12-16-26",
-        "https://www.espn.com/video/clip/_/id/50766135/brandon-miller-drains-3-vs-washington-wizards"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVpYuOQ-3GpunafKqMMHnWpkvN9Ij_mBPWsVtpCazmrYMURpXBEWsppp-jd1Y",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJKwLjHyCGXKNvlshZaEIlJ3psLKa-s_8grNhQRlm1IupnziYMH7vsTLjwsUk",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/hornets-must-answer-brandon-miller-223754503.html",
-          "title": "The Hornets Must Find an Answer to Brandon Miller’s Growing Concerns",
+          "url": "https://sports.yahoo.com/high-school-sports/articles/shai-gilgeous-alexander-hosts-holiday-030102279.html",
+          "title": "Shai Gilgeous-Alexander Hosts Holiday Basketball Camp",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVpYuOQ-3GpunafKqMMHnWpkvN9Ij_mBPWsVtpCazmrYMURpXBEWsppp-jd1Y"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJKwLjHyCGXKNvlshZaEIlJ3psLKa-s_8grNhQRlm1IupnziYMH7vsTLjwsUk"
         },
         {
-          "url": "https://www.nba.com/hornets/videos/hornets-postgame-brandon-miller-12-16-26",
-          "title": "Hornets Postgame | Brandon Miller - 12/16/26 | Charlotte Hornets",
-          "publisher": "NBA.com",
+          "url": "https://www.oklahoman.com/picture-gallery/sports/nba/thunder/2026/12/18/okc-thunder-star-shai-gilgeous-alexander-hosts-camp/93282869007/",
+          "title": "Thunder's SGA hosts camp with Alpha Community Foundation of Oklahoma",
+          "publisher": "The Oklahoman",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLtCguwWbJ_VPewB8-wyrpeXlb_QXNgLWCJJnsU1IgnCNcp2ydWH4jO8LGs3w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS27f6TQ8HLKJrqhhs0_o_X2d9uLy64ZW2qtKcd9oraNjqGKW5_y5iepv0Plp0"
         },
         {
-          "url": "https://www.espn.com/video/clip/_/id/50766135/brandon-miller-drains-3-vs-washington-wizards",
-          "title": "Brandon Miller drains 3 vs. Washington Wizards",
-          "publisher": "ESPN",
+          "url": "https://www.news9.com/thunder-page-community-stories/shai-gilgeous-alexander-basketball-camp-holiday-gifts-oklahoma-city-students",
+          "title": "Thunder star Shai Gilgeous-Alexander hosts basketball camp, surprises OKC students with holiday gifts",
+          "publisher": "News 9",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsCIh4KNEoCl4KFQlT4BMrUGJKS4PcD93ZrsIWi_GEo6v8Aie723ZZ33rQOjA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHigw1DrZCEuXEPp-DEH6G_5BH4HBs_73i15aHe-_WoH2CxVGcWRDDwvWr0vQ"
         }
       ]
     },
     {
-      "query": "youtube tv",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T01:20:00Z",
+      "query": "carles gil",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T02:10:00Z",
       "related_news_urls": [
-        "https://cordcuttersnews.com/youtube-tv-adds-2-new-channels-3/",
-        "https://www.cabletv.com/news/youtube-tv-sony-movies",
-        "https://thedesk.net/2026/12/youtube-tv-sony-expand-network-distribution-deal/"
+        "https://www.nytimes.com/athletic/7869315/2026/12/16/carles-gil-mls-cup-baby-new-england-revolution-vancouver/",
+        "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child",
+        "https://www.mlssoccer.com/news/carles-gil-has-new-england-revolution-on-verge-of-historic-mls-cup"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5ykUtVya7oP3eFhJH0wAzWkpBele8BvlYbEL7Y7Vfx7BwFrsc5REpICvxsXg",
-      "image_credit": "| Cord Cutters News",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGCOqx83Fz3bxTZSe2S8n8dt6TL9xDxNVT4vLm3Q8-aNNuoHULbEJ4v4_T8Yw",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://cordcuttersnews.com/youtube-tv-adds-2-new-channels-3/",
-          "title": "YouTube TV Adds 2 New Channels",
-          "publisher": "| Cord Cutters News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5ykUtVya7oP3eFhJH0wAzWkpBele8BvlYbEL7Y7Vfx7BwFrsc5REpICvxsXg"
-        },
-        {
-          "url": "https://www.cabletv.com/news/youtube-tv-sony-movies",
-          "title": "YouTube TV Sony Movies and Cinevault Westerns Are Now Live",
-          "publisher": "CableTV.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmoNGZtY8M45U2QC3iBQ7bd_Jyn-Okmdy_4O-_Km4QF5FrPm6ewi1oPiP_Ay4"
-        },
-        {
-          "url": "https://thedesk.net/2026/12/youtube-tv-sony-expand-network-distribution-deal/",
-          "title": "YouTube TV adds new content streams from Sony",
-          "publisher": "TheDesk.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2Y1DHXPvJibbkgR6cT_7TOS3JJQdYKGcvU8V-x4hSnECxdjMhbVXluIH-1fY"
-        }
-      ]
-    },
-    {
-      "query": "lsu basketball",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T01:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
-        "https://www.louisianasports.net/2026/12/18/louisiana-judge-grants-tro-restoring-lsu-guard-skyy-clarks-eligibility/lsu-sports/",
-        "https://www.nytimes.com/athletic/7868770/2026/12/17/mens-college-basketball-top-25-illinois-lsu-kansas/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQewjiNJRCWPNz4igg5uYaB8itfpvHjG20ExJA0B5am_SWMFq1oacTFsrJAS2o",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
-          "title": "LSU guard Skyy Clark cleared to play after judge grants temporary injunction",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQewjiNJRCWPNz4igg5uYaB8itfpvHjG20ExJA0B5am_SWMFq1oacTFsrJAS2o"
-        },
-        {
-          "url": "https://www.louisianasports.net/2026/12/18/louisiana-judge-grants-tro-restoring-lsu-guard-skyy-clarks-eligibility/lsu-sports/",
-          "title": "Louisiana judge grants TRO restoring LSU guard Skyy Clark’s eligibility",
-          "publisher": "LouisianaSports.Net",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6pWsAKEGSshG9DBfR0YdRB-JoBXYy9V6CXZS2qlw6CL4j4TCybwp-vUZqC5I"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7868770/2026/12/17/mens-college-basketball-top-25-illinois-lsu-kansas/",
-          "title": "Men’s College Basketball Power Rankings: Which teams should be most worried about court rulings?",
+          "url": "https://www.nytimes.com/athletic/7869315/2026/12/16/carles-gil-mls-cup-baby-new-england-revolution-vancouver/",
+          "title": "Carles Gil’s whirlwind week: Welcome a new baby in Spain, play for MLS Cup in Vancouver - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToP9HrACI4hEwTn5XT5UE5pouelb6M-KHdZdt2rqhOwBDbKlhlSzTztuLBIq0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGCOqx83Fz3bxTZSe2S8n8dt6TL9xDxNVT4vLm3Q8-aNNuoHULbEJ4v4_T8Yw"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child",
+          "title": "Sources: Gil travels to Spain on Kraft's jet for child's birth ahead of MLS Cup",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwAH3yHI-7aujmviItenfAt47o7WD0ZPXLmQhvLCI0wfOd3Att7j6LfC2Dmp8"
+        },
+        {
+          "url": "https://www.mlssoccer.com/news/carles-gil-has-new-england-revolution-on-verge-of-historic-mls-cup",
+          "title": "Carles Gil has New England Revolution on verge of historic MLS Cup",
+          "publisher": "MLSsoccer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpHGKLGHKUXrs70y53H-B9rrraIX_xj40mwUB6DNYrA1DZufuD4FEt2CBE3lE"
         }
       ]
     },
     {
-      "query": "faletau satuala",
+      "query": "landman season 3",
       "approx_searches": "500+",
-      "published_at": "2026-12-19T01:20:00Z",
+      "published_at": "2026-12-19T02:10:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/byu-pick-6-josh-hoover-satuala-cfp-score-indiana/93303662007/",
-        "https://clutchpoints.com/other-sports/indiana-football-news-referee-somehow-trips-hoosiers-player-100-yard-byu-pick-6",
-        "https://heavy.com/sports/college-football/indiana-hoosiers/referee-under-fire-for-actions-toward-josh-hoover-on-byu-interception-return/"
+        "https://www.yahoo.com/entertainment/tv/articles/landman-teases-replaces-billy-bob-113119008.html",
+        "https://www.foxnews.com/entertainment/landman-stars-ali-larter-billy-bob-thornton-spark-fan-frenzy-dramatic-season-3-photos-lets-gooo",
+        "https://deadline.com/gallery/landman-season-3-first-look-photos-paramount-plus/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGCoi2nUBffuAAdsab7q5i3R_LiqIndQ_-CuspL1d7ArFlAc2P6VKN212iIx4",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRk1gPRqHJDoDqIIMsDJ3yjQ7Qf18NkhdPjrMt3IBgr1ZoE1f7QJMmeke1tzk",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/byu-pick-6-josh-hoover-satuala-cfp-score-indiana/93303662007/",
-          "title": "BYU opens CFP scoring with stunning 99-yard pick-6 from Faletau Satuala",
-          "publisher": "USA Today",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/landman-teases-replaces-billy-bob-113119008.html",
+          "title": "Landman Teases Who Replaces Billy Bob Thornton’s Tommy In Season 3",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGCoi2nUBffuAAdsab7q5i3R_LiqIndQ_-CuspL1d7ArFlAc2P6VKN212iIx4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRk1gPRqHJDoDqIIMsDJ3yjQ7Qf18NkhdPjrMt3IBgr1ZoE1f7QJMmeke1tzk"
         },
         {
-          "url": "https://clutchpoints.com/other-sports/indiana-football-news-referee-somehow-trips-hoosiers-player-100-yard-byu-pick-6",
-          "title": "Indiana football news: Referee somehow trips Hoosiers player on 100-yard BYU pick-6",
-          "publisher": "ClutchPoints",
+          "url": "https://www.foxnews.com/entertainment/landman-stars-ali-larter-billy-bob-thornton-spark-fan-frenzy-dramatic-season-3-photos-lets-gooo",
+          "title": "‘Landman’ stars Ali Larter, Billy Bob Thornton spark fan frenzy with dramatic season 3 photos: ‘Let’s gooo’",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9lgdRdb2rGEM9LRkwG__k8Ff2u4D83Ylt8TPpWIPi58h1AQkvrs6bISFPc8w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPYAiEeZ4bY__yK8Fq4hgTE_oJGmLC9x6P_L6msDWnBEzR57JMC4rwyJCFrI0"
         },
         {
-          "url": "https://heavy.com/sports/college-football/indiana-hoosiers/referee-under-fire-for-actions-toward-josh-hoover-on-byu-interception-return/",
-          "title": "Referee Under Fire For Actions Toward Josh Hoover on BYU Interception Return",
-          "publisher": "Heavy.com",
+          "url": "https://deadline.com/gallery/landman-season-3-first-look-photos-paramount-plus/",
+          "title": "‘Landman’ Season 3 First Look Photos: Billy Bob Thornton, Demi Moore, Ali Larter & More In Paramount+ Series",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2SoY63VAwtaMcYU-mVfii7vi5KhkxNH_OYsEvxGmqtx364bApTAbot5p3GfA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPurj28uX3_fJAsN0OkO6Kn5nr9lYr56jvMrhx2GfEhgHCNsuBDVq9gquRghI"
+        }
+      ]
+    },
+    {
+      "query": "liga mx femenil",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T02:00:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17653099/liga-femenil-rayadas-vs-america-final-ida-minuto-a-minuto",
+        "https://www.si.com/mx/liga-mx/america-quiere-sumarse-a-la-decada-de-los-bicampeones-ahora-en-femenil",
+        "https://www.mediotiempo.com/futbol/liga-mx-femenil/dt-rayadas-explota-contra-logistica-para-final-del-apertura-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTov2Yu91ML5aeRqC5kc3s1ExKUy9mELodf05M4fiHLXfcz8Egv0m8qm-MHxh8",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17653099/liga-femenil-rayadas-vs-america-final-ida-minuto-a-minuto",
+          "title": "En vivo: Rayadas recibe al América en la ida de la Final",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTov2Yu91ML5aeRqC5kc3s1ExKUy9mELodf05M4fiHLXfcz8Egv0m8qm-MHxh8"
+        },
+        {
+          "url": "https://www.si.com/mx/liga-mx/america-quiere-sumarse-a-la-decada-de-los-bicampeones-ahora-en-femenil",
+          "title": "América quiere sumarse a la década de los bicampeones, ahora en femenil",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwWncePFrqT45nxLo4w1UlMjOAXvoYFd4kuzc_uSFMbXBrGzLVCvhUC17lpfM"
+        },
+        {
+          "url": "https://www.mediotiempo.com/futbol/liga-mx-femenil/dt-rayadas-explota-contra-logistica-para-final-del-apertura-2026",
+          "title": "¿Favorecieron al América? Las duras críticas de la DT de Rayadas a la logística de la Final",
+          "publisher": "Mediotiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjKSFvMwCzOPVwmq-FJiCI0fDYkN9rzBGyWUDlBo5kuLJidCGYhjvgS3WvvUg"
+        }
+      ]
+    },
+    {
+      "query": "talina galloway",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T02:00:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/US/happened-after-police-found-missing-oklahoma-womans-body/story?id=138411548",
+        "https://whatsondisneyplus.com/dont-come-looking-for-me-coming-soon-to-abc-hulu-disney/",
+        "https://www.laughingplace.com/entertainment/2020-dont-come-looking-for-me/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULgkqfG_6Z8SIJcy7E4EI6s8uWm-LL6e-cYCjjUsIERtX2zjn3jPHzkaHL0I",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/US/happened-after-police-found-missing-oklahoma-womans-body/story?id=138411548",
+          "title": "What happened after police found missing Oklahoma woman's body in freezer",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULgkqfG_6Z8SIJcy7E4EI6s8uWm-LL6e-cYCjjUsIERtX2zjn3jPHzkaHL0I"
+        },
+        {
+          "url": "https://whatsondisneyplus.com/dont-come-looking-for-me-coming-soon-to-abc-hulu-disney/",
+          "title": "“Don’t Come Looking For Me” Coming Soon To ABC, Hulu & Disney+",
+          "publisher": "What's On Disney Plus",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZzQ427oow0OFnpDX5wtt15-98s0s32Hk89RuQlNZW9juLa1hL_a1h_YWyGjw"
+        },
+        {
+          "url": "https://www.laughingplace.com/entertainment/2020-dont-come-looking-for-me/",
+          "title": "ABC’s “20/20” Covers Talina Galloway Case in Episode Later This Week",
+          "publisher": "LaughingPlace.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMUaTNuWWKsnh9p0khzSEUqSjarj8I2cEN1A2JCsTqiYPvwSDDJ878AdP06OE"
+        }
+      ]
+    },
+    {
+      "query": "all the money in the world",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T02:00:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/all-the-money-in-the-world-netflix-streaming-december-2026/",
+        "https://www.cbr.com/ridley-scott-crime-thriller-all-the-money-in-the-world-netflix-success-dec-2026/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2WPxEdT5T39GXskr0h2FFT0ctuv7GArOq6SUNNEDrtOE6O3N8ldaW38BNibw",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/all-the-money-in-the-world-netflix-streaming-december-2026/",
+          "title": "Mark Wahlberg & Ridley Scott's 135-Minute Crime Thriller Surges on Netflix 9 Years Later",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2WPxEdT5T39GXskr0h2FFT0ctuv7GArOq6SUNNEDrtOE6O3N8ldaW38BNibw"
+        },
+        {
+          "url": "https://www.cbr.com/ridley-scott-crime-thriller-all-the-money-in-the-world-netflix-success-dec-2026/",
+          "title": "Ridley Scott & Mark Wahlberg's Oscar-Nominated Crime Thriller Is a Netflix Hit 9 Years Later",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkNP8lkof-lwW5f13x_6vGmSHQcv4d0ImVobpGDmCFqtjJPHAC7fb4bSh3pKQ"
+        }
+      ]
+    },
+    {
+      "query": "iowa vs tennessee",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T02:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7870080/2026/12/18/iowa-tennessee-defense-college-football-playoff/",
+        "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks/",
+        "https://utsports.com/news/2026/12/17/football-unprecedented-wall-to-wall-tv-coverage-decends-on-neyland-stadium-for-cfp-first-round-showdown"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN9GCVISpLmUE2e5Fxw2OzMf4eFw8m_vjepSyony_CqY9wikYqLiZH0xmkukA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7870080/2026/12/18/iowa-tennessee-defense-college-football-playoff/",
+          "title": "Embrace the beauty of an Iowa-Tennessee slugfest: ‘This has got a chance to be pretty violent’ - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN9GCVISpLmUE2e5Fxw2OzMf4eFw8m_vjepSyony_CqY9wikYqLiZH0xmkukA"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks/",
+          "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZhcq-t_fbOaXjGYOJRGNIW7dLcbUoAzCS31E4_mA1UNVcBFIH9yyI6ueibds"
+        },
+        {
+          "url": "https://utsports.com/news/2026/12/17/football-unprecedented-wall-to-wall-tv-coverage-decends-on-neyland-stadium-for-cfp-first-round-showdown",
+          "title": "Unprecedented TV Coverage Descends On Neyland Stadium for CFP First Round Showdown",
+          "publisher": "University of Tennessee Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0VpXF1XJtwJSEvVeLBVOCB3AYjx64b_XPZQ6p0RdvTB-u4Aq3HpgyTQ1e4V8"
+        }
+      ]
+    },
+    {
+      "query": "chor nikal ke bhaga 2",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T02:00:00Z",
+      "related_news_urls": [
+        "https://www.rediff.com/movies/review/chor-nikal-ke-bhaga-2-review-predictable-thriller/20261218.htm",
+        "https://cwibc.co.id/en/chor-nikal-ke-bhaga-2-netflix",
+        "https://www.bollywoodshaadis.com/articles/chor-nikal-ke-bhaga-2-ending-explained-87741"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJNbCi0RyfkUSefrL8ztPKk0PDdxQAyH2MRFvNlvsBkPtl3qkBN2N-L6RmyLE",
+      "image_credit": "Rediff.com",
+      "news": [
+        {
+          "url": "https://www.rediff.com/movies/review/chor-nikal-ke-bhaga-2-review-predictable-thriller/20261218.htm",
+          "title": "Chor Nikal Ke Bhaga 2 Review: Predictable Thriller",
+          "publisher": "Rediff.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJNbCi0RyfkUSefrL8ztPKk0PDdxQAyH2MRFvNlvsBkPtl3qkBN2N-L6RmyLE"
+        },
+        {
+          "url": "https://cwibc.co.id/en/chor-nikal-ke-bhaga-2-netflix",
+          "title": "Chor Nikal Ke Bhaga 2 Expands Its Heist on Netflix",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsb9fhwFCovE7t68Q8zDyLwIShFxMeATNbszTfgaxkAtqf_fk8WlQfaOYamn8"
+        },
+        {
+          "url": "https://www.bollywoodshaadis.com/articles/chor-nikal-ke-bhaga-2-ending-explained-87741",
+          "title": "'Chor Nikal Ke Bhaga 2' Ending Explained, Who Betrayed Neha Over The Diamonds, Will There Be Part 3?",
+          "publisher": "BollywoodShaadis",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ95UN9cPv1qbMtYKLfip_sHY-8j5B639ujXsJjbBiEqhVTPJruewlBfMHdV9I"
+        }
+      ]
+    },
+    {
+      "query": "winter storm warning",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T01:50:00Z",
+      "related_news_urls": [
+        "https://www.koin.com/weather/winter-storm-warning-for-cascades-issued-as-storm-takes-aim-at-oregon-what-to-know-12182026/",
+        "https://katu.com/news/local/storm-brings-heavy-rain-mountain-snow-to-western-oregon-flooding-landslides-possible-forecast-weather-portland-mt-hoodvancouver-washington-coast-valley-december-2026",
+        "https://www.seattletimes.com/seattle-news/seattle-weather-a-glimpse-of-snow-this-weekend-is-possible/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR885rWJdpMT5A_auCQGHhgZdl94_u7sM8Qk8ZyrKpG6KgiP_v0ISbZdROgTMg",
+      "image_credit": "KOIN.com",
+      "news": [
+        {
+          "url": "https://www.koin.com/weather/winter-storm-warning-for-cascades-issued-as-storm-takes-aim-at-oregon-what-to-know-12182026/",
+          "title": "Winter Storm Warning for Cascades issued as storm takes aim at Oregon: What to know",
+          "publisher": "KOIN.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR885rWJdpMT5A_auCQGHhgZdl94_u7sM8Qk8ZyrKpG6KgiP_v0ISbZdROgTMg"
+        },
+        {
+          "url": "https://katu.com/news/local/storm-brings-heavy-rain-mountain-snow-to-western-oregon-flooding-landslides-possible-forecast-weather-portland-mt-hoodvancouver-washington-coast-valley-december-2026",
+          "title": "Storm brings heavy rain, mountain snow to W. Oregon; is valley snow possible on Monday?",
+          "publisher": "KATU",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY-AKlGq_6BfhwXHw-TDsO9binDtD0G1HPcV2B1pdoS_EFNANdh1iDJzK7UyU"
+        },
+        {
+          "url": "https://www.seattletimes.com/seattle-news/seattle-weather-a-glimpse-of-snow-this-weekend-is-possible/",
+          "title": "Seattle weather: A glimpse of snow this weekend is possible",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2imgUMkJRhJyGj1fn69nFv-jcI-yDW0Eq8lyHgroVFrWylUijYSjK7Lzgb60"
         }
       ]
     }
