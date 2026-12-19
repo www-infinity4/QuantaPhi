@@ -3,17 +3,262 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T08:01:13.906468Z",
+  "checked_at": "2026-12-19T08:30:34.636721Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "ind vs sl",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-19T08:10:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
+        "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-odi-072749201.html",
+        "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
+          "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho"
+        },
+        {
+          "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-odi-072749201.html",
+          "title": "IND vs SL 3rd ODI 2026 live scorecard, toss winner, winning probability, result and highlights from Ahmedabad",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgqwlRY9K7iTE4BKVD1xbkXOaTDOU3e98iHV3-KrxzmdyXh2r8By7XJozbsB0"
+        },
+        {
+          "url": "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html",
+          "title": "Improving Sri Lanka eye big scalp of under-pressure India | Cricket",
+          "publisher": "Hindustan Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2Cb9kKJU-4O6lrAjzGGmoPT5gRmFai3eHneCxbg9uso9DaqQOLAW3o9n5ZcA"
+        }
+      ]
+    },
+    {
+      "query": "snow storm weather forecast",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T08:10:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+        "https://www.bostonglobe.com/2026/12/16/metro/new-england-christmas-week-travel-forecast/",
+        "https://www.fox9.com/weather/upper-midwest-winter-storm-timeline-christmas-week-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+          "title": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/16/metro/new-england-christmas-week-travel-forecast/",
+          "title": "The weather outside could get frightful: Christmas Eve storm could snarl holiday travel",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYsuglZW0QhXLW93SSzB2xsHOA7AhDr3cpqgHjSRqN56e3lT9I6RvKqG1wCFs"
+        },
+        {
+          "url": "https://www.fox9.com/weather/upper-midwest-winter-storm-timeline-christmas-week-2026",
+          "title": "Winter storm timeline: Snow looks likely next week, but don’t believe the hype yet",
+          "publisher": "FOX 9 Minneapolis-St. Paul",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaWKNlOLg7X3ArYhvO14lXEUjopIOa8_w5UlHQUQ-FN3mWQuU5hICKqarnd2c"
+        }
+      ]
+    },
+    {
+      "query": "pedro pascal",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T08:10:00Z",
+      "related_news_urls": [
+        "https://www.superherohype.com/movies/719067-pedro-pascal-avengers-doomsday-snl-skit-comparison",
+        "https://www.yahoo.com/entertainment/celebrity/articles/pedro-pascal-greeting-robert-downey-233019405.html",
+        "https://www.newsbreak.com/daily-shorts-302750305/5076211900134-there-s-nothing-pedro-pascal-loves-more-than-getting-to-fight-with-daddy-robert-on-the-big-screen-in-avengers-doomsday"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQwohrtHioGtfDqecWPEftZYiR7cxnBsvY_ggz6HBncaOuHNi6oWB16R_IKjQ",
+      "image_credit": "SuperHeroHype",
+      "news": [
+        {
+          "url": "https://www.superherohype.com/movies/719067-pedro-pascal-avengers-doomsday-snl-skit-comparison",
+          "title": "Pedro Pascal’s Most Important Avengers: Doomsday Scene Is Causing Controversy, Here’s Why",
+          "publisher": "SuperHeroHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQwohrtHioGtfDqecWPEftZYiR7cxnBsvY_ggz6HBncaOuHNi6oWB16R_IKjQ"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/pedro-pascal-greeting-robert-downey-233019405.html",
+          "title": "Pedro Pascal’s Greeting With Robert Downey Jr. Drew ‘Creepy’ Comments. A Photographer Had Requested the Kiss.",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjtMW2PbVw5aTPS-VFIwCc1OsBUh03eYFN4M8UZOlGpUfmqpTjFN6WOyO9pi4"
+        },
+        {
+          "url": "https://www.newsbreak.com/daily-shorts-302750305/5076211900134-there-s-nothing-pedro-pascal-loves-more-than-getting-to-fight-with-daddy-robert-on-the-big-screen-in-avengers-doomsday",
+          "title": "There’s nothing Pedro Pascal loves more than getting to fight with Daddy Robert on the big screen in 'Avengers: Doomsday",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREJ0XqF5jAS0wABV__wOwCbQzwVCbJxGbRkUGusB5Y_mg3Nzoa4XUFQxEZTTA"
+        }
+      ]
+    },
+    {
+      "query": "moon phase today",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T08:10:00Z",
+      "related_news_urls": [
+        "https://mashable.com/science/moon-phase-today-dec-14-2026",
+        "https://www.mcgoo.com.au/past-half-and-swelling-toward-the-full-moon-moon-phase-today-december-18-2026-waxing-gibbous-69-illuminated-what-to-look-for/",
+        "https://www.primetimer.com/features/december-15-2026-moon-phase-what-to-expect-when-you-look-up-at-the-night-sky"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmu9Xb1LxzH_UYv8t8Z7O5rZfWkv7bjILnWwX2urbRf3ewrD1K0UjTfkSEJQ8",
+      "image_credit": "Mashable",
+      "news": [
+        {
+          "url": "https://mashable.com/science/moon-phase-today-dec-14-2026",
+          "title": "Moon phase today: What the Moon will look like on December 14, 2026",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmu9Xb1LxzH_UYv8t8Z7O5rZfWkv7bjILnWwX2urbRf3ewrD1K0UjTfkSEJQ8"
+        },
+        {
+          "url": "https://www.mcgoo.com.au/past-half-and-swelling-toward-the-full-moon-moon-phase-today-december-18-2026-waxing-gibbous-69-illuminated-what-to-look-for/",
+          "title": "Past Half And Swelling Toward The Full Moon — Moon Phase Today (December 18, 2026): Waxing Gibbous, 69% Illuminated — What To Look For?",
+          "publisher": "www.mcgoo.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwQJrrnQ7bVIvQ8vC9Ekg5ZloqM7ev56KG9npCHeSczD46D5xKwTRy_1vJ6Xs"
+        },
+        {
+          "url": "https://www.primetimer.com/features/december-15-2026-moon-phase-what-to-expect-when-you-look-up-at-the-night-sky",
+          "title": "December 15, 2026 Moon phase: What to expect when you look up at the night sky",
+          "publisher": "primetimer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKSAK75lDLGYNcubuySOrpCifFC7PITIGLVDYcyl3M6hMSN2UfwEo8wnOnVbk"
+        }
+      ]
+    },
+    {
+      "query": "snowfall",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T08:00:00Z",
+      "related_news_urls": [
+        "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
+        "https://www.seattletimes.com/seattle-news/seattle-weather-a-glimpse-of-snow-this-weekend-is-possible/",
+        "https://www.oregonlive.com/weather/2026/12/atmospheric-river-will-bring-weekend-of-relentless-rain.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeHk6zfsNDBEVdQbz3M21YHM1HETyTbnz0K68yGBnqaO9UFHAqEhIRzAbyE8U",
+      "image_credit": "The Weather Channel",
+      "news": [
+        {
+          "url": "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
+          "title": "Heavy rain, snow to hit Pacific Northwest this weekend",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeHk6zfsNDBEVdQbz3M21YHM1HETyTbnz0K68yGBnqaO9UFHAqEhIRzAbyE8U"
+        },
+        {
+          "url": "https://www.seattletimes.com/seattle-news/seattle-weather-a-glimpse-of-snow-this-weekend-is-possible/",
+          "title": "Seattle weather: A glimpse of snow this weekend is possible",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2imgUMkJRhJyGj1fn69nFv-jcI-yDW0Eq8lyHgroVFrWylUijYSjK7Lzgb60"
+        },
+        {
+          "url": "https://www.oregonlive.com/weather/2026/12/atmospheric-river-will-bring-weekend-of-relentless-rain.html",
+          "title": "Atmospheric river to drench western Oregon this weekend",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-2kOU5R-VSnOFrIOok0jSOSsOvJeoAaC9MHlE3tNOtIg3lSBuns_Nd11ysg"
+        }
+      ]
+    },
+    {
+      "query": "brisbane bullets",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T07:50:00Z",
+      "related_news_urls": [
+        "https://www.adelaide36ers.com/news/match-preview-solid-sixers-set-for-saturday-shootout",
+        "https://www.brisbanebullets.com.au/news/preview-r13-double-v-adelaide-nz",
+        "https://www.suaralandak.co.id/en/adelaide-brisbane-coaching-change"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb3RLmLGItdBCqObLKLgZ5rVmNWwD4_JkqC0C_IlPvHJ-LG0tbyS-6gqzNvec",
+      "image_credit": "Adelaide 36ers",
+      "news": [
+        {
+          "url": "https://www.adelaide36ers.com/news/match-preview-solid-sixers-set-for-saturday-shootout",
+          "title": "Match Preview: Solid Sixers set for Saturday shootout",
+          "publisher": "Adelaide 36ers",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb3RLmLGItdBCqObLKLgZ5rVmNWwD4_JkqC0C_IlPvHJ-LG0tbyS-6gqzNvec"
+        },
+        {
+          "url": "https://www.brisbanebullets.com.au/news/preview-r13-double-v-adelaide-nz",
+          "title": "Preview | R13 Double v Adelaide, NZ",
+          "publisher": "Brisbane Bullets",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS07oFfCWt2xExDs24lzdOdwPtMNlneGTlfR5Y3T24t-pYeM5ImBMfViv9kWTE"
+        },
+        {
+          "url": "https://www.suaralandak.co.id/en/adelaide-brisbane-coaching-change",
+          "title": "Adelaide 36ers Face Brisbane Test After Gleeson Exit",
+          "publisher": "www.suaralandak.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZSPQAomBfU470bX9Qu8eN1nl6rKXhhBS_TuzBAwz-o-syhQ-XwClUOiQX9E4"
+        }
+      ]
+    },
+    {
+      "query": "hila klein",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T07:50:00Z",
+      "related_news_urls": [
+        "https://www.complex.com/pop-culture/a/treyalston/tamara-joseph-ethan-klein-post-livestream-texts",
+        "https://www.rollingstone.com/culture/culture-news/h3-podcast-ethan-klein-affair-intern-details-1235677107/",
+        "https://pagesix.com/2026/12/17/celebrity-news/ethan-kleins-estranged-wife-shows-disgraced-youtuber-what-hes-missing-after-mistress-reveals-identity/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtg_zr00ZAi2zUf5BwHZqnzX59EoZyT2SbBacT8s3tjzEFmf6LRrtJawdEPOg",
+      "image_credit": "Complex",
+      "news": [
+        {
+          "url": "https://www.complex.com/pop-culture/a/treyalston/tamara-joseph-ethan-klein-post-livestream-texts",
+          "title": "Tamara Joseph Fires Back at Ethan Klein After He Leaks Alleged Sexts",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtg_zr00ZAi2zUf5BwHZqnzX59EoZyT2SbBacT8s3tjzEFmf6LRrtJawdEPOg"
+        },
+        {
+          "url": "https://www.rollingstone.com/culture/culture-news/h3-podcast-ethan-klein-affair-intern-details-1235677107/",
+          "title": "Ethan Klein Speaks Out in Deleted Livestream After ‘H3’ Ex-Intern Confirms Affair",
+          "publisher": "Rolling Stone",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdg-4DXi8O26_qukqjvc4hSpL4L8qvGW_YgzrAkQtEOhhoE6W_4J-wxLH76Zc"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/17/celebrity-news/ethan-kleins-estranged-wife-shows-disgraced-youtuber-what-hes-missing-after-mistress-reveals-identity/",
+          "title": "Ethan Klein's estranged wife shows disgraced YouTuber what he's missing after mistress reveals identity",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Zk10zbTXQR8ltypHvf0WQjgb7FqdbyOdPkDQMiKwLKjmRe6LmAg8a069X7o"
+        }
+      ]
+    },
     {
       "query": "jjk season 4 release date",
       "approx_searches": "200+",
       "published_at": "2026-12-19T07:40:00Z",
       "related_news_urls": [
         "https://www.cbr.com/jujutsu-kaisen-season-4-release-trailer/",
-        "https://screenrant.com/jujutsu-kaisen-season-4-release-date-new-trailer/",
-        "https://animecorner.me/jujutsu-kaisen-season-4-trailer-october-2027-premiere-revealed/"
+        "https://karlobag.eu/en/entertainment/jujutsu-kaisen-season-4-set-for-october-2027-as-new-voice-cast-and-first-trailer-9zuy7/",
+        "https://screenrant.com/jujutsu-kaisen-season-4-release-date-new-trailer/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjgjNRyALXI1nGi3yNC2j49sdSx3NmeLHfPuLcL_wln2pJtwgkgkA_obBoB4g",
       "image_credit": "Comic Book Resources",
@@ -26,18 +271,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjgjNRyALXI1nGi3yNC2j49sdSx3NmeLHfPuLcL_wln2pJtwgkgkA_obBoB4g"
         },
         {
+          "url": "https://karlobag.eu/en/entertainment/jujutsu-kaisen-season-4-set-for-october-2027-as-new-voice-cast-and-first-trailer-9zuy7/",
+          "title": "Jujutsu Kaisen Season 4: October 2027 Release",
+          "publisher": "KarloBag.eu",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfO49-N2rqr-Jz_i_K5P1P6OrnUibHTQE28KF4ki_Bljk1SfonqOIWwrwnRN4"
+        },
+        {
           "url": "https://screenrant.com/jujutsu-kaisen-season-4-release-date-new-trailer/",
           "title": "Jujutsu Kaisen Season 4 Drops Official Release Date And First Major Look",
           "publisher": "ScreenRant",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOVieUjJy8WKGCB-pcLuSkH4Y1_XtAxf7bdKRRxJm7DztLdAuh7KSL9ga5r7Q"
-        },
-        {
-          "url": "https://animecorner.me/jujutsu-kaisen-season-4-trailer-october-2027-premiere-revealed/",
-          "title": "Jujutsu Kaisen Season 4 Trailer, October 2027 Premiere Revealed",
-          "publisher": "Anime Corner",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwTOQbOfC4Rd45lq6_PjoB4I2Q28c2S3Gm7gvw0MU7_zf3_6VjJyuSX7nnGlQ"
         }
       ]
     },
@@ -108,243 +353,6 @@
           "publisher": "Collider",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUE544jCYGPR-LtB5swoNPGlhxDPlmNDjGaG38S7P9IpNZLY9f7Yv1XW8lC3M"
-        }
-      ]
-    },
-    {
-      "query": "blake lively",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T07:30:00Z",
-      "related_news_urls": [
-        "https://www.newsnationnow.com/entertainment-news/blake-lively-hairstylist-movie-star-behavior/",
-        "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/blake-lively-hairstylist-claims",
-        "https://www.aol.com/articles/exclusive-anne-hathaway-treated-servant-204511000.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC6egjPoK06v2QMB2BXaqbW0-KAo_iVTSt7v2Ta45oqLz190F-aBmTvLKcd5E",
-      "image_credit": "NewsNation",
-      "news": [
-        {
-          "url": "https://www.newsnationnow.com/entertainment-news/blake-lively-hairstylist-movie-star-behavior/",
-          "title": "Hairstylist says Blake Lively treated him like he was invisible",
-          "publisher": "NewsNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC6egjPoK06v2QMB2BXaqbW0-KAo_iVTSt7v2Ta45oqLz190F-aBmTvLKcd5E"
-        },
-        {
-          "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/blake-lively-hairstylist-claims",
-          "title": "Blake Lively's Former Hairstylist Rips Her Alleged Diva Behavior: 'She Orbits Around Herself'",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-tm_y3tTMzGIreBLbXN-ribsgUEPLwuZCFankkRQVRHTQhbXnHS4DYK-FtTg"
-        },
-        {
-          "url": "https://www.aol.com/articles/exclusive-anne-hathaway-treated-servant-204511000.html",
-          "title": "Exclusive: Anne Hathaway treated me ‘like a servant’ for five months: Hairstylist",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRolHElNrU3rpKnPdQF6lMfl21dvsVBDErSriryT1Obw8JMGLtqfQFFxvfvwfY"
-        }
-      ]
-    },
-    {
-      "query": "la",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T07:20:00Z",
-      "related_news_urls": [
-        "https://ktla.com/weather/cold-storm-to-bring-rain-snow-to-southern-california-during-christmas-week/",
-        "https://abc7.com/post/snow-ice-threaten-disrupt-christmas-travel-grapevine/20174947/",
-        "https://www.vvng.com/cold-storm-to-bring-light-rain-mountain-snow-and-strong-winds-to-the-high-desert-monday/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSC4TN2DIfUDXxGQNZT1qnzuvuQ2MPeTPt2IBKJgdxOCpFQyD6FAaZ7k16yjsA",
-      "image_credit": "KTLA",
-      "news": [
-        {
-          "url": "https://ktla.com/weather/cold-storm-to-bring-rain-snow-to-southern-california-during-christmas-week/",
-          "title": "Cold storm to bring rain, snow to Southern California during Christmas week",
-          "publisher": "KTLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSC4TN2DIfUDXxGQNZT1qnzuvuQ2MPeTPt2IBKJgdxOCpFQyD6FAaZ7k16yjsA"
-        },
-        {
-          "url": "https://abc7.com/post/snow-ice-threaten-disrupt-christmas-travel-grapevine/20174947/",
-          "title": "Snow, ice threaten to disrupt busy holiday travel through the Grapevine, other SoCal mountain passes",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSQex49MoZpOp1R56Pj3QZ6v4C6E-jj9HXibMeS8TurikdXeDw0mrQpULjtts"
-        },
-        {
-          "url": "https://www.vvng.com/cold-storm-to-bring-light-rain-mountain-snow-and-strong-winds-to-the-high-desert-monday/",
-          "title": "Cold Storm To Bring Light Rain, Mountain Snow And Strong Winds To The High Desert Monday",
-          "publisher": "VVNG",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2m73ammQlA5D4krFi_KOcCe_OQPmcuRPAo3tL1wmFOlCPkuyKjJcuAo9LQAk"
-        }
-      ]
-    },
-    {
-      "query": "jessica alba",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T07:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/jessica-alba-daughter-haven-15-234145522.html",
-        "https://www.aol.com/articles/jessica-alba-relaxes-bathtub-packed-181519000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkoe2eYhbWlU9cJBoTSRhxpjO9eFfVB9nVgZlGgG3qZqABr7I-3jp8yA9y2os",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jessica-alba-daughter-haven-15-234145522.html",
-          "title": "Jessica Alba’s Daughter Haven, 15, Towers Over Her in Festive Family Portrait",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkoe2eYhbWlU9cJBoTSRhxpjO9eFfVB9nVgZlGgG3qZqABr7I-3jp8yA9y2os"
-        },
-        {
-          "url": "https://www.aol.com/articles/jessica-alba-relaxes-bathtub-packed-181519000.html",
-          "title": "Jessica Alba Relaxes in the Bathtub After 'Packed' Weekend: Photo",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcXxOLaVw0mTlWYPq1i88nmCmpIajYBw6v5PFmwQv2uoJChTMZTS-iWh-jjAU"
-        }
-      ]
-    },
-    {
-      "query": "indiana fever fire stephanie white",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T07:10:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/sophie-cunningham-brutally-honest-fever-coach-stephanie-white-firing",
-        "https://bleacherreport.com/articles/25546065-5-indiana-fever-coaching-candidates-move-forward-caitlin-clark",
-        "https://www.usatoday.com/story/sports/wnba/2026/12/17/sophie-cunningham-says-she-wasnt-surprised-by-stephanie-white-firing/93286024007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBGXBEh92HsHE68JA0NkeJvIybLPHHMR_uf1BE9TSJBkOkQG7tDbkvLv1cLWY",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/sophie-cunningham-brutally-honest-fever-coach-stephanie-white-firing",
-          "title": "Sophie Cunningham gets brutally honest about Fever coach Stephanie White after recent firing",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBGXBEh92HsHE68JA0NkeJvIybLPHHMR_uf1BE9TSJBkOkQG7tDbkvLv1cLWY"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25546065-5-indiana-fever-coaching-candidates-move-forward-caitlin-clark",
-          "title": "5 Indiana Fever Coaching Candidates to Move Forward with Caitlin Clark",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyp6jrNXYMtiNQHJYFg27_AJorjYhDVy4O2FD4wHxSA3vIHulWlnXCKWvmykY"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/wnba/2026/12/17/sophie-cunningham-says-she-wasnt-surprised-by-stephanie-white-firing/93286024007/",
-          "title": "Sophie Cunningham reacts to Indiana Fever GM, coaching change",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO8mt3QxkFg7NjzqYEzuWSHulkw5GespVkJ8GfGwcJ-cX0Ww3WcFJe7gmG_XY"
-        }
-      ]
-    },
-    {
-      "query": "rdj",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T07:10:00Z",
-      "related_news_urls": [
-        "https://www.eonline.com/news/1438948/marvel-actors-paychecks-how-much-money-robert-downey-jr-chris-evans-made",
-        "https://www.imdb.com/news/ni66157151/?ref_=nwc_art_perm",
-        "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnzdD6Rm53E2oQbGOz7eIzqQFmLdc32_ZRFNklM8wZ54FtGLxffB7HGBfg1g",
-      "image_credit": "E! News",
-      "news": [
-        {
-          "url": "https://www.eonline.com/news/1438948/marvel-actors-paychecks-how-much-money-robert-downey-jr-chris-evans-made",
-          "title": "Robert Downey Jr., Chris Evans and More Marvel Stars’ Paychecks Revealed",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnzdD6Rm53E2oQbGOz7eIzqQFmLdc32_ZRFNklM8wZ54FtGLxffB7HGBfg1g"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66157151/?ref_=nwc_art_perm",
-          "title": "Avengers: Doomsday's Budget Makes It One Of Marvel's Most Expensive Movies Ever",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT--ht312Jk3kvr0o0iMFu5u0twkHycAI9RGtzE4TtFvvAy2AKUfXpEGpsUDNc"
-        },
-        {
-          "url": "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/",
-          "title": "Marvel Actor Salaries Revealed, Including 2 Stars With Reported Nine-Figure Paydays!",
-          "publisher": "Just Jared",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyIxe3bP5D6Qw8h_wna6NfIUjs5-wD1l5QlbZ4U3m057Ty-UpE8r6TosnrG8U"
-        }
-      ]
-    },
-    {
-      "query": "bryce harper",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T07:10:00Z",
-      "related_news_urls": [
-        "https://demokratis.co.id/en/harper-2027-salary-mlb-lockout",
-        "https://athlonsports.com/mlb/philadelphia-phillies/bryce-harper-phillies-contract-salary-mlb-lockout-2027",
-        "https://www.aol.com/articles/bryce-harpers-330-million-contract-233000000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw1Mkp2EYK53W4MSjizqWg0d_bqc4DyeMrvi1AK3B5gdESsgL3SrOvtzhtKGo",
-      "image_credit": "Demokratis.co.id",
-      "news": [
-        {
-          "url": "https://demokratis.co.id/en/harper-2027-salary-mlb-lockout",
-          "title": "Harper Faces Unprotected 2027 Salary During MLB Lockout",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw1Mkp2EYK53W4MSjizqWg0d_bqc4DyeMrvi1AK3B5gdESsgL3SrOvtzhtKGo"
-        },
-        {
-          "url": "https://athlonsports.com/mlb/philadelphia-phillies/bryce-harper-phillies-contract-salary-mlb-lockout-2027",
-          "title": "Bryce Harper Facing Loss After Career Decision",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFBHL0PVySUG6ZuBEbHc1uKPp_QSrlbVUJzb_WFYURwi9FK4V4eeqKdrL0l3w"
-        },
-        {
-          "url": "https://www.aol.com/articles/bryce-harpers-330-million-contract-233000000.html",
-          "title": "Bryce Harper's $330 Million Contract Protects None of His 2027 Pay if Lockout Cancels Games",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNU7KEkhr_EjQ8swIxpTuHvGfJ4IxtiFP11MGnU3i8jwuu0XwHwf_VHffYnFk"
-        }
-      ]
-    },
-    {
-      "query": "chris hemsworth wife",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T07:10:00Z",
-      "related_news_urls": [
-        "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
-        "https://parade.com/news/elsa-pataky-50-shows-off-a-sultry-side-in-sheer-embellished-outfit-that-leaves-little-to-the-imagination-as-chris-hemsworth-marriage-rumors-swirl",
-        "https://www.hellomagazine.com/us/941904/elsa-pataky-poses-nude-in-striking-new-photos/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA",
-      "image_credit": "News.com.au",
-      "news": [
-        {
-          "url": "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
-          "title": "Star poses nude amid split rumours",
-          "publisher": "News.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA"
-        },
-        {
-          "url": "https://parade.com/news/elsa-pataky-50-shows-off-a-sultry-side-in-sheer-embellished-outfit-that-leaves-little-to-the-imagination-as-chris-hemsworth-marriage-rumors-swirl",
-          "title": "Elsa Pataky, 50, Shows Off a Sultry Side in Sheer Embellished Outfit as Chris Hemsworth Marriage Rumors Swirl",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi97qI0Xd7lNrDxcZjLl3iioN8i2dyqOGbgdYTxeHpIvUJjStpmjTb5S1ELvw"
-        },
-        {
-          "url": "https://www.hellomagazine.com/us/941904/elsa-pataky-poses-nude-in-striking-new-photos/",
-          "title": "Elsa Pataky poses with a snake in new photos",
-          "publisher": "HELLO!",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs7Ca-I31lfhwp9N-wPfttX9IWdj0ejgkk3gAIJO9JjfviDJKW_wjq4AT-U8E"
         }
       ]
     }
