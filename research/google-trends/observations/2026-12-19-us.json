@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T15:01:03.968590Z",
+  "checked_at": "2026-12-19T15:30:50.720280Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "robert pattinson",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T15:10:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "https://gizmodo.com/denis-villeneuve-reveals-his-favorite-james-bond-movies-2000854268",
+        "https://www.yahoo.com/entertainment/movies/articles/james-bond-director-reveals-why-020012556.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6y7_dWK_FWavM1lQ29NS5qrKgwyjpu8pYYIFOeeXiX2rxZJs0CHD8AZYasfg",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+          "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6y7_dWK_FWavM1lQ29NS5qrKgwyjpu8pYYIFOeeXiX2rxZJs0CHD8AZYasfg"
+        },
+        {
+          "url": "https://gizmodo.com/denis-villeneuve-reveals-his-favorite-james-bond-movies-2000854268",
+          "title": "Denis Villeneuve Reveals His Favorite James Bond Movies",
+          "publisher": "Gizmodo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRYLuo5-9HUtJcqgaH2tiGCPM6EFc8zui7Ghr7uBHBtAltHYJJsSx2Q_On_cE"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/james-bond-director-reveals-why-020012556.html",
+          "title": "James Bond Director Reveals Why Robert Pattinson’s 007 Will Be a “Rock Star”",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXK97DjQ0h0SWMmYKqAw5qctJAc8o1CwyrdPQc8WRtv_wsMB96rn5QpT8SEv8"
+        }
+      ]
+    },
+    {
+      "query": "us population",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:10:00Z",
+      "related_news_urls": [
+        "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
+        "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+        "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr5sgMTJMjnRbf-ov6MboA9nY2rOY8brZOLtfYI9Sq94LiFcsE2Kdz9e1V4Ec",
+      "image_credit": "Axios",
+      "news": [
+        {
+          "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
+          "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr5sgMTJMjnRbf-ov6MboA9nY2rOY8brZOLtfYI9Sq94LiFcsE2Kdz9e1V4Ec"
+        },
+        {
+          "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+          "title": "Nation's Net International Migration Hits Historic Low",
+          "publisher": "Census.gov",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjTsvrGG9NCk_lZDn2j7I-PZHnA0r-oEVAHoCZklJ19jkXu5TY7prhzfvCHJ0"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html",
+          "title": "Opinion | America’s Population Is Shrinking. What Happens Next?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7d4R4uMNjKjvhQlMgYPaj0xhv4K81HDy5KXVTUI30J8NScwhGJa9nMCBdrSg"
+        }
+      ]
+    },
+    {
+      "query": "southampton vs blackburn rovers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cm9d7w7wz6qnt",
+        "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-blackburn-prediction-team-news-lineups_611346.html",
+        "https://www.tufutbolero.com/en/news/southampton-blackburn-saturday-blackburn-without-l-miller-66e527"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG48mZ0-A7O2mxrLuEIYSoW_HXyRRsUk898pjwkFfy2dMapuI6UXD1lqshoRI",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm9d7w7wz6qnt",
+          "title": "Southampton v Blackburn Rovers: Championship stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG48mZ0-A7O2mxrLuEIYSoW_HXyRRsUk898pjwkFfy2dMapuI6UXD1lqshoRI"
+        },
+        {
+          "url": "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-blackburn-prediction-team-news-lineups_611346.html",
+          "title": "Preview: Southampton vs Blackburn Rovers - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgOXFAuPO8olBOI1GIxj1Bc03FxN06z06e6uDGj5cMsxDSDgbCwKwhAUMviEI"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/southampton-blackburn-saturday-blackburn-without-l-miller-66e527",
+          "title": "Southampton-Blackburn, Saturday: Blackburn without L. Miller",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjMSB7hcRJN_RnESRsD6PH3m4c3qnJVLb2EM5iaarm5lW5xVpNGjQFaqerG18"
+        }
+      ]
+    },
+    {
+      "query": "steiner comments vasseur hamilton deal",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:10:00Z",
+      "related_news_urls": [
+        "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/",
+        "https://www.f1oversteer.com/news/f1-fans-leap-to-lewis-hamiltons-defence-after-guenther-steiners-latest-jab-at-the-ferrari-driver/",
+        "https://cwibc.co.id/en/steiner-hamilton-ferrari-signing"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmjY9_CdduA-NZU5SHJbpyDVe_yE8vukBtn_k5PU6RJVP_yz-c2MJvY4tumOc",
+      "image_credit": "Motorsport.com",
+      "news": [
+        {
+          "url": "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/",
+          "title": "Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison",
+          "publisher": "Motorsport.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmjY9_CdduA-NZU5SHJbpyDVe_yE8vukBtn_k5PU6RJVP_yz-c2MJvY4tumOc"
+        },
+        {
+          "url": "https://www.f1oversteer.com/news/f1-fans-leap-to-lewis-hamiltons-defence-after-guenther-steiners-latest-jab-at-the-ferrari-driver/",
+          "title": "F1 fans leap to Lewis Hamilton’s defence after Guenther Steiner’s latest jab at the Ferrari driver",
+          "publisher": "F1 Oversteer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuLJk_tdrlatJnzoTBHt_saHZXiBgO6AeUV_5E-un_qZao1rKwE3RCckUVfbY"
+        },
+        {
+          "url": "https://cwibc.co.id/en/steiner-hamilton-ferrari-signing",
+          "title": "Steiner Questions Hamilton Signing After Vasseur Leaves Ferrari",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMPb7fEEu70N9SpdlZ5acIFVMXC4gwh2ALechsdV3NYQSuy4OmLMofRGCEvpY"
+        }
+      ]
+    },
+    {
+      "query": "elon musk spacex broadband offer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T15:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/technology/articles/elon-musk-spacex-offers-connect-024348839.html",
+        "https://www.reuters.com/world/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-2026-12-17/",
+        "https://www.benzinga.com/news/politics/26/12/64281620/trump-admin-howard-lutnick-under-fire-over-spacexs-738-million-broadband-deal-that-waived-financial-audits-penalties"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWo9zg9zuysAHaXqEpQRZkzrQ98PHHjnB2HZf6KfnZZtZJRPgBtN00ULFEy30",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/elon-musk-spacex-offers-connect-024348839.html",
+          "title": "Elon Musk’s SpaceX Offers To Connect Hundreds Of Thousands Of US Homes To Internet Through Starlink Without Federal Subsidies",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWo9zg9zuysAHaXqEpQRZkzrQ98PHHjnB2HZf6KfnZZtZJRPgBtN00ULFEy30"
+        },
+        {
+          "url": "https://www.reuters.com/world/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-2026-12-17/",
+          "title": "Senate Democrats say Trump broadband access program unfairly favors SpaceX",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq108sQHXqT_DeFT1Jin3jQqzSS-aU07gmz2Je_Hq307OYCpEzc8UEInaDhC8"
+        },
+        {
+          "url": "https://www.benzinga.com/news/politics/26/12/64281620/trump-admin-howard-lutnick-under-fire-over-spacexs-738-million-broadband-deal-that-waived-financial-audits-penalties",
+          "title": "Trump Admin, Howard Lutnick Under Fire Over SpaceX’s $738 Million Broadband Deal That Waived Financial Au",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQNsSOe__MEesUrQ6VkyPKayPdSaUM5HXX5h8ENh8in4ZJSjqZN-PbgpaoXYo"
+        }
+      ]
+    },
+    {
+      "query": "josh heupel",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T14:50:00Z",
+      "related_news_urls": [
+        "https://athlonsports.com/college-football/average-gpa-of-tennessee-players-under-josh-heupel-in-spring-2025-released-last-year",
+        "https://www.wate.com/news/knoxville-playoff-hotel-rentals-demand/",
+        "https://www.nytimes.com/athletic/live-blogs/iowa-vs-tennessee-live-updates-college-football-playoff-score-result/TGtcmfbwM8fN/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShnbucYcIqmntmG_cYBWuh6_Qg4anG1-N1_XdQwJT4dNsNoUmv0WGy_iN-icg",
+      "image_credit": "Athlon Sports",
+      "news": [
+        {
+          "url": "https://athlonsports.com/college-football/average-gpa-of-tennessee-players-under-josh-heupel-in-spring-2025-released-last-year",
+          "title": "Average GPA of Tennessee Players Under Josh Heupel Released Before College Football Playoff",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShnbucYcIqmntmG_cYBWuh6_Qg4anG1-N1_XdQwJT4dNsNoUmv0WGy_iN-icg"
+        },
+        {
+          "url": "https://www.wate.com/news/knoxville-playoff-hotel-rentals-demand/",
+          "title": "College Football Playoff driving up demand for Knoxville hotels, rental properties",
+          "publisher": "WATE 6 On Your Side",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfzGzuHGRFQRDAkQkt3NbJ--IKcVfUY9e05adI0NkfhhCbNbb_-ELy5RTgM-k"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/live-blogs/iowa-vs-tennessee-live-updates-college-football-playoff-score-result/TGtcmfbwM8fN/",
+          "title": "Iowa vs. Tennessee live updates: College Football Playoff game score, predictions, odds and latest - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3rIcjJ2v2ko6cBmZZFJxhB8rxOBHCOtOjMOfk7yaHaQYZvyc0Gkqcku_NAP8"
+        }
+      ]
+    },
+    {
+      "query": "augsburg vs paderborn",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T14:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/fc-augsburg-vs-sc-paderborn-163300821.html",
+        "https://onefootball.com/de/video/big-match-preview-augsburg-vs-paderborn-43976398",
+        "https://www.goal.com/en-us/news/augsburg-vs-paderborn-live-today-how-to-watch-on-tv-and-online/blt953f25b89bf7131b"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQoyXSbA3jmpd-EuWUBVAhzDMY6ELdQ7wjuhWOdai5oE7xYHJWwU9VZgvtD-g",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/fc-augsburg-vs-sc-paderborn-163300821.html",
+          "title": "FC Augsburg vs. SC Paderborn preview: Gouweleeuw set for emotional farewell as hosts target another win",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQoyXSbA3jmpd-EuWUBVAhzDMY6ELdQ7wjuhWOdai5oE7xYHJWwU9VZgvtD-g"
+        },
+        {
+          "url": "https://onefootball.com/de/video/big-match-preview-augsburg-vs-paderborn-43976398",
+          "title": "Big Match Preview: Augsburg vs. Paderborn",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCfFa4YtbgE4oiy8OCctQVuIfy4J0B7QHRU2sh4RXrv-TtTb2JrQtzqEK5WwE"
+        },
+        {
+          "url": "https://www.goal.com/en-us/news/augsburg-vs-paderborn-live-today-how-to-watch-on-tv-and-online/blt953f25b89bf7131b",
+          "title": "Augsburg vs Paderborn live today: How to watch on TV and online",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwuL7Ge8JhFZxnnfqZgXsQjRDOd1sMiXQ7h5ssi3oKC4z6iAAr16oSbW3U9DU"
+        }
+      ]
+    },
+    {
+      "query": "providence basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T14:50:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-providence-294576962/",
+        "https://www.localsyr.com/orange-nation/where-to-watch-su-vs-providence/",
+        "https://www.syracuse.com/orangebasketball/2026/12/syracuses-blowout-wins-pay-off-providence-lets-it-fly-from-3-nothing-but-numbers.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_W4Bv7MA9TiFpTIm9500diOd0qExT-6D5DxdkU3-t7m6c1w_uOZ-e3_cJypU",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-providence-294576962/",
+          "title": "Where to watch Syracuse vs Providence",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_W4Bv7MA9TiFpTIm9500diOd0qExT-6D5DxdkU3-t7m6c1w_uOZ-e3_cJypU"
+        },
+        {
+          "url": "https://www.localsyr.com/orange-nation/where-to-watch-su-vs-providence/",
+          "title": "Where to watch: SU vs. Providence",
+          "publisher": "WSYR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMRc2aZYlzZQWt19xx581qMmwVDiu-RZmBwFJrSkwFGYUTOiG9ECVoq7sfUZ0"
+        },
+        {
+          "url": "https://www.syracuse.com/orangebasketball/2026/12/syracuses-blowout-wins-pay-off-providence-lets-it-fly-from-3-nothing-but-numbers.html",
+          "title": "Syracuse’s blowout wins pay off; Providence lets it fly from 3 | Nothing but Numbers",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRndIGcLvCRJANAQppIC9EJQNwBcsc_uZrNPAxSDlwf5bhvmLGvRieCkqfniNA"
+        }
+      ]
+    },
+    {
+      "query": "free weekend games december 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T14:50:00Z",
+      "related_news_urls": [
+        "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
+        "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+        "https://www.t3.com/tech/gaming/all-xbox-owners-get-six-free-games-to-play-no-xbox-game-pass-required-but-be-quick-they-wont-be-there-forever"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTexyxGiQ-ZQjl-lg9lUyR7byCQX5tJ2tmrlNWlbGfmzkflUPs7qUCjVoYUSx8",
+      "image_credit": "XBOX Wire",
+      "news": [
+        {
+          "url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
+          "title": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
+          "publisher": "XBOX Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTexyxGiQ-ZQjl-lg9lUyR7byCQX5tJ2tmrlNWlbGfmzkflUPs7qUCjVoYUSx8"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+          "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+          "publisher": "Nintendo Life",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3TAVImlaJXkPiW6Nsj7n1E9fo_LNZbn5jpCYVFvXfjkslYEK2zYRql6Hzfcw"
+        },
+        {
+          "url": "https://www.t3.com/tech/gaming/all-xbox-owners-get-six-free-games-to-play-no-xbox-game-pass-required-but-be-quick-they-wont-be-there-forever",
+          "title": "All Xbox owners get six free games to play, no Xbox Game Pass required – but be quick, they won't be there forever",
+          "publisher": "T3",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3QUFrh3-mtSAEd_JGiw1IFhH8_6e2OqJD3S8idXapDm-ic0ffpdsUqpIhkk"
+        }
+      ]
+    },
     {
       "query": "judge",
       "approx_searches": "500+",
@@ -38,321 +353,6 @@
           "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrXTFHwXaDBX7er_KUuzadWD3rDwwdjHcNZvqaA08Rv_8cTCryTP8VuEMbygA"
-        }
-      ]
-    },
-    {
-      "query": "freida pinto",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T14:40:00Z",
-      "related_news_urls": [
-        "https://people.com/freida-pinto-couldnt-have-lucked-out-better-husband-cory-tran-exclusive-12383033",
-        "https://www.justjared.com/2026/12/19/who-is-freida-pintos-husband-meet-cory-tran-find-out-why-the-unaccustomed-earth-star-left-los-angeles/",
-        "https://www.imdb.com/news/ni66160562/?ref_=ttnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG2EMvH25gGByzIfIKPWsI93wJ7VXJFO6VbgM5pN6g4P_sf1JXgB9s1_3l5Jw",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/freida-pinto-couldnt-have-lucked-out-better-husband-cory-tran-exclusive-12383033",
-          "title": "Freida Pinto Says She ‘Couldn’t Have Lucked Out Better’ with Husband Cory Tran (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG2EMvH25gGByzIfIKPWsI93wJ7VXJFO6VbgM5pN6g4P_sf1JXgB9s1_3l5Jw"
-        },
-        {
-          "url": "https://www.justjared.com/2026/12/19/who-is-freida-pintos-husband-meet-cory-tran-find-out-why-the-unaccustomed-earth-star-left-los-angeles/",
-          "title": "Who Is Freida Pinto’s Husband? Meet Cory Tran & Find Out Why the ‘Unaccustomed Earth’ Star Left Los Angeles",
-          "publisher": "Just Jared",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw9WN3yIeUt0uk4_GdhRhxI7VOZh4q0eWsGpP-DVdE10M51QRZ2KpBu8Ya0bg"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66160562/?ref_=ttnw_art_perm",
-          "title": "Who Is Freida Pinto’s Husband? Meet Cory Tran & Find Out Why the ‘Unaccustomed Earth’ Star Left Los Angeles",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaTfNQiLG71_8x5ts4UWBZEIoqf9l_suiiaW83ZaRvpDIfMA7w4ttGHh_VY1o"
-        }
-      ]
-    },
-    {
-      "query": "wrexham vs qpr",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T14:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6e9kekel83yt",
-        "https://www.sportsmole.co.uk/football/wrexham/preview/wrexham-vs-qpr-prediction-team-news-lineups_611362.html",
-        "https://www.leaderlive.co.uk/sport/26826252.wrexham-predicted-xi-qpr-broadhead-returns-fitness/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQzs0vtuUOTmnvJeGF5cDcX8_kpfI1W1WqM3wd5Dlu6hTIPFJgB8qnY27rKuw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6e9kekel83yt",
-          "title": "Wrexham v Queens Park Rangers: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQzs0vtuUOTmnvJeGF5cDcX8_kpfI1W1WqM3wd5Dlu6hTIPFJgB8qnY27rKuw"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/wrexham/preview/wrexham-vs-qpr-prediction-team-news-lineups_611362.html",
-          "title": "Preview: Wrexham vs Queens Park Rangers - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTymn9DpMLmER8-nUgwI94ssPw3bDc60SMoGYkb3VkzN84Ew4TXBuq6VoEwOE"
-        },
-        {
-          "url": "https://www.leaderlive.co.uk/sport/26826252.wrexham-predicted-xi-qpr-broadhead-returns-fitness/",
-          "title": "Wrexham predicted XI: Broadhead return gives Parkinson selection dilemma",
-          "publisher": "Leader Live",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPNCCx_OHAuB9lN7SOhI009IRkL0OEvp0MVROzBLZT0opoQbXcZ_RvKTfDUhQ"
-        }
-      ]
-    },
-    {
-      "query": "valencia vs espanyol",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T14:30:00Z",
-      "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-espanyol-prediction-team-news-lineups_611406.html",
-        "https://onefootball.com/en/news/aguirre-its-the-last-game-of-the-year-and-we-owe-the-fans-some-joy-43984465",
-        "https://www.valenciacf.com/mestalla-es-etern-collection-valencia-cf-rcd-espanyol"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzeSBUccz0eCSmYgLdQXChT5i7gKReHNSg4KsizgJTrfnFpmbFhLVcLgIgVwo",
-      "image_credit": "Sports Mole",
-      "news": [
-        {
-          "url": "https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-espanyol-prediction-team-news-lineups_611406.html",
-          "title": "Preview: Valencia vs Espanyol - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzeSBUccz0eCSmYgLdQXChT5i7gKReHNSg4KsizgJTrfnFpmbFhLVcLgIgVwo"
-        },
-        {
-          "url": "https://onefootball.com/en/news/aguirre-its-the-last-game-of-the-year-and-we-owe-the-fans-some-joy-43984465",
-          "title": "Aguirre: “It’s the last game of the year and we owe the fans some joy”",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCVLq5fXVLNqSsj3wwz6YdjK6KVwrs4QXjbJCeD1pHffa6SwnoZd9yFKcbwZA"
-        },
-        {
-          "url": "https://www.valenciacf.com/mestalla-es-etern-collection-valencia-cf-rcd-espanyol",
-          "title": "‘Mestalla és Etern Collection’: Valencia CF - RCD Espanyol",
-          "publisher": "Valencia CF",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8kg3C8GwreDc33GrUze0SwmkDxB8efOfhxIutUjaZ_eeRNxKpZxDlVMW45-c"
-        }
-      ]
-    },
-    {
-      "query": "norwich city vs wolves",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T14:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6kgrxrx5y4pt",
-        "https://www.wolves.co.uk/news/mens-first-team/20261218-djiga-we-have-to-make-a-difference-in-this-game/",
-        "https://www.magzter.com/stories/newspaper/Birmingham-Mail/NASSER-SETS-OUT-GOAL-TO-KEEP-UP-TITLE-CHALLENGE"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6kgrxrx5y4pt",
-          "title": "Norwich City v Wolverhampton Wanderers: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ"
-        },
-        {
-          "url": "https://www.wolves.co.uk/news/mens-first-team/20261218-djiga-we-have-to-make-a-difference-in-this-game/",
-          "title": "Djiga | 'We have to make a difference in this game' | Men's First-Team | Latest News",
-          "publisher": "Wolverhampton Wanderers FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLY8-0IaICW6Zvas0jXkwNoQpbQ1SpLeUGS_5DllSDIRBRXNomWRNQktfhNwM"
-        },
-        {
-          "url": "https://www.magzter.com/stories/newspaper/Birmingham-Mail/NASSER-SETS-OUT-GOAL-TO-KEEP-UP-TITLE-CHALLENGE",
-          "title": "Nasser sets out goal to keep up title challenge | Birmingham Mail - newspaper",
-          "publisher": "Magzter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3C1RULI4TZJn9OKq-WHVVBtUftGN8mxGA4PPO2KRQgie3bHSuP_nsrOob2K8"
-        }
-      ]
-    },
-    {
-      "query": "mainz vs köln",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T14:30:00Z",
-      "related_news_urls": [
-        "https://de.nachrichten.yahoo.com/sport/mainz-ohne-sano-kohr-gegen-132952462.html",
-        "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59402/elversberg-hsv-im-liveticker-bundesliga-heute.html",
-        "https://geissblog.koeln/2026/12/verdammte-auswaertsserie-wenns-heute-klappt-hat-der-fc-alles-in-der-hand/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRAM8e5oiws3FsN-NqGKxIJ7JoNOSP2SgfBwK8hvFA4MyqMD3cz3xxZk9w8do",
-      "image_credit": "Yahoo Nachrichten",
-      "news": [
-        {
-          "url": "https://de.nachrichten.yahoo.com/sport/mainz-ohne-sano-kohr-gegen-132952462.html",
-          "title": "Mainz ohne Sano und Kohr gegen Köln",
-          "publisher": "Yahoo Nachrichten",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRAM8e5oiws3FsN-NqGKxIJ7JoNOSP2SgfBwK8hvFA4MyqMD3cz3xxZk9w8do"
-        },
-        {
-          "url": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59402/elversberg-hsv-im-liveticker-bundesliga-heute.html",
-          "title": "Elversberg - HSV im Liveticker: Bundesliga heute",
-          "publisher": "T-Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnPHBRXAmHW5IcZ86aQAMHJhnhAGF6E7srIHkSchxpQdqw1fhM0AI9e0wyO8A"
-        },
-        {
-          "url": "https://geissblog.koeln/2026/12/verdammte-auswaertsserie-wenns-heute-klappt-hat-der-fc-alles-in-der-hand/",
-          "title": "Verdammte Auswärtsserie: Wenn’s heute klappt, hat der FC alles in der Hand",
-          "publisher": "geissblog",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStEM-TpofqNoQyhjvNmqs3eBL7sQx2N-KGD7KNV2CVukIZT2py4QxPp4yy9aA"
-        }
-      ]
-    },
-    {
-      "query": "valencia c. f. - rcd espanyol",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T14:20:00Z",
-      "related_news_urls": [
-        "https://www.marca.com/futbol/valencia/2026/12/18/javier-aguirre-me-interesa-dominante-me-interesa-ganar.html",
-        "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-valencia-en-laliga-ea-sports-f202612-n/",
-        "https://plazadeportiva.valenciaplaza.com/plazadeportiva/valenciacf/el-valencia-cf-ante-la-urgencia-de-ganar-en-mestalla"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1C0yz4tGZ7pA4g6U-kMTC7yEQ3dabsgvvSD-6VmxiwDs7j5bqQMNj73rbqcc",
-      "image_credit": "MARCA",
-      "news": [
-        {
-          "url": "https://www.marca.com/futbol/valencia/2026/12/18/javier-aguirre-me-interesa-dominante-me-interesa-ganar.html",
-          "title": "Javier Aguirre: \"No me interesa ser dominante, me interesa ganar\"",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1C0yz4tGZ7pA4g6U-kMTC7yEQ3dabsgvvSD-6VmxiwDs7j5bqQMNj73rbqcc"
-        },
-        {
-          "url": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-valencia-en-laliga-ea-sports-f202612-n/",
-          "title": "Alineación posible del Espanyol ante el Valencia en LaLiga EA Sports",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRQZSTJ7OtQZO-U8-Gq6F1uxaUg6prgDjiNBxoApUvVvyG6CK3Nm_u0OBLPio"
-        },
-        {
-          "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/valenciacf/el-valencia-cf-ante-la-urgencia-de-ganar-en-mestalla",
-          "title": "El Valencia CF, ante la urgencia de ganar en Mestalla",
-          "publisher": "Plaza Deportiva",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKmOiAaumkDmmsrttaxRpIwBZljtJRDdK3fc_JvqJOULhdcon9-5_fhpQkPPc"
-        }
-      ]
-    },
-    {
-      "query": "student loan news",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T14:20:00Z",
-      "related_news_urls": [
-        "https://www.businessinsider.com/student-loan-borrowers-late-payments-pslf-tracker-forgiveness-setbacks-trump-2026-12",
-        "https://www.forbes.com/sites/adamminsky/2026/12/16/education-department-confirms-some-student-loan-forgiveness-credit-may-be-lost-after-pslf-updates/",
-        "https://www.theguardian.com/money/2026/dec/18/student-debt-callout"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMV1KXVSDdgfcr-knQIwL0FKk8Cgwm415LucHYikX-vCoqe5RUXqYa64iqH6s",
-      "image_credit": "Business Insider",
-      "news": [
-        {
-          "url": "https://www.businessinsider.com/student-loan-borrowers-late-payments-pslf-tracker-forgiveness-setbacks-trump-2026-12",
-          "title": "Student-loan borrowers in public service see forgiveness setbacks after adjustments to a key program",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMV1KXVSDdgfcr-knQIwL0FKk8Cgwm415LucHYikX-vCoqe5RUXqYa64iqH6s"
-        },
-        {
-          "url": "https://www.forbes.com/sites/adamminsky/2026/12/16/education-department-confirms-some-student-loan-forgiveness-credit-may-be-lost-after-pslf-updates/",
-          "title": "Education Department Confirms Some Student Loan Forgiveness Credit May Be Lost After PSLF Updates",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTP4vcShrKq323FQgaarJG7ohN9SCU7Aa1e_xilkKkuBF4mAMoYkouY_3lR_E"
-        },
-        {
-          "url": "https://www.theguardian.com/money/2026/dec/18/student-debt-callout",
-          "title": "People in the US: do you have student debt despite qualifying for loan forgiveness?",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZVPibV24qQd-39mShcqUxej1PsICkeNV-xFRvAA2A3KGi9gr-UtqhZueahv8"
-        }
-      ]
-    },
-    {
-      "query": "philadelphia weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T14:20:00Z",
-      "related_news_urls": [
-        "https://whyy.org/articles/philadelphia-region-el-nino-weather-winter-storms/",
-        "https://captimes.com/news/business/how-a-historic-el-ni-o-is-driving-madison-area-businesses-to-adapt/article_da46e897-68a3-431b-98e0-da05f55d8b92.html",
-        "https://www.cincinnati.com/story/weather/2026/12/15/when-does-cincinnati-typically-see-its-first-snow-late-start-for-2026/93234227007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHzl2sMUjontGpOpk73vzBccdjJEqp1Xap_6FiJEFE1Er9NPT1lG1Repbxh9g",
-      "image_credit": "WHYY",
-      "news": [
-        {
-          "url": "https://whyy.org/articles/philadelphia-region-el-nino-weather-winter-storms/",
-          "title": "El Niño to bring warm temps, ‘weather whiplash’ to the Philadelphia region this winter",
-          "publisher": "WHYY",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHzl2sMUjontGpOpk73vzBccdjJEqp1Xap_6FiJEFE1Er9NPT1lG1Repbxh9g"
-        },
-        {
-          "url": "https://captimes.com/news/business/how-a-historic-el-ni-o-is-driving-madison-area-businesses-to-adapt/article_da46e897-68a3-431b-98e0-da05f55d8b92.html",
-          "title": "How a historic El Niño is driving Madison-area businesses to adapt",
-          "publisher": "The Capital Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx4CsR17TawVMN18Ggf5tYUnPReqOrmRgsXtZfumG2DCs0WJRUOxbXalXWDu4"
-        },
-        {
-          "url": "https://www.cincinnati.com/story/weather/2026/12/15/when-does-cincinnati-typically-see-its-first-snow-late-start-for-2026/93234227007/",
-          "title": "It's mid-December and still no snow in Cincinnati. Is that a record?",
-          "publisher": "Cincinnati Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZK2zqcDM5h-qQY7_JGraC42tOavQuvrVEp98zWmDX0ZyPLx-fZ1XBNurQR0w"
-        }
-      ]
-    },
-    {
-      "query": "man city vs hull",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-19T14:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
-        "https://www.mancity.com/news/mens/manchester-city-v-hull-city-team-news-and-tactics-63933283",
-        "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtknbz9LYOs67BnU8gR6D2yv2oQxaS-OPX3pcB_U7rOBi0hJPlHhNFs685uM0",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
-          "title": "Brentford vs Newcastle United: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtknbz9LYOs67BnU8gR6D2yv2oQxaS-OPX3pcB_U7rOBi0hJPlHhNFs685uM0"
-        },
-        {
-          "url": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-team-news-and-tactics-63933283",
-          "title": "City make nine changes from midweek win over Bradford",
-          "publisher": "Manchester City FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY71h0bMPju78ehIqqvsdvVQ3WKyv3qRSnCRVjvT0eoQgY_hXuzHublFyBAHo"
-        },
-        {
-          "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
-          "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwltXw-NUpsm92oq-ccKfAPmk9ss1cZ1LeWUS4XUyKbPtuJ5PQEavj67NGavk"
         }
       ]
     }
