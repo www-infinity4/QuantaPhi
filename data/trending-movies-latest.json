@@ -2,9 +2,41 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-19T18:04:23.593517Z",
+  "checked_at": "2026-12-19T18:32:24.266959Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
+    {
+      "id": "nnliYPIV8PY",
+      "title": "Mr. Irrelevant",
+      "video_id": "nnliYPIV8PY",
+      "video_title": "Mr. Irrelevant New Trailer (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-11-23T18:09:09Z",
+      "source_url": "https://www.youtube.com/watch?v=nnliYPIV8PY",
+      "poster": "https://i.ytimg.com/vi/nnliYPIV8PY/hqdefault.jpg",
+      "google_trending": true,
+      "trend_query": "mr irrelevant",
+      "trend_checked_at": "2026-12-19T18:30:49.592808Z",
+      "trend_published_at": "2026-12-19T18:10:00Z",
+      "approx_searches": "2000+"
+    },
+    {
+      "id": "qxCeBBrjl20",
+      "title": "Mr. Irrelevant",
+      "video_id": "qxCeBBrjl20",
+      "video_title": "Mr. Irrelevant Final Trailer (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-16T16:07:43Z",
+      "source_url": "https://www.youtube.com/watch?v=qxCeBBrjl20",
+      "poster": "https://i.ytimg.com/vi/qxCeBBrjl20/hqdefault.jpg",
+      "google_trending": true,
+      "trend_query": "mr irrelevant",
+      "trend_checked_at": "2026-12-19T18:30:49.592808Z",
+      "trend_published_at": "2026-12-19T18:10:00Z",
+      "approx_searches": "2000+"
+    },
     {
       "id": "EVpDHKCbmlQ",
       "title": "Avengers: Doomsday",
@@ -36,22 +68,6 @@
       "trend_checked_at": "2026-12-19T13:01:12.805144Z",
       "trend_published_at": "2026-12-19T12:30:00Z",
       "approx_searches": "10000+"
-    },
-    {
-      "id": "nnliYPIV8PY",
-      "title": "Mr. Irrelevant",
-      "video_id": "nnliYPIV8PY",
-      "video_title": "Mr. Irrelevant New Trailer (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-23T18:09:09Z",
-      "source_url": "https://www.youtube.com/watch?v=nnliYPIV8PY",
-      "poster": "https://i.ytimg.com/vi/nnliYPIV8PY/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "mr irrelevant",
-      "trend_checked_at": "2026-12-13T20:01:24.043462Z",
-      "trend_published_at": "2026-12-13T19:30:00Z",
-      "approx_searches": "5000+"
     },
     {
       "id": "8Mm-N8o3z_c",
@@ -183,18 +199,6 @@
       "published_at": "2026-12-16T20:30:36Z",
       "source_url": "https://www.youtube.com/watch?v=viLLC6Sp7Zk",
       "poster": "https://i.ytimg.com/vi/viLLC6Sp7Zk/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "qxCeBBrjl20",
-      "title": "Mr. Irrelevant",
-      "video_id": "qxCeBBrjl20",
-      "video_title": "Mr. Irrelevant Final Trailer (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-12-16T16:07:43Z",
-      "source_url": "https://www.youtube.com/watch?v=qxCeBBrjl20",
-      "poster": "https://i.ytimg.com/vi/qxCeBBrjl20/hqdefault.jpg",
       "google_trending": false
     },
     {
