@@ -3,16 +3,156 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T08:30:34.636721Z",
+  "checked_at": "2026-12-19T09:01:32.766675Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "spacex",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T08:40:00Z",
+      "related_news_urls": [
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+        "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+        "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s",
+      "image_credit": "Space",
+      "news": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+          "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+          "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBOObAQ-DXrQ5WbXqVG0RcT0l1aUJ0bktNjnHL8OiynDLA97fY8UOBlk-V9kQ"
+        },
+        {
+          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE"
+        }
+      ]
+    },
+    {
+      "query": "scarlett johansson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T08:40:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
+        "https://people.com/scarlett-johansson-talks-ray-gunn-songs-12382780",
+        "https://www.thenews.com.pk/latest/1428214-scarlett-johansson-makes-surprising-revelation-about-singing-too-much-to-ask-in-new-movie"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnxP9o7taiQyQjlZvlWnPq-CckfcO_sZQ3gH9vcNNUAyNUrCJoYi3eZReOXhs",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
+          "title": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnxP9o7taiQyQjlZvlWnPq-CckfcO_sZQ3gH9vcNNUAyNUrCJoYi3eZReOXhs"
+        },
+        {
+          "url": "https://people.com/scarlett-johansson-talks-ray-gunn-songs-12382780",
+          "title": "Scarlett Johansson Reveals the Most Challenging Song She Recorded for Ray Gunn : ‘A Pain in the Ass’ (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD153qZ3X_SeWFbMpHRYByPxNXLtZJ_aUJxM7qtw0cVUdYu7nRdoGn_JmCGAE"
+        },
+        {
+          "url": "https://www.thenews.com.pk/latest/1428214-scarlett-johansson-makes-surprising-revelation-about-singing-too-much-to-ask-in-new-movie",
+          "title": "Scarlett Johansson makes surprising revelation about singing 'Too Much to Ask' in new movie",
+          "publisher": "The News International",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1mwS9kkVAYv6mpeMSG_8LGnPt2OZLNYE0l3ozEOq9rrMqrhVgwi6Iy-48IY4"
+        }
+      ]
+    },
+    {
+      "query": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T08:20:00Z",
+      "related_news_urls": [
+        "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
+        "https://cwibc.co.id/en/rohit-sharma-21000-runs",
+        "https://www.outlookindia.com/sports/cricket/rohit-sharma-400-odi-sixes-record-india-vs-sri-lanka-3rd-odi"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNAASZZMBI9vns7dDoJjT6DoSkwS0tCiRrosVpADgXsLD9aCPPCUBNErWC3l0",
+      "image_credit": "The Times of India",
+      "news": [
+        {
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
+          "title": "History beckons! Rohit Sharma eyes record no Indian has ever achieved",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNAASZZMBI9vns7dDoJjT6DoSkwS0tCiRrosVpADgXsLD9aCPPCUBNErWC3l0"
+        },
+        {
+          "url": "https://cwibc.co.id/en/rohit-sharma-21000-runs",
+          "title": "Rohit Sharma Chases 21000 Runs in Ahmedabad ODI",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJszyMpJ-MxiPVNrYQxQc0hhtwz48qkr_0mhkOw0mwsHRZIztWkgXnVTu0lYE"
+        },
+        {
+          "url": "https://www.outlookindia.com/sports/cricket/rohit-sharma-400-odi-sixes-record-india-vs-sri-lanka-3rd-odi",
+          "title": "Rohit Sharma 400 Sixes Record: How Many Maximums Does The Hitman Need Ahead Of IND Vs SL 3rd ODI?",
+          "publisher": "Outlook India",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8VP7RdN2mYyUKDwT92U0xFL-kU3C93oRRD0hqUMoqPB2Uw88wtcYLycedlAw"
+        }
+      ]
+    },
+    {
+      "query": "invincible",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T08:20:00Z",
+      "related_news_urls": [
+        "https://bleedingcool.com/comics/image-comics-full-official-march-2027-solicits-and-solicitations/",
+        "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
+        "https://icv2.com/articles/news/view/64133/invincible-reprints-collections-more"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnSV_12XuGCvPM7u_cj-7upNRJPS_ibHjh88xdVZDAK0NyFMlXVBFWq30OGsg",
+      "image_credit": "Bleeding Cool News",
+      "news": [
+        {
+          "url": "https://bleedingcool.com/comics/image-comics-full-official-march-2027-solicits-and-solicitations/",
+          "title": "Image Comics Full Official March 2027 Solicits And Solicitations",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnSV_12XuGCvPM7u_cj-7upNRJPS_ibHjh88xdVZDAK0NyFMlXVBFWq30OGsg"
+        },
+        {
+          "url": "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
+          "title": "Image Comics Get 44 Invincible Variant Covers Throughout March 2027",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSBM5ytzkLEn2Xw3zVPUSZzYwcHne2yRjxOIbm4aI8dJ1cfvcjqwjbyFgTucU"
+        },
+        {
+          "url": "https://icv2.com/articles/news/view/64133/invincible-reprints-collections-more",
+          "title": "'Invincible' Reprints, Collections, More",
+          "publisher": "ICv2",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdFLYYo70RciKXwt3OmiP5qpShRbp4RVxBkV4Nppx-Z66GeQNeQRWAk8_jiL4"
+        }
+      ]
+    },
     {
       "query": "ind vs sl",
       "approx_searches": "5000+",
       "published_at": "2026-12-19T08:10:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
-        "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-odi-072749201.html",
+        "https://sports.yahoo.com/cricket/articles/india-vs-sri-lanka-3rd-063909101.html",
         "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho",
@@ -26,11 +166,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho"
         },
         {
-          "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-odi-072749201.html",
-          "title": "IND vs SL 3rd ODI 2026 live scorecard, toss winner, winning probability, result and highlights from Ahmedabad",
+          "url": "https://sports.yahoo.com/cricket/articles/india-vs-sri-lanka-3rd-063909101.html",
+          "title": "India vs Sri Lanka 3rd ODI 2026: Schedule, Date, Time, Playing XI, Live Score and Series Decider",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgqwlRY9K7iTE4BKVD1xbkXOaTDOU3e98iHV3-KrxzmdyXh2r8By7XJozbsB0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9Me9fNlqM8bHAAcQiILkq49xxKUPe2UBMXJUGEe5kMOaA4svZIEaEmG0kYbM"
         },
         {
           "url": "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html",
@@ -81,33 +221,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-19T08:10:00Z",
       "related_news_urls": [
-        "https://www.superherohype.com/movies/719067-pedro-pascal-avengers-doomsday-snl-skit-comparison",
-        "https://www.yahoo.com/entertainment/celebrity/articles/pedro-pascal-greeting-robert-downey-233019405.html",
-        "https://www.newsbreak.com/daily-shorts-302750305/5076211900134-there-s-nothing-pedro-pascal-loves-more-than-getting-to-fight-with-daddy-robert-on-the-big-screen-in-avengers-doomsday"
+        "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
+        "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table",
+        "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQwohrtHioGtfDqecWPEftZYiR7cxnBsvY_ggz6HBncaOuHNi6oWB16R_IKjQ",
-      "image_credit": "SuperHeroHype",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ0ogyGCsSUBVSRnMWS97yD7hxMIe3nwKhD8sHR0lkDP5vUWMbC6Icp1Valb8",
+      "image_credit": "Get Your Comic On",
       "news": [
         {
-          "url": "https://www.superherohype.com/movies/719067-pedro-pascal-avengers-doomsday-snl-skit-comparison",
-          "title": "Pedro Pascal’s Most Important Avengers: Doomsday Scene Is Causing Controversy, Here’s Why",
-          "publisher": "SuperHeroHype",
+          "url": "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
+          "title": "\"Super Cupids\": The Fantastic Four and Robert Downey Jr. on Joining the Doomsday Family",
+          "publisher": "Get Your Comic On",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQwohrtHioGtfDqecWPEftZYiR7cxnBsvY_ggz6HBncaOuHNi6oWB16R_IKjQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ0ogyGCsSUBVSRnMWS97yD7hxMIe3nwKhD8sHR0lkDP5vUWMbC6Icp1Valb8"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/pedro-pascal-greeting-robert-downey-233019405.html",
-          "title": "Pedro Pascal’s Greeting With Robert Downey Jr. Drew ‘Creepy’ Comments. A Photographer Had Requested the Kiss.",
-          "publisher": "Yahoo",
+          "url": "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table",
+          "title": "Pedro Pascal Jokes He Made It to Marvel’s “Adults’ Table”",
+          "publisher": "E! News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjtMW2PbVw5aTPS-VFIwCc1OsBUh03eYFN4M8UZOlGpUfmqpTjFN6WOyO9pi4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmOhcCIdgMcUHor0zWHl-ncllrAtxZ_Ghgl8O65LbkRaP7BwCw1q_cG8QlmRo"
         },
         {
-          "url": "https://www.newsbreak.com/daily-shorts-302750305/5076211900134-there-s-nothing-pedro-pascal-loves-more-than-getting-to-fight-with-daddy-robert-on-the-big-screen-in-avengers-doomsday",
-          "title": "There’s nothing Pedro Pascal loves more than getting to fight with Daddy Robert on the big screen in 'Avengers: Doomsday",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/",
+          "title": "Reed Richards actor Pedro Pascal says Marvel would be \"crazy\" not to play off the Mister Fantastic and Doctor Doom comics dynamic in Avengers: Doomsday",
+          "publisher": "GamesRadar+",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREJ0XqF5jAS0wABV__wOwCbQzwVCbJxGbRkUGusB5Y_mg3Nzoa4XUFQxEZTTA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNuwy4kYAAlYbAkkHOwi1Z-7M2WShDo365XH_AJSRFAca9AIXk7U2wYXCR8MA"
         }
       ]
     },
@@ -117,8 +257,8 @@
       "published_at": "2026-12-19T08:10:00Z",
       "related_news_urls": [
         "https://mashable.com/science/moon-phase-today-dec-14-2026",
-        "https://www.mcgoo.com.au/past-half-and-swelling-toward-the-full-moon-moon-phase-today-december-18-2026-waxing-gibbous-69-illuminated-what-to-look-for/",
-        "https://www.primetimer.com/features/december-15-2026-moon-phase-what-to-expect-when-you-look-up-at-the-night-sky"
+        "https://www.theunionstar.com/moon-phase-today-december-14-2026-waxing-crescent-28-illuminated/",
+        "https://www.muscatdaily.com/2026/12/17/moon-reaches-first-quarter-phase-today-showcasing-lunar-craters/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmu9Xb1LxzH_UYv8t8Z7O5rZfWkv7bjILnWwX2urbRf3ewrD1K0UjTfkSEJQ8",
       "image_credit": "Mashable",
@@ -131,18 +271,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmu9Xb1LxzH_UYv8t8Z7O5rZfWkv7bjILnWwX2urbRf3ewrD1K0UjTfkSEJQ8"
         },
         {
-          "url": "https://www.mcgoo.com.au/past-half-and-swelling-toward-the-full-moon-moon-phase-today-december-18-2026-waxing-gibbous-69-illuminated-what-to-look-for/",
-          "title": "Past Half And Swelling Toward The Full Moon — Moon Phase Today (December 18, 2026): Waxing Gibbous, 69% Illuminated — What To Look For?",
-          "publisher": "www.mcgoo.com.au",
+          "url": "https://www.theunionstar.com/moon-phase-today-december-14-2026-waxing-crescent-28-illuminated/",
+          "title": "Moon Phase Today (December 14, 2026): Waxing Crescent — 28% Illuminated",
+          "publisher": "The Union Star",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwQJrrnQ7bVIvQ8vC9Ekg5ZloqM7ev56KG9npCHeSczD46D5xKwTRy_1vJ6Xs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ScMheJh1XWezyj9PG6ys5nECEJ1Iqmf3CV7i33-x6feFV1f5DqPMFF69itc"
         },
         {
-          "url": "https://www.primetimer.com/features/december-15-2026-moon-phase-what-to-expect-when-you-look-up-at-the-night-sky",
-          "title": "December 15, 2026 Moon phase: What to expect when you look up at the night sky",
-          "publisher": "primetimer.com",
+          "url": "https://www.muscatdaily.com/2026/12/17/moon-reaches-first-quarter-phase-today-showcasing-lunar-craters/",
+          "title": "Moon reaches first-quarter phase today, showcasing lunar craters",
+          "publisher": "Muscat Daily",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKSAK75lDLGYNcubuySOrpCifFC7PITIGLVDYcyl3M6hMSN2UfwEo8wnOnVbk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5VF3GkAODe3ddmjnW3bEB2jD1OxTm-iF_G_CCEbou2rtAfHOlDi1oroESSXk"
         }
       ]
     },
@@ -182,41 +322,6 @@
       ]
     },
     {
-      "query": "brisbane bullets",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T07:50:00Z",
-      "related_news_urls": [
-        "https://www.adelaide36ers.com/news/match-preview-solid-sixers-set-for-saturday-shootout",
-        "https://www.brisbanebullets.com.au/news/preview-r13-double-v-adelaide-nz",
-        "https://www.suaralandak.co.id/en/adelaide-brisbane-coaching-change"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb3RLmLGItdBCqObLKLgZ5rVmNWwD4_JkqC0C_IlPvHJ-LG0tbyS-6gqzNvec",
-      "image_credit": "Adelaide 36ers",
-      "news": [
-        {
-          "url": "https://www.adelaide36ers.com/news/match-preview-solid-sixers-set-for-saturday-shootout",
-          "title": "Match Preview: Solid Sixers set for Saturday shootout",
-          "publisher": "Adelaide 36ers",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb3RLmLGItdBCqObLKLgZ5rVmNWwD4_JkqC0C_IlPvHJ-LG0tbyS-6gqzNvec"
-        },
-        {
-          "url": "https://www.brisbanebullets.com.au/news/preview-r13-double-v-adelaide-nz",
-          "title": "Preview | R13 Double v Adelaide, NZ",
-          "publisher": "Brisbane Bullets",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS07oFfCWt2xExDs24lzdOdwPtMNlneGTlfR5Y3T24t-pYeM5ImBMfViv9kWTE"
-        },
-        {
-          "url": "https://www.suaralandak.co.id/en/adelaide-brisbane-coaching-change",
-          "title": "Adelaide 36ers Face Brisbane Test After Gleeson Exit",
-          "publisher": "www.suaralandak.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZSPQAomBfU470bX9Qu8eN1nl6rKXhhBS_TuzBAwz-o-syhQ-XwClUOiQX9E4"
-        }
-      ]
-    },
-    {
       "query": "hila klein",
       "approx_searches": "100+",
       "published_at": "2026-12-19T07:50:00Z",
@@ -248,111 +353,6 @@
           "publisher": "Page Six",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Zk10zbTXQR8ltypHvf0WQjgb7FqdbyOdPkDQMiKwLKjmRe6LmAg8a069X7o"
-        }
-      ]
-    },
-    {
-      "query": "jjk season 4 release date",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T07:40:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/jujutsu-kaisen-season-4-release-trailer/",
-        "https://karlobag.eu/en/entertainment/jujutsu-kaisen-season-4-set-for-october-2027-as-new-voice-cast-and-first-trailer-9zuy7/",
-        "https://screenrant.com/jujutsu-kaisen-season-4-release-date-new-trailer/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjgjNRyALXI1nGi3yNC2j49sdSx3NmeLHfPuLcL_wln2pJtwgkgkA_obBoB4g",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/jujutsu-kaisen-season-4-release-trailer/",
-          "title": "Jujutsu Kaisen Season 4 Officially Confirms October 2027 Release With First Trailer",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjgjNRyALXI1nGi3yNC2j49sdSx3NmeLHfPuLcL_wln2pJtwgkgkA_obBoB4g"
-        },
-        {
-          "url": "https://karlobag.eu/en/entertainment/jujutsu-kaisen-season-4-set-for-october-2027-as-new-voice-cast-and-first-trailer-9zuy7/",
-          "title": "Jujutsu Kaisen Season 4: October 2027 Release",
-          "publisher": "KarloBag.eu",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfO49-N2rqr-Jz_i_K5P1P6OrnUibHTQE28KF4ki_Bljk1SfonqOIWwrwnRN4"
-        },
-        {
-          "url": "https://screenrant.com/jujutsu-kaisen-season-4-release-date-new-trailer/",
-          "title": "Jujutsu Kaisen Season 4 Drops Official Release Date And First Major Look",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOVieUjJy8WKGCB-pcLuSkH4Y1_XtAxf7bdKRRxJm7DztLdAuh7KSL9ga5r7Q"
-        }
-      ]
-    },
-    {
-      "query": "mardi gras 2027",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T07:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/lifestyle/food-drink/articles/2027-mobile-mask-guide-gulf-024941415.html",
-        "https://www.fox10tv.com/2026/12/17/mardi-gras-2027-parade-schedule-mobile-alabama-baldwin-county/",
-        "https://www.journal-topics.com/articles/mobile-an-alabama-getaway/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROjNFZ0oKKd8Mc5vSlLJ44S8eoU2KgOL23myx22ioRZUziKaRgWJJ6UhdO-xI",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/2027-mobile-mask-guide-gulf-024941415.html",
-          "title": "2027 Mobile Mask: Guide to Gulf Coast Mardi Gras now available",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROjNFZ0oKKd8Mc5vSlLJ44S8eoU2KgOL23myx22ioRZUziKaRgWJJ6UhdO-xI"
-        },
-        {
-          "url": "https://www.fox10tv.com/2026/12/17/mardi-gras-2027-parade-schedule-mobile-alabama-baldwin-county/",
-          "title": "Mardi Gras 2027 parade schedule for Mobile Alabama and Baldwin County",
-          "publisher": "FOX10 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa4oP7wQdqoq4BCGcJIX6jzT570PC-iTQ0TMHEiyfemnTMHDDgeG48FU3ELCI"
-        },
-        {
-          "url": "https://www.journal-topics.com/articles/mobile-an-alabama-getaway/",
-          "title": "Mobile: An Alabama Getaway",
-          "publisher": "Journal & Topics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzW0XTvI4MdjPnqfvCVP2AcxFeks_xNwZEqrs1t3dgM9S3KK1d8MK55mSra48"
-        }
-      ]
-    },
-    {
-      "query": "jenna ortega",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T07:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jenna-ortega-r-rated-crime-171715909.html",
-        "https://hyperallergic.com/the-gallerist-is-a-parody-of-itself/",
-        "https://collider.com/jenna-ortega-the-gallerist-removed-from-490-theaters-box-office/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPx8eEHAn1XmtLQAlwFxA2Age0EQXipYzGk8H4Y7WX9VkBhsdCaq-xKvY_FzY",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jenna-ortega-r-rated-crime-171715909.html",
-          "title": "Jenna Ortega’s New R-Rated Crime Thriller Removed From 490 Theaters",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPx8eEHAn1XmtLQAlwFxA2Age0EQXipYzGk8H4Y7WX9VkBhsdCaq-xKvY_FzY"
-        },
-        {
-          "url": "https://hyperallergic.com/the-gallerist-is-a-parody-of-itself/",
-          "title": "\"The Gallerist\" Is a Parody of Itself",
-          "publisher": "Hyperallergic",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdfaJV6O5LYCohgE6wBC05gOibRVY0d5LI3LxTyIPIcFdS43PkrKz8vldMtsY"
-        },
-        {
-          "url": "https://collider.com/jenna-ortega-the-gallerist-removed-from-490-theaters-box-office/",
-          "title": "Jenna Ortega’s New Movie Officially Removed From 490 Theaters in Just 1 Week",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUE544jCYGPR-LtB5swoNPGlhxDPlmNDjGaG38S7P9IpNZLY9f7Yv1XW8lC3M"
         }
       ]
     }
