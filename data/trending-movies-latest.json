@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-19T18:32:24.266959Z",
+  "checked_at": "2026-12-19T19:02:59.635298Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -17,7 +17,7 @@
       "poster": "https://i.ytimg.com/vi/nnliYPIV8PY/hqdefault.jpg",
       "google_trending": true,
       "trend_query": "mr irrelevant",
-      "trend_checked_at": "2026-12-19T18:30:49.592808Z",
+      "trend_checked_at": "2026-12-19T19:01:02.418448Z",
       "trend_published_at": "2026-12-19T18:10:00Z",
       "approx_searches": "2000+"
     },
@@ -33,7 +33,7 @@
       "poster": "https://i.ytimg.com/vi/qxCeBBrjl20/hqdefault.jpg",
       "google_trending": true,
       "trend_query": "mr irrelevant",
-      "trend_checked_at": "2026-12-19T18:30:49.592808Z",
+      "trend_checked_at": "2026-12-19T19:01:02.418448Z",
       "trend_published_at": "2026-12-19T18:10:00Z",
       "approx_searches": "2000+"
     },
@@ -68,22 +68,6 @@
       "trend_checked_at": "2026-12-19T13:01:12.805144Z",
       "trend_published_at": "2026-12-19T12:30:00Z",
       "approx_searches": "10000+"
-    },
-    {
-      "id": "8Mm-N8o3z_c",
-      "title": "Killing Castro",
-      "video_id": "8Mm-N8o3z_c",
-      "video_title": "Killing Castro Trailer #1 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-19T18:39:00Z",
-      "source_url": "https://www.youtube.com/watch?v=8Mm-N8o3z_c",
-      "poster": "https://i.ytimg.com/vi/8Mm-N8o3z_c/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "killing castro",
-      "trend_checked_at": "2026-12-13T04:35:57.319899Z",
-      "trend_published_at": "2026-12-13T04:10:00Z",
-      "approx_searches": "2000+"
     },
     {
       "id": "7kyKxP1G46I",
