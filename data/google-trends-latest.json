@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T09:01:32.766675Z",
+  "checked_at": "2026-12-19T09:30:56.051319Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "rocket launch today",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T08:50:00Z",
+      "related_news_urls": [
+        "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+        "https://www.floridatoday.com/story/tech/science/space/2026/12/18/florida-spacex-rocket-launch-nasa-canaveral-what-time-photos/93284588007/",
+        "https://www.chronicleonline.com/weeklies/levy_county_citizen/lifestyles/spacex-launches-from-cape-as-flights-dwindle-on-space-coast/article_6a155473-c94c-57da-8567-0e3fe7303aa4.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZuFYzWG3INrF-Luwew5drK-oI1jgTALmLbQinMECnc0qWwLh-lKptwA2o6g",
+      "image_credit": "Spaceflight Now",
+      "news": [
+        {
+          "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+          "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+          "publisher": "Spaceflight Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZuFYzWG3INrF-Luwew5drK-oI1jgTALmLbQinMECnc0qWwLh-lKptwA2o6g"
+        },
+        {
+          "url": "https://www.floridatoday.com/story/tech/science/space/2026/12/18/florida-spacex-rocket-launch-nasa-canaveral-what-time-photos/93284588007/",
+          "title": "SpaceX Florida rocket launch: How to share photos of early morning liftoff",
+          "publisher": "Florida Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdXlmZyccExT9EkhlfBflIbL28hap7OzzajN-8H7KJQI3oUX1cRop9bsYw2_4"
+        },
+        {
+          "url": "https://www.chronicleonline.com/weeklies/levy_county_citizen/lifestyles/spacex-launches-from-cape-as-flights-dwindle-on-space-coast/article_6a155473-c94c-57da-8567-0e3fe7303aa4.html",
+          "title": "SpaceX launches from Cape as flights dwindle on Space Coast",
+          "publisher": "chronicleonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrqTA6roMgWjco6sPmsvaGBhyfZw5qqYYXTVFD1VTJFQjP__ENktbvU95khk0"
+        }
+      ]
+    },
+    {
+      "query": "kathryn newton",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T08:50:00Z",
+      "related_news_urls": [
+        "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
+        "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
+        "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
+          "title": "Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM"
+        },
+        {
+          "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
+          "title": "Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYzBlMKZmJhM91Zwj3O62lD7G9_7bkQhYfdcejY3WANxJl8_rRi6YueIJMoZU"
+        },
+        {
+          "url": "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/",
+          "title": "Deadline Hollywood. LISA · SaWaDiKa. Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
     {
       "query": "spacex",
       "approx_searches": "100+",
@@ -48,7 +118,7 @@
       "related_news_urls": [
         "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
         "https://people.com/scarlett-johansson-talks-ray-gunn-songs-12382780",
-        "https://www.thenews.com.pk/latest/1428214-scarlett-johansson-makes-surprising-revelation-about-singing-too-much-to-ask-in-new-movie"
+        "https://www.upi.com/Entertainment_News/Movies/2026/12/18/scarlett-johansson-ray-gunn-netflix-interview/6341796336567/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnxP9o7taiQyQjlZvlWnPq-CckfcO_sZQ3gH9vcNNUAyNUrCJoYi3eZReOXhs",
       "image_credit": "Variety",
@@ -68,11 +138,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD153qZ3X_SeWFbMpHRYByPxNXLtZJ_aUJxM7qtw0cVUdYu7nRdoGn_JmCGAE"
         },
         {
-          "url": "https://www.thenews.com.pk/latest/1428214-scarlett-johansson-makes-surprising-revelation-about-singing-too-much-to-ask-in-new-movie",
-          "title": "Scarlett Johansson makes surprising revelation about singing 'Too Much to Ask' in new movie",
-          "publisher": "The News International",
+          "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/18/scarlett-johansson-ray-gunn-netflix-interview/6341796336567/",
+          "title": "Scarlett Johansson: Recording 'Ray Gunn' songs was 'exposing'",
+          "publisher": "upi",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1mwS9kkVAYv6mpeMSG_8LGnPt2OZLNYE0l3ozEOq9rrMqrhVgwi6Iy-48IY4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMxdrDZZqE-u5J2GCaUHGAZoinrR0s7zi5O0oJOM2qbJ41rMJ86bED_rFGP3c"
         }
       ]
     },
@@ -81,26 +151,26 @@
       "approx_searches": "200+",
       "published_at": "2026-12-19T08:20:00Z",
       "related_news_urls": [
-        "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
-        "https://cwibc.co.id/en/rohit-sharma-21000-runs",
+        "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/rohit-sharma-on-verge-of-huge-record-can-become-1st-india-to-achieve-this-feat-12484729",
+        "https://www.aninews.in/news/sports/cricket/ind-vs-sl-3rd-odi-rohit-eyes-21000-intl-runs-virat-aims-to-end-year-on-high20261219090207/",
         "https://www.outlookindia.com/sports/cricket/rohit-sharma-400-odi-sixes-record-india-vs-sri-lanka-3rd-odi"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNAASZZMBI9vns7dDoJjT6DoSkwS0tCiRrosVpADgXsLD9aCPPCUBNErWC3l0",
-      "image_credit": "The Times of India",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVB10MMTFF_krH2M-US9HGoN5QXuUDogMg6b2QouSQKTQAdNx1pBSbeTbzCHQ",
+      "image_credit": "NDTV Sports",
       "news": [
         {
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
-          "title": "History beckons! Rohit Sharma eyes record no Indian has ever achieved",
-          "publisher": "The Times of India",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/rohit-sharma-on-verge-of-huge-record-can-become-1st-india-to-achieve-this-feat-12484729",
+          "title": "Rohit Sharma On Verge Of Huge Record, Can Become 1st India To Achieve This Feat",
+          "publisher": "NDTV Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNAASZZMBI9vns7dDoJjT6DoSkwS0tCiRrosVpADgXsLD9aCPPCUBNErWC3l0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVB10MMTFF_krH2M-US9HGoN5QXuUDogMg6b2QouSQKTQAdNx1pBSbeTbzCHQ"
         },
         {
-          "url": "https://cwibc.co.id/en/rohit-sharma-21000-runs",
-          "title": "Rohit Sharma Chases 21000 Runs in Ahmedabad ODI",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.aninews.in/news/sports/cricket/ind-vs-sl-3rd-odi-rohit-eyes-21000-intl-runs-virat-aims-to-end-year-on-high20261219090207/",
+          "title": "IND vs SL, 3rd ODI: Rohit eyes 21,000 int'l runs; Virat aims to end year on high",
+          "publisher": "ANI News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJszyMpJ-MxiPVNrYQxQc0hhtwz48qkr_0mhkOw0mwsHRZIztWkgXnVTu0lYE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSY_f1F36YnzMcO9PDp7ckesBZsq6AG2Q4rFDJSXx_i9y4BdWzTeQbvTd-LW5o"
         },
         {
           "url": "https://www.outlookindia.com/sports/cricket/rohit-sharma-400-odi-sixes-record-india-vs-sri-lanka-3rd-odi",
@@ -116,20 +186,13 @@
       "approx_searches": "100+",
       "published_at": "2026-12-19T08:20:00Z",
       "related_news_urls": [
-        "https://bleedingcool.com/comics/image-comics-full-official-march-2027-solicits-and-solicitations/",
         "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
-        "https://icv2.com/articles/news/view/64133/invincible-reprints-collections-more"
+        "https://icv2.com/articles/news/view/64133/invincible-reprints-collections-more",
+        "https://demokratis.co.id/en/skybound-invincible-month-releases"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnSV_12XuGCvPM7u_cj-7upNRJPS_ibHjh88xdVZDAK0NyFMlXVBFWq30OGsg",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSBM5ytzkLEn2Xw3zVPUSZzYwcHne2yRjxOIbm4aI8dJ1cfvcjqwjbyFgTucU",
       "image_credit": "Bleeding Cool News",
       "news": [
-        {
-          "url": "https://bleedingcool.com/comics/image-comics-full-official-march-2027-solicits-and-solicitations/",
-          "title": "Image Comics Full Official March 2027 Solicits And Solicitations",
-          "publisher": "Bleeding Cool News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnSV_12XuGCvPM7u_cj-7upNRJPS_ibHjh88xdVZDAK0NyFMlXVBFWq30OGsg"
-        },
         {
           "url": "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
           "title": "Image Comics Get 44 Invincible Variant Covers Throughout March 2027",
@@ -143,16 +206,23 @@
           "publisher": "ICv2",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdFLYYo70RciKXwt3OmiP5qpShRbp4RVxBkV4Nppx-Z66GeQNeQRWAk8_jiL4"
+        },
+        {
+          "url": "https://demokratis.co.id/en/skybound-invincible-month-releases",
+          "title": "Skybound Expands Invincible Month With New Comics and Collections",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVBhfOXylhd8cJnnXQrrW9Ptosfq3CZSfaFi-nS43i6y8DzN-X4rXNA-hnWo"
         }
       ]
     },
     {
-      "query": "ind vs sl",
-      "approx_searches": "5000+",
+      "query": "sl vs ind",
+      "approx_searches": "10000+",
       "published_at": "2026-12-19T08:10:00Z",
       "related_news_urls": [
         "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
-        "https://sports.yahoo.com/cricket/articles/india-vs-sri-lanka-3rd-063909101.html",
+        "https://www.foxsports.com/articles/soccer/india-wins-the-toss-and-will-bowl-against-sri-lanka-in-deciding-cricket-odi-match",
         "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho",
@@ -166,11 +236,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho"
         },
         {
-          "url": "https://sports.yahoo.com/cricket/articles/india-vs-sri-lanka-3rd-063909101.html",
-          "title": "India vs Sri Lanka 3rd ODI 2026: Schedule, Date, Time, Playing XI, Live Score and Series Decider",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.foxsports.com/articles/soccer/india-wins-the-toss-and-will-bowl-against-sri-lanka-in-deciding-cricket-odi-match",
+          "title": "India wins the toss and will bowl against Sri Lanka in deciding cricket ODI match",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9Me9fNlqM8bHAAcQiILkq49xxKUPe2UBMXJUGEe5kMOaA4svZIEaEmG0kYbM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnRw3_MsNi3h37UNPQPJPzijCOZK0W-dC4-gT5NTxRXeSfjRSlouIyrH0zV18"
         },
         {
           "url": "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html",
@@ -183,22 +253,22 @@
     },
     {
       "query": "snow storm weather forecast",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-19T08:10:00Z",
       "related_news_urls": [
-        "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+        "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
         "https://www.bostonglobe.com/2026/12/16/metro/new-england-christmas-week-travel-forecast/",
-        "https://www.fox9.com/weather/upper-midwest-winter-storm-timeline-christmas-week-2026"
+        "https://www.washingtonpost.com/weather/2026/12/18/what-we-know-about-storm-system-brewing-ahead-christmas/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8",
       "image_credit": "FOX Weather",
       "news": [
         {
-          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
-          "title": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow",
+          "url": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
+          "title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding",
           "publisher": "FOX Weather",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8"
         },
         {
           "url": "https://www.bostonglobe.com/2026/12/16/metro/new-england-christmas-week-travel-forecast/",
@@ -208,46 +278,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYsuglZW0QhXLW93SSzB2xsHOA7AhDr3cpqgHjSRqN56e3lT9I6RvKqG1wCFs"
         },
         {
-          "url": "https://www.fox9.com/weather/upper-midwest-winter-storm-timeline-christmas-week-2026",
-          "title": "Winter storm timeline: Snow looks likely next week, but don’t believe the hype yet",
-          "publisher": "FOX 9 Minneapolis-St. Paul",
+          "url": "https://www.washingtonpost.com/weather/2026/12/18/what-we-know-about-storm-system-brewing-ahead-christmas/",
+          "title": "What we know about a storm system brewing ahead of Christmas",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaWKNlOLg7X3ArYhvO14lXEUjopIOa8_w5UlHQUQ-FN3mWQuU5hICKqarnd2c"
-        }
-      ]
-    },
-    {
-      "query": "pedro pascal",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T08:10:00Z",
-      "related_news_urls": [
-        "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
-        "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table",
-        "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ0ogyGCsSUBVSRnMWS97yD7hxMIe3nwKhD8sHR0lkDP5vUWMbC6Icp1Valb8",
-      "image_credit": "Get Your Comic On",
-      "news": [
-        {
-          "url": "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
-          "title": "\"Super Cupids\": The Fantastic Four and Robert Downey Jr. on Joining the Doomsday Family",
-          "publisher": "Get Your Comic On",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ0ogyGCsSUBVSRnMWS97yD7hxMIe3nwKhD8sHR0lkDP5vUWMbC6Icp1Valb8"
-        },
-        {
-          "url": "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table",
-          "title": "Pedro Pascal Jokes He Made It to Marvel’s “Adults’ Table”",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmOhcCIdgMcUHor0zWHl-ncllrAtxZ_Ghgl8O65LbkRaP7BwCw1q_cG8QlmRo"
-        },
-        {
-          "url": "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/",
-          "title": "Reed Richards actor Pedro Pascal says Marvel would be \"crazy\" not to play off the Mister Fantastic and Doctor Doom comics dynamic in Avengers: Doomsday",
-          "publisher": "GamesRadar+",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNuwy4kYAAlYbAkkHOwi1Z-7M2WShDo365XH_AJSRFAca9AIXk7U2wYXCR8MA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKcp8EptvTFb55AnSdmuMqUSKnpdiqdxyE6K4Nj0qpxi_o61HJKnBDE6JNjRQ"
         }
       ]
     },
@@ -287,72 +322,37 @@
       ]
     },
     {
-      "query": "snowfall",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T08:00:00Z",
+      "query": "pedro pascal",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T08:10:00Z",
       "related_news_urls": [
-        "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
-        "https://www.seattletimes.com/seattle-news/seattle-weather-a-glimpse-of-snow-this-weekend-is-possible/",
-        "https://www.oregonlive.com/weather/2026/12/atmospheric-river-will-bring-weekend-of-relentless-rain.html"
+        "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
+        "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table",
+        "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeHk6zfsNDBEVdQbz3M21YHM1HETyTbnz0K68yGBnqaO9UFHAqEhIRzAbyE8U",
-      "image_credit": "The Weather Channel",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ0ogyGCsSUBVSRnMWS97yD7hxMIe3nwKhD8sHR0lkDP5vUWMbC6Icp1Valb8",
+      "image_credit": "Get Your Comic On",
       "news": [
         {
-          "url": "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
-          "title": "Heavy rain, snow to hit Pacific Northwest this weekend",
-          "publisher": "The Weather Channel",
+          "url": "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
+          "title": "\"Super Cupids\": The Fantastic Four and Robert Downey Jr. on Joining the Doomsday Family",
+          "publisher": "Get Your Comic On",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeHk6zfsNDBEVdQbz3M21YHM1HETyTbnz0K68yGBnqaO9UFHAqEhIRzAbyE8U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ0ogyGCsSUBVSRnMWS97yD7hxMIe3nwKhD8sHR0lkDP5vUWMbC6Icp1Valb8"
         },
         {
-          "url": "https://www.seattletimes.com/seattle-news/seattle-weather-a-glimpse-of-snow-this-weekend-is-possible/",
-          "title": "Seattle weather: A glimpse of snow this weekend is possible",
-          "publisher": "The Seattle Times",
+          "url": "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table",
+          "title": "Pedro Pascal Jokes He Made It to Marvel’s “Adults’ Table”",
+          "publisher": "E! News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2imgUMkJRhJyGj1fn69nFv-jcI-yDW0Eq8lyHgroVFrWylUijYSjK7Lzgb60"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmOhcCIdgMcUHor0zWHl-ncllrAtxZ_Ghgl8O65LbkRaP7BwCw1q_cG8QlmRo"
         },
         {
-          "url": "https://www.oregonlive.com/weather/2026/12/atmospheric-river-will-bring-weekend-of-relentless-rain.html",
-          "title": "Atmospheric river to drench western Oregon this weekend",
-          "publisher": "OregonLive.com",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/",
+          "title": "Reed Richards actor Pedro Pascal says Marvel would be \"crazy\" not to play off the Mister Fantastic and Doctor Doom comics dynamic in Avengers: Doomsday",
+          "publisher": "GamesRadar+",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-2kOU5R-VSnOFrIOok0jSOSsOvJeoAaC9MHlE3tNOtIg3lSBuns_Nd11ysg"
-        }
-      ]
-    },
-    {
-      "query": "hila klein",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T07:50:00Z",
-      "related_news_urls": [
-        "https://www.complex.com/pop-culture/a/treyalston/tamara-joseph-ethan-klein-post-livestream-texts",
-        "https://www.rollingstone.com/culture/culture-news/h3-podcast-ethan-klein-affair-intern-details-1235677107/",
-        "https://pagesix.com/2026/12/17/celebrity-news/ethan-kleins-estranged-wife-shows-disgraced-youtuber-what-hes-missing-after-mistress-reveals-identity/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtg_zr00ZAi2zUf5BwHZqnzX59EoZyT2SbBacT8s3tjzEFmf6LRrtJawdEPOg",
-      "image_credit": "Complex",
-      "news": [
-        {
-          "url": "https://www.complex.com/pop-culture/a/treyalston/tamara-joseph-ethan-klein-post-livestream-texts",
-          "title": "Tamara Joseph Fires Back at Ethan Klein After He Leaks Alleged Sexts",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtg_zr00ZAi2zUf5BwHZqnzX59EoZyT2SbBacT8s3tjzEFmf6LRrtJawdEPOg"
-        },
-        {
-          "url": "https://www.rollingstone.com/culture/culture-news/h3-podcast-ethan-klein-affair-intern-details-1235677107/",
-          "title": "Ethan Klein Speaks Out in Deleted Livestream After ‘H3’ Ex-Intern Confirms Affair",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdg-4DXi8O26_qukqjvc4hSpL4L8qvGW_YgzrAkQtEOhhoE6W_4J-wxLH76Zc"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/17/celebrity-news/ethan-kleins-estranged-wife-shows-disgraced-youtuber-what-hes-missing-after-mistress-reveals-identity/",
-          "title": "Ethan Klein's estranged wife shows disgraced YouTuber what he's missing after mistress reveals identity",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Zk10zbTXQR8ltypHvf0WQjgb7FqdbyOdPkDQMiKwLKjmRe6LmAg8a069X7o"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNuwy4kYAAlYbAkkHOwi1Z-7M2WShDo365XH_AJSRFAca9AIXk7U2wYXCR8MA"
         }
       ]
     }
