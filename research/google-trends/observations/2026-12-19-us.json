@@ -3,27 +3,264 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T10:30:56.878169Z",
+  "checked_at": "2026-12-19T11:01:11.117267Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "venezuelan oil shipments to china",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T10:40:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-18/china-bound-tankers-with-venezuelan-oil-southeast-asia-nicolas-maduro",
+        "https://theprint.in/world/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/3130595/",
+        "https://oilprice.com/Latest-Energy-News/World-News/China-Bound-Tankers-Carrying-13-Million-Barrels-of-Venezuelan-Oil-Make-U-Turn.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgc3ZNJksqRNbup1Zdlh3cBbXLP9izsQoXgpCRax03EdpKOn8QxZV_6sXvRhE",
+      "image_credit": "Bloomberg",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-bound-tankers-with-venezuelan-oil-southeast-asia-nicolas-maduro",
+          "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgc3ZNJksqRNbup1Zdlh3cBbXLP9izsQoXgpCRax03EdpKOn8QxZV_6sXvRhE"
+        },
+        {
+          "url": "https://theprint.in/world/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/3130595/",
+          "title": "China-bound tankers with Venezuelan oil pivot to Southeast Asia",
+          "publisher": "ThePrint",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeObOM1CwbCQMFYcSfszk2Nhc1sHMhczH-CdtTqP7wLAL8SdRCdzDQo7O24L8"
+        },
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Bound-Tankers-Carrying-13-Million-Barrels-of-Venezuelan-Oil-Make-U-Turn.html",
+          "title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn",
+          "publisher": "Crude Oil Prices Today | OilPrice.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm7zmGEgnIBRHAkKZvyo_SFXbmsi5OAZY-rNtKePkmgJStxVhABFh8VgVMfDg"
+        }
+      ]
+    },
+    {
+      "query": "earthquake now",
+      "approx_searches": "50000+",
+      "published_at": "2026-12-19T10:30:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
+        "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+        "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLVItqyBMxluayD1hvvWPLYNnV_psebyjY1ruBscSayEG_t3ZJ958hpG41CfY",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
+          "title": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLVItqyBMxluayD1hvvWPLYNnV_psebyjY1ruBscSayEG_t3ZJ958hpG41CfY"
+        },
+        {
+          "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+          "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrAOTmLdZiOITgH-TfQRi97DLIk8brq7LHqb_tUbV5QB_rRLcAQyrPrE0Vubw"
+        },
+        {
+          "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
+          "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8fxG37kPcuvXN1SZ-OjYfynhsKUGOjzFyAgUMsnIzbwS-87bwnrO0_XwsYBg"
+        }
+      ]
+    },
+    {
+      "query": "earthquake",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-19T10:30:00Z",
+      "related_news_urls": [
+        "https://www.ksbw.com/article/magnitude-39-earthquake-rattles-southern-big-sur/74745344",
+        "https://www.sfchronicle.com/earthquakes/article/magnitude-4-2-earthquake-strikes-monterey-county-22587375.php",
+        "https://www.sanluisobispo.com/news/local/article318624498.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWh6O-1rN_vjaIayTSavM34M3cb7ZMS7l_wCgS2igawQFYv5IB1r0kcB202s",
+      "image_credit": "KSBW",
+      "news": [
+        {
+          "url": "https://www.ksbw.com/article/magnitude-39-earthquake-rattles-southern-big-sur/74745344",
+          "title": "Magnitude 3.9 earthquake rattles southern Big Sur",
+          "publisher": "KSBW",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWh6O-1rN_vjaIayTSavM34M3cb7ZMS7l_wCgS2igawQFYv5IB1r0kcB202s"
+        },
+        {
+          "url": "https://www.sfchronicle.com/earthquakes/article/magnitude-4-2-earthquake-strikes-monterey-county-22587375.php",
+          "title": "Magnitude 3.9 earthquake strikes Monterey County",
+          "publisher": "San Francisco Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvgrdB5_uC33QXTYIC56x0yXotcRPb8iONhRKs7QVjYS-WUtBhn6Lh8tZhyUc"
+        },
+        {
+          "url": "https://www.sanluisobispo.com/news/local/article318624498.html",
+          "title": "Early morning earthquake rattles Central Coast. Did you feel it?",
+          "publisher": "San Luis Obispo Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSdVqDe_WAU6RynIYhkXDQrSF3TyzvmFb-1yxS1KwqCaQYsiNnpJnHHdLwGXY"
+        }
+      ]
+    },
+    {
+      "query": "earthquake los angeles",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-19T10:30:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+        "https://www.latimes.com/california/story/2026-12-15/how-to-prepare-for-next-big-la-earthquake-everything-you-need-to-know",
+        "https://www.yahoo.com/news/weather-news/articles/series-earthquakes-shake-california-along-224031708.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+          "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-15/how-to-prepare-for-next-big-la-earthquake-everything-you-need-to-know",
+          "title": "How to prepare for the next big L.A. earthquake: Everything you need to know",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuhmHOKr3Zqiv1xNTXFgImOkhbZUDro6Bk5-7MBgI-uB6MzmjcV08dERBpkwo"
+        },
+        {
+          "url": "https://www.yahoo.com/news/weather-news/articles/series-earthquakes-shake-california-along-224031708.html",
+          "title": "Series of earthquakes shake California right along San Andreas Fault",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV-71ifoDgjjGpk_J8cm7b_Ek0IbOEF9krxeiu5HQwX0Jk0OgHoHqCFK8A6-E"
+        }
+      ]
+    },
+    {
+      "query": "earthquake simi valley",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T10:30:00Z",
+      "related_news_urls": [
+        "https://cedarnews.net/newstasks/1305776/m3-6-earthquake-strikes-near-simi-valley-ca/",
+        "https://www.volcanodiscovery.com/earthquakes/news/452289/Small-magnitude-36-tremor-reported-6-miles-northeast-of-Simi-Valley-California-United-States.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc9WQ2VTXtYdWp0IjbNcD8S1UbfFyZmTkf3mX4SJ9hErW2GM6LsgH6u9quLxk",
+      "image_credit": "cedarnews.net",
+      "news": [
+        {
+          "url": "https://cedarnews.net/newstasks/1305776/m3-6-earthquake-strikes-near-simi-valley-ca/",
+          "title": "M3.6 earthquake strikes near Simi Valley, CA",
+          "publisher": "cedarnews.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc9WQ2VTXtYdWp0IjbNcD8S1UbfFyZmTkf3mX4SJ9hErW2GM6LsgH6u9quLxk"
+        },
+        {
+          "url": "https://www.volcanodiscovery.com/earthquakes/news/452289/Small-magnitude-36-tremor-reported-6-miles-northeast-of-Simi-Valley-California-United-States.html",
+          "title": "Small magnitude-3.6 tremor reported 6 miles northeast of Simi Valley, California, United States",
+          "publisher": "Volcano Discovery",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSug3PYYV-BHTDjUHTkPGLp1JHecoRWjYrN4Okqpomf9vii-QwuZaVOAN-hdSM"
+        }
+      ]
+    },
+    {
+      "query": "earthquake now near los angeles, ca",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T10:30:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+        "https://www.volcanodiscovery.com/earthquakes/quake-info/23865891/mag1quake-Dec-19-2026-24-km-SSW-of-Frazier-Park-CA.html",
+        "https://www.volcanodiscovery.com/earthquakes/quake-info/23865892/mag1quake-Dec-19-2026-0-km-N-of-Redwood-Valley-CA.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+          "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0"
+        },
+        {
+          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23865891/mag1quake-Dec-19-2026-24-km-SSW-of-Frazier-Park-CA.html",
+          "title": "Minor mag. 1.2 earthquake - Ventura County, 26 mi northwest of Valencia, Los Angeles County, California, United States, on Friday, Dec 18, 2026, at 10:02 pm (GMT -8)",
+          "publisher": "Volcano Discovery",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT3ZIU7PjAy7G-w6puzbz3iSxqgaOZoFyh6u1uMYhjYzxMNzSKOHAxkf9gPiY"
+        },
+        {
+          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23865892/mag1quake-Dec-19-2026-0-km-N-of-Redwood-Valley-CA.html",
+          "title": "Minor mag. 1.5 earthquake - 0 km N of Redwood Valley, CA, on Friday, Dec 18, 2026, at 10:02 pm (GMT -8)",
+          "publisher": "Volcano Discovery",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNp6_0Ff4fBTPu3549b65kalvd2H4RQZ5quZfcsjaky4ei7evtxoXzKeg-anw"
+        }
+      ]
+    },
+    {
+      "query": "eileen gu",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T10:20:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk",
+        "https://www.nytimes.com/athletic/7867713/2026/12/17/eileen-gu-jacky-liang-death-backlash-china/",
+        "https://sports.yahoo.com/olympics/articles/winter-olympics-star-eileen-gu-163611552.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1oQZpdomUsF8YwTysVIPBk_ud4-Gl3nNcwm9CYL_HtZ8VmnytqhjaJeH27Us",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk",
+          "title": "Support for Eileen Gu sours in China over response to Jacky Liang’s killing",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1oQZpdomUsF8YwTysVIPBk_ud4-Gl3nNcwm9CYL_HtZ8VmnytqhjaJeH27Us"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7867713/2026/12/17/eileen-gu-jacky-liang-death-backlash-china/",
+          "title": "Eileen Gu, the death of Jacky Liang, and a social media backlash in China - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hDMCe7VLf3yPpWeYjGR3vmqooWwxh1YlWIrmCUXfHt1e0KOILE19rdlFTMk"
+        },
+        {
+          "url": "https://sports.yahoo.com/olympics/articles/winter-olympics-star-eileen-gu-163611552.html",
+          "title": "Winter Olympics Star Eileen Gu Is Facing 'Boycott' In China",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-JNviJCqoStAnyNJTohEnKkyiB9B5tS_Fxn8Gw64cPHvPYwQ-fGVPRxrlXrI"
+        }
+      ]
+    },
     {
       "query": "dc judge comey indictment dispute",
       "approx_searches": "100+",
       "published_at": "2026-12-19T10:10:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/18/politics/justice-department-comey-shift-blame-failed-indictment",
+        "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
         "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
         "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcHWq9vXWYkO2aHIZRGi6AZxJeJjWoWKoIZNP6lA0PcZrTQ7PoIiNZUpnvXmI",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYU6VZ-HbUYMdbMvHZQvCau9__xPYnO7KtX61VKb6otj9xcEWiSvYORGmWM_Q",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/18/politics/justice-department-comey-shift-blame-failed-indictment",
-          "title": "Justice Department shifts blame for why judge was never informed of its latest failed Comey indictment",
-          "publisher": "CNN",
+          "url": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
+          "title": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcHWq9vXWYkO2aHIZRGi6AZxJeJjWoWKoIZNP6lA0PcZrTQ7PoIiNZUpnvXmI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYU6VZ-HbUYMdbMvHZQvCau9__xPYnO7KtX61VKb6otj9xcEWiSvYORGmWM_Q"
         },
         {
           "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
@@ -42,8 +279,43 @@
       ]
     },
     {
+      "query": "lax airport ground stop",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-19T09:50:00Z",
+      "related_news_urls": [
+        "https://abc7.com/post/lax-ground-stop-partial-radar-outage-prompts-faa-issue-los-angeles-international-airport/20177229/",
+        "https://www.reuters.com/world/us/faa-imposes-ground-stop-los-angeles-airport-over-radar-outage-2026-12-19/",
+        "https://www.latimes.com/california/story/2026-12-18/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsVc__fPiq-ORL6-p3uVoGjSPu-ukpOKb5Gzpb7J_0vIntILiY8UYOhlYA4rU",
+      "image_credit": "ABC7 Los Angeles",
+      "news": [
+        {
+          "url": "https://abc7.com/post/lax-ground-stop-partial-radar-outage-prompts-faa-issue-los-angeles-international-airport/20177229/",
+          "title": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsVc__fPiq-ORL6-p3uVoGjSPu-ukpOKb5Gzpb7J_0vIntILiY8UYOhlYA4rU"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/faa-imposes-ground-stop-los-angeles-airport-over-radar-outage-2026-12-19/",
+          "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbNWVA0yHnHpo_zFZQax64UsW2kAYqJuSXK0R8D7-xoRdEzraPSRoZRxS9lQE"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-18/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue",
+          "title": "FAA lifts partial ground stop at LAX after reported radar issue",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT13Xz975IlYp2BxKRsA2ao4pyGfTfwc25qktY95H_e9JoWuBEWLbBTr8ovTOY"
+        }
+      ]
+    },
+    {
       "query": "saturday night live timothee chalamet / charli xcx",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-19T09:40:00Z",
       "related_news_urls": [
         "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-19-christmas-episode",
@@ -73,286 +345,6 @@
           "publisher": "TVLine",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRNWoUMV25efucPSCyeASeQcpDouzkFfTO_6N2nroPDY3hW0a-zTNg97H1bj0"
-        }
-      ]
-    },
-    {
-      "query": "stranger things",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T09:40:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/",
-        "https://cwibc.co.id/en/welcome-derry-stranger-things-horror",
-        "https://demokratis.co.id/en/stranger-things-fantasy-expansion"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnzfQJ8wR_6PB-e6Lp9V5d3HPoiDeOOL2Va1PHD6e0Jv_-nY6ekO67o_SfwLY",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/",
-          "title": "HBO’s Best Stephen King Adaptation Highlights What Stranger Things Was Missing",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnzfQJ8wR_6PB-e6Lp9V5d3HPoiDeOOL2Va1PHD6e0Jv_-nY6ekO67o_SfwLY"
-        },
-        {
-          "url": "https://cwibc.co.id/en/welcome-derry-stranger-things-horror",
-          "title": "Welcome to Derry Embraces Horror Stranger Things Avoided",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5CReGYf4xd64Lc3nk_JD1ybp8pK6IM73bqDg2IGxAOyAnoGPT59mVSyjZXOw"
-        },
-        {
-          "url": "https://demokratis.co.id/en/stranger-things-fantasy-expansion",
-          "title": "Stranger Things Ends as Derry and Magic Expand Fantasy Entertainment",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5CReGYf4xd64Lc3nk_JD1ybp8pK6IM73bqDg2IGxAOyAnoGPT59mVSyjZXOw"
-        }
-      ]
-    },
-    {
-      "query": "spacex launch today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T09:20:00Z",
-      "related_news_urls": [
-        "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-        "https://www.floridatoday.com/story/tech/science/space/2026/12/18/florida-spacex-rocket-launch-nasa-canaveral-what-time-photos/93284588007/",
-        "https://news.az/news/why-elon-musks-spacex-is-launching-sat-ellites-for-jeff-bezos-starlink-rival"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZuFYzWG3INrF-Luwew5drK-oI1jgTALmLbQinMECnc0qWwLh-lKptwA2o6g",
-      "image_credit": "Spaceflight Now",
-      "news": [
-        {
-          "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-          "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
-          "publisher": "Spaceflight Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZuFYzWG3INrF-Luwew5drK-oI1jgTALmLbQinMECnc0qWwLh-lKptwA2o6g"
-        },
-        {
-          "url": "https://www.floridatoday.com/story/tech/science/space/2026/12/18/florida-spacex-rocket-launch-nasa-canaveral-what-time-photos/93284588007/",
-          "title": "SpaceX Florida rocket launch: How to share photos of early morning liftoff",
-          "publisher": "Florida Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdXlmZyccExT9EkhlfBflIbL28hap7OzzajN-8H7KJQI3oUX1cRop9bsYw2_4"
-        },
-        {
-          "url": "https://news.az/news/why-elon-musks-spacex-is-launching-sat-ellites-for-jeff-bezos-starlink-rival",
-          "title": "Why Elon Musk’s SpaceX is launching satellites for Jeff Bezos’ Starlink rival",
-          "publisher": "Latest news from Azerbaijan",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSktqBr9qeVJcnESHL1NraleG89Xy2970-gGUkkWtM5n0dbkXjf2mNFctDZk1A"
-        }
-      ]
-    },
-    {
-      "query": "icc",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T09:10:00Z",
-      "related_news_urls": [
-        "https://www.icc-cricket.com/news/nepal-confirm-cwc27-qualifier-berth-with-win-over-namibia",
-        "https://risingnepaldaily.com/news/89952",
-        "https://www.namibian.com.na/qualified-namibia-aim-to-finish-in-style/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPgG13bSci5D_AOudHOF20NMuP1DiR_krOSUNB2nLHlO9_XmHQddjsMaQUXLU",
-      "image_credit": "ICC",
-      "news": [
-        {
-          "url": "https://www.icc-cricket.com/news/nepal-confirm-cwc27-qualifier-berth-with-win-over-namibia",
-          "title": "Nepal confirm CWC27 Qualifier berth with win over Namibia",
-          "publisher": "ICC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPgG13bSci5D_AOudHOF20NMuP1DiR_krOSUNB2nLHlO9_XmHQddjsMaQUXLU"
-        },
-        {
-          "url": "https://risingnepaldaily.com/news/89952",
-          "title": "Nepal improves in ICC ODI rankings",
-          "publisher": "The Rising Nepal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6vejJo0Xfo0ZqTdPo2gi5fy1ZNCDsQE9wGR_a92aZwEVe16GGrZbSFrFcwkM"
-        },
-        {
-          "url": "https://www.namibian.com.na/qualified-namibia-aim-to-finish-in-style/",
-          "title": "Qualified Namibia aim to finish in style",
-          "publisher": "The Namibian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOvL5jyQHhdrjnOQgB1yXYc_1j7tjU6MVREcmHj9OWH3cQgwBLdYGexLRSIH8"
-        }
-      ]
-    },
-    {
-      "query": "spacex launch",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T08:50:00Z",
-      "related_news_urls": [
-        "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-        "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-        "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s",
-      "image_credit": "Space",
-      "news": [
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-          "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-          "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBOObAQ-DXrQ5WbXqVG0RcT0l1aUJ0bktNjnHL8OiynDLA97fY8UOBlk-V9kQ"
-        },
-        {
-          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
-          "publisher": "Ars Technica",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE"
-        }
-      ]
-    },
-    {
-      "query": "kathryn newton",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T08:50:00Z",
-      "related_news_urls": [
-        "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
-        "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
-        "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
-          "title": "Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM"
-        },
-        {
-          "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
-          "title": "Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYzBlMKZmJhM91Zwj3O62lD7G9_7bkQhYfdcejY3WANxJl8_rRi6YueIJMoZU"
-        },
-        {
-          "url": "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/",
-          "title": "Deadline Hollywood. LISA · SaWaDiKa. Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "rattle",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T08:30:00Z",
-      "related_news_urls": [
-        "https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs",
-        "https://explainx.ai/blog/anthropic-rattle-verified-rust-like-language-antt-proof-checker-x86-model-research-preview-december-2026",
-        "https://mlq.ai/news/anthropic-open-sources-rattle-a-rust-like-language-for-verified-code/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_24wax-byy9aFKVE1x9Wyc1duLzoSKci4PI56Jjzv3EjEQJRZBs2oIt2ONgM",
-      "image_credit": "The Defiant",
-      "news": [
-        {
-          "url": "https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs",
-          "title": "Anthropic Previews Rattle, a Language Built for Proofs",
-          "publisher": "The Defiant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_24wax-byy9aFKVE1x9Wyc1duLzoSKci4PI56Jjzv3EjEQJRZBs2oIt2ONgM"
-        },
-        {
-          "url": "https://explainx.ai/blog/anthropic-rattle-verified-rust-like-language-antt-proof-checker-x86-model-research-preview-december-2026",
-          "title": "Anthropic Rattle: A Verified Rust-Like Language, AnTT and an x86 Model",
-          "publisher": "explainx.ai",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn662nDKsiXM_6W-HH9oFFw6MlWcH7klsbp8IX0nVsCmIQT4I04e-FvP4GfFQ"
-        },
-        {
-          "url": "https://mlq.ai/news/anthropic-open-sources-rattle-a-rust-like-language-for-verified-code/",
-          "title": "Anthropic's Rattle passes 10,000 stars as a developer finds parser gaps",
-          "publisher": "MLQ.ai",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR_Grfqu9S9od8CjmXQyXFWc3UHfsCxzjun-jnZUL3O7C97dMr1BO0iinaF4k"
-        }
-      ]
-    },
-    {
-      "query": "invincible",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T08:20:00Z",
-      "related_news_urls": [
-        "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
-        "https://icv2.com/articles/news/view/64133/invincible-reprints-collections-more",
-        "https://demokratis.co.id/en/skybound-invincible-month-releases"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSBM5ytzkLEn2Xw3zVPUSZzYwcHne2yRjxOIbm4aI8dJ1cfvcjqwjbyFgTucU",
-      "image_credit": "Bleeding Cool News",
-      "news": [
-        {
-          "url": "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
-          "title": "Image Comics Get 44 Invincible Variant Covers Throughout March 2027",
-          "publisher": "Bleeding Cool News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSBM5ytzkLEn2Xw3zVPUSZzYwcHne2yRjxOIbm4aI8dJ1cfvcjqwjbyFgTucU"
-        },
-        {
-          "url": "https://icv2.com/articles/news/view/64133/invincible-reprints-collections-more",
-          "title": "'Invincible' Reprints, Collections, More",
-          "publisher": "ICv2",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdFLYYo70RciKXwt3OmiP5qpShRbp4RVxBkV4Nppx-Z66GeQNeQRWAk8_jiL4"
-        },
-        {
-          "url": "https://demokratis.co.id/en/skybound-invincible-month-releases",
-          "title": "Skybound Expands Invincible Month With New Comics and Collections",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVBhfOXylhd8cJnnXQrrW9Ptosfq3CZSfaFi-nS43i6y8DzN-X4rXNA-hnWo"
-        }
-      ]
-    },
-    {
-      "query": "sl vs ind",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-19T08:10:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
-        "https://www.foxsports.com/articles/soccer/india-wins-the-toss-and-will-bowl-against-sri-lanka-in-deciding-cricket-odi-match",
-        "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
-          "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/soccer/india-wins-the-toss-and-will-bowl-against-sri-lanka-in-deciding-cricket-odi-match",
-          "title": "India wins the toss and will bowl against Sri Lanka in deciding cricket ODI match",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnRw3_MsNi3h37UNPQPJPzijCOZK0W-dC4-gT5NTxRXeSfjRSlouIyrH0zV18"
-        },
-        {
-          "url": "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html",
-          "title": "Improving Sri Lanka eye big scalp of under-pressure India | Cricket",
-          "publisher": "Hindustan Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2Cb9kKJU-4O6lrAjzGGmoPT5gRmFai3eHneCxbg9uso9DaqQOLAW3o9n5ZcA"
         }
       ]
     }
