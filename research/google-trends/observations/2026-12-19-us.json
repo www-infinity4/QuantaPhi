@@ -3,17 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T11:01:11.117267Z",
+  "checked_at": "2026-12-19T11:31:11.406949Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "william kate leaving christmas lunch",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T11:10:00Z",
+      "related_news_urls": [
+        "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+        "https://people.com/why-prince-george-princess-charlotte-prince-louis-did-not-attend-christmas-lunch-12385750",
+        "https://www.hellomagazine.com/royalty/941622/real-reason-prince-william-kate-middleton-left-buckingham-palace-separate-cars/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe92wv74bt9QUteqHbfW8lUbMiUuTtqE2wIKsxyQU-FeaOrgK8aL2a5n59Xx8",
+      "image_credit": "Town & Country Magazine",
+      "news": [
+        {
+          "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+          "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch",
+          "publisher": "Town & Country Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe92wv74bt9QUteqHbfW8lUbMiUuTtqE2wIKsxyQU-FeaOrgK8aL2a5n59Xx8"
+        },
+        {
+          "url": "https://people.com/why-prince-george-princess-charlotte-prince-louis-did-not-attend-christmas-lunch-12385750",
+          "title": "Why Prince George, Princess Charlotte and Prince Louis Didn’t Attend Grandpa King Charles’ Christmas Lunch",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7XBg78R1xCxC4eIhDNgGS9grCrfRnX7sjzIpv-ag2hrSYyi8jpUOrWhCFQwU"
+        },
+        {
+          "url": "https://www.hellomagazine.com/royalty/941622/real-reason-prince-william-kate-middleton-left-buckingham-palace-separate-cars/",
+          "title": "Is this why Prince William and Princess Kate left King Charles's lunch in separate cars?",
+          "publisher": "HELLO!",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkGTj1CU9BRwR2odVqh02bPJsbKJk_0c8LF2qM9ga2WRwzgMYywH643iTU-Ps"
+        }
+      ]
+    },
+    {
+      "query": "philadelphia phillies",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T10:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mlb/articles/phillies-hander-could-most-affected-150004120.html",
+        "https://www.limapagi.id/en/phillies-nola-contract-lockout",
+        "https://www.si.com/mlb/phillies/onsi/phillies-veteran-pitcher-correctly-not-on-worst-contract-list"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSugNGql3THJWsi8Loa074x0MLe-yqgFtyDXJS0EUIflHzSNlaxFSluV6dN1Vk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/phillies-hander-could-most-affected-150004120.html",
+          "title": "This Phillies Right-Hander Could Be Most Affected By MLB Lockout",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSugNGql3THJWsi8Loa074x0MLe-yqgFtyDXJS0EUIflHzSNlaxFSluV6dN1Vk"
+        },
+        {
+          "url": "https://www.limapagi.id/en/phillies-nola-contract-lockout",
+          "title": "Phillies Face Nola Contract Concerns Amid MLB Lockout",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrEiGJwm_FfoyLPibBBJGoNomNKQJ4tsy2ythqwr48mumbBlUEZXcmn_Lav9k"
+        },
+        {
+          "url": "https://www.si.com/mlb/phillies/onsi/phillies-veteran-pitcher-correctly-not-on-worst-contract-list",
+          "title": "Phillies Veteran Pitcher Correctly Not on Worst Contract List",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwbUGHntQcr9XtB5cRpcxUJcs-JllHXNjN_ZPA_eQc-VGaPF--nL7UOT8l0EQ"
+        }
+      ]
+    },
+    {
       "query": "venezuelan oil shipments to china",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-19T10:40:00Z",
       "related_news_urls": [
         "https://www.bloomberg.com/news/articles/2026-12-18/china-bound-tankers-with-venezuelan-oil-southeast-asia-nicolas-maduro",
-        "https://theprint.in/world/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/3130595/",
-        "https://oilprice.com/Latest-Energy-News/World-News/China-Bound-Tankers-Carrying-13-Million-Barrels-of-Venezuelan-Oil-Make-U-Turn.html"
+        "https://peradaban.id/en/venezuela-oil-china-tanker-rerouting",
+        "https://theprint.in/world/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/3130595/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgc3ZNJksqRNbup1Zdlh3cBbXLP9izsQoXgpCRax03EdpKOn8QxZV_6sXvRhE",
       "image_credit": "Bloomberg",
@@ -26,18 +96,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgc3ZNJksqRNbup1Zdlh3cBbXLP9izsQoXgpCRax03EdpKOn8QxZV_6sXvRhE"
         },
         {
+          "url": "https://peradaban.id/en/venezuela-oil-china-tanker-rerouting",
+          "title": "US Pursues Venezuelan Oil Deals as China Reroutes Tankers",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZyvNnliQ6uE4VZpckILTIWHUuUtBFmv91qy3MRrnp8uQG_80j-XtHBsuxyuA"
+        },
+        {
           "url": "https://theprint.in/world/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/3130595/",
           "title": "China-bound tankers with Venezuelan oil pivot to Southeast Asia",
           "publisher": "ThePrint",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeObOM1CwbCQMFYcSfszk2Nhc1sHMhczH-CdtTqP7wLAL8SdRCdzDQo7O24L8"
-        },
-        {
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Bound-Tankers-Carrying-13-Million-Barrels-of-Venezuelan-Oil-Make-U-Turn.html",
-          "title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn",
-          "publisher": "Crude Oil Prices Today | OilPrice.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm7zmGEgnIBRHAkKZvyo_SFXbmsi5OAZY-rNtKePkmgJStxVhABFh8VgVMfDg"
         }
       ]
     },
@@ -78,95 +148,33 @@
     },
     {
       "query": "earthquake",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-19T10:30:00Z",
       "related_news_urls": [
-        "https://www.ksbw.com/article/magnitude-39-earthquake-rattles-southern-big-sur/74745344",
-        "https://www.sfchronicle.com/earthquakes/article/magnitude-4-2-earthquake-strikes-monterey-county-22587375.php",
-        "https://www.sanluisobispo.com/news/local/article318624498.html"
+        "https://www.nbclosangeles.com/news/earthquakes/simi-valley-earthquake/3984697/",
+        "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html",
+        "https://www.volcanodiscovery.com/earthquakes/quake-info/23866328/mag3quake-Dec-19-2026-Near-Santa-Clarita-United-States.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWh6O-1rN_vjaIayTSavM34M3cb7ZMS7l_wCgS2igawQFYv5IB1r0kcB202s",
-      "image_credit": "KSBW",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbUky74ZqQ6hgyDyv_isNg0dPYoknopH_d8dS3sqVcDPkebHOZ4aPBeMlUqGg",
+      "image_credit": "NBC Los Angeles",
       "news": [
         {
-          "url": "https://www.ksbw.com/article/magnitude-39-earthquake-rattles-southern-big-sur/74745344",
-          "title": "Magnitude 3.9 earthquake rattles southern Big Sur",
-          "publisher": "KSBW",
+          "url": "https://www.nbclosangeles.com/news/earthquakes/simi-valley-earthquake/3984697/",
+          "title": "Early morning earthquake shakes Simi Valley area",
+          "publisher": "NBC Los Angeles",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWh6O-1rN_vjaIayTSavM34M3cb7ZMS7l_wCgS2igawQFYv5IB1r0kcB202s"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbUky74ZqQ6hgyDyv_isNg0dPYoknopH_d8dS3sqVcDPkebHOZ4aPBeMlUqGg"
         },
         {
-          "url": "https://www.sfchronicle.com/earthquakes/article/magnitude-4-2-earthquake-strikes-monterey-county-22587375.php",
-          "title": "Magnitude 3.9 earthquake strikes Monterey County",
-          "publisher": "San Francisco Chronicle",
+          "url": "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html",
+          "title": "3.6 magnitude earthquake strikes near Simi Valley in Southern California, tremors felt across parts of Los Angeles | Hindustan Times",
+          "publisher": "Hindustan Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvgrdB5_uC33QXTYIC56x0yXotcRPb8iONhRKs7QVjYS-WUtBhn6Lh8tZhyUc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFd0wBMGMMG8Gs1rk1E4pBcxWxGO_yOjb4meUrEpZiRFv746QVp7JUUJPvAB8"
         },
         {
-          "url": "https://www.sanluisobispo.com/news/local/article318624498.html",
-          "title": "Early morning earthquake rattles Central Coast. Did you feel it?",
-          "publisher": "San Luis Obispo Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSdVqDe_WAU6RynIYhkXDQrSF3TyzvmFb-1yxS1KwqCaQYsiNnpJnHHdLwGXY"
-        }
-      ]
-    },
-    {
-      "query": "earthquake los angeles",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T10:30:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-        "https://www.latimes.com/california/story/2026-12-15/how-to-prepare-for-next-big-la-earthquake-everything-you-need-to-know",
-        "https://www.yahoo.com/news/weather-news/articles/series-earthquakes-shake-california-along-224031708.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-          "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-12-15/how-to-prepare-for-next-big-la-earthquake-everything-you-need-to-know",
-          "title": "How to prepare for the next big L.A. earthquake: Everything you need to know",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuhmHOKr3Zqiv1xNTXFgImOkhbZUDro6Bk5-7MBgI-uB6MzmjcV08dERBpkwo"
-        },
-        {
-          "url": "https://www.yahoo.com/news/weather-news/articles/series-earthquakes-shake-california-along-224031708.html",
-          "title": "Series of earthquakes shake California right along San Andreas Fault",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV-71ifoDgjjGpk_J8cm7b_Ek0IbOEF9krxeiu5HQwX0Jk0OgHoHqCFK8A6-E"
-        }
-      ]
-    },
-    {
-      "query": "earthquake simi valley",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T10:30:00Z",
-      "related_news_urls": [
-        "https://cedarnews.net/newstasks/1305776/m3-6-earthquake-strikes-near-simi-valley-ca/",
-        "https://www.volcanodiscovery.com/earthquakes/news/452289/Small-magnitude-36-tremor-reported-6-miles-northeast-of-Simi-Valley-California-United-States.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc9WQ2VTXtYdWp0IjbNcD8S1UbfFyZmTkf3mX4SJ9hErW2GM6LsgH6u9quLxk",
-      "image_credit": "cedarnews.net",
-      "news": [
-        {
-          "url": "https://cedarnews.net/newstasks/1305776/m3-6-earthquake-strikes-near-simi-valley-ca/",
-          "title": "M3.6 earthquake strikes near Simi Valley, CA",
-          "publisher": "cedarnews.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc9WQ2VTXtYdWp0IjbNcD8S1UbfFyZmTkf3mX4SJ9hErW2GM6LsgH6u9quLxk"
-        },
-        {
-          "url": "https://www.volcanodiscovery.com/earthquakes/news/452289/Small-magnitude-36-tremor-reported-6-miles-northeast-of-Simi-Valley-California-United-States.html",
-          "title": "Small magnitude-3.6 tremor reported 6 miles northeast of Simi Valley, California, United States",
+          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23866328/mag3quake-Dec-19-2026-Near-Santa-Clarita-United-States.html",
+          "title": "Light mag. 3.6 earthquake - Ventura County, 10.5 mi southwest of Santa Clarita, Los Angeles County, California, United States, on Saturday, Dec 19, 2026, at 02:34 am (GMT -8)",
           "publisher": "Volcano Discovery",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSug3PYYV-BHTDjUHTkPGLp1JHecoRWjYrN4Okqpomf9vii-QwuZaVOAN-hdSM"
@@ -174,13 +182,13 @@
       ]
     },
     {
-      "query": "earthquake now near los angeles, ca",
-      "approx_searches": "200+",
+      "query": "earthquake near me",
+      "approx_searches": "2000+",
       "published_at": "2026-12-19T10:30:00Z",
       "related_news_urls": [
         "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-        "https://www.volcanodiscovery.com/earthquakes/quake-info/23865891/mag1quake-Dec-19-2026-24-km-SSW-of-Frazier-Park-CA.html",
-        "https://www.volcanodiscovery.com/earthquakes/quake-info/23865892/mag1quake-Dec-19-2026-0-km-N-of-Redwood-Valley-CA.html"
+        "https://www.nbclosangeles.com/news/earthquakes/simi-valley-earthquake/3984697/",
+        "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0",
       "image_credit": "ABC News - Breaking News, Latest News and Videos",
@@ -193,18 +201,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0"
         },
         {
-          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23865891/mag1quake-Dec-19-2026-24-km-SSW-of-Frazier-Park-CA.html",
-          "title": "Minor mag. 1.2 earthquake - Ventura County, 26 mi northwest of Valencia, Los Angeles County, California, United States, on Friday, Dec 18, 2026, at 10:02 pm (GMT -8)",
-          "publisher": "Volcano Discovery",
+          "url": "https://www.nbclosangeles.com/news/earthquakes/simi-valley-earthquake/3984697/",
+          "title": "Early morning earthquake shakes Simi Valley area",
+          "publisher": "NBC Los Angeles",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT3ZIU7PjAy7G-w6puzbz3iSxqgaOZoFyh6u1uMYhjYzxMNzSKOHAxkf9gPiY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbUky74ZqQ6hgyDyv_isNg0dPYoknopH_d8dS3sqVcDPkebHOZ4aPBeMlUqGg"
         },
         {
-          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23865892/mag1quake-Dec-19-2026-0-km-N-of-Redwood-Valley-CA.html",
-          "title": "Minor mag. 1.5 earthquake - 0 km N of Redwood Valley, CA, on Friday, Dec 18, 2026, at 10:02 pm (GMT -8)",
-          "publisher": "Volcano Discovery",
+          "url": "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html",
+          "title": "3.6 magnitude earthquake strikes near Simi Valley in Southern California, tremors felt across parts of Los Angeles | Hindustan Times",
+          "publisher": "Hindustan Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNp6_0Ff4fBTPu3549b65kalvd2H4RQZ5quZfcsjaky4ei7evtxoXzKeg-anw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFd0wBMGMMG8Gs1rk1E4pBcxWxGO_yOjb4meUrEpZiRFv746QVp7JUUJPvAB8"
         }
       ]
     },
@@ -245,7 +253,7 @@
     },
     {
       "query": "dc judge comey indictment dispute",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-19T10:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
@@ -275,41 +283,6 @@
           "publisher": "The Washington Post",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5-WgsykgTwc7DT_K7Z6R9BFTf5mUr8Znl2C2D-5LJ1Lltf1uYBWL6ofyOUI"
-        }
-      ]
-    },
-    {
-      "query": "lax airport ground stop",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T09:50:00Z",
-      "related_news_urls": [
-        "https://abc7.com/post/lax-ground-stop-partial-radar-outage-prompts-faa-issue-los-angeles-international-airport/20177229/",
-        "https://www.reuters.com/world/us/faa-imposes-ground-stop-los-angeles-airport-over-radar-outage-2026-12-19/",
-        "https://www.latimes.com/california/story/2026-12-18/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsVc__fPiq-ORL6-p3uVoGjSPu-ukpOKb5Gzpb7J_0vIntILiY8UYOhlYA4rU",
-      "image_credit": "ABC7 Los Angeles",
-      "news": [
-        {
-          "url": "https://abc7.com/post/lax-ground-stop-partial-radar-outage-prompts-faa-issue-los-angeles-international-airport/20177229/",
-          "title": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsVc__fPiq-ORL6-p3uVoGjSPu-ukpOKb5Gzpb7J_0vIntILiY8UYOhlYA4rU"
-        },
-        {
-          "url": "https://www.reuters.com/world/us/faa-imposes-ground-stop-los-angeles-airport-over-radar-outage-2026-12-19/",
-          "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbNWVA0yHnHpo_zFZQax64UsW2kAYqJuSXK0R8D7-xoRdEzraPSRoZRxS9lQE"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-12-18/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue",
-          "title": "FAA lifts partial ground stop at LAX after reported radar issue",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT13Xz975IlYp2BxKRsA2ao4pyGfTfwc25qktY95H_e9JoWuBEWLbBTr8ovTOY"
         }
       ]
     },
@@ -345,6 +318,41 @@
           "publisher": "TVLine",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRNWoUMV25efucPSCyeASeQcpDouzkFfTO_6N2nroPDY3hW0a-zTNg97H1bj0"
+        }
+      ]
+    },
+    {
+      "query": "kamindu mendis",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T09:40:00Z",
+      "related_news_urls": [
+        "https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-odi-pathum-nissanka-wicket-u95q",
+        "https://www.cricbuzz.com/cricket-videos/225085/cricbuzz-comm-box-jadeja-strikes-can-india-build-pressure",
+        "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-live-score-3rd-odi-ind-sl-updates-commentary-runs-wickets/article71834214.ece"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLXmXwAFf5KxkuFiEZFtJM1zzhKvSz6qc6tFVEvzWtnMkDlvf_qJD6A-zWS7Q",
+      "image_credit": "BCCI",
+      "news": [
+        {
+          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-odi-pathum-nissanka-wicket-u95q",
+          "title": "IND vs SL 2026, 3rd ODI: Pathum Nissanka Wicket",
+          "publisher": "BCCI",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLXmXwAFf5KxkuFiEZFtJM1zzhKvSz6qc6tFVEvzWtnMkDlvf_qJD6A-zWS7Q"
+        },
+        {
+          "url": "https://www.cricbuzz.com/cricket-videos/225085/cricbuzz-comm-box-jadeja-strikes-can-india-build-pressure",
+          "title": "Cricbuzz Comm Box: Jadeja strikes | Can India build pressure?",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEbW_oc29lcU5DmtGzUw3d5qqbKC1lG1a20vydmEF9DNWLEk2qCZS3ssHBM10"
+        },
+        {
+          "url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-live-score-3rd-odi-ind-sl-updates-commentary-runs-wickets/article71834214.ece",
+          "title": "India vs Sri Lanka 3rd ODI LIVE score: Nissanka scores fifty; Jadeja removes Kamindu; SL 91/1 (17) vs IND",
+          "publisher": "Sportstar",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwy6m9k0Aicc0SxNip7M-Coc4OEHpihR7txRqT-7EZSAvIozA4QYRGed5Hi-Q"
         }
       ]
     }
