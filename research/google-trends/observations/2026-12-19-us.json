@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T11:31:11.406949Z",
+  "checked_at": "2026-12-19T12:01:20.400344Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "england vs south africa",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T11:30:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
+        "https://www.10tv.com/article/syndication/associatedpress/england-extends-lead-to-409-as-root-scores-a-half-century-in-1st-test-against-south-africa/616-2dd10b60-3f6e-4f1d-92d8-4eaa7b35792a",
+        "https://www.bbc.com/sport/cricket/articles/c6r7g7nrxj5vo"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ8u39sPtkgtRd73iIb1IzajFVJiFCaz5MVKGS49asWJQmJOP3LDTVPFNnb0o",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
+          "title": "South Africa v England: first men’s cricket Test, day three – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ8u39sPtkgtRd73iIb1IzajFVJiFCaz5MVKGS49asWJQmJOP3LDTVPFNnb0o"
+        },
+        {
+          "url": "https://www.10tv.com/article/syndication/associatedpress/england-extends-lead-to-409-as-root-scores-a-half-century-in-1st-test-against-south-africa/616-2dd10b60-3f6e-4f1d-92d8-4eaa7b35792a",
+          "title": "England extends lead to 409 as Root scores a half-century in 1st test against South Africa",
+          "publisher": "10tv.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_fttIilKvGwFo1Wz8WP4B8rzP1tqp52EHcP_UJFOEzkywvjdymRA1WdZS01s"
+        },
+        {
+          "url": "https://www.bbc.com/sport/cricket/articles/c6r7g7nrxj5vo",
+          "title": "South Africa v England: Joe Root and Stephen Fleming hint at shape of new era",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPXs4X39uyoic89b0jB3_xCOI6X_wq036yn9ebSdo9czbLowSdJ1ObLIzhq_0"
+        }
+      ]
+    },
+    {
+      "query": "weather miami",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T11:30:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/more-heavy-rain-targets-south-florida-after-fort-lauderdale-sees-3rd-wettest-december-day",
+        "https://wsvn.com/news/local/miami-dade/faa-ground-delay-issued-at-fll-due-to-thunderstorms-flash-flood-warning-issued-for-parts-of-broward/",
+        "https://www.sun-sentinel.com/2026/12/18/cooler-drier-weather-coming-to-south-florida-this-weekend/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTliYCt8ZnBo51IHFtfiFIQqIRQt-zE4Ymt2u048xpDxg_z4QnswiT_zH3TY50",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/more-heavy-rain-targets-south-florida-after-fort-lauderdale-sees-3rd-wettest-december-day",
+          "title": "More heavy rain targets South Florida after Fort Lauderdale sees 3rd-wettest December day",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTliYCt8ZnBo51IHFtfiFIQqIRQt-zE4Ymt2u048xpDxg_z4QnswiT_zH3TY50"
+        },
+        {
+          "url": "https://wsvn.com/news/local/miami-dade/faa-ground-delay-issued-at-fll-due-to-thunderstorms-flash-flood-warning-issued-for-parts-of-broward/",
+          "title": "FAA: Ground delay issued at FLL due to thunderstorms; flash flood warning issued for parts of Broward",
+          "publisher": "WSVN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZib_Pm1akQ-Y8SOwxEbNiogDvvCLmXxVL01E6fQvbsCCyzBza4it16nUgyhM"
+        },
+        {
+          "url": "https://www.sun-sentinel.com/2026/12/18/cooler-drier-weather-coming-to-south-florida-this-weekend/",
+          "title": "Cooler, drier weather coming to South Florida this weekend",
+          "publisher": "Sun Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSozuqlw4y-dHju_iI28hDAiM1GWk3RuL9szf_lqa9au3Yylg9XbgMLbLaLG9M"
+        }
+      ]
+    },
+    {
+      "query": "andrew hayes case",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T11:20:00Z",
+      "related_news_urls": [
+        "https://wreg.com/news/local/man-da-says-was-wrongfully-convicted-due-back-in-court/",
+        "https://dailymemphian.com/article/69617/andrew-hayes-memphis-public-safety-wrongful-conviction",
+        "https://www.newsnationnow.com/crime/wrongly-convicted-man-exonerated-andrew-hayes/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_mtmwI3u5EKcMWa_jNsHphuS8mxhMsOav8KRjeVrDsXdM9KLdU9TG5CXhSrk",
+      "image_credit": "WREG.com",
+      "news": [
+        {
+          "url": "https://wreg.com/news/local/man-da-says-was-wrongfully-convicted-due-back-in-court/",
+          "title": "Andrew Hayes released after murder conviction dismissed",
+          "publisher": "WREG.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_mtmwI3u5EKcMWa_jNsHphuS8mxhMsOav8KRjeVrDsXdM9KLdU9TG5CXhSrk"
+        },
+        {
+          "url": "https://dailymemphian.com/article/69617/andrew-hayes-memphis-public-safety-wrongful-conviction",
+          "title": "16 years after being wrongfully convicted, Andrew Hayes is going home for the holidays",
+          "publisher": "Daily Memphian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmsJSeYIZEqIr3gi8qbIr6s2a21XaECIwzYK4N7kAnrGf7eC1OW5Wz5I3EF_I"
+        },
+        {
+          "url": "https://www.newsnationnow.com/crime/wrongly-convicted-man-exonerated-andrew-hayes/",
+          "title": "Nearly 20 years after murder conviction, Tennessee man exonerated",
+          "publisher": "NewsNation",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0w1K35zhmYZ4o5wNw_RKefhkoXlFjjmvzRtFkcVcariRdnZkKs4QJYVVkhDw"
+        }
+      ]
+    },
+    {
+      "query": "adrian sutil",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T11:20:00Z",
+      "related_news_urls": [
+        "https://racingnews365.com/jail-time-looms-for-exf1-driver-as-christian-horner-to-ferrari-problem-raised-racingnews365-review",
+        "https://www.yahoo.com/news/us/articles/ex-f1-driver-could-face-163502178.html",
+        "https://speedcafe.com/f1-news-2026-adrian-sutil-court-case-fraud-what-happened-elvis-car-mercedes-supercars-latest-why/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFq62cx9Dak0okiTOpRc4PHVsF18zEXQVmVHILPa0S53YDGHt7Ih9RLuNL-sg",
+      "image_credit": "RacingNews365",
+      "news": [
+        {
+          "url": "https://racingnews365.com/jail-time-looms-for-exf1-driver-as-christian-horner-to-ferrari-problem-raised-racingnews365-review",
+          "title": "Jail time looms for ex-F1 driver as Christian Horner to Ferrari problem raised – RacingNews365 Review",
+          "publisher": "RacingNews365",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFq62cx9Dak0okiTOpRc4PHVsF18zEXQVmVHILPa0S53YDGHt7Ih9RLuNL-sg"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/ex-f1-driver-could-face-163502178.html",
+          "title": "Ex-F1 Driver Could Face Six-Year Prison Sentence Amid Allegations of $51 Million Luxury Car Fraud",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdYDA4JhZkhChKXgkpBhRSfqQIl1WpA6jceXFDtX_vfUA3h5s1ixegEq8Eqo0"
+        },
+        {
+          "url": "https://speedcafe.com/f1-news-2026-adrian-sutil-court-case-fraud-what-happened-elvis-car-mercedes-supercars-latest-why/",
+          "title": "F1 news: Ex-F1 driver faces six years in jail amid Elvis car mystery",
+          "publisher": "Speedcafe.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzAhdqVnwP2kBdypntwVdovIW4u9py2itlz2kjNs-jk9xuejPGuYjMVKb8NEI"
+        }
+      ]
+    },
+    {
+      "query": "rosie o'donnell daughter chelsea released",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T11:20:00Z",
+      "related_news_urls": [
+        "https://people.com/rosie-odonnell-says-so-proud-daughter-chelsea-after-she-is-released-from-prison-12395461",
+        "https://www.thenews.com.pk/amp/1428266-rosie-odonnell-celebrates-daughters-release-from-prison-why-was-she-behind-bars",
+        "https://www.jubileecast.com/articles/42016/20261219/rosie-o-donnell-celebrates-daughter-chelsea-s-release-from-prison-after-years-of-estrangement.htm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREee3tgQo7edpwVtO8nxWEQ72Fq7CMUkTuPRsnhKBSdpdTN_de9GFmdK-cpmE",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/rosie-odonnell-says-so-proud-daughter-chelsea-after-she-is-released-from-prison-12395461",
+          "title": "Rosie O’Donnell Says She’s ‘So Proud’ of Daughter Chelsea After She Is Released from Prison",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREee3tgQo7edpwVtO8nxWEQ72Fq7CMUkTuPRsnhKBSdpdTN_de9GFmdK-cpmE"
+        },
+        {
+          "url": "https://www.thenews.com.pk/amp/1428266-rosie-odonnell-celebrates-daughters-release-from-prison-why-was-she-behind-bars",
+          "title": "Rosie O’Donnell celebrates daughter's release from prison: Why was she behind bars?",
+          "publisher": "The News International",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_wVZo37KIhv83gBn3UvGwE2tbmMwIu1JEcsTWQm6scaa2xdXRs1UAtH5Pi4o"
+        },
+        {
+          "url": "https://www.jubileecast.com/articles/42016/20261219/rosie-o-donnell-celebrates-daughter-chelsea-s-release-from-prison-after-years-of-estrangement.htm",
+          "title": "Rosie O’Donnell Celebrates Daughter Chelsea’s Release From Prison After Years of Estrangement",
+          "publisher": "JubileeCast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdKpwyOcISvQ4nMtxwQ1-xKi6p8yX6GFsIdrvVB3jEHgYd5Di6aqaK-BBB9x0"
+        }
+      ]
+    },
+    {
+      "query": "automatic military draft registration 2026",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-19T11:20:00Z",
+      "related_news_urls": [
+        "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
+        "https://www.delawareonline.com/story/news/2026/12/18/us-military-draft-2026-automatic-registration-age-limit-selective-service-exemptions-who-is-exempt/93296905007/",
+        "https://www.rd.com/article/automatically-register-military-draft-database/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX5ofVbPtyMpG-W1LmcyUm4eDrpaaUS7X7kTFg9ZnSmSGZTXIAbEeCCeKe1V8",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
+          "title": "Automatic draft registration to start Friday with no plan in place",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX5ofVbPtyMpG-W1LmcyUm4eDrpaaUS7X7kTFg9ZnSmSGZTXIAbEeCCeKe1V8"
+        },
+        {
+          "url": "https://www.delawareonline.com/story/news/2026/12/18/us-military-draft-2026-automatic-registration-age-limit-selective-service-exemptions-who-is-exempt/93296905007/",
+          "title": "Military draft 2026. Who is automatically registered, what is the age limit?",
+          "publisher": "Delawareonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ394Qr5hBK9POzgN83RLjMVXeJbXup1Aob5mBeT5gk3ZEtwA3XI6JWlBhZ37c"
+        },
+        {
+          "url": "https://www.rd.com/article/automatically-register-military-draft-database/",
+          "title": "The U.S. Will Automatically Register All Young Men in the Military Draft Database Starting Soon—Here’s What to Know",
+          "publisher": "Reader's Digest",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnTZZXRrqyK8pl8kMJd2i2TI2ihHmaRrrvTvmnhxOrpsEzTFYFGRjcUi2kXWA"
+        }
+      ]
+    },
     {
       "query": "william kate leaving christmas lunch",
       "approx_searches": "2000+",
@@ -38,6 +248,41 @@
           "publisher": "HELLO!",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkGTj1CU9BRwR2odVqh02bPJsbKJk_0c8LF2qM9ga2WRwzgMYywH643iTU-Ps"
+        }
+      ]
+    },
+    {
+      "query": "brentford vs newcastle",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T10:50:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/football/live-blog/13610623/brentford-vs-newcastle-live-premier-league-match-updates-news-and-score",
+        "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+        "https://www.bbc.com/sport/football/live/c6174j4jk12jt"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzeCn4d2zHDr4YWet2w1zgPj_l1whuldz8IUN1ZFwhA5sn0thRlBtMY3keQvg",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610623/brentford-vs-newcastle-live-premier-league-match-updates-news-and-score",
+          "title": "Brentford vs Newcastle LIVE! Premier League match updates, news and score",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzeCn4d2zHDr4YWet2w1zgPj_l1whuldz8IUN1ZFwhA5sn0thRlBtMY3keQvg"
+        },
+        {
+          "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+          "title": "Brentford v Newcastle United: Premier League – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEnhWPIazpXMV3bUobP-0O-8LTflpxWoq3iSxxCaFzcTmQuDdFP_pUk7XzLzA"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
+          "title": "Brentford vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U"
         }
       ]
     },
@@ -78,12 +323,12 @@
     },
     {
       "query": "venezuelan oil shipments to china",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-19T10:40:00Z",
       "related_news_urls": [
         "https://www.bloomberg.com/news/articles/2026-12-18/china-bound-tankers-with-venezuelan-oil-southeast-asia-nicolas-maduro",
         "https://peradaban.id/en/venezuela-oil-china-tanker-rerouting",
-        "https://theprint.in/world/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/3130595/"
+        "https://beritajejaring.co.id/en/venezuelan-oil-tankers-divert-southeast-asia"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgc3ZNJksqRNbup1Zdlh3cBbXLP9izsQoXgpCRax03EdpKOn8QxZV_6sXvRhE",
       "image_credit": "Bloomberg",
@@ -103,256 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZyvNnliQ6uE4VZpckILTIWHUuUtBFmv91qy3MRrnp8uQG_80j-XtHBsuxyuA"
         },
         {
-          "url": "https://theprint.in/world/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/3130595/",
-          "title": "China-bound tankers with Venezuelan oil pivot to Southeast Asia",
-          "publisher": "ThePrint",
+          "url": "https://beritajejaring.co.id/en/venezuelan-oil-tankers-divert-southeast-asia",
+          "title": "Venezuelan Oil Tankers Divert From China to Southeast Asia",
+          "publisher": "BeritaJejaring.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeObOM1CwbCQMFYcSfszk2Nhc1sHMhczH-CdtTqP7wLAL8SdRCdzDQo7O24L8"
-        }
-      ]
-    },
-    {
-      "query": "earthquake now",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-19T10:30:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
-        "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-        "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLVItqyBMxluayD1hvvWPLYNnV_psebyjY1ruBscSayEG_t3ZJ958hpG41CfY",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
-          "title": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLVItqyBMxluayD1hvvWPLYNnV_psebyjY1ruBscSayEG_t3ZJ958hpG41CfY"
-        },
-        {
-          "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-          "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrAOTmLdZiOITgH-TfQRi97DLIk8brq7LHqb_tUbV5QB_rRLcAQyrPrE0Vubw"
-        },
-        {
-          "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
-          "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8fxG37kPcuvXN1SZ-OjYfynhsKUGOjzFyAgUMsnIzbwS-87bwnrO0_XwsYBg"
-        }
-      ]
-    },
-    {
-      "query": "earthquake",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-19T10:30:00Z",
-      "related_news_urls": [
-        "https://www.nbclosangeles.com/news/earthquakes/simi-valley-earthquake/3984697/",
-        "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html",
-        "https://www.volcanodiscovery.com/earthquakes/quake-info/23866328/mag3quake-Dec-19-2026-Near-Santa-Clarita-United-States.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbUky74ZqQ6hgyDyv_isNg0dPYoknopH_d8dS3sqVcDPkebHOZ4aPBeMlUqGg",
-      "image_credit": "NBC Los Angeles",
-      "news": [
-        {
-          "url": "https://www.nbclosangeles.com/news/earthquakes/simi-valley-earthquake/3984697/",
-          "title": "Early morning earthquake shakes Simi Valley area",
-          "publisher": "NBC Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbUky74ZqQ6hgyDyv_isNg0dPYoknopH_d8dS3sqVcDPkebHOZ4aPBeMlUqGg"
-        },
-        {
-          "url": "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html",
-          "title": "3.6 magnitude earthquake strikes near Simi Valley in Southern California, tremors felt across parts of Los Angeles | Hindustan Times",
-          "publisher": "Hindustan Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFd0wBMGMMG8Gs1rk1E4pBcxWxGO_yOjb4meUrEpZiRFv746QVp7JUUJPvAB8"
-        },
-        {
-          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23866328/mag3quake-Dec-19-2026-Near-Santa-Clarita-United-States.html",
-          "title": "Light mag. 3.6 earthquake - Ventura County, 10.5 mi southwest of Santa Clarita, Los Angeles County, California, United States, on Saturday, Dec 19, 2026, at 02:34 am (GMT -8)",
-          "publisher": "Volcano Discovery",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSug3PYYV-BHTDjUHTkPGLp1JHecoRWjYrN4Okqpomf9vii-QwuZaVOAN-hdSM"
-        }
-      ]
-    },
-    {
-      "query": "earthquake near me",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T10:30:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-        "https://www.nbclosangeles.com/news/earthquakes/simi-valley-earthquake/3984697/",
-        "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-          "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCHS-g1nBRmyB1R1yLv9ndUFLmnqF2fSm2fwCVhDd-gCYfOB1oPmfURDGlSz0"
-        },
-        {
-          "url": "https://www.nbclosangeles.com/news/earthquakes/simi-valley-earthquake/3984697/",
-          "title": "Early morning earthquake shakes Simi Valley area",
-          "publisher": "NBC Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbUky74ZqQ6hgyDyv_isNg0dPYoknopH_d8dS3sqVcDPkebHOZ4aPBeMlUqGg"
-        },
-        {
-          "url": "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html",
-          "title": "3.6 magnitude earthquake strikes near Simi Valley in Southern California, tremors felt across parts of Los Angeles | Hindustan Times",
-          "publisher": "Hindustan Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFd0wBMGMMG8Gs1rk1E4pBcxWxGO_yOjb4meUrEpZiRFv746QVp7JUUJPvAB8"
-        }
-      ]
-    },
-    {
-      "query": "eileen gu",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T10:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk",
-        "https://www.nytimes.com/athletic/7867713/2026/12/17/eileen-gu-jacky-liang-death-backlash-china/",
-        "https://sports.yahoo.com/olympics/articles/winter-olympics-star-eileen-gu-163611552.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1oQZpdomUsF8YwTysVIPBk_ud4-Gl3nNcwm9CYL_HtZ8VmnytqhjaJeH27Us",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk",
-          "title": "Support for Eileen Gu sours in China over response to Jacky Liang’s killing",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1oQZpdomUsF8YwTysVIPBk_ud4-Gl3nNcwm9CYL_HtZ8VmnytqhjaJeH27Us"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7867713/2026/12/17/eileen-gu-jacky-liang-death-backlash-china/",
-          "title": "Eileen Gu, the death of Jacky Liang, and a social media backlash in China - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hDMCe7VLf3yPpWeYjGR3vmqooWwxh1YlWIrmCUXfHt1e0KOILE19rdlFTMk"
-        },
-        {
-          "url": "https://sports.yahoo.com/olympics/articles/winter-olympics-star-eileen-gu-163611552.html",
-          "title": "Winter Olympics Star Eileen Gu Is Facing 'Boycott' In China",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-JNviJCqoStAnyNJTohEnKkyiB9B5tS_Fxn8Gw64cPHvPYwQ-fGVPRxrlXrI"
-        }
-      ]
-    },
-    {
-      "query": "dc judge comey indictment dispute",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T10:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
-        "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
-        "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYU6VZ-HbUYMdbMvHZQvCau9__xPYnO7KtX61VKb6otj9xcEWiSvYORGmWM_Q",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
-          "title": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYU6VZ-HbUYMdbMvHZQvCau9__xPYnO7KtX61VKb6otj9xcEWiSvYORGmWM_Q"
-        },
-        {
-          "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
-          "title": "Judge bristles at DOJ explanation for Comey grand jury ‘irregularities’",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW8AwEc-Ls9K1AUbnJVRb8U3IWcSSjF2JPapOXaxfJ3qgsE1tF1QVc0fEPce0"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/",
-          "title": "Judge chides prosecutor for delay in reporting rejection of Comey indictment",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5-WgsykgTwc7DT_K7Z6R9BFTf5mUr8Znl2C2D-5LJ1Lltf1uYBWL6ofyOUI"
-        }
-      ]
-    },
-    {
-      "query": "saturday night live timothee chalamet / charli xcx",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T09:40:00Z",
-      "related_news_urls": [
-        "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-19-christmas-episode",
-        "https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/",
-        "https://www.tvline.com/2350613/what-to-watch-december-19-2026-tv-shows-movies-streaming/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUJbXr6VaZu73ME2tM7fiOCv_NvVlvQktFOdf384VaNhBn1d0LavjrnIuH_RU",
-      "image_credit": "NBC TV",
-      "news": [
-        {
-          "url": "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-19-christmas-episode",
-          "title": "Who Is SNL’s Host This Week on December 19? It's His Fourth Time in Studio 8H",
-          "publisher": "NBC TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUJbXr6VaZu73ME2tM7fiOCv_NvVlvQktFOdf384VaNhBn1d0LavjrnIuH_RU"
-        },
-        {
-          "url": "https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/",
-          "title": "‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK6ksodzjxu7oCBGEEyF1WSgBxfEuq9429MKud2S61lbcLIsUWY5hddril1fA"
-        },
-        {
-          "url": "https://www.tvline.com/2350613/what-to-watch-december-19-2026-tv-shows-movies-streaming/",
-          "title": "What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRNWoUMV25efucPSCyeASeQcpDouzkFfTO_6N2nroPDY3hW0a-zTNg97H1bj0"
-        }
-      ]
-    },
-    {
-      "query": "kamindu mendis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T09:40:00Z",
-      "related_news_urls": [
-        "https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-odi-pathum-nissanka-wicket-u95q",
-        "https://www.cricbuzz.com/cricket-videos/225085/cricbuzz-comm-box-jadeja-strikes-can-india-build-pressure",
-        "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-live-score-3rd-odi-ind-sl-updates-commentary-runs-wickets/article71834214.ece"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLXmXwAFf5KxkuFiEZFtJM1zzhKvSz6qc6tFVEvzWtnMkDlvf_qJD6A-zWS7Q",
-      "image_credit": "BCCI",
-      "news": [
-        {
-          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-odi-pathum-nissanka-wicket-u95q",
-          "title": "IND vs SL 2026, 3rd ODI: Pathum Nissanka Wicket",
-          "publisher": "BCCI",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLXmXwAFf5KxkuFiEZFtJM1zzhKvSz6qc6tFVEvzWtnMkDlvf_qJD6A-zWS7Q"
-        },
-        {
-          "url": "https://www.cricbuzz.com/cricket-videos/225085/cricbuzz-comm-box-jadeja-strikes-can-india-build-pressure",
-          "title": "Cricbuzz Comm Box: Jadeja strikes | Can India build pressure?",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEbW_oc29lcU5DmtGzUw3d5qqbKC1lG1a20vydmEF9DNWLEk2qCZS3ssHBM10"
-        },
-        {
-          "url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-live-score-3rd-odi-ind-sl-updates-commentary-runs-wickets/article71834214.ece",
-          "title": "India vs Sri Lanka 3rd ODI LIVE score: Nissanka scores fifty; Jadeja removes Kamindu; SL 91/1 (17) vs IND",
-          "publisher": "Sportstar",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwy6m9k0Aicc0SxNip7M-Coc4OEHpihR7txRqT-7EZSAvIozA4QYRGed5Hi-Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZyvNnliQ6uE4VZpckILTIWHUuUtBFmv91qy3MRrnp8uQG_80j-XtHBsuxyuA"
         }
       ]
     }
