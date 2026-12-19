@@ -40,6 +40,14 @@ test('Android chat: reachable conversation and compact composer, visible pairing
   await page.goto(`http://127.0.0.1:${server.address().port}/bubbles.html?nativeOverlay=1`);
   await page.waitForFunction(()=>window.QuantaBubbles?.isNativeOverlay);
   await page.evaluate(()=>window.QuantaBubbles.useNativeMenu());
+  const folders=page.locator('.ba-conversation-folders');
+  assert.equal(await page.locator('.ba-native-menus').isVisible(),false);
+  assert.equal(await page.evaluate(()=>window.QuantaBubbles.openHistory()),true);
+  await folders.waitFor({state:'visible'});
+  assert.equal(await folders.evaluate(el=>el.open),true);
+  assert.equal(await page.locator('.ba-native-account').isVisible(),false);
+  await page.evaluate(()=>window.QuantaBubbles.toggleNativeMenu());
+  assert.equal(await folders.isVisible(),false);
   const menu=()=>page.evaluate(()=>window.QuantaBubbles.toggleNativeMenu());
   await page.waitForSelector('.ba-native-activity.ba-iteration-bubbles',{state:'attached',timeout:5000});
   await page.evaluate(()=>window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{type:'turn_started'}})));

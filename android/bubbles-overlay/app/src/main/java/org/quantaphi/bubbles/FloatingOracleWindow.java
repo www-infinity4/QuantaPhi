@@ -218,7 +218,7 @@ final class FloatingOracleWindow {
         title.setTypeface(null, Typeface.BOLD);
         header.addView(title, new LinearLayout.LayoutParams(0, -2, 1));
         Button menu = button("☰", false);
-        menu.setContentDescription("Chats, sign-in and options");
+        menu.setContentDescription("Chats, sign-in and options. Hold for chat history.");
         menu.setBackgroundColor(Color.TRANSPARENT);
         menu.setElevation(0);
         menu.setTextSize(18);
@@ -227,9 +227,16 @@ final class FloatingOracleWindow {
                 website.evaluateJavascript("window.QuantaBubbles?.toggleNativeMenu?.()", null);
             }
         });
-        header.addView(menu, new LinearLayout.LayoutParams(dp(46), dp(48)));
+        menu.setOnLongClickListener(v -> {
+            if (!websiteReady || !trustedChat(website)) return false;
+            website.evaluateJavascript("window.QuantaBubbles?.openHistory?.()", null);
+            return true;
+        });
+        header.addView(menu, new LinearLayout.LayoutParams(dp(48), dp(48)));
         liveBack = button("Live", false);
-        liveBack.setMinHeight(dp(44));
+        liveBack.setMinHeight(dp(48));
+        liveBack.setMinWidth(dp(48));
+        liveBack.setPadding(dp(4), 0, dp(4), 0);
         liveBack.setContentDescription("Open GPT-Live owner setup");
         liveBack.setOnClickListener(v -> {
             if (website == null) return;
@@ -249,11 +256,12 @@ final class FloatingOracleWindow {
         // No model instruction, synthetic screen tap or hidden Options menu.
         recordToggle = button("●", false);
         recordToggle.setTextSize(21);
-        recordToggle.setMinWidth(dp(46));
+        recordToggle.setMinWidth(dp(48));
+        recordToggle.setPadding(dp(4), 0, dp(4), 0);
         recordToggle.setTextColor(Color.rgb(204, 31, 47));
         recordToggle.setBackgroundColor(Color.TRANSPARENT);
         recordToggle.setElevation(0);
-        recordToggle.setMinHeight(dp(44));
+        recordToggle.setMinHeight(dp(48));
         recordToggle.setContentDescription("Start screen recording; requires Android screen sharing approval");
         recordToggle.setOnClickListener(v -> {
             boolean active = ScreenCaptureService.isRunning()
@@ -318,7 +326,7 @@ final class FloatingOracleWindow {
         createWebsite(page);
 
         // The shared Chats menu opens history. Hide stays below the website.
-        int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(24), dp(550));
+        int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(12), dp(550));
         int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .86f), dp(780));
         WindowManager.LayoutParams params = new WindowManager.LayoutParams(
                 width, height, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
