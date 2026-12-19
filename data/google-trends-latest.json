@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T10:01:01.087112Z",
+  "checked_at": "2026-12-19T10:30:56.878169Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "dc judge comey indictment dispute",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T10:10:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/18/politics/justice-department-comey-shift-blame-failed-indictment",
+        "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
+        "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcHWq9vXWYkO2aHIZRGi6AZxJeJjWoWKoIZNP6lA0PcZrTQ7PoIiNZUpnvXmI",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/18/politics/justice-department-comey-shift-blame-failed-indictment",
+          "title": "Justice Department shifts blame for why judge was never informed of its latest failed Comey indictment",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcHWq9vXWYkO2aHIZRGi6AZxJeJjWoWKoIZNP6lA0PcZrTQ7PoIiNZUpnvXmI"
+        },
+        {
+          "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
+          "title": "Judge bristles at DOJ explanation for Comey grand jury ‘irregularities’",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW8AwEc-Ls9K1AUbnJVRb8U3IWcSSjF2JPapOXaxfJ3qgsE1tF1QVc0fEPce0"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/",
+          "title": "Judge chides prosecutor for delay in reporting rejection of Comey indictment",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5-WgsykgTwc7DT_K7Z6R9BFTf5mUr8Znl2C2D-5LJ1Lltf1uYBWL6ofyOUI"
+        }
+      ]
+    },
     {
       "query": "saturday night live timothee chalamet / charli xcx",
       "approx_searches": "100+",
@@ -77,13 +112,13 @@
       ]
     },
     {
-      "query": "rocket launch today",
+      "query": "spacex launch today",
       "approx_searches": "500+",
-      "published_at": "2026-12-19T08:50:00Z",
+      "published_at": "2026-12-19T09:20:00Z",
       "related_news_urls": [
         "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
         "https://www.floridatoday.com/story/tech/science/space/2026/12/18/florida-spacex-rocket-launch-nasa-canaveral-what-time-photos/93284588007/",
-        "https://www.chronicleonline.com/weeklies/levy_county_citizen/lifestyles/spacex-launches-from-cape-as-flights-dwindle-on-space-coast/article_6a155473-c94c-57da-8567-0e3fe7303aa4.html"
+        "https://news.az/news/why-elon-musks-spacex-is-launching-sat-ellites-for-jeff-bezos-starlink-rival"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZuFYzWG3INrF-Luwew5drK-oI1jgTALmLbQinMECnc0qWwLh-lKptwA2o6g",
       "image_credit": "Spaceflight Now",
@@ -103,11 +138,81 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdXlmZyccExT9EkhlfBflIbL28hap7OzzajN-8H7KJQI3oUX1cRop9bsYw2_4"
         },
         {
-          "url": "https://www.chronicleonline.com/weeklies/levy_county_citizen/lifestyles/spacex-launches-from-cape-as-flights-dwindle-on-space-coast/article_6a155473-c94c-57da-8567-0e3fe7303aa4.html",
-          "title": "SpaceX launches from Cape as flights dwindle on Space Coast",
-          "publisher": "chronicleonline.com",
+          "url": "https://news.az/news/why-elon-musks-spacex-is-launching-sat-ellites-for-jeff-bezos-starlink-rival",
+          "title": "Why Elon Musk’s SpaceX is launching satellites for Jeff Bezos’ Starlink rival",
+          "publisher": "Latest news from Azerbaijan",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrqTA6roMgWjco6sPmsvaGBhyfZw5qqYYXTVFD1VTJFQjP__ENktbvU95khk0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSktqBr9qeVJcnESHL1NraleG89Xy2970-gGUkkWtM5n0dbkXjf2mNFctDZk1A"
+        }
+      ]
+    },
+    {
+      "query": "icc",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T09:10:00Z",
+      "related_news_urls": [
+        "https://www.icc-cricket.com/news/nepal-confirm-cwc27-qualifier-berth-with-win-over-namibia",
+        "https://risingnepaldaily.com/news/89952",
+        "https://www.namibian.com.na/qualified-namibia-aim-to-finish-in-style/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPgG13bSci5D_AOudHOF20NMuP1DiR_krOSUNB2nLHlO9_XmHQddjsMaQUXLU",
+      "image_credit": "ICC",
+      "news": [
+        {
+          "url": "https://www.icc-cricket.com/news/nepal-confirm-cwc27-qualifier-berth-with-win-over-namibia",
+          "title": "Nepal confirm CWC27 Qualifier berth with win over Namibia",
+          "publisher": "ICC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPgG13bSci5D_AOudHOF20NMuP1DiR_krOSUNB2nLHlO9_XmHQddjsMaQUXLU"
+        },
+        {
+          "url": "https://risingnepaldaily.com/news/89952",
+          "title": "Nepal improves in ICC ODI rankings",
+          "publisher": "The Rising Nepal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6vejJo0Xfo0ZqTdPo2gi5fy1ZNCDsQE9wGR_a92aZwEVe16GGrZbSFrFcwkM"
+        },
+        {
+          "url": "https://www.namibian.com.na/qualified-namibia-aim-to-finish-in-style/",
+          "title": "Qualified Namibia aim to finish in style",
+          "publisher": "The Namibian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOvL5jyQHhdrjnOQgB1yXYc_1j7tjU6MVREcmHj9OWH3cQgwBLdYGexLRSIH8"
+        }
+      ]
+    },
+    {
+      "query": "spacex launch",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T08:50:00Z",
+      "related_news_urls": [
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+        "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+        "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s",
+      "image_credit": "Space",
+      "news": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+          "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+          "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBOObAQ-DXrQ5WbXqVG0RcT0l1aUJ0bktNjnHL8OiynDLA97fY8UOBlk-V9kQ"
+        },
+        {
+          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE"
         }
       ]
     },
@@ -147,41 +252,6 @@
       ]
     },
     {
-      "query": "spacex",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T08:40:00Z",
-      "related_news_urls": [
-        "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-        "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-        "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s",
-      "image_credit": "Space",
-      "news": [
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-          "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-          "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBOObAQ-DXrQ5WbXqVG0RcT0l1aUJ0bktNjnHL8OiynDLA97fY8UOBlk-V9kQ"
-        },
-        {
-          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
-          "publisher": "Ars Technica",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE"
-        }
-      ]
-    },
-    {
       "query": "rattle",
       "approx_searches": "2000+",
       "published_at": "2026-12-19T08:30:00Z",
@@ -213,41 +283,6 @@
           "publisher": "MLQ.ai",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR_Grfqu9S9od8CjmXQyXFWc3UHfsCxzjun-jnZUL3O7C97dMr1BO0iinaF4k"
-        }
-      ]
-    },
-    {
-      "query": "end game",
-      "approx_searches": "100+",
-      "published_at": "2026-12-19T08:30:00Z",
-      "related_news_urls": [
-        "https://ew.com/samuel-l-jackson-confused-lack-of-nick-fury-avengers-films-12365329",
-        "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
-        "https://people.com/samuel-l-jackson-calls-out-nick-fury-absence-from-avengers-movies-12393899"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn3jyCOUpIXhcrNl5mJ5mJV3z3pnRMcjDGmcatPVB0ezd3A39KBtemfd2Og84",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/samuel-l-jackson-confused-lack-of-nick-fury-avengers-films-12365329",
-          "title": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn3jyCOUpIXhcrNl5mJ5mJV3z3pnRMcjDGmcatPVB0ezd3A39KBtemfd2Og84"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
-          "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQlbXIDbj4LEbVjWm1TUEp6kVyzSv0L4wXkIZZHMt_XowrV0owciBQjiJoaIU"
-        },
-        {
-          "url": "https://people.com/samuel-l-jackson-calls-out-nick-fury-absence-from-avengers-movies-12393899",
-          "title": "Samuel L. Jackson Calls Out Marvel Over Lack of Nick Fury in Avengers Movies: ‘They Know How I Feel About It’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXIwcFYfdPCEL08JFTr-FVE9EjUtci9q-WL-uHwbB1MpZuKWVTYfdYRjeKmSc"
         }
       ]
     },
@@ -291,19 +326,19 @@
       "approx_searches": "10000+",
       "published_at": "2026-12-19T08:10:00Z",
       "related_news_urls": [
-        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/live-match-blog",
+        "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
         "https://www.foxsports.com/articles/soccer/india-wins-the-toss-and-will-bowl-against-sri-lanka-in-deciding-cricket-odi-match",
         "https://www.hindustantimes.com/cricket/improving-sri-lanka-eye-big-scalp-of-under-pressure-india-101797610875664.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHKZRBsq60ArIGgthmOedrEFyysCKjM1ACmlSRGCDQQQ66LbPeU35LXXihrA",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho",
       "image_credit": "Cricinfo",
       "news": [
         {
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/live-match-blog",
-          "title": "Ind vs SL 3rd ODI LIVE - Which way will the series go?",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
+          "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
           "publisher": "Cricinfo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHKZRBsq60ArIGgthmOedrEFyysCKjM1ACmlSRGCDQQQ66LbPeU35LXXihrA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho"
         },
         {
           "url": "https://www.foxsports.com/articles/soccer/india-wins-the-toss-and-will-bowl-against-sri-lanka-in-deciding-cricket-odi-match",
@@ -318,41 +353,6 @@
           "publisher": "Hindustan Times",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2Cb9kKJU-4O6lrAjzGGmoPT5gRmFai3eHneCxbg9uso9DaqQOLAW3o9n5ZcA"
-        }
-      ]
-    },
-    {
-      "query": "snow storm weather forecast",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-19T08:10:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
-        "https://www.bostonglobe.com/2026/12/16/metro/new-england-christmas-week-travel-forecast/",
-        "https://www.washingtonpost.com/weather/2026/12/18/what-we-know-about-storm-system-brewing-ahead-christmas/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
-          "title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/16/metro/new-england-christmas-week-travel-forecast/",
-          "title": "The weather outside could get frightful: Christmas Eve storm could snarl holiday travel",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYsuglZW0QhXLW93SSzB2xsHOA7AhDr3cpqgHjSRqN56e3lT9I6RvKqG1wCFs"
-        },
-        {
-          "url": "https://www.washingtonpost.com/weather/2026/12/18/what-we-know-about-storm-system-brewing-ahead-christmas/",
-          "title": "What we know about a storm system brewing ahead of Christmas",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKcp8EptvTFb55AnSdmuMqUSKnpdiqdxyE6K4Nj0qpxi_o61HJKnBDE6JNjRQ"
         }
       ]
     }
