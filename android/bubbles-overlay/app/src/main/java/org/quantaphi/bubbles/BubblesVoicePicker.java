@@ -45,6 +45,7 @@ final class BubblesVoicePicker {
      * If absent, offer the verified open-source installer page on a user tap.
      */
     static void enableFreeNeural(Activity activity, Consumer<String> status) {
+        if (!BubblesService.canChooseOwnerVoice()) return;
         if (!NeuralSpeechEngine.hayaiAvailable(activity)) {
             new AlertDialog.Builder(activity)
                 .setTitle("Free offline neural voice")
@@ -89,7 +90,7 @@ final class BubblesVoicePicker {
                 engine.shutdown();
                 return;
             }
-            if (!NeuralSpeechEngine.useEngine(activity, NeuralSpeechEngine.HAYAI_PACKAGE)) {
+            if (!BubblesService.canChooseOwnerVoice() || !NeuralSpeechEngine.useEngine(activity, NeuralSpeechEngine.HAYAI_PACKAGE)) {
                 status.accept("Could not save the voice engine; original voice preserved.");
                 engine.shutdown();
                 return;
@@ -173,6 +174,7 @@ final class BubblesVoicePicker {
         String name = voice == null ? "" : voice.getName();
         boolean saved = activity.getSharedPreferences(PREFS, Activity.MODE_PRIVATE).edit()
             .putString(VOICE_NAME, name)
+            .remove("short_voice")
             .putString(ENGINE, engine == null ? "" : engine)
             .commit();
         if (!saved) {
