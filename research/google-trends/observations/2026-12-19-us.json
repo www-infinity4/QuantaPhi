@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T06:01:21.257309Z",
+  "checked_at": "2026-12-19T06:33:46.759039Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "the marvels",
+      "query": "christian bale",
       "approx_searches": "200+",
-      "published_at": "2026-12-19T05:40:00Z",
+      "published_at": "2026-12-19T06:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
-        "https://www.imdb.com/news/ni66158120/?ref_=ttnw_art_perm",
-        "https://thedirect.com/article/dark-reason-beast-hiding-avengers-doomsday-marketing"
+        "https://wng.org/articles/madden-1797609667",
+        "https://www.yahoo.com/entertainment/movies/articles/prime-videos-madden-already-most-041511670.html",
+        "https://www.floridaweekly.com/fort-myers/a-major-league-movie-fumble/article_3d3b30d6-5ae5-4331-9d94-42eab51f1d9a.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmCBeWPE-2yim9rCvwn739h7TpH1Ov-jub4dFgoZTVXOIsfhChi_w3F0sEi44",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtMmELl97FAmmv7e8iKgcyKd9Aq4Ev3yxmEVtm6WBcEVFPjtPzU0Ii8EQPFXc",
+      "image_credit": "wng.org",
+      "news": [
+        {
+          "url": "https://wng.org/articles/madden-1797609667",
+          "title": "“Madden” review: The collateral damage of coaching professional…",
+          "publisher": "wng.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtMmELl97FAmmv7e8iKgcyKd9Aq4Ev3yxmEVtm6WBcEVFPjtPzU0Ii8EQPFXc"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/prime-videos-madden-already-most-041511670.html",
+          "title": "Prime Video's Madden Is Already the Most Unwatchable Movie of 2026",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNvf7uNe3Ro7ltISs8K7rT4MIXH9jXo_cH--iJW_lWndGH8sXHJ8EAbXhpCtY"
+        },
+        {
+          "url": "https://www.floridaweekly.com/fort-myers/a-major-league-movie-fumble/article_3d3b30d6-5ae5-4331-9d94-42eab51f1d9a.html",
+          "title": "A major league movie fumble",
+          "publisher": "Florida Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpqqvGUgVyheUkkE4K9ITJdK1ZBQTscrB9ZbfMK-bDb9Y7sFe5CE1ZPUIt79s"
+        }
+      ]
+    },
+    {
+      "query": "upcoming marvel movies",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T06:20:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
+        "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
+        "https://screenrant.com/marvel-mutant-saga-after-secret-wars-x-men-97/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
+          "title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU"
+        },
+        {
+          "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
+          "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
+          "publisher": "The Playlist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA"
+        },
+        {
+          "url": "https://screenrant.com/marvel-mutant-saga-after-secret-wars-x-men-97/",
+          "title": "Marvel's Post-Secret Wars Saga Already Previewed On Disney+",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV6U6fi1dNk8OkaJVY64-pXC6WDCdDw1MPzj1bDb6UOGNXcDFOeoAOCwjqUEs"
+        }
+      ]
+    },
+    {
+      "query": "chris hemsworth",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T06:10:00Z",
+      "related_news_urls": [
+        "https://parade.com/movies/chris-hemsworth-thor-avengers-secret-wars-return",
+        "https://thedirect.com/article/thor-avengers-doomsday-end-secret-wars-corps",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fans-questioning-still-182253769.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStOWeb4opYGyuQAelfb4FzxcUvaFdN0Y4uzF-ireuvhsY4zTlL4iQk9sr4jUI",
+      "image_credit": "Parade Magazine",
+      "news": [
+        {
+          "url": "https://parade.com/movies/chris-hemsworth-thor-avengers-secret-wars-return",
+          "title": "Is Chris Hemsworth Returning as Thor in ‘Avengers: Secret Wars’?",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStOWeb4opYGyuQAelfb4FzxcUvaFdN0Y4uzF-ireuvhsY4zTlL4iQk9sr4jUI"
+        },
+        {
+          "url": "https://thedirect.com/article/thor-avengers-doomsday-end-secret-wars-corps",
+          "title": "Thor's Avengers: Doomsday End Paves The Way For His Secret Wars Return Leading The Thor Corps.",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWG4GzkZxtdHSUyoHufw3Xp0QHxhAicadxH1R5h9C0zbNBEV7fTC42Vcl2Ruw"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fans-questioning-still-182253769.html",
+          "title": "Avengers: Doomsday Fans Are Questioning if We’re Still Getting the Thor Corps in Secret Wars",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDSBmEQzEELQLvZlTWTU5s4olyC2iuXJneMyPftx_K_wyfZx8OrIuGVBDvPjM"
+        }
+      ]
+    },
+    {
+      "query": "battleworld marvel",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T06:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-marvels-biggest-190000045.html",
+        "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html",
+        "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMIjc2knXfGcrUrQ8iDMvErIgC8RNPMjUHBG7cTXecyq9-V33ujFu7XyYwHzM",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
-          "title": "Marvel Fans Aren’t Happy About One Major Avengers: Doomsday Omission",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-marvels-biggest-190000045.html",
+          "title": "Avengers: Secret Wars will be Marvel's biggest swing yet, and it's exactly what the MCU needs after Doomsday",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmCBeWPE-2yim9rCvwn739h7TpH1Ov-jub4dFgoZTVXOIsfhChi_w3F0sEi44"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMIjc2knXfGcrUrQ8iDMvErIgC8RNPMjUHBG7cTXecyq9-V33ujFu7XyYwHzM"
         },
         {
-          "url": "https://www.imdb.com/news/ni66158120/?ref_=ttnw_art_perm",
-          "title": "Marvel Boss Officially Confirms One Fan-Favorite Hero Is Missing From Avengers: Doomsday",
+          "url": "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html",
+          "title": "What’s Doom’s Deal in Avengers: Doomsday?",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIKdOaj6SQ-aSnn0qfBJLmwGsJowho2Kuq98Oo2vb9SnzP63VQJYH8hTnEOYw"
+        },
+        {
+          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld",
+          "title": "'Avengers: Doomsday': What is Battleworld?",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkRS3UUYnzlVSuYy6pfRGGF7RHOhyVmwaQYwy-Z715GkOXkbyxmDuAicxYeo8"
+        }
+      ]
+    },
+    {
+      "query": "tesla model 3",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T06:10:00Z",
+      "related_news_urls": [
+        "https://www.teslarati.com/tesla-model-3-y-product-pages/",
+        "https://shattered.io/tesla-model-3-model-y-product-pages-trim-layouts-three-trims-four-cards-dec-19/",
+        "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXklrKvlfzYMM-oyslB7P2-tUoHG4wjSRjGsUkHOG_0Qc3L0nxfM6Ez6jBk-Q",
+      "image_credit": "Teslarati",
+      "news": [
+        {
+          "url": "https://www.teslarati.com/tesla-model-3-y-product-pages/",
+          "title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
+          "publisher": "Teslarati",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXklrKvlfzYMM-oyslB7P2-tUoHG4wjSRjGsUkHOG_0Qc3L0nxfM6Ez6jBk-Q"
+        },
+        {
+          "url": "https://shattered.io/tesla-model-3-model-y-product-pages-trim-layouts-three-trims-four-cards-dec-19/",
+          "title": "Tesla Splits Model 3, Model Y Pages: 3 Trims, 4 Cards",
+          "publisher": "shattered.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMEQsYT4fBmwDHAuCRSMSBILYzV87xQ05BVvkq8vdifOwjstt8marQoj13gO4"
+        },
+        {
+          "url": "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/",
+          "title": "Ban on Chinese cars makes US auto market envy of the world",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfCKYx9naN4b9ylphWlAR-u9I_zCRKMcepKR0RxCe2Txu4PT-gYrpuuVY4h-k"
+        }
+      ]
+    },
+    {
+      "query": "alia atreides",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T06:10:00Z",
+      "related_news_urls": [
+        "https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/",
+        "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three",
+        "https://www.fltimes.com/anyataylorjoy-almost-wasn-t-in-dune-fallontonight-dunemovie/video_9d0a3843-f4f7-538b-81f1-a0eb872324d9.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnrt5eC1FRM4KIJHt6xrLkP_43HlI6gCLnpFmPYiI068Atl2sgQtt3MB7jv0M",
+      "image_credit": "Polygon.com",
+      "news": [
+        {
+          "url": "https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/",
+          "title": "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnrt5eC1FRM4KIJHt6xrLkP_43HlI6gCLnpFmPYiI068Atl2sgQtt3MB7jv0M"
+        },
+        {
+          "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three",
+          "title": "Big swings, a risky text and no AI: Anya Taylor-Joy, Denis Villeneuve on spicing up ‘Dune’",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6uQLyO88uF5cPidF7sSQkaQxUL-6qVA7qk6u2P7E8zs4y_IZrxA-WBTVA12s"
+        },
+        {
+          "url": "https://www.fltimes.com/anyataylorjoy-almost-wasn-t-in-dune-fallontonight-dunemovie/video_9d0a3843-f4f7-538b-81f1-a0eb872324d9.html",
+          "title": "#AnyaTaylorJoy almost wasn’t in #Dune 😧 #FallonTonight #DuneMovie",
+          "publisher": "Finger Lakes Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2JFXVFDXLW4v-8w8tFEZB2Ysh7rB6vUpZYFDGxDezpVpgdIlTeTV4cPokBZE"
+        }
+      ]
+    },
+    {
+      "query": "latveria",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T06:10:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-spoilers-do-we-learn-the-identities-of-doctor-dooms-latverian-witches-a231569",
+        "https://buttondown.com/magicaltripguide/archive/doctor-doom-just-seized-a-disney-park-and-his/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQff6YgaNpNAk1hh_jqzKK9YTUOHEIc3R5hu3usxovSz6-7WcVJuUFodmVP7Ag",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/",
+          "title": "Who Played Avengers: Doomsday's 3 Latverian Witches Finally Revealed",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQff6YgaNpNAk1hh_jqzKK9YTUOHEIc3R5hu3usxovSz6-7WcVJuUFodmVP7Ag"
+        },
+        {
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-spoilers-do-we-learn-the-identities-of-doctor-dooms-latverian-witches-a231569",
+          "title": "Avengers: Doomsday Spoilers: Do We Learn The Identities Of Doctor Doom's Latverian Witches?",
+          "publisher": "ComicBookMovie.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRai4H3wv8-871OxZ0gtKtJ8ettgL6HMTrlNOEsXYvySKcm7FQ41XIYWqcRt4"
+        },
+        {
+          "url": "https://buttondown.com/magicaltripguide/archive/doctor-doom-just-seized-a-disney-park-and-his/",
+          "title": "Doctor Doom Just Seized a Disney Park — and His Movie Hits Theaters Today",
+          "publisher": "Buttondown",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVtNRn5C1JACT_Q8u4TlORC8NO_SY7BST2w6DQGMW2YWXaC9P1TqL0dcDZ9nA"
+        }
+      ]
+    },
+    {
+      "query": "tom hiddleston",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T06:00:00Z",
+      "related_news_urls": [
+        "https://www.menshealth.com/uk/building-muscle/a74741115/tom-hiddleston-thor-screen-test/",
+        "https://sg.news.yahoo.com/zawe-ashton-tom-hiddleston-married-210907578.html",
+        "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyu7LoxnHaTq5AspYBp4T3Q-OXmG_aYYBbZVMPaW09xafAbU4ijXzpIxATCtc",
+      "image_credit": "Men's Health",
+      "news": [
+        {
+          "url": "https://www.menshealth.com/uk/building-muscle/a74741115/tom-hiddleston-thor-screen-test/",
+          "title": "Tom Hiddleston on His 6-Week Bulk to Play Thor Before Losing Out to Chris Hemsworth: ‘I Relished It’",
+          "publisher": "Men's Health",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyu7LoxnHaTq5AspYBp4T3Q-OXmG_aYYBbZVMPaW09xafAbU4ijXzpIxATCtc"
+        },
+        {
+          "url": "https://sg.news.yahoo.com/zawe-ashton-tom-hiddleston-married-210907578.html",
+          "title": "Are Zawe Ashton and Tom Hiddleston Married? Their Relationship Status Is Surprisingly Confusing",
+          "publisher": "Yahoo News Singapore",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLon1WkklVL5-mBlZ6dSsFP1ZAFoVue_NIuKqFLbnkmIdDq263uXQXnzpD2T0"
+        },
+        {
+          "url": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
+          "title": "All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story",
+          "publisher": "The Root",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE"
+        }
+      ]
+    },
+    {
+      "query": "will there be a dune part 4",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T06:00:00Z",
+      "related_news_urls": [
+        "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3s-leto-and-ghanima-stars-on-the-incredible-prospect-of-making-children-of-dune-and-god-emperor-of-dune/",
+        "https://winteriscoming.net/will-there-be-dune-part-four",
+        "https://www.imdb.com/news/ni66160481/?ref_=nmnw_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmJ-TyT9D7vI6pWT_gLmC4s0n84lLj-8kWx7JeVyTaMTwZW4M0-k2Tyf4ylNM",
+      "image_credit": "GamesRadar+",
+      "news": [
+        {
+          "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3s-leto-and-ghanima-stars-on-the-incredible-prospect-of-making-children-of-dune-and-god-emperor-of-dune/",
+          "title": "Dune 3's Leto and Ghanima stars on the \"incredible\" prospect of making Children of Dune and God Emperor of Dune",
+          "publisher": "GamesRadar+",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmJ-TyT9D7vI6pWT_gLmC4s0n84lLj-8kWx7JeVyTaMTwZW4M0-k2Tyf4ylNM"
+        },
+        {
+          "url": "https://winteriscoming.net/will-there-be-dune-part-four",
+          "title": "Will there be a Dune: Part Four?",
+          "publisher": "Winter is Coming",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuNMs1DMjPNc7vEg2gdPzeOQEG4nQj-owVZwZMMl3GCmW0v3dXNpsTYp6PZDA"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66160481/?ref_=nmnw_art_perm",
+          "title": "Dune 4 Possibility Officially Addressed by Denis Villeneuve After Sequel Tease",
           "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5jfq0Iw_5k8BChTxyoK6pQD6DSBHziFGNdyQ57pLZShq0-FPEHVLIsBC_oTY"
-        },
-        {
-          "url": "https://thedirect.com/article/dark-reason-beast-hiding-avengers-doomsday-marketing",
-          "title": "I Know The Dark Reason Why Beast Has Been Buried In The Avengers: Doomsday Marketing",
-          "publisher": "The Direct",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4WnLL0QjOskP29N048pfE3JomH3w6t1EU0-SrEM8NRdVpCzbch24jkBCLdCs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdUfMaXDfChWEJR4yANj86RwHSZLNIEcpwfu5bCBx-uyBx1zI-TMIE6VzLglQ"
         }
       ]
     },
     {
-      "query": "ezra frech",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T05:30:00Z",
+      "query": "trevor bauer",
+      "approx_searches": "100+",
+      "published_at": "2026-12-19T06:00:00Z",
       "related_news_urls": [
-        "https://www.glamour.com/story/dwts-daniella-ezra-cover-story-2026",
-        "https://www.bostonglobe.com/2026/12/17/arts/dance-2026-dancing-with-the-stars/",
-        "https://www.michigandaily.com/arts/tv/dancing-with-the-stars-doesnt-want-dancers/"
+        "https://sports.yahoo.com/mlb/articles/glove-grime-trevor-bauer-blames-034805141.html",
+        "https://fansided.com/mlb/trevor-bauer-s-plea-to-red-sox-immediately-bites-the-dust-after-lidom-sticky-stuff-ejection",
+        "https://www.yardbarker.com/mlb/articles/trevor_bauers_success_in_dominican_winter_league_called_into_question_after_ejection_for_foreign_substance/s1_13132_44732895"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7QrpKmf67jfpcQRSRD4GF6-pDvJL6LExSu_k8iOkbgLrEkUIkvX_s6477Hi0",
-      "image_credit": "Glamour",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNoScuTMh4PHVg1Qfr3m9wMxu1Ly78a7DEPdRC9N3QUREBUoo7ZoWIWZfxoOQ",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.glamour.com/story/dwts-daniella-ezra-cover-story-2026",
-          "title": "Daniella Karagach and Ezra Frech: The Chemistry of Champions",
-          "publisher": "Glamour",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7QrpKmf67jfpcQRSRD4GF6-pDvJL6LExSu_k8iOkbgLrEkUIkvX_s6477Hi0"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/17/arts/dance-2026-dancing-with-the-stars/",
-          "title": "Dance had a moment in 2026 — and we were watching",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq4EGOaisVCROBWE5aNe88oj-Z3BqmPZPBaYO2lMlKPWqYI7S21JWL3GJdJxQ"
-        },
-        {
-          "url": "https://www.michigandaily.com/arts/tv/dancing-with-the-stars-doesnt-want-dancers/",
-          "title": "“Dancing with the Stars” Doesn’t Want Dancers",
-          "publisher": "The Michigan Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU8BxQy4ngXLlqCfTvnnksoIXGYJDF01ZmNa4mZABaTB5FTLWf3eR1MU6s2Ks"
-        }
-      ]
-    },
-    {
-      "query": "quinn finley",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T05:20:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/islanders/video/nyi-vgk-finley-scores-ppg-against-carter-hart-6409923576112",
-        "https://sports.yahoo.com/nhl/articles/watch-quinn-finley-registers-first-042002949.html",
-        "https://nypost.com/2026/12/14/sports/quinn-finley-studying-for-college-finals-in-first-week-with-islanders/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5pqroBpzpIVOhfom60rxv4I_86NjPGw85QD3c50eH1XVuDsfiXwrNWNEeHog",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/islanders/video/nyi-vgk-finley-scores-ppg-against-carter-hart-6409923576112",
-          "title": "NYI@VGK: Finley scores PPG against Carter Hart",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5pqroBpzpIVOhfom60rxv4I_86NjPGw85QD3c50eH1XVuDsfiXwrNWNEeHog"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/watch-quinn-finley-registers-first-042002949.html",
-          "title": "WATCH: Quinn Finley Registers First NHL Point",
+          "url": "https://sports.yahoo.com/mlb/articles/glove-grime-trevor-bauer-blames-034805141.html",
+          "title": "“My Glove Has Grime on It”: Trevor Bauer Blames Umpires After Ejection Over Suspected Foreign Substance",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTkI13ufdWWUqfJ_EBTpdDG2lovPx5_fWxQ7mYp9kC52jBme3SIEg4D8ZlWoI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNoScuTMh4PHVg1Qfr3m9wMxu1Ly78a7DEPdRC9N3QUREBUoo7ZoWIWZfxoOQ"
         },
         {
-          "url": "https://nypost.com/2026/12/14/sports/quinn-finley-studying-for-college-finals-in-first-week-with-islanders/",
-          "title": "Quinn Finley still studying for college finals — in his first week with Islanders",
-          "publisher": "New York Post",
+          "url": "https://fansided.com/mlb/trevor-bauer-s-plea-to-red-sox-immediately-bites-the-dust-after-lidom-sticky-stuff-ejection",
+          "title": "Trevor Bauer’s plea to Red Sox immediately bites the dust after LIDOM sticky stuff ejection",
+          "publisher": "FanSided",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkW6Zt7HpK2qhImGziRzLiViXcSrzvBnbclQHssEiZwvqqHnO8fknJeAI5IOk"
-        }
-      ]
-    },
-    {
-      "query": "emma stone",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T05:20:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/",
-        "https://collider.com/emma-stone-the-catch-removed-from-universal-release-schedule-2027/",
-        "https://www.newsday.com/sports/baseball/mets/juan-soto-emma-stone-the-catch-lxo5otp2"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbD4E1LZriTsJEnGIgt5XmwUTGBKOJfdbcM-9bVQo8HaONsFy4iUrNljecNI",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/",
-          "title": "‘How To Train Your Dragon 2’ To Fly Earlier In Summer; Emma Stone & Chris Pine Rom-Com ‘The Catch’ Undated",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbD4E1LZriTsJEnGIgt5XmwUTGBKOJfdbcM-9bVQo8HaONsFy4iUrNljecNI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjKhEufqF6-tTmRIHrzVhG7eibtpXx-5T0ywuiaUGNeDQj-A0U5j5WDWmrLpY"
         },
         {
-          "url": "https://collider.com/emma-stone-the-catch-removed-from-universal-release-schedule-2027/",
-          "title": "Emma Stone’s New Rom-Com Officially Removed From 2027 Release Date",
-          "publisher": "Collider",
+          "url": "https://www.yardbarker.com/mlb/articles/trevor_bauers_success_in_dominican_winter_league_called_into_question_after_ejection_for_foreign_substance/s1_13132_44732895",
+          "title": "Trevor Bauer's success in Dominican Winter League called into question after ejection for foreign substance",
+          "publisher": "Yardbarker",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVCqMsd9G2mVMQbF4MLez6QBPVV46n035a1IkWRMVu0bPRfBnBL6HIMgLnSRw"
-        },
-        {
-          "url": "https://www.newsday.com/sports/baseball/mets/juan-soto-emma-stone-the-catch-lxo5otp2",
-          "title": "Juan Soto's movie debut on hold as 'The Catch' with Emma Stone and Chris Pine is shelved",
-          "publisher": "Newsday",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStWKwyn6xbaV9eZJQqMh1m4MITsJ8-N91HUjckNjZtFGFg1orGqvwYOQNv2Y8"
-        }
-      ]
-    },
-    {
-      "query": "southern university basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T05:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401926136",
-        "https://www.onthebanks.com/rutgers-basketball/59439/rutgers-mens-basketball-shoots-36-free-throws-beats-saint-peters-85-67",
-        "https://www.on3.com/sites/the-knight-report/news/how-to-watch-rutgers-saint-peters-pregame-info-and-gameday-central/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHz-Kiu5-3p2YT2cCpQitrPBshOkFFxQofNuVzU_x6a-st-Nu7vYyP3RBwhDQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401926136",
-          "title": "Rutgers 85-67 Saint Peter's (Dec 16, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHz-Kiu5-3p2YT2cCpQitrPBshOkFFxQofNuVzU_x6a-st-Nu7vYyP3RBwhDQ"
-        },
-        {
-          "url": "https://www.onthebanks.com/rutgers-basketball/59439/rutgers-mens-basketball-shoots-36-free-throws-beats-saint-peters-85-67",
-          "title": "Rutgers Men’s Basketball Shoots 36 Free Throws, Beats Saint Peter’s 85-67",
-          "publisher": "On the Banks",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr14zleOnxChXZIY6NE-Q1O6C8ySNRWOeS-yvxpk-8JusO3MumQukOnMqFYYE"
-        },
-        {
-          "url": "https://www.on3.com/sites/the-knight-report/news/how-to-watch-rutgers-saint-peters-pregame-info-and-gameday-central/",
-          "title": "How to watch Rutgers / Saint Peter's; Pregame Info and Gameday Central",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaMDJgyyA4U2MLX3oFBs02ts9jDDWWi-Wev6tpGI1jW_XvgHl3Fz2DF88d2dQ"
-        }
-      ]
-    },
-    {
-      "query": "lindsay lohan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T05:20:00Z",
-      "related_news_urls": [
-        "https://people.com/lindsay-lohan-shares-throwback-photo-says-only-she-knew-lessons-shed-learn-12390888",
-        "https://entertainmentnow.com/celebrity/lindsay-lohan-throwback-childhood-lessons/",
-        "https://minutemirror.com.pk/lindsay-lohan-gets-emotional-looking-back-at-childhood-675787/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRzPKsT8udcLsad1_Cy29U38r6bEprZ4uC26-SoREqlKBObMjY9BpuGV_Gj1o",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/lindsay-lohan-shares-throwback-photo-says-only-she-knew-lessons-shed-learn-12390888",
-          "title": "Lindsay Lohan Shares Throwback Photo of Herself, Says ‘If Only She Knew’ the ‘Lessons She’d Learn’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRzPKsT8udcLsad1_Cy29U38r6bEprZ4uC26-SoREqlKBObMjY9BpuGV_Gj1o"
-        },
-        {
-          "url": "https://entertainmentnow.com/celebrity/lindsay-lohan-throwback-childhood-lessons/",
-          "title": "Lindsay Lohan Shares Throwback From Her Childhood as She Reflects on the Lessons She’s Learned",
-          "publisher": "EntertainmentNow",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNg2L0LJ1PvtcuPOmJ2k5trSKpbaodrfWnaQ_HDHUKJNIO__skw75Ms4-Ujlw"
-        },
-        {
-          "url": "https://minutemirror.com.pk/lindsay-lohan-gets-emotional-looking-back-at-childhood-675787/",
-          "title": "Lindsay Lohan gets emotional looking back at childhood",
-          "publisher": "Minute Mirror",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT685gbRu8PwfQADttQlS_y-kJnck6sPHsRHLWfn2Rc8K_uyPwjjA-mbOSfMo"
-        }
-      ]
-    },
-    {
-      "query": "who won?",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T05:10:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
-        "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522",
-        "https://www.bbc.com/news/articles/cwkgrrjdgek1o"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOrR5bOdkJmQkaAo3mQlaaoWOgYRjrIWOUXMhPUQWOv7iXs-EI4lIdJUq-gRM",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
-          "title": "U.S. soldier who won over $400K betting on Maduro's capture found guilty of wire fraud, acquitted on other charges",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOrR5bOdkJmQkaAo3mQlaaoWOgYRjrIWOUXMhPUQWOv7iXs-EI4lIdJUq-gRM"
-        },
-        {
-          "url": "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522",
-          "title": "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud",
-          "publisher": "Gizmodo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR6cFZR2lDR2HEW7yNujBXPTt6J_L4pPdrfOB2kQLiCF9T7_Rl21Qu08wumCs"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5xLofHBkecSZTCmIKlMM73d4mRSjnMzZNStEMvayoaMUD8ztBt7iZ8VAMcuM"
-        }
-      ]
-    },
-    {
-      "query": "simu liu",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T05:10:00Z",
-      "related_news_urls": [
-        "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
-        "https://ew.com/simu-liu-addresses-anthony-mackie-comment-hating-avengers-doomsday-costar-12389639",
-        "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_7Rokj_uCiNYH4w73P_wL4ts-8Vpc88He2gZgtCABTa3CfaPp2i2-r3JhV1E",
-      "image_credit": "IGN",
-      "news": [
-        {
-          "url": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
-          "title": "'This Unfortunately Went on for a Really Long Time' — Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_7Rokj_uCiNYH4w73P_wL4ts-8Vpc88He2gZgtCABTa3CfaPp2i2-r3JhV1E"
-        },
-        {
-          "url": "https://ew.com/simu-liu-addresses-anthony-mackie-comment-hating-avengers-doomsday-costar-12389639",
-          "title": "Simu Liu addresses Anthony Mackie’s comment about hating an Avengers: Doomsday costar",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTpMTgFDAdKRIRscwunCLPXT4bR0gh7DOTnEat0WrBZIdZPO-3YIxYcbguWf0"
-        },
-        {
-          "url": "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299",
-          "title": "Anthony Mackie Jokes He and Simu Liu Bonded Over Hating an Actor on ‘Doomsday’ Set",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYqSjpac_vCEy470m3OCiYDEtHGs5XRQDl2wYjlzFXxFCAgHhcmSnutS8SZE4"
-        }
-      ]
-    },
-    {
-      "query": "내일 날씨",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T05:00:00Z",
-      "related_news_urls": [
-        "https://biz.chosun.com/topics/topics_social/2026/12/19/VW4XBAXBDNGEBAZZYGYKCMUB6I/",
-        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900444",
-        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743263"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjHsoGymn-_Sgv2cmN92nlP2W0oxuaTK_xSUTWME4zngMxjTNlueYCSk_2biw",
-      "image_credit": "Chosunbiz",
-      "news": [
-        {
-          "url": "https://biz.chosun.com/topics/topics_social/2026/12/19/VW4XBAXBDNGEBAZZYGYKCMUB6I/",
-          "title": "주말 내내 강추위 이어져…일요일 강원·제주 폭설 가능성↑",
-          "publisher": "Chosunbiz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjHsoGymn-_Sgv2cmN92nlP2W0oxuaTK_xSUTWME4zngMxjTNlueYCSk_2biw"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900444",
-          "title": "오늘 전국 대체로 흐림…북서쪽 찬 공기에 아침 기온 뚝 ↓",
-          "publisher": "SBS 뉴스",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVcTxQgVDn_C8DZ3z_4YsQD3QUQEFWwjlBfmFumQUM4mtcSGY_jJKmQiuW3AU"
-        },
-        {
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743263",
-          "title": "당분간 영하의 추위…내일 대부분 비·눈 [12시 날씨]",
-          "publisher": "KBS 뉴스",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHVZYEsR61vpAfweECqeD7xuMr7QKrIud4bAetGvZXebrjycp3ZI1_F9ytUlU"
-        }
-      ]
-    },
-    {
-      "query": "marvel secret wars release date",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T05:00:00Z",
-      "related_news_urls": [
-        "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
-        "https://collider.com/marvel-avengers-secret-wars-production-update/",
-        "https://www.imdb.com/news/ni66157254/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk",
-      "image_credit": "Hypebeast",
-      "news": [
-        {
-          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
-          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
-          "publisher": "Hypebeast",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk"
-        },
-        {
-          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
-          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVNDre_RpdBjde_rBJhWnjhWYLc1EX-x7Cx_GPYJjnOBLU0WMrIbdPpVRuBc"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66157254/?ref_=nwc_art_perm",
-          "title": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHpsN9eSAmjUg-TX6cENG6l6SeB_HeQvehf_mAC6NJW7rnr8-LCYW7XlOGrE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbMtJYuRhuUnKeO2bRyrDeZy9Qy7J1r-VRV8k2ZBrHJAHO_-GH7zUGdyCukjQ"
         }
       ]
     }
