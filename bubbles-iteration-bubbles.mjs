@@ -2,7 +2,7 @@
  * Browser-only display; never a tool/permission grant, hidden reasoning stream,
  * wallet operation, extra floating assistant, or independent agent executor.
  */
-import {newBitSession,applyBitObservation} from './bubbles-bit-session.mjs?v=20261104-credit1';
+import {newBitSession,applyBitObservation,gitsSummary} from './bubbles-bit-session.mjs?v=gits2';
 export const BUBBLE_ROLES=Object.freeze([
  {id:'listen',label:'Listen',help:'Actual voice capture state from the Bubbles orb.'},
  {id:'think',label:'Think',help:'A response is being processed. Private model reasoning is not displayed.'},
@@ -121,7 +121,7 @@ export function mountBubbleIterations({launcher,panel,status,chatScroll,conversa
    button.dataset.status=item.status;button.setAttribute('aria-pressed',String(role.id===selected));
    button.querySelector('.ba-iteration-state').textContent=labels[item.status];
   }
-  bitCount.textContent=bitsState.candidateCount+' receipt'+(bitsState.candidateCount===1?'':'s')+' · '+bitsState.creditedBits+' Bubble Bits credited';
+  bitCount.textContent=bitsState.candidateCount+' receipt'+(bitsState.candidateCount===1?'':'s')+' · '+bitsState.creditedBits+' Bubble Bits credited'+gitsSummary(bitsState);
   bitNote.textContent=bitsState.contextReady
     ?'Pending receipts await wallet confirmation. Credited Bits are confirmed by the server.'
     :'Owner context not verified this turn. Later actions will not count until checked.';

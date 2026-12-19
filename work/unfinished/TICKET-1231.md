@@ -79,3 +79,5 @@ Offline Chromium at 320/360/393 verified photo re-encoding, opt-in reader failur
 timeline seek, fake mic capture, deduplication and encrypted backup round trip including wrong password.
 Next verify Android file selection, screen capture support and cloud drive export. No unattended capture,
 automatic upload or GitHub media storage. Device-specific results pending.
+## 2026-12-18 09:36 UTC · staging/apk71 · a26005d
+Yellow 60%, one session spent, one estimated remaining. #kivxg2. Footer, ambient guard and consent source checks passed. Next verify Android build and phone with owner connected, hidden wake, revoke and playback. No lease or release.

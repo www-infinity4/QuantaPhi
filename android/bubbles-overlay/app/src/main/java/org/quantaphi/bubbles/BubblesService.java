@@ -239,6 +239,12 @@ public final class BubblesService extends Service {
     }
     private FloatingOracleWindow oracleWindow;
     private static volatile BubblesService activeImageService;
+
+    static boolean canChooseOwnerVoice() {
+        BubblesService service = activeImageService;
+        return service != null && service.connected && service.oracleWindow != null
+            && service.oracleWindow.ownerReadyForVoice();
+    }
     // Shared offline model allows two INDEPENDENT recognizers without loading a
     // second large model on a low-memory Android phone. The lease prevents
     // use-after-close when Bubbles exits while phone playback is stopping.
@@ -1133,7 +1139,8 @@ public final class BubblesService extends Service {
             state("room", .08f);
             return;
         }
-        // Keep ordinary hands-free conversation active even with the chat hidden.
+        if (!typed && !directed && !suffixCapture
+                && (oracleWindow == null || !oracleWindow.isChatVisible())) return;
         // The named wake remains available for showing the panel; Room Notes,
         // speaker-playback rejection, transcript plausibility, and explicit
         // user mute/Stop continue to protect unrelated audio and privacy.
@@ -1695,6 +1702,10 @@ public final class BubblesService extends Service {
         // Asterisks, slashes, parentheses and Markdown belong in the visible chat,
         // not in Android's spoken reply. Normalize at the final TTS boundary.
         response = SpokenReplyText.forSpeech(response);
+        if (getSharedPreferences(BubblesVoicePicker.PREFS, MODE_PRIVATE).getBoolean("short_voice", false)
+                && response.codePointCount(0, response.length()) > 180) {
+            response = response.substring(0, response.offsetByCodePoints(0, 179)) + "…";
+        }
         if (response.isEmpty()) { main.post(this::drainWebsiteSpeech); return; }
         main.removeCallbacks(deliverVoiceTurn);
         turnBuffer.clear();

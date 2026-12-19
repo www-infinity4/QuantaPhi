@@ -4,7 +4,7 @@ Read [README](README.md) and root [AGENTS.md](../../AGENTS.md) before editing co
 
 | Project | Canonical issue | Linked source | Dot | Progress | Sessions spent / remaining | Next verified action |
 
-| Creator feed | [#2274](https://github.com/www-infinity4/QuantaPhi/issues/2274) | [TICKET-2274](TICKET-2274.md) | 🟠 | 25% estimated | 1 / 2–4 | Verify #2305 checks |
+| Creator feed | [#2274](https://github.com/www-infinity4/QuantaPhi/issues/2274) | [TICKET-2274](TICKET-2274.md) | 🟠 | 50% estimated | 2 / 2–4 | Verify saved labels |
 | Bubbles / Robot Brain research evidence server | [#1489](https://github.com/www-infinity4/QuantaPhi/issues/1489) | [TICKET-1489](TICKET-1489.md) · isolated live D1 / Worker | 🟡 | 55% estimated; 8 curated entries, 11 categories, read API live | 1 / 2–4 estimate | Exact-head CI/review; verify first cron ingest; then wire read-only tool into Bubbles and Robot Brain |
 | Digital Mall | [#993](https://github.com/www-infinity4/QuantaPhi/issues/993) | [TICKET-993](TICKET-993.md) | 🟡 | 50% | 1 / unknown | Verify merchant checkout integration |
 | --- | --- | --- | --- | --- | --- | --- |
