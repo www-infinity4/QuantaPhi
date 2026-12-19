@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T04:01:21.529125Z",
+  "checked_at": "2026-12-19T04:31:06.360196Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "kevin durant",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T03:40:00Z",
+      "query": "nba standings",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-19T04:10:00Z",
       "related_news_urls": [
-        "https://bleacherreport.com/articles/25546423-yaxel-lendeborg-says-he-hated-everything-about-kevin-durant-era-warriors-new-video",
-        "https://bvmsports.com/2026/12/17/yaxel-talks-about-hating-when-kevin-durant-joined-the-warriors-%F0%9F%A4%A3%F0%9F%A4%A3%F0%9F%A4%A3-fanduel-nba-goldenstate/",
-        "https://sports.yahoo.com/nba/articles/mad-hell-yaxel-lendeborg-remembers-064337009.html"
+        "https://www.nba.com/news/stephen-curry-passes-olajuwon-derozan-on-scoring-list",
+        "https://bleacherreport.com/articles/25546803-watch-steph-curry-make-nba-history-where-does-warriors-star-now-rank-all-time-scoring-list",
+        "https://www.nytimes.com/athletic/7864376/2026/12/14/steph-curry-ties-father-dell-1083-nba-games-warriors/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSywMNuprb7KbFzj4aziSXiUEm170vsZV3AHIT1xxo1M1lTWpcKZ4JGRoEiESo",
-      "image_credit": "Bleacher Report",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwFeJTUO7Ix2aUQtr8EGKrUzi0N7_PI846_7pHT7aepvSZFP53OKxIpuxecQc",
+      "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://bleacherreport.com/articles/25546423-yaxel-lendeborg-says-he-hated-everything-about-kevin-durant-era-warriors-new-video",
-          "title": "Yaxel Lendeborg Says He 'Hated Everything About' Kevin Durant-Era Warriors in New Video",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSywMNuprb7KbFzj4aziSXiUEm170vsZV3AHIT1xxo1M1lTWpcKZ4JGRoEiESo"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/17/yaxel-talks-about-hating-when-kevin-durant-joined-the-warriors-%F0%9F%A4%A3%F0%9F%A4%A3%F0%9F%A4%A3-fanduel-nba-goldenstate/",
-          "title": "Yaxel talks about hating when Kevin Durant joined the Warriors 🤣🤣🤣 (@FanDuel) #nba #goldenstate",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT12NRwu4dL-lH_LEk-9OISY_wXKPsa281GlFpY8wPMBoNMu_gH44l_uO7PQFg"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/mad-hell-yaxel-lendeborg-remembers-064337009.html",
-          "title": "\"I was mad as hell\" - Yaxel Lendeborg remembers why he hated Kevin Durant signing with the Warriors",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWywatzRSqPTY-D7AkEdOPVO9RF4GAcAQR0owDRpO7KnHzn-hRsXAEN8b5gHI"
-        }
-      ]
-    },
-    {
-      "query": "smackdown results",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T03:40:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/liveblogs/25546722-wwe-smackdown-live-updates-results-and-highlights-after-wrestlepalooza-2026",
-        "https://www.wwe.com/videos/full-match-damian-priest-captures-the-u-s-title-from-trick-williams-smackdown-highlights",
-        "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFMrdCdq7P-silvvc7JgMINLePqhJ7bxnF2mc9cjG3QZqUDs87_JOSuXKLq3s",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/liveblogs/25546722-wwe-smackdown-live-updates-results-and-highlights-after-wrestlepalooza-2026",
-          "title": "WWE SmackDown Live Updates, Results and Highlights After Wrestlepalooza 2026",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFMrdCdq7P-silvvc7JgMINLePqhJ7bxnF2mc9cjG3QZqUDs87_JOSuXKLq3s"
-        },
-        {
-          "url": "https://www.wwe.com/videos/full-match-damian-priest-captures-the-u-s-title-from-trick-williams-smackdown-highlights",
-          "title": "FULL MATCH: Damian Priest captures the U.S. Title from Trick Williams: SmackDown highlights",
-          "publisher": "WWE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr94eX5cd7XVZF6rNJ8HY0ldpd9EB8PZtjF_8lmAOYhGcsdStSkE2I6fWBAwc"
-        },
-        {
-          "url": "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more/",
-          "title": "WWE SmackDown Results (12/18/2026): Two Title Matches, Sami Zayn, Blake Monroe, More",
-          "publisher": "Fightful",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTphDoqC-sg3E85SykUJVujIIHoukgkOb_mxC5MZD7HQ9HMavXcT4UiCkcQqY"
-        }
-      ]
-    },
-    {
-      "query": "austin reaves",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T03:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/walker-kessler-flexing-clutch-gene-013000983.html",
-        "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-17",
-        "https://www.latimes.com/sports/lakers/newsletter/2026-12-15/walker-kessler-lakers"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBf9vafPzV9_irccQIU3lWp1NUqc4tIEDdG6-0yXcqELVn8rvSRTmLmn85y6w",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/walker-kessler-flexing-clutch-gene-013000983.html",
-          "title": "Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBf9vafPzV9_irccQIU3lWp1NUqc4tIEDdG6-0yXcqELVn8rvSRTmLmn85y6w"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-17",
-          "title": "Walker Kessler rises up for the dunk",
+          "url": "https://www.nba.com/news/stephen-curry-passes-olajuwon-derozan-on-scoring-list",
+          "title": "Stephen Curry passes Hakeem Olajuwon, DeMar DeRozan on all-time scoring list",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHgAxj-w3keueIU70pJoBFsjcBPwZ6Yog_0pFfkzKM4eZ7wugwxdhrb2rcw-0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwFeJTUO7Ix2aUQtr8EGKrUzi0N7_PI846_7pHT7aepvSZFP53OKxIpuxecQc"
         },
         {
-          "url": "https://www.latimes.com/sports/lakers/newsletter/2026-12-15/walker-kessler-lakers",
-          "title": "How Walker Kessler has transformed the Lakers defense",
-          "publisher": "Los Angeles Times",
+          "url": "https://bleacherreport.com/articles/25546803-watch-steph-curry-make-nba-history-where-does-warriors-star-now-rank-all-time-scoring-list",
+          "title": "Watch Steph Curry Make NBA History, Where Does Warriors Star Now Rank on All-Time Scoring List?",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQElMtTgmx4Hxi2OJwT0EjpEjrQi9ypJfZVMyxk4d5iCNveVqlWJiujuZpPIlg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPEWbfe1Z1b0y79KMBtNz5pKduaZ_eFvVEPoJKAbUyS_PLv79qb1M1IMgegig"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7864376/2026/12/14/steph-curry-ties-father-dell-1083-nba-games-warriors/",
+          "title": "Steph Curry jokes ‘it took me 2 extra years’ after tying father, Dell, at 1,083 NBA games - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIaaZD5AlRb8q_Xto9HL2Me_aEzNiTt_XvUoeb5CandNtKVIJAgCM2ZbXGP9s"
         }
       ]
     },
     {
-      "query": "boston blue",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T03:30:00Z",
+      "query": "la clippers vs miami heat",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T04:10:00Z",
       "related_news_urls": [
-        "https://www.tvinsider.com/1344463/boston-blue-season-2-fall-finale-clip-danny-baez-call-elena-kidnapped/",
-        "https://collider.com/boston-blue-season-2-fall-finale-marisa-ramirez-return-december-2026/",
-        "https://www.paramountpressexpress.com/cbs-entertainment/shows/boston-blue/video/?watch=s9f83nvqa8"
+        "https://www.espn.com/nba/recap/_/gameId/401910134",
+        "https://www.miamiherald.com/sports/nba/miami-heat/article318605817.html",
+        "https://www.nba.com/heat/news/coups-takeaways-giannis-brings-heat-home-professional-win-clippers-garland-antetokounmpo"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1TwNv0XUcxV5Xcu9PdzQ9U4OB0D2UpoKsDRV4E2vo2Pi7b3wHrMj9Y8Tdnsg",
-      "image_credit": "TV Insider",
-      "news": [
-        {
-          "url": "https://www.tvinsider.com/1344463/boston-blue-season-2-fall-finale-clip-danny-baez-call-elena-kidnapped/",
-          "title": "'Boston Blue': Danny Vows to Die for Elena in Panicked Call to Baez in Fall Finale Sneak Peek",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1TwNv0XUcxV5Xcu9PdzQ9U4OB0D2UpoKsDRV4E2vo2Pi7b3wHrMj9Y8Tdnsg"
-        },
-        {
-          "url": "https://collider.com/boston-blue-season-2-fall-finale-marisa-ramirez-return-december-2026/",
-          "title": "‘Blue Bloods’ Star Officially Set for Franchise Return on CBS",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSli6TCiqwMT1bW2G-VCA656GLC_6Ujj4fEB7FpTJqvNc6z-qU7pYqiheAcEss"
-        },
-        {
-          "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/boston-blue/video/?watch=s9f83nvqa8",
-          "title": "CBS Entertainment | Boston Blue | Chaos",
-          "publisher": "Paramount Press Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWroBUq9PNKZeArXWogcZNlAJ-JiKbf0cTECptTF0gqT2TBGPibJppI9uVME8"
-        }
-      ]
-    },
-    {
-      "query": "ladera ranch cancer cluster",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T03:30:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/losangeles/news/ladera-ranch-cancer-cluster-orange-county-california-health-officials/",
-        "https://www.ocregister.com/2026/12/17/california-health-officials-confirm-ewing-sarcoma-cluster-in-ladera-ranch/",
-        "https://www.latimes.com/california/story/2026-12-17/state-confirms-cancer-cluster-in-ladera-ranch-affecting-children-teens"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRic-GnipNOe9u32fOaHahXxMQSYi0hBnrOuQSTYZQTrtQtumAGJfTjsm4jS4c",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/losangeles/news/ladera-ranch-cancer-cluster-orange-county-california-health-officials/",
-          "title": "California health officials identify cancer cluster in Orange County's Ladera Ranch",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRic-GnipNOe9u32fOaHahXxMQSYi0hBnrOuQSTYZQTrtQtumAGJfTjsm4jS4c"
-        },
-        {
-          "url": "https://www.ocregister.com/2026/12/17/california-health-officials-confirm-ewing-sarcoma-cluster-in-ladera-ranch/",
-          "title": "California health officials confirm Ewing sarcoma cluster in Ladera Ranch",
-          "publisher": "Orange County Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3ZnhM0ykTn9PmCUFy_P-pbC_TcqOSPF6VhSdBjfF_hXAzqImSU9cRTlXEmPA"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-12-17/state-confirms-cancer-cluster-in-ladera-ranch-affecting-children-teens",
-          "title": "State confirms cancer cluster in Ladera Ranch affecting children and teens",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTBCab6AsdHEKIBBgr97D1M0eRuqaG1tlDOc8-kmevm67s2p5TDPUjEEYeFq4"
-        }
-      ]
-    },
-    {
-      "query": "wild hockey",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T03:30:00Z",
-      "related_news_urls": [
-        "https://www.startribune.com/minnesota-wild-anaheim-ducks-score-today-live-kirill-kaprizov-injury-update-quinn-hughes-stats/601918918",
-        "https://www.twincities.com/2026/12/17/wild-matt-boldy-kirill-kaprizov-miss-thursdays-rare-off-day-practice/",
-        "https://www.nhl.com/news/minnesota-wild-place-forward-kirill-kaprizov-on-injured-reserve"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxOEvzcc3rSiuHmkZ2zPQqsQCkxeU-UG-C_oB1wcCUYipDWraY-A6qqtlhGv0",
-      "image_credit": "Star Tribune",
-      "news": [
-        {
-          "url": "https://www.startribune.com/minnesota-wild-anaheim-ducks-score-today-live-kirill-kaprizov-injury-update-quinn-hughes-stats/601918918",
-          "title": "Live: Wild tied with Ducks as they try to continue dominance without Kirill Kaprizov",
-          "publisher": "Star Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxOEvzcc3rSiuHmkZ2zPQqsQCkxeU-UG-C_oB1wcCUYipDWraY-A6qqtlhGv0"
-        },
-        {
-          "url": "https://www.twincities.com/2026/12/17/wild-matt-boldy-kirill-kaprizov-miss-thursdays-rare-off-day-practice/",
-          "title": "Matt Boldy, Kirill Kaprizov miss Thursday’s rare off-day practice",
-          "publisher": "Pioneer Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_dazPSFZ5Cxz_gD2HQHKsifpWCwuC0GN8_gWailw5qeD8mOzYVWinbS9HSQE"
-        },
-        {
-          "url": "https://www.nhl.com/news/minnesota-wild-place-forward-kirill-kaprizov-on-injured-reserve",
-          "title": "Kaprizov placed on injured reserve by Wild, expected to miss 7-14 days",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHH3XGTSWZNXbfSi2UahBq2uuF_lZ8ybIg_-efugU_fJ8zfYoyxk8e9EhU3WI"
-        }
-      ]
-    },
-    {
-      "query": "iona basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T03:30:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/iona-gaels-vs-saint-mary-s-gaels-prediction-odds-2026-12-18/",
-        "https://www.accuscore.com/game/cmxs14gqei2lgpe01dwk13zs3",
-        "https://smcgaels.com/news/2026/12/16/mens-basketball-mbb-gaels-open-up-four-game-holiday-homestand-with-iona-and-harvard"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/iona-gaels-vs-saint-mary-s-gaels-prediction-odds-2026-12-18/",
-          "title": "Iona vs Saint Mary's Prediction, Picks & Odds | 18 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmxs14gqei2lgpe01dwk13zs3",
-          "title": "Iona vs Saint Mary's Prediction (Dec 18): Saint Mary's 96% — Odds, TV Channel & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMmtVWXXOdVqkGNaLHGLGbXGsJEqKtlovMxLFS7PZW9fKnJsjRVjK9oTT2yXk"
-        },
-        {
-          "url": "https://smcgaels.com/news/2026/12/16/mens-basketball-mbb-gaels-open-up-four-game-holiday-homestand-with-iona-and-harvard",
-          "title": "MBB | Gaels Open Up Four Game Holiday Homestand with Iona and Harvard",
-          "publisher": "smcgaels.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHRwRFqmAQWge7RkFK7fj0AgI9THt5TDnUN6yRLbTb5dvi2QN2mBzw-6Cvnxk"
-        }
-      ]
-    },
-    {
-      "query": "elizabeth olsen",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T03:30:00Z",
-      "related_news_urls": [
-        "https://netflixlife.com/7-reasons-binge-elizabeth-olsen-sorry-for-your-loss-on-netflix",
-        "https://parade.com/news/is-elizabeth-olsens-scarlet-witch-in-avengers-doomsday-wanda-maximoff-details-explained",
-        "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/9/marvel-studios-kevin-feige-on-wanda-s-end-tag-return-there-was-on-opportunity-due-to-doomsday-2002"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHmoeJfGiEuqgPb0cKefKvkoDcAsVftIQtOv4Fp9-jsp-tR4PXfrN4F7StJ_0",
-      "image_credit": "Netflix Life",
-      "news": [
-        {
-          "url": "https://netflixlife.com/7-reasons-binge-elizabeth-olsen-sorry-for-your-loss-on-netflix",
-          "title": "7 reasons to binge Elizabeth Olsen’s Sorry for Your Loss on Netflix",
-          "publisher": "Netflix Life",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHmoeJfGiEuqgPb0cKefKvkoDcAsVftIQtOv4Fp9-jsp-tR4PXfrN4F7StJ_0"
-        },
-        {
-          "url": "https://parade.com/news/is-elizabeth-olsens-scarlet-witch-in-avengers-doomsday-wanda-maximoff-details-explained",
-          "title": "Is Elizabeth Olsen’s Scarlet Witch in ‘Avengers: Doomsday’? Wanda Maximoff Details Explained",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLYd3Qu9A-sAepH6SfQaM4KrhkWLEkls8EUOEyTktBj2Rf3yAAhlg0HUD8jyM"
-        },
-        {
-          "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/9/marvel-studios-kevin-feige-on-wanda-s-end-tag-return-there-was-on-opportunity-due-to-doomsday-2002",
-          "title": "Marvel Studios president Kevin Feige on Wanda’s end tag return: 'There was an opportunity’ due to ‘Doomsday'",
-          "publisher": "ABS-CBN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtNoMYXnjRvBmajlbB7QoJ1UqI1WRXCB9WyVOjeP8cAZmEwx4LgbRK59ZudEI"
-        }
-      ]
-    },
-    {
-      "query": "eternals",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T03:30:00Z",
-      "related_news_urls": [
-        "https://www.thecut.com/article/do-not-call-kit-harington-a-hunk.html",
-        "https://www.huffpost.com/entry/kit-harington-slams-heartthrob-title_n_6b22cbb7e4b06df78a83ef4f",
-        "https://foro3d.com/en/2026/diciembre/kit-harington-rechaza-los-calificativos-que-los-medios-dedican-a-los-a.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMiX07tvR5TWqJe-McCsTRIXt-GIdcqofV8H0RfHLzcPN6rBvr9yiKP0qs8bw",
-      "image_credit": "The Cut",
-      "news": [
-        {
-          "url": "https://www.thecut.com/article/do-not-call-kit-harington-a-hunk.html",
-          "title": "Do Not Call Kit Harington a ‘Hunk’",
-          "publisher": "The Cut",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMiX07tvR5TWqJe-McCsTRIXt-GIdcqofV8H0RfHLzcPN6rBvr9yiKP0qs8bw"
-        },
-        {
-          "url": "https://www.huffpost.com/entry/kit-harington-slams-heartthrob-title_n_6b22cbb7e4b06df78a83ef4f",
-          "title": "‘It’s Demeaning’: Kit Harington Doesn’t Think Men Should Be Called ‘Heartthrobs’ Anymore",
-          "publisher": "HuffPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRURIIRli00seEGZKJBPCxJF0Vr9o5GMzCaQGsV-tkwewVVNH8agrudvSXXlrQ"
-        },
-        {
-          "url": "https://foro3d.com/en/2026/diciembre/kit-harington-rechaza-los-calificativos-que-los-medios-dedican-a-los-a.html",
-          "title": "Kit Harington rejects the labels the media give actors",
-          "publisher": "Foro3D",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ-ESBwC5qJ9sbOUSHpzQL4V6EdMfXpuVN9trUaQaY07PTx7breqfd5vbAyYE"
-        }
-      ]
-    },
-    {
-      "query": "timberwolves",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T03:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors",
-        "https://www.espn.com/mens-college-basketball/game?gameId=401909714",
-        "https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKYX-vSvP2qtWXMk4zcKuYIakRxMNtz1OeJJrq0AT3wmXtol2BMwdRQWNK-o0",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSeoRY5GAjkMDCumm_DkFOqfWNQLJpLOu8UpxCU77fd19pJI9mh2cLDrEHl4M",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors",
-          "title": "Spurs 106-93 Raptors (Dec 16, 2026) Final Score",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910134",
+          "title": "Heat 117-106 Clippers (Dec 18, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKYX-vSvP2qtWXMk4zcKuYIakRxMNtz1OeJJrq0AT3wmXtol2BMwdRQWNK-o0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSeoRY5GAjkMDCumm_DkFOqfWNQLJpLOu8UpxCU77fd19pJI9mh2cLDrEHl4M"
         },
         {
-          "url": "https://www.espn.com/mens-college-basketball/game?gameId=401909714",
-          "title": "Georgia State vs. Pittsburgh (Dec 18, 2026) Live Score",
-          "publisher": "ESPN",
+          "url": "https://www.miamiherald.com/sports/nba/miami-heat/article318605817.html",
+          "title": "Heat blows past Clippers to win 11th straight at home. Takeaways and details",
+          "publisher": "Miami Herald",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhuI2QDWeXT4ULhneWFBctp3562kvu7TLN78gXaC6GfyZyGy5prJX2Ra4Kv_s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXkHXjSBOg0PwOZhhpzNGy0jU7p7XRlNds6hruZ612ORvVOH4_zsEietSjv_4"
         },
         {
-          "url": "https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics",
-          "title": "Celtics 119-114 Wizards (Dec 16, 2026) Final Score",
+          "url": "https://www.nba.com/heat/news/coups-takeaways-giannis-brings-heat-home-professional-win-clippers-garland-antetokounmpo",
+          "title": "Coup’s Takeaways: Giannis Brings HEAT Home For Professional Win Over Clippers",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3QB6wfPjBCKFiADjRz8brR0uc8ViXdgrfv2iJTrAfydUCNFM2rwc5yNZUEps"
+        }
+      ]
+    },
+    {
+      "query": "peach bowl",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T04:10:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/georgia/longformarticle/national-media-dawgs247-predictions-for-indiana-vs-byu-ahead-of-georgia-showdown-294541141/",
+        "https://www.ajc.com/sports/2026/12/michael-cunningham-weekend-predictions-2/",
+        "https://www.dawgnation.com/football/around-the-dawghouse/viral-finebaum-caller-sums-up-how-georgia-fans-feel-about-indiana-byu-game/FE4VCAUHNZF4XMG6FO3YQPW2PE/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2fNYTLfjMqrd6l3_HAQLWkL1bah_fGDwDPudktzAL6RNf2bYT44Ld7DlxMWs",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/georgia/longformarticle/national-media-dawgs247-predictions-for-indiana-vs-byu-ahead-of-georgia-showdown-294541141/",
+          "title": "National media, Dawgs247 predictions for Indiana vs. BYU ahead of Georgia showdown",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2fNYTLfjMqrd6l3_HAQLWkL1bah_fGDwDPudktzAL6RNf2bYT44Ld7DlxMWs"
+        },
+        {
+          "url": "https://www.ajc.com/sports/2026/12/michael-cunningham-weekend-predictions-2/",
+          "title": "Michael Cunningham: Weekend Predictions: Falcons vs. Dan Quinn, first week of CFP",
+          "publisher": "The Atlanta Journal-Constitution",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs1cGh9b1ONaEWGrRe-1ozDmVsSV2rGZXQ87WWzDT8nNJZSQxHF2Hc5r9MYOE"
+        },
+        {
+          "url": "https://www.dawgnation.com/football/around-the-dawghouse/viral-finebaum-caller-sums-up-how-georgia-fans-feel-about-indiana-byu-game/FE4VCAUHNZF4XMG6FO3YQPW2PE/",
+          "title": "Viral Finebaum caller sums up how Georgia fans feel about Indiana-BYU game",
+          "publisher": "DawgNation",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc_9iyiHnNaRHu8zGSadJWSMLPOqheVlYDb3mXqPNWEpW2QoiGHb4ci3fhUpc"
+        }
+      ]
+    },
+    {
+      "query": "sacramento kings vs new orleans pelicans",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T04:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/recap/_/gameId/401910143",
+        "https://www.nola.com/multimedia/photos/photos-pelicans-fall-to-sacramento-kings-123-112/collection_a3d68068-9776-45d4-bd32-c4fe59493f02.html",
+        "https://www.theadvocate.com/no-pelicanskings-121926--071-jpg/image_6a6479aa-4cbb-5a91-9f98-473b1fd0ee1a.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFjYpx0iLVX7UbweIi30IOWWuj_f8D-b9HweWhOOKPabfm-n-TjcuB0YNc3-s",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910143",
+          "title": "Kings 123-112 Pelicans (Dec 18, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPmgrFmH6rOjFEk_ns-fZBA5DgXlS7ye9TsMUxMQHLBkhDzuul4-FbxpCSQXc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFjYpx0iLVX7UbweIi30IOWWuj_f8D-b9HweWhOOKPabfm-n-TjcuB0YNc3-s"
+        },
+        {
+          "url": "https://www.nola.com/multimedia/photos/photos-pelicans-fall-to-sacramento-kings-123-112/collection_a3d68068-9776-45d4-bd32-c4fe59493f02.html",
+          "title": "Photos: Pelicans fall to Sacramento Kings, 123-112",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLvXnFfxnALyUnhkGkOGIOoMoGH4thy4mGmaxiliDV9tbFL3S8cK4Jro_5EZ4"
+        },
+        {
+          "url": "https://www.theadvocate.com/no-pelicanskings-121926--071-jpg/image_6a6479aa-4cbb-5a91-9f98-473b1fd0ee1a.html",
+          "title": "NO.pelicanskings.121926-.071.jpg",
+          "publisher": "The Advocate",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaai0K4Dbr2VzVA-yYpCtNc7tI-BMfi0PK8L0GADN9cZkmsnbcGufbwsb5ogo"
+        }
+      ]
+    },
+    {
+      "query": "guardians of the galaxy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T04:10:00Z",
+      "related_news_urls": [
+        "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
+        "https://www.cbr.com/kevin-feige-reacts-to-jeremy-latcham-becoming-dc-studios-head/",
+        "https://movieweb.com/mcu-james-gunn-potential-return/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs",
+      "image_credit": "The Direct",
+      "news": [
+        {
+          "url": "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
+          "title": "'Guardians of the Galaxy' Star Makes Historic Jump To Star Wars",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs"
+        },
+        {
+          "url": "https://www.cbr.com/kevin-feige-reacts-to-jeremy-latcham-becoming-dc-studios-head/",
+          "title": "Kevin Feige Reacts to Former Marvel Exec Replacing James Gunn as DC Studios Head",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoolmv0GZrrd2mJ6CVK0YIyDkveMWxpguMlqE64AG9BGQGPoROh6G_DmQt4Ko"
+        },
+        {
+          "url": "https://movieweb.com/mcu-james-gunn-potential-return/",
+          "title": "Marvel Studios Officially Addresses Bringing Back James Gunn to the MCU After DC Firing",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7sqIetHGYDP1_PnvH-V4Ud4Ojaq2tIc34p8R_H2q1ilJT3zkG13gJsdbcfyQ"
+        }
+      ]
+    },
+    {
+      "query": "winter storm",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T04:10:00Z",
+      "related_news_urls": [
+        "https://www.autoblog.com/news/winter-storm-warning-issued-as-up-to-24-inches-of-snow-and-40-mph-gusts-approach",
+        "https://idahonews.com/news/local/rain-snow-and-strong-winds-expected-this-weekend",
+        "https://hoodline.com/2026/12/boise-braces-for-weekend-weather-whiplash-after-one-sunny-day/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIH9Zo6NJlfy3zegmGea_VZmydFtDPnRd-wGRFaPHroQVJk8k-88hBhpvP9sc",
+      "image_credit": "Autoblog",
+      "news": [
+        {
+          "url": "https://www.autoblog.com/news/winter-storm-warning-issued-as-up-to-24-inches-of-snow-and-40-mph-gusts-approach",
+          "title": "Winter Storm Warning Issued as Up to 24 Inches of Snow and 40 MPH Gusts Approach",
+          "publisher": "Autoblog",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIH9Zo6NJlfy3zegmGea_VZmydFtDPnRd-wGRFaPHroQVJk8k-88hBhpvP9sc"
+        },
+        {
+          "url": "https://idahonews.com/news/local/rain-snow-and-strong-winds-expected-this-weekend",
+          "title": "Rain, snow and strong winds expected this weekend",
+          "publisher": "KBOI",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS28B-A8icKyUHmRANA_vyOGbO-Azq6l-R4HZKb6dO5tJg3kyLYvbWdl5CsGjM"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/boise-braces-for-weekend-weather-whiplash-after-one-sunny-day/",
+          "title": "Boise Weather Forecast 60°F Sunday Before Rain And Snow",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKuwyb8hYPCFv4AjioR8zgjoDBNEr_Th0O01zR6uwKwpiJnspwp_3Bhd5tpRQ"
+        }
+      ]
+    },
+    {
+      "query": "rainmaker season 3",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T04:10:00Z",
+      "related_news_urls": [
+        "https://www.today.com/popculture/tv/the-rainmaker-season-2-finale-reactions-lana-parilla-milo-callaghan-rcna614109",
+        "https://www.thereviewgeek.com/therainmaker-s2e9review/",
+        "https://www.thetvcave.com/post/the-rainmaker-exclusive-sneak-peek-rudy-baylor"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhvhnGsKcslYz0aFGHHbUsIoRz_X0jjzNnsWvGlkFTJtyzF1kcMBOrg2CI1d4",
+      "image_credit": "TODAY.com",
+      "news": [
+        {
+          "url": "https://www.today.com/popculture/tv/the-rainmaker-season-2-finale-reactions-lana-parilla-milo-callaghan-rcna614109",
+          "title": "‘The Rainmaker’ Stars React to Season 2 Finale and Set Up for Potential Next Season",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhvhnGsKcslYz0aFGHHbUsIoRz_X0jjzNnsWvGlkFTJtyzF1kcMBOrg2CI1d4"
+        },
+        {
+          "url": "https://www.thereviewgeek.com/therainmaker-s2e9review/",
+          "title": "The Rainmaker – Season 2 Episode 9 “What You Have” Recap & Review",
+          "publisher": "The Review Geek",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXSyxoMIj8BSy7w0gnDwm156zA6RXzfBy38UGJe4CjyPJ6ICnqVd1kGdf5wi0"
+        },
+        {
+          "url": "https://www.thetvcave.com/post/the-rainmaker-exclusive-sneak-peek-rudy-baylor",
+          "title": "'The Rainmaker' Exclusive Sneak Peek: Rudy Baylor Faces a Courtroom Showdown",
+          "publisher": "The TV Cave",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDGK5URoq7t6yhm__a8UkyPQzVJyzxPoM9Ud_gwsHWrvB21HWbawh7QijIaFk"
+        }
+      ]
+    },
+    {
+      "query": "michelle pfeiffer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T04:10:00Z",
+      "related_news_urls": [
+        "https://adigitalboom.com/culture/the-madison-cast/",
+        "https://adigitalboom.com/culture/the-madison-season-2/",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/michelle-pfeiffer-reveals-bizarre-childhood-171442356.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZcLEUSnGD5yJ5CxHWHNpPUJHMzOTnXpHVGOxCgjYZB1XE0Mr_d9qv2v0bzMM",
+      "image_credit": "Digital Boom",
+      "news": [
+        {
+          "url": "https://adigitalboom.com/culture/the-madison-cast/",
+          "title": "The Madison Cast: Who Plays Who in the Taylor Sheridan Drama",
+          "publisher": "Digital Boom",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZcLEUSnGD5yJ5CxHWHNpPUJHMzOTnXpHVGOxCgjYZB1XE0Mr_d9qv2v0bzMM"
+        },
+        {
+          "url": "https://adigitalboom.com/culture/the-madison-season-2/",
+          "title": "The Madison Season 2: Release Date News, Cast and Story",
+          "publisher": "Digital Boom",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYRQzBaiPaDfOTzkgMAJOEQ6yO9LNDnusqCfw-HE5ycdX4VQfzUMBm5XyqfBE"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/michelle-pfeiffer-reveals-bizarre-childhood-171442356.html",
+          "title": "Michelle Pfeiffer Reveals Bizarre Childhood Habit That Sparked Her Love of Interior Design—Inside Her Quiet Life at Home With Husband David E. Kelley",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQsislKLKiDFYBg9qXx7xf2GymBSujFXXb7cl4QH6mAsLYbslEH60bV7nN6zc"
+        }
+      ]
+    },
+    {
+      "query": "kurt russell",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T04:00:00Z",
+      "related_news_urls": [
+        "https://www.eonline.com/news/1438866/goldie-hawn-kurt-russells-son-wyatt-russell-details-christmas-in-colorado",
+        "https://www.yahoo.com/entertainment/celebrity/articles/wyatt-russell-stepped-onto-red-191136207.html",
+        "https://www.instyle.com/goldie-hawn-kurt-russell-son-wyatt-family-tradition-colorado-12385291"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoNAfbS5Os2g1nLClwcdiqgXD8KGTPgVVREeCintfHsy3TBDUixChFjhDDNfs",
+      "image_credit": "E! News",
+      "news": [
+        {
+          "url": "https://www.eonline.com/news/1438866/goldie-hawn-kurt-russells-son-wyatt-russell-details-christmas-in-colorado",
+          "title": "Goldie Hawn, Kurt Russell’s Son Wyatt Russell Shares Family Holiday Tradition",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoNAfbS5Os2g1nLClwcdiqgXD8KGTPgVVREeCintfHsy3TBDUixChFjhDDNfs"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/wyatt-russell-stepped-onto-red-191136207.html",
+          "title": "Wyatt Russell Stepped Onto the Red Carpet, and Fans Will See Both Goldie Hawn and Kurt Russell in Him",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpQFZyKvRS3RV6o1HVmA884C8olrczvbh30eXNkJdYsnUelfCPoWuEmUOwpnU"
+        },
+        {
+          "url": "https://www.instyle.com/goldie-hawn-kurt-russell-son-wyatt-family-tradition-colorado-12385291",
+          "title": "Goldie Hawn and Kurt Russell’s Son Wyatt Shares the Holiday Tradition That Brings Their Family Together",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGl1hCXwBmkv_Un1nHnfxd3WG6gGJPtsiSt0-debYZH6R87jqQgFCtXopW77g"
+        }
+      ]
+    },
+    {
+      "query": "brand new day",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-19T04:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-avengers-doomsday-and-dune-part-3-in-theaters-rent-or-buy-i-play-rocky-stream-coyote-vs-acme-on-paramount-122211499.html",
+        "https://www.fox9.com/news/minnesota-movie-fans-turn-out-dune-3-avengers-doomsday-open-weekend",
+        "https://www.reuters.com/business/media-telecom/dunesday-draws-crowds-cinemas-epic-box-office-battle-2026-12-17/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOvs82KRonm_3tHsTXwnTI4dbU5Z2z1b4AQ-zCpRsAfCNYM8oCjKXaoz5mOOg",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-avengers-doomsday-and-dune-part-3-in-theaters-rent-or-buy-i-play-rocky-stream-coyote-vs-acme-on-paramount-122211499.html",
+          "title": "New movies to watch this weekend: See 'Avengers: Doomsday' and 'Dune: Part 3' in theaters, rent or buy 'I Play Rocky,' stream 'Coyote vs. Acme' on Paramount+",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOvs82KRonm_3tHsTXwnTI4dbU5Z2z1b4AQ-zCpRsAfCNYM8oCjKXaoz5mOOg"
+        },
+        {
+          "url": "https://www.fox9.com/news/minnesota-movie-fans-turn-out-dune-3-avengers-doomsday-open-weekend",
+          "title": "Minnesota movie fans turn out as Dune 3 and Avengers Doomsday open this weekend",
+          "publisher": "FOX 9 Minneapolis-St. Paul",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRd0ohmTJP-lYZVIQfr9joDqZeEtuwy0D4-BEavoYUZcmVuAyRyVyp4SbPKv18"
+        },
+        {
+          "url": "https://www.reuters.com/business/media-telecom/dunesday-draws-crowds-cinemas-epic-box-office-battle-2026-12-17/",
+          "title": "'Dunesday' draws crowds to cinemas for epic box office battle",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSleJtG-3ag6JY_6pjodtxyhX-YnIS_vEcxn4A2J_qxkjv-xdI_Wly7qjlh2U"
         }
       ]
     }
