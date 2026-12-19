@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-19T21:01:01.344774Z",
+  "checked_at": "2026-12-19T21:30:39.970605Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cotton bowl",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-19T20:40:00Z",
+      "query": "jack nicklaus",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T21:10:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/story/shopping/sports/tickets/2026/12/19/buy-iowa-vs-notre-dame-cfp-tickets-2027-cotton-bowl/93293569007/",
-        "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/19/iowa-hawkeyes-football-college-football-playoff-cotton-bowl-opponent-quarterfinal/93279848007/",
-        "https://www.si.com/college/notredame/football/notre-dame-cotton-bowl-tickets"
+        "https://uk.sports.yahoo.com/news/cam-young-claims-jack-nicklaus-183000233.html",
+        "https://www.hitc.com/cam-young-claims-jack-nicklaus-gives-him-a-hard-time-when-he-plays-poorly-at-one-pga-tour-event/",
+        "https://www.pgatour.com/article/news/latest/2026/12/16/how-do-scottie-scheffler-and-tiger-woods-dominant-runs-compare"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF_vsu9fGO3qrWyoSBC6cTj2Ib3uxM1pmfRgf5BjIsNWqNK1-qYijkRz2WIBQ",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTybbhOmdWCzwXrGUtVTdXoBblM3nX_Hk-kcEBzqNGOyHuqJKE0D7apH2KrArg",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.usatoday.com/story/shopping/sports/tickets/2026/12/19/buy-iowa-vs-notre-dame-cfp-tickets-2027-cotton-bowl/93293569007/",
-          "title": "How to buy Iowa vs Notre Dame CFP tickets, 2027 Cotton Bowl tickets",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF_vsu9fGO3qrWyoSBC6cTj2Ib3uxM1pmfRgf5BjIsNWqNK1-qYijkRz2WIBQ"
-        },
-        {
-          "url": "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/19/iowa-hawkeyes-football-college-football-playoff-cotton-bowl-opponent-quarterfinal/93279848007/",
-          "title": "Who does Iowa football play next in the CFP quarterfinals?",
-          "publisher": "Hawk Central",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMkHxjrSTcQHQoM5Vi7USaFUSi2G9NySU4yTjx1NB2112SHytS-C6fzvSDnQo"
-        },
-        {
-          "url": "https://www.si.com/college/notredame/football/notre-dame-cotton-bowl-tickets",
-          "title": "Notre Dame's Cotton Bowl Ticket Situation Has Fans Scratching Their Heads",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwkqlDaTXCp2KvnUtz3uIIq2258NAIv3zhLg6iAwdlCLtUO6LWffrvBCrIdW0"
-        }
-      ]
-    },
-    {
-      "query": "hbomax",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-19T20:40:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/station-eleven-hbo-aces-existential-sci-fi/",
-        "https://movieweb.com/station-eleven-walking-dead-comparison/",
-        "https://butwhytho.net/2026/12/station-eleven-5-years-later/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGKFf02UVJBn477NK1goHdIM3NhYDq8d-UfVpMfmQihDx2nUy4BKpKhlmgIP4",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/station-eleven-hbo-aces-existential-sci-fi/",
-          "title": "HBO’s 10-Part Post-Apocalyptic Series Is A Masterclass In Existential Sci-Fi",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGKFf02UVJBn477NK1goHdIM3NhYDq8d-UfVpMfmQihDx2nUy4BKpKhlmgIP4"
-        },
-        {
-          "url": "https://movieweb.com/station-eleven-walking-dead-comparison/",
-          "title": "'The Walking Dead' Stopped Being TV’s Best Post-Apocalyptic Series Thanks to an HBO Miniseries 11 Years Later",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiX0ao1T7k2TQ7mjUxLytzE1ef98sCWfBJaN-QobxZ8goRlerUNAA2GHNWAOw"
-        },
-        {
-          "url": "https://butwhytho.net/2026/12/station-eleven-5-years-later/",
-          "title": "The Necessity Of Art At The End Of The World: ‘Station Eleven’ 5 Years Later",
-          "publisher": "But Why Tho?",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFzW-STr1JsQJd8fw8PGolUfkpD_Y0rtcTivCdZ9A3YX6alMWYESlE47BzFcM"
-        }
-      ]
-    },
-    {
-      "query": "maddux madsen",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T20:40:00Z",
-      "related_news_urls": [
-        "https://www.si.com/onsi/athlete-lifestyle/relationships/boise-state-qb-maddux-madsen-wife-karlei-announce-exciting-baby-news",
-        "https://www.yahoo.com/lifestyle/family-relationships/articles/know-boise-state-qb-maddux-190021863.html",
-        "https://www.imdb.com/news/ni66161129/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFb8ZFse_BuwjHRhM7VD_UBaYUhI1bJkH1EXzVvqfBQ9-O5V1thlxu_Xwp_Gs",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/onsi/athlete-lifestyle/relationships/boise-state-qb-maddux-madsen-wife-karlei-announce-exciting-baby-news",
-          "title": "Boise State QB Maddux Madsen, Wife Karlei Announce Exciting Baby News",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFb8ZFse_BuwjHRhM7VD_UBaYUhI1bJkH1EXzVvqfBQ9-O5V1thlxu_Xwp_Gs"
-        },
-        {
-          "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/know-boise-state-qb-maddux-190021863.html",
-          "title": "Get to Know Boise State QB Maddux Madsen’s Wife",
+          "url": "https://uk.sports.yahoo.com/news/cam-young-claims-jack-nicklaus-183000233.html",
+          "title": "Cam Young claims Jack Nicklaus gives him a hard time when he plays poorly at one PGA Tour event",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnXJl3qKwPmVY0vGExV43FKTXbWoSEwDkEg50lXICHW9Trk_ox4MH6WmsM1V0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTybbhOmdWCzwXrGUtVTdXoBblM3nX_Hk-kcEBzqNGOyHuqJKE0D7apH2KrArg"
         },
         {
-          "url": "https://www.imdb.com/news/ni66161129/?ref_=nwc_art_perm",
-          "title": "Get to Know Boise State Qb Maddux Madsen’s Wife KarLei",
-          "publisher": "IMDb",
+          "url": "https://www.hitc.com/cam-young-claims-jack-nicklaus-gives-him-a-hard-time-when-he-plays-poorly-at-one-pga-tour-event/",
+          "title": "Cam Young claims Jack Nicklaus gives him a hard time when he plays poorly at one PGA Tour event",
+          "publisher": "HITC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnXMuHYjMEKaGyyMo1pwR2n3tO6iMwuWg2RKgFwaYjgQZU2UALp0E-QOYxnz8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_eyJxvpSNaDdKxq2umuthhuQ-cN6fhdNQAt2ipj06Y3qlZ5Ap96vqYPky_aI"
+        },
+        {
+          "url": "https://www.pgatour.com/article/news/latest/2026/12/16/how-do-scottie-scheffler-and-tiger-woods-dominant-runs-compare",
+          "title": "Five years of dominance: How Scottie Scheffler’s run stacks up against Tiger Woods",
+          "publisher": "PGA Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScNMl498RjhGkxTWwrmv98nwpRdBBhbiTBRu4OGb6QxfQHOXDVrQGuwY_57vA"
         }
       ]
     },
     {
-      "query": "gerard martín",
+      "query": "cam coleman",
       "approx_searches": "500+",
-      "published_at": "2026-12-19T20:40:00Z",
+      "published_at": "2026-12-19T21:10:00Z",
       "related_news_urls": [
-        "https://www.sport.es/es/noticias/barca/mina-oro-flick-logra-175-137663935",
-        "https://es-us.noticias.yahoo.com/deportes/canteranos-flick-suben-valor-97-144400036.html",
-        "https://www.goal.com/es-mx/noticias/una-autentica-fortuna-la-mina-de-flick-suma-175-millones-al-barcelona/bltf67430728c4ee9d3"
+        "https://www.burntorangenation.com/texas-longhorns-football/109095/cam-coleman-steve-sarkisian-college-football-playoff",
+        "https://www.on3.com/teams/texas-longhorns/news/sarkisian-the-dams-about-to-break-with-cam-coleman/",
+        "https://roundtable.io/sports/ncaa/texas-longhorns/football/look-out-texas-longhorns-need-star-receiver-to-break-the-dam-in-playoffs"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlXKaFhcY4mKBxQa5JpmnTbrdJIN6cex5rq5SKTl4oAso_Glr_7KyTnQNyUgY",
-      "image_credit": "SPORT",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR11g65XZxBUZqUrUALZdppmnzgFWFlK6nHZqG1GavGP86MZ1saRIdlQINQXls",
+      "image_credit": "Burnt Orange Nation",
       "news": [
         {
-          "url": "https://www.sport.es/es/noticias/barca/mina-oro-flick-logra-175-137663935",
-          "title": "La mina de oro de Flick: logra 175 millones más para el Barça",
-          "publisher": "SPORT",
+          "url": "https://www.burntorangenation.com/texas-longhorns-football/109095/cam-coleman-steve-sarkisian-college-football-playoff",
+          "title": "Steve Sarkisian believes the dam is about to break for Texas WR Cam Coleman",
+          "publisher": "Burnt Orange Nation",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlXKaFhcY4mKBxQa5JpmnTbrdJIN6cex5rq5SKTl4oAso_Glr_7KyTnQNyUgY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR11g65XZxBUZqUrUALZdppmnzgFWFlK6nHZqG1GavGP86MZ1saRIdlQINQXls"
         },
         {
-          "url": "https://es-us.noticias.yahoo.com/deportes/canteranos-flick-suben-valor-97-144400036.html",
-          "title": "Los cinco canteranos de Flick suben su valor un 97%",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6U6CYIhvqMec0kho_8wiWOV8uM7JI8bs9fpaOZb1htWh2MVaoKerczTRN_j0"
-        },
-        {
-          "url": "https://www.goal.com/es-mx/noticias/una-autentica-fortuna-la-mina-de-flick-suma-175-millones-al-barcelona/bltf67430728c4ee9d3",
-          "title": "Una auténtica fortuna: la mina de Flick suma 175 millones al Barcelona",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ80zXHDuq6S5K4ilm2ReDOFvuvh4XDCITgO7hdhTnoNvypQrRYtI7C8ZKy4Ic"
-        }
-      ]
-    },
-    {
-      "query": "how old is iowa football coach",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T20:40:00Z",
-      "related_news_urls": [
-        "https://www.sportingnews.com/us/ncaa-football/news/oldest-coaches-college-football-2026/8e21f18c7a254b10eeab59b3",
-        "https://www.espn.com/college-football/story/_/id/50809981/kirk-ferentz-iowa-hawkeyes-playoff",
-        "https://www.thegazette.com/news/experts-hawkeyes-college-football-playoff-debut-will-boost-brand/article_59493f6b-ed24-4a67-afe9-c0569c4eaf3a.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3iMgM2d842kkJNm8wrf3d6czeFw4dfrgcNRR3BMgPbwFk0_Nhd_UigpDIVN8",
-      "image_credit": "Sporting News",
-      "news": [
-        {
-          "url": "https://www.sportingnews.com/us/ncaa-football/news/oldest-coaches-college-football-2026/8e21f18c7a254b10eeab59b3",
-          "title": "Oldest coaches in college football: Where Kirk Ferentz, Curt Cignetti, more rank in 2026",
-          "publisher": "Sporting News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3iMgM2d842kkJNm8wrf3d6czeFw4dfrgcNRR3BMgPbwFk0_Nhd_UigpDIVN8"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50809981/kirk-ferentz-iowa-hawkeyes-playoff",
-          "title": "Kirk Ferentz and Iowa, resolute in the face of change, make CFP debut",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHGBDG4TScxxZokSkifMPbB5DK1eYKhAJFZljQ07v_yskc81FHgM0w4eSYJ9s"
-        },
-        {
-          "url": "https://www.thegazette.com/news/experts-hawkeyes-college-football-playoff-debut-will-boost-brand/article_59493f6b-ed24-4a67-afe9-c0569c4eaf3a.html",
-          "title": "Experts: Hawkeyes’ College Football Playoff debut will boost brand",
-          "publisher": "The Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeZF8V00enD8Qj4tIaIvUcu1joT-RgmDXMKKWfNP2jWKWRFC1yNLTg8XaEqkU"
-        }
-      ]
-    },
-    {
-      "query": "iowa qb hank brown",
-      "approx_searches": "500+",
-      "published_at": "2026-12-19T20:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/college-football-fans-react-iowa-191008757.html",
-        "https://www.barstoolsports.com/blog/3582986/welcome-to-punt-hell-tennessee-whatever-happens-this-game-iowa-making-a-huge",
-        "https://www.usatoday.com/story/sports/ncaaf/2026/12/19/iowa-punt-quarterback-cfp-game-tennessee-score/93310536007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk2x4AvxHXZ7uAnTim_OmjhvaHl61jAcxP0-VGtkM7AwdXI7fN9BC8sCmOVK8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/college-football-fans-react-iowa-191008757.html",
-          "title": "College football fans react to Iowa pooch punt in CFP vs. Tennessee",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk2x4AvxHXZ7uAnTim_OmjhvaHl61jAcxP0-VGtkM7AwdXI7fN9BC8sCmOVK8"
-        },
-        {
-          "url": "https://www.barstoolsports.com/blog/3582986/welcome-to-punt-hell-tennessee-whatever-happens-this-game-iowa-making-a-huge",
-          "title": "WELCOME TO PUNT HELL TENNESSEE – Whatever Happens This Game, Iowa Making a HUGE Play on a Punt in Their First Ever Playoff Appearance is So Perfect",
-          "publisher": "Barstool Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcbRVub2n_U0hT-AlK64DoZpoAJ12ZxNDHLC8rNdCrV379TEAygXNz5NBjVvE"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/19/iowa-punt-quarterback-cfp-game-tennessee-score/93310536007/",
-          "title": "Iowa quarterback kicks a comical 5-yard punt in playoff game against Tennessee",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrjkCGYBSe5BSQWUsPoZQxiJcQ4-iUdzyeR9Cw43Y1z_1lvtOX9vTW1kBMLOc"
-        }
-      ]
-    },
-    {
-      "query": "kelly kruger new boyfriend",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T20:40:00Z",
-      "related_news_urls": [
-        "https://www.tvinsider.com/swooon/1344665/general-hospital-kelly-kruger-boyfriend-scott-futterman-interview/",
-        "https://www.soapoperadigest.com/content/general-hospitals-kelly-kruger-hard-launches-new-boyfriend/",
-        "https://www.imdb.com/news/ni66161102/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGKUeHM_i6E4Pu2tTrw-cIonxi2Q765JVhu4rhOn-56MgXyq3ns5COns5QE1Q",
-      "image_credit": "TV Insider",
-      "news": [
-        {
-          "url": "https://www.tvinsider.com/swooon/1344665/general-hospital-kelly-kruger-boyfriend-scott-futterman-interview/",
-          "title": "'General Hospital's Kelly Kruger Opens Up About New Boyfriend & Finding Love After Divorce",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGKUeHM_i6E4Pu2tTrw-cIonxi2Q765JVhu4rhOn-56MgXyq3ns5COns5QE1Q"
-        },
-        {
-          "url": "https://www.soapoperadigest.com/content/general-hospitals-kelly-kruger-hard-launches-new-boyfriend/",
-          "title": "General Hospital’s Kelly Kruger Hard-Launches New Boyfriend",
-          "publisher": "Soap Opera Digest",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVxSp0vibYNrywLviz9zzMLVKc3-YzeSBtzUf_D-Md9DcYhA2TiTzXD6eOo1M"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66161102/?ref_=nwc_art_perm",
-          "title": "‘General Hospital’s Kelly Kruger Opens Up About New Boyfriend & Finding Love After Divorce",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvne7k6YNlTculOMufeDzhp2Ud3d3ZGu1jjO6_Sg7rIe-t95toD7_34-wQBAo"
-        }
-      ]
-    },
-    {
-      "query": "malachi moreno",
-      "approx_searches": "200+",
-      "published_at": "2026-12-19T20:40:00Z",
-      "related_news_urls": [
-        "https://www.on3.com/teams/kentucky-wildcats/news/malachi-moreno-nba-draft-player-rankings-espn/",
-        "https://www.fox61.com/video/sports/locked-on/lo-national/locked-on-nba-draft/are-we-underrating-malachi-moreno-2027-nba-draft-scouting-breakdown/535-a44eb36b-ffe6-41a8-933f-4ce0ea7aa846",
-        "https://www.kentucky.com/sports/college/kentucky-sports/uk-basketball-men/article318563527.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSpCD6cybTpSVeSnFLysVzn1uZ4ZN4ttduwE59L-U0NNogWpXT5I3c6EFCwvM",
-      "image_credit": "On3",
-      "news": [
-        {
-          "url": "https://www.on3.com/teams/kentucky-wildcats/news/malachi-moreno-nba-draft-player-rankings-espn/",
-          "title": "Malachi Moreno is in the Top 20 of ESPN's NBA Draft Player Rankings",
+          "url": "https://www.on3.com/teams/texas-longhorns/news/sarkisian-the-dams-about-to-break-with-cam-coleman/",
+          "title": "Sarkisian: \"The dam's about to break\" with Cam Coleman",
           "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSpCD6cybTpSVeSnFLysVzn1uZ4ZN4ttduwE59L-U0NNogWpXT5I3c6EFCwvM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1F4QxLLpi3TA0pmcblyfMBqbTrHflTWN4R4Pj98B8cTLB7gxYhLLldfPknVs"
         },
         {
-          "url": "https://www.fox61.com/video/sports/locked-on/lo-national/locked-on-nba-draft/are-we-underrating-malachi-moreno-2027-nba-draft-scouting-breakdown/535-a44eb36b-ffe6-41a8-933f-4ce0ea7aa846",
-          "title": "Are We UNDERRATING Malachi Moreno? | 2027 NBA Draft Scouting Breakdown",
-          "publisher": "fox61.com",
+          "url": "https://roundtable.io/sports/ncaa/texas-longhorns/football/look-out-texas-longhorns-need-star-receiver-to-break-the-dam-in-playoffs",
+          "title": "'Look Out!' Texas Longhorns Need Star Receiver To 'Break The Dam' In Playoffs",
+          "publisher": "roundtable.io",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7C5z4ljrDtquwi66lwfMHhwtW6BK2MNpsTF8cjzJZXx3z7OcieNq5cCVvTZA"
-        },
-        {
-          "url": "https://www.kentucky.com/sports/college/kentucky-sports/uk-basketball-men/article318563527.html",
-          "title": "Inside Kentucky basketball center Malachi Moreno’s evolution as a passer",
-          "publisher": "Lexington Herald Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP6WuooqouTAC-nsJEaueyrwujl1rF25ZipTvTp77McxXRzFefqKYxJ-TQ-6E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEzyYaIPwAnZd3hsLQ6GzsVt0_pYj3y50llJrRlPbNT2HcrFT97Z-l3fMxFGQ"
         }
       ]
     },
     {
-      "query": "butler basketball",
+      "query": "stephenville football",
       "approx_searches": "200+",
-      "published_at": "2026-12-19T20:40:00Z",
+      "published_at": "2026-12-19T21:10:00Z",
       "related_news_urls": [
-        "https://www.indystar.com/picture-gallery/sports/college/butler/2026/12/19/see-photos-as-butler-mens-basketball-faces-georgia-tech-in-indy-classic-gainbridge-fieldhouse/93308907007/",
-        "https://www.si.com/college/georgiatech/basketball/georgia-tech-basketball-vs-butler-live-updates-score-analysis-and-highlights-01ma6p5zqapn",
-        "https://www.foxsports.com/stories/college-basketball/how-to-watch-georgia-tech-vs-butler-tv-channel-live-stream-time-dec-19-2026"
+        "https://www.ketk.com/sports/high-school-football/how-to-watch-lindale-vs-stephenville-in-4a-division-i-football-state-championship/",
+        "https://www.cbs19.tv/video/sports/high-school/under-the-lights/lindale-eagles-eye/501-83e25077-e07b-4037-acb2-a8b837cc61bd",
+        "https://tylerpaper.com/2026/12/16/meet-the-coordinators-matt-cochran-leads-the-lindale-offense-chad-cooper-guides-the-eagle-defense/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuOT6YdhtcIdwpNVoLbjVBlr312uEOF0YLwZw8Qf8MEWLc_WFF63QQRpMQxuk",
-      "image_credit": "IndyStar",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7kdrwkTerOjVot0275OTPq0PPHtCqKg_tP3aqf8Yp4uh5cYFxyBPK8vQUBnU",
+      "image_credit": "KETK.com",
       "news": [
         {
-          "url": "https://www.indystar.com/picture-gallery/sports/college/butler/2026/12/19/see-photos-as-butler-mens-basketball-faces-georgia-tech-in-indy-classic-gainbridge-fieldhouse/93308907007/",
-          "title": "See photos as Butler men's basketball faces Georgia Tech in Indy Classic",
-          "publisher": "IndyStar",
+          "url": "https://www.ketk.com/sports/high-school-football/how-to-watch-lindale-vs-stephenville-in-4a-division-i-football-state-championship/",
+          "title": "How to watch Lindale vs. Stephenville in 4A Division I football state championship",
+          "publisher": "KETK.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuOT6YdhtcIdwpNVoLbjVBlr312uEOF0YLwZw8Qf8MEWLc_WFF63QQRpMQxuk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7kdrwkTerOjVot0275OTPq0PPHtCqKg_tP3aqf8Yp4uh5cYFxyBPK8vQUBnU"
         },
         {
-          "url": "https://www.si.com/college/georgiatech/basketball/georgia-tech-basketball-vs-butler-live-updates-score-analysis-and-highlights-01ma6p5zqapn",
-          "title": "Georgia Tech Basketball vs Butler | Live Updates: Score, Analysis and Highlights",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.cbs19.tv/video/sports/high-school/under-the-lights/lindale-eagles-eye/501-83e25077-e07b-4037-acb2-a8b837cc61bd",
+          "title": "UNDER THE LIGHTS: Lindale Eagles eye first state championship in school history",
+          "publisher": "cbs19.tv",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxR9SpbAfuQBzGAaHEo49sqSwTZIf1quPsneVEeef3u0eUWb-fPUCzD-Qyqso"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy9U0Rwj5bB4kN9ycvFG4cA_k7KztJk4xvR-PRezHIUcaPqFBOAeiJUuz80kU"
         },
         {
-          "url": "https://www.foxsports.com/stories/college-basketball/how-to-watch-georgia-tech-vs-butler-tv-channel-live-stream-time-dec-19-2026",
-          "title": "How to Watch Georgia Tech vs. Butler: TV Channel, Live Stream, Time",
-          "publisher": "FOX Sports",
+          "url": "https://tylerpaper.com/2026/12/16/meet-the-coordinators-matt-cochran-leads-the-lindale-offense-chad-cooper-guides-the-eagle-defense/",
+          "title": "Meet the Coordinators: Matt Cochran leads the Lindale offense, Chad Cooper guides the Eagle defense",
+          "publisher": "Tyler Morning Telegraph",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi8wrZJlqs-BuvvB3G7o53okq-q1fbwuLshbBYVXpqbYTjpEzC4V0ADwIeyVk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu5RMDWC65kEOsmK2VL7MDhYYkoqoLOZKHSDaAo4u9yBJ26Ks9j6NpqJWOqp4"
         }
       ]
     },
     {
-      "query": "wake forest basketball",
+      "query": "bryan battle",
       "approx_searches": "200+",
-      "published_at": "2026-12-19T20:40:00Z",
+      "published_at": "2026-12-19T21:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/west-virginia/article/wvu-wake-forest-tv-radio-stream-vegas-odds-and-more-294576078/",
-        "https://wvmetronews.com/2026/12/18/mountaineers-look-to-maintain-momentum-in-matchup-with-wake-forest/",
-        "https://www.si.com/college/westvirginia/basketball/score-predictions-for-no-22-west-virginia-vs-wake-forest"
+        "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
+        "https://www.mmafighting.com/pfl/527009/pfl-lyon-results-lapilus-vs-mckee",
+        "https://mmajunkie.usatoday.com/story/sports/pfl/2026/12/19/pfl-lyon-video-mathilde-aschenbrenner-vs-shelda-chipito/93309388007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStQsuVSq7AHsVNF9k1m-ff-5_yOO_eUGqCMisMV7oqdEYFUynompVWftd7Adc",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWfeth9879LqF4kVFHamPUY7sL-FAhtOgCRgEe2tU0THBYv8oJZmBpMdRe7Lk",
+      "image_credit": "Sherdog",
+      "news": [
+        {
+          "url": "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
+          "title": "Live Now! PFL Lyon ‘Lapilus vs. McKee’ play-by-play, results & round scoring",
+          "publisher": "Sherdog",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWfeth9879LqF4kVFHamPUY7sL-FAhtOgCRgEe2tU0THBYv8oJZmBpMdRe7Lk"
+        },
+        {
+          "url": "https://www.mmafighting.com/pfl/527009/pfl-lyon-results-lapilus-vs-mckee",
+          "title": "LIVE! PFL Lyon Results: Lapilus vs. McKee",
+          "publisher": "MMA Fighting",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQShjexvVDVcnP5WaKAgzDD_-3P-vTk1kh01oiM9ukGC1sMBvyz_ja6e9ovbFE"
+        },
+        {
+          "url": "https://mmajunkie.usatoday.com/story/sports/pfl/2026/12/19/pfl-lyon-video-mathilde-aschenbrenner-vs-shelda-chipito/93309388007/",
+          "title": "PFL Lyon video: Mathilde Aschenbrenner pulls off slick armbar",
+          "publisher": "MMA Junkie",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCiriRhvFFsPAhOuHAtHq3BGPBq5p-JlnA5tgxdZPHktPiM_VlxUFy4LpCz2k"
+        }
+      ]
+    },
+    {
+      "query": "wisconsin vs auburn",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T21:00:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/wisconsin/article/wisconsin-badgers-greg-gard-auburn-tigers-bad-boy-mowers-series-294541634/",
+        "https://uwbadgers.com/news/2026/12/17/mens-basketball-five-things-to-know-wisconsin-to-play-auburn-in-nashville",
+        "https://www.jsonline.com/story/sports/college/uw/2026/12/19/watch-wisconsin-vs-auburn-basketball-today-time-tv-streaming/93302945007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT8rKLrM8bAGGIcgRO-RwPBeVf5jI75TmoAnzHXclHyySRFSMwxpT6jFw9YO4",
       "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://247sports.com/college/west-virginia/article/wvu-wake-forest-tv-radio-stream-vegas-odds-and-more-294576078/",
-          "title": "WVU-Wake Forest: TV, radio, stream, Vegas odds and more",
+          "url": "https://247sports.com/college/wisconsin/article/wisconsin-badgers-greg-gard-auburn-tigers-bad-boy-mowers-series-294541634/",
+          "title": "Bad Boy Mowers Series Preview: Wisconsin Badgers vs. Auburn Tigers",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStQsuVSq7AHsVNF9k1m-ff-5_yOO_eUGqCMisMV7oqdEYFUynompVWftd7Adc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT8rKLrM8bAGGIcgRO-RwPBeVf5jI75TmoAnzHXclHyySRFSMwxpT6jFw9YO4"
         },
         {
-          "url": "https://wvmetronews.com/2026/12/18/mountaineers-look-to-maintain-momentum-in-matchup-with-wake-forest/",
-          "title": "Mountaineers look to maintain momentum in matchup with Wake Forest",
-          "publisher": "WV MetroNews",
+          "url": "https://uwbadgers.com/news/2026/12/17/mens-basketball-five-things-to-know-wisconsin-to-play-auburn-in-nashville",
+          "title": "Five Things to Know: Wisconsin to play Auburn in Nashville",
+          "publisher": "Wisconsin Badgers",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfd2Wahbb7MML-hOv5udqr5cMaP78IHZ7Oo5qP8i0EOPdbTFdK-UD2YhrB4S8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAP1DPiW-av6IZqy6UXadsEVCL2Zr3318jQA99g1cLiR74OdhJzDSij7hZYPs"
         },
         {
-          "url": "https://www.si.com/college/westvirginia/basketball/score-predictions-for-no-22-west-virginia-vs-wake-forest",
-          "title": "Score Predictions for No. 22 West Virginia vs. Wake Forest",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/19/watch-wisconsin-vs-auburn-basketball-today-time-tv-streaming/93302945007/",
+          "title": "Watch Wisconsin vs Auburn basketball today; time, TV, streaming",
+          "publisher": "Milwaukee Journal Sentinel",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPbXYBuPQy_D47XTbe1uQWopG3El3Qrg7uU9YkHZz8t7R008BsJkuKdyDodmo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPTWtoctkRikiGs0fh7nhTsKxkBSl2JH0q0ZBjWEVuUfRx88uTcxxbJKY0240"
+        }
+      ]
+    },
+    {
+      "query": "harding football",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T21:00:00Z",
+      "related_news_urls": [
+        "https://www.ncaa.com/live-updates/football/d2/dii-football-championship-live-updates-score-ferris-state-harding",
+        "https://www.detroitnews.com/story/sports/college/2026/12/18/ferris-state-detroit-jarvis-windom-division-2-national-championship-game-harding/93291019007/",
+        "https://www.mlive.com/sports/2026/12/planes-buses-and-bulldog-pride-ferris-state-superfans-head-to-texas-for-title-game.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiSBB5MCI9CO-uJkErlKsg_RDg2MJEh1S4RFcAE4K4KeqxbqFyo6HV9BmylsM",
+      "image_credit": "NCAA.com",
+      "news": [
+        {
+          "url": "https://www.ncaa.com/live-updates/football/d2/dii-football-championship-live-updates-score-ferris-state-harding",
+          "title": "DII football championship: Live updates, score for Ferris State-Harding",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiSBB5MCI9CO-uJkErlKsg_RDg2MJEh1S4RFcAE4K4KeqxbqFyo6HV9BmylsM"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/college/2026/12/18/ferris-state-detroit-jarvis-windom-division-2-national-championship-game-harding/93291019007/",
+          "title": "Detroit Cass Tech alum front and center as Ferris State goes for fifth title",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWMMWzCi-ADFrKjyG4zE0oYQU6ThaTDbO7bBR7UAwiHKFXvbJTUVC7Jfk3bZc"
+        },
+        {
+          "url": "https://www.mlive.com/sports/2026/12/planes-buses-and-bulldog-pride-ferris-state-superfans-head-to-texas-for-title-game.html",
+          "title": "Planes, buses and Bulldog pride: Ferris State superfans head to Texas for title game",
+          "publisher": "MLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsnUBHsQUquBqPJhp9WM_DWXNUOZ7oLLfLHYdeK7zrTncjhBpgiMgI23Dh4qc"
+        }
+      ]
+    },
+    {
+      "query": "will muschamp",
+      "approx_searches": "500+",
+      "published_at": "2026-12-19T21:00:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/teams/texas-longhorns/news/humidor-pot-luck-dinner-for-texas-longhorns-injury-intel-recruiting-and-transfer-portal/",
+        "https://www.statesman.com/sports/longhorns/football/article/texas-football-ncaa-transfer-portal-22582941.php",
+        "https://247sports.com/college/texas/article/the-stampede-where-texas-needs-to-be-most-aggressive-in-the-transfer-portal-294374279/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD3NYFk0FCOke6gIYzumPXEGdJeH07ZMTzSsUrAZtNkrX-XXMv1qlln67gqPk",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/teams/texas-longhorns/news/humidor-pot-luck-dinner-for-texas-longhorns-injury-intel-recruiting-and-transfer-portal/",
+          "title": "Humidor: Pot Luck Dinner for Texas Longhorns Injury Intel, Recruiting, and Transfer Portal",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD3NYFk0FCOke6gIYzumPXEGdJeH07ZMTzSsUrAZtNkrX-XXMv1qlln67gqPk"
+        },
+        {
+          "url": "https://www.statesman.com/sports/longhorns/football/article/texas-football-ncaa-transfer-portal-22582941.php",
+          "title": "Texas football: Tracking the NCAA transfer portal arrivals, departures",
+          "publisher": "Austin American-Statesman",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVZYF24E8o7WP4hwf5lH2XXCzgYO9zJToKp9blqQZhT9kTV9SOZjuD7kMJj5E"
+        },
+        {
+          "url": "https://247sports.com/college/texas/article/the-stampede-where-texas-needs-to-be-most-aggressive-in-the-transfer-portal-294374279/",
+          "title": "The Stampede: Where Texas needs to be most aggressive in the transfer portal",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-U3N-zLv3njHFBmq57cuQOHnI_KYiDCO7hkQk_DHqxhuYfWLNvgRedEbjNRA"
+        }
+      ]
+    },
+    {
+      "query": "jeremiyah love",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T21:00:00Z",
+      "related_news_urls": [
+        "https://www.azcardinals.com/news/will-jeremiyah-love-find-a-way-and-friday-before-the-jets",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-do-not-activate-jeremiyah-love-for-sundays-game",
+        "https://sports.yahoo.com/fantasy/articles/jeremiyah-love-fantasy-outlook-vs-164200575.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHfchTikmWkoOTpXIIwQPqsOZUgVEukkfzFJhnWe-wwbs12IECHqzLKZtHMkc",
+      "image_credit": "Arizona Cardinals",
+      "news": [
+        {
+          "url": "https://www.azcardinals.com/news/will-jeremiyah-love-find-a-way-and-friday-before-the-jets",
+          "title": "Will Love Find A Way, And Friday Before The Jets",
+          "publisher": "Arizona Cardinals",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHfchTikmWkoOTpXIIwQPqsOZUgVEukkfzFJhnWe-wwbs12IECHqzLKZtHMkc"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-do-not-activate-jeremiyah-love-for-sundays-game",
+          "title": "Cardinals do not activate Jeremiyah Love for Sunday’s game",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpbTIqxMaGtFPWfDpAQb_9ndIjgXE4hFkszbAHJXqz1FMWijZPCOlpjZjDHJk"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/articles/jeremiyah-love-fantasy-outlook-vs-164200575.html",
+          "title": "Jeremiyah Love Fantasy Outlook vs. Jets as Cardinals Weigh His Return From Injured Reserve",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_e5QBnGD-R09rshPPJXxHm__zOPw2qZWLMiD0L5nx_oMpFatrqUm_3BM-5kw"
+        }
+      ]
+    },
+    {
+      "query": "south florida basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T21:00:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/kennesaw-state-owls-vs-south-florida-bulls-prediction-odds-2026-12-19/",
+        "https://pickdawgz.com/college-basketball-picks/kennesaw-state-vs-south-florida-prediction-12-19-2026-todays-college-basketball-picks/",
+        "https://www.foxsports.com/articles/cbk/thomas-leads-kennesaw-state-against-south-florida-after-21point-outing"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/kennesaw-state-owls-vs-south-florida-bulls-prediction-odds-2026-12-19/",
+          "title": "Kennesaw State vs South Florida Prediction, Picks & Odds | 19 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk"
+        },
+        {
+          "url": "https://pickdawgz.com/college-basketball-picks/kennesaw-state-vs-south-florida-prediction-12-19-2026-todays-college-basketball-picks/",
+          "title": "Kennesaw State vs South Florida Prediction 12/19/2026 Today’s College Basketball Picks",
+          "publisher": "PickDawgz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYt0OyUp7sBlG5dXfhM-_pzMOGU4lCcZ-m82TGzaIK7emAm3ZycVhWLVTRrFU"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/thomas-leads-kennesaw-state-against-south-florida-after-21point-outing",
+          "title": "Thomas leads Kennesaw State against South Florida after 21-point outing",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        }
+      ]
+    },
+    {
+      "query": "at&t stadium",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T21:00:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/dallas-sports-journal-325793972/5079216661355-cowboys-stephen-jones-opens-up-on-family-s-at-t-stadium-memories",
+        "https://www.yardbarker.com/nfl/articles/cowboys_stephen_jones_reflects_on_sons_2_highland_park_titles/s1_17810_44712413",
+        "https://www.concacaf.com/competitions/gold-cup/news/at-t-stadium-awarded-2027-concacaf-gold-cup-final"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9no79htp_uqU-zFpxJlnK5Tc3-hXZrFW0T2TcCi9voEPVQ392_W8Z1FIDg0g",
+      "image_credit": "NewsBreak: Local News & Alerts",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5079216661355-cowboys-stephen-jones-opens-up-on-family-s-at-t-stadium-memories",
+          "title": "Cowboys’ Stephen Jones Opens Up on Family’s AT&T Stadium Memories",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9no79htp_uqU-zFpxJlnK5Tc3-hXZrFW0T2TcCi9voEPVQ392_W8Z1FIDg0g"
+        },
+        {
+          "url": "https://www.yardbarker.com/nfl/articles/cowboys_stephen_jones_reflects_on_sons_2_highland_park_titles/s1_17810_44712413",
+          "title": "Cowboys' Stephen Jones Reflects On Son's 2 Highland Park Titles",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrP6AAzIJ4rjRHpfq5tedvisNwB6W2YtoD9UzQFa6MPLR0o6pCklP_CDnFLXk"
+        },
+        {
+          "url": "https://www.concacaf.com/competitions/gold-cup/news/at-t-stadium-awarded-2027-concacaf-gold-cup-final",
+          "title": "AT&T Stadium awarded 2027 Concacaf Gold Cup Final",
+          "publisher": "Concacaf | Official Website",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmmzrRPI_2d9ENcWJWZ_TMFJc45-veE1rH8peiujnnsTn1RBKDs63f3uL5kxU"
         }
       ]
     }
