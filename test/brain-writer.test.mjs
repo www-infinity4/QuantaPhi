@@ -1,4 +1,5 @@
 import test from 'node:test';
+import './brain-runner-origin.test.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {execFileSync,spawnSync} from 'node:child_process';
