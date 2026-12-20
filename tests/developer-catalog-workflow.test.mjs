@@ -7,7 +7,11 @@ test('catalog staging includes brand-new untracked data files and retains an Act
  const workflow=source('.github/workflows/developer-catalog-import.yml');
  assert.match(workflow,/git status --porcelain -- data\/developer-source-catalog\.json/);
  assert.doesNotMatch(workflow,/git diff --quiet -- data\/developer-source-catalog\.json/);
- assert.match(workflow,/actions\/upload-artifact@v4/);
+ // Keep artifact retention and the exact candidate file under test across the
+ // supported upload action upgrade; the action's old major is not the contract.
+ assert.match(workflow,/uses:\s*actions\/upload-artifact@v(?:4|7)\b/);
+ assert.match(workflow,/path:\s*data\/developer-source-catalog\.json/);
+ assert.match(workflow,/retention-days:\s*7\b/);
  assert.match(workflow,/gh pr create/);
  assert.match(workflow,/source.*review|candidate.*review/i);
 });

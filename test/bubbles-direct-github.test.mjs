@@ -288,3 +288,20 @@ test('repeated create RecordB returns a verified existing repository instead of 
  assert.equal(result.testsPassed,false);
  assert.equal(calls.length,3);
 });
+
+test('chat distinguishes implicit repair instructions from explicitly named projects',()=>{
+ const site=readFileSync(new URL('../bubbles-ai.js',import.meta.url),'utf8');
+ const begin=site.indexOf('const named=request.match(');
+ const end=site.indexOf('let sourceHint=null;',begin);
+ assert.ok(begin>=0&&end>begin);
+ const resolve=new Function('request','createRepository',site.slice(begin,end)+'return repository;');
+ for(const request of ['create a repo','build a fixer repo','create repo to fix chat',
+   'create a repair repo','create repo fix','build a build repo','create a new repository']){
+  assert.equal(resolve(request,true),'',request);
+ }
+ for(const name of ['Fixer','Repair','Build','RecordB']){
+  assert.equal(resolve('create a repo named '+name,true),'www-infinity4/'+name);
+ }
+ assert.equal(resolve('fix www-infinity4/RecordB',false),'www-infinity4/RecordB');
+ assert.equal(resolve('create RecordB repo',true),'www-infinity4/RecordB');
+});
