@@ -152,7 +152,10 @@ const ready=PAID_ORIGINS.has(location.origin)?new Promise(resolve=>{
 global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Boolean(findDeviceToken()),hasAccountProfile,recoverAccountProfileFromDevice,resolveDeviceToken,queueBitVoucher,retryBitVouchers,async authenticatedFetch(target,options={}){
  if(!findDeviceToken())await ready;
  if(!findDeviceToken())await recoverAccountProfileFromDevice();
- const url=new URL(target);
+ const url=new URL(target,global.location?.href);
+ const orange=url.origin===global.location?.origin&&['https:','http:'].includes(url.protocol)&&
+  url.pathname==='/api/quant-orange/decision'&&!url.search&&!url.hash&&!url.username&&!url.password&&
+  String(options.method||'GET').toUpperCase()==='POST';
  // Only the exact Coliseum Worker endpoints may receive an existing StarQuest
  // credential. Never send a wallet bearer token to a caller-selected host/path.
  const method=String(options.method||'GET').toUpperCase();
@@ -163,15 +166,15 @@ global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Bo
  const isColiseum=url.origin==='https://infinity-coliseum.marvaseater.workers.dev'
   &&!url.username&&!url.password&&!url.hash
   &&Boolean(coliseumRoutes[method]?.has(url.pathname));
- const allowed=(url.origin===ENDPOINT&&['/v1/wallet/state','/v1/tokens/mint'].includes(url.pathname))||(url.origin==='https://quanta-phi-ledger.marvaseater.workers.dev'&&(url.pathname.startsWith('/v1/quants/')||url.pathname.startsWith('/v1/music-quants/')))||isColiseum;
+ const allowed=orange||(url.origin===ENDPOINT&&['/v1/wallet/state','/v1/tokens/mint'].includes(url.pathname))||(url.origin==='https://quanta-phi-ledger.marvaseater.workers.dev'&&(url.pathname.startsWith('/v1/quants/')||url.pathname.startsWith('/v1/music-quants/')))||isColiseum;
  if(!allowed)throw new Error('unsupported_wallet_target');
  const bridge=global.StarQuestCloudLedger;
  // The legacy StarQuestCloudLedger bridge has no Coliseum routing entry. Use
  // the already verified device token directly only for this narrow allowlist.
- if(bridge?.authenticatedFetch&&!isColiseum){try{return await bridge.authenticatedFetch(target,options)}catch(error){if(error.message!=='ledger_not_connected')throw error}}
+ if(!orange&&bridge?.authenticatedFetch&&!isColiseum){try{return await bridge.authenticatedFetch(target,options)}catch(error){if(error.message!=='ledger_not_connected')throw error}}
  const token=findDeviceToken()||await resolveDeviceToken();if(!token)throw new Error('ledger_not_connected');
  const body=options.body&&typeof options.body==='object'?JSON.stringify(options.body):options.body;
- return fetch(target,{...options,body,headers:{...(options.headers||{}),'content-type':'application/json',authorization:'Bearer '+token}});
+ return fetch(url.href,{...options,...(orange?{redirect:'error'}:{}),body,headers:{...(options.headers||{}),'content-type':'application/json',authorization:'Bearer '+token}});
 }};
 const BIT_OUTBOX='infinity_pending_bit_vouchers_v2:';
 let bitDrainRunning=false;

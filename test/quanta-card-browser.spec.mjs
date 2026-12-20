@@ -6,6 +6,64 @@ import './integra-validation-browser.spec.mjs';
 import './quick-card-wiring-browser.spec.mjs';
 const base='http://127.0.0.1:8799';
 test.use({viewport:{width:390,height:844}});
+test('Orange ranks the first chosen For You topic through the real authenticated bridge',async({page})=>{
+ const decisions=[];
+ let releaseDecision;
+ await page.addInitScript(()=>{
+  localStorage.setItem('starquest_session',JSON.stringify({username:'synthetic'}));
+  localStorage.setItem('starquest_ledger_device_v1:synthetic','sq_'+'A'.repeat(43));
+  window.StarQuestCloudLedger={authenticatedFetch(){throw new Error('unsupported_ledger_target');}};
+ });
+ await page.route('**/orange-feed-fixture.html',route=>route.fulfill({contentType:'text/html',body:
+  '<main id="quantaDiscoveryFeed"></main><script src="/cloud-wallet-client.js"></script><script type="module" src="/quanta-feed.mjs"></script>'}));
+ await page.route('https://quanta-phi-ledger.marvaseater.workers.dev/**',route=>route.fulfill({json:{ok:true,topics:[]}}));
+ await page.route('**/api/quant-orange/decision',async route=>{
+  const request=route.request(),body=request.postDataJSON();
+  expect(request.method()).toBe('POST');
+  expect(request.headers().authorization).toBe('Bearer '+'sq_'+'A'.repeat(43));
+  expect(body.consent).toBe(true);
+  decisions.push(body);
+  if(decisions.length===4)await new Promise(resolve=>{releaseDecision=resolve;});
+  await route.fulfill({json:{ok:true,placement_authorized:false,ranked:body.candidates.map(c=>({id:c.id,score:40}))}});
+ });
+ await page.goto(base+'/orange-feed-fixture.html');
+ await page.getByRole('tab',{name:'For You'}).click();
+ await expect(page.locator('#quantaFeedStatus')).toHaveText('No matching cards');
+ expect(decisions).toHaveLength(0);
+ await page.getByRole('button',{name:'+ Music & radio',exact:true}).click();
+ await expect.poll(()=>decisions.length).toBe(1);
+ await expect(page.locator('#quantaFeedStatus')).toContainText('Orange Quant-AI order within choices');
+ await page.getByRole('button',{name:'Next unseen card'}).click();
+ await expect.poll(()=>decisions.length).toBe(2);
+ await page.getByRole('button',{name:'✓ Music & radio',exact:true}).click();
+ await expect(page.locator('#quantaFeedStatus')).toHaveText('No matching cards');
+ await page.getByRole('button',{name:'+ Music & radio',exact:true}).click();
+ await expect.poll(()=>decisions.length).toBe(3);
+ await page.getByRole('tab',{name:'Public',exact:true}).click();
+ await expect(page.locator('#quantaFeedStatus')).not.toContainText('Orange');
+ expect(decisions).toHaveLength(3);
+ await page.evaluate(()=>{
+  window.StarQuestCloudLedger.authenticatedFetch=()=>new Promise(resolve=>{
+   window.releaseQuant=()=>resolve({ok:true,json:async()=>({ok:true,topics:[]})});
+  });
+ });
+ await page.getByRole('tab',{name:'For You'}).click();
+ await expect.poll(()=>decisions.length).toBe(4);
+ await page.evaluate(()=>{
+  localStorage.setItem('starquest_session',JSON.stringify({username:'another-synthetic'}));
+  document.dispatchEvent(new CustomEvent('starquest:auth-changed'));
+ });
+ const staleResponse=page.waitForResponse('**/api/quant-orange/decision');
+ releaseDecision();
+ await page.evaluate(()=>window.releaseQuant());
+ await (await staleResponse).finished();
+ await page.waitForTimeout(100);
+ await expect(page.locator('#quantaFeedStatus')).not.toContainText('Quant');
+ expect(decisions).toHaveLength(4);
+ const saved=await page.evaluate(()=>localStorage.getItem('quanta:discovery:anonymous:v1'));
+ expect(saved).not.toContain('orangeScores');
+ expect(saved).not.toContain('sq_');
+});
 test('original single-card Oracle viewer replaces the giant feed on Android width',async({page})=>{
  await page.goto(base+'/?card=google',{waitUntil:'domcontentloaded'});
  await expect(page.locator('#quantaDiscoveryFeed')).toBeHidden();
