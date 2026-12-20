@@ -154,10 +154,28 @@ This ticket is a **durable source checkpoint**, not an assertion of autonomous b
 - State: 🟡 `source_tested` (not CI verified); estimated 55% of this bounded regression repair (source+isolated mock complete; CI/review/merge/live acceptance outstanding). One documented session; remaining sessions unknown; no auth, wallet or Brain execution writes.
 - Next single action: obtain exact-head CI results and independent review of the radio/Bubbles change PR, then merge only if safe and separately confirm Cloudflare live playback.
 
-
 ## 2026-12-03 UTC · owner-authorized PR #1675 source integration
 
 - Continued existing #1250/#1675 after independent source review; preserved all current-main ticket history together with the original per-line provenance, authenticated settlement and corrected Bubbles owner/executor evidence above. Only this checkpoint required conflict resolution; settlement source and production configuration were not changed.
 - Original branch head `6d0bae5145f75bcb0ff58d954afb97a149d7188c`; integrated main `d52e06f17da8b993b1fc0a8bde24fb6bb26c698b`. Source integration is under the owner's current all-PR repair/merge authorization. No production coordinator lease was acquired; lease_id/fence/task_session_id remain null.
 - Progress remains source-tested/review-pending; overall live acceptance percentage and remaining sessions are unknown. This is one additional documented integration session. No live migration, verified executor-wallet setup, provider adapter activation, GIT issuance, wallet mutation, payout or deployment is claimed.
 - Next executable action: verify this integrated tree's focused GIT tests and exact-head CI, then root reviews a guarded source merge. Existing independent production adapter, owner binding, signed-job attribution and two-customer acceptance gates remain.
+
+## 2026-12-03 · scoped Radio Clubhouse archive-toggle repair (#1995)
+
+`resume_features` continued the owner's existing backlog request on
+`fix/1250-carousel-radio-story-20261119`, based on
+`8b00d65cadf1e8f087278706cde684fdcc8aec32`. No coordinator lease/fence was
+acquired, and no production resource was changed. This is one additional
+documented source repair session; overall project progress and remaining
+sessions remain unknown.
+
+The existing runtime UI regression reproduced the stale archive status
+(RED: 1 passed, 1 failed). Opening the archive now announces that it contains
+historical, non-current discussions. Hiding it restores the normalized saved
+snapshot and its dated, unverified-current status; only an absent snapshot
+uses the empty state. The regression covers both cached and absent snapshots.
+Focused feed and runtime UI tests pass 8/8, with syntax and diff checks passing.
+Exact-head hosted CI, independent review, guarded merge, deployed readback and
+physical Android acceptance remain separate; no live feed freshness or wallet
+credit is inferred. Next: verify the new head's CI and source review.

@@ -2,7 +2,7 @@
  * Browser-only display; never a tool/permission grant, hidden reasoning stream,
  * wallet operation, extra floating assistant, or independent agent executor.
  */
-import {newBitSession,applyBitObservation} from './bubbles-bit-session.mjs?v=20261104-credit1';
+import {newBitSession,applyBitObservation,gitsSummary} from './bubbles-bit-session.mjs?v=gits2';
 export const BUBBLE_ROLES=Object.freeze([
  {id:'listen',label:'Listen',help:'Actual voice capture state from the Bubbles orb.'},
  {id:'think',label:'Think',help:'A response is being processed. Private model reasoning is not displayed.'},
@@ -84,7 +84,8 @@ export function mountBubbleIterations({launcher,panel,status,chatScroll,conversa
  if(typeof document==='undefined'||!launcher||!panel||!status||!chatScroll||!conversation)return false;
  if(panel.querySelector('.ba-iteration-bubbles'))return true;
  const create=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text)el.textContent=text;return el};
- const box=create('details','ba-iteration-bubbles');box.setAttribute('aria-label','Bubbles iteration activity');
+ const nativeActivity=panel.querySelector('.ba-native-activity');
+ const box=nativeActivity||create('details','ba-iteration-bubbles');box.setAttribute('aria-label','Bubbles iteration activity');
  const summary=create('summary','ba-iteration-summary','Activity & execution receipts');
  summary.setAttribute('aria-label','Expand execution receipts');
  const title=create('div','ba-iteration-heading');
@@ -107,14 +108,20 @@ export function mountBubbleIterations({launcher,panel,status,chatScroll,conversa
  const bitRecent=create('div','ba-bits-recent');
  bitPanel.append(bitHeading,bitCount,bitNote,bitRecent);
  // Keep activity in the thread's scroll budget, never in the height-limited composer.
- box.append(summary,title,buttons,details,bitPanel);chatScroll.insertBefore(box,conversation.nextSibling);
+ if(nativeActivity){
+  box.classList.add('ba-iteration-bubbles');
+  box.append(title,buttons,details,bitPanel);
+ }else{
+  box.append(summary,title,buttons,details,bitPanel);
+  chatScroll.insertBefore(box,conversation.nextSibling);
+ }
  function render(){
   for(const role of BUBBLE_ROLES){
    const button=nodes.get(role.id),item=state[role.id];
    button.dataset.status=item.status;button.setAttribute('aria-pressed',String(role.id===selected));
    button.querySelector('.ba-iteration-state').textContent=labels[item.status];
   }
-  bitCount.textContent=bitsState.candidateCount+' receipt'+(bitsState.candidateCount===1?'':'s')+' · '+bitsState.creditedBits+' Bubble Bits credited';
+  bitCount.textContent=bitsState.candidateCount+' receipt'+(bitsState.candidateCount===1?'':'s')+' · '+bitsState.creditedBits+' Bubble Bits credited'+gitsSummary(bitsState);
   bitNote.textContent=bitsState.contextReady
     ?'Pending receipts await wallet confirmation. Credited Bits are confirmed by the server.'
     :'Owner context not verified this turn. Later actions will not count until checked.';
