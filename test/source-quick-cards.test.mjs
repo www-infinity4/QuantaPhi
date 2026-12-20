@@ -122,6 +122,7 @@ test('standalone Google results HTML contains executable JavaScript, not an iner
 
 test('functional source cards enter Public while link-only integrations remain separately accessible',()=>{
  assert.deepEqual(PUBLIC_SOURCE_IDS,[
+  'youtube-priority-live-4lljpms-puyg',
   'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
   'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
   'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
