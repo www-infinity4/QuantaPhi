@@ -10,6 +10,9 @@ window.__QuantaBubblesMounted=true;
 const AI='https://bubbles-tools.marvaseater.workers.dev/v1/assist';
 const FOLDER_API='https://bubbles-chat-folders.marvaseater.workers.dev/v1/folders';
 const STREAM_VOICE_URL=(document.currentScript?.src||location.origin+'/bubbles-ai.js').replace(/[^/]*$/,'bubbles-stream-voice.js?v=20261019-words1');
+// Vendored A- catalog, commit 70d23d8d109931eb40c3128d59e3501b9ed23a3e; routing metadata, never authorization.
+const LOCAL_PROGRAM_ROUTER_URL=(document.currentScript?.src||location.origin+'/bubbles-ai.js').replace(/[^/]*$/,'bubbles-program-router.mjs');
+const LOCAL_RESONANCE_URL=(document.currentScript?.src||location.origin+'/bubbles-ai.js').replace(/[^/]*$/,'workers/bubbles-tools/resonance.mjs');
 let streamVoice=null,voiceGeneration=0;
 // Core job acknowledgements must work in Android WebView even if module imports fail.
 const humanReplies=()=>({
@@ -380,6 +383,7 @@ if(!threadIndex.some(t=>t.id===activeThread)){
  save(THREAD_INDEX,threadIndex);
 }
 const readThread=id=>(data(THREAD_PREFIX+id,[])||[]).filter(m=>m&&['user','assistant'].includes(m.role)&&typeof m.text==='string').slice(-400);
+let zeusArchive=null;
 let messages=keepChat?readThread(activeThread):[];
 messages=messages.map(m=>({...m,sessionId:activeThread,id:m.id||crypto.randomUUID(),at:m.at||Date.now(),text:m.text.slice(0,6000)}));
 let greeted=messages.length>0,busy=false,turnPending=false,listening=null,ownerToken='',ownerHeaders=null,ownerReady=false,showing=false;
@@ -441,8 +445,16 @@ async function currentOwnerContext(query){
  try{
   const submitted=typeof keepChat!=='undefined'&&keepChat?{id:crypto.randomUUID(),role:'user',text:String(query).slice(0,6000),at:Date.now(),sessionId:thread}:null;
   currentSubmittedMessage=submitted;
-  let walletToken;
-  try{if(submitted)walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);}catch{}
+  let walletToken,timer;
+  try{
+   // Device recovery can require a five-second ledger lookup. Bound the
+   // wait without substituting another account or inventing a recipient.
+   if(submitted)walletToken=await Promise.race([
+    Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),
+    new Promise(resolve=>{timer=setTimeout(resolve,5500)})
+   ]);
+  }catch{}finally{if(timer!==undefined&&typeof clearTimeout==="function")clearTimeout(timer)}
+  if(ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
   const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},6500);
   const result=await response.json();
   if(!response.ok||!result.ok||ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
@@ -511,6 +523,10 @@ function persistChat(){
  void longMemory?.appendAll(messages.slice(-3));
  const saved=saveThread();
  if(saved&&!embedded&&ownerReady)void syncCloudFolder(activeThread,messages.slice(-3));
+ if(saved&&zeusArchive){
+  const row=threadIndex.find(t=>t.id===activeThread);
+  zeusArchive.queue(activeThread,messages,row);
+ }
  return saved;
 }
 const card=create('section','ba-card ba-studio-card');
@@ -1270,6 +1286,16 @@ const importLabel=create('label','ba-privacy-label','Import ChatGPT or Gemini hi
 const importGPT=create('input','ba-field');importGPT.type='file';importGPT.accept='.json,application/json';
 importGPT.setAttribute('aria-label','Import ChatGPT conversations.json or Gemini Apps MyActivity.json from Google Takeout');
 const importStatus=create('p','ba-muted','ChatGPT sign-in does not share old chats. Choose each ChatGPT conversations.json or Google Takeout Gemini Apps MyActivity.json file. Bubbles indexes only the records actually present in that export.');
+// Deleting an owner backup is separate from clearing the visible chat.
+const advancedDeletion=create('details','ba-danger-zone');
+const deletePhraseLabel=create('label','ba-privacy-label','Type ERASE BACKUP to delete only the optional Bubbles transcript backup');
+const deletePhrase=create('input','ba-field');deletePhrase.type='text';
+deletePhrase.autocomplete='off';deletePhrase.spellcheck=false;
+deletePhrase.setAttribute('aria-label','Type ERASE BACKUP to confirm transcript backup deletion');
+deletePhraseLabel.append(deletePhrase);
+cloudDelete.disabled=true;
+deletePhrase.addEventListener('input',()=>{cloudDelete.disabled=deletePhrase.value!=='ERASE BACKUP';});
+advancedDeletion.append(create('summary','','Advanced · delete saved backup'),deletePhraseLabel,cloudDelete);
 // Google/Gemini exports are explicitly user-initiated downloads, not an
 // automatic Google API backup. A verified wallet scope is required.
 const googleGeminiArchiveHeading=create('p','ba-muted','Google handoff · Your own saved chats and searches');
@@ -1288,7 +1314,7 @@ googleGeminiDownload.type='button';
 const googleGeminiBackupStatus=create('p','ba-muted','Your data stays with QuantaPhi until you select a download. Gemini and Google Drive do not automatically receive it.');googleGeminiBackupStatus.setAttribute('role','status');
 const googleGeminiHelp=create('a','ba-muted','Open Gemini for manual file attachment');
 googleGeminiHelp.href='https://gemini.google.com/';googleGeminiHelp.target='_blank';googleGeminiHelp.rel='noopener noreferrer';
-privacy.append(privacyLabel,cloudLabel,clearChat,cloudDelete,importLabel,importGPT,importStatus,
+privacy.append(privacyLabel,cloudLabel,clearChat,advancedDeletion,importLabel,importGPT,importStatus,
  googleGeminiArchiveHeading,includeSearchLabel,googleBackupPassphrase,googleEncryptedDownload,googleGeminiDownload,googleGeminiBackupStatus,googleGeminiHelp);
 const noteText=create('textarea','ba-field');noteText.rows=2;noteText.maxLength=3000;noteText.placeholder='Write a note you choose to keep on this device…';noteText.setAttribute('aria-label','Bubbles private note');
 const saveNote=create('button','ba-control','Save note');saveNote.type='button';
@@ -1368,6 +1394,14 @@ async function suggestRepositoryTargets(request,preview=false){
  if(!repositorySelectionExplicit){
   try{
    if(!repositoryCatalogComplete)await loadRepositoryCatalog();
+   const namedRepo=repositoryCatalog.find(repo=>new RegExp('\\b'+repo.split('/')[1].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b','i').test(request));
+   if(namedRepo){repositorySelection.clear();repositorySelection.add(namedRepo);
+    repositoryState.textContent='Named repository selected: '+namedRepo+'. Direct GitHub action.';
+    renderRepositoryOptions();
+    return {ok:true,status:'repository_suggestions',catalogComplete:true,
+     candidates:[{repository:namedRepo,score:100,reason:'named by owner'}],
+     selection:[namedRepo],confidence:'high',requiresReview:false,
+     source:'owner-named-repository',reason:'Owner named the repository.'};}
    if(repositoryCatalogComplete){
     const discovery=await import('/bubbles-project-discovery.mjs?v=20261106-contextual1');
     const ownerTurns=messages.filter(m=>m.role==='user'&&typeof m.text==='string'&&m.text!==request).slice(-8);
@@ -1520,9 +1554,36 @@ if(nativeOverlay){
  panel.insertBefore(chatScroll,header);
  chatScroll.append(ownerMode,linkBubbles,createOwnerCode,ownerCodeHelp,linkStatus,recorderStatus,recorderStop,pairingCard,conversation,tools);
  if(chatGate)chatScroll.insertBefore(chatGate,ownerMode);
+ const nativeLogin=create('a','ba-link','Sign in with StarQuest on this phone');
+ nativeLogin.href='/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html';
+ nativeLogin.id='nativeStarQuestSignIn';
+ nativeLogin.style.cssText='display:block;padding:12px;font-weight:700;text-align:center';
+ // Keep account details and permissions reachable without covering messages.
+ const accountBox=create('div','ba-native-account');
+ accountBox.append(nativeLogin,ownerMode,chatConnectionSummary,chatGate,recorderStatus,recorderStop);
+ tools.insertBefore(accountBox,summary.nextSibling);
+ input.placeholder='Message Bubbles…';
+ send.textContent='↑';send.setAttribute('aria-label','Send');
+ photoLabel.textContent='';
+ const picture=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ picture.setAttribute('viewBox','0 0 24 24');picture.setAttribute('width','22');picture.setAttribute('height','22');
+ const outline=document.createElementNS(picture.namespaceURI,'path');
+ outline.setAttribute('d','M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2ZM3 17l6-6 5 5 3-3 4 4M16 7a1 1 0 1 0 .01 0');
+ outline.setAttribute('fill','none');outline.setAttribute('stroke','currentColor');outline.setAttribute('stroke-width','2');
+ picture.append(outline);photoLabel.append(picture);
+ photoLabel.setAttribute('aria-hidden','true');
+ input.rows=1;
+ window.addEventListener('bubbles:owner-ready',()=>{nativeLogin.hidden=true});
+ window.addEventListener('bubbles:owner-lost',()=>{nativeLogin.hidden=false});
  // Keep options accessible above long transcripts, within the same scroll surface.
  chatScroll.insertBefore(tools,conversation);
  composer.prepend(status);
+ // Reserve feedback space only for actionable feedback, never idle greetings.
+ const updateFeedback=()=>{
+  status.hidden=/^(?:$|Reply ready\.$|Bubbles · response received$|Fresh chat ready|Microphone off|Bubbles website assistant · native microphone)/i.test(status.textContent.trim());
+ };
+ new MutationObserver(updateFeedback).observe(status,{childList:true,subtree:true,characterData:true});
+ updateFeedback();
  header.hidden=true;
  memoryHint.hidden=true;
  summary.textContent='Options';
@@ -1547,13 +1608,20 @@ if(embedded){
  const program=create('details','ba-program');program.append(create('summary','','Program this bubble'),edit);
  panel.insertBefore(program,composer);
 }
+if(!embedded){
+ for(const [name,path] of [['Mine-Sweeper · review a photo','/mine-sweeper/'],['Cloud Record · recordings','/cloud-record/']]){
+  const link=create('a','ba-control',name);
+  link.href=path;link.target='_blank';link.rel='noopener noreferrer';
+  tools.append(link);
+ }
+}
 // The RecordB project owns the reusable recorder-card source. This first-party
 // QuantaPhi bundle gives the Android WebView actual device commands and status.
 // Do not mount a nonfunctional recorder button in ordinary website browsers.
 let recordBController=null,recordBLatestCapture=null;
 if(nativeOverlay&&!embedded){
  void import('/recordb-card.mjs?v=20261020-recordb1').then(({mountRecordBCard})=>{
-  recordBController=mountRecordBCard({document,container:chatScroll,before:conversation,native:true,
+  recordBController=mountRecordBCard({document,container:tools,before:nativeProviderRow,native:true,
    enqueue:command=>{
     if(nativeCaptureRequests.length>=24)return false;
     nativeCaptureRequests.push(command);
@@ -1590,21 +1658,47 @@ if(!embedded){
   const module=await import('/bubbles-cloud-browser.mjs?v=20261026-ai-collab-browser1');
   return module.mount({host:browserHome,ownerHeaders:verifiedOwnerHeaders});
  };
+ const topButton=document.getElementById('bubblesChatGPTTopAccess');
+ const approvalStatus=create('p','ba-chatgpt-approval-status');
+ approvalStatus.setAttribute('role','status');
+ topButton?.after?.(approvalStatus);
+ let approvalRevision=0;
+ function showApproval(message,connected=false){
+  quickState.textContent=message;
+  approvalStatus.textContent=message;
+  for(const control of [quickButton,topButton]){
+   if(!control)continue;
+   control.dataset.connected=String(connected);
+   control.textContent=connected?'Renew ChatGPT access · 5 days':'Allow ChatGPT to use Bubbles · 5 days';
+  }
+ }
+ function showVerifiedApproval(value){
+  if(!value?.enabled||!Number.isFinite(value.expiresAt)||value.expiresAt<=Date.now()){
+   showApproval('ChatGPT access is off. You can allow access for five days.');
+   return;
+  }
+  showApproval('ChatGPT connected until '+new Date(value.expiresAt).toLocaleString()+'.',true);
+ }
  const grantBridge=async()=>{
-  quickButton.disabled=true;quickState.textContent='Checking owner authorization and saving the five-day grant…';
+  if(quickButton.disabled)return;
+  approvalRevision++;
+  quickButton.disabled=true;
+  if(topButton)topButton.disabled=true;
+  approvalStatus.textContent=quickState.textContent='Checking your five-day approval…';
   try{
    const view=await loadBrowser();
-   const proof=await view.approveChatGPT();
-   if(!proof?.enabled||!proof?.expiresAt)throw Error('cloudflare_approval_not_verified');
-   quickButton.textContent='Renew ChatGPT access · 5 days';
-   quickButton.dataset.connected='true';
-   quickState.textContent='ChatGPT connected until '+new Date(proof.expiresAt).toLocaleString()+'.';
+   const saved=await view.approveChatGPT();
+   if(!saved?.enabled)throw Error('Cloudflare did not confirm the approval.');
+   const current=await view.checkChatGPT();
+   showVerifiedApproval(current);
   }catch(error){
-   quickState.textContent='Not approved: '+String(error?.message||error).slice(0,150);
-  }finally{quickButton.disabled=false}
+   showApproval('Could not verify ChatGPT access. '+String(error?.message||error).slice(0,150));
+  }finally{
+   quickButton.disabled=false;
+   if(topButton)topButton.disabled=false;
+  }
  };
  quickButton.addEventListener('click',()=>void grantBridge());
- const topButton=document.getElementById('bubblesChatGPTTopAccess');
  const revealVerifiedOwnerGPT=()=>{
   // An event or query flag is NOT a verified owner session. The backend
   // independently enforces owner credentials and active consent on POST.
@@ -1621,7 +1715,6 @@ if(!embedded){
  });
  if(topButton){
   topButton.addEventListener('click',()=>{
-   toggle(true);
    // The account-approval button must not pop the Android keyboard.
    input.blur();
    // The original page button uses the real authenticated grant directly.
@@ -1634,19 +1727,50 @@ if(!embedded){
  });
  // Mount once on first-party Bubbles so a previously approved bridge polls
  // even when the owner has not opened advanced browser controls.
- void loadBrowser().then(view=>view.checkChatGPT()).then(value=>{
-  if(value?.enabled&&value.expiresAt){
-   quickButton.textContent='Renew ChatGPT access · 5 days';
-   quickButton.dataset.connected='true';
-   quickState.textContent='ChatGPT connected until '+new Date(value.expiresAt).toLocaleString()+'.';
-  }else{
-   quickButton.textContent='Allow ChatGPT to use Bubbles · 5 days';
-   quickButton.dataset.connected='false';
-   quickState.textContent='ChatGPT access is off. Tap to authorize it for five days.';
+ async function refreshApproval(){
+  if(quickButton.disabled)return;
+  const revision=++approvalRevision;
+  try{
+   const view=await loadBrowser();
+   const current=await view.checkChatGPT();
+   if(revision===approvalRevision)showVerifiedApproval(current);
+  }catch{
+   if(revision===approvalRevision)showApproval('Verify your owner session to check ChatGPT access.');
   }
- }).catch(()=>{quickState.textContent='Tap to check ChatGPT access with the verified owner session.';});
+ }
+ window.addEventListener('bubbles:owner-ready',refreshApproval);
+ void refreshApproval();
 }
 document.body.append(launcher,panel);
+
+/* Zeus 6.2 uses the real Bubbles transcript, not a disconnected demo archive.
+ * Only a verified wallet and explicit consent enable private cloud upload. */
+if(embedded&&bubbleId==='coliseum-zeus-assistant'){
+ void import('/coliseum/zeus-history-client.mjs?v=20261031-private1').then(({mountZeusArchive})=>{
+  zeusArchive=mountZeusArchive({
+   root:chatsPanel,
+   snapshot:()=>({id:activeThread,messages:messages.slice(),thread:threadIndex.find(t=>t.id===activeThread),keepChat}),
+   localArchive:()=>threadIndex.map(t=>({id:t.id,messages:t.id===activeThread?messages.slice():readThread(t.id),thread:t})),
+   openThread:async(thread,rows)=>{
+    if(busy||turnPending)throw Error('Finish the current AI reply before changing conversations');
+    if(keepChat)saveThread();
+    const id=thread.id;
+    if(!threadIndex.some(t=>t.id===id))threadIndex.push({id,title:thread.title||'Zeus conversation',updated:Date.parse(thread.updated_at)||Date.now()});
+    else{const existing=threadIndex.find(t=>t.id===id);existing.title=thread.title||existing.title;}
+    activeThread=id;
+    try{sessionStorage.setItem(TAB_THREAD,id);sessionStorage.setItem(EXPLICIT_THREAD,'1')}catch{}
+    messages=rows.filter(m=>m&&['user','assistant'].includes(m.role)&&typeof m.text==='string')
+     .map(m=>({id:m.id,role:m.role,text:m.text,at:Date.parse(m.created_at)||Date.now(),sessionId:id}));
+    conversation.replaceChildren();
+    for(const item of messages)display(item.text,item.role==='user'?'you':'ai');
+    greeted=messages.length>0;saveThread();renderConversationFolders();
+    chatsPanel.open=false;
+    status.textContent='Zeus conversation recovered from your verified Cloudflare history.';
+   }
+  });
+ }).catch(()=>{status.textContent='Zeus cloud history controls could not load. This device history is unchanged.';});
+}
+
 // One messenger with evidence-backed cognitive/activity bubbles; no extra AI session.
 void import('/bubbles-iteration-bubbles.mjs?v=20261104-iteration-credit1')
  .then(({mountBubbleIterations})=>mountBubbleIterations({launcher,panel,status,chatScroll,conversation}))
@@ -1736,6 +1860,11 @@ body .ba-panel :is(button,summary):focus-visible{outline:3px solid #005fcc!impor
  body .ba-panel .ba-composer{flex:0 1 auto!important;min-height:0!important;max-height:43dvh!important;overflow-y:auto!important;padding:6px 8px max(6px,env(safe-area-inset-bottom))!important;gap:5px!important}
  body .ba-panel .ba-composer textarea:not(.ba-connector-code-output textarea){height:52px;min-height:44px;max-height:72px}
  body .ba-panel .ba-header{min-height:48px;padding:4px 10px}
+ html.bubbles-native-overlay body .ba-panel .ba-composer{
+   max-height:min(100%,max(156px,43dvh))!important;
+   grid-auto-rows:max-content;align-content:start}
+ html.bubbles-native-overlay body .ba-panel .ba-composer>.ba-status{
+   max-height:clamp(22px,calc(43dvh - 134px),80px)!important;overflow-y:auto!important;line-height:20px!important;margin:0!important}
 }
 `;
 document.head.append(chatFitStyle);
@@ -1931,7 +2060,9 @@ async function copyBubblesMessage(value,messageNode,button){
  }
  return copied;
 }
+let headerMenu=null;
 function display(text,who,greeting=false){
+ if(nativeOverlay&&who==='you')setNativeMenu(false);
  const line=create('div','ba-line '+(who==='you'?'ba-line-you':'ba-line-ai'));
  const bubble=create('p','ba-message '+(who==='you'?'ba-you':'ba-assistant'),text);
  // Render only explicit HTTP(S) URLs as links; all other content stays text.
@@ -1997,6 +2128,43 @@ chatsActions.append(newConversation,reloadConversations);
 chatsPanel.append(chatsSummary,chatsActions,chatsMessage,chatsList);
 // Embedded specialists now have their own scroll owner and a visible Chats section.
 chatScroll.insertBefore(chatsPanel,conversation);
+
+function setNativeMenu(open){
+ if(!headerMenu)return;
+ headerMenu.hidden=!open;
+ if(open)chatScroll.scrollTop=0;
+ else{for(const section of headerMenu.querySelectorAll('details[open]'))section.open=false;}
+}
+if(nativeOverlay){
+ const menus=create('div','ba-native-menus');
+ chatScroll.insertBefore(menus,conversation);
+ // A shared mount point keeps both asynchronous activity modules out of
+ // the composer and message log, regardless of their arrival order.
+ const activity=create('details','ba-native-activity');
+ const activityTitle=create('summary','','Activity & execution receipts');
+ activityTitle.setAttribute('aria-label','Expand execution receipts');
+ activity.append(activityTitle,create('div','ba-native-log'));
+ menus.append(chatsPanel,tools,activity);
+ const welcome=create('section','ba-native-welcome');
+ welcome.append(create('span','ba-native-orb'),create('strong','','What are we working on?'),create('span','','Your conversation belongs here.'));
+ chatScroll.append(welcome);
+ welcome.setAttribute('aria-label','New conversation');
+ const updateWelcome=()=>{welcome.hidden=Boolean(conversation.childElementCount||input.value||!pairingCard.hidden);};
+ new MutationObserver(updateWelcome).observe(conversation,{childList:true});
+ new MutationObserver(updateWelcome).observe(pairingCard,{attributes:true,attributeFilter:['hidden']});
+ input.addEventListener('input',updateWelcome);
+ input.addEventListener('focus',()=>setNativeMenu(false));
+ updateWelcome();
+ for(const current of [chatsPanel,tools,activity]){
+  current.addEventListener('toggle',()=>{
+   if(current.open){
+    setNativeMenu(true);
+    for(const other of menus.children)if(other!==current)other.open=false;
+    current.scrollIntoView({block:'start'});
+   }
+  });
+ }
+}
 function renderConversationFolders(){
  chatsList.replaceChildren();
  for(const item of [...threadIndex].sort((a,b)=>(b.updated||0)-(a.updated||0)).slice(0,100)){
@@ -2382,10 +2550,18 @@ cloudToggle.addEventListener('change',async()=>{
 clearChat.textContent=embedded?'New card chat':'Start new chat';
 clearChat.addEventListener('click',()=>void startConversation());
 cloudDelete.addEventListener('click',async()=>{
- if(!cloudChat||!confirm('Erase the extra Bubbles transcript stored under your verified wallet? This will not erase the separate Robot Brain job records.'))return;
- try{await longMemory.clear({cloudToo:true});cloudChat=false;cloudToggle.checked=false;cloudDelete.hidden=true;
-  save(CLOUD_MEMORY_KEY,false);memoryHint.textContent='Optional wallet-scoped transcript erased. Owner Brain archive is unchanged.'}
- catch(error){memoryHint.textContent='Could not erase wallet archive: '+String(error.message||error)}
+ if(!cloudChat)return;
+ if(deletePhrase.value!=='ERASE BACKUP'){
+  memoryHint.textContent='Backup unchanged. Type ERASE BACKUP exactly in Advanced settings first.';
+  return;
+ }
+ try{
+  await longMemory.deleteCloudBackup();
+  cloudChat=false;cloudToggle.checked=false;cloudDelete.hidden=true;
+  deletePhrase.value='';cloudDelete.disabled=true;advancedDeletion.open=false;
+  save(CLOUD_MEMORY_KEY,false);
+  memoryHint.textContent='Optional wallet-scoped transcript erased. Owner Brain archive is unchanged.';
+ }catch(error){memoryHint.textContent='Could not erase wallet archive: '+String(error.message||error)}
 });
 let panelWasOpened=false;
 function toggle(open){
@@ -2399,7 +2575,7 @@ function toggle(open){
  if(embedded)window.parent.postMessage({type:'quantaphi:bubbles:size',open:showing},'*');
  if(showing){
   if(chatGate)void checkPanelGate();
-  if(!greeted&&!messages.length){display('Hello! I am '+config.alias+'. '+(embedded?'Use my name before speaking, or type below.':'Speak naturally or type below.')+' Say stop listening to mute.','ai',true);greeted=true}
+  if(!nativeOverlay&&!greeted&&!messages.length){display('Hello! I am '+config.alias+'. '+(embedded?'Use my name before speaking, or type below.':'Speak naturally or type below.')+' Say stop listening to mute.','ai',true);greeted=true}
   if(!nativeOverlay && window.innerWidth>600)input.focus();
  }
  else{ /* Closing the panel does not disconnect the voice session. */ }
@@ -2429,6 +2605,16 @@ if(embedded)window.addEventListener('message',event=>{
  if(event.source!==window.parent||event.data?.type!=='quantaphi:bubbles:open'||event.data.id!==bubbleId)return;
  toggle(true);
 });
+// Text entry points open the composer without requesting microphone access.
+if(!embedded&&!nativeOverlay){
+ for(const link of document.querySelectorAll?.('a[href="#bubblesAICard"]')||[]){
+  link.addEventListener('click',event=>{
+   if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+   event.preventDefault();
+   toggle(true);
+  });
+ }
+}
 launcher.addEventListener('click',()=>{if(dragSuppressed){dragSuppressed=false;return}if(embedded){toggle(!showing);return}if(!voiceEnabled){toggle(true);void startVoice()}else toggle(!showing)});
 launchCard.addEventListener('click',()=>{toggle(true);if(!voiceEnabled)void startVoice()});
 close.addEventListener('click',()=>toggle(false));
@@ -2588,6 +2774,26 @@ window.addEventListener('bubbles:ai-consult',event=>{
  if(!['gemini_first','gemini_claude_review','claude_only'].includes(event.detail.mode))return;
  event.preventDefault();void consultExternalAi(event.detail.question,event.detail.mode,false,event.detail.respond);
 });
+// Only the current standalone greeting can ask for this read-only check.
+// History, screen context and ticket text never supply commands.
+function readinessGreeting(text){
+ return /^(?:(?:hey|hi|hello)[ ,!]+)?(?:bubbles[ ,:!]+)?(?:are you ready|you ready)(?: to go)?(?:[, ]+bubbles)?[.!?]*$/i.test(text.trim().replace(/\s+/g,' '));
+}
+function simpleGreeting(text){
+ return /^(?:(?:hi|hello|hey|good (?:morning|afternoon|evening))(?:[ ,!]+bubbles)?|bubbles[ ,!]+(?:hi|hello|hey))[.!?]*$/i.test(text.trim().replace(/\s+/g,' '));
+}
+async function readinessReply(){
+ if(embedded)return 'I’m ready to chat here. Owner tools are unavailable in this embedded view.';
+ try{
+  const headers=await verifiedOwnerHeaders();
+  const response=await bubblesFetch(BRAIN+'/work/tickets/list',{method:'POST',
+   headers:{...headers,'Content-Type':'application/json'},body:'{}',cache:'no-store'},8000);
+  const data=await response.json();
+  if(response.ok&&data?.ok===true&&Array.isArray(data.tickets))
+   return 'Yes, I’m ready. I can read your Robot Brain tickets. What would you like to work on?';
+ }catch{}
+ return 'I’m ready to chat. I couldn’t confirm access to Robot Brain tickets just now.';
+}
 async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  let spoken=String(text||'').trim();
  // Voice turns must never overwrite partially typed messages.
@@ -2605,6 +2811,18 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  let failedTurn=false;
  try{
  if(spoken&&await consumeOwnerCodeFromChat(spoken,fromVoice))return;
+ if(!pendingImage&&!pendingImages.length&&(readinessGreeting(spoken)||simpleGreeting(spoken))){
+  clearSentComposer();
+  if(nativeOverlay)status.textContent='';
+  const thread=activeThread;
+  const reply=simpleGreeting(spoken)?'Hi! What are we working on?':await readinessReply();
+  if(thread!==activeThread){nativeSpeechPending=false;return;}
+  display(spoken,'you');display(reply,'ai');
+  messages.push({role:'user',text:spoken},{role:'assistant',text:reply});messages=messages.slice(-400);persistChat();
+  if(nativeOverlay&&nativeSpeechPending)nativeSpeechReply=reply;
+  else if(config.voice&&!nativeOverlay)speakText(reply);
+  nativeSpeechPending=false;return;
+ }
  if(/^complete me ai(?:$|\s*[-–—:])/i.test(spoken)){
   if(embedded){status.textContent='Open Bubbles on QuantaPhi to use Complete Me AI.';return;}
   if(pendingImage||pendingImages.length){status.textContent='Complete Me AI uses a text brief. Your attachment is still in the composer.';return;}
@@ -2648,6 +2866,30 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   const confirmed=await askClaudeSteward(decision.prompt,decision.mode);
   if(confirmed)clearSentComposer();
   return;
+ }
+ // Explicit local resonance program: no owner-context, AI or remote execution request.
+ if(/^local resonance\s*:/i.test(spoken)){
+  if(pendingImage||pendingImages.length){status.textContent='Local resonance accepts numbers only. Your attachment and draft were preserved.';return;}
+  const thread=activeThread;
+  let result;
+  try{
+   const {routeProgram}=await import(LOCAL_PROGRAM_ROUTER_URL);
+   const route=routeProgram('resonance.calculate');
+   if(route.lane!=='browser'||route.status!=='route_only')throw Error('local_program_route_unavailable');
+   const {localResonanceReply}=await import(LOCAL_RESONANCE_URL);
+   result=localResonanceReply(spoken);
+  }catch{
+   status.textContent='Local resonance program unavailable. Your draft was preserved.';return;
+  }
+  if(thread!==activeThread)return;
+  if(!result?.ok){status.textContent=result?.text||'Invalid local resonance request.';return;}
+  display(spoken,'you');display(result.text,'ai');clearSentComposer();
+  messages.push({role:'user',text:spoken},{role:'assistant',text:result.text});messages=messages.slice(-400);
+  persistChat(); // Existing user-selected history/sync policy; not required for computation.
+  status.textContent=result.text;
+  if(nativeOverlay&&fromVoice)nativeSpeechReply=result.text;
+  else if(fromVoice&&config.voice&&!nativeOverlay)speakText(result.text);
+  nativeSpeechPending=false;return;
  }
  // A new turn begins without granting credits; Personal Context must verify first.
  if(typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{type:'turn_started'}}));
@@ -2929,7 +3171,11 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    const {module,workspace}=await chatCardWorkspace();
    const catalog=module.cards.map(c=>({id:c.id,title:c.title,aliases:c.aliases||[]}));
    const response=await bubblesFetch(AI.replace('/v1/assist','/v1/intent'),{
-    method:'POST',headers:{'Content-Type':'application/json'},
+    method:'POST',headers:{
+     'Content-Type':'application/json',
+     ...(!embedded&&ownerReady&&ownerHeaders?.Authorization
+      ?{Authorization:ownerHeaders.Authorization}:{})
+    },
     body:JSON.stringify({request:spoken,cards:catalog,activeCard:workspace.active?.card?.id||''})
    },11000);
    const plan=response.ok?await response.json():null;
@@ -3257,7 +3503,10 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  // model-written suggestions and unrelated old chat cannot trigger bot jobs.
  const continued=!embedded?brainTools?.resolveFollowupRequest?.(spoken,messages):'';
  const contextualRepair=!embedded?brainTools?.resolveRepairRequest?.(spoken,messages):'';
- const request=continued||contextualRepair||spoken;
+ const rawRequest=continued||contextualRepair||spoken;
+ const request=brainTools?.normalizeMemoryACommand
+  ?brainTools.normalizeMemoryACommand(rawRequest)
+  :rawRequest;
  if(contextualRepair&&!imageWorkEvidence){
   const lastImage=messages.at(-2),observation=messages.at(-1);
   if(lastImage?.role==='user'&&/^\[Images?: /.test(lastImage.text)&&observation?.role==='assistant')imageWorkEvidence=observation.text.slice(0,5000);
@@ -3469,7 +3718,11 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  if(neuralWorkCandidate){
   try{
    const typedPlan=await bubblesFetch(AI.replace('/v1/assist','/v1/intent'),{
-    method:'POST',headers:{'Content-Type':'application/json'},
+    method:'POST',headers:{
+     'Content-Type':'application/json',
+     ...(!embedded&&ownerReady&&ownerHeaders?.Authorization
+      ?{Authorization:ownerHeaders.Authorization}:{})
+    },
     body:JSON.stringify({mode:'owner_work',request})
    },12000);
    const planned=await typedPlan.json();
@@ -3552,14 +3805,18 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  }
  else if(!embedded&&!ownerGithubNonAction&&(directRequest||githubCheck||createRepository||coderRequest||directCoding)){
   const named=request.match(/\bwww-infinity4\/[A-Za-z0-9_.-]+\b/);
-  // Repository names must be explicitly introduced by "named" or "called".
+  // Prefer explicit names over shorthand like "create RecordB repo".
   // Do not mistake the article "a" in "create a repo" for a repository name.
   const repoName=createRepository?(request.match(/\brepo(?:sitory)?\s+(?:(?:to\s+be\s+)?(?:called|named)|with\s+the\s+name)\s+([A-Za-z0-9_.-]+)/i)?.[1]
    ||request.match(/\b(?:called|named)\s+(?:repo(?:sitory)?\s+)?([A-Za-z0-9_.-]+)/i)?.[1]
    ||request.match(/\b(?:create|make|start|build)\s+(?:(?:me|a|new)\s+)*([A-Za-z][\w.-]*)\s+(?:(?:the|github)\s+)*(?:repo|repository)\b/i)?.[1]
    ||request.match(/\b(?:create|make|start|build)\s+(?:me\s+)?(?:(?:a|new|github)\s+)*(?:repo|repository)\s+([A-Za-z][\w.-]*)\b/i)?.[1]
    ||''):'';
-  let repository=named?.[0]||(repoName?'www-infinity4/'+repoName:'');
+  // A generic instruction is not a repository name. Explicit names remain valid.
+  const explicitName=/\b(?:called|named|with the name)\s+/i.test(request);
+  const placeholder=/^(?:a|an|the|new|repo|repository|github|to|for|with|and|fixer|fix|repair|build)$/i.test(repoName);
+  const targetName=repoName.length>=2&&(explicitName||!placeholder)?repoName:'';
+  let repository=named?.[0]||(targetName?'www-infinity4/'+targetName:'');
   let sourceHint=null;
   // Never silently route the owner's instruction to QuantaPhi when a different
   // repository was selected or the project identity is genuinely uncertain.
@@ -3719,6 +3976,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  'Keep the owner on QuantaPhi. Never invent a navigation destination. If a real evidence URL is available, include its full https URL in text so the interface can make it clickable. Explain work states in plain English: waiting, working, blocked, or finished with proof.',
  'Handle routine ticket work internally. Do not ask Kris to relay messages or request tool access from GPT. Use the actual bot repair flow; report verified starts and finishes briefly. Ask only for a real owner decision or sign-in. Give progress updates here in this conversation. Never read website addresses aloud or send the owner elsewhere to monitor jobs. Say I will check and update you here. A merge is not deployment.',
  'When the work receipt says ready or queued, submission is already complete. Never tell the owner to click a submit, run, publish or finish button. The authorized runner handles execution. Report recorded blockers honestly; never invent a missing control or claim a repair is complete.',
+ 'Answer the latest user message first. Prior requests, ticket text and screen observations are background only. Never resume an old task or request an APK based on history alone.',
  'Actual authorized work result:\n'+workEvidence,'Latest user message:\n'+request,
  'Actual owner connection state for THIS chat: '+(ownerReady?'Verified and connected to Robot Brain. Do not demand another 64-character owner pairing code. Existing history synchronization operates through the owner memory API; ask for a new code ONLY if the user explicitly chooses to pair another device.':'Not verified in this specific browser session; this does not prove the APK or another browser session is disconnected. Do not claim missing owner access without a live check.'),
  'When fresh Android screen evidence is supplied, answer what is visible and use the actual action receipt. Do not describe live screen reading as a saved recording or claim it is a cloud browser. If no evidence is available, explain the actual missing device result.',
@@ -3736,7 +3994,8 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    if(!window.QuantAIPersonal)throw Error('Private Quant-AI client is unavailable');
    json=await window.QuantAIPersonal.chat(request);response={ok:true};
   }else{
-   response=await bubblesFetch(AI,{method:'POST',headers:{'content-type':'application/json','accept':'application/json',...(!embedded&&ownerReady&&ownerHeaders?.Authorization?{Authorization:ownerHeaders.Authorization}:{})},body:JSON.stringify(lookupPayload())},detailed?60000:38000);
+   response=await bubblesFetch(AI,{method:'POST',headers:{'content-type':'application/json','accept':'application/json',...(!embedded&&ownerReady&&ownerHeaders?.Authorization?{Authorization:ownerHeaders.Authorization}:{})},body:JSON.stringify(lookupPayload())},(!embedded&&ownerReady&&ownerHeaders?.Authorization)
+ ?110000:(detailed?60000:38000));
    json=await response.json();
   }
   if(!response.ok||json.ok===false)throw Error(String(json.output||json.error||'Oracle conversation failed'));
@@ -3799,7 +4058,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   failedTurn=true;
   const message=workEvidence||(cardoneResearch?cardoneSourceFallback(request):'I could not complete the response: '+String(error?.message||error).slice(0,150));
   display(message,'ai');messages.push({role:'assistant',text:message,failed:true});messages=messages.slice(-400);persistChat();
-  status.textContent=message;
+  status.textContent=nativeOverlay?'':message;
   if(nativeOverlay&&nativeSpeechPending){nativeSpeechReply=message;nativeSpeechPending=false}
   else if(fromVoice&&config.voice&&!nativeOverlay)speakText(message);
  }
@@ -3818,7 +4077,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   const message='Bubbles could not finish the chat turn. The requested action has not been confirmed. Check verified tool receipts before retrying.';
   try{
    display(message,'ai');messages.push({role:'assistant',text:message,failed:true});messages=messages.slice(-400);persistChat();
-   status.textContent=message;
+   status.textContent=nativeOverlay?'':message;
    if(nativeOverlay&&nativeSpeechPending){nativeSpeechReply=message;nativeSpeechPending=false;}
    else if(fromVoice&&config.voice&&!nativeOverlay)speakText(message);
   }catch{ /* Always release the send lock even when a view or storage fails. */ }
@@ -3854,6 +4113,48 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
 
 if(!embedded)tools.append(repositoryPicker);
 else composer.before(repositoryPicker);
+// Separate input and result. Never run an external reply through the tool parser.
+if(!embedded){
+ const freePanel=create('details','ba-free-ai');
+ const freeTitle=create('summary','','Free AI · BlockRun');
+ freePanel.style.cssText='flex:none;max-height:40dvh;overflow:auto;padding:4px 10px';
+ freeTitle.style.cursor='pointer';
+ const notice=create('p','ba-muted','Only this question goes to BlockRun. Hosts may use it for training. Leave out private information. No chat history, files or tools.');
+ const question=create('textarea','ba-field');
+ question.maxLength=2500;
+ question.rows=2;
+ question.placeholder='Ask a public question…';
+ question.setAttribute('aria-label','Question for BlockRun');
+ const ask=create('button','ba-control','Send to BlockRun');
+ ask.type='button';
+ const result=create('div');
+ result.setAttribute('role','status');
+ result.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;max-height:30vh;overflow:auto';
+ ask.addEventListener('click',async()=>{
+  const prompt=question.value.trim();
+  if(!prompt){question.focus();return;}
+  if(ask.disabled)return;
+  ask.disabled=true;
+  question.readOnly=true;
+  result.textContent='Waiting for BlockRun…';
+  try{
+   const reply=await bubblesFetch(AI.replace('/v1/assist','/v1/free-text'),{
+    method:'POST',credentials:'omit',redirect:'error',cache:'no-store',referrerPolicy:'no-referrer',
+    headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt})
+   },30000);
+   if(reply.status===429){result.textContent='Free models are busy. Try again later.';return;}
+   if(!reply.ok)throw Error();
+   const data=await reply.json();
+   if(!data.ok||typeof data.answer!=='string')throw Error();
+   result.textContent='BlockRun'+(data.model?' · '+data.model:'')+'\n'+data.answer;
+  }catch{result.textContent='Free AI could not return a complete answer. Your question is still here.';}
+  finally{ask.disabled=false;question.readOnly=false;}
+ });
+ freePanel.append(freeTitle,notice,question,ask,result);
+ if(nativeOverlay)tools.insertBefore(freePanel,summary.nextSibling);
+ else composer.before(freePanel);
+}
+
 const backToChat=()=>{repositoryPicker.open=false;input.focus();};
 const repositoryBack=create('button','ba-control ba-back-to-chat','Back to chat');repositoryBack.type='button';
 repositoryBack.addEventListener('click',backToChat);repositoryPicker.insertBefore(repositoryBack,repositoryFilter);
@@ -4351,6 +4652,8 @@ const viewerContent=create('div','ba-tools-viewer-content');
 // repository targets and Brain tools now belong to this single button viewer.
 for(const child of [...tools.children]){
  if(child===summary||child===ownerSecurityLink)continue;
+ // Keep the sign-in entry and the asynchronous RecordB insertion point in Options.
+ if(nativeOverlay&&(child===nativeProviderRow||child.classList.contains('ba-native-account')))continue;
  viewerContent.append(child);
 }
 toolsViewer.append(viewerHeader,viewerContent);
@@ -4864,10 +5167,16 @@ window.QuantaBubbles={
  takeNativePhoneCommand:()=>nativeOverlay&&phoneModuleReady?phoneModuleReady.takeCommand():'',
  completeNativePhoneCommand:receipt=>{if(nativeOverlay&&phoneModule)void phoneModule.then(m=>m.complete(receipt));},
  open:()=>toggle(true),close:()=>toggle(false),
+ useNativeMenu:()=>{
+  if(!nativeOverlay||headerMenu)return;
+  headerMenu=chatScroll.querySelector('.ba-native-menus');
+  if(!tools.open&&!chatsPanel.open)setNativeMenu(false);
+ },
+ toggleNativeMenu:()=>{if(headerMenu)setNativeMenu(headerMenu.hidden);},
  openHistory:()=>{
   if(!nativeOverlay)return false;
   toggle(true);
-  chatsPanel.open=true;
+  setNativeMenu(true);chatsPanel.open=true;
   renderConversationFolders();
   void refreshConversationFolders();
   chatsPanel.scrollIntoView({block:'start',behavior:'smooth'});

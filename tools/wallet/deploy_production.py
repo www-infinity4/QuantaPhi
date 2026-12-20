@@ -36,11 +36,19 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def api(path, method="GET", data=None, content_type=None):
-    token = os.environ.get("CLOUDFLARE_API_TOKEN") or os.environ.get("CF_TOKEN")
-    if not token:
-        raise RuntimeError("CLOUDFLARE_API_TOKEN is missing in this Termux session; no production change was attempted")
     if not path.startswith("/accounts/" + ACCOUNT + "/"):
         raise RuntimeError("Unexpected account or API path")
+    token = os.environ.get("CLOUDFLARE_API_TOKEN") or os.environ.get("CF_TOKEN")
+    reader = os.environ.get("CF_D1_READ_TOKEN")
+    d1_query = re.fullmatch(r"/accounts/" + ACCOUNT + r"/d1/database/[a-fA-F0-9-]{36}/query", path)
+    if reader and d1_query:
+        if (method != "POST" or not isinstance(data, dict) or not set(data) <= {"sql", "params"}
+                or not isinstance(data.get("sql"), str) or not re.match(r"\s*SELECT\b", data["sql"], re.I)
+                or ";" in data["sql"] or not isinstance(data.get("params", []), list)):
+            raise RuntimeError("The separate D1 credential is restricted to read-only SELECT verification")
+        token = reader
+    if not token:
+        raise RuntimeError("CLOUDFLARE_API_TOKEN is missing in this Termux session; no production change was attempted")
     if isinstance(data, (dict, list)):
         data, content_type = json.dumps(data).encode(), "application/json"
     headers = {"Authorization": "Bearer " + token}
@@ -52,7 +60,15 @@ def api(path, method="GET", data=None, content_type=None):
         with urllib.request.build_opener(NoRedirect).open(request, timeout=45) as response:
             result = json.load(response)
     except urllib.error.HTTPError as error:
-        raise RuntimeError("Cloudflare HTTP " + str(error.code) + "; no write was automatically retried") from None
+        detail = ""
+        if d1_query:
+            try:
+                errors = json.loads(error.read(65536)).get("errors", [])
+                if any(item.get("code") == 7500 and re.search(r"Your account has exceeded D1's free tier daily row read limit\b", str(item.get("message", "")), re.I) for item in errors):
+                    detail = " (D1 daily row-read quota reached)"
+            except (ValueError, TypeError, AttributeError):
+                pass
+        raise RuntimeError("Cloudflare HTTP " + str(error.code) + detail + "; no write was automatically retried") from None
     if result.get("success") is not True:
         raise RuntimeError("Cloudflare did not confirm the operation; inspect the saved receipt before retrying")
     return result["result"]
