@@ -265,6 +265,17 @@ test('selected repository pins both writer and verification jobs',()=>{
  assert.throws(()=>makeJobs('Fix menu','another-owner/repo'),/explicit_owner_repository_required/);
 });
 
+test('Bubbles never speaks fenced tool arguments, Responses delegation JSON, or function arrays',()=>{
+ const {speechText}=require('../bubbles-brain-actions.js');
+ for(const raw of [
+  '{"recipient":"functions.exec","arguments":{"cmd":"internal"}}',
+  '[{"type":"function","name":"github_write","arguments":"{}"}]',
+  '\x60\x60\x60json\n{"tool_calls":[{"function":{"name":"deploy","arguments":"{}"}}]}\n\x60\x60\x60'
+ ])assert.equal(speechText(raw),'The requested action has not been verified.');
+ assert.equal(speechText('Build is being reviewed; no production deployment was verified.'),
+ 'Build is being reviewed; no production deployment was verified.');
+});
+
 test('Bubbles retains short spoken preferences without converting ordinary questions into commands',()=>{
  const {voicePreferenceCommand,speechText}=require('../bubbles-brain-actions.js');
  assert.deepEqual(voicePreferenceCommand("don't read ticket numbers"),{hideTicketNumbers:true});
@@ -322,4 +333,38 @@ test('image repair resolves latest owner images without promoting filenames or a
  assert.equal(resolveRepairRequest('Do not fix it',history),'');
  assert.equal(resolveRepairRequest('Fix it',[...history,{role:'user',text:'What is the weather?'}]),'');
  assert.equal(resolveRepairRequest('Fix it',[]),'');
+});
+
+test('Memory-A spoken repository aliases',()=>{
+ const {normalizeMemoryACommand,repositoryFor}=
+  require('../bubbles-brain-actions.js');
+
+ for(const phrase of [
+  'Build repo memory a',
+  'Build memory a repo',
+  'Build repo Memory-A',
+  'Build Memory-A repository',
+  'Create repository named Memory A'
+ ]){
+  assert.equal(
+   normalizeMemoryACommand(phrase),
+   'create private repository named Memory-A'
+  );
+  assert.equal(
+   repositoryFor(phrase),
+   'www-infinity4/Memory-A'
+  );
+ }
+
+ for(const phrase of [
+  "Don't build repo memory a",
+  'How do I build repo memory a?',
+  'Build repo Memory B',
+  'Explain Memory A',
+  'Build repo memory a and another repo'
+ ]){
+  assert.equal(
+   normalizeMemoryACommand(phrase),phrase
+  );
+ }
 });
