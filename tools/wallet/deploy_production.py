@@ -36,11 +36,19 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def api(path, method="GET", data=None, content_type=None):
-    token = os.environ.get("CLOUDFLARE_API_TOKEN") or os.environ.get("CF_TOKEN")
-    if not token:
-        raise RuntimeError("CLOUDFLARE_API_TOKEN is missing in this Termux session; no production change was attempted")
     if not path.startswith("/accounts/" + ACCOUNT + "/"):
         raise RuntimeError("Unexpected account or API path")
+    token = os.environ.get("CLOUDFLARE_API_TOKEN") or os.environ.get("CF_TOKEN")
+    reader = os.environ.get("CF_D1_READ_TOKEN")
+    d1_query = re.fullmatch(r"/accounts/" + ACCOUNT + r"/d1/database/[a-fA-F0-9-]{36}/query", path)
+    if reader and d1_query:
+        if (method != "POST" or not isinstance(data, dict) or not set(data) <= {"sql", "params"}
+                or not isinstance(data.get("sql"), str) or not re.match(r"\s*SELECT\b", data["sql"], re.I)
+                or ";" in data["sql"] or not isinstance(data.get("params", []), list)):
+            raise RuntimeError("The separate D1 credential is restricted to read-only SELECT verification")
+        token = reader
+    if not token:
+        raise RuntimeError("CLOUDFLARE_API_TOKEN is missing in this Termux session; no production change was attempted")
     if isinstance(data, (dict, list)):
         data, content_type = json.dumps(data).encode(), "application/json"
     headers = {"Authorization": "Bearer " + token}
@@ -52,7 +60,15 @@ def api(path, method="GET", data=None, content_type=None):
         with urllib.request.build_opener(NoRedirect).open(request, timeout=45) as response:
             result = json.load(response)
     except urllib.error.HTTPError as error:
-        raise RuntimeError("Cloudflare HTTP " + str(error.code) + "; no write was automatically retried") from None
+        detail = ""
+        if d1_query:
+            try:
+                errors = json.loads(error.read(65536)).get("errors", [])
+                if any(item.get("code") == 7500 and re.search(r"Your account has exceeded D1's free tier daily row read limit\b", str(item.get("message", "")), re.I) for item in errors):
+                    detail = " (D1 daily row-read quota reached)"
+            except (ValueError, TypeError, AttributeError):
+                pass
+        raise RuntimeError("Cloudflare HTTP " + str(error.code) + detail + "; no write was automatically retried") from None
     if result.get("success") is not True:
         raise RuntimeError("Cloudflare did not confirm the operation; inspect the saved receipt before retrying")
     return result["result"]
@@ -161,13 +177,31 @@ def require_approved_source():
         raise RuntimeError("Exact-head GitHub CI has not passed")
 
 
+def verify_public_asset(path, source, marker):
+    if path not in ("bubbles-ai.js", "cloud-wallet-client.js", "wallet-runtime.js"):
+        raise RuntimeError("Unexpected public asset: " + path)
+    # Identify the same public release checker used by the site's existing smoke test.
+    # No credentials, redirects, challenge solving, alternate origin, or relaxed comparison.
+    request = urllib.request.Request(
+        "https://quantaphi.org/" + path + "?wallet_release=" + uuid.uuid4().hex,
+        headers={"User-Agent": "QuantaPhi-Bubbles-Release-Smoke/1.0",
+                 "Accept": "application/javascript, text/javascript",
+                 "Accept-Encoding": "identity", "Cache-Control": "no-cache"})
+    try:
+        with urllib.request.build_opener(NoRedirect).open(request, timeout=20) as response:
+            if response.status != 200:
+                raise RuntimeError("Browser asset unavailable: " + path + " HTTP " + str(response.status))
+            published = response.read(len(source) + 1)
+    except urllib.error.HTTPError as error:
+        raise RuntimeError("Browser asset unavailable: " + path + " HTTP " + str(error.code)) from None
+    if marker not in published or len(published) != len(source) or hashlib.sha256(published).digest() != hashlib.sha256(source).digest():
+        raise RuntimeError("Browser release pending: " + path + ". Exact published bytes differ; no production activation attempted")
+    print("PUBLIC ASSET VERIFIED:", path, hashlib.sha256(published).hexdigest(), flush=True)
+
+
 def require_browser_release():
-    for path, marker in [("bubbles-ai.js", "queueBitVoucher"), ("cloud-wallet-client.js", "infinity_pending_bit_vouchers_v2:")]:
-        with urllib.request.build_opener(NoRedirect).open("https://quantaphi.org/" + path + "?wallet_release=" + uuid.uuid4().hex, timeout=20) as response:
-            text = response.read(2000000).decode()
-        # Compare actual bytes, not a version label or a successful HTTP status.
-        if marker not in text or hashlib.sha256(text.encode()).digest() != hashlib.sha256((ROOT / path).read_bytes()).digest():
-            raise RuntimeError("Browser release pending: " + path + ". Merge the reviewed wallet PR, let the site publish, then rerun. No production activation attempted")
+    for path, marker in [("bubbles-ai.js", b"queueBitVoucher"), ("cloud-wallet-client.js", b"infinity_pending_bit_vouchers_v2:")]:
+        verify_public_asset(path, (ROOT / path).read_bytes(), marker)
 
 
 def main():
