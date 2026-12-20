@@ -2,9 +2,10 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
+import {executeConsentStatement} from '../workers/bubbles-cloud-browser/signed-assist-statements.mjs';
 const source=readFileSync('workers/bubbles-cloud-browser/consent.mjs','utf8');
-const transformed=source.replace("import {DurableObject} from 'cloudflare:workers';",'').replace('export class BrowserConsentStore','class BrowserConsentStore')+'\nthis.BrowserConsentStore=BrowserConsentStore;';
-const context={DurableObject:class{},Date:{now:()=>1000000},console};
+const transformed=source.replace(/^import .*;$/gm,'').replace('export class BrowserConsentStore','class BrowserConsentStore')+'\nthis.BrowserConsentStore=BrowserConsentStore;';
+const context={DurableObject:class{},executeConsentStatement,Date:{now:()=>1000000},console};
 vm.runInNewContext(transformed,context);
 function instance(){
  const records=new Map();
@@ -35,4 +36,19 @@ test('browser-only grant cannot bypass owner verification and manual viewing con
  assert.match(ui,/Allow browser assistant · 5 days/);
  assert.match(ui,/Revoke browser assistant access/);
  assert.doesNotMatch(ui,/localStorage\.setItem.*Authorization/);
+});
+test('signed storage assignment is permanent and atomic across competing authorities',async()=>{
+ const s=instance(),records=new Map();let queue=Promise.resolve();
+ s.ctx.storage.transaction=fn=>{
+  const next=queue.then(()=>fn({get:async k=>records.get(k),put:async(k,v)=>records.set(k,v)}));
+  queue=next.catch(()=>{});return next;
+ };
+ const target='canary:'+'a'.repeat(32)+'/12345678-1234-1234-1234-123456789abc';
+ const outcomes=await Promise.allSettled([s.assignSignedAssistStorage('123',target),s.assignSignedAssistStorage('123','original')]);
+ assert.equal(outcomes.filter(x=>x.status==='fulfilled').length,1);
+ assert.equal(await s.assignSignedAssistStorage('123',target),target);
+ await assert.rejects(s.assignSignedAssistStorage('123','original'),/assignment_conflict/);
+ assert.equal(await s.assignSignedAssistStorage('124','original'),'original');
+ await assert.rejects(s.assignSignedAssistStorage('124',target),/assignment_conflict/);
+ await assert.rejects(s.assignSignedAssistStorage('invalid','original'),/assignment_invalid/);
 });

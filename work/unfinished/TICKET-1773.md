@@ -45,3 +45,8 @@ next_action: "Obtain partner/compliance approval and decide single-merchant clos
 - **Acceptance estimate:** Still 15%, source foundation only; no provider, settlement, merchant checkout, sandbox or live acceptance milestone added. Blue indicates missing external partner/integration input, not completion. Two documented sessions spent; remaining sessions unknown.
 - **Verification:** `node --test test/cash-wallet-core.test.mjs test/cash-wallet-preview.test.mjs test/unfinished-ledger.test.mjs` passed all 20 tests. `node --check cash-wallet-core.mjs`, `node --check cash-wallet-card.mjs` and `git diff --check` passed. These are local source receipts, not hosted CI or live acceptance; exact-head hosted CI and independent source review remain required.
 - **Next action and blocker:** Obtain partner/compliance scope approval as recorded above; no deposits, credits, spend, deploy or merge authorized by this repair.
+
+
+### Codex reconciliation · PR #1772 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with b2c3f8b531 and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
