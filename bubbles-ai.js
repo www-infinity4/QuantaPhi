@@ -1907,7 +1907,45 @@ if(brainInbox){
  const communityActions=create('div','ba-brain-notice-row');
  const communityButton=create('button','ba-control','Review community upgrades');
  communityButton.type='button';
- communityActions.append(communityButton);
+ const publicScanButton=create('button','ba-control','Scan public #bubbles on X');
+ publicScanButton.type='button';
+ const ownerHashtagScan=create('button','ba-control','Scan #bubbles on X');
+ ownerHashtagScan.type='button';
+ ownerHashtagScan.setAttribute('aria-label','Scan the verified QuantaPhi owner account for hashtag review drafts');
+ communityActions.append(communityButton,publicScanButton,ownerHashtagScan);
+ ownerHashtagScan.addEventListener('click',async()=>{
+  if(!ownerReady){recordBrainNotice('Connect your verified Robot Brain owner session before scanning #bubbles posts.');return}
+  ownerHashtagScan.disabled=true;ownerHashtagScan.textContent='Scanning owner posts…';
+  try{
+   const headers=await verifiedOwnerHeaders();
+   const response=await bubblesFetch(BRAIN+'/work/social/bubbles/scan',{
+    method:'POST',headers:{...headers,'Content-Type':'application/json'},
+    body:'{}',cache:'no-store'
+   },30000);
+   const result=await response.json().catch(()=>({}));
+   if(!response.ok||!result.ok)throw Error(result.error||'X owner scan unavailable');
+   const drafted=(result.drafts||[]).filter(item=>!item.deduplicated).length;
+   recordBrainNotice('Verified owner #bubbles scan: '+result.found+' matching posts, '+drafted+
+    ' new draft tickets. Review and authorize drafts in Robot Brain; no runner started.');
+   void pollBrainProgress();
+  }catch(error){recordBrainNotice('Owner #bubbles scan could not complete: '+String(error.message||error).slice(0,170))}
+  finally{ownerHashtagScan.disabled=false;ownerHashtagScan.textContent='Scan #bubbles on X'}
+ });
+ publicScanButton.addEventListener('click',async()=>{
+  if(!ownerReady){recordBrainNotice('Connect the owner Robot Brain before scanning public #bubbles proposals.');return}
+  publicScanButton.disabled=true;publicScanButton.textContent='Scanning public posts…';
+  try{
+   const headers=await verifiedOwnerHeaders();
+   const response=await bubblesFetch(BRAIN+'/work/community/x/scan',{
+    method:'POST',headers:{...headers,'Content-Type':'application/json'},body:'{}',cache:'no-store'
+   },30000);
+   const report=await response.json().catch(()=>({}));
+   if(!response.ok||!report.ok)throw Error(report.error||'X discovery unavailable');
+   recordBrainNotice('Public #bubbles scan: '+report.found+' posts inspected, '+report.imported+
+    ' relevant proposals recorded, '+report.rejected+' rejected. No jobs automatically dispatched.');
+  }catch(error){recordBrainNotice('Public #bubbles discovery not completed: '+String(error.message||error).slice(0,150))}
+  finally{publicScanButton.disabled=false;publicScanButton.textContent='Scan public #bubbles on X'}
+ });
  const communityResults=create('div','ba-community-results');
  communityResults.setAttribute('role','region');
  communityResults.setAttribute('aria-label','Community suggestions awaiting owner review');
@@ -1988,7 +2026,13 @@ function updateRole(){
  config={...config,role:persona.value,alias:alias.value.trim().slice(0,38)||'Bubbles',instructions:instructions.value.trim().slice(0,1200),voice:Boolean(config.voice),voiceURI:config.voiceURI||''};
  save(CONFIG,config);name.textContent=config.alias;status.textContent=ROLES[config.role].name+' · Oracle Cloudflare AI · account access not implied';
  voiceGate?.setName(config.alias);
+ if(typeof window.CustomEvent==='function')window.dispatchEvent(new window.CustomEvent('bubbles:name-updated',{detail:{alias:config.alias}}));
 }
+window.addEventListener('bubbles:personal-name-request',event=>{
+ const requested=String(event.detail?.alias||'').trim().slice(0,38);
+ if(requested.length<2)return;
+ alias.value=requested;updateRole();
+});
 saveRole.addEventListener('click',()=>{updateRole();saveRole.textContent='Role saved ✓';setTimeout(()=>saveRole.textContent='Save bubble role',1300)});
 persona.addEventListener('change',updateRole);
 
