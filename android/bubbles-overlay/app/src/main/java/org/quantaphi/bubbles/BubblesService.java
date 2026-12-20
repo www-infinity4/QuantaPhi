@@ -146,17 +146,16 @@ public final class BubblesService extends Service {
      * to execute local Python. Android presents a real user-confirmation dialog.
      */
     private boolean handleTermuxProbe(String addressed, boolean typed) {
-        if (addressed == null || !addressed.trim().matches(
-                "(?i)^(?:bubbles[, ]+)?(?:please\\s+)?(?:(?:test|check|verify)(?:\\s+the)?\\s+(?:python(?:\\s+(?:in|with))?\\s+termux|python|termux(?:\\s+python)?)|(?:run|start|try)(?:\\s+a)?\\s+python\\s+(?:test|diagnostic)|(?:does\\s+python\\s+work|is\\s+python\\s+(?:working|ready))(?:\\s+in\\s+termux)?)[.!?]*$"))
-            return false;
+        String kind = TermuxProbeKind.fromUserText(addressed);
+        if (kind == null) return false;
         Intent intent = new Intent(this, MainActivity.class)
-            .putExtra("termux_python_probe", true)
+            .putExtra("termux_probe_kind", kind)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         try {
             startActivity(intent);
-            screenStatus("Python test requested. Android owner approval is required before Termux runs.", typed);
+            screenStatus("Termux " + kind + " check requested. Android owner approval is required; nothing has run yet.", typed);
         } catch (RuntimeException error) {
-            screenStatus("Android could not open the Python approval screen. No test ran.", typed);
+            screenStatus("Android could not open the Termux approval screen. No check ran.", typed);
         }
         return true;
     }
@@ -901,6 +900,13 @@ public final class BubblesService extends Service {
 
     private void beginAudioRecording() {
         if (liveMicrophoneOwned) { pendingAudioRecording = false; return; }
+        // A second Record tap must not reset the active WAV or its transcript.
+        if (recording.active()) {
+            pendingAudioRecording = false;
+            BrainNotes.prefs(this).edit().putBoolean("audio_active", true)
+                .putString("audio_state", "Recording microphone sound").apply();
+            return;
+        }
         pendingAudioRecording = false;
         try {
             recording.start(new java.io.File(getFilesDir(), "captures"));
@@ -917,7 +923,12 @@ public final class BubblesService extends Service {
         final java.io.File completed;
         try {
             completed = recording.finish();
-            if (completed == null) return; // No sound bytes; do not report a fake save.
+            if (completed == null) {
+                // Stop before microphone startup (or with zero PCM) is not a save.
+                BrainNotes.prefs(this).edit()
+                    .putString("audio_state", "No microphone recording to save").apply();
+                return;
+            }
             final String transcript = recordedWords;
             BrainNotes.prefs(this).edit()
                 .putString("audio_path", completed.getAbsolutePath())

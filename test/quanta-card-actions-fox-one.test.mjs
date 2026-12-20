@@ -12,7 +12,10 @@ test('shared controls are exported and bound to real browser actions',()=>{
  assert.match(src,/navigator\.clipboard/);
  assert.match(src,/quantaPhiCollected/);
  assert.match(src,/robotDirectionsInput/);
- assert.match(src,/infinity-search-results\.html/);
+ assert.match(src,/mountTinyFishCardReader\(bar,card\)/);
+ assert.doesNotMatch(src,/providerSearchUrl\(provider,value\)/);
+ assert.doesNotMatch(src,/providerSearchUrl\(provider,value\)\|\|/);
+ assert.match(src,/sharePreviewUrl/);
  assert.match(src,/quantaphi:collected/);
  assert.doesNotMatch(src,/QuantaStarCredit|fetch\(/);
 });
@@ -28,7 +31,7 @@ test('source cards, details and feed all use the same real actions',()=>{
  const src=read('source-quick-cards.mjs');
  const feed=read('quanta-feed.mjs');
  assert.match(experience,/import \{mountCardActions\}/);
- assert.match(experience,/mountCardActions\(root,card\)/);
+ assert.match(experience,/mountCardActions\(root,card,\{showSearch:/);
  assert.match(src,/mountCardTools\(tools,card\)/);
  assert.match(feed,/mountCardTools\(tools,selected\)/);
 });
@@ -40,5 +43,16 @@ test('FOX One is real original post, officially embedded, and no invented MP4 or
  assert.match(source,/data-dnt/);
  assert.match(source,/platform\.twitter\.com\/widgets\.js/);
  assert.match(source,/twttr\?\.widgets/);
+ assert.doesNotMatch(source,/video\.twimg\.com\/|\.mp4\?autoplay/);
+});
+test('FOX One live news promo is a separate interactive card and preserves the original',()=>{
+ const news=findSourceCard('fox-one-live-news');
+ assert.ok(isPublicSourceCard(news));
+ assert.equal(news.featureUrl,'https://x.com/foxone/status/2070282166190408122');
+ assert.equal(news.official,'https://www.fox.com/stream/fox-news');
+ assert.equal(findSourceCard('fox-one').featureUrl,'https://x.com/foxone/status/2113352129427730641');
+ const source=read('quanta-card-experience.mjs');
+ assert.match(source,/const spot=card\.featureUrl/);
+ assert.match(source,/if\(id==='fox-one'\|\|id==='fox-one-live-news'\)mountFoxOneSpot/);
  assert.doesNotMatch(source,/video\.twimg\.com\/|\.mp4\?autoplay/);
 });
