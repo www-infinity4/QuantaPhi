@@ -3,47 +3,292 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T15:01:10.313008Z",
+  "checked_at": "2026-12-20T15:31:11.628103Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "national weather service",
+      "query": "zendaya",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T15:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+        "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/",
+        "https://mashable.com/entertainment/dune-part-three-chani"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+          "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/",
+          "title": "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmsy6vajVJdVKdBYMTGZ5SzI6VUoR-EdSSBHdsWDR_MdPlyL8gaOTFRDsP6A0"
+        },
+        {
+          "url": "https://mashable.com/entertainment/dune-part-three-chani",
+          "title": "Chani wouldn't do this",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnF-3-wR63BT-Li18oFrT1plEksYG64C8F8h9Nls5mR3ghSa6Jbbzf7svrE3U"
+        }
+      ]
+    },
+    {
+      "query": "rayo vallecano vs málaga cf standings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T15:10:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
+        "https://www.reutersconnect.com/item/rayo-vallecano-de-madrid-v-malaga-cf-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBRRThDVjA",
+        "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-today-20-12-2026/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRivm0KUq4kNrmSHzewgZOm7FsMK9CfBK6qE9w9fq2IXIPO6wWslEXkC51ybgw",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
+          "title": "Preview: Rayo Vallecano vs Malaga - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRivm0KUq4kNrmSHzewgZOm7FsMK9CfBK6qE9w9fq2IXIPO6wWslEXkC51ybgw"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/rayo-vallecano-de-madrid-v-malaga-cf-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBRRThDVjA",
+          "title": "Licensable picture: Rayo Vallecano De Madrid V Malaga CF - LaLiga EA Sports 2026/27",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1G7dTL048zJ4Lo7ZOTnSMVrKG2rHTRaiDD81cpcUSwlba93KVZiLjPGaUP8"
+        },
+        {
+          "url": "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-today-20-12-2026/",
+          "title": "Rayo Vallecano vs Malaga predictions today (1pm KO): Hosts to see off the division's bottom side",
+          "publisher": "Squawka",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-AijAbkWkKixqmhmFZDVasiDlu7g3_oGoKRpjaBgO-YGsiUH6CFB9NBBaCfw"
+        }
+      ]
+    },
+    {
+      "query": "nws",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T15:10:00Z",
+      "related_news_urls": [
+        "https://www.kolotv.com/2026/12/19/national-weather-service-forecasts-damaging-winds-weekend/",
+        "https://www.sacbee.com/news/weather-news/article318641781.html",
+        "https://kesq.com/weather/alerts-weather/2026/12/19/wind-advisory-issued-december-19-at-1029pm-pst-until-december-21-at-700pm-pst-by-nws-las-vegas-nv-2/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXPPZ9Mu1qUW_zFHuw3lhD5Y2nUg7GNjIOF6jsMTmN9GvoV55c0OUkQAk0Bxs",
+      "image_credit": "KOLO | 8 News Now",
+      "news": [
+        {
+          "url": "https://www.kolotv.com/2026/12/19/national-weather-service-forecasts-damaging-winds-weekend/",
+          "title": "National Weather Service forecasts damaging winds for the weekend",
+          "publisher": "KOLO | 8 News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXPPZ9Mu1qUW_zFHuw3lhD5Y2nUg7GNjIOF6jsMTmN9GvoV55c0OUkQAk0Bxs"
+        },
+        {
+          "url": "https://www.sacbee.com/news/weather-news/article318641781.html",
+          "title": "Red flag warning issued for Southern Mono County for Sunday - gusts may reach 65 mph",
+          "publisher": "Sacramento Bee",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC07IwTQgmbmPjBAK0swpV56aU6680hh4c87ILgZT_6hYX6G6ByfMQYatTHBI"
+        },
+        {
+          "url": "https://kesq.com/weather/alerts-weather/2026/12/19/wind-advisory-issued-december-19-at-1029pm-pst-until-december-21-at-700pm-pst-by-nws-las-vegas-nv-2/",
+          "title": "Wind Advisory issued December 19 at 10:29PM PST until December 21 at 7:00PM PST by NWS Las Vegas NV",
+          "publisher": "KESQ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVIqadQHmbAKkjEdG8ueenitPQjmPeCm2jldTOgv4uyDYFybfl4UqXktYHrpA"
+        }
+      ]
+    },
+    {
+      "query": "colts vs titans",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T15:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/titans-vs-indianapolis-colts-score-150127212.html",
+        "https://www.indystar.com/story/sports/nfl/colts/2026/12/20/titans-colts-game-time-channel-today-live-stream-nfl-games-today-how-watch-sunday-football-tv/93262661007/",
+        "https://www.actionnetwork.com/nfl/indianapolis-colts-vs-tennessee-titans-prediction-pick-odds-nfl-week-15-december-20"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBlQTTyNVnig00WiXGkUY7Wej6Hlhsh2ks84ItEZHIUQouYLngHOCN27w9_J4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/titans-vs-indianapolis-colts-score-150127212.html",
+          "title": "Titans vs Indianapolis Colts score, live updates, stats, highlights from Week 15 NFL game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBlQTTyNVnig00WiXGkUY7Wej6Hlhsh2ks84ItEZHIUQouYLngHOCN27w9_J4"
+        },
+        {
+          "url": "https://www.indystar.com/story/sports/nfl/colts/2026/12/20/titans-colts-game-time-channel-today-live-stream-nfl-games-today-how-watch-sunday-football-tv/93262661007/",
+          "title": "What channel is Titans-Colts game live on TV? How to watch NFL game today",
+          "publisher": "IndyStar",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQq3TZvUmDpfEe5t9FE4mCKJYECOPEux7GsznkkT8vHILIJUaC0w21VG6JLYM4"
+        },
+        {
+          "url": "https://www.actionnetwork.com/nfl/indianapolis-colts-vs-tennessee-titans-prediction-pick-odds-nfl-week-15-december-20",
+          "title": "Colts vs Titans Prediction, Pick, Odds for NFL Week 15",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSanZzbJLZnx4Bmc2hIeMihJc25UDLeJZVMM40fknwo0GRvORUFmzWj_rhUQNY"
+        }
+      ]
+    },
+    {
+      "query": "who is mackenzie scott",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T14:50:00Z",
+      "related_news_urls": [
+        "https://www.al.com/news/2026/12/alabama-food-bank-receives-largest-financial-donation-in-history.html",
+        "https://www.nbcdfw.com/news/local/tarrant-area-food-bank-receives-5-75-million-donation/4119912/",
+        "https://kfoxtv.com/news/local/el-pasoans-fighting-hunger-receives-55-million-donation"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd5hiQjUArszVOaCKcerPYaz7Gsju32djMm8p-S4fCTWkInb_L4fS2jT9JHTc",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/news/2026/12/alabama-food-bank-receives-largest-financial-donation-in-history.html",
+          "title": "Alabama food bank receives largest financial donation in history",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd5hiQjUArszVOaCKcerPYaz7Gsju32djMm8p-S4fCTWkInb_L4fS2jT9JHTc"
+        },
+        {
+          "url": "https://www.nbcdfw.com/news/local/tarrant-area-food-bank-receives-5-75-million-donation/4119912/",
+          "title": "Tarrant Area Food Bank receives $5.75 million donation",
+          "publisher": "NBC 5 Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI9IW_fUBeiKETXsndSNA4slaqboXyT2m7y8a74OJHxaVV868T5UAJnDB1n_U"
+        },
+        {
+          "url": "https://kfoxtv.com/news/local/el-pasoans-fighting-hunger-receives-55-million-donation",
+          "title": "El Pasoans Fighting Hunger receives $5.5 million donation",
+          "publisher": "KFOX",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLPJevq5E9cJIt8Q0jS4kD7MDmmriiwLxTQMCe1P7WmRAQvnc1CVYAi4gYTAY"
+        }
+      ]
+    },
+    {
+      "query": "knicks mikal bridges trade rumors",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T14:50:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
+        "https://nypost.com/2026/12/19/sports/knicks-willing-to-trade-anyone-but-jalen-brunson-karl-anthony-towns-as-doldrums-continue/",
+        "https://www.nytimes.com/athletic/7866836/2026/12/17/knicks-trades-rumors-deals/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNMO2qSmO6vN4fHbt-P75_0oG3U5YkZLijfOwDgJDkUPO_aGG0B7zPg7EQ8I4",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
+          "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNMO2qSmO6vN4fHbt-P75_0oG3U5YkZLijfOwDgJDkUPO_aGG0B7zPg7EQ8I4"
+        },
+        {
+          "url": "https://nypost.com/2026/12/19/sports/knicks-willing-to-trade-anyone-but-jalen-brunson-karl-anthony-towns-as-doldrums-continue/",
+          "title": "Knicks’ shocking trade stance revealed as doldrums continue",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKLcmbxyZz7O_Js_dIN74BBZ0lWW1Z2Qg8nvTAIMtoFUB_2miOinHrYObHemo"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7866836/2026/12/17/knicks-trades-rumors-deals/",
+          "title": "Paolo Banchero to New York? 3 Knicks mock trades that could shake up the roster - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSktp31fOrMQezfHkPqxNYpGepOGCTjt7qLPiuauUw137kkHVn-h9UbDXaSTrY"
+        }
+      ]
+    },
+    {
+      "query": "crystal palace",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T14:40:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/football/live-blog/13610658/sunderland-vs-crystal-palace-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+        "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
+        "https://sports.yahoo.com/general/videos/osorio-heads-palace-opener-against-144119105.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9zvg-g5LWGjG4vVKFX5drwm6G1TbuE_B8nBo0Lu2ELXyxMeBx1oCH9U-Miyg",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610658/sunderland-vs-crystal-palace-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+          "title": "Sunderland vs Crystal Palace LIVE! Premier League match updates, news, score and how to watch and stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9zvg-g5LWGjG4vVKFX5drwm6G1TbuE_B8nBo0Lu2ELXyxMeBx1oCH9U-Miyg"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
+          "title": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlu4n5IB-W7OKF5393fKWlMzYNHPl85AvSqP-vAFhUtUE1Jc-hG55LHbnd__E"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/osorio-heads-palace-opener-against-144119105.html",
+          "title": "Osorio heads in Palace’s opener against Sunderland",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd3CksiB6irNB-AtatAppzj7FCSStXs2vbD_IMELN0ScAd5wdw2hUeVyRUAO4"
+        }
+      ]
+    },
+    {
+      "query": "darío osorio",
       "approx_searches": "500+",
       "published_at": "2026-12-20T14:40:00Z",
       "related_news_urls": [
-        "https://www.kptv.com/2026/12/19/first-alert-strong-storm-bring-heavy-rain-mountain-snow-sunday/",
-        "https://weather.com/2026/12/20/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
-        "https://www.kgw.com/article/weather/weather-impact/weather-impact-alert-snow-high-tides-travel-dangerous-cascades-oregon-coast-sunday/283-9f32e77a-3cf1-46ae-b336-2f8f1a0fffa5"
+        "https://sports.yahoo.com/soccer/articles/crystal-palace-star-centre-extraordinary-150800804.html",
+        "https://www.thesun.co.uk/sport/41461457/premier-league-red-card-crystal-palace-sunderland-var/",
+        "https://sports.yahoo.com/soccer/articles/crystal-palace-dario-osorio-second-150947595.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9cKAN8sR9zODpPGpO9r281R87cz6LGgsdt0jS6lsFA-XwauMVyos0rCdvsJQ",
-      "image_credit": "KPTV",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3L0oGB5hOiWVPtuYPWOJGQe7jxBjbk-mYh8981fGrU5C2Tn_OOvT5jqJ9pL0",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.kptv.com/2026/12/19/first-alert-strong-storm-bring-heavy-rain-mountain-snow-sunday/",
-          "title": "FIRST ALERT: Strong storm to bring heavy rain and mountain snow Sunday",
-          "publisher": "KPTV",
+          "url": "https://sports.yahoo.com/soccer/articles/crystal-palace-star-centre-extraordinary-150800804.html",
+          "title": "📸 Crystal Palace star at the centre of extraordinary first-half drama",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9cKAN8sR9zODpPGpO9r281R87cz6LGgsdt0jS6lsFA-XwauMVyos0rCdvsJQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3L0oGB5hOiWVPtuYPWOJGQe7jxBjbk-mYh8981fGrU5C2Tn_OOvT5jqJ9pL0"
         },
         {
-          "url": "https://weather.com/2026/12/20/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
-          "title": "Heavy rain, snow to hit Pacific Northwest this weekend",
-          "publisher": "The Weather Channel",
+          "url": "https://www.thesun.co.uk/sport/41461457/premier-league-red-card-crystal-palace-sunderland-var/",
+          "title": "New Premier League rule used for 1st time to overturn red card after ref howler",
+          "publisher": "The Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOdEfFMb4q79bpZyXri7s1cfnNv-nI8dxrwWFM5mX-ryh9sjKnvRFPZ1hWv10"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaQFCOU_ho5NKmjMTONGgJkFGxxb9lECfvHWPkiC0Hb2TSD17fLcKGntCx1bA"
         },
         {
-          "url": "https://www.kgw.com/article/weather/weather-impact/weather-impact-alert-snow-high-tides-travel-dangerous-cascades-oregon-coast-sunday/283-9f32e77a-3cf1-46ae-b336-2f8f1a0fffa5",
-          "title": "Weather Impact Alert: Heavy snow, rain will make travel dangerous for the Cascades and Oregon Coast on Sunday",
-          "publisher": "KGW",
+          "url": "https://sports.yahoo.com/soccer/articles/crystal-palace-dario-osorio-second-150947595.html",
+          "title": "Crystal Palace’s Dario Osorio has second yellow rescinded before scoring against Sunderland",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPE0orftEqKXBu5l_4xpVdhgIG-D0Z5gMM7J_CR6qPtjKnAJjeqSe31tjMq44"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDWu95rmQhu2yzquGNeGssikEFsKd69zRL04U51WQ2vK3QMMra8vl4kyS8ZMc"
         }
       ]
     },
     {
       "query": "santa barbara half marathon",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-20T14:40:00Z",
       "related_news_urls": [
         "https://www.nbcnews.com/sports/track-field/santa-barbara-half-marathon-illnesses-records-show-drug-screens-rhabdo-rcna615255"
@@ -61,282 +306,37 @@
       ]
     },
     {
-      "query": "noaa",
-      "approx_searches": "200+",
+      "query": "national weather service",
+      "approx_searches": "500+",
       "published_at": "2026-12-20T14:40:00Z",
       "related_news_urls": [
-        "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-        "https://www.forbes.com/sites/jamiecartereurope/2026/12/18/northern-lights-alert-20-states-may-see-aurora-this-solstice-weekend/",
-        "https://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days"
+        "https://www.sacbee.com/news/weather-news/article318649357.html",
+        "https://www.mercurynews.com/2026/12/20/dense-fog-advisory-issued-until-sunday-morning-by-nws/",
+        "https://www.modbee.com/news/weather-news/article318548718.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMHRzUj6ceV7ZymZcz5Kp9nYEkl_VDkJhZ6GbGoFiW0btgNsqAGwGflfg_5y4",
-      "image_credit": "Space",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_jkL5M564dKkQwUit3Ch2jzJqZ8du2VsXUfHpamy9802EBYG_6EI1mn9F4B8",
+      "image_credit": "Sacramento Bee",
       "news": [
         {
-          "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-          "title": "Will we ever be able to accurately predict the northern lights?",
-          "publisher": "Space",
+          "url": "https://www.sacbee.com/news/weather-news/article318649357.html",
+          "title": "Dense fog advisory active for Northern California until Sunday morning",
+          "publisher": "Sacramento Bee",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMHRzUj6ceV7ZymZcz5Kp9nYEkl_VDkJhZ6GbGoFiW0btgNsqAGwGflfg_5y4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_jkL5M564dKkQwUit3Ch2jzJqZ8du2VsXUfHpamy9802EBYG_6EI1mn9F4B8"
         },
         {
-          "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/18/northern-lights-alert-20-states-may-see-aurora-this-solstice-weekend/",
-          "title": "Updated Northern Lights Alert: 20 States May See Aurora Sunday Night",
-          "publisher": "Forbes",
+          "url": "https://www.mercurynews.com/2026/12/20/dense-fog-advisory-issued-until-sunday-morning-by-nws/",
+          "title": "Dense fog advisory issued until Sunday morning by NWS",
+          "publisher": "The Mercury News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBf21Ka2z0VBbDA0p0yDFSiv4g-Z6HEcJIVlO5152f60rRA1Wb23ooWmWrAmY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9S5L1E2Fo52VVe8qtKF4d_uGnr798DtNwnnjnQ_ecVk4-bOg4WsQiSARun-Y"
         },
         {
-          "url": "https://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days",
-          "title": "G1 Watch for 20-21 December UTC-Days",
-          "publisher": "NOAA Space Weather Prediction Center (.gov)",
+          "url": "https://www.modbee.com/news/weather-news/article318548718.html",
+          "title": "‘Chilly’ temperatures, tule fog in store for the Modesto area. When will it end?",
+          "publisher": "Modesto Bee",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKsyWJhPYn0-E49rFvbNwMZShw7ck-eFCsStiuNOxjw_ctpysenx9rBm8aQOo"
-        }
-      ]
-    },
-    {
-      "query": "cedric doumbe",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T14:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
-        "https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight",
-        "https://bleacherreport.com/articles/25546756-floyd-mayweather-bets-1m-jake-paul-losing-cedric-doumbe-after-injuries-anthony-joshua-ko"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScWmiArbcEKdarvEIGedzHEnqaRx0vtPg9BApbhvOartqWB8U2GJhhnhRiYJ8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
-          "title": "Floyd Mayweather bets $1m on Jake Paul to lose next fight",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScWmiArbcEKdarvEIGedzHEnqaRx0vtPg9BApbhvOartqWB8U2GJhhnhRiYJ8"
-        },
-        {
-          "url": "https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight",
-          "title": "Jake Paul reveals he was ‘hooked’ on pills after suffering broken jaw in Anthony Joshua fight",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq3BzyWCeZz6vWLH2eTKoQMHl3I6GIJ2f67nYyCd6LOxTvtvznkygMjPV-_ww"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25546756-floyd-mayweather-bets-1m-jake-paul-losing-cedric-doumbe-after-injuries-anthony-joshua-ko",
-          "title": "Floyd Mayweather Bets $1M on Jake Paul Losing to Cedric Doumbe After Injuries from Anthony Joshua KO",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTFzxQYzR8p79PrEPKWySpCVZ4w18USOXuD0lKhWjriuD63hmuHQWCr6S7CC8"
-        }
-      ]
-    },
-    {
-      "query": "freiburg vs vfb stuttgart",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T14:30:00Z",
-      "related_news_urls": [
-        "https://www.kicker.de/freiburg-gegen-stuttgart-2026-bundesliga-5226929/ticker",
-        "https://www.vfb.de/de/vfb/aktuell/neues/profis/2627/aufstellung-sc-freiburg-gegen-vfb-stuttgart/",
-        "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-freiburg-stuttgart-igor-matanovic-100.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSdk2bK17I4yritIYHO-bpDXd_D6vmfDo8OO5IPuYFIqUDBm7Y8KIUdfhw4Q4",
-      "image_credit": "Kicker",
-      "news": [
-        {
-          "url": "https://www.kicker.de/freiburg-gegen-stuttgart-2026-bundesliga-5226929/ticker",
-          "title": "Liveticker | SC Freiburg - VfB Stuttgart 0:0 | 14. Spieltag | Bundesliga 2026/27",
-          "publisher": "Kicker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSdk2bK17I4yritIYHO-bpDXd_D6vmfDo8OO5IPuYFIqUDBm7Y8KIUdfhw4Q4"
-        },
-        {
-          "url": "https://www.vfb.de/de/vfb/aktuell/neues/profis/2627/aufstellung-sc-freiburg-gegen-vfb-stuttgart/",
-          "title": "Aufstellung: VfB spielt in Gold und mit Angelo Stiller",
-          "publisher": "VfB Stuttgart",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3xTYSyiPAR3TA7AF7S4IgWm1VQAs3bmZKdKGuhNF237G-V50jfK5GBn_mkAE"
-        },
-        {
-          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-freiburg-stuttgart-igor-matanovic-100.html",
-          "title": "SC Freiburg gegen VfB Stuttgart: Freiburg ist Favorit",
-          "publisher": "ZDFheute",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCz54OvoJj_KoyjrKTbemPMxE2DNxKwJyLmU4_irKnS2Qot6cPJ_o0NkmCk2o"
-        }
-      ]
-    },
-    {
-      "query": "week 15 fantasy rankings",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T14:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
-        "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineups-picks-start-sit-advice-week-15-2026/",
-        "https://www.footballguys.com/article/2026-in-and-out-week15"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLFJoLmAlHw-pZClXW7kxDflejOT5s5UcteqsU1SPofzGsftasUJIR4yO9Igo",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
-          "title": "Fantasy playbook: Week 15's lineup locks and projected scores for each game",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLFJoLmAlHw-pZClXW7kxDflejOT5s5UcteqsU1SPofzGsftasUJIR4yO9Igo"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineups-picks-start-sit-advice-week-15-2026/",
-          "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvPOIM5pwUv0VDnfik-enHK9FLYFSU8lN2QmNdlbhFHmVGX8CT88ZAgwuLmIY"
-        },
-        {
-          "url": "https://www.footballguys.com/article/2026-in-and-out-week15",
-          "title": "In and Out: Week 15 Edition",
-          "publisher": "Footballguys",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKedRnHD41Wzfzn12AVqcTKwyc15VScPVzvpdZ0mhoO4a21vXK3liPkq0eIPU"
-        }
-      ]
-    },
-    {
-      "query": "amy klobuchar",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T14:30:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/politics/2026-elections/texas-governor-results",
-        "https://www.nbcnews.com/politics/2026-elections/texas-senate-results",
-        "https://www.nbcnews.com/politics/2026-elections/alabama-governor-results"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XU5jIrVAcj-zfTkLJpfepnDAxKXsM7jGRiR7nG9IekPdI8hZe6c-rxDEh_E",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/texas-governor-results",
-          "title": "Texas Governor Election 2026 Live Results: Gina Hinojosa Wins",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XU5jIrVAcj-zfTkLJpfepnDAxKXsM7jGRiR7nG9IekPdI8hZe6c-rxDEh_E"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/texas-senate-results",
-          "title": "Texas U.S. Senate Election 2026 Live Results: James Talarico Wins",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDTmHIPCAKXtfGc8wqP_KxwhQuQflhjU055qdLe8quNhvXwBhmzdUWT_e_6po"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/alabama-governor-results",
-          "title": "Alabama Governor Election 2026 Live Results: Tommy Tuberville Wins",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNFh9nwJHTRIaNUAz-G18lnC-s1vRidMUF0R8LRXAedp2HrrXGHo1Bdfs6xBg"
-        }
-      ]
-    },
-    {
-      "query": "celta de vigo - atlético madrid",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-20T14:20:00Z",
-      "related_news_urls": [
-        "https://www.marca.com/futbol/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-directo.html",
-        "https://www.si.com/es-us/celta-de-vigo-vs-atletico-de-madrid-previa-predicciones-y-alineaciones-20-12-2026",
-        "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265031/balaidos-sonrie-simeone-paso-record-historico.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-llQdQV5fQFtwXdHlscBa082UmnoFe94A60Puepg1UkX3-B200HWUJjC9pZI",
-      "image_credit": "MARCA",
-      "news": [
-        {
-          "url": "https://www.marca.com/futbol/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-directo.html",
-          "title": "Celta - Atlético en directo | Última hora de LALIGA EA Sports en vivo hoy",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-llQdQV5fQFtwXdHlscBa082UmnoFe94A60Puepg1UkX3-B200HWUJjC9pZI"
-        },
-        {
-          "url": "https://www.si.com/es-us/celta-de-vigo-vs-atletico-de-madrid-previa-predicciones-y-alineaciones-20-12-2026",
-          "title": "Celta de Vigo vs Atlético de Madrid: previa, predicciones y alineaciones",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH-uKeO5BxWTvDSqUMjwZ9csFgQMYVykqnQMNaaVyzN98s20m98CFCkN394H0"
-        },
-        {
-          "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265031/balaidos-sonrie-simeone-paso-record-historico.html",
-          "title": "Balaídos sonríe a Simeone: a un paso de un récord histórico",
-          "publisher": "Mundo Deportivo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7UrJ6myMW3oJBMR77TUq89SPVBYA3gjALXiHmw_S7rAHzOWGfYgUpuSIJhEQ"
-        }
-      ]
-    },
-    {
-      "query": "kate william royal holiday card",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T14:20:00Z",
-      "related_news_urls": [
-        "https://people.com/kate-middleton-prince-william-reveal-christmas-card-with-6-rare-photos-of-kids-12382207",
-        "https://www.thetimes.com/uk/royal-family/article/kate-william-prince-princess-wales-christmas-card-fnhsb7ws6",
-        "https://www.vogue.com/article/the-wales-family-annual-christmas-card-2026-12-18"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHrDIcQ8bvYHr75Evg6bDYfZ4SMG8O04RM_1IF03hmJAY79ayGeCTzuhx6tWY",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/kate-middleton-prince-william-reveal-christmas-card-with-6-rare-photos-of-kids-12382207",
-          "title": "Kate Middleton and Prince William Reveal Christmas Card with 6 Rare Photos of George, Charlotte and Louis",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHrDIcQ8bvYHr75Evg6bDYfZ4SMG8O04RM_1IF03hmJAY79ayGeCTzuhx6tWY"
-        },
-        {
-          "url": "https://www.thetimes.com/uk/royal-family/article/kate-william-prince-princess-wales-christmas-card-fnhsb7ws6",
-          "title": "Prince and Princess of Wales release Christmas portraits",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSySR6Aig05_uGywgKjfZ7SZYprlu7Gh3Fq794MGx9ldMIVHnQqKK9qhAgO3Z4"
-        },
-        {
-          "url": "https://www.vogue.com/article/the-wales-family-annual-christmas-card-2026-12-18",
-          "title": "Kate Middleton Marks a Year of Milestones With a Joyful Family Christmas Card",
-          "publisher": "Vogue",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8KH9kKy67GWLmTnws5W9PTXkCKinToYgnZFCcP2lKCVcO0IUSRxwy69JuCFw"
-        }
-      ]
-    },
-    {
-      "query": "martha stewart",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T14:20:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/video/martha-stewarts-recipes-for-some-holiday-favorites/",
-        "https://people.com/martha-stewart-enjoys-controversial-christmas-confections-fruitcake-eggnog-exclusive-12393054",
-        "https://www.fox.com/watch/clip/fmc-d0bgnwsxn12qp5d4/martha-stewart-plays-holiday-themed-marry-banish-kill"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQretYX-xlfPW2YTkG8SQ664XJFa_L79FwuZISbxb9NqeJnGYcgj5TjtVsPaj0",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/video/martha-stewarts-recipes-for-some-holiday-favorites/",
-          "title": "Martha Stewart's recipes for some holiday favorites",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQretYX-xlfPW2YTkG8SQ664XJFa_L79FwuZISbxb9NqeJnGYcgj5TjtVsPaj0"
-        },
-        {
-          "url": "https://people.com/martha-stewart-enjoys-controversial-christmas-confections-fruitcake-eggnog-exclusive-12393054",
-          "title": "Martha Stewart Enjoys Controversial Christmas Confections Fruitcake, Eggnog (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsuY84fZpViH85qf95qyfOIy22MW6Zdnz1CKmY89kBDtI8DJt_EYUB8Z4XNu0"
-        },
-        {
-          "url": "https://www.fox.com/watch/clip/fmc-d0bgnwsxn12qp5d4/martha-stewart-plays-holiday-themed-marry-banish-kill",
-          "title": "Watch Martha Stewart plays holiday-themed 'Marry, Banish, Kill' - TMZ",
-          "publisher": "FOX One",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_xTK4lVw45Kn3RTP5mxhcvH9vOUzutdxaquVn0X__PK7D3Yl6Ld91sKy58ag"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlet1v6r7pAMSOfViYKK9giW8_cRca4DwdHfl-2leixIskmAz-ahx2LPpil8w"
         }
       ]
     }
