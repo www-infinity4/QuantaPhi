@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T04:31:03.926550Z",
+  "checked_at": "2026-12-20T05:01:00.836098Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mario cristobal",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T04:10:00Z",
+      "query": "sports",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T04:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/mario-cristobal-banned-football-parents-221400265.html",
-        "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-first-round",
-        "https://www.espn.com/video/clip/_/id/50834242/thomas-castellanos-high-steps-way-texas-tech-touchdown"
+        "https://sports.yahoo.com/college-football/article/dear-college-football-playoff-please-give-us-more-on-campus-games-because-they-are-the-peak-of-this-sport-011247252.html",
+        "https://www.worldatlas.com/sports/the-largest-college-football-stadiums-in-america.html",
+        "https://atozsports.com/college-football/ranking-the-15-toughest-college-football-home-playoff-atmospheres-imaginable-in-a-24-team-college-football-playoff/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdUlT47gtOufZ7t2jJ0zlGeblJa8N8qomthz5iNUMTMG-SIKKTIW35OmxsLRE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmQRal80D9eyPDxPxLRx6Q8ptB5-Xh9IkZLBC_aaayV_89AjE7hgBtGTujuA",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/mario-cristobal-banned-football-parents-221400265.html",
-          "title": "Mario Cristobal Was Banned From Football by His Parents Well Before Becoming Miami Coach",
+          "url": "https://sports.yahoo.com/college-football/article/dear-college-football-playoff-please-give-us-more-on-campus-games-because-they-are-the-peak-of-this-sport-011247252.html",
+          "title": "Dear College Football Playoff: Please give us more on-campus games, because they are the peak of this sport",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdUlT47gtOufZ7t2jJ0zlGeblJa8N8qomthz5iNUMTMG-SIKKTIW35OmxsLRE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmQRal80D9eyPDxPxLRx6Q8ptB5-Xh9IkZLBC_aaayV_89AjE7hgBtGTujuA"
         },
         {
-          "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-first-round",
-          "title": "College Football Playoff: Live updates, schedule, scores for the first round",
-          "publisher": "NCAA.com",
+          "url": "https://www.worldatlas.com/sports/the-largest-college-football-stadiums-in-america.html",
+          "title": "The Largest College Football Stadiums In America",
+          "publisher": "WorldAtlas",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVeVMoHmE39aXczAI6pacss6-knAlTUAXLM-cOOoSDQRQHYFA844qjHicjn6w"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvExjV45rL6eVnyVtf3p8WIXmEHt9MFeyCC9aXBRMeJHjmEfPUHVF1BPY7SmM"
         },
         {
-          "url": "https://www.espn.com/video/clip/_/id/50834242/thomas-castellanos-high-steps-way-texas-tech-touchdown",
-          "title": "Thomas Castellanos high steps his way in for a Texas Tech touchdown",
-          "publisher": "ESPN",
+          "url": "https://atozsports.com/college-football/ranking-the-15-toughest-college-football-home-playoff-atmospheres-imaginable-in-a-24-team-college-football-playoff/",
+          "title": "Ranking the 15 toughest college football home playoff atmospheres imaginable in a 24-team College Football Playoff",
+          "publisher": "A to Z Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQl5d3GqwcmFn-jWQR_e5HkqBRpCRx5VmJTGLzzba6769bxeno0brVg0wPuO4I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIyabQaN-_vf5PFhPHbjbQkrMQPXmqlqyvUXwAOOa8W1DfrCd3ai4hYYjtSUw"
         }
       ]
     },
     {
-      "query": "fiesta bowl",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T04:10:00Z",
-      "related_news_urls": [
-        "https://www.deseret.com/sports/2026/12/18/utah-utes-approach-during-playoff-bye/",
-        "https://www.fox13now.com/news/local-news/salt-lake-city/air-utes-airlines-add-extra-flights-to-meet-fiesta-bowl-demand",
-        "https://www.on3.com/teams/utah-utes/news/heres-everything-morgan-scalley-said-after-thursdays-practice/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4qmsa37R-sgObbErwQ2ifFyk1t375BoGfwv7rCouvj19uLWMzb8Fxg_iZ-Yg",
-      "image_credit": "Deseret News",
-      "news": [
-        {
-          "url": "https://www.deseret.com/sports/2026/12/18/utah-utes-approach-during-playoff-bye/",
-          "title": "‘These guys are locked in’: How Utah approached time off ahead of CFP quarterfinals",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4qmsa37R-sgObbErwQ2ifFyk1t375BoGfwv7rCouvj19uLWMzb8Fxg_iZ-Yg"
-        },
-        {
-          "url": "https://www.fox13now.com/news/local-news/salt-lake-city/air-utes-airlines-add-extra-flights-to-meet-fiesta-bowl-demand",
-          "title": "Air Utes! Airlines add extra flights to meet Fiesta Bowl demand",
-          "publisher": "FOX 13 News Utah",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2M0cMC1hVRf_B2jTEzsNfYqHstIvWfFYWSEIy2frxwTd6RQx4pyhy9MZLAgU"
-        },
-        {
-          "url": "https://www.on3.com/teams/utah-utes/news/heres-everything-morgan-scalley-said-after-thursdays-practice/",
-          "title": "Here's Everything Morgan Scalley Said After Thursday's Practice",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS44vcSXb6-k2eO1aGX8UdSq8zzY6B_mRFCz0vZGKf1ViME04yY6EQm_RO9B30"
-        }
-      ]
-    },
-    {
-      "query": "johnny manziel",
+      "query": "lions schedule",
       "approx_searches": "1000+",
-      "published_at": "2026-12-20T04:10:00Z",
+      "published_at": "2026-12-20T04:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/golf/articles/allows-free-ex-browns-qb-040147019.html",
-        "https://www.limapagi.id/en/manziel-golf-post-nfl-career",
-        "https://cwibc.co.id/en/manziel-finds-relief-through-golf"
+        "https://bleacherreport.com/articles/25546678-bobby-wagners-pickup-games-jamal-crawford-isaiah-thomas-revealed-after-nfl-return-lions",
+        "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
+        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/bobby-wagner-detroit-lions-minnesota-vikings-kelvin-sheppard-devin-white-derrick-barnes/93279375007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9_ERXrUO8PXZUj6J6mOVbqK0fmbS_34blg6c_GCJh-1veY1FUL1ctfN3u3ec",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMvKbmTYL1UV_sRWP7bUhGPVD7VLNQJrxAEozKDsW99JkDQtoUygrciDufQLc",
+      "image_credit": "Bleacher Report",
       "news": [
         {
-          "url": "https://sports.yahoo.com/golf/articles/allows-free-ex-browns-qb-040147019.html",
-          "title": "\"Allows Me to Be Free\": Ex-Browns QB Johnny Manziel Opens Up on Mental Health After Finding Solace in Golf Following Unsuccessful NFL Career",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9_ERXrUO8PXZUj6J6mOVbqK0fmbS_34blg6c_GCJh-1veY1FUL1ctfN3u3ec"
-        },
-        {
-          "url": "https://www.limapagi.id/en/manziel-golf-post-nfl-career",
-          "title": "Johnny Manziel Turns to Golf After NFL Career Ends",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0_aNWm-a7VK8m0dqMsz7b9-RZByEfvpk3OOZNFV4vZi7Q5Ib5Sogkr4AWzzo"
-        },
-        {
-          "url": "https://cwibc.co.id/en/manziel-finds-relief-through-golf",
-          "title": "Johnny Manziel Finds Mental Relief Through Golf After NFL Exit",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNuhfLBYdEsPswj7-ijj9Wf7Uu92mY-FyP9RPAG6hO1xD_qoJh0_jwl8RWKis"
-        }
-      ]
-    },
-    {
-      "query": "onside kick",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T04:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
-        "https://www.nfl.com/news/how-chargers-interim-oc-shane-day-got-justin-herbert-back-on-track-in-3-td-outing-vs-raiders",
-        "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_LAC@LV/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGMFEoTsKZlRlLIzaTSVyFBZV87y23nRyHvc2x6vKIVLtJsNgsTouPSoACPAs",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
-          "title": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGMFEoTsKZlRlLIzaTSVyFBZV87y23nRyHvc2x6vKIVLtJsNgsTouPSoACPAs"
-        },
-        {
-          "url": "https://www.nfl.com/news/how-chargers-interim-oc-shane-day-got-justin-herbert-back-on-track-in-3-td-outing-vs-raiders",
-          "title": "How Chargers interim OC Shane Day got Justin Herbert back on track in 3-TD outing vs. Raiders",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRasl7LUGCK6JVG5jQYTRU02AE7bvdW7GAZFxPB_n0ketDqEWZXMYpjxDSgHiI"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_LAC@LV/",
-          "title": "Los Angeles Chargers vs. Las Vegas Raiders Live Score and Stats - December 13, 2026 Gametracker",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtCrg99gg4of-cig8BegOg9CUf_-tjbbQqed2sN1inc8ntC4aajNLKmw7WT14"
-        }
-      ]
-    },
-    {
-      "query": "yoel romero",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T04:10:00Z",
-      "related_news_urls": [
-        "https://www.mmafighting.com/raf-wrestling/527187/raf-16-live-blog-bo-nickal-vs-yoel-romero",
-        "https://bloodyelbow.com/2026/12/19/yoel-romero-meets-bo-nickals-strict-weigh-in-requirement-to-make-matchup-finally-official/",
-        "https://mmasucka.com/news/bo-nickal-addresses-accepting-yoel-romero-wrestling-match-at-raf-16-weeks-before-joe-pyfer-clash/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdDbw1PxAUIua0tT99uSIeF2dJbgjDFp_LGEhjWPVA5tn5ERyHye6e_yXDs-0",
-      "image_credit": "MMA Fighting",
-      "news": [
-        {
-          "url": "https://www.mmafighting.com/raf-wrestling/527187/raf-16-live-blog-bo-nickal-vs-yoel-romero",
-          "title": "RAF 16 live blog: Bo Nickal vs. Yoel Romero",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdDbw1PxAUIua0tT99uSIeF2dJbgjDFp_LGEhjWPVA5tn5ERyHye6e_yXDs-0"
-        },
-        {
-          "url": "https://bloodyelbow.com/2026/12/19/yoel-romero-meets-bo-nickals-strict-weigh-in-requirement-to-make-matchup-finally-official/",
-          "title": "Yoel Romero meets Bo Nickal’s strict weigh-in requirement to make matchup finally official",
-          "publisher": "Bloody Elbow",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2AUIGYxVSZ5u6MJQWZIdPLCUNeudl9ZGAWUZ1V-gmC7Qos2aIjhpG4btoFSM"
-        },
-        {
-          "url": "https://mmasucka.com/news/bo-nickal-addresses-accepting-yoel-romero-wrestling-match-at-raf-16-weeks-before-joe-pyfer-clash/",
-          "title": "Bo Nickal on Yoel Romero match before UFC Cleveland fight.",
-          "publisher": "MMA Sucka",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0K6lUJ_2bhJHIqVEUlSzfmu4JnEwvHeM77wIRgQ7KmMzgHI0ACsbHfEc99bA"
-        }
-      ]
-    },
-    {
-      "query": "ivar stenberg",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T04:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark",
-        "https://sports.yahoo.com/general/videos/could-ivar-stenberg-macklin-celebrini-035552338.html",
-        "https://www.nhl.com/video/sjs-at-vgk-recap-6409829361112"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtjd6_hSj0SVxLjullIeI9573JsMw27y1JYBkz3Bg0Hb1_xvNl8lGjJEQJxW4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark",
-          "title": "Sharks' Celebrini, Stenberg make NHL history with matching 11-game point streaks",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtjd6_hSj0SVxLjullIeI9573JsMw27y1JYBkz3Bg0Hb1_xvNl8lGjJEQJxW4"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/could-ivar-stenberg-macklin-celebrini-035552338.html",
-          "title": "Could Ivar Stenberg And Macklin Celebrini Be Forming The Next Great NHL Duo_",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbPIBu9Aqm5bxVjsqfxWKhrMjrAi4viq47BVdFezVjiHkWrhjfg_6UvZbkZAk"
-        },
-        {
-          "url": "https://www.nhl.com/video/sjs-at-vgk-recap-6409829361112",
-          "title": "SJS at VGK | Recap",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRU53ANhNXbNJoRA8DJ-RY6ggU2REOO0Cpi0OFz3QKbEp6GbRO4rKMdYbCG504"
-        }
-      ]
-    },
-    {
-      "query": "chicago bulls vs dallas mavericks",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T04:00:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/nba/news/cooper-flagg-scores-48-as-mavericks-roll-past-bulls/",
-        "https://bleacherreport.com/articles/25547192-cooper-flagg-breaks-lebron-james-nba-record-48-point-game-mavs-20th-birthday",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/flagg-drops-season-high-48-points-vs-chicago"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/nba/news/cooper-flagg-scores-48-as-mavericks-roll-past-bulls/",
-          "title": "Cooper Flagg scores 48 as Mavericks roll past Bulls",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25547192-cooper-flagg-breaks-lebron-james-nba-record-48-point-game-mavs-20th-birthday",
-          "title": "Cooper Flagg Breaks LeBron James' NBA Record With 48-Point Game for Mavs Before 20th Birthday",
+          "url": "https://bleacherreport.com/articles/25546678-bobby-wagners-pickup-games-jamal-crawford-isaiah-thomas-revealed-after-nfl-return-lions",
+          "title": "Bobby Wagner's Pickup Games with Jamal Crawford, Isaiah Thomas Revealed After NFL Return with Lions",
           "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLW6QdNfeZs_RNIxlcW0MvwV4Yxivxk302_wqz1oee99jG1bP9DkEOGx_hwVA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMvKbmTYL1UV_sRWP7bUhGPVD7VLNQJrxAEozKDsW99JkDQtoUygrciDufQLc"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/flagg-drops-season-high-48-points-vs-chicago",
-          "title": "Flagg drops season-high 48 points vs. Chicago",
-          "publisher": "NBC Sports",
+          "url": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
+          "title": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa9Q18mSz1wPDxRSo-ZxH4x2uKRKLtQv3_ZA3XekDO9sIZxHkt1kYtznNw3L4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVekOpBfhOsA5rnbb8A7CuDU0UqXaWYQ9P4SWqJm03KJgtotJP92ZhyH6tAKI"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/bobby-wagner-detroit-lions-minnesota-vikings-kelvin-sheppard-devin-white-derrick-barnes/93279375007/",
+          "title": "How Bobby Wagner has been 'tremendous' in short time with Lions",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStWAZ4UEn8on0BsOZYnxTLzXeU_Mg8h2QBfJ8gSaHGdE3J8iAG0XyNhqZDXXs"
         }
       ]
     },
     {
-      "query": "bills head coach",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T04:00:00Z",
-      "related_news_urls": [
-        "https://www.profootballrumors.com/2026/12/extra-points-2027-hc-carousel-campanile-mcdermott-trades-replay-ridder",
-        "https://www.star-telegram.com/sports/nfl/dallas-cowboys/article318609391.html",
-        "https://buffalowdown.com/colin-cowherd-has-an-intriguing-idea-for-sean-mcdermott-s-next-chapter-01ma0hftpzme"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7EotjVNHzninJSJYQgA690HPedn3MfaEqQf5_giPy7dQOeLKbJgxn5fSjsTI",
-      "image_credit": "NFL Rumors - ProFootballRumors.com",
-      "news": [
-        {
-          "url": "https://www.profootballrumors.com/2026/12/extra-points-2027-hc-carousel-campanile-mcdermott-trades-replay-ridder",
-          "title": "Extra Points: HC Carousel, Campanile, McDermott, Trades, Replay, Ridder",
-          "publisher": "NFL Rumors - ProFootballRumors.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7EotjVNHzninJSJYQgA690HPedn3MfaEqQf5_giPy7dQOeLKbJgxn5fSjsTI"
-        },
-        {
-          "url": "https://www.star-telegram.com/sports/nfl/dallas-cowboys/article318609391.html",
-          "title": "Why Sean McDermott could make sense for Dallas Cowboys (Video)",
-          "publisher": "Fort Worth Star-Telegram",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqNVv7QJI7rjuFBTXDMMqpOsWI5y_IBYtxaLGEoy0OSln8S0K9GFPMpXF_eYQ"
-        },
-        {
-          "url": "https://buffalowdown.com/colin-cowherd-has-an-intriguing-idea-for-sean-mcdermott-s-next-chapter-01ma0hftpzme",
-          "title": "Colin Cowherd urges Cowboys to hire ex-Bills head coach Sean McDermott",
-          "publisher": "BuffaLowDown",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlqHAg8emA3xeiBTsbIL8BcAH_w0pgsxvSfB3W91iz8v3EStFTQ7MKvLiGBAA"
-        }
-      ]
-    },
-    {
-      "query": "hacker",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T04:00:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/18/metro/andrew-mahn-new-hampshire-missing-plane-russia/",
-        "https://www.wmur.com/article/andrew-mahn-russia-update/74751081",
-        "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6DHwaeLw7CbCbJ4NTGdH7C9VMwdW10_yJjM5aBTJsGrDEq_yxQxtwxtSGqBQ",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/18/metro/andrew-mahn-new-hampshire-missing-plane-russia/",
-          "title": "How Andrew Mahn went from local wunderkind to international fugitive",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6DHwaeLw7CbCbJ4NTGdH7C9VMwdW10_yJjM5aBTJsGrDEq_yxQxtwxtSGqBQ"
-        },
-        {
-          "url": "https://www.wmur.com/article/andrew-mahn-russia-update/74751081",
-          "title": "Andrew Mahn in Russia? Expert says pilot's future could mirror that of Edward Snowden",
-          "publisher": "WMUR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRN4Go6n3LrObDINEQxvcWsr3ahLwOTVwa7ZnIny8Mtp8zYFL2qnguESGx477s"
-        },
-        {
-          "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
-          "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-          "publisher": "WIRED",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZz3XxM1VLQbsyKTi6KWIkl_KjVc7Zy6QVj5HIAOqvXtzT6QBdKizEKz815p8"
-        }
-      ]
-    },
-    {
-      "query": "nfl teams",
+      "query": "ben roberts",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T04:00:00Z",
+      "published_at": "2026-12-20T04:40:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7872972/2026/12/19/browns-bears-underestimated-teams-playoff-percentage/",
-        "https://www.thebiglead.com/12-best-nfl-players-of-2026-so-far/",
-        "https://sports.yahoo.com/nfl/articles/3-most-surprising-nfl-players-130000115.html"
+        "https://www.smh.com.au/national/ben-roberts-smith-living-in-rinehart-owned-luxury-home-20261219-p61n8b.html",
+        "https://www.mcgoo.com.au/accused-war-criminal-ben-roberts-smiths-new-brisbane-address-is-a-rinehart-owned-mansion-trial-due-in-march/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf7q_lCbBcr9reZ6atMsD8T4163j437ADMz_3BXZOlE3gynmWW1_LOwZXSh5c",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwXVDzxxeK1hTbNckSiaHkWNWfqa3gtm7wSvbxfW2NBaEalqHhRpSfqpJDDnI",
+      "image_credit": "SMH.com.au",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7872972/2026/12/19/browns-bears-underestimated-teams-playoff-percentage/",
-          "title": "The Browns, Bears and other NFL teams we underestimated",
-          "publisher": "The New York Times",
+          "url": "https://www.smh.com.au/national/ben-roberts-smith-living-in-rinehart-owned-luxury-home-20261219-p61n8b.html",
+          "title": "Ben Roberts-Smith living in Rinehart-owned luxury home",
+          "publisher": "SMH.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf7q_lCbBcr9reZ6atMsD8T4163j437ADMz_3BXZOlE3gynmWW1_LOwZXSh5c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwXVDzxxeK1hTbNckSiaHkWNWfqa3gtm7wSvbxfW2NBaEalqHhRpSfqpJDDnI"
         },
         {
-          "url": "https://www.thebiglead.com/12-best-nfl-players-of-2026-so-far/",
-          "title": "12 best NFL players of 2026 so far",
-          "publisher": "The Big Lead",
+          "url": "https://www.mcgoo.com.au/accused-war-criminal-ben-roberts-smiths-new-brisbane-address-is-a-rinehart-owned-mansion-trial-due-in-march/",
+          "title": "Accused War Criminal Ben Roberts-Smith's New Brisbane Address Is a Rinehart-Owned Mansion — Trial Due in March",
+          "publisher": "www.mcgoo.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYdbVOcZdqhFbjNklaoE_Jflp8z9e-cOz9vccTRLZfUfdFxL2cOzgA2O3gC4I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCz2UMiqDgIAJOUcVpyEl0cr0nhsfEuQLlzlZSiWXhrRoQcsgd41ie9JZmhc8"
+        }
+      ]
+    },
+    {
+      "query": "denver broncos schedule",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T04:40:00Z",
+      "related_news_urls": [
+        "https://www.denverbroncos.com/news/broncos-elevate-wr-lil-jordan-humphrey-ahead-of-week-15-game-vs-raiders",
+        "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/19/denver-broncos-news-2-roster-moves-before-raiders-game/93089187007/",
+        "https://www.cbssports.com/fantasy/football/news/broncos-liljordan-humphrey-elevated-to-53-man-roster/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx18N_xvs90Z7PA_e4MRfWhTQ_AGhBg0GcpvUhZem9K9LYi-nVsGIeI-hwRyA",
+      "image_credit": "Denver Broncos",
+      "news": [
+        {
+          "url": "https://www.denverbroncos.com/news/broncos-elevate-wr-lil-jordan-humphrey-ahead-of-week-15-game-vs-raiders",
+          "title": "Broncos elevate WR Lil’Jordan Humphrey ahead of Week 15 game vs. Raiders",
+          "publisher": "Denver Broncos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx18N_xvs90Z7PA_e4MRfWhTQ_AGhBg0GcpvUhZem9K9LYi-nVsGIeI-hwRyA"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/3-most-surprising-nfl-players-130000115.html",
-          "title": "3 most surprising NFL players in 2026 season entering Week 15",
+          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/19/denver-broncos-news-2-roster-moves-before-raiders-game/93089187007/",
+          "title": "Recapping the 2 roster moves Broncos made ahead of Raiders game",
+          "publisher": "Broncos Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmYsu2cD0V8vtuXELOKrFUJldp5oroPIG3JV1UzHbtMh8_mjL6yzdayXI3ZS4"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/broncos-liljordan-humphrey-elevated-to-53-man-roster/",
+          "title": "Broncos' Lil'Jordan Humphrey: Elevated to 53-man roster",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo"
+        }
+      ]
+    },
+    {
+      "query": "michael b jordan",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T04:40:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/17/style/miami-vice-85-makeup-artist-talks-making-austin-butler-sweaty-on-set/",
+        "https://www.jezebel.com/austin-butler-body-oil-miami-vice-85",
+        "https://www.allure.com/story/austin-butler-abs-miami-vice-egyptian-magic"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQHmqgxr3Rg_nJmN6ssYr4GXX8HUmGqqWpjaz7tDFY5Job3NwFC8vTjxm5d3E",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/17/style/miami-vice-85-makeup-artist-talks-making-austin-butler-sweaty-on-set/",
+          "title": "Exclusive | Meet the lucky makeup artist responsible for making Austin Butler sweaty on the set of ‘Miami Vice ‘85’",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQHmqgxr3Rg_nJmN6ssYr4GXX8HUmGqqWpjaz7tDFY5Job3NwFC8vTjxm5d3E"
+        },
+        {
+          "url": "https://www.jezebel.com/austin-butler-body-oil-miami-vice-85",
+          "title": "The Austin Butler Body Oil Department Is No Longer Hiring",
+          "publisher": "Jezebel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLEjHjuZ5uzbVrnGPk5XogyZoDG8nv9lW90E7GmFyF-O1uOpT-iA2hTNAhOVU"
+        },
+        {
+          "url": "https://www.allure.com/story/austin-butler-abs-miami-vice-egyptian-magic",
+          "title": "Wait, What’s Being Slathered All Over Austin Butler’s Abs?",
+          "publisher": "Allure",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6nxaOvW1kd_XnvCS-28QzPoGJ70eCkxhahi7CXtYjuLJZuJRPNAd84WjSOno"
+        }
+      ]
+    },
+    {
+      "query": "bears schedule 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T04:40:00Z",
+      "related_news_urls": [
+        "https://www.democratandchronicle.com/videos/sports/football/nfl/bills/2026/12/17/bleav-in-bills-nfl-insider-tom-pelissero-previews-bills-next-two-games/93275927007/",
+        "https://bolavip.com/en/nfl/when-and-who-do-bears-play-next-after-2026-nfl-week-15-vs-bills",
+        "https://heavy.com/sports/nfl/buffalo-bills/bills-schedule-leaves-buffalo-short-2-weeks-in-a-row/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7zu3URYc--MiTHqR4w9aFdvM2Y1Y7H2qU_DDR9aiw_yYBsENRpjTuvQpg6kY",
+      "image_credit": "Democrat and Chronicle",
+      "news": [
+        {
+          "url": "https://www.democratandchronicle.com/videos/sports/football/nfl/bills/2026/12/17/bleav-in-bills-nfl-insider-tom-pelissero-previews-bills-next-two-games/93275927007/",
+          "title": "BLEAV in Bills: NFL insider Tom Pelissero previews Bills next two games",
+          "publisher": "Democrat and Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7zu3URYc--MiTHqR4w9aFdvM2Y1Y7H2qU_DDR9aiw_yYBsENRpjTuvQpg6kY"
+        },
+        {
+          "url": "https://bolavip.com/en/nfl/when-and-who-do-bears-play-next-after-2026-nfl-week-15-vs-bills",
+          "title": "When and who do Bears play next after 2026 NFL Week 15 vs Bills?",
+          "publisher": "Bolavip US",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROoMLr9XJgsbVew1AnXrDpZibCJI3S_NvJNwwOjaLG-fT7kgZzSFZngeK_6gU"
+        },
+        {
+          "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-schedule-leaves-buffalo-short-2-weeks-in-a-row/",
+          "title": "Bills Schedule Leaves Buffalo Short 2 Weeks in a Row",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-4RK8kf6dePj6RCp0nld8EXzcXFMmmPhgKtDlOv6OoF6Ri7FU9KdwYLfPQMo"
+        }
+      ]
+    },
+    {
+      "query": "nfl standings",
+      "approx_searches": "50000+",
+      "published_at": "2026-12-20T04:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+        "https://sports.yahoo.com/nfl/articles/were-patriots-eliminated-afc-east-043535851.html",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+          "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/were-patriots-eliminated-afc-east-043535851.html",
+          "title": "Were the Patriots eliminated from the AFC East race on Saturday?",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLIB71HpvgKlDJRpsHP22K8rvocOZOkiumeC_TCbzwt6TJT_rH6hdtxbER1QQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnnCGbnJacM3O-cV743Rm2CYeMuPU-X0cziuHBLAGMla_qExJ-G-bSlGJvi04"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left",
+          "title": "Four division titles could be clinched, with three weeks left",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8qG8P5EQYvQkUJtvhU0AkfpgzEcWDJAzuUfDI6As_b4Q_OAUCrSsmbKNKF4o"
+        }
+      ]
+    },
+    {
+      "query": "nfc north standings",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T04:30:00Z",
+      "related_news_urls": [
+        "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/185598/lions-playoff-picture-bears-game-change-nfc-north-standings",
+        "https://www.nbcchicago.com/news/local/how-the-chicago-bears-can-clinch-a-playoff-spot-this-weekend-the-possible-scenarios/4031226/",
+        "https://www.nytimes.com/athletic/7868140/2026/12/18/nfl-playoff-race-bears-vikings-lions-packers/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCoSxBCKxrjHcQ9zHY-iYJ762Xy0T79gSUHGcZcrMsh5hGRJTui1arsRE3iIw",
+      "image_credit": "Pride Of Detroit",
+      "news": [
+        {
+          "url": "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/185598/lions-playoff-picture-bears-game-change-nfc-north-standings",
+          "title": "NFC North standings: How did the Bears game impact the Lions in the NFC playoff picture?",
+          "publisher": "Pride Of Detroit",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCoSxBCKxrjHcQ9zHY-iYJ762Xy0T79gSUHGcZcrMsh5hGRJTui1arsRE3iIw"
+        },
+        {
+          "url": "https://www.nbcchicago.com/news/local/how-the-chicago-bears-can-clinch-a-playoff-spot-this-weekend-the-possible-scenarios/4031226/",
+          "title": "How the Chicago Bears can clinch a playoff spot this weekend: The possible scenarios",
+          "publisher": "NBC 5 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSkiXb_Nxgp_5dJXk6Jq0HZB17-XyFJryEiDRTC_LElYpP5z3Mgu4HCUWNpU4"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7868140/2026/12/18/nfl-playoff-race-bears-vikings-lions-packers/",
+          "title": "2026 NFL playoff race: NFC North slugfest headlines high-stakes Week 15 - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMLMpfUG3vD4TfPiYdmDLVSrBATsyZJnc4wMgHTumSCKsZcC89Nk4TUK5MuGc"
+        }
+      ]
+    },
+    {
+      "query": "bills schedule",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-20T04:30:00Z",
+      "related_news_urls": [
+        "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears",
+        "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHsYWyCqJPMMpFvlwaGST6W23a4pm6_8UhNO-WTgdg6sQXfCOsMtLmAvkTxss",
+      "image_credit": "Buffalo Bills",
+      "news": [
+        {
+          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15",
+          "title": "Buffalo Bills inactives vs. Bears | Week 15",
+          "publisher": "Buffalo Bills",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHsYWyCqJPMMpFvlwaGST6W23a4pm6_8UhNO-WTgdg6sQXfCOsMtLmAvkTxss"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears",
+          "title": "Bills OLB Greg Rousseau is officially inactive vs. Bears",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoBvD985unPfikGF7BbBfwdFAamIkUICuKIkdWg_iYuXYOMY96vitwt8m1jpM"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+          "title": "NFL news roundup: Greg Rousseau questionable for Bears-Bills; Joe Burrow limited with ribs injury",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s"
+        }
+      ]
+    },
+    {
+      "query": "walker kessler",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T04:30:00Z",
+      "related_news_urls": [
+        "https://www.latimes.com/sports/lakers/newsletter/2026-12-15/walker-kessler-lakers",
+        "https://lakeshowlife.com/its-early-but-walker-kessler-matisse-thybulle-making-strong-all-defensive-cases",
+        "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-17"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQElMtTgmx4Hxi2OJwT0EjpEjrQi9ypJfZVMyxk4d5iCNveVqlWJiujuZpPIlg",
+      "image_credit": "Los Angeles Times",
+      "news": [
+        {
+          "url": "https://www.latimes.com/sports/lakers/newsletter/2026-12-15/walker-kessler-lakers",
+          "title": "How Walker Kessler has transformed the Lakers defense",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQElMtTgmx4Hxi2OJwT0EjpEjrQi9ypJfZVMyxk4d5iCNveVqlWJiujuZpPIlg"
+        },
+        {
+          "url": "https://lakeshowlife.com/its-early-but-walker-kessler-matisse-thybulle-making-strong-all-defensive-cases",
+          "title": "It's early but Walker Kessler and Matisse Thybulle are making strong All-Defensive cases",
+          "publisher": "Lake Show Life",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0eIUwiO86K1V5EdCzqSPPxHCswRGLZmj0aJ2_QAkzDGpI4hyrn4kAS5eBNTM"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-17",
+          "title": "Walker Kessler rises up for the dunk",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHgAxj-w3keueIU70pJoBFsjcBPwZ6Yog_0pFfkzKM4eZ7wugwxdhrb2rcw-0"
         }
       ]
     }
