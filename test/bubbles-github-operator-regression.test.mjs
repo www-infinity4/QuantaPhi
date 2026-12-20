@@ -155,8 +155,9 @@ test('a blocked tool-limit reply preserves only scoped real commit and PR receip
  const result={ok:false,status:'tool_limit_reached',error:'direct_engineer_tool_limit_reached',repository,receipts:[
   {ok:true,repository,status:'committed_unverified',commitSha:sha,url:base+'/commit/'+sha},
   {ok:true,repository,status:'pull_request_open',number:5,headSha:sha,url:base+'/pull/5'}]};
+ result.receipts.unshift(...Array.from({length:70},()=>({ok:true,repository,status:'inspected'})));
  const response=replies.githubReply(result);
- assert.match(response,/eight-step/);assert.ok(response.includes(base+'/commit/'+sha));assert.ok(response.includes(base+'/pull/5'));
+ assert.match(response,/8,000-step/);assert.ok(response.includes(base+'/commit/'+sha));assert.ok(response.includes(base+'/pull/5'));
  assert.match(response,/Tests, merge and deployment are not verified/);
 });
 test('tool-limit reply excludes forged and wrong-repository links',()=>{
