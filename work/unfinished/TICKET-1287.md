@@ -104,3 +104,8 @@ Index synchronization: main lacks `work/unfinished/INDEX.md`; it exists in still
 - CI diagnosis: workflow `44660674360` had policy 22 pass/2 fail due old static source match and overescaped seccomp assertion; integration failed because Tor config was verified as root against debian-tor-owned data. Fixes committed and rerun. Subsequent exact head `29e0330a` passed policy; kernel test still reported a Linux IPv6 loopback placeholder as a default route. Follow-up source `b1e8f5e8` excludes loopback-only placeholder while still rejecting real interfaces with default routes.
 - The old source-only bridge is NOT a Tor Browser fork. Official Tor Firefox/GeckoView fingerprinting changes are absent; there is no authenticated user session, live Bubbles tool handoff, Tor circuit acceptance, deployment or physical Android evidence. Independent security review and release signoff have not occurred.
 - This checkpoint does not assert a successful merge or deployment. Next step: exact-head kernel CI/readback, assess any failed socket/Chromium test, and independent review before an expected-head merge.
+
+
+### Codex reconciliation · PR #1286 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with e2f9051b9b and ran 1 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
