@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T14:30:45.017123Z",
+  "checked_at": "2026-12-20T15:01:10.313008Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pink 1969 shelby gt500 found",
+      "query": "national weather service",
       "approx_searches": "500+",
-      "published_at": "2026-12-20T14:10:00Z",
+      "published_at": "2026-12-20T14:40:00Z",
       "related_news_urls": [
-        "https://www.autoblog.com/news/playboy-pink-1969-shelby-gt500-resurfaces-after-57-years",
-        "https://www.autoevolution.com/news/pink-shelby-gt500-playboy-car-emerges-after-57-years-vanished-after-bunny-owner-took-delivery-280127.html",
-        "https://www.motorbiscuit.com/playboys-missing-pink-shelby-gt500-made-for-a-playmate-found-after-57-years/"
+        "https://www.kptv.com/2026/12/19/first-alert-strong-storm-bring-heavy-rain-mountain-snow-sunday/",
+        "https://weather.com/2026/12/20/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
+        "https://www.kgw.com/article/weather/weather-impact/weather-impact-alert-snow-high-tides-travel-dangerous-cascades-oregon-coast-sunday/283-9f32e77a-3cf1-46ae-b336-2f8f1a0fffa5"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRV047YwI_snP4eJTKtYd_jIIrsETF7H8aGFc2UFRBoZvq2Jncpd353ny0Jbo",
-      "image_credit": "Autoblog",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9cKAN8sR9zODpPGpO9r281R87cz6LGgsdt0jS6lsFA-XwauMVyos0rCdvsJQ",
+      "image_credit": "KPTV",
       "news": [
         {
-          "url": "https://www.autoblog.com/news/playboy-pink-1969-shelby-gt500-resurfaces-after-57-years",
-          "title": "Playboy Pink 1969 Shelby GT500 Resurfaces After 57 Years",
-          "publisher": "Autoblog",
+          "url": "https://www.kptv.com/2026/12/19/first-alert-strong-storm-bring-heavy-rain-mountain-snow-sunday/",
+          "title": "FIRST ALERT: Strong storm to bring heavy rain and mountain snow Sunday",
+          "publisher": "KPTV",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRV047YwI_snP4eJTKtYd_jIIrsETF7H8aGFc2UFRBoZvq2Jncpd353ny0Jbo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9cKAN8sR9zODpPGpO9r281R87cz6LGgsdt0jS6lsFA-XwauMVyos0rCdvsJQ"
         },
         {
-          "url": "https://www.autoevolution.com/news/pink-shelby-gt500-playboy-car-emerges-after-57-years-vanished-after-bunny-owner-took-delivery-280127.html",
-          "title": "Pink Shelby GT500 Playboy Car Emerges After 57 Years, Vanished After Bunny Owner Took Delivery",
-          "publisher": "autoevolution",
+          "url": "https://weather.com/2026/12/20/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
+          "title": "Heavy rain, snow to hit Pacific Northwest this weekend",
+          "publisher": "The Weather Channel",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmz7FiRtstU-6tqDFpqRlFrsJE8XzBkpnvSVgd6ymemHXcfspvUraXIPDELPo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOdEfFMb4q79bpZyXri7s1cfnNv-nI8dxrwWFM5mX-ryh9sjKnvRFPZ1hWv10"
         },
         {
-          "url": "https://www.motorbiscuit.com/playboys-missing-pink-shelby-gt500-made-for-a-playmate-found-after-57-years/",
-          "title": "Playboy’s Missing Pink Shelby GT500 Made for a Playmate Found After 57 Years",
-          "publisher": "MotorBiscuit",
+          "url": "https://www.kgw.com/article/weather/weather-impact/weather-impact-alert-snow-high-tides-travel-dangerous-cascades-oregon-coast-sunday/283-9f32e77a-3cf1-46ae-b336-2f8f1a0fffa5",
+          "title": "Weather Impact Alert: Heavy snow, rain will make travel dangerous for the Cascades and Oregon Coast on Sunday",
+          "publisher": "KGW",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwKI60HInb0UqcKLCDgVvxLhFKj3eGd6xkQafE3H4Hv4RRYADHwznxgfq27Jc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPE0orftEqKXBu5l_4xpVdhgIG-D0Z5gMM7J_CR6qPtjKnAJjeqSe31tjMq44"
         }
       ]
     },
     {
-      "query": "senate ndaa",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T14:10:00Z",
-      "related_news_urls": [
-        "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
-        "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
-        "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNIpIJiC0bYs067Mx4vVTfAxor2SZiwf1ykQOAgd0yhb8KfJGrquuqZGF7E5g",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
-          "title": "Senate sinks $1.15 trillion defense bill",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNIpIJiC0bYs067Mx4vVTfAxor2SZiwf1ykQOAgd0yhb8KfJGrquuqZGF7E5g"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
-          "title": "Senate approves spy authority while defense bill falls short in final sprint",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTexNMeaU_3n29g1eEOUT_KeRIQIdrHBigLzG6Wm0LObDfTJ8Ak77gCPULm0rc"
-        },
-        {
-          "url": "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc",
-          "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6wYSJqjl4EeuaUDkdN5p2suPWOq2cASG7rKbpHYkz2kIDT0s5J2yekJ527NM"
-        }
-      ]
-    },
-    {
-      "query": "venezia vs monza",
+      "query": "santa barbara half marathon",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T14:10:00Z",
+      "published_at": "2026-12-20T14:40:00Z",
       "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/venezia/preview/venezia-vs-monza-prediction-team-news-lineups_611481.html",
-        "https://ng.headtopics.com/news/akor-adams-akinsanmiro-set-for-serie-a-relegation-battle-90899270",
-        "https://sports.yahoo.com/soccer/articles/preview-venezia-vs-monza-team-132000248.html"
+        "https://www.nbcnews.com/sports/track-field/santa-barbara-half-marathon-illnesses-records-show-drug-screens-rhabdo-rcna615255"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GBFofCFZAr6K7VH0c1vmKRG_NFLPACRh-oVP5jJQ16ilp5_bwZyXrX-B-_g",
-      "image_credit": "Sports Mole",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiKO_qBB53woElp4HI0vKSSrFm5yYATkmiWcy1QJ4K9Ukg1mA-FRBCw3MfqpQ",
+      "image_credit": "NBC News",
       "news": [
         {
-          "url": "https://www.sportsmole.co.uk/football/venezia/preview/venezia-vs-monza-prediction-team-news-lineups_611481.html",
-          "title": "Preview: Venezia vs. Monza - prediction, team news, lineups",
-          "publisher": "Sports Mole",
+          "url": "https://www.nbcnews.com/sports/track-field/santa-barbara-half-marathon-illnesses-records-show-drug-screens-rhabdo-rcna615255",
+          "title": "Drugs, hallucinations and a half-marathon: What officials didn’t disclose after runners fell ill",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GBFofCFZAr6K7VH0c1vmKRG_NFLPACRh-oVP5jJQ16ilp5_bwZyXrX-B-_g"
-        },
-        {
-          "url": "https://ng.headtopics.com/news/akor-adams-akinsanmiro-set-for-serie-a-relegation-battle-90899270",
-          "title": "Akor Adams, Akinsanmiro set for Serie A relegation battle",
-          "publisher": "Head Topics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXzRihI40JFUY0BkmPTT4M7z4amNQ7Ls7Is93RwumAHC7A42W6VlJYOi-cW7Y"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/preview-venezia-vs-monza-team-132000248.html",
-          "title": "PREVIEW | Venezia vs Monza: team news, lineups, predictions (Serie A 20/12)",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqhG5AHWgiu8510vXrynR52RQoDrXvOrnWvCNGAqr1Bp2W3ElwhzZXomhU6_Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiKO_qBB53woElp4HI0vKSSrFm5yYATkmiWcy1QJ4K9Ukg1mA-FRBCw3MfqpQ"
         }
       ]
     },
     {
-      "query": "olivia wilde",
+      "query": "noaa",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T14:00:00Z",
+      "published_at": "2026-12-20T14:40:00Z",
       "related_news_urls": [
-        "https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897/",
-        "https://www.imdb.com/news/ni66160086/?ref_=nwc_art_perm",
-        "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/"
+        "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+        "https://www.forbes.com/sites/jamiecartereurope/2026/12/18/northern-lights-alert-20-states-may-see-aurora-this-solstice-weekend/",
+        "https://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwR_zMogVQKEwcMUv-0MGVKEXzgyScxGPMInj1zM7DZZODdvFSCva71B4FAFA",
-      "image_credit": "Variety",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMHRzUj6ceV7ZymZcz5Kp9nYEkl_VDkJhZ6GbGoFiW0btgNsqAGwGflfg_5y4",
+      "image_credit": "Space",
       "news": [
         {
-          "url": "https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897/",
-          "title": "’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’",
-          "publisher": "Variety",
+          "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+          "title": "Will we ever be able to accurately predict the northern lights?",
+          "publisher": "Space",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwR_zMogVQKEwcMUv-0MGVKEXzgyScxGPMInj1zM7DZZODdvFSCva71B4FAFA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMHRzUj6ceV7ZymZcz5Kp9nYEkl_VDkJhZ6GbGoFiW0btgNsqAGwGflfg_5y4"
         },
         {
-          "url": "https://www.imdb.com/news/ni66160086/?ref_=nwc_art_perm",
-          "title": "’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’",
-          "publisher": "IMDb",
+          "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/18/northern-lights-alert-20-states-may-see-aurora-this-solstice-weekend/",
+          "title": "Updated Northern Lights Alert: 20 States May See Aurora Sunday Night",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMebA3gCUXmzbOklIB-EngxEbkDgyTQ3JlMnCiSHYDkekddPDBZrzm0Zpx4_g"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBf21Ka2z0VBbDA0p0yDFSiv4g-Z6HEcJIVlO5152f60rRA1Wb23ooWmWrAmY"
         },
         {
-          "url": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
-          "title": "Michael Che Makes Colin Jost Take Shot On Final Weekend Update Of 2026",
-          "publisher": "Deadline",
+          "url": "https://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days",
+          "title": "G1 Watch for 20-21 December UTC-Days",
+          "publisher": "NOAA Space Weather Prediction Center (.gov)",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlsCxOkM3EAVCPh_86-0jSb8uZ6S41MLMDSHeL0VNAtdfUhx6YwCpv0J3m1uI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKsyWJhPYn0-E49rFvbNwMZShw7ck-eFCsStiuNOxjw_ctpysenx9rBm8aQOo"
         }
       ]
     },
     {
-      "query": "feyenoord vs twente",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T14:00:00Z",
-      "related_news_urls": [
-        "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-sterk-gestart-feyenoord-jaagt-op-tweede-treffer-tegen-gemankeerd-fc-twente/166527657.html",
-        "https://www.tubantia.nl/fc-twente/zwak-fc-twente-mag-bij-rust-niet-klagen-met-een-kleine-achterstand-1-0~abc6e797/",
-        "https://www.ad.nl/voetbal/live-eredivisie-feyenoord-oogt-veel-energieker-dan-fc-twente-en-gaat-met-terechte-voorsprong-rusten~a1885c5d/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbdiwtivZBSJAgvCnfxKu5duxR20Y65l3AIeaEfvdbMJlb7Cu8KqjKnPVdiBI",
-      "image_credit": "De Telegraaf",
-      "news": [
-        {
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-sterk-gestart-feyenoord-jaagt-op-tweede-treffer-tegen-gemankeerd-fc-twente/166527657.html",
-          "title": "LIVE Eredivisie | Sterk gestart Feyenoord jaagt op tweede treffer tegen gemankeerd FC Twente",
-          "publisher": "De Telegraaf",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbdiwtivZBSJAgvCnfxKu5duxR20Y65l3AIeaEfvdbMJlb7Cu8KqjKnPVdiBI"
-        },
-        {
-          "url": "https://www.tubantia.nl/fc-twente/zwak-fc-twente-mag-bij-rust-niet-klagen-met-een-kleine-achterstand-1-0~abc6e797/",
-          "title": "Zwak FC Twente mag bij rust niet klagen met een kleine achterstand: 1-0",
-          "publisher": "Tubantia",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhTrjgNdNB5b7SWidxrA7m7B-H5hgPTc-CSN13Rk7KubGwt98ITweOQE5PftA"
-        },
-        {
-          "url": "https://www.ad.nl/voetbal/live-eredivisie-feyenoord-oogt-veel-energieker-dan-fc-twente-en-gaat-met-terechte-voorsprong-rusten~a1885c5d/",
-          "title": "LIVE eredivisie | Feyenoord oogt veel energieker dan FC Twente en gaat met terechte voorsprong rusten",
-          "publisher": "AD.nl",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhv7FZwDuKMFR5xRj2lWeQIZGsoq1ywbU2pX8lM_WzaU-CTsu0aJeI6BQhFx4"
-        }
-      ]
-    },
-    {
-      "query": "torino vs cagliari",
+      "query": "cedric doumbe",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T13:50:00Z",
+      "published_at": "2026-12-20T14:40:00Z",
       "related_news_urls": [
-        "https://www.gazzetta.it/calcio/fantanews/20-12-2026/torino-cagliari-le-formazioni-ufficiali-tutti-i-titolari.shtml",
-        "https://www.toronews.net/rassegna-stampa/la-stampa-il-toro-cerca-punti-e-sorriso-abate-sprona-il-gruppo/",
-        "https://www.sosfanta.com/news/formazioni-ufficiali-perri-yeboah-mina-simeone-thiam-vlasic-nzola-cacciamani-e-casadei-torino-cagliari-venezia-monza/"
+        "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
+        "https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight",
+        "https://bleacherreport.com/articles/25546756-floyd-mayweather-bets-1m-jake-paul-losing-cedric-doumbe-after-injuries-anthony-joshua-ko"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMti9RXS2NO3TQc46n9NTEwMp_d8vxaPLdCDd-CGPPAiAbqK0asxctw81j5xg",
-      "image_credit": "La Gazzetta dello Sport",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScWmiArbcEKdarvEIGedzHEnqaRx0vtPg9BApbhvOartqWB8U2GJhhnhRiYJ8",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.gazzetta.it/calcio/fantanews/20-12-2026/torino-cagliari-le-formazioni-ufficiali-tutti-i-titolari.shtml",
-          "title": "Torino-Cagliari, le formazioni ufficiali: Abate con Simeone, Pisacane punta su Nzola",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMti9RXS2NO3TQc46n9NTEwMp_d8vxaPLdCDd-CGPPAiAbqK0asxctw81j5xg"
-        },
-        {
-          "url": "https://www.toronews.net/rassegna-stampa/la-stampa-il-toro-cerca-punti-e-sorriso-abate-sprona-il-gruppo/",
-          "title": "La Stampa: \"Il Toro cerca punti e sorriso, Abate sprona il gruppo\"",
-          "publisher": "Toro News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSQ4OQtOlhVYQDkQCg4lyNzZsBU2XS5buEO4NKFoc4CxPip_fvcuWc7R8zep0"
-        },
-        {
-          "url": "https://www.sosfanta.com/news/formazioni-ufficiali-perri-yeboah-mina-simeone-thiam-vlasic-nzola-cacciamani-e-casadei-torino-cagliari-venezia-monza/",
-          "title": "FORMAZIONI UFFICIALI - La scelta su Perri, Yeboah, Mina, Simeone, Thiam, Vlasic, Nzola, Cacciamani e Casadei",
-          "publisher": "SOS Fanta",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXmKSnOrKldcZCLrZ0MQweYdmNQkt8wSNMB8mstrkEWSNJVTUzd29MS_DwiG4"
-        }
-      ]
-    },
-    {
-      "query": "kate middleton prince william marriage",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T13:40:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/kate-middleton-calls-shots-behind-palace-doors-prince-william-rejects-parents-mistakes-experts",
-        "https://www.foxnews.com/video/6408601108112",
-        "https://cwibc.co.id/en/kate-middleton-william-royal-family"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnGUWNeP75eDNcHpE7yiUT_T57Z0KBlXpJ2RAC3F5-FAbaiC_nzfWMzr-B_Nw",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/kate-middleton-calls-shots-behind-palace-doors-prince-william-rejects-parents-mistakes-experts",
-          "title": "Kate Middleton calls the shots behind palace doors as Prince William rejects parents’ mistakes: experts",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnGUWNeP75eDNcHpE7yiUT_T57Z0KBlXpJ2RAC3F5-FAbaiC_nzfWMzr-B_Nw"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6408601108112",
-          "title": "Kate Middleton exerts 'powerful' influence on Prince William: author",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQI2weY2aGc8WBNVSSrmJGByTOVkFQkZB5Ak9d-SHnFahS3_ncfd9TegSGZOCk"
-        },
-        {
-          "url": "https://cwibc.co.id/en/kate-middleton-william-royal-family",
-          "title": "Kate Middleton Shapes Prince William's Approach to Royal Family Life",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThFeRB763ux4-JCiny9J2nG_9nV9syXjTT6zEgvSR7L4pJHcrK6bduiLnDfWs"
-        }
-      ]
-    },
-    {
-      "query": "volleyball championship",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:40:00Z",
-      "related_news_urls": [
-        "https://www.courier-journal.com/story/sports/college/louisville/2026/12/20/louisville-pitt-volleyball-rivalry-ncaa-championship/93298826007/",
-        "https://www.espn.com/college-sports/story/_/id/50825186/2026-ncaa-womens-volleyball-louisville-chloe-chicoine",
-        "https://www.ncaa.com/live-updates/volleyball-women/d1/louisville-pitt-advance-womens-volleyball-title-match-semifinal-recaps-highlights"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVjcX9zf7kIgiiItoYZtgc7ibksqVaRQTytZWBksyqrs0yOkXHxBPu2PDsIXU",
-      "image_credit": "The Courier-Journal",
-      "news": [
-        {
-          "url": "https://www.courier-journal.com/story/sports/college/louisville/2026/12/20/louisville-pitt-volleyball-rivalry-ncaa-championship/93298826007/",
-          "title": "Louisville-Pitt volleyball rivalry gets NCAA championship treatment",
-          "publisher": "The Courier-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVjcX9zf7kIgiiItoYZtgc7ibksqVaRQTytZWBksyqrs0yOkXHxBPu2PDsIXU"
-        },
-        {
-          "url": "https://www.espn.com/college-sports/story/_/id/50825186/2026-ncaa-womens-volleyball-louisville-chloe-chicoine",
-          "title": "How Chloe Chicoine found the secret to her success at Louisville",
+          "url": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
+          "title": "Floyd Mayweather bets $1m on Jake Paul to lose next fight",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStf6ZUXghVn3HwvWtP2fxqTSDodlb2QeQehdIwBs4Q0gAiZdAqV8zunDtFm1Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScWmiArbcEKdarvEIGedzHEnqaRx0vtPg9BApbhvOartqWB8U2GJhhnhRiYJ8"
         },
         {
-          "url": "https://www.ncaa.com/live-updates/volleyball-women/d1/louisville-pitt-advance-womens-volleyball-title-match-semifinal-recaps-highlights",
-          "title": "Louisville, Pitt advance to women's volleyball title match: Semifinal recaps, highlights",
-          "publisher": "NCAA.com",
+          "url": "https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight",
+          "title": "Jake Paul reveals he was ‘hooked’ on pills after suffering broken jaw in Anthony Joshua fight",
+          "publisher": "MMA Fighting",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEH1UsUCwGKd1F3h8Lu1mZPXnBSBxflcMcrAKoHB6C0jxSnId6DfOSPNnlDb8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq3BzyWCeZz6vWLH2eTKoQMHl3I6GIJ2f67nYyCd6LOxTvtvznkygMjPV-_ww"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25546756-floyd-mayweather-bets-1m-jake-paul-losing-cedric-doumbe-after-injuries-anthony-joshua-ko",
+          "title": "Floyd Mayweather Bets $1M on Jake Paul Losing to Cedric Doumbe After Injuries from Anthony Joshua KO",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTFzxQYzR8p79PrEPKWySpCVZ4w18USOXuD0lKhWjriuD63hmuHQWCr6S7CC8"
         }
       ]
     },
     {
-      "query": "powerball numbers last night",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T13:40:00Z",
+      "query": "freiburg vs vfb stuttgart",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T14:30:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/story/money/lottery/2026/12/19/powerball-winning-numbers-december-19/93252985007/",
-        "https://www.yahoo.com/news/articles/winning-powerball-numbers-64-million-131621488.html",
-        "https://www.northjersey.com/story/news/nation/2026/12/19/powerball-winning-numbers-drawing-for-saturday-dec-19-2026-anyone-win-jackpot/93315752007/"
+        "https://www.kicker.de/freiburg-gegen-stuttgart-2026-bundesliga-5226929/ticker",
+        "https://www.vfb.de/de/vfb/aktuell/neues/profis/2627/aufstellung-sc-freiburg-gegen-vfb-stuttgart/",
+        "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-freiburg-stuttgart-igor-matanovic-100.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJw15wOSYYH3IKSl4jXhwsu-luPL2iUtjnVz9FY9_nEUDLAS5Bo_sX3wU9JQA",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSdk2bK17I4yritIYHO-bpDXd_D6vmfDo8OO5IPuYFIqUDBm7Y8KIUdfhw4Q4",
+      "image_credit": "Kicker",
       "news": [
         {
-          "url": "https://www.usatoday.com/story/money/lottery/2026/12/19/powerball-winning-numbers-december-19/93252985007/",
-          "title": "Powerball results: Did anyone win the $60M jackpot?",
-          "publisher": "USA Today",
+          "url": "https://www.kicker.de/freiburg-gegen-stuttgart-2026-bundesliga-5226929/ticker",
+          "title": "Liveticker | SC Freiburg - VfB Stuttgart 0:0 | 14. Spieltag | Bundesliga 2026/27",
+          "publisher": "Kicker",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJw15wOSYYH3IKSl4jXhwsu-luPL2iUtjnVz9FY9_nEUDLAS5Bo_sX3wU9JQA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSdk2bK17I4yritIYHO-bpDXd_D6vmfDo8OO5IPuYFIqUDBm7Y8KIUdfhw4Q4"
         },
         {
-          "url": "https://www.yahoo.com/news/articles/winning-powerball-numbers-64-million-131621488.html",
-          "title": "Winning Powerball numbers for the $64 million jackpot on Saturday, Dec. 19, 2026: See all the prizes hit in Ohio",
-          "publisher": "Yahoo",
+          "url": "https://www.vfb.de/de/vfb/aktuell/neues/profis/2627/aufstellung-sc-freiburg-gegen-vfb-stuttgart/",
+          "title": "Aufstellung: VfB spielt in Gold und mit Angelo Stiller",
+          "publisher": "VfB Stuttgart",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgKALgJG5Tcy6AucF33uoxLSejMAmznJblzCRPezUxxnlECQ2i8wMyngCEMww"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3xTYSyiPAR3TA7AF7S4IgWm1VQAs3bmZKdKGuhNF237G-V50jfK5GBn_mkAE"
         },
         {
-          "url": "https://www.northjersey.com/story/news/nation/2026/12/19/powerball-winning-numbers-drawing-for-saturday-dec-19-2026-anyone-win-jackpot/93315752007/",
-          "title": "Powerball winning numbers for Saturday, Dec. 19. Check your tickets",
-          "publisher": "Bergen Record",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-freiburg-stuttgart-igor-matanovic-100.html",
+          "title": "SC Freiburg gegen VfB Stuttgart: Freiburg ist Favorit",
+          "publisher": "ZDFheute",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRosUnbGJ0XrdFnVdSmq0Ts1tpSz5L1uxKSOOtvR-UIahzIzCFb6XWNe0N6FUo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCz54OvoJj_KoyjrKTbemPMxE2DNxKwJyLmU4_irKnS2Qot6cPJ_o0NkmCk2o"
         }
       ]
     },
     {
-      "query": "albacete - r.c.d. mallorca",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T13:40:00Z",
+      "query": "week 15 fantasy rankings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T14:30:00Z",
       "related_news_urls": [
-        "https://www.ultimahora.es/deportes/real-mallorca/2026/12/20/2772349/ultimo-juicio-del-ano-carlos-belmonte-1.html",
-        "https://www.albacetebalompie.es/noticias/el-alba-quiere-cerrar-el-ano-con-una-sonrisa",
-        "https://as.com/futbol/segunda/abdon-prats-y-raillo-supervivientes-de-dos-destinos-opuestos-f202612-n/"
+        "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
+        "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineups-picks-start-sit-advice-week-15-2026/",
+        "https://www.footballguys.com/article/2026-in-and-out-week15"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW-hhouF-U5EiX7GWBR_KoiaWeMIhNTE-D5UCY0K29gAeJAoB_-1FLDTIcUjs",
-      "image_credit": "Ultima Hora",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLFJoLmAlHw-pZClXW7kxDflejOT5s5UcteqsU1SPofzGsftasUJIR4yO9Igo",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/20/2772349/ultimo-juicio-del-ano-carlos-belmonte-1.html",
-          "title": "Último juicio del año en el Carlos Belmonte",
-          "publisher": "Ultima Hora",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
+          "title": "Fantasy playbook: Week 15's lineup locks and projected scores for each game",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW-hhouF-U5EiX7GWBR_KoiaWeMIhNTE-D5UCY0K29gAeJAoB_-1FLDTIcUjs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLFJoLmAlHw-pZClXW7kxDflejOT5s5UcteqsU1SPofzGsftasUJIR4yO9Igo"
         },
         {
-          "url": "https://www.albacetebalompie.es/noticias/el-alba-quiere-cerrar-el-ano-con-una-sonrisa",
-          "title": "El Alba quiere cerrar el año con una sonrisa",
-          "publisher": "Albacete Balompie",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineups-picks-start-sit-advice-week-15-2026/",
+          "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_zK66HGvgXxmRNaE7QRLW3x9SFn5UvQkrgHfc7Kb9vfUPHT16lgqBVJZ2Q8w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvPOIM5pwUv0VDnfik-enHK9FLYFSU8lN2QmNdlbhFHmVGX8CT88ZAgwuLmIY"
         },
         {
-          "url": "https://as.com/futbol/segunda/abdon-prats-y-raillo-supervivientes-de-dos-destinos-opuestos-f202612-n/",
-          "title": "Abdón Prats y Raíllo, ‘supervivientes’ de dos destinos opuestos",
-          "publisher": "Diario AS",
+          "url": "https://www.footballguys.com/article/2026-in-and-out-week15",
+          "title": "In and Out: Week 15 Edition",
+          "publisher": "Footballguys",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6s-sZmXkmeccAxAPVIuGAwSr_6ZpX7Bk6i8rkaCr212pNacwHQvigqqwcECM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKedRnHD41Wzfzn12AVqcTKwyc15VScPVzvpdZ0mhoO4a21vXK3liPkq0eIPU"
+        }
+      ]
+    },
+    {
+      "query": "amy klobuchar",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T14:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/politics/2026-elections/texas-governor-results",
+        "https://www.nbcnews.com/politics/2026-elections/texas-senate-results",
+        "https://www.nbcnews.com/politics/2026-elections/alabama-governor-results"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XU5jIrVAcj-zfTkLJpfepnDAxKXsM7jGRiR7nG9IekPdI8hZe6c-rxDEh_E",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/politics/2026-elections/texas-governor-results",
+          "title": "Texas Governor Election 2026 Live Results: Gina Hinojosa Wins",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XU5jIrVAcj-zfTkLJpfepnDAxKXsM7jGRiR7nG9IekPdI8hZe6c-rxDEh_E"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/2026-elections/texas-senate-results",
+          "title": "Texas U.S. Senate Election 2026 Live Results: James Talarico Wins",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDTmHIPCAKXtfGc8wqP_KxwhQuQflhjU055qdLe8quNhvXwBhmzdUWT_e_6po"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/2026-elections/alabama-governor-results",
+          "title": "Alabama Governor Election 2026 Live Results: Tommy Tuberville Wins",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNFh9nwJHTRIaNUAz-G18lnC-s1vRidMUF0R8LRXAedp2HrrXGHo1Bdfs6xBg"
+        }
+      ]
+    },
+    {
+      "query": "celta de vigo - atlético madrid",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T14:20:00Z",
+      "related_news_urls": [
+        "https://www.marca.com/futbol/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-directo.html",
+        "https://www.si.com/es-us/celta-de-vigo-vs-atletico-de-madrid-previa-predicciones-y-alineaciones-20-12-2026",
+        "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265031/balaidos-sonrie-simeone-paso-record-historico.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-llQdQV5fQFtwXdHlscBa082UmnoFe94A60Puepg1UkX3-B200HWUJjC9pZI",
+      "image_credit": "MARCA",
+      "news": [
+        {
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-directo.html",
+          "title": "Celta - Atlético en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-llQdQV5fQFtwXdHlscBa082UmnoFe94A60Puepg1UkX3-B200HWUJjC9pZI"
+        },
+        {
+          "url": "https://www.si.com/es-us/celta-de-vigo-vs-atletico-de-madrid-previa-predicciones-y-alineaciones-20-12-2026",
+          "title": "Celta de Vigo vs Atlético de Madrid: previa, predicciones y alineaciones",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH-uKeO5BxWTvDSqUMjwZ9csFgQMYVykqnQMNaaVyzN98s20m98CFCkN394H0"
+        },
+        {
+          "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265031/balaidos-sonrie-simeone-paso-record-historico.html",
+          "title": "Balaídos sonríe a Simeone: a un paso de un récord histórico",
+          "publisher": "Mundo Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7UrJ6myMW3oJBMR77TUq89SPVBYA3gjALXiHmw_S7rAHzOWGfYgUpuSIJhEQ"
+        }
+      ]
+    },
+    {
+      "query": "kate william royal holiday card",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T14:20:00Z",
+      "related_news_urls": [
+        "https://people.com/kate-middleton-prince-william-reveal-christmas-card-with-6-rare-photos-of-kids-12382207",
+        "https://www.thetimes.com/uk/royal-family/article/kate-william-prince-princess-wales-christmas-card-fnhsb7ws6",
+        "https://www.vogue.com/article/the-wales-family-annual-christmas-card-2026-12-18"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHrDIcQ8bvYHr75Evg6bDYfZ4SMG8O04RM_1IF03hmJAY79ayGeCTzuhx6tWY",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/kate-middleton-prince-william-reveal-christmas-card-with-6-rare-photos-of-kids-12382207",
+          "title": "Kate Middleton and Prince William Reveal Christmas Card with 6 Rare Photos of George, Charlotte and Louis",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHrDIcQ8bvYHr75Evg6bDYfZ4SMG8O04RM_1IF03hmJAY79ayGeCTzuhx6tWY"
+        },
+        {
+          "url": "https://www.thetimes.com/uk/royal-family/article/kate-william-prince-princess-wales-christmas-card-fnhsb7ws6",
+          "title": "Prince and Princess of Wales release Christmas portraits",
+          "publisher": "The Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSySR6Aig05_uGywgKjfZ7SZYprlu7Gh3Fq794MGx9ldMIVHnQqKK9qhAgO3Z4"
+        },
+        {
+          "url": "https://www.vogue.com/article/the-wales-family-annual-christmas-card-2026-12-18",
+          "title": "Kate Middleton Marks a Year of Milestones With a Joyful Family Christmas Card",
+          "publisher": "Vogue",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8KH9kKy67GWLmTnws5W9PTXkCKinToYgnZFCcP2lKCVcO0IUSRxwy69JuCFw"
+        }
+      ]
+    },
+    {
+      "query": "martha stewart",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T14:20:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/video/martha-stewarts-recipes-for-some-holiday-favorites/",
+        "https://people.com/martha-stewart-enjoys-controversial-christmas-confections-fruitcake-eggnog-exclusive-12393054",
+        "https://www.fox.com/watch/clip/fmc-d0bgnwsxn12qp5d4/martha-stewart-plays-holiday-themed-marry-banish-kill"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQretYX-xlfPW2YTkG8SQ664XJFa_L79FwuZISbxb9NqeJnGYcgj5TjtVsPaj0",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/video/martha-stewarts-recipes-for-some-holiday-favorites/",
+          "title": "Martha Stewart's recipes for some holiday favorites",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQretYX-xlfPW2YTkG8SQ664XJFa_L79FwuZISbxb9NqeJnGYcgj5TjtVsPaj0"
+        },
+        {
+          "url": "https://people.com/martha-stewart-enjoys-controversial-christmas-confections-fruitcake-eggnog-exclusive-12393054",
+          "title": "Martha Stewart Enjoys Controversial Christmas Confections Fruitcake, Eggnog (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsuY84fZpViH85qf95qyfOIy22MW6Zdnz1CKmY89kBDtI8DJt_EYUB8Z4XNu0"
+        },
+        {
+          "url": "https://www.fox.com/watch/clip/fmc-d0bgnwsxn12qp5d4/martha-stewart-plays-holiday-themed-marry-banish-kill",
+          "title": "Watch Martha Stewart plays holiday-themed 'Marry, Banish, Kill' - TMZ",
+          "publisher": "FOX One",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_xTK4lVw45Kn3RTP5mxhcvH9vOUzutdxaquVn0X__PK7D3Yl6Ld91sKy58ag"
         }
       ]
     }
