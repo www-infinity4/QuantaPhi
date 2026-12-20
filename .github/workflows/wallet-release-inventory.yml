@@ -1,0 +1,112 @@
+name: Unified wallet release inventory
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inventory:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Inspect production release
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          account = os.environ["CF_ACCOUNT"]
+          token = os.environ["CF_TOKEN"]
+
+          base = (
+              "https://api.cloudflare.com/client/v4"
+              f"/accounts/{account}/workers/scripts/unified-wallet"
+          )
+
+          def read(path):
+              req = urllib.request.Request(
+                  base + path,
+                  headers={
+                      "Authorization": "Bearer " + token
+                  }
+              )
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  data = json.load(r)
+
+              if not data.get("success"):
+                  raise RuntimeError("Inventory request failed")
+
+              return data["result"]
+
+          settings = read("/settings")
+
+          print("===== COMPATIBILITY =====")
+          print("DATE:", settings.get("compatibility_date"))
+          print("FLAGS:", settings.get("compatibility_flags"))
+
+          expected = {
+              "DB": "d1",
+              "IDENTITY_DB": "d1",
+              "BOT_WORK_SECRET": "secret_text",
+              "WALLET_MASK_SECRET": "secret_text",
+              "RECOVERY_ACCESS_AUD": "plain_text",
+              "RECOVERY_ACCESS_ISSUER": "plain_text",
+              "RECOVERY_OWNER_ACCOUNT_ID": "plain_text",
+              "RECOVERY_OWNER_EMAIL": "plain_text"
+          }
+
+          actual = {
+              b["name"]: b["type"]
+              for b in settings.get("bindings", [])
+          }
+
+          print("===== BINDINGS =====")
+
+          for name, kind in sorted(actual.items()):
+              print(name, kind)
+
+          for name, kind in expected.items():
+              if actual.get(name) != kind:
+                  raise RuntimeError(
+                      "Missing or changed binding: " + name
+                  )
+
+          print("ALL REQUIRED BINDINGS VERIFIED")
+
+          print("===== CURRENT DEPLOYMENTS =====")
+
+          result = read("/deployments")
+
+          deployments = (
+              result.get("deployments", [])
+              if isinstance(result, dict)
+              else result
+          )
+
+          if not deployments:
+              raise RuntimeError("No rollback deployment found")
+
+          for d in deployments[:3]:
+              print(json.dumps({
+                  "deployment_id": d.get("id"),
+                  "created_on": d.get("created_on"),
+                  "versions": [
+                      {
+                          "version_id": v.get("version_id"),
+                          "percentage": v.get("percentage")
+                      }
+                      for v in d.get("versions", [])
+                  ]
+              }))
+
+          print("RELEASE INVENTORY COMPLETE")
+          print("READ ONLY: NO PRODUCTION CHANGES")
+          PY

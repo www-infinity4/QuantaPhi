@@ -1,5 +1,5 @@
 /* Public static shell only. Private work stays behind the existing Brain owner gate. */
-const types={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',mjs:'text/javascript; charset=utf-8',md:'text/markdown; charset=utf-8'};
+const types={json:'application/json; charset=utf-8',html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',mjs:'text/javascript; charset=utf-8',md:'text/markdown; charset=utf-8'};
 async function hashes(html,tag){
  const values=[];
  for(const match of html.matchAll(new RegExp('<'+tag+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+tag+'>','g'))){
