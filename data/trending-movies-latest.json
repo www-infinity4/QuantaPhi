@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-20T02:47:41.640950Z",
+  "checked_at": "2026-12-20T03:05:01.281965Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -36,22 +36,6 @@
       "trend_checked_at": "2026-12-20T02:47:21.574916Z",
       "trend_published_at": "2026-12-20T02:20:00Z",
       "approx_searches": "10000+"
-    },
-    {
-      "id": "uQguvJaG1B8",
-      "title": "Jumanji: Open World",
-      "video_id": "uQguvJaG1B8",
-      "video_title": "Jumanji: Open World Final Trailer (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-12-17T18:02:26Z",
-      "source_url": "https://www.youtube.com/watch?v=uQguvJaG1B8",
-      "poster": "https://i.ytimg.com/vi/uQguvJaG1B8/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "jumanji open world",
-      "trend_checked_at": "2026-12-20T02:47:21.574916Z",
-      "trend_published_at": "2026-12-20T02:20:00Z",
-      "approx_searches": "1000+"
     },
     {
       "id": "nnliYPIV8PY",
@@ -123,6 +107,18 @@
       "published_at": "2026-12-17T18:42:34Z",
       "source_url": "https://www.youtube.com/watch?v=gty4k0h06iY",
       "poster": "https://i.ytimg.com/vi/gty4k0h06iY/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "uQguvJaG1B8",
+      "title": "Jumanji: Open World",
+      "video_id": "uQguvJaG1B8",
+      "video_title": "Jumanji: Open World Final Trailer (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-17T18:02:26Z",
+      "source_url": "https://www.youtube.com/watch?v=uQguvJaG1B8",
+      "poster": "https://i.ytimg.com/vi/uQguvJaG1B8/hqdefault.jpg",
       "google_trending": false
     },
     {
