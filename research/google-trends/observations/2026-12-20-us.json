@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T10:30:54.399910Z",
+  "checked_at": "2026-12-20T11:01:06.551575Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "israel iran war",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T10:40:00Z",
+      "related_news_urls": [
+        "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+        "https://aa.com.tr/en/middle-east/iran-demands-compensation-from-5-arab-countries-over-alleged-role-in-attacks/4162080",
+        "https://timesofindia.indiatimes.com/videos/international/iran-wants-5-arab-nations-to-pay-for-helping-trump-netanyahu-wage-war-against-it/videoshow/136836302.cms"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZnaVcTAtzKL5gmbeEONpuNlOQxuW48uMrm1TPOMdGYAW_7hPkKV7qVuf4-O4",
+      "image_credit": "Al Jazeera",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+          "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZnaVcTAtzKL5gmbeEONpuNlOQxuW48uMrm1TPOMdGYAW_7hPkKV7qVuf4-O4"
+        },
+        {
+          "url": "https://aa.com.tr/en/middle-east/iran-demands-compensation-from-5-arab-countries-over-alleged-role-in-attacks/4162080",
+          "title": "Iran demands compensation from 5 Arab countries over alleged role in attacks",
+          "publisher": "Anadolu Ajansı",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR66Be_BiLe-AYFaI5MfbFIH8gcR2FMAlLv8qgz-AhXtytpZ4_HHZ416PKgyf8"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/videos/international/iran-wants-5-arab-nations-to-pay-for-helping-trump-netanyahu-wage-war-against-it/videoshow/136836302.cms",
+          "title": "Iran Wants 5 Arab Nations To Pay For Helping Trump & Netanyahu Wage War Against It",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPAfOrgSuWDK4UnvdYbFHD_LpxhhB0MnnhORCGmmJENoRZ9_g3gcUQYgyqOW0"
+        }
+      ]
+    },
     {
       "query": "upcoming marvel movies",
       "approx_searches": "100+",
@@ -77,13 +112,48 @@
       ]
     },
     {
+      "query": "bigg boss 20 winner",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T09:40:00Z",
+      "related_news_urls": [
+        "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/",
+        "https://www.ndtvprofit.com/entertainment/bigg-boss-20-grand-finale-date-time-finalists-voting-details-where-to-watch-online-streaming-jiohotstar-colors-tv-reality-show-12486803",
+        "https://www.news18.com/movies/television/bigg-boss-20-prize-money-how-much-will-the-winner-take-home-is-it-rs-50-lakh-ws-l-10475411.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbWd5WxhE57WI5z4b5yk7fi6w7ym2f6QTOhOkEYqAYTVr5lyXipXGadptYRpw",
+      "image_credit": "The Indian Express",
+      "news": [
+        {
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/",
+          "title": "Bigg Boss 20 Winner LIVE Updates: Qazi Touqeer, Scout OP, Yung DSA, Gullu, Arishfa fight for trophy; Salman Khan to announce winner tonight",
+          "publisher": "The Indian Express",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbWd5WxhE57WI5z4b5yk7fi6w7ym2f6QTOhOkEYqAYTVr5lyXipXGadptYRpw"
+        },
+        {
+          "url": "https://www.ndtvprofit.com/entertainment/bigg-boss-20-grand-finale-date-time-finalists-voting-details-where-to-watch-online-streaming-jiohotstar-colors-tv-reality-show-12486803",
+          "title": "Bigg Boss 20 Grand Finale: Finalists, Voting Details, When, Where To Watch — All You Need To Know",
+          "publisher": "NDTV Profit",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRemkPWbEafbpocUceKN2MGHUinLYQmkLhP-ALGiSVPKQf53UnG-6hqFsV8-3M"
+        },
+        {
+          "url": "https://www.news18.com/movies/television/bigg-boss-20-prize-money-how-much-will-the-winner-take-home-is-it-rs-50-lakh-ws-l-10475411.html",
+          "title": "Bigg Boss 20 Prize Money: How Much Will The Winner Take Home? Is It Rs 50 Lakh?",
+          "publisher": "News18",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCVMNxYsujVqJ782ItrRrgYbXJIsgHhA9OsbUgyfa3bIiuFk-L_yg0dnarMjM"
+        }
+      ]
+    },
+    {
       "query": "guardians of the galaxy",
       "approx_searches": "100+",
       "published_at": "2026-12-20T09:40:00Z",
       "related_news_urls": [
         "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
-        "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249",
-        "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/"
+        "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
+        "https://www.soapcentral.com/entertainment/avengers-doomsday-s-biggest-mystery-might-absence-marvel-s-powerful-cosmic-beings"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs",
       "image_credit": "The Direct",
@@ -96,18 +166,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs"
         },
         {
-          "url": "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249",
-          "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
-          "publisher": "Entertainment Weekly",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
+          "title": "Marvel Fans Aren’t Happy About One Major Avengers: Doomsday Omission",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdkDT3wU_Boog7ZTNCVTPnAS4g8LWiRyahoWZrkeL9HNciYECF9GQHAAGwpqA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmCBeWPE-2yim9rCvwn739h7TpH1Ov-jub4dFgoZTVXOIsfhChi_w3F0sEi44"
         },
         {
-          "url": "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/",
-          "title": "Every Major Marvel Character Missing From Avengers: Doomsday",
-          "publisher": "SlashFilm",
+          "url": "https://www.soapcentral.com/entertainment/avengers-doomsday-s-biggest-mystery-might-absence-marvel-s-powerful-cosmic-beings",
+          "title": "Avengers: Doomsday's biggest mystery might be the absence of Marvel's most powerful cosmic beings",
+          "publisher": "Soap Central",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQufnikRrCdiMxBIBkamA59cl0G0Y6H_Mq2t4DFW9FTCm9_TnOERK33hMvapNI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR17b0yZTPsKNkaKGnuJTFiX5rn1QMo8Qq7upvtUEaE3bo5ES7wJaZaItPGxNw"
         }
       ]
     },
@@ -117,8 +187,8 @@
       "published_at": "2026-12-20T09:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
-        "https://abc7.com/videoClip/20181133/",
-        "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/"
+        "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/",
+        "https://www.foxnews.com/outkick-sports/mlb-ditching-pride-themed-uniforms-caps-nothing-homophobic-matt-calkins"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrEJzvpF0Jfb3L7fFogXgeNHRMtqEofeP5HiUbOCIO-G3I8bECcka6_usiMjo",
       "image_credit": "ESPN",
@@ -131,24 +201,59 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrEJzvpF0Jfb3L7fFogXgeNHRMtqEofeP5HiUbOCIO-G3I8bECcka6_usiMjo"
         },
         {
-          "url": "https://abc7.com/videoClip/20181133/",
-          "title": "Dodgers, other MLB teams can no longer wear special Pride Night uniforms, commissioner's memo says",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx_jB4AxI-OP1sBJQ31GSX9jtIZh_qa-ob2tRbXr0QVctDCK8zcmS7CPSZGhU"
-        },
-        {
           "url": "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/",
           "title": "MLB tightens ban on uniform changes in response to Giants’ Pride Night controversy - The Athletic",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPWXRdWrDYn-UcSgMnPIacXVDOkjC22A_AZANKd9gmO8okwwycTetSCyd2Tz8"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/mlb-ditching-pride-themed-uniforms-caps-nothing-homophobic-matt-calkins",
+          "title": "MLB is ditching Pride-themed uniforms and caps — and there's nothing homophobic about it: Matt Calkins",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbJ8YfWsmkZhxfaDvpfT5NMGNnJo9b25SUEIR0ALr6VNDKtopPHSRaSuqfQCA"
+        }
+      ]
+    },
+    {
+      "query": "antti niemi",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T09:30:00Z",
+      "related_news_urls": [
+        "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+        "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
+        "https://yle.fi/a/74-20263342"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4",
+      "image_credit": "Kiekko-Vantaa",
+      "news": [
+        {
+          "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+          "title": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
+          "publisher": "Kiekko-Vantaa",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4"
+        },
+        {
+          "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
+          "title": "Antti Niemi on kuollut",
+          "publisher": "Iltalehti",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT11ooV0LcE7YK65-CVZaPWOJBEvJm-hAY_-j_Gji2xhdoJS3jiKUaHOQB5168"
+        },
+        {
+          "url": "https://yle.fi/a/74-20263342",
+          "title": "Stanley Cup -voittaja Antti Niemi, 43, on kuollut",
+          "publisher": "Yle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRihAcd26VUFcOCpYZ-RhpMyl2wUUR3jUiuKNOjrx89iUJKN7RE4qfxE7xpdaU"
         }
       ]
     },
     {
       "query": "angel",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-20T09:30:00Z",
       "related_news_urls": [
         "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall",
@@ -182,37 +287,37 @@
       ]
     },
     {
-      "query": "antti niemi hockey",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T09:20:00Z",
+      "query": "starship",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T09:30:00Z",
       "related_news_urls": [
-        "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
-        "https://www.is.fi/nhl/art-2000012492027.html",
-        "https://yle.fi/a/74-20263342"
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+        "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4",
-      "image_credit": "Kiekko-Vantaa",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc_bDI6O8qPlKY4V3WKmSutwSOQUEQkCZC1SXzsZr6g7UUpwDYgX7ISwv9Dzw",
+      "image_credit": "Space",
       "news": [
         {
-          "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
-          "title": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
-          "publisher": "Kiekko-Vantaa",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+          "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+          "publisher": "Space",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc_bDI6O8qPlKY4V3WKmSutwSOQUEQkCZC1SXzsZr6g7UUpwDYgX7ISwv9Dzw"
         },
         {
-          "url": "https://www.is.fi/nhl/art-2000012492027.html",
-          "title": "Antti Niemi on kuollut – seuralta tunteikas viesti",
-          "publisher": "Ilta-Sanomat",
+          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
+          "publisher": "Ars Technica",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSHR0CkT34jcJCHiJFOJMU9H6nN88ymzJ1x3XXgYjdueTrzgU5skGFETBdYdE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE"
         },
         {
-          "url": "https://yle.fi/a/74-20263342",
-          "title": "Stanley Cup -voittaja Antti Niemi, 43, on kuollut",
-          "publisher": "Yle",
+          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+          "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRihAcd26VUFcOCpYZ-RhpMyl2wUUR3jUiuKNOjrx89iUJKN7RE4qfxE7xpdaU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjJa4at7UmKDGDoX4UQY9Kj7MDhYK8CbM0-9HylM1oEn-cpcE1ukYhCY3C2qY"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "JustWatch",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQFMC0snpv3iTtoaFdHVPI93h2gWIgQzj4_BOGH66-J2nFAy_ZRhFFJlrVuBw"
-        }
-      ]
-    },
-    {
-      "query": "marvel",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T08:30:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
-        "https://www.imdb.com/news/ni66161431/?ref_=ttnw_art_perm",
-        "https://reactormag.com/kevin-feige-marvel-studios-mcu-homework-problem/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJf58UsPdxE4syRKFJuH8G38Js-15ek8dUwqI8JGpHGv0vniU2cn_VBXnE7ws",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
-          "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJf58UsPdxE4syRKFJuH8G38Js-15ek8dUwqI8JGpHGv0vniU2cn_VBXnE7ws"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66161431/?ref_=ttnw_art_perm",
-          "title": "Kevin Feige Admits The MCU’s Greatest Achievement Has Become Its Biggest Problem",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9xFR26uTlDH3yErIXB6zwlrF74Wt-LTUXqlwCi51WEUzu-qUTFqCrFkVGBfQ"
-        },
-        {
-          "url": "https://reactormag.com/kevin-feige-marvel-studios-mcu-homework-problem/",
-          "title": "Kevin Feige Admits Marvel Studios Helped Create the MCU’s Homework Problem",
-          "publisher": "reactormag.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTziP7XTZjNpRGFp9qRSM2a2r-Twg5NNXUX18p9lmKCCvAy20wVhKWlJggOt0E"
-        }
-      ]
-    },
-    {
-      "query": "harrison ford",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T08:30:00Z",
-      "related_news_urls": [
-        "https://adigitalboom.com/culture/harrison-ford-movies-and-tv-shows/",
-        "https://www.limapagi.id/en/harrison-ford-tv-career-shrinking-1923",
-        "https://stacker.com/stories/movies/harrison-fords-10-best-movies-ranked"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeMn06yH46-slY60Sztu4_CRkJIovbRkculOopWo6kEvMco0Fp1XdYVozBVbo",
-      "image_credit": "Digital Boom",
-      "news": [
-        {
-          "url": "https://adigitalboom.com/culture/harrison-ford-movies-and-tv-shows/",
-          "title": "Harrison Ford Movies and TV Shows: Shrinking to Star Wars",
-          "publisher": "Digital Boom",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeMn06yH46-slY60Sztu4_CRkJIovbRkculOopWo6kEvMco0Fp1XdYVozBVbo"
-        },
-        {
-          "url": "https://www.limapagi.id/en/harrison-ford-tv-career-shrinking-1923",
-          "title": "Harrison Ford Expands Television Career With Shrinking and 1923",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDUSCX9QgtwZNEELWpF4KyYH7K21SU2fw8ILHFQ61wWigRMKhvQrx5tVbF7QE"
-        },
-        {
-          "url": "https://stacker.com/stories/movies/harrison-fords-10-best-movies-ranked",
-          "title": "Harrison Ford's 10 Best Movies, Ranked",
-          "publisher": "Stacker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEePXdiuXei6ZpY-Fwh74YWyms_s27ROGsembEm4DNYTM9mfctsyOrJ4LTJRw"
-        }
-      ]
-    },
-    {
-      "query": "ted bundy",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T08:20:00Z",
-      "related_news_urls": [
-        "https://www.crimeandinvestigation.co.uk/articles/carole-ann-boone-ted-bundys-courtroom-marriage",
-        "https://peradaban.id/en/boone-bundy-courtroom-marriage",
-        "https://demokratis.co.id/en/carole-ann-boone-ted-bundy-marriage"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhfhWlxe95lyqb3z4GhV_6SXVblMfmB1I4x-U1-VdqL1r7-m13PcL5HPaZZ0w",
-      "image_credit": "Crime+Investigation UK",
-      "news": [
-        {
-          "url": "https://www.crimeandinvestigation.co.uk/articles/carole-ann-boone-ted-bundys-courtroom-marriage",
-          "title": "Carole Ann Boone: Ted Bundy's courtroom marriage",
-          "publisher": "Crime+Investigation UK",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhfhWlxe95lyqb3z4GhV_6SXVblMfmB1I4x-U1-VdqL1r7-m13PcL5HPaZZ0w"
-        },
-        {
-          "url": "https://peradaban.id/en/boone-bundy-courtroom-marriage",
-          "title": "Carole Ann Boone Married Ted Bundy During Murder Trial",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBz0KKY75mcqVpnZayCNm3bJGi9NJa7Pfo7-KH3h3tk7kW6mtN039uM-p9WEM"
-        },
-        {
-          "url": "https://demokratis.co.id/en/carole-ann-boone-ted-bundy-marriage",
-          "title": "Carole Ann Boone Married Ted Bundy During Murder Trial",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDdu3IldM-XjeOeoNwFcsxq-YQn-bGv-TcnOo9HVeDVzKcdXEPgvh6lPRL7ks"
         }
       ]
     }
