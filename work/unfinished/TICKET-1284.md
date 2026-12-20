@@ -85,3 +85,8 @@ See [ASTEROID-RADIO-SPACES.md](../../docs/ASTEROID-RADIO-SPACES.md).
 - State `blocked` / 🔵, scoped estimate 3 of 6 steps (50%): reproduction, source integration and focused Node tests completed; exact-head CI, independent review and production readback remain. Third documented X timeline source session; 1–2 further sessions estimated, dependent on CI and review. No coordinator lease claimed.
 - CodeQL timed out after reporting 13 findings only in unchanged main files; they are outside this repair and were not resolved here. No finding was reported in the changed X card files.
 - Blockers: workflow action required, independent review, signed-in X entitlement and separate in-page Spaces audio acceptance. No credit activation, spend, deployment or release claimed. Next action: obtain exact-head CI execution and inspect its results before independent review.
+
+
+### Codex reconciliation · PR #1716 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 64d50b0657 and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
