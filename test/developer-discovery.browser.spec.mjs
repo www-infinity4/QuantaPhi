@@ -5,9 +5,9 @@ test.use({viewport:{width:393,height:844},isMobile:true,hasTouch:true});
 test('Official Google resources and a review-only visitor idea card join the existing carousel',async({page})=>{
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  const section=page.locator('#developerCarousel');
- await expect(section.locator('.developer-card-choice')).toHaveCount(5);
+ await expect(section.locator('.developer-card-choice')).toHaveCount(6);
  await expect(section.locator('.devlib-category option')).toHaveCount(24);
- for(let i=0;i<5;i++)await section.getByRole('button',{name:'Next developer card'}).click();
+ for(let i=0;i<6;i++)await section.getByRole('button',{name:'Next developer card'}).click();
  await expect(section.locator('#developerCardNow')).toHaveText('Propose a site improvement');
  const card=section.locator('.developer-resource-slide');
  await expect(card.locator('.developer-cover-image')).toBeVisible();
