@@ -16,6 +16,7 @@ on:
       - 'bubbles-ai.js'
       - 'test/bubbles-iteration-credit.test.mjs'
       - 'test/brain-iteration-credit.test.mjs'
+      - 'test/work-wallet-assets.test.mjs'
       - 'test/wallet-production-credit.test.mjs'
       - 'test/bubbles-customer-outbox.test.cjs'
       - 'cloud-wallet-client.js'
@@ -41,3 +42,4 @@ jobs:
         run: |
           python3 -m unittest discover -s tools/wallet -p test_production_deploy.py -v
           bash -n tools/wallet/C13B0-WALLET-PRODUCTION.sh
+      - run: node --test test/work-wallet-assets.test.mjs
