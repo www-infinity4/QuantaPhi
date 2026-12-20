@@ -1,0 +1,16 @@
+{
+  "worker": "unified-wallet",
+  "rollback_version": "b7898d97-4f94-4cad-8a21-efe1beb5a94f",
+  "compatibility_date": "2026-10-10",
+  "compatibility_flags": [],
+  "modules": {
+    "bot-work-credit.mjs": "6cc0f6411d412223c0de4fd6e9f4cfb2ee246196106ee413c0dc635e844b0320",
+    "bubble-bit-credit.mjs": "de48eeb407e2d518c853e21e05ebabd07531be524c681318693f247f931aa305",
+    "device-color-graph.mjs": "5c28a67d3c834934da55ebb9e7f9df2e2b3302bc5e23ecae9c8c9e42dd88074f",
+    "device-number-core.mjs": "3adeb79807f85a6d8ade6452902120461ed9631479cbb5ae82a53b3dd6e37f08",
+    "value-privacy.mjs": "0866228f23f8e77af6b115ef8d81df0e3f627df668e443f424b055a1f266c09f",
+    "worker.js": "813869b5b3b1c0b4268a0e8cecab82d777a3ea717b7ff623c09c84c0b0ddf848"
+  },
+  "inherit_existing_bindings": true,
+  "activate_traffic": false
+}

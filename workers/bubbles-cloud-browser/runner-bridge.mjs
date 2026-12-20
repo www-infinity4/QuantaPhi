@@ -1,4 +1,6 @@
 // Short-lived GitHub identity transports messages; it never creates owner access.
+// The single pinned main-branch workflow may also run on a GitHub cron. Consent
+// is separately revalidated per call; a cron identity grants no owner session.
 const ISSUER='https://token.actions.githubusercontent.com';
 const AUDIENCE='bubbles-owner-message-bridge';
 const WORKFLOW='www-infinity4/Moltnook/.github/workflows/bubbles-owner-message.yml@refs/heads/main';
@@ -6,7 +8,7 @@ const decode=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c
 export function checkBridgeClaims(c,now=Date.now()/1000){
  if(c.iss!==ISSUER||c.aud!==AUDIENCE||c.repository!=='www-infinity4/Moltnook'||
   c.repository_id!=='1188306316'||c.workflow_ref!==WORKFLOW||c.ref!=='refs/heads/main'||
-  !['push','workflow_dispatch'].includes(c.event_name)||!/^\d{1,24}$/.test(c.run_id||'')||
+  !['push','workflow_dispatch','schedule'].includes(c.event_name)||!/^\d{1,24}$/.test(c.run_id||'')||
   !Number.isFinite(c.exp)||c.exp<=now||!Number.isFinite(c.nbf)||c.nbf>now+30||
   !Number.isFinite(c.iat)||c.iat>now+30||now-c.iat>600)throw Error('bridge_runner_identity_rejected');
  return c;
@@ -48,5 +50,8 @@ export async function runnerMessage({claims,body,db,store,now=Date.now()}){
   const allowed=['job_expired','unsupported_bridge_action','empty_message','bubbles_chat_not_ready','bubbles_did_not_return_a_confirmed_answer','bubbles_chat_request_failed','bubbles_reply_timeout','bubbles_chat_not_available'];
   failureCode=allowed.includes(result?.error)?result.error:'unclassified_bridge_failure';
  }
- return {ok:true,jobId:id,state:row?.status||'missing',expired:!!row&&row.expires_ms<=now,...(failureCode?{failureCode}:{})};
+ const observed=typeof store.consumerStatus==='function'?await store.consumerStatus():{state:'unavailable'};
+ const consumer={state:['ready','busy','stale','not_observed','approval_inactive'].includes(observed?.state)?observed.state:'unavailable',
+  ...(Number.isFinite(observed?.ageSeconds)?{ageSeconds:Math.max(0,Math.min(86400,Math.floor(observed.ageSeconds)))}:{})};
+ return {ok:true,jobId:id,state:row?.status||'missing',expired:!!row&&row.expires_ms<=now,consumer,...(failureCode?{failureCode}:{})};
 }

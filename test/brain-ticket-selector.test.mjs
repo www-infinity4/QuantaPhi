@@ -77,3 +77,93 @@ test('maximum age and look-ahead are bounded; malformed or absent created_at doe
  assert.equal(ticketAdmission(unknown,{now}).eligible,true);
  assert.equal(ticketAdmission(mk('OLD',{days:20}),{now,maximumAgeDays:Infinity}).reason,'background_ticket_aged_out');
 });
+
+test('immutable source edit path is a technical evidence blocker, never an owner permission request or runnable job',()=>{
+ const summary='Reader blocker: owner_input_required: The failure report does not specify which repository file triggered the “Edit must match immutable source exactly once” error. The exact path is required to locate the immutable-source violation.';
+ const job=mk('IW-20261028-DD1151EC',{days:1,status:'blocked',summary,jobId:'TASK-2'});
+ const snapshot=JSON.stringify(job);
+ assert.deepEqual(ticketAdmission(job,{now}),{eligible:false,reason:'technical_source_evidence_required',selected:false});
+ assert.equal(checkOwnerRunnerRequest(job.job,{now}).reason,'technical_source_evidence_required');
+ assert.equal(ticketAdmission(job,{now,requested:{ticketId:job.ticket.id,jobId:'TASK-2'}}).eligible,false);
+ assert.equal(JSON.stringify(job),snapshot,'diagnosis must not requeue or mutate blocked tickets');
+ const genuine=mk('SECURE',{status:'blocked',summary:summary+' Owner approval required for wallet access.'});
+ assert.equal(ticketAdmission(genuine,{now}).reason,'owner_decision_required');
+ assert.equal(checkOwnerRunnerRequest(genuine.job,{now}).reason,'owner_decision_required');
+});
+
+
+test('signed owner selection includes only same-ticket same-repository prerequisite closure of aged work',()=>{
+ const primary=mk('OLD',{days:30,jobId:'TASK-3'});
+ const predecessor=mk('OLD',{days:30,jobId:'TASK-2'});
+ const ancestor=mk('OLD',{days:30,jobId:'TASK-1'});
+ const unrelated=mk('OLD',{days:30,jobId:'TASK-4'});
+ const crossRepo=mk('OLD',{days:30,jobId:'TASK-5'});
+ primary.job.dependencies=['TASK-2','TASK-5'];
+ predecessor.job.dependencies=['TASK-1'];
+ ancestor.job.dependencies=[];
+ unrelated.job.dependencies=[];
+ crossRepo.job.repository='www-infinity4/Other';
+ const candidates=[primary,predecessor,ancestor,unrelated,crossRepo];
+ const snapshot=JSON.stringify(candidates);
+ const selected=filterActiveTickets(candidates,{now,requested:{ticketId:'OLD',jobId:'TASK-3'}});
+ assert.deepEqual(selected.allowed.map(x=>x.job.id),['TASK-3','TASK-2','TASK-1']);
+ assert.deepEqual(selected.deferred.map(x=>x.jobId),['TASK-4','TASK-5']);
+ assert.equal(JSON.stringify(candidates),snapshot,'selection cannot modify D1 tickets or grant a lease');
+});
+test('security-held prerequisite stays deferred even when an owner selects its dependent',()=>{
+ const primary=mk('OLD',{days:30,jobId:'TASK-2'});
+ const restricted=mk('OLD',{days:30,jobId:'TASK-1',status:'blocked',blocker:'security_hold'});
+ primary.job.dependencies=['TASK-1'];
+ const selected=filterActiveTickets([primary,restricted],{now,requested:{ticketId:'OLD',jobId:'TASK-2'}});
+ assert.deepEqual(selected.allowed.map(x=>x.job.id),['TASK-2']);
+ assert.deepEqual(selected.deferred.map(x=>x.reason),['owner_decision_required']);
+ assert.equal(checkOwnerRunnerRequest(primary.job,{now,deps:[restricted.job]}).reason,'dependency_pending');
+});
+
+test('selected old ticket and its prerequisites remain visible beyond the bounded candidate window',()=>{
+ const unrelated=Array.from({length:500},(_,i)=>mk('OTHER-'+i,{days:0}));
+ const primary=mk('SELECTED',{days:30,jobId:'TASK-3'});
+ const predecessor=mk('SELECTED',{days:30,jobId:'TASK-2'});
+ const ancestor=mk('SELECTED',{days:30,jobId:'TASK-1'});
+ primary.job.dependencies=['TASK-2'];
+ predecessor.job.dependencies=['TASK-1'];
+ ancestor.job.dependencies=[];
+ // The real claim sorts the selected stage first. Its old prerequisites
+ // still fall behind 500 unrelated stages unless selection precedes the cap.
+ const candidates=sortCandidates([...unrelated,primary,predecessor,ancestor],
+  {ticketId:'SELECTED',jobId:'TASK-3'});
+ const snapshot=JSON.stringify(candidates);
+ const selected=filterActiveTickets(candidates,{now,
+  requested:{ticketId:'SELECTED',jobId:'TASK-3'}});
+ assert.equal(selected.examined,500,'retain the existing hard scan budget');
+ assert.deepEqual(selected.allowed.filter(c=>c.ticket.id==='SELECTED').map(c=>c.job.id),
+  ['TASK-3','TASK-2','TASK-1']);
+ assert.equal(JSON.stringify(candidates),snapshot,'selection is not a ticket mutation');
+ assert.equal(checkOwnerRunnerRequest(primary.job,{now,deps:[predecessor.job]}).reason,'dependency_pending');
+ assert.equal(checkOwnerRunnerRequest(ancestor.job,{now,lease:{leaseUntil:now+1000}}).reason,'runner_lease_active');
+ assert.equal(checkOwnerRunnerRequest(ancestor.job,{now,lease:{leaseUntil:now-1}}).eligible,true);
+});
+
+test('ticket-only owner selection is retained inside a full candidate window',()=>{
+ const candidates=[...Array.from({length:500},(_,i)=>mk('OTHER-'+i,{days:0})),
+  mk('SELECTED',{days:30})];
+ const selected=filterActiveTickets(candidates,{now,requested:{ticketId:'SELECTED'}});
+ assert.equal(selected.examined,500);
+ assert.equal(selected.allowed[0].ticket.id,'SELECTED');
+ assert.equal(selected.allowed.length,500);
+});
+
+test('selected prerequisite prioritization never admits security-held or cross-repository work',()=>{
+ const primary=mk('SELECTED',{days:30,jobId:'TASK-3'});
+ const secure=mk('SELECTED',{days:30,jobId:'TASK-2',status:'blocked',blocker:'security_hold'});
+ const crossRepo=mk('SELECTED',{days:30,jobId:'TASK-1'});
+ crossRepo.job.repository='www-infinity4/Moltnook';
+ primary.job.dependencies=['TASK-2','TASK-1'];
+ const unrelated=Array.from({length:500},(_,i)=>mk('OTHER-'+i,{days:0}));
+ const selected=filterActiveTickets([primary,...unrelated,secure,crossRepo],{now,
+  requested:{ticketId:'SELECTED',jobId:'TASK-3'}});
+ assert.deepEqual(selected.allowed.filter(c=>c.ticket.id==='SELECTED').map(c=>c.job.id),['TASK-3']);
+ assert.deepEqual(selected.deferred.filter(c=>c.ticketId==='SELECTED'),
+  [{ticketId:'SELECTED',jobId:'TASK-2',reason:'owner_decision_required'}]);
+ assert.equal(checkOwnerRunnerRequest(primary.job,{now,deps:[secure.job,crossRepo.job]}).reason,'dependency_pending');
+});
