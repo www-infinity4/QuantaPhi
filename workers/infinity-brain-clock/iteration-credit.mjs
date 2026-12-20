@@ -8,10 +8,22 @@ const description=value=>{
  const text=String(value||'').replace(/[\u0000-\u001f\u007f]/g,' ').replace(/\s+/g,' ').trim();
  return /(?:gh[pousr]_|sk-[A-Za-z0-9]|\bsq_|\br[bd]_|private key|\b(?:password|secret|bearer|api.key)\b)/i.test(text)?'Private customer criteria (details retained in the owner conversation)':text.slice(0,380);
 };
-export async function captureBitContext(storage,env,{sessionId,query}={}){
+export async function captureBitContext(storage,env,{sessionId,query,walletToken,messageId,submittedAt}={}){
  if(env.BUBBLE_BITS_ENABLED!=='1'||!hex(env.WRITER_OWNER_HASH)||!id(sessionId)||typeof query!=='string'||!query.trim()||query.length>6000)return null;
- const now=Date.now(),record={id:'ctx_'+crypto.randomUUID().replaceAll('-',''),sessionId,ownerHash:env.WRITER_OWNER_HASH,
-  criteriaKey:await hash(query.trim()),goal:description(query),expiresAt:now+30*60*1000};
+ let recipient;
+ if(walletToken!==undefined){
+  if(typeof walletToken!=='string'||!/^sq_[A-Za-z0-9_-]{32,180}$/.test(walletToken)||!env.BOT_WALLET)return null;
+  try{
+   const response=await env.BOT_WALLET.fetch('https://wallet.internal/v1/wallet/identity',{headers:{Authorization:'Bearer '+walletToken},signal:AbortSignal.timeout(5000)});
+   const proof=await response.json();if(!response.ok||!proof.ok)return null;
+   recipient=proof.user;
+  }catch{return null}
+ }else{recipient=await storage.get('bot-work-recipient')}
+ if(typeof recipient?.userId==='string')recipient={id:recipient.userId};
+ if(typeof recipient?.id!=='string'||!recipient.id||recipient.id.length>200)return null;
+ const now=Date.now(),contextId=messageId?'ctx_'+(await hash(JSON.stringify([env.WRITER_OWNER_HASH,recipient.id,sessionId,messageId]))).slice(0,40):'ctx_'+crypto.randomUUID().replaceAll('-','');
+ const record={id:contextId,sessionId,ownerHash:env.WRITER_OWNER_HASH,messageId:messageId||null,
+  userId:recipient.id,criteriaKey:await hash(query.trim()),goal:description(query),expiresAt:Math.min(now,submittedAt||now)+30*60*1000};
  // Bound retention. Expired context cannot be renewed by replaying a proof.
  const index=await storage.get('bit-context-index')||[],keep=index.filter(x=>x.expiresAt>now).slice(-199);
  for(const old of index)if(!keep.some(x=>x.id===old.id))await storage.delete('bit-context:'+old.id);
@@ -21,9 +33,13 @@ export async function captureBitContext(storage,env,{sessionId,query}={}){
 }
 export async function resolveBitContext(storage,env,body){
  if(env.BUBBLE_BITS_ENABLED!=='1'||!id(body?.bitContext?.id)||!id(body.sessionId))return null;
- const ctx=await storage.get('bit-context:'+body.bitContext.id),recipient=await storage.get('bot-work-recipient');
- if(!ctx||ctx.ownerHash!==env.WRITER_OWNER_HASH||ctx.sessionId!==body.sessionId||ctx.criteriaKey!==body.bitContext.criteriaKey||ctx.expiresAt<=Date.now()||!(typeof recipient?.userId==='string'&&recipient.userId.length>0&&recipient.userId.length<=200))return null;
- return {...ctx,userId:recipient.userId};
+ const ctx=await storage.get('bit-context:'+body.bitContext.id);
+ if(!ctx||ctx.ownerHash!==env.WRITER_OWNER_HASH||ctx.sessionId!==body.sessionId||ctx.criteriaKey!==body.bitContext.criteriaKey||ctx.expiresAt<=Date.now()||!(typeof ctx.userId==='string'&&ctx.userId.length>0&&ctx.userId.length<=200))return null;
+ if(ctx.messageId&&body.submittedMessageId!==ctx.messageId)return null;
+ // Production contexts already reference a saved user turn. The execution
+ // request may add conversation context (for example, "continue that repair").
+ if(!ctx.messageId&&body.action==='assist'&&(typeof body.request!=='string'||await hash(body.request.trim())!==ctx.criteriaKey))return null;
+ return ctx;
 }
 export async function githubIteration(env,record,result,operation,index){
  if(!result?.ok||result.exists===false||!Number.isSafeInteger(index)||index<0||
@@ -47,18 +63,27 @@ export async function githubIteration(env,record,result,operation,index){
   tool=result.run?.status==='completed'&&result.run.conclusion==='success'?'github.workflow_checks':'github.read_repository';
  }
  if(!tool)return null;
- const receiptId='bb_'+await hash(JSON.stringify([env.WRITER_OWNER_HASH,record.requestId,tool,operation.repository,operation.path||null,result.commitSha||result.headSha||result.run?.headSha||result.sha||result.readme?.commitSha||null,result.run?.id||null,operation.query||null]));
+ const receiptId='bb_'+await hash(JSON.stringify([env.WRITER_OWNER_HASH,record.bitContext?.messageId||record.requestId,tool,operation.repository,operation.path||null,result.commitSha||result.headSha||result.run?.headSha||result.sha||result.readme?.commitSha||null,result.run?.id||null,operation.query||null]));
  const receipt={id:receiptId,tool,status:'complete'};
  const ctx=record.bitContext;
- if(!ctx||tool==='github.create_repository')return {receipt,bit:{status:'context_unavailable',amount:0}};
+ if(!ctx||!['github.read_file','github.read_repository','github.search','github.commit','github.workflow_checks'].includes(tool))return {receipt,bit:{status:'context_unavailable',amount:0}};
  const packet={version:1,source:'brain_direct_github_v1',asset:'BUBBLE_BIT',receiptId,userId:ctx.userId,
   sessionId:ctx.sessionId,criteriaKey:ctx.criteriaKey,contextId:ctx.id,tool,
   goal:ctx.goal,summary:tool+' completed for '+String(operation.repository||'GitHub'),
-  repository:operation.repository||null,requestId:record.requestId,
+  repository:operation.repository||null,requestId:ctx.messageId||record.requestId,
   sourceSha:result.commitSha||result.headSha||result.run?.headSha||result.sha||null,
   path:typeof operation.path==='string'?operation.path.slice(0,300):null,
   resultStatus:result.status||'source_read',reusePermission:'private'};
  return {receipt,credit:packet,bit:{status:'pending',amount:0,receiptId}};
+}
+
+// The public archive lookup cannot manufacture an earning context. Resolve an
+// immutable, previously saved USER message in the authenticated owner/session.
+export async function captureSubmittedBitContext(storage,env,body){
+ if(!env.WORK_DB||!id(body?.sessionId)||!/^[a-f0-9-]{36}$/i.test(body.submittedMessageId||'')||body.walletToken===undefined)return null;
+ const message=await env.WORK_DB.prepare("SELECT m.id,m.text,m.at FROM bubbles_session_messages s JOIN bubbles_messages m ON m.owner=s.owner AND m.id=s.message_id WHERE s.owner=?1 AND s.session_id=?2 AND m.id=?3 AND m.role='user'").bind(env.WRITER_OWNER_HASH,body.sessionId,body.submittedMessageId).first();
+ if(!message||!Number.isSafeInteger(message.at)||message.at<Date.now()-30*60*1000||message.at>Date.now()+60000)return null;
+ return captureBitContext(storage,env,{sessionId:body.sessionId,query:message.text,messageId:message.id,submittedAt:message.at,...(body.walletToken!==undefined?{walletToken:body.walletToken}:{})});
 }
 export async function deliverBitCredit(env,iteration){
  const pending={status:'pending',amount:0,receiptId:iteration?.receipt?.id};
@@ -69,23 +94,52 @@ export async function deliverBitCredit(env,iteration){
    body:JSON.stringify(iteration.credit),signal:AbortSignal.timeout(10000)});
   const proof=await r.json();
   if(!r.ok||!proof.ok||proof.asset!=='BUBBLE_BIT'||proof.receiptId!==iteration.receipt.id||proof.creditId!==iteration.receipt.id||proof.amount!==1)return pending;
-  return {status:'credited',asset:'BUBBLE_BIT',receiptId:proof.receiptId,creditId:proof.creditId,amount:1};
+  const bit={status:'credited',asset:'BUBBLE_BIT',receiptId:proof.receiptId,creditId:proof.creditId,amount:1};
+  if(iteration.credit.tool!=='github.commit')return bit;
+  const confirmed=proof.gitsPending!==true&&proof.gits?.ok===true&&proof.gits.asset==='GITS';
+  return confirmed?{...bit,gitsConfirmed:true}:{...bit,gitsPending:true};
  }catch{return pending}
 }
 
 // Per-receipt queue entries avoid a read/modify/write index race. The alarm
 // retries only saved credits, with a cooldown; it never reruns the source tool.
+// Preserve the strongest matching confirmation atomically.
+export async function retainBitProof(storage,id,candidate,fallback){
+ const key='bit-credit-proof:'+id;
+ const rank=p=>p?.status==='credited'&&
+  p.receiptId===id&&p.creditId===id&&p.amount===1
+  ?(p.gitsPending===true?1:2):0;
+ return storage.transaction(async tx=>{
+  const prior=await tx.get(key);
+  let best=prior;
+  for(const next of [fallback,candidate]){
+   if(rank(next)>rank(best))best=next;
+  }
+  if(rank(best)>0){
+   await tx.put(key,best);
+   return best;
+  }
+  return candidate;
+ });
+}
+
 export async function retryBitCredits(storage,env){
  if(env.BUBBLE_BITS_ENABLED!=='1')return;
  const queued=await storage.list({prefix:'bit-credit-retry:',limit:3});
  for(const [queueKey,next] of queued){
   if(next.retryAfter>Date.now())continue;
   const record=await storage.get(next.recordKey),item=record?.receipts?.find(x=>x.receipt?.id===next.receiptId);
-  if(!item?.bitCredit||item.bit?.status==='credited'){await storage.delete(queueKey);continue;}
-  const proof=await storage.get('bit-credit-proof:'+next.receiptId)||await deliverBitCredit(env,{receipt:item.receipt,credit:item.bitCredit});
-  if(proof.status==='credited'){
+  if(!item?.bitCredit||(item.bit?.status==='credited'&&item.bit.gitsPending!==true)){await storage.delete(queueKey);continue;}
+  const proofKey='bit-credit-proof:'+next.receiptId;
+  const cached=await storage.get(proofKey);
+  const complete=cached?.status==='credited'&&
+      cached.gitsPending!==true;
+  let proof=complete?cached:await deliverBitCredit(
+      env,{receipt:item.receipt,credit:item.bitCredit});
+  proof=await retainBitProof(
+   storage,next.receiptId,proof,item.bit);
+  if(proof.status==='credited'&&proof.gitsPending!==true){
    // A per-receipt proof cannot overwrite source steps appended concurrently.
-   await storage.put('bit-credit-proof:'+next.receiptId,proof);
    await storage.delete(queueKey);
   }else{
    // Rotate the key behind other queued receipts, so one failing destination

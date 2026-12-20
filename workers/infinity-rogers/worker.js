@@ -1,4 +1,15 @@
 const COLLAB_PATH='/v1/ai/collaborate';
+// Regenerable response cache only. Never touch usage, work, identity or receipts.
+async function pruneExpiredAiCache(db,{now=Date.now(),limit=16}={}){
+ if(!Number.isSafeInteger(now)||now<=86400000||!Number.isSafeInteger(limit)||limit<1||limit>250)
+  throw Error('ai_cache_retention_bounds_invalid');
+ const cutoff=now-86400000;
+ const result=await db.prepare('DELETE FROM ai_cache WHERE expires_at<=? AND cache_key IN (SELECT cache_key FROM ai_cache INDEXED BY idx_ai_cache_expires WHERE expires_at<=? ORDER BY expires_at LIMIT ?)')
+  .bind(cutoff,cutoff,limit).run();
+ const removed=result?.meta?.changes;
+ if(!Number.isSafeInteger(removed)||removed<0||removed>limit)throw Error('ai_cache_retention_unverified');
+ return {scope:'expired-ai-response-cache',removed,cutoff};
+}
 const ALLOWED_ORIGINS = new Set([
   "https://www-infinity4.github.io",
   "https://oracle-card-studio.pages.dev",
@@ -110,10 +121,62 @@ function taskFrom(body) {
   };
 }
 
+// Only the existing metered text routes opt in. No automatic provider failover.
+const WATSON_TEXT_MODELS=new Set(["@cf/meta/llama-3.1-8b-instruct-fast","@cf/openai/gpt-oss-20b","@cf/openai/gpt-oss-120b"]);
+async function watsonInference(env,model,options,send=fetch){
+  if(!WATSON_TEXT_MODELS.has(model))throw Error("watson_text_model_unsupported");
+  if(!/^[a-f0-9]{64}$/.test(env.WATSON_READER_KEY||""))throw Error("watson_reader_not_configured");
+  const r=await send("https://watson-intelligence.watsonkris611.workers.dev/v1/infer",{
+    method:"POST",headers:{Authorization:"Bearer "+env.WATSON_READER_KEY,"Content-Type":"application/json"},
+    body:JSON.stringify({model,options}),redirect:"error",signal:AbortSignal.timeout(90000)
+  });
+  if(!r.ok){
+    const e=Error("watson_reader_http_"+r.status);e.status=r.status;
+    if(r.status===429){
+      const retry=r.headers.get("Retry-After");
+      if(typeof retry==="string"&&retry.length<=80)e.retryAfter=retry;
+      // Only an allowlisted broker error is propagated, never its raw payload.
+      try{const body=await r.json();if(body?.error==="budget_unavailable")e.reason="application_budget_limited";}catch{}
+    }
+    throw e;
+  }
+  const j=await r.json();
+  if(j.ok!==true||j.provider!=="watson"||j.model!==model||!j.result)throw Error("watson_reader_invalid_result");
+  return j.result;
+}
+
+// Service binding only. Public chat has no access to BrainModels, owner keys,
+// wallet data, or the Rogers HTTP response cache.
+import { WorkerEntrypoint } from "cloudflare:workers";
+export class BubblesText extends WorkerEntrypoint {
+  async infer(model, options) {
+    if (this.env.WATSON_TEXT_PROVIDER !== "watson") return {status:503};
+    if (!WATSON_TEXT_MODELS.has(model) || !model.startsWith("@cf/openai/")) return {status:400};
+    try {
+      const result = await watsonInference(this.env, model, options);
+      return {status:200, result};
+    } catch (error) {
+      // RPC does not preserve custom Error properties across Worker boundaries.
+      if(error.status!==429)return {status:502};
+      return {status:429,
+        ...(error.reason==="application_budget_limited"?{reason:error.reason}:{}),
+        ...(typeof error.retryAfter==="string"?{retryAfter:error.retryAfter}:{})};
+    }
+  }
+}
+
+async function runWatsonText(env,model,system,task,maxTokens,send=fetch){
+  const options={messages:[{role:"system",content:system},{role:"user",content:task}],max_tokens:maxTokens};
+  if(model===CARD_MANAGER_MODEL){options.reasoning_effort="low";options.temperature=.2;}
+  const output=extractWorkersAI(await watsonInference(env,model,options,send));
+  if(!output)throw Error("empty_watson_response");
+  return output;
+}
 async function runGatewayModel(env, system, task, maxOutputTokens = 1400, model = "") {
   const selectedModel=model||env.CF_AI_MODEL||DEFAULT_CF_MODEL;
   return {
-    output: await workersAI(env, system, task, maxOutputTokens, selectedModel),
+    output: env.WATSON_TEXT_PROVIDER==="watson" ? await runWatsonText(env,selectedModel,system,task,maxOutputTokens) : await workersAI(env, system, task, maxOutputTokens, selectedModel),
+    inferenceAccount:env.WATSON_TEXT_PROVIDER==="watson"?"watson":"original",
     provider: "cloudflare-workers-ai",
     model: selectedModel,
   };
@@ -134,11 +197,12 @@ async function runGPT(request, env, body) {
       output_text: result.output,
       answer: result.output,
       provider: result.provider,
+      inferenceAccount: result.inferenceAccount,
       assistant: "rogers",
       model: result.model,
     });
   } catch (error) {
-    return json(request, { ok: false, error: String(error?.message || error) }, 502);
+    return json(request, { ok: false, error: String(error?.message || error) }, error?.status===429?429:502);
   }
 }
 
@@ -175,11 +239,12 @@ async function runReason(request, env, body) {
       output_text: result.output,
       answer: result.output,
       provider: result.provider,
+      inferenceAccount: result.inferenceAccount,
       assistant: "cosmo",
       model: result.model,
     });
   } catch (error) {
-    return json(request, { ok: false, error: String(error?.message || error) }, 502);
+    return json(request, { ok: false, error: String(error?.message || error) }, error?.status===429?429:502);
   }
 }
 
@@ -820,8 +885,12 @@ async function runMetered(request,env,body,mode){
  const userId=await aiUser(request,body),state=await usageState(env,userId),promptTokens=tokenEstimate(raw+JSON.stringify(body?.context||{}));
  // Every Reads & Realms/Asteroid request must reach the model, not a ten-minute cached story.
  const freshStory=body?.context?.task==="infinite-book-deep-story";
- const key=freshStory?"":await cacheKey(mode+"|"+raw+"|"+JSON.stringify(body?.context||{}));
+ const key=freshStory?"":await cacheKey((env.WATSON_TEXT_PROVIDER==="watson"?"watson-v1|"+userId+"|":"")+mode+"|"+raw+"|"+JSON.stringify(body?.context||{}));
  if(key&&env.METER_DB){
+  // One bounded indexed pass on this existing request, including cache hits.
+  // Cleanup failure must not suppress a usable cached answer or run a model
+  // again. No new timer, worker, database, quota grant or owner sign-in.
+  try{await pruneExpiredAiCache(env.METER_DB)}catch{console.warn('ai_cache_retention_deferred');}
   try{
    const cached=await env.METER_DB.prepare("SELECT response_json FROM ai_cache WHERE cache_key=?1 AND expires_at>?2").bind(key,Date.now()).first();
    if(cached){const data=JSON.parse(cached.response_json);return json(request,{...data,cached:true,meter:{...state,userId}});}
@@ -888,7 +957,14 @@ export default {
          const result=await handleGeminiCard(request,env);
          return new Response(result.body,{status:result.status,headers:{...headers(request)}});
        }
-       if(url.pathname===COLLAB_PATH){
+       if(url.pathname === '/v1/claude/steward'){
+        const {handleSteward}=await import('./claude-steward.mjs');
+        const result=await handleSteward(request,env);
+        // Preserve the original Response status/body while adding first-party CORS.
+        for(const [key,value] of Object.entries(headers(request)))result.headers.set(key,value);
+        return result;
+      }
+      if(url.pathname===COLLAB_PATH){
         const {handleCollaboration}=await import('./ai-collaboration.mjs');
         const result=await handleCollaboration(request,env);
         return new Response(result.body,{status:result.status,headers:{...headers(request)}});

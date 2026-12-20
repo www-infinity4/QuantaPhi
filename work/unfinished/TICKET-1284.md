@@ -54,6 +54,20 @@ This scoped work continues the user's requested Twitter/X Spaces card. Account X
 - Independent implementation of full user-authorized X OAuth/post/feed in #1284; only this Spaces slice is built here.
 - Separate exact-head CI, review, merge, deploy, independent readback and issue update.
 
+## Host collection extension — ASTEROID RADIO (2026-11-18)
+
+Owner request: https://x.com/A5T3R0lD/status/2123131588548387160 — an ASTEROID RADIO X post, **not** an original Space replay URL. Resolved provider-host identity from publicly indexed @A5T3R0lD profile and independent public host archive. Avoid mixing the Asteroid *story* search module with this X broadcaster.
+
+- Branch: `feat/asteroid-radio-media-star-20261118`, base main; existing issue #1284 reused, no X OAuth or payment changes.
+- Files staged: `asteroid-spaces-radio.mjs`/CSS, `asteroid-spaces-model.mjs`, `asteroid-spaces-index.json`, homepage + Oracle deck + Bubbles card registrations, shared D1 Worker public curator endpoint and opt-in idempotent seed SQL migration, regression tests and focused workflow.
+- One original X Space ID sourced in archive (`1pKdRbWZgVRJW`, 2026-03-25); audio/playability **not verified**. Third-party archives are **discovery sources**, not permission to copy recordings or claim every broadcast.
+- 2026-11-18 checkpoint state: `implementing` / 🟡; estimated **55% of this host-card source slice** (source code + tests authored; CI, independent review, merge, D1 migration, deployment, Android replay readback and full archive expansion remain). This does not revise the previous 35% estimate for the whole #1284 X OAuth/composer/live-spaces program.
+- Sessions spent on this extension: 1. Remaining estimate: unknown; live playback/provider completeness external blockers.
+- Session test receipt: tests authored and workflow updated, **not yet confirmed passing**. No claim that D1, Workers, Android or live recording changed.
+- Next executable action: open PR at branch head, inspect exact-head CI and independent review, fix failing source tests; guarded merge only when eligible, then separately authorize Cloudflare migration/release and real Android readback.
+
+See [ASTEROID-RADIO-SPACES.md](../../docs/ASTEROID-RADIO-SPACES.md).
+
 ## November 7, 2026 · Owner-shared Fred post and verified lifecycle contract
 
 - **Canonical user source:** https://x.com/dotkrueger/status/2119202415702605899 (X post, not independently verified as live Space or tied to a specific Space ID).
@@ -64,3 +78,8 @@ This scoped work continues the user's requested Twitter/X Spaces card. Account X
 - **Not yet built:** authenticated, permitted X post→Space ID resolution, reliable ended-state source, server-side import to Fred's original Media Star episode library, live promotion expiry, D1 persistence and provider playback proof. A search returning no live results or a blocked X link must **not** be treated as verified end or deletion.
 - **Cost boundary:** no trial, purchased research feed, auto-recharge, wallet debit, royalty or paid X API activation. Original Fred payment/receipt work in #1820 is independent.
 - **Next:** exact-head CI, independent review, metadata provider permissions and a narrow backend import route; test live→ended→archive on genuine provider receipts before deployment.
+
+
+### Codex reconciliation · PR #1823 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with fa6b620995 and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
