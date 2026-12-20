@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-20T00:01:27.741268Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "ridley scott",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T23:40:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/man-in-the-high-castle-ridley-scott-perfect-sci-fi-series/",
+        "https://www.cbr.com/tom-hardy-taboo-gothic-masterpiece/",
+        "https://movieweb.com/taboo-scott-hardy-stream-apple-december-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGjK3AUPCbKmX2Iy4asTWLXX5_JIZfLtLfovJyoTRtJx6Nu5VP-7dsJh5aAQM",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/man-in-the-high-castle-ridley-scott-perfect-sci-fi-series/",
+          "title": "All 40 Episodes Of Ridley Scott's 10/10 Sci-Fi Series Are Perfect From Start To Finish",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGjK3AUPCbKmX2Iy4asTWLXX5_JIZfLtLfovJyoTRtJx6Nu5VP-7dsJh5aAQM"
+        },
+        {
+          "url": "https://www.cbr.com/tom-hardy-taboo-gothic-masterpiece/",
+          "title": "Tom Hardy's 8-Episode Thriller From the Creator of Peaky Blinders Is a Gothic Masterpiece",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0tXlF4asbwMTRMeJ73ZjwhQPsM4v0Cer5S8KYEGmH1iVJD0-PyLbuTgHGQ3I"
+        },
+        {
+          "url": "https://movieweb.com/taboo-scott-hardy-stream-apple-december-2026/",
+          "title": "Tom Hardy & Ridley Scott's Addictive 8-Episode Thriller Refuses to Back Down on Streaming",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFafED8PkOrHdrpJXVNXVNDUS2tQBaUkc1JXnDqbFxRh8UhtNRHU7rdWF80Tg"
+        }
+      ]
+    },
+    {
+      "query": "xavier vs marquette",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T23:40:00Z",
+      "related_news_urls": [
+        "https://www.anonymouseagle.com/marquette-mens-basketball/41672/golden-eagles-big-east-game-preview-xavier-musketeers-nwoko-borovicanin",
+        "https://247sports.com/college/xavier/article/xavier-musketeers-vs-marquette-golden-eagles-how-to-watch-college-basketball-preview-pregame-scouting-report-prediction-spread-294586687/",
+        "https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-marquette-golden-eagles-prediction-pick-odds-college-basketball-saturday-december-19"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBoae5A8yV2IYdgrxHz6WC7wO8qUvI-sT7f3oH5kzZw_L2yO39-yPDA9SeCpU",
+      "image_credit": "Anonymous Eagle",
+      "news": [
+        {
+          "url": "https://www.anonymouseagle.com/marquette-mens-basketball/41672/golden-eagles-big-east-game-preview-xavier-musketeers-nwoko-borovicanin",
+          "title": "Marquette Men’s Basketball Big East Preview Primer: vs Xavier",
+          "publisher": "Anonymous Eagle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBoae5A8yV2IYdgrxHz6WC7wO8qUvI-sT7f3oH5kzZw_L2yO39-yPDA9SeCpU"
+        },
+        {
+          "url": "https://247sports.com/college/xavier/article/xavier-musketeers-vs-marquette-golden-eagles-how-to-watch-college-basketball-preview-pregame-scouting-report-prediction-spread-294586687/",
+          "title": "The Matchups: Xavier vs Marquette",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-VkWOUkI4iYfWQFzCoqN3IadRKj62xTqh5oV4PcAP_oGq05D6vofMMHBUhkU"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-marquette-golden-eagles-prediction-pick-odds-college-basketball-saturday-december-19",
+          "title": "Xavier vs Marquette Predictions, Time, Odds: College Basketball Picks for Saturday",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd2c1LlBs7t3WVXVQ3WA4OXxYgMOj14-W_ChW_ppwS2m5ydNW8tIqtl_p-FlQ"
+        }
+      ]
+    },
+    {
+      "query": "coby white",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T23:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/nba-guard-turned-local-arena-174500549.html",
+        "https://www.fodmapeveryday.com/panthers-star-taylor-moton-hosted-30-charlotte-families-for-lights-and-games-through-his-72-fund-then-announced-each-family-was-getting-1250-a-combined-37500-in-cash/",
+        "https://www.wbtv.com/2026/12/18/morning-3-panthers-hornets-players-give-away-thousands-toys-christmas-other-news/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI6cDKcYqEsJDuUDHRVDRPPUPO-SRfvsxX0VbVqUwwTtwq2DPzeesJpBzgSaE",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/nba-guard-turned-local-arena-174500549.html",
+          "title": "This NBA Guard Turned a Local Arena Into a Holiday Shopping Spree for Families",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI6cDKcYqEsJDuUDHRVDRPPUPO-SRfvsxX0VbVqUwwTtwq2DPzeesJpBzgSaE"
+        },
+        {
+          "url": "https://www.fodmapeveryday.com/panthers-star-taylor-moton-hosted-30-charlotte-families-for-lights-and-games-through-his-72-fund-then-announced-each-family-was-getting-1250-a-combined-37500-in-cash/",
+          "title": "Panthers Star Taylor Moton Hosted 30 Charlotte Families for Lights and Games Through His 72 Fund, Then Announced Each Family Was Getting $1,250, a Combined $37,500 in Cash",
+          "publisher": "FODMAP Everyday",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGhUKLHQLYJFND-519_3LRbQQqoPFCqOUzsEAT9Dhti1zHu5d6WY_9LTAR-Aw"
+        },
+        {
+          "url": "https://www.wbtv.com/2026/12/18/morning-3-panthers-hornets-players-give-away-thousands-toys-christmas-other-news/",
+          "title": "Morning 3: Panthers, Hornets players give away thousands of toys for Christmas -- and other news",
+          "publisher": "WBTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAWUflfgXpZQI-qzymJiHbB0O3pZz7W7P4xc5Zu_tswP07YvZPsGmkT_JAPag"
+        }
+      ]
+    },
+    {
+      "query": "texas tech vs miami fl",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-19T23:30:00Z",
+      "related_news_urls": [
+        "https://collegefootballplayoff.com/sports/2026/12/12/R1-ttu-at-mia",
+        "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318617540.html",
+        "https://theacc.com/news/2026/12/16/football-cfp-bowl-season-kicks-off-saturday-for-the-acc.aspx"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlecyv2Xe3VRpAOjtQON8O9JZOLZLTNBnYKT_S21fqvRBZfDJ0ZqJ6ajd1fAE",
+      "image_credit": "College Football Playoff",
+      "news": [
+        {
+          "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-ttu-at-mia",
+          "title": "CFP First Round Preview: No. 10 Texas Tech at No. 7 Miami",
+          "publisher": "College Football Playoff",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlecyv2Xe3VRpAOjtQON8O9JZOLZLTNBnYKT_S21fqvRBZfDJ0ZqJ6ajd1fAE"
+        },
+        {
+          "url": "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318617540.html",
+          "title": "College Football Playoff live updates: No. 7 Miami Hurricanes vs. No. 10 Texas Tech",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRlkpF-P5Ml6B6aRdV2E88PgX9_HBjHdrTZXwN_md5K-CYR1CBWaupgCZ5S6I"
+        },
+        {
+          "url": "https://theacc.com/news/2026/12/16/football-cfp-bowl-season-kicks-off-saturday-for-the-acc.aspx",
+          "title": "CFP, Bowl Season Kicks Off Saturday for the ACC",
+          "publisher": "Atlantic Coast Conference",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI5YsvyAY6GfgGs-pdmylKVdgRbWXwZptnIODi81a6bFtBfIqiCWpU0EWfW8g"
+        }
+      ]
+    },
+    {
+      "query": "arkansas vs arizona",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T23:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/arkansas/article/how-to-watch-arkansas-arizona-basketball-channel-stream-game-time-294593863/",
+        "https://www.azdesertswarm.com/basketball/87187/arizona-wildcats-mens-basketball-preview-arkansas-razorbacks-tommy-lloyd-rj-godfrey-ivan-kharchenkov-2026",
+        "https://www.wholehogsports.com/news/2026/dec/18/arkansas-basketball-to-face-arizona-in-rematch-of-last-seasons-ncaa-tournament-sweet-16/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYtO65w_daWKRuTSVVU9e_H1Ej9UvcS2GcVXVDeQu2WdSrsTu5fyAKIF3iVMM",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/arkansas/article/how-to-watch-arkansas-arizona-basketball-channel-stream-game-time-294593863/",
+          "title": "How to watch Arkansas vs. No. 11 Arizona, channel, stream, game time",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYtO65w_daWKRuTSVVU9e_H1Ej9UvcS2GcVXVDeQu2WdSrsTu5fyAKIF3iVMM"
+        },
+        {
+          "url": "https://www.azdesertswarm.com/basketball/87187/arizona-wildcats-mens-basketball-preview-arkansas-razorbacks-tommy-lloyd-rj-godfrey-ivan-kharchenkov-2026",
+          "title": "What to watch for when Arizona men’s basketball faces Arkansas in Phoenix",
+          "publisher": "Arizona Desert Swarm",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxTfxilxINiQVim762CrV4nBQlwE9GNjd8zO7yx2skERwsPlE-YCl0bFYwOQY"
+        },
+        {
+          "url": "https://www.wholehogsports.com/news/2026/dec/18/arkansas-basketball-to-face-arizona-in-rematch-of-last-seasons-ncaa-tournament-sweet-16/",
+          "title": "Arkansas basketball to face Arizona in rematch of last season's NCAA Tournament Sweet 16",
+          "publisher": "Whole Hog Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNx3_Qj8z_6uybjoNOsnSo6S5OdNow0e6aedntIQm6igWcSC997HN-k6Ai4a8"
+        }
+      ]
+    },
+    {
+      "query": "cooper kupp",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-19T23:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14",
+        "https://sports.yahoo.com/nfl/articles/seahawks-superstar-wr-top-five-210614291.html",
+        "https://www.usatoday.com/story/sports/nfl/seahawks/2026/12/19/nfl-receiving-record-jaxon-smith-njigba-calvin-johnson/93259459007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx6MrPrbZLpP0nOGJLKryTFzUChnB2zaO7HjY7YY8sid-lfV0tUP1uJcLodDU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14",
+          "title": "Sizing up Jaxon Smith-Njigba: Best WR season in NFL history? Receiving record?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx6MrPrbZLpP0nOGJLKryTFzUChnB2zaO7HjY7YY8sid-lfV0tUP1uJcLodDU"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/seahawks-superstar-wr-top-five-210614291.html",
+          "title": "Seahawks superstar WR top five on Bleacher Report's MVP rankings",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPWDsCaOuQriI4spHEOfW4yT4r29bwSglh_ztdRYJbYyd67cTmjydgP9gafUA"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/seahawks/2026/12/19/nfl-receiving-record-jaxon-smith-njigba-calvin-johnson/93259459007/",
+          "title": "Jaxon Smith-Njigba on pace to break Calvin Johnson's NFL receiving record",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0FA4meZ9ZjFwATgfcDE2g8OyPytwKEt-REdl5FZAlUt77F_KkNMd8KCXvh3s"
+        }
+      ]
+    },
+    {
+      "query": "supreme court of the united states",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-19T23:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+        "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+        "https://www.thedailybeast.com/supreme-courts-secret-battle-with-trump-goons-exposed-in-shock-leak"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuaqtFXhQCLHJZKNnD8P-iEOjRvWeQesDrNFOquPdCioGcpJbShu9xlXyMRFQ",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+          "title": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuaqtFXhQCLHJZKNnD8P-iEOjRvWeQesDrNFOquPdCioGcpJbShu9xlXyMRFQ"
+        },
+        {
+          "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+          "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_2ccUoGjXKjhXMOEf2VTPDcvs3L00LFnycbc1XkTimK2DD0KVv2qHELjQCQw"
+        },
+        {
+          "url": "https://www.thedailybeast.com/supreme-courts-secret-battle-with-trump-goons-exposed-in-shock-leak",
+          "title": "Supreme Court’s Secret Battle With Trump Goons Exposed in Shock Leak",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdZdz7y06JJB27PZ4Wv_dZopMw1ZmOiLfyKec7i_hmDxuV6VRZVzUcUqEQnwM"
+        }
+      ]
+    },
+    {
+      "query": "nascar",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T23:30:00Z",
+      "related_news_urls": [
+        "https://www.wral.com/news/state/one-year-after-greg-biffle-death-niece-continues-legacy-of-giving-december-2026/",
+        "https://wlos.com/news/local/greg-biffle-nascar-donations-fund-helene-north-carolina-western-legacy-impact-family-community",
+        "https://www.wbtv.com/2026/12/18/1-year-later-ex-nascar-driver-greg-biffle-6-others-killed-fiery-north-carolina-plane-crash/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ok3BhyGPOXnke4o1n68m762jiHx7jJwE16-ui_E17surDwI30xfm3vzbY_M",
+      "image_credit": "WRAL",
+      "news": [
+        {
+          "url": "https://www.wral.com/news/state/one-year-after-greg-biffle-death-niece-continues-legacy-of-giving-december-2026/",
+          "title": "One year after Greg Biffle's death, his niece continues his legacy of giving",
+          "publisher": "WRAL",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ok3BhyGPOXnke4o1n68m762jiHx7jJwE16-ui_E17surDwI30xfm3vzbY_M"
+        },
+        {
+          "url": "https://wlos.com/news/local/greg-biffle-nascar-donations-fund-helene-north-carolina-western-legacy-impact-family-community",
+          "title": "NASCAR legend Greg Biffle’s generous legacy endures 1 year after fatal plane crash",
+          "publisher": "WLOS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbe45X9MOmNYfS3puhYA43n6UjveTu4LpPoy8Y2xOUTVPj7riv_6UiioNyFoY"
+        },
+        {
+          "url": "https://www.wbtv.com/2026/12/18/1-year-later-ex-nascar-driver-greg-biffle-6-others-killed-fiery-north-carolina-plane-crash/",
+          "title": "1 year later: Ex-NASCAR driver Greg Biffle, 6 others killed in fiery North Carolina plane crash",
+          "publisher": "WBTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf5j-plZlPw-xuOkLZrkhhUDrZUdRKFDKVvrsANrR1sbuAtR8a8BFW1c3G63Y"
+        }
+      ]
+    },
+    {
+      "query": "st. louis cardinals",
+      "approx_searches": "200+",
+      "published_at": "2026-12-19T23:30:00Z",
+      "related_news_urls": [
+        "https://www.vivaelbirdos.com/st-louis-cardinals-analysis/77534/top-50-st-louis-cardinals-of-all-time-41-orlando-cepeda",
+        "https://www.wtyefm.com/2026/12/18/top-50-st-louis-cardinals-of-all-time-41-orlando-cepeda/",
+        "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAOhGo6vqjpxDqBnManA02BeNDRjC3-iDQOxKzvt8DI-sZMMRN4_iHeFX_LEs",
+      "image_credit": "Viva El Birdos",
+      "news": [
+        {
+          "url": "https://www.vivaelbirdos.com/st-louis-cardinals-analysis/77534/top-50-st-louis-cardinals-of-all-time-41-orlando-cepeda",
+          "title": "Top 50 St. Louis Cardinals of All Time: #41 Orlando Cepeda",
+          "publisher": "Viva El Birdos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAOhGo6vqjpxDqBnManA02BeNDRjC3-iDQOxKzvt8DI-sZMMRN4_iHeFX_LEs"
+        },
+        {
+          "url": "https://www.wtyefm.com/2026/12/18/top-50-st-louis-cardinals-of-all-time-41-orlando-cepeda/",
+          "title": "Top 50 St. Louis Cardinals of All Time: #41 Orlando Cepeda",
+          "publisher": "www.wtyefm.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwp_YAhKRNU4olwi82fSbYlmtbDDuFkyQN7qvJ_87hp8m6_tAJkyd4GO2uH5o"
+        },
+        {
+          "url": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand",
+          "title": "MLB lockout news: Updates on where CBA negotiations stand",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCj8kFyko23dXBJEh3Gt7GBq4NPFlwhB3IV8yzsIOUX6inPR9RscJEoBnlKWY"
+        }
+      ]
+    },
+    {
+      "query": "texas tech football",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-19T23:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+        "https://www.washingtonpost.com/sports/2026/12/19/college-football-playoffs-havent-started-are-already-cynical-mess/",
+        "https://apnews.com/article/cfp-texas-tech-thomas-castellanos-ee43bd78fc2faa09eb441fd3023cc48a"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+          "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk6XXP8iMC0cl8JZTY_nEdNnEtJSBZQKhd5E14bVtz2SERHicXapplyI6VPXs"
+        },
+        {
+          "url": "https://www.washingtonpost.com/sports/2026/12/19/college-football-playoffs-havent-started-are-already-cynical-mess/",
+          "title": "Column | Billionaires! Injunctions! Threats! Welcome to the College Football Playoff.",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqT-t48RgZQtBqzqKIohujDV8E6FrTkmEmfgf0-zXaq9Jlq3AvtRRIu9fhToE"
+        },
+        {
+          "url": "https://apnews.com/article/cfp-texas-tech-thomas-castellanos-ee43bd78fc2faa09eb441fd3023cc48a",
+          "title": "A long, strange week for Texas Tech QB Thomas Castellanos leads him to Miami for CFP game",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAQTmKeGWk6AGFBloznHKbK7yXQWppfNMjYF-gox_yN0hjLdQ4fp2vjEdIoy8"
+        }
+      ]
+    }
+  ]
+}
