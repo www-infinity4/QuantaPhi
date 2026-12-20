@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T11:01:06.551575Z",
+  "checked_at": "2026-12-20T11:30:42.604725Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "retirement",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T11:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+        "https://www.kiplinger.com/retirement/retirement-planning/forced-to-retire-how-to-navigate-a-sudden-exit-in-your-50s-or-60s",
+        "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY-m6ZYnnLPSL1HnjThEiaXNh8mvg_hPAEC0cVicDEpLBEk33srasYDPQnN2o",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+          "title": "Forced to Retire Early? The Tough Math for Older Workers.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY-m6ZYnnLPSL1HnjThEiaXNh8mvg_hPAEC0cVicDEpLBEk33srasYDPQnN2o"
+        },
+        {
+          "url": "https://www.kiplinger.com/retirement/retirement-planning/forced-to-retire-how-to-navigate-a-sudden-exit-in-your-50s-or-60s",
+          "title": "Forced to Retire: How to Navigate a Sudden Exit in Your 50s or 60s",
+          "publisher": "Kiplinger",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS46j7dWtPO1NEGOkQMnUqzFoKQ2PN94GEO23EjD0xeS5iptfm4vdsPMuW6U_0"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+          "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfJaQWm_1cNjQ3uuzsKvAS7724DNERWaCSfFpu7UsvF4-HNE4RI8PpKtydiBM"
+        }
+      ]
+    },
+    {
+      "query": "apple iphone settlement",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T11:10:00Z",
+      "related_news_urls": [
+        "https://www.livenowfox.com/news/apple-iphone-settlement-deadline-monday-claim-up-95-now",
+        "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
+        "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwMDYYlbqOoVHnVnnRcSdhyaYe4ZXfVJblE6dwe0vnMBkBxhHO-fPwteiHLLw",
+      "image_credit": "LiveNOW from FOX",
+      "news": [
+        {
+          "url": "https://www.livenowfox.com/news/apple-iphone-settlement-deadline-monday-claim-up-95-now",
+          "title": "Apple iPhone settlement deadline Monday: Claim up to $95 now",
+          "publisher": "LiveNOW from FOX",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwMDYYlbqOoVHnVnnRcSdhyaYe4ZXfVJblE6dwe0vnMBkBxhHO-fPwteiHLLw"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
+          "title": "Own one of these iPhones? Claim your share of Apple's $250M",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi056vKDOONN70G4T6WgomumLm_j8Fr7ahenUXrb_7EkzYCDmeLahXsaVD9tM"
+        },
+        {
+          "url": "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html",
+          "title": "Apple customers could get $95, but should act fast",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXMhCj1LTLeU0BzCtAaZujHXo6Neirf3zdDggm0KZ_aHLE-ac75_yyRdQDunI"
+        }
+      ]
+    },
+    {
+      "query": "epstein files released",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T11:10:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
+        "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
+        "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mtHmFMQ3kzPXcGLEH1Nb0NOcp37bmyxhNQK7GXijVTOCCaoh0tOzHsKPWjk",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
+          "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mtHmFMQ3kzPXcGLEH1Nb0NOcp37bmyxhNQK7GXijVTOCCaoh0tOzHsKPWjk"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
+          "title": "Oklahoma becomes first state to sue DOJ for records under new Epstein files law",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1U7GD5PUhDDBRuEaWZXW5dCAoJ2kiMzAFid3DAyZbvgygoX8BcAzieHG8lxc"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+          "publisher": "PBS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6ob7Oe-Ucke-NgnGxuPkQMPrQA9pPQFih9CeZoKbaBwby860oYtiB21dfcb0"
+        }
+      ]
+    },
+    {
+      "query": "eng vs sa",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T11:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
+        "https://www.cricinfo.com/story/joe-root-channels-sachin-tendulkar-and-memories-of-grandad-in-century-1567727",
+        "https://www.thetimes.com/sport/cricket/article/marques-ackerman-south-africa-england-kc9hr2ntj"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTssLWN_Q427YOdIrQ0dAhY7Ke4-PinS6ara5pNgehV6DxuQAzC6yLFF8CCDUU",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
+          "title": "South Africa vs England LIVE: First Test, day four, Johannesburg - cricket score & updates",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTssLWN_Q427YOdIrQ0dAhY7Ke4-PinS6ara5pNgehV6DxuQAzC6yLFF8CCDUU"
+        },
+        {
+          "url": "https://www.cricinfo.com/story/joe-root-channels-sachin-tendulkar-and-memories-of-grandad-in-century-1567727",
+          "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8FN2uN9_HL2uNsz__VVbfLNDo0mayOZbGF71JrRGPRsErgs0EOEcKlhYpYxI"
+        },
+        {
+          "url": "https://www.thetimes.com/sport/cricket/article/marques-ackerman-south-africa-england-kc9hr2ntj",
+          "title": "Six fours in an over — where has Marques Ackerman been all this time?",
+          "publisher": "The Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpsq1CJobpYvyDRCKbOtfMcSY0q5Mwp2psXk0JmXXK778_HgnLY6U8KKvFIvs"
+        }
+      ]
+    },
     {
       "query": "israel iran war",
       "approx_searches": "200+",
@@ -42,37 +182,37 @@
       ]
     },
     {
-      "query": "upcoming marvel movies",
+      "query": "anna kournikova",
       "approx_searches": "100+",
-      "published_at": "2026-12-20T10:10:00Z",
+      "published_at": "2026-12-20T10:00:00Z",
       "related_news_urls": [
-        "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
-        "https://people.com/marvel-movies-coming-in-2027-what-to-know-12364752",
-        "https://screenrant.com/upcoming-marvel-movies-after-avengers-doomsday-ranked-hype/"
+        "https://www.miamiherald.com/miami-com/miami-com-news/article318563780.html",
+        "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/enrique-iglesias-met-anna-kournikova-on-his-escape-video-set-in-2001-it-was-love-at-first-sight-25-years-and-four-children-later-they-remain-unmarried-as-he-admits-he-never-expected-it-to-last-so-long/articleshow/136880529.cms",
+        "https://www.newsbreak.com/complex-312611388/5078803771704-enrique-iglesias-says-he-fell-in-love-with-anna-kournikova-immediately-on-escape-set"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA",
-      "image_credit": "The Playlist",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy7Iu6YTWvMxFmRG5ou8SGuNQq7qCIWNvm1q0lKKUxHxaqlo0F8xM99El8C_w",
+      "image_credit": "Miami Herald",
       "news": [
         {
-          "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
-          "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
-          "publisher": "The Playlist",
+          "url": "https://www.miamiherald.com/miami-com/miami-com-news/article318563780.html",
+          "title": "Enrique Iglesias opens up about meeting Anna Kournikova: ‘There was a spark’",
+          "publisher": "Miami Herald",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy7Iu6YTWvMxFmRG5ou8SGuNQq7qCIWNvm1q0lKKUxHxaqlo0F8xM99El8C_w"
         },
         {
-          "url": "https://people.com/marvel-movies-coming-in-2027-what-to-know-12364752",
-          "title": "All About the New Marvel Movies Coming in 2027",
-          "publisher": "People.com",
+          "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/enrique-iglesias-met-anna-kournikova-on-his-escape-video-set-in-2001-it-was-love-at-first-sight-25-years-and-four-children-later-they-remain-unmarried-as-he-admits-he-never-expected-it-to-last-so-long/articleshow/136880529.cms",
+          "title": "Enrique Iglesias met Anna Kournikova on his 'Escape' video set in 2001; it was love at first sight; 25 ye",
+          "publisher": "The Times of India",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7iCfQO2DieLEaTkxlw7neVTEb7fwm8VShlvdCrMdwRfUfJ8Mib7xWAXQIPI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbdoT3N5b5v0npU3cDfMWHM7TD-Ym7Ot4PDIUFQfa0z3E5BNQ-BNMo547cdbk"
         },
         {
-          "url": "https://screenrant.com/upcoming-marvel-movies-after-avengers-doomsday-ranked-hype/",
-          "title": "All 7 Marvel Movies Upcoming After Avengers: Doomsday, Ranked By Hype",
-          "publisher": "ScreenRant",
+          "url": "https://www.newsbreak.com/complex-312611388/5078803771704-enrique-iglesias-says-he-fell-in-love-with-anna-kournikova-immediately-on-escape-set",
+          "title": "Enrique Iglesias Says He Fell in Love With Anna Kournikova ‘Immediately' on ‘Escape' Set",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_Upr_H5eVhUpJ4I5GfeOcqHz8ylcZ_u-mpk1QFTlWIO5gs9glV9OvBemb7gY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUo_vWE0zdUyshqsHFYTzX7Bd8_4z2pJqTnhGRuoiclxX5jylavh0g1A7UNaw"
         }
       ]
     },
@@ -118,7 +258,7 @@
       "related_news_urls": [
         "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/",
         "https://www.ndtvprofit.com/entertainment/bigg-boss-20-grand-finale-date-time-finalists-voting-details-where-to-watch-online-streaming-jiohotstar-colors-tv-reality-show-12486803",
-        "https://www.news18.com/movies/television/bigg-boss-20-prize-money-how-much-will-the-winner-take-home-is-it-rs-50-lakh-ws-l-10475411.html"
+        "https://m.economictimes.com/entertainment/ott/bigg-boss-20-grand-finale-prediction-big-trouble-for-yung-dsa-and-arishfa-khan-netizens-voting-trends-reveal-qazi-touqeer-scout-op-likely-to-lift-trophy/articleshow/136879527.cms"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbWd5WxhE57WI5z4b5yk7fi6w7ym2f6QTOhOkEYqAYTVr5lyXipXGadptYRpw",
       "image_credit": "The Indian Express",
@@ -138,11 +278,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRemkPWbEafbpocUceKN2MGHUinLYQmkLhP-ALGiSVPKQf53UnG-6hqFsV8-3M"
         },
         {
-          "url": "https://www.news18.com/movies/television/bigg-boss-20-prize-money-how-much-will-the-winner-take-home-is-it-rs-50-lakh-ws-l-10475411.html",
-          "title": "Bigg Boss 20 Prize Money: How Much Will The Winner Take Home? Is It Rs 50 Lakh?",
-          "publisher": "News18",
+          "url": "https://m.economictimes.com/entertainment/ott/bigg-boss-20-grand-finale-prediction-big-trouble-for-yung-dsa-and-arishfa-khan-netizens-voting-trends-reveal-qazi-touqeer-scout-op-likely-to-lift-trophy/articleshow/136879527.cms",
+          "title": "Bigg Boss 20 grand finale prediction: Big trouble for Yung DSA and Arishfa Khan? Netizens' voting trends r",
+          "publisher": "The Economic Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCVMNxYsujVqJ782ItrRrgYbXJIsgHhA9OsbUgyfa3bIiuFk-L_yg0dnarMjM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2pk_42R1SAN1tlIpeMbNViRjURyyLk-lrhZyZmpp-rAnbDtYkbjEFEXzKCqc"
         }
       ]
     },
@@ -153,7 +293,7 @@
       "related_news_urls": [
         "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
         "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
-        "https://www.soapcentral.com/entertainment/avengers-doomsday-s-biggest-mystery-might-absence-marvel-s-powerful-cosmic-beings"
+        "https://www.superherohype.com/movies/718677-avengers-doomsday-fans-kevin-feige-lied-mcu-character-return"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs",
       "image_credit": "The Direct",
@@ -173,11 +313,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmCBeWPE-2yim9rCvwn739h7TpH1Ov-jub4dFgoZTVXOIsfhChi_w3F0sEi44"
         },
         {
-          "url": "https://www.soapcentral.com/entertainment/avengers-doomsday-s-biggest-mystery-might-absence-marvel-s-powerful-cosmic-beings",
-          "title": "Avengers: Doomsday's biggest mystery might be the absence of Marvel's most powerful cosmic beings",
-          "publisher": "Soap Central",
+          "url": "https://www.superherohype.com/movies/718677-avengers-doomsday-fans-kevin-feige-lied-mcu-character-return",
+          "title": "Avengers: Doomsday Fans Believe Kevin Feige Lied to Them About This MCU Character’s Return",
+          "publisher": "SuperHeroHype",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR17b0yZTPsKNkaKGnuJTFiX5rn1QMo8Qq7upvtUEaE3bo5ES7wJaZaItPGxNw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxSpPaIS13w8W6z5gtv8uMGeL9s6HPREAYF_RJkR_HPpJjCvSyrTFYNUf5QJI"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "Fox News",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbJ8YfWsmkZhxfaDvpfT5NMGNnJo9b25SUEIR0ALr6VNDKtopPHSRaSuqfQCA"
-        }
-      ]
-    },
-    {
-      "query": "antti niemi",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T09:30:00Z",
-      "related_news_urls": [
-        "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
-        "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
-        "https://yle.fi/a/74-20263342"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4",
-      "image_credit": "Kiekko-Vantaa",
-      "news": [
-        {
-          "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
-          "title": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
-          "publisher": "Kiekko-Vantaa",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4"
-        },
-        {
-          "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
-          "title": "Antti Niemi on kuollut",
-          "publisher": "Iltalehti",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT11ooV0LcE7YK65-CVZaPWOJBEvJm-hAY_-j_Gji2xhdoJS3jiKUaHOQB5168"
-        },
-        {
-          "url": "https://yle.fi/a/74-20263342",
-          "title": "Stanley Cup -voittaja Antti Niemi, 43, on kuollut",
-          "publisher": "Yle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRihAcd26VUFcOCpYZ-RhpMyl2wUUR3jUiuKNOjrx89iUJKN7RE4qfxE7xpdaU"
-        }
-      ]
-    },
-    {
-      "query": "angel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T09:30:00Z",
-      "related_news_urls": [
-        "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall",
-        "https://www.irishstar.com/sport/wnba/angel-reese-poised-land-238-37994173",
-        "https://lindyssports.com/other-sports/angel-reese-dream-max-extension-epic"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwdUeiyEP7FIOzbIxOmvgrM379h-F20d6FxhnmibvMy1auDoy6NzzeX9FWwYM",
-      "image_credit": "Athlon Sports",
-      "news": [
-        {
-          "url": "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall",
-          "title": "Atlanta Dream Facing Problem Ahead of Angel Reese Decision",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwdUeiyEP7FIOzbIxOmvgrM379h-F20d6FxhnmibvMy1auDoy6NzzeX9FWwYM"
-        },
-        {
-          "url": "https://www.irishstar.com/sport/wnba/angel-reese-poised-land-238-37994173",
-          "title": "Angel Reese poised to land 238 percent WNBA pay rise after brilliant season",
-          "publisher": "Irish Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOpxkqWGDUpVb8-SygjLFUWarYaCZccxzYTbITko5JYmzLaNtMTgdChLeFCvw"
-        },
-        {
-          "url": "https://lindyssports.com/other-sports/angel-reese-dream-max-extension-epic",
-          "title": "Angel Reese max deal unclear as Dream weighs extension",
-          "publisher": "Lyndy's Sports Annuals",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7pLB93-F3bPGLQqoHawY93r769hHcuEg6-VDKjMXdWRz2POgmjjApqzUANpA"
-        }
-      ]
-    },
-    {
-      "query": "starship",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T09:30:00Z",
-      "related_news_urls": [
-        "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-        "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-        "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc_bDI6O8qPlKY4V3WKmSutwSOQUEQkCZC1SXzsZr6g7UUpwDYgX7ISwv9Dzw",
-      "image_credit": "Space",
-      "news": [
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-          "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc_bDI6O8qPlKY4V3WKmSutwSOQUEQkCZC1SXzsZr6g7UUpwDYgX7ISwv9Dzw"
-        },
-        {
-          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
-          "publisher": "Ars Technica",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-          "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjJa4at7UmKDGDoX4UQY9Kj7MDhYK8CbM0-9HylM1oEn-cpcE1ukYhCY3C2qY"
-        }
-      ]
-    },
-    {
-      "query": "did shang chi die in doomsday",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T09:10:00Z",
-      "related_news_urls": [
-        "https://www.koimoi.com/hollywood-news/shang-chi-sequel-could-finally-answer-these-3-burning-questions-avengers-doomsday-left-unanswered/",
-        "https://cwibc.co.id/en/simu-liu-secret-wars-return",
-        "https://guides.justwatch.com/uk/shang-chi-marvel-god"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR37-d_2oB3yowFhZykbaSLe46Z7Qr0W6O5eFnB6WfC4AK_-Bs3OoWBO8IiU2c",
-      "image_credit": "Koimoi",
-      "news": [
-        {
-          "url": "https://www.koimoi.com/hollywood-news/shang-chi-sequel-could-finally-answer-these-3-burning-questions-avengers-doomsday-left-unanswered/",
-          "title": "Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered",
-          "publisher": "Koimoi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR37-d_2oB3yowFhZykbaSLe46Z7Qr0W6O5eFnB6WfC4AK_-Bs3OoWBO8IiU2c"
-        },
-        {
-          "url": "https://cwibc.co.id/en/simu-liu-secret-wars-return",
-          "title": "Simu Liu Confirms Secret Wars Return as Shang Chi Faces Uncertain Fate",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTEKDbuNw8NcyhaRIJOO0BSim2GPCufsldLFEgpVM_aPS9pSgJx0dgSEw375k"
-        },
-        {
-          "url": "https://guides.justwatch.com/uk/shang-chi-marvel-god",
-          "title": "Doomsday's Shang Chi Once Beat Up a Marvel God and Could Stop Doctor Doom",
-          "publisher": "JustWatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQFMC0snpv3iTtoaFdHVPI93h2gWIgQzj4_BOGH66-J2nFAy_ZRhFFJlrVuBw"
         }
       ]
     }
