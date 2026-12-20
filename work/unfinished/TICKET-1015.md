@@ -45,3 +45,8 @@ next_action: "Obtain and verify approved Shop LC product feed and promotional me
 - Repaired truncated price rendering and duplicate trailing source, matched the D1 fixture to the query's timestamp aliases, bounded a verified sale by the merchant-reported end time, and scheduled removal of expired rendered offers. The sale-expiry regression failed before its fix.
 - Local Node 22 checks: Shop LC 16/16, ledger 5/5, artist-radio 16/16, Quant events consent/identity/bridge suite 44/44. Exact-head GitHub Actions and independent review remain pending; these local results do not prove browser/Android acceptance or a live feed.
 - PR #1825 remains draft. Merchant feed and media rights, account-scoped preferences, independent acceptance, merge into main, deployment, cron readback and live-offer proof remain separate unresolved gates. No deployment, credits, spend or purchase occurred.
+
+
+### Codex reconciliation · PR #1825 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 3959d8e790 and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

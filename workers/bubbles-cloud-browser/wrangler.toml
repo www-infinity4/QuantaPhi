@@ -8,6 +8,10 @@ compatibility_date = "2026-10-19"
 # protected BROWSER_AUTOMATION_ORIGIN before attempting that integration.
 # Access credentials must be issued by Cloudflare Access, not generated here.
 keep_vars = true
+[vars]
+# New signed public runs use the existing SQLite-backed consent object.
+# Original D1 records, bindings, browser sessions and owner grants stay intact.
+SIGNED_ASSIST_STORAGE = "consent-sqlite-v1"
 [[services]]
 binding = "BRAIN"
 service = "infinity-brain-clock"

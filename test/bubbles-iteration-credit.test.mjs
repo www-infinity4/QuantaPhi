@@ -104,6 +104,7 @@ test('alarm retries retain pending work on an outage and save a per-receipt proo
  const recordKey='direct-github:'+requestId;
  await s.put(recordKey,{receipts:[{receipt:iteration.receipt,bit:iteration.bit,bitCredit:iteration.credit}]});
  await s.put('bit-credit-retry:0000000000000000:'+iteration.receipt.id,{recordKey,receiptId:iteration.receipt.id,retryAfter:0});
+ s.transaction=async callback=>callback(s);
  s.list=async({prefix,limit})=>new Map([...s.data].filter(([key])=>key.startsWith(prefix)).sort().slice(0,limit));
  await retryBitCredits(s,env);
  const queued=[...s.data].find(([key])=>key.startsWith('bit-credit-retry:'));
@@ -114,4 +115,21 @@ test('alarm retries retain pending work on an outage and save a per-receipt proo
  assert.equal((await s.get('bit-credit-proof:'+iteration.receipt.id)).status,'credited');
  assert.equal((await s.get(recordKey)).receipts.length,1);
  assert.equal([...s.data].filter(([key])=>key.startsWith('bit-credit-retry:')).length,0);
+});
+
+test('credit context rejects unrelated same-session request',async()=>{
+ const s=storage();
+ const query='Repair Bubbles chat';
+ const c=await captureBitContext(s,env,{
+  sessionId:'conversation_123',query
+ });
+ const unrelated=await resolveBitContext(s,env,{
+  bitContext:c,
+  sessionId:c.sessionId,
+  requestId,
+  action:'assist',
+  request:'Build an unrelated application'
+ });
+ assert.equal(unrelated,null,
+  'Unrelated requests must not inherit old credit provenance');
 });
