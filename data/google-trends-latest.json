@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T16:01:02.619138Z",
+  "checked_at": "2026-12-20T16:33:53.468169Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "brandon aiyuk",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T15:40:00Z",
+      "query": "annie potts",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T16:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50811924/brandon-aiyuk-misses-1st-practice-joining-commanders",
-        "https://www.cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-is-not-expected-to-play-against-the-falcons"
+        "https://ew.com/annie-potts-young-sheldon-workers-driving-ubers-amid-hollywood-exodus-12252003",
+        "https://www.thepinknews.com/2026/12/20/annie-potts-hollywood-exodus/",
+        "https://ew.com/annie-potts-clarifies-young-sheldon-finale-criticism-12250068"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGXVKNEqtK-qe2xkY6tnK8-VEIJkYuR9k5ru2xrqcNr_GQVXCS3Gf_C5vzi7U",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2q5JHSDQcod_zIulrXmG3SnDgTCbj3TUYkGm4XSVS6o5G1yb4Kje8OMz6TX4",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/annie-potts-young-sheldon-workers-driving-ubers-amid-hollywood-exodus-12252003",
+          "title": "Annie Potts says her ‘Young Sheldon’ coworkers are driving Ubers as Hollywood jobs disappear: “It’s just got to change”",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2q5JHSDQcod_zIulrXmG3SnDgTCbj3TUYkGm4XSVS6o5G1yb4Kje8OMz6TX4"
+        },
+        {
+          "url": "https://www.thepinknews.com/2026/12/20/annie-potts-hollywood-exodus/",
+          "title": "Annie Potts: Young Sheldon Crew Driving Ubers Amid Hollywood Crisis",
+          "publisher": "PinkNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF76APN9uH_H_5AIpRist0M77IiQZZqny4TirHag-bq7SVFSHONhe870qY8Rs"
+        },
+        {
+          "url": "https://ew.com/annie-potts-clarifies-young-sheldon-finale-criticism-12250068",
+          "title": "Annie Potts says her ‘Young Sheldon’ finale criticism was blown out of proportion",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvdGhOlEs_ZNuiOHrIoKSYrPy3YEZ3qhiO9npvsoJb52nBN5qmDRbh_c7ixlg"
+        }
+      ]
+    },
+    {
+      "query": "sigourney weaver",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T16:20:00Z",
+      "related_news_urls": [
+        "https://faroutmagazine.co.uk/sigourney-weaver-reveals-she-has-gained-british-citizenship/",
+        "https://www.nacionale.com/en/articles/who-was-elizabeth-inglis-sigourney-weaver-mother",
+        "https://www.dailymail.com/tvshowbiz/article-16382443/Sigourney-Weaver-reveals-shes-UK-citizen-joins-Lauren-Laverne-hosts-final-Radio-4s-Desert-Island-Discs.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZvmGPtbuWmb9ANvS6pdPyqTcsmu-a5SwGqbIBC15IrPIGj8vTzUs01-Ejzbs",
+      "image_credit": "Far Out Magazine",
+      "news": [
+        {
+          "url": "https://faroutmagazine.co.uk/sigourney-weaver-reveals-she-has-gained-british-citizenship/",
+          "title": "Sigourney Weaver is now a British citizen",
+          "publisher": "Far Out Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZvmGPtbuWmb9ANvS6pdPyqTcsmu-a5SwGqbIBC15IrPIGj8vTzUs01-Ejzbs"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/who-was-elizabeth-inglis-sigourney-weaver-mother",
+          "title": "Who was Elizabeth Inglis? Sigourney Weaver's British mother acted for Hitchcock, then quit",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFt4is985GU-hBWNvi4-zADGqoZstmv59k5G4LxNh1tzj-1RIWe3sqbFVuBT0"
+        },
+        {
+          "url": "https://www.dailymail.com/tvshowbiz/article-16382443/Sigourney-Weaver-reveals-shes-UK-citizen-joins-Lauren-Laverne-hosts-final-Radio-4s-Desert-Island-Discs.html",
+          "title": "Lauren Laverne to bow out of Radio 4 show alongside Sigourney Weaver",
+          "publisher": "Daily Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSymteLvxZawimVRK0FvtQItFuImauLYB-5X0A2krdv4ybAsZk_t3j8G0CJeFw"
+        }
+      ]
+    },
+    {
+      "query": "jay glazer",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T16:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50838005/rex-appreciates-support-bucs-giving-bucky-irving",
+        "https://sports.yahoo.com/nfl/article/bucky-irving-reportedly-experienced-similar-situation-last-season-that-buccaneers-were-able-to-keep-private-153949152.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/the-door-is-open-for-bucky-to-return-this-year"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPTgBjJ4RtxzTW9VEW9m-RWDvesvXXdfo_C01dua-SKIagSPa8_0dwoM9fXiM",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50811924/brandon-aiyuk-misses-1st-practice-joining-commanders",
-          "title": "Brandon Aiyuk, on comeback trail, misses 1st practice since joining Commanders",
+          "url": "https://www.espn.com/video/clip/_/id/50838005/rex-appreciates-support-bucs-giving-bucky-irving",
+          "title": "Rex appreciates support Bucs are giving Bucky Irving",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGXVKNEqtK-qe2xkY6tnK8-VEIJkYuR9k5ru2xrqcNr_GQVXCS3Gf_C5vzi7U"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPTgBjJ4RtxzTW9VEW9m-RWDvesvXXdfo_C01dua-SKIagSPa8_0dwoM9fXiM"
         },
         {
-          "url": "https://www.cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters/",
-          "title": "Brandon Aiyuk's Commanders debut remains on hold as Adam Peters addresses WR's status",
-          "publisher": "CBS Sports",
+          "url": "https://sports.yahoo.com/nfl/article/bucky-irving-reportedly-experienced-similar-situation-last-season-that-buccaneers-were-able-to-keep-private-153949152.html",
+          "title": "Bucky Irving reportedly experienced 'similar situation' last season that Buccaneers were able to keep private",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaSwY9oQE1rmMWGYF9bRKjjkDswotRKsk00URJ1YzhLlqLuIgDMBcjYE87SCM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGVKs9O_GJa20ZwLIdloyGzdZ-k44SWkIcM6_Ocio2fv_Ppvz5bT4xf3DTOfI"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-is-not-expected-to-play-against-the-falcons",
-          "title": "Brandon Aiyuk is not expected to play against the Falcons",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/the-door-is-open-for-bucky-to-return-this-year",
+          "title": "‘The door is open’ for Bucky to return this year",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZQb2uxCyPPPw7sCPRB7WSfnqKLH-P6q_gM9o83L9WhWoZy-CwIZPraCJwu0E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9PdAWp2X76IJyj29M3rIIC0NyekqongZnxRBYfAAEMXz4ubG23vEy-WP6Ttw"
         }
       ]
     },
     {
-      "query": "bernie sanders",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T15:40:00Z",
-      "related_news_urls": [
-        "https://www.newyorker.com/news/the-lede/washington-readies-for-senator-aoc",
-        "https://www.usatoday.com/story/news/politics/2026/12/12/new-york-republicans-challenge-aoc-senate-seat/93153370007/",
-        "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoaaaNRRjyvvEXvpJM6VTCFUF-RH9p98Yq1O75Cvrz2RHjizSQ6dOqvstNfao",
-      "image_credit": "The New Yorker",
-      "news": [
-        {
-          "url": "https://www.newyorker.com/news/the-lede/washington-readies-for-senator-aoc",
-          "title": "Washington Readies for Senator A.O.C.",
-          "publisher": "The New Yorker",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoaaaNRRjyvvEXvpJM6VTCFUF-RH9p98Yq1O75Cvrz2RHjizSQ6dOqvstNfao"
-        },
-        {
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/12/new-york-republicans-challenge-aoc-senate-seat/93153370007/",
-          "title": "NY Republicans are eager to challenge AOC for Senate seat",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzW1bOchTW7WrO8NhaFhpqXDWILqJ1Obc3BoS329LW4zBlIGXPMMjm94zbbaY"
-        },
-        {
-          "url": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/",
-          "title": "Democrats push Jon Ossoff toward a 2028 presidential run",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLltC04VK2VAcpz0wpBD7lN_cy8uIfD0X45WmfbOyEIvXHo6UUtM2DXpUWMaQ"
-        }
-      ]
-    },
-    {
-      "query": "paris fc vs sochaux",
+      "query": "union berlin vs hoffenheim",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T15:40:00Z",
+      "published_at": "2026-12-20T16:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6ly5kzwg4q3t",
-        "https://dailysports.net/predictions/can-fc-paris-return-to-winning-ways-against-sochaux-prediction-december-20-2026/",
-        "https://betmines.com/matches/predictions-paris-sochaux_19912741"
+        "https://www.tagesspiegel.de/sport/so-erleben-fans-des-1-fc-union-die-sportliche-krise-auch-in-der-zweiten-liga-geht-die-welt-nicht-unter-16425247.html",
+        "https://www.goal.com/de/meldungen/wer-zeigt-uebertraegt-schalke-04-vs-gladbach-heute-live-im-tv-und-livestream/bltd5aa9b456bd1c061",
+        "https://www.tipico.de/wett-tipps/sportwetten-news/union-berlin-vs-tsg-hoffenheim-die-offiziellen-aufstellungen-sind-da"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwW8gOvuwTVEoDQHErOav6kgmCFIn1iN8zhyhLIgRwS2i0oyC5al7c-S0jmPY",
+      "image_credit": "Tagesspiegel",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/c6ly5kzwg4q3t",
-          "title": "Paris FC vs Sochaux: Coupe de France stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.tagesspiegel.de/sport/so-erleben-fans-des-1-fc-union-die-sportliche-krise-auch-in-der-zweiten-liga-geht-die-welt-nicht-unter-16425247.html",
+          "title": "So erleben Fans des 1. FC Union die sportliche Krise „Auch in der Zweiten Liga geht die Welt nicht unter“",
+          "publisher": "Tagesspiegel",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwW8gOvuwTVEoDQHErOav6kgmCFIn1iN8zhyhLIgRwS2i0oyC5al7c-S0jmPY"
         },
         {
-          "url": "https://dailysports.net/predictions/can-fc-paris-return-to-winning-ways-against-sochaux-prediction-december-20-2026/",
-          "title": "Paris FC vs Sochaux prediction and betting tips 20 December 2026",
-          "publisher": "Dailysports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaTjFzV2TYQp1cQxrqOQjEgsWu243Wulr5qBqOnvIVX65XwOwPbELXVMNcHUM"
-        },
-        {
-          "url": "https://betmines.com/matches/predictions-paris-sochaux_19912741",
-          "title": "Paris vs Sochaux: match statistics and data",
-          "publisher": "BetMines",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaI2drHXMxdpwxkrGxpp9Xt0sfoXvX8I01qZIUp0mafH_1xJ04SEf6xKgWB7I"
-        }
-      ]
-    },
-    {
-      "query": "iron man return secret wars",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T15:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html",
-        "https://www.cbr.com/avengers-doomsday-confirms-historic-main-character-change-for-secret-wars/",
-        "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkeClb_IJcL8kvy_GOsG6ljQs-ZK8qGRVrA-7d4gRPjmTReLFFgga6Z5Ex37g",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html",
-          "title": "Avengers: Secret Wars Fans Think Movie Will Introduce an RDJ Who’s More Evil Than Doctor Doom",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkeClb_IJcL8kvy_GOsG6ljQs-ZK8qGRVrA-7d4gRPjmTReLFFgga6Z5Ex37g"
-        },
-        {
-          "url": "https://www.cbr.com/avengers-doomsday-confirms-historic-main-character-change-for-secret-wars/",
-          "title": "Avengers: Doomsday Confirms Historic Main Character Change for Secret Wars",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm__B23YuoxqYYgeMBgBu4tIsYjAr7mUzI_cRBz9kNyFo66TV5NpKJhKwBSew"
-        },
-        {
-          "url": "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
-          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday",
-          "publisher": "BGR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOUkIbGlu4Dcrdy64ZovL2bLjF4HM9Ag9ZpJP3w_cLg6jjjvVLSTpYhr8u5PI"
-        }
-      ]
-    },
-    {
-      "query": "bigg boss telugu season 10 winner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T15:40:00Z",
-      "related_news_urls": [
-        "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-winner-is-thrigun-reveals-screen-poll-11012835/",
-        "https://www.telugu360.com/bigg-boss-telugu-10-mukeshs-emotional-av-strikes-a-chord/",
-        "https://flipit.money/flips/bigg-boss-10-telugu-voting-ends-top-3-and-winner-finalized"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHu8StpJ4M5W3aVyDhGRvdj0BXF_HPoW4nL_RhX_fiHB2aBw2OMRyYa7-12CY",
-      "image_credit": "The Indian Express",
-      "news": [
-        {
-          "url": "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-winner-is-thrigun-reveals-screen-poll-11012835/",
-          "title": "Bigg Boss Telugu 10 Winner is Thrigun, reveals SCREEN poll",
-          "publisher": "The Indian Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHu8StpJ4M5W3aVyDhGRvdj0BXF_HPoW4nL_RhX_fiHB2aBw2OMRyYa7-12CY"
-        },
-        {
-          "url": "https://www.telugu360.com/bigg-boss-telugu-10-mukeshs-emotional-av-strikes-a-chord/",
-          "title": "Bigg Boss Telugu 10: Mukesh’s Emotional AV Strikes a Chord",
-          "publisher": "Telugu360",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9P832vQ63kid0P05dI1S3FG0gG98e1pk6je0jW7rA02Um0VS05lDpAnM1Ao0"
-        },
-        {
-          "url": "https://flipit.money/flips/bigg-boss-10-telugu-voting-ends-top-3-and-winner-finalized",
-          "title": "Bigg Boss 10 Telugu voting ends; top 3 and winner finalized",
-          "publisher": "FlipItMoney",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_S4qYppGYdQX7_e7VnuFEoSJkthAgDI3TTJTknKpydaWRIr7xNLmRCJwbz8A"
-        }
-      ]
-    },
-    {
-      "query": "beşiktaş vs rizespor",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T15:30:00Z",
-      "related_news_urls": [
-        "https://www.fotospor.com.tr/besiktas/italiano-cocuklar-ellerinden-geleni-yapacaktir-719716",
-        "https://www.tv100.com/besiktas-milanoyu-zorladi-fenerbahce-sutlari-tutmadi-anadolu-efes-evinde-guldu-makale-883772",
-        "https://www.bolgegundemi.com/spor/besiktas/besiktas-fuzul-euroleaguede-olimpia-milan-ile-karsilasiyor-260866.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOS5COs5A8sXdJlbxIr2mU5i5DJb3iKPICIdD6IHxxFlIzd1q5NHfTspsUvas",
-      "image_credit": "Fotospor",
-      "news": [
-        {
-          "url": "https://www.fotospor.com.tr/besiktas/italiano-cocuklar-ellerinden-geleni-yapacaktir-719716",
-          "title": "İtaliano: Çocuklar ellerinden geleni yapacaktır",
-          "publisher": "Fotospor",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOS5COs5A8sXdJlbxIr2mU5i5DJb3iKPICIdD6IHxxFlIzd1q5NHfTspsUvas"
-        },
-        {
-          "url": "https://www.tv100.com/besiktas-milanoyu-zorladi-fenerbahce-sutlari-tutmadi-anadolu-efes-evinde-guldu-makale-883772",
-          "title": "Beşiktaş Milano’yu zorladı, Fenerbahçe Şutları Tutmadı, Anadolu Efes Evinde Güldü - Erçe Aktaş - Köşe Yazıları",
-          "publisher": "tv100 Haber",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRL1vSCOpe3Y7V2KJb0M2MAZ4Dz5WCOf_khODsmN1V91utD-O-OBW3la0BCWGA"
-        },
-        {
-          "url": "https://www.bolgegundemi.com/spor/besiktas/besiktas-fuzul-euroleaguede-olimpia-milan-ile-karsilasiyor-260866.html",
-          "title": "Beşiktaş Fuzul EuroLeague’de Olimpia Milan İle Karşılaşıyor",
-          "publisher": "Bölge Gündemi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDbWv4FhOBA1kQJBhxrGDzwgV4sy06O0cp6NX-lE7Tre7iFGYLrELU5MdhBg"
-        }
-      ]
-    },
-    {
-      "query": "senator john kennedy",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T15:30:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/legal/government/southern-charm-sharp-questions-senator-kennedy-seizes-washington-spotlight-2026-12-19/",
-        "https://www.bloomberg.com/opinion/articles/2026-12-18/lutnick-s-nvidia-defense-didn-t-survive-six-minutes-with-john-kennedy",
-        "https://www.bostonglobe.com/2026/12/18/nation/senator-john-kennedy-louisiana/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJwkNz3i5KhmIiO03UlMgCM_Mebf_mQySbNHqRjAM4NY3mTvJY1Boo-XAqaCo",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/legal/government/southern-charm-sharp-questions-senator-kennedy-seizes-washington-spotlight-2026-12-19/",
-          "title": "Southern charm, sharp questions: Senator Kennedy seizes Washington spotlight",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJwkNz3i5KhmIiO03UlMgCM_Mebf_mQySbNHqRjAM4NY3mTvJY1Boo-XAqaCo"
-        },
-        {
-          "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/lutnick-s-nvidia-defense-didn-t-survive-six-minutes-with-john-kennedy",
-          "title": "One of Congress’ Best Nvidia Interrogators Is a Louisiana Republican",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThqCP_ZNHtjXbPohgP8LihUZBOKS282DEodlnexKghF4J0tb0XYQaJ-aPlYKU"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/12/18/nation/senator-john-kennedy-louisiana/",
-          "title": "‘Kennedy, you’re crazy.’ The Louisiana senator is the rare Trump ally willing to cross him.",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL4pwkPHgdf3sp6Qmjby-3gTAgroUoDZQ0lf1t5Ncmfwc_TAIoItUTOpm3jII"
-        }
-      ]
-    },
-    {
-      "query": "paris fc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T15:30:00Z",
-      "related_news_urls": [
-        "https://decrypt.co/predict/olympique-lyonnais-vs-as-nancy-lorraine--pwjla",
-        "https://www.football.com/gh/news/177326",
-        "https://www.goal.com/en/news/wouter-goes-this-is-not-normal/blt4dc3d826d54319b4"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9LAC1koeozDr-q2dHRZB1pkq821cwkek0S2oH3sZGLgBJzPa1PS5sPP_7jA0",
-      "image_credit": "Decrypt",
-      "news": [
-        {
-          "url": "https://decrypt.co/predict/olympique-lyonnais-vs-as-nancy-lorraine--pwjla",
-          "title": "Olympique Lyonnais vs. AS Nancy-Lorraine",
-          "publisher": "Decrypt",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9LAC1koeozDr-q2dHRZB1pkq821cwkek0S2oH3sZGLgBJzPa1PS5sPP_7jA0"
-        },
-        {
-          "url": "https://www.football.com/gh/news/177326",
-          "title": "Hoek vs Alkmaar Preview: KNVB Beker Prediction and Tips",
-          "publisher": "Football.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk6IPbipAEZaD-TuZaWg_mp24Wfda95HWhlqOY9Em1TDiRBFP0bTXaOE0IRDo"
-        },
-        {
-          "url": "https://www.goal.com/en/news/wouter-goes-this-is-not-normal/blt4dc3d826d54319b4",
-          "title": "Wouter Goes: 'This is not normal'",
+          "url": "https://www.goal.com/de/meldungen/wer-zeigt-uebertraegt-schalke-04-vs-gladbach-heute-live-im-tv-und-livestream/bltd5aa9b456bd1c061",
+          "title": "Schalke 04 vs. Gladbach: TV-Sender, Livestream und Anstoßzeit in der Bundesliga | Goal.com Deutschland",
           "publisher": "Goal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ZcZDEpX8VtR8xUoaxbyg-oUdAs-IYwLevd2VYk_Yvb6X81J2W5r8NMbCKEY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNOh8U95JqrLpBaqgSsMncM69RuRah9zJw_DoLWx7hC0mm7ycIL8f7jKfeubU"
+        },
+        {
+          "url": "https://www.tipico.de/wett-tipps/sportwetten-news/union-berlin-vs-tsg-hoffenheim-die-offiziellen-aufstellungen-sind-da",
+          "title": "Union Berlin vs. TSG Hoffenheim: Die offiziellen Aufstellungen sind da!",
+          "publisher": "Tipico",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvqYnjlqfKID5DlORBbOxKGsmbapMGh_ZkPdqudpB-6zJW5VnuBeK0o5DyxsM"
         }
       ]
     },
     {
-      "query": "arsenal vs man utd",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-20T15:20:00Z",
+      "query": "king charles gift andrew mountbatten-windsor",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T16:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-        "https://www.nytimes.com/athletic/7877107/2026/12/20/marcus-rashford-manchester-united-team-news/",
-        "https://www.arsenal.com/news/raya-we-expect-a-very-difficult-game-aCOdU8k8OwiY"
+        "https://www.news24.com.au/lifestyle/celebrity-life/through-the-back-door-princess-annes-christmas-plot-revealed-as-royal-experts-warn-of-the-consequences-for-king-charles-iii/news-story/2db6f51bfad339470c6a9ea157ab4d1b",
+        "https://aroundprague.cz/en/news/uk/what-we-know-about-andrew-s-christmas-near-sandringham-as-the-royals-gather",
+        "https://www.realitytea.com/2026/12/15/ex-prince-andrew-smuggled-royal-christmas-lunch-celebrations/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMt4pzTJRdICqbObpm-tbBLCIM0Ct9wQPJecrT2yBxFlABtgWnkeokKuBVj3E",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyUbIP0gjnkdb4iaz3N8phouZ24yvP1HBJlg4Mx5TRkxnOypTAm9ROQq1H7fg",
+      "image_credit": "News24",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.news24.com.au/lifestyle/celebrity-life/through-the-back-door-princess-annes-christmas-plot-revealed-as-royal-experts-warn-of-the-consequences-for-king-charles-iii/news-story/2db6f51bfad339470c6a9ea157ab4d1b",
+          "title": "‘Back door’: Anne’s ‘Christmas plot’ revealed – as experts warn of the consequences",
+          "publisher": "News24",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMt4pzTJRdICqbObpm-tbBLCIM0Ct9wQPJecrT2yBxFlABtgWnkeokKuBVj3E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyUbIP0gjnkdb4iaz3N8phouZ24yvP1HBJlg4Mx5TRkxnOypTAm9ROQq1H7fg"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7877107/2026/12/20/marcus-rashford-manchester-united-team-news/",
-          "title": "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://aroundprague.cz/en/news/uk/what-we-know-about-andrew-s-christmas-near-sandringham-as-the-royals-gather",
+          "title": "What we know about Andrew's Christmas near Sandringham as the royals gather",
+          "publisher": "Around Prague",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcaozNmheMGt0GY7MN7OWjEP8FFEgo-3IRzB5disysScoxmqGw-zCZiTe2QY4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXstQeBbzt__rOLJ6RYTPOKIP81-9K24wGyoAW51MzblawaeRgBzZMeZTWM4A"
         },
         {
-          "url": "https://www.arsenal.com/news/raya-we-expect-a-very-difficult-game-aCOdU8k8OwiY",
-          "title": "Raya: “We expect a very difficult game”",
-          "publisher": "Arsenal.com",
+          "url": "https://www.realitytea.com/2026/12/15/ex-prince-andrew-smuggled-royal-christmas-lunch-celebrations/",
+          "title": "Ex-Prince Andrew Could Be ‘Smuggled’ Into Royal Christmas Lunch — Author",
+          "publisher": "Reality Tea",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXJ1TbVXXLVUGEfdlG3lXOjKt8CYafd2h11FV3dUzKMaYmshdPHPrZ-6SIZtE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqa9Y1u8oNm5DGiH9cLKgeWCbJBfRmyjQ2pfkH_qtb5GtT2Pww1zvVFpczQyg"
         }
       ]
     },
     {
-      "query": "al-nassr vs al kholood",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-20T15:20:00Z",
+      "query": "julio iglesias",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T16:10:00Z",
       "related_news_urls": [
-        "https://bolavip.com/en/soccer/al-nassr-vs-al-kholood-how-to-watch-live-stream-tv-channel-and-time-for-a-saudi-super-cup-game-on-december-20-2026",
-        "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
-        "https://worldsoccertalk.com/news/ange-postecoglou-hopes-cristiano-ronaldo-keeps-scoring-in-saudi-super-cup-semifinal-after-brilliant-run/"
+        "https://www.abc.es/gente/julio-iglesias-reaparece-punta-cana-volante-carrito-20261220104843-nt.html",
+        "https://www.hola.com/actualidad/20261220942058/julio-iglesias-reaparece-punta-cana-expresidente-dominicano-hipolito-mejia/",
+        "https://www.elnacional.cat/enblau/es/television/fotos-julio-iglesias-con-83-anos-reaparece-conduciendo-carrito-comiendo-mango-en-caribe_1742997_102.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfS0orOLe_1LMyy7mnAeYr05X_HHuI1fyk2tSG_f0zDTwP3sU2_jyI0KxGLRM",
-      "image_credit": "Bolavip US",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTslO6SoUkx7MnhRStVo8T22jS7MzgUF9CfKMa9Y-1Wz9fY7rHOcSizKddigAg",
+      "image_credit": "ABC",
       "news": [
         {
-          "url": "https://bolavip.com/en/soccer/al-nassr-vs-al-kholood-how-to-watch-live-stream-tv-channel-and-time-for-a-saudi-super-cup-game-on-december-20-2026",
-          "title": "Al Nassr vs Al Kholood: How to watch, Live Stream, TV Channel and Time for a Saudi Super Cup game on Decemb...",
-          "publisher": "Bolavip US",
+          "url": "https://www.abc.es/gente/julio-iglesias-reaparece-punta-cana-volante-carrito-20261220104843-nt.html",
+          "title": "Julio Iglesias reaparece en Punta Cana: al volante de un carrito de golf y junto a un viejo amigo",
+          "publisher": "ABC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfS0orOLe_1LMyy7mnAeYr05X_HHuI1fyk2tSG_f0zDTwP3sU2_jyI0KxGLRM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTslO6SoUkx7MnhRStVo8T22jS7MzgUF9CfKMa9Y-1Wz9fY7rHOcSizKddigAg"
         },
         {
-          "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
-          "title": "Bento: Super Cup title just two wins away",
-          "publisher": "YSscores",
+          "url": "https://www.hola.com/actualidad/20261220942058/julio-iglesias-reaparece-punta-cana-expresidente-dominicano-hipolito-mejia/",
+          "title": "Julio Iglesias reaparece en Punta Cana junto al expresidente dominicano Hipólito Mejía, al que le une una buena amistad",
+          "publisher": "HOLA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6AXuRGHs0pwNEB-6VVqivQzT42F4tfOdP6uo7Hq6ibM53FQ4AKI0Etmxg_U0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6UTg0QDgW3p5fx3pPyBzEsBwUBE_k0raXZpBKWTV1beTr64sqvbZkaiaV98Y"
         },
         {
-          "url": "https://worldsoccertalk.com/news/ange-postecoglou-hopes-cristiano-ronaldo-keeps-scoring-in-saudi-super-cup-semifinal-after-brilliant-run/",
-          "title": "Ange Postecoglou hopes Cristiano Ronaldo keeps scoring in Saudi Super Cup semifinal after ‘brilliant’ run",
-          "publisher": "World Soccer Talk",
+          "url": "https://www.elnacional.cat/enblau/es/television/fotos-julio-iglesias-con-83-anos-reaparece-conduciendo-carrito-comiendo-mango-en-caribe_1742997_102.html",
+          "title": "Reaparece Julio Iglesias con 83 años: conduciendo un carrito y comiendo mango en el Caribe",
+          "publisher": "El Nacional.cat",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWldc-ajYVd0gynxwXBiE6UWUNkJ1ffAWUGe0HPLULsTXjDmiNnMqI_yJ5g8g"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvzry4YnY9oI_VlzZrXgK5hlKVe-wNs8VXVU5tYXDbt2OFSbEEA98fijSaeFw"
+        }
+      ]
+    },
+    {
+      "query": "robbery",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T16:00:00Z",
+      "related_news_urls": [
+        "https://www.13abc.com/2026/12/20/suspect-unknown-robbery-toledo-jewelry-store/",
+        "https://6abc.com/post/17-year-old-shot-during-attempted-robbery-north-philadelphia/20180284/",
+        "https://hoodline.com/2026/12/teen-shot-in-north-philadelphia-robbery-fires-back-wounds-suspected-gunman/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsI0VHmsGx8sZiWUOXxKK8VjuOmFFk10ApTV_8GJnaxSbswtQn65oNA5zL-PM",
+      "image_credit": "WTVG",
+      "news": [
+        {
+          "url": "https://www.13abc.com/2026/12/20/suspect-unknown-robbery-toledo-jewelry-store/",
+          "title": "Suspect unknown in robbery at Toledo jewelry store",
+          "publisher": "WTVG",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsI0VHmsGx8sZiWUOXxKK8VjuOmFFk10ApTV_8GJnaxSbswtQn65oNA5zL-PM"
+        },
+        {
+          "url": "https://6abc.com/post/17-year-old-shot-during-attempted-robbery-north-philadelphia/20180284/",
+          "title": "17-year-old shot during attempted robbery in North Philadelphia",
+          "publisher": "6abc Philadelphia",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz8OrhlmbqFjXFKNixr-sZznn-lqBtH19bKTrtJSTXxknROEky4NB3YWMUSj4"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/teen-shot-in-north-philadelphia-robbery-fires-back-wounds-suspected-gunman/",
+          "title": "Teen Shot in North Philadelphia Robbery Fires Back, Wounds Suspected Gunman",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtbTt5bI_O0DyXsPtA68egxNBdTQCIIkKxL_nyDBpN71SIvYNmjGcbdcN5SDU"
+        }
+      ]
+    },
+    {
+      "query": "atletico madrid",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T15:50:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html",
+        "https://www.marca.com/en/soccer/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-live.html",
+        "https://m.allfootballapp.com/news/La-Liga/Simeone-My-new-years-wish-is-good-health-and-to-win-titles-for-Atletico/6254009"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0UuhgCYK10vyYL7tBlXq0CRh9QoK2UAuYCZWLJks0l_Z4aJpPiIciw-LjlNo",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html",
+          "title": "Preview: Celta Vigo vs Atletico Madrid - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0UuhgCYK10vyYL7tBlXq0CRh9QoK2UAuYCZWLJks0l_Z4aJpPiIciw-LjlNo"
+        },
+        {
+          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-live.html",
+          "title": "Celta - Atletico LIVE. LALIGA EA Sports latest updates",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
+        },
+        {
+          "url": "https://m.allfootballapp.com/news/La-Liga/Simeone-My-new-years-wish-is-good-health-and-to-win-titles-for-Atletico/6254009",
+          "title": "Simeone: My new year's wish is good health and to win titles for Atletico",
+          "publisher": "AllFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-8I3NvilGKlncTa533VG6brjeU_Dj2WPst-p21tAK6WcabbPK_RfTHovD0Og"
+        }
+      ]
+    },
+    {
+      "query": "commanders nick bosa trade rumors",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T15:50:00Z",
+      "related_news_urls": [
+        "https://riggosrag.com/washington-commanders-news-roundup-nick-bosa-trade-terry-mclaurin-future",
+        "https://athlonsports.com/nfl/commanders-terry-mclaurin-stefon-diggs-wide-receiver-need-2027",
+        "https://heavy.com/sports/nfl/washington-commanders/wide-receiver-terry-mclaurin-cut-candidate/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsXWMbY0YVBGJkgjOgUikwWWonliZfldnJeIdBaEmYhXmhyJ8A2r8t0U1Alrc",
+      "image_credit": "Riggo's Rag",
+      "news": [
+        {
+          "url": "https://riggosrag.com/washington-commanders-news-roundup-nick-bosa-trade-terry-mclaurin-future",
+          "title": "Commanders news roundup: Nick Bosa trade, Terry McLaurin's future, and more",
+          "publisher": "Riggo's Rag",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsXWMbY0YVBGJkgjOgUikwWWonliZfldnJeIdBaEmYhXmhyJ8A2r8t0U1Alrc"
+        },
+        {
+          "url": "https://athlonsports.com/nfl/commanders-terry-mclaurin-stefon-diggs-wide-receiver-need-2027",
+          "title": "Terry McLaurin Turning 32 and Stefon Diggs on a 1-Year Deal Leave Commanders a WR Need",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCCVYLoOHgP5svzmSqkBlXcXLJQ4I4X-_NH2Zvy07khLZPJ3sypqK0pSK5peE"
+        },
+        {
+          "url": "https://heavy.com/sports/nfl/washington-commanders/wide-receiver-terry-mclaurin-cut-candidate/",
+          "title": "Commanders’ $97 Million All-Pro Called ‘Surprise Cut Candidate’",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO3IbGP-GtlMDqcNYjqDQPFr8LY0dqqXlaDbRd5wRSZBB7Yr5tvwA_Xc_gpHM"
+        }
+      ]
+    },
+    {
+      "query": "darren waller",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T15:50:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/perine-hip-is-trending-positively-for-week-15",
+        "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
+        "https://lindyssports.com/nfl/cincinnati-bengals/bengals-injury-report-oren-burks-out-vs-panthers-as-samaje-perine-darren-waller-headline-status-watch"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8NpefNib6dk11CKoW7WBXGlK7tCiw6A6aROeqRT_2Vqy4oCBh17oFa1MP-FE",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/perine-hip-is-trending-positively-for-week-15",
+          "title": "Perine (hip) is ‘trending positively’ for Week 15",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8NpefNib6dk11CKoW7WBXGlK7tCiw6A6aROeqRT_2Vqy4oCBh17oFa1MP-FE"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
+          "title": "Bengals RB Samaje Perine questionable with hip injury",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9TVgtg5ud_iYmlnp50rPHb0DjfdM-Kkfvcc6fgQDrwtrwv2lLemfCwOsMKbY"
+        },
+        {
+          "url": "https://lindyssports.com/nfl/cincinnati-bengals/bengals-injury-report-oren-burks-out-vs-panthers-as-samaje-perine-darren-waller-headline-status-watch",
+          "title": "Bengals Injury Report: Oren Burks Out vs Panthers as Samaje Perine, Darren Waller Headline Status Watch",
+          "publisher": "Lyndy's Sports Annuals",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGFQtIAj7EnRmsGI5tckioRUoQlzIZLMcl3mXNtq7_cKoiW6s6ub_DFNd1Glw"
         }
       ]
     }
