@@ -3,340 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T21:30:50.267756Z",
+  "checked_at": "2026-12-20T22:00:49.495384Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cameron johnson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T21:10:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/fantasy/basketball/news/nuggets-cameron-johnson-scores-14-points-in-defeat/",
-        "https://knup.com/sports/nba/player-news/performance/cameron-johnson-performance-12-19-2026-731904/",
-        "https://www.rotowire.com/basketball/headlines/cameron-johnson-news-scores-14-points-in-defeat-544598"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/nuggets-cameron-johnson-scores-14-points-in-defeat/",
-          "title": "Nuggets' Cameron Johnson: Scores 14 points in defeat",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
-        },
-        {
-          "url": "https://knup.com/sports/nba/player-news/performance/cameron-johnson-performance-12-19-2026-731904/",
-          "title": "Cameron Johnson Scores 17 in Nuggets' Loss vs Lakers on Saturday",
-          "publisher": "knup.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
-        },
-        {
-          "url": "https://www.rotowire.com/basketball/headlines/cameron-johnson-news-scores-14-points-in-defeat-544598",
-          "title": "Cameron Johnson News: Scores 14 points in defeat",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ_cN1DS7XoFvMvclnHEoXUWucFAPaqYeFGgl2og2xY-nMJwV9mudurkGsnh4"
-        }
-      ]
-    },
-    {
-      "query": "lamar jackson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T21:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/general/videos/lamar-jackson-gained-contract-leverage-155735974.html",
-        "https://www.espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds",
-        "https://www.baltimoreravens.com/news/jesse-minter-lamar-jackson-return-not-ruled-out-zay-flowers-fumbles-kyle-hamilton-blitz-containment-ravens-buccaneers"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVeZd-_52Qv5G64nxDaecBPlJT24AYI1C322fhxGvokrwsth6yz3NWiJkcA_A",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/general/videos/lamar-jackson-gained-contract-leverage-155735974.html",
-          "title": "Lamar Jackson Gained Contract Leverage Without Playing a Down",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVeZd-_52Qv5G64nxDaecBPlJT24AYI1C322fhxGvokrwsth6yz3NWiJkcA_A"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds",
-          "title": "Ravens not ruling QB Lamar Jackson out despite long playoff odds",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF1_0j4sVnKdd5WpZxej_oUnXkldRvuVW9kW3_-sgVS_eEoXKO2-SGpTnxk5Y"
-        },
-        {
-          "url": "https://www.baltimoreravens.com/news/jesse-minter-lamar-jackson-return-not-ruled-out-zay-flowers-fumbles-kyle-hamilton-blitz-containment-ravens-buccaneers",
-          "title": "Jesse Minter Doesn’t Rule Out a Possible Return for Injured Lamar Jackson | News & Notes",
-          "publisher": "Baltimore Ravens",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHEwRjC4VZnh2SAJPBTBkf3sVXcyNvatPDVVY7-hqs94WrIiqn8V4hQWWFpzQ"
-        }
-      ]
-    },
-    {
-      "query": "lightning vs red wings",
+      "query": "sean mcvay",
       "approx_searches": "500+",
-      "published_at": "2026-12-20T21:10:00Z",
+      "published_at": "2026-12-20T21:40:00Z",
       "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-detroit-red-wings-prediction-odds-2026-12-20/",
-        "https://www.nhl.com/redwings/news/preview-red-wings-back-at-little-caesars-arena-host-lightning-for-kids-day-on-sunday",
-        "https://sports.yahoo.com/nhl/articles/lightning-offensive-revival-faces-test-191709788.html"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvays-effort-to-be-truthful-about-the-future-raised-more-questions",
+        "https://sports.yahoo.com/nfl/articles/nfl-insider-invokes-nick-saban-212359383.html",
+        "https://www.espn.com/nfl/story/_/id/50820509/rams-mcvay-downplays-speculation-future-la"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMNV4tYVBPEk4uEkcF_p3H3pYbfZYv5scsTJ_0acn3p49LgwIMNR7K0Qqcilc",
-      "image_credit": "Sportsgambler",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofwuQcA-UPjGeq3MyOr-X13RtcOSnXQ7mqGWBbLaoqLAyizMw5i0uB0RGbAo",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-detroit-red-wings-prediction-odds-2026-12-20/",
-          "title": "Tampa Bay Lightning vs Detroit Red Wings Prediction, Picks & Odds | 20 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMNV4tYVBPEk4uEkcF_p3H3pYbfZYv5scsTJ_0acn3p49LgwIMNR7K0Qqcilc"
-        },
-        {
-          "url": "https://www.nhl.com/redwings/news/preview-red-wings-back-at-little-caesars-arena-host-lightning-for-kids-day-on-sunday",
-          "title": "PREVIEW: Red Wings back at Little Caesars Arena, host Lightning for Kids Day on Sunday",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRy-xJtX33iIMC7lmtmXp8V7JhZkUjjNGnzMuLRJ1JhyrEwd1HZiato3Zm2lqQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/lightning-offensive-revival-faces-test-191709788.html",
-          "title": "Lightning’s Offensive Revival Faces a Test as Tampa Bay’s Stars Return Against Detroit",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkZQ2tlY_pJeaMN_zs3shLIFIBU6V6ItVtpfccH-4XwJESbvGdGZDCXsmxz00"
-        }
-      ]
-    },
-    {
-      "query": "buccaneers injury",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T21:10:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/videos/joe-burrow-locates-ja-marr-chase-for-27-yard-td-in-fourth-quarter",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/bucky-irving-officially-inactive-vs-saints",
-        "https://www.seahawks.com/video/cooper-kupp-we-re-in-a-place-where-we-re-building-good-momentum"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPzXkwQb2bpf3Nvmdr68RqzqBkQpJikKwrJww_FcdD2ZQMVpl5NTODhhs5mtQ",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/videos/joe-burrow-locates-ja-marr-chase-for-27-yard-td-in-fourth-quarter",
-          "title": "Cincinnati Bengals quarterback Joe Burrow locates wide receiver Ja'Marr chase for 27-yard TD in fourth quarter",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPzXkwQb2bpf3Nvmdr68RqzqBkQpJikKwrJww_FcdD2ZQMVpl5NTODhhs5mtQ"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/bucky-irving-officially-inactive-vs-saints",
-          "title": "Bucky Irving officially inactive vs. Saints",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvays-effort-to-be-truthful-about-the-future-raised-more-questions",
+          "title": "Sean McVay’s effort to be truthful about the future raised more questions",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9PdAWp2X76IJyj29M3rIIC0NyekqongZnxRBYfAAEMXz4ubG23vEy-WP6Ttw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofwuQcA-UPjGeq3MyOr-X13RtcOSnXQ7mqGWBbLaoqLAyizMw5i0uB0RGbAo"
         },
         {
-          "url": "https://www.seahawks.com/video/cooper-kupp-we-re-in-a-place-where-we-re-building-good-momentum",
-          "title": "Cooper Kupp: \"We're In A Place Where We're Building Good Momentum\"",
-          "publisher": "Seattle Seahawks",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT81SVC_Q8BkODrHzF5Bn85zT20A1gv-wwHW1_EO2VXOM018cHuW6qSOBOLTbM"
-        }
-      ]
-    },
-    {
-      "query": "nfl draft order",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T21:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/general/videos/2027-nfl-eagles-mock-draft-200205328.html",
-        "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-evan-tengesdahl-xavier-gilliam-dylan-riley-ryan-wingo-howard-sampson/",
-        "https://www.bleedinggreennation.com/news/193966/eagles-news-landing-in-the-top-five-picks-would-make-howie-roseman-and-the-eagles-the-ultimate-wild-card"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlBBi-PbgFkhIc3SzmfLDZum5fOAgV2ZwSFnVzaprm_DhwCpVQRgwGSPQeQ9A",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/general/videos/2027-nfl-eagles-mock-draft-200205328.html",
-          "title": "2027 NFL Eagles Mock Draft: The Rebuild Starts in the Trenches",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-insider-invokes-nick-saban-212359383.html",
+          "title": "NFL insider invokes Nick Saban’s infamous lie amid Sean McVay retirement rumors",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlBBi-PbgFkhIc3SzmfLDZum5fOAgV2ZwSFnVzaprm_DhwCpVQRgwGSPQeQ9A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0yIdlm8wwrbYjqmOm-eWVb2A3WunSxy2u-O5Ool30EiOx1sI3SKQsX2bXi9Y"
         },
         {
-          "url": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-evan-tengesdahl-xavier-gilliam-dylan-riley-ryan-wingo-howard-sampson/",
-          "title": "Five college prospects who could interest the Eagles in the 2027 NFL Draft",
-          "publisher": "PhillyVoice",
+          "url": "https://www.espn.com/nfl/story/_/id/50820509/rams-mcvay-downplays-speculation-future-la",
+          "title": "Rams' McVay downplays speculation over his future: 'There's no news there'",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYXQjG1WAi7yDVyit1MUIv-d4kwU9yVKL2pIJ7OE58Qrd_4d2Npl0LRn2WwQg"
-        },
-        {
-          "url": "https://www.bleedinggreennation.com/news/193966/eagles-news-landing-in-the-top-five-picks-would-make-howie-roseman-and-the-eagles-the-ultimate-wild-card",
-          "title": "Eagles News: “Landing in the top five picks would make Howie Roseman and the Eagles the ultimate wild card”",
-          "publisher": "Bleeding Green Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBWb-QAtTkcdJXJ2Tfsef3xiC2TcdSQ8StPNyGicSIeza533Jb2OHS_OsSFRg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAFs4qla3Q9hMBstwY6iGvOJrqkAi1Mqt_q9JIioQefnV-EGPB4qMbcKZH31s"
         }
       ]
     },
     {
-      "query": "jakobi lane",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T21:10:00Z",
-      "related_news_urls": [
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jakobi-lane-qadir-ismail",
-        "https://ebonybird.com/baltimore-ravens-may-have-gotten-their-first-real-glimpse-of-ja-kobi-lane-s-ceiling",
-        "https://uk.sports.yahoo.com/news/jakobi-lane-totals-80-receiving-014502231.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTx09FF5qM7jds5dMG1KLa41nlgQMbtj8WnDM87khXOEKy_X1EXo0bO1yNRVQ",
-      "image_credit": "RotoBaller",
-      "news": [
-        {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jakobi-lane-qadir-ismail",
-          "title": "Ja'Kobi Lane or Qadir Ismail: Who Should I Start in Week 15? Fantasy Football",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTx09FF5qM7jds5dMG1KLa41nlgQMbtj8WnDM87khXOEKy_X1EXo0bO1yNRVQ"
-        },
-        {
-          "url": "https://ebonybird.com/baltimore-ravens-may-have-gotten-their-first-real-glimpse-of-ja-kobi-lane-s-ceiling",
-          "title": "Ravens may have gotten their first real glimpse of Ja'Kobi Lane's ceiling",
-          "publisher": "Ebony Bird",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuM4bmfGT-v_7nWavy7VSdCWkjlHR5K0dwEOa9ra1chra1Ntu5g6oAfu4CeW8"
-        },
-        {
-          "url": "https://uk.sports.yahoo.com/news/jakobi-lane-totals-80-receiving-014502231.html",
-          "title": "Ja'Kobi Lane totals 80 receiving yards in Week 14",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy2vtpOTqtmRk68mbGCgykGbkJYBtV4PEsRD5rfvEUzRGmtBFqnyAJ3oo-_v4"
-        }
-      ]
-    },
-    {
-      "query": "tampa bay injury",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T21:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/buccaneers-star-safety-antoine-winfield-105531022.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcfa2cFylpfl4uUuE0w-4H7o6sIyvMICiZiLHpfbuWa6r3ntISoWblSXGvOPA",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/buccaneers-star-safety-antoine-winfield-105531022.html",
-          "title": "Buccaneers Star Safety Antoine Winfield Jr. Uncertain to Return This Season",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcfa2cFylpfl4uUuE0w-4H7o6sIyvMICiZiLHpfbuWa6r3ntISoWblSXGvOPA"
-        }
-      ]
-    },
-    {
-      "query": "cameron jordan",
+      "query": "jermod mccoy",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T21:10:00Z",
+      "published_at": "2026-12-20T21:40:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/videos/2026-walter-payton-nfl-man-of-the-year-club-winner-cameron-jordan",
-        "https://touchdownwire.usatoday.com/story/sports/nfl/touchdown/2026/12/18/cam-jordan-reflects-on-saints-career-community-impact-and-retirement/93289759007/",
-        "https://whodatdish.com/cam-jordan-s-admission-is-a-sad-reflection-of-his-final-season-01m9ykm0qcqz"
+        "https://www.nytimes.com/athletic/7871901/2026/12/18/jermod-mccoy-raiders-cornerback/",
+        "https://www.raiders.com/news/gutierrez-jermod-mccoy-in-the-right-place-at-the-right-time-for-raiders",
+        "https://www.ktvb.com/video/sports/locked-on/lo-bay-area/raiders-squad/raiders-squad-show-las-vegas-raiders-identity-mendozas-oroy-chances-wr-room/535-3b74222f-7c44-4bb4-93c2-37ce54a36750"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQCIcP9tFbkSG5HDDqOLVqsLNRue2-kLNNAO33Bmgt_qa6WNZwO_En8_4vGIQ",
-      "image_credit": "NFL.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQa8VFf65tivCekfSKwn2JINaCsvoi_QolPwELbV8Eo5GE3vwLiUeIA4ExwAKU",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nfl.com/videos/2026-walter-payton-nfl-man-of-the-year-club-winner-cameron-jordan",
-          "title": "2026 Walter Payton NFL Man of the Year Club Winner: New Orleans Saints linebacker Cameron Jordan",
-          "publisher": "NFL.com",
+          "url": "https://www.nytimes.com/athletic/7871901/2026/12/18/jermod-mccoy-raiders-cornerback/",
+          "title": "The Raiders are looking for answers on defense. Jermod McCoy can be one - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQCIcP9tFbkSG5HDDqOLVqsLNRue2-kLNNAO33Bmgt_qa6WNZwO_En8_4vGIQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQa8VFf65tivCekfSKwn2JINaCsvoi_QolPwELbV8Eo5GE3vwLiUeIA4ExwAKU"
         },
         {
-          "url": "https://touchdownwire.usatoday.com/story/sports/nfl/touchdown/2026/12/18/cam-jordan-reflects-on-saints-career-community-impact-and-retirement/93289759007/",
-          "title": "Cam Jordan reflects on Saints career, community impact and retirement",
-          "publisher": "Touchdown Wire",
+          "url": "https://www.raiders.com/news/gutierrez-jermod-mccoy-in-the-right-place-at-the-right-time-for-raiders",
+          "title": "Gutierrez: Jermod McCoy in the right place at the right time for Raiders",
+          "publisher": "Raiders.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcT_vq29mAp8CMT_U7GgrMBnG57BSvswR2d7iXWFGSIKu6vcnmmgLNgKGOIN0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnHaOUBCxtHFLg0h_YyplWLI-9bSh180A3SZEZoL9S4zW7OoGjDPlBVaGVfXs"
         },
         {
-          "url": "https://whodatdish.com/cam-jordan-s-admission-is-a-sad-reflection-of-his-final-season-01m9ykm0qcqz",
-          "title": "Cam Jordan’s admission is a sad reflection of his final season",
-          "publisher": "whodatdish.com",
+          "url": "https://www.ktvb.com/video/sports/locked-on/lo-bay-area/raiders-squad/raiders-squad-show-las-vegas-raiders-identity-mendozas-oroy-chances-wr-room/535-3b74222f-7c44-4bb4-93c2-37ce54a36750",
+          "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS IDENTITY, Mendoza's OROY chances + WR Room",
+          "publisher": "KTVB",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDx-5j_zgDYkScTwHXYQRLwpgTZUNJlHw9Wn6_mz8yiaCkIPMuXAUlAIfPMTs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh-KXa7DugLo8F--yeHcA3oFuRteb8zmz9pnv5s6dv1MCj2fq7J7UOIILrdro"
         }
       ]
     },
     {
-      "query": "chase brown",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T21:00:00Z",
+      "query": "davante adams",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T21:40:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/story/sports/nfl/bengals/2026/12/20/chase-brown-injured-bengals-panthers-nfl-week-15/91033030007/",
-        "https://www.thefantasyfootballers.com/news/654314/chase-brown-hurts-ankle-sunday/",
-        "https://www.cincinnati.com/story/sports/nfl/bengals/2026/12/20/chase-brown-injured-bengals-panthers-nfl-week-15/91033030007/"
+        "https://www.foxsports.com/stories/nfl/davante-adams-injury-update-return-possible-christmas-day-vs-seahawks",
+        "https://bleacherreport.com/articles/25547358-davante-adams-injury-update-latest-rumors-return-timeline-rams-star-amid-nfl-playoff-race",
+        "https://sports.yahoo.com/nfl/articles/glazer-davante-adams-working-sunday-175830561.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ6EY05Bl57775yM4epDWdlzfh5ODLL3Y0nyi_3CVFqbIobSUACNiQrl_h-gA",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN0wQAwuV7s0CGn9CeI-D92VGB_rCHEXQNzal9W0WNpwZAGFW4aKBLTYsvQVg",
+      "image_credit": "FOX Sports",
       "news": [
         {
-          "url": "https://www.usatoday.com/story/sports/nfl/bengals/2026/12/20/chase-brown-injured-bengals-panthers-nfl-week-15/91033030007/",
-          "title": "Bengals RB Chase Brown hurt; Greg Olsen questions not pulling starters",
-          "publisher": "USA Today",
+          "url": "https://www.foxsports.com/stories/nfl/davante-adams-injury-update-return-possible-christmas-day-vs-seahawks",
+          "title": "Davante Adams Injury Update: Return Possible For Christmas Day vs. Seahawks",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ6EY05Bl57775yM4epDWdlzfh5ODLL3Y0nyi_3CVFqbIobSUACNiQrl_h-gA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN0wQAwuV7s0CGn9CeI-D92VGB_rCHEXQNzal9W0WNpwZAGFW4aKBLTYsvQVg"
         },
         {
-          "url": "https://www.thefantasyfootballers.com/news/654314/chase-brown-hurts-ankle-sunday/",
-          "title": "Chase Brown Hurts ankle Sunday",
-          "publisher": "Fantasy Footballers Podcast",
+          "url": "https://bleacherreport.com/articles/25547358-davante-adams-injury-update-latest-rumors-return-timeline-rams-star-amid-nfl-playoff-race",
+          "title": "Davante Adams Injury Update, Latest Rumors on Return Timeline for Rams Star Amid NFL Playoff Race",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiJ2QR-glFytG71u-NqzfZ3RnvpfB2__0bOXgTvPRcvVKXejkNXO55Cxsfzbo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRowt5aM4k47qrb8o8QLBQ7Dh02ffsAYYANi3guVfkPH88tCuxK8HoMTwM0PHw"
         },
         {
-          "url": "https://www.cincinnati.com/story/sports/nfl/bengals/2026/12/20/chase-brown-injured-bengals-panthers-nfl-week-15/91033030007/",
-          "title": "Bengals RB Chase Brown hurt; Greg Olsen questions not pulling starters",
-          "publisher": "Cincinnati Enquirer",
+          "url": "https://sports.yahoo.com/nfl/articles/glazer-davante-adams-working-sunday-175830561.html",
+          "title": "Glazer: Davante Adams working out Sunday, could return on Christmas",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8Ugzdk11aeMU3_op0aG0Blq35qtCNpIwYimSDNFUIoxJNGv2OtwauT3Weq7A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkVT1T3jedQMSsLn0j19ZxPGvn9mqB1D5jOwDjESxxryBJqVMMK6DB6-7A7Bo"
         }
       ]
     },
     {
-      "query": "cowboys game today",
+      "query": "konata mumpfield",
       "approx_searches": "2000+",
-      "published_at": "2026-12-20T21:00:00Z",
+      "published_at": "2026-12-20T21:40:00Z",
       "related_news_urls": [
-        "https://www.dallascowboys.com/news/spagnola-imperative-this-defense-finds-its-way",
-        "https://www.bloggingtheboys.com/dallas-cowboys-analysis/230451/offense-stats-breakdown-defense-overall-record-history",
-        "https://www.audacy.com/1053thefan/video/the-average-fan-is-getting-4-or-5-yards-jon-machota-on-dallas-run-defense-k-c-masterpiece-xc5ytii"
+        "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+        "https://www.nytimes.com/athletic/7866282/2026/12/20/nfl-week-15-fantasy-football-rankings-important-notes-for-your-playoff-starts-sits/",
+        "https://sports.yahoo.com/fantasy/article/fantasy-football-full-ppr-running-back-rankings-week-15-start-sit-150721502.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNHaf465fmk8DEc9zjYjNnxv2EjJzB-Po_JS63OMDV7bWoAX51iR_3jdnWWqw",
-      "image_credit": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOU5ZOMzeWY4A02vgMl_1pq84lLy3at8x4qjkjSyt9Nc1af_YOqkN5vJV0Cg",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.dallascowboys.com/news/spagnola-imperative-this-defense-finds-its-way",
-          "title": "Spagnola: Imperative this defense finds its way",
-          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+          "title": "Fantasy football flex and superflex rankings for Week 15",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNHaf465fmk8DEc9zjYjNnxv2EjJzB-Po_JS63OMDV7bWoAX51iR_3jdnWWqw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOU5ZOMzeWY4A02vgMl_1pq84lLy3at8x4qjkjSyt9Nc1af_YOqkN5vJV0Cg"
         },
         {
-          "url": "https://www.bloggingtheboys.com/dallas-cowboys-analysis/230451/offense-stats-breakdown-defense-overall-record-history",
-          "title": "The strange failure despite a historic Cowboys offense",
-          "publisher": "Blogging The Boys",
+          "url": "https://www.nytimes.com/athletic/7866282/2026/12/20/nfl-week-15-fantasy-football-rankings-important-notes-for-your-playoff-starts-sits/",
+          "title": "NFL Week 15 fantasy football rankings: Intel for your playoff start-sit decisions",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrSgz62R6E4lqZHAJZ_1CSmTNF8Qm4J6Iqtk9JKTrjZSql5c4fOhg8nL_2EBk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTxlkwe325_IKEajzUhVayh-6BRr0fiNyxNCT2iUz6lyeP7RVxQXH5nzobS6w"
         },
         {
-          "url": "https://www.audacy.com/1053thefan/video/the-average-fan-is-getting-4-or-5-yards-jon-machota-on-dallas-run-defense-k-c-masterpiece-xc5ytii",
-          "title": "\"The Average Fan Is Getting 4 or 5 Yards!\"- Jon Machota On Dallas' Run Defense | K&C Masterpiece",
-          "publisher": "Audacy",
+          "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-full-ppr-running-back-rankings-week-15-start-sit-150721502.html",
+          "title": "Week 15 Fantasy Football Full PPR Running Back Rankings",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcr1Nmejadl2J_L_r05B5pkBRSkkD80A0hjGOdwH2F7AqZfJaN3Kqw5yCwW6M"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRj0mrNGDaOXam6sBzk3tz7pQE66ivzTim6Lkh_kDSQbedUn7Pw46fmIbSngk"
+        }
+      ]
+    },
+    {
+      "query": "afc playoff picture",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-20T21:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+        "https://sports.yahoo.com/nfl/breaking-news/article/jaguars-panthers-clinch-their-divisions-in-week-15-while-3-teams-were-eliminated-from-playoff-contention-212753613.html",
+        "https://bleacherreport.com/articles/25546718-nfl-playoff-scenarios-2026-27-afc-nfc-bracket-picture-and-pre-week-15-odds"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+          "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/jaguars-panthers-clinch-their-divisions-in-week-15-while-3-teams-were-eliminated-from-playoff-contention-212753613.html",
+          "title": "Jaguars, Panthers clinch their divisions in Week 15 while 3 teams were eliminated from playoff contention",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKLw1XTKHGyw4jGZvz6LwyiWqW0w9OtHzLPodEJdMO95qMuyWXQi9qF7oRfaE"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25546718-nfl-playoff-scenarios-2026-27-afc-nfc-bracket-picture-and-pre-week-15-odds",
+          "title": "NFL Playoff Scenarios 2026-27, AFC, NFC Bracket Picture and Pre-Week 15 Odds",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKL_Je4dO2lBraJL-UtJ1XkCPE9dLqBmx1OyvGTpRUakzYlhNUNApvkqEivn8"
+        }
+      ]
+    },
+    {
+      "query": "nfc east standings",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T21:30:00Z",
+      "related_news_urls": [
+        "https://www.hogshaven.com/washington-commanders-news/463428/commanders-playoff-picture-washington-nfc-east-giants-falcons-browns",
+        "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-giants-nfc-201353737.html",
+        "https://www.washingtonsun.com/sports/commanders-playoffs-report"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZGQaNDz1Za3CWHRU-85jaDmZukUzDkiUMGPCxD-9s4uCqL-wEMWJkeQYqGF0",
+      "image_credit": "Hogs Haven",
+      "news": [
+        {
+          "url": "https://www.hogshaven.com/washington-commanders-news/463428/commanders-playoff-picture-washington-nfc-east-giants-falcons-browns",
+          "title": "Commanders playoff picture: Loss to Falcons, Giants win, sets Washington back in NFC East",
+          "publisher": "Hogs Haven",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZGQaNDz1Za3CWHRU-85jaDmZukUzDkiUMGPCxD-9s4uCqL-wEMWJkeQYqGF0"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-giants-nfc-201353737.html",
+          "title": "NFL playoff picture: Giants’ NFC East lead over Commanders looking shakier than ever",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXK2erkeZQUFZe8LEM2yeTsl_HFBza6jNAwL7NOtOvppMG-wVMnFS5HZdkMZ8"
+        },
+        {
+          "url": "https://www.washingtonsun.com/sports/commanders-playoffs-report",
+          "title": "With Four Games Remaining, the Commanders Have a Lot on the Line",
+          "publisher": "NOTUS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWfMGuzvKbyziFrlaiOO5DaiIMKklBgAq3d7jkjj3ZxLUupqO4LIzmUj0dtgA"
+        }
+      ]
+    },
+    {
+      "query": "mike mccarthy",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T21:30:00Z",
+      "related_news_urls": [
+        "https://www.post-gazette.com/sports/steelers/steelers-rudolph-howard-allar-quarterback-4I2SLO5LOFG6TPLQTFFXIEBDOY/",
+        "https://uk.sports.yahoo.com/news/t-j-houshmandzadeh-says-aaron-113000006.html",
+        "https://www.espn.com/nfl/story/_/id/50813746/playoff-push-falters-pittsburgh-steelers-test-young-qbs"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnVhgitrRmMofylWbboOmIq5HszNKFN-VK1FuZTP5RujkWsd9VhzESjLIusBw",
+      "image_credit": "Pittsburgh Post-Gazette",
+      "news": [
+        {
+          "url": "https://www.post-gazette.com/sports/steelers/steelers-rudolph-howard-allar-quarterback-4I2SLO5LOFG6TPLQTFFXIEBDOY/",
+          "title": "Noah Hiles: Like it or not, Mason Rudolph is the Steelers’ only option this year",
+          "publisher": "Pittsburgh Post-Gazette",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnVhgitrRmMofylWbboOmIq5HszNKFN-VK1FuZTP5RujkWsd9VhzESjLIusBw"
+        },
+        {
+          "url": "https://uk.sports.yahoo.com/news/t-j-houshmandzadeh-says-aaron-113000006.html",
+          "title": "T.J. Houshmandzadeh says Aaron Rodgers and Mike McCarthy drama is now ‘showing up’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQIGiA9EtMqHBuTKnqWTONM3Xjx21wSEWAlcFVkWfkf7_xsqUoJnuo5fGEbF4"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50813746/playoff-push-falters-pittsburgh-steelers-test-young-qbs",
+          "title": "If playoff push falters, Steelers need to test young QBs",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBQBIcTrD6BEQjn7VjhWPArAyYQEEDQGSJ8oMHa7ixfszS_pOMMw_aXLsnsN4"
+        }
+      ]
+    },
+    {
+      "query": "stars vs jets",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T21:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nhl/story/_/id/50838955/stars-place-mikko-rantanen-injured-reserve",
+        "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-20-2026",
+        "https://www.prohockeyrumors.com/2026/12/injury-notes-stars-devils-debrusk-skinner.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS47sWWb-QflYR2pVWeL6-apyOgp8UswD6WTjQTPcLUanxnLFYUl2I9yVErzMY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nhl/story/_/id/50838955/stars-place-mikko-rantanen-injured-reserve",
+          "title": "Stars place Mikko Rantanen on IR with 'pretty serious' hand injury",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS47sWWb-QflYR2pVWeL6-apyOgp8UswD6WTjQTPcLUanxnLFYUl2I9yVErzMY"
+        },
+        {
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-20-2026",
+          "title": "NHL Status Report: Rantanen placed on injured reserve by Stars",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrVOj8ynsEOjaPOBig66eP83y06zqhDqvEfdR0vc4m6XmH9I1LRh3cm8ANazw"
+        },
+        {
+          "url": "https://www.prohockeyrumors.com/2026/12/injury-notes-stars-devils-debrusk-skinner.html",
+          "title": "Injury Notes: Stars, Devils, DeBrusk, Skinner",
+          "publisher": "Pro Hockey Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvKwVBnOemjy8_LVp64ahNGF6gI7tji1Yv4aNqZrr7LPoDQz2bkJuaDn2dv5A"
+        }
+      ]
+    },
+    {
+      "query": "rj harvey",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T21:30:00Z",
+      "related_news_urls": [
+        "https://dknetwork.draftkings.com/2026/12/19/rj-harvey-fantasy-football-start-or-sit-advice-for-week-15/",
+        "https://sports.yahoo.com/general/videos/broncos-unbeaten-jonah-coleman-rj-021137694.html",
+        "https://bvmsports.com/2026/12/14/broncos-rb-room-is-rj-harvey-the-broncos-best-running-back/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmVjMvcixZ91flbREy_OTL68VbWLAs44t6gMVUBYAKMh8LGyPmmg1LqPuh9RE",
+      "image_credit": "DraftKings Network",
+      "news": [
+        {
+          "url": "https://dknetwork.draftkings.com/2026/12/19/rj-harvey-fantasy-football-start-or-sit-advice-for-week-15/",
+          "title": "RJ Harvey Fantasy Football Start or Sit Advice for Week 15",
+          "publisher": "DraftKings Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmVjMvcixZ91flbREy_OTL68VbWLAs44t6gMVUBYAKMh8LGyPmmg1LqPuh9RE"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/broncos-unbeaten-jonah-coleman-rj-021137694.html",
+          "title": "Broncos Are Unbeaten When Jonah Coleman And RJ Harvey Play",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyYjK8MUxb9FdOn_hn6RjVv-6Nzo2xYcOcDFKLgwrdu10PPakOS4ZDMTSsBA4"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/14/broncos-rb-room-is-rj-harvey-the-broncos-best-running-back/",
+          "title": "Broncos RB room: Is RJ Harvey the Broncos’ best running back?",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe-lsqycVKrQj0zvFTL3gzy75Igse6A31DsqREPM4FnQEBnAWaXnXYBobQ6bM"
+        }
+      ]
+    },
+    {
+      "query": "eric rosado franklin lakes nj",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T21:30:00Z",
+      "related_news_urls": [
+        "https://dailyvoice.com/article/nj-police-officer-eric-rosado-dies-department-announces/",
+        "https://cedarnews.net/newstasks/1312498/franklin-lakes-officer-police-eric-rosado-dies/",
+        "https://www.newsbreak.com/daily-voice-525087/5081815185066-franklin-lakes-police-officer-eric-rosado-dies-department-says"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzNwsZ8V4GICexswiQyFukt77i-llB302WlqopQ62alFiLEGJ2tAyBHbM6oHM",
+      "image_credit": "DailyVoice.com",
+      "news": [
+        {
+          "url": "https://dailyvoice.com/article/nj-police-officer-eric-rosado-dies-department-announces/",
+          "title": "Franklin Lakes Police Officer Eric Rosado Dies, Department Says",
+          "publisher": "DailyVoice.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzNwsZ8V4GICexswiQyFukt77i-llB302WlqopQ62alFiLEGJ2tAyBHbM6oHM"
+        },
+        {
+          "url": "https://cedarnews.net/newstasks/1312498/franklin-lakes-officer-police-eric-rosado-dies/",
+          "title": "Franklin Lakes Police Officer Eric Rosado Dies, Department Says – NewsBreak",
+          "publisher": "cedarnews.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOd208ICOXRh83WQxv_AG1yN9Dm2UZ83TdCStx8zOC_YV20kRMXuN-ea8RMwA"
+        },
+        {
+          "url": "https://www.newsbreak.com/daily-voice-525087/5081815185066-franklin-lakes-police-officer-eric-rosado-dies-department-says",
+          "title": "Franklin Lakes Police Officer Eric Rosado Dies, Department Says",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgu8sPEU3M4f6fIM4PBuSEfc2AhNR0Idrkk8zti20mcwLPyTVIxe3Dh4ZELe4"
         }
       ]
     }
