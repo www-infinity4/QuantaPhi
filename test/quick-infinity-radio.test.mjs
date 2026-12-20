@@ -60,9 +60,9 @@ function playerFixture(snapshotCount=129){
  const stableCatalog=Array.from({length:snapshotCount},(_,i)=>({title:'Catalog song '+(snapshotCount-i),url:'https://archive.org/download/musopen-chopin/catalog-'+(snapshotCount-i)+'.mp3'}));
  const store=new Map();
  const document={head:element('head'),createElement:element,getElementById:id=>all.find(node=>node.id===id)||null};
- vm.runInNewContext(player,{document,URL,console,navigator:{},setInterval(){},setTimeout,clearTimeout,
+ vm.runInNewContext(player,{document,URL,console,navigator:{},setInterval(){},setTimeout:(fn,ms)=>setTimeout(fn,ms).unref(),clearTimeout,
    localStorage:{getItem(key){return store.get(key)||null},setItem(key,value){store.set(key,value)}},
-   fetch:async(url)=>({ok:true,json:async()=>({tracks:String(url).includes('raw.githubusercontent.com')?stableCatalog:catalog})})});
+   fetch:async(url)=>({ok:true,json:async()=>({tracks:url==='/quick-radio-catalog.json'?stableCatalog:catalog})})});
  return {audio:all.find(node=>node.tagName==='audio'),play:document.getElementById('irQuickPlay'),
   status:all.find(node=>node.className==='ir-quick-status'),next:document.getElementById('irQuickNext'),search:document.getElementById('irQuickSearch'),searchInput:document.getElementById('irQuickQuery'),pending,store};
 }

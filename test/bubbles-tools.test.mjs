@@ -594,3 +594,5 @@ test('Workers AI free daily quota reports 429 without repeating expensive infere
  assert.equal(calls,1,'do not retry an exhausted daily allocation with other paid/free models');
  assert.doesNotMatch(JSON.stringify(body),/password|token|new wallet|sign out|sign in with Cloudflare/i);
 });
+
+import './bubbles-owner-inference.test.mjs';
