@@ -292,6 +292,33 @@ test('owner G2B1dFuhtfY YouTube link produces one original-source Oracle Media Q
  assert.equal(departmentFor(card),'media');
 });
 
+test('owner pXBv8GgDNg0 YouTube link produces one source-only Oracle Public/Media Quick Card',async()=>{
+ const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
+ const id='pXBv8GgDNg0';
+ const matches=REVIEWED_OWNER_VIDEO_LINKS.filter(v=>v.videoId===id);
+ assert.equal(matches.length,1,'Exactly one owner-supplied video record');
+ const v=matches[0];
+ assert.equal(v.sourceUrl,'https://www.youtube.com/watch?v='+id);
+ assert.equal(v.observedAt,'2026-11-22');
+ assert.equal(v.title,'YouTube video '+id+' (title unverified)');
+ assert.equal(v.titleVerified,false);
+ assert.equal(v.publisherVerified,false);
+ assert.equal(v.publishedAt,null);
+ assert.equal(v.contentBoundary,'general-media');
+ assert.ok(validateOwnerYouTubeLink(v));
+ const cards=REVIEWED_OWNER_VIDEO_CARDS.filter(c=>c.reviewedYouTubeVideoId===id);
+ assert.equal(cards.length,1,'Reuse one original card, not a duplicate player');
+ const card=cards[0];
+ assert.equal(card.featureUrl,v.sourceUrl);
+ assert.equal(card.image,'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
+ assert.match(card.details,/not independently verified/i);
+ assert.ok(isPublicSourceCard(card)&&validSourceCard(card));
+ assert.ok(ALL_FEED_CARDS.some(c=>c.id===card.id));
+ assert.equal(departmentFor(card),'media');
+ const mixed=readFileSync(new URL('../youtube-creator-mixed-card.mjs',import.meta.url),'utf8');
+ assert.match(mixed,/REVIEWED_OWNER_VIDEO_LINKS/);
+ assert.match(mixed,/Load more videos/);
+});
 
 test('owner bDZam9unNYk is exactly one source-only Public/Media Quick Card with View More feed coverage',async()=>{
  const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
@@ -396,4 +423,59 @@ test('owner _0T9WJ3ekWU original link has one source-only Oracle Public/Media Qu
  assert.ok(isPublicSourceCard(card)&&validSourceCard(card));
  assert.ok(ALL_FEED_CARDS.some(c=>c.id===card.id));
  assert.equal(departmentFor(card),'media');
+});
+
+test('Argo Mill owner Short is indexed in Oracle media without inventing its channel or additional Shorts',async()=>{
+ const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
+ const v=REVIEWED_OWNER_VIDEO_LINKS.find(row=>row.videoId==='bzvtKRteavs');
+ assert.ok(v);
+ assert.equal(v.title,'#idahosprings #goldmill #goldmine $goldmining #gold');
+ assert.equal(v.observedAt,'2026-11-21');
+ assert.equal(v.publisherVerified,false);
+ assert.equal(v.publishedAt,null);
+ assert.equal(v.contentBoundary,'general-media');
+ assert.ok(validateOwnerYouTubeLink(v));
+ assert.equal(validateOwnerYouTubeLink({...v,shortsRoute:'https://untrusted.example'}),false);
+ const c=REVIEWED_OWNER_VIDEO_CARDS.find(card=>card.reviewedYouTubeVideoId===v.videoId);
+ assert.ok(c);
+ assert.equal(c.secondUrl,'https://www.youtube.com/shorts/bzvtKRteavs');
+ assert.equal(c.secondLabel,'Open Shorts link');
+ assert.equal(c.name,'Argo Mill Tour · Idaho Springs');
+ assert.match(c.details,/not a complete channel archive/);
+ assert.ok(isPublicSourceCard(c)&&validSourceCard(c));
+ assert.ok(ACTIVE_SOURCE_CARDS.some(card=>card.id===c.id));
+ assert.ok(ALL_FEED_CARDS.some(card=>card.id===c.id));
+ assert.equal(departmentFor(c),'media');
+});
+
+test('additional owner-linked wrestling videos remain separate Oracle media cards, not attributed to Argo or an unverified channel',async()=>{
+ const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
+ const originals=[
+  ['XBZA2NJU2UQ','Mom vs daughter wrestling match'],
+  ['_A5x0pVktw8','Wrestling: Mother vs Daughter']
+ ];
+ for(const [id,title] of originals){
+  const rows=REVIEWED_OWNER_VIDEO_LINKS.filter(item=>item.videoId===id);
+  assert.equal(rows.length,1,'Exactly one source record per owner video');
+  const row=rows[0];
+  assert.equal(row.title,title);
+  assert.equal(row.sourceUrl,'https://www.youtube.com/watch?v='+id);
+  assert.equal(row.observedAt,'2026-11-21');
+  assert.equal(row.publisherVerified,false);
+  assert.equal(row.publishedAt,null);
+  assert.equal(row.contentBoundary,'general-media');
+  assert.equal(row.shortsRoute,undefined,'Do not claim Shorts route without source evidence');
+  assert.ok(validateOwnerYouTubeLink(row));
+  const card=REVIEWED_OWNER_VIDEO_CARDS.find(item=>item.reviewedYouTubeVideoId===id);
+  assert.ok(card);
+  assert.equal(card.name,title);
+  assert.equal(card.image,'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
+  assert.ok(isPublicSourceCard(card)&&validSourceCard(card));
+  assert.ok(ACTIVE_SOURCE_CARDS.some(item=>item.id===card.id));
+  assert.ok(ALL_FEED_CARDS.some(item=>item.id===card.id));
+  assert.equal(departmentFor(card),'media');
+  assert.doesNotMatch(card.details,/Argo Mill tour video/);
+ }
+ const unique=new Set(REVIEWED_OWNER_VIDEO_LINKS.map(row=>row.videoId));
+ assert.equal(unique.size,REVIEWED_OWNER_VIDEO_LINKS.length,'Do not duplicate owner video records');
 });
