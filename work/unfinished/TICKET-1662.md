@@ -86,3 +86,8 @@ No active owner-agent coordinator lease was verified or claimed. Do not overwrit
 - Reconciled PR head `e874586961b3676c1f41f51632ab39c9992f8f5f` with main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`, preserving the newer direct-engineering, sign-in and credit guards and the source-backed template picker. All four entrypoints use a fresh shared Bubbles script revision; the homepage otherwise retains main's script blocks.
 - Local Node syntax checks and the focused template, discovery, auto-update, live-bits, sign-in, website and unfinished-ledger regressions passed 112/112. These tests are not exact-head GitHub Actions or live acceptance.
 - No coordinator lease claimed. Independent approval, PR merge, deployment and signed-in Android acceptance remain separate, unverified gates. Inspect exact-head CI before requesting independent review.
+
+
+### Codex reconciliation · PR #1663 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 15d8d1ea3 locally with d92e7e9405 and ran 8 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
