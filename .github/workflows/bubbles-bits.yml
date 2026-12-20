@@ -16,6 +16,10 @@ on:
       - 'bubbles-ai.js'
       - 'test/bubbles-iteration-credit.test.mjs'
       - 'test/brain-iteration-credit.test.mjs'
+      - 'test/work-wallet-assets.test.mjs'
+      - 'test/gitcoin-wallet-serials.test.mjs'
+      - 'test/bubbles-wallet-git-serial-ui.test.mjs'
+      - 'test/unified-wallet-account-isolation.test.cjs'
       - 'test/wallet-production-credit.test.mjs'
       - 'test/bubbles-customer-outbox.test.cjs'
       - 'cloud-wallet-client.js'
@@ -24,10 +28,16 @@ on:
       - 'tools/wallet/C13B0-WALLET-PRODUCTION.sh'
       - '.github/workflows/bubbles-bits.yml'
   push:
-    branches: [main]
+    branches: [main, fix/bubbles-verified-wallet-assets-1296]
     paths:
       - 'workers/infinity-brain-clock/bubbles-bits.mjs'
       - 'test/bubbles-bits.test.mjs'
+      - 'workers/unified-wallet/**'
+      - 'bubbles-cloud-wallet.js'
+      - 'test/gitcoin-wallet-serials.test.mjs'
+      - 'test/bubbles-wallet-git-serial-ui.test.mjs'
+      - 'test/unified-wallet-account-isolation.test.cjs'
+      - '.github/workflows/bubbles-bits.yml'
 jobs:
   receipt-tests:
     runs-on: ubuntu-latest
@@ -41,3 +51,5 @@ jobs:
         run: |
           python3 -m unittest discover -s tools/wallet -p test_production_deploy.py -v
           bash -n tools/wallet/C13B0-WALLET-PRODUCTION.sh
+      - run: node --test test/work-wallet-assets.test.mjs test/gitcoin-wallet-serials.test.mjs test/bubbles-wallet-git-serial-ui.test.mjs
+      - run: node --check bubbles-cloud-wallet.js && node --check workers/unified-wallet/worker.js && node --check workers/unified-wallet/engineering-assets.mjs
