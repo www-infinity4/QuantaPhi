@@ -70,6 +70,23 @@ test('ready job dispatch is explicit and target-specific; acceptance is not comp
  await expect(page.locator('#tickets')).toContainText('completion is not verified');await expect(button).toBeDisabled();
  expect(writes).toEqual([{ticketId:'IW-20261025-00000004',jobId:'TASK-2'}]);
 });
+test('recorded runner progress and its receipt remain readable at Android widths',async({page})=>{
+ await setup(page);
+ const runUrl='https://github.com/www-infinity4/Moltnook/actions/runs/500';
+ await page.route(api+'/**',r=>respond(r,snapshot([ticket(1,{jobs:[{
+  jobId:'TASK-1',phase:'working',next:'Read runner progress and receipts',
+  latestRunnerStep:'Repository checks passed',runUrl
+ }]})])));
+ await page.goto(base+'/continuity/owner/');
+ await expect(page.getByText('Repository checks passed',{exact:true})).toBeVisible();
+ const receipt=page.getByRole('link',{name:'Open workflow receipt'});
+ await expect(receipt).toHaveAttribute('href',runUrl);
+ for(const width of [320,360,393,720]){
+  await page.setViewportSize({width,height:800});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  expect((await receipt.boundingBox()).height).toBeGreaterThanOrEqual(44);
+ }
+});
 test('store failure remains a failure instead of a silent legacy fallback',async({page})=>{
  await setup(page);let legacy=0;
  await page.route(api+'/**',r=>{
@@ -114,4 +131,24 @@ test('built Cloudflare static shell admits its exact inline styles and owner boo
   expect(await page.locator('body').evaluate(el=>getComputedStyle(el).margin)).toBe('0px');
   expect(violations).toEqual([]);
  }finally{await new Promise(resolve=>server.close(resolve));}
+});
+
+test('Doctor compares depths in both mobile views without changing supply power',async({page})=>{
+ await setup(page);
+ await page.route(api+'/**',r=>respond(r,snapshot([])));
+ for(const path of ['/continuity/','/continuity/owner/']){
+  await page.goto(base+path);
+  const panel=page.locator('details.vortex');
+  await panel.locator('summary').click();
+  const output=panel.locator('output');
+  await expect(output).toContainText('Net change 0.18 W');
+  await panel.getByLabel('Deep Gauge (kPa)').fill('20');
+  await expect(output).toContainText('Hydraulic input per run · 9.81 W');
+  await expect(output).toContainText('Net change 0.18 W');
+  await panel.getByLabel('Deep Auxiliary (W)').fill('1');
+  await expect(output).toContainText('Loss');
+  await panel.getByLabel('Flow (L/s)').fill('0');
+  await expect(output).toContainText('Enter positive');
+  expect(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+ }
 });
