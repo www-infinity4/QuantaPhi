@@ -145,6 +145,20 @@ public final class BubblesService extends Service {
     /** Fixed diagnostic only; never treats an AI plan or ambient speech as permission
      * to execute local Python. Android presents a real user-confirmation dialog.
      */
+    private boolean handleTermuxCompanion(String addressed, boolean typed) {
+        if (addressed == null || !addressed.trim().matches(
+                "(?i)^(?:bubbles[, ]+)?(?:please\\s+)?(?:(?:check|test|verify|inspect)(?:\\s+the)?|is(?:\\s+the)?)\\s+termux\\s+(?:local\\s+)?(?:server|companion)(?:\\s+(?:running|online|ready))?[.!?]*$"))
+            return false;
+        // Read-only loopback probe; do not block the microphone or Android UI.
+        localCompanionProbe.execute(() -> {
+            String receipt = TermuxLoopbackProbe.check();
+            main.post(() -> {
+                if (sessionRunning) screenStatus(receipt, typed);
+            });
+        });
+        return true;
+    }
+
     private boolean handleTermuxProbe(String addressed, boolean typed) {
         String kind = TermuxProbeKind.fromUserText(addressed);
         if (kind == null) return false;
@@ -161,6 +175,7 @@ public final class BubblesService extends Service {
     }
 
     private final ExecutorService network = Executors.newSingleThreadExecutor();
+    private final ExecutorService localCompanionProbe = Executors.newSingleThreadExecutor();
     private WindowManager manager;
     private WindowManager.LayoutParams bubbleLayout;
     private OrbView orb;
@@ -239,6 +254,12 @@ public final class BubblesService extends Service {
     }
     private FloatingOracleWindow oracleWindow;
     private static volatile BubblesService activeImageService;
+
+    static boolean canChooseOwnerVoice() {
+        BubblesService service = activeImageService;
+        return service != null && service.connected && service.oracleWindow != null
+            && service.oracleWindow.ownerReadyForVoice();
+    }
     // Shared offline model allows two INDEPENDENT recognizers without loading a
     // second large model on a low-memory Android phone. The lease prevents
     // use-after-close when Bubbles exits while phone playback is stopping.
@@ -381,11 +402,13 @@ public final class BubblesService extends Service {
     private volatile boolean connected = false, muted = false, speaking = false;
     private boolean busy = false;
     private boolean screenSharing = false;
-    boolean isScreenSharing() { return screenSharing; }
+    private long screenSharingGeneration;
+    boolean isScreenSharing() { return screenSharing && BrainLearningService.consentStillValid(screenSharingGeneration); }
     private boolean screenSharingCommand(String question, boolean typed) {
         int command = ScreenAwareness.sharingCommand(question);
         if (command == 0) return false;
         screenSharing = command > 0 && BrainLearningService.isConnected();
+        screenSharingGeneration = BrainLearningService.consentGeneration();
         screenStatus(command < 0 ? "Screen sharing OFF." : screenSharing
             ? "Screen sharing ON. I will read the current screen again with each message, including after you scroll. Say stop screen sharing to end it."
             : "Screen sharing needs Bubbles enabled in Android Accessibility settings.", typed);
@@ -545,6 +568,7 @@ public final class BubblesService extends Service {
             // Accessibility approval is separate from voice/overlay permission.
             // Only a fresh, explicitly spoken turn may transmit a screen snapshot.
             screenSharing = BrainLearningService.isConnected();
+            screenSharingGeneration = BrainLearningService.consentGeneration();
             BrainNotes.prefs(this).edit().putString("screen_follow_state",
                 screenSharing ? "ON · current screen read on each user turn" : "OFF · enable Android Accessibility").apply();
             if (oracleWindow != null) oracleWindow.show();
@@ -1133,7 +1157,8 @@ public final class BubblesService extends Service {
             state("room", .08f);
             return;
         }
-        // Keep ordinary hands-free conversation active even with the chat hidden.
+        if (!typed && !directed && !suffixCapture
+                && (oracleWindow == null || !oracleWindow.isChatVisible())) return;
         // The named wake remains available for showing the panel; Room Notes,
         // speaker-playback rejection, transcript plausibility, and explicit
         // user mute/Stop continue to protect unrelated audio and privacy.
@@ -1171,6 +1196,7 @@ public final class BubblesService extends Service {
         if (!typed && addressed.length() < 3) return;
         BrainNotes.prefs(this).edit().putString("last_heard", text).remove("last_partial").apply();
         if (directed && handleWorkflowRequest(addressed, false)) return;
+        if (directed && handleTermuxCompanion(addressed, false)) return;
         if (directed && handleTermuxProbe(addressed, false)) return;
         if (SimNetworkCommands.matches(addressed)) {
             screenStatus(CellularInspector.capture(this), false);
@@ -1318,7 +1344,7 @@ public final class BubblesService extends Service {
         // Owner explicitly refers to what's on their Android screen or requests
         // one visible action. Attach fresh Android evidence before asking the
         // shared QuantaPhi brain; ordinary conversations never send screen data.
-        if (screenSharing || ScreenAwareness.refersToScreen(addressed) || ChromeControlPolicy.isChromeRequest(addressed)) {
+        if (isScreenSharing() || ScreenAwareness.refersToScreen(addressed) || ChromeControlPolicy.isChromeRequest(addressed)) {
             speechSuppressed = false;
             handleScreenRequest(addressed, false);
             return;
@@ -1403,6 +1429,7 @@ public final class BubblesService extends Service {
         }
         if (panelCommand(text, true, SystemClock.elapsedRealtime())) return;
         if (handleWorkflowRequest(text, true)) return;
+        if (handleTermuxCompanion(text, true)) return;
         if (handleTermuxProbe(text, true)) return;
         if (handleChatGPTAppRequest(text, true)) return;
         String localLaunch = AppControlBridge.tryLaunch(this, text);
@@ -1419,7 +1446,7 @@ public final class BubblesService extends Service {
             heard(text, true);
             return;
         }
-        if (screenSharing || ScreenAwareness.refersToScreen(text) || ChromeControlPolicy.isChromeRequest(text)) {
+        if (isScreenSharing() || ScreenAwareness.refersToScreen(text) || ChromeControlPolicy.isChromeRequest(text)) {
             speechSuppressed = true;
             handleScreenRequest(text, true);
         } else if (oracleWindow != null && oracleWindow.sendTyped(text)) {
@@ -1457,7 +1484,24 @@ public final class BubblesService extends Service {
             return true;
         }
         if (!ChatGPTAppPolicy.PACKAGE.equals(BrainLearningService.workflowForegroundPackage())) {
-            screenStatus("Open the ChatGPT app first. Bubbles did not read or control another app.", typed);
+            if (command.kind == ChatGPTAppPolicy.Kind.ASK_AND_SEND
+                    || command.kind == ChatGPTAppPolicy.Kind.CONTINUE_AND_SEND) {
+                // The owner requested a message. Opening the app is not a send
+                // receipt; delay the verified handoff until it is foreground.
+                String opened=AppControlBridge.tryLaunch(this,"open ChatGPT");
+                if (opened==null) {
+                    screenStatus("ChatGPT could not open. No message was sent.",typed);
+                } else {
+                    main.postDelayed(() -> deliverOwnerChatGPTPrompt(command,typed),900L);
+                }
+            } else {
+                screenStatus("Open the ChatGPT app first. Bubbles did not read or control another app.", typed);
+            }
+            return true;
+        }
+        if (command.kind == ChatGPTAppPolicy.Kind.ASK_AND_SEND
+                || command.kind == ChatGPTAppPolicy.Kind.CONTINUE_AND_SEND) {
+            deliverOwnerChatGPTPrompt(command,typed);
             return true;
         }
         if (command.kind == ChatGPTAppPolicy.Kind.TYPE) {
@@ -1481,12 +1525,44 @@ public final class BubblesService extends Service {
             }
             screenStatus(receipt, typed);
             if (receipt.startsWith("Tap sent to ") || receipt.startsWith("Scroll ")) {
-                main.postDelayed(() -> inspectScreenRequest(speech, typed, receipt), 500L);
+                long generation = BrainLearningService.consentGeneration();
+                main.postDelayed(() -> {
+                    if (BrainLearningService.consentStillValid(generation)) inspectScreenRequest(speech, typed, receipt);
+                }, 500L);
             }
             return true;
         }
         inspectScreenRequest(speech, typed, "");
         return true;
+    }
+
+    /** Dispatch a single owner-authored prompt with no ChatGPT Send tap.
+     * Foreground and existing draft are checked again before the actual tap.
+     * A follow-up model reply NEVER loops back here as an autonomous command.
+     */
+    private void deliverOwnerChatGPTPrompt(ChatGPTAppPolicy.Request command,boolean typed) {
+        if (!BrainLearningService.isConnected()
+                || !ChatGPTAppPolicy.PACKAGE.equals(BrainLearningService.workflowForegroundPackage())) {
+            screenStatus("ChatGPT is not visible with screen access. No message was sent.",typed);
+            return;
+        }
+        final String prepared=BrainLearningService.workflowPrepareChatGPTPrompt(command.value);
+        if (!"TYPE_VERIFIED".equals(prepared)) {
+            screenStatus("ChatGPT prompt not sent: "+prepared.replace('_',' ').toLowerCase(java.util.Locale.ROOT)
+                +". Check the visible message field; an existing draft is never overwritten.",typed);
+            return;
+        }
+        // ChatGPT may enable Send only after processing an accessibility text
+        // event. The delayed step independently verifies the SAME exact draft.
+        main.postDelayed(() -> {
+            String outcome=BrainLearningService.workflowSubmitVisibleChatGPTPrompt(command.value);
+            if ("SEND_TAP_REQUESTED".equals(outcome)) {
+                screenStatus("Message sent to the visible ChatGPT Send control. Waiting for its reply; task completion is not yet verified.",typed);
+            } else {
+                screenStatus("ChatGPT message remains in the composer; Send was not confirmed ("
+                    +outcome.replace('_',' ').toLowerCase(java.util.Locale.ROOT)+").",typed);
+            }
+        },350L);
     }
 
     private void screenStatus(String response, boolean typed) {
@@ -1523,13 +1599,17 @@ public final class BubblesService extends Service {
             // when delivering its observation to the shared website assistant.
             if (action.startsWith("Tap sent to ") || action.startsWith("Scroll ")) {
                 final String receipt = action;
-                main.postDelayed(() -> inspectScreenRequest(question, typed, receipt), 500L);
+                long generation = BrainLearningService.consentGeneration();
+                main.postDelayed(() -> {
+                    if (BrainLearningService.consentStillValid(generation)) inspectScreenRequest(question, typed, receipt);
+                }, 500L);
             }
             return;
         }
         inspectScreenRequest(question, typed, "");
     }
     private void inspectScreenRequest(String question, boolean typed, String actionReceipt) {
+        final long generation = BrainLearningService.consentGeneration();
         final boolean restorePanel = oracleWindow != null && oracleWindow.hideForScreenRead();
         // Give the compositor a frame to remove our own chat from the screenshot.
         main.postDelayed(() -> {
@@ -1538,6 +1618,7 @@ public final class BubblesService extends Service {
             };
             java.util.function.Consumer<String> observed = observation -> main.post(() -> {
             if (oracleWindow != null) oracleWindow.restoreAfterScreenRead(restorePanel);
+            if (!BrainLearningService.consentStillValid(generation)) return;
             if (!connected || (!typed && muted)) return;
             if (observation.startsWith("SCREEN_")) {
                 screenStatus(observation.replace("SCREEN_NOT_AVAILABLE:", "The current screen cannot be read.")
@@ -1551,6 +1632,7 @@ public final class BubblesService extends Service {
             BrainNotes.prefs(this).edit().putString("last_error",
                 "The Bubbles website could not accept this screen request. No alternate AI was used.").apply();
         });
+            if (!BrainLearningService.consentStillValid(generation)) { captured.run(); return; }
             if (ChatGPTAppPolicy.parse(question) != null)
                 BrainLearningService.inspectNowForPackage(question,
                     ChatGPTAppPolicy.PACKAGE, captured, observed);
@@ -1695,6 +1777,10 @@ public final class BubblesService extends Service {
         // Asterisks, slashes, parentheses and Markdown belong in the visible chat,
         // not in Android's spoken reply. Normalize at the final TTS boundary.
         response = SpokenReplyText.forSpeech(response);
+        if (getSharedPreferences(BubblesVoicePicker.PREFS, MODE_PRIVATE).getBoolean("short_voice", false)
+                && response.codePointCount(0, response.length()) > 180) {
+            response = response.substring(0, response.offsetByCodePoints(0, 179)) + "…";
+        }
         if (response.isEmpty()) { main.post(this::drainWebsiteSpeech); return; }
         main.removeCallbacks(deliverVoiceTurn);
         turnBuffer.clear();
@@ -1765,6 +1851,7 @@ public final class BubblesService extends Service {
         if (orb != null && manager != null) {
             try {manager.removeView(orb);}catch(Exception ignored){}
         }
+        localCompanionProbe.shutdownNow();
         network.shutdownNow();
         // Let a media export already queued by 'stop' finish writing to the phone.
         mediaPublish.shutdown();
