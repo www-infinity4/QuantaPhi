@@ -114,6 +114,22 @@ GitHub issue created during the owner-request scoping session; checkpoint staged
 - **Unfinished steps:** isolated compiled staging Worker deployment/Queue consumer, staging secret/service wiring, actual Wallet-user consent UI test, retention/export/delete and abuse/budget safeguards, independent privacy/security acceptance before production activation. No general issue #1315 completion or user-facing card revenue claims. Keep existing broader issue progress estimate 18% until other feed/ranking acceptance milestones.
 
 
+## November 10, 2026 · Oracle ad-story source milestone (same #1315)
+- Scoped owner request: persistent skip of unwanted 21+ content; adult content never every other card; horizontal swipe navigation; sequential 1–6 authentic creative images per approved card; context-relevant companion ads while the original player remains usable, never inferred monitoring of arbitrary video sessions.
+- Source PR [#1898](https://github.com/www-infinity4/QuantaPhi/pull/1898) uses independent branch `feat/oracle-story-sequence-swipes-1315-20261110`, with `oracle-age-preference.js`, `shopphi-story-core.mjs`, `shopphi-story-player.mjs`, CSS and source integration into the original Oracle and ShopPhi UI.
+- 21+ choice remains **not** server age verification. A skip is saved on the browser; an adult-browse acceptance is session-only and permits no adult paid ads without existing server review. Eligible adult posts are separated by at least 10 ordinary cards. Ordinary ShopPhi ad targeting rejects adult/medical/tobacco/cannabis contexts and does not transfer wallet identifiers, raw prompts, movie watching or private user data.
+- Existing approved card images are used in original order, maximum six; no image padding, invented advertisers, payment or auto-start. Reviewed paid sponsored sequences require explicit creative approval.
+- Test-first file `test/oracle-story-sequencer.test.mjs` and exact-head workflow `.github/workflows/oracle-story-sequencer.yml` created. **CI and independent review still require latest-head readback at this checkpoint**; browser/Android/Cloudflare deployment receipts unknown, no lease claimed, no merge claimed.
+- This is a **bounded source milestone**, not completion of issue-wide Quant feed/ads and privacy; last documented estimated issue progress (18%) remains unchanged pending release/consent/inventory.
+- **Next executable action:** inspect PR #1898 exact-head focused CI; fix regressions, request independent review, reconcile overlap with ShopPhi fade PR #1896 and Follow PR #1883, then verify actual Android swipes and deployed asset separately before considering release.
+
+## December 3, 2026 · PR #1898 main integration
+- **State:** 🔵 source-tested, awaiting exact-head CI and independent review. Canonical issue remains open; overall estimated progress remains 18% (broader ranking, consent, real sponsor and deployed pilot acceptance remain outstanding). Documented total sessions and remaining sessions are unknown; this is one additional integration session.
+- **Scope:** merge fresh main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` into PR #1898, preserving the later adult-discovery restrictions, eligible creative checks, confirmed feed preferences and smooth navigation from main. Preferences remain browser-local anonymous data, not account-scoped records. No new lease or release claimed.
+- **Local evidence:** focused Oracle workflow commands passed 26 tests; additional follow, placement, Bubbles-context and transition regressions passed 31 tests. These are local results, not exact-head GitHub Actions, deployment or device receipts.
+- **Blockers:** exact-head Actions and independent review pending; merge into main, Cloudflare deployment and real browser/Android acceptance remain separate and unverified.
+- **Next action:** inspect PR #1898's exact-head Actions and request independent review without bypassing any maintainer approval.
+
 ## November 9, 2026 CT · Staging revocation and account data erasure review (#1891)
 
 - Same canonical issue [#1315](https://github.com/www-infinity4/QuantaPhi/issues/1315), not a new ticket or fake agent lease; retained broader 18% estimate because unrelated ranking/ads work remains unfinished.
@@ -145,9 +161,25 @@ GitHub issue created during the owner-request scoping session; checkpoint staged
 - Test-first: 4th focused regression initially failed because retry status helper was absent; after the correction 4/4 focused Node tests passed locally and parser check passed. Bubbles keeps an existing unsent message intact and tells the user to retry; no queued message or secret is overwritten.
 - Exact-head CI, independent review, production and Android still unverified for this follow-up commit.
 
+
+## November 19, 2026 — Infinity AI ventures + shared-brain carousel cards
+
+- **Owner request:** recover Quant AI, Cosmo and related AI identities; select the strongest realistic business ideas; place their original experiences in the Oracle carousel without importing separate Bubbles assistants; separately repair Zeus, Avatar, slow search and traffic.
+- **Scope:** Existing Oracle issue #1315; existing `source-quick-cards.mjs` source bank and original `oracle-card-deck.js` registration. Not a second carousel, provider, paid API or independent AI engine.
+- **Patch:** six first-party entries via `infinity-ai-ventures.mjs` (Quant AI, Cosmo/StarQuest, creator business pages, Complete Me, Media Star, Code Phi), shared-context handoff on homepage, venture detail paths that do not install `bubbles-embed.js`, and `docs/INFINITY-AI-PORTFOLIO-20261119.md`.
+- **Test-first evidence:** standalone local Node test first failed when the new module was absent; after implementation, 2/2 focused data tests passed. GitHub branch commits `edc53583` (test), `94eac93b` (registry), `42909aac` (source wiring), `f3bbc1a7` (existing suite update), `83f4a3c2` (inventory). Full GitHub CI, independent review, protected merge and deployment **not yet verified**.
+- **Progress:** source staged, approximately 2/6 acceptance gates (source registry and local data tests); 1 documented engineering session / unknown remaining. Dot: yellow for review pending (no active lease inferred). No live site traffic claim.
+- **Blockers:** exact-head CI, original-card mobile behavior and category filtering, independent review, guarded merge, Cloudflare live readback and Android acceptance. Zeus #1903 remains in its separate existing PR #1484.
+- **Next executable action:** open PR for this isolated branch and verify exact-head CI. Route failures to Green; do not merge without independent review and branch-policy checks.
+
 ## December 3, 2026 UTC · Privacy export review repairs (#1891)
 
 - Reused issue #1315 and PR #1891 at parent `8ce7f44e5585eac43a0e81353f9e9cbcd2067f78`; no coordinator lease claimed. One focused review-repair session; total documented sessions and remaining sessions unknown. Broader issue estimate remains 18%: privacy source is only one part of unfinished ranking, sponsorship and release acceptance.
 - Source pins one Wallet token across export pages and stops the download when selection changes. Isolated migration 0003 adds the export index; the timestamp/ID tuple seek uses it without a temporary sort in local SQLite query plans, including timestamp ties and another account's rows.
 - Local Node suite: 54/54 Quant Events tests pass, including account-switch, export, erasure, revocation and isolation regressions; JavaScript syntax and whitespace checks pass. No live database migration, flag enablement, production deployment, Android acceptance or merge was performed.
 - State: source-tested, awaiting independent privacy/security review and exact-head CI (🟡). Blockers: review and CI evidence, separately authorized staging migration and device acceptance; never bypass Actions approval. Next action: review the published exact-head PR and its checks before any release decision.
+
+
+### Codex reconciliation · PR #1891 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 9898fbe20b and ran 1 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
