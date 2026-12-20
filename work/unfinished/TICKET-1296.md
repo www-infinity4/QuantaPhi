@@ -108,6 +108,12 @@ GitHub Bubbles unified run 41947949854 reproduced a standalone WebView adapter r
 
 At 41a9cc6 the core Brain, identity, Bit and unified-interface GitHub workflows passed. Draft-safe run 41948535236 exposed a fixture that replaced the first shared revision string anywhere in the document, which now correctly appears on multiple scripts. Scoped that fixture replacement to bubbles-ai.js itself; production updater behavior remains unchanged. Native/web draft, fresh-chat and embedded-card tests are rerun before the correction commit.
 
+## 2026-12-18 09:38 UTC · staging/bits0 · a26005d
+Yellow 50%, one session spent, one remaining estimate. #kivxg2. Client drops late identity before the server can validate the saved turn. Three client fixtures and two brain tests passed. Next verify staging context with delayed identity and inspect existing redacted trace. Production cause unconfirmed. No lease or real credits.
+## Iteration display checkpoint · 2026-12-18T11:26:22.192Z
+
+🟡 ChatGPT session 8 on fix/1296-iteration-gits-receipts, code 448f534765994056789907a5cbb30d0186048d24. Refs #1296. Two of four display milestones complete (source and nine local tests). CI/merge and live acceptance remain. Estimate one more session pending release access. Verify commit receipts in the deployed feed. No balance or settlement changes.
+
 ## Session 8 · 2026-12-03 · PR #1824 wallet conflict and CI gate
 
 - Agent: Copilot; observed UTC `2026-12-03T08:45:10Z`; bounded existing-PR review-response session, no coordinator lease.
@@ -117,3 +123,8 @@ At 41a9cc6 the core Brain, identity, Bit and unified-interface GitHub workflows 
 - GitHub Actions readback on that exact head showed the Bubbles Bits and Bubbles unified runs completed as `action_required`; each had 0 jobs. `get_job_logs` returned 0 failed jobs and no logs. This is a pre-job Actions gate, not evidence that CI ran or passed; repository/Actions authorization remains unresolved.
 - Source/test state is `source_tested` / `review_pending`, YELLOW. Overall progress and sessions remaining remain unknown; deployment and live acceptance remain false.
 - Next action: a repository Actions administrator must resolve why the exact-head PR runs require action, then inspect completed exact-head CI before independent review/merge. Keep wallet release and all asset activation gates closed.
+
+
+### Codex reconciliation · PR #1824 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with fca31d2281 and ran 4 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
