@@ -1,3 +1,8 @@
+import './bubbles-signed-storage-composition.test.mjs';
+import './bubbles-consent-storage.test.mjs';
+import './bubbles-transport-diagnostics.test.mjs';
+import './bubbles-assist-insert-failure.test.mjs';
+import './bubbles-signed-storage-canary.test.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -77,6 +82,43 @@ test('redirect responses are rejected without parsing or following a different h
  const r=await serverAssist({...f.args,body:{operation:'result'}});
  assert.equal(r.state,'blocked');assert.equal(r.result.error,'gateway_http_302');assert.equal(r.result.gatewayStatus,302);
 });
+test('signed receipts preserve a known inference limit without repeating the provider call',async()=>{
+ for(const [error,reason,retryAfterSeconds] of [
+  ['ai_daily_limit','ai_capacity_unavailable',undefined],
+  ['ai_rate_limited','provider_rate_limited',30],
+  ['ai_rate_limited','provider_rate_limited',604801],
+ ]){
+  const f=setup();let calls=0;
+  f.args.fetcher=async()=>{
+   calls++;
+   return Response.json({ok:false,error,retryAfterSeconds,output:'private fixture',
+    receipt:{status:'failed',reason,provider:'cloudflare-workers-ai'}},{status:429});
+  };
+  const body={operation:'assist',text:'hello'};
+  await serverAssist({...f.args,body});
+  await serverAssist({...f.args,body});
+  const {state,result}=await serverAssist({...f.args,body:{operation:'result'}});
+  assert.equal(calls,1);
+  assert.equal(state,'blocked');
+  assert.deepEqual(result,{
+   ok:false,error:'gateway_http_429',phase:'gateway_fetch',gatewayStatus:429,providerLimit:error,
+   ...(retryAfterSeconds===30?{retryAfterSeconds}:{}),
+  });
+ }
+});
+test('an unclassified gateway 429 stays generic',async()=>{
+ for(const gateway of [
+  new Response('<html>platform limit</html>',{status:429}),
+  Response.json({ok:false,error:'other_limit',retryAfterSeconds:20},{status:429}),
+  Response.json({ok:false,error:'ai_daily_limit',receipt:{status:'complete'}},{status:429}),
+ ]){
+  const f=setup();f.args.fetcher=async()=>gateway;
+  await serverAssist({...f.args,body:{operation:'assist',text:'hello'}});
+  const {state,result}=await serverAssist({...f.args,body:{operation:'result'}});
+  assert.equal(state,'blocked');
+  assert.deepEqual(result,{ok:false,error:'gateway_http_429',phase:'gateway_fetch',gatewayStatus:429});
+ }
+});
 
 test('held signed request waits for a real response and stores it before returning',async()=>{
  const f=setup();let release,finished=false;
@@ -138,7 +180,7 @@ test('signed chat distinguishes completed web search from incomplete answer',asy
  assert.equal(result.result.analysisVerified,false);
  assert.equal(result.result.sources.length,1);
  const context=await precedingSignedTurns({id:'chatgpt_assist_123_1',db:f.args.db,now:1000});
- assert.match(context,/tool complete, answer partial/);
+ assert.equal(context,'','a partial answer must not masquerade as verified prior work');
 });
 
 test('signed transport keeps real GitHub README source and read proof for graders',async()=>{
@@ -168,4 +210,123 @@ test('unverified, credential-bearing or foreign source URLs cannot cross signed 
  assert.equal(publicGithubSourceReceipt({...base,sourceUrl:valid,receipt:{tool:'oracle.chat',status:'complete',sourceReadVerified:true}}),null);
  assert.equal(publicGithubSourceReceipt({...base,sourceUrl:valid,receipt:{tool:'github.read_file',status:'partial',sourceReadVerified:true}}),null);
  assert.equal(publicGithubSourceReceipt({...base,sourceUrl:valid,receipt:{tool:'github.read_file',status:'complete',sourceReadVerified:false}}),null);
+});
+
+test('a duplicate signed server executor cannot cancel the in-flight GPT-to-Bubbles answer',async()=>{
+ const f=setup();let notifyStarted,release;
+ const started=new Promise(resolve=>{notifyStarted=resolve});
+ f.args.fetcher=async()=>{
+  notifyStarted();
+  await new Promise(resolve=>{release=resolve});
+  return Response.json({ok:true,output:'The verified answer arrived.',receipt:{tool:'oracle.chat',status:'complete'}});
+ };
+ const first=serverAssist({...f.args,body:{operation:'assist',text:'Check Bubbles reply transport'}}); 
+ await started;
+ const row=f.rows.get('chatgpt_assist_123_0');
+ assert.equal(row.status,'working');
+ // Two concurrent serverAssist calls can both observe server_pending before
+ // either claims the operation; a delayed second executor must never block the first.
+ await executeServerAssist({...f.args,id:'chatgpt_assist_123_0'});
+ assert.equal(row.status,'working','an already claimed request must not be changed to blocked');
+ release();
+ await first;
+ assert.equal(row.status,'complete');
+ assert.equal(JSON.parse(row.result).output,'The verified answer arrived.');
+ assert.equal((await serverAssist({...f.args,body:{operation:'result'}})).state,'complete');
+});
+
+
+test('signed multi-step weather retains actual step outcomes without leaking arguments or source text',async()=>{
+ const f=setup();
+ f.args.fetcher=async()=>Response.json({ok:true,output:'Weather verified in two towns',answerStatus:'complete',
+  receipt:{tool:'agent.read_sequence',status:'complete',steps:[
+   {tool:'weather.current',status:'complete',arguments:{location:'Private home address',token:'secret'}},
+   {tool:'weather.current',status:'complete',output:'private weather discussion'},
+   {tool:'owner.delete_wallet',status:'complete',details:'must never propagate'}
+  ]}});
+ await serverAssist({...f.args,body:{operation:'assist',text:'Weather in two named towns'}});
+ const r=await serverAssist({...f.args,body:{operation:'result'}});
+ assert.equal(r.state,'complete');
+ assert.deepEqual(r.result.receipt.steps,[{tool:'weather.current',status:'complete'},{tool:'weather.current',status:'complete'}]);
+ assert.doesNotMatch(JSON.stringify(r.result),/Private home address|secret|private weather discussion|owner\.delete_wallet/);
+});
+test('signed partial multi-step research retains failed step status instead of greenwashing it',async()=>{
+ const f=setup();f.args.fetcher=async()=>Response.json({ok:true,output:'Partial observed results',answerStatus:'partial',
+  receipt:{tool:'agent.read_sequence',status:'partial',steps:[
+   {tool:'github.read_repository',status:'failed'},{tool:'github.read_file',status:'complete'}]}});
+ await serverAssist({...f.args,body:{operation:'assist',text:'Read repo and README'}});
+ const r=await serverAssist({...f.args,body:{operation:'result'}});
+ assert.equal(r.state,'complete','transport itself finished');
+ assert.equal(r.result.answerStatus,'partial');
+ assert.equal(r.result.receipt.status,'partial');
+ assert.deepEqual(r.result.receipt.steps,[{tool:'github.read_repository',status:'failed'},{tool:'github.read_file',status:'complete'}]);
+});
+
+
+test('signed GPT bridge does not count a failed live tool as a successful answer even though transport finished',async()=>{
+ const f=setup();
+ f.args.fetcher=async()=>Response.json({
+  ok:true,output:'Search could not retrieve current results. No sources verified.',
+  answerStatus:'partial',receipt:{tool:'web.search',status:'failed'},
+  sources:[]
+ });
+ await serverAssist({...f.args,body:{operation:'assist',text:'Search the web for the latest news'}});
+ const r=await serverAssist({...f.args,body:{operation:'result'}});
+ assert.equal(r.state,'complete','the request was transported and answered with a failure report');
+ assert.equal(r.result.ok,false,'a failed tool must not be credited as completed GPT work');
+ assert.equal(r.result.outcome,'tool_failed');
+ assert.equal(r.result.receipt.tool,'web.search');
+ assert.equal(r.result.receipt.status,'failed');
+ assert.match(r.result.output,/could not retrieve/);
+});
+
+test('signed GPT bridge preserves partial research but never marks partial answers as complete work',async()=>{
+ const f=setup();
+ f.args.fetcher=async()=>Response.json({
+  ok:true,output:'Source excerpts obtained; a full explanation could not be verified.',
+  answerStatus:'partial',receipt:{tool:'web.search',status:'complete'},
+  sources:[{title:'Public research',url:'https://example.org/research'}]
+ });
+ await serverAssist({...f.args,body:{operation:'assist',text:'Research a public project'}});
+ const r=await serverAssist({...f.args,body:{operation:'result'}});
+ assert.equal(r.state,'complete');
+ assert.equal(r.result.ok,false);
+ assert.equal(r.result.outcome,'answer_partial');
+ assert.equal(r.result.receipt.status,'complete','actual source lookup remains recorded');
+ assert.equal(r.result.answerStatus,'partial');
+ assert.equal(r.result.sources.length,1);
+ assert.equal(await precedingSignedTurns({id:'chatgpt_assist_123_1',db:f.args.db,now:1000}),'','a failed/partial prior answer must not be reused as verified work');
+});
+
+test('signed tool completion requires a real complete receipt; observed success stays successful',async()=>{
+ for(const status of ['missing','needs_input','invalid_input','blocked','partial','unverified']){
+  const f=setup();
+  f.args.fetcher=async()=>Response.json({ok:true,output:'I can explain the limitation.',
+   answerStatus:'complete',receipt:{tool:'github.read_file',status:status==='missing'?undefined:status}});
+  await serverAssist({...f.args,body:{operation:'assist',text:'Read a public source'}});
+  const result=await serverAssist({...f.args,body:{operation:'result'}});
+  assert.equal(result.state,'complete');
+  assert.equal(result.result.ok,false,status);
+  assert.equal(result.result.outcome,'tool_'+(status==='missing'?'unverified':status),status);
+ }
+ const f=setup();
+ f.args.fetcher=async()=>Response.json({ok:true,output:'Verified page read',
+  answerStatus:'complete',receipt:{tool:'web.read_page',status:'complete',sourceReadVerified:true}});
+ await serverAssist({...f.args,body:{operation:'assist',text:'Read the Bubbles public home page'}});
+ const done=await serverAssist({...f.args,body:{operation:'result'}});
+ assert.equal(done.state,'complete');
+ assert.equal(done.result.ok,true);
+ assert.equal(done.result.outcome,'complete');
+});
+
+test('signed GPT bridge explicitly rejects a model failure even after a successful tool receipt',async()=>{
+ const f=setup();
+ f.args.fetcher=async()=>Response.json({ok:true,output:'The source succeeded, but no reliable answer could be generated.',
+  answerStatus:'failed',receipt:{tool:'web.read_page',status:'complete',sourceReadVerified:true}});
+ await serverAssist({...f.args,body:{operation:'assist',text:'Explain the page'}});
+ const r=await serverAssist({...f.args,body:{operation:'result'}});
+ assert.equal(r.state,'complete');
+ assert.equal(r.result.ok,false);
+ assert.equal(r.result.outcome,'answer_failed');
+ assert.equal(r.result.receipt.status,'complete');
 });

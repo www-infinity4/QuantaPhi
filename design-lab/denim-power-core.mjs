@@ -6,7 +6,7 @@ import {BRAND_PRODUCT_CARDS} from '../brand-product-cards.mjs';
 import {FEED_STORAGE_KEY,cleanFeedState} from '../quanta-feed-rank.mjs';
 export {FEED_STORAGE_KEY,cleanFeedState};
 
-export const DENIM_CARDS=Object.freeze(BRAND_PRODUCT_CARDS.map(({id,brand,title,url,image,category})=>Object.freeze({
+export const DENIM_CARDS=Object.freeze(BRAND_PRODUCT_CARDS.filter(card=>card.category==="Denim & fashion").map(({id,brand,title,url,image,category})=>Object.freeze({
  id,brand,title,url,image,category
 })));
 const allowedIds=new Set(DENIM_CARDS.map(c=>c.id));

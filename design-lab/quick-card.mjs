@@ -28,7 +28,7 @@ function createCard(){
  const denimPanel=make('div','lab-card-category');
  const denimAction=make('button','lab-card-category-go','⏻ FOLLOW ALL DENIM CARDS');
  denimAction.type='button';
- const denimStatus=make('p','lab-card-fine','Follow the six current denim product cards in QuantaPhi on this device.');
+ const denimStatus=make('p','lab-card-fine','Follow the eight current denim product cards in QuantaPhi on this device.');
  denimStatus.setAttribute('role','status');
  const manageDenim=make('a','lab-card-category-manage','Manage denim follows ↗');
  manageDenim.href='/design-lab/index.html#denimPower';

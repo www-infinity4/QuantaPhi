@@ -2,12 +2,13 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {handleConnections,PREFIX} from '../workers/bubbles-connections/router.mjs';
 import {connectionResult} from '../workers/bubbles-connections/completion.mjs';
+import {buildCloudflareScopeChunks} from '../workers/bubbles-connections/scope-config.mjs';
 const bearer='Bearer sq_'+ 'a'.repeat(40);
 function request(path,{method='GET',origin='https://quantaphi.org',authorization=bearer,body}={}) {
   return new Request('https://quantaphi.org'+PREFIX+path,{method,headers:{Origin:origin,Authorization:authorization,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});
 }
 const FULL_CLOUDFLARE_SCOPES="user-details.read memberships.read workers-scripts.admin d1.write page.write d1.read workers-routes.read workers-routes.write page.read workers-kv-storage.read workers-kv-storage.write workers-r2.read workers-r2.write queues.read queues.write ai.read ai.write browser-rendering.read browser-rendering.write containers.read containers.write workers-observability.read dns.read dns.write";
-const env={CONNECTIONS_READY:true,BOT_WALLET:{fetch:async(url,options)=>{assert.equal(url,'https://wallet.internal/v1/wallet/state');assert.equal(options.headers.Authorization,bearer);return Response.json({ok:true,user:{id:'verified-alice'}});}}};
+const env={CONNECTIONS_READY:true,BOT_WALLET:{fetch:async(url,options)=>{assert.ok(['https://wallet.internal/v1/wallet/state','https://wallet.internal/v1/wallet/identity'].includes(url));assert.equal(options.headers.Authorization,bearer);return Response.json({ok:true,user:{id:'verified-alice'}});}}};
 test('router rejects foreign origins and unauthenticated callers before resolving storage',async()=>{
   const resolve=()=>assert.fail('must not resolve a service');
   assert.equal((await handleConnections(request('/accounts',{origin:'https://evil.test'}),env,resolve)).status,403);
@@ -16,11 +17,41 @@ test('router rejects foreign origins and unauthenticated callers before resolvin
 
 test('Unified Wallet identity remains usable without provider configuration or a connection Durable Object',async()=>{
  const result=await handleConnections(request('/session'),{...env,CONNECTIONS_READY:false},()=>assert.fail('sign-in must not access provider credentials'));
- assert.deepEqual(await result.json(),{ok:true,walletVerified:true});
+ const value=await result.json();assert.equal(value.ok,true);assert.equal(value.walletVerified,true);
+ assert.match(value.globalIdentity.number,/^\d{78}$/);assert.equal(value.globalIdentity.isAuthentication,false);
  const missing=await handleConnections(request('/session',{authorization:''}),env,()=>assert.fail());
  assert.equal(missing.status,401);
  const foreign=await handleConnections(request('/session',{origin:'https://evil.test'}),env,()=>assert.fail());
  assert.equal(foreign.status,403);
+});
+
+test('connection sign-in verifies identity without depending on balance or history availability',async()=>{
+ const paths=[];
+ const e={...env,BOT_WALLET:{fetch:async(url,options)=>{
+  paths.push(url);assert.equal(options.headers.Authorization,bearer);
+  if(url.endsWith('/identity'))return Response.json({ok:true,user:{id:'verified-alice'}});
+  return Response.json({error:'D1 daily read quota exhausted'},{status:500});
+ }}};
+ const response=await handleConnections(request('/session'),e,()=>assert.fail('no provider state needed'));
+ assert.equal(response.status,200);const value=await response.json();assert.equal(value.walletVerified,true);
+ assert.match(value.globalIdentity.number,/^\d{78}$/);
+ assert.deepEqual(paths,['https://wallet.internal/v1/wallet/identity']);
+});
+
+test('wallet outages are service errors while revoked or malformed identity proof remains rejected',async()=>{
+ for(const status of [429,500,503]){
+  const e={...env,BOT_WALLET:{fetch:async()=>Response.json({error:'private quota detail'},{status})}};
+  const response=await handleConnections(request('/session'),e,()=>assert.fail());
+  assert.equal(response.status,503);assert.deepEqual(await response.json(),{ok:false,error:'wallet_validation_unavailable'});
+ }
+ const unavailable=await handleConnections(request('/session'),{...env,BOT_WALLET:{fetch:async()=>{throw Error('private network detail');}}},()=>assert.fail());
+ assert.equal(unavailable.status,503);assert.equal((await unavailable.json()).error,'wallet_validation_unavailable');
+ for(const payload of [{ok:false},{ok:true,user:{id:''}},{ok:true,user:{id:{id:'forged'}}}]){
+  const response=await handleConnections(request('/session'),{...env,BOT_WALLET:{fetch:async()=>Response.json(payload)}},()=>assert.fail());
+  assert.equal(response.status,401);
+ }
+ const revoked=await handleConnections(request('/session'),{...env,BOT_WALLET:{fetch:async()=>Response.json({error:'invalid_device_token'},{status:401})}},()=>assert.fail());
+ assert.equal(revoked.status,401);
 });
 
 test('setup check requires a verified wallet and cannot use a body-supplied identity',async()=>{
@@ -89,9 +120,41 @@ test('provider callback stores authorization on the server and redirects to a co
   assert.match(html,/Return to Bubbles/);
   assert.match(html,/href="quantaphi-bubbles:\/\/return"/);
   assert.match(html,/href="\/bubbles-accounts\.html"/);
+  assert.match(html,/href="\/bubbles-accounts\.html\?return=google"/);
   assert.match(html,/Connection is not confirmed until Bubbles checks/);
   assert.ok(!html.includes(state));
   assert.ok(!/Bearer\\s+[A-Za-z0-9._~-]+/.test(html));
+});
+
+test('Google return recovery accepts only the wallet identity verified by the server',async()=>{
+  const path='/handoff/google/resume',body={userId:'another-user',sessionId:'another-session',state:'caller-state'};
+  const unauthenticated=await handleConnections(request(path,{method:'POST',authorization:'',body}),env,()=>assert.fail());
+  assert.equal(unauthenticated.status,401);
+  const response=await handleConnections(request(path,{method:'POST',body}),env,id=>{
+    assert.equal(id,'verified-alice');
+    return {resumeGoogleHandoff:async identity=>{
+      assert.equal(identity.userId,'verified-alice');
+      assert.match(identity.sessionId,/^[A-Za-z0-9_-]{43}$/);
+      assert.deepEqual(Object.keys(identity).sort(),['sessionId','userId']);
+      return {status:'missing'};
+    }};
+  });
+  assert.deepEqual(await response.json(),{ok:true,status:'missing'});
+});
+test('Cloudflare resume route uses only the server-verified wallet and session',async()=>{
+ const path='/handoff/cloudflare/resume';
+ const denied=await handleConnections(request(path,{method:'POST',authorization:'',body:{}}),env,()=>assert.fail());
+ assert.equal(denied.status,401);
+ const response=await handleConnections(request(path,{method:'POST',body:{userId:'forged',sessionId:'forged'}}),env,id=>{
+  assert.equal(id,'verified-alice');
+  return {resumeCloudflareHandoff:async identity=>{
+   assert.equal(identity.userId,'verified-alice');
+   assert.match(identity.sessionId,/^[A-Za-z0-9_-]{43}$/);
+   assert.deepEqual(Object.keys(identity).sort(),['sessionId','userId']);
+   return {status:'missing'};
+  }};
+ });
+ assert.deepEqual(await response.json(),{ok:true,status:'missing'});
 });
 test('callback rejects unregistered states without revealing provider code',async()=>{
   const state='b'.repeat(43);
@@ -107,14 +170,14 @@ test('unexpected provider error text is redacted and no token appears in respons
 });
 
 test('Android finish and status return safe RPC failures as errors, never ok:true',async()=>{
-  for(const path of ['/handoff/finish','/handoff/status']){
+  for(const path of ['/handoff/finish','/handoff/status','/handoff/google/resume','/handoff/cloudflare/resume']){
     for(const failure of ['cloudflare_exchange_401_invalid_client','cloudflare_exchange_400_invalid_grant',
-      'cloudflare_identity_403','provider_token_invalid','vault_key_unavailable']){
+      'cloudflare_identity_403','google_exchange_400','google_identity_401','provider_token_invalid','vault_key_unavailable']){
       const fail=()=>connectionResult(async()=>{throw Error(failure);});
       // A real RPC result is a plain value, without Error custom properties.
       const rpc=async()=>JSON.parse(JSON.stringify(await fail()));
       const response=await handleConnections(request(path,{method:'POST',body:{provider:'cloudflare',state:'a'.repeat(43)}}),
-        env,()=>({finishHandoff:rpc,handoffStatus:rpc}));
+        env,()=>({finishHandoff:rpc,handoffStatus:rpc,resumeGoogleHandoff:rpc,resumeCloudflareHandoff:rpc}));
       assert.equal(response.status,failure==='vault_key_unavailable'?503:400);
       assert.deepEqual(await response.json(),{ok:false,error:failure});
     }
@@ -248,6 +311,47 @@ test('Cloudflare app registered without full project scopes blocks full consent 
  assert.equal(gate.providers.cloudflare.permissionsApproved,false);
  assert.equal(gate.providers.cloudflare.reconnectRequired,false);
 });
+test('Cloudflare client credentials without registered scope binding are not sign-in ready',async()=>{
+ const e={...env,CLOUDFLARE_CLIENT_ID:'registered-client',CLOUDFLARE_CLIENT_SECRET:'private-server-value'};
+ const catalog=await (await handleConnections(request('/catalog'),e,
+  ()=>assert.fail('catalog must not read wallet records'))).json();
+ const cf=catalog.providers.find(x=>x.id==='cloudflare');
+ assert.equal(cf.configured,false);
+ assert.equal(cf.fullProjectConfigured,false);
+ assert.equal(cf.setupRequired,'oauth_client_scope_allowlist_missing');
+ assert.deepEqual(cf.actions,[]);
+ const gate=await (await handleConnections(request('/gate/status'),e,
+  ()=>({gateStatus:async()=>[]}))).json();
+ assert.equal(gate.ready,false);
+ assert.equal(gate.providers.cloudflare.configured,false);
+ assert.equal(gate.providers.cloudflare.scopeSetupRequired,true);
+ assert.equal(gate.providers.cloudflare.setupRequired,'oauth_client_scope_allowlist_missing');
+ assert.ok(!JSON.stringify({catalog,gate}).includes('private-server-value'));
+});
+test('Cloudflare OAuth account scopes are distinguished from absent allowlist',async()=>{
+ const e={...env,CLOUDFLARE_CLIENT_ID:'registered-client',CLOUDFLARE_CLIENT_SECRET:'private',
+  CLOUDFLARE_OAUTH_ALLOWED_SCOPES:'workers-r2.read workers-r2.write'};
+ const catalog=await (await handleConnections(request('/catalog'),e,()=>assert.fail())).json();
+ const cf=catalog.providers.find(x=>x.id==='cloudflare');
+ assert.equal(cf.configured,false);
+ assert.equal(cf.setupRequired,'oauth_client_account_scopes_not_registered');
+});
+test('Cloudflare diagnostic recognizes versioned scope chunks without a legacy allowlist',async()=>{
+ const chunks=buildCloudflareScopeChunks(FULL_CLOUDFLARE_SCOPES.split(' '),'css_11111111-1111-1111-1111-111111111111');
+ const configured={...env,CLOUDFLARE_CLIENT_ID:'registered-client',CLOUDFLARE_CLIENT_SECRET:'server-only',
+  ...Object.fromEntries(chunks.map((chunk,i)=>['CLOUDFLARE_OAUTH_ALLOWED_SCOPES_PART_'+(i+1),chunk]))};
+ const catalog=await (await handleConnections(request('/catalog'),configured,()=>assert.fail('catalog must not read accounts'))).json();
+ const cf=catalog.providers.find(x=>x.id==='cloudflare');
+ assert.equal(cf.configured,true);
+ assert.equal(cf.fullProjectConfigured,true);
+ assert.equal(cf.setupRequired,null);
+ assert.equal(cf.scopeInventory.serverAllowlistCount,FULL_CLOUDFLARE_SCOPES.split(' ').length);
+ const gate=await (await handleConnections(request('/gate/status'),configured,()=>({gateStatus:async()=>[]}))).json();
+ assert.equal(gate.providers.cloudflare.setupRequired,null);
+ assert.equal(gate.providers.cloudflare.scopeSetupRequired,false);
+ assert.deepEqual(gate.providers.cloudflare.authorizationActions,cf.actions);
+ assert.ok(!JSON.stringify({catalog,gate}).includes('server-only'));
+});
 test('Cloudflare account lookup and selection always receive verified wallet user ID, not supplied ID',async()=>{
  const calls=[],service={cloudflareAccounts:async input=>{calls.push(input);return {accounts:[{id:'a'.repeat(32),name:'Only mine'}]};},
   selectCloudflareAccount:async input=>{calls.push(input);return {account:{id:input.accountId,name:'Only mine'},storageReady:false};}};
@@ -282,6 +386,9 @@ test('public scope inventory is session-free, secret-free, and never grants muta
   assert.equal(data.ok,true);
   assert.equal(data.clientIdPrefix,'8f676e020d9ff91a');
   assert.equal(data.scopeInventory.serverAllowlistCount,FULL_CLOUDFLARE_SCOPES.split(' ').length);
+  assert.equal(data.scopeInventory.supportsVersionedAllowlist,true);
+  assert.match(data.scopeInventory.scopeSetDigest,/^[\w-]{43}$/);
+  assert.equal(data.scopeInventory.configurationRevision,null);
   assert.ok(!JSON.stringify(data).includes('hidden-secret'));
   assert.ok(!Object.keys(data).includes('providers'));
   const blocked=await handleConnections(new Request(url,{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'}),configured,()=>assert.fail('no mutation'));

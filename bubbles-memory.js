@@ -40,7 +40,7 @@
   let dbPromise=database(),enabled=false,cloud=false,token='',cursor=0,clock=null;
   const PROFILE_KEY='quantaphi:bubbles:active-memory-profile:v1';
   let scope='guest';try{scope=localStorage.getItem(PROFILE_KEY)||'guest'}catch{}
-  let onChange=()=>{},syncing=false;
+  let onChange=()=>{},syncing=false,deletingBackup=false,connectionGeneration=0;
   async function append(msg,{remote=false}={}){
    if(!enabled)return false;
    const e=normalize(msg);if(!e)return false;
@@ -90,6 +90,17 @@
      };
      tx.onabort=()=>{if(!completed){completed=true;reject(Error('Private memory read interrupted.'))}};
     }catch(e){if(!completed){completed=true;reject(e)}}
+   });
+  }
+  // User-initiated personal export. Only the verified active wallet profile,
+  // never guest, private notes, hidden internal fields or another account.
+  async function exportCurrentScope(){
+   if(!enabled||!cloud||!/^[a-f0-9]{64}$/.test(scope))throw Error('Verified wallet required for history export.');
+   const rows=await all();
+   if(rows.length>10000)throw Error('Too many wallet history entries; use smaller verified batches.');
+   return rows.filter(item=>['user','assistant'].includes(item.role)).map(item=>{
+    if(item.scope!==scope)throw Error('Account scope mismatch in private history.');
+    return {scope,id:item.id,role:item.role,text:item.text,at:item.at};
    });
   }
   async function recent(limit=30){return (await all()).slice(-limit)}
@@ -175,6 +186,8 @@
    return remoteFetch('/v1/synapses',{method:'DELETE',body:JSON.stringify({id})});
   }
   async function connect(){
+   if(deletingBackup)throw Error('Backup deletion is in progress.');
+   const generation=connectionGeneration;
    const connection=global.QuantaCloudConnection;
    if(!connection?.resolveDeviceToken)throw Error('Connect your QuantaPhi Unified Wallet in this window to enable private sync.');
    token=await connection.resolveDeviceToken();
@@ -187,6 +200,7 @@
     const guests=(await list(db)).filter(e=>(e.scope||'guest')==='guest');
     for(const e of guests)await record(db,{...e,scope:identity.profile,synced:false});
    }
+   if(deletingBackup||generation!==connectionGeneration)throw Error('Memory connection interrupted by backup deletion.');
    if(scope!==identity.profile)cursor=0;
    scope=identity.profile;try{localStorage.setItem(PROFILE_KEY,scope)}catch{}
    cloud=true;await sync();
@@ -194,7 +208,7 @@
    return true;
   }
   async function sync(){
-   if(!cloud||syncing||!enabled)return;
+   if(!cloud||syncing||!enabled||deletingBackup)return;
    syncing=true;
    try{
     const unsynced=(await all()).filter(e=>!e.synced);
@@ -236,9 +250,18 @@
    });
    cursor=0;
   }
+  async function deleteCloudBackup(){
+   if(!enabled||!cloud)throw Error('Verified wallet memory is not connected.');
+   if(syncing||deletingBackup)throw Error('Memory sync is busy. Try again.');
+   deletingBackup=true;connectionGeneration++;
+   try{
+    await remoteFetch('/v1/history',{method:'DELETE'});
+    cloud=false;token='';clearInterval(clock);cursor=0;
+   }finally{deletingBackup=false}
+  }
   function setEnabled(value){enabled=value===true;if(!enabled){cloud=false;token='';clearInterval(clock)}}
   function onUpdate(handler){onChange=typeof handler==='function'?handler:()=>{}}
-  return {setEnabled,onUpdate,append,appendAll,recent,ownerUserBatch,search,context,remember,recall,browseSynapses,forgetSynapse,connect,sync,clear,
+  return {setEnabled,onUpdate,append,appendAll,recent,exportCurrentScope,ownerUserBatch,search,context,remember,recall,browseSynapses,forgetSynapse,connect,sync,clear,deleteCloudBackup,
     get profileScope(){return cloud&&scope!=='guest'?scope:null},
     get cloudConnected(){return cloud},get enabled(){return enabled}};
  }
