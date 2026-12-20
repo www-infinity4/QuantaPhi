@@ -3,34 +3,298 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T00:41:50.444451Z",
+  "checked_at": "2026-12-20T01:01:19.458948Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "super bowl 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T00:40:00Z",
+      "related_news_urls": [
+        "https://nflspinzone.com/2026-nfl-playoffs-qbs-most-likely-to-win-their-first-super-bowl-title"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDSE0tCmn_Md8DBN0wbh2gRuDdRlmjOwjPZw0dt-3XybkD9-Yjpo13hRCLrVs",
+      "image_credit": "NFL Spin Zone",
+      "news": [
+        {
+          "url": "https://nflspinzone.com/2026-nfl-playoffs-qbs-most-likely-to-win-their-first-super-bowl-title",
+          "title": "2026 NFL Playoffs: QBs most likely to win their first Super Bowl title",
+          "publisher": "NFL Spin Zone",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDSE0tCmn_Md8DBN0wbh2gRuDdRlmjOwjPZw0dt-3XybkD9-Yjpo13hRCLrVs"
+        }
+      ]
+    },
+    {
+      "query": "luther burden",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T00:40:00Z",
+      "related_news_urls": [
+        "https://www.covers.com/nfl/bears-vs-bills-anytime-touchdown-picks-week-15-2026",
+        "https://www.si.com/nfl/bears/onsi/fantasy-football-start-sit-week-15-monangai-burden-odunze-williams-swift",
+        "https://www.rotoballer.com/who-should-i-start-for-week-15-rome-odunze-kalif-raymond-kyle-monangai-dandre-swift-dj-moore-khalil-shakir-luther-burden-iii-keon-coleman-james-cook-iii-2/2026011"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKI31Ce3Xdh2XCoTpPbj_Vkl09bE874FbWfSLtkyEu3Z0rCQ35h1pvS2skKYs",
+      "image_credit": "Covers.com",
+      "news": [
+        {
+          "url": "https://www.covers.com/nfl/bears-vs-bills-anytime-touchdown-picks-week-15-2026",
+          "title": "Bears vs Bills Anytime Touchdown Scorer Predictions: Week 15",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKI31Ce3Xdh2XCoTpPbj_Vkl09bE874FbWfSLtkyEu3Z0rCQ35h1pvS2skKYs"
+        },
+        {
+          "url": "https://www.si.com/nfl/bears/onsi/fantasy-football-start-sit-week-15-monangai-burden-odunze-williams-swift",
+          "title": "Fantasy Football Start or Sit Week 15: Monangai, Burden, Odunze, Williams, Swift",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdWn5FtVJ--vaAMLkzQ_iRXWYxtB2sMB8Kdj6vjjeHJHdYbcleC9X34lQ6nmM"
+        },
+        {
+          "url": "https://www.rotoballer.com/who-should-i-start-for-week-15-rome-odunze-kalif-raymond-kyle-monangai-dandre-swift-dj-moore-khalil-shakir-luther-burden-iii-keon-coleman-james-cook-iii-2/2026011",
+          "title": "Who Should I Start for Week 15? Rome Odunze, Kalif Raymond, Kyle Monangai, D'Andre Swift, DJ Moore, Khalil Shakir, Luther Burden III, Keon Coleman, James Cook III",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPIj44NoTQF_UI0c1Oxv7twe7qGArZVIrjexnoPZ5NkmrPDO-O721IeT4Trp8"
+        }
+      ]
+    },
+    {
+      "query": "explosión",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T00:40:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/serbia-fabrica-explosion-investigacion-9dee89417acf27d5c18b2695d9c25f24",
+        "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+        "https://www.infobae.com/america/mundo/2026/12/19/la-inteligencia-de-eeuu-atribuye-a-agentes-rusos-las-devastadoras-explosiones-en-una-fabrica-militar-en-serbia/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQK9VpizPJSq67hAe1BLQ7MRW8kemkdz4itdGv76BcIhwot4manVlP5YkVk0E",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/serbia-fabrica-explosion-investigacion-9dee89417acf27d5c18b2695d9c25f24",
+          "title": "Serbia busca ayuda internacional para investigar explosiones en fábrica de explosivos",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQK9VpizPJSq67hAe1BLQ7MRW8kemkdz4itdGv76BcIhwot4manVlP5YkVk0E"
+        },
+        {
+          "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+          "title": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRENTwFJk71t-2dDZ6S2dYj28LGgmg1-MLEp7MGKYh_lEokuWqCE6x6eI-2PeQ"
+        },
+        {
+          "url": "https://www.infobae.com/america/mundo/2026/12/19/la-inteligencia-de-eeuu-atribuye-a-agentes-rusos-las-devastadoras-explosiones-en-una-fabrica-militar-en-serbia/",
+          "title": "La Inteligencia de EEUU atribuye a agentes rusos las devastadoras explosiones en una fábrica militar en Serbia",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu2OjAouSMV2zLantYWtSxT09zHub2zGWjz8LOUu6MSwAE0wlGDRkMGBA5eHA"
+        }
+      ]
+    },
+    {
+      "query": "joe milton injury",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T00:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/zach-charbonnet-to-locker-room-in-4th-quarter",
+        "https://www.usatoday.com/story/sports/nfl/eagles/2026/12/19/joe-milton-injury-update-eagles-qb/93275588007/",
+        "https://bleacherreport.com/articles/25547103-joe-milton-injured-latest-news-eagles-qbs-ankle-after-being-carted-vs-seahawks"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoeFwuApdTaUCmv7hA94PI1kU_93Bww0ZGNWzDXC1odqn0VyOjFAelU3-l1AU",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/zach-charbonnet-to-locker-room-in-4th-quarter",
+          "title": "Zach Charbonnet to locker room in 4th quarter",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoeFwuApdTaUCmv7hA94PI1kU_93Bww0ZGNWzDXC1odqn0VyOjFAelU3-l1AU"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/eagles/2026/12/19/joe-milton-injury-update-eagles-qb/93275588007/",
+          "title": "Joe Milton injury update as Eagles QB hurts leg vs Seahawks",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIojCp6CuuhOCoC7BocZVFaBrpVwFJvr9tyqBJZIFd2YMhiT7Wzr1UamAjleU"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25547103-joe-milton-injured-latest-news-eagles-qbs-ankle-after-being-carted-vs-seahawks",
+          "title": "Joe Milton Injured, Latest News on Eagles QB's Ankle After Being Carted Off vs. Seahawks",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnvizEozKmJO4THEk3dnbcL3mfrMhXhZFsOVsmk0YQpXONRShJESCe1ttQzoc"
+        }
+      ]
+    },
+    {
+      "query": "jesse palmer",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T00:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/ex-giants-qb-says-bears-181820210.html",
+        "https://www.bnd.com/sports/article318640771.html",
+        "https://bleacherreport.com/articles/25545047-akc-national-championship-dog-show-2026-results-winners-and-top-photos-videos"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR45pk-SsE5TUebfXeYP_KjxB6MJpNLfkGPHJvI4Cth-NStx2ZhDTYAWtvqaEU",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/ex-giants-qb-says-bears-181820210.html",
+          "title": "Ex-Giants QB says Bears star Caleb Williams 'can win a Super Bowl'",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR45pk-SsE5TUebfXeYP_KjxB6MJpNLfkGPHJvI4Cth-NStx2ZhDTYAWtvqaEU"
+        },
+        {
+          "url": "https://www.bnd.com/sports/article318640771.html",
+          "title": "Ex-Giants QB says Bears star Caleb Williams 'can win a Super Bowl'",
+          "publisher": "Belleville News-Democrat",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQM36KOZm7yAPOP_pz6qrOwf3IYmZpoVHH1_QPHrfRJ0vjayptlsOK8Ni2CJPY"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25545047-akc-national-championship-dog-show-2026-results-winners-and-top-photos-videos",
+          "title": "AKC National Championship Dog Show 2026 Results, Winners and Top Photos, Videos",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7dzlpf0u3OAFH5owRAg762ijAP4KhevrLLXioOwFn9oH4PHOdCDcrntkeCY8"
+        }
+      ]
+    },
+    {
+      "query": "jalen hurts injury",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T00:30:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25546437-jalen-hurts-reportedly-begins-light-workouts-after-returning-eagles-amid-blood-clot-recovery",
+        "https://www.wthr.com/video/sports/locked-on/lo-national/locked-on-nfl/qb-chaos-jalen-hurts-is-done-with-philadelphia-eagles-dak-prescott-trade-talks-for-dallas-cowboys/535-5dfeefa7-85f6-489c-b981-0c211dd007af",
+        "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193842/jalen-hurts-has-reportedly-been-back-in-the-eagles-weight-room"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEaWvMrqoxEpyhbuwj381D8HqmoW2m6Gze3GwaTibJ6Lu0JtCwgUPfPRiqaqg",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25546437-jalen-hurts-reportedly-begins-light-workouts-after-returning-eagles-amid-blood-clot-recovery",
+          "title": "Jalen Hurts Reportedly Begins 'Light Workouts' After Returning to Eagles amid Blood Clot Recovery",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEaWvMrqoxEpyhbuwj381D8HqmoW2m6Gze3GwaTibJ6Lu0JtCwgUPfPRiqaqg"
+        },
+        {
+          "url": "https://www.wthr.com/video/sports/locked-on/lo-national/locked-on-nfl/qb-chaos-jalen-hurts-is-done-with-philadelphia-eagles-dak-prescott-trade-talks-for-dallas-cowboys/535-5dfeefa7-85f6-489c-b981-0c211dd007af",
+          "title": "QB CHAOS: Jalen Hurts IS DONE with Philadelphia Eagles & Dak Prescott TRADE TALKS for Dallas Cowboys",
+          "publisher": "WTHR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLBOwHvkmM-ReJEB6SrlxSttbXDTLf8E5O7RTP5oC87AQcl8mV-Cxh-lRPgg0"
+        },
+        {
+          "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193842/jalen-hurts-has-reportedly-been-back-in-the-eagles-weight-room",
+          "title": "Jalen Hurts has reportedly been back in the Eagles’ weight room",
+          "publisher": "Bleeding Green Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLEn1tc2d7cyYh7HO6LpB9liTqCeUXQSIYnkbxqxzorYpAcYl7vWvXs0g3Jw8"
+        }
+      ]
+    },
+    {
+      "query": "nfl standings 2026",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T00:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season",
+        "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-broncos-jaguars-002056808.html",
+        "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw6aJe2NQKUocsdWfF3hnjilfCeBhqjC3YQRLnOwBL2JN2wi46psY6dCOfgHY",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season",
+          "title": "Playoff-clinching scenarios for Week 15 of 2026 NFL season",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw6aJe2NQKUocsdWfF3hnjilfCeBhqjC3YQRLnOwBL2JN2wi46psY6dCOfgHY"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-broncos-jaguars-002056808.html",
+          "title": "AFC Playoff Picture: Can the Broncos or Jaguars Catch the Bills in the No. 1 Seed Race?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQASZ13aMruMJmdg6yvDO4B8qphCll5z2oqBzyGbiW4SEaGhY5EnsIPFHCTT24"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+          "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI"
+        }
+      ]
+    },
+    {
+      "query": "milton eagles",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T00:30:00Z",
+      "related_news_urls": [
+        "https://www.gpb.org/blogs/gpb-sports-blog/2026/12/16/class-6a-thomas-county-central-79-milton-38",
+        "https://www.ajc.com/sports/2026/12/thomas-county-central-state-championship/",
+        "https://www.on3.com/rivals/news/championship-pedigree-and-elite-talent-collide-as-milton-and-thomas-county-central-meet-inside-the-benz/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMof9s5_rZt9YbT4Kkja3FEjo-BUet81jblKCHgJtYRTDZmBay3Xbs-rvb0Js",
+      "image_credit": "Georgia Public Broadcasting",
+      "news": [
+        {
+          "url": "https://www.gpb.org/blogs/gpb-sports-blog/2026/12/16/class-6a-thomas-county-central-79-milton-38",
+          "title": "Class 6A: Thomas County Central 79, Milton 38",
+          "publisher": "Georgia Public Broadcasting",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMof9s5_rZt9YbT4Kkja3FEjo-BUet81jblKCHgJtYRTDZmBay3Xbs-rvb0Js"
+        },
+        {
+          "url": "https://www.ajc.com/sports/2026/12/thomas-county-central-state-championship/",
+          "title": "Thomas County Central tops Milton in 6A GHSA state championship",
+          "publisher": "The Atlanta Journal-Constitution",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJbeCpBx610j0sRyzDc7dKb_f_ZKZJDNeDNqu1g67Bj0yKsQjHB5BVjMngSKo"
+        },
+        {
+          "url": "https://www.on3.com/rivals/news/championship-pedigree-and-elite-talent-collide-as-milton-and-thomas-county-central-meet-inside-the-benz/",
+          "title": "Championship pedigree and elite talent collide as Milton and Thomas County Central meet inside The Benz",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY6eXPZB86Vt1-F6XWXdlKZ7G0tlG7cnN34iW_SX9KQs2ST4U3xuEmVCLzU2M"
+        }
+      ]
+    },
+    {
       "query": "zach charbonnet",
-      "approx_searches": "5000+",
+      "approx_searches": "20000+",
       "published_at": "2026-12-20T00:20:00Z",
       "related_news_urls": [
-        "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/beat-expects-charbonnet-knee-to-play-in-week-15",
+        "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion",
         "https://www.seattletimes.com/sports/seahawks/seahawks-to-get-abe-lucas-back-vs-eagles-demarcus-lawrence-ruled-out/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH_mjkrOyE93qSNsm3ZH6Mgiu5W_4CDhEjPJBwFDKcQNuCRh6jpw7j6VKD0wc",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv_oBEU7sjIJcXzcGvARD5H9Yn58PNsb5LR4oLmhyXTT6noeh8P1B8qibSBYU",
       "image_credit": "Seattle Seahawks",
       "news": [
         {
-          "url": "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia",
-          "title": "Zach Charbonnet & Jarran Reed Active For Seahawks’ Week 15 Game at Philadelphia",
+          "url": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+          "title": "Week 15 Injury Report: Seahawks at Eagles",
           "publisher": "Seattle Seahawks",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH_mjkrOyE93qSNsm3ZH6Mgiu5W_4CDhEjPJBwFDKcQNuCRh6jpw7j6VKD0wc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv_oBEU7sjIJcXzcGvARD5H9Yn58PNsb5LR4oLmhyXTT6noeh8P1B8qibSBYU"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/beat-expects-charbonnet-knee-to-play-in-week-15",
-          "title": "Beat expects Charbonnet (knee) to play in Week 15",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion",
+          "title": "Zach Charbonnet ruled out due to a concussion",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPZ1LyC7NAVOSoo07EsYbYYIWPPcmWme_LIRmiCM9WrATkzuAR7sQ6SfzuHo0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfHkew8HleDcq1LI_neoHXdqSHxb0fiusENiUOrsTY0FK8ffVUQeKGAt7vdYA"
         },
         {
           "url": "https://www.seattletimes.com/sports/seahawks/seahawks-to-get-abe-lucas-back-vs-eagles-demarcus-lawrence-ruled-out/",
@@ -42,52 +306,24 @@
       ]
     },
     {
-      "query": "byron murphy",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T00:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/watch-seahawks-dt-byron-murphy-223927193.html",
-        "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/joe-milton-confidence-unshaken-shutout-loss-colts-seahawks-nfl/774787/",
-        "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/19/seahawks-vs-eagles-week-15-joe-milton-iii-markel-bell-matchups/93311614007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTR7-T02Voib6-sySX9iRHibYt-q_37a4-_eRp3o-m9CrNX_n53_6usVd3upk",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/watch-seahawks-dt-byron-murphy-223927193.html",
-          "title": "WATCH: Seahawks DT Byron Murphy gets his 8th sack, a new career-high!",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTR7-T02Voib6-sySX9iRHibYt-q_37a4-_eRp3o-m9CrNX_n53_6usVd3upk"
-        },
-        {
-          "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/joe-milton-confidence-unshaken-shutout-loss-colts-seahawks-nfl/774787/",
-          "title": "Joe Milton's confidence unshaken after shutout loss to Colts",
-          "publisher": "NBC Sports Philadelphia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP5zHmaBC7ARPe_yvqUClY_bmSqKI9JOfKtRS8MjQRl8PnZQp5hh4lw6Mg1p4"
-        },
-        {
-          "url": "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/19/seahawks-vs-eagles-week-15-joe-milton-iii-markel-bell-matchups/93311614007/",
-          "title": "Joe Milton III's audition as Eagles starting QB runs through Seahawks",
-          "publisher": "Seahawks Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQy6VIhCLyl3dXliSYYb8E5K0v6_a1MoDuHC8pzNAI3QUBjbr3MRfkDKmavWjw"
-        }
-      ]
-    },
-    {
       "query": "christmas storm forecast",
       "approx_searches": "10000+",
       "published_at": "2026-12-20T00:20:00Z",
       "related_news_urls": [
+        "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html",
         "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
-        "https://www.wdsu.com/article/christmas-week-storm-could-bring-travel-impacts-and-a-blast-of-cold-air-1797724586/74750937",
         "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI",
-      "image_credit": "FOX Weather",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8RfMJ7y9ssxeairdsVEkZL_WgtiwC4ygOedtJPFaL-_Fd-yGNHgKUBAl0xBA",
+      "image_credit": "Yahoo",
       "news": [
+        {
+          "url": "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html",
+          "title": "A massive storm is due to hit the eastern U.S. on biggest Christmas travel day",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8RfMJ7y9ssxeairdsVEkZL_WgtiwC4ygOedtJPFaL-_Fd-yGNHgKUBAl0xBA"
+        },
         {
           "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
           "title": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow",
@@ -96,263 +332,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI"
         },
         {
-          "url": "https://www.wdsu.com/article/christmas-week-storm-could-bring-travel-impacts-and-a-blast-of-cold-air-1797724586/74750937",
-          "title": "Gulf Coast Potential Severe Storm Threat Before Christmas Cold",
-          "publisher": "WDSU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdSshiNHx0AKgQmgtWVE91KFRdcQgWnuO5FjcRRpSU88huPv535_-bF5EoHLk"
-        },
-        {
           "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
           "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
           "publisher": "NPR",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNZKvXCYSjR23uyNyHIBrVzV3r_coKWOw2TBxyf57hF19nyEntg57lIQahCjA"
-        }
-      ]
-    },
-    {
-      "query": "steve sarkisian wife",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T00:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/steve-sarkisian-wife-loreal-texas-194500148.html",
-        "https://www.si.com/onsi/athlete-lifestyle/steve-sarkisian-wife-loreal-rocked-high-fashion-game-day-look-texas-cfp-showdown",
-        "https://heavy.com/sports/college-football/texas-longhorns/steve-sarkisian-loreal-sarkisian-texas-boise-state-college-football-playoff/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqd_8CjKwbq-mZTmiCikF5cRVZM4mCRWRDo5315SNvelQWZMWqTAu6mh9r3HU",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/steve-sarkisian-wife-loreal-texas-194500148.html",
-          "title": "Steve Sarkisian and Wife Loreal - All About the Texas Longhorns Coach's Relationship",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqd_8CjKwbq-mZTmiCikF5cRVZM4mCRWRDo5315SNvelQWZMWqTAu6mh9r3HU"
-        },
-        {
-          "url": "https://www.si.com/onsi/athlete-lifestyle/steve-sarkisian-wife-loreal-rocked-high-fashion-game-day-look-texas-cfp-showdown",
-          "title": "Steve Sarkisian's Wife Loreal Rocked High-Fashion Game-Day Look at Texas' CFP Showdown",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSva2nKYSCS7cejDlAtxWf9Y8QYHFAhRzDJ0a-8qzBL-a7ppSlOO5spwiVmdHU"
-        },
-        {
-          "url": "https://heavy.com/sports/college-football/texas-longhorns/steve-sarkisian-loreal-sarkisian-texas-boise-state-college-football-playoff/",
-          "title": "Steve Sarkisian's Wife Loreal Turns Heads With Instagram Post Before Texas-Boise State CFP Opener",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlz_nfhFufOViUKUyRYCtNZH1vtKCLJLcjbNTmSiVUnYpE0ojPfR-_IPC-aRU"
-        }
-      ]
-    },
-    {
-      "query": "martin short",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T00:20:00Z",
-      "related_news_urls": [
-        "https://faroutmagazine.co.uk/tv-special-martin-short-is-proud-of/",
-        "https://thebaynet.com/steve-martin-and-martin-short-announce-maryland-comedy-show-date/",
-        "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ__-D8du96RSD9xbeSbpQBNEn1mdqP8jItUXJg0yug56BAD6YT-eGcYMAGDOI",
-      "image_credit": "Far Out Magazine",
-      "news": [
-        {
-          "url": "https://faroutmagazine.co.uk/tv-special-martin-short-is-proud-of/",
-          "title": "55 years into his career, Martin Short called a TV special the only thing he was proud of",
-          "publisher": "Far Out Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ__-D8du96RSD9xbeSbpQBNEn1mdqP8jItUXJg0yug56BAD6YT-eGcYMAGDOI"
-        },
-        {
-          "url": "https://thebaynet.com/steve-martin-and-martin-short-announce-maryland-comedy-show-date/",
-          "title": "Steve Martin And Martin Short Announce Maryland Comedy Show Date",
-          "publisher": "The BayNet",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB9g7kdryeV6uOWpOFaZyyB4H7nZj1Z5zodkz49OenabWew07-h3kXIFaS8xM"
-        },
-        {
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
-          "title": "Only Murders in London review – back to its best. What a relief! | Television & radio",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAxnnw05UwjBMbaQMJ7J4iSFyr5ioEX19waqHbJbEnzun6vbXRTZwlsD04CsE"
-        }
-      ]
-    },
-    {
-      "query": "the walking dead",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T00:20:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/afterlife-with-archie-cast-recurring-guest-stars-1237252179/",
-        "https://screenrant.com/sabrina-the-teenage-witch-aunt-zelda-hilda-recasting-afterlife-with-archie/",
-        "https://www.digitalspy.com/tv/ustv/a74744395/afterlife-with-archie-riverdale-disney-plus/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShZeYY1_CH7tNF73BHASrbHsOf6yAj9OE4g56lqemBR9ClwTJNsxIOlpJKz0U",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/afterlife-with-archie-cast-recurring-guest-stars-1237252179/",
-          "title": "'Afterlife With Archie' Casts 12 Recurring Guest Stars (EXCLUSIVE)",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShZeYY1_CH7tNF73BHASrbHsOf6yAj9OE4g56lqemBR9ClwTJNsxIOlpJKz0U"
-        },
-        {
-          "url": "https://screenrant.com/sabrina-the-teenage-witch-aunt-zelda-hilda-recasting-afterlife-with-archie/",
-          "title": "A New Era Begins For Sabrina The Teenage Witch After Aunt Zelda & Hilda Recast",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsybtZ-lGgYhR3FtDfKSspobVUEejlVELWzM5AnUceK0lwdJk2uSvaXPt_mU8"
-        },
-        {
-          "url": "https://www.digitalspy.com/tv/ustv/a74744395/afterlife-with-archie-riverdale-disney-plus/",
-          "title": "Riverdale-set horror with a twist announces exciting update with cast for fan-favourite characters",
-          "publisher": "Digital Spy",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYZu-fwg3kEpyYMzdOBeyuZnJDZVqcVnBpZnKhShV4tqvs_Jixl_Ay3QW7bsk"
-        }
-      ]
-    },
-    {
-      "query": "bulls vs mavericks",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-20T00:10:00Z",
-      "related_news_urls": [
-        "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
-        "https://sports.yahoo.com/nba/articles/bulls-vs-mavericks-preview-watch-231616074.html",
-        "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-dallas-mavericks-prediction-odds-6019951/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
-      "image_credit": "FanDuel Sportsbook",
-      "news": [
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
-          "title": "Chicago Bulls @ Dallas Mavericks Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/bulls-vs-mavericks-preview-watch-231616074.html",
-          "title": "Bulls vs. Mavericks Preview: How to Watch, Injury Report & Odds",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOgyfN4TgtfG2Q9k-AXMzby_d1YNhw8TqKFhm3In_0NYb0GrrwdM4vT-4hqM"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-dallas-mavericks-prediction-odds-6019951/",
-          "title": "Chicago Bulls vs Dallas Mavericks Prediction, Picks & Odds | NBA Saturday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2oBTXkGEaa1vSRUf6stZE_FL_IXMuhhHaX9N7prz5sv8c5QdXyQB37lpa-bQ"
-        }
-      ]
-    },
-    {
-      "query": "nc state vs ole miss",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T00:10:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/north-carolina-state/article/how-to-watch-nc-state-ole-miss-basketball-2026-294600879/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-nc-state-vs-234500502.html",
-        "https://gopack.com/news/2026/12/18/mens-basketball-pack-heads-to-mississippi-for-battle-with-20th-ranked-ole-miss"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIshkpdULGfG4aMFCwzEO5B2JYSFRYJZ8bW8F8Npi4xVl9znv9FHJYpenyjbg",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/north-carolina-state/article/how-to-watch-nc-state-ole-miss-basketball-2026-294600879/",
-          "title": "How to Watch NC State vs. Ole Miss basketball 2026",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIshkpdULGfG4aMFCwzEO5B2JYSFRYJZ8bW8F8Npi4xVl9znv9FHJYpenyjbg"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-nc-state-vs-234500502.html",
-          "title": "Game thread: NC State vs. Ole Miss",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQH20tM67jyDBj1-evtn60uI2hqbDIdSHaUhMvfz0r_ZtCBP6fhhb6SU8e82I"
-        },
-        {
-          "url": "https://gopack.com/news/2026/12/18/mens-basketball-pack-heads-to-mississippi-for-battle-with-20th-ranked-ole-miss",
-          "title": "Pack Heads to Mississippi for Battle with 20th-ranked Ole Miss",
-          "publisher": "NC State University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRblfDKADt3bLXSfaKa4_bMb2E7WsO0oNBbvcfVWsSkqMBIli4EbLXA6sFhY0"
-        }
-      ]
-    },
-    {
-      "query": "devonta smith injury",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T00:10:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-wr-preview/",
-        "https://sports.yahoo.com/fantasy/articles/fantasy-football-dilemma-devonta-smith-152537875.html",
-        "https://www.fantasypros.com/nfl/news/627292/devonta-smith-glute-good-to-go-saturday.php"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYB40IT_g0Tk5FrngHn2J4hmZIf1_stNjm-fEhIZESOMuLSFcI5yxowctiVh8",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-wr-preview/",
-          "title": "Fantasy football Week 15 WR preview: DeVonta Smith presents a playoff dilemma after his Week 14 goose egg",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYB40IT_g0Tk5FrngHn2J4hmZIf1_stNjm-fEhIZESOMuLSFcI5yxowctiVh8"
-        },
-        {
-          "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-dilemma-devonta-smith-152537875.html",
-          "title": "Fantasy football dilemma: is DeVonta Smith still an automatic start?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT5tQcY1jH4RbzDrSbGxP1aGvAvbO6hWply0BkbaBsbM_RxfTu98pn-7yXSyM"
-        },
-        {
-          "url": "https://www.fantasypros.com/nfl/news/627292/devonta-smith-glute-good-to-go-saturday.php",
-          "title": "DeVonta Smith (glute) good to go for Saturday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRQbgbnpBLS1ZzExQphK-16dlM4_rXnowYAXRTD6I8jglKczyeiX2A_fYqzIg"
-        }
-      ]
-    },
-    {
-      "query": "sfa vs montana state",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T00:00:00Z",
-      "related_news_urls": [
-        "https://collegefootballnews.com/college-football/montana-state-vs-stephen-f-austin-prediction-fcs-championship-semifinals-2026",
-        "https://www.montanasports.com/college/montana-state-bobcats/bobcat-insider-tracing-dads-footsteps-jake-vigen-set-to-launch-coaching-career",
-        "https://www.si.com/college/fcs/big-sky/2026-fcs-football-playoffs-semifinal-preview-prediction-stephen-f-austin-montana-state"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyD9cn3xkDIxe2RzylkuIVNjWRtyd7grOX3iI76QWyS0lxuR2Pm7iIc9KMWEM",
-      "image_credit": "College Football News",
-      "news": [
-        {
-          "url": "https://collegefootballnews.com/college-football/montana-state-vs-stephen-f-austin-prediction-fcs-championship-semifinals-2026",
-          "title": "Montana State vs Stephen F. Austin Prediction: FCS Championship Semifinals",
-          "publisher": "College Football News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyD9cn3xkDIxe2RzylkuIVNjWRtyd7grOX3iI76QWyS0lxuR2Pm7iIc9KMWEM"
-        },
-        {
-          "url": "https://www.montanasports.com/college/montana-state-bobcats/bobcat-insider-tracing-dads-footsteps-jake-vigen-set-to-launch-coaching-career",
-          "title": "Bobcat Insider: Tracing dad's footsteps, Jake Vigen set to launch coaching career",
-          "publisher": "MontanaSports.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQy7Xx-kGzHCsNidDYt0G7EGA_rsTw_y5GZzYnRpRVmjoUbyNEDo19MCP29E8"
-        },
-        {
-          "url": "https://www.si.com/college/fcs/big-sky/2026-fcs-football-playoffs-semifinal-preview-prediction-stephen-f-austin-montana-state",
-          "title": "2026 FCS Playoffs Semifinal Preview & Prediction: Stephen F. Austin at Montana State",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCe5D8yMNBoO3hL5jCdKt5s7_yX9R-xGB5ZoJ58J1Ugk_QGkthkJ1-Sm8GzW0"
         }
       ]
     }
