@@ -25,6 +25,34 @@ next_action: "After provider daily reset, remove only bounded expired ai_cache e
 
 # Canonical incident
 
+## Static delivery continuation — 2026-12-05 UTC
+
+Owner's local-first recovery continues this incident and #1907. One documented
+source session; no production coordinator lease/fence/session/expiry. Scoped
+state: source_tested / review_pending; overall completion and remaining sessions
+unknown. No site/DNS/billing/security or production storage change was made.
+
+Reproduced the missing build path with a failing import test, then implemented
+`scripts/build-site-static-assets.mjs`. It stages a bounded, curated public
+resource candidate from the exact local Git tree with no network or npm. Original
+and unfinished source is not overwritten. Symlink/private/auth/wallet/server
+paths and legacy query-pinned resources are excluded; all HTML remains routed
+through the current Worker. Existing read-only text-proxy CI now includes the
+builder's regression tests, with no deployment job or permission increase.
+
+Local tests: 6/6 on Node v24.22.3, including real-tree generation, current-main
+source invariants across existing cache versions, original-work preservation,
+dependency discovery, symlink/private denial and separate candidate metadata.
+Production invocations and before/after request savings are unmeasured; this is
+not a homepage or 10/10 Bubbles recovery receipt. Historical query pins prevent
+a semantics-preserving static homepage/JS/CSS migration; current safe assets are
+public images/fonts only.
+
+Next executable action: independently review the candidate manifest and current
+deployment configuration under the existing release gates. Preserve every route,
+binding and security header; verify query pins and canonical redirects before
+an authorized asset upload. See [candidate runbook](../../docs/QUANTAPHI-STATIC-ASSET-CANDIDATE.md).
+
 Continues [#1110](https://github.com/www-infinity4/QuantaPhi/issues/1110), identity [#1906](https://github.com/www-infinity4/QuantaPhi/issues/1906), and Brain [#1907](https://github.com/www-infinity4/QuantaPhi/issues/1907).
 Owner explicitly requested repair after the public count stopped and StarQuest sign-in reported a ledger failure. No signed coordinator lease or completed runner job is claimed.
 
@@ -83,6 +111,29 @@ Owner budget clarification, 2026-11-28 UTC: ongoing budget remains $0; do not ac
 
 Subsequent owner clarification supersedes the absolute $0 interpretation above: the existing bill is unaffordable, but the owner is considering a new $5 Workers subscription on another existing account to host Bubbles. No purchase or subscription activation has been authorized/executed by this session. Before new-account routing, preserve original owner/session/credential/work state and verify account access, migration consistency and real inference. Owner also requests a genuinely free AI alternative; selected Gemini API models have limited free tiers, not unlimited inference. Retain existing source/model until a replacement is explicitly chosen and tested.
 
+## Continuation · owner-reported payment and API access, 2026-11-28 UTC
+
+Owner subsequently reports paying for existing account
+`392a60022046dd9f6d11b1d4b511a2ad` and authorizes Bubbles/Brain setup only.
+This supersedes the earlier tentative-budget discussion; no subscription was
+purchased by this engineering session and no additional purchase is implied.
+The account invitation was accepted, but the existing connector still exposes
+only the original account after a fresh metadata check. Shared-browser
+GitHub/passkey sign-in failed; cookies were not cleared. Owner now requests
+curl/Termux. The reviewed operator source and remaining live-token dependency
+are tracked under the existing [#1907 checkpoint](TICKET-1907-SQLITE.md) and
+[API guide](../../docs/BUBBLES-PAID-ACCOUNT-API.md). It stages only empty core
+schemas, without migrating owner/job data or activating any writer/model.
+
+Retention source [#2163](https://github.com/www-infinity4/QuantaPhi/pull/2163)
+merged as `a33425fec3ac7593f626f2b5b9f9065ff9f29bde`; existing guarded
+[release 46093259122](https://github.com/www-infinity4/QuantaPhi/actions/runs/46093259122)
+successfully deployed/read back original-account `infinity-rogers` version
+`5f413792-f994-4bf5-ab84-43e10c981ab8`. This is verified retention deployment,
+not evidence that account storage or signed Bubbles conversation recovered.
+No additional expired-record deletion, account churn, model test, new-account
+database write or production cutover was performed in this API source session.
+
 ## Traffic Intelligence dashboard continuation · 2026-12-03
 
 - Existing PR [#1770](https://github.com/www-infinity4/QuantaPhi/pull/1770) adds the evidence-only dashboard and strict provenance contract; it remains separate from the broader D1/Bubbles incident checkpoint above.
@@ -92,3 +143,8 @@ Subsequent owner clarification supersedes the absolute $0 interpretation above: 
 - Before this reconciliation, the exact-head traffic safety workflow passed on `0f71d5c461fc4f00bb4541b4784e5e51d04b50da` (run [42327228333](https://github.com/www-infinity4/QuantaPhi/actions/runs/42327228333)); the broader interactive-card workflow failed one unrelated Android scroll assertion while 80 browser tests passed (run [42327228217](https://github.com/www-infinity4/QuantaPhi/actions/runs/42327228217)). The failed predicate expected the homepage card deck within 40px of its snap position, but received 872.0625px after the existing six-second wait. The traffic dashboard is not in that assertion's source path.
 - CodeQL reported seven alerts in unrelated existing files (`phi-image-quality.yml`, `test/work-control-evidence.test.mjs`, `scripts/obsidian-vault-export.mjs`, `test-ground-ai/engine.mjs`, `test/claude-steward.test.mjs`, and `test/site-health-watch-security.test.mjs`); none point to the traffic dashboard changes. Analysis timed out before all languages completed, and the tool advised not to rerun.
 - Dashboard-track estimate remains **35%** (source/contract and local focused checks complete; authorized per-page/GA4 feeds, independent review, approved exact-head CI, deployment, and live Android readback outstanding); estimated **1–2 sessions** remain. Current state is `source_tested`, 🔴; next action is obtain approval for exact-head CI and independent review. No production, wallet, credit, spend, or deployment action is included.
+
+
+### Codex reconciliation · PR #1770 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 15d8d1ea3 locally with 840cd44514 and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
