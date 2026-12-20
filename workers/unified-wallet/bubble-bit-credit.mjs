@@ -39,7 +39,28 @@ export async function creditBubbleBit(env,value){
  if(saved?.user_id!==input.userId||saved.packet_json!==JSON.stringify(input))fail('bit_receipt_conflict');
  // A pending GIT verification leaves the Bit durable and the Brain outbox
  // retryable. It never reruns the source tool or duplicates either credit.
- const gits=input.tool==='github.commit'&&env.GITS_ENABLED==='1'?await creditProductionGits(env,input):null;
+ let gits=null;
+ let gitsPending=false;
+
+ if(input.tool==='github.commit'&&
+    env.GITS_ENABLED==='1'){
+  try{
+   gits=await creditProductionGits(env,input);
+  }catch{
+   gitsPending=true;
+  }
+ }
+
+ if(gitsPending){
+  return {
+   ok:true,
+   asset:'BUBBLE_BIT',
+   receiptId:input.receiptId,
+   creditId:input.receiptId,
+   amount:1,
+   gitsPending:true
+  };
+ }
  return {ok:true,asset:'BUBBLE_BIT',receiptId:input.receiptId,creditId:input.receiptId,amount:1,...(gits?{gits}:{})};
 }
 export async function readBubbleBits(env,userId){

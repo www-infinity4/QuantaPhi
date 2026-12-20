@@ -108,3 +108,8 @@ next_action: "Wait for permitted execution of Apple II workflow run 47210945626 
 - UI behavior received source-level regression coverage only; no genuine browser, physical hardware/sensor, Android, production deployment, or live-site acceptance is claimed. Prototype remains instruction-level, not cycle-accurate.
 - Progress estimate: 78%; all 8/8 requested source fixes and local regression checks are complete, while exact-head CI, independent review, and all merge/release acceptance gates remain.
 - Next single action: wait for permitted execution of run 47210945626, then verify its result without bypassing branch protection.
+
+
+### Codex reconciliation · PR #1967 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 94538a4aa0 and ran 4 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
