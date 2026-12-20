@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-20T17:32:44.580709Z",
+  "checked_at": "2026-12-20T18:04:35.952673Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -16,10 +16,10 @@
       "source_url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
       "poster": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
       "google_trending": true,
-      "trend_query": "marvel avengers doomsday post credits",
-      "trend_checked_at": "2026-12-20T02:47:21.574916Z",
-      "trend_published_at": "2026-12-20T02:20:00Z",
-      "approx_searches": "10000+"
+      "trend_query": "marvel multiverse after avengers doomsday",
+      "trend_checked_at": "2026-12-20T18:01:20.736827Z",
+      "trend_published_at": "2026-12-20T17:20:00Z",
+      "approx_searches": "500+"
     },
     {
       "id": "9Cw2CDgLW0k",
@@ -32,10 +32,10 @@
       "source_url": "https://www.youtube.com/watch?v=9Cw2CDgLW0k",
       "poster": "https://i.ytimg.com/vi/9Cw2CDgLW0k/hqdefault.jpg",
       "google_trending": true,
-      "trend_query": "marvel avengers doomsday post credits",
-      "trend_checked_at": "2026-12-20T02:47:21.574916Z",
-      "trend_published_at": "2026-12-20T02:20:00Z",
-      "approx_searches": "10000+"
+      "trend_query": "marvel multiverse after avengers doomsday",
+      "trend_checked_at": "2026-12-20T18:01:20.736827Z",
+      "trend_published_at": "2026-12-20T17:20:00Z",
+      "approx_searches": "500+"
     },
     {
       "id": "nnliYPIV8PY",
