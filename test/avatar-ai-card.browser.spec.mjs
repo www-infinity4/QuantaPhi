@@ -62,3 +62,23 @@ test('the 393px Avatar handoff copies the actual prompt and opens its external C
  await opened.waitForLoadState('domcontentloaded');
  expect(opened.url()).toMatch(/^https:\/\/chatgpt\.com\//);
 });
+
+test('Avatar prepares an editable focus for manual Bubbles handoff at 360px', async ({page}) => {
+  await page.setViewportSize({width: 360, height: 760});
+  await page.goto('http://127.0.0.1:8799/source-quick-card.html?card=avatar-ai');
+  const card = page.locator('.avatar-ai-suggestion');
+  await card.locator('.avatar-project summary').click();
+  const copy = card.getByRole('button', {name: 'Copy project brief'});
+  await expect(copy).toBeDisabled();
+  const focus = card.locator('.avatar-ai-focus');
+  await focus.fill('Finish the radio');
+  const brief = card.getByLabel('Complete Me project brief');
+  await expect(brief).toHaveValue('Complete Me AI — Finish the radio');
+  await expect(card.getByRole('link', {name: 'Open Bubbles'})).toHaveAttribute('href', '/bubbles.html');
+  await copy.click();
+  await expect(card.locator('.avatar-project [role=status]')).toHaveText(/Copied|Use Copy/);
+  await focus.fill('');
+  await expect(brief).toHaveValue('');
+  await expect(copy).toBeDisabled();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+});

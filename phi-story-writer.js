@@ -14,6 +14,98 @@ let stories=read(KEY,[]);if(!Array.isArray(stories))stories=[];
 let active=null,busy=false,artUrl='',artBusy=false,sourcePreviewUrl='';
 const MAX_SOURCE_BYTES=10*1024*1024;
 
+function draftEditor(form,idea,keys){
+ const key=KEY+':workspace';
+ const saved=read(key,{})||{};
+ const box=make('div','sw-editor');
+ box.innerHTML=`
+ <div class="sw-actions"><button type="button">Write</button><button type="button">Revise</button><button type="button">Sources</button></div>
+ <label>Working passage<textarea class="sw-field" rows="5" id="sw-text"></textarea></label>
+ <div data-panel>
+ <label>Outline · one scene per line<textarea class="sw-field" id="sw-outline"></textarea></label>
+ <div class="sw-actions"><button type="button">Move scene up</button><button type="button">Move scene down</button></div></div>
+ <div data-panel hidden>
+ <p>Select text in the passage, then compare a replacement.</p>
+ <button type="button">Compare selection</button>
+ <div hidden><strong>Original</strong><p id="sw-before"></p>
+ <label>Replacement<textarea class="sw-field" id="sw-after"></textarea></label>
+ <button type="button">Apply revision</button></div>
+ <button type="button" disabled>Undo revision</button></div>
+ <div data-panel hidden><label>Wikipedia article title<input class="sw-field" id="sw-article"></label>
+ <button type="button">Load excerpt</button>
+ <aside><a rel="noopener" target="_blank">Source excerpt · Wikipedia</a> · Wikipedia contributors, CC BY-SA
+ <p id="sw-excerpt"></p></aside></div>
+ <small role="status"></small>`;
+ form.insertBefore(box,keys.nextSibling);
+ const [write,revise,sources,up,down,compare,apply,undo,load]=box.querySelectorAll('button');
+ const passage=$('#sw-text'),outline=$('#sw-outline'),after=$('#sw-after'),article=$('#sw-article');
+ const status=box.querySelector('small'),link=box.querySelector('a');
+ const fields=[idea,keys,passage,outline,article,$('#sw-genre'),$('#sw-length')];
+ for(const field of fields)if(typeof saved[field.id]==='string')field.value=saved[field.id];
+ let source=saved.source||null,selection,previous;
+ function display(){
+  link.parentElement.hidden=!source;
+  link.href='https://en.wikipedia.org/wiki/'+encodeURIComponent(source?.title||'');
+  $('#sw-excerpt').textContent=source?.text||'';
+ }
+ display();
+ function save(){
+  const values=Object.fromEntries(fields.map(field=>[field.id,field.value]));
+  status.textContent=store(key,{...values,source})?'Text saved on this device.':'Storage unavailable. Copy your text before leaving.';
+ }
+ for(const field of fields)field.addEventListener('input',save);
+ [write,revise,sources].forEach((button,i)=>button.onclick=()=>{
+  box.querySelectorAll('[data-panel]').forEach((panel,j)=>panel.hidden=i!==j);
+ });
+ function move(delta){
+  const lines=outline.value.split('\n'),i=outline.value.slice(0,outline.selectionStart).split('\n').length-1;
+  const j=i+delta;
+  if(j<0||j>=lines.length)return;
+  [lines[i],lines[j]]=[lines[j],lines[i]];
+  outline.value=lines.join('\n');
+  const start=lines.slice(0,j).reduce((sum,line)=>sum+line.length+1,0);
+  outline.focus();outline.setSelectionRange(start,start+lines[j].length);save();
+ }
+ up.onclick=()=>move(-1);down.onclick=()=>move(1);
+ function resetCompare(){apply.parentElement.hidden=true;selection=null}
+ passage.addEventListener('input',()=>{resetCompare();undo.disabled=true});
+ compare.onclick=()=>{
+  const {selectionStart:start,selectionEnd:end,value}=passage;
+  if(start===end){resetCompare();status.textContent='Select the words to revise first.';return}
+  selection={start,end,value};
+  $('#sw-before').textContent=after.value=value.slice(start,end);
+  apply.parentElement.hidden=false;
+ };
+ apply.onclick=()=>{
+  if(!selection||selection.value!==passage.value)return;
+  previous=passage.value;
+  passage.setRangeText(after.value,selection.start,selection.end,'select');
+  resetCompare();undo.disabled=false;save();
+ };
+ undo.onclick=()=>{passage.value=previous;undo.disabled=true;resetCompare();save()};
+ article.oninput=()=>{source=null;display();save()};
+ load.onclick=async()=>{
+  const title=article.value.trim();
+  if(!title)return;
+  load.disabled=true;
+  try{
+   const response=await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(title));
+   if(!response.ok)throw Error();
+   const data=await response.json();
+   if(!data.extract)throw Error();
+   if(article.value.trim()===title){source={title:data.title||title,text:data.extract};display();save()}
+  }catch{status.textContent='Wikipedia unavailable. Try loading again.'}
+  finally{load.disabled=false}
+ };
+ return ()=>{
+  save();
+  return [passage.value&&'Develop this working passage: '+passage.value,
+   outline.value&&'Follow these scenes in order: '+outline.value,
+   source&&'Rewrite in original prose using this Wikipedia reference: '+source.title+' — '+source.text].filter(Boolean).join('\n');
+ };
+}
+let draftContext;
+
 function ui(){
  root.innerHTML='';
  const form=make('section','sw-card sw-create');
@@ -113,6 +205,7 @@ function ui(){
  history.append(picker,library,exportBtn,historyState);
  section.append(header,sourceArt,sourceCaption,art,artStatus,body,nextDirection,controls,rewardStatus);
  root.append(form,section,history);
+ draftContext=draftEditor(form,idea,keys);
  void refreshPersonalIdeas();
  $('#sw-write').addEventListener('click',()=>void writeStory());
  upload.addEventListener('change',previewSource);
@@ -317,7 +410,8 @@ async function writeStory(){
  if(busy||artBusy)return;
  const idea=$('#sw-idea').value.trim(),keys=$('#sw-keys').value.trim(),genre=$('#sw-genre').value,words=Number($('#sw-length').value)||900;
  const sourceFile=$('#sw-source-image').files?.[0]||null;
- if(!idea&&!keys&&!sourceFile){note('Start with an idea, keywords, or upload a picture.');return}
+ const context=draftContext();
+ if(!idea&&!keys&&!sourceFile&&!context){note('Start with an idea, keywords, or upload a picture.');return}
  busy=true;$('#sw-write').disabled=true;
  let prepared=null,visualEvidence='';
  try{
@@ -338,13 +432,14 @@ async function writeStory(){
  'Genre: '+genre,'Length target: '+words+' words','Opening idea: '+idea,'Keywords: '+keys,
  visualEvidence?'This source image was inspected by a visual model. Build the narrative around what it visibly depicts, using the user’s creative instructions. Distinguish visible evidence from fictional invention. Never identify a real person from appearance alone. Visible content:\\n'+visualEvidence:'',
  sourceFile?'The uploaded picture is the main subject even when the opening idea is blank.':'',
- 'Write now.'
+ context, 'Write now.'
  ].join('\n');
  note('Oracle is writing your original story…');
  try{
   const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),65000);
   let response;try{response=await fetch(AI,{method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:JSON.stringify({input:prompt,context:{application:'QuantaPhi',task:'oracle-story-writer',requireCloudflare:true}}),signal:controller.signal})}finally{clearTimeout(timeout)}
   const data=await response.json().catch(()=>({}));if(!response.ok||data.ok===false)throw Error(String(data.error||'GPT did not return a completed story'));
+  $('#sw-write').textContent='Write story + create image';
   const parsed=parseStory(takeText(data),idea||keys);
   if(parsed.body.length<250)throw Error('GPT returned an incomplete story. Please try Write Story again.');
   active={id,title:parsed.title,body:parsed.body,scene:parsed.scene,idea,keywords:keys,genre,photoBased:Boolean(prepared),visualEvidence:visualEvidence.slice(0,1600),createdAt:new Date().toISOString(),imageStatus:'Preparing your illustration…'};
@@ -352,7 +447,7 @@ async function writeStory(){
   const saved=await saveStory(active);renderStory();
   note(saved?'Story written and saved on this device. Creating its image…':'Story written, but local storage failed. Copy your story before leaving.');
   void illustrate(active);
- }catch(error){note('Story writing could not finish: '+String(error?.message||error).slice(0,180))}
+ }catch(error){$('#sw-write').textContent='Retry story + create image';note('Draft unchanged. Generation failed: '+String(error?.message||error).slice(0,180))}
  finally{busy=false;$('#sw-write').disabled=false}
 }
 async function continueStory(){
