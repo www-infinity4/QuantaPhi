@@ -3,6 +3,7 @@ import './brain-clock-github-redirect.test.mjs';
 import '../workers/infinity-brain-clock/runner-queue-index.test.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
+import {quickCardStorage,deferred} from './helpers/quick-card-storage.mjs';
 import {DatabaseSync} from 'node:sqlite';
 const sourceReviewUrl=new URL('../workers/infinity-brain-clock/source-review.mjs',import.meta.url).href;
 const handoffSource=(await fs.readFile(new URL('../workers/infinity-brain-clock/technical-handoff.mjs',import.meta.url),'utf8')).replace('./source-review.mjs',sourceReviewUrl);
@@ -45,7 +46,7 @@ const colorHandoffUrl='data:text/javascript;base64,'+Buffer.from(colorHandoffSou
 const assignedJobScopeUrl='data:text/javascript;base64,'+Buffer.from(await fs.readFile(new URL('../workers/infinity-brain-clock/assigned-job-scope.mjs',import.meta.url))).toString('base64');
 const ownerAuditDraftUrl='data:text/javascript;base64,'+Buffer.from((await fs.readFile(new URL('../workers/infinity-brain-clock/owner-audit-draft.mjs',import.meta.url),'utf8')).replace('./conversation-work-audit.mjs',new URL('../workers/infinity-brain-clock/conversation-work-audit.mjs',import.meta.url).href)).toString('base64');
 const source=(await fs.readFile(new URL('../workers/infinity-brain-clock/worker.js',import.meta.url),'utf8')).replace("./github-read-transport.mjs",new URL("../workers/infinity-brain-clock/github-read-transport.mjs",import.meta.url).href).replace("./continuity-snapshot.mjs",new URL("../workers/infinity-brain-clock/continuity-snapshot.mjs",import.meta.url).href).replace("./color-core.mjs",colorCoreUrl).replace("./color-handoff.mjs",colorHandoffUrl).replace("./assigned-job-scope.mjs",assignedJobScopeUrl).replace("./technical-handoff.mjs",handoffUrl).replace('./source-review.mjs',sourceReviewUrl).replace("./phone-tool.mjs",phoneUrl).replace("./conversation-memory.mjs",conversationUrl).replace('./owner-audit-draft.mjs',ownerAuditDraftUrl).replace("./red-sectors.mjs",redUrl).replace("./alarm-retry.mjs",alarmUrl).replace("./owner-task-clock.mjs",clockUrl).replace("./autopilot-triage.mjs",autopilotUrl).replace("./agent-skills.mjs",agentSkillsUrl).replace("./runner-request.mjs",runnerRequestUrl).replace("import { DurableObject } from 'cloudflare:workers';","class DurableObject { constructor() {} }").replace("./runner-auth.mjs",authUrl).replace("./preview-contract.mjs",previewUrl).replace('./job-quant.mjs',quantUrl).replace('./bot-work-policy.mjs',policyUrl).replace('./brain-rag-memory.mjs',episodicUrl).replace('./evidence-store.mjs',evidenceUrl).replace('./evidence-db.mjs',evidenceDbUrl).replace('./queue-order.mjs',queueUrl).replace('./ticket-selector.mjs',selectorUrl).replace('./runner-candidate-page.mjs',new URL('../workers/infinity-brain-clock/runner-candidate-page.mjs',import.meta.url).href).replace('./runner-claim-idle.mjs',runnerIdleUrl).replace('./deferred-recovery.mjs',recoveryUrl).replace('./ticket-status.mjs',ticketStatusUrl).replace('./arbitration-evidence.mjs',arbitrationUrl).replace('../bubbles-tools/resonance.mjs',resonanceUrl);
-const {default:brainWorker,BrainClock,validateInstruction,readRunnerBody,ownerTickets}=await import('data:text/javascript;base64,'+Buffer.from(source.replace('./runner-progress.mjs',new URL('../workers/infinity-brain-clock/runner-progress.mjs',import.meta.url).href).replace('./quick-card-browser.mjs',new URL('../workers/infinity-brain-clock/quick-card-browser.mjs',import.meta.url).href).replace('./direct-github.mjs',directGithubUrl).replace('./github-credential.mjs',credentialUrl).replace('./cloudflare-token-broker.mjs',cloudflareBrokerUrl).replace('./cloudflare-oauth-bootstrap.mjs',cloudflareBootstrapUrl).replace('./merge-receipt.mjs',mergeUrl)).toString('base64'));
+const {default:brainWorker,BrainClock,validateInstruction,readRunnerBody,ownerTickets}=await import('data:text/javascript;base64,'+Buffer.from(source.replace('./watson-writer.mjs',new URL('../workers/infinity-brain-clock/watson-writer.mjs',import.meta.url).href).replace('./runner-progress.mjs',new URL('../workers/infinity-brain-clock/runner-progress.mjs',import.meta.url).href).replace('./quick-card-browser.mjs',new URL('../workers/infinity-brain-clock/quick-card-browser.mjs',import.meta.url).href).replace('./direct-github.mjs',directGithubUrl).replace('./github-credential.mjs',credentialUrl).replace('./cloudflare-token-broker.mjs',cloudflareBrokerUrl).replace('./cloudflare-oauth-bootstrap.mjs',cloudflareBootstrapUrl).replace('./merge-receipt.mjs',mergeUrl)).toString('base64'));
 
 async function withQuotaRunnerIdentity(callback){
  const priorFetch=globalThis.fetch;
@@ -432,6 +433,34 @@ test('quick-card browser HTTP route denies guests and wrong origins before forwa
  const huge=await brainWorker.fetch(request('Bearer '+owner,'https://quantaphi.org',' '.repeat(2500)),env);
  assert.equal(huge.status,413);assert.equal(forwarded,1);
 });
+test('Brain Quick Card route commits once and responds to duplicate/status while provider I/O waits',{timeout:3000},async t=>{
+ const storage=quickCardStorage(t),entered=deferred(),release=deferred();let locks=0,calls=0;
+ t.after(()=>release.resolve());
+ const clock=new BrainClock({storage,async blockConcurrencyWhile(fn){
+  locks++;try{return await fn()}finally{locks--}
+ }},{TINYFISH_BROKER_ENABLED:'true',TINYFISH_BRIDGE_TOKEN:'synthetic-test-bridge-token-123',
+  TINYFISH_BROKER:{fetch:async()=>{
+   calls++;entered.resolve();await release.promise;
+   return Response.json({ok:true,runId:'12345678-1234-4234-8234-123456789def',receiptProof:'a'.repeat(64)});
+  }}});
+ const {CARD_SITES}=await import('../workers/infinity-brain-clock/quick-card-browser-policy.mjs');
+ const [cardId,card]=Object.entries(CARD_SITES).find(([,card])=>card.kind==='durable'&&card.mappings.length);
+ const body={action:'start',cardId,kind:card.mappings[0].id,requestId:'12345678-1234-4234-8234-123456789abc'};
+ const send=command=>clock.fetch(new Request('https://clock.internal/quick-card-browser',{
+  method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(command)}));
+ const first=send(body);await entered.promise;
+ assert.equal(locks,0,'browser provider wait must not hold the whole Brain object');
+ const duplicate=await send(body),reused=await duplicate.json();
+ assert.equal(duplicate.status,200);assert.equal(reused.job.state,'dispatch_uncertain');
+ const pending=await send({action:'status',jobId:reused.job.jobId});
+ assert.equal((await pending.json()).job.state,'dispatch_uncertain');
+ assert.equal((await send({action:'capabilities'})).status,200);
+ assert.equal(calls,1);
+ assert.deepEqual((await storage.entries()).filter(([key])=>key.startsWith('quick-card-browser:count:')).map(([,value])=>value),[1]);
+ release.resolve();const dispatched=await first;
+ assert.equal(dispatched.status,202);
+ assert.equal((await dispatched.json()).job.jobId,reused.job.jobId);
+});
 function testStorage(memory, overrides={}) {
  let transactions=Promise.resolve();
  const storage={
@@ -591,6 +620,42 @@ function continuityRunnerFixture(t, entries, env={}, beforeWrite=()=>{}) {
 
 const continuityJob=(id,repository='www-infinity4/QuantaPhi')=>({
  id,repository,status:'queued',instructions:'Update the scoped file for '+id,dependencies:[],acceptance:['Verify the changed file'],
+});
+
+test('actual bounded claim reaches selected old prerequisites and recovers only an expired lease',async t=>{
+ let now=Date.now();
+ t.mock.method(Date,'now',()=>now);
+ const primary={...continuityJob('TASK-3'),dependencies:['TASK-2']};
+ const predecessor={...continuityJob('TASK-2'),dependencies:['TASK-1']};
+ const ancestor=continuityJob('TASK-1');
+ const fixture=continuityRunnerFixture(t,[primary]);
+ const fillers=Array.from({length:500},(_,i)=>({...continuityJob('UNRELATED-'+i),queue_priority:100}));
+ fixture.setGraph(0,[primary,...fillers,predecessor,ancestor]);
+ fixture.sqlite.prepare('UPDATE work_tickets SET created_at=? WHERE id=?')
+  .run(now-30*86400000,'ticket-0');
+ const selected={ticketId:'ticket-0',jobId:'TASK-3'};
+ fixture.memory.set('requested-next-job',selected);
+ const first=(await fixture.claim('selection-1')).lease;
+ assert.ok(first,'selected prerequisite must not disappear behind the 500-stage scan cap');
+ assert.equal(first.jobId,'TASK-1','dependencies remain authoritative');
+ assert.equal(fixture.job(0,502).status,'working');
+ assert.equal(fixture.job(0,501).status,'queued');
+ assert.equal(fixture.job(0,1).status,'queued','unselected old work remains aged out');
+ assert.equal((await fixture.claim('selection-2')).lease,null,'the active repository lease is retained');
+ assert.deepEqual(fixture.memory.get('requested-next-job'),selected,'claiming a prerequisite does not consume the selected parent');
+ // The recent-run receipt gate remains independent of the durable lease;
+ // advance beyond both windows (claimedAt uses an actual Date instance).
+ now=first.leaseUntil+60000;
+ const recovery=await fixture.claim('selection-3'),recovered=recovery.lease;
+ assert.ok(recovered,JSON.stringify(recovery));
+ assert.equal(recovered.jobId,'TASK-1');
+ assert.notEqual(recovered.leaseId,first.leaseId,'an expired claim requires a fresh fence');
+ const rejected=await fixture.send('/runner/event','selection-1',{
+  key:first.key,leaseId:first.leaseId,agent:'greenbeans',message:'stale runner'
+ });
+ assert.equal(rejected.status,409,'expired runner cannot act through the replacement lease');
+ assert.equal(fixture.memory.get(recovered.lockKey).leaseId,recovered.leaseId);
+ assert.equal(fixture.job(0,501).status,'queued','recovery never completes a dependency');
 });
 
 // A signed final result is durable before its D1 projection. Reproduce both
@@ -1935,4 +2000,61 @@ test('C13B0 malformed queue is never reported as empty',async t=>{
  assert.equal(response.status,503);
  assert.equal((await response.json()).ok,false);
  assert.equal(fixture.job(0),null);
+});
+
+
+test('D1 read exhaustion is explicit, durable and retries only after the UTC reset window',async t=>{
+ let now=Date.parse('2026-12-07T04:05:00Z'),reads=0;
+ t.mock.method(Date,'now',()=>now);
+ const memory=new Map(),storage=testStorage(memory);
+ const db={prepare(){reads++;return {bind(){return this},async all(){
+  if(now<Date.parse('2026-12-08T00:01:00Z'))throw Error("D1_ERROR: Your account has exceeded D1's free tier daily row read limit. private-provider-detail");
+  return {results:[]};
+ }}}};
+ const create=()=>new BrainClock({storage,blockConcurrencyWhile:fn=>fn()},{WORK_DB:db,WRITER_OWNER_HASH:'owner'});
+ const send=(clock,runId)=>clock.fetch(new Request('https://clock.internal/runner/claim',{method:'POST',body:JSON.stringify({runId,runnerRepository:'www-infinity4/Moltnook'})}));
+ const first=await send(create(),'910');
+ assert.equal(first.status,429);
+ const receipt=await first.json();
+ assert.equal(receipt.error,'runner_database_read_quota_exhausted');
+ assert.equal(receipt.provider,'cloudflare-d1');
+ assert.equal(receipt.retryAt,Date.parse('2026-12-08T00:01:00Z'));
+ assert.equal(receipt.recoveryVerified,false);
+ assert.ok(Number(first.headers.get('Retry-After'))>0);
+ assert.doesNotMatch(JSON.stringify(receipt),/private-provider-detail/);
+ const next=await send(create(),'911');assert.equal(next.status,429);
+ assert.deepEqual(await next.json(),receipt);assert.equal(reads,1);
+ assert.ok(![...memory.keys()].some(k=>k.startsWith('runner-claim:')||k.startsWith('repository-lease:')));
+ const {readBrainRunnerResponse}=await import('../scripts/brain-runner-response.mjs');
+ await assert.rejects(readBrainRunnerResponse(await send(create(),'912'),'claim'),/runner_database_read_quota_exhausted/);
+ assert.equal(reads,1);
+ now=receipt.retryAt;
+ const recovered=await send(create(),'913');
+ assert.equal(recovered.status,200);
+ assert.equal((await recovered.json()).lease,null);
+ assert.equal(reads,2);
+});
+
+test('Brain queue alarm shares the D1 hold without changing saved leases or querying the database again',async()=>{
+ const memory=new Map(),storage=testStorage(memory,{setAlarm:async()=>{}});
+ let reads=0;
+ const env={WRITER_OWNER_HASH:'owner',WORK_DB:{prepare(){reads++;throw Error("D1_ERROR: Your account has exceeded D1's free tier daily row read limit. private-provider-detail");}}};
+ const clock=new BrainClock({storage},env);
+ await clock.alarm();
+ assert.equal(memory.get('state').error,'runner_database_read_quota_exhausted');
+ const before=reads;assert.ok(before>0);
+ await clock.alarm();assert.equal(reads,before);
+ assert.ok(![...memory.keys()].some(k=>k.startsWith('repository-lease:')));
+ assert.doesNotMatch(JSON.stringify(memory.get('state')),/private-provider-detail/);
+});
+
+test('background queue reconciliation runs at most once per five minutes without limiting direct signed claims',async t=>{
+ let now=Date.now(),calls=0;
+ t.mock.method(Date,'now',()=>now);
+ const memory=new Map([['alarm-global-next-at',now+60*60*1000]]);
+ const clock=new BrainClock({storage:testStorage(memory)},{});
+ clock.reconcilePendingWork=async()=>{calls++;};
+ await clock.retryPendingWork();await clock.retryPendingWork();
+ assert.equal(calls,1);
+ now+=5*60*1000;await clock.retryPendingWork();assert.equal(calls,2);
 });
