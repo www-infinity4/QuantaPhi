@@ -1,6 +1,41 @@
 import {test,expect} from '@playwright/test';
 const base='http://127.0.0.1:8799';
 test.use({viewport:{width:360,height:800}});
+test('collector gallery retains selected-title actions without replacing newer source cards',async({page})=>{
+ const at=new Date().toISOString();
+ await page.route('https://cdn.shopify.com/**',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400"><rect width="300" height="400" fill="#ddd"/></svg>'}));
+ await page.route('**/data/quick-card-spotlights-latest.json?**',route=>route.fulfill({json:{
+  schema_version:1,checked_at:at,cards:{heritage:{schema_version:1,items:[{
+   url:'https://coins.ha.com/itm/fixture/a/123-456.s',image:'https://images.ha.com/fixture.jpg',
+   title:'Fixture Heritage lot',checked_at:at,kind:'product'
+  }]}}
+ }}));
+ await page.route('https://orange-brook-a2ac.marvaseater.workers.dev/**',route=>route.fulfill({json:{results:[]}}));
+ await page.goto(base+'/trending-now.html');
+ await page.setContent('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/premium-source-cards.css"><main></main><script type="module">import {PREMIUM_CARDS,mountPremiumCard} from "/premium-source-cards.mjs";for(const id of ["topps","heritage"])document.querySelector("main").append(mountPremiumCard(PREMIUM_CARDS.find(c=>c.id===id)));window.QuantaOpenSite=a=>{(window.searches??=[]).push(a.dataset.siteUrl)};<\/script>');
+ const collector=page.locator('[data-source-id="topps"]'),gallery=collector.locator('.premium-feature-host');
+ await expect(gallery.locator('.premium-feature-image')).toHaveCount(1);
+ await expect(collector.locator('.qcs-panel')).toHaveCount(0);
+ await expect(gallery.locator('.qca-title-search-button')).toHaveCount(3);
+ await expect(gallery.locator('.qca-search-input')).toHaveCount(0);
+ const first=await gallery.locator('h3').textContent();
+ for(const button of await gallery.locator('.qca-title-search-button').all())await button.click();
+ const searches=await page.evaluate(()=>window.searches);
+ expect(searches).toHaveLength(3);
+ for(const destination of searches)expect(new URL(destination,base).searchParams.get('q')).toContain(first);
+ await gallery.getByRole('button',{name:'Next photographed example'}).click();
+ await expect(gallery.locator('h3')).not.toHaveText(first);
+ await gallery.getByRole('button',{name:'Previous photographed example'}).click();
+ await expect(gallery.locator('h3')).toHaveText(first);
+ await gallery.getByRole('button',{name:'☆ Star'}).click();
+ await gallery.getByRole('button',{name:'+ Collect'}).click();
+ await expect(gallery.getByRole('button',{name:'✓ Collected'})).toBeVisible();
+ const heritage=page.locator('[data-source-id="heritage"]');
+ await heritage.scrollIntoViewIfNeeded();
+ await expect(heritage.locator('.qcs-title')).toHaveText('Fixture Heritage lot');
+ await expect(heritage.locator('a.qca-signin')).toHaveAttribute('href','https://www.ha.com/c/login.zx');
+ expect(await collector.evaluate(node=>node.getBoundingClientRect().right<=innerWidth)).toBeTruthy();
+});
 async function fixtures(page){
  await page.route('https://orange-brook-a2ac.marvaseater.workers.dev/search**',route=>{
   const q=new URL(route.request().url()).searchParams.get('q');
