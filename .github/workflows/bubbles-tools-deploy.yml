@@ -1,0 +1,33 @@
+name: Bubbles tools deploy (owner manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bubbles-tools-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check tracing code before deploy
+        run: |
+          node --check workers/bubbles-tools/worker.mjs
+          node --check workers/bubbles-tools/tracing.mjs
+          node --test test/bubbles-tools.test.mjs test/bubbles-capability-review.test.mjs
+      - name: Deploy bubbles-tools worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@4 deploy \
+            --config workers/bubbles-tools/wrangler.toml \
+            --keep-vars
