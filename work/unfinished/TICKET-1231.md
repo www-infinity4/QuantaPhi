@@ -49,3 +49,35 @@ Evidence: version-specific parity test failed against the stale 58 assertion aft
 Next single executable action: run exact-head PR CI and inspect the signed APK update receipt and Android emulator results; fix failures on this same branch, then use a guarded merge only when GitHub permits it and required evidence passes.
 
 Physical Moto G Pure microphone/speaker quality, Start/Stop/save, provider sign-in and authenticated cross-device history remain separate acceptance checks. This ticket stays open. Infinity Platinum hold #525 concerns a different package and is untouched.
+
+### 2026-12-13 · #1231 · readiness greeting
+🟡 Shared web and Android chat response, estimated 70% for this slice. One session spent, one acceptance session remaining. Codex on fix/owner-pair-intent from b5996624, no coordinator lease claimed. Current greetings bypass historical task inference and check ticket read access only. 32 focused tests passed including simulated voice, expired and offline paths. Local Chromium executable absent, browser test pending CI. Next verify the browser test and the actual Android spoken response after Pages deployment. No native package change or physical acceptance claimed.
+
+### 2026-12-13 · #1231 · Android session continuity
+🟡 Codex, fix/phone-session from 368e0dd7. One session spent, one device acceptance session remaining. Estimated 70% of this slice. Preview 0.66 adds opt-in Chrome launch using the website session and allows the existing StarQuest sign-in form to render in the floating profile before reopening the native bridge. Browser and WebView have independent grants. No credentials in GitHub. No coordinator lease claimed. Next verify the Android upgrade, followed by a signed-in reopen on a phone. CI and real-device receipts pending.
+
+### 2026-12-13 · #1231 · readable floating chat
+🟡 Codex on fix/chat-first from 4850fe5c, preview 0.67. One session spent, one physical acceptance session remaining. Estimated 70% for this slice. Moved connections and RecordB into Options, combined the menus and composer controls and removed duplicate footer buttons. No coordinator lease claimed. Next verify the narrow Chromium transcript, emulator launches and upgrade, then inspect a physical phone with its keyboard open.
+
+### 2026-12-13 · #1231 · Android activity layout
+🟡 Codex on fix/phone-feedback from bfa1941. One session spent, one phone acceptance session remaining. Estimated 75% for this slice. The native menu contains a shared receipts section for the live status and activity modules. Browser regression now loads both modules and checks the pending request text. Next verify the signed Android build and check a short message on the phone. No coordinator lease claimed.
+
+### 2026-12-14 · #1231 · short chat acceptance
+🟡 Codex, fix/chat-delivery from c95e8f2. One session spent, one physical check remaining, estimated 75% for this slice. Preview 0.69.0 responds to standalone greetings locally. Model failures remain in the transcript without duplicating the error above the keyboard. Next verify the short viewport after a simulated 429 and the signed upgrade. Physical Android and general inference remain separate checks. No coordinator lease claimed.
+
+### 2026-12-17 11:03 UTC · Codex · keyboard and repository intent
+🟡 Pending review, 70% estimated for this slice. One session spent, 1–2 remaining.
+QuantaPhi fix/keyboard-resolver-1231 based on 90696ea. No coordinator lease issued.
+Reproduced clipping at 320×260 in nativeOverlay. After limiting status height and reserving composer space, scripts/keyboard-fit.py passed four sizes with unsent text preserved. Added API 30+ overlay IME padding and activity resize. Direct GitHub suite passed 30 checks, including implicit repair verbs and explicit repository names. Server creation validation retained.
+Next confirm Android CI and test the floating keyboard with a physical device. No deployment or device acceptance claimed.
+
+### 2026-12-18 06:05 UTC · Codex · Bubbles media tools
+🟡 Pending review, estimated 65% of the media slice, one session spent and 1–2 remaining.
+feat/mall-media-993 from 4d720ff. No coordinator lease issued.
+Owner reports keyboard repair complete. Added Bubbles links to Mine-Sweeper and Cloud Record.
+Offline Chromium at 320/360/393 verified photo re-encoding, opt-in reader failure, local save,
+timeline seek, fake mic capture, deduplication and encrypted backup round trip including wrong password.
+Next verify Android file selection, screen capture support and cloud drive export. No unattended capture,
+automatic upload or GitHub media storage. Device-specific results pending.
+## 2026-12-18 09:36 UTC · staging/apk71 · a26005d
+Yellow 60%, one session spent, one estimated remaining. #kivxg2. Footer, ambient guard and consent source checks passed. Next verify Android build and phone with owner connected, hidden wake, revoke and playback. No lease or release.

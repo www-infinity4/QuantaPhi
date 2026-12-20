@@ -5,7 +5,7 @@ state: review_pending
 dot: "🟡"
 progress_percent: unknown
 progress_basis: "Phases 1 and 2 merged; real spendable Bits ledger and live production acceptance remain incomplete"
-sessions_spent: 7
+sessions_spent: 8
 sessions_remaining_estimate: unknown
 agent: ChatGPT
 lease_id: null
@@ -107,3 +107,9 @@ GitHub Bubbles unified run 41947949854 reproduced a standalone WebView adapter r
 ## Session 7 revision-test correction
 
 At 41a9cc6 the core Brain, identity, Bit and unified-interface GitHub workflows passed. Draft-safe run 41948535236 exposed a fixture that replaced the first shared revision string anywhere in the document, which now correctly appears on multiple scripts. Scoped that fixture replacement to bubbles-ai.js itself; production updater behavior remains unchanged. Native/web draft, fresh-chat and embedded-card tests are rerun before the correction commit.
+
+## 2026-12-18 09:38 UTC · staging/bits0 · a26005d
+Yellow 50%, one session spent, one remaining estimate. #kivxg2. Client drops late identity before the server can validate the saved turn. Three client fixtures and two brain tests passed. Next verify staging context with delayed identity and inspect existing redacted trace. Production cause unconfirmed. No lease or real credits.
+## Iteration display checkpoint · 2026-12-18T11:26:22.192Z
+
+🟡 ChatGPT session 8 on fix/1296-iteration-gits-receipts, code 448f534765994056789907a5cbb30d0186048d24. Refs #1296. Two of four display milestones complete (source and nine local tests). CI/merge and live acceptance remain. Estimate one more session pending release access. Verify commit receipts in the deployed feed. No balance or settlement changes.

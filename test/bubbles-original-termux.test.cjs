@@ -28,7 +28,7 @@ test('native Termux script execution requires Android permission and owner confi
  assert.match(ui,/TermuxBridge\.run\(service, id, callback, language, code\)/);
  assert.match(activity,/Allow Termux commands/);
  assert.match(activity,/requestPermissions\(new String\[\]\{TermuxProbe\.PERMISSION\}, TERMUX_SETTINGS_PERMISSION_REQUEST\)/);
- assert.match(activity,/setMessage\([^;]+\+ TermuxProbe\.SCRIPT\)/);
+ assert.match(activity,/Exact code to run:[^;]+\+ \(shell \? TermuxProbe\.SHELL_SCRIPT : TermuxProbe\.SCRIPT\)\)/);
 });
 test('the chat only accepts direct, explicit owner Termux requests and real return evidence',()=>{
  const script=read('bubbles-ai.js');
