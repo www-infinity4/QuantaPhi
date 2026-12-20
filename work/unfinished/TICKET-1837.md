@@ -31,3 +31,8 @@ Source milestone: `bubbles-legal-research.html` original Oracle Octaves page; `b
 Tests staged: `test/bubbles-legal-research.test.mjs`, `test/bubbles-legal-research.browser.spec.mjs` wired to existing Bubbles and Android-width card workflows. Source code not yet merged/deployed, and no real phone acceptance is claimed. Privacy: local draft not saved or uploaded; copied/downloaded only by explicit action; optional Bubbles chat uses existing service and normal consent. No license to practice law or privileged attorney-client relationship is claimed.
 
 Related existing Google Play readiness issue #1231 and ChatGPT website model integration #980 remain open. Next action: inspect focused CI, fix real failures, then independent review / approved merge / deployment readback separately.
+
+
+### Codex reconciliation · PR #1838 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 15d8d1ea3 locally with 18636bace6 and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

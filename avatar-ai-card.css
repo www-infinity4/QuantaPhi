@@ -42,3 +42,37 @@
 .avatar-esp32-leaves button[aria-pressed="true"]{border-width:3px;background:#f4e7ff}
 .avatar-esp32 :is(summary,button):focus-visible{outline:3px solid #b67bee;outline-offset:3px}
 @media(max-width:390px){.avatar-esp32-actions button{flex:1 1 45%}}
+
+.avatar-project {
+  margin-top: 14px;
+  padding: 10px;
+  background: white;
+  border: 1px solid #baa3d1;
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+.avatar-project summary { padding: 12px 0; cursor: pointer; font-weight: 700; }
+.avatar-project-brief {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  color: #352444;
+  background: #fbf8ff;
+  border: 1px solid #9871b5;
+  border-radius: 8px;
+}
+.avatar-project-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.avatar-project-actions :is(button, a) {
+  flex: 1 1 155px;
+  min-height: 48px;
+  padding: 10px;
+  display: grid;
+  place-items: center;
+  background: #623487;
+  color: white;
+  font: inherit;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.avatar-project-actions button:disabled { opacity: .5; cursor: default; }
