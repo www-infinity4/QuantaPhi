@@ -42,6 +42,22 @@ function recoveryPage(search,{unifiedOk=true,identityOk=true,identityUsername='t
  }};
 }
 
+test('Coliseum account recovery returns to Zeus without minting or rewriting Cloudflare tokens',async()=>{
+ const page=recoveryPage('?signin=starquest&returnTo=/coliseum/');
+ assert.equal(page.element('signin').hidden,false);
+ await page.signIn();
+ assert.deepEqual(page.navigation,['/coliseum/']);
+ assert.ok(page.requests.some(url=>url.endsWith('/v1/state')));
+ assert.equal(page.element('password').value,'');
+ const unavailable=recoveryPage('?signin=starquest&returnTo=/coliseum/',{unifiedOk:false});
+ await unavailable.signIn();assert.deepEqual(unavailable.navigation,['/coliseum/']);
+ const unknown=recoveryPage('?signin=starquest&returnTo=/coliseum/?unsafe=1');
+ await unknown.signIn();assert.deepEqual(unknown.navigation,[]);
+ for(const options of [{identityOk:false},{identityUsername:'another-account'},{identityId:'another-id'}]){
+  const rejected=recoveryPage('?signin=starquest&returnTo=/coliseum/',options);
+  await rejected.signIn();assert.deepEqual(rejected.navigation,[]);
+ }
+});
 test('StarQuest sign-in returns to Bubbles after matching identity even when optional balances are unavailable',async()=>{
  const page=recoveryPage('?signin=starquest&returnTo=/bubbles.html');
  assert.equal(page.element('signin').hidden,false);
