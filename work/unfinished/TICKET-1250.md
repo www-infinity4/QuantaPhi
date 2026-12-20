@@ -179,3 +179,29 @@ Focused feed and runtime UI tests pass 8/8, with syntax and diff checks passing.
 Exact-head hosted CI, independent review, guarded merge, deployed readback and
 physical Android acceptance remain separate; no live feed freshness or wallet
 credit is inferred. Next: verify the new head's CI and source review.
+
+## 2026-11-05 00:03 UTC · GIT local SQLite collector and Bubbles attribution milestone
+
+- Owner intent: add a Termux-ready GIT collector, QuantaPhi page link, and Bubbles-to-owner candidate attribution without copying whole code files or inventing wallet balances.
+- Reused issue #1250 and upstream draft GIT PR [#1675](https://github.com/www-infinity4/QuantaPhi/pull/1675); dependent draft [#1679](https://github.com/www-infinity4/QuantaPhi/pull/1679) on branch `feat/gitcoin-termux-sqlite-20261104` head before this checkpoint `43ad010dc676cf78ca1d3abe487523a8bb7f91d7`. No coordinator lease claimed; no other agent branch overwritten.
+- Source implemented: `gitcoin/termux-ledger.py` uses existing provenance generator to store verified-remote *pending* line metadata in a local private, deduplicated SQLite database; `gitcoin/agent-attribution.mjs` requires independently verified customer grant, signed job receipt and owner wallet; `gitcoin.html` and main menu link; `gitcoin/TERMUX.md`; read-only CI workflow.
+- Test-first local verification: six Python SQLite tests PASS; five Node agent attribution tests PASS; one Node page contract test PASS; Node and Python syntax checks. GitHub exact-head CI, Android device, source-release review, Cloudflare D1 and wallet readback **not yet confirmed**.
+- Progress: 🟡 source-tested milestone (12/12 focused local tests), not overall completion. Parent #1675 remains draft; dependent #1679 remains draft. Sessions added: 1; remaining effort unknown due independent security review, live identity/consent, deployment and provider integrations.
+- Blocker: no authenticated Quant AI production review adapter, committed default-branch proof, signed multi-tenant owner-wallet settlement, or confirmed merchant accepting GIT. GPT Coin and Bubble Bits stay separate.
+- Next single action: verify exact-head GitHub CI for #1679, obtain independent review and on-device Termux proof before promoting any merge or wallet issuance.
+
+## 2026-11-04 · Copyable GIT code card for Termux and AI (follow-up)
+
+- User clarified: **GPT Coin** would be an optional provider-issued credit, not automatically minted by QuantaPhi. Individually created lookalikes are not proof of GPT issuance. **GIT and Bubble Bits** remain separate QuantaPhi implementation goals.
+- Reused existing draft PR #1679 and issue #1250; no competing coin collector or wallet mutation. Branch `feat/gitcoin-termux-sqlite-20261104`; source head before this checkpoint `9dc9fab75bd4daef74e070e03401649cbf5e4288`.
+- Added `gitcoin/setup-snippets.mjs`: validated GitHub owner/repo input generates copyable Termux commands and AI instructions; no npm, copied credentials, private code export, or implied payouts.
+- Added `gitcoinQuickCard` to root `index.html` and `oracle-card-deck.js`, with an original small vector code graphic, mobile-readable CSS, `Copy for Termux` and `Copy for AI`, and no separate duplicate homepage card. Updated `gitcoin.html` with the same actions and a visible collector source link.
+- Local focused evidence: 11/11 Node tests PASS (existing attribution, existing landing and new copy tests), 6/6 Python SQLite tests PASS; Node syntax checks PASS. The new main-carousel contract is checked by GitHub Actions because the large source files were inspected and changed through the connected GitHub API.
+- Source-only `review_pending`; no direct termux-device proof, signed end-to-end Bubbles Bits settlement, Gitcoin D1 award, GPT-provider token issuance or third-party merchant acceptance. All wallet credits remain zero/unverified.
+- No coordinator lease claimed; `lease_id`, `fence`, `task_session_id` remain null. Other agent work not overridden.
+- Next executable action: inspect exact-head PR #1679 GitHub CI for the new carousel tests; repair any failure, then obtain independent security review and Android acceptance before release.
+
+
+### Codex reconciliation · PR #1679 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged target f71b55a3f locally with dc30ec987e and ran 6 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
