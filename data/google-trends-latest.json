@@ -3,9 +3,98 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T02:47:21.574916Z",
+  "checked_at": "2026-12-20T03:01:18.318539Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "kalif raymond",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T02:40:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/nfl-week-15-fantasy-sleepers-rb-justice-hill-wr-konata-mumpfield-have-sneaky-upside-in-playoffs",
+        "https://sports.yahoo.com/fantasy/article/fantasy-football-start-em-sit-em-justin-boones-week-15-lineup-advice-163314315.html",
+        "https://www.thefantasyfootballers.com/analysis/fantasy-football-saturday-mailbag-for-week-15-fantasy-football/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnESstJ0SbXlygGkPttIQloUeP2QIPPDe8GA3FhSbsUv06AWSir60y_vPGQFg",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/nfl-week-15-fantasy-sleepers-rb-justice-hill-wr-konata-mumpfield-have-sneaky-upside-in-playoffs",
+          "title": "NFL Week 15 fantasy sleepers: RB Justice Hill, WR Konata Mumpfield have sneaky upside in playoffs",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnESstJ0SbXlygGkPttIQloUeP2QIPPDe8GA3FhSbsUv06AWSir60y_vPGQFg"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-start-em-sit-em-justin-boones-week-15-lineup-advice-163314315.html",
+          "title": "Fantasy Football Start 'Em Sit 'Em: Justin Boone's Week 15 lineup advice",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8HaxxJa0ubVNuWpBWO4WHPMIWr5KvF9rfGWI-ks9YQBbdEMBdDN3EpGII7Ps"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/analysis/fantasy-football-saturday-mailbag-for-week-15-fantasy-football/",
+          "title": "Fantasy Football Saturday Mailbag for Week 15 (Fantasy Football)",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJTXQmj1yoQzM8RQ_H6af0dY-DOciHdi_RWJqN7uneadg6vCLL-j80buHxUkU"
+        }
+      ]
+    },
+    {
+      "query": "abel ramos",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T02:40:00Z",
+      "related_news_urls": [
+        "https://www.boxingscene.com/articles/brian-norman-jnr-intent-on-return-to-titleholder-status",
+        "https://www.boxingnews24.com/boxing-shorts/watch/tuvsqz5mnjk/",
+        "https://news.bet365.com/en-gb/article/brian-norman-jr-vs-abel-ramos-all-you-need-to-know/2026121612052632591"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRSBfsdqRGYq4wNlJRAv7ryiK2r-jbop6ohcN_XFIlyvG8Gb4jr8DEf016YqI",
+      "image_credit": "BoxingScene",
+      "news": [
+        {
+          "url": "https://www.boxingscene.com/articles/brian-norman-jnr-intent-on-return-to-titleholder-status",
+          "title": "Brian Norman Jnr intent on return to titleholder status",
+          "publisher": "BoxingScene",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRSBfsdqRGYq4wNlJRAv7ryiK2r-jbop6ohcN_XFIlyvG8Gb4jr8DEf016YqI"
+        },
+        {
+          "url": "https://www.boxingnews24.com/boxing-shorts/watch/tuvsqz5mnjk/",
+          "title": "Ramos Looking To Get The W Over Norman Night",
+          "publisher": "Boxing News 24",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7v0nuxssaaZSCq75v5GrNhZxA7m8_yPZdEnSkQNzSeOiTxof9JcicMBGma2U"
+        },
+        {
+          "url": "https://news.bet365.com/en-gb/article/brian-norman-jr-vs-abel-ramos-all-you-need-to-know/2026121612052632591",
+          "title": "Brian Norman Jr vs Abel Ramos: Ring walk & fight times, how to watch, venue, full fight card & tale of the tape",
+          "publisher": "news.bet365.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNjRUw-LGfZ8kItfyp2SXXW-cJDJR8F6_kjP1bhCI3_gkDEIcHRukmX-qER8Y"
+        }
+      ]
+    },
+    {
+      "query": "jahdae walker",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T02:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/bears-forgotten-receiver-must-impress-141124211.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7sWUkM5afCglUz0QBtOh5sXC4xamWGALDBuzY5MyqMygkl-rD0D71-4zgF2s",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/bears-forgotten-receiver-must-impress-141124211.html",
+          "title": "Bears forgotten receiver must impress over season's final weeks",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7sWUkM5afCglUz0QBtOh5sXC4xamWGALDBuzY5MyqMygkl-rD0D71-4zgF2s"
+        }
+      ]
+    },
     {
       "query": "clay matthews",
       "approx_searches": "500+",
@@ -147,148 +236,70 @@
       ]
     },
     {
-      "query": "darian mensah",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T02:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/darian-mensah-twin-sister-rocks-020001422.html",
-        "https://www.nytimes.com/athletic/live-blogs/texas-tech-vs-miami-live-updates-college-football-playoff-score-result/dIsbCceLgSEI/",
-        "https://sports.yahoo.com/college-football/live/college-football-playoff-live-updates-score-follow-miami-vs-texas-tech-as-first-round-comes-to-a-close-002956302.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-motOKgVqUQblp8JKqGmMbPMW7JUP9Q0El58EQzh5_tH4egLbNIMrh-_1qAE",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/darian-mensah-twin-sister-rocks-020001422.html",
-          "title": "Darian Mensah’s twin sister rocks red dress before Texas Tech-Miami CFP game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-motOKgVqUQblp8JKqGmMbPMW7JUP9Q0El58EQzh5_tH4egLbNIMrh-_1qAE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/live-blogs/texas-tech-vs-miami-live-updates-college-football-playoff-score-result/dIsbCceLgSEI/",
-          "title": "Texas Tech vs. Miami score, live updates: CFP game predictions, odds and latest - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9EuTw37GIszfp5BK6y_TChN-6BrWQAN1EFjL1Q8-YMKWcf6EaqoE5xqxi3Nk"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/live/college-football-playoff-live-updates-score-follow-miami-vs-texas-tech-as-first-round-comes-to-a-close-002956302.html",
-          "title": "College Football Playoff live updates, score: Follow Miami vs. Texas Tech as first round comes to a close",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRAk2QWvhUUlhxz33FRIetH54Vw7U7nSRCVGkRXNbU_mJgboasIl5W8x9A900"
-        }
-      ]
-    },
-    {
-      "query": "jumanji open world",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T02:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
-        "https://people.com/dwayne-johnson-steps-out-with-whole-family-at-jumanji-open-world-premiere-12388982",
-        "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3lx6EGntcSN49GI2EJT_LHOybjXhTBjP2OLCfSvWm27bGpNHLK5dfZdtA4tQ",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
-          "title": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3lx6EGntcSN49GI2EJT_LHOybjXhTBjP2OLCfSvWm27bGpNHLK5dfZdtA4tQ"
-        },
-        {
-          "url": "https://people.com/dwayne-johnson-steps-out-with-whole-family-at-jumanji-open-world-premiere-12388982",
-          "title": "Dwayne Johnson Steps Out with His Whole Family for ‘Jumanji: Open World’ L.A. Premiere",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCp3jzFVV9tfCgPrqiQ2ZBKULIIoUm48iFKl77dQeNvDLcixyCTI3kVx1DMgw"
-        },
-        {
-          "url": "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
-          "title": "The Cast Of Jumanji: Open World On A Decade Of Jumanji Movies",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnfzXmGedQXV4wvqQGzsDNK20r5meYn5U668H0gNJeRZGz32COVjqYsmLGa2E"
-        }
-      ]
-    },
-    {
-      "query": "marvel avengers doomsday post credits",
+      "query": "bulls game",
       "approx_searches": "10000+",
-      "published_at": "2026-12-20T02:20:00Z",
+      "published_at": "2026-12-20T02:30:00Z",
       "related_news_urls": [
-        "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
-        "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-        "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/"
+        "https://www.espn.com/nba/recap/_/gameId/401910144",
+        "https://www.chicagotribune.com/2026/12/19/chicago-bulls-san-antonio-spurs-upset/",
+        "https://chicago.suntimes.com/bulls/2026/12/18/bulls-coach-tiago-splitter-homecoming-gift-with-a-win"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU",
-      "image_credit": "Deadline",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnccAq9n1mD6vFRJi2istK003Bq_cUmW6nfsXHs6kSA7DKz6zlWEdhybVF8Qo",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
-          "title": "'Avengers: Doomsday' Post-Credit Scene Explained: What Is The Savage Land?",
-          "publisher": "Deadline",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910144",
+          "title": "Bulls 111-107 Spurs (Dec 18, 2026) Game Recap",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnccAq9n1mD6vFRJi2istK003Bq_cUmW6nfsXHs6kSA7DKz6zlWEdhybVF8Qo"
         },
         {
-          "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-          "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
-          "publisher": "Engadget",
+          "url": "https://www.chicagotribune.com/2026/12/19/chicago-bulls-san-antonio-spurs-upset/",
+          "title": "Chicago Bulls stun NBA-best San Antonio Spurs for 8th win in 11 games. Takeaways from the 111-107 road upset.",
+          "publisher": "Chicago Tribune",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyLtGDMxMl86N8I5xtsXVgN97Ps3_-9sKbu1aY_lzL1O6lH6icnn8F6Gjqtf0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRda7f1q8CompgMvLLGkajMBYeGdVjYhLRpQhJjuBQ6c62p3Sc0lYvzxqIQUP0"
         },
         {
-          "url": "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/",
-          "title": "Avengers: Doomsday's Final Scene Is Marvel's Most Divisive Ending Yet (And Its Worst)",
-          "publisher": "SlashFilm",
+          "url": "https://chicago.suntimes.com/bulls/2026/12/18/bulls-coach-tiago-splitter-homecoming-gift-with-a-win",
+          "title": "Bulls coach Tiago Splitter gets quite the homecoming gift with a win",
+          "publisher": "Chicago Sun-Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe7E55Ge9roVMQYMI-1WvludeJpeQV8PjDflHvn0AEYUTOOcVPCo0OSF4qjxI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxgn6GJaqx7uSBDiIHERg2R5hh2J8TVzF9Xifu3QkLdYe4EZ2-UK4hf78lr5g"
         }
       ]
     },
     {
-      "query": "clemson vs cincinnati",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T02:20:00Z",
+      "query": "logan saldate",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T02:30:00Z",
       "related_news_urls": [
-        "https://www.tigernet.com/clemson-basketball/news/clemson-at-cincinnati-tv-info-vegas-odds-espn-game-projection-50389",
-        "https://www.sportsgambler.com/betting-tips/basketball/clemson-tigers-vs-cincinnati-bearcats-prediction-odds-2026-12-19/",
-        "https://247sports.com/college/cincinnati/article/cincinnati-vs-clemson-preview-scouting-report-key-players-and-kenpom-breakdown-for-the-tigers-294519842/"
+        "https://247sports.com/college/notre-dame/article/notre-dame-fighting-irish-wide-receiver-logan-saldate-arrested-for-owi-294627502/",
+        "https://www.on3.com/news/notre-dame-wr-logan-saldate-arrested-on-multiple-charges-including-owi/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFBwb0xZPYBNpCULdfmpw8n7cwHTEAimGnvObgZD3ym-sfnmZb53VCJ2wP3io",
-      "image_credit": "TigerNet",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgAm_eZ9MrVidbfZvaCeNo0pgGEARwqJ3CQ8q5vNrh_xkQecH8XGwIvjDIw_4",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.tigernet.com/clemson-basketball/news/clemson-at-cincinnati-tv-info-vegas-odds-espn-game-projection-50389",
-          "title": "Clemson at Cincinnati: TV info, Vegas odds, ESPN game projection",
-          "publisher": "TigerNet",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFBwb0xZPYBNpCULdfmpw8n7cwHTEAimGnvObgZD3ym-sfnmZb53VCJ2wP3io"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/clemson-tigers-vs-cincinnati-bearcats-prediction-odds-2026-12-19/",
-          "title": "Clemson vs Cincinnati Prediction, Picks & Odds | 19 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIT7AgNd7IOxYYMUTV4MrJMuez__s593uU0Llonwxc_HpS0mDDWdq5-CTYo5w"
-        },
-        {
-          "url": "https://247sports.com/college/cincinnati/article/cincinnati-vs-clemson-preview-scouting-report-key-players-and-kenpom-breakdown-for-the-tigers-294519842/",
-          "title": "Cincinnati vs. Clemson preview: Scouting report, key players and KenPom breakdown for the Tigers",
+          "url": "https://247sports.com/college/notre-dame/article/notre-dame-fighting-irish-wide-receiver-logan-saldate-arrested-for-owi-294627502/",
+          "title": "Notre Dame's Logan Saldate Arrested for OWI",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXdoQOJyaZQh_Lztt0SlR2B8wBv21DPi_SnGyFoQwcjfzxL0BoZA2aSBL9Djg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgAm_eZ9MrVidbfZvaCeNo0pgGEARwqJ3CQ8q5vNrh_xkQecH8XGwIvjDIw_4"
+        },
+        {
+          "url": "https://www.on3.com/news/notre-dame-wr-logan-saldate-arrested-on-multiple-charges-including-owi/",
+          "title": "Notre Dame WR Logan Saldate arrested on multiple charges including OWI",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwG6HnOU0IN2FXwafNkWV1JhbckMYUpoUlWKb0wlU-nuiDT8ACGwuaJgfQ9xQ"
         }
       ]
     },
     {
       "query": "dillon thieneman",
-      "approx_searches": "200+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-20T02:20:00Z",
       "related_news_urls": [
         "https://chicago.suntimes.com/bears/2026/12/16/coby-bryants-return-exactly-what-bears-need-as-they-shoot-for-the-super-bowl",
@@ -315,41 +326,6 @@
         {
           "url": "https://www.cbssports.com/fantasy/football/news/bears-coby-bryant-remaining-on-injured-reserve/",
           "title": "Bears' Coby Bryant: Remaining on injured reserve",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo"
-        }
-      ]
-    },
-    {
-      "query": "super bowl 2027",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T02:10:00Z",
-      "related_news_urls": [
-        "https://www.polygon.com/star-wars-super-bowl-2027-disney-plus/",
-        "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
-        "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScRDCMzVxT1E6zVanjXOlpU5i6aHKdzsYzoOQSxjTKrIaCGOjCJSsQAhg3U38",
-      "image_credit": "Polygon.com",
-      "news": [
-        {
-          "url": "https://www.polygon.com/star-wars-super-bowl-2027-disney-plus/",
-          "title": "Star Wars Officially Has Big Super Bowl Plans for 2027",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScRDCMzVxT1E6zVanjXOlpU5i6aHKdzsYzoOQSxjTKrIaCGOjCJSsQAhg3U38"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
-          "title": "Jay-Z's Super Bowl halftime debut could be a family affair",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxPiH8fMlEheveY9wqtNCEswAZOJrhMtUz2YZxhiopDzTzE5ZQl7xB094AQKw"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/",
-          "title": "Beyonce will reportedly join Jay-Z for the 2027 halftime show performance",
           "publisher": "CBS Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo"
