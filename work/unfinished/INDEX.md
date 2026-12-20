@@ -126,3 +126,4 @@ Keep the ticket body human-readable below the metadata with acceptance criteria,
 [Bubbles Clef 2 • #2289](TICKET-2289.md) 🟡 60% • session 1, ~1 remaining • verify PR checks and signed acceptance.
 
 - [#2297 Bubbles encrypted checkpoint replication](TICKET-2297.md) 🟡 55% estimated, session 1, ~2 remaining. Local recovery passed. Verify Android storage and restore.
+| Fred's Spaces · Media Star radio launcher and audio verification | [#99](https://github.com/www-infinity4/QuantaPhi/issues/99) | [TICKET-99](TICKET-99.md) · existing X replay source, first free, guarded StarCoin unlock | 🟡 | Source button and Node/mobile regressions authored; exact-head CI and playback unverified | 1 / unknown | Check CI and reviewed X playback source before any release or payment assurances |
