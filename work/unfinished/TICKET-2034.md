@@ -41,3 +41,8 @@ Inspect existing screenshot/Playwright and deployed layout capture paths; pin ex
 
 ## Guardrails and handoff
 Read `AGENTS.md`, `docs/BUBBLES-GPT-BUILDER-ROUTING.md`, `work/unfinished/README.md`, `work/unfinished/INDEX.md` and issue #2034. Search matching PRs, current source/head and runner leases before doing anything else. Only authorized adapter may claim and edit actual code. Use failing regression first, exact-head CI, independent verification appropriate to risk and separate signed merge/deploy/browser/physical Android receipts. Add dated issue comments after every actual session. Preserve active tasks and avoid duplicate PRs. This ticket does not claim that the feature is built or running.
+
+
+### Codex reconciliation · PR #2040 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with f843742bbf and ran 1 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
