@@ -48,3 +48,8 @@ PR [#1836](https://github.com/www-infinity4/QuantaPhi/pull/1836) adds:
 
 ## Next verified action
 Inspect full exact-head CI for PR #1836, then fix the first genuine regression and rerun, use independent review and permitted merge/release with live `/mcp/public-cards` readback. Keep website login blocked until actual partner client and real consent. No dead sign-in card should be displayed.
+
+
+### Codex reconciliation · PR #1836 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 15d8d1ea3 locally with 7c45406214 and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

@@ -161,8 +161,14 @@ export async function handleConnections(request,env,resolveService) {
       return json(origin,await env.CONNECTIONS.get(env.CONNECTIONS.idFromName('connector-pairing-v1')).endPair({token}));
     }
     const oauthClientScopes=cloudflareAvailableActions(cloudflareScopes);
-    const cloudflareAppReady=Boolean(env.CLOUDFLARE_CLIENT_ID&&env.CLOUDFLARE_CLIENT_SECRET&&
+    const cloudflareClientCredentialsReady=Boolean(env.CLOUDFLARE_CLIENT_ID&&env.CLOUDFLARE_CLIENT_SECRET);
+    const cloudflareAppReady=Boolean(cloudflareClientCredentialsReady&&
       oauthClientScopes.includes('account.read'));
+    // The OAuth client may exist while its separately required scope binding is
+    // missing. Surface that exact deployment blocker without exposing secrets.
+    const cloudflareConfigurationIssue=!cloudflareClientCredentialsReady?'oauth_client_not_configured'
+      :!cloudflareScopes.trim()?'oauth_client_scope_allowlist_missing'
+      :!cloudflareAppReady?'oauth_client_account_scopes_not_registered':null;
     const cloudflareFullReady=cloudflareAppReady&&
       ['account.read','projects.build','ledger.read','projects.full'].every(a=>oauthClientScopes.includes(a));
     if (request.method === 'GET' && url.pathname === PREFIX+'/catalog') {
@@ -174,7 +180,7 @@ export async function handleConnections(request,env,resolveService) {
         ...(id==='cloudflare'?{scopeInventory:cloudflareScopeInventory(cloudflareScopes),
           clientIdPrefix:ready&&env.CLOUDFLARE_CLIENT_ID?String(env.CLOUDFLARE_CLIENT_ID).slice(0,16):null,
           fullProjectConfigured:ready&&cloudflareFullReady,
-          setupRequired:!cloudflareAppReady?'oauth_client_not_configured':!cloudflareFullReady?'oauth_client_full_scopes_not_registered':null}:{}),
+          setupRequired:cloudflareConfigurationIssue||(!cloudflareFullReady?'oauth_client_full_scopes_not_registered':null)}:{}),
         requirement:CONNECTOR_REQUIREMENTS[id]}))});
     }
     if (!(env.CONNECTIONS_READY === true || env.CONNECTIONS_READY === 'true')) return json(origin,{ok:false,error:'connections_not_configured'},503);
@@ -202,7 +208,8 @@ export async function handleConnections(request,env,resolveService) {
           reconnectRequired:candidates.length>0&&!matching,
           ...(id==='cloudflare'?{fullProjectConfigured:cloudflareFullReady,
             authorizationActions:oauthClientScopes,
-            scopeSetupRequired:cloudflareAppReady&&!cloudflareFullReady}: {})};
+            scopeSetupRequired:cloudflareClientCredentialsReady&&!cloudflareFullReady,
+            setupRequired:cloudflareConfigurationIssue||(!cloudflareFullReady?'oauth_client_full_scopes_not_registered':null)}: {})};
       };
       const github=state('github'),cloudflare=state('cloudflare');
       return json(origin,{ok:true,walletVerified:true,mode:'preview',enforced:false,
