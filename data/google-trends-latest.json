@@ -3,348 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T23:01:07.018165Z",
+  "checked_at": "2026-12-20T23:30:57.464960Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ashton jeanty",
+      "query": "thunder vs hawks",
       "approx_searches": "2000+",
-      "published_at": "2026-12-20T22:40:00Z",
+      "published_at": "2026-12-20T23:10:00Z",
       "related_news_urls": [
-        "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149227/raiders-broncos-week-15-preview-ashton-jeanty-mike-washington",
-        "https://www.sportsline.com/insiders/nfl-picks-ashton-jeanty-prop-among-sportsline-expert-propbetguys-best-bets-for-week-15-of-2026-season/",
-        "https://www.fantasypros.com/nfl/news/626534/ashton-jeanty-totals-83-yards-loss-sunday.php"
+        "https://sports.yahoo.com/nba/articles/thunder-vs-hawks-live-updates-230021288.html",
+        "https://pickdawgz.com/nba-picks/thunder-vs-hawks-prediction-12-20-2026-nba-picks-today/",
+        "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/20/thunder-at-hawks-odds-picks-and-predictions/93308649007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXmgYiIQfK6-KJXw7Sinhd1OVIQkTC3IqP3f_Vp2Ih0utho4IL5H1OzfATNZY",
-      "image_credit": "Silver And Black Pride",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMh-JOcLqN5Nyt72arQSWu670HSaCddmr_ARM9RLF7NP4AVpo_EJffrYx4AnI",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149227/raiders-broncos-week-15-preview-ashton-jeanty-mike-washington",
-          "title": "Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?",
-          "publisher": "Silver And Black Pride",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXmgYiIQfK6-KJXw7Sinhd1OVIQkTC3IqP3f_Vp2Ih0utho4IL5H1OzfATNZY"
-        },
-        {
-          "url": "https://www.sportsline.com/insiders/nfl-picks-ashton-jeanty-prop-among-sportsline-expert-propbetguys-best-bets-for-week-15-of-2026-season/",
-          "title": "NFL picks: Ashton Jeanty prop among SportsLine expert PropBetGuy's best bets for Week 15 of 2026 season",
-          "publisher": "SportsLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxKWyF41jm3TF9P8oA2ME4VA6HKrBy21vDrXQUHAQBJYuHCCQ--Xd3CY1BY3Q"
-        },
-        {
-          "url": "https://www.fantasypros.com/nfl/news/626534/ashton-jeanty-totals-83-yards-loss-sunday.php",
-          "title": "Ashton Jeanty totals 83 yards in loss Sunday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi2WZUgdLfktvV-kv_EQT0vi0rOFfc2ZXZMfu8akZFXelLbrysZ20qmx8cmzM"
-        }
-      ]
-    },
-    {
-      "query": "tormenta",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T22:40:00Z",
-      "related_news_urls": [
-        "https://www.perfil.com/clima/alerta-amarillo-por-tormentas-en-la-ciudad-cuando-llegan-las-lluvias-y-que-se-espera-para-el-domingo-a9TwL5B7Xcd7",
-        "https://www.baenegocios.com/sociedad/dias-de-calor-noches-de-tormenta-como-empezara-el-verano-en-el-amba/",
-        "https://www.redaccionnorte.com.ar/fuerte-temporal-en-zona-norte-reportan-caida-de-arboles-y-granizo-durante-la-madrugada/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKdZp4A9FAmR_EJgqyZ-r8FlBt5ow7XVf7CAj21vuRSvsSZ55Ay3E994pXc_w",
-      "image_credit": "Perfil",
-      "news": [
-        {
-          "url": "https://www.perfil.com/clima/alerta-amarillo-por-tormentas-en-la-ciudad-cuando-llegan-las-lluvias-y-que-se-espera-para-el-domingo-a9TwL5B7Xcd7",
-          "title": "Alerta amarillo por tormentas en la Ciudad: cuándo llegan las lluvias y qué se espera para el domingo",
-          "publisher": "Perfil",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKdZp4A9FAmR_EJgqyZ-r8FlBt5ow7XVf7CAj21vuRSvsSZ55Ay3E994pXc_w"
-        },
-        {
-          "url": "https://www.baenegocios.com/sociedad/dias-de-calor-noches-de-tormenta-como-empezara-el-verano-en-el-amba/",
-          "title": "Días de calor, noches de tormenta: cómo empezará el verano en el AMBA",
-          "publisher": "BAE Negocios",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNnYoCQKM_DPgU3vAD_WkXZN4LhkZFwMQ9fv7XQ_DL9Ln9n6CLd_7B9V2o4Lw"
-        },
-        {
-          "url": "https://www.redaccionnorte.com.ar/fuerte-temporal-en-zona-norte-reportan-caida-de-arboles-y-granizo-durante-la-madrugada/",
-          "title": "Fuerte temporal en Zona Norte: reportan caída de árboles y granizo durante la madrugada",
-          "publisher": "Redacción Norte",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRezeUuhBRgg2GtrDtjiw9QfC5Y3EbBNS1uoTJ8RPpYLEv2vrKZ-37UOsPuM50"
-        }
-      ]
-    },
-    {
-      "query": "jacob elordi",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T22:40:00Z",
-      "related_news_urls": [
-        "https://www.whowhatwear.com/fashion/celebrity-style/kendall-jenner-jacob-elordi-aspen-outfits",
-        "https://www.tmz.com/2026/12/20/jacob-elordi-mullet-day-date-aspen-kendall-jenner/",
-        "https://www.instyle.com/jacob-elordi-debuts-mullet-hair-transformation-12393514"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOSJ3Ym1J7Kui5aUzSMHBJBlSJvpoyPwHahAYVZsOkxt3f3cbhBykTJ47aFXM",
-      "image_credit": "Who What Wear",
-      "news": [
-        {
-          "url": "https://www.whowhatwear.com/fashion/celebrity-style/kendall-jenner-jacob-elordi-aspen-outfits",
-          "title": "Kendall and Jacob Just Wore Anti-Trend Outfits in Aspen",
-          "publisher": "Who What Wear",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOSJ3Ym1J7Kui5aUzSMHBJBlSJvpoyPwHahAYVZsOkxt3f3cbhBykTJ47aFXM"
-        },
-        {
-          "url": "https://www.tmz.com/2026/12/20/jacob-elordi-mullet-day-date-aspen-kendall-jenner/",
-          "title": "Jacob Elordi Shows Off Mullet on Day Date With Kendall Jenner",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOXD1NhRK7b6g83hRwi7NdPiiMgHby7PCsfF6KSE4_8ZFEPrZYj0d7aF_s7kY"
-        },
-        {
-          "url": "https://www.instyle.com/jacob-elordi-debuts-mullet-hair-transformation-12393514",
-          "title": "Jacob Elordi Debuts Dramatic Hair Transformation During Romantic Date With Kendall Jenner",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDqjcqYOdsimikuuBxN7oQy_tWzi95QyX9hdmHBLLLGYPdIe6OobNpx5U1SaM"
-        }
-      ]
-    },
-    {
-      "query": "buck aikman espn contract drama",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T22:40:00Z",
-      "related_news_urls": [
-        "https://frontofficesports.com/article/troy-aikman-joe-buck-break-up-year-in-making/",
-        "https://sports.yahoo.com/sports-business/articles/joe-buck-reportedly-deceived-troy-041042055.html",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPJbT0BIOP3JPrCppg8EXP_WS5BLM-QvkuNON8G5MtAd47Pka-6ptwVfCzGv8",
-      "image_credit": "Front Office Sports",
-      "news": [
-        {
-          "url": "https://frontofficesports.com/article/troy-aikman-joe-buck-break-up-year-in-making/",
-          "title": "Troy Aikman and Joe Buck’s Breakup Was a Year in the Making",
-          "publisher": "Front Office Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPJbT0BIOP3JPrCppg8EXP_WS5BLM-QvkuNON8G5MtAd47Pka-6ptwVfCzGv8"
-        },
-        {
-          "url": "https://sports.yahoo.com/sports-business/articles/joe-buck-reportedly-deceived-troy-041042055.html",
-          "title": "Joe Buck reportedly deceived Troy Aikman about his ESPN contract extension",
+          "url": "https://sports.yahoo.com/nba/articles/thunder-vs-hawks-live-updates-230021288.html",
+          "title": "Thunder vs. Hawks: Live updates, highlights for Sunday's game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxMhtyj2QwF74-1vzGXh2bm5mhcxG24TQleD9kyArFOqgaF8c6JLaX7ARtgxI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMh-JOcLqN5Nyt72arQSWu670HSaCddmr_ARM9RLF7NP4AVpo_EJffrYx4AnI"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck",
-          "title": "Troy Aikman’s Sports Broadcasting Hall of Fame speech snubs Joe Buck",
-          "publisher": "NBC Sports",
+          "url": "https://pickdawgz.com/nba-picks/thunder-vs-hawks-prediction-12-20-2026-nba-picks-today/",
+          "title": "Thunder vs Hawks Prediction 12/20/2026 NBA Picks Today",
+          "publisher": "PickDawgz",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFvNkA0SOyaehUXEzDMwrFMQnTaPsSvHGewdujm1o3icALko7PnmEPzeqXFnQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1cMHsYGT018sAmhzcIx4HLBf3U5e49easpN0ebK8HhnBEmwS2BN9gVygaHYA"
+        },
+        {
+          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/20/thunder-at-hawks-odds-picks-and-predictions/93308649007/",
+          "title": "Oklahoma City Thunder at Atlanta Hawks odds, picks and predictions",
+          "publisher": "Sportsbook Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc9GNLAmPmmSgK9n26xvl-Cwnx-kpPIM-KbWCriF2PUaXcXG9pj47ZylybMlU"
         }
       ]
     },
     {
-      "query": "atalanta bc vs ssc napoli",
+      "query": "cade klubnik",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T23:10:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/19/sports/cade-klubnik-has-grown-so-much-as-jets-qb-with-geno-smith-as-mentor/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL6RsUNIVIGEq8m4WcOz0BegeZrNCA8RtgWa2fX4_Ps4EnCdkCJmSHuYRrFXM",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/19/sports/cade-klubnik-has-grown-so-much-as-jets-qb-with-geno-smith-as-mentor/",
+          "title": "Cade Klubnik has ‘grown so much’ in Jets QB room with Geno Smith as mentor",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL6RsUNIVIGEq8m4WcOz0BegeZrNCA8RtgWa2fX4_Ps4EnCdkCJmSHuYRrFXM"
+        }
+      ]
+    },
+    {
+      "query": "rangers vs islanders",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-20-2026",
+        "https://www.lighthousehockey.com/islanders-news-headlines/45762/islanders-news-rangers-rivalry-day-injuries",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-rangers-vs-new-york-islanders-prediction-odds-2026-12-20/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCh29qAlCqL3CLUhBz9O6dKZ_Iab6aKqoU68F2X6ixpVP1SD0UDSp3vX7N1h8",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-20-2026",
+          "title": "NHL On Tap: Zibanejad chasing Rangers milestone at Islanders",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCh29qAlCqL3CLUhBz9O6dKZ_Iab6aKqoU68F2X6ixpVP1SD0UDSp3vX7N1h8"
+        },
+        {
+          "url": "https://www.lighthousehockey.com/islanders-news-headlines/45762/islanders-news-rangers-rivalry-day-injuries",
+          "title": "Battle of New York Gameday: Back home for a rivalry match",
+          "publisher": "Lighthouse Hockey",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjTjMUDXV38MBMbOY7FImojb0qAtqnqRN5Bd-ijwFp8TQ3CPwSp52CXkwHaF8"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-rangers-vs-new-york-islanders-prediction-odds-2026-12-20/",
+          "title": "New York Rangers vs New York Islanders Prediction, Picks & Odds | 20 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8PH3ERywjoX2Uy8dX245QdQiJMOBySiozehloCq3YbpBjHlFXRFCKRyquiM"
+        }
+      ]
+    },
+    {
+      "query": "predators vs devils",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/devils/news/topic/game-day/njd-vs-nsh/12-20-2026/2026020581/preview",
+        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-37-jersey-221500382.html",
+        "https://vsin.com/nhl/nhl-predictions-expert-picks-on-sunday-december-20/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqyY70thdSaKWiMmfz34dCuqtgFYkC_tws6zClIIhABgs2b-4A8ImktEBHaGE",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-nsh/12-20-2026/2026020581/preview",
+          "title": "Game Preview: Devils vs Predators • Dec 20, 2026 | New Jersey Devils",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqyY70thdSaKWiMmfz34dCuqtgFYkC_tws6zClIIhABgs2b-4A8ImktEBHaGE"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-37-jersey-221500382.html",
+          "title": "2026-27 Gamethread #37: New Jersey Devils vs. Nashville Predators",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0NtvR_UHe2n-Lp-OuwcCBU2tHUOKDtxijone2naEH1dMrpNpBh2F1lc5qqNg"
+        },
+        {
+          "url": "https://vsin.com/nhl/nhl-predictions-expert-picks-on-sunday-december-20/",
+          "title": "NHL Predictions: Expert Picks on Sunday, December 20",
+          "publisher": "VSiN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfTT9ZnXZWtIm7LVInmoupnjWQWl8Bh3NS9bedWxAl12lw0Xd1C-0RrWf9xh0"
+        }
+      ]
+    },
+    {
+      "query": "kim novak",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T22:40:00Z",
+      "published_at": "2026-12-20T23:10:00Z",
       "related_news_urls": [
-        "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-lecce-inter-g2638276/",
-        "https://www.inter.it/it/notizie/cinque-momenti-lecce-inter-serie-a-2026-27",
-        "https://www.goal.com/it/notizie/atalanta-napoli-in-serie-a-diretta-tv-e-streaming-orario-e-probabili-formazioni/bltfc9e979509d0c2c4"
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/kim-novak-93-hopeful-her-192138402.html",
+        "https://parade.com/entertainment/kim-novak-93-opens-up-about-sammy-davis-jr-romance-a-studio-boss-threatened-to-end-with-a-mob-hit-we-both-had-something-to-prove",
+        "https://closerweekly.com/kim-novak-wants-her-love-story-with-sammy-davis-jr-told-the-right-way-a-beautiful-thing-to-see/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmQU0f3O-BTbo_w5Ppkyza56D6B3kmYC6i7mfUD6YmaT0doomYY6X6s6plpss",
-      "image_credit": "la Repubblica",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgv_uX_vXpqtv2reHYV_VfSELvemLaFSjZ7zHJbZYpL6hVrqQ7iikLaPZ-Kew",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-lecce-inter-g2638276/",
-          "title": "Lecce - Inter (1-5) Serie A 2026",
-          "publisher": "la Repubblica",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/kim-novak-93-hopeful-her-192138402.html",
+          "title": "Kim Novak, 93, Is Hopeful Her and Sammy Davis Jr.’s Love Story Will Be Told Tastefully One Day: ‘We Both Had Something to Prove’ (Exclusive)",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmQU0f3O-BTbo_w5Ppkyza56D6B3kmYC6i7mfUD6YmaT0doomYY6X6s6plpss"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgv_uX_vXpqtv2reHYV_VfSELvemLaFSjZ7zHJbZYpL6hVrqQ7iikLaPZ-Kew"
         },
         {
-          "url": "https://www.inter.it/it/notizie/cinque-momenti-lecce-inter-serie-a-2026-27",
-          "title": "La doppietta di Barella, i gol di Pio e Thuram, il settore giovanile: i cinque momenti di Lecce",
-          "publisher": "Inter.it",
+          "url": "https://parade.com/entertainment/kim-novak-93-opens-up-about-sammy-davis-jr-romance-a-studio-boss-threatened-to-end-with-a-mob-hit-we-both-had-something-to-prove",
+          "title": "Kim Novak, 93, Opens Up About Sammy Davis Jr. Romance a Studio Boss Threatened to End With a Mob Hit: 'We Both Had Something to Prove'",
+          "publisher": "Parade Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiRorYz6BaNfn8I0FJxBYlg3p_e2-38O6z5s--4EfoefwY-KfnrKhnj6Eu_Y0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU3aFh8U2TEoqnU8yfIzneSmtSRWJPgyuhJa2rUNnht908DFihylNlk_FkEAw"
         },
         {
-          "url": "https://www.goal.com/it/notizie/atalanta-napoli-in-serie-a-diretta-tv-e-streaming-orario-e-probabili-formazioni/bltfc9e979509d0c2c4",
-          "title": "Atalanta-Napoli in Serie A: diretta TV e streaming, orario e probabili formazioni",
-          "publisher": "Goal.com",
+          "url": "https://closerweekly.com/kim-novak-wants-her-love-story-with-sammy-davis-jr-told-the-right-way-a-beautiful-thing-to-see/",
+          "title": "Kim Novak Wants Her Love Story With Sammy Davis Jr. Told the Right Way: ‘A Beautiful Thing to See’",
+          "publisher": "closerweekly.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpNQUYwFFfyrux0r4445NEffeqIyNLkD7IL1R5RYVZx1XDJS3B7x8Ek_Vq91s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfTH1LM9qnb5ozNccHSBLLt99LeJYOCdvqOUMXd8N3aZmnoSpr3T1ip0mbRe4"
         }
       ]
     },
     {
-      "query": "adam trautman",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T22:30:00Z",
+      "query": "oregon basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T23:10:00Z",
       "related_news_urls": [
-        "https://www.foxsports.com/live-blog/nfl/nfl-week-15-live-updates-scores",
-        "https://www.denverpost.com/2026/12/20/broncos-adam-trautman-one-handed-catch-raiders/"
+        "https://www.oregonlive.com/tv/2026/12/you-can-watch-oregon-ducks-mens-basketball-vs-portland-state-vikings-live-for-free-today-heres-how.html",
+        "https://sports.yahoo.com/mens-college-basketball/articles/mbb-game-thread-12-20-210000741.html",
+        "https://pickdawgz.com/college-basketball-picks/portland-state-vs-oregon-prediction-12-20-2026-todays-college-basketball-picks/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT02iE9M39C5DPIu2gX1tnW9gYMdSVPOSxq08Bn5QLVsKHhd6wTYdy4OnyDfn0",
-      "image_credit": "FOX Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpfmxOpaFFbBwVcp_J1msePWGO2t6Tyqxm0cUvLdoe2zbk_uarUuCG9pXeTUE",
+      "image_credit": "OregonLive.com",
       "news": [
         {
-          "url": "https://www.foxsports.com/live-blog/nfl/nfl-week-15-live-updates-scores",
-          "title": "NFL Week 15 Live Updates, Scores: Adam Trautman Makes Insane Catch",
+          "url": "https://www.oregonlive.com/tv/2026/12/you-can-watch-oregon-ducks-mens-basketball-vs-portland-state-vikings-live-for-free-today-heres-how.html",
+          "title": "You can watch Oregon Ducks Men’s basketball vs. Portland State Vikings live for free today - Here’s how",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpfmxOpaFFbBwVcp_J1msePWGO2t6Tyqxm0cUvLdoe2zbk_uarUuCG9pXeTUE"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/mbb-game-thread-12-20-210000741.html",
+          "title": "MBB Game Thread: 12/20/26",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2S43A3HzUcAt6TxKcIA7a3gTIRxV9Da0YTA8vv4y7ZcB2KQDXz_VUEQ0lqvI"
+        },
+        {
+          "url": "https://pickdawgz.com/college-basketball-picks/portland-state-vs-oregon-prediction-12-20-2026-todays-college-basketball-picks/",
+          "title": "Portland State vs Oregon Prediction 12/20/2026 Today’s College Basketball Picks",
+          "publisher": "PickDawgz",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEE1LJUf24iuoQJMJi-LyhXErTxlqx6J7lS1E1mQBv2XKnHa-Lvp_M1LPqDGo"
+        }
+      ]
+    },
+    {
+      "query": "ducks vs oilers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-edmonton-oilers-prediction-odds-2026-12-20/",
+        "https://oilersnation.com/news/oilers-ducks-pre-scout-grinch-christmas-break"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+          "title": "Ducks at Oilers projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-edmonton-oilers-prediction-odds-2026-12-20/",
+          "title": "Anaheim Ducks vs Edmonton Oilers Prediction, Picks & Odds | 20 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTW9a9m_sCi0zpldn5R-DuslHHer3DOaF9nA0worSuPsYHAybnNzi3Yr9eqw"
+        },
+        {
+          "url": "https://oilersnation.com/news/oilers-ducks-pre-scout-grinch-christmas-break",
+          "title": "Pre-Scout: Oilers in festive mood welcoming their Grinch (Ducks) before Christmas break",
+          "publisher": "Oilers Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkSR4x-2DywfLkL2SreLPh_MWUREsY3tLDyakyTfhjVhZiZTkaa_ydWsx7dPs"
+        }
+      ]
+    },
+    {
+      "query": "spurs vs pelicans",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T23:00:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-orleans-pelicans-prediction-odds-6019958/",
+        "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/20/spurs-at-pelicans-odds-picks-and-predictions/93320654007/",
+        "https://www.poundingtherock.com/spurs-game-previews/112361/game-preview-san-antonio-spurs-vs-new-orleans-pelicans"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMidV-f1fCJn6fpnMQ1cdcTMZLOPV_ueyq5zeihNyIzOnJpQCso85UYzpHlGk",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-orleans-pelicans-prediction-odds-6019958/",
+          "title": "San Antonio Spurs vs New Orleans Pelicans Prediction, Picks & Odds | NBA Sunday",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMidV-f1fCJn6fpnMQ1cdcTMZLOPV_ueyq5zeihNyIzOnJpQCso85UYzpHlGk"
+        },
+        {
+          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/20/spurs-at-pelicans-odds-picks-and-predictions/93320654007/",
+          "title": "San Antonio Spurs at New Orleans Pelicans odds, picks and predictions",
+          "publisher": "Sportsbook Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6ChUCkodEW9dGkLZyg2MnPb3uV_eLH5IymwOEu8qij39Nx9mUTYNUTVMjsd4"
+        },
+        {
+          "url": "https://www.poundingtherock.com/spurs-game-previews/112361/game-preview-san-antonio-spurs-vs-new-orleans-pelicans",
+          "title": "Game Preview: San Antonio Spurs vs. New Orleans Pelicans",
+          "publisher": "Pounding The Rock",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3zQZ8qjoYqwUmjv_GvC4AHoWqxHFIA7kEU2cpF3VEgamGF7pLttED31nrQqk"
+        }
+      ]
+    },
+    {
+      "query": "carson beck",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T23:00:00Z",
+      "related_news_urls": [
+        "https://www.azcardinals.com/news/carson-beck-active-for-cardinals-as-backup-qb-against-jets",
+        "https://www.usatoday.com/story/sports/nfl/cardinals/2026/12/20/kedon-slovis-injury-update-cardinals-carson-beck-jets/93253976007/",
+        "https://arizonasports.com/arizona-cardinals-injury-report/cardinals-injury-report-jets"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7-MUgRhyozvGEcGOc_RD7hXzEr5g9TLDuvMBJcIjK8TQY80qLH3jtKp7ls6s",
+      "image_credit": "Arizona Cardinals",
+      "news": [
+        {
+          "url": "https://www.azcardinals.com/news/carson-beck-active-for-cardinals-as-backup-qb-against-jets",
+          "title": "Carson Beck Active For Cardinals As Backup QB Against Jets",
+          "publisher": "Arizona Cardinals",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7-MUgRhyozvGEcGOc_RD7hXzEr5g9TLDuvMBJcIjK8TQY80qLH3jtKp7ls6s"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/cardinals/2026/12/20/kedon-slovis-injury-update-cardinals-carson-beck-jets/93253976007/",
+          "title": "Cardinals turn to rookie QB Carson Beck after Kedon Slovis suffers injury",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9VOT608bp9iOOPfLe7ii-hiPsDOEBAvCUH1YFLgI4zL1t3rImylTxmInEb5o"
+        },
+        {
+          "url": "https://arizonasports.com/arizona-cardinals-injury-report/cardinals-injury-report-jets",
+          "title": "Cardinals-Jets injury report: Carson Beck questionable",
+          "publisher": "Arizona Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZGNtdNCwj1JpYoXlNUFkefLWkHAQqU9XMVDiJ6yj-gZosX6TMtfiLNgygb8"
+        }
+      ]
+    },
+    {
+      "query": "nebraska basketball",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T23:00:00Z",
+      "related_news_urls": [
+        "https://huskers.com/news/2026/12/18/no-21-huskers-battle-knights-sunday-afternoon",
+        "https://247sports.com/college/nebraska/longformarticle/nebraska-basketball-game-preview-against-fairleigh-dickinson-294666447/",
+        "https://www.foxsports.com/watch/fmc-m7ys8etwky1nj5q4"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg35-tp_hUQi_OZqGsVp75Q7TdqLAps1FTErA53u7gsp4AjA8oFP7EjGgn0R0",
+      "image_credit": "huskers.com",
+      "news": [
+        {
+          "url": "https://huskers.com/news/2026/12/18/no-21-huskers-battle-knights-sunday-afternoon",
+          "title": "No. 21 Huskers Battle Knights Sunday Afternoon - University of Nebraska - Official Athletics Website",
+          "publisher": "huskers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg35-tp_hUQi_OZqGsVp75Q7TdqLAps1FTErA53u7gsp4AjA8oFP7EjGgn0R0"
+        },
+        {
+          "url": "https://247sports.com/college/nebraska/longformarticle/nebraska-basketball-game-preview-against-fairleigh-dickinson-294666447/",
+          "title": "Starting Five: Nebraska v. Fairleigh Dickinson",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuS0s2Qz_h26_ZMbVzcBos9inNJj9bcMVCHsL1jCQSp76Y7f6wgisKngj_4b8"
+        },
+        {
+          "url": "https://www.foxsports.com/watch/fmc-m7ys8etwky1nj5q4",
+          "title": "Trevan Leonhardt finds Braden Frager for three, extending Nebraska's lead over FDU",
           "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT02iE9M39C5DPIu2gX1tnW9gYMdSVPOSxq08Bn5QLVsKHhd6wTYdy4OnyDfn0"
-        },
-        {
-          "url": "https://www.denverpost.com/2026/12/20/broncos-adam-trautman-one-handed-catch-raiders/",
-          "title": "WATCH: Broncos’ Adam Trautman’s incredible one-handed catch vs. Raiders",
-          "publisher": "The Denver Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx9YbEr4OG6xmUc8DKdYUqAaSKAGmk5_rmTYKX68fHoQBme5rOTJNaWLzLNiA"
-        }
-      ]
-    },
-    {
-      "query": "javonte williams",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T22:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
-        "https://sports.yahoo.com/fantasy/articles/fantasy-football-start-sit-week-153500281.html",
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-bauer-sharp-dak-prescott"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyKpF0RWmsGLI468R8aoSGLFb6HA_Dt4oJ3_YphS7dcEEJQXxXDyHzdUK7jQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
-          "title": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyKpF0RWmsGLI468R8aoSGLFb6HA_Dt4oJ3_YphS7dcEEJQXxXDyHzdUK7jQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-start-sit-week-153500281.html",
-          "title": "Fantasy Football Start or Sit Week 15: Dak Prescott, George Pickens, Javonte Williams",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT83zQprw9UI2ITZz9rYLy6T3U-DZ9LID3AEUEcSjqdTOpiR2S82azQHys_B6g"
-        },
-        {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-bauer-sharp-dak-prescott",
-          "title": "Bauer Sharp or Dak Prescott: Who Should I Start in Week 15? Fantasy Football",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy7w-MT1WTDlP8dxD4NXOdF2ADftM9XRfqAeztyBhB2H8mCGeOOx2-ip-dfeM"
-        }
-      ]
-    },
-    {
-      "query": "izzy starck volleyball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T22:30:00Z",
-      "related_news_urls": [
-        "https://triblive.com/sports/mark-maddens-hot-take-olivia-babcock-is-a-pitt-legend-but-tony-dorsett-stands-alone/",
-        "https://www.espn.com/college-sports/story/_/id/50820107/pitt-babcock-earns-player-year-honors-3rd",
-        "https://www.nytimes.com/athletic/7874769/2026/12/20/olivia-babcock-pittsburgh-ncaa-volleyball-preview/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsDlKLJyzr88chUvPTzowWtelaYj3OP-ssvvdVsBAeC6rzKFbJKKinyYApmfc",
-      "image_credit": "TribLIVE.com",
-      "news": [
-        {
-          "url": "https://triblive.com/sports/mark-maddens-hot-take-olivia-babcock-is-a-pitt-legend-but-tony-dorsett-stands-alone/",
-          "title": "Mark Madden’s Hot Take: Olivia Babcock is a Pitt legend, but Tony Dorsett stands alone",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsDlKLJyzr88chUvPTzowWtelaYj3OP-ssvvdVsBAeC6rzKFbJKKinyYApmfc"
-        },
-        {
-          "url": "https://www.espn.com/college-sports/story/_/id/50820107/pitt-babcock-earns-player-year-honors-3rd",
-          "title": "Pitt's Babcock earns 3rd straight women's volleyball player of the year honor",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBl2JZYijzIOFb9V-LVXyEBJe99gWgYFhIDrcafaJqOMZa_8jMzJJRExf4s28"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7874769/2026/12/20/olivia-babcock-pittsburgh-ncaa-volleyball-preview/",
-          "title": "Olivia Babcock has Pitt on the brink of glory, but the volleyball great cares most about others - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6SYYWcY_cfCLJJKHKxUy0o15U1Bxh0HFPkQlnzoacA6v_IM_Auos3dadcqVA"
-        }
-      ]
-    },
-    {
-      "query": "referee asks panthers fans stop booing",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T22:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/nfl-referee-pleads-panthers-fans-hold-boos-hysterical-moment-halftime-bengals",
-        "https://sports.yahoo.com/nfl/articles/referee-gives-fans-lesson-during-215340758.html",
-        "https://www.sbnation.com/nfl/1140386/nfl-ref-bengals-panthers"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf53Y382rkVKPMLBKnzlcp39zTOXmkHAAvZE24ZhBufOTBOdEqlYbhlJFvdiA",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/nfl-referee-pleads-panthers-fans-hold-boos-hysterical-moment-halftime-bengals",
-          "title": "NFL referee pleads with Panthers fans to hold their boos in hysterical moment before halftime vs Bengals",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf53Y382rkVKPMLBKnzlcp39zTOXmkHAAvZE24ZhBufOTBOdEqlYbhlJFvdiA"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/referee-gives-fans-lesson-during-215340758.html",
-          "title": "Referee gives fans a lesson during Panthers victory",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDY3tfUR-QZy5dx1OIGCQ1BOrMdbIoxNWfuVTuJiT_eegPaP5LKFJmhGp4Imk"
-        },
-        {
-          "url": "https://www.sbnation.com/nfl/1140386/nfl-ref-bengals-panthers",
-          "title": "NFL ref gives hilarious response to booing fans in Bengals-Panthers game",
-          "publisher": "SB Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR84mTFl9zVEJbZpmfDq05rKTiBa2rnDh71UAbXICEjbPMQkCci1ZpV8wJ8QOY"
-        }
-      ]
-    },
-    {
-      "query": "aaron donald",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T22:20:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/rams-aaron-donald-3388df2151a1b6c745128df28b4e5c89",
-        "https://www.nfl.com/news/aaron-donald-return-retirement-not-what-i-expected-rams-nfl-future",
-        "https://www.latimes.com/sports/rams/story/2026-12-19/rams-pass-rush-struggling-sacks-dallas-cowboys"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG7tBy-HE8dNGkuSrxT72fegMrXEqxstoXJOgv3X4cKtpxL8bOuUsyTS_D2O4",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/rams-aaron-donald-3388df2151a1b6c745128df28b4e5c89",
-          "title": "Aaron Donald says his Rams comeback is 'not what I expected.' He's still fighting for sacks and wins",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG7tBy-HE8dNGkuSrxT72fegMrXEqxstoXJOgv3X4cKtpxL8bOuUsyTS_D2O4"
-        },
-        {
-          "url": "https://www.nfl.com/news/aaron-donald-return-retirement-not-what-i-expected-rams-nfl-future",
-          "title": "Aaron Donald's return from retirement hasn't been what he 'expected.' What's next for Rams DT?",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRRyIWBd6ShZYuT-NLwE0hDRp_tYn0xcezmk7DipqE0JNAyD1clDPV4lqkX14"
-        },
-        {
-          "url": "https://www.latimes.com/sports/rams/story/2026-12-19/rams-pass-rush-struggling-sacks-dallas-cowboys",
-          "title": "Rams’ pass rush was supposed to dominate. Instead, it’s tied for 31st in sacks",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmUj6pEZ8oZekmgYk79A9rWSJOF3nhNQMfgH631htC8F0eY9w6nkI9ZOqeVws"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTePcPNBp1k6Wu9FGVTP4MS0sYhjrxcl-S16iG0ycJRrUDDLn6Lapkj6YS_8Nw"
         }
       ]
     }
