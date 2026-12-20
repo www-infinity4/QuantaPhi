@@ -74,3 +74,8 @@ Build evidence-backed environmental measurement schema; do not publish zero-carb
 - **Local checks at observed head:** Innovations source checks 5/5, four SVGs and Termux syntax/safety checks passed; Innovations Chromium 5/5 at 320/360/393px, Developer Chromium 12/12, Developer/site-integrity/ledger source checks 43/43 and related interactive-card checks 42/42 passed. These are local, not GitHub CI, real-device or deployment receipts.
 - **Status:** 🔵 `blocked` for the Innovations release; estimated 40% of five milestones (seed source and local checks complete; exact-head CI, independent review, and merge/deployment/live acceptance outstanding). This does not change the separate sustainability estimate above. Documented sessions: 3 Innovations sessions; remaining sessions unknown. No merge, deployment, live verification, wallet change, or spend.
 - **Next action:** have an authorized repository owner inspect GitHub Actions' account/repository gate for run 47021673501, resolve it without bypassing protections, and run exact-head checks; preserve independent review and separate release acceptance.
+
+
+### Codex reconciliation · PR #1810 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 230f3a8c7a and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
