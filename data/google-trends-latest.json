@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T14:01:00.501759Z",
+  "checked_at": "2026-12-20T14:30:45.017123Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "pink 1969 shelby gt500 found",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T14:10:00Z",
+      "related_news_urls": [
+        "https://www.autoblog.com/news/playboy-pink-1969-shelby-gt500-resurfaces-after-57-years",
+        "https://www.autoevolution.com/news/pink-shelby-gt500-playboy-car-emerges-after-57-years-vanished-after-bunny-owner-took-delivery-280127.html",
+        "https://www.motorbiscuit.com/playboys-missing-pink-shelby-gt500-made-for-a-playmate-found-after-57-years/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRV047YwI_snP4eJTKtYd_jIIrsETF7H8aGFc2UFRBoZvq2Jncpd353ny0Jbo",
+      "image_credit": "Autoblog",
+      "news": [
+        {
+          "url": "https://www.autoblog.com/news/playboy-pink-1969-shelby-gt500-resurfaces-after-57-years",
+          "title": "Playboy Pink 1969 Shelby GT500 Resurfaces After 57 Years",
+          "publisher": "Autoblog",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRV047YwI_snP4eJTKtYd_jIIrsETF7H8aGFc2UFRBoZvq2Jncpd353ny0Jbo"
+        },
+        {
+          "url": "https://www.autoevolution.com/news/pink-shelby-gt500-playboy-car-emerges-after-57-years-vanished-after-bunny-owner-took-delivery-280127.html",
+          "title": "Pink Shelby GT500 Playboy Car Emerges After 57 Years, Vanished After Bunny Owner Took Delivery",
+          "publisher": "autoevolution",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmz7FiRtstU-6tqDFpqRlFrsJE8XzBkpnvSVgd6ymemHXcfspvUraXIPDELPo"
+        },
+        {
+          "url": "https://www.motorbiscuit.com/playboys-missing-pink-shelby-gt500-made-for-a-playmate-found-after-57-years/",
+          "title": "Playboy’s Missing Pink Shelby GT500 Made for a Playmate Found After 57 Years",
+          "publisher": "MotorBiscuit",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwKI60HInb0UqcKLCDgVvxLhFKj3eGd6xkQafE3H4Hv4RRYADHwznxgfq27Jc"
+        }
+      ]
+    },
+    {
+      "query": "senate ndaa",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T14:10:00Z",
+      "related_news_urls": [
+        "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+        "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+        "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNIpIJiC0bYs067Mx4vVTfAxor2SZiwf1ykQOAgd0yhb8KfJGrquuqZGF7E5g",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+          "title": "Senate sinks $1.15 trillion defense bill",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNIpIJiC0bYs067Mx4vVTfAxor2SZiwf1ykQOAgd0yhb8KfJGrquuqZGF7E5g"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+          "title": "Senate approves spy authority while defense bill falls short in final sprint",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTexNMeaU_3n29g1eEOUT_KeRIQIdrHBigLzG6Wm0LObDfTJ8Ak77gCPULm0rc"
+        },
+        {
+          "url": "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc",
+          "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6wYSJqjl4EeuaUDkdN5p2suPWOq2cASG7rKbpHYkz2kIDT0s5J2yekJ527NM"
+        }
+      ]
+    },
+    {
+      "query": "venezia vs monza",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T14:10:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/venezia/preview/venezia-vs-monza-prediction-team-news-lineups_611481.html",
+        "https://ng.headtopics.com/news/akor-adams-akinsanmiro-set-for-serie-a-relegation-battle-90899270",
+        "https://sports.yahoo.com/soccer/articles/preview-venezia-vs-monza-team-132000248.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GBFofCFZAr6K7VH0c1vmKRG_NFLPACRh-oVP5jJQ16ilp5_bwZyXrX-B-_g",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/venezia/preview/venezia-vs-monza-prediction-team-news-lineups_611481.html",
+          "title": "Preview: Venezia vs. Monza - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GBFofCFZAr6K7VH0c1vmKRG_NFLPACRh-oVP5jJQ16ilp5_bwZyXrX-B-_g"
+        },
+        {
+          "url": "https://ng.headtopics.com/news/akor-adams-akinsanmiro-set-for-serie-a-relegation-battle-90899270",
+          "title": "Akor Adams, Akinsanmiro set for Serie A relegation battle",
+          "publisher": "Head Topics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXzRihI40JFUY0BkmPTT4M7z4amNQ7Ls7Is93RwumAHC7A42W6VlJYOi-cW7Y"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/preview-venezia-vs-monza-team-132000248.html",
+          "title": "PREVIEW | Venezia vs Monza: team news, lineups, predictions (Serie A 20/12)",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqhG5AHWgiu8510vXrynR52RQoDrXvOrnWvCNGAqr1Bp2W3ElwhzZXomhU6_Y"
+        }
+      ]
+    },
+    {
+      "query": "olivia wilde",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T14:00:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897/",
+        "https://www.imdb.com/news/ni66160086/?ref_=nwc_art_perm",
+        "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwR_zMogVQKEwcMUv-0MGVKEXzgyScxGPMInj1zM7DZZODdvFSCva71B4FAFA",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897/",
+          "title": "’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwR_zMogVQKEwcMUv-0MGVKEXzgyScxGPMInj1zM7DZZODdvFSCva71B4FAFA"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66160086/?ref_=nwc_art_perm",
+          "title": "’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMebA3gCUXmzbOklIB-EngxEbkDgyTQ3JlMnCiSHYDkekddPDBZrzm0Zpx4_g"
+        },
+        {
+          "url": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
+          "title": "Michael Che Makes Colin Jost Take Shot On Final Weekend Update Of 2026",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlsCxOkM3EAVCPh_86-0jSb8uZ6S41MLMDSHeL0VNAtdfUhx6YwCpv0J3m1uI"
+        }
+      ]
+    },
+    {
+      "query": "feyenoord vs twente",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T14:00:00Z",
+      "related_news_urls": [
+        "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-sterk-gestart-feyenoord-jaagt-op-tweede-treffer-tegen-gemankeerd-fc-twente/166527657.html",
+        "https://www.tubantia.nl/fc-twente/zwak-fc-twente-mag-bij-rust-niet-klagen-met-een-kleine-achterstand-1-0~abc6e797/",
+        "https://www.ad.nl/voetbal/live-eredivisie-feyenoord-oogt-veel-energieker-dan-fc-twente-en-gaat-met-terechte-voorsprong-rusten~a1885c5d/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbdiwtivZBSJAgvCnfxKu5duxR20Y65l3AIeaEfvdbMJlb7Cu8KqjKnPVdiBI",
+      "image_credit": "De Telegraaf",
+      "news": [
+        {
+          "url": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-sterk-gestart-feyenoord-jaagt-op-tweede-treffer-tegen-gemankeerd-fc-twente/166527657.html",
+          "title": "LIVE Eredivisie | Sterk gestart Feyenoord jaagt op tweede treffer tegen gemankeerd FC Twente",
+          "publisher": "De Telegraaf",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbdiwtivZBSJAgvCnfxKu5duxR20Y65l3AIeaEfvdbMJlb7Cu8KqjKnPVdiBI"
+        },
+        {
+          "url": "https://www.tubantia.nl/fc-twente/zwak-fc-twente-mag-bij-rust-niet-klagen-met-een-kleine-achterstand-1-0~abc6e797/",
+          "title": "Zwak FC Twente mag bij rust niet klagen met een kleine achterstand: 1-0",
+          "publisher": "Tubantia",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhTrjgNdNB5b7SWidxrA7m7B-H5hgPTc-CSN13Rk7KubGwt98ITweOQE5PftA"
+        },
+        {
+          "url": "https://www.ad.nl/voetbal/live-eredivisie-feyenoord-oogt-veel-energieker-dan-fc-twente-en-gaat-met-terechte-voorsprong-rusten~a1885c5d/",
+          "title": "LIVE eredivisie | Feyenoord oogt veel energieker dan FC Twente en gaat met terechte voorsprong rusten",
+          "publisher": "AD.nl",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhv7FZwDuKMFR5xRj2lWeQIZGsoq1ywbU2pX8lM_WzaU-CTsu0aJeI6BQhFx4"
+        }
+      ]
+    },
+    {
+      "query": "torino vs cagliari",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T13:50:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/calcio/fantanews/20-12-2026/torino-cagliari-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+        "https://www.toronews.net/rassegna-stampa/la-stampa-il-toro-cerca-punti-e-sorriso-abate-sprona-il-gruppo/",
+        "https://www.sosfanta.com/news/formazioni-ufficiali-perri-yeboah-mina-simeone-thiam-vlasic-nzola-cacciamani-e-casadei-torino-cagliari-venezia-monza/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMti9RXS2NO3TQc46n9NTEwMp_d8vxaPLdCDd-CGPPAiAbqK0asxctw81j5xg",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/calcio/fantanews/20-12-2026/torino-cagliari-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+          "title": "Torino-Cagliari, le formazioni ufficiali: Abate con Simeone, Pisacane punta su Nzola",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMti9RXS2NO3TQc46n9NTEwMp_d8vxaPLdCDd-CGPPAiAbqK0asxctw81j5xg"
+        },
+        {
+          "url": "https://www.toronews.net/rassegna-stampa/la-stampa-il-toro-cerca-punti-e-sorriso-abate-sprona-il-gruppo/",
+          "title": "La Stampa: \"Il Toro cerca punti e sorriso, Abate sprona il gruppo\"",
+          "publisher": "Toro News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSQ4OQtOlhVYQDkQCg4lyNzZsBU2XS5buEO4NKFoc4CxPip_fvcuWc7R8zep0"
+        },
+        {
+          "url": "https://www.sosfanta.com/news/formazioni-ufficiali-perri-yeboah-mina-simeone-thiam-vlasic-nzola-cacciamani-e-casadei-torino-cagliari-venezia-monza/",
+          "title": "FORMAZIONI UFFICIALI - La scelta su Perri, Yeboah, Mina, Simeone, Thiam, Vlasic, Nzola, Cacciamani e Casadei",
+          "publisher": "SOS Fanta",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXmKSnOrKldcZCLrZ0MQweYdmNQkt8wSNMB8mstrkEWSNJVTUzd29MS_DwiG4"
+        }
+      ]
+    },
+    {
+      "query": "kate middleton prince william marriage",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T13:40:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/entertainment/kate-middleton-calls-shots-behind-palace-doors-prince-william-rejects-parents-mistakes-experts",
+        "https://www.foxnews.com/video/6408601108112",
+        "https://cwibc.co.id/en/kate-middleton-william-royal-family"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnGUWNeP75eDNcHpE7yiUT_T57Z0KBlXpJ2RAC3F5-FAbaiC_nzfWMzr-B_Nw",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/entertainment/kate-middleton-calls-shots-behind-palace-doors-prince-william-rejects-parents-mistakes-experts",
+          "title": "Kate Middleton calls the shots behind palace doors as Prince William rejects parents’ mistakes: experts",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnGUWNeP75eDNcHpE7yiUT_T57Z0KBlXpJ2RAC3F5-FAbaiC_nzfWMzr-B_Nw"
+        },
+        {
+          "url": "https://www.foxnews.com/video/6408601108112",
+          "title": "Kate Middleton exerts 'powerful' influence on Prince William: author",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQI2weY2aGc8WBNVSSrmJGByTOVkFQkZB5Ak9d-SHnFahS3_ncfd9TegSGZOCk"
+        },
+        {
+          "url": "https://cwibc.co.id/en/kate-middleton-william-royal-family",
+          "title": "Kate Middleton Shapes Prince William's Approach to Royal Family Life",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThFeRB763ux4-JCiny9J2nG_9nV9syXjTT6zEgvSR7L4pJHcrK6bduiLnDfWs"
+        }
+      ]
+    },
+    {
+      "query": "volleyball championship",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T13:40:00Z",
+      "related_news_urls": [
+        "https://www.courier-journal.com/story/sports/college/louisville/2026/12/20/louisville-pitt-volleyball-rivalry-ncaa-championship/93298826007/",
+        "https://www.espn.com/college-sports/story/_/id/50825186/2026-ncaa-womens-volleyball-louisville-chloe-chicoine",
+        "https://www.ncaa.com/live-updates/volleyball-women/d1/louisville-pitt-advance-womens-volleyball-title-match-semifinal-recaps-highlights"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVjcX9zf7kIgiiItoYZtgc7ibksqVaRQTytZWBksyqrs0yOkXHxBPu2PDsIXU",
+      "image_credit": "The Courier-Journal",
+      "news": [
+        {
+          "url": "https://www.courier-journal.com/story/sports/college/louisville/2026/12/20/louisville-pitt-volleyball-rivalry-ncaa-championship/93298826007/",
+          "title": "Louisville-Pitt volleyball rivalry gets NCAA championship treatment",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVjcX9zf7kIgiiItoYZtgc7ibksqVaRQTytZWBksyqrs0yOkXHxBPu2PDsIXU"
+        },
+        {
+          "url": "https://www.espn.com/college-sports/story/_/id/50825186/2026-ncaa-womens-volleyball-louisville-chloe-chicoine",
+          "title": "How Chloe Chicoine found the secret to her success at Louisville",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStf6ZUXghVn3HwvWtP2fxqTSDodlb2QeQehdIwBs4Q0gAiZdAqV8zunDtFm1Y"
+        },
+        {
+          "url": "https://www.ncaa.com/live-updates/volleyball-women/d1/louisville-pitt-advance-womens-volleyball-title-match-semifinal-recaps-highlights",
+          "title": "Louisville, Pitt advance to women's volleyball title match: Semifinal recaps, highlights",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEH1UsUCwGKd1F3h8Lu1mZPXnBSBxflcMcrAKoHB6C0jxSnId6DfOSPNnlDb8"
+        }
+      ]
+    },
     {
       "query": "powerball numbers last night",
       "approx_searches": "100+",
       "published_at": "2026-12-20T13:40:00Z",
       "related_news_urls": [
-        "https://www.northjersey.com/story/news/nation/2026/12/19/powerball-winning-numbers-drawing-for-saturday-dec-19-2026-anyone-win-jackpot/93315752007/",
-        "https://www.yahoo.com/news/us/articles/powerball-jackpot-climbs-60m-saturdays-020041829.html",
-        "https://www.tcpalm.com/story/news/2026/12/19/powerball-winner-florida-saturday-numbers-results-december/93305850007/"
+        "https://www.usatoday.com/story/money/lottery/2026/12/19/powerball-winning-numbers-december-19/93252985007/",
+        "https://www.yahoo.com/news/articles/winning-powerball-numbers-64-million-131621488.html",
+        "https://www.northjersey.com/story/news/nation/2026/12/19/powerball-winning-numbers-drawing-for-saturday-dec-19-2026-anyone-win-jackpot/93315752007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRosUnbGJ0XrdFnVdSmq0Ts1tpSz5L1uxKSOOtvR-UIahzIzCFb6XWNe0N6FUo",
-      "image_credit": "Bergen Record",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJw15wOSYYH3IKSl4jXhwsu-luPL2iUtjnVz9FY9_nEUDLAS5Bo_sX3wU9JQA",
+      "image_credit": "USA Today",
       "news": [
+        {
+          "url": "https://www.usatoday.com/story/money/lottery/2026/12/19/powerball-winning-numbers-december-19/93252985007/",
+          "title": "Powerball results: Did anyone win the $60M jackpot?",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJw15wOSYYH3IKSl4jXhwsu-luPL2iUtjnVz9FY9_nEUDLAS5Bo_sX3wU9JQA"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/winning-powerball-numbers-64-million-131621488.html",
+          "title": "Winning Powerball numbers for the $64 million jackpot on Saturday, Dec. 19, 2026: See all the prizes hit in Ohio",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgKALgJG5Tcy6AucF33uoxLSejMAmznJblzCRPezUxxnlECQ2i8wMyngCEMww"
+        },
         {
           "url": "https://www.northjersey.com/story/news/nation/2026/12/19/powerball-winning-numbers-drawing-for-saturday-dec-19-2026-anyone-win-jackpot/93315752007/",
           "title": "Powerball winning numbers for Saturday, Dec. 19. Check your tickets",
           "publisher": "Bergen Record",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRosUnbGJ0XrdFnVdSmq0Ts1tpSz5L1uxKSOOtvR-UIahzIzCFb6XWNe0N6FUo"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/powerball-jackpot-climbs-60m-saturdays-020041829.html",
-          "title": "Powerball results: Did anyone win the $60M jackpot?",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJZ24ppepCwwWhKgmqVzgOHEOYocy_r_vK7EzW1kKMVS4zHc2GQp2ajYQ6Od8"
-        },
-        {
-          "url": "https://www.tcpalm.com/story/news/2026/12/19/powerball-winner-florida-saturday-numbers-results-december/93305850007/",
-          "title": "Powerball numbers for Saturday, Dec. 19, month after Florida winner",
-          "publisher": "Treasure Coast News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEbBfJNYG-qqY4B5wpO3-QVmSC-GWZem0XI1l5lwvf53dWna1F-SRj5vNsbvg"
         }
       ]
     },
     {
-      "query": "epstein files transparency act",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T13:30:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
-        "https://www.usatoday.com/story/news/politics/2026/12/18/trump-iron-grip-congressional-republicans-slipping/93294283007/",
-        "https://www.rollingstone.com/politics/politics-features/nancy-mace-livid-trump-epstein-files-veto-1235678639/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mtHmFMQ3kzPXcGLEH1Nb0NOcp37bmyxhNQK7GXijVTOCCaoh0tOzHsKPWjk",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
-          "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mtHmFMQ3kzPXcGLEH1Nb0NOcp37bmyxhNQK7GXijVTOCCaoh0tOzHsKPWjk"
-        },
-        {
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/18/trump-iron-grip-congressional-republicans-slipping/93294283007/",
-          "title": "Trump's 'iron grip' on Republicans in Congress just got much weaker",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBFws12W8_Uk8ZaJR2I3qr3xKkO0-K2iRLZ4jAY7YoFz7bYTo1ARKCrjvoums"
-        },
-        {
-          "url": "https://www.rollingstone.com/politics/politics-features/nancy-mace-livid-trump-epstein-files-veto-1235678639/",
-          "title": "Nancy Mace Is Burning It Down On Her Way Out: ‘F–k You, People Need to Go to Jail’",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNvVAEij4H3aGErJ9D_DgZM3mRiV5eUAqaNznQTZNdYntm0P33zGTrObJzVrU"
-        }
-      ]
-    },
-    {
-      "query": "nottingham forest - everton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:30:00Z",
-      "related_news_urls": [
-        "https://www.skysports.com/football/live-blog/13610652/nottingham-forest-vs-everton-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-        "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
-        "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtvGxQx-PatdSzRpeh7gj4CeABaTJgo0jlbZOSYtkRUNRg2KtRs8TezD_7JUc",
-      "image_credit": "Sky Sports",
-      "news": [
-        {
-          "url": "https://www.skysports.com/football/live-blog/13610652/nottingham-forest-vs-everton-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-          "title": "Nottingham Forest vs Everton LIVE! Premier League match updates, news, score and how to watch and stream",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtvGxQx-PatdSzRpeh7gj4CeABaTJgo0jlbZOSYtkRUNRg2KtRs8TezD_7JUc"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
-          "title": "Nottingham Forest vs Everton: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs5XdY86EgUvGodQjYnS97TP9iczaIMmX_VcXL1EQ9oP5cdRsGrMjvoNPA8Sk"
-        },
-        {
-          "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/",
-          "title": "EARLY TEAM NEWS: UPDATE FROM THE BOSS",
-          "publisher": "Nottingham Forest FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA0Kjk05ifcvrRYsQCSPQZlYXEV5HeLaVU3FB4LpV60hgt9-biykyl_Zs0Dhc"
-        }
-      ]
-    },
-    {
-      "query": "heather kovich",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
-        "https://www.santafenewmexican.com/news/local_news/autopsy-report-confirms-dogs-killed-navajo-nation-doctor/article_d82c4c89-8c60-462c-bed9-045cb1b82d65.html",
-        "https://beritajejaring.co.id/en/heather-kovich-navajo-physician"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7x3rwVxp3vPLf449LXE1WwXQpXCje8VUbgD14S3BWgBqftrZhc7Qb2wfgd0w",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
-          "title": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7x3rwVxp3vPLf449LXE1WwXQpXCje8VUbgD14S3BWgBqftrZhc7Qb2wfgd0w"
-        },
-        {
-          "url": "https://www.santafenewmexican.com/news/local_news/autopsy-report-confirms-dogs-killed-navajo-nation-doctor/article_d82c4c89-8c60-462c-bed9-045cb1b82d65.html",
-          "title": "Autopsy report confirms dogs killed Navajo Nation doctor",
-          "publisher": "Santa Fe New Mexican",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiBYW9B2JGf4v08AW6QNFN_IDglkuN0kPIh8C_e86ldu24U01c7fUQodqTCzg"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/heather-kovich-navajo-physician",
-          "title": "Navajo Family Physician Heather Kovich Dies at 49",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7kCj5d8HMU6TSeNgFQDrOD5myIpi1jXs31tO1t5XA5onADDWUtmHKaEFF03Q"
-        }
-      ]
-    },
-    {
-      "query": "rayo vallecano",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:20:00Z",
-      "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
-        "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-today-20-12-2026/",
-        "https://cwibc.co.id/en/rayo-host-struggling-malaga"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRivm0KUq4kNrmSHzewgZOm7FsMK9CfBK6qE9w9fq2IXIPO6wWslEXkC51ybgw",
-      "image_credit": "Sports Mole",
-      "news": [
-        {
-          "url": "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
-          "title": "Preview: Rayo Vallecano vs Malaga - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRivm0KUq4kNrmSHzewgZOm7FsMK9CfBK6qE9w9fq2IXIPO6wWslEXkC51ybgw"
-        },
-        {
-          "url": "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-today-20-12-2026/",
-          "title": "Rayo Vallecano vs Malaga predictions today (1pm KO): Hosts to see off the division's bottom side",
-          "publisher": "Squawka",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-AijAbkWkKixqmhmFZDVasiDlu7g3_oGoKRpjaBgO-YGsiUH6CFB9NBBaCfw"
-        },
-        {
-          "url": "https://cwibc.co.id/en/rayo-host-struggling-malaga",
-          "title": "Rayo Vallecano Host Struggling Málaga in LaLiga Matchday 17",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsgMhz23H9dU9dWXbzvjcPuw2hxiLtEUi1Phq5LTyNAQ7CaFaFheUQ80GFxeo"
-        }
-      ]
-    },
-    {
-      "query": "sugar cookie recipe",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T13:20:00Z",
-      "related_news_urls": [
-        "https://shopping.yahoo.com/deals/article/amazons-super-sunday-sale-18-of-the-best-deals-from-apple-yeti-ugg-ninja-columbia-and-more-up-to-50-off-130905727.html",
-        "https://www.cnn.com/cnn-underscored/deals/amazon-super-sunday-sale-2026-12-20",
-        "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm9zQpJVcBndWJHzdRLZKRyDH9AO6GO-clefU0yh2rqWIXVVTbZeguzgIH3Rs",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://shopping.yahoo.com/deals/article/amazons-super-sunday-sale-18-of-the-best-deals-from-apple-yeti-ugg-ninja-columbia-and-more-up-to-50-off-130905727.html",
-          "title": "Amazon’s Super Sunday sale: 18 of the best deals from Apple, Yeti, Ugg, Ninja, Columbia and more up to 50% off",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm9zQpJVcBndWJHzdRLZKRyDH9AO6GO-clefU0yh2rqWIXVVTbZeguzgIH3Rs"
-        },
-        {
-          "url": "https://www.cnn.com/cnn-underscored/deals/amazon-super-sunday-sale-2026-12-20",
-          "title": "Amazon’s Super Sunday sale has last-minute gifts that still arrive by Christmas",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFFEJ9AR2bbcZO6JTQYylUuf4qfMtxQgmBUmwnNomOFIqoVhYDFlxPsFymKFE"
-        },
-        {
-          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-          "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTRqsznUVM6ttYks2kz41EPsJ9o-eY0HO2zq49JWNv2VmFCIm9VDxBK991tVY"
-        }
-      ]
-    },
-    {
-      "query": "chris hubbard",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt",
-        "https://www.prideofdetroit.com/detroit-lions-news/185925/detroit-lions-offensive-tackle-plan-vs-minnesota-vikings-revealed",
-        "https://www.si.com/nfl/lions/onsi/detroit-lions-sign-ol-waive-ol-elevate-two-from-practice-squad"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPdshPxRCfU2p0Iq45_bbv47nkdts8DgiVf_fpnGK7pzdV_cgRbxEf3HmGN24",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt",
-          "title": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPdshPxRCfU2p0Iq45_bbv47nkdts8DgiVf_fpnGK7pzdV_cgRbxEf3HmGN24"
-        },
-        {
-          "url": "https://www.prideofdetroit.com/detroit-lions-news/185925/detroit-lions-offensive-tackle-plan-vs-minnesota-vikings-revealed",
-          "title": "Detroit Lions’ offensive tackle plan vs. Minnesota Vikings revealed",
-          "publisher": "Pride Of Detroit",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY5tYZk2C4UpXEe6wlW36KmgvHi1etnWaJt0wQXq2RSKKFaWbdkOgnJy9M_y0"
-        },
-        {
-          "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-sign-ol-waive-ol-elevate-two-from-practice-squad",
-          "title": "Detroit Lions Sign OL, Waive OL, Elevate Two From Practice Squad",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeSwC_3J6uBbydVWWCrE2p6Jdn39bdC1C76L7AUD2GsZZLF_ftsoRUvWT-dqg"
-        }
-      ]
-    },
-    {
-      "query": "wordle hint today mashable",
+      "query": "albacete - r.c.d. mallorca",
       "approx_searches": "100+",
-      "published_at": "2026-12-20T13:20:00Z",
+      "published_at": "2026-12-20T13:40:00Z",
       "related_news_urls": [
-        "https://mashable.com/entertainment/strands-nyt-hint-december-20-2026",
-        "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/",
-        "https://www.pcguide.com/news/todays-nyt-strands-answers-clues-and-hints-for-december-16-puzzle-1018/"
+        "https://www.ultimahora.es/deportes/real-mallorca/2026/12/20/2772349/ultimo-juicio-del-ano-carlos-belmonte-1.html",
+        "https://www.albacetebalompie.es/noticias/el-alba-quiere-cerrar-el-ano-con-una-sonrisa",
+        "https://as.com/futbol/segunda/abdon-prats-y-raillo-supervivientes-de-dos-destinos-opuestos-f202612-n/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGK32AE_lFv9Jr7NgeWtZcBtcoELPFjrXo8vtiuh4WXse0qcFcrctr0pabtRg",
-      "image_credit": "Mashable",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW-hhouF-U5EiX7GWBR_KoiaWeMIhNTE-D5UCY0K29gAeJAoB_-1FLDTIcUjs",
+      "image_credit": "Ultima Hora",
       "news": [
         {
-          "url": "https://mashable.com/entertainment/strands-nyt-hint-december-20-2026",
-          "title": "NYT Strands hints, answers for December 20, 2026",
-          "publisher": "Mashable",
+          "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/20/2772349/ultimo-juicio-del-ano-carlos-belmonte-1.html",
+          "title": "Último juicio del año en el Carlos Belmonte",
+          "publisher": "Ultima Hora",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGK32AE_lFv9Jr7NgeWtZcBtcoELPFjrXo8vtiuh4WXse0qcFcrctr0pabtRg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW-hhouF-U5EiX7GWBR_KoiaWeMIhNTE-D5UCY0K29gAeJAoB_-1FLDTIcUjs"
         },
         {
-          "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/",
-          "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 20, #1022",
-          "publisher": "CNET",
+          "url": "https://www.albacetebalompie.es/noticias/el-alba-quiere-cerrar-el-ano-con-una-sonrisa",
+          "title": "El Alba quiere cerrar el año con una sonrisa",
+          "publisher": "Albacete Balompie",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE-JCWL-geJx4ZmEuJSL2MbatsaViOuWBrYsFoL_UcSGxPWQxX7f99YbDZYeQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_zK66HGvgXxmRNaE7QRLW3x9SFn5UvQkrgHfc7Kb9vfUPHT16lgqBVJZ2Q8w"
         },
         {
-          "url": "https://www.pcguide.com/news/todays-nyt-strands-answers-clues-and-hints-for-december-16-puzzle-1018/",
-          "title": "Today’s NYT Strands answers, clues, and hints for December 16 (puzzle #1018)",
-          "publisher": "PC Guide",
+          "url": "https://as.com/futbol/segunda/abdon-prats-y-raillo-supervivientes-de-dos-destinos-opuestos-f202612-n/",
+          "title": "Abdón Prats y Raíllo, ‘supervivientes’ de dos destinos opuestos",
+          "publisher": "Diario AS",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4xLR9EKGIgNwiuIJRtIJJgZdp83ZzzMePStydpu4GG5YdxPMAwUP_M68LygU"
-        }
-      ]
-    },
-    {
-      "query": "sunderland vs palace",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T13:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cvy0exr9wpj7t",
-        "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
-        "https://www.espn.com/soccer/report/_/gameId/401932163"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxm3ntIlNSr8Ponb-OL_JrFISebfP30FjCgOIhOxOYkm-tjSXyVZhug79mcjA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cvy0exr9wpj7t",
-          "title": "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxm3ntIlNSr8Ponb-OL_JrFISebfP30FjCgOIhOxOYkm-tjSXyVZhug79mcjA"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
-          "title": "Preview: Sunderland vs Crystal Palace - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSax2Ckt-iPhjgkrb8WDB_TyWCa1ypckYPrs_M2c_b-24N9_GxREO47I83dS0k"
-        },
-        {
-          "url": "https://www.espn.com/soccer/report/_/gameId/401932163",
-          "title": "C Palace 1-0 Sunderland (Dec 16, 2026) Game Analysis",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_vNLixcluRuQYWEG0DVfdrjiuvIAO48vqC8zC7zTDYQGkDT4znUkks_pGMX0"
-        }
-      ]
-    },
-    {
-      "query": "brighton vs ipswich town",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T13:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6m2ld1481k7t",
-        "https://www.skysports.com/football/live-blog/13610656/brighton-vs-ipswich-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-        "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT36WlryhvgmxNnxmVv7tM32c_HUHSOOv47DAWWhtqbk8p81qBspTMNWW97G10",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6m2ld1481k7t",
-          "title": "Brighton & Hove Albion vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT36WlryhvgmxNnxmVv7tM32c_HUHSOOv47DAWWhtqbk8p81qBspTMNWW97G10"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13610656/brighton-vs-ipswich-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-          "title": "Brighton vs Ipswich LIVE! Premier League match updates, news, score and how to watch and stream",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOJ162RCN0NRa8EXbex7u_U3CH4BkqPse40J5JXMB_Yv6iamvNZLX-Zw9m5EA"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
-          "title": "Preview: Brighton & Hove Albion vs. Ipswich Town - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj_HzDPhtmN_RvFl1Qy6WsdI5AU9Yh_0gt8KbeW9EMwKrvPtQu4B2eCBoDmt4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6s-sZmXkmeccAxAPVIuGAwSr_6ZpX7Bk6i8rkaCr212pNacwHQvigqqwcECM"
         }
       ]
     }
