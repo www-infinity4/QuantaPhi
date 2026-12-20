@@ -62,3 +62,8 @@ Status remains RED until exact-head CI and the external PayPal partner requireme
 - Local receipts on the integrated source: housing gate plus studio Node tests 60/60; merged interactive-card Node tests 190/190; Bubbles workspace/action, studio and gateway Node tests 33/33; creator and housing browser tests 6/6, including the embedded download. These are local results, not exact-head GitHub CI or Android device acceptance.
 - **Unresolved independent review finding:** the floating launcher adds an ancestor iframe sandbox without `allow-downloads`, so its nested studio export remains blocked. The tests above do not establish launcher export; do not mark this finding resolved. A narrowly scoped solution and nested browser regression are still needed without loosening the launcher sandbox globally.
 - PR #1842 remains draft; GitHub workflow runs observed on an earlier repair head required action, with no approval bypassed. Final-head CI remains pending. No merge to main, deployment, provider connection, payment or Android-device operation was performed.
+
+
+### Codex reconciliation · PR #1842 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 15d8d1ea3 locally with 3502df11ca and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
